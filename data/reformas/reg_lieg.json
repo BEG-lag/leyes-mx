@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lieg",
+  "title": "Reglamento de la Ley de Información Estadística y Geográfica",
+  "abbreviation": "RLIEG",
+  "published_dof": "1982-11-03",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1982-11-03",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIEG_orig_03nov82.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el artículo 15 del Reglamento de la Ley de Información Estadística y Geográfica.",
+      "dof_date": "2004-03-24",
+      "pdf_url": null,
+      "doc_url": null
+    }
+  ]
+}
