@@ -1,0 +1,28 @@
+{
+  "slug": "lota",
+  "title": "Ley Orgánica de los Tribunales Agrarios",
+  "abbreviation": "LOTA",
+  "published_dof": "1992-02-26",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lota.htm",
+  "original": {
+    "dof_date": "1992-02-26",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lota/LOTA_orig_26feb92_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma y adiciona diversas disposiciones de las Leyes Orgánica de los Tribunales Agrarios y Agraria.",
+      "dof_date": "1993-07-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lota/LOTA_ref01_09jul93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman diversos ordenamientos legales.",
+      "dof_date": "1998-01-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lota/LOTA_ref02_23ene98.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lota/LOTA_ref02_23ene98.doc"
+    }
+  ]
+}
