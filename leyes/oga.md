@@ -3,21 +3,22 @@ title: Ordenanza General de la Armada
 abbreviation: OGA
 slug: oga
 published_dof: 1912-01-08
-last_reform_dof: null
+last_reform_dof: 2000-10-19
 articles: 1868
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/218.doc
-archived: https://web.archive.org/web/20110815140556/http://www.diputados.gob.mx:80/LeyesBiblio/doc/218.doc
-source_sha256: e694eec41c4e8bf664ea9ff721ca2cb05f406f56ed0c2517274bd835b926459c
-retrieved: 2011-08-15
+source_sha256: 279dccd747d202dfe25058e5a299da2dee68fd93b060ad356202d9c337ae0af8
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/oga.htm
 history_since: 1912-01-08
 ---
 
 # ORDENANZA GENERAL DE LA ARMADA
 
+Nueva Ordenanza publicada en el Diario Oficial de la Federación en forma seriada los días 1º al 8 de enero de 1912
+
 TEXTO VIGENTE
 
-Nueva Ordenanza publicada en el Diario Oficial de la Federación en forma seriada los días 1º al 8 de enero de 1912
+Última reforma publicada DOF 19-10-2000
 
 Secretaría de Estado y del Despacho de Guerra y Marina.- México.- Departamento de Marina.- Decreto número 425.
 
@@ -193,33 +194,22 @@ Cuerpo de Maquinistas Navales
 
 La clasificación jerárquica en el Cuerpo de Maquinistas y sus equivalencias con el Cuerpo de Guerra, son:
 
-I.- Fogoneros y Clases
-
-Aprendiz de Fogonero Grumete.
-
-Fogonero de 2a Marinero de 1a.
-
-Fogonero de 1a Cabo de mar de 2a.
-
-Cabo de Hornos Cabo de mar de 1a.
-
-II.- Oficiales
-
-3er. Maquinista Aspirante de 1a.
-
-2o. Maquinista Subteniente.
-
-1er. Maquinista de 2a Segundo Teniente.
-
-1er. Maquinista de 1a Primer Teniente.
-
-III.- Jefes
-
-Maquinista Mayor Teniente Mayor.
-
-Maquinista Subinspector Capitán de Fragata.
-
-Subinspector General de Máquinas Capitán de Navío.
+|   |   |
+|---|---|
+| I.- Fogoneros y Clases |  |
+| Aprendiz de Fogonero | Grumete. |
+| Fogonero de 2ª | Marinero de 1a. |
+| Fogonero de 1ª | Cabo de mar de 2a. |
+| Cabo de Hornos | Cabo de mar de 1a. |
+| II.- Oficiales |  |
+| 3er. Maquinista | Aspirante de 1a. |
+| 2o. Maquinista | Subteniente. |
+| 1er. Maquinista de 2ª | Segundo Teniente. |
+| 1er. Maquinista de 1ª | Primer Teniente. |
+| III.- Jefes |  |
+| Maquinista Mayor | Teniente Mayor. |
+| Maquinista Subinspector | Capitán de Fragata. |
+| Subinspector General de Máquinas | Capitán de Navío. |
 
 Cuerpo de Ingenieros de Artillería Naval
 
@@ -227,17 +217,14 @@ Cuerpo de Ingenieros de Artillería Naval
 
 La clasificación jerárquica en el Cuerpo de Ingenieros de Artillería y sus equivalencias con el de Guerra, son:
 
-I.- Oficial
-
-Ingeniero de Artillería Primer Teniente.
-
-II.- Jefes
-
-Ingeniero de Artillería Jefe de 2a. Teniente Mayor.
-
-Ingeniero de Artillería Jefe de 1a. Capitán de Fragata.
-
-Ingeniero de Artillería Subinspector Capitán de Navío.
+|   |   |
+|---|---|
+| I.- Oficial |  |
+| Ingeniero de Artillería | Primer Teniente. |
+| II.- Jefes |  |
+| Ingeniero de Artillería Jefe de 2a. | Teniente Mayor. |
+| Ingeniero de Artillería Jefe de 1a. | Capitán de Fragata. |
+| Ingeniero de Artillería Subinspector | Capitán de Navío. |
 
 Cuerpo de Ingenieros Navales
 
@@ -245,37 +232,24 @@ Cuerpo de Ingenieros Navales
 
 La clasificación jerárquica en el Cuerpo de Ingenieros Navales y sus equivalencias con el de Guerra, son:
 
-I.- Obreros y Clases
-
-Peón Marinero de 2a.
-
-Aprendiz de Obrero Marinero de 1a.
-
-Obrero de tercera Cabo de mar de 2a.
-
-Obrero de segunda Cabo de mar de 1a.
-
-Obrero de primera 3er. Contramaestre.
-
-Oficial de Taller 2a. Contramaestre.
-
-Maestro de Taller 1er. Contramaestre.
-
-II.- Oficiales
-
-Alumno en práctica Subteniente.
-
-2o. Ingeniero 2o. Teniente.
-
-1er. Ingeniero 1er. Teniente.
-
-III.- Jefes
-
-Ingeniero Jefe de 2a Teniente Mayor.
-
-Ingeniero Jefe de 1a Capitán de Fragata.
-
-Ingeniero Naval Subinspector Capitán de Navío.
+|   |   |
+|---|---|
+| I.- Obreros y Clases |  |
+| Peón | Marinero de 2a. |
+| Aprendiz de Obrero | Marinero de 1a. |
+| Obrero de tercera | Cabo de mar de 2a. |
+| Obrero de segunda | Cabo de mar de 1a. |
+| Obrero de primera | 3er. Contramaestre. |
+| Oficial de Taller | 2a. Contramaestre. |
+| Maestro de Taller | 1er. Contramaestre. |
+| II.- Oficiales |  |
+| Alumno en práctica | Subteniente. |
+| 2o. Ingeniero | 2o. Teniente. |
+| 1er. Ingeniero | 1er. Teniente. |
+| III.- Jefes |  |
+| Ingeniero Jefe de 2ª | Teniente Mayor. |
+| Ingeniero Jefe de 1ª | Capitán de Fragata. |
+| Ingeniero Naval Subinspector | Capitán de Navío. |
 
 CUERPOS Y SERVICIOS ESPECIALES
 
@@ -311,25 +285,18 @@ Servicio de Administración Naval
 
 La clasificación jerárquica en el Servicio de Administración Naval y sus equivalencias con el Cuerpo de Guerra, son:
 
-I.- Oficiales
-
-Guardaalmacén de 2a Subteniente.
-
-Guardaalmacén de 1a 2o. Teniente.
-
-Ayudante de Contador de 2a . Aspirante de 1a.
-
-Ayudante de Contador de 1a Subteniente.
-
-Contador de 2a 1er. Teniente.
-
-II.- Jefes
-
-Contador de 1a Teniente Mayor.
-
-Contador General Capitán de Fragata.
-
-Subinspector de Valores Capitán de Navío.
+|   |   |
+|---|---|
+| I.- Oficiales |  |
+| Guardaalmacén de 2a | Subteniente. |
+| Guardaalmacén de 1a | 2o. Teniente. |
+| Ayudante de Contador de 2a | Aspirante de 1a. |
+| Ayudante de Contador de 1a | Subteniente. |
+| Contador de 2a | 1er. Teniente. |
+| II.- Jefes |  |
+| Contador de 1a | Teniente Mayor. |
+| Contador General | Capitán de Fragata. |
+| Subinspector de Valores | Capitán de Navío. |
 
 Servicio de Sanidad Naval
 
@@ -337,31 +304,21 @@ Servicio de Sanidad Naval
 
 La clasificación jerárquica en el Servicio de Sanidad Naval y sus equivalencias con el Cuerpo de Guerra, son:
 
-I.- Enfermeros y Practicantes
-
-Enfermero de 2a Marinero de 2a.
-
-Enfermero de 1a Marinero de 1a.
-
-Cabo de enfermeros Cabo de mar de 2a.
-
-Practicante de 2a 3er. Contramaestre.
-
-Practicante de 1a 2o. Contramaestre.
-
-II.- Oficiales
-
-2o. Farmacéutico Segundo Teniente.
-
-1er. Farmacéutico Primer Teniente.
-
-III.- Jefes
-
-Mayor Médico Cirujano Teniente Mayor.
-
-Médico Subinspector Capitán de Fragata.
-
-Médico Subinspector General Capitán de Navío.
+|   |   |
+|---|---|
+| I.- Enfermeros y Practicantes |  |
+| Enfermero de 2a | Marinero de 2a. |
+| Enfermero de 1a | Marinero de 1a. |
+| Cabo de enfermeros | Cabo de mar de 2a. |
+| Practicante de 2a | 3er. Contramaestre. |
+| Practicante de 1a | 2o. Contramaestre. |
+| II.- Oficiales |  |
+| 2o. Farmacéutico | Segundo Teniente. |
+| 1er. Farmacéutico | Primer Teniente. |
+| III.- Jefes |  |
+| Mayor Médico Cirujano | Teniente Mayor. |
+| Médico Subinspector | Capitán de Fragata. |
+| Médico Subinspector General | Capitán de Navío. |
 
 Servidumbre
 
@@ -369,29 +326,25 @@ Servidumbre
 
 La clasificación jerárquica de la Servidumbre y sus equivalencias con la marinería, son:
 
-Criado de segunda Marinero de 2a.
-
-Criado de primera Marinero de 1a.
-
-Ayudante de cocina Marinero de 1a.
-
-2o. Cocinero Cabo de mar de 2a.
-
-1er. Cocinero Cabo de mar de 1a.
-
-2o. Mayordomo Cabo de mar de 2a.
-
-1er. Mayordomo Cabo de mar de 1a.
-
-Despensero 3er. Contramaestre.
+|   |   |
+|---|---|
+| Criado de segunda | Marinero de 2a. |
+| Criado de primera | Marinero de 1a. |
+| Ayudante de cocina | Marinero de 1a. |
+| 2o. Cocinero | Cabo de mar de 2a. |
+| 1er. Cocinero | Cabo de mar de 1a. |
+| 2o. Mayordomo | Cabo de mar de 2a. |
+| 1er. Mayordomo | Cabo de mar de 1a. |
+| Despensero | 3er. Contramaestre. |
 
 ### Artículo 24.
 
 Los empleos de la Armada Nacional y sus equivalentes a los del Ejército, son los siguientes:
 
-Contraalmirante General de Brigada.
-
-Comodoro General Brigadier.
+|   |   |
+|---|---|
+| Contraalmirante | General de Brigada. |
+| Comodoro | General Brigadier. |
 
 Coronel
 
@@ -987,21 +940,21 @@ El retiro forzoso tendrá lugar por edad, inutilización en actos del servicio y
 
 El retiro será forzoso por edad:
 
-Para los Contraalmirantes, a los ................. 68 años
+Para los Contraalmirantes, a los 68 años
 
-Para los Comodoros, a los .......................... 65
+Para los Comodoros, a los 65
 
-Para los Capitanes de Navío, o sus similares de los otros Cuerpos, a los ................................... 60
+Para los Capitanes de Navío, o sus similares de los otros Cuerpos, a los 60
 
-Para los Capitanes de Fragata y Tenientes Mayores, o sus similares, a los ................................. 56
+Para los Capitanes de Fragata y Tenientes Mayores, o sus similares, a los 56
 
-Para los Primeros y Segundos Tenientes, o sus similares, a los ............................ 50
+Para los Primeros y Segundos Tenientes, o sus similares, a los 50
 
-Para los Subtenientes, o sus similares, a los ........................................................... 48
+Para los Subtenientes, o sus similares, a los 48
 
-Para los Oficiales de mar de 1a., o sus similares, a los ........................................... 55
+Para los Oficiales de mar de 1a., o sus similares, a los 55
 
-Para los Segundos o Terceros Contramaestres, o sus similares, a los .................... 50
+Para los Segundos o Terceros Contramaestres, o sus similares, a los 50
 
 ### Artículo 75.
 
@@ -1155,13 +1108,13 @@ Los individuos de referencia que tuvieren sin interrupción veinticinco años de
 
 Para estimular a los Cabos de mar, terceros y segundos Contramaestres y sus similares, en el servicio activo de la Armada, los distintivos de Constancia tendrán unido el goce de una gratificación anual, que se abonará como sigue:
 
-Para el primer distintivo, por cinco años de servicios ..... \$ 45.00
+Para el primer distintivo, por cinco años de servicios \$ 45.00
 
-Para el segundo distintivo, por diez años de servicios ..... \$ 90.00
+Para el segundo distintivo, por diez años de servicios \$ 90.00
 
-Para el tercer distintivo, por quince años de servicios .... \$ 135.00
+Para el tercer distintivo, por quince años de servicios \$ 135.00
 
-Para el cuarto distintivo, por veinte años o más de servicios ............. \$ 180.00
+Para el cuarto distintivo, por veinte años o más de servicios \$ 180.00
 
 ### Artículo 107.
 
@@ -3787,7 +3740,7 @@ Asimismo asistirá con sus Oficiales a todo reconocimiento hecho con motivo de c
 
 ### Artículo 652.
 
-Concluído el buque y las obras según las condiciones establecidas en el contrato o las órdenes del Supremo Gobierno, llenará el Historial en todas sus partes, haciendo un duplicado que retendrá si continúa con el mando, o entregará al que lo substituya.
+Concluido el buque y las obras según las condiciones establecidas en el contrato o las órdenes del Supremo Gobierno, llenará el Historial en todas sus partes, haciendo un duplicado que retendrá si continúa con el mando, o entregará al que lo substituya.
 
 ### Artículo 653.
 
@@ -5397,9 +5350,7 @@ Los demás libros que por obligación se lleven.
 
 Para la entrega de una Brigada:
 
-Un estado nominal de los que la componen, con expresión del
-
-vestuario y equipo.
+Un estado nominal de los que la componen, con expresión del vestuario y equipo.
 
 Libretas del personal de la Brigada.
 
@@ -5825,19 +5776,27 @@ Las señales distintivas de los buques de guerra de la Nación, serán: la bande
 
 ### Artículo 1,099.
 
-Insignia se denomina a la bandera, corneta, gallardetón o gallardete con que se distinguen las graduaciones o dignidades de las personas que ejercen autoridad y mando efectivo en las Escuadras, Divisiones, Grupos o buques sueltos. Las insignias permanecerán siempre izadas; en ningún caso podrá haber dos en el mismo buque, debiendo arbolarse únicamente la superior, y sólo se pondrán a media asta en los casos prescritos en los honores fúnebres.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,100.
 
-Banderas distintivas son las que se izan en honor de personas constituidas en determinada dignidad, pero que no tienen ni ejercen autoridad sobre las agrupaciones o buques que les rinden honores.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,101.
 
-Las dimensiones de las banderas serán proporcionadas a los buques que las arbolen y se sujetarán a lo prescrito en el Reglamento respectivo, debiendo ser la proporción entre ellas de dos de ancho por tres de largo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,102.
 
-Las insignias y banderas distintivas serán de dimensiones apropiadas para arbolarse al tope de los palos, y en el asta de proa de las embarcaciones menores.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,103.
 
@@ -5845,19 +5804,27 @@ La bandera de guerra para los buques de la Armada Nacional se compondrá de tres
 
 ### Artículo 1,104.
 
-La bandera para los buques de la Marina Mercante Nacional será semejante a la de guerra, pero sin escudo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,105.
 
-La bandera para los correos marítimos de la República, será igual a la mercante, llevando las iniciales C. M. en la faja blanca.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,106.
 
-La bandera de Aduanas será igual a la mercante, llevando en el centro de la faja blanca una ancla colocada verticalmente.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,107.
 
-La bandera del Servicio de Faros será igual a la mercante, llevando en la faja blanca las iniciales S. F.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,108.
 
@@ -5873,15 +5840,21 @@ La bandera de Práctico será la S del Código Internacional.
 
 ### Artículo 1,111.
 
-Los corsarios en tiempo de guerra usarán la misma bandera que los de la Armada, cuando se armen con el sólo objeto del corso; pero ejecutándolo en corso y mercancía usarán la mercante.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,112.
 
-Los buques de recreo y los de compañías, tendrán en sus banderas el distintivo que se les asigne.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,113.
 
-Aunque un buque mercante o armado en corso esté mandado por Jefe u Oficial de Marina, no por eso le será lícito el uso de otra bandera que la prefijada a su calidad.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,114.
 
@@ -5889,7 +5862,9 @@ Las embarcaciones nacionales fletadas por el Gobierno para uso de la Armada, si 
 
 ### Artículo 1,115.
 
-Las insignias y banderas distintivas de los funcionarios navales, militares y civiles, que tengan derecho a ellas, serán de la forma y colores que a continuación se expresan.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 INSIGNIAS
 
@@ -5897,105 +5872,103 @@ Presidente de la República
 
 ### Artículo 1,116.
 
-La insignia del Supremo Magistrado de la Nación, será una bandera nacional de guerra, la cual se izará al tope mayor o al de preferencia en buque de dos o más palos.
+(Se deroga).
 
-Esta insignia arriará a cualquiera otra que se arbole.
-
-En botes, la insignia irá colocada a proa, llevándose, además, larga a popa la bandera nacional.
-
-De noche, la insignia será substituída por tres faroles, verde, blanco y rojo, izados en el tope o lugar visible, en sentido vertical, el verde arriba y separados entre sí un metro cincuenta centímetros.
+*Artículo derogado DOF 19-10-2000*
 
 Vicepresidente de la República
 
 ### Artículo 1,117.
 
-La insignia que corresponde a dicho alto funcionario será una bandera nacional con dos fajas blancas cruzadas, de los vértices superiores verde y rojo, a los inferiores opuestos. El ancho de dichas fajas será de la novena parte del largo de la bandera.
+(Se deroga).
 
-Esta sólo podrá usarla dentro del territorio de la República.
-
-En botes, se llevará a proa, en una asta, sin llevar a popa bandera nacional. En la noche se substituirá por tres luces, dos blancas y una roja en medio, izadas verticalmente, y a un metro cincuenta centímetros de distancia entre sí.
+*Artículo derogado DOF 19-10-2000*
 
 Secretario de Guerra y Marina
 
 ### Artículo 1,118.
 
-Este Jefe superior del Ejército y de la Armada Nacional, arbolará en el palo trinquete una bandera cuadra de guerra con cuatro estrellas blancas, puestas en línea vertical en la faja verde.
+(Se deroga).
 
-En botes, la referida insignia irá colocada a proa, no llevándose larga a popa ninguna bandera nacional, a fin de que pueda distinguirse fácilmente de cuando se conduzca a bordo al Presidente de la República.
-
-De noche, la insignia será substituída por dos luces, una verde y otra blanca, izadas en el tope o lugar visible, en sentido vertical, la verde arriba y separadas entre sí un metro cincuenta centímetros.
+*Artículo derogado DOF 19-10-2000*
 
 Jefe del Departamento de Marina
 
 ### Artículo 1,119.
 
-La insignia que arbolará este Jefe superior en sus visitas a bordo de los buques de la Armada, será una bandera cuadra nacional con una ancla blanca vertical en la faja verde; y recibirá los honores militares y saludos a la voz y al cañón que esta Ordenanza marca para el grado que tenga, considerándolo con mando en Jefe.
+(Se deroga).
 
-En botes, irá a proa, en una asta, sin llevar a popa ninguna bandera nacional, y de noche se substituirá por dos faroles, blanco el de arriba, y verde el de abajo, a la misma distancia entre sí que en los casos anteriores.
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante con mando en Jefe
 
 ### Artículo 1,120.
 
-Bandera cuadra de guerra con dos estrellas blancas puestas verticalmente en la faja verde.
+(Se deroga).
 
-En botes, se llevará a proa, en una asta, sin llevar a popa bandera nacional, y de noche se substituirá por un farol rojo y otro blanco, izados al tope o lugar visible, quedando el rojo arriba y con la distancia de un metro cincuenta centímetros entre sí.
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante Subordinado
 
 ### Artículo 1,121.
 
-Bandera cuadra nacional con una estrella puesta en el centro de la faja verde.
+(Se deroga).
 
-En botes, se llevará a proa en la forma ya explicada, y de noche se substituirá por un farol verde y uno rojo, izados al tope o lugar visible, quedando el verde arriba y con la distancia de un metro cincuenta centímetros entre sí.
+*Artículo derogado DOF 19-10-2000*
 
 Comodoro con mando en Jefe
 
 ### Artículo 1,122.
 
-Corneta nacional con dos estrellas blancas puestas en sentido vertical sobre la faja verde.
+(Se deroga).
 
-En botes, se llevará a proa en la forma antes dicha, y de noche se substituirá por dos luces, blanca y roja, izadas en las condiciones antes expresadas, quedando la blanca arriba.
+*Artículo derogado DOF 19-10-2000*
 
 Comodoro Subordinado
 
 ### Artículo 1,123.
 
-La misma corneta con una sola estrella puesta en el centro de la faja verde.
+(Se deroga).
 
-En botes, se llevará a proa, y de noche será substituída por dos faroles verdes.
+*Artículo derogado DOF 19-10-2000*
 
 Capitán de Navío con mando de División
 
 ### Artículo 1,124.
 
-Gallardetón de dos en la base y tres en la altura, con dos estrellas blancas puestas en el centro de la faja verde.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,125.
 
-En botes, se llevará a proa, y de noche se substituirá por una luz verde izada al tope o lugar visible del buque.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Capitán de fragata con mando de División
 
 ### Artículo 1,126.
 
-Gallardetón nacional de las mismas dimensiones, con una estrella blanca en la faja verde.
+(Se deroga).
 
-En botes, se llevará a proa, sin llevar larga a popa ninguna otra bandera. En la noche se substituirá por una luz roja.
+*Artículo derogado DOF 19-10-2000*
 
 Comandante de buque
 
 ### Artículo 1,127.
 
-Cualquiera que sea la categoría que tenga un Comandante de buque, de Capitán de Navío abajo, izará al tope mayor o de preferencia, el gallardete nacional de mando. Igual insignia usarán los Oficiales Generales que tengan mando de buque aislado.
+(Se deroga).
 
-En botes, el gallardete irá colocado a proa, no llevándose larga a popa ninguna bandera nacional.
+*Artículo derogado DOF 19-10-2000*
 
 Comandante más antiguo en reunión de buques
 
 ### Artículo 1,128.
 
-Gallardetón verde de iguales lados, izado en el trinquete, sin arriarse por esto el gallardete de mando.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,129.
 
@@ -6003,7 +5976,9 @@ En caso de reunirse en un mismo puerto dos o más Escuadras o Divisiones navales
 
 ### Artículo 1,130.
 
-Cuando un buque de guerra de la Armada arbole insignia superior de mando, y lleve a su bordo un Oficial General del Ejército con mando de tropa, no se largará la bandera que le corresponde, según el Art. 1,132.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,131.
 
@@ -6011,51 +5986,65 @@ Ninguno podrá usar las insignias de mando expresadas sin tener destino actual e
 
 ### Artículo 1,132.
 
-Siempre que se conduzca de transporte a bordo de los buques de la armada a un Jefe superior del Ejército con mando de tropas, y salvo el caso prevenido en el Art. 1,130, se izará en el tope del trinquete, como bandera distintiva, una bandera cuadra nacional con fajas horizontales, si la categoría es de General de División; una corneta nacional, con fajas horizontales, si es de Brigada; y un gallardetón nacional, con fajas horizontales, si fuere General Brigadier, permaneciendo izado el gallardete nacional de mando.
+(Se deroga).
 
-En botes, irá dicha bandera a proa, no llevándose larga a popa bandera nacional.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,133.
 
-En caso de que el mando de una reunión de buques de guerra recaiga accidentalmente en un Oficial General del Ejército, usará como insignia la bandera distintiva, con fajas horizontales, que le corresponda por su categoría en el mismo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,134.
 
-Los Secretarios y Subsecretarios de Estado, Gobernadores de los Estados y los funcionarios de los Cuerpos Diplomático y Consular, tendrán derecho a que en el buque de guerra nacional que les haga honores, y en los casos prevenidos en esta Ordenanza, se arbolen las banderas distintivas que a continuación se expresan:
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Secretarios de Estado. (Menos el de Guerra y Marina)
 
 ### Artículo 1,135.
 
-Bandera cuadra nacional, con escudo, al tope del trinquete o lugar visible del buque, la que será izada en cualquier puerto de la República, mientras se hace el saludo al cañón, al desembarcar dichos altos funcionarios.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Gobernadores de los Estados
 
 ### Artículo 1,136.
 
-Bandera cuadra con los colores nacionales, en fajas horizontales y sin escudo. Esta bandera se izará al tope del trinquete, solamente durante el saludo, siempre que el buque conduzca a los referidos funcionarios o sea visitado por ellos.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Subsecretarios de Estado
 
 ### Artículo 1,137.
 
-Corneta nacional con el escudo nacional en la faja blanca. Esta bandera deberá izarse al tope del trinquete o lugar visible del buque en cualquier puerto de la República, mientras se hace el saludo al cañón, al desembarcar dichos funcionarios.
+(Se deroga).
 
-Embajadores, Enviados Extraordinarios, Ministros Plenipotenciarios, Ministros Residentes, Encargados de Negocios y Primeros Secretarios
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,138.
 
-Bandera cuadra de color blanco, llevando en su centro el Escudo Nacional, izada al tope mayor o lugar visible, durante el saludo que a dichos funcionarios debe hacerse al desembarcar.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Cónsules Generales y Cónsules
 
 ### Artículo 1,139.
 
-Corneta blanca, con el escudo nacional, en los puertos o puerto de su jurisdicción, izada en la misma forma y tiempo que la anterior.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,140.
 
-Siendo las insignias que asigna esta Ordenanza, privativas para los empleos y comisiones que desempeñen los funcionarios a quienes se les conceden, queda absolutamente prohibido el que los Generales y Jefes de la Armada usen las que correspondan a sus equivalentes en el Ejército, aun cuando desempeñen comisiones de carácter militar, así como que los Generales y Jefes Militares usen las destinadas a los de la Armada, aunque desempeñen comisiones de esta índole.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Honores a la Bandera
 
@@ -6111,11 +6100,15 @@ El orden de su colocación será el que tienen en el Código Internacional.
 
 ### Artículo 1,150.
 
-Los días 5 de febrero, 5 de mayo y 16 de septiembre, se engalanará con todas las banderas y gallardetes de señales, colocando la bandera nacional en cada tope y una de pequeñas dimensiones en lugar visible a proa. En esos días, el buque fondeado, el que de antemano sea nombrado, o bien aquel cuyo Comandante sea más antiguo o de superior jerarquía, hará tres salvas de veintiún cañonazos: la primera a la salida del sol, la segunda al medio día y la tercera a la puesta del sol.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,151.
 
-En puertos extranjeros el engalanado y salvas se harán en estos días siempre que su ejecución no pueda ser interpretada como una ofensa a la nación en cuyas aguas tengan lugar dichos actos.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,152.
 
@@ -6125,11 +6118,15 @@ En general, se dispensarán los engalanados, siempre que ocurrieren circunstanci
 
 ### Artículo 1,153.
 
-En otras solemnidades nacionales sólo se usará el medio engalanado, es decir, se colocarán únicamente las banderas nacionales en los topes y a proa, sin hacer salva alguna.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,154.
 
-En los días de engalanado, a la hora prefijada, los Generales, Jefes, Oficiales y Aspirantes francos, en compañía de la autoridad superior de Marina, concurrirán de gala a los actos oficiales que tuvieren lugar en tierra. Cuando sean de medio engalanado se pondrán uniforme de ceremonia.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,155.
 
@@ -6373,7 +6370,9 @@ Cuando en un puerto nacional o extranjero se reúnan dos o más buques mexicanos
 
 ### Artículo 1,206.
 
-Arbolándose en un buque de la Armada la insignia del Presidente de la República, o del Secretario de Guerra y Marina, se arriará cualquiera otra insignia que en ese buque estuviere arbolada.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,207.
 
@@ -6427,18 +6426,9 @@ III. De los saludos que se hagan acompañando la celebración de una festividad 
 
 ### Artículo 1,217.
 
-El saludo que se haga a la insignia del Secretario de Guerra y Marina, por un buque extranjero, en la mar o en puerto, debe contestarse tiro por tiro; pero si el que lo saluda es mexicano, el de la insignia contestará en esta forma:
+(Se deroga).
 
-|   |   |   |
-|---|---|---|
-|  | Voces | Cañonazos |
-| Al Contraalmirante con mando en Jefe | 3 | 13 |
-| Al Contraalmirante subordinado | 2 | 11 |
-| Al Comodoro con mando en Jefe | 2 | 11 |
-| Al Comodoro subordinado | 1 | 9 |
-| Al Capitán de Navío, con mando de División | 1 | 7 |
-| Al Capitán de Fragata, con mando de División | 0 | 5 |
-| Al Comandante de empleo inferior | 0 | 0 |
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,218.
 
@@ -6446,19 +6436,27 @@ En caso de que un buque de guerra extranjero salude a una plaza fuerte nacional,
 
 ### Artículo 1,219.
 
-La persona a quien correspondan honores militares, conforme a esta ley, no será saludada por el mismo buque, en el mismo puerto, sino una vez en doce meses.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,220.
 
-No se observará la misma regla con los Jefes que hayan ascendido en el curso de doce meses, o si el Comandante del buque hubiere sido relevado, o por el cambio definitivo de insignia a otro buque, en cuyo último caso hará el saludo al cañón el buque donde nuevamente se arbole.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,221.
 
-La insignia de un mismo Oficial General, no será saludada por un mismo buque más de una vez en el curso de doce meses, salvo el caso en que dicho Oficial General obtuviere una promoción o que el Comandante del buque sea relevado, debiendo en tal caso saludar el nuevo Comandante.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,222.
 
-El saludo hecho a la insignia no excluye el saludo personal, y por lo mismo, cuando el Comandante en Jefe de una Escuadra, División o Grupo visite por primera vez alguno de los buques que estén bajo su mando, al retirarse de a bordo será saludado con el número de disparos que le correspondan; pero no se izará la insignia en el que saluda, sino en el caso en que se arríe en la Capitanía, lo cual se hará únicamente cuando así lo determine el Comandante en Jefe.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,223.
 
@@ -6466,11 +6464,15 @@ Cuando el Comandante en Jefe de una Escuadra, División o Grupo, pase a alguno d
 
 ### Artículo 1,224.
 
-Dentro del territorio de la República, siempre que un Oficial General que arbole insignia, se ausentare por más de veinticuatro horas del puerto donde se encuentren fondeados los buques de su mando, se arriará la insignia y el mando recaerá en el que le siga en rango o antigüedad, quedando éste en todo caso sujeto a las instrucciones del Comandante en Jefe.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,225.
 
-En ninguna otra circunstancia podrán los buques de la Armada arbolar insignia o bandera distintiva alguna. En consecuencia, tampoco se usarán en el caso de que un funcionario diplomático, consular, civil o militar se embarque de transporte.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,226.
 
@@ -6478,7 +6480,9 @@ Los Oficiales Generales con mando, aun cuando no porten uniforme, usarán en la 
 
 ### Artículo 1,227.
 
-El Jefe de Estado Mayor de una Escuadra, si fuese Oficial General, podrá usar en su bote la insignia correspondiente a su grado con mando subordinado, y sólo gallardete cuando sea Capitán de Navío.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,228.
 
@@ -6486,7 +6490,9 @@ Los Jefes y Oficiales comisionados para representar a un Oficial General o Coman
 
 ### Artículo 1,229.
 
-Los botes destinados al uso del Jefe de una Escuadra, División o Grupo, llevarán pintado a cada lado de la proa la insignia correspondiente al Comandante en Jefe. Los demás botes, tanto del buque Capitana como de los demás de las reuniones mencionadas, usarán la inicial del buque sobre una galleta de madera.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,230.
 
@@ -6494,13 +6500,15 @@ Los buques que tengan botes destinados a los Jefes de Escuadra, División o Grup
 
 ### Artículo 1,231.
 
-Siempre que un funcionario militar o civil a quien corresponda el derecho de usar insignia o bandera distintiva, transite en puerto llevándola arbolada en la embarcación que lo conduzca, se le harán, a su paso por las inmediaciones de los buques, los honores correspondientes a su jerarquía, y cuando los visite, recibirá, tanto al entrar como al salir, los mismos honores.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,232.
 
-El Comandante General de un Departamento Marítimo arbolará su insignia en una asta, en el local que ocupen sus oficinas, cuidando de hacerlo, igualmente, no sólo en los días señalados, sino también cuando en puerto hubiere buque o buques de guerra extranjeros.
+(Se deroga).
 
-Cuando dicho Jefe Superior visite un buque de los adscritos a la Oficina de su cargo, recibirá los honores y saludos que le correspondan a su grado con mando en Jefe, y se arbolará su insignia en dicho buque.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,233.
 
@@ -6524,11 +6532,15 @@ Cuando un Oficial General subordinado hiciere su primera visita después de habe
 
 ### Artículo 1,238.
 
-Igualmente se saludará con el número de disparos que le estén señalados, al Oficial General de la Armada o del Ejército que visite oficialmente cualquier buque de guerra, haciéndose también dicho saludo a los que vayan de transporte, siempre que al desembarcar vistan el uniforme de su empleo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,239.
 
-Este saludo no se repetirá por un mismo buque antes de doce meses, ni lo hará más de un buque en un mismo día y puerto.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,240.
 
@@ -6536,11 +6548,15 @@ Cuando en un puerto se reúnan dos o más personas a quienes correspondan honore
 
 ### Artículo 1,241.
 
-Siempre que en un buque de guerra mexicano se reúnan varios funcionarios civiles o militares de diversas nacionalidades a quienes correspondan saludos al cañón y salgan juntos de a bordo, se hará una sola salva del número de disparos que corresponda al de mayor categoría o al más antiguo, cuando sean del mismo rango, pero si se retiran uno después de otro, se saludará a cada uno separadamente.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,242.
 
-En todo saludo, si la persona a quien se hace dicho honor fuese extranjera, se izará al tope de trinquete al primer disparo la bandera de su nación, arriándola al último cañonazo de la salva, y si fuese mexicana se izará de acuerdo con lo prescrito en ese Título, la insignia o bandera distintiva que le corresponda; en la inteligencia de que ninguna bandera distintiva tiene saludos a la voz, ni arría insignias de mando cualesquiera que ellas sean.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,243.
 
@@ -6548,7 +6564,9 @@ Cuando haya duda acerca de los funcionarios a quienes deban visitarse o saludars
 
 ### Artículo 1,244.
 
-En caso de visitar un buque de la Armada un personaje extranjero para quien no estén marcados honores en esta Ordenanza, deberá ser recibido con las mismas ceremonias que se le tengan asignadas en su país.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,245.
 
@@ -6556,7 +6574,9 @@ Los buques de la Armada Nacional no cambiarán saludos con los fuertes o baterí
 
 ### Artículo 1,246.
 
-Todo buque de guerra que monte más de seis cañones, al incorporarse a una Escuadra, División o Grupo por primera vez, saludará a la voz y al cañón las insignias respectivas, no volviendo a repetir dicho saludo a las mismas, mientras permanezca en ese servicio.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,247.
 
@@ -6598,69 +6618,69 @@ Presidente de la República
 
 ### Artículo 1,252.
 
-Los honores militares que se harán al Primer Magistrado, cuando arribe a un puerto y cuando haya de embarcarse para viaje o sólo para revistar o visitar buques o dependencias de la Armada, serán los siguientes:
+(Se deroga).
 
-I. Al llegar a cualquier puerto de la República, todos los buques surtos en él, izarán el engalanado a la hora en que de antemano lo ordene la autoridad superior.
-
-II. Los Oficiales Generales, Jefes y Oficiales francos, vestidos de uniforme de gala, acompañarán a las autoridades superiores del Ejército a la estación del ferrocarril o a la entrada de la población por donde arribe el Primer Magistrado, para rendirle los honores que se ordenen, de conformidad con la Ordenanza General del Ejército.
-
-Al día siguiente le visitarán, presididos por el Oficial General o Jefe más antiguo, o más caracterizado, y portando el mismo uniforme.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,253.
 
-En caso de que en el puerto no exista autoridad naval o militar, en tierra, y haya fondeados uno o más buques de guerra nacionales, al Jefe más caracterizado de éstos corresponderá hacer cumplir las prevenciones citadas en el artículo anterior.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,254.
 
-Si visita la bahía o fondeadero, todos los buques harán una primera salva de veintiún disparos, al abrir del muelle la embarcación que lo conduzca.
+(Se deroga).
 
-A medida que avance la referida embarcación, la dotación de cada buque a cuyas inmediaciones pase, hará los honores siguientes:
-
-La gente nombrada para cubrir las jarcias o batayolas, ocupará su puesto de saludo; los artilleros cubrirán sus piezas y el resto formará en cubierta, en dos filas, con sus Clases a la cabeza. Las guardias armadas formarán en ala, en lugar visible del buque, dando frente al costado por donde venga la embarcación; ellas y los centinelas presentarán las armas, las bandas o cornetas batirán marcha de honor, y la música, si la hubiere, tocará el Himno Nacional. Los Oficiales, formados en ala en la toldilla o puente, saludarán militarmente, y el de guardia, desde el portalón, saludará con la espada, dando con la debida oportunidad, al paso de la embarcación por frente al buque, siete voces de Viva México, que serán contestadas por la gente que cubre las jarcias o batayolas.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,255.
 
-Si únicamente ocurre al fondeadero, sin visitar ninguno de los buques, al desembarcar se hará una salva de veintiún disparos, arriándose al último el engalanado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,256.
 
-Al llegar el Presidente a cualquier buque de la Armada, será recibido en la forma siguiente:
+(Se deroga).
 
-I. La guardia armada con su Oficial a la cabeza, formará en ala a la banda opuesta por donde llegue; la guardia y los centinelas presentarán las armas y la banda batirá marcha de honor; la tripulación sobrante de las jarcias o batayolas, formará en dos filas a continuación de la guardia; los Jefes, Oficiales y Aspirantes, armados, formarán a inmediaciones del portalón y todos harán el saludo militar.
-
-II. Si el buque visitado es el de la insignia, uno de los Oficiales del Estado Mayor recibirá al Presidente al pie de la escala.
-
-Tanto a bordo de este buque, como de otro cualquiera que forme parte de una Escuadra, División o Grupo, el Comandante en Jefe, acompañado de su Estado Mayor, del Comandante del buque y del Segundo Comandante, lo recibirán en el portalón.
-
-III. Si el buque visitado no forma parte de una reunión, o se encuentra separado accidentalmente de ella, el Presidente será recibido al pie de la escala por el Oficial que se nombre, y en el portalón por el Comandante y Segundo Comandante.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,257.
 
-Al estar próximo al costado, se hará el saludo a la voz, y al poner el pie sobre cubierta, se izará la insignia, se dará principio a la segunda salva de veintiún disparos, que será hecha por todos los buques, menos por el visitado, y si hay música romperá, al primer disparo, con el Himno Nacional.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,258.
 
-Los mismos honores que se han prescrito en los artículos precedentes, se tributarán al Primer Magistrado, por el buque que visite al despedirse de a bordo; pero se tendrá cuidado de no hacer fuego hasta que la embarcación se encuentre suficientemente alejada del costado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,259.
 
-Terminada la visita, todos los buques harán una tercera salva de veintiún cañonazos al desembarcar el Presidente de la República, arriándose los engalanados al último disparo de esta salva.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,260.
 
-Llegando el Presidente de la República a un puerto nacional o extranjero, todos los buques de la Armada fondeado en dicho puerto saludarán con tres salvas de veintiún cañonazos, izando su engalanado completo al primer disparo de la primera salva, que se verificará al entrar el buque que lo conduzca; la segunda al arriarse la insignia y la tercera al desembarcar en tierra.
+(Se deroga).
 
-Al paso del buque que arbole su insignia, por las inmediaciones de los otros, hará cada uno de ellos el saludo a la voz y los honores de guardia y banda que especifica el Art. 1,256.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,261.
 
-El buque que conduzca al Presidente, si es de guerra, hará sólo la segunda y tercera salva, arriando la insignia al último disparo de la segunda.
+(Se deroga).
 
-El engalanado se izará y arriará al hacerlo los demás buques de la Escuadra.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,262.
 
-En general, los honores al Presidente de la República, izando el engalanado completo, se harán cuando el tiempo lo permita y siempre que oportunamente se haya comunicado al buque, o buques presentes, la próxima llegada o visita de dicho Primer Magistrado; en tal caso, el engalanado se izará en la forma que indica el Art. 1,260.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,263.
 
@@ -6672,7 +6692,9 @@ Desde el momento en que se arbole la insignia presidencial a bordo de un buque d
 
 ### Artículo 1,265.
 
-Siempre que se halle a bordo el Primer Magistrado, no se harán honores a ninguna persona de jerarquía, siendo únicamente recibidos en el portalón por el Comandante y Oficial de Guardia. Tratándose de un Jefe de Estado, o su representante, se le harán los que le correspondan.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,266.
 
@@ -6680,7 +6702,9 @@ Cuando el Presidente de la República permanezca a bordo varios días, a sus ent
 
 ### Artículo 1,267.
 
-Todo buque de la Armada que, en la mar o en puerto, encuentre otro buque que arbole la insignia presidencial, lo saludará con la salva reglamentaria de veintiún disparos. Si es Escuadra, División o Grupo, el que lleve la insignia cumplirá lo prescrito.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,268.
 
@@ -6692,187 +6716,145 @@ En presencia de la insignia del Presidente de la República, ningún buque de la
 
 ### Artículo 1,270.
 
-Los honores que se previenen en los artículos anteriores, se rendirán solamente cuando la embarcación que conduzca al Presidente lleve izada la insignia presidencial.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,271.
 
-Todo el personal del buque visitado por el Presidente de la República vestirá de gala.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Vicepresidente de la República
 
 ### Artículo 1,272.
 
-Los honores que corresponden a dicho alto funcionario, serán los siguientes:
+(Se deroga).
 
-Al entrar y salir de cualquier buque de guerra, la guardia armada y con el Oficial a su cabeza, formará en ala en la banda opuesta a la en que se presente; la guardia y los centinelas presentarán las armas, y la banda o corneta batirá marcha. La gente sobrante de la destinada a las jarcias o batayolas y artillería, formará en dos filas a continuación de la guardia, y los Jefes y Oficiales a inmediaciones del portalón, saludando militarmente.
-
-Será recibido en el portalón por el Comandante en Jefe de la Escuadra a que el buque visitado pertenezca, por el Comandante y Segundo Comandante.
-
-Los saludos a la voz y al cañón que le corresponden, se harán en la siguiente forma:
-
-I. Cuando se aviste la embarcación que arbole su insignia se mandará la marinería a cubrir sus puestos de saludo, y cuando esté próximo a la Escuadra, División, Grupo o buque, se la saludará a su paso por el costado de cada uno de ellos con cinco voces de Viva México.
-
-II. Al atracar al buque se repetirá el saludo a la voz y al poner el pie en cubierta se izará su insignia la que será saludada por todos los buques, menos el que visite, con una salva de diecinueve disparos.
-
-Al desembarcar de éste, se le harán los honores militares antes expresados, despidiéndosele con una salva de diecinueve cañonazos, al último de los cuales se arriará la insignia.
-
-III. Todos los buques de guerra nacionales surtos en el puerto, al pasar por sus inmediaciones la embarcación que arbole su insignia, harán los honores prescritos; el Oficial de guardia saldrá al portalón y saludará con la espada; los demás Oficiales que se encuentren en cubierta saludarán militarmente.
-
-Cuando permanezca a bordo varios días, a sus entradas y salidas ordinarias, sólo la guardia hará los honores correspondientes.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,273.
 
-En las visitas del Vicepresidente de la República, la oficialidad llevará el uniforme de ceremonia y la marinería el de gala.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Secretario de Guerra y Marina
 
 ### Artículo 1,274.
 
-Los honores militares y saludos a la voz y al cañón que se tributarán a dicho Jefe superior de la Armada, serán en todo idénticos a los prevenidos para el Vicepresidente de la República.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Jefe del Departamento de Marina
 
 ### Artículo 1,275.
 
-Los honores militares y saludos a la voz y al cañón que corresponden a dicho Jefe superior, serán los preceptuados en esta Ordenanza para su jerarquía en la Armada, considerándolo con mando en Jefe.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante con mando en Jefe
 
 ### Artículo 1,276.
 
-Los Oficiales Generales de esta graduación, al asumir el mando de una fuerza naval, recibirán los honores siguientes:
+(Se deroga).
 
-Al avistarse la embarcación que arbole su insignia, se mandará la gente a cubrir las jarcias o batayolas en sus puestos de saludo, los artilleros cubrirán sus piezas, y al pasar próximo a cada uno de los buques que formen la Escuadra, División o Grupo, será saludado con tres voces de Viva México.
-
-Al atracar, será recibido en la plataforma alta de la escala del buque en que deba arbolar su insignia, por el Comandante en Jefe, si éste fuere de igual o menor jerarquía, y por el Comandante.
-
-Los Jefes de División, Grupo, Comandantes de buques y Oficiales de Estado Mayor, acompañarán al Comandante en Jefe, situándose próximos al portalón.
-
-Los Oficiales vestirán uniforme de ceremonia y la tripulación de gala.
-
-Esta, formará armada en cubierta, y la guardia militar frente al portalón por donde deba entrar el Jefe superior.
-
-En entradas y salidas ordinarias, cuando permanezca a bordo, formará sólo la guardia, sin armas.
-
-A su entrada a bordo, los Oficiales saludarán militarmente, la tripulación y la guardia terciarán armas y la banda o corneta tocará atención y dos llamadas de honor.
-
-Izada la insignia será saludada con una salva de trece cañonazos, la que harán igualmente todos los buques presentes a sus órdenes, principiando al segundo disparo de la Capitana.
-
-Al cesar en el mando, recibirá los mismos honores militares, arriándose la insignia al último disparo de la salva que se hará simultáneamente por todos los buques a sus órdenes.
-
-Si al cesar en el mando es substituido por otro, su insignia será saludada al cañón, antes de afirmar la del nuevo Jefe.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,277.
 
-Cuando un Oficial General con mando en Jefe visite oficialmente y por primera vez un buque de la fuerza naval a sus órdenes, se le harán los mismos honores especificados en el artículo anterior, con excepción de la presencia en el buque de los Jefes de División, Comandantes y Oficiales del Estado Mayor.
+(Se deroga).
 
-Será recibido en la plataforma alta de la escala por el Comandante del buque visitado y también por el Jefe de la División, si fuere buque insignia.
-
-No se izará la insignia, si no lo ordena expresamente el Jefe visitante, debiendo permanecer izada en el buque Capitana.
-
-Cuando un Oficial General, con mando de fuerza naval, visite oficialmente y por primera vez un buque de la Armada que no esté bajo sus órdenes, recibirá los honores siguientes:
-
-Será recibido en la plataforma alta de la escala por el Comandante en Jefe y Comandante, tratándose de buque insignia; pero si no lo fuere o el Comandante en Jefe arbolase insignia superior, será recibido sólo por el Comandante.
-
-Los Oficiales vestirán uniforme de servicio y la tripulación el del día.
-
-La guardia formará con el frente al portalón por donde deba entrar.
-
-Al atracar será saludado con las voces que le corresponden, y al poner el pie en el portalón, la guardia terciará las armas y la banda o corneta tocará atención y dos llamadas de honor.
-
-Al desembarcar, se harán los mismos honores militares y la salva correspondiente, arriándose la insignia al último disparo.
-
-Si el Oficial General visitante fuese subordinado, se le harán los honores correspondientes, aun cuando el buque visitado esté a la vista del Comandante en Jefe.
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante Subordinado
 
 ### Artículo 1,278.
 
-Los Oficiales Generales de esta jerarquía recibirán los mismos honores expresados en el artículo anterior, consistiendo el saludo en tres voces de ¡Viva México! y once cañonazos, por sólo los buques de su mando.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Comodoro con Mando en Jefe
 
 ### Artículo 1,279.
 
-Los honores militares que recibirán los Oficiales Generales de esta graduación, serán los mismos que expresa el artículo anterior, con la diferencia de que la banda o corneta tocará atención y una llamada de honor. Respecto a los saludos, serán dos voces y once cañonazos por los buques de su mando.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Comodoro Subordinado
 
 ### Artículo 1,280.
 
-Recibirá los mismos honores que marca el artículo anterior, con la diferencia de que los saludos a la voz y al cañón, serán una y nueve, respectivamente, por sólo los buques de su mando.
+(Se deroga).
 
-Si la toma de posesión se efectúa en presencia de insignia superior, ya sea de la misma fuerza naval o con mando independiente después de afirmada su insignia, saludará a la superior.
+*Artículo derogado DOF 19-10-2000*
 
 Capitán de Navío con mando de Buques
 
 ### Artículo 1,281.
 
-Los honores militares que a este Jefe corresponden, serán: la guardia armada, formará en ala con las armas descansadas, y la banda o corneta tocará atención; los saludos a la voz y al cañón serán: una y siete, respectivamente.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,282.
 
-En las visitas de Oficiales Generales, Jefe del Departamento, Comandantes en Jefe de Escuadra, División o Grupo y demás Oficiales Generales, la oficialidad vestirá el uniforme de servicio especial y la marinería el del día.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,283.
 
-Los Oficiales Generales sin mando de fuerza naval, ni encargados de una inspección general, pero anunciados oficialmente por la Secretaría de Guerra y Marina, recibirán cuando su misión los lleve por primera vez a un buque en puerto, los honores tributados a los de su empleo, subordinados, que visiten oficialmente por primera vez un buque de fuerza naval a su mando.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Capitán de Fragata con Mando de Buques
 
 ### Artículo 1,284.
 
-Todo Jefe de este rango, al tomar posesión del mando, recibirá los honores siguientes: la guardia formará en ala sin armas, los centinelas terciarán las suyas, y al izarse la insignia, se hará una salva de cinco disparos por el buque en que se arbole y otro de los de su mando, si son más de dos.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Comandante de Buque
 
 ### Artículo 1,285.
 
-Los Jefes y Oficiales de la Armada a quienes se confiera el mando de un buque de guerra nacional, recibirán a bordo de cualquiera de éstos, los honores siguientes:
+(Se deroga).
 
-A los Comandantes del grado de Capitán de Navío, en cualquier buque que visiten, se les formará la guardia en ala sin armas; a los del grado de Capitán de Fragata, sólo en el buque de su mando; y a los Jefes y Oficiales de grado inferior no se les formará la guardia.
-
-En todos casos, los honores de la guardia, sólo se harán a los Comandantes de buque cuando en su bote lleven arbolado el gallardete de mando, y siempre que no vayan acompañados de señoras.
-
-Cuando el Comandante de un buque visite otro mandado por Jefe u Oficial de mayor categoría, será recibido en el portalón por el Segundo Comandante, Oficial de Guardia y Aspirante de servicio, si lo hubiere.
+*Artículo derogado DOF 19-10-2000*
 
 Oficial General del Ejército, con Mando
 
 ### Artículo 1,286.
 
-Todo General del Ejército, con mando de tropas, que sea transportado por un buque de guerra nacional o lo visite, mientras permanezca a bordo, no habiendo insignia superior y siempre que esté en aguas que bañen las costas de su jurisdicción, se distinguirá por la bandera distintiva correspondiente, izada al tope trinquete; y al desembarcar, en definitiva, será despedido por una salva de quince, trece u once cañonazos, según sea General de División, General de Brigada o General Brigadier, arriándose dicha bandera distintiva al último cañonazo de la salva.
+(Se deroga).
 
-La guardia formará armada, ella y los centinelas presentarán las armas, y la banda o corneta tocará atención y tres llamadas de honor, para el General de División; atención y dos llamadas de honor y las armas terciadas para el General de Brigada; y atención, una llamada de honor y las armas terciadas para el General Brigadier.
-
-No estando en aguas que bañen las costas de la jurisdicción de su mando, sólo se izará la bandera distintiva durante la salva de honor al desembarcar, al igual que para cualquier otro General de su mismo grado que visite o transporte un buque de guerra.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,287.
 
-Los honores que corresponden a los Oficiales Generales de la Armada o Generales del Ejército sin mando, serán hechos por los buques en donde embarquen por cualquiera causa, en la siguiente forma:
+(Se deroga).
 
-Al General de División lo recibirá el Comandante y todos los Oficiales en el portalón, excepto el de guardia; lo acompañarán durante su visita y lo despedirán en igual forma; la guardia y los centinelas presentarán las armas y el corneta dará los toques respectivos, cuando el citado General pise la cubierta o se embarque en el bote.
-
-Al Contraalmirante o General de Brigada se le recibirá en igual forma; la guardia y centinelas terciarán las armas y el corneta dará los toques respectivos.
-
-Al Comodoro de la Armada o General Brigadier, se le recibirá con los mismos honores, terciando las armas y tocando el corneta atención y una llamada de honor.
-
-Las salvas personales que corresponden a dichos Oficiales Generales de la Armada y Generales del Ejército, serán iniciadas al despedirse, cuando la embarcación que los conduzca se halle a distancia prudencial del buque que saluda.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,288.
 
-El Capitán de Navío será recibido en el portalón por el Comandante, si es de menor categoría, el Segundo Comandante y el Oficial de Guardia.
+(Se deroga).
 
-A los demás Jefes los recibirá y despedirá el Oficial de Guardia.
-
-A los Oficiales de superior o igual categoría que el de guardia, los recibirá y despedirá éste; y a los de empleo inferior, el Segundo Comandante de la guardia o Aspirante de servicio, si lo hubiere.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,289.
 
-Además de los honores establecidos en los artículos anteriores, para todas las jerarquías militares y navales, nacionales y extranjeras, el Contramaestre de guardia hará los honores de pito en la forma siguiente:
+(Se deroga).
 
-A los Oficiales Generales, Capitanes de Navío y Comandantes de buques, dos pitadas largas: una al atracar la embarcación que los conduzca y otra a su entrada a bordo.
-
-Para los Oficiales subalternos una pitada corta, en las mismas circunstancias; y al desembarcar se repetirán estos honores.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1290.
 
@@ -6880,75 +6862,101 @@ Cuando los Oficiales Generales del Ejército o Armada, o personas de alta jerarq
 
 ### Artículo 1,291.
 
-Siempre que el Comandante de un buque reciba o despida en el portalón a un funcionario naval, militar o civil, u otra persona de distinción, deberán también encontrarse presentes el Segundo Comandante y el Oficial de guardia, excepto en los casos prevenidos en esta Ordenanza, en que la guardia forma con su Oficial a la cabeza.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Secretarios de Estado, menos el de Guerra y Marina
 
 ### Artículo 1,292.
 
-Estos altos funcionarios públicos recibirán los honores militares que se han prevenido para el General de División izándose al tope la bandera distintiva que les corresponde, mientras se verifica la salva de diecinueve disparos, al últimos de los cuales se arriará dicha bandera.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Gobernadores de los Estados
 
 ### Artículo 1,293.
 
-Recibirán los mismos honores que se previenen en el artículo anterior, con la sola diferencia de que la salva será de diecisiete disparos, arriándose al último la bandera distintiva que les corresponde, y que deberá estar izada durante la salva.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Subsecretarios de Estado
 
 ### Artículo 1,294.
 
-Recibirán los mismos honores que el General de Brigada y una salva de once disparos al despedirse de a bordo. Durante esta salva se izará al tope la bandera distintiva correspondiente, arriándose al último disparo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Embajadores Extraordinarios
 
 ### Artículo 1,295.
 
-Los funcionarios públicos de esta categoría, recibirán los honores militares que se han prevenido para el Secretario de Guerra y Marina, excepción hecha del saludo a la voz. La bandera distintiva se hará tremolar únicamente mientras dure la salva de diecisiete disparos, arriándose al último.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Enviados Extraordinarios y Ministros Plenipotenciarios
 
 ### Artículo 1,296.
 
-Recibirán los honores de General de Brigada y una salva de quince disparos al despedirse de a bordo; durante ésta, se izará al tope la bandera distintiva correspondiente, arriándose al último disparo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Ministros Residentes
 
 ### Artículo 1,297.
 
-Recibirán los honores que corresponden al General Brigadier, con una salva de trece disparos y bandera distintiva al tope.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Encargados de Negocios
 
 ### Artículo 1,298.
 
-Serán recibidos y despedidos en el portalón por el Comandante del buque y Segundo Comandante. La guardia formará en ala con sus armas descansadas y los centinelas terciarán las suyas; al desembarcar se les despedirá en igual forma, haciéndose un saludo de once disparos e izando al tope la bandera distintiva respectiva.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Cónsules Generales
 
 ### Artículo 1,299.
 
-Recibirán los mismos honores que expresa el artículo anterior, con excepción del saludo al cañón, que sólo será de nueve disparos, izándose al tope la bandera distintiva respectiva.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Primeros Secretarios y Cónsules
 
 ### Artículo 1,300.
 
-Serán recibidos por el Segundo Comandante y Oficial de Guardia, si el buque está mandado por Capitán de Navío, y por el Comandante y Oficial de Guardia en los demás casos. La guardia formará en ala, sin armas, y los centinelas terciarán las suyas. Al despedirse se hará una salva de siete disparos con la bandera distintiva al tope.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Segundos Secretarios
 
 ### Artículo 1,301.
 
-Tendrán derecho a los mismos honores que expresa el artículo anterior, con excepción de la salva que sólo será de cinco cañonazos.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,302.
 
-Los honores y saludos especificados en los artículos anteriores para los Cuerpos Diplomático y Consular mexicanos, se harán al desembarcar en el puerto de su destino, en país extranjero, o cuando allí visiten oficialmente buques de guerra nacionales.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,303.
 
-Los saludos expresados no se harán en el puerto de su embarque o desembarque en aguas mexicanas, y en ningún caso si no llevan el uniforme y la insignia de su empleo, o si hubiera presente insignia superior.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Presidentes de Repúblicas, Soberanos reinantes y Príncipes Herederos
 
@@ -6978,11 +6986,15 @@ Los honores establecidos para funcionarios de cualquiera clase que sean, así co
 
 ### Artículo 1,310.
 
-Cuando el Presidente de la República y demás personas a quienes correspondan honores militares, visiten un arsenal o dependencia de la Armada en tierra, serán recibidos con los que previene la Ordenanza General del Ejército, y, cuando fuere posible, con los prescritos en esta Ordenanza.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,311.
 
-En tierra, los Oficiales Generales, Jefes, Oficiales, Clases y Marinería de la Armada, recibirán los mismos honores militares que previene la Ordenanza General del Ejército, según sus equivalencias. De igual manera, los Generales, Jefes, Oficiales y demás individuos del Ejército, cuando visiten un buque de guerra, serán recibidos con los mismos honores que se han prescrito para los de grado equivalente en la Armada; pero ni unos ni otros recibirán honores militares cuando vistan de paisano o no lleven distintivo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,312.
 
@@ -6994,67 +7006,75 @@ Honores y saludos en botes
 
 ### Artículo 1,313.
 
-En toda embarcación menor a remo, vela o vapor, que se encuentre próxima a un buque de guerra nacional o extranjero, en el momento de izar o arriar la bandera, el Aspirante de retén, o en su defecto el Patrón, ordenará arbolar los remos, arriar las drizas o parar la máquina, según el caso, si el estado del mar lo permite.
+(Se deroga).
 
-El Aspirante de retén y todas las demás personas que conduzca el bote, saludarán militarmente permaneciendo sentados, mientras el Patrón, descubierto, izará o arriará la bandera del bote, si debe ésta llevarse, o puesto en pie saludará militarmente, en caso contrario.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,314.
 
-Al encontrar al Presidente de la República, Vicepresidente o Secretario de Guerra y Marina, un bote a remo, y siempre que el estado del tiempo lo permita, la dotación arbolará remos y el Oficial y el Patrón saludarán militarmente. Si la embarcación es de vapor, el Oficial y la dotación harán el saludo militar, parándose la máquina mientras pasa el bote que arbole la insignia.
+(Se deroga).
 
-Si el bote que salude navega a la vela, procurará tomar el lado de sotavento de la embarcación que conduzca a dichos funcionarios, y cuando esté tanto avante a ella, arriará sus velas y gobernará poniéndole la proa. Todos los que se encuentren a bordo harán el saludo militar, permaneciendo sentados, excepto el Patrón, que lo hará de pie.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,315.
 
-En las embarcaciones de remo, vela y vapor, que se hallen próximas al bote en que se embarquen los antedichos funcionarios, se harán los mismos honores, siempre que el estado del tiempo lo permita.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,316.
 
-Cuando los referidos funcionarios embarquen en un bote de remo, que no lleve toldo, se arbolarán remos; toda la dotación se pondrá de pie y hará el saludo militar, permaneciendo en esta posición hasta que se mande abrir. Si la embarcación lleva largo el toldo, sólo el Patrón se pondrá de pie y todos harán el saludo militar. Si el bote tiene arbolado el aparejo o embarcan en bote de vapor, el Patrón saludará puesto en pie y todos los demás lo harán sentados.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,317.
 
-Cuando se encuentren dos botes que lleven igual insignia, el Jefe menos antiguo iniciará los honores, que se harán de la manera siguiente: los Patrones de ambas embarcaciones se pondrán de pie, haciendo el saludo militar, y los Jefes se cambiarán este saludo, iniciándolo el menos antiguo.
+(Se deroga).
 
-Cuando una embarcación encuentre otra que lleve insignia superior de mando, mandará alzar remos, saltar escotas o parar máquinas. El Patrón de pie, y sentadas las demás personas que conduzca, harán el saludo militar.
-
-Cuando la embarcación que se encuentre lleve sólo gallardete, se mandará alzar remos; el Patrón puesto de pie hará el saludo militar, y el retén y demás personas que conduzca harán sentadas el mismo saludo. En igual forma harán el saludo los botes a la vela o a vapor, sin saltar escotas aquéllos, ni parar éstos su máquina.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,318.
 
-Cuando se encuentren botes conduciendo Oficiales subalternos, los menos antiguos o de inferior grado, iniciarán el saludo militar, que les será contestado; pero si sólo llevan sus dotaciones, ambos Patrones, puestos de pie, cambiarán el saludo militar.
+(Se deroga).
 
-Al encontrarse dos embarcaciones que conduzcan Oficiales de mar o Clases de la Armada, a sus equivalentes del Ejército, el de inferior jerarquía saludará primero.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,319.
 
-Los Generales, Jefes y Oficiales que transiten sin insignia, pero en bote de guerra, aun cuando vistan de paisano, serán siempre saludados militarmente, omitiéndose los honores de arbolar, alzar, saltar escotas y parar máquina.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,320.
 
-Si dos o más embarcaciones se encuentran siguiendo la misma dirección, se dejará pasar la del General, Jefe u Oficial de mayor categoría o antigüedad, a menos que una de ellas lleve comisión urgente o esté autorizada por el superior para tomar la delantera, en cuyo caso, al estar a su altura, se le harán los honores correspondientes.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,321.
 
-Siempre que dos o más embarcaciones se aproximen a la escala de un muelle o buque, se cederá el paso en toda circunstancia al Jefe u Oficial superior o más antiguo, aguantandose entre tanto sobre los remos.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,322.
 
-Cuando una embarcación, que conduzca a un General, Jefe u Oficial, pase por el costado de un buque de la Armada, los centinelas de los portalones y cubierta terciarán sus armas, dando frente a la embarcación, o las presentarán si corresponde.
+(Se deroga).
 
-La gente de guardia en los botes que se encuentren amarrados por la popa o tangones y las tripulaciones de los que esperen en los costados de un buque o muelle, se levantarán y harán el saludo militar en honor de los Generales, Jefes u Oficiales que pasen cerca de ellos, en otros botes, permaneciendo en esta posición hasta que hayan pasado o desembarcado.
-
-La gente que trabaje en los costados de los buques, en guindolas o planchas y en botes destinados a la limpieza, no saludarán.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,323.
 
-Toda embarcación de la Armada que atraque a un buque de guerra nacional o extranjero, o a cualquiera de las escalas de los muelles, inmediatamente después de desembarcar el Jefe u Oficial que conduzca, se abrirá del costado, y se aguantará sobre la máquina o con sus remos a una distancia tal, que pueda de nuevo atracar rápidamente cuando se la llame.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,324.
 
-Al embarcar en un bote individuos de diferentes empleos o antigüedad, pasarán primero los menos antiguos y no tomarán asiento hasta que lo haya hecho el más caracterizado.
+(Se deroga).
 
-Para desembarcar del bote, lo hará primero el más caracterizado, siguiendo después por jerarquías y antigüedad de mayor a menor. Durante el desembarque los demás se mantendrán de pie.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,325.
 
@@ -7062,49 +7082,21 @@ Las embarcaciones que conduzcan carga, que den remolque o sean remolcadas, así 
 
 ### Artículo 1,326.
 
-Toda embarcación menor que conduzca a un funcionario público a quien se rindan honores al cañón, deberá detener su marcha alzando los remos o parando su máquina, según sea de remo o vapor. Mantendrá su proa al rumbo inicial, y permanecerá así hasta la terminación de la salva. El Oficial comisionado para acompañar al funcionario visitante, le informará cortésmente del acto que en su honor se está efectuando, y terminado éste continuará su marcha.
+(Se deroga).
 
-Los honores especificados en los artículos anteriores, deberán regir en todas sus partes para los Oficiales Generales, Jefes y Oficiales de los Ejércitos y Marinas extranjeros, de grado equivalente a los de la Armada Nacional.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,327.
 
-Desde el obscurecer hasta el alba, los centinelas del exterior que avisten embarcaciones menores por las proximidades del buque, darán la voz de ¡Ah del bote!, debiendo contestar el Patrón en la forma siguiente:
+(Se deroga).
 
-Si el bote conduce al Comandante en Jefe de una Escuadra, División o Grupo, a su buque insignia, contestará Bandera.
-
-Si el Comandante en Jefe pasa a cualquier otro buque de los de su mando: Comandante en Jefe.
-
-Si pasa a cualquier otro buque que no sea de su mando, contestará con la graduación correspondiente Contraalmirante, etcétera.
-
-Si la embarcación conduce al Segundo en Jefe, al aproximarse a cualquier buque, pertenezca o no a él, contestará: Segundo en Jefe.
-
-Si pasa a cualquier otro buque, que no sea de la Escuadra, División o Grupo, contestará expresando la graduación respectiva.
-
-Si el bote conduce a un Jefe de División o Grupo, a un buque que no sea el de su insignia, contestará: Primera, Segunda o tercera División o Grupo.
-
-Si conduce a cualquiera de los Comandantes de los buques, sean o no pertenecientes a la Escuadra, contestará con el nombre del buque de su mando: General Guerrero, Bravo, Morelos, etc.
-
-Si el bote conduce Jefes, Oficiales o Maestranza, contestará:
-
-Jefe, Oficial, o Maestranza, según el caso.
-
-Si conduce marinería, o simplemente su dotación, contestará:
-
-Marinería, o Dotación, respectivamente.
-
-La embarcación que pase de largo, cualquiera que sea la persona que conduzca, contestará: Largo.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,328.
 
-En iguales condiciones, cuando se aproximen a un buque las embarcaciones menores de vapor, sin esperar el Alerta de los centinelas, harán conocer por medio del silbato su presencia y las personas que conduzcan, en la siguiente forma:
+(Se deroga).
 
-Oficiales Generales ............................ Dos pitadas largas.
-
-Comandantes de buque ..................... Una pitada larga.
-
-Oficiales .............................................. Dos pitadas cortas.
-
-Clases, marinería o dotación .............. Una pitada corta.
+*Artículo derogado DOF 19-10-2000*
 
 HONORES FUNEBRES
 
@@ -7112,145 +7104,165 @@ Presidente de la República
 
 ### Artículo 1,329.
 
-En cualquier puerto de la República en que se hallen buques de la Armada, al recibir sus Comandantes noticia oficial de haber fallecido el Primer Magistrado de la Nación, dispondrán que se hagan los siguientes honores:
+(Se deroga).
 
-I. El buque de guerra cuyo Comandante sea más antiguo, o el buque insignia si lo hubiere, efectuará una salva de veintiún disparos, continuando después con uno cada media hora hasta la puesta del sol, en cuyo momento se harán tres.
-
-II. Al último disparo de la primera salva de veintiuno, se arriarán las banderas e insignias a media asta en todos los buques, y de igual manera se mantendrán durante los dos días siguientes, izándose como de costumbre al último disparo de la salva final del tercer día.
-
-III. En los dos días siguientes a aquel en que se reciba la noticia oficial, se ejecutará una salva de tres disparos al izar las banderas e insignias a media asta, a la salida del sol, continuando con uno cada media hora durante el resto del día hasta la puesta del sol, en que se hará otra salva igual al arriar las banderas. El día de la inhumación, la última salva será de veintiún cañonazos.
-
-IV. Los Oficiales Generales, Jefes, Oficiales y Aspirantes, concurrirán armados y de luto, presididos por el de mayor categoría o más antiguo, a dar el pésame al Jefe superior de Marina en el puerto, a la hora que éste lo determine.
-
-V. Si la defunción ocurriere a bordo, al desembarcar el cadáver se hará una salva de veintiún disparos, además de los honores mencionados en las fracciones precedentes; debiendo concurrir las dotaciones de todos los barcos, con sus Jefes y Oficiales, a la ceremonia fúnebre que se verifique en tierra, y prolongándose en tal caso, las demostraciones de duelo por todo el tiempo que duren los funerales o hasta la inhumación o traslación del cadáver.
-
-VI. El luto se llevará durante nueve días consecutivos.
+*Artículo derogado DOF 19-10-2000*
 
 Vicepresidente de la República
 
 ### Artículo 1,330.
 
-En cualquier puerto de la República en que se hallen buques de la Armada, al recibir la noticia oficial de fallecimiento del Vicepresidente de la República, el Comandante en Jefe o el más antiguo de los allí fondeados, ordenará los honores siguientes:
+(Se deroga).
 
-I. El buque insignia o aquel cuyo Comandante sea más antiguo, hará una salva de cinco disparos, arriando al último de ellos, las banderas e insignias a media asta y haciéndose otra de tres, al arriar la bandera a la puesta del sol.
-
-II. Al día siguiente, al izarse las banderas e insignias a media asta, a la salida del sol, se hará otra salva de tres disparos, y una de diecinueve al arriarse la bandera el día de la inhumación.
-
-III. Si el fallecimiento ocurriere a bordo, la salva de inhumación se efectuará al desembarcar el cadáver, izándose como de costumbre las banderas e insignias al último disparo y concurriendo las dotaciones de los barcos, con sus Jefes y Oficiales, a la ceremonia que se verifique en tierra.
-
-IV. Los Oficiales Generales, Jefes, Oficiales y Aspirantes francos de todos los buques surtos en el puerto, presididos por el más antiguo o de mayor categoría, concurrirán armados y de luto a dar el pésame al Jefe superior de Marina en el mismo puerto, a la hora que lo determine este Jefe.
-
-V. El luto se llevará durante tres días.
+*Artículo derogado DOF 19-10-2000*
 
 Secretario de Guerra y Marina
 
 ### Artículo 1,331.
 
-Los honores fúnebres para dicho alto funcionario, serán en todo iguales a los del Vicepresidente de la República.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,332.
 
-Todos los honores fúnebres a que se ha hecho referencia, así como los que se expresan a continuación, sólo deberán hacerse desde la salida a la puesta del sol.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante con mando
 
 ### Artículo 1,333.
 
-Si en puerto fallece el Contraalmirante, Comandante en Jefe de una Escuadra, División o Grupo, desde el momento en que deje de existir hasta ponerse el sol, las banderas e insignias permanecerán izadas a media asta, verificándose lo mismo al día siguiente, en que se desembarque el cadáver, hasta la inhumación. Al desembarcar el féretro para ser trasladado a tierra, las brigadas estarán formadas en la cubierta de sus respectivos buques; en el momento de aparecer aquél sobre cubierta, la guardia hará los honores militares, las brigadas se descubrirán, la banda o corneta tocará las llamadas de honor correspondientes, y si hay música, ésta ejecutará una marcha fúnebre. Momentos después de abierto el bote del costado se dispararán con intervalos de un minuto los disparos que a su empleo correspondían; al último de ellos, se arriará la insignia, izándose a la vez las banderas de todos los buques.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,334.
 
-Las dotaciones de los buques o la gente de mar que de antemano se nombre en cada uno, concurrirán para acompañar el cadáver hasta el cementerio, en unión de la fuerza de tierra que haga los honores, conforme a lo preceptuado en la Ordenanza General del Ejército para los empleos equivalentes.
+(Se deroga).
 
-Todo buque de la Armada presente en el fondeadero, y que no pertenezca a la fuerza naval que mandaba el extinto, se asociará al duelo, poniendo su bandera y gallardete a media asta.
-
-Si en la mar fallece el Contraalmirante, Comandante en Jefe de una Escuadra, División o Grupo, las banderas de todos los buques de su mando y la insignia que le correspondía en vida se arriarán a media asta, durante el tiempo que el cadáver esté a bordo y hasta la inhumación. Al arrojarse el cadáver al agua se harán los honores que previene el artículo 1,333, disparándose entonces trece cañonazos, con intervalos de un minuto y arriándose la insignia e izándose la bandera en todos los buques, al último disparo.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,335.
 
-Cuando falte el Comandante en Jefe de una Escuadra, División o Grupo, por causa de muerte combatiendo, o a la vista del enemigo, se mantendrá larga la insignia y se avisará por señales luego que se pueda, al Jefe en quien deba recaer el mando para que pase al buque en que haya fallecido el Comandante en Jefe, o disponga lo que le parezca oportuno. Igualmente en combate, aunque fallezca un Oficial General subalterno, no se modificará su insignia, sin previo conocimiento y autorización del Comandante en Jefe.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Contraalmirante subordinado, Comodoro con mando, Comodoro subordinado, Capitán de Navío con mando de División, Capitán de Fragata con mando de División
 
 ### Artículo 1,336.
 
-Recibirán los honores militares y saludos al cañón correspondientes a su categoría, los que les serán hechos por el buque de su insignia al ser arrojado al agua el cadáver, o al ser desembarcado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,337.
 
-Los demás buques pondrán sus banderas e insignias a media asta y enviarán los botes y personal que deba formar en el cortejo y asistir al sepelio.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Comandante de buque
 
 ### Artículo 1,338.
 
-Si falleciere en la mar el Comandante de un buque, se pondrá a media asta la bandera y al gallardete mientras el cadáver permanezca a bordo, haciendo lo mismo los demás buques de la Armada que estén a la vista.
+(Se deroga).
 
-Al arrojar el cadáver al mar la guardia formará dando frente al portalón, la tripulación se descubrirá, y si hay música tocará una marcha fúnebre.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,339.
 
-Si el fallecimiento ocurre en puerto, la bandera y gallardete se mantendrán a media asta, desde que dicho Jefe deje de existir y se arriarán a la puesta del sol, empezando al día siguiente con las mismas ceremonias hasta que se efectúe la inhumación.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,340.
 
-Al verificarse el desembarque del cadáver, se harán los honores respectivos por la guardia, tripulación y música, si la hubiere; y se formará el cortejo fúnebre con las embarcaciones menores designadas para este servicio, de los buques nacionales surtos en el puerto, con sus banderas a popa y a media asta.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,341.
 
-Las brigadas francas del buque de su mando y la gente de mar que se nombre de los otros buques, acompañarán al cadáver en unión de la fuerza de tierra que la autoridad militar designe para hacer al extinto los honores correspondientes, según su equivalencia en el Ejército.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Jefes y Oficiales
 
 ### Artículo 1,342.
 
-A los Jefes y Oficiales que no ejerzan mando, se les harán, cuando fallezcan en la mar, los honores siguientes: la tripulación formada en cubierta y la guardia dando frente al portalón, se descubrirán al sacarse el cadáver para arrojarlo al agua, manteniéndose la bandera a media asta mientras aquel acto se verifica.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,343.
 
-Si la defunción tiene lugar en puerto, al desembarcar el cadáver, la tripulación y la guardia harán los mismos honores que previene el artículo anterior, formándose el cortejo fúnebre con el personal que corresponda a la categoría del finado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,344.
 
-Las banderas de todos los buques surtos en puerto se arriarán a media driza, permaneciendo así desde el fallecimiento hasta el desembarque del cadáver.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Clases y Marinería
 
 ### Artículo 1,345.
 
-Los cadáveres de los Contramaestres o sus similares, serán acompañados al cementerio por una brigada sin armas al mando de un Contramaestre de igual categoría o de la inmediata inferior al extinto.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,346.
 
-Los cadáveres de los Cabos de mar y Marineros, o sus similares, serán acompañados al cementerio por la gente del rancho a que pertenecían.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,347.
 
-La bandera del buque en que esté el cadáver, se mantendrá a media asta durante el trayecto de a bordo al muelle, y si el fallecimiento ocurre en la mar, la bandera se pondrá a media driza sólo durante el acto de arrojar el cadáver al agua.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Generales, Jefes, Oficiales y Tropa del Ejército
 
 ### Artículo 1,348.
 
-A los individuos del Ejército que fallezcan a bordo de un buque de guerra, se les harán los mismos honores fúnebres que quedan prescritos para los de igual rango en la Armada.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,349.
 
-El personal de la Armada que forme parte del cortejo fúnebre de un General, Jefe u Oficial del Ejército, que fallezca en puerto, irá mandado por un individuo de la categoría inmediata inferior a la del finado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 Disposiciones generales
 
 ### Artículo 1,350.
 
-Los acompañamientos en tierra, de los cadáveres de Oficiales Generales, Jefes y Oficiales de la Armada, se harán con arreglo a lo que se prescribe en esta Ley; y las tropas que marchen, de acuerdo con lo que previene la Ordenanza General del Ejército, para los de su categoría.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,351.
 
-En todo cortejo fúnebre, los Oficiales Generales, Jefes y Oficiales de los distintos Cuerpos de la Armada, formarán según su rango, y comenzará por los de menor categoría, quedando a retaguardia el superior que presida.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,352.
 
-La marinería para los funerales de los Generales, Jefes y Oficiales del Ejército, y la tropa de éste para los de la Armada, concurrirán con el personal que fuere posible a cumplir el ceremonial militar que corresponda al empleo del finado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,353.
 
@@ -7264,23 +7276,33 @@ Si asisten Oficiales extranjeros al sepelio y desean tomar algunos cordones del 
 
 ### Artículo 1,355.
 
-Si fallece en tierra un Oficial General, Jefe, Oficial u otro individuo con destino en Escuadra, División, Grupo o buque suelto de la Armada, tendrá derecho a las ceremonias fúnebres respectivas, como si hubiere fallecido a bordo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,356.
 
-A los Oficiales Generales, Jefe, Oficiales y demás individuos de la Armada, que mueran en tierra, sin mando, o destino en buque, o con ellos en lugares en donde no haya fuerza naval, se les harán los honores que previene la Ordenanza General del Ejército para los de empleo equivalente.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,357.
 
-Ningún buque de una Escuadra, División o Grupo podrá poner su bandera a media asta sin permiso del Comandante en Jefe; pero si éste la coloca así en su buque, los demás seguirán el movimiento, salvo órdenes en contrario.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,358.
 
-Cuando ocurra un fallecimiento a bordo de los buques de la Armada, cualquiera que sea el rango del extinto, el superior presente designará una comisión para velar los restos, formada por individuos de igual categoría o de la inmediata inferior a la del finado.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,359.
 
-En aguas nacionales o extranjeras, siempre que ocurra alguna defunción a bordo de un buque nacional, se impondrá a los Jefes superiores de las Escuadras o buques presentes de naciones amigas, del ceremonial fúnebre prevenido en esta Ordenanza.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,360.
 
@@ -7288,15 +7310,21 @@ Cuando el Comandante de una Escuadra, División, Grupo o buque suelto, sea invit
 
 ### Artículo 1,361.
 
-En todo funeral de Generales, Jefes u Oficiales de los distintos Cuerpos y Servicios de la Armada, el Jefe de la fuerza naval a que pertenezca el finado hará que la asistencia sea tan numerosa como fuere posible, teniendo en cuenta el empleo y la importancia de los servicios del extinto.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,362.
 
-El luto para los Generales, Jefes, Oficiales y Aspirantes, consistirá en un lazo de crespón negro, puesto en el brazo izquierdo a igual distancia del codo y del hombro, y para la marinería uno de listón de 35 mm. de ancho.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,363.
 
-Si fallece encontrándose embarcado, bien sea en funciones del servicio o sólo como pasajero, algún funcionario militar o civil, a quien esta Ordenanza conceda honores al cañón, se arriará la bandera a media asta y se harán los disparos correspondientes.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,364.
 
@@ -7304,73 +7332,45 @@ Cuando fallezca en puerto extranjero el funcionario diplomático o consular de l
 
 ### Artículo 1,365.
 
-Para desembarcar los restos de un Oficial General, Jefe, Oficial o tripulante de un buque de la Armada, el Jefe u Oficial más antiguo presente, librará las órdenes oportunas para que el cortejo fúnebre se forme de embarcaciones menores, cuyo número y disposición, siempre que las circunstancias lo permitan, será como sigue:
+(Se deroga).
 
-I. Para un Oficial General todos los botes de la Escuadra, División o Grupo y buques presentes, con la banda de música.
-
-II. Para un Comandante de buque, todos los botes del buque del extinto; cuatro, o dos por lo menos, de cada uno de los demás buques de guerra surtos en el puerto, y la banda de música.
-
-III. Para un Jefe u Oficial subalterno, cuatro botes del buque de su destino, dos de los demás y la banda de música.
-
-IV. Para cualquier individuo de la tripulación, de Oficial de mar abajo, los botes que el Comandante del buque designe.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,366.
 
-En la disposición de las embarcaciones menores que deben formar el cortejo fúnebre, se observará el orden siguiente:
+(Se deroga).
 
-I. Cuando corresponda, el bote de la banda o música y fuerza que deba hacer la salva de fusilería, o la que se haya nombrado para acompañar el cadáver hasta el cementerio.
-
-II. El bote que conduzca el cadáver, yendo en el mismo, el Médico o Médicos de la Escuadra o buque.
-
-III. El bote de los que deban cargar el ataúd.
-
-IV. El bote con los que han de llevar los cordones del féretro.
-
-V. Los botes con los Oficiales y Aspirantes del buque a que perteneció el finado.
-
-VI. Cuando proceda, los botes con los Jefes y Oficiales de los demás buques de guerra nacionales surtos en el puerto, en orden inverso al de la antigüedad de sus respectivos Comandantes.
-
-VII. Los botes de los buques de guerra extranjeros acompañantes, en la misma forma de precedencia que los anteriores, en vista del rango o antigüedad de sus respectivos Comandantes en Jefe; teniéndose en cuenta que cuando sean de un mismo empleo, se dará la preferencia al que haya hecho más larga estancia en el puerto.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,367.
 
-Si el finado hubiere sido Comandante de Escuadra, División, Grupo o buque suelto, se llevará su insignia o gallardete a media asta, con crespón negro, en el bote mortuorio, y en igual forma la bandera nacional.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,368.
 
-Con la debida anticipación se nombrará, por medio de una orden general, al que deba mandar el cortejo fúnebre.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,369.
 
-El nombrado hará observar en tierra hasta el cementerio, el orden siguiente en el acompañamiento:
+(Se deroga).
 
-I. Banda de música.
-
-II. Escoltas, cuando corresponda al finado este honor y no hubiere fuerza del Ejército para los honores militares.
-
-III. Médico o Médicos del buque o Escuadra.
-
-IV. Ataúd, o carro mortuorio.
-
-V. Acompañamiento de marinería o tropa.
-
-VI. Jefes y Oficiales de la Escuadra o buque del finado, empezando por los de menor rango.
-
-VII. Jefes y Oficiales extranjeros en el mismo orden, cuando asistan.
-
-VIII. En el extranjero, el representante de México.
-
-IX. El Jefe u Oficial encargado del cortejo con los Ayudantes respectivos.
-
-X. La fracción de tropa que corresponda al empleo equivalente del extinto en el Ejército.
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,370.
 
-Se nombrarán ocho marineros de los más antiguos para cargar el ataúd, los que marcharán inmediatamente a retaguardia, si el cadáver fuere conducido en carro mortuorio.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,371.
 
-Los encargados de llevar los cordones, serán seis individuos de la misma categoría del muerto, siempre que fuere posible, tomando el orden de formación de menos a más antiguo.
+(Se deroga).
+
+*Artículo derogado DOF 19-10-2000*
 
 ### Artículo 1,372.
 
@@ -7400,209 +7400,239 @@ TRATADO IV
 
 ## TITULO PRIMERO · Ascensos
 
+*Título derogado DOF 14-01-1985*
+
 ### Artículo 1,378.
 
-En la Armada, no se conferirá empleo alguno sin vacante que lo motive.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,379.
 
-Las promociones a los diversos empleos de la Armada, tendrán lugar por rigurosa escala y por antigüedad en cada Cuerpo o fracción de éste, entre los de su empleo, prescindiéndose de la antigüedad cuando haya fundamento para posterga o en caso de que el ascenso sea por mérito especial.
+(Se deroga).
 
-Todos los empleos de la Armada serán efectivos.
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,380.
 
-En todo ascenso se tendrá presente que el interesado satisfaga los siguientes requisitos:
+(Se deroga).
 
-I. Buena conducta civil y militar.
-
-II. Aptitud, instrucción suficiente y notable aprovechamiento en las materias de la profesión.
-
-III. Firmeza de carácter y buenas condiciones para el mando.
-
-IV. Honor en todas sus acepciones, civiles y militares.
-
-V. Amor a la carrera y espíritu militar marinero.
-
-VI. Antigüedad sin defectos.
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,381.
 
-Se prohíbe a todos los individuos de la Armada solicitar ascensos, ni oficial ni privadamente.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,382.
 
-Todo ascenso será puesto en conocimiento de los individuos al servicio de los buques de guerra y dependencias de la Armada por la Orden General, tomando el interesado posesión de su nuevo empleo, con las formalidades de ley.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,383.
 
-Serán requisitos indispensables para ser Marinero de primera clase: haber hecho una campaña de mar de un año como Marinero de segunda, o haber navegado en la Marina Mercante por espacio de dos años en calidad de Grumete o Marinero.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,384.
 
-Para ser nombrado Cabo de mar de segunda clase, se requerirá haber navegado durante una campaña de mar de un año como Marinero de primera, o por lo menos seis meses si hubiere estado habilitado de Cabo; o haber navegado en la Marina Mercante por un período de dos años como Marinero preferente. Se necesitará, además, saber las materias que determine el Reglamento de Exámenes.
+(Se deroga).
 
-Para ser Cabo de cañón de segunda, se necesitará, además de ser aprobado en el examen de las materias que exija el Reglamento de Exámenes, tener una campaña de mar de un año como Marinero de primera clase, o por lo menos seis meses como Cabo de cañón habilitado.
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,385.
 
-Para ser Cabo de mar de primera, se necesitará, además de ser aprobado en el examen de las materias que exija el Reglamento de Exámenes, tener una campaña de mar de un año como Cabo de mar de segunda, o haber estado habilitado de Cabo de mar de primera en un período de seis meses por lo menos; o haber navegado en la Marina Mercante durante cuatro años como Marinero preferente.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,386.
 
-Para ser Cabo de cañón de primera, se necesitará, además de ser aprobado en el examen de las materias que exija el Reglamento de Exámenes, tener una campaña de mar de un año como Cabo de cañón de segunda, o seis meses como Cabo de cañón de primera habilitado.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,387.
 
-Para ser Tercer Contramaestre, se necesitará, además de la aprobación en el examen que exija el Reglamento de Exámenes, tener una campaña de mar de un año como Cabo de mar de primera, o haber estado embarcado como Contramaestre de la Marina Mercante por un período de dos años.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,388.
 
-Para ser Tercer Condestable, se requerirá haber hecho una campaña de mar de un año como Cabo de cañón de primera y examinarse de las materias que exija el Reglamento de Exámenes.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,389.
 
-Para ser Maestre de Armas de cualquiera clase, se necesitará comprobar, además de la buena conducta que es requisito para todo ascenso, tener los conocimientos que exija el Reglamento de Exámenes.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,390.
 
-Para ser Segundo o Primer Contramaestre o Condestable, se requerirá haber navegado en las clases inmediatas inferiores durante dos años para Segundo y tres para Primero, en campañas de mar; y ser, además, aprobados en el examen que exija el repetido Reglamento de Exámenes.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,391.
 
-Los alumnos de la Escuela Naval Militar que terminen sus estudios serán ascendidos a Aspirantes de primera o a Terceros Maquinistas, según el caso, con el sueldo correspondiente, pasando a continuar su instrucción a los buques de guerra nacionales. Los primeros, al concluir el tiempo de embarque reglamentario y siempre que sean aprobados en el examen respectivo, recibirán despachos de Subtenientes de la Armada; y los últimos, cumplidas las mismas condiciones, obtendrán despachos de Segundos Maquinistas de la propia Armada.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,392.
 
-Para el ascenso desde Subteniente a Capitán de Navío, se observará lo siguiente:
+(Se deroga).
 
-I. Para ascender a Segundo Teniente, será preciso contar por lo menos dos años como Subteniente en servicio de mar.
-
-II. Para el ascenso a Primer Teniente, se requerirá un período de dos años de servicios de mar como segundo Teniente. Si durante alguno de estos años se ha tenido mando de buque, se abonará una tercera parte del tiempo de mando para el cómputo del servicio, siempre que dicho mando no sea menor de un año.
-
-III. Para ascender a Teniente Mayor, será condición indispensable contar servicio de mar como Primer Teniente durante tres años.
-
-IV. Para el ascenso a Capitán de Fragata, será necesario haber servido el empleo de Teniente Mayor por espacio de tres años, y haber mandado durante dos años en servicio de mar.
-
-V. Para ascender a Capitán de Navío, se requerirá haber desempeñado mando durante tres años en servicio de mar.
-
-VI. Desde Capitán de Navío a Oficial General, las condiciones necesarias para el ascenso serán las de aptitudes y méritos, graduados con equidad por el Supremo Gobierno.
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,393.
 
-A los Jefes y Oficiales, permanentes o auxiliares, del Cuerpo de Guerra de la Armada, que habiendo cumplido los respectivos períodos de servicios de mar que para ascender exige el artículo anterior, con las demás condiciones establecidas en el 1,380, no ascendieren por falta de vacante, se les abonará como compensación un 10 por ciento sobre su haber, desde la fecha de sus solicitudes y hasta que obtengan el ascenso; en la inteligencia de que será condición indispensable para el goce de dicha recompensa, haber cumplido tres años de servicios de mar en el empleo que tengan los interesados al solicitarla, incluídos los períodos que marca el propio artículo anterior.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,394.
 
-Con el fin de que todos los Jefes y Oficiales del Cuerpo de Guerra estén en aptitud de cumplir los tiempos de embarque y mando a que se refieren las seis fracciones del artículo 1,392, la Secretaría del ramo hará que entre ellos se verifiquen los turnos de servicios que les correspondan.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,395.
 
-Para los exámenes y ascensos de los individuos pertenecientes a los otros Cuerpos y Servicios de la Armada, se observará lo prevenido en los Reglamentos respectivos.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,396.
 
-Las vacantes de Clases serán cubiertas por aptitud y a propuesta de los Jefes de Detall de los buques o dependencias a que pertenezcan los interesados.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,397.
 
-Las propuestas para el ascenso de Subteniente a Capitán de Navío, las hará el Departamento de Marina de la Secretaría del ramo; y si hubiere posterga, se acompañará con la propuesta.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,398.
 
-Las propuestas para ascensos por méritos, las harán los Comandantes en Jefe de Escuadra, División, Grupo, Departamento, dependencia o buque, con la información correspondiente.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,399.
 
-Siendo de vital importancia para la suerte de las armas y honra de la Armada el ascenso de Capitán de Navío a Oficial General, el Supremo Gobierno al conferirlo, tendrá en cuenta la antigüedad, solamente en el caso de igual mérito y aptitud, en virtud del expediente respectivo. Con tal objeto, el Departamento de Marina de la Secretaría de Guerra, presentará al Secretario del ramo los expedientes y hojas de servicios de los más antiguos y de mejor aptitud para el mando, a fin de que en vista de ellos el Presidente de la República acuerde o no el ascenso.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,400.
 
-Al mencionado Presidente de la República corresponde la facultad de conferir todos los empleos de la Armada; pero los de Oficiales Generales y Capitanes de Navío permanentes, deberán sujetarse a la ratificación del Senado.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,401.
 
-Desde la fecha del Cúmplase del Comandante Militar de México en el despacho respectivo, o de la aprobación del nombramiento hecho por quien corresponda, se considerará en posesión del empleo al interesado, con las obligaciones y derechos que le son inherentes, salvo el caso de nuevo ingreso, que será desde la fecha en que otorgue la protesta de ley.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,402.
 
-El pase de los Jefes y Oficiales de la milicia de auxiliares a la permanente, se considerará como ascenso. Para ello sustentarán los interesados el examen reglamentario. Queda, sin embargo, al Ejecutivo de la Unión la facultad de veteranizar a los auxiliares como recompensa por servicios distinguidos, prestados en la Armada o en el Ejército.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,403.
 
-Ningún individuo de la Armada podrá ascender mientras disfrute de retiro o licencia ilimitada; ni estando suspenso, procesado o extinguiendo alguna pena; ni desempeñando alguna comisión de carácter civil o ajena al ramo de Marina, aun cuando por el origen de esas comisiones, tenga derecho a que se le abone el tiempo que dure en ellas como de servicios efectivos.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,404.
 
-Para las promociones de ascensos a Jefes y Oficiales permanentes y auxiliares, en igualdad de empleo, serán siempre preferidos los primeros, considerándoseles como más antiguos, si reúnen las demás circunstancias que se requieren para el ascenso.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,405.
 
-En los Cuerpos Técnicos, cuyo personal reducido obliga a retardar los ascensos, habrá para los Jefes y Oficiales una recompensa en numerario por cada período de cinco años de servicios prestados sin interrupción en cada empleo, perdiéndose dicha recompensa por ascenso, retiro o pase a otro Cuerpo, siempre que éste no sea Técnico.
+(Se deroga).
 
-Dicha recompensa la disfrutarán en la forma siguiente:
-
-Entre 5 y 10 años de servicios activos.......... \$ 180.00 anuales
-
-Entre 10 y 15 años de servicios activos .......... 480.00
-
-Entre 15 y 20 años de servicios activos .......... 720.00
-
-Entre 20 y más años de servicios activos .....1,200.00
+*Artículo derogado DOF 14-01-1985*
 
 ## TITULO SEGUNDO · Posterga
 
+*Título derogado DOF 14-01-1985*
+
 ### Artículo 1,406.
 
-Cuando algún Jefe u Oficial sufra posterga y no la considere justificada, podrá elevar por escrito su representación al Secretario del ramo para que estudiado el asunto por el Departamento de Marina, forme el pliego de posterga y dé cuenta, a fin de que la Superioridad resuelva.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,407.
 
-La justificación con que ha de procederse en asunto tan delicado, deberá tenerla presente el Jefe del referido Departamento para que su informe esté ajustado enteramente a la verdad. Al efecto, acompañará un extracto del expediente de quien se trate.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,408.
 
-Los motivos por los que un Jefe u Oficial puede ser postergado en su carrera, serán los siguientes:
+(Se deroga).
 
-I. Mala conducta justificada, con anotación de las faltas cometidas.
-
-II. Ineptitud y falta de instrucción.
-
-III. Estar procesado.
-
-IV. Estar sufriendo alguna pena por sentencia de Tribunal competente o una suspensión de empleo propuesta por una Junta de Honor y aprobada por la Secretaría de Guerra y Marina.
-
-V. Padecer el mareo en términos que imposibiliten para el servicio.
-
-VI. No haber cumplido los períodos de servicios de mar que para ascender exige esta Ordenanza, a causa de gestiones particulares. En caso de que no se llene dicho requisito por falta de órdenes oficiales, el postergado recobrará la antigüedad que le corresponda al pasar al empleo inmediato superior.
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,409.
 
-Si el individuo a quien se ha postergado por proceso, resulta absuelto del delito que se le impute, o recae en su favor un sobreseimiento, quedará en las mismas condiciones que el que habiendo sido postergado por otro motivo, haya pedido se le oiga para vindicarse y obtenido una resolución favorable de la Secretaría de Guerra y Marina; pero siempre que el proceso haya sido el único fundamento para la posterga y que la absolución o el sobreseimiento no hayan reconocido por causa la prescripción, sino la falta o desvanecimiento de datos para condenar.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,410.
 
-Si dos o más individuos se encuentran en las mismas condiciones para el ascenso, la resolución de la Superioridad en favor de alguno de ellos no se considerará como posterga para los demás, sino hubiere vacantes que a la vez puedan cubrir.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,411.
 
-Todo individuo que sufriere posterga, tendrá derecho a solicitar de la Secretaría de Guerra y Marina, que se le dé el pliego respectivo.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,412.
 
-Para los efectos del artículo 1,406, se formará un Jurado, compuesto de cuatro Oficiales Generales de la Armada o Generales de Brigada, presididos por uno de División, quienes serán sorteados de entre los que se encuentren en la Capital, en presencia del interesado. En caso de que no hubiere General de División, el Jurado se compondrá de cinco Generales de Brigada, siendo presidido el acto por el más antiguo.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,413.
 
-El Jurado oirá al Jefe u Oficial de quien se trate, y en vista del expediente que de antemano se le habrá remitido, dará cuenta al Secretario de Guerra y Marina, emitiendo su opinión sobre si es o no de ratificarse la posterga. Cuando alguno de los miembros del Jurado crea que no debe ratificarse la posterga estará obligado a fundar su opinión.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,414.
 
-El que obtenga resolución favorable de la Secretaría de Guerra y Marina quedará en aptitud de ascender en la primera vacante que haya, considerándose en el despacho la antigüedad de la fecha en que fue postergado.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ### Artículo 1,415.
 
-Si los motivos para la posterga de un Jefe u Oficial, no existieren ya en las promociones siguientes, no deberá tenerse en cuenta la posterga sufrida y podrá ser propuesto para el ascenso, pues habiendo enmendado su conducta y cumplido exactamente con sus deberes, la mala nota en que había incurrido no debe seguirlo perjudicando para el resto de su carrera; pero su antigüedad en el empleo se contará desde la fecha de su ascenso.
+(Se deroga).
+
+*Artículo derogado DOF 14-01-1985*
 
 ## TITULO TERCERO · Licencias
 
@@ -7628,7 +7658,7 @@ La licencia temporal para asuntos particulares solo podrá solicitarse por un me
 
 ### Artículo 1,421.
 
-Los Oficiales Generales que disfruten licencia comuncarán cada mes el lugar de su residencia a la Secretaría de Guerra y Marina y a la Tesorería de la Federación, como está prevenido. Todo Jefe, Oficial o individuo de Marinería que esté disfrutando licencia temporal, tendrá obligación de presentarse en revista de Administración, dentro de los primeros cinco días de cada mes, ante la Oficina de Hacienda Federal del lugar en que se encuentre, cuya Oficina le entregará el justificante respectivo, que remitirá al buque o dependencia a que pertenezca; pero si se hallare en el mismo punto en que resida su corporación, pasará en ella la revista.
+Los Oficiales Generales que disfruten licencia comunicarán cada mes el lugar de su residencia a la Secretaría de Guerra y Marina y a la Tesorería de la Federación, como está prevenido. Todo Jefe, Oficial o individuo de Marinería que esté disfrutando licencia temporal, tendrá obligación de presentarse en revista de Administración, dentro de los primeros cinco días de cada mes, ante la Oficina de Hacienda Federal del lugar en que se encuentre, cuya Oficina le entregará el justificante respectivo, que remitirá al buque o dependencia a que pertenezca; pero si se hallare en el mismo punto en que resida su corporación, pasará en ella la revista.
 
 ### Artículo 1,422.
 
@@ -9785,3 +9815,35 @@ Y lo comunico a usted para su conocimiento y demás fines.
 Libertad y Constitución. México, 12 de diciembre de 1911.
 
 G. SALAS.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### Ley de Ascensos de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 14 de enero de 1985*
+
+**TRANSITORIOS**
+
+**ARTICULO PRIMERO.-** Se derogan las disposiciones de la Ley de Ascensos y Recompensas del Ejército y Armada Nacionales, de 11 de marzo de 1926, en lo que se opongan a la presente Ley.
+
+**ARTICULO SEGUNDO.-** La presente Ley deroga todas las disposiciones legales que se le opongan y de manera especial los Títulos Primero y Segundo del Tratado Cuarto de la Ordenanza General de la Armada.
+
+**ARTICULO TERCERO.-** La presente Ley entrará en vigor a los treinta días posteriores a la fecha de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 13 de diciembre de 1984.- Celso Humberto Delgado Ramírez, S. P.- Enrique Soto Izquierdo. D. P.- Rafael Armando Herrera Morales, S. S.- Arturo Contreras Cuevas. D. S.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los catorce días del mes de diciembre de mil novecientos ochenta y cuatro.- Miguel de la Madrid H.- Rúbrica.- El Secretario de Marina, Miguel Angel Gómez Ortega.- Rúbrica.- El Secretario de Gobernación, Manuel Bartlett D.- Rúbrica.
+
+### REGLAMENTO de honores, banderas y luces de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 19 de octubre de 2000*
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Reglamento entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan los artículos 1099 al 1102, 1104 al 1107, 1111 al 1113, 1115 al 1128, 1130, 1132 al 1140, 1150, 1151, 1153, 1154, 1206, 1217, 1219 al 1222, 1224, 1225, 1227, 1229, 1231, 1232, 1238, 1239, 1241, 1242, 1244, 1246, 1252 al 1262, 1265, 1267, 1270 al 1289, 1291 al 1303, 1310, 1311, 1313 al 1324, 1326 al 1352, 1355 al 1359, 1361 al 1363, y 1365 al 1371, de la Ordenanza General de la Armada de México.
+
+**TERCERO.-** Para las formalidades no comprendidas en el presente Reglamento se aplicará supletoriamente el Reglamento del Ceremonial Militar y demás disposiciones legales aplicables.
+
+Dado en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de octubre de dos mil.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Marina, José Ramón Lorenzo Franco.- Rúbrica.
