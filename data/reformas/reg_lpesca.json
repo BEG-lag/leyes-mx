@@ -1,0 +1,21 @@
+{
+  "slug": "reg_lpesca",
+  "title": "Reglamento de la Ley de Pesca",
+  "abbreviation": "RLPesca",
+  "published_dof": "1999-09-29",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1999-09-29",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LPesca_orig_29sep99.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Pesca.",
+      "dof_date": "2004-01-28",
+      "pdf_url": null,
+      "doc_url": null
+    }
+  ]
+}
