@@ -1,0 +1,35 @@
+{
+  "slug": "reg_lsm",
+  "title": "Reglamento de la Ley del Servicio Militar",
+  "abbreviation": "RLSM",
+  "published_dof": "1942-11-10",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1942-11-10",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_orig_10nov42_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma el artículo 83 del Reglamento de la Ley del Servido Militar.",
+      "dof_date": "1943-07-12",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_ref01_12jul43_ima.pdf"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO que reforma los artículos 79 y 204 del Reglamento de la Ley del Servicio Militar.",
+      "dof_date": "1944-10-17",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_ref02_17oct44_ima.pdf"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO que deroga el inciso II del artículo 18 del Reglamento de la Ley del Servicio Militar.",
+      "dof_date": "1947-06-06",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LSM_ref03_06jun47_ima.pdf"
+    }
+  ]
+}
