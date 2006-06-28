@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2005-12-23
+last_reform_dof: 2006-06-28
 articles: 59
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-archived: https://web.archive.org/web/20060717193151/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78.doc
-source_sha256: 9196a8b26f8d9c7c995928e64921daea6b057f14cf5ec722c14af0d926cb044b
-retrieved: 2006-07-17
+archived: https://web.archive.org/web/20061107034800/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78.doc
+source_sha256: 9c2862e8e9b128590fd074d6eeeb5946d3af0ce86290bff0983f8cf27c3857b7
+retrieved: 2006-11-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-12-2005
+Última reforma publicada DOF 28-06-2006
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -441,7 +441,7 @@ La obligación a que se refiere esta fracción no será aplicable a los producto
 
 XI. Los importadores o exportadores de los bienes a que se refieren los incisos A), B), C), G) y H), de la fracción I del artículo 2o. de esta Ley, deberán estar inscritos en el padrón de importadores y exportadores sectorial, según sea el caso, a cargo de la Secretaría de Hacienda y Crédito Público.
 
-XII. Los fabricantes, productores y envasadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán reportar en el mes de enero de cada año, al Servicio de Administración Tributaria, las características de los equipos que utilizarán para la producción, destilación o envasamiento de dichos bienes.
+XII. Los fabricantes, productores y envasadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán reportar en el mes de enero de cada año, al Servicio de Administración Tributaria, las características de los equipos que utilizarán para la producción, destilación, envasamiento y almacenaje de dichos bienes, así como de los contenedores para el almacenaje de dichos bienes cuando no se trate de equipo.
 
 Asimismo, deberán reportar a dicha dependencia la fecha de inicio del proceso de producción, destilación o envasamiento, con quince días de anticipación al mismo, acompañando la información sobre las existencias de producto en ese momento. Igualmente, deberán reportar la fecha en que finalice el proceso, dentro de los quince días siguientes a la conclusión del mismo, acompañando la información sobre el volumen fabricado, producido o envasado.
 
@@ -451,9 +451,9 @@ XIII. Los contribuyentes de los bienes a que se refieren los incisos A), G) y H)
 
 Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligación a que se refiere esta fracción en los meses de enero y julio de cada año.
 
-XIV. Los fabricantes, productores, envasadores e importadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público. Asimismo, los fabricantes, productores, envasadores e importadores, de bebidas alcohólicas, deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley.
+XIV. Los fabricantes, productores, envasadores e importadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público. Asimismo, los fabricantes, productores, envasadores e importadores, de bebidas alcohólicas, deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley y disposiciones de carácter general que para tal efecto se emitan.
 
-XV. Los productores, envasadores e importadores, de bebidas alcohólicas, estarán obligados a presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe de los números de folio de marbetes y precintos, según corresponda, obtenidos, generados, utilizados, destruidos, e inutilizados durante el trimestre inmediato anterior.
+XV. Los productores, envasadores e importadores de bebidas alcohólicas estarán obligados a presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe de los números de folio de marbetes y precintos, según corresponda, obtenidos, utilizados, destruidos, e inutilizados durante el trimestre inmediato anterior.
 
 XVI. Los productores o envasadores de los bienes a que se refiere el numeral 3 del inciso A) de la fracción I del artículo 2o. de esta Ley, estarán obligados a llevar un control volumétrico de producción y presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe que contenga el número de litros producidos de conformidad con el citado control, del trimestre inmediato anterior a la fecha en que se informa.
 
@@ -549,7 +549,7 @@ Los porcientos a que se refieren las fracciones anteriores, únicamente son apli
 
 #### Artículo 26.
 
-Cuando el contribuyente no se encuentre al corriente en el cumplimiento de sus obligaciones fiscales, de conformidad con lo establecido en el Código Fiscal de la Federación, las demás leyes tributarias y en las reglas de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público, las autoridades fiscales podrá no proporcionar los marbetes o precintos a que se refiere esta Ley.
+Cuando el contribuyente sea omiso en presentar por más de tres veces en un mismo ejercicio las declaraciones a que se refiere el artículo 19 de esta Ley, tenga adeudos fiscales a su cargo, salvo que los contribuyentes celebren convenio con las autoridades fiscales para cubrir a plazos, ya sea mediante pago diferido o en parcialidades o los hayan impugnado mediante cualquier medio de defensa, no se compruebe el uso de los marbetes o precintos entregados previamente, o se compruebe el uso incorrecto de los mismos, así como cuando no exista relación entre el volumen producido, envasado o comercializado y la solicitud respectiva, las autoridades fiscales podrán no proporcionar los marbetes o precintos a que se refiere esta Ley.
 
 > Nota: Por decreto publicado en el Diario Oficial de la Federación el 1º de enero de 2002, se derogó el Título II denominado “De las Bebidas Alcohólicas” con sus artículos 26-A; 26-B; 26-C; 26-D; 26-E; 26-F; 26-G; 26-H; 26-I; 26-J; 26-K; 26-L; 26-LL; 26-M; 26-N; 26-Ñ; 26-O y 26-P.
 
@@ -1057,33 +1057,165 @@ IV.- Lo dispuesto en el artículo 2o., fracción I, inciso D), de la Ley del Imp
 
 V.- Lo dispuesto en el artículo 2o., fracción I, inciso D), de la Ley del Impuesto Especial sobre Producción y Servicios entrará en vigor el 1o. de enero de 1996.
 
-DISPOSICION TRANSITORIA 3 de diciembre de 1993
+### Ley que establece las reducciones impositivas acordadas en el Pacto para la Estabilidad, la Competitividad y el Empleo.
 
-**Artículo Décimo.-** Las personas que hayan adquirido para su consumo diesel industrial o marino a que se refieren las fracciones VII y VIII del artículo 3o., durante el periodo comprendido del 1o. de octubre al 31 de diciembre de 1993, podrán efectuar el acreditamiento de un monto equivalente al impuesto especial sobre producción y servicios, que Petróleos Mexicanos y sus organismos subsidiarios hayan causado por la enajenación de dicho combustible. Para estos efectos, el impuesto especial sobre producción y servicios que se podrá acreditar será el que resulte de multiplicar el precio de adquisición del citado combustible que conste en el comprobante correspondiente, incluido el impuesto al valor agregado, por el factor de 0. 1515.
+*Publicada en el Diario Oficial de la Federación el 3 de diciembre de 1993*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO NOVENO.-** Se REFORMAN los artículos 2º, fracción I, incisos I) y J); 3º, fracciones VI, VII y VIII; 4º fracción II, segundo párrafo; 11, tercer párrafo; 14, primer párrafo; 19, fracción II, tercer párrafo; se ADICIONAN los artículos 2º, fracción I, con un inciso K); 2º-A; 2º-B; 4º-A; 11, con un cuarto párrafo, pasando el actual cuarto a ser quinto párrafo, a la misma Ley; y se DEROGAN los artículos 2º, fracción I, inciso G); 3º, fracción XIII y 8º, fracción VI, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+DISPOSICION TRANSITORIA DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO DECIMO.-** Las personas que hayan adquirido para su consumo diesel industrial o marino a que se refieren las fracciones VII y VIII del artículo 3o., durante el periodo comprendido del 1o. de octubre al 31 de diciembre de 1993, podrán efectuar el acreditamiento de un monto equivalente al impuesto especial sobre producción y servicios, que Petróleos Mexicanos y sus organismos subsidiarios hayan causado por la enajenación de dicho combustible. Para estos efectos, el impuesto especial sobre producción y servicios que se podrá acreditar será el que resulte de multiplicar el precio de adquisición del citado combustible que conste en el comprobante correspondiente, incluido el impuesto al valor agregado, por el factor de 0. 1515.
 
 El acreditamiento antes mencionado podrá efectuarse contra las contribuciones federales que al efecto determine la Secretaría de Hacienda y Crédito Público mediante reglas de carácter general. En ningún caso procederá la devolución de las cantidades acreditables a que se refiere el párrafo anterior.
 
-DISPOSICIONES DE VIGENCIA ANUAL
+DISPOSICIONES DE VIGENCIA ANUAL DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
 
-**Artículo Décimo Primero.-** Durante el año de 1994 y para efectos del artículo 2o., fracción I, inciso H), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1994 tengan un precio máximo al público que no exceda de 8 centavos de nuevos pesos por cigarro.
+**ARTICULO DECIMO PRIMERO.-** Durante el año de 1994 y para efectos del artículo 2o., fracción I, inciso H), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1994 tengan un precio máximo al público que no exceda de 8 centavos de nuevos pesos por cigarro.
 
-**Artículo Décimo Segundo.-** Durante el año de 1994, se aplicará al gas natural para combustión automotriz la tasa del 50%, en lugar de la del 60% a que se refiere el inciso K) de la fracción I del artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios.
+**ARTICULO DECIMO SEGUNDO.-** Durante el año de 1994, se aplicará al gas natural para combustión automotriz la tasa del 50%, en lugar de la del 60% a que se refiere el inciso K) de la fracción I del artículo 2o. de la Ley del Impuesto Especial sobre Producción y Servicios.
 
-**Artículo Décimo Tercero.-** Durante el año de 1994, se prorroga la vigencia de la fracción V del ARTICULO DECIMO PRIMERO de las DISPOSICIONES DE VIGENCIA ANUAL de la Ley que Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales para 1992 y las modificaciones a dicha fracción, publicadas en el Diario Oficial de la Federación el 20 de julio de 1992.
+**ARTICULO DECIMO TERCERO.-** Durante el año de 1994, se prorroga la vigencia de la fracción V del ARTICULO DECIMO PRIMERO de las DISPOSICIONES DE VIGENCIA ANUAL de la Ley que Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales para 1992 y las modificaciones a dicha fracción, publicadas en el Diario Oficial de la Federación el 20 de julio de 1992.
 
-DISPOSICION DE VIGENCIA ANUAL, DOF 28 DE DICIEMBRE DE 1994
+**TRANSITORIOS**
 
-**Artículo Décimo.-** Durante el año de 1995 y para efectos del artículo 2o., fracción I inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1995 tengan un precio máximo al público que no exceda de 10 centavos de nuevos pesos por cigarro.
+**PRIMERO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1994.
 
-DISPOSICION TRANSITORIA
+**SEGUNDO.-** Se establece como impuesto al comercio exterior, por los años de 1994 a 1996, inclusive, un impuesto a la exportación de energía eléctrica que se genere con vapor geotérmico. Este impuesto será del 13% del valor de exportación de la energía.
 
-**Artículo Décimo Primero.-** Las cantidades establecidas en el artículo 4o-C de esta Ley, se entienden actualizadas por el mes de enero de 1995, debiéndose efectuar las posteriores actualizaciones en los términos que establece el artículo 6o-A de esta Ley, a partir de la actualización prevista para el mes de julio de 1995.
+Del monto que se recaude por esta contribución se participará con un 6% al Municipio productor colindante con la frontera por el que se realice materialmente la exportación. El remanente se destinará a la Comisión Federal de Electricidad para el financiamiento de los programas de aislamiento térmico.
 
-DISPOSICION TRANSITORIA, DOF 15 DE DICIEMBRE DE 1995
+Sobre el impuesto a que se refiere este artículo, no se pagará el adicional del 2% a la exportación que establece el artículo 35, fracción II, apartado B, inciso a) de la Ley Aduanera.
 
-**Artículo Décimo Primero.-** Durante el año de 1996, para efectos del artículo 2o., fracción I, inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1996 tengan un precio máximo al público que no exceda de \$ 0.13 por cigarro.
+México, D.F. a 2 de diciembre de 1993.- Sen. Eduardo Robledo Rincón, Presidente.- Dip. Cuauhtémoc López Sánchez, Presidente.- Sen. Israel Soberanis Nogueda, Secretario.- Dip. Juan Adrián Ramírez García, Secretario.- Rúbricas".
 
-DISPOSICION TRANSITORIA, DOF 30 DE DICIEMBRE DE 1996
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dos días del mes de diciembre de mil novecientos noventa y tres.- Carlos Salinas de Gortari.- Rúbrica.- El Secretario de Gobernación, José Patrocinio González Blanco Garrido.- Rúbrica.
+
+### LEY que Reforma, Deroga y Adiciona Diversas Disposiciones Fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 28 de diciembre de 1994*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO NOVENO.-** Se REFORMAN los artículos 2o., fracciones I, incisos F) y H) subinciso 1, II inciso C); 2o-A, fracciones I, II, III y VI incisos b), c), d), f) y g) y el último párrafo; 4o., fracciones I y IV; 4o-A; 5o., segundo y cuarto párrafos; 5o-A, primer párrafo; 11, primero, segundo y tercer párrafos; 13, fracción III; 19 fracciones II, tercer párrafo y VI, segundo párrafo; 25, primer párrafo; Se ADICIONAN los artículos 2o., fracción I, incisos C) y G); 3o., fracción IX; 4o-B; 4o-C; 6o-A; y 21, segundo párrafo; Se DEROGAN los artículos 2o-A, fracción VI, inciso e); y 3o., fracciones VII y VIII; de y a la Ley del Impuesto Especial Sobre Producción y Servicios para quedar como sigue:
+
+..........
+
+DISPOSICION DE VIGENCIA ANUAL DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO DECIMO.-** Durante el año de 1995 y para efectos del artículo 2o., fracción I inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1995 tengan un precio máximo al público que no exceda de 10 centavos de nuevos pesos por cigarro.
+
+DISPOSICION TRANSITORIA DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO DECIMO PRIMERO.-** Las cantidades establecidas en el artículo 4o-C de esta Ley, se entienden actualizadas por el mes de enero de 1995, debiéndose efectuar las posteriores actualizaciones en los términos que establece el artículo 6o-A de esta Ley, a partir de la actualización prevista para el mes de julio de 1995.
+
+**TRANSITORIO**
+
+**UNICO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1995.
+
+México, D.F., 20 de diciembre de 1994.- Dip. José Ramírez Gamero, Presidente.- Sen. José Luis Soberanes Reyes, Presidente.- Dip. Martina Montenegro Espinoza, Secretaria.- Sen. Mario Vargas Aguiar, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de diciembre de mil novecientos noventa y cuatro.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Esteban Moctezuma Barragán.- Rúbrica.
+
+### FE de erratas a la Ley que reforma, deroga y adiciona diversas Disposiciones Fiscales, publicada el 28 de diciembre de 1994.
+
+*Publicada en el Diario Oficial de la Federación el 4 de enero de 1995*
+
+En la página 38, Segunda Sección, renglones 18, 19 y 20, dice:
+
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en delan-<br>te |  |
+
+Debe decir:
+
+|   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |   |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| la inversión deducido | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | % | en adelan-<br>te |  |
+
+En la página 68, Segunda Sección, renglón 21, dice:
+
+II.- Por registro y servicios de inspección y vigilancia por peritos valuadores se cubrirá la cuota de
+
+Debe decir:
+
+III.- Por registro y servicios de inspección y vigilancia por peritos valuadores se cubrirá la cuota de
+
+### DECRETO por el que se expiden nuevas leyes fiscales y se modifican otras.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 1995*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Décimo.** Se reforman se realizan las siguientes modificaciones a la Ley del Impuesto Especial sobre Producción y Servicios:
+
+I. Se reforman los artículos:
+
+2o., fracción I, inciso I;
+
+2o.-A, primer párrafo y fracciones II y III;
+
+4o., último párrafo;
+
+4o.-C, segundo y tercer párrafos, y
+
+11, tercer párrafo.
+
+II. Se adiciona el artículo:
+
+4 A.- con una fracción IV.
+
+Las modificaciones anteriores quedan de la siguiente manera:
+
+...........
+
+Disposición Transitoria de la Ley del Impuesto Especial Sobre Producción y Servicios
+
+**Artículo Décimo Primero.** Durante el año de 1996, para efectos del artículo 2o., fracción I, inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1996 tengan un precio máximo al público que no exceda de \$ 0.13 por cigarro.
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1o. de enero de 1996.
+
+**Segundo.** De conformidad con la disposición del Banco de México publicada en el Diario Oficial de la Federación el día 6 de enero de 1994, todas las sumas en moneda nacional que en las leyes fiscales se encuentren expresadas en "nuevos pesos" y su abreviatura "N", a partir del 1o. de enero de 1996 deberán entenderse como "pesos" y su símbolo "\$".
+
+México, D.F., a 7 de diciembre de 1995.- Dip. Oscar Cantón Zetina, Presidente.- Sen. Gustavo Carvajal Moreno, Presidente.- Dip. Emilio Solórzano Solís, Secretario.- Sen. Jorge G. López Tijerina, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los trece días del mes de diciembre de mil novecientos noventa y cinco.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### LEY que modifica a las diversas de los Impuestos Sobre la Renta, al Activo, Especial sobre Producción y Servicios y Federal de Derechos.
+
+*Publicada en el Diario Oficial de la Federación el 10 de mayo de 1996*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO QUINTO.-** Se REFORMAN los artículos 2o., fracción I, inciso I); 2o.-A, fracciones II, III y VI, incisos b), c), d), f) y g); 4o.-A, primer párrafo; 11, tercer párrafo y 19, fracción II, tercer párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ARTICULO UNICO.-** La presente Ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de abril de 1996.- Dip. María Claudia Esqueda Llanes, Presidente.- Sen. Miguel Alemán Velasco, Presidente.- Dip. Francisco Javier Hernández A., Secretario.- Sen. Luis Alvarez Septién, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los siete días de mes de mayo del año de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### LEY que establece y modifica diversas Leyes Fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 30 de diciembre de 1996*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**Artículo Décimo Segundo.-** Se REFORMAN los artículos 2o., fracciones I, incisos G) y K) y III; 2o.-A, fracciones II y III; 4o., actual tercer párrafo y las fracciones I y IV; 4o.-C, cuarto párrafo; 5o.-A, primer párrafo; 8o., fracción IV; 11, tercer párrafo; 15, segundo párrafo; 19, fracciones II, primer y segundo párrafos, IV y V, primer párrafo y 25, último párrafo; se ADICIONAN los artículos 2o., fracción I, con un inciso A); 2o.-C; 4o., con un tercer párrafo, pasando los actuales tercero a quinto párrafos a ser cuarto a sexto párrafos; 8o.-B, con un último párrafo y 19, fracciones II, con un tercer párrafo, pasando el actual tercero a ser cuarto párrafo, VIII, con un segundo párrafo, y X; y se DEROGA el artículo 19, fracción VI, segundo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+...........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
 
 **Artículo Décimo Tercero.-** En relación con las modificaciones a que se refiere el Artículo Décimo Segundo que antecede, se estará a lo siguiente:
 
@@ -1091,15 +1223,67 @@ I.- Las adiciones a los artículos 8o.-B, último párrafo y 19, fracciones II, 
 
 II.- La obligación de adherir precintos a los envases o recipientes a que se refiere la fracción IV del artículo 19 de esta Ley, entrará en vigor el 1o. de marzo de 1997.
 
-III.- Durante el año de 1997, para efectos del artículo 2o., fracción I, inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1997 tengan un precio máximo al público que no exceda de \$ 0.18 por cigarro.
+III.- Durante el año de 1997, para efectos del artículo 2o., fracción I, inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1997 tengan un precio máximo al público que no exceda de \$ 0.18 por cigarro.”
 
-DISPOSICION TRANSITORIA, DOF 29 DE DICIEMBRE DE 1997
+**Transitorio**
+
+**UNICO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1997.
+
+México, D.F., 5 de diciembre de 1996.- Dip. Sara Esther Muza Simón, Presidente.- Sen. Laura Pavón Jaramillo, Presidenta.- Dip. José Luis Martínez Alvarez, Secretario.- Sen. Angel Ventura Valle, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciocho días del mes de diciembre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### LEY que modifica al Código Fiscal de la Federación y a las leyes del Impuesto sobre la Renta, Impuesto al Valor Agregado, Impuesto Especial sobre Producción y Servicios, Impuesto sobre Tenencia o Uso de Vehículos, Federal del Impuesto sobre Automóviles Nuevos y Federal de Derechos.
+
+*Publicada en el Diario Oficial de la Federación el 29 de diciembre de 1997*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**Artículo Sexto.-** Se REFORMAN los artículos 2o., fracciones I, incisos D), E), subinciso 1 y F) y III; 2o-A, fracciones II y III; 4o., fracción I, primer párrafo; 8o.-B, primer y segundo párrafos; 11, tercer y cuarto párrafos; 19, fracciones IV, primer, segundo y cuarto párrafos, VI, VIII y X, y se ADICIONAN los artículos 2o., fracción I, con un último párrafo; 2o-D; 3o., con una fracción XII; 19, fracciones IV, con un último párrafo, XI, XII, XIII y XIV, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
 
 **Artículo Séptimo.-** Durante el año de 1998, para efectos del artículo 2o., fracción I, inciso H), subinciso 2 de esta Ley, son cigarros populares sin filtro los que al 1o. de enero de 1998 tengan un precio máximo al público que no exceda de \$0.20 por cigarro.
 
-DISPOSICIONES TRANSITORIAS del 31 de diciembre 1998
+**Transitorio**
 
-**Artículo Décimo.-** En relación con las modificaciones al Artículo Noveno de este Decreto, se estará a lo siguiente:
+**ÚNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1998.
+
+México, D.F., a 13 de diciembre de 1997.- Dip. Juan Cruz Martínez, Presidente.- Sen. Heladio Ramírez López, Presidente.- Dip. José Antonio Álvarez Hernández, Secretario.- Sen. Gilberto Gutiérrez Quiroz, Secretario.- Rúbricas.
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se modifican diversas disposiciones del Código Fiscal de la Federación y de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+*Publicado en el Diario Oficial de la Federación el 29 de mayo de 1998*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**Artículo Segundo.-** Se DEROGA el artículo 2-D, y Fracción XII, del artículo 3 y la Fracción XIV del artículo 19 de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+**TRANSITORIO**
+
+**UNICO.-** La presente Ley entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de abril de 1998.- Dip. David Ricardo Cervantes Peredo, Presidente.- Sen. Dionisio Pérez Jácome, Presidente.- Dip. Teresa Núñez Casas, Secretaria.- Sen. Víctor H. Islas Hernández, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de mayo de mil novecientos noventa y ocho.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Francisco Labastida Ochoa.- Rúbrica.
+
+### DECRETO por el que se modifican diversas leyes fiscales y otros ordenamientos federales.
+
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 1998*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Noveno.** Se REFORMAN los artículos 2o., fracciones I, inciso F) y III; 2o.-C, fracción III; 3o., fracciones III, V, IX, X y XV; 4o., primer, segundo y tercer párrafos y las fracciones I, segundo párrafo, II, primer párrafo y IV; 5o., segundo párrafo; 8o., fracción IV y último párrafo del artículo; 11, actuales tercero y cuarto párrafos; 13, fracción III; 15, segundo y tercer párrafos; 16; 17; 19, fracciones II, primer y tercer párrafos, IV, primero, segundo y sexto párrafos, VIII, actuales primer y segundo párrafos, X, XI, XII, primero y segundo párrafos y XIII y 25, fracción III; se ADICIONAN los artículos 2o., fracción I, con un inciso B); 3o., fracciones II, XIII, XIV y XVIII; 4o., con un quinto párrafo, pasando los actuales quinto y sexto a ser sexto y séptimo párrafos, respectivamente; 5o., con un tercer y cuarto párrafos, pasando los actuales tercero a séptimo párrafos, a ser quinto a noveno párrafos; 6o., con un segundo párrafo; 8o., con las fracciones I, V y VI; 11, con un segundo párrafo, pasando los actuales segundo a quinto párrafos, a ser tercero a sexto párrafos; 14, con un tercer párrafo; 19, fracciones IV, con un último párrafo, VIII con un segundo párrafo, pasando los actuales segundo a cuarto párrafos, a ser tercero a quinto párrafos, X, con un segundo párrafo, XII con un tercer párrafo, pasando el actual tercer párrafo, a ser cuarto párrafo, XIV, XV, XVI, XVII y XVIII; 20 y 24, con una fracción V; y se DEROGAN los artículos 2o., fracción I, incisos A), C) y G); 4o., fracción II, segundo párrafo; 4o.-A; 4o.-B; 4o.-C; 6o.-A; 8o.-B; 19, fracciones II, cuarto párrafo, IV, actuales cuarto y quinto párrafos y V, y 25, fracción IV; de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+...........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Décimo.** En relación con las modificaciones al Artículo Noveno de este Decreto, se estará a lo siguiente:
 
 I. Las reformas a los artículos 4o., primer, segundo y tercer párrafos y a las fracciones I, segundo párrafo, II, primer párrafo y IV; 5o., segundo párrafo; 8o., fracción IV y último párrafo; 11, actuales tercero y cuarto párrafos; 15, segundo y tercer párrafos; 16; 19, fracciones II, primer y tercer párrafos, VIII, primer y segundo párrafos y XIII y 25, fracción III; las adiciones a los artículos 2o., fracción I, inciso B); 3o., fracción II; 4o., quinto párrafo; 5o., tercer y cuarto párrafos; 6o., segundo párrafo; 8o., fracciones V y VI; 11, segundo párrafo; 14, tercer párrafo; 19, fracciones IV, último párrafo, X, segundo párrafo y XVII; 20 y 24, fracción V y las derogaciones a los artículos 2o., fracción I, incisos A), C) y G); 4o., fracción II, segundo párrafo; 8o.-B y 19, fracciones II, cuarto párrafo y V de la Ley del Impuesto Especial sobre Producción y Servicios y las reformas a los artículos 86-A, fracción III y 86-E del Código Fiscal de la Federación, entrarán en vigor el 1o. de abril de 1999.
 
@@ -1123,11 +1307,33 @@ Para efectos de esta fracción, los contribuyentes deberán considerar que las p
 
 La Secretaría de Hacienda y Crédito Público expedirá las reglas de carácter general que resulten necesarias para la debida instrumentación de esta fracción.
 
-**Artículo Décimo Primero.-** Para efectos de lo dispuesto por el artículo 2o., fracción I, inciso H), subinciso 2 de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año de 1999, son cigarros populares sin filtro los que al 1o. de enero de 1999 tengan un precio máximo al público que no exceda de \$0.24 por cigarro.
+Disposición de Vigencia Anual de la Ley del Impuesto Especial sobre Producción y Servicios
 
-DISPOSICIONES TRANSITORIAS del 31 de diciembre de 1999
+**Artículo Décimo Primero.** Para efectos de lo dispuesto por el artículo 2o., fracción I, inciso H), subinciso 2 de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año de 1999, son cigarros populares sin filtro los que al 1o. de enero de 1999 tengan un precio máximo al público que no exceda de \$0.24 por cigarro.
 
-**Artículo Noveno.-** En relación con las modificaciones a que se refiere el Artículo Octavo de esta Ley, se estará a lo siguiente:
+**Transitorios**
+
+**PRIMERO.** El presente Decreto entrará en vigor el 1o. de enero de 1999.
+
+**SEGUNDO.** El Artículo Cuarto de este Decreto entrará en vigor el 1o. de enero del año 2000.
+
+México, D.F., a 30 de diciembre de 1998.- Dip. Juan Marcos Gutiérrez González, Presidente.- Sen. Mario Vargas Aguiar, Presidente.- Dip. José Ernesto Manrique Villarreal, Secretario.- Sen. Fernando Palomino Topete, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de diciembre de mil novecientos noventa y ocho.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Francisco Labastida Ochoa.- Rúbrica.
+
+### LEY que Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1999*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Octavo.** Se REFORMAN los artículos 1o.; 2o.; 2o.-A, fracción II y último párrafo; 2o.-C, fracción II, primer párrafo y último párrafo; 3o., primer párrafo, fracción X; 4o., primero, segundo y tercer párrafos, fracción I, primer párrafo, y antepenúltimo y penúltimo párrafos; 5o., segundo, sexto y séptimo párrafos; 6o.; 7o., primero y segundo párrafos; 8o., primer párrafo y fracción I; 9o.; 10, primer párrafo; 11, primero y actuales tercero, cuarto y quinto párrafos; 12, primer párrafo; 13, primer párrafo; 14, segundo párrafo; 15, primero y último párrafos; 16; 19, primer párrafo y fracciones II, III, VII, VIII, primero y tercer párrafos, IX, XI, XII, primer párrafo, XIII, XIV y XVIII; 22; 23; 24, primer párrafo; 25, fracción III; la denominación de "Capítulo VII De las Participaciones a Entidades Federativas" para quedar como "Título III De las Participaciones a las Entidades Federativas"; se ADICIONAN un Título I para denominarse "De las Bebidas Alcohólicas Fermentadas, Cervezas y Bebidas Refrescantes, Tabacos Labrados, Gasolinas, Diesel y Gas Natural", comprendiendo los Capítulos I al VI actuales; los artículos 3o., con las fracciones XIX, XX, XXI y XXII; un Título II denominado "De las Bebidas Alcohólicas", comprendiendo los Capítulos I al VII con los artículos del 26-A al 26-P; y se DEROGAN los artículos 3o., fracciones V, XIII, XIV y XVIII; 5o., tercero y cuarto párrafos, pasando los actuales quinto a noveno a ser tercero a séptimo párrafos respectivamente; 8o., fracciones V, VI y último párrafo; 11, segundo párrafo, pasando los actuales tercero a sexto a ser segundo a quinto párrafos respectivamente; 14, último párrafo; 15, segundo párrafo, pasando los actuales tercero y cuarto a ser segundo y tercero párrafos respectivamente; 19, fracciones IV, VIII, segundo párrafo, pasando los actuales tercero a quinto a ser segundo a cuarto párrafos respectivamente, X, segundo párrafo, XV y XVII; 20 y 24, fracción V, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+...........
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**Artículo Noveno.** En relación con las modificaciones a que se refiere el Artículo Octavo de esta Ley, se estará a lo siguiente:
 
 I. Las cuotas establecidas en el artículo 26-B de la Ley del Impuesto Especial sobre Producción y Servicios, así como las contenidas en la fracción III de este artículo, deberán utilizarse para el cálculo y determinación del impuesto correspondiente al mes de enero.
 
@@ -1141,12 +1347,15 @@ III. Para los efectos de la determinación del impuesto a que se refiere el Tít
 
 TABLA
 
-|   |   |
-|---|---|
-| Producto | Cuota por litro<br>\$ |
-| Ron | 17.95 |
-| Ron Añejo | 24.63 |
-| Ron Reserva o Ron con Sabor | 38.91 |
+Producto Cuota por litro
+
+\$
+
+Ron 17.95
+
+Ron Añejo 24.63
+
+Ron Reserva o Ron con Sabor 38.91
 
 Los contribuyentes a que se refiere esta fracción, podrán solicitar autorización a la Secretaría de Hacienda y Crédito Público para calcular el impuesto correspondiente, aplicando la cuota que resulte de multiplicar la cuota que les corresponda en términos de esta fracción por el factor de 0.65, siempre que, además de cumplir con los requisitos que mediante reglas de carácter general establezca la Secretaría de Hacienda y Crédito Público, se trate de contribuyentes que:
 
@@ -1160,11 +1369,29 @@ Las cuotas a que se refiere esta fracción deberán actualizarse en los término
 
 DISPOSICION DE VIGENCIA ANUAL DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
 
-**Artículo Décimo.-** Para efectos de lo dispuesto por el artículo 2o., fracción I, inciso G), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año de 2000, son cigarros populares sin filtro los que al 1o. de enero de 2000 tengan un precio máximo al público que no exceda de \$0.26 por cigarro.
+**Artículo Décimo.** Para efectos de lo dispuesto por el artículo 2o., fracción I, inciso G), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año de 2000, son cigarros populares sin filtro los que al 1o. de enero de 2000 tengan un precio máximo al público que no exceda de \$0.26 por cigarro.
 
-DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS, DOF 31 DE DICIEMBRE DE 2000
+**TRANSITORIO**
 
-**Artículo Octavo.-** Para el ejercicio fiscal de 2001, en lugar de aplicar la actualización mensual de las cuotas por litro a que se refiere el artículo 26-B de la Ley del Impuesto Especial sobre Producción y Servicios, se estará a lo siguiente:
+**Único.** La presente Ley entrará en vigor el 1o. de enero de 2000.
+
+México, D.F., a 15 de diciembre de 1999.- Dip. Francisco José Paoli Bolio, Presidente.- Sen. Dionisio Pérez Jácome, Vicepresidente en funciones.- Dip. Francisco J. Loyo Ramos, Secretario.- Sen. Raúl Juárez Valencia, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintinueve días del mes de diciembre de mil novecientos noventa y nueve.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Diódoro Carrasco Altamirano.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones fiscales.
+
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 2000*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Séptimo.** Se REFORMAN los artículos 5o.-A, primer párrafo; 8o., fracción I; 19, fracción XII, segundo párrafo; 22; 26-B, último párrafo; 26-D; 26-E, primer párrafo; 26-H, actuales segundo y tercer párrafos; 26-I; 26-M, fracción XII; se ADICIONAN los artículos 8o., con una fracción III; 23-Bis; 26-C, con un segundo párrafo, pasando los actuales segundo a cuarto párrafos a ser tercero a quinto párrafos, respectivamente; 26-E, con un último párrafo; 26-H, con un tercer párrafo, pasando el actual tercero a ser cuarto párrafo y se DEROGA el artículo 19, fracciones VIII, segundo párrafo, pasando los actuales tercero y cuarto párrafos a ser segundo y tercer párrafos, respectivamente y XVI; de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Octavo.** Para el ejercicio fiscal de 2001, en lugar de aplicar la actualización mensual de las cuotas por litro a que se refiere el artículo 26-B de la Ley del Impuesto Especial sobre Producción y Servicios, se estará a lo siguiente:
 
 Las cuotas por litro vigentes para el mes de diciembre de 2000, publicadas en el Diario Oficial de la Federación el 30 de noviembre de dicho año, se actualizarán para el primer semestre de 2001 con el factor de 1.065, para quedar como sigue:
 
@@ -1172,27 +1399,73 @@ Cuotas por litro vigentes a partir de enero de 2001
 
 TABLA
 
+PRODUCTO CUOTA POR LITRO
+
+\$
+
 |   |   |
 |---|---|
-| PRODUCTO | CUOTA POR LITRO<br>\$ |
-| Aguardiente Abocado o Reposado<br>Aguardiente Standard (blanco u oro)<br>Charanda<br>Licor de hierbas regionales | 5.12 |
-| Aguardiente Añejo<br>Habanero<br>Rompope | 9.90 |
-| Aguardiente con Sabor<br>Cocteles<br>Licores y Cremas de hasta 20% Alc. Vol.<br>Parras | 11.76 |
-| BacanoraComiteco<br>Lechuguilla o raicilla<br>Mezcal<br>Sotol | 16.84 |
-| Anís<br>Ginebra<br>Vodka | 18.10 |
-| Ron<br>Tequila joven o blanco | 22.40 |
+| Aguardiente Abocado o Reposado | 5.12 |
+| Aguardiente Standard (blanco u oro) |  |
+| Charanda |  |
+| Licor de hierbas regionales |  |
+|  |  |
+| Aguardiente Añejo | 9.90 |
+| Habanero |  |
+| Rompope |  |
+|  |  |
+| Aguardiente con Sabor | 11.76 |
+| Cocteles |  |
+| Licores y Cremas de hasta 20% Alc. Vol. |  |
+| Parras |  |
+|  |  |
+| Bacanora | 16.84 |
+| Comiteco |  |
+| Lechuguilla o raicilla |  |
+| Mezcal |  |
+| Sotol |  |
+|  |  |
+| Anís | 18.10 |
+| Ginebra |  |
+| Vodka |  |
+|  |  |
+| Ron | 22.40 |
+| Tequila joven o blanco |  |
+|  |  |
 | Brandy | 26.94 |
-| Amaretto<br>Licor de Café o Cacao<br>Licores y Cremas de más 20% Al. Vol.<br>Tequila reposado o añejo | 27.33 |
+|  |  |
+| Amaretto | 27.33 |
+| Licor de Café o Cacao |  |
+| Licores y Cremas de más 20% Al. Vol. |  |
+| Tequila reposado o añejo |  |
+|  |  |
 | Ron Añejo | 32.45 |
+|  |  |
 | Brandy Reserva | 35.14 |
-| Ron con Sabor<br>Ron Reserva | 51.16 |
-| Tequila joven o blanco 100% agava<br>Tequila reposado 100% agave | 52.26 |
+|  |  |
+| Ron con Sabor | 51.16 |
+| Ron Reserva |  |
+|  |  |
+| Tequila joven o blanco 100% agave | 52.26 |
+| Tequila reposado 100% agave |  |
+|  |  |
 | Brandy Solera | 57.92 |
-| Cremas base Whisky<br>Whisky o Whiskey, Borbon o Bourbon,<br>Tenessee "Standard" | 76.17 |
-| Calvados<br>Tequila añejo 100% agave | 133.24 |
-| Cognac V.S.<br>Whisky o Whiskey, Borbon o Bourbon,<br>Tenessee "de Luxe" | 161.10 |
+|  |  |
+| Cremas base Whisky | 76.17 |
+| Whisky o Whiskey, Borbon o Bourbon, |  |
+| Tenessee "Standard" |  |
+|  |  |
+| Calvados | 133.24 |
+| Tequila añejo 100% agave |  |
+|  |  |
+| Cognac V.S. | 161.10 |
+| Whisky o Whiskey, Borbon o Bourbon, |  |
+| Tenessee "de Luxe" |  |
+|  |  |
 | Cognac V.S.O.P. | 271.11 |
+|  |  |
 | Cognac X.O. | 1,022.02 |
+|  |  |
 | Otros | 1,049.59 |
 
 En el mes de junio de 2001 se comparará el crecimiento del Índice Nacional de Precios al Consumidor reportado por el Banco de México del periodo enero-mayo del citado año y si dicho crecimiento es mayor al 2.25%, las cuotas se incrementarán a partir del mes de julio del citado año en la proporción que represente la variación entre el crecimiento del Índice de referencia y el 2.25% citado.
@@ -1201,11 +1474,31 @@ La Secretaría de Hacienda y Crédito Público efectuará los cálculos previsto
 
 Disposición de Vigencia Anual de la Ley del Impuesto Especial sobre Producción y Servicios
 
-**Artículo Noveno.-** Para los efectos de lo dispuesto por el artículo 2o., fracción I, inciso G), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año 2001 son cigarros populares sin filtro los que al 1o. de enero de 2001 tengan un precio máximo al público que no exceda de \$0.33 por cigarro.
+**Artículo Noveno.** Para los efectos de lo dispuesto por el artículo 2o., fracción I, inciso G), subinciso 2) de la Ley del Impuesto Especial sobre Producción y Servicios, durante el año 2001 son cigarros populares sin filtro los que al 1o. de enero de 2001 tengan un precio máximo al público que no exceda de \$0.33 por cigarro.
 
-DISPOSICIONES TRANSITORIAS 1 DE ENERO 2002
+**Transitorios**
 
-**Artículo Segundo.-** En relación con las modificaciones a que se refiere el Artículo Primero de este Decreto, se estará a lo siguiente:
+**Primero.** El presente Decreto entrará en vigor el 1o. de enero de 2001.
+
+**Segundo.** Las menciones hechas en el presente Decreto a las Secretarías cuyas denominaciones se modificaron por efectos del Decreto publicado en el Diario Oficial de la Federación el jueves 30 de noviembre de 2000, mediante el cual se reformó la Ley Orgánica de la Administración Pública Federal, se entenderán conforme a la denominación que para cada una se estableció en este último.
+
+México, D.F., a 28 de diciembre de 2000.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ricardo Francisco García Cervantes, Presidente.- Sen. Yolanda González Hernández, Secretario.- Dip. Manuel Medellín Milán, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintinueve días del mes de diciembre de dos mil.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### LEY del Impuesto Especial sobre Producción y Servicios.
+
+*Publicada en el Diario Oficial de la Federación el 1º de enero de 2002*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Primero.** Se REFORMAN los artículos 1o.; 2o.; 3o.; 4o.; 5o.; 5o.-A; 6o.; 7o.; 8o.; 9o.; 10; 11; 12, primer párrafo; 13, primer párrafo y fracción III; 14, segundo párrafo; 15; 16; 17; 18; 19; 21, segundo párrafo; 22; 23; 24, primero y último párrafos; 25, fracción III; 26; la denominación de Título III “De las Participaciones a las Entidades Federativas” para quedar como Capítulo VII “De las Participaciones a las Entidades Federativas”; se ADICIONAN los artículos 12, con una fracción III; 13, con la fracción IV; 23-A; 23-B; y se DEROGAN la denominación de Título I “De las Bebidas Alcohólicas Fermentadas, Cervezas y Bebidas Refrescantes, Tabacos Labrados, Gasolinas, Diesel y Gas Natural”; los artículos 23-Bis; el Título II denominado “De las Bebidas Alcohólicas”; 26-A; 26-B; 26-C; 26-D; 26-E; 26-F; 26-G; 26-H; 26-I; 26-J; 26-K; 26-L; 26-LL; 26-M; 26-N; 26-Ñ; 26-O y 26-P; de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+...........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Segundo.** En relación con las modificaciones a que se refiere el Artículo Primero de este Decreto, se estará a lo siguiente:
 
 I. Los contribuyentes a que hace referencia el artículo 26-A de la Ley del Impuesto Especial Sobre Producción y Servicios, vigente hasta antes de la entrada en vigor del Artículo Primero de este Decreto, que hubiesen pagado el impuesto correspondiente en los términos de los artículos 26-C y 26-H, primer párrafo, vigentes en la citada Ley, no estarán obligados a pagar el impuesto que corresponda en los términos del citado Artículo Primero cuando los productos por los que ya se pagó el impuesto se enajenen, siempre y cuando presenten, dentro de los 5 días siguientes a la entrada en vigor del Artículo Primero del presente Decreto, un reporte que contenga lo siguiente:
 
@@ -1223,25 +1516,68 @@ TABLA
 
 |   |   |
 |---|---|
-| PRODUCTO | CUOTA POR LITRO<br>\$ |
-| Aguardiente Abocado o Reposado<br>Aguardiente Standard (blanco u oro)<br>Charanda<br>Licor de hierbas regionales | 5.35 |
-| Aguardiente Añejo<br>Habanero<br>Rompope | 10.34 |
-| Aguardiente con Sabor<br>Cocteles<br>Licores y Cremas de hasta 20% Alc. Vol.<br>Parras | 12.29 |
-| Bacanora<br>Comiteco<br>Lechuguilla o raicilla<br>Mezcal<br>Sotol | 17.60 |
-| Anís<br>Ginebra<br>Vodka | 18.91 |
-| Ron<br>Tequila joven o blanco | 23.41 |
+| PRODUCTO | CUOTA POR LITRO |
+|  | \$ |
+| Aguardiente Abocado o Reposado | 5.35 |
+| Aguardiente Standard (blanco u oro) |  |
+| Charanda |  |
+| Licor de hierbas regionales |  |
+| Aguardiente Añejo | 10.34 |
+| Habanero |  |
+| Rompope |  |
+|  |  |
+| Aguardiente con Sabor | 12.29 |
+| Cocteles |  |
+| Licores y Cremas de hasta 20% Alc. Vol. |  |
+| Parras |  |
+|  |  |
+| Bacanora | 17.60 |
+| Comiteco |  |
+| Lechuguilla o raicilla |  |
+| Mezcal |  |
+| Sotol |  |
+|  |  |
+| Anís | 18.91 |
+| Ginebra |  |
+| Vodka |  |
+|  |  |
+| Ron | 23.41 |
+| Tequila joven o blanco |  |
+|  |  |
 | Brandy | 28.15 |
-| Amaretto<br>Licor de Café o Cacao<br>Licores y Cremas de más 20% Alc. Vol.<br>Tequila reposado o añejo | 28.56 |
+|  |  |
+| Amaretto | 28.56 |
+| Licor de Café o Cacao |  |
+| Licores y Cremas de más 20% Alc. Vol. |  |
+| Tequila reposado o añejo |  |
+|  |  |
 | Ron Añejo | 33.92 |
+|  |  |
 | Brandy Reserva | 36.72 |
-| Ron con Sabor<br>Ron Reserva | 53.46 |
-| Tequila joven o blanco 100% agave<br>Tequila reposado 100% agave | 54.61 |
+|  |  |
+| Ron con Sabor | 53.46 |
+| Ron Reserva |  |
+|  |  |
+| Tequila joven o blanco 100% agave | 54.61 |
+| Tequila reposado 100% agave |  |
+|  |  |
 | Brandy Solera | 60.53 |
-| Cremas base Whisky<br>Whisky o Whiskey, Borbon o Bourbon,<br>Tenessee "Standard" | 79.60 |
-| Calvados<br>Tequila añejo 100% agave | 139.24 |
-| Cognac V.S.<br>Whisky o Whiskey, Borbon o Bourbon,<br>Tenessee "de Luxe" | 168.34 |
+|  |  |
+| Cremas base Whisky | 79.60 |
+| Whisky o Whiskey, Borbon o Bourbon, |  |
+| Tenessee "Standard" |  |
+|  |  |
+| Calvados | 139.24 |
+| Tequila añejo 100% agave |  |
+|  |  |
+| Cognac V.S. | 168.34 |
+| Whisky o Whiskey, Borbon o Bourbon, |  |
+| Tenessee "de Luxe" |  |
+|  |  |
 | Cognac V.S.O.P. | 283.31 |
+|  |  |
 | Cognac X.O. | 1,068.01 |
+|  |  |
 | Otros | 1,096.83 |
 
 Las cuotas por litro establecidas en este inciso se encuentran actualizadas para el primer semestre de 2002 con el factor de 1.045.
@@ -1320,9 +1656,17 @@ México, D.F., a 31 de diciembre de 2001.- Sen. Diego Fernández de Cevallos Ram
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de enero de dos mil dos.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
 
-DISPOSICIONES TRANSITORIAS 30 DE DICIEMBRE 2002
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios.
 
-**Artículo Primero.-** En relación con las modificaciones a que se refiere el Artículo Único de esta Ley, se estará a lo siguiente:
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2002*
+
+**Artículo Único.** Se REFORMAN los artículos 2o., fracción I, incisos G) y H); 3o., fracciones XIII, XIV, XV y XVI; 4o., segundo y tercer párrafos y fracción II; 5o.-A, primer párrafo; 8o., fracción I, incisos a) y e); 11, primero y segundo párrafos; 18, fracciones I, II, III, IV, V, VI, VII, IX y X; 19, fracciones II, primero y tercer párrafos, VIII, primero y tercer párrafos, X, XII, primer párrafo, y XIII; se ADICIONAN los artículos 1o., con un último párrafo; 8o., fracción I, con un inciso g); 13, fracción I, con un segundo párrafo; y se DEROGAN los artículos 2o., fracción I, inciso F); 2o.-C; 3o., fracción XI; 18, fracción XI; de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**Artículo Primero.** En relación con las modificaciones a que se refiere el Artículo Único de esta Ley, se estará a lo siguiente:
 
 I. El presente Decreto entrará en vigor el 1o. de enero de 2003.
 
@@ -1334,23 +1678,40 @@ TABLA
 |---|---|
 | PRODUCTO | CUOTA POR LITRO<br>\$ |
 | Aguardiente Abocado o Reposado<br>Aguardiente Standard (blanco u oro)<br>Charanda<br>Licor de hierbas regionales | 5.52 |
+|  |  |
 | Aguardiente Añejo<br>Habanero<br>Rompope | 10.67 |
+|  |  |
 | Aguardiente con Sabor<br>Cocteles<br>Licores y Cremas hasta 20% Alc. Vol.<br>Parras | 12.69 |
+|  |  |
 | Bacanora<br>Comiteco<br>Lechuguilla o raicilla<br>Mezcal<br>Sotol | 18.16 |
+|  |  |
 | Anís<br>Ginebra<br>Vodka | 19.52 |
+|  |  |
 | Ron<br>Tequila joven o blanco | 24.16 |
+|  |  |
 | Brandy | 29.05 |
+|  |  |
 | Amaretto<br>Licor de Café o Cacao<br>Licores y Cremas de más de 20% Alc. Vol.<br>Tequila reposado o añejo | 29.48 |
+|  |  |
 | Ron Añejo | 35.00 |
+|  |  |
 | Brandy Reserva | 37.90 |
+|  |  |
 | Ron con Sabor<br>Ron Reserva | 55.18 |
+|  |  |
 | Tequila joven o blanco 100% agave<br>Tequila reposado 100% agave | 56.36 |
+|  |  |
 | Brandy Solera | 62.47 |
-| Cremas base Whisky<br>Whisky o Whiskey, Borbón o Bourbon,<br>Tenessee "Standard" | 82.15 |
+|  |  |
+| Cremas base Whisky<br>Whisky o Whiskey, Borbón o Bourbon,<br>Tenessee “Standard” | 82.15 |
 | Calvados<br>Tequila añejo 100% agave | 143.71 |
-| Cognac V.S.<br>Whisky o Whiskey,<br>Borbón o Bourbon,<br>Tenessee "de Luxe" | 173.74 |
+|  |  |
+| Cognac V.S.<br>Whisky o Whiskey, Borbón o Bourbon,<br>Tenessee “de Luxe” | 173.74 |
+|  |  |
 | Cognac V.S.O.P. | 292.39 |
+|  |  |
 | Cognac X.O. | 1,102.25 |
+|  |  |
 | Otros | 1,131.99 |
 
 Las cuotas por litro establecidas en esta fracción se encuentran actualizadas para el primer semestre de 2003 con el factor de 1.0300.
@@ -1363,9 +1724,19 @@ México, D.F., 12 de diciembre de 2002.- Dip. Beatriz Elena Paredes Rangel, Pres
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil dos.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
 
-DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS, DOF 31 DE DICIEMBRE DE 2003
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos, de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Derechos.
 
-**Artículo Sexto.-** En relación con las modificaciones a que se refiere el Artículo Quinto de este Decreto, se estará a lo siguiente:
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 2003*
+
+Ley del Impuesto Especial sobre Producción y Servicios
+
+**ARTÍCULO QUINTO.** Se REFORMAN los artículos 2o., fracción I, incisos A), numerales 1, 2 y 3, B), G) y H); 3o., fracciones XII, tercer párrafo, XIII y XV; 7o., último párrafo; 8o., fracción I, inciso c); 13, fracción III; 19, fracciones V, segundo párrafo, VIII, primer párrafo, X, XI, XII, primer párrafo, XIV y XIX, y 23-A, primer párrafo; se ADICIONAN los artículos 4o., con un tercer párrafo, pasando los actuales tercero a octavo párrafos a ser cuarto a noveno párrafos, respectivamente; 19, fracción II, con un último párrafo, y se DEROGAN los artículos 2o., fracción II, inciso B); 3o., fracción XIV; 7o., cuarto párrafo; 8o., fracción I, incisos a), y e), y 18, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+...........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**ARTÍCULO SEXTO.** En relación con las modificaciones a que se refiere el Artículo Quinto de este Decreto, se estará a lo siguiente:
 
 I. Para los efectos del inciso a) de la fracción II del Artículo Segundo de las Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios, vigente a partir del 1o. de enero de 2002, la tabla aplicable para el ejercicio fiscal de 2004 es la siguiente:
 
@@ -1442,6 +1813,16 @@ A partir del mes de julio de 2004, las cuotas a que hace referencia esta fracci�
 
 El Servicio de Administración Tributaria efectuará los cálculos previstos en esta fracción y publicará a más tardar el último día del mes de junio de 2004, en su caso, las nuevas cuotas que se pagarán a partir del mes de julio de 2004.
 
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor a partir del 1 de enero de 2004.
+
+**SEGUNDO.** Para los efectos de lo dispuesto en el artículo 2-C de la Ley del Impuesto al Valor Agregado, los pagos correspondientes a los meses de enero, febrero, marzo y abril del 2004, se pagarán durante el mes de mayo de dicho año.
+
+México, D.F., a 28 de diciembre de 2003.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Amalín Yabur Elías, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
 ### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Impuesto Especial sobre Producción y Servicios.
 
 *Publicado en el Diario Oficial de la Federación el 1º de diciembre de 2004*
@@ -1485,3 +1866,21 @@ Disposición Transitoria de la Ley del Impuesto Especial sobre Producción y Ser
 México, D.F., a 17 de noviembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de diciembre de dos mil cinco- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan, derogan y establecen diversas disposiciones del Código Fiscal de la Federación, de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado y de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+*Publicado en el Diario Oficial de la Federación el 28 de junio de 2006*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**ARTÍCULO SÉPTIMO.** Se REFORMAN las fracciones XII primer párrafo, XIV y XV del artículo 19 y artículo 26 de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
