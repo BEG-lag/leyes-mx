@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2006-06-02
+last_reform_dof: 2006-08-21
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/110.doc
-archived: https://web.archive.org/web/20060817055714/http://www.diputados.gob.mx/LeyesBiblio/doc/110.doc
-source_sha256: 4d11696360c378d115afbeb9e4c71b682e5c58c7bb034b2a0a3bfbab6c24919c
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20061023073309/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110.doc
+source_sha256: 1342ad0cdc2f71c198188d0950299e731414f77a34bb2bce4114c01fe7c3a9f6
+retrieved: 2006-10-23
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-06-2006
+Última reforma publicada DOF 21-08-2006
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,9 +49,9 @@ Son entidades paraestatales las que con tal carácter determina la Ley Orgánica
 
 Las universidades y demás instituciones de educación superior a las que la Ley otorgue autonomía, se regirán por sus leyes específicas.
 
-Las dependencias de la Administración Pública Federal que tengan como objeto predominante realizar actividades de investigación científica y tecnológica y que sean reconocidas como tales, serán consideradas como Centros Públicos de Investigación, los cuales se regirán por las leyes específicas en materia de ciencia y tecnología y por sus respectivos instrumentos de creación. En lo relativo al control y evaluación del ejercicio de los recursos se aplicará en lo conducente, la presente Ley.
+Las entidades de la Administración Pública Federal que sean reconocidas como Centros Públicos de Investigación en los términos de la Ley de Ciencia y Tecnología, se regirán por esa Ley y por sus respectivos instrumentos de creación. Sólo en lo no previsto se aplicará la presente Ley.
 
-*Párrafo adicionado DOF 04-06-2002*
+*Párrafo adicionado DOF 04-06-2002. Reformado DOF 21-08-2006*
 
 La Comisión Nacional de los Derechos Humanos, la Procuraduría Agraria, la Procuraduría Federal del Consumidor y la Agencia de Noticias del Estado Mexicano, atendiendo a sus objetivos y a la naturaleza de sus funciones, quedan excluidas de la observancia del presente ordenamiento.
 
@@ -730,3 +730,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Ciencia y Tecnología, de la Ley Federal de las Entidades Paraestatales, de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 21 de agosto de 2006*
+
+**ARTICULO SEGUNDO.** Se reforma el párrafo segundo del Artículo 3o. de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+..........
+
+**ARTÍCULOS TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los Centros Públicos de Investigación contarán con un plazo de un año para celebrar el convenio de administración por resultados que establece el artículo 59 de la Ley de Ciencia y Tecnología del presente Decreto.
+
+México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los quince días del mes de agosto de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
