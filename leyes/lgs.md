@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2006-06-06
+last_reform_dof: 2006-09-19
 articles: 551
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20060817055946/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 986f8d6a8fc06f1aa3f107c5a173facc082ba5039f3da51337a68720a29cac9b
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20061114205339/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 06c2280b9209796c9739edb06a85d35b979eb6bc2f802c1b7b76352a0ccb1750
+retrieved: 2006-11-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-06-2006
+Última reforma publicada DOF 19-09-2006
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -72,6 +72,8 @@ II bis. La Protección Social en Salud.
 III. La coordinación, evaluación y seguimiento de los servicios de salud a los que se refiere el Artículo 34, fracción II;
 
 IV. La atención materno-infantil;
+
+IV Bis. El programa de nutrición materno-infantil en los pueblos y comunidades indígenas;
 
 V. La salud visual.
 
@@ -147,7 +149,7 @@ El Sistema Nacional de Salud está constituido por las dependencias y entidades 
 
 #### Artículo 6o.
 
-El Sistema Nacional de Salud tiene los siguientes objetivos:
+El sistema nacional de salud tiene los siguientes objetivos:
 
 I. Proporcionar servicios de salud a toda la población y mejorar la calidad de los mismos, atendiendo a los problemas sanitarios prioritarios y a los factores que condicionen y causen daños a la salud, con especial interés en las acciones preventivas;
 
@@ -157,9 +159,13 @@ III. Colaborar al bienestar social de la población mediante servicios de asiste
 
 IV. Dar impulso al desarrollo de la familia y de la comunidad, así como a la integración social y al crecimiento físico y mental de la niñez;
 
+IV Bis. Impulsar el bienestar y el desarrollo de las familias y comunidades indígenas que propicien el desarrollo de sus potencialidades político sociales y culturales; con su participación y tomando en cuenta sus valores y organización social;
+
 V. Apoyar el mejoramiento de las condiciones sanitarias del medio ambiente que propicien el desarrollo satisfactorio de la vida;
 
 VI. Impulsar un sistema racional de administración y desarrollo de los recursos humanos para mejorar la salud;
+
+VI Bis. Promover el conocimiento y desarrollo de la medicina tradicional indígena y su práctica en condiciones adecuadas;
 
 VII. Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección, y
 
@@ -211,15 +217,15 @@ La Secretaría de Salud auxiliará, cuando lo soliciten los estados, en las acci
 
 #### Artículo 10.
 
-La Secretaría de Salud promoverá la participación, en el Sistema Nacional de Salud, de los prestadores de servicios de salud de los sectores público, social y privado, así como de sus trabajadores y de los usuarios de los mismos, en los términos de las disposiciones que al efecto se expidan.
+La Secretaria de Salud promoverá la participación, en el sistema nacional de salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de los usuarios de los mismos, así como de las autoridades o representantes de las comunidades indígenas, en los términos de las disposiciones que al efecto se expidan.
 
 Asimismo, fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
 
 #### Artículo 11.
 
-La concertación de acciones entre la Secretaría de Salud y los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
+La concertación de acciones entre la Secretaria de Salud y las autoridades de las comunidades indígenas, los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
 
-I. Definición de las responsabilidades que asuman los integrantes de los sectores social y privado;
+I. Definición de las responsabilidades que asuman las partes;
 
 II. Determinación de las acciones de orientación, estímulo y apoyo que llevará a cabo la Secretaría de Salud;
 
@@ -473,7 +479,7 @@ VIII. La disponibilidad de medicamentos y otros insumos esenciales para la salud
 
 IX. La promoción del mejoramiento de la nutrición, y
 
-X. La asistencia social a los grupos más vulnerables.
+X. La asistencia social a los grupos más vulnerables y, de éstos, de manera especial, a los pertenecientes a las comunidades indígenas.
 
 #### Artículo 28.
 
@@ -623,7 +629,7 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámb
 
 #### Artículo 54.
 
-Las autoridades sanitarias competentes y las propias instituciones de salud, establecerán procedimientos de orientación y asesoría a los usuarios sobre el uso de los servicios de salud que requieran, así como mecanismos para que los usuarios o solicitantes presenten sus quejas, reclamaciones y sugerencias respecto de la prestación de los servicios de salud y en relación a la falta de probidad, en su caso, de los servidores públicos.
+Las autoridades sanitarias competentes y las propias instituciones de salud, establecerán procedimientos de orientación y asesoría a los usuarios sobre el uso de los servicios de salud que requieran, así como mecanismos para que los usuarios o solicitantes presenten sus quejas, reclamaciones y sugerencias respecto de la prestación de los servicios de salud y en relación a la falta de probidad, en su caso, de los servidores públicos. En el caso de las poblaciones o comunidades indígenas las autoridades sanitarias brindarán la asesoría y en su caso la orientación en español y en la lengua o lenguas en uso en la región o comunidad.
 
 #### Artículo 55.
 
@@ -728,6 +734,8 @@ La planificación familiar tiene carácter prioritario. En sus actividades se de
 Los servicios que se presten en la materia constituyen un medio para el ejercicio del derecho de toda persona a decidir de manera libre, responsable e informada sobre el número y espaciamiento de los hijos, con pleno respeto a su dignidad.
 
 Quienes practiquen esterilización sin la voluntad del paciente o ejerzan presión para que éste la admita serán sancionados conforme a las disposiciones de esta Ley, independientemente de la responsabilidad penal en que incurran.
+
+En materia de planificación familiar, las acciones de información y orientación educativa en las comunidades indígenas deberán llevarse a cabo en español y en la lengua o lenguas indígenas en uso en la región o comunidad de que se trate.
 
 #### Artículo 68.
 
@@ -1327,6 +1335,8 @@ Las Secretarías de Salud y de Educación Pública y los gobiernos de las entida
 
 La Secretaría de Educación Pública, en coordinación con la Secretaría de Salud, promoverá el establecimiento de un sistema de enseñanza continua en materia de salud.
 
+De la misma manera reconocerá, respetará y promoverá el desarrollo de la medicina tradicional indígena. Los programas de prestación de la salud, de atención primaria que se desarrollan en comunidades indígenas, deberán adaptarse a su estructura social y administrativa, así como su concepción de la salud y de la relación del paciente con el médico, respetando siempre sus derechos humanos.
+
 #### Artículo 94.
 
 Cada institución de salud, con base en las normas oficiales mexicanas que emita la Secretaría de Salud establecerá las bases para la utilización de sus instalaciones y servicios en la formación de recursos humanos para la salud.
@@ -1433,7 +1443,7 @@ En coordinación con la Secretaría de Programación y Presupuesto y de conformi
 
 #### Artículo 106.
 
-Las dependencias y entidades de la Administración Pública Federal, los gobiernos de las entidades federativas, los municipios cuando proceda, y las personas físicas y morales de los sectores social y privado, que generen y manejen la información a que se refiere el Artículo 104 de esta Ley, deberán suministrarla a la Secretaría de Salud, con la periodicidad y en los términos que ésta señale, para la elaboración de las estadísticas nacionales para la salud.
+Las dependencias y entidades de la Administración Pública Federal, los gobiernos de las entidades federativas, los municipios y las autoridades de las comunidades indígenas cuando proceda, así como las personas físicas y morales de los sectores social y privado, que generen y manejen la información a que se refiere el artículo 104 de esta ley, deberán suministrarla a la Secretaría de Salud, con la periodicidad y en los términos que ésta señale, para la elaboración de las estadísticas nacionales para la salud.
 
 #### Artículo 107.
 
@@ -1484,6 +1494,8 @@ III. Orientar y capacitar a la población preferentemente en materia de nutrici�
 #### Artículo 113.
 
 La Secretaría de Salud, en coordinación con la Secretaría de Educación Pública y los gobiernos de las entidades federativas, y con la colaboración de las dependencias y entidades del sector salud, formulará, propondrá y desarrollará programas de educación para la salud, procurando optimizar los recursos y alcanzar una cobertura total de la población.
+
+Tratándose de las comunidades indígenas, los programas a los que se refiere el párrafo anterior, deberán difundirse en español y la lengua o lenguas indígenas que correspondan.
 
 ### CAPITULO III · Nutrición
 
@@ -4362,7 +4374,7 @@ Las autoridades judiciales o administrativas sólo admitirán como válidos los 
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, la vigilancia del cumplimiento de esta Ley y demás disposiciones que se dicten con base en ella.
 
-La participación de las autoridades municipales estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+La participación de las autoridades municipales y de las autoridades de las comunidades indígenas, estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
 
 #### Artículo 394.
 
@@ -4478,7 +4490,7 @@ Se consideran medidas de seguridad las disposiciones que dicte la autoridad sani
 
 Son competentes para ordenar o ejecutar medidas de seguridad, la Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias.
 
-La participación de los municipios estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+La participación de los municipios y de las autoridades de las comunidades indígenas estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
 
 #### Artículo 404.
 
@@ -5619,3 +5631,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de abril de 2006.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcela González Salas P., Presidente.- Sen. Sara Isabel Castellanos Cortés, Secretaria.- Dip. Patricia Garduño Morales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 19 de septiembre de 2006*
+
+**Artículo Único.** Se reforman los Artículos 10, párrafo primero; 11, párrafo primero y la fracción I; 27, fracción X; 54; 106; 393, segundo párrafo y 403, segundo párrafo, y se adicionan los Artículos, 3o., con una fracción IV Bis; 6o. con las fracciones IV Bis y VI Bis; 67, con un último párrafo; 93, con un segundo párrafo y 113, con un segundo párrafo de la Ley General de Salud, para quedar como sigue:
+
+...........
+
+**TRANSITORIO**
+
+**Artículo Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de septiembre de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
