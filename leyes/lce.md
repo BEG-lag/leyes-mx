@@ -3,12 +3,12 @@ title: Ley de Comercio Exterior
 abbreviation: LCE
 slug: lce
 published_dof: 1993-07-27
-last_reform_dof: 2006-01-24
-articles: 108
+last_reform_dof: 2006-12-21
+articles: 109
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/28.doc
-archived: https://web.archive.org/web/20060817060134/http://www.diputados.gob.mx/LeyesBiblio/doc/28.doc
-source_sha256: 49912333eea9b803e85581464f6407081291b6472cee9b1b6fd58f00512bc357
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20181105064546/http://www.diputados.gob.mx:80/LeyesBiblio/doc/28.doc
+source_sha256: 93b1f4657ea136a1029328af88900fa4b60c0908bad7b0aed3287733c7ca7ec5
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lce.htm
 history_since: 2006-01-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-01-2006
+Última reforma publicada DOF 21-12-2006
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -665,9 +665,9 @@ A partir del día siguiente a aquel en que se publique la resolución de inicio 
 
 Con la notificación se enviará copia de la solicitud presentada y de los anexos que no contengan información confidencial o, en su caso, de los documentos respectivos tratándose de investigaciones de oficio.
 
-Dentro de los 28 días contados a partir del día siguiente a aquel en que se publique la resolución de inicio, las partes interesadas deberán presentar los argumentos, información y pruebas conforme a lo previsto en la legislación aplicable.
+Se dará a las partes interesadas a quienes se envíen los formularios utilizados en una investigación, un plazo de 23 días para que presenten los argumentos, información y pruebas conforme a lo previsto en la legislación aplicable. Los plazos dados a las partes interesadas se contarán a partir de la fecha de recibo del formulario, el cual a tal efecto se considerará recibido 5 días después de la fecha en que haya sido enviado al destinatario o transmitido al representante diplomático competente del gobierno del país del exportador, o en el caso de un territorio aduanero distinto, a un representante oficial del territorio exportador.
 
-*Párrafo adicionado DOF 13-03-2003*
+*Párrafo adicionado DOF 13-03-2003. Reformado DOF 21-12-2006*
 
 ##### Artículo 54.
 
@@ -755,7 +755,9 @@ Las cuotas compensatorias serán consideradas como aprovechamientos en los térm
 
 La Secretaría calculará márgenes individuales de discriminación de precios o de subvenciones para aquellas productoras extranjeras que aporten la información suficiente para ello; dichos márgenes individuales servirán de base para la determinación de cuotas compensatorias específicas.
 
-La Secretaría determinará una cuota compensatoria con base en el margen de discriminación de precios o de subvenciones más alto obtenido con base en los hechos de que se tenga conocimiento, en los siguientes casos:
+La Secretaría determinará una cuota compensatoria con base en el margen de discriminación de precios o de subvenciones obtenido con base en la mejor información disponible a partir de los hechos de que se tenga conocimiento, en los siguientes casos:
+
+*Párrafo reformado DOF 21-12-2006*
 
 I. Cuando los productores no comparezcan en la investigación; o
 
@@ -773,6 +775,18 @@ La Secretaría de Hacienda y Crédito Público procederá al cobro de las cuotas
 
 Si en la resolución final se confirma la cuota compensatoria provisional, se requerirá el pago de dicha cuota o, en su defecto, se harán efectivas las garantías que se hubieren otorgado. Si en dicha resolución se modificó o revocó la cuota, se procederá a cancelar o modificar dichas garantías o, en su caso, a devolver, con los intereses correspondientes, las cantidades que se hubieren enterado por dicho concepto o la diferencia respectiva.
 
+##### Artículo 65 A.
+
+En el caso de la discriminación de precios que cause daño a la rama de producción nacional, corresponde a la Secretaría determinar la aplicación de una cuota compensatoria definitiva sobre las mercancías sujetas a investigación que se hayan importado durante los tres meses anteriores a la fecha de aplicación de las medidas provisionales cuando en relación con el producto objeto de discriminación de precios investigado, la autoridad determine:
+
+a) Que hay antecedentes de discriminación de precios causante de daño o que el importador sabía o debía haber sabido que el exportador incurría en discriminación de precios y que ésta causaría daño, y
+
+b) Que el daño se deba a importaciones masivas de un producto objeto de discriminación de precios, efectuadas en un periodo relativamente corto y la Secretaría considere que por su temporalidad, su volumen y otras circunstancias (tales como una rápida acumulación de existencias del producto importado), es probable que socaven gravemente el efecto reparador de la cuota compensatoria definitiva que deba aplicarse, a condición de que se haya dado a los importadores interesados la oportunidad de hacer observaciones.
+
+En el caso de las subvenciones que causen daño a la rama de producción nacional, cuando respecto del producto subvencionado de que se trate la autoridad investigadora concluya que existe un daño difícilmente reparable, es decir, cuando existan circunstancias críticas, causado por importaciones masivas, efectuadas en un período relativamente corto, de un producto que goza de subvenciones pagadas o concedidas de forma incompatible con las disposiciones aplicables y cuando, para impedir que vuelva a producirse el daño, se estime necesario percibir retroactivamente cuotas compensatorias sobre esas importaciones, corresponde a la Secretaría determinar la aplicación de la cuota compensatoria definitiva a las mercancías que se hayan importado tres meses como máximo antes de la fecha de aplicación de las medidas provisionales.
+
+*Artículo adicionado DOF 21-12-2006*
+
 ##### Artículo 66.
 
 Los importadores de una mercancía idéntica o similar a aquélla por la que deba pagarse una cuota compensatoria provisional o definitiva no estarán obligados a pagarla si prueban que el país de origen o procedencia es distinto al de las mercancías sujetas a cuota compensatoria.
@@ -787,9 +801,9 @@ Las cuotas compensatorias definitivas estarán vigentes durante el tiempo y en l
 
 ##### Artículo 68.
 
-Las cuotas compensatorias definitivas deberán revisarse anualmente a petición de parte o en cualquier tiempo de oficio por la Secretaría, al igual que las importaciones provenientes de productoras a quienes en la investigación no se les haya determinado un margen de discriminación de precios o de subvenciones positivo.
+Las cuotas compensatorias definitivas podrán revisarse anualmente a petición de parte o en cualquier tiempo de oficio por la Secretaría, independientemente de que dichas cuotas se encuentren sujetas a un mecanismo alternativo de solución de controversias o a un procedimiento administrativo o judicial.
 
-*Párrafo reformado DOF 22-12-1993, 13-03-2003*
+*Párrafo reformado DOF 22-12-1993, 13-03-2003, 21-12-2006*
 
 En todo caso, las resoluciones que declaren el inicio y la conclusión de la revisión deberán notificarse a las partes interesadas de que se tenga conocimiento y publicarse en el Diario Oficial de la Federación. En el procedimiento de revisión las partes interesadas tendrán participación y podrán asumir los compromisos a que se refiere el artículo 72 de esta Ley.
 
@@ -797,9 +811,7 @@ En todo caso, las resoluciones que declaren el inicio y la conclusión de la rev
 
 Las resoluciones correspondientes que confirmen, modifiquen o revoquen cuotas compensatorias definitivas tendrán también el carácter de resoluciones finales y se someterán previamente a la opinión de la Comisión.
 
-La solicitante de una revisión deberá demostrar ante la Secretaría que el volumen de las exportaciones realizadas a México durante el período de revisión es representativo.
-
-*Párrafo adicionado DOF 13-03-2003*
+*Reforma DOF 21-12-2006: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 13-03-2003)*
 
 ##### Artículo 69.
 
@@ -1027,7 +1039,9 @@ Las partes interesadas podrán solicitar a la Secretaría, en cualquier tiempo, 
 
 Los productores cuyas mercancías estén sujetas a una cuota compensatoria definitiva y que no hayan realizado exportaciones de esas mercancías durante el período investigado en el procedimiento que dio lugar a la cuota compensatoria de que se trate, podrán solicitar a la Secretaría el inicio de un procedimiento para nuevos exportadores a efecto de que ésta se pronuncie sobre los márgenes individuales de discriminación de precios, siempre que:
 
-I. Hayan efectuado operaciones de exportación al territorio nacional de la mercancía objeto de cuotas compensatorias con posterioridad al período investigado en el procedimiento que dio lugar a la cuota compensatoria de que se trate. La parte solicitante deberá demostrar ante la Secretaría que el volumen de las exportaciones realizadas durante el período de revisión son representativas; y
+I. Hayan efectuado operaciones de exportación al territorio nacional de la mercancía objeto de cuotas compensatorias con posterioridad al período investigado en el procedimiento que dio lugar a la cuota compensatoria de que se trate, y
+
+*Fracción reformada DOF 21-12-2006*
 
 II. Demuestren que no tienen vinculación alguna con los productores o exportadores del país exportador a quienes se les haya determinado cuota compensatoria específica.
 
@@ -1131,15 +1145,17 @@ III. Proporcionar datos o documentos falsos u omitir los reales o alterarlos par
 
 IV. Omitir la presentación a la Secretaría de los documentos o informes en los casos a los que se refiere el artículo 55 dentro del plazo señalado en el requerimiento respectivo, con multa de 180 veces el salario mínimo;
 
-V. Importar, una vez iniciada la investigación, mercancías idénticas o similares en volúmenes significativos, en relación con el total de las importaciones y la producción nacional, en un período relativamente corto, cuando por su temporalidad, su volumen y otras circunstancias, se considere probable que socaven el efecto reparador de la cuota compensatoria, con una multa equivalente al monto que resulte de aplicar la cuota compensatoria definitiva a las importaciones efectuadas hasta por los cinco meses posteriores a la fecha de inicio de la investigación respectiva. Esta sanción sólo será procedente una vez que la Secretaría haya dictado la resolución en la que se determinen cuotas compensatorias definitivas, y
+V. Derogada;
 
-*Fracción reformada DOF 13-03-2003*
+*Fracción reformada DOF 13-03-2003. Derogada DOF 21-12-2006*
 
 VI. Divulgar información confidencial o utilizar ésta para beneficio personal, en los términos del artículo 80 de esta Ley o, en relación a los mecanismos de solución de controversias establecidos en los tratados o convenios internacionales de los que México sea parte, con multa proporcional al perjuicio que se ocasione o al beneficio que se obtenga por la divulgación o uso de dicha información.
 
 Para los efectos de este artículo, se entenderá por salario mínimo el general diario vigente en el Distrito Federal al momento de cometerse la infracción.
 
-Para la aplicación de la multa a que se refieren las fracciones V y VI de este artículo, la Secretaría tomará en cuenta la gravedad de la infracción, los daños y perjuicios causados, así como los antecedentes, circunstancias personales y situación económica del infractor.
+Para la aplicación de la multa a que se refiere la fracción VI de este artículo, la Secretaría tomará en cuenta la gravedad de la infracción, los daños y perjuicios causados, así como los antecedentes, circunstancias personales y situación económica del infractor.
+
+*Párrafo reformado DOF 21-12-2006*
 
 Las multas a que se refiere este artículo se impondrán independientemente de las sanciones penales y civiles que corresponda, en los términos de legislación aplicable. Para la imposición de las multas se deberá oír previamente al presunto infractor.
 
@@ -1225,9 +1241,13 @@ I. No procederá el recurso de revocación previsto en el artículo 94 ni el jui
 
 *Fracción reformada DOF 22-12-1993, 31-12-2000, 13-03-2003*
 
-II. Sólo se considerará como definitiva la resolución de la Secretaría dictada como consecuencia de la decisión que emane de los mecanismos alternativos, y
+II. Sólo se considerará como final la resolución de la Secretaría dictada como consecuencia de la decisión que emane de los mecanismos alternativos. Las partes interesadas que acudan a un mecanismo alternativo de solución de controversias o, en su caso, las partes interesadas sujetas al pago de cuota compensatoria que podría modificarse en virtud de tal mecanismo, podrán garantizar las cuotas compensatorias definitivas en los términos de la fracción III del artículo 98 de esta Ley. Asimismo, en caso de que la cuota compensatoria determinada en las revisiones administrativas sea menor que la vigente al momento en que se inicie el mecanismo alternativo de solución de controversias, deberán garantizar o pagar la diferencia entre dichas cuotas en tanto dicho mecanismo no se resuelva de forma definitiva, y
 
-III. Se observará lo establecido en el artículo 238 del Código Fiscal de la Federación.
+*Fracción reformada DOF 21-12-2006*
+
+III. Se observará lo establecido en el artículo 51 de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Fracción reformada DOF 21-12-2006*
 
 ##### Artículo 98.
 
@@ -1362,3 +1382,23 @@ Asimismo se establecerá la interconexión electrónica con las entidades preval
 México, D.F., a 14 de diciembre de 2005.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Sara Isabel Castellanos Cortés, Secretaria.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veinte días del mes de enero de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Comercio Exterior.
+
+*Publicado en el Diario Oficial de la Federación el 21 de diciembre de 2006*
+
+**Artículo Único.-** Se reforman los artículos 53, último párrafo; 64, segundo párrafo en su encabezado; 68, primer párrafo; 89 D, fracción I; 93, penúltimo párrafo; y 97, fracciones II y III; se adiciona el artículo 65 A; y se derogan los artículos 68, último párrafo y 93, fracción V, de la Ley de Comercio Exterior, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación, y será aplicable a la totalidad de las importaciones, independientemente de su origen y procedencia, incluidas las de Estados Unidos de América y Canadá.
+
+**Segundo.** Las disposiciones del Reglamento de la Ley de Comercio Exterior publicado en el Diario Oficial de la Federación el 30 de diciembre de 1993, continuarán aplicándose en todo lo que no se oponga al presente Decreto, hasta que se expidan las reformas correspondientes.
+
+**Tercero.** Los procedimientos administrativos que se encuentren en trámite al momento de la entrada en vigor del presente Decreto, se resolverán en los términos de la Ley de Comercio Exterior publicada en el Diario Oficial de la Federación el 27 de julio de 1993, y de las reformas a dicha ley publicadas en dicho órgano informativo el 13 de marzo de 2003 y 24 de enero de 2006.
+
+México, D.F., a 12 de diciembre de 2006.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Ma. Mercedez Maciel Ortiz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veinte días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
