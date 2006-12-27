@@ -1,0 +1,429 @@
+---
+title: Ley Federal del Impuesto sobre Automóviles Nuevos
+abbreviation: LFISAN
+slug: lfisan
+published_dof: 1996-12-30
+last_reform_dof: 2006-12-27
+articles: 14
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
+archived: https://web.archive.org/web/20070227175321/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123.doc
+source_sha256: 16fdc4554ce43d682d7c76202977b4cc942f08d9596d51d8a3e66ca15cebbc18
+retrieved: 2007-02-27
+reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
+history_since: 2006-12-27
+---
+
+# LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 1996
+
+TEXTO VIGENTE
+
+Última reforma publicada DOF 27-12-2006
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
+
+ERNESTO ZEDILLO PONCE DE LEON, Presidente de los Estados Unidos Mexicanos, a sus habitantes sabed:
+
+Que el Honorable Congreso de la Unión, se ha servido dirigirme el siguiente
+
+DECRETO
+
+"EL CONGRESO DE LOS ESTADOS UNIDOS MEXICANOS, D E C R E T A:
+
+LEY QUE ESTABLECE Y MODIFICA DIVERSAS LEYES FISCALES
+
+Artículos Primero a Décimo Cuarto.- ..........
+
+Artículo Décimo Quinto.- Se expide la siguiente:
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMOVILES NUEVOS
+
+## Artículo 1o.
+
+“Están obligados al pago del impuesto sobre automóviles nuevos establecido en esta Ley, las personas físicas y las morales que realicen los actos siguientes:
+
+I. Enajenen automóviles nuevos. Se entiende por automóvil nuevo el que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos.
+
+*Fracción reformada DOF 26-12-2005*
+
+II. Importen en definitiva al país automóviles, siempre que se trate de personas distintas al fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos.
+
+*Fracción reformada DOF 26-12-2005*
+
+Para los efectos de lo dispuesto en las fracciones anteriores, los automóviles importados por los que se cause el impuesto establecido en esta Ley, son los que corresponden al año modelo posterior al de aplicación de la Ley, al año modelo en que se efectúe la importación, o a los 10 años modelo inmediato anteriores.
+
+*Párrafo adicionado DOF 26-12-2005*
+
+## Artículo 2o.
+
+El impuesto para automóviles nuevos se calculará aplicando la tarifa o tasa establecida en el artículo 3o. de esta Ley, según corresponda, al precio de enajenación del automóvil al consumidor por el fabricante, ensamblador, distribuidores autorizados o comerciantes en el ramo de vehículos, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones.
+
+*Párrafo reformado DOF 29-12-1997, 31-12-2003*
+
+Tratándose de automóviles blindados, excepto camiones, la tarifa antes mencionada, se aplicará al precio de enajenación a que se refiere el párrafo anterior, sin incluir el valor del material utilizado para el blindaje. En ningún caso el impuesto que se tenga que pagar por estos vehículos, será menor al que tendría que pagarse por la versión de mayor precio de enajenación de un automóvil sin blindaje del mismo modelo y año. Cuando no exista vehículo sin blindar que corresponda al mismo modelo, año y versión del automóvil blindado, el impuesto para este último, será la cantidad que resulte de aplicar al valor total del vehículo, en los términos antes mencionados, la tarifa establecida en el precepto citado en el párrafo anterior, multiplicando el resultado por el factor de 0.80.
+
+*Párrafo adicionado DOF 29-12-1997*
+
+No formará parte del precio a que se refiere este artículo, el impuesto al valor agregado que se cause por tal enajenación.
+
+*Párrafo adicionado DOF 29-12-1997*
+
+En el caso de automóviles de importación definitiva, incluyendo los destinados a permanecer definitivamente en la franja fronteriza norte del país y en los Estados de Baja California, Baja California Sur y la región parcial del Estado de Sonora, el impuesto se calculará aplicando la tarifa establecida en esta Ley, al precio de enajenación a que se refiere el primer párrafo de este artículo, adicionado con el impuesto general de importación y con el monto de las contribuciones que se tengan que pagar con motivo de la importación, a excepción del impuesto al valor agregado.
+
+*Párrafo reformado DOF 29-12-1997, 31-12-2003*
+
+El valor a que se refiere el párrafo anterior, se aplicará aun en el caso de que por el automóvil de que se trate no se deba pagar el citado impuesto general de importación.
+
+(Se deroga el penúltimo párrafo).
+
+*Párrafo reformado DOF 31-12-2003. Derogado DOF 26-12-2005*
+
+En el caso de vehículos a que se refiere la fracción II del artículo 3o. de esta Ley, el impuesto se calculará aplicando la tasa señalada en esa fracción al precio de enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o importador.
+
+## ARTICULO 3o.
+
+Para los efectos del artículo 2o. de esta Ley, se estará a lo siguiente:
+
+I.- Tratándose de automóviles con capacidad hasta de quince pasajeros, al precio de enajenación del automóvil de que se trate, se le aplicará la siguiente:
+
+*Párrafo reformado DOF 29-12-1997*
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite Inferior | Límite Superior | Cuota fija | Por ciento para aplicarse sobre el excedente del Límite inferior |
+| \$ | \$ | \$ | % |
+| 0.01 | 75,098.87 | 0.00 | 2 |
+| 75,098.88 | 90,118.61 | 1,501.96 | 5 |
+| 90,118.62 | 105,138.43 | 2,252.97 | 10 |
+| 105,138.44 | 135,177.89 | 3,754.94 | 15 |
+| 135,177.90 | EN ADELANTE | 8,260.86 | 17 |
+
+Si el precio del automóvil es superior a \$207,373.49, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$207,373.49.
+
+Las cantidades que correspondan a cada uno de los tramos de la tarifa de este artículo, así como las contenidas en el párrafo que antecede, se actualizarán en el mes de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año hasta el mes de noviembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
+
+*Párrafo reformado DOF 31-12-2003*
+
+II.- Tratándose de camiones con capacidad de carga hasta de 4,250 kilogramos, incluyendo los tipos panel con capacidad máxima de tres pasajeros y remolques y semirremolques tipo vivienda, al precio de enajenación del vehículo de que se trate se le aplicará la tasa del 5%.
+
+*Fracción reformada DOF 29-12-1997*
+
+## Artículo 4o.
+
+El impuesto se calculará por ejercicios fiscales, excepto en el caso de las importaciones a que se refiere el artículo 10 de esta Ley.
+
+Los contribuyentes efectuarán pagos provisionales a más tardar el día 17 de cada uno de los meses del ejercicio, mediante declaración que presentarán en las oficinas autorizadas, respecto de las enajenaciones realizadas en el mes inmediato anterior.
+
+El impuesto del ejercicio, deducidos los pagos provisionales se pagará mediante declaración que se presentará ante las oficinas autorizadas, dentro de los tres meses siguientes al cierre del mismo ejercicio.
+
+Si un contribuyente tuviera uno o varios establecimientos ubicados en entidad federativa diferente a la del domicilio fiscal del establecimiento matriz o principal, deberá presentar en cada una de las entidades federativas en la que se ubiquen los referidos establecimientos, declaración mensual de pago provisional y declaración del ejercicio, por las operaciones que correspondan a dichos establecimientos, las cuales se deberán presentar en las oficinas autorizadas por la autoridad fiscal competente. Asimismo, la oficina matriz o principal deberá presentar su declaración de pago provisional y declaración del ejercicio, por las operaciones que realice en la entidad en que se ubique.
+
+## Artículo 5o.
+
+Para efectos de esta Ley, se entiende por:
+
+a).- Automóviles, los de transporte hasta de quince pasajeros, los camiones con capacidad de carga hasta de 4,250 kilogramos incluyendo los de tipo panel, así como los remolques y semirremolques tipo vivienda.
+
+*Inciso reformado DOF 29-12-1997*
+
+b).- Franja fronteriza norte del país, a la comprendida entre la línea divisoria internacional con los Estados Unidos de América y la línea paralela a una distancia de 20 kilómetros hacia el interior del país, en el tramo comprendido entre el límite de la región parcial del Estado de Sonora y el Golfo de México, así como el Municipio Fronterizo de Cananea, en el Estado de Sonora.
+
+c).- Región parcial del Estado de Sonora, a la comprendida en los siguientes límites: al norte, la línea divisoria internacional desde el cauce del Río Colorado hasta el punto situado en esa línea a 10 kilómetros al oeste de Sonoita, de ese punto, una línea recta hasta llegar al este de Puerto Peñasco; de ahí, siguiendo el cauce de ese Río, hacia el norte hasta encontrar la línea divisoria internacional.
+
+d) Comerciantes en el ramo de vehículos, a las personas físicas y morales cuya actividad sea la enajenación de vehículos nuevos o usados.
+
+*Inciso adicionado DOF 31-12-2003. Reformado DOF 26-12-2005*
+
+## Artículo 6o.
+
+Para los efectos de esta Ley, se entiende por enajenación, además de lo señalado en el Código Fiscal de la Federación, la incorporación del automóvil al activo fijo de las empresas fabricantes, ensambladoras o importadoras de automóviles e inclusive al de los distribuidores autorizados y comerciantes en el ramo de vehículos, o los que tengan para su venta por más de un año, excepto cuando se trate de automóviles por los que ya se hubiera pagado el impuesto a que esta Ley se refiere. En estos casos, el impuesto se calculará en los términos del artículo 2o. de esta Ley, según proceda.
+
+*Párrafo reformado DOF 31-12-2003*
+
+Se entiende que los automóviles se incorporan al activo fijo de las empresas cuando se utilicen para el desarrollo de las actividades del contribuyente.
+
+*Artículo reformado DOF 29-12-1997*
+
+## Artículo 7o.
+
+Para los efectos de esta Ley se considera importación la que tenga el carácter de definitiva en los términos de la legislación aduanera, salvo en los casos en que ya se hubiera pagado el impuesto establecido en esta Ley.
+
+## Artículo 8o.
+
+No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
+
+I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
+
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$156,135.00. En el precio mencionado no se considerará el impuesto al valor agregado.
+
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006*
+
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$156,135.01 y hasta \$197,771.00, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006*
+
+El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
+
+III.- En la importación de vehículos en franquicia, de conformidad con el artículo 62, fracción I, de la Ley Aduanera, o con los tratados o acuerdos internacionales suscritos por México, siempre que se cumpla con los requisitos y condiciones que señale la Secretaría de Hacienda y Crédito Público mediante reglas de carácter general.
+
+*Fracción adicionada DOF 29-12-1997*
+
+## Artículo 9o.
+
+Se considera que se enajena un automóvil en el momento en que se realice cualquiera de los supuestos siguientes:
+
+I.- Se envíe al adquirente. A falta de envío, al entregarse materialmente el automóvil.
+
+II.- Se pague parcial o totalmente el precio.
+
+III.- Se expida el comprobante de la enajenación.
+
+IV.- Al incorporarse al activo fijo o al transcurrir el plazo de un año a que se refiere el primer párrafo del artículo 6o. de esta Ley.
+
+## Artículo 10.
+
+Tratándose de automóviles importados en definitiva por personas distintas al fabricante, al ensamblador, a sus distribuidores autorizados o a los comerciantes en el ramo de vehículos, el impuesto a que se refiere esta Ley, deberá pagarse en la aduana mediante declaración, conjuntamente con el impuesto general de importación, inclusive cuando el pago del segundo se difiera en virtud de encontrarse los automóviles en depósito fiscal en almacenes generales de depósito. No podrán retirarse los automóviles de la aduana, recinto fiscal o fiscalizado, sin que previamente se haya realizado el pago que corresponda conforme a esta Ley.
+
+*Artículo reformado DOF 31-12-2003*
+
+## Artículo 11.
+
+No procederá la devolución ni compensación del impuesto establecido en esta Ley, aun cuando el automóvil se devuelva al enajenante.
+
+Para los efectos de esta Ley, no se considerarán automóviles nuevos, aquéllos por los que ya se hubiera pagado el impuesto establecido en esta Ley, incluyendo los que se devuelvan al enajenante.
+
+*Párrafo reformado DOF 26-12-2005*
+
+Los fabricantes, ensambladores, distribuidores autorizados de automóviles o comerciantes en el ramo de vehículos, no harán la separación del monto de este impuesto en el documento que ampare la enajenación.
+
+*Párrafo adicionado DOF 29-12-1997. Reformado DOF 26-12-2005*
+
+## Artículo 12.
+
+Cuando los contribuyentes tengan establecimientos en dos o más Entidades Federativas, deberán llevar los registros contables necesarios para informar a la Secretaría de Hacienda y Crédito Público, en la declaración del ejercicio, de las ventas realizadas en cada entidad federativa.
+
+## Artículo 13.
+
+Los fabricantes, ensambladores o distribuidores autorizados de automóviles nuevos, así como aquellos que importen automóviles para permanecer en forma definitiva en la franja fronteriza norte del país y en los Estados de Baja California, Baja California Sur y la región parcial del Estado de Sonora, deberán incluir en el documento que ampare la enajenación correspondiente, la clave vehicular que corresponda a la versión enajenada. La Secretaría de Hacienda y Crédito Público establecerá la forma en que deberá integrarse la citada clave, mediante reglas de carácter general.
+
+El valor del vehículo enajenado deberá estar expresado en el comprobante correspondiente en moneda nacional.”
+
+*Artículo reformado DOF 29-12-1997*
+
+## Artículo 14.
+
+Se crea un Fondo de Compensación del Impuesto sobre Automóviles Nuevos, para resarcir a las entidades adheridas al Sistema Nacional de Coordinación Fiscal y que tengan celebrado con la Federación convenio de colaboración administrativa en materia del impuesto sobre automóviles nuevos, de la disminución de ingresos derivada de la ampliación de la exención de este impuesto que se otorga mediante el Artículo Octavo del Decreto por el que se establecen las condiciones para la importación definitiva de vehículos automotores usados, publicado en el Diario Oficial de la Federación del 22 de agosto de 2005, equivalente a \$1,589,492,298.00.
+
+*Párrafo reformado DOF 27-12-2006*
+
+Mensualmente se distribuirá la cantidad que resulte de dividir el monto establecido en el primer párrafo de este artículo entre 12 a las Entidades Federativas, de acuerdo a los coeficientes de distribución de la siguiente tabla:
+
+|   |   |
+|---|---|
+| Entidad | Coeficiente |
+|  |  |
+| Aguascalientes | 0.010201 |
+| Baja California | 0.024732 |
+| Baja California Sur | 0.004627 |
+| Campeche | 0.005038 |
+| Coahuila | 0.032702 |
+| Colima | 0.005974 |
+| Chiapas | 0.015838 |
+| Chihuahua | 0.033976 |
+| Distrito Federal | 0.229286 |
+| Durango | 0.007617 |
+| Guanajuato | 0.032040 |
+| Guerrero | 0.008630 |
+| Hidalgo | 0.009030 |
+| Jalisco | 0.078613 |
+| México | 0.108289 |
+| Michoacán | 0.028170 |
+| Morelos | 0.009869 |
+| Nayarit | 0.003937 |
+| Nuevo León | 0.070119 |
+| Oaxaca | 0.012463 |
+| Puebla | 0.044415 |
+| Querétaro | 0.014387 |
+| Quintana Roo | 0.021638 |
+| San Luis Potosí | 0.017531 |
+| Sinaloa | 0.027518 |
+| Sonora | 0.026867 |
+| Tabasco | 0.016162 |
+| Tamaulipas | 0.040972 |
+| Tlaxcala | 0.003656 |
+| Veracruz | 0.037974 |
+| Yucatán | 0.013333 |
+| Zacatecas | 0.004396 |
+|  |  |
+|  | Total 1.000000 |
+
+El Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, distribuirá los recursos del fondo a que se refiere el segundo párrafo de este artículo, dentro de los primeros 25 días de cada mes y se considerará como pago definitivo. La entidad federativa de que se trate deberá distribuir cuando menos el 20% de los recursos que reciba de este fondo a los municipios de la entidad, que se distribuirá entre estos últimos, en la forma en que determine la legislatura respectiva.
+
+El monto del fondo a que se refiere el primer párrafo de este artículo se determinará anualmente en el Presupuesto de Egresos de la Federación, el cual se actualizará cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de julio del penúltimo año hasta el mes de julio inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación.
+
+*Artículo adicionado DOF 23-12-2005*
+
+## TRANSITORIOS
+
+**Primero.-** Esta Ley entrará en vigor a partir del 1o. de enero de 1997.
+
+**Segundo.-** Los automóviles que se encuentren en trámite de importación a la fecha de entrada en vigor de esta Ley, deberán pagar el impuesto establecido en la misma en los términos del artículo 10 de esta Ley.
+
+**Tercero.-** Los automóviles nuevos de fabricación nacional de años modelo 1996 y anteriores, así como los vehículos importados por empresas comerciales que cuenten con registro ante la Secretaría de Comercio y Fomento Industrial como empresa comercial para importar autos usados, que se enajenen por primera vez al consumidor a partir de la entrada en vigor de esta Ley, causarán el impuesto conforme a la tarifa o tasa que le corresponda de conformidad con la misma.
+
+**Cuarto.-** Las entidades federativas que celebren convenio de colaboración administrativa con la Federación en materia del impuesto sobre automóviles nuevos, podrán recibir de la Federación la recaudación que ésta obtenga en términos del artículo 10 de esta Ley, siempre que la entidad federativa de que se trate acredite que en su entidad se autorizó el registro del automóvil importado en definitiva a que se refiere el citado precepto y en ella se hayan expedido por primera vez placas de circulación para dicho vehículo.
+
+La recaudación a que se refiere el párrafo anterior, se asignará de conformidad con las reglas que para tal efecto establezcan la Secretaría de Hacienda y Crédito Público y las entidades federativas.
+
+**Quinto.-** Para los efectos de lo dispuesto en esta Ley, durante el año de 1997, los contribuyentes multiplicarán por el factor de 0.4 el monto del impuesto sobre automóviles nuevos que resulte de conformidad con lo dispuesto por el artículo 3o. de esta Ley. El resultado que se obtenga será el impuesto a pagar.
+
+**Sexto.-** Para los efectos de lo dispuesto en esta Ley, durante el año de 1998, los contribuyentes multiplicarán por el factor de 0.7 el monto del impuesto sobre automóviles nuevos que resulte de conformidad con lo dispuesto por el artículo 3o. de esta Ley. El resultado que se obtenga será el impuesto a pagar.
+
+**Séptimo.-** A partir de que entre en vigor esta Ley quedan sin efectos las disposiciones que se opongan a la presente Ley.
+
+**Artículos Décimo Sexto a Vigésimo.- ..........**
+
+**Transitorio**
+
+**UNICO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1997.
+
+México, D.F., 5 de diciembre de 1996.- Dip. Sara Esther Muza Simón, Presidente.- Sen. Laura Pavón Jaramillo, Presidenta.- Dip. José Luis Martínez Alvarez, Secretario.- Sen. Angel Ventura Valle, Secretario.- Rúbricas".
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciocho días del mes de diciembre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### LEY que modifica al Código Fiscal de la Federación y a las leyes del Impuesto sobre la Renta, Impuesto al Valor Agregado, Impuesto Especial sobre Producción y Servicios, Impuesto sobre Tenencia o Uso de Vehículos, Federal del Impuesto sobre Automóviles Nuevos y Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 1997*
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**Artículo Décimo.-** Se REFORMAN los artículos 2o., primer y actual segundo párrafos; 3o., fracciones I, primer párrafo y II; 5o., inciso a); 6o. y 13, y se ADICIONAN los artículos 2o., con un segundo y tercer párrafos, pasando los actuales segundo a quinto a ser cuarto a séptimo párrafos, respectivamente; 8o., con una fracción III y 11, con un último párrafo, de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+..........
+
+**Transitorio**
+
+**ÚNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1998.
+
+México, D.F., a 13 de diciembre de 1997.- Dip. Juan Cruz Martínez, Presidente.- Sen. Heladio Ramírez López, Presidente.- Dip. José Antonio Álvarez Hernández, Secretario.- Sen. Gilberto Gutiérrez Quiroz, Secretario.- Rúbricas.
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos, de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 2003*
+
+Ley Federal del Impuesto sobre Automóviles Nuevos
+
+**ARTÍCULO OCTAVO.** Se REFORMAN los artículos 2o., primer, cuarto y sexto párrafos; 3o., fracción I, último párrafo; 6o., primer párrafo, y 10, y se ADICIONA el artículo 5o., con un inciso d), de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor a partir del 1 de enero de 2004.
+
+**SEGUNDO.** Para los efectos de lo dispuesto en el artículo 2-C de la Ley del Impuesto al Valor Agregado, los pagos correspondientes a los meses de enero, febrero, marzo y abril del 2004, se pagarán durante el mes de mayo de dicho año.
+
+México, D.F., a 28 de diciembre de 2003.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Amalín Yabur Elías, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones fiscales.
+
+*Publicado en el Diario Oficial de la Federación el 23 de diciembre de 2005*
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**ARTÍCULO OCTAVO.** Se ADICIONA el artículo 14 a la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+..........
+
+Disposición transitoria de la Ley Federal del Impuesto sobre Automóviles Nuevos
+
+**ARTÍCULO NOVENO.** El monto del fondo a que se refiere el primer párrafo del artículo 14 de la Ley Federal del Impuesto sobre Automóviles Nuevos es el que estará vigente a partir del 1 de enero de 2006 y deberá incorporarse en el Presupuesto de Egresos de la Federación para el Ejercicio Fiscal de 2006.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el 1o. de enero de 2006.
+
+México, D.F., a 17 de noviembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de diciembre de dos mil cinco- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal del Impuesto sobre Automóviles Nuevos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2005*
+
+**Artículo Único.-** Se reforman los artículos 1o., fracciones I y II; 5o., inciso d); 8o., fracción II, primer y segundo párrafos, y 11, segundo y tercer párrafos; se adiciona el artículo 1o., con un último párrafo, y se deroga el penúltimo párrafo del artículo 2o., de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Para los efectos de lo dispuesto por el tercer párrafo de la fracción II del artículo 8o. de esta Ley Federal del Impuesto sobre Automóviles Nuevos, las cantidades a que se refieren los párrafos primero y segundo de la fracción citada se entiende que se encuentran actualizadas al mes de enero de 2006.
+
+México, D.F., a 22 de noviembre de 2005.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Micaela Aguilar González, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de diciembre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECIMA Primera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2006 y sus anexos 7, 8, 9, 15 y 19.
+
+*Publicada en el Diario Oficial de la Federación el 27 de diciembre de 2006*
+
+**Transitorios**
+
+**Primero.** La presente Resolución entrará en vigor al día 1 de enero de 2007.
+
+**Segundo.** La modificación al Anexo 7 de la Resolución Miscelánea Fiscal para 2006, entrará en vigor al día siguiente de su publicación.
+
+Atentamente
+
+México, D.F., a 20 de diciembre de 2006.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
+
+Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2006
+
+I. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2007.
+
+**Artículo 8o.** fracción II primer párrafo: \$156,135.00
+
+**Artículo 8o.** fracción II segundo párrafo: \$156,135.01 y hasta \$197,771.00
+
+Atentamente
+
+México, D.F., a 20 de diciembre de 2006.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación; de las leyes de los Impuestos sobre la Renta, al Activo y Especial sobre Producción y Servicios; de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2006*
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**ARTÍCULO NOVENO.** Se REFORMA el artículo 14, primer párrafo de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+..........
+
+Disposición de Vigencia Anual de la Ley Federal del Impuesto sobre Automóviles Nuevos
+
+**ARTÍCULO DÉCIMO.** En el ejercicio fiscal de 2007, el fondo previsto en el artículo 14 de la Ley Federal del Impuesto sobre Automóviles Nuevos vigente a partir del 1 de enero de 2007, se integrará adicionalmente con un monto de \$88,399,701.00, el cual se distribuirá de acuerdo con los coeficientes de distribución establecidos en el segundo párrafo del artículo mencionado y se entregará en una sola exhibición a las Entidades Federativas a más tardar el 31 marzo de 2007.
+
+Disposición transitoria de la Ley Federal del Impuesto sobre Automóviles Nuevos
+
+**ARTÍCULO DÉCIMO PRIMERO.** Para los efectos de lo dispuesto por los párrafos primero y cuarto del artículo 14 de la Ley Federal del Impuesto sobre Automóviles Nuevos, la cantidad vigente a partir del 1 de enero de 2007 conforme a lo dispuesto por el Artículo Noveno del presente Decreto, se entiende que se encuentra actualizada a la fecha mencionada.
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2007.
+
+**Segundo.** Los contribuyentes que hayan causado el impuesto especial sobre producción y servicios de conformidad con lo dispuesto en el artículo 2o., fracción I, incisos G) y H) de la Ley del Impuesto Especial sobre Producción y Servicios, vigente antes de la entrada en vigor del presente Decreto, deberán cumplir con las obligaciones correspondientes a dicho impuesto en las formas y plazos establecidos en las disposiciones vigentes antes de la entrada en vigor de este Decreto.
+
+México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
