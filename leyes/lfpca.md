@@ -3,21 +3,23 @@ title: Ley Federal de Procedimiento Contencioso Administrativo
 abbreviation: LFPCA
 slug: lfpca
 published_dof: 2005-12-01
-last_reform_dof: null
+last_reform_dof: 2006-12-27
 articles: 79
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
-archived: https://web.archive.org/web/20060817060024/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
-source_sha256: 55e97b3f8aeb838c0d25bf9ca2449666d75f3e4b1af9fec2ca3f1c3ad4fab76a
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20070110152229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc
+source_sha256: 736822cce0c85d52338724b86c778b075ae88758d4b505823aaa48972e83aa43
+retrieved: 2007-01-10
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm
 history_since: 2005-12-01
 ---
 
 # LEY FEDERAL DE PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1º de diciembre de 2005
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1º de diciembre de 2005
+Última reforma publicada DOF 27-12-2006
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -947,9 +949,11 @@ Una vez remitido el recurso de reclamación en los términos antes señalados, s
 
 #### ARTÍCULO 63.
 
-Las resoluciones emitidas por el Pleno, las Secciones de la Sala Superior o por las Salas Regionales que decreten o nieguen el sobreseimiento y las sentencias definitivas que dicten, podrán ser impugnadas por la autoridad a través de la unidad administrativa encargada de su defensa jurídica, interponiendo el recurso de revisión ante el Tribunal Colegiado de Circuito competente en la sede del Pleno, Sección o Sala Regional a que corresponda, mediante escrito que se presente ante la responsable, dentro de los quince días siguientes a aquél en que surta sus efectos la notificación respectiva, siempre que se refiera a cualquiera de los siguientes supuestos:
+Las resoluciones emitidas por el Pleno, las Secciones de la Sala Superior o por las Salas Regionales que decreten o nieguen el sobreseimiento, las que dicten en términos de los artículos 34 de la Ley del Servicio de Administración Tributaria y 6° de esta Ley, así como las que se dicten conforme a la Ley Federal de Responsabilidad Patrimonial del Estado y las sentencias definitivas que emitan, podrán ser impugnadas por la autoridad a través de la unidad administrativa encargada de su defensa jurídica o por la entidad federativa coordinada en ingresos federales correspondiente, interponiendo el recurso de revisión ante el Tribunal Colegiado de Circuito competente en la sede del Pleno, Sección o Sala Regional a que corresponda, mediante escrito que se presente ante la responsable, dentro de los quince días siguientes a aquél en que surta sus efectos la notificación respectiva, siempre que se refiera a cualquiera de los siguientes supuestos:
 
-I. En el caso de contribuciones que deban determinarse o cubrirse por periodos inferiores a doce meses, para determinar la cuantía del asunto se considerará el monto que resulte de dividir el importe de la contribución entre el número de meses comprendidos en el periodo que corresponda y multiplicar el cociente por doce.
+I. Sea de cuantía que exceda de tres mil quinientas veces el salario mínimo general diario del área geográfica correspondiente al Distrito Federal, vigente al momento de la emisión de la resolución o sentencia.
+
+En el caso de contribuciones que deban determinarse o cubrirse por periodos inferiores a doce meses, para determinar la cuantía del asunto se considerará el monto que resulte de dividir el importe de la contribución entre el número de meses comprendidos en el periodo que corresponda y multiplicar el cociente por doce.
 
 II. Sea de importancia y trascendencia cuando la cuantía sea inferior a la señalada en la fracción primera, o de cuantía indeterminada, debiendo el recurrente razonar esa circunstancia para efectos de la admisión del recurso.
 
@@ -967,19 +971,27 @@ e) Violaciones cometidas en las propias resoluciones o sentencias.
 
 f) Las que afecten el interés fiscal de la Federación.
 
-III. Sea una resolución dictada en materia de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+IV. Sea una resolución dictada en materia de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
 
-IV. Sea una resolución dictada en materia de Comercio Exterior.
+V. Sea una resolución dictada en materia de comercio exterior.
 
-V. Sea una resolución en materia de aportaciones de seguridad social, cuando el asunto verse sobre la determinación de sujetos obligados, de conceptos que integren la base de cotización o sobre el grado de riesgo de las empresas para los efectos del seguro de riesgos del trabajo o sobre cualquier aspecto relacionado con pensiones que otorga el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+VI. Sea una resolución en materia de aportaciones de seguridad social, cuando el asunto verse sobre la determinación de sujetos obligados, de conceptos que integren la base de cotización o sobre el grado de riesgo de las empresas para los efectos del seguro de riesgos del trabajo o sobre cualquier aspecto relacionado con pensiones que otorga el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
-En los juicios que versen sobre resoluciones de las autoridades fiscales de las Entidades Federativas coordinadas en ingresos federales, el recurso sólo podrá ser interpuesto por el Servicio de Administración Tributaria.
+VII. Sea una resolución en la cual, se declare el derecho a la indemnización, o se condene al Servicio de Administración Tributaria, en términos del artículo 34 de la Ley del Servicio de Administración Tributaria.
+
+VIII. Se resuelva sobre la condenación en costas o indemnización previstas en el artículo 6º de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+IX. Sea una resolución dictada con motivo de las reclamaciones previstas en la Ley Federal de Responsabilidad Patrimonial del Estado.
+
+En los juicios que versen sobre resoluciones de las autoridades fiscales de las entidades federativas coordinadas en ingresos federales, el recurso podrá ser interpuesto por el Servicio de Administración Tributaria, y por las citadas entidades federativas en los juicios que intervengan como parte.
 
 Con el escrito de expresión de agravios, el recurrente deberá exhibir una copia del mismo para el expediente y una para cada una de las partes que hubiesen intervenido en el juicio contencioso administrativo, a las que se les deberá emplazar para que, dentro del término de quince días, comparezcan ante el Tribunal Colegiado de Circuito que conozca de la revisión a defender sus derechos.
 
 En todos los casos a que se refiere este artículo, la parte que obtuvo resolución favorable a sus intereses puede adherirse a la revisión interpuesta por el recurrente, dentro del plazo de quince días contados a partir de la fecha en la que se le notifique la admisión del recurso, expresando los agravios correspondientes; en este caso la adhesión al recurso sigue la suerte procesal de éste.
 
 Este recurso de revisión deberá tramitarse en los términos previstos en la Ley de Amparo en cuanto a la regulación del recurso de revisión.
+
+*Artículo reformado DOF 27-12-2006*
 
 #### ARTÍCULO 64.
 
@@ -1134,3 +1146,25 @@ Cuando se conozca que una Sala del Tribunal dictó una sentencia contraviniendo 
 México, D.F., a 4 de octubre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Patricia Garduño Morales, Secretaria.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de noviembre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación; de las leyes de los Impuestos sobre la Renta, al Activo y Especial sobre Producción y Servicios; de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2006*
+
+LEY FEDERAL DE PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
+
+**ARTÍCULO DÉCIMO SEGUNDO.** Se REFORMA el artículo 63 de la Ley Federal de Procedimiento Contencioso Administrativo, para quedar de la siguiente manera:
+
+..........
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2007.
+
+**Segundo.** Los contribuyentes que hayan causado el impuesto especial sobre producción y servicios de conformidad con lo dispuesto en el artículo 2o., fracción I, incisos G) y H) de la Ley del Impuesto Especial sobre Producción y Servicios, vigente antes de la entrada en vigor del presente Decreto, deberán cumplir con las obligaciones correspondientes a dicho impuesto en las formas y plazos establecidos en las disposiciones vigentes antes de la entrada en vigor de este Decreto.
+
+México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
