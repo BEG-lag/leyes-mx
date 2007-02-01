@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2006-06-26
-articles: 133
+last_reform_dof: 2007-02-01
+articles: 134
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20070103070822/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
-source_sha256: fb678a2e87d938b456a57cedc00d696831382a77552a07191308a53eb6ac00a5
-retrieved: 2007-01-03
+archived: https://web.archive.org/web/20070609113553/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
+source_sha256: e415ebe2b714f00a7f561b20387941c65d9755a659d5a6f8af77f0678f69803c
+retrieved: 2007-06-09
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-06-2006
+Última reforma publicada DOF 01-02-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -717,6 +717,14 @@ Ningún ejemplar de tortuga marina, cualquiera que sea la especie, podrá ser su
 
 *Artículo adicionado DOF 26-06-2006*
 
+#### Artículo 60 TER.
+
+Queda prohibida la remoción, relleno, transplante, poda, o cualquier obra o actividad que afecte la integralidad del flujo hidrológico del manglar; del ecosistema y su zona de influencia; de su productividad natural; de la capacidad de carga natural del ecosistema para los proyectos turísticos; de las zonas de anidación, reproducción, refugio, alimentación y alevinaje; o bien de las interacciones entre el manglar, los ríos, la duna, la zona marítima adyacente y los corales, o que provoque cambios en las características y servicios ecológicos.
+
+Se exceptuarán de la prohibición a que se refiere el párrafo anterior las obras o actividades que tengan por objeto proteger, restaurar, investigar o conservar las áreas de manglar.
+
+*Artículo adicionado DOF 01-02-2007*
+
 #### Artículo 61.
 
 La Secretaría, previa opinión del Consejo, elaborará las listas de especies y poblaciones prioritarias para la conservación y las publicará en el Diario Oficial de la Federación.
@@ -1030,6 +1038,10 @@ Las personas autorizadas para realizar una colecta científica deberán, en los 
 #### Artículo 99.
 
 El aprovechamiento no extractivo de vida silvestre requiere una autorización previa de la Secretaría, que se otorgará de conformidad con las disposiciones establecidas en el presente capítulo, para garantizar el bienestar de los ejemplares de especies silvestres, la continuidad de sus poblaciones y la conservación de sus hábitats.
+
+Las obras y actividades de aprovechamiento no extractivo que se lleven a cabo en manglares, deberán sujetarse a las disposiciones previstas por el artículo 28 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
+
+*Párrafo adicionado DOF 01-02-2007*
 
 #### Artículo 100.
 
@@ -1418,3 +1430,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de abril de 2006.- Sen. Carlos Chaurand Arzate, Vicepresidente.- Dip. Marcela González Salas P., Presidenta.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiún días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 60 TER; y se adiciona un segundo párrafo al artículo 99; todos ellos de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 1º de febrero de 2007*
+
+**Artículo Primero.-** Se adiciona un artículo 60 TER a la Ley General de Vida Silvestre, para quedar como sigue:
+
+..........
+
+**Artículo Segundo.-** Se adiciona un segundo párrafo al artículo 99 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al siguiente día de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Con la entrada en vigor del presente Decreto se derogan todas las disposiciones legales que contravengan al mismo.
+
+México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
