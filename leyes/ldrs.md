@@ -3,21 +3,23 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: null
+last_reform_dof: 2007-02-02
 articles: 191
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-archived: https://web.archive.org/web/20060817060258/http://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-source_sha256: 903ca9fc6d91fc3b1956006a2ecca882a0495832551c350f9e006313c553cace
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20070513170621/http://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
+source_sha256: 877930348d8e612b7ced964f7031fba455bdcdb87ac1eaab26ef755a499c0a50
+retrieved: 2007-05-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
 
 # LEY DE DESARROLLO RURAL SUSTENTABLE
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 2001
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 2001
+Última reforma publicada DOF 02-02-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -287,7 +289,9 @@ La Comisión Intersecretarial será responsable de atender, coordinar y dar el s
 
 #### Artículo 21.
 
-La Comisión Intersecretarial estará integrada por los titulares de las siguientes dependencias del Ejecutivo Federal: a) Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, cuyo titular la presidirá; b) Secretaría de Economía; c) Secretaría de Medio Ambiente y Recursos Naturales; d) Secretaría de Hacienda y Crédito Público; e) Secretaría de Comunicaciones y Transportes; f) Secretaría de Salud; g) Secretaría de Desarrollo Social; h) Secretaría de la Reforma Agraria; i) Secretaría de Educación Pública; y las dependencias y entidades del Poder Ejecutivo que se consideren necesarias, de acuerdo con los temas de que se trate.
+La Comisión Intersecretarial estará integrada por los titulares de la siguientes dependencias del Ejecutivo Federal: a) Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación cuyo titular la presidirá; b) Secretaría de Economía; c) Secretaría de Medio Ambiente y Recursos Naturales; d) Secretaría de Hacienda y Crédito Público; e) Secretaría de Comunicaciones y Transportes; f) Secretaría de Salud; g) Secretaría de Desarrollo Social; h) Secretaría de la Reforma Agraria; i) Secretaría de Educación Pública; j) Secretaría de Energía; y las dependencias y entidades del Poder Ejecutivo que se consideren necesarias, de acuerdo con los temas de que se trate.
+
+*Párrafo reformado DOF 02-02-2007*
 
 Cada uno de los integrantes de la Comisión tendrá un suplente que, en el caso de las dependencias, será el subsecretario que tenga mayor relación con los asuntos del desarrollo rural.
 
@@ -1878,3 +1882,21 @@ VIII. Responsabilidad de los productores y de las instituciones respecto a la ut
 México, D.F., a 13 de noviembre de 2001.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Martha Silvia Sánchez González, Secretario.- Sen. María Lucero Saldaña Pérez, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los tres días del mes de diciembre de dos mil uno.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 2 de febrero de 2007*
+
+**ARTÍCULO ÚNICO.-** Se adiciona un inciso j) al párrafo primero del artículo 21 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Rodolfo Dorador Pérez Gavilán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
