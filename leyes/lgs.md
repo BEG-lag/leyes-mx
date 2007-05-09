@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2007-01-18
+last_reform_dof: 2007-05-09
 articles: 552
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20070216133040/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
-source_sha256: 6cf95e0238d6ff0628773f99fd19ec3806e329e1cfe250624b1f150de0edef7e
-retrieved: 2007-02-16
+archived: https://web.archive.org/web/20070513170703/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 0348999326837a1725ce239609e18ea9a010897c348f352f2a37171acdb5952b
+retrieved: 2007-05-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-01-2007
+Últimas reformas publicadas DOF 09-05-2007
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1255,7 +1255,7 @@ IV. Las leyes que expidan los estados, con fundamento en los Artículos 5o. y 12
 
 Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
-Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
+Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
 #### Artículo 80.
 
@@ -1865,7 +1865,9 @@ Para la mayor eficacia de las acciones a las que se refiere este Artículo, se c
 
 #### Artículo 164.
 
-La Secretaría de Salud coordinará sus actividades con la Secretaría del Trabajo y Previsión Social y, en general, con las dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de los accidentes.
+La Secretaría de Salud coordinará sus actividades con la Secretaría del Trabajo y Previsión Social así como con la Secretaría de Comunicaciones y Transportes y en general, con las dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de los accidentes.
+
+La Secretaría de Salud deberá realizar convenios con los gobiernos de las entidades federativas para determinar los exámenes psicofísicos integrales que se practicarán como requisito previo para la emisión o revalidación de licencias de conducir, así como para establecer otras medidas de prevención de accidentes.
 
 #### Artículo 165.
 
@@ -5667,3 +5669,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 164 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 9 de mayo de 2007*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 164 de la Ley General de Salud, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de marzo de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los cuatro días del mes de mayo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo segundo del artículo 79 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 9 de mayo de 2007*
+
+**Artículo Único.-** Se reforma el párrafo segundo del artículo 79 de la Ley General de Salud, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**Artículo Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.** La Secretaría de Salud contará con 90 días después de entrada en vigor de este Decreto para expedir la reglamentación relativa a la atención médica prehospitalaria.
+
+**Artículo Tercero.** Las personas que den atención prehospitalaria y que son objeto de la regulación que se establece en el artículo 79 de la Ley en comento, tendrán un año para regularizar su situación profesional, a partir de la entrada en vigor del presente decreto.
+
+México, D.F., a 1o. de marzo de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cuauhtemoc Velasco Oliva, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los cuatro días del mes de mayo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
