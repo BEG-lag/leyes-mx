@@ -3,12 +3,12 @@ title: Ley de Transparencia y de Fomento a la Competencia en el Crédito Garanti
 abbreviation: LTFCCG
 slug: ltfccg
 published_dof: 2002-12-30
-last_reform_dof: 2005-02-07
+last_reform_dof: 2007-06-15
 articles: 21
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-archived: https://web.archive.org/web/20070609115720/http://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-source_sha256: 62df6ae3afa9842031995745ac86fd0e893698281fd9a3fdd518ca0c64abfe85
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20071122202344/http://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
+source_sha256: c04f611598b8eabab4d658c14caa23ee7517d9878ff8256eebb8404c9a355381
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltfccg.htm
 history_since: 2005-02-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-02-2005
+Última reforma publicada DOF 15-06-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,9 +59,9 @@ III. La legislación civil de la Entidad Federativa donde se realicen los actos 
 
 Para los efectos de esta Ley se entiende por:
 
-I. Costo Anual Total. El que, para efectos informativos, anualiza la totalidad de los costos directos inherentes al Crédito Garantizado que otorguen las Entidades, incluyendo los seguros que dichas Entidades exijan contratar y excluyendo las contribuciones federales y locales, así como los costos correspondientes a trámites y servicios prestados por terceros.
+I. (Se deroga).
 
-*Fracción reformada DOF 13-06-2003*
+*Fracción reformada DOF 13-06-2003. Derogada DOF 15-06-2007*
 
 II. Crédito Garantizado. El crédito que otorguen las Entidades con garantía real, ya sea a través de hipoteca, prenda, caución bursátil, fideicomiso de garantía o de cualquier otra forma, destinado a la adquisición, construcción, remodelación o refinanciamiento relativo a bienes inmuebles. Para efectos de esta definición, las operaciones que realicen las Entidades sujetas a la modalidad de compraventa con reserva de dominio, arrendamiento con opción de compra, compraventa en abonos, se equiparan al Crédito Garantizado y tendrán el mismo tratamiento que otorga la presente Ley.
 
@@ -95,15 +95,9 @@ XI. Unidad de Valuación. Es la persona moral que se encuentra inscrita como tal
 
 #### Artículo 4.
 
-Las Entidades, tratándose de Créditos Garantizados a la Vivienda, deberán colocar en todos sus establecimientos abiertos al público, de manera permanente y visible, una pizarra de anuncios o medio electrónico informativo, que tendrá como propósito brindar información a los solicitantes sobre los términos y condiciones de dichos créditos. La pizarra de anuncios o el medio electrónico informativo deberá contener o permitir obtener para los principales productos ofrecidos, por lo menos, la siguiente información:
+(Se deroga).
 
-I. Tasas de interés ofrecidas;
-
-II. El Costo Anual Total aplicable, conforme se define en la fracción I del artículo 3 de esta Ley, y
-
-III. Las comisiones aplicables.
-
-La Secretaría de Hacienda y Crédito Público podrá emitir Reglas de carácter general con el fin de uniformar y permitir la comparación de la información antes referida.
+*Artículo derogado DOF 15-06-2007*
 
 #### Artículo 5.
 
@@ -255,21 +249,9 @@ La Sociedad Hipotecaria Federal S.N.C., podrá sancionar el incumplimiento de la
 
 #### Artículo 8.
 
-Los actos jurídicos relativos a los Créditos Garantizados se deberán otorgar en escritura pública, sin importar su cuantía. Con el objeto de procurar la uniformidad de los contratos de Créditos Garantizados, éstos deberán contener un mínimo de cláusulas financieras incluyendo entre otras:
+(Se deroga).
 
-I. El capital del préstamo, en donde se advierta el importe del mismo y su forma de entrega;
-
-II. Las condiciones que deba cumplir el acreditado antes de disponer del capital y el plazo para cumplirlas;
-
-III. La o las tasas de interés, incluyendo las aplicables en caso de mora, y la obligación de proporcionar al cliente el Costo Anual Total en los estados de cuenta en términos de lo establecido en el artículo 12 de la presente Ley;
-
-IV. La forma en que se amortizará el adeudo, considerando, en su caso, el número, periodicidad y cuantía de los pagos;
-
-V. La aceptación expresa de que recibirá el pago adelantado del mismo por parte del deudor o de cualquier otra Entidad y le cederá todos sus derechos derivados del contrato correspondiente; y la aceptación expresa de que admitirá la sustitución de deudor, y
-
-VI. Las demás que establezcan las Reglas.
-
-El contenido y características de las cláusulas financieras estará previsto en las Reglas. En las escrituras públicas en las que se formalicen los Créditos Garantizados deberán estar visiblemente identificadas dichas cláusulas.
+*Artículo derogado DOF 15-06-2007*
 
 #### Artículo 9.
 
@@ -285,9 +267,9 @@ III. Las demás que prevean las Reglas.
 
 #### Artículo 10.
 
-Con el objeto de que los solicitantes de un crédito puedan llevar a cabo la comparación de las características y conocer los costos directos inherentes a los Créditos Garantizados a la Vivienda, las Entidades deberán incluir dentro de la información previa y en la oferta vinculante un Costo Anual Total para fines de información exclusivamente. El Banco de México y la Secretaría de Economía, actuando para estos efectos como órganos técnicos en el ámbito de sus respectivas competencias, darán a conocer en el Diario Oficial de la Federación, los componentes, metodología de cálculo y periodicidad de Costo Anual Total, los que tendrán carácter informativo para las personas que contraten crédito con las Entidades. Al efecto, dichas Entidades colaborarán proporcionando la información que el Banco de México, y en su caso la Secretaría de Economía, les soliciten.
+(Se deroga).
 
-*Artículo reformado DOF 13-06-2003*
+*Artículo reformado DOF 13-06-2003. Derogado DOF 15-06-2007*
 
 #### Artículo 11.
 
@@ -295,7 +277,9 @@ La Sociedad Hipotecaria Federal publicará mensualmente en el Diario Oficial de 
 
 #### Artículo 12.
 
-En los estados de cuenta que las Entidades envíen al acreditado deberá incluirse con fines de información exclusivamente el Costo Anual Total, tal como se define en la fracción I del artículo 3 de la presente Ley. Asimismo, deberá incluirse el costo efectivo remanente del crédito, es decir, el cálculo del Costo Anual Total que corresponda al resto de la vigencia del financiamiento.
+(Se deroga).
+
+*Artículo derogado DOF 15-06-2007*
 
 ## Título III · Subrogación de Créditos
 
@@ -323,7 +307,9 @@ En caso de que un Crédito Garantizado se pague anticipadamente mediante la cont
 
 #### Artículo 16.
 
-El Banco de México y la Secretaría de Economía, de manera conjunta, y en el ámbito de sus respectivas competencias, podrán regular mediante disposiciones de carácter general que se publiquen en el Diario Oficial de la Federación, las condiciones y las comisiones por pago anticipado de los Créditos Garantizados a la Vivienda a tasa fija.
+(Se deroga el primer párrafo).
+
+*Párrafo derogado DOF 15-06-2007*
 
 La comisión que se establezca por pago anticipado en la Subrogación de Acreedor en los Créditos Garantizados a tasa variable, no podrá ser superior al uno por ciento del monto remanente del crédito que falte por amortizar.
 
@@ -392,3 +378,37 @@ Si concluido el plazo antes señalado, no obtuvieran la cédula profesional en c
 México, D.F., a 14 de diciembre de 2004.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los tres días del mes de febrero de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se abroga la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, publicada el 26 de enero de 2004, se expide la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley de Protección y Defensa al Usuario de Servicios Financieros y la Ley de la Comisión Nacional Bancaria y de Valores.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2007*
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Las infracciones a las disposiciones de carácter general expedidas por el Banco de México, en materia del costo anual total (CAT), tarjetas de crédito, publicidad, estados de cuenta y contratos, cometidas por las instituciones de crédito y las sociedades financieras de objeto limitado, antes de la entrada en vigor de esta Ley, se sancionarán por el propio Banco conforme a las leyes vigentes al momento de realizarse las citadas infracciones.
+
+**ARTÍCULO TERCERO.-** Las Entidades dispondrán de un plazo de hasta ciento ochenta días naturales a partir de la entrada en vigor del presente decreto, a efecto de adecuarse a las disposiciones del mismo.
+
+**ARTÍCULO CUARTO.-** Para los efectos de lo dispuesto en el artículo 48 Bis 2 de la Ley de Instituciones de Crédito, el Banco de México dispondrá de treinta días a partir de la entrada en vigor del presente decreto, para emitir las disposiciones de carácter general.
+
+**ARTÍCULO QUINTO.-** Al entrar en vigor el presente Decreto se abrogará la Ley para la Transparencia y Ordenamiento de los Servicios Financieros publicada en el Diario Oficial de la Federación el 26 de enero de 2004.
+
+**ARTÍCULO SEXTO.-** Al entrar en vigor el presente Decreto se derogan de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado los preceptos legales siguientes:
+
+I. Los artículos 3, fracción I, 10 y 16 primer párrafo.
+
+II. El artículo 4. Sin perjuicio de lo anterior continuarán en vigor, respecto de la Entidad de que se trate, las Reglas de carácter general emitidas por la Secretaría de Hacienda y Crédito Público al amparo de dicho artículo, hasta en tanto las autoridades que resulten competentes, conforme a lo señalado en el artículo 12 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de publicidad prevé esta última Ley.
+
+III. El artículo 8. Sin perjuicio de lo anterior continuarán en vigor, respecto de la Entidad de que se trate, las Reglas de carácter general emitidas por la Secretaría de Hacienda y Crédito Público al amparo de dicho artículo, hasta en tanto las autoridades que resulten competentes, conforme a lo señalado en el artículo 11 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de contratos de adhesión prevé esta última Ley, en el entendido de que dichas disposiciones contemplarán el contenido mínimo señalado en las fracciones I a VI del referido artículo 8 para los Créditos Garantizados a la Vivienda.
+
+IV. El artículo 12. Sin perjuicio de lo anterior cuando las autoridades que resulten competentes, conforme a lo señalado en el artículo 13 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de estados de cuenta prevé esta última Ley, deberán incluir el cálculo del Costo Anual Total que corresponda al resto de la vigencia del Crédito Garantizado a la Vivienda.
+
+**ARTÍCULO SÉPTIMO.-** Al entrar en vigor el presente Decreto se derogan de la Ley General de Organizaciones y Actividades Auxiliares del Crédito los artículos 87- I, fracción II; 87- L, segundo párrafo, y 87- M, fracción IV.
+
+**ARTÍCULO OCTAVO.-** Las disposiciones de carácter general que el Banco de México haya emitido en materia de publicidad, estados de cuenta o contratos de adhesión dirigidas a las instituciones de crédito o sociedades financieras de objeto limitado continuarán vigentes hasta en tanto entren en vigor las disposiciones de carácter general que, conforme a lo previsto en este ordenamiento, expida la Comisión Nacional Bancaria y de Valores respecto de los temas mencionados.
+
+México, D.F., 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
