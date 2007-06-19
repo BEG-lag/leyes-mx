@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2006-05-22
+last_reform_dof: 2007-06-19
 articles: 125
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20070221035622/http://www.diputados.gob.mx:80/LeyesBiblio/doc/263.doc
-source_sha256: 7ba44b1dd47f153ecbae931ff8a4b8e4d4c127cb6ac5e9b6af5fb3638fee39f6
-retrieved: 2007-02-21
+archived: https://web.archive.org/web/20101230193226/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
+source_sha256: 7f765858cfc8311188e6d525f160eacbc3f492cfe31ea09d5da504b61114e0fe
+retrieved: 2010-12-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-05-2006
+Última reforma publicada DOF 19-06-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -411,7 +411,9 @@ La clasificación de un residuo como peligroso, se establecerá en las normas of
 
 #### Artículo 17.
 
-Los residuos de la industria minero-metalúrgica provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados así como los provenientes de la fundición y refinación primarias de metales por métodos pirometalúrgicos o hidrometalúrgicos, son de regulación y competencia federal. Podrán disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral, se determinará conforme a las normas oficiales mexicanas aplicables, y estarán sujetos a los planes de manejo previstos en esta Ley. Se exceptúan de esta clasificación los referidos en el artículo 19 fracción I de este ordenamiento.
+Los residuos de la industria minera-metalúrgica provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados, así como los metalúrgicos provenientes de los procesos de fundición, refinación y transformación de metales, que se definirán en forma genérica en el reglamento según lo estipulado en el artículo 7 fracción III de esta ley, son de regulación y competencia federal. Podrán disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral, se determinará conforme a las normas oficiales mexicanas aplicables, y estarán sujetos a los planes de manejo previstos en esta Ley. Se exceptúan de esta clasificación los referidos en el artículo 19 fracción I de este ordenamiento.
+
+*Artículo reformado DOF 19-06-2007*
 
 #### Artículo 18.
 
@@ -1444,3 +1446,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 5 de abril de 2006.- Sen. Carlos Chaurand Arzate, Vicepresidente.- Dip. Marcela González Salas P., Presidenta.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 17 de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de junio de 2007*
+
+**ARTÍCULO PRIMERO.-** Se reforma el Artículo 17 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
