@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2007-05-09
+last_reform_dof: 2007-06-19
 articles: 552
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20070513170703/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 0348999326837a1725ce239609e18ea9a010897c348f352f2a37171acdb5952b
-retrieved: 2007-05-13
+archived: https://web.archive.org/web/20070825204618/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 85da30d1f60c2a35e1fbca77e4e438b53a146654d4397a2aefe57ac556525ecc
+retrieved: 2007-08-25
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 09-05-2007
+Última reforma publicada DOF 19-06-2007
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -3346,7 +3346,9 @@ No podrá atribuirse a los productos de perfumería y belleza ninguna acción te
 
 #### Artículo 271.
 
-Los productos para adelgazar o engrosar partes del cuerpo o variar las proporciones del mismo, así como aquellos destinados a los fines a que se refiere el Artículo 269 de esta Ley, que contengan hormonas, vitaminas y, en general, substancias con acción terapéutica y que se les atribuya esta acción, serán considerados como medicamentos y deberán sujetarse a lo previsto en el Capítulo IV de este Título.
+Los productos para adelgazar o engrosar partes del cuerpo o variar las proporciones del mismo, así como aquellos destinados a los fines a que se refiere el artículo 269 de esta Ley, que contengan hormonas, vitaminas y, en general, substancias con acción terapéutica que se les atribuya esta acción, serán considerados como medicamentos y deberán sujetarse a lo previsto en el Capitulo IV de este Título.
+
+Cualquier cirugía estética y cosmética relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, deberán efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por profesionales de la salud de conformidad con lo que establece el artículo 81 y se encuentren autorizados por la Secretaría de Salud conforme al reglamento correspondiente.
 
 #### Artículo 272.
 
@@ -5705,3 +5707,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 1o. de marzo de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cuauhtemoc Velasco Oliva, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los cuatro días del mes de mayo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 271 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 19 de junio de 2007*
+
+**Artículo Único.** Se adiciona un segundo párrafo al artículo 271 de la Ley General de Salud, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**Primero.-** La Secretaría de Salud deberá emitir el Reglamento a que se refiere el párrafo segundo del Artículo 271 en un plazo no mayor a 180 días naturales a partir de la entrada en vigor del presente Decreto.
+
+**Segundo.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
