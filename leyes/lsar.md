@@ -3,12 +3,12 @@ title: Ley de los Sistemas de Ahorro para el Retiro
 abbreviation: LSAR
 slug: lsar
 published_dof: 1996-05-23
-last_reform_dof: 2005-01-11
-articles: 140
+last_reform_dof: 2007-06-28
+articles: 141
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-archived: https://web.archive.org/web/20070609120124/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-source_sha256: 881b1e5c4fee9f962e99c3fc1f16921835b1af882d2ce13f57d157f288d45ac8
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20080611011747/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
+source_sha256: ec13ff6e9b25e40b938301c0946dec5bf0df2a5d137c450ef77ad95da7714642
+retrieved: 2008-06-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm
 history_since: 2005-01-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 1996
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-01-2005
+Última reforma publicada DOF 28-06-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -64,6 +64,12 @@ IV. Empresas Operadoras, a las empresas concesionarias para operar la Base de Da
 V. Fondos de Previsión Social, a los fondos de pensiones o jubilaciones de personal, de primas de antigüedad, así como fondos de ahorro establecidos por empresas privadas, dependencias o entidades públicas federales, estatales o municipales o por cualquier otra persona, como una prestación laboral a favor de los trabajadores;
 
 *Fracción reformada DOF 10-12-2002*
+
+V bis. Rendimiento Neto, en singular o en plural, a los indicadores que reflejan los rendimientos menos las comisiones, que hayan obtenido los trabajadores por la inversión de sus recursos en las Sociedades de Inversión.
+
+La Junta de Gobierno de la Comisión deberá autorizar la metodología que se establezca para construir los indicadores de Rendimiento Neto, fijando en dicha metodología el periodo para su cálculo;
+
+*Fracción adicionada DOF 15-06-2007*
 
 VI. Institutos de Seguridad Social, a los institutos Mexicano del Seguro Social, del Fondo Nacional de la Vivienda para los Trabajadores, de Seguridad y Servicios Sociales de los Trabajadores del Estado y las instituciones de naturaleza análoga;
 
@@ -143,9 +149,9 @@ X. Actuar como órgano de consulta de las dependencias y entidades públicas, en
 
 XI. Celebrar convenios de asistencia técnica;
 
-XII. (Se deroga);
+XII. Dictar reglas de carácter general para determinar la forma en que las administradoras deberán remunerar a sus agentes promotores, ya sea que éstos tengan una relación laboral con la administradora, le presten sus servicios a través de terceros, o sean independientes;
 
-*Fracción derogada DOF 18-01-1999*
+*Fracción derogada DOF 18-01-1999. Adicionada DOF 15-06-2007*
 
 XIII. Rendir un informe semestral al Congreso de la Unión sobre la situación que guardan los Sistemas de Ahorro para el Retiro, en el que se deberá considerar un apartado específico en el que se mencionen las carteras de inversión de las sociedades de inversión;
 
@@ -167,11 +173,15 @@ Los órganos de gobierno de la Comisión serán la Junta de Gobierno, la Preside
 
 #### Artículo 7o.
 
-La Junta de Gobierno estará integrada por el Secretario de Hacienda y Crédito Público, quien la presidirá, el Presidente de la Comisión, dos vicepresidentes de la misma y otros once vocales.
+La Junta de Gobierno estará integrada por el Secretario de Hacienda y Crédito Público, quien la presidirá, el Presidente de la Comisión, dos vicepresidentes de la misma y otros trece vocales.
+
+*Párrafo reformado DOF 15-06-2007*
 
 Dichos vocales serán el Secretario del Trabajo y Previsión Social, el Gobernador del Banco de México, el Subsecretario de Hacienda y Crédito Público, el Director General del Instituto Mexicano del Seguro Social, el Director General del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, el Director General del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, el Presidente de la Comisión Nacional Bancaria y de Valores y el Presidente de la Comisión Nacional de Seguros y Fianzas.
 
-Los tres vocales restantes serán designados por el Secretario de Hacienda y Crédito Público debiendo ser dos representantes de las organizaciones nacionales de trabajadores y uno de los correspondientes a los patrones, que formen parte del Comité Consultivo y de Vigilancia y que ostenten la mayor representatividad.
+Los cinco vocales restantes serán designados por el Secretario de Hacienda y Crédito Público debiendo ser cuatro representantes de las organizaciones nacionales de trabajadores y uno de los correspondientes a los patrones, que formen parte del Comité Consultivo y de Vigilancia y que ostenten la mayor representatividad.
+
+*Párrafo reformado DOF 15-06-2007*
 
 En ausencia del Secretario de Hacienda y Crédito Público, lo suplirá el Presidente de la Comisión.
 
@@ -233,7 +243,9 @@ Los acuerdos tomados por la Junta de Gobierno serán firmados por el Presidente 
 
 La Junta de Gobierno celebrará sesiones bimestrales, y en cualquier tiempo cuando sean convocadas por su Presidente, o por el Presidente de la Comisión.
 
-Habrá quórum con la presencia de ocho de sus miembros. Las resoluciones se tomarán por mayoría de votos de los presentes. El Presidente de la Junta de Gobierno dirigirá los debates, dará cuenta de los asuntos y tendrá voto de calidad en los casos de empate.
+Habrá quórum con la presencia de nueve de sus miembros. Las resoluciones se tomarán por mayoría de votos de los presentes. El Presidente de la Junta de Gobierno dirigirá los debates, dará cuenta de los asuntos y tendrá voto de calidad en los casos de empate.
+
+*Párrafo reformado DOF 15-06-2007*
 
 Los acuerdos de la Junta de Gobierno serán ejecutivos y corresponderá al Presidente de la Comisión, en ejercicio de sus atribuciones, darles oportuno cumplimiento.
 
@@ -689,13 +701,15 @@ La Comisión llevará un registro de los agentes promotores de las administrador
 
 Las administradoras sólo podrán cobrar a los trabajadores con cuenta individual las comisiones con cargo a esas cuentas que establezcan de conformidad con las reglas de carácter general que expida la Comisión.
 
-Las comisiones por administración de las cuentas individuales podrán cobrarse como un porcentaje sobre el valor de los activos administrados, sobre el flujo de las cuotas y aportaciones recibidas o sobre ambos conceptos. Las administradoras sólo podrán cobrar comisiones de cuota fija por los servicios que se señalen en el reglamento de esta ley, y en ningún caso por la administración de las cuentas. A las cuentas individuales inactivas, únicamente les podrán cobrar comisiones sobre su saldo acumulado.
+Para promover un mayor Rendimiento Neto a favor de los trabajadores, las comisiones por administración de las cuentas individuales sólo podrán cobrarse como un porcentaje sobre el valor de los activos administrados. Las administradoras sólo podrán cobrar cuotas fijas por los servicios que se señalen en el reglamento de esta ley, y en ningún caso por la administración de las cuentas.
+
+*Párrafo reformado DOF 15-06-2007*
 
 Las administradoras podrán cobrar comisiones distintas por cada una de las sociedades de inversión que operen.
 
-Cada administradora deberá cobrar las comisiones sobre bases uniformes, cobrando las mismas comisiones por servicios similares prestados en sociedades de inversión del mismo tipo, sin discriminar contra trabajador alguno, sin perjuicio de los incentivos que se otorguen a los propios trabajadores por permanencia o por ahorro voluntario. La permanencia se deberá contar a partir de la primera apertura de la cuenta individual del trabajador en cualquier administradora.
+Cada administradora deberá cobrar la comisión sobre bases uniformes, cobrando las mismas comisiones por servicios similares prestados en sociedades de inversión del mismo tipo, sin discriminar contra trabajador alguno, sin perjuicio de los incentivos o bonificaciones que realicen a las subcuentas de las cuentas individuales de los trabajadores por su ahorro voluntario, o por utilizar sistemas informáticos para realizar trámites relacionados con su cuenta individual o recibir información de la misma.
 
-*Párrafo reformado DOF 11-01-2005*
+*Párrafo reformado DOF 11-01-2005, 15-06-2007*
 
 Las administradoras deberán presentar a la Junta de Gobierno de la Comisión su estructura de comisiones para su autorización, la cual, una vez analizada la solicitud, podrá exigir aclaraciones, adecuaciones o en su caso denegar la autorización respectiva si las comisiones sometidas a su autorización son excesivas conforme a los criterios que determine la Junta de Gobierno para los intereses de los trabajadores o se encuentran fuera de los parámetros del mercado. La propia Junta de Gobierno de la Comisión emitirá criterios o recomendaciones sobre el nivel y estructura de las comisiones. Asimismo, la Junta de Gobierno deberá resolver expresamente, fundando y motivando, sobre la autorización solicitada dentro del plazo previsto en el artículo 119 de esta ley.
 
@@ -1245,6 +1259,24 @@ Los funcionarios de primer y segundo nivel de una administradora, no podrán eje
 
 Asimismo, dichos funcionarios no podrán ocupar cargo alguno en cualquier otro intermediario financiero, independientemente de que sea parte del grupo financiero al que, en su caso, pertenezca.
 
+#### Artículo 66 bis.
+
+La persona designada como director general o su equivalente de una administradora o institución que realice funciones similares, pública o privada, además de cumplir con lo dispuesto en el artículo anterior, deberá tener un perfil profesional y ético conforme a lo siguiente:
+
+I. Ser residente en territorio mexicano, en términos de lo dispuesto por el Código Fiscal de la Federación;
+
+II. Haber prestado por lo menos cinco años sus servicios en puestos de alto nivel decisorio, cuyo desempeño requiera conocimiento y experiencia en materia financiera y administrativa;
+
+III. No estar realizando ni haber realizado en los últimos dos años, funciones de regulación de entidades del sistema financiero mexicano;
+
+IV. No haber sido inhabilitado para ejercer el comercio o para desempeñar cargo o comisión en el servicio público o en el sistema financiero mexicano, y no haber sido condenado por delito que amerite privación de la libertad o encontrarse inhabilitado en los términos de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y
+
+V. No estar desempeñando o haber desempeñado en los últimos dos años previos a su designación, cargo alguno de cualquier índole en partidos o agrupaciones políticas, ni en organizaciones de trabajadores o de patrones o cargos de elección popular.
+
+En el caso de las Administradoras o instituciones que realicen funciones similares de naturaleza pública, el director general o su equivalente, adicionalmente deberá ser ciudadano mexicano.
+
+*Artículo adicionado DOF 15-06-2007*
+
 #### Artículo 67.
 
 Los funcionarios de primer nivel de las administradoras, sociedades de inversión y empresas operadoras, sus contralores, sus gerentes, consejeros, los servidores públicos de la Comisión, los integrantes de la Junta de Gobierno y del Comité Consultivo y de Vigilancia y, en general, cualquier persona que en razón de su cargo o posición tenga acceso a información de las inversiones de los recursos de las cuentas individuales previstas por las leyes de seguridad social, que aún no haya sido divulgada oficialmente al mercado y que por su naturaleza sea capaz de influir en las cotizaciones de los valores de dichas inversiones, deberán guardar estricta reserva respecto de esa información.
@@ -1317,8 +1349,6 @@ Las empresas operadoras a las que se les declare la revocación de la concesión
 
 ### Sección I · De la Cuenta Individual
 
-> Nota: De conformidad con el artículo primero transitorio del decreto publicado en el Diario Oficial de la Federación el 10 de diciembre de 2002, se establece que: “Lo previsto en el artículo 74, exclusivamente por lo que se refiere a las aportaciones complementarias, así como lo previsto por los artículos 74 bis a 74 quinquies entrará en vigor el día siguiente a la fecha en que la Comisión Nacional del Sistema de Ahorro para el Retiro publique en el Diario Oficial de la Federación un acuerdo mediante el cual haga del conocimiento público que se han desarrollado los sistemas operativos necesarios para la aplicación concreta de tales preceptos y que se han expedido y publicado las disposiciones de carácter general relativas a los mismos”.
-
 #### Artículo 74.
 
 Los trabajadores afiliados tienen derecho a la apertura de su cuenta individual de conformidad con la Ley del Seguro Social, en la administradora de su elección. Para abrir las cuentas individuales, se les asignará una clave de identificación por el Instituto Mexicano del Seguro Social.
@@ -1341,9 +1371,21 @@ Las aportaciones complementarias de retiro sólo podrán retirarse cuando el tra
 
 Las administradoras estarán obligadas a abrir la cuenta individual o a aceptar el traspaso de dicha cuenta, de aquellos trabajadores afiliados que cumpliendo con las disposiciones aplicables, soliciten su apertura de cuenta. En ningún caso podrán hacer discriminación de trabajadores.
 
-El traspaso de la cuenta individual de un trabajador afiliado a una administradora diferente a la que opera dicha cuenta, podrá solicitarse una vez transcurrido un año calendario contado a partir de que el trabajador se registró o de la última ocasión en que haya ejercitado su derecho al traspaso. Asimismo, los trabajadores afiliados podrán traspasar su cuenta individual cuando se modifique el régimen de inversión o de comisiones, o la administradora entre en estado de disolución, o se fusione con otra administradora o dichos trabajadores elijan una administradora que cobre comisiones más bajas conforme a los criterios y condiciones que prevea el reglamento de esta Ley. En el caso de fusión entre administradoras, el derecho de traspaso sólo corresponderá a los trabajadores afiliados que se encuentren registrados en la administradora fusionada.
+Los trabajadores tendrán derecho a traspasar su cuenta individual de una administradora a otra una vez transcurrido un año, contado a partir de que el trabajador se registró o de la última ocasión en que haya ejercitado su derecho al traspaso. Podrá hacerlo antes del año, cuando traspase su cuenta individual a una administradora cuyas sociedades de inversión hubieren registrado un mayor Rendimiento Neto, en el período de cálculo inmediato anterior. La Junta de Gobierno determinará el mínimo de diferencia que debe de haber entre los Rendimientos Netos observados para que se pueda ejercer el derecho de traspaso de una administradora a otra.
 
-*Párrafo reformado DOF 11-01-2005*
+*Párrafo reformado DOF 11-01-2005, 15-06-2007*
+
+Los trabajadores que ejerzan su derecho de traspasar su cuenta individual de una administradora a otra que haya registrado un Rendimiento Neto mayor, deberán permanecer al menos doce meses en la última administradora elegida.
+
+*Párrafo adicionado DOF 15-06-2007*
+
+Sin perjuicio de lo anterior, la Junta de Gobierno de la Comisión, atendiendo a las circunstancias del mercado, la competencia entre administradoras y otros factores que permitan propiciar las mejores condiciones de competitividad en beneficio de los trabajadores, podrá establecer un plazo menor al del año para que éstos ejerzan su derecho al traspaso.
+
+*Párrafo adicionado DOF 15-06-2007*
+
+Asimismo, los trabajadores afiliados podrán traspasar su cuenta individual cuando se modifique el régimen de inversión o de comisiones, o la administradora entre en estado de disolución, o se fusione con otra administradora. En el caso de fusión entre administradoras, el derecho de traspaso sólo corresponderá a los trabajadores afiliados que se encuentren registrados en la administradora fusionada.
+
+*Párrafo adicionado DOF 15-06-2007*
 
 El derecho de los trabajadores afiliados para invertir los recursos de su cuenta individual en otra sociedad de inversión, que sea operada por la misma administradora que se encuentre operando dicha cuenta, podrá ser ejercitado en cualquier tiempo, siempre que reúnan los requisitos para invertir en dicha sociedad de inversión.
 
@@ -1429,9 +1471,9 @@ Los recursos depositados en la cuenta concentradora se invertirán en valores o 
 
 #### Artículo 76.
 
-Los recursos de los trabajadores afiliados que no elijan administradora serán enviados a las administradoras que cobren las comisiones más bajas de conformidad con los criterios de la Junta de Gobierno para preservar el equilibrio en los Sistemas de Ahorro para el Retiro, las cuales les deberán abrir una cuenta individual y colocar sus recursos en una sociedad de inversión cuya cartera esté integrada por valores que preserven el valor adquisitivo de los ahorros de los trabajadores, con la periodicidad que determine la Comisión.
+Las cuentas individuales de los trabajadores que no hayan elegido administradora, serán asignados a las administradoras que hayan registrado un mayor Rendimiento Neto, de conformidad con los criterios que para tales efectos determine la Junta de Gobierno.
 
-*Párrafo reformado DOF 10-12-2002*
+*Párrafo reformado DOF 10-12-2002, 15-06-2007*
 
 Los trabajadores a los que se les designe administradora de conformidad con lo dispuesto en este artículo, podrán traspasar sus recursos a otra administradora, en los términos previstos en el artículo 74.
 
@@ -1479,7 +1521,9 @@ Para realizar retiros con cargo a la subcuenta de aportaciones voluntarias, los 
 
 Previo consentimiento del trabajador afiliado, el importe de las aportaciones voluntarias podrá transferirse a la subcuenta de vivienda para su aplicación en un crédito de vivienda otorgado a su favor por el Instituto del Fondo Nacional de la Vivienda para los Trabajadores. Esta transferencia podrá realizarse en cualquier momento aun cuando no haya transcurrido el plazo mínimo para disponer de las aportaciones voluntarias.
 
-En caso de fallecimiento del trabajador, tendrán derecho a disponer de las aportaciones voluntarias y complementarias de retiro depositadas en su cuenta individual, las personas que el titular de la cuenta haya designado para tal efecto y, a falta de éstas, las personas que señale la legislación aplicable en cada caso.
+En caso de fallecimiento del trabajador, tendrán derecho a disponer de los recursos de sus subcuentas de ahorro voluntario de la cuenta individual, las personas que el titular de la cuenta haya designado para tal efecto y, a falta de éstas, las personas que señale la legislación aplicable en cada caso.
+
+*Párrafo reformado DOF 15-06-2007*
 
 El trabajador, o sus beneficiarios, que hayan obtenido una resolución de otorgamiento de pensión o bien, de negativa de pensión, o que por cualquier otra causa tenga el derecho a retirar la totalidad de los recursos de su cuenta individual, podrá optar por que las cantidades depositadas en su subcuenta de aportaciones voluntarias, permanezcan invertidas en las sociedades de inversión operadas por la administradora en la que se encuentre registrado, durante el plazo que considere conveniente. Las aportaciones voluntarias no se utilizarán para financiar las pensiones de los trabajadores, a menos que conste su consentimiento expreso para ello.
 
@@ -1941,7 +1985,9 @@ Lo dispuesto en el presente capítulo, no excluye la imposición de las sancione
 
 Las administradoras, en términos de las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público, escuchando la previa opinión de la Comisión, estarán obligadas, en adición a cumplir con las demás obligaciones que les resulten aplicables, a:
 
-I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión del delito previsto en el artículo 139 del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
+I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
+
+*Fracción reformada DOF 28-06-2007*
 
 II. Presentar a la Secretaría de Hacienda y Crédito Público, por conducto de la Comisión, reportes sobre:
 
@@ -2434,3 +2480,43 @@ Las Administradoras que a la fecha de entrada en vigor del presente Decreto ofre
 México, D.F., a 7 de diciembre de 2004.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de enero de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se adicionan y reforman diversos artículos de la Ley de los Sistemas de Ahorro para el Retiro.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2007*
+
+**ARTÍCULO ÚNICO.-** Se adicionan los artículos, 3o. con una fracción V bis; 5o. con una fracción XII; 66 bis, y 74 párrafos octavo, noveno y décimo, pasando los actuales párrafos octavo, noveno y décimo a ser décimo primero, décimo segundo y décimo tercero; y se reforman los artículos 7o., párrafos primero y tercero; 9o., párrafo segundo; 37, párrafos segundo y cuarto; 74, párrafo séptimo; 76, párrafo primero y 79, párrafo noveno, todos de la Ley de los Sistemas de Ahorro para el Retiro, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación, con excepción de lo dispuesto en el párrafo segundo del artículo 37, párrafos séptimo y octavo del artículo 74 y primer párrafo del artículo 76, que entrarán en vigor nueve meses después a la fecha de publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Las personas que a la entrada en vigor del presente Decreto desempeñen el cargo de director general de una administradora deberán en un plazo no mayor de treinta días hábiles manifestar por escrito no encontrarse en el supuesto de la fracción V del artículo 66 bis.
+
+**ARTÍCULO TERCERO.-** Los acuerdos, circulares, reglas de carácter general, acuerdos delegatorios y demás disposiciones y actos administrativos de carácter general, expedidos por la Comisión antes de la entrada en vigor del presente Decreto, continuarán en vigor y conservarán plena validez y eficacia jurídica, en lo que no se opongan al presente Decreto.
+
+**ARTÍCULO CUARTO.-** En términos del presente Decreto, el Gobierno Federal, a través de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional del Sistema de Ahorro para el Retiro, establecerá un programa de difusión para la comprensión de los alcances en materia de la simplificación de las comisiones, el énfasis en rendimiento neto, y el fomento de una cultura de ahorro para el retiro.
+
+México, D.F., a 19 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Eduardo Sergio de la Torre Jaramillo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 28 de junio de 2007*
+
+**ARTICULO SEXTO.** Se reforma el artículo 108 Bis, fracción I, de la Ley de los Sistemas de Ahorro para el Retiro, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones del Código Penal Federal vigentes en el momento de su comisión.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
