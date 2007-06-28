@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2006-07-18
-articles: 252
+last_reform_dof: 2007-06-28
+articles: 256
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-archived: https://web.archive.org/web/20061025030911/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43.doc
-source_sha256: 9942f5b22e77fa95177279f46a8fffbc443fc25bb14391cb586b3d127bbbe441
-retrieved: 2006-10-25
+archived: https://web.archive.org/web/20071122211055/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
+source_sha256: 6b5286f0d2eba7b675756bf9678b0eea9fc6ebb37262bb3037c70e69b7c7d503
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,11 +19,11 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-07-2006
+Última reforma publicada DOF 28-06-2007
 
 > Nota: Con relación a esta Ley y de conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
 >
-> 1\. Las reformas a: la fracción I del artículo 45-A; el primer párrafo del artículo 45-B; el segundo párrafo del artículo 45-D; el primer párrafo y las fracciones II y IV del artículo 45-I; el primer párrafo del artículo 45-N; el primer párrafo del artículo 49; el primero y tercer párrafos del artículo 85-Bis; el primer párrafo del artículo 108; el tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno, décimo primero y décimo segundo párrafos del artículo 115.
+> 1\. Las reformas a: la fracción I del artículo 45-A; el primer párrafo del artículo 45-B; el segundo párrafo del artículo 45-D; el primer párrafo y las fracciones II y IV del artículo 45-I; el primer párrafo del artículo 45-N; el primero y tercer párrafos del artículo 85-Bis; el primer párrafo del artículo 108; el tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno, décimo primero y décimo segundo párrafos del artículo 115.
 >
 > 2\. Las derogaciones de: el párrafo séptimo del artículo 45-K; el segundo párrafo del artículo 85 Bis; la fracción IV y el penúltimo y último párrafos del artículo 103 y el último párrafo del artículo 116.
 
@@ -1597,29 +1597,55 @@ Independientemente de las sanciones previstas en esta Ley, el Banco de México p
 
 *Párrafo adicionado DOF 23-07-1993*
 
+##### Artículo 48 Bis 1.
+
+Cuando a las instituciones de crédito les sean presentados por sus clientes billetes presuntamente falsos que les hubieran sido entregados en cajeros automáticos o en las ventanillas de alguna de sus sucursales, deberán proceder de la forma siguiente:
+
+I. Proporcionarán al cliente un formato de reclamación, en el que éste anotará su nombre y domicilio; el lugar, fecha y modo en que le fueron entregadas las piezas, así como las características y número de éstas. Además, a dicho formato deberá anexarse fotocopia de alguna identificación oficial del cliente.
+
+II. Retendrán las piezas de que se trate, extendiendo al cliente el recibo respectivo y las remitirán al Banco de México para dictamen. Las instituciones deberán proporcionar al Banco de México la información que al efecto requiera.
+
+III. Verificarán, dentro del plazo de cinco días hábiles bancarios, que la operación se hubiera llevado conforme a lo señalado por el cliente en el formato de reclamación.
+
+IV. Si la información proporcionada por el cliente y el resultado de la verificación que se realice, permiten presumir que las piezas en cuestión fueron entregadas en cajeros automáticos o ventanilla de alguna de sus sucursales, deberán entregar a éste el importe de las piezas presentadas, siempre que éstas provengan de un máximo de dos diferentes operaciones. En ningún caso se cambiarán más de dos piezas por cada operación, respecto del mismo cliente en un lapso de un año. Tampoco procederá el cambio, cuando hayan transcurrido más de cinco días hábiles bancarios entre la fecha de la operación y la presentación de las piezas ante la institución de que se trate.
+
+V. Si la institución de crédito considerara que no procede el cambio de las piezas, deberá informar al cliente por escrito las razones que hayan motivado su negativa. En ese caso quedará expedito el derecho del cliente para acudir ante la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros a hacer valer sus derechos.
+
+Las instituciones de crédito que realicen el cambio de piezas conforme a lo dispuesto en el presente artículo, se subrogarán en todos los derechos que de ello deriven.
+
+El Banco de México, de oficio o a petición de cualquier interesado, podrá verificar el cumplimiento de lo dispuesto en el presente artículo o en las disposiciones de carácter general que expida en materia de almacenamiento, abastecimiento, canje, entrega y retiro de billetes y monedas metálicas. Si con motivo de dicha verificación el Banco de México detectara algún incumplimiento, podrá sancionar a la institución de que se trate con multa de hasta cien mil días de salario mínimo general vigente en el Distrito Federal en la fecha de la infracción. Previo a la imposición de cualquier sanción, deberá respetarse el derecho de audiencia de la institución de crédito involucrada.
+
+Contra las resoluciones por las que el Banco de México imponga alguna multa, procederá el recurso de reconsideración previsto en los artículos 64 y 65 de la Ley del Banco de México, el cual será de agotamiento obligatorio y deberá interponerse dentro de los 15 días hábiles bancarios siguientes a la fecha de notificación de tales resoluciones. Respecto de lo que se resuelva en ese medio de defensa, se estará a lo previsto en el último párrafo del artículo 65 de la Ley del Banco de México. La ejecución de las resoluciones de multas se hará conforme a los artículos 66 y 67 de la Ley del Banco de México.
+
+*Artículo adicionado DOF 15-06-2007*
+
+##### Artículo 48 Bis 2.
+
+Las instituciones de crédito que reciban depósitos bancarios de dinero a la vista de personas físicas, estarán obligadas a ofrecer un producto básico bancario de depósito, incluyendo un producto de nómina, en los términos y condiciones que determine el Banco de México mediante disposiciones de carácter general, considerando que aquellas cuentas cuyo abono mensual no exceda el importe equivalente a ciento sesenta y cinco salarios mínimos diarios vigente en el Distrito Federal, estén exentas de cualquier comisión por apertura, retiros y consultas en la institución que otorgue la cuenta.
+
+El Banco de México, considerará la opinión que las instituciones de crédito obligadas, le presenten sobre el diseño y oferta al público del producto señalado en el párrafo que antecede.
+
+*Artículo adicionado DOF 15-06-2007*
+
+##### Artículo 48 Bis 3.
+
+En los créditos, préstamos o financiamientos que las instituciones de crédito otorguen, el pago de los intereses no podrá ser exigido por adelantado, sino únicamente por períodos vencidos, sin perjuicio de ajustarse a la legislación mercantil aplicable. El Banco de México mediante disposiciones de carácter general determinará los montos de los créditos, préstamos y financiamientos a los que les será aplicable este artículo, de los cuales las instituciones de crédito estarán obligadas a informar a sus clientes al momento de pactar los términos del crédito.
+
+*Artículo adicionado DOF 15-06-2007*
+
+##### Artículo 48 Bis 4.
+
+Las instituciones deberán mantener en su página electrónica en la red mundial "Internet", la información relativa al importe de las comisiones que cobran por los servicios que ofrecen al público relacionados con el uso de tarjetas de débito, tarjetas de crédito, cheques y órdenes de transferencias de fondos. Asimismo, en sus sucursales deberán contar con la referida información en carteles, listas y folletos visibles de forma ostensible, así como permitir que ésta se obtenga a través de un medio electrónico ubicado en dichas sucursales, a fin de que cualquier persona que la solicite esté en posibilidad de consultarla gratuitamente.
+
+Para garantizar la protección de los intereses del público, la determinación de comisiones y tarifas por los servicios que prestan las instituciones de crédito, se sujetará lo dispuesto por la Ley para la Transparencia y Ordenamiento de los Servicios Financieros
+
+*Artículo adicionado DOF 15-06-2007*
+
 ##### Artículo 49.
 
-La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros o las instituciones de crédito, podrán solicitar al Banco de México se evalúe si existen o no condiciones razonables de competencia en materia de comisiones o tarifas, respecto de operaciones activas, pasivas y de servicios de las citadas instituciones de crédito.
+Derogado
 
-*Párrafo reformado DOF 18-07-2006*
-
-Al efecto, el Banco de México podrá también actuar de oficio, y deberá solicitar en un plazo no mayor a 60 días naturales la opinión de la Comisión Federal de Competencia para que ésta, en términos de la Ley que la rige, determine entre otros aspectos, si existe o no competencia efectiva y los mercados relevantes respectivos.
-
-Con base en la opinión de la citada comisión, el Banco de México, en su caso, tomará las medidas regulatorias pertinentes, las que se mantendrán sólo mientras subsistan las condiciones que las motivaran. En la regulación, Banco de México establecerá las bases para la determinación de dichas comisiones y tarifas, así como mecanismos de ajuste y periodos de vigencia.
-
-El Banco de México o las entidades sujetas a dicha regulación, podrán solicitar a la Comisión Federal de Competencia que emita opinión sobre la subsistencia de las condiciones que motivaron la regulación.
-
-Independientemente de las sanciones previstas en esta Ley, el Banco de México podrá suspender operaciones con las instituciones que infrinjan lo dispuesto en este artículo.
-
-Lo dispuesto en este artículo no impide que el Banco de México ejerza en cualquier momento las facultades a que se refiere el artículo 48 de esta Ley, así como las previstas en la Ley de Banco de México respecto a comisiones y tarifas.
-
-*Artículo derogado DOF 04-06-2001. Adicionado DOF 28-01-2004*
-
-> Texto del primer párrafo del artículo 49 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 49.- La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, las instituciones de crédito o las sociedades a que se refiere la fracción IV del artículo 103 de esta Ley, podrán solicitar al Banco de México se evalúe si existen o no condiciones razonables de competencia en materia de comisiones o tarifas, respecto de operaciones activas, pasivas y de servicios de las citadas entidades financieras.
->
-> Párrafos segundo a sexto.- ..........
+*Artículo derogado DOF 04-06-2001. Adicionado DOF 28-01-2004. Reformado DOF 18-07-2006. Derogado DOF 15-06-2007*
 
 ##### Artículo 50.
 
@@ -2329,7 +2355,9 @@ Durante los procesos de negociación a que se refiere este artículo, los partic
 
 ##### Artículo 94.
 
-La Comisión Nacional Bancaria podrá ordenar la suspensión de la publicidad que realicen las instituciones de crédito, cuando a su juicio ésta implique inexactitud, obscuridad, o competencia desleal entre las mismas, o que por cualquier otra circunstancia pueda inducir a error, respecto de sus operaciones y servicios.
+Derogado
+
+*Artículo derogado DOF 15-06-2007*
 
 ##### Artículo 95.
 
@@ -2353,9 +2381,13 @@ La Comisión Nacional Bancaria vigilará que las instituciones cumplan con las d
 
 ##### Artículo 97.
 
-Las instituciones de crédito deberán presentar la información y documentación que en el ámbito de sus respectivas competencias, les soliciten la Secretaría de Hacienda y Crédito Público, el Banco de México y la Comisión Nacional Bancaria, dentro de los plazos que las mismas establezcan.
+Las instituciones de crédito deberán presentar la información y documentación que, en el ámbito de sus respectivas competencias, les soliciten la Secretaría de Hacienda y Crédito Público, el Banco de México, la Comisión Nacional Bancaria y de Valores, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros y el Instituto para la Protección al Ahorro Bancario, dentro de los plazos y a través de los medios que las mismas establezcan.
 
-Dichas instituciones proporcionarán a la citada Secretaría, en los términos y plazos que ésta determine, la información institucional y de sus empresas a que se refieren los artículos 88 y 89 primer párrafo, de esta Ley, respecto de sus programas operativos y financieros, los presupuestos de ingresos y gastos, e integración de indicadores y demás información financiera, que permita evaluar el comportamiento y desarrollo del Sistema Bancario Mexicano.
+Para propiciar el mejor cumplimiento de sus funciones, la Secretaría de Hacienda y Crédito Público, el Banco de México, la Comisión Nacional Bancaria y de Valores, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros y el Instituto para la Protección al Ahorro Bancario, podrán solicitar y compartir la información que obtengan conforme al párrafo anterior, sin que les resulte oponible las restricciones previstas en el artículo 117 de esta Ley. Asimismo, dichas Comisiones y el Banco de México podrán proporcionar a la Comisión Nacional de Seguros y Fianzas y a la Comisión Nacional del Sistema de Ahorro para el Retiro, la asistencia que les soliciten en ejercicio de sus funciones, para lo cual podrán compartir con ellas información y documentación que obre en su poder, sin que resulte aplicable lo previsto en el artículo 117 de esta Ley. A su vez, la Comisión Nacional Bancaria y de Valores, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros y el Banco de México podrán solicitar a dichas instituciones supervisoras la asistencia citada y éstas podrán entregar la información y documentación requerida, respecto de las instituciones financieras que les corresponda supervisar, sin que ello implique la violación a la confidencialidad que deban observar conforme a las disposiciones legales aplicables.
+
+La información a que se refiere este artículo sólo podrá solicitarse y proporcionarse en ejercicio de las atribuciones conferidas conforme a las disposiciones aplicables.
+
+*Artículo reformado DOF 15-06-2007*
 
 ##### Artículo 98.
 
@@ -2811,7 +2843,9 @@ Las instituciones de crédito, en términos de las disposiciones de carácter ge
 
 *Párrafo reformado DOF 18-07-2006*
 
-I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión del delito previsto en el artículo 139 del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
+I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
+
+*Fracción reformada DOF 28-06-2007*
 
 II. Presentar a la Secretaría de Hacienda y Crédito Público, por conducto de la Comisión Nacional Bancaria y de Valores, reportes sobre:
 
@@ -5068,3 +5102,59 @@ La regulación y la autorización otorgada de acuerdo a los párrafos anteriores
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de julio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se abroga la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, publicada el 26 de enero de 2004, se expide la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito y de la Ley de Protección y Defensa al Usuario de Servicios Financieros y la Ley de la Comisión Nacional Bancaria y de Valores.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2007*
+
+**ARTÍCULO SEGUNDO.** Se REFORMA el artículo 97; se ADICIONAN los artículos 48 Bis 1, 48 Bis 2, 48 Bis 3 y 48 Bis 4; y se DEROGAN los artículos 49 y 94 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Las infracciones a las disposiciones de carácter general expedidas por el Banco de México, en materia del costo anual total (CAT), tarjetas de crédito, publicidad, estados de cuenta y contratos, cometidas por las instituciones de crédito y las sociedades financieras de objeto limitado, antes de la entrada en vigor de esta Ley, se sancionarán por el propio Banco conforme a las leyes vigentes al momento de realizarse las citadas infracciones.
+
+**ARTÍCULO TERCERO.-** Las Entidades dispondrán de un plazo de hasta ciento ochenta días naturales a partir de la entrada en vigor del presente decreto, a efecto de adecuarse a las disposiciones del mismo.
+
+**ARTÍCULO CUARTO.-** Para los efectos de lo dispuesto en el artículo 48 Bis 2 de la Ley de Instituciones de Crédito, el Banco de México dispondrá de treinta días a partir de la entrada en vigor del presente decreto, para emitir las disposiciones de carácter general.
+
+**ARTÍCULO QUINTO.-** Al entrar en vigor el presente Decreto se abrogará la Ley para la Transparencia y Ordenamiento de los Servicios Financieros publicada en el Diario Oficial de la Federación el 26 de enero de 2004.
+
+**ARTÍCULO SEXTO.-** Al entrar en vigor el presente Decreto se derogan de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado los preceptos legales siguientes:
+
+I. Los artículos 3, fracción I, 10 y 16 primer párrafo.
+
+II. El artículo 4. Sin perjuicio de lo anterior continuarán en vigor, respecto de la Entidad de que se trate, las Reglas de carácter general emitidas por la Secretaría de Hacienda y Crédito Público al amparo de dicho artículo, hasta en tanto las autoridades que resulten competentes, conforme a lo señalado en el artículo 12 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de publicidad prevé esta última Ley.
+
+III. El artículo 8. Sin perjuicio de lo anterior continuarán en vigor, respecto de la Entidad de que se trate, las Reglas de carácter general emitidas por la Secretaría de Hacienda y Crédito Público al amparo de dicho artículo, hasta en tanto las autoridades que resulten competentes, conforme a lo señalado en el artículo 11 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de contratos de adhesión prevé esta última Ley, en el entendido de que dichas disposiciones contemplarán el contenido mínimo señalado en las fracciones I a VI del referido artículo 8 para los Créditos Garantizados a la Vivienda.
+
+IV. El artículo 12. Sin perjuicio de lo anterior cuando las autoridades que resulten competentes, conforme a lo señalado en el artículo 13 de la presente Ley para la Transparencia y Ordenamiento de los Servicios Financieros, expidan en el ámbito de su respectiva competencia, las disposiciones de carácter general que en materia de estados de cuenta prevé esta última Ley, deberán incluir el cálculo del Costo Anual Total que corresponda al resto de la vigencia del Crédito Garantizado a la Vivienda.
+
+**ARTÍCULO SÉPTIMO.-** Al entrar en vigor el presente Decreto se derogan de la Ley General de Organizaciones y Actividades Auxiliares del Crédito los artículos 87- I, fracción II; 87- L, segundo párrafo, y 87- M, fracción IV.
+
+**ARTÍCULO OCTAVO.-** Las disposiciones de carácter general que el Banco de México haya emitido en materia de publicidad, estados de cuenta o contratos de adhesión dirigidas a las instituciones de crédito o sociedades financieras de objeto limitado continuarán vigentes hasta en tanto entren en vigor las disposiciones de carácter general que, conforme a lo previsto en este ordenamiento, expida la Comisión Nacional Bancaria y de Valores respecto de los temas mencionados.
+
+México, D.F., 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 28 de junio de 2007*
+
+**ARTICULO CUARTO.** Se reforma el artículo 115, fracción I, de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones del Código Penal Federal vigentes en el momento de su comisión.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
