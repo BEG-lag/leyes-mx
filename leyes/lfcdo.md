@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2007-03-27
+last_reform_dof: 2007-06-28
 articles: 44
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-archived: https://web.archive.org/web/20070609124728/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-source_sha256: 9543bff4e4d0db4a4269de47c8a3730cdef5276071f1fd4ab6904efe37066920
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20071122232242/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
+source_sha256: 690324dc33883e8d863b87cd6b05834159984b05fc8f6ddc696993c3d5a78f12
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-03-2007
+Última reforma publicada DOF 28-06-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,9 +45,9 @@ La presente Ley tiene por objeto establecer reglas para la investigación, perse
 
 Cuando tres o más personas acuerden organizarse o se organicen para realizar, en forma permanente o reiterada, conductas que por sí o unidas a otras, tienen como fin o resultado cometer alguno o algunos de los delitos siguientes, serán sancionadas por ese solo hecho, como miembros de la delincuencia organizada:
 
-I. Terrorismo, previsto en el Artículo 139, párrafo primero; contra la salud, previsto en los Artículos 194 y 195, párrafo primero; falsificación o alteración de moneda, previstos en los Artículos 234, 236 y 237; operaciones con recursos de procedencia ilícita, previsto en el Artículo 400 Bis; y el previsto en el Artículo 424 Bis, todos del Código Penal Federal;
+I. Terrorismo, previsto en los artículos 139 al 139 Ter y terrorismo internacional previsto en los artículos 148 Bis al 148 Quáter; contra la salud, previsto en los artículos 194 y 195, párrafo primero; falsificación o alteración de moneda, previstos en los artículos 234, 236 Y 237; operaciones con recursos de procedencia ilícita, previsto en el artículo 400 Bis; y el previsto en el artículo 424 Bis, todos del Código Penal Federal;
 
-*Fracción reformada DOF 11-05-2004*
+*Fracción reformada DOF 11-05-2004, 28-06-2007*
 
 II. Acopio y tráfico de armas, previstos en los artículos 83 bis y 84 de la Ley Federal de Armas de Fuego y Explosivos;
 
@@ -404,3 +404,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de marzo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 28 de junio de 2007*
+
+**ARTICULO TERCERO.** Se reforma el artículo 2o, fracción I, de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+.........
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones del Código Penal Federal vigentes en el momento de su comisión.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
