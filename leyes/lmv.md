@@ -3,21 +3,23 @@ title: Ley del Mercado de Valores
 abbreviation: LMV
 slug: lmv
 published_dof: 2005-12-30
-last_reform_dof: null
+last_reform_dof: 2007-06-28
 articles: 423
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMVal.doc
-archived: https://web.archive.org/web/20070218093709/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMVal.doc
-source_sha256: e525383a0f1e0f2f69ea338fb829098652606a68eeef7007e4d8749598a94425
-retrieved: 2007-02-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
+archived: https://web.archive.org/web/20071122210909/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
+source_sha256: 96316f317897c6ceb7006e858ac075f217982b8e3bcf616c1d37c5c2ab7429c3
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
 history_since: 2005-12-30
 ---
 
 # LEY DEL MERCADO DE VALORES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 2005
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 2005
+Última reforma publicada DOF 28-06-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2789,7 +2791,9 @@ La Comisión fijará las reglas para la estimación máxima de los activos de la
 
 Las casas de bolsa, en términos de las disposiciones de carácter general que emita la Secretaría, escuchando la previa opinión de la Comisión, estarán obligadas a:
 
-I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión del delito previsto en el artículo 139 del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código.
+I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código.
+
+*Fracción reformada DOF 28-06-2007*
 
 II. Presentar a la Secretaría, por conducto de la Comisión, reportes sobre:
 
@@ -5256,3 +5260,23 @@ Las personas físicas que a la entrada en vigor de esta Ley gocen de la autoriza
 México, D.F., a 8 de diciembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Yolanda E. González Hernández, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de diciembre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley Federal contra la Delincuencia Organizada; de la Ley de Instituciones de Crédito; de la Ley de Ahorro y Crédito Popular; de la Ley de los Sistemas de Ahorro para el Retiro; de la Ley de Sociedades de Inversión; de la Ley del Mercado de Valores; de la Ley Federal de Instituciones de Fianzas; de la Ley General de Instituciones y Sociedades Mutualistas de Seguros; y de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 28 de junio de 2007*
+
+**ARTICULO OCTAVO.** Se reforma el artículo 212 fracción I, de la Ley del Mercado de Valores, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones del Código Penal Federal vigentes en el momento de su comisión.
+
+México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
