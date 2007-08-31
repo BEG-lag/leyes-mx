@@ -3,21 +3,23 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: null
+last_reform_dof: 2007-08-31
 articles: 152
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
-archived: https://web.archive.org/web/20060715170907/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267.doc
-source_sha256: 9c87c84b4493c3d0ab1b9166940adb862f5143788157e9af7654151bb856436e
-retrieved: 2006-07-15
+archived: https://web.archive.org/web/20110303220127/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267.doc
+source_sha256: d620b6b81f0f1b24ad83f27b57e5f9128241d346cea2644c3dbc65db0c7733d3
+retrieved: 2011-03-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
 
 # LEY GENERAL DE BIENES NACIONALES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
+Última reforma publicada DOF 31-08-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1881,6 +1883,10 @@ En tanto se constituya el nuevo órgano desconcentrado a que se refiere este tra
 
 **DÉCIMO TERCERO.-** Los Poderes Legislativo y Judicial de la Federación, las entidades y las instituciones de carácter federal con personalidad jurídica y patrimonio propios a las que la Constitución Política de los Estados Unidos Mexicanos les otorga autonomía, contarán con un plazo de ciento veinte días naturales contados a partir de la fecha de publicación de la presente Ley, para promover la inscripción en el Registro Público de la Propiedad Federal de los títulos que acrediten la propiedad de los inmuebles que hayan adquirido y no se encuentren registrados.
 
+En el caso de aquellos Decretos Presidenciales que asignaron bienes inmuebles a los Poderes Legislativo y sus dos Cámaras, y Judicial de la Federación, se determina que dichos Decretos constituyen, en cada caso, los títulos que acreditan la propiedad de los inmuebles a favor de dichos Poderes, los que contarán con un plazo de ciento veinte días naturales, contados a partir de la fecha de la publicación del presente Decreto, para promover su inscripción en el Registro Público de la Propiedad Federal y su incorporación al Sistema de Información Inmobiliaria Federal y Paraestatal.
+
+*Párrafo adicionado DOF 31-08-2007*
+
 **DÉCIMO CUARTO.-** En tanto se expiden los reglamentos, normas, bases, lineamientos y demás disposiciones derivadas de la presente Ley, se continuarán aplicando las disposiciones reglamentarias y administrativas vigentes en lo que no se opongan a este ordenamiento, independientemente de que respecto de los inmuebles sujetos al régimen de dominio público de la Federación que formen parte del patrimonio de los organismos descentralizados, sus respectivos órganos de gobierno podrán aprobar en cada caso específico la realización de los actos jurídicos a que se refieren los artículos 65 y 84 de la presente Ley.
 
 **DÉCIMO QUINTO.-** Las dependencias administradoras de inmuebles deberán establecer un programa para integrar en el registro de la contabilidad gubernamental el valor de los inmuebles de su competencia.
@@ -1890,3 +1896,21 @@ En tanto se constituya el nuevo órgano desconcentrado a que se refiere este tra
 México, D.F., a 23 de marzo de 2004.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Rafael Melgoza Radillo, Secretario.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciocho días del mes de mayo de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 31 de agosto de 2007*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al Artículo Décimo Tercero Transitorio de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de agosto de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
