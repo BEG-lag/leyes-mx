@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2006-12-27
+last_reform_dof: 2007-10-01
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20070609113527/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-source_sha256: f9f651bc2787b207bef9a135583ce47b7362b2c5553bf1671dc5fa14966c0466
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20071122203650/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
+source_sha256: c15f4de392b668956990c668239aec4cd41f99effb82373045b5c6e3d24e5b8a
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-12-2006
+Última reforma publicada DOF 01-10-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -941,7 +941,7 @@ Las aportaciones y sus accesorios que con cargo a los Fondos a que se refiere es
 
 Las aportaciones federales serán administradas y ejercidas por los gobiernos de las Entidades Federativas y, en su caso, de los Municipios y las Demarcaciones Territoriales del Distrito Federal que las reciban, conforme a sus propias leyes. Por tanto, deberán registrarlas como ingresos propios que deberán destinarse específicamente a los fines establecidos en los artículos citados en el párrafo anterior.
 
-El control y supervisión del manejo de los recursos a que se refiere este Capítulo quedará a cargo de las siguientes autoridades, en las etapas que se indican:
+El control, la evaluación y fiscalización del manejo de los recursos federales a que se refiere este Capítulo quedará a cargo de las siguientes autoridades, en las etapas que se indican:
 
 I.- Desde el inicio del proceso de presupuestación, en términos de la legislación presupuestaria federal y hasta la entrega de los recursos correspondientes a las Entidades Federativas, corresponderá a la Secretaría de la Función Pública;
 
@@ -949,9 +949,11 @@ II.- Recibidos los recursos de los fondos de que se trate por las Entidades Fede
 
 La supervisión y vigilancia no podrán implicar limitaciones ni restricciones, de cualquier índole, en la administración y ejercicio de dichos Fondos;
 
-III.- La fiscalización de las Cuentas Públicas de las Entidades Federativas, los Municipios y las Demarcaciones Territoriales del Distrito Federal, será efectuada por el Poder Legislativo local que corresponda, por conducto de su Contaduría Mayor de Hacienda u órgano equivalente conforme a lo que establezcan sus propias leyes, a fin de verificar que las dependencias del Ejecutivo Local y, en su caso, de los Municipios y las Demarcaciones Territoriales del Distrito Federal, respectivamente aplicaron los recursos de los fondos para los fines previstos en esta Ley; y
+III. La fiscalización de las Cuentas Públicas de las entidades, los municipios y las demarcaciones territoriales del Distrito Federal, será efectuada por el Poder Legislativo local que corresponda, por conducto de su Contaduría Mayor de Hacienda u órgano equivalente conforme a lo que establezcan sus propias leyes, a fin de verificar que las dependencias del Ejecutivo Local y, en su caso, de los municipios y las demarcaciones territoriales del Distrito Federal, respectivamente aplicaron los recursos de los fondos para los fines previstos en esta Ley;
 
-IV.- La Auditoria Superior de la Federación de la Cámara de Diputados del Congreso de la Unión, al fiscalizar la Cuenta Pública Federal que corresponda, verificará que las dependencias del Ejecutivo Federal cumplieron con las disposiciones legales y administrativas federales y, por lo que hace a la ejecución de los recursos de los Fondos a los que se refiere este capítulo, la misma se realizará en términos del Título Tercero de la Ley de Fiscalización Superior de la Federación.
+IV. La Auditoría Superior de la Federación de la Cámara de Diputados del Congreso de la Unión, al fiscalizar la Cuenta Pública Federal que corresponda, verificará que las dependencias del Ejecutivo Federal cumplieron con las disposiciones legales y administrativas federales y, por lo que hace a la ejecución de los recursos de los Fondos a los que se refiere este capítulo, la misma se realizará en términos del Título Tercero de la Ley de Fiscalización Superior de la Federación, y
+
+V. El ejercicio de los recursos a que se refiere el presente capítulo deberá sujetarse a la evaluación del desempeño a que se refiere el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. Los resultados del ejercicio de dichos recursos deberán ser evaluados, con base en indicadores, por instancias técnicas independientes de las instituciones que los ejerzan, designadas por las entidades, a fin de verificar el cumplimiento de los objetivos a los que se encuentran destinados los Fondos de Aportaciones Federales conforme a la presente Ley. Los resultados de las evaluaciones deberán ser informados en los términos del artículo 48 de la presente Ley.
 
 Cuando las autoridades de las Entidades Federativas, de los Municipios o de las Demarcaciones Territoriales del Distrito Federal, que en el ejercicio de sus atribuciones de control y supervisión conozcan que los recursos de los Fondos no han sido aplicados a los fines que por cada Fondo se señale en la Ley, deberán hacerlo del conocimiento de la Secretaría de la Función Pública en forma inmediata.
 
@@ -1454,3 +1456,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Claudia Sofía Corichi García, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de las Leyes Federal de Presupuesto y Responsabilidad Hacendaria; Orgánica de la Administración Pública Federal; de Coordinación Fiscal; de Adquisiciones, Arrendamientos y Servicios del Sector Público, y de Obras Públicas y Servicios Relacionados con las Mismas.
+
+*Publicado en el Diario Oficial de la Federación el 1º de octubre de 2007*
+
+LEY DE COORDINACIÓN FISCAL
+
+**ARTÍCULO CUARTO.-** Se REFORMA el artículo 49, párrafo tercero y las fracciones III y IV, y se ADICIONA el mismo precepto con una fracción V, de la Ley de Coordinación Fiscal, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se derogan el artículo 41 de la Ley del Servicio de Tesorería de la Federación y las demás disposiciones que se opongan a lo previsto en el presente Decreto.
+
+México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Patricia Villanueva Abrajan, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
