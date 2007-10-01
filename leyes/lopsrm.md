@@ -3,12 +3,12 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 abbreviation: LOPSRM
 slug: lopsrm
 published_dof: 2000-01-04
-last_reform_dof: 2005-07-07
+last_reform_dof: 2007-10-01
 articles: 91
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-archived: https://web.archive.org/web/20060817060348/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-source_sha256: a1f8ffcfb4ac5e9999b07e098d15862d2408373107215927579569a20ad567f0
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20071122213645/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
+source_sha256: 262f88d191c72af566b70eb05aa1cb71c7d5b4463d6edcd7380e38d9d0437421
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
 history_since: 2005-07-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-07-2005
+Última reforma publicada DOF 01-10-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -527,9 +527,9 @@ XXIV. Los demás requisitos generales que, por las características, complejidad
 
 *Fracción adicionada DOF 07-07-2005*
 
-Para la participación, adjudicación o contratación de obras públicas o servicios relacionados con las mismas no podrán exigirse requisitos que tengan por objeto limitar la libre participación. En ningún caso se deberán establecer requisitos o condiciones imposibles de cumplir.
+Para la participación, adjudicación o contratación de obras públicas o servicios relacionados con las mismas no podrán establecerse requisitos que tengan por objeto o efecto limitar el proceso de competencia y libre concurrencia. La dependencia o entidad convocante tomará en cuenta las recomendaciones que, en su caso, emita la Comisión Federal de Competencia en materia de competencia entre los participantes dentro de los procesos de contratación y libre concurrencia a los mismos, conforme a las bases para licitaciones públicas. En ningún caso se deberán establecer requisitos o condiciones imposibles de cumplir.
 
-*Párrafo reformado DOF 07-07-2005*
+*Párrafo reformado DOF 07-07-2005, 01-10-2007*
 
 Previo a la emisión de la convocatoria, las bases de licitación cuyo presupuesto estimado de contratación sea superior a diez mil veces el salario mínimo general vigente en el Distrito Federal elevado al mes, así como aquellas de monto inferior que las dependencias y entidades consideren convenientes, deberán ser difundidas a través de su página en Internet o en los medios de difusión electrónica que establezca la Secretaría de la Función Pública, al menos durante cinco días hábiles, contados a partir del día siguiente al de su difusión, lapso durante el cual se recibirán los comentarios pertinentes en la dirección electrónica que para tal fin se señale, o bien, invitarán a los interesados, profesionales, cámaras o asociaciones empresariales del ramo para participar en la revisión y opinión de las mismas.
 
@@ -568,6 +568,10 @@ Cualquier modificación a las bases de la licitación, derivada del resultado de
 La entrega de proposiciones se hará en sobre cerrado. La documentación distinta a la propuesta técnica y económica podrá entregarse, a elección del licitante, dentro o fuera de dicho sobre.
 
 Dos o más personas podrán presentar conjuntamente proposiciones sin necesidad de constituir una sociedad, o nueva sociedad en caso de personas morales, siempre que, para tales efectos, en la propuesta y en el contrato se establezcan con precisión y a satisfacción de la dependencia o entidad, las partes de los trabajos que cada persona se obligará a ejecutar, así como la manera en que se exigiría el cumplimiento de las obligaciones. En este supuesto la propuesta deberá ser firmada por el representante común que para ese acto haya sido designado por el grupo de personas.
+
+Los actos, contratos, convenios o combinaciones que lleven a cabo los licitantes en cualquier etapa del procedimiento de licitación deberán apegarse a lo dispuesto por la Ley Federal de Competencia Económica en materia de prácticas monopólicas y concentraciones, sin perjuicio de que las dependencias y entidades determinarán los requisitos, características y condiciones de los mismos en el ámbito de sus atribuciones. Cualquier licitante o el convocante podrá consultar a la Comisión Federal de Competencia sobre la consistencia de una proposición conjunta con la legislación en materia de competencia, y dicha Comisión, sin juzgar sobre las proposiciones técnicas o económicas, dará respuesta exclusivamente por lo que se refiere a lo dispuesto en la Ley Federal de Competencia Económica, previa opinión de las dependencias y entidades que correspondan, las cuales determinarán lo conducente conforme a sus atribuciones.
+
+*Párrafo adicionado DOF 01-10-2007*
 
 Para facilitar los procedimientos de contratación, las convocantes deberán efectuar revisiones preliminares respecto de la especialidad, experiencia y capacidad de los interesados, y cerciorarse de su inscripción en el registro de contratistas de la convocante, así como de la documentación distinta a la propuesta técnica y económica, de acuerdo con lo que establezca el reglamento de esta Ley. En ningún caso se podrá impedir el acceso a quienes no se encuentren inscritos en dicho registro, por lo que los licitantes que hayan cubierto el costo de las bases podrán presentar su propuesta en el acto de presentación y apertura de proposiciones de que se trate.
 
@@ -733,7 +737,9 @@ III. Mixtos, cuando contengan una parte de los trabajos sobre la base de precios
 
 Las dependencias y entidades podrán incorporar en las bases de licitación las modalidades de contratación que tiendan a garantizar al Estado las mejores condiciones en la ejecución de los trabajos, siempre que con ello no desvirtúen el tipo de contrato que se haya licitado.
 
-Los trabajos cuya ejecución comprendan más de un ejercicio presupuestal deberán formularse en un solo contrato, por la vigencia que resulte necesaria para la ejecución de los trabajos, quedando únicamente sujetos a la autorización presupuestal para cada ejercicio, en los términos del artículo 30 de la Ley de Presupuesto Contabilidad y Gasto Público Federal.
+Los trabajos cuya ejecución comprenda más de un ejercicio fiscal deberán formularse en un solo contrato, por la vigencia que resulte necesaria para la ejecución de los trabajos, sujetos a la autorización presupuestaria en los términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Párrafo reformado DOF 01-10-2007*
 
 #### Artículo 46.
 
@@ -1398,3 +1404,23 @@ México, D.F., a 9 de diciembre de 2004.- Sen. Diego Fernández de Cevallos Ramo
 Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los cuatro días del mes de julio de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de las Leyes Federal de Presupuesto y Responsabilidad Hacendaria; Orgánica de la Administración Pública Federal; de Coordinación Fiscal; de Adquisiciones, Arrendamientos y Servicios del Sector Público, y de Obras Públicas y Servicios Relacionados con las Mismas.
+
+*Publicado en el Diario Oficial de la Federación el 1º de octubre de 2007*
+
+LEY DE OBRAS PÚBLICAS Y SERVICIOS RELACIONADOS CON LAS MISMAS
+
+**ARTÍCULO SEXTO.-** Se REFORMAN los artículos 33, párrafo segundo, y 45, párrafo tercero, y se ADICIONA el artículo 36, con un párrafo tercero, pasando los actuales párrafos tercero a quinto a ser párrafos cuarto a sexto, de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, para quedar como sigue:
+
+..........
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se derogan el artículo 41 de la Ley del Servicio de Tesorería de la Federación y las demás disposiciones que se opongan a lo previsto en el presente Decreto.
+
+México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Patricia Villanueva Abrajan, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
