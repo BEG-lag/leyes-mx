@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2006-12-27
-articles: 59
+last_reform_dof: 2007-10-01
+articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-archived: https://web.archive.org/web/20070422085235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78.doc
-source_sha256: 307790a3ae6f230cd957af0493a799623e0744d8087ef40f1a2ca4ffa992cb01
-retrieved: 2007-04-22
+archived: https://web.archive.org/web/20071122200854/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
+source_sha256: 3aefc9ac2346c89f620017a364560498411564058f707abd121a5256948f470a
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 27-12-2006
+Última reforma publicada DOF 01-10-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -89,13 +89,15 @@ II. En la prestación de los siguientes servicios:
 
 A) Comisión, mediación, agencia, representación, correduría, consignación y distribución, con motivo de la enajenación de los bienes señalados en los incisos A), B) y C) de la fracción I de este artículo. En estos casos, la tasa aplicable será la que le corresponda a la enajenación en territorio nacional del bien de que se trate en los términos que para tal efecto dispone esta Ley. No se pagará el impuesto cuando los servicios a que se refiere este inciso, sean con motivo de las enajenaciones de bienes por los que no se esté obligado al pago de este impuesto en los términos del artículo 8o. de la misma.
 
+B) Realización de juegos con apuestas y sorteos, independientemente del nombre con el que se les designe, que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, los que realicen los organismos descentralizados, así como la realización de juegos o concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en el desarrollo de aquéllos utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, que se efectúen en el territorio nacional. Quedan comprendidos en los juegos con apuestas, aquéllos en los que sólo se reciban, capten, crucen o exploten apuestas. Asimismo, quedan comprendidos en los sorteos, los concursos en los que se ofrezcan premios y en alguna etapa de su desarrollo intervenga directa o indirectamente el azar. 20%
+
 #### Artículo 2o.-A.
 
 La tasa aplicable en cada mes para la enajenación de gasolinas o diesel será la que resulte para cada agencia de ventas de Petróleos Mexicanos y sus organismos subsidiarios conforme a lo siguiente:
 
 I.- El precio de referencia ajustado por calidad, cuando proceda, que se determine para el combustible de que se trate de acuerdo con la fracción VI de este artículo, se adicionará con el costo de manejo y el costo neto de transporte a la agencia de ventas de que se trate en el periodo comprendido del día 26 del segundo mes anterior al día 25 del mes inmediato anterior a aquél por el que se calcule la tasa, sin incluir, en este último caso, el impuesto al valor agregado.
 
-II.-Se multiplicará por el factor de 1.0 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el monto que se obtenga de adicionar al margen comercial que haya fijado Petróleos Mexicanos a los expendios autorizados por el combustible de que se trate en el periodo citado, los costos netos de transporte del combustible de la agencia de ventas de que se trate al establecimiento del expendedor incurridos durante dicho periodo, sin incluir, en ambos casos, el impuesto al valor agregado.
+II.- Se multiplicará por el factor de 1.0 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el monto que se obtenga de adicionar al margen comercial que haya fijado Petróleos Mexicanos a los expendios autorizados por el combustible de que se trate en el periodo citado, los costos netos de transporte del combustible de la agencia de ventas de que se trate al establecimiento del expendedor incurridos durante dicho periodo, sin incluir, en ambos casos, el impuesto al valor agregado.
 
 III.- Se multiplicará por el factor de 0.9091 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el precio de venta al público, del combustible de que se trate vigente en la zona geográfica correspondiente en el periodo citado, cuando la enajenación se realice con tasa del impuesto al valor agregado de 10%.
 
@@ -259,6 +261,12 @@ Los fabricantes, productores, envasadores o importadores, que a través de comis
 
 Los contribuyentes que únicamente realicen las actividades a que se refiere el párrafo anterior y que por dichas actividades les sea retenido el impuesto sobre las contraprestaciones que les correspondan en los términos del citado párrafo, no tendrán obligación de presentar declaraciones de pago mensual.
 
+#### Artículo 5o.-B.
+
+Las personas que realicen las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, podrán disminuir del impuesto correspondiente a dichas actividades en el mes de que se trate, el monto de la participación que corresponda al Gobierno Federal de los productos obtenidos por los permisionarios, prevista en la Ley Federal de Juegos y Sorteos, que hayan pagado en el mismo mes. Cuando dicha disminución exceda del impuesto que deba enterar el contribuyente, la diferencia podrá disminuirla en los meses siguientes hasta agotarla, sin que en ningún caso dé lugar a acreditamiento, compensación o devolución alguna.
+
+Los contribuyentes también podrán disminuir del impuesto correspondiente a las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, en el mes de que se trate, el monto del pago efectivamente realizado por concepto de los impuestos que las entidades federativas tengan establecidos sobre los juegos con apuestas y sorteos, sin que en ningún caso esta disminución exceda de la quinta parte del impuesto que establece esta Ley a dichas actividades. La disminución prevista en este párrafo se podrá realizar en la declaración de pago siguiente al mes en que se haya efectuado el entero de los impuestos establecidos por las entidades federativas.
+
 #### Artículo 6o.
 
 El contribuyente que reciba la devolución de bienes enajenados u otorgue descuentos o bonificaciones, con motivo de la realización de actos o actividades por los que se hubiera pagado el impuesto en los términos de esta Ley, disminuirá, en la siguiente declaración de pago, el monto del impuesto causado por dichos conceptos del impuesto que se deba pagar en el mes de que se trate.
@@ -308,6 +316,20 @@ f) (Se deroga)
 g) La de cualquier tipo de bienes que se encuentren sujetos al régimen aduanero de recinto fiscalizado estratégico.
 
 II. Por la exportación de los bienes a que se refiere esta Ley. En estos casos, los exportadores estarán a lo dispuesto en la fracción XI del artículo 19 de la misma.
+
+III. Por las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, en los siguientes supuestos:
+
+a) Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 95, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas.
+
+b) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio.
+
+c) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad a título gratuito por el solo hecho de adquirir un bien o contratar un servicio, siempre que el realizador cumpla los requisitos siguientes:
+
+1\. No obtenga más de diez permisos para celebrar sorteos en un año de calendario.
+
+2\. El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
+
+Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estimar sus ingresos en dicho ejercicio para los efectos de lo dispuesto en este inciso. En el supuesto de que el monto de los premios ofrecidos exceda el por ciento a que se refiere el párrafo anterior, se pagará el impuesto que corresponda de conformidad con lo dispuesto en esta Ley con la actualización y los recargos respectivos.
 
 #### Artículo 8o.-B.
 
@@ -387,7 +409,19 @@ Para calcular el impuesto en la prestación de servicios, se considerará como v
 
 #### Artículo 18.
 
-(Se deroga).
+Para calcular el impuesto por la realización de las actividades a que se refiere el inciso B) de la fracción II del artículo 2o. de esta Ley, se considerará como valor el total de las cantidades efectivamente percibidas de los participantes por dichas actividades. En los juegos o sorteos en los que se apueste, se considerará como valor el monto total de las apuestas. Tratándose de los juegos o sorteos en los que la apuesta se realice mediante fichas, tarjetas, contraseñas o cualquier otro comprobante, así como a través de bandas magnéticas, dispositivos electrónicos u objetos similares, que se utilicen para apostar en sustitución de cantidades de dinero y sean aceptadas para esos fines por la persona que realice el juego o sorteo de que se trate, se considerará como valor el total de las cantidades equivalentes en moneda nacional que amparen dichos medios.
+
+Cuando en algún sorteo el premio ofrecido se encuentre contenido de manera referenciada y oculta en bienes cuya adquisición otorgue el derecho a participar en dicho sorteo, se considerará como valor el precio en el que la persona que lo realice haya enajenado todos los bienes que participen en ese sorteo.
+
+Tratándose de sorteos en los que los participantes obtengan dicha calidad, incluso a título gratuito, por el hecho de adquirir un bien o contratar un servicio, recibiendo para ello un comprobante, se considerará como valor el monto total nominal por el que se entregue cada comprobante que otorgue el derecho a participar, conforme a las condiciones del sorteo establecidas en el permiso otorgado por la autoridad competente. Cuando además de adquirir un bien o contratar un servicio, se pague una cantidad adicional para participar en el sorteo de que se trate, el impuesto además de calcularse en los términos ya señalados también se calculará sobre dicha cantidad.
+
+Los valores a que se refiere este artículo se podrán disminuir con el monto de los siguientes conceptos:
+
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables. Tratándose de premios diversos al efectivo, el monto que se podrá disminuir será el que corresponda al valor estipulado en el permiso otorgado por la autoridad competente o, en su defecto, el valor de mercado.
+
+II. Las cantidades efectivamente devueltas a los participantes, siempre que las devoluciones se efectúen previo a la realización del evento y éstas se encuentren debidamente registradas en contabilidad y, tratándose de juegos o sorteos en los que se apueste, también se registren en el sistema central de apuestas. Cuando el premio incluya la devolución de la cantidad efectivamente percibida del participante, dicho concepto se disminuirá únicamente como premio.
+
+Cuando el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
 ### CAPITULO V · De las Obligaciones de los Contribuyentes
 
@@ -452,6 +486,8 @@ Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligaci�
 XIV. Los fabricantes, productores, envasadores e importadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público. Asimismo, los fabricantes, productores, envasadores e importadores, de bebidas alcohólicas, deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley y disposiciones de carácter general que para tal efecto se emitan.
 
 XV. Los productores, envasadores e importadores de bebidas alcohólicas estarán obligados a presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe de los números de folio de marbetes y precintos, según corresponda, obtenidos, utilizados, destruidos, e inutilizados durante el trimestre inmediato anterior.
+
+Los contribuyentes a que se refiere esta fracción o terceros con ellos relacionados, deberán proporcionar a las autoridades fiscales, con motivo de la solicitud de marbetes o precintos que realicen, la información o documentación que sea necesaria para constatar el uso adecuado de los marbetes o precintos que les hayan sido entregados.
 
 XVI. Los productores o envasadores de los bienes a que se refiere el numeral 3 del inciso A) de la fracción I del artículo 2o. de esta Ley, estarán obligados a llevar un control volumétrico de producción y presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe que contenga el número de litros producidos de conformidad con el citado control, del trimestre inmediato anterior a la fecha en que se informa.
 
@@ -548,6 +584,10 @@ Los porcientos a que se refieren las fracciones anteriores, únicamente son apli
 #### Artículo 26.
 
 Cuando el contribuyente sea omiso en presentar por más de tres veces en un mismo ejercicio las declaraciones a que se refiere el artículo 19 de esta Ley, tenga adeudos fiscales a su cargo, salvo que los contribuyentes celebren convenio con las autoridades fiscales para cubrir a plazos, ya sea mediante pago diferido o en parcialidades o los hayan impugnado mediante cualquier medio de defensa, no se compruebe el uso de los marbetes o precintos entregados previamente, o se compruebe el uso incorrecto de los mismos, así como cuando no exista relación entre el volumen producido, envasado o comercializado y la solicitud respectiva, las autoridades fiscales podrán no proporcionar los marbetes o precintos a que se refiere esta Ley.
+
+#### Artículo 26-A.
+
+Las autoridades fiscales podrán requerir a los contribuyentes la información o documentación que sea necesaria para constatar el uso adecuado de los marbetes o precintos que les hayan sido entregados, para lo cual se les otorgará un plazo de 10 días, apercibiéndoles que, de no hacerlo en ese plazo, se les tendrá por desistidos de la solicitud de marbetes o precintos que, en su caso, hubieren formulado.
 
 > Nota: Por decreto publicado en el Diario Oficial de la Federación el 1º de enero de 2002, se derogó el Título II denominado “De las Bebidas Alcohólicas” con sus artículos 26-A; 26-B; 26-C; 26-D; 26-E; 26-F; 26-G; 26-H; 26-I; 26-J; 26-K; 26-L; 26-LL; 26-M; 26-N; 26-Ñ; 26-O y 26-P.
 
@@ -657,6 +697,8 @@ III.- La expedición o emisión de títulos, acciones u obligaciones y las opera
 
 El Distrito Federal no establecerá ni mantendrá en vigor los gravámenes a que se refiere este artículo.
 
+La prohibición a que se refiere el presente artículo no será aplicable respecto de los impuestos locales o municipales que establezcan las entidades federativas a las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley. No se incluirá en la recaudación federal participable a que se refiere la Ley de Coordinación Fiscal, el impuesto especial sobre producción y servicios correspondiente a las actividades mencionadas.
+
 #### Artículo 28.
 
 Los Estados que no se adhieran al Sistema Nacional de Coordinación Fiscal participarán de la recaudación atribuible a sus respectivos territorios, conforme a las siguientes bases:
@@ -686,6 +728,10 @@ c).- 5% a los municipios de las entidades consumidoras.
 La Secretaría de Hacienda y Crédito Público cubrirá directamente las cantidades que correspondan a los municipios, de acuerdo con la distribución que señale la legislatura local respectiva y en su defecto, en función del número de sus habitantes según los datos del último censo.
 
 Los Estados que no se adhieran al Sistema Nacional de Coordinación Fiscal, podrán gravar la producción, acopio o venta de tabaco en rama con impuestos locales o municipales que en conjunto no excederán de un peso cincuenta y cinco centavos por kilo, que sólo podrán decretar las entidades en que aquél se cultive.
+
+#### Artículo 29.
+
+Las entidades federativas que tengan celebrado con la Secretaría de Hacienda y Crédito Público convenio de coordinación para la administración del impuesto sobre la renta a cargo de las personas físicas que tributen conforme al régimen de pequeños contribuyentes de acuerdo con lo previsto en el Título IV, Capítulo II, Sección III de la Ley del Impuesto sobre la Renta, administrarán el impuesto especial sobre producción y servicios de las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, correspondiente a los contribuyentes que hayan optado por pagar el impuesto sobre la renta mediante estimativa practicada por las autoridades fiscales. Las entidades federativas recibirán como incentivo el 100% de la recaudación que obtengan por el citado concepto.
 
 ## TRANSITORIOS
 
@@ -1946,3 +1992,31 @@ c) Puros y otros tabacos labrados hechos enteramente a mano:
 México, D.F., a 20 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Rodolfo Dorador Pérez Gavilán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, del Código Fiscal de la Federación, de la Ley del Impuesto Especial sobre Producción y Servicios y de la Ley del Impuesto al Valor Agregado, y se establece el Subsidio para el Empleo.
+
+*Publicado en el Diario Oficial de la Federación el 1º de octubre de 2007*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**ARTÍCULO SEXTO.** Se ADICIONAN los artículos 2o., fracción II, inciso B); 5o.-B; 8o., fracción III; 18; 19, fracción XV, segundo párrafo; 26-A; 27, último párrafo, y 29, a la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios
+
+**ARTÍCULO SÉPTIMO.** En relación con las modificaciones a que se refiere el Artículo Sexto de este Decreto, y tratándose de las actividades a que se refiere el artículo 2o., fracción II, inciso B) de la Ley del Impuesto Especial sobre Producción y Servicios, que se realicen con posterioridad a la fecha de la entrada en vigor del presente Decreto, sólo quedarán afectas al pago del impuesto las cantidades efectivamente percibidas a partir de su entrada en vigor, las cuales sólo se podrán disminuir con el monto de los siguientes conceptos:
+
+I. Los premios efectivamente pagados o entregados conforme a las disposiciones aplicables a partir de la fecha de la entrada en vigor del presente Decreto, en la proporción que representen las cantidades efectivamente percibidas a partir de dicha fecha respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
+
+II. Las cantidades efectivamente devueltas a los participantes a partir de la fecha de la entrada en vigor del presente Decreto, cuando se identifiquen con las cantidades efectivamente percibidas a partir de dicha fecha. Si las cantidades primeramente mencionadas no fuesen identificables de conformidad con lo anterior, se podrán disminuir en la proporción que representen las cantidades efectivamente percibidas a partir de la entrada en vigor del presente Decreto respecto de la totalidad de las cantidades efectivamente percibidas por el juego o sorteo de que se trate.
+
+La disminución de las cantidades mencionadas en este inciso sólo se podrá realizar cuando se cumplan los requisitos a que se refiere la fracción II del artículo 18 de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor a partir del 1 de enero de 2008, salvo la reforma al artículo 109, fracción XXVI de la Ley del Impuesto sobre la Renta, la cual entrará en vigor al día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
