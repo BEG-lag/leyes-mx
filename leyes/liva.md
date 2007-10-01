@@ -3,12 +3,12 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2006-07-18
+last_reform_dof: 2007-10-01
 articles: 61
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
-archived: https://web.archive.org/web/20061107034721/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77.doc
-source_sha256: 0d2f544953e7319704e2dccf72e992af68d0f52ac51f37fd5277e2108caeaa54
-retrieved: 2006-11-07
+archived: https://web.archive.org/web/20071122200744/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
+source_sha256: 6ab4002efdc859fd2e7afb12c4537a2b275de82cdbdfb324e55ba9c33c3b05d2
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-07-2006
+Última reforma publicada DOF 01-10-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -231,9 +231,9 @@ Igualmente se considera que forman parte de los libros, los materiales complemen
 
 *Inciso adicionado DOF 30-12-2002. Reformado DOF 31-12-2003*
 
-Se aplicará la tasa que establece el artículo 1o. a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
+Se aplicará la tasa del 15% o del 10%, según corresponda, a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
 
-*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002*
+*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002, 01-10-2007*
 
 II.- La prestación de servicios independientes:
 
@@ -2732,3 +2732,19 @@ La regulación y la autorización otorgada de acuerdo a los párrafos anteriores
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de julio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, del Código Fiscal de la Federación, de la Ley del Impuesto Especial sobre Producción y Servicios y de la Ley del Impuesto al Valor Agregado, y se establece el Subsidio para el Empleo.
+
+*Publicado en el Diario Oficial de la Federación el 1º de octubre de 2007*
+
+**ARTÍCULO NOVENO.** Se REFORMA el artículo 2-A fracción I último párrafo, de la Ley del Impuesto al Valor Agregado, para quedar en los términos siguientes:
+
+..........
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor a partir del 1 de enero de 2008, salvo la reforma al artículo 109, fracción XXVI de la Ley del Impuesto sobre la Renta, la cual entrará en vigor al día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
