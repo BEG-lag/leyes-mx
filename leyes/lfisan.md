@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2006-12-27
+last_reform_dof: 2007-11-07
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
-archived: https://web.archive.org/web/20070227175321/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123.doc
-source_sha256: 16fdc4554ce43d682d7c76202977b4cc942f08d9596d51d8a3e66ca15cebbc18
-retrieved: 2007-02-27
+archived: https://web.archive.org/web/20071122232409/http://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
+source_sha256: 40b197af28f78f3bdede428a499da564afdde7ad933958a6f1247f7296d3067e
+retrieved: 2007-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 TEXTO VIGENTE
 
 Última reforma publicada DOF 27-12-2006
+
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 07-11-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,11 +161,11 @@ I.- En la exportación de automóviles con carácter definitivo, en los término
 
 II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$156,135.00. En el precio mencionado no se considerará el impuesto al valor agregado.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007*
 
 Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$156,135.01 y hasta \$197,771.00, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007*
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -427,3 +429,19 @@ Disposición transitoria de la Ley Federal del Impuesto sobre Automóviles Nuevo
 México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### ANEXO 15 de la Segunda Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2007, publicada el 26 de octubre de 2007.
+
+*Publicado en el Diario Oficial de la Federación el 7 de noviembre de 2007*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2007
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2007.
+
+**Artículo 8o.** fracción II primer párrafo: \$156,135.00
+
+**Artículo 8o.** fracción II segundo párrafo: \$156,135.01 y hasta \$197,771.00
+
+Atentamente
+
+México, D.F., a 23 de octubre de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
