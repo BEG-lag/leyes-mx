@@ -3,21 +3,23 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: null
+last_reform_dof: 2007-11-27
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-archived: https://web.archive.org/web/20060817055923/http://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-source_sha256: 7f24649b07c9ce3213154b7057f20c7864e4adba4c63a865fe47db818d965101
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20110815140617/http://www.diputados.gob.mx:80/LeyesBiblio/doc/262.doc
+source_sha256: 3c3c789b850156fef0b6a15f5fbf707c58ce1a51e4d04985634ac98d6f32741e
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
 
 # LEY FEDERAL PARA PREVENIR Y ELIMINAR LA DISCRIMINACIÓN
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 2003
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 2003
+Última reforma publicada DOF 27-11-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,7 +67,9 @@ II. Las distinciones basadas en capacidades o conocimientos especializados para 
 
 III. La distinción establecida por las instituciones públicas de seguridad social entre sus asegurados y la población en general;
 
-IV. En el ámbito educativo, los requisitos académicos, de evaluación y los límites por razón de edad;
+IV. En el ámbito educativo, los requisitos académicos, pedagógicos y de evaluación;
+
+*Fracción reformada DOF 27-11-2007*
 
 V. Las que se establezcan como requisitos de ingreso o permanencia para el desempeño del servicio público y cualquier otro señalado en los ordenamientos legales;
 
@@ -782,3 +786,21 @@ Los procedimientos a que alude el Capítulo V de este decreto, empezarán a cono
 México, D.F., a 29 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Rodolfo Dorador Pérez Gavilán, Secretario.- Sen. Yolanda E. González Hernández, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la fracción IV del artículo 5 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 27 de noviembre de 2007*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción IV del artículo 5 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 2 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de noviembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
