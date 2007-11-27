@@ -3,12 +3,12 @@ title: Ley General de Sociedades Cooperativas
 abbreviation: LGSC
 slug: lgsc
 published_dof: 1994-08-03
-last_reform_dof: 2001-06-04
+last_reform_dof: 2007-11-27
 articles: 94
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc
-archived: https://web.archive.org/web/20060817060219/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc
-source_sha256: f1529c597cc60d443ec5d84233cc62566582264f0194c3b117724d92f59153e5
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20071213045412/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc
+source_sha256: 1352fb7504ad8911ca8f65cfc5a2d3dec9826f17a29953979fafa2b01650df35
+retrieved: 2007-12-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsc.htm
 history_since: 2001-06-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de agosto de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2001
+Última reforma publicada DOF 27-11-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -125,15 +125,17 @@ V.- Se integrarán con un mínimo de cinco socios.
 
 #### Artículo 12.
 
-La constitución de las sociedades cooperativas deberá realizarse en Asamblea General que celebren los interesados, y en la que se levantará una acta que contendrá:
+La constitución de las sociedades cooperativas deberá realizarse en asamblea general que celebren los interesados, y en la que se levantara una acta que contendrá:
 
 I. Datos generales de los fundadores;
 
-II. Nombres de las personas que hayan resultado electas para integrar por primera vez consejos y comisiones, y
+II. Nombre de las personas que hayan resultado electas para integrar por primera vez consejos y comisiones, y
 
 III. Las bases constitutivas.
 
-Los socios deberán acreditar su identidad y ratificar su voluntad de constituir la sociedad cooperativa y de ser suyas las firmas o las huellas digitales que obran en el acta constitutiva, ante notario público, corredor público, juez de distrito, juez de primera instancia en la misma materia del fuero común, presidente municipal, secretario o delegado municipal del lugar en donde la sociedad cooperativa tenga su domicilio.
+Los socios deberán acreditar su identidad y ratificar su voluntad de constituir la sociedad cooperativa y de ser suyas las firmas o las huellas digitales que obran en el acta constitutiva, ante notario público, corredor público, juez de distrito, juez de primera instancia en la misma materia del fuero común, presidente municipal, secretario, delegado municipal o titular de los órganos político-administrativos del Distrito Federal, del lugar en donde la sociedad cooperativa tenga su domicilio.
+
+*Artículo reformado DOF 27-11-2007*
 
 #### Artículo 13.
 
@@ -265,7 +267,9 @@ Son sociedades cooperativas ordinarias, las que para funcionar requieren únicam
 
 #### Artículo 32.
 
-Son sociedades cooperativas de participación estatal, las que se asocien con autoridades federales, estatales o municipales, para la explotación de unidades productoras o de servicios públicos, dados en administración, o para financiar proyectos de desarrollo económico a niveles local, regional o nacional.
+Son sociedades cooperativas de participación estatal, las que se asocien con autoridades federales, estatales, municipales o los órganos político-administrativos del Distrito Federal, para la explotación de unidades productoras o de servicios públicos, dados en administración, o para financiar proyectos de desarrollo económico a niveles local, regional o nacional.
+
+*Artículo reformado DOF 27-11-2007*
 
 #### Artículo 33.
 
@@ -667,7 +671,9 @@ Las sociedades cooperativas, uniones, federaciones y confederaciones, podrán ef
 
 #### Artículo 89.
 
-Los organismos cooperativos deberán colaborar en los planes económico-sociales que realicen los gobiernos Federal, Estatal o Municipal y que beneficien o impulsen de manera directa el desarrollo cooperativo.
+Los organismos cooperativos deberán colaborar en los planes económico-sociales que realicen los gobiernos federal, estatal, municipal o los órganos político-administrativos del Distrito Federal y que beneficien o impulsen de manera directa el desarrollo cooperativo.
+
+*Artículo reformado DOF 27-11-2007*
 
 ## Título IV
 
@@ -675,7 +681,9 @@ Los organismos cooperativos deberán colaborar en los planes económico-sociales
 
 #### Artículo 90.
 
-Los gobiernos Federal, Estatal y Municipal, apoyarán a las escuelas, institutos y organismos especializados en educación cooperativa que establezca el Movimiento Cooperativo Nacional. Asimismo, apoyarán la labor que en este sentido realicen las universidades o instituciones de educación superior en el país.
+Los órganos federal, estatal, municipal y órganos político-administrativos del Distrito Federal, apoyarán a las escuelas, institutos y organismos especializados en educación cooperativa que establezca el movimiento cooperativo nacional. Asimismo, apoyarán, la labor que en este sentido realicen las universidades o instituciones de educación superior en el país.
+
+*Artículo reformado DOF 27-11-2007*
 
 #### Artículo 91.
 
@@ -683,11 +691,15 @@ Todos los actos relativos a la constitución y registro de las sociedades cooper
 
 #### Artículo 92.
 
-En los programas económicos o financieros de los gobiernos Federal, Estatal y Municipal, que incidan en la actividad cooperativa mexicana, se deberá tomar en cuenta la opinión, según sea el caso, de las federaciones, uniones, confederaciones nacionales y del Consejo Superior del Cooperativismo.
+En los programas económicos o financieros de los gobiernos, federal, estatal, municipal y los órganos político-administrativos del Distrito Federal, que incidan en la actividad cooperativa mexicana, se deberá tomar en cuenta la opinión, según sea el caso, de las federaciones, uniones, confederaciones nacionales y del consejo superior del cooperativismo.
+
+*Artículo reformado DOF 27-11-2007*
 
 #### Artículo 93.
 
-Los gobiernos Federal, Estatal y Municipal, apoyarán, en el ámbito territorial a su cargo y en la medida de sus posibilidades, al desarrollo del cooperativismo.
+Los gobiernos federal, estatal, municipal y los órganos político-administrativos del Distrito Federal, apoyarán, en el ámbito territorial a su cargo y en la medida de sus posibilidades, al desarrollo del cooperativismo.
+
+*Artículo reformado DOF 27-11-2007*
 
 #### Artículo 94.
 
@@ -780,3 +792,19 @@ Las solicitudes a que hace referencia el párrafo anterior serán devueltas a lo
 México, D.F., a 30 de abril de 2001.- Dip. Ricardo García Cervantes, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Manuel Medellín Milán, Secretario.- Sen. Yolanda González Hernández, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de mayo de dos mil uno.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 12, 32, 89, 90, 92 y 93 de la Ley General de Sociedades Cooperativas.
+
+*Publicado en el Diario Oficial de la Federación el 27 de noviembre de 2007*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 12, 32, 89, 90, 92 y 93 de la Ley General de Sociedades Cooperativas, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** Este decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 6 de marzo de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de noviembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
