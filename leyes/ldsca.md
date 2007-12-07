@@ -3,12 +3,12 @@ title: Ley de Desarrollo Sustentable de la Caña de Azúcar
 abbreviation: LDSCA
 slug: ldsca
 published_dof: 2005-08-22
-last_reform_dof: null
+last_reform_dof: 2007-12-07
 articles: 150
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-archived: https://web.archive.org/web/20070609123819/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-source_sha256: 22727574c49e56b80cde801487fc36395605e065ffa2dd8a3396ecab637b20c5
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20080313041549/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
+source_sha256: 5032e8f14bd2f4837cb8f67ddcae2981916586a511f1eb70181b6a5f3e9f570b
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldsca.htm
 history_since: 2005-08-22
 ---
@@ -18,6 +18,8 @@ history_since: 2005-08-22
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 22 de agosto de 2005
+
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 07-12-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -709,6 +711,10 @@ El Contrato que deben celebrar los Industriales con los Abastecedores de Caña e
 
 Deberá contener, como mínimo la personalidad de los contratantes, la identificación del Ingenio y del terreno contratado para producción de caña de azúcar, la vigencia del Contrato, la forma de pago de la caña, el pago de intereses ordinarios o moratorios, las causales de rescisión, el sometimiento expreso de las partes a los acuerdos del Comité Nacional y del Comité, así como a la jurisdicción de la Junta Permanente.
 
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
+
+(En la porción normativa que señala: “así como a la jurisdicción de la Junta Permanente”)
+
 El Comité Nacional elaborará el formato del Contrato.
 
 ##### Artículo 51.
@@ -740,6 +746,8 @@ Los contratos que de manera voluntaria celebren los Ingenios y los Abastecedores
 ##### Artículo 56.
 
 Los Ingenios y sus Abastecedores de Caña se someterán expresamente a la jurisdicción de la Junta Permanente con el objeto de dirimir las controversias que surjan con motivo del incumplimiento de lo establecido en la presente Ley y del Contrato que celebren y demás disposiciones derivadas y relacionadas.
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
 
 ### CAPITULO II · Del Sistema de Pago
 
@@ -1237,6 +1245,8 @@ Para la resolución de las controversias azucareras que se susciten, los Abastec
 
 Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado.
 
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
+
 ##### Artículo 126.
 
 El procedimiento arbitral, en su caso, se sujetará a las siguientes reglas:
@@ -1436,3 +1446,61 @@ Para la instalación de uno y otra la Secretaría deberá convocar a los sectore
 México, D.F., a 21 de junio de 2005.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Sara Isabel Castellanos Cortés, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de agosto de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### SENTENCIA de nueve de julio de dos mil siete dictada en la Acción de Inconstitucionalidad 27/2005 promovida por el Procurador General de la República en contra del Congreso de la Unión y el Presidente de la República.
+
+*Publicada en el Diario Oficial de la Federación el 7 de diciembre de 2007*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD 27/2005.
+
+PROMOVENTE: PROCURADOR GENERAL DE LA REPUBLICA.
+
+MINISTRO PONENTE: JUAN N. SILVA MEZA.
+
+SECRETARIA: GUILLERMINA COUTIÑO MATA.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día nueve de julio de dos mil siete.
+
+VISTOS; y RESULTANDO:
+
+PRIMERO A DECIMO.- ……….
+
+CONSIDERANDO:
+
+PRIMERO A QUINTO.- ……….
+
+**SEXTO.-** ……….
+
+En consecuencia, se declara la invalidez del artículo 50, en la porción normativa de su segundo párrafo que señala: “así como a la jurisdicción de la Junta Permanente”; del artículo 56 en su integridad, el que prevé que “Los Ingenios y sus Abastecedores de Caña se someterán expresamente a la jurisdicción de la Junta Permanente con el objeto de dirimir las controversias que surjan con motivo del incumplimiento de lo establecido en la presente Ley y del Contrato que celebren y demás disposiciones derivadas y relacionadas”; y el artículo 125, en su integridad, el que señala: “Para la resolución de las controversias azucareras que se susciten, los Abastecedores de Caña y los Industriales deberán someterse a la jurisdicción de la Junta Permanente, a petición de parte, en los términos establecidos en esta Ley, en el Contrato y demás disposiciones derivadas.--- Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado”, todos de la Ley de Desarrollo Sustentable de la Caña de Azúcar, esta declaratoria de invalidez surtirá efectos al día siguiente de la publicación de la presente ejecutoria, en el Diario Oficial de la Federación.
+
+SEPTIMO A DECIMO.- ……….
+
+Por lo expuesto y fundado se resuelve:
+
+**PRIMERO.-** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.-** Se declara la invalidez de los artículos 50, segundo párrafo, última parte, 56 y 125, de la Ley de Desarrollo Sustentable de la Caña de Azúcar, en las porciones normativas que se precisan en el considerando sexto de esta sentencia.
+
+**TERCERO.-** La declaratoria de invalidez contenida en el resolutivo que antecede surtirá efectos en los términos precisados en el último considerando de esta resolución.
+
+**CUARTO.-** Se reconoce la validez de los artículos 5, 7, fracción VII, 10, fracción XI, 34, 38, 57, 58, 98 y 119 de la Ley de Desarrollo Sustentable de la Caña de Azúcar, por las razones señaladas en los considerandos quinto, sexto última parte, séptimo y octavo de esta ejecutoria.
+
+**QUINTO.-** Se desestima la presente acción de inconstitucionalidad respecto del artículo 87 de la Ley de Desarrollo Sustentable de la Caña de Azúcar, por la razón señalada en el considerando noveno de esta ejecutoria.
+
+**SEXTO.-** Publíquese esta sentencia en el Semanario Judicial de la Federación y su Gaceta, así como en el Diario Oficial de la Federación.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente.
+
+Puesto a votación el proyecto modificado, por unanimidad de nueve votos de los señores Ministros Aguirre Anguiano, Franco González Salas, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Valls Hernández, Sánchez Cordero de García Villegas, Silva Meza y Presidente Ortiz Mayagoitia se aprobaron: el Resolutivo Primero; el Resolutivo Segundo, excepto la declaración de invalidez del artículo 87, la que se aprobó por mayoría de siete votos de los señores Ministros Aguirre Anguiano, Franco González Salas, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Sánchez Cordero de García Villegas y Presidente Ortiz Mayagoitia, votaron en contra los señores Ministros Valls Hernández y Silva Meza y reservaron su derecho de formular votos particulares o voto de minoría, y los señores Ministros de la mayoría reservaron el suyo para formular, en su caso y oportunidad, votos concurrentes; el Resolutivo Tercero; el Resolutivo Cuarto, excepto el reconocimiento de validez de los artículos 57 y 58, el que se aprobó por mayoría de cinco votos de los señores Ministros Franco González Salas, Góngora Pimentel, Azuela Güitrón, Valls Hernández y Silva Meza, votaron en contra los señores Ministros Aguirre Anguiano, Gudiño Pelayo, Sánchez Cordero de García Villegas y Presidente Ortiz Mayagoitia y reservaron su derecho de formular votos particulares o voto de minoría, y los señores Ministros de la mayoría reservaron el suyo para formular, en su caso y oportunidad, votos concurrentes; y el reconocimiento de validez del artículo 98, el que se aprobó por mayoría de siete votos de los señores Ministros Aguirre Anguiano, Franco González Salas, Azuela Güitrón, Valls Hernández, Sánchez Cordero de García Villegas, Silva Meza y Presidente Ortiz Mayagoitia, votaron en contra los señores Ministros Góngora Pimentel y Gudiño Pelayo y reservaron su derecho de formular votos particulares o voto de minoría, y los señores Ministros de la mayoría reservaron el suyo para formular, en su caso y oportunidad, votos concurrentes; y el Resolutivo Quinto.
+
+En virtud de que la declaración de invalidez del artículo 87 no obtuvo la votación calificada de ocho votos, de conformidad con lo dispuesto en el artículo 105, fracción II, último párrafo, de la Constitución Política de los Estados Unidos Mexicanos y 72 de la Ley Reglamentaria de las Fracciones I y II del artículo 105 constitucional, deberá desestimarse la acción de inconstitucionalidad respecto de dicho precepto legal y redactarse el resolutivo y el considerando respectivos.- No asistieron la señora Ministra Margarita Luna Ramos por estar cumpliendo con una comisión de carácter oficial, y el señor Ministro José Ramón Cossío Díaz, por estar disfrutando de vacaciones en virtud de haber integrado la Comisión de Receso del Segundo Período de Sesiones de dos mil seis.
+
+Firman el Ministro Presidente de la Suprema Corte de Justicia de la Nación Guillermo I. Ortíz Mayagoitia, y el Ministro Ponente Juan N. Silva Meza y el Licenciado José Javier Aguilar Domínguez, Secretario General de Acuerdos, que autoriza y da fe.
+
+Presidente Guillermo I. Ortiz Mayagoitia.- Rúbrica.- Ministro Ponente: Juan N. Silva Meza.- Rúbrica.- El Secretario General de Acuerdos, José Javier Aguilar Domínguez.- Rúbrica.
+
+LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de ochenta y ocho fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia de nueve de julio último dictada en la acción de inconstitucionalidad 27/2005 promovida por el Procurador General de la República en contra del Congreso de la Unión y el Presidente de la República. Se certifica para su publicación en el Diario Oficial de la Federación, en cumplimiento a lo ordenado por el Tribunal Pleno de esta Suprema Corte de Justicia de la Nación en el punto Sexto resolutivo de dicha sentencia.- México, Distrito Federal, a siete de noviembre de dos mil siete.- Conste.- Rúbrica.
