@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2007-06-19
+last_reform_dof: 2007-12-18
 articles: 552
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20070825204618/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 85da30d1f60c2a35e1fbca77e4e438b53a146654d4397a2aefe57ac556525ecc
-retrieved: 2007-08-25
+archived: https://web.archive.org/web/20080313040951/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 382895b5fb446eb8e54d08056b0af3213a9fd529c51122dcfa8833d4d9c541d9
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-06-2007
+Última reforma publicada DOF 18-12-2007
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2136,6 +2136,8 @@ III. La aplicación de plaguicidas;
 IV. La utilización de fuentes de radiación para fines médicos o de diagnóstico, y
 
 V. Los establecimientos en que se practiquen actos quirúrgicos u obstétricos.
+
+VI. Centros de mezcla para la preparación de mezclas parenterales nutricionales y medicamentosas.
 
 La solicitud de autorización sanitaria deberá presentarse ante la autoridad sanitaria, previamente al inicio de sus actividades.
 
@@ -5725,3 +5727,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VI al artículo 198 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2007*
+
+**ARTÍCULO ÚNICO:** Se adiciona una fracción VI al artículo 198 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero:** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo:** La Secretaría de Salud contará con un plazo máximo de 90 días hábiles a partir de la publicación del presente Decreto para emitir las disposiciones reglamentarias respectivas y publicar en el Diario Oficial de la Federación el proyecto de Norma Oficial Mexicana que contenga los lineamientos generales para las instalaciones, operación y buenas prácticas de fabricación.
+
+México, D.F., a 9 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de diciembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
