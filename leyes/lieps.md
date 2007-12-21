@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2007-10-01
+last_reform_dof: 2007-12-21
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-archived: https://web.archive.org/web/20071122200854/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-source_sha256: 3aefc9ac2346c89f620017a364560498411564058f707abd121a5256948f470a
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20080313042830/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
+source_sha256: ffe8ca86352c966bfd10d8e2112c60e623ee53cbb59a1777ff00292cc15af2b5
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-10-2007
+Última reforma publicada DOF 21-12-2007
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -93,39 +93,59 @@ B) Realización de juegos con apuestas y sorteos, independientemente del nombre 
 
 #### Artículo 2o.-A.
 
-La tasa aplicable en cada mes para la enajenación de gasolinas o diesel será la que resulte para cada agencia de ventas de Petróleos Mexicanos y sus organismos subsidiarios conforme a lo siguiente:
+Las personas que enajenen gasolina o diesel en territorio nacional estarán sujetas a las tasas y cuotas siguientes:
 
-I.- El precio de referencia ajustado por calidad, cuando proceda, que se determine para el combustible de que se trate de acuerdo con la fracción VI de este artículo, se adicionará con el costo de manejo y el costo neto de transporte a la agencia de ventas de que se trate en el periodo comprendido del día 26 del segundo mes anterior al día 25 del mes inmediato anterior a aquél por el que se calcule la tasa, sin incluir, en este último caso, el impuesto al valor agregado.
+I. La tasa aplicable en cada mes para la enajenación de gasolinas o diesel será la que resulte para cada agencia de ventas de Petróleos Mexicanos y sus organismos subsidiarios conforme a lo siguiente:
 
-II.- Se multiplicará por el factor de 1.0 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el monto que se obtenga de adicionar al margen comercial que haya fijado Petróleos Mexicanos a los expendios autorizados por el combustible de que se trate en el periodo citado, los costos netos de transporte del combustible de la agencia de ventas de que se trate al establecimiento del expendedor incurridos durante dicho periodo, sin incluir, en ambos casos, el impuesto al valor agregado.
+a) El precio de referencia ajustado por calidad, cuando proceda, que se determine para el combustible de que se trate de acuerdo con el inciso f) de esta fracción, se adicionará con el costo de manejo y el costo neto de transporte a la agencia de ventas de que se trate en el periodo comprendido del día 26 del segundo mes anterior al día 25 del mes inmediato anterior a aquél por el que se calcule la tasa, sin incluir, en este último caso, el impuesto al valor agregado.
 
-III.- Se multiplicará por el factor de 0.9091 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el precio de venta al público, del combustible de que se trate vigente en la zona geográfica correspondiente en el periodo citado, cuando la enajenación se realice con tasa del impuesto al valor agregado de 10%.
+b) Se multiplicará por el factor de 1.0 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el monto que se obtenga de adicionar al margen comercial que haya fijado Petróleos Mexicanos a los expendios autorizados por el combustible de que se trate en el periodo citado, los costos netos de transporte del combustible de la agencia de ventas de que se trate al establecimiento del expendedor incurridos durante dicho periodo, sin incluir, en ambos casos, el impuesto al valor agregado.
+
+c) Se multiplicará por el factor de 0.9091 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el precio de venta al público, del combustible de que se trate vigente en la zona geográfica correspondiente en el periodo citado, cuando la enajenación se realice con tasa del impuesto al valor agregado de 10%.
 
 Se multiplicará por el factor de 0.8696 para las gasolinas y el diesel para uso automotriz, para uso industrial de alto y bajo azufre y para uso en vehículos marinos, el precio de venta al público, del combustible de que se trate vigente en la zona geográfica correspondiente en el periodo citado, cuando la enajenación se realice con tasa del impuesto al valor agregado de 15%.
 
-IV.- El monto que resulte conforme a la fracción III se disminuirá con las cantidades obtenidas conforme a las fracciones I y II de este artículo.
+d) El monto que resulte conforme al inciso c) anterior se disminuirá con las cantidades obtenidas conforme a los incisos a) y b) de esta fracción.
 
-V.- La cantidad determinada conforme a la fracción IV se dividirá entre el monto que se obtuvo conforme a la fracción I de este artículo y el resultado se multiplicará por 100. El porcentaje que se obtenga será la tasa aplicable al combustible de que se trate que enajene la agencia correspondiente durante el mes por el que se calcula la tasa.
+e) La cantidad determinada conforme al inciso d) anterior se dividirá entre el monto que se obtuvo conforme al inciso a) de esta fracción y el resultado se multiplicará por 100. El porcentaje que se obtenga será la tasa aplicable al combustible de que se trate que enajene la agencia correspondiente durante el mes por el que se calcula la tasa.
 
-VI.- El precio de referencia para cada uno de los combustibles a que se refiere la fracción I de este artículo, será el promedio de las cotizaciones del día 26 del segundo mes anterior al día 25 del mes inmediato anterior a aquél por el que se calcula la tasa, convertidas a nuevos pesos con el promedio del tipo de cambio de venta del dólar de los Estados Unidos de América que publica el Banco de México en el Diario Oficial de la Federación, como sigue:
+f) El precio de referencia para cada uno de los combustibles a que se refiere el inciso a) de esta fracción, será el promedio de las cotizaciones del día 26 del segundo mes anterior al día 25 del mes inmediato anterior a aquél por el que se calcula la tasa, convertidas a pesos con el promedio del tipo de cambio de venta del dólar de los Estados Unidos de América que publica el Banco de México en el Diario Oficial de la Federación, como sigue:
 
-a).- Gasolinas: el promedio del precio spot de la gasolina regular sin plomo vigente en la Costa del Golfo de los Estados Unidos de América.
+1\. Gasolinas: el promedio del precio spot de la gasolina regular sin plomo vigente en la Costa del Golfo de los Estados Unidos de América.
 
-b).- Diesel para uso automotriz de alto azufre: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34º API, vigente en la Costa del Golfo de los Estados Unidos de América.
+2\. Diesel para uso automotriz de alto azufre: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34° API, vigente en la Costa del Golfo de los Estados Unidos de América.
 
-c).- Diesel para uso automotriz y diesel para uso industrial de bajo azufre: el promedio del precio spot "fuel oil" número 2 LS, 0.05% de azufre, vigente en la Costa del Golfo de los Estados Unidos de América.
+3\. Diesel para uso automotriz y diesel para uso industrial de bajo azufre: el promedio del precio spot "fuel oil" número 2 LS, 0.05% de azufre, vigente en la Costa del Golfo de los Estados Unidos de América.
 
-d).- Diesel para uso industrial de alto azufre: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34º API, vigente en la Costa del Golfo de los Estados Unidos de América.
+4\. Diesel para uso industrial de alto azufre: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34° API, vigente en la Costa del Golfo de los Estados Unidos de América.
 
-f).- Diesel para uso en vehículos marinos en la Costa del Golfo: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34º API, vigente en Houston, Texas, de los Estados Unidos de América.
+5\. Diesel para uso en vehículos marinos en la Costa del Golfo: el promedio del precio spot "fuel oil" número 2, 0.2% de azufre y 34° API, vigente en Houston, Texas, de los Estados Unidos de América.
 
-g).- Diesel para uso en vehículos marinos de la Costa del Pacífico: el promedio del precio spot "fuel oil" número 2 LS, 0.05% de azufre, vigente en Los Angeles, California, de los Estados Unidos de América.
+6\. Diesel para uso en vehículos marinos de la Costa del Pacífico: el promedio del precio spot "fuel oil" número 2 LS, 0.05% de azufre, vigente en Los Ángeles, California, de los Estados Unidos de América.
 
-La Secretaría de Hacienda y Crédito Público, mediante reglas de carácter general, dará a conocer los elementos para determinar los precios de referencia, los ajustes por calidad, los costos netos de transporte, el margen comercial y el costo de manejo a los expendios autorizados a que se refiere este artículo. La citada dependencia realizará mensualmente las operaciones aritméticas para calcular las tasas aplicables para cada combustible y en cada agencia de ventas de Petróleos Mexicanos y las publicará en el Diario Oficial de la Federación.
+La Secretaría de Hacienda y Crédito Público, mediante reglas de carácter general, dará a conocer los elementos para determinar los precios de referencia, los ajustes por calidad, los costos netos de transporte, el margen comercial y el costo de manejo a los expendios autorizados a que se refiere esta fracción. La citada dependencia realizará mensualmente las operaciones aritméticas para calcular las tasas aplicables para cada combustible y en cada agencia de ventas de Petróleos Mexicanos y las publicará en el Diario Oficial de la Federación.
+
+II. Sin perjuicio de lo previsto en la fracción anterior, se aplicarán las cuotas siguientes a la venta final al público en general en territorio nacional de gasolinas y diesel:
+
+a) Gasolina Magna 36 centavos por litro.
+
+b) Gasolina Premium UBA 43.92 centavos por litro.
+
+c) Diesel 29.88 centavos por litro.
+
+Petróleos Mexicanos y sus organismos subsidiarios, las estaciones de servicio y demás distribuidores autorizados, que realicen la venta de los combustibles al público en general, trasladarán un monto equivalente al impuesto establecido en esta fracción, pero en ningún caso lo harán en forma expresa y por separado. El traslado del impuesto a quien adquiera gasolina o diesel se deberá incluir en el precio correspondiente.
+
+Las cuotas a que se refiere este artículo no computarán para el cálculo del impuesto al valor agregado.
+
+Para los efectos anteriores, se considerarán estaciones de servicio todos aquellos establecimientos en que se realice la venta al público en general de gasolina y diesel.
+
+La aplicación de las cuotas a que se refiere esta fracción se suspenderá parcialmente en el territorio de aquellas entidades federativas que en ejercicio de la facultad prevista en el artículo 10-C de la Ley de Coordinación Fiscal establezcan impuestos locales a la venta final de gasolina y diesel. Dicha suspensión se llevará a cabo en la misma proporción que la tasa del impuesto local, por lo que el remanente seguirá aplicando como impuesto federal. La Secretaría de Hacienda y Crédito Público hará la declaratoria de la suspensión del impuesto mencionado, la cual se publicará en el periódico oficial de la entidad federativa de que se trate y en el Diario Oficial de la Federación.
+
+Los recursos que se recauden en términos de esta fracción, se destinarán a las entidades federativas, municipios y demarcaciones territoriales, conforme a lo establecido en la Ley de Coordinación Fiscal.
 
 #### Artículo 2o.-B.
 
-La tasa aplicable para la importación de gasolinas o diesel será la menor de las que resulten para la enajenación del combustible de que se trate en los términos del artículo 2o-A de esta Ley, vigente en el mes en que se realice la importación.
+La tasa aplicable para la importación de gasolinas o diesel será la menor de las que resulten para la enajenación del combustible de que se trate en los términos del artículo 2o-A, fracción I de esta Ley, vigente en el mes en que se realice la importación.
 
 #### Artículo 2o.-C.
 
@@ -291,6 +311,8 @@ Igualmente, se considera enajenación de los bienes a que hace referencia el inc
 
 Se equipara a la enajenación el consumo que efectúe Petróleos Mexicanos de los productos gravados por esta Ley.
 
+Asimismo, para efectos del artículo 2o.-A, fracción II de esta Ley, se considerará enajenación el autoconsumo de gasolina o diesel que se realice en las estaciones de servicio y los distribuidores autorizados por Petróleos Mexicanos y sus organismos subsidiarios, salvo que se realice en estaciones de servicios que no vendan los combustibles al público en general.
+
 No se considera enajenación la transmisión de propiedad que se realice por causa de muerte o donación, siempre que la donación sea deducible para los fines del impuesto sobre la renta.
 
 Tampoco se considera enajenación las ventas de bebidas alcohólicas cuando éstas se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
@@ -301,7 +323,7 @@ No se pagará el impuesto establecido en esta Ley:
 
 I. Por las enajenaciones siguientes:
 
-a) (Se deroga).
+a) Las realizadas a distribuidores autorizados por Petróleos Mexicanos y sus organismos subsidiarios, o bien, efectuadas a estaciones de servicio, exclusivamente por lo que respecta al artículo 2o.-A, fracción II de esta Ley.
 
 b) Aguamiel y productos derivados de su fermentación.
 
@@ -689,7 +711,7 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 Los Estados adheridos al Sistema Nacional de Coordinación Fiscal no mantendrán impuestos locales o municipales sobre:
 
-I.- Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto.
+I. Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto. Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.
 
 II.- Los actos de organización de los contribuyentes del impuesto establecido en esta Ley.
 
@@ -2020,3 +2042,33 @@ La disminución de las cantidades mencionadas en este inciso sólo se podrá rea
 México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+*Publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**ARTÍCULO QUINTO.-** Se REFORMAN los artículos 2o.-A, 2o.-B y 27, fracción I y se ADICIONAN el artículo 7, quinto párrafo, pasando los actuales párrafos quinto y sexto de dicho artículo a ser sexto y séptimo, y el artículo 8, fracción I, inciso a), de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+……….
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**ARTÍCULO SEXTO.-** Las reformas y adiciones a los artículos 2o.-A, 2o.-B, 7o. y 8o. de la Ley del Impuesto Especial sobre Producción y Servicios, entrarán en vigor a los quince días naturales siguientes a la fecha de publicación de este Decreto en el Diario Oficial de la Federación.
+
+Las cuotas previstas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios para la venta al público de gasolinas y diesel, se aplicarán de manera gradual, de conformidad con lo siguiente:
+
+I. En el mes calendario en que entre en vigor el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, se aplicará una cuota de 2 centavos a cada litro de Gasolina Magna, 2.44 centavos a cada litro de Gasolina Premium UBA y 1.66 centavos a cada litro de Diesel.
+
+II. Las cuotas mencionadas en la fracción anterior, se incrementarán mensualmente en 2 centavos, 2.44 centavos y 1.66 centavos, por cada litro de Gasolina Magna, Gasolina Premium UBA y Diesel, respectivamente, hasta llegar a las cuotas previstas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+III. A partir del 1o. de enero de 2012, las cuotas previstas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, se disminuirán en una proporción de 9/11 para quedar en 2/11 de las cuotas contenidas en dicho artículo.”
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el 1 de enero de 2008, salvo por lo que respecta a los artículos Segundo, fracción III y Sexto del mismo, los cuales iniciarán su vigencia a los quince días siguientes a la fecha de publicación de este Decreto en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de diciembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
