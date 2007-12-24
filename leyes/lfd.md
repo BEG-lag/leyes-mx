@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2007-10-01
-articles: 682
+last_reform_dof: 2007-12-24
+articles: 691
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-archived: https://web.archive.org/web/20071122211645/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-source_sha256: 0bf56b7a39e8c345ccd2b7c8ed40ad32244367136c03da5b4abe27d8647d71cf
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20080313042249/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
+source_sha256: be3498f08f6dc84e915f2800c626a5190d9ba130608871baf97387a958ff8e51
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,9 +19,12 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-10-2007
+Última reforma publicada DOF 24-12-2007
 
-> Nota: Todas las cantidades de esta Ley, que aparecen en negritas, han sido actualizadas para el año 2007 de conformidad con la “cuota con ajuste” de la “Décima Primera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2006 y sus anexos 7, 8, 9, 15 y 19”, publicada en el Diario Oficial de la Federación el 27 de diciembre de 2006.
+> Notas:
+> 1\. De vigencia: La adición de la fracción IX y del último párrafo al artículo 8o., así como la reforma al artículo 16 de esta Ley, publicadas en el Diario Oficial de la Federación el 24 de diciembre de 2007, entrarán en vigor el 1º de julio de 2008.
+>
+> 2\. Sobre las cantidades: Para la actualización de las cantidades de esta Ley establecidas para el año 2008, véase el “Anexo 19 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2007”, publicado en el Diario Oficial de la Federación el 28 de enero de 2008.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -117,13 +120,13 @@ En los casos de prestación de servicios en los que el derecho deba determinarse
 
 Cuando no se llenen los requisitos legales para el otorgamiento del permiso o se haya establecido alguna prohibición, el pago de los derechos por los servicios o por el otorgamiento del uso o aprovechamiento de bienes del dominio público a que se refiere esta ley, no implica necesariamente el otorgamiento del mismo, en cuyo caso los derechos que se hayan pagado serán sin perjuicio de las multas que procedan.
 
-En los casos en que esta Ley establezca el destino específico de los derechos, el monto de los mismos se destinará a cubrir los gastos de operación, conservación, mantenimiento e inversión autorizado para cada mes por la Secretaría de Hacienda y Crédito Público o el órgano que establezca esta Ley. La parte de los ingresos que exceda el límite autorizado para el mes que corresponda, se deberá enterar a la Tesorería de la Federación a más tardar el décimo día del mes siguiente a aquél en que se obtuvo el ingreso. Se entenderá que los destinos específicos de los Derechos serán en adición al presupuesto original autorizado para la dependencia generadora de los derechos, mediante una ampliación presupuestal líquida, salvo que la propia disposición establezca que es hasta por el monto del presupuesto asignado.
+(Se deroga décimo primer párrafo).
 
-Los derechos establecidos en esta ley afectos a un destino específico, estarán sujetos a la autorización previa de la Secretaría de Hacienda y Crédito Público y al cumplimiento de las reglas administrativas, sistemas, procedimientos e instrucciones que se emitan para la disposición de los ingresos y concentración de los excedentes, debiendo informar mensualmente dichas dependencias u organismos la recaudación total obtenida por esos conceptos.
+(Se deroga décimo segundo párrafo).
 
-Asimismo, los ingresos a que se refiere el párrafo anterior, deberán ser registrados como ingreso del Gobierno Federal en la Cuenta de la Hacienda Pública Federal.
+(Se deroga décimo tercer párrafo).
 
-Los ingresos recaudados por las dependencias, organismos descentralizados y órganos desconcentrados en los términos de los dos párrafos que anteceden, podrán ser aplicados directamente por ellos como participaciones, para cubrir los gastos que se originen con motivo de la prestación del servicio o la administración del bien de dominio público de la nación de que se trate. La parte de los ingresos que exceda el monto del presupuesto que le hubiere sido autorizado, no tendra fin especifico y se enterará en los términos señalados en este artículo.
+(Se deroga décimo cuarto párrafo).
 
 Tratándose de los derechos que se causen por ejercicios, cuando el uso o aprovechamiento de los bienes del dominio público de la federación sea por periodo menor, el pago del derecho se hará proporcionalmente al periodo al que se use o aproveche el bien.
 
@@ -225,13 +228,17 @@ b).- Por cada prórroga \$225.00
 
 VIII. Transmigrante \$237.00
 
+IX. Visitante Local \$56.00
+
 Por el cambio de característica migratoria dentro de la calidad de no inmigrante, se pagarán los derechos que correspondan al botorgamiento de la nueva característica a adquirir.
 
 Por la recepción, examen y estudio de la solicitud de cambio de turista a cualquier otra característica migratoria de la calidad de no inmigrante \$444.00
 
 No pagarán el derecho por servicios migratorios a que se refiere la fracción II de este artículo, los choferes u operadores de vehículos de transporte de carga que se internen en el país con el único objeto de cargar o descargar mercancías en los recintos de las aduanas fronterizas del sur del territorio nacional.
 
-El pago del derecho previsto en las fracciones I, III y VIII de este artículo, podrá efectuarse hasta que el extranjero abandone el territorio nacional.
+El pago del derecho previsto en las fracciones I, III y VIII de este artículo, deberá efectuarse al ingreso del extranjero a territorio nacional.
+
+El derecho a que se refiere la fracción IX de este artículo, se recaudará a través de las oficinas autorizadas por el Servicio de Administración Tributaria y su importe se destinará en un 95% a los municipios en proporción al número de visitantes que arriben a los puertos ubicados en cada municipio, a fin de ser aplicado en obras de infraestructura y programas de conservación, mantenimiento, limpieza y vigilancia de las zonas costeras, con base en los convenios que al efecto se celebren con las Entidades Federativas y los municipios respectivos, y en un 5% al Instituto Nacional de Migración para la prestación del servicio a que se refiere la citada fracción.
 
 ##### Artículo 9o.
 
@@ -287,9 +294,9 @@ IX.- Corresponsal.
 
 ##### Artículo 12.
 
-Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que ingresen a territorio nacional, se cobrará la cuota de \$47.00
+Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$47.50
 
-El derecho de servicios migratorios a que se refiere el presente artículo, se pagará a la entrada de pasajeros de vuelos internacionales.
+El derecho de servicios migratorios a que se refiere el presente artículo se pagará a la salida de pasajeros de vuelos internacionales.
 
 ##### Artículo 13.
 
@@ -359,7 +366,7 @@ No se pagarán los derechos por servicios migratorios extraordinarios, cuando po
 
 ##### Artículo 16.
 
-Los asilados políticos, refugiados, visitantes distinguidos y visitantes locales, no pagarán los derechos por internación al país, ni por reposición de documentos, establecidos en los artículos precedentes de esta Sección.
+Los asilados políticos, refugiados y visitantes distinguidos, no pagarán los derechos por internación al país, ni por reposición de documentos, establecidos en los artículos precedentes de esta Sección.
 
 ##### Artículo 17.
 
@@ -371,7 +378,9 @@ No se pagarán derechos por servicios migratorios por el cotejo de documentos pa
 
 ##### Artículo 18-A.
 
-Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, se destinarán en un 30% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 70% al Consejo de Promoción Turística de México para la promoción turística del país.
+Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 80% al Consejo de Promoción Turística de México para la promoción turística del país, el cual trasferirá el 10% de la recaudación total del derecho al Fondo Nacional de Fomento al Turismo para los estudios, proyectos y la inversión en infraestructura que éste determine con el objeto de mejorar los destinos turísticos del país.
+
+Los ingresos que se obtengan por la recaudación de los derechos establecidos en los artículos 8, fracciones II, III, IV, V, VI, VII y VIII, 9, 10, 12, 13, 14 y 14-A de esta Ley, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
 
 ##### Artículo 18-B.
 
@@ -565,13 +574,13 @@ Para los efectos de las fracciones III y V a que se refiere este artículo, no s
 
 Por la expedición de cada pasaporte o documento de identidad y viaje, se pagarán derechos conforme a las siguientes cuotas:
 
-I. (Se deroga).
+I. Pasaportes ordinarios y documentos de identidad y viaje con validez hasta por
 
-II.- Pasaportes ordinarios y documentos de identidad y viaje con validez hasta por un año, no comprendidos en la fracción anterior \$385.00
+un año \$385.00
 
-III.- Pasaportes ordinarios y documentos de identidad y viaje con validez hasta por cinco
+II. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a un año y hasta por tres años \$800.00
 
-años \$1,010.00
+III. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a tres años y hasta por seis años \$1,100.00
 
 IV.- Pasaportes ordinarios con validez hasta por diez años \$1,630.00
 
@@ -581,11 +590,13 @@ VI.- Pasaportes oficiales con validez hasta por dos años \$305.00
 
 VII.- Por el refrendo de pasaportes oficiales \$185.00
 
-Los derechos que se obtengan por concepto de las fracciones anteriores se destinarán a la integración del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los servicios que sean prestados en el territorio nacional.
+Los derechos que se obtengan por concepto de las fracciones anteriores únicamente se destinarán al gasto de los consulados en los términos del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los servicios que sean prestados en el territorio nacional.
 
 Para los efectos de este artículo, las personas mayores de sesenta años, así como los que padezcan cualquier tipo de discapacidad comprobada, pagarán el 50% de las cuotas establecidas en las fracciones I a IV a que se refiere el mismo.
 
-Tratándose de la expedición de pasaportes ordinarios con validez hasta por cinco años para trabajadores agrícolas que, con base en memorandums de entendimiento firmados por el Gobierno Mexicano con otros países, presten servicios en el exterior, se pagará el 50% de las cuotas establecidas en las fracciones II y III de este artículo, según corresponda.
+Tratándose de la expedición de pasaportes ordinarios con validez hasta por seis años para trabajadores agrícolas que, con base en memorandums de entendimiento firmados por el Gobierno Mexicano con otros países, presten servicios en el exterior, se pagará el 50% de las cuotas establecidas en las fracciones I a III de este artículo, según corresponda.
+
+Los derechos que se obtengan por concepto de las fracciones anteriores en los servicios que sean prestados en el territorio nacional, se destinarán en un 15% a la Secretaría de Relaciones Exteriores para mejorar los servicios y operación de las delegaciones de dicha dependencia.
 
 ##### Artículo 21.
 
@@ -689,7 +700,7 @@ c).- Las que soliciten estudiantes extranjeros para realizar sus estudios en ter
 
 II. Los que soliciten indigentes de nacionalidad mexicana, para su repatriación, la de su familia y sus bienes.
 
-III. Los que soliciten pensionados por el Gobierno de México, para justificar su situación legal en el país en que residan o para comprobar su existencia física ante las autoridades mexicanas que así lo requieran.
+III. Los que soliciten los pensionados para justificar su situación legal en el país en que residan o para comprobar su existencia física ante las autoridades mexicanas que así lo requieran.
 
 IV. El registro de nacimientos y el registro de defunciones, así como las copias certificadas de este último, en casos de protección consular.
 
@@ -853,7 +864,7 @@ V. Por el estudio y trámite de la solicitud de autorización para la constituci
 
 VI. Por la autorización de una institución calificadora de valores: \$200,229.00
 
-VII. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades de inversión de capitales y de objeto limitado: \$16,068.00
+VII. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto limitado: \$16,067.86
 
 VIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de uniones de crédito: \$17,240.00
 
@@ -891,6 +902,12 @@ XIX. Por el estudio y trámite de la solicitud para obtener el reconocimiento co
 
 XX. Por el estudio y trámite de la solicitud de autorización para la constitución de oficinas de representación de casas de bolsa del exterior: \$15,000.00
 
+XXI. Por la autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto
+
+limitado: \$32,136.00
+
+XXII. Por la autorización para el inicio de operaciones de casas de bolsa: \$800,000.00
+
 (Se deroga último párrafo).
 
 ##### Artículo 29-A.
@@ -917,73 +934,77 @@ a). Tratándose de acciones:
 
 1\. Emitidas por Sociedades Anónimas Bursátiles:
 
-1.7739 al millar por los primeros \$650,470,868.93 del capital contable de la emisora, y 0.8870 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$7,652,599.00
+1.4191 al millar por los primeros \$520’376,695.00 del capital contable de la emisora, y 0.7096 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$6’122,079.00
 
 2\. Emitidas por Sociedades Anónimas Promotoras de Inversión Bursátil:
 
 0.4435 al millar por los primeros \$162,617,717.00 del capital contable de la emisora, y 0.222 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$1,913,150.00
 
+3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
+
+1.4191 al millar por los primeros \$520’376,695.00 del capital contable de la emisora, y 0.7096 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$6’122,079.00
+
 b). Tratándose de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación sobre bienes o derechos muebles o inmuebles y otros valores:
 
 1\. Con vigencia mayor a un año:
 
-1.7739 al millar por los primeros \$734,576,752.28 sobre el monto emitido, y 0.8870 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$8,642,080.00
+1.0643 al millar por los primeros \$440’746,051.00 sobre el monto emitido, y 0.5322 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$5’185,248.00
 
 2\. Con vigencia igual o menor a un año, distintos a los señalados en el numeral 3 de este inciso:
 
-0.8870 al millar por los primeros \$734,899,165.25 del monto emitido, y 0.4435 al millar por el excedente, sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa, excedan del resultado de multiplicar 0.8870 al millar por los primeros \$734,899,165.25 del monto autorizado, y 0.4435 al millar por el excedente.
+0.5322 al millar por los primeros \$440’939,500.00 del monto emitido, y 0.2661 al millar por el excedente sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan del resultado de multiplicar 0.5322 al millar por los primeros \$440’939,500.00 del monto autorizado, y 0.2661 al millar por el excedente.
 
 3\. En el caso de títulos suscritos o emitidos por instituciones de crédito representativos de un pasivo a su cargo, por tipo de valor, con vigencia igual o menor a un año:
 
-0.4435 al millar del monto emitido por tipo de valor y en proporción a su plazo, sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$1,005,271.00
+0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$603,163.00
 
 c). Tratándose de acciones de sociedades de inversión:
 
-1.9711 al millar respecto del monto total del capital social mínimo fijo.
+1.5768 al millar respecto del monto total del capital social mínimo fijo.
 
 d). Tratándose de títulos opcionales emitidos por sociedades anónimas incluyendo casas de bolsa, instituciones de crédito y filiales de entidades financieras del exterior del mismo tipo:
 
-0.8870 al millar respecto al monto total de las primas de emisión.
+0.5322 al millar respecto al monto total de las primas de emisión.
 
 e). Tratándose de valores con plazo mayor a un año emitidos por entidades paraestatales de la Administración Pública Federal y/o valores fiduciarios en los que dichas entidades actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.8870 al millar por los primeros \$650,470,869.00 del monto emitido, y 0.4435 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$890,172.00
+0.5322 al millar por los primeros \$390’282,521.00 del monto emitido, y 0.2661 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$534,103.00
 
 f). Tratándose de valores emitidos por las entidades federativas y municipios, así como por los organismos descentralizados de las entidades federativas o municipios o valores fiduciarios en los que dichas personas morales actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.7391 al millar por los primeros \$677,075,127.54 del monto emitido, y 0.3696 al millar por el excedente.
+0.4435 al millar por los primeros \$406’245,077.00 del monto emitido, y 0.2218 al millar por el excedente.
 
 g). Tratándose de certificados, pagarés y otros valores emitidos o garantizados por el Gobierno Federal, en términos del artículo 93 de la Ley del Mercado de Valores, por tipo de valor:
 
-0.4435 al millar del monto emitido por tipo de valor y en proporción a su plazo, sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$1,005,271.00
+de: \$603,163.00
 
 h). Tratándose de bonos de regulación monetaria emitidos por el Banco de México:
 
-0.4435 al millar del monto emitido por tipo de valor y en proporción a su plazo, sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$1,005,271.00
+de: \$603,163.00
 
 i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a) o b) numeral 1, en sustitución de la cuota de inscripción inicial o ampliación señalada en dichos incisos:
 
 1\. Con vigencia mayor a un año:
 
-0.9 al millar por los primeros \$826,004,655.68 sobre el monto emitido y 0.45 al millar por el excedente, sin que los derechos a pagar por este concepto excedan de \$9,717,703.00
+0.54 al millar por los primeros \$495’602,793.00 sobre el monto emitido y 0.27 al millar por el excedente sin que los derechos a pagar por este concepto excedan de \$5’830,622.00
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
 
-0.45 al millar del monto emitido sin que los derechos a pagar por año, excedan de: \$1,129,993.00
+0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$677,996.00
 
 j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2:
 
 1\. Emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
 
-0.45 al millar del monto emitido, sin que los derechos a pagar por año
+0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$600,368.00
 
-excedan de: \$1,000,614.00
+k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.32 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6’122,079.00
 
-k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.4 al millar sobre el monto emitido.
+l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.24 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$600,368.00
 
 En el caso de valores emitidos por fideicomisos, no resultará aplicable a las emisoras que actúen como fiduciarias lo establecido en los incisos i) y j) de esta fracción, salvo que el fideicomitente sea una emisora que mantenga valores inscritos, o bien, sea fideicomitente en otro fideicomiso que mantenga valores inscritos, en ambos casos, de los señalados en los citados incisos.
 
@@ -991,7 +1012,7 @@ II. (Se deroga).
 
 III. Cualquier canje de acciones que no implique un aumento en el monto de capital social inscrito, o de títulos de deuda con objeto de actualizar o modificar los datos de inscripción por concepto de capitalización de intereses, el otorgamiento o liberación de garantías, así como la sustitución de fiduciario en el caso de certificados de participación, no causarán derecho alguno por concepto de registro.
 
-IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$13,903.00
+IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$11,122.00
 
 La cuota señalada en esta fracción, se bonificará al 100% contra la cuota que corresponde a la inscripción inicial en el Registro Nacional de Valores, una vez que se sustituya la inscripción preventiva por la inicial.
 
@@ -1019,9 +1040,9 @@ I. Almacenes Generales de Depósito:
 
 Cada entidad que pertenezca al sector de Almacenes Generales de Depósito, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, deberá pagar anualmente el derecho de inspección y vigilancia por una cantidad igual a la suma de una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.112548 al millar por el valor de los certificados de depósito de bienes, emitidos por la entidad de que se trate.
+a). El resultado de multiplicar 0.135636 al millar por el valor de los certificados de depósito de bienes, emitidos por la entidad de que se trate.
 
-b). El resultado de multiplicar 0.210559 al millar por el valor de sus otras cuentas por cobrar menos las estimaciones por irrecuperabilidad o difícil cobro de esas otras cuentas por cobrar.
+b). El resultado de multiplicar 1.350500 al millar por el valor de sus otras cuentas por cobrar menos las estimaciones por irrecuperabilidad o difícil cobro de esas otras cuentas por cobrar.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$250,000.00
 
@@ -1029,11 +1050,11 @@ II. Arrendadoras Financieras:
 
 Cada entidad que pertenezca al sector de Arrendadoras Financieras, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, deberá pagar anualmente el derecho de inspección y vigilancia por una cantidad igual al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.887015 al millar por el valor del total de su pasivo.
+a). El resultado de multiplicar 0.519993 al millar por el valor del total de su pasivo.
 
-b). El resultado de multiplicar 0.869000 al millar, por el valor de su cartera de arrendamiento vencida.
+b). El resultado de multiplicar 7.034000 al millar, por el valor de su cartera de arrendamiento vencida.
 
-c). El resultado de multiplicar 0.023000 al millar por el valor del total de su cartera de arrendamiento menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.090500 al millar por el valor del total de su cartera de arrendamiento menos las estimaciones preventivas para riesgos crediticios.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$250,000.00
 
@@ -1041,59 +1062,59 @@ III. Banca de Desarrollo:
 
 Cada entidad que pertenezca al sector de Banca de Desarrollo, entendiéndose por ello aquellas que conforme a la Ley de Instituciones de Crédito tengan tal carácter, deberá pagar anualmente el derecho de inspección y vigilancia por una cantidad igual al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.189991 al millar, por el valor del total de los pasivos de la entidad de que se trate.
+a). El resultado de multiplicar 0.275887 al millar, por el valor del total de los pasivos de la entidad de que se trate.
 
-b). El resultado de multiplicar 0.021470 al millar, por el valor de sus activos sujetos a riesgo totales.
+b). El resultado de multiplicar 0.021500 al millar, por el valor de sus activos sujetos a riesgo totales.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$4,000,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$5’000,000.00
 
 IV. Banca Múltiple:
 
 Cada entidad que pertenezca al sector de Banca Múltiple, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la Ley de Instituciones de Crédito, deberá pagar anualmente el derecho de inspección y vigilancia por una cantidad equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.150382 al millar, por el valor del total de pasivos de la entidad de que se trate.
+a). El resultado de multiplicar 0.128561 al millar, por el valor del total de pasivos de la entidad de que se trate.
 
-b). El resultado de multiplicar 0.009280 al millar, por el valor de sus activos sujetos a riesgo totales.
+b). El resultado de multiplicar 0.007110 al millar, por el valor de sus activos sujetos a riesgo totales.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$2,000,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$3’000,000.00
 
 V. Casas de Bolsa:
 
 Cada entidad que pertenezca al sector de Casas de Bolsa, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, deberá pagar anualmente el derecho de inspección y vigilancia una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 7.376560 al millar, por el valor de su capital global.
+a). El resultado de multiplicar 5.687900 al millar, por el valor de su capital global.
 
-b). El resultado de multiplicar 4.534000 al millar, por el producto de su índice de capitalización (equivalente al requerimiento de capital entre el capital global) multiplicado por el requerimiento de capital.
+b). El resultado de multiplicar 4.945800 al millar, por el producto de su índice de capitalización (equivalente al requerimiento de capital entre el capital global) multiplicado por el requerimiento de capital.
 
-c). El resultado de multiplicar 0.547100 al millar, por el producto del recíproco del indicador de liquidez (equivalente a dividir 1 entre la cantidad que resulte de dividir activo circulante entre pasivo circulante) multiplicado por el pasivo total.
+c). El resultado de multiplicar 0.587300 al millar, por el producto del recíproco del indicador de liquidez (equivalente a dividir 1 entre la cantidad que resulte de dividir activo circulante entre pasivo circulante) multiplicado por el pasivo total.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$1,600,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a la cantidad que resulte de multiplicar 0.083 por el capital mínimo requerido para funcionar como casa de bolsa, conforme a las disposiciones aplicables.
 
 VI. Casas de Cambio:
 
 Cada entidad que pertenezca al sector de Casas de Cambio, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, deberá pagar anualmente el derecho de inspección y vigilancia por una cantidad equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 4.742965 al millar, por el valor de su capital contable.
+a). El resultado de multiplicar 4.000000 al millar, por el valor de su capital contable.
 
-b). El resultado de multiplicar 12.490000 al millar, por el importe que resulte de capital contable menos las disponibilidades netas, las cuales serán equivalentes a la suma de caja, billetes y monedas, saldos deudores de bancos, documentos de cobro inmediato, remesas en camino e inversiones en valores, menos los saldos acreedores de bancos. En este caso, cuando las disponibilidades netas sean negativas, la aplicación de la fórmula a que se refiere este inciso será equivalente a sumar el valor absoluto de dichas disponibilidades netas al capital contable.
+b). El resultado de multiplicar 18.750000 al millar, por el importe que resulte de capital contable menos las disponibilidades netas, las cuales serán equivalentes a la suma de caja, billetes y monedas, saldos deudores de bancos, documentos de cobro inmediato, remesas en camino e inversiones en valores, menos los saldos acreedores de bancos. En este caso, cuando las disponibilidades netas sean negativas, la aplicación de la fórmula a que se refiere este inciso será equivalente a sumar el valor absoluto de dichas disponibilidades netas al capital contable.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$250,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$400,000.00
 
 VII. Empresas de Factoraje Financiero:
 
 Cada entidad que pertenezca al sector de Empresas de Factoraje Financiero, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.813805 al millar, por el valor del total de su pasivo.
+a). El resultado de multiplicar 0.925400 al millar, por el valor del total de su pasivo.
 
-b). El resultado de multiplicar 0.461000 al millar, por el valor de su cartera de factoraje vencida.
+b). El resultado de multiplicar 8.363500 al millar, por el valor de su cartera de factoraje vencida.
 
-c). El resultado de multiplicar 0.019000 al millar, por el valor de su cartera de factoraje menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.138800 al millar, por el valor de su cartera de factoraje menos las estimaciones preventivas para riesgos crediticios.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$250,000.00
 
 VIII. Inmobiliarias:
 
-Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello aquellas sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a las oficinas de instituciones de crédito o de casas de bolsa, en términos de la Ley de Instituciones de Crédito o de la Ley del Mercado de Valores, según corresponda, pagará una cuota equivalente al resultado de multiplicar 0.429314 al millar, por el valor de su capital contable.
+Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello aquellas sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a las oficinas de instituciones de crédito o de casas de bolsa, en términos de la Ley de Instituciones de Crédito o de la Ley del Mercado de Valores, según corresponda, pagará una cuota equivalente al resultado de multiplicar 0.432864 al millar, por el valor de su capital contable.
 
 a). (Se deroga).
 
@@ -1115,11 +1136,11 @@ X. Sociedades de Ahorro y Préstamo:
 
 Cada entidad que pertenezca al sector de Sociedades de Ahorro y Préstamo, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.264000 al millar, por el valor del total de sus pasivos.
+a). El resultado de multiplicar 0.245430 al millar, por el valor del total de sus pasivos.
 
-b). El resultado de multiplicar 0.145000 al millar, por el valor de su cartera de crédito vencida.
+b). El resultado de multiplicar 0.171500 al millar, por el valor de su cartera de crédito vencida.
 
-c). El resultado de multiplicar 0.008600 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.008060 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$80,000.00
 
@@ -1127,9 +1148,9 @@ XI. Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades de Inversión, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable excluyendo a las Sociedades de Inversión Especializadas en Fondos de Ahorro para el Retiro, pagará una cuota equivalente a lo siguiente:
 
-a). El resultado de multiplicar 0.449827 al millar, por el valor total de las acciones representativas de su capital social en circulación, valuadas a precio corriente en el mercado y, a falta de éste, a su valor contable o precio actualizado de valuación, determinado por la sociedad valuadora o el comité de valuación que corresponda.
+a). El resultado de multiplicar 0.300000 al millar, por el valor de los primeros \$2’000,000,000.00 y 0.150000 al millar por el valor restante del total de las acciones representativas de su capital social en circulación, valuadas a precio corriente en el mercado y, a falta de éste, a su valor contable o precio actualizado de valuación, determinado por la sociedad valuadora o el comité de valuación que corresponda.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a \$13,200.00, sin que pueda ser superior a: \$350,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a \$30,000.00 sin que pueda ser superior a: \$900,000.00
 
 Cuando las sociedades de inversión paguen derechos por inscripción de sus acciones en la sección de valores del Registro Nacional de Valores, no se pagarán cuotas adicionales por inspección y vigilancia en el ejercicio fiscal correspondiente.
 
@@ -1137,25 +1158,25 @@ XII. Sociedades Financieras de Objeto Limitado:
 
 Cada entidad que pertenezca al sector de Sociedades Financieras de Objeto Limitado, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.162632 al millar, por el valor del total de sus pasivos.
+a). El resultado de multiplicar 0.152310 al millar, por el valor del total de sus pasivos.
 
-b). El resultado de multiplicar 0.125634 al millar, por el valor de su cartera de crédito vencida.
+b). El resultado de multiplicar 0.149700 al millar, por el valor de su cartera de crédito vencida.
 
-c). El resultado de multiplicar 0.004230 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.003890 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$300,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$500,000.00
 
 XIII. Uniones de Crédito:
 
 Cada entidad que pertenezca al sector de Uniones de Crédito, entendiéndose para tales efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.367677 al millar, por el valor del total de sus pasivos.
+a). El resultado de multiplicar 0.393000 al millar, por el valor del total de sus pasivos.
 
-b). El resultado de multiplicar 0.122800 al millar, por el valor de su cartera de crédito vencida.
+b). El resultado de multiplicar 0.243000 al millar, por el valor de su cartera de crédito vencida.
 
-c). El resultado de multiplicar 0.011810 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.011650 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$80,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$160,000.00
 
 XIV. Financiera Rural:
 
@@ -1163,7 +1184,7 @@ La Financiera Rural, pagará una cuota equivalente al resultado de la suma de la
 
 a). Una cuota de \$1,606,800.00
 
-b). El resultado de multiplicar 0.221193 al millar por el total de sus activos.
+b). El resultado de multiplicar 0.240474 al millar, por el total de sus activos.
 
 XV. Fondos y Fideicomisos Públicos:
 
@@ -1171,9 +1192,9 @@ Cada una de las entidades que integran el sector de Fondos y Fideicomisos Públi
 
 a). Una cuota de \$1,561,947.00
 
-b). El resultado de multiplicar 0.019716 al millar por el total de sus activos.
+b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
 
-Para los efectos de lo previsto en esta fracción, forman parte del sector Fondos y Fideicomisos Públicos, el Fideicomiso de Fomento Minero, el Fondo de Capitalización e Inversión del Sector Rural, el Fondo Nacional de Fomento al Turismo, el Fondo de la Vivienda para los Militares en Activo, el Fondo Especial para Financiamientos Agropecuarios, el Fideicomiso Fondo Nacional de Habitaciones Populares, el Fondo de Garantía para la Agricultura, Ganadería y Avicultura, Fondo de Garantía y Fomento para las Actividades Pesqueras, el Fondo de Operación y Financiamiento Bancario a la Vivienda, el Fondo Especial de Asistencia Técnica y Garantía para Créditos Agropecuarios y los demás fondos y fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico que la Comisión Nacional Bancaria y de Valores supervise.
+Para los efectos de lo previsto en esta fracción, forman parte del sector Fondos y Fideicomisos Públicos, el Fideicomiso de Fomento Minero; el Fondo de Capitalización e Inversión del Sector Rural; el Fondo Nacional de Fomento al Turismo; el Fondo de la Vivienda para los Militares en Activo; el Fondo Especial para Financiamientos Agropecuarios; el Fideicomiso Fondo Nacional de Habitaciones Populares; el Fondo de Garantía para la Agricultura, Ganadería y Avicultura; el Fondo de Garantía y Fomento para las Actividades Pesqueras; el Fondo de Operación y Financiamiento Bancario a la Vivienda; el Fondo Especial de Asistencia Técnica y Garantía para Créditos Agropecuarios; el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y los demás fondos y fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico que la Comisión Nacional Bancaria y de Valores supervise.
 
 XVI. Instituto del Fondo Nacional para el Consumo de los Trabajadores:
 
@@ -1181,7 +1202,7 @@ El Instituto del Fondo Nacional para el Consumo de los Trabajadores, pagará una
 
 a). Una cuota de: \$1,458,128.00
 
-b). El resultado de multiplicar 0.658968 al millar por el total de sus activos.
+b). El resultado de multiplicar 0.695726 al millar, por el total de sus activos.
 
 XVII. Instituto del Fondo Nacional de la Vivienda para los Trabajadores:
 
@@ -1189,25 +1210,25 @@ El Instituto del Fondo Nacional de la Vivienda para los Trabajadores, pagará un
 
 a). Una cuota de: \$1,458,128.00
 
-b). El resultado de multiplicar 0.020775 al millar por el total de sus activos.
+b). El resultado de multiplicar 0.022057 al millar, por el total de sus activos.
 
 XVIII. Sociedades Financieras de Objeto Múltiple Reguladas:
 
 Cada sociedad que pertenezca al sector de Sociedades Financieras de Objeto Múltiple, entendiéndose para tales efectos, a las sociedades que en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, mantengan vínculos patrimoniales con instituciones de crédito o sociedades controladoras de grupos financieros de los que formen parte instituciones de crédito, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). El resultado de multiplicar 0.621151 al millar, por el valor del total de sus pasivos;
+a). El resultado de multiplicar 0.589202 al millar, por el valor del total de sus pasivos.
 
-b). El resultado de multiplicar 0.485211 al millar, por el valor de su cartera vencida;
+b). El resultado de multiplicar 0.257000 al millar, por el valor de su cartera vencida.
 
-c). El resultado de multiplicar 0.015410 al millar, por el valor de su cartera menos las estimaciones preventivas para riesgos crediticios.
+c). El resultado de multiplicar 0.014910 al millar, por el valor de su cartera menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$300,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$500,000.00
 
 Las entidades a que se refieren las fracciones II, VII y XII de este artículo, que se transformen en sociedades financieras de objeto múltiple reguladas, durante el año, deberán pagar a partir de su transformación la cuota que venían pagando en el ejercicio conforme a las referidas fracciones II, VII y XII, o bien, la cuota establecida en esta fracción, lo que resulte mayor.
 
 XIX. Sociedades Controladoras de Grupos Financieros:
 
-Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose por ello a las sociedades controladoras previstas en la ley para regular las agrupaciones financieras, pagará la cantidad que resulte de multiplicar 0.005341 al millar por el total del activo del balance general consolidado con subsidiarias.
+Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose por ello a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará la cantidad que resulte de multiplicar 0.008129 al millar por el total del activo del balance general consolidado con subsidiarias.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$700,000.00
 
@@ -1221,27 +1242,27 @@ I. (Se deroga).
 
 II. Bolsas de Futuros y Opciones:
 
-Cada entidad que pertenezca al sector de Bolsas de Futuros y Opciones, entendiéndose para estos efectos, a las entidades que cuenten con autorización para constituirse y operar como tales en términos de las disposiciones aplicables, pagará el 1.07 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial, sin que los derechos a pagar por este concepto sean
+Cada entidad que pertenezca al sector de Bolsas de Futuros y Opciones, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de las disposiciones aplicables, pagará el 1.74 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial sin que los derechos a pagar por este concepto sean inferiores
 
-inferiores a: \$943,756.00
+a: \$943,756.00
 
 III. Bolsas de Valores:
 
-Cada entidad que pertenezca al sector de Bolsas de Valores, entendiéndose para estos efectos, a las entidades que cuenten con la concesión para constituirse y operar como tales en términos de la legislación aplicable, pagará el 0.59 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial, sin que los derechos a pagar por este concepto sean
+Cada entidad que pertenezca al sector de Bolsas de Valores, entendiéndose para estos efectos a las entidades que cuenten con la concesión para constituirse y operar como tales en términos de la legislación aplicable, pagará el 0.82 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial sin que los derechos a pagar por este concepto sean inferiores
 
-inferiores a: \$1,047,048.00
+a: \$1’047,048.00
 
 IV. Cámaras de Compensación:
 
-Cada entidad que pertenezca al sector de Cámaras de Compensación, entendiéndose por ello a las sociedades que cuenten con la autorización correspondiente en términos de la legislación aplicable, deberá pagar anualmente una cantidad igual al 0.86 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial, sin que los derechos a pagar por este concepto sean inferiores a: \$1,174,188.00
+Cada entidad que pertenezca al sector de Cámaras de Compensación, entendiéndose por ello a las sociedades que cuenten con la autorización correspondiente en términos de la legislación aplicable, deberá pagar anualmente una cantidad igual al 1.13 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial sin que los derechos a pagar por este concepto sean inferiores a: \$1’174,188.00
 
 V. Contrapartes Centrales:
 
-Cada entidad que pertenezca al sector de Contrapartes Centrales, entendiéndose por ello a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará el 1.17 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial, sin que los derechos a pagar por este concepto sean inferiores a: \$849,000.00
+Cada entidad que pertenezca al sector de Contrapartes Centrales, entendiéndose por ello a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará el 1.56 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial sin que los derechos a pagar por este concepto sean inferiores a: \$849,000.00
 
 VI. Empresas de Servicios Complementarios:
 
-Cada entidad que pertenezca al sector de Empresas de Servicios Complementarios, entendiéndose por ello a las sociedades que presten servicios complementarios o auxiliares en la administración a entidades financieras en términos de las disposiciones aplicables, o en la realización de su objeto, pagará la cantidad de: \$75,079.00
+Cada entidad que pertenezca al sector de Empresas de Servicios Complementarios, entendiéndose por ello a las sociedades que presten servicios complementarios o auxiliares en la administración a entidades financieras en términos de las disposiciones aplicables, o en la realización de su objeto, pagará la cantidad de: \$89,817.00
 
 VII. (Se deroga).
 
@@ -1253,15 +1274,15 @@ X. (Se deroga).
 
 XI. Instituciones Calificadoras de Valores:
 
-Cada entidad que pertenezca al sector de Instituciones Calificadoras de Valores, entendiéndose por ello aquellas sociedades que con tal carácter se constituyan y sean autorizadas en términos de la Ley del Mercado de Valores, deberán
+Cada entidad que pertenezca al sector de Instituciones Calificadoras de Valores, entendiéndose por ello a aquellas sociedades que con tal carácter se constituyan y sean autorizadas en términos de la Ley del Mercado de Valores, deberá
 
-pagar: \$348,465.00
+pagar: \$415,743.00
 
 XII. Instituciones para el Depósito de Valores:
 
-Cada entidad que pertenezca al sector de Instituciones para el Depósito de Valores, entendiéndose por ello aquellas sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará el 0.92 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial, sin que los derechos a pagar por este concepto
+Cada entidad que pertenezca al sector de Instituciones para el Depósito de Valores, entendiéndose por ello a aquellas sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará el 1.06 por ciento respecto de su capital contable, excluyendo el resultado no realizado por valuación de cartera de valores y actualización patrimonial sin que los derechos a pagar por este concepto sean inferiores
 
-sean inferiores a: \$658,771.00
+a: \$658,771.04
 
 XIII. Sociedades que administran sistemas para facilitar las operaciones con valores:
 
@@ -1269,7 +1290,7 @@ Cada entidad que pertenezca al sector de sociedades que administren sistemas par
 
 XIV. Oficinas de Representación de Entidades Financieras del Exterior:
 
-Cada entidad que pertenezca al sector de Oficinas de Representación de Entidades Financieras del Exterior, pagará la cantidad de: \$46,111.00
+Cada entidad que pertenezca al sector de Oficinas de Representación de Entidades Financieras del Exterior, pagará la cantidad de: \$55,333.00
 
 XV. Operadores del Mercado de Futuros y Opciones:
 
@@ -1285,13 +1306,19 @@ XVI. Organismos Autorregulatorios:
 
 Los Organismos Autorregulatorios debidamente reconocidos conforme a las disposiciones que los rigen, pagarán la cantidad de: \$179,441.00
 
+a). Cada asociación gremial de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio del mercado de valores, pagará la cantidad
+
+de: \$358,000.00
+
+b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, pagarán la cantidad de: \$1’000,000.00
+
 XVII. Confederaciones a que se refiere la Ley de Ahorro y Crédito Popular:
 
 Las confederaciones a que se refiere la Ley de Ahorro y Crédito Popular, cada una de ellas pagará la cuota de: \$178,507.00
 
 XVIII. Proveedores de Precios:
 
-Cada entidad que pertenezca al sector de proveedores de precios, autorizados en términos de la Ley del Mercado de Valores pagará: \$255,746.00
+Cada entidad que pertenezca al sector de proveedores de precios, autorizados en términos de la Ley del Mercado de Valores pagará: \$511,492.00
 
 (Se deroga último párrafo).
 
@@ -1299,27 +1326,29 @@ XIX. (Se deroga).
 
 XX. Sociedades de Información Crediticia:
 
-Cada entidad que pertenezca al sector de Sociedades de Información Crediticia, entendiéndose por ello a las sociedades autorizadas conforme a la Ley para Regular a las Sociedades de Información Crediticia, pagará la cantidad de: \$494,771.00
+Cada entidad que pertenezca al sector de Sociedades de Información Crediticia, entendiéndose por ello a las sociedades autorizadas conforme a la Ley para Regular a las Sociedades de Información Crediticia, pagará la cantidad de: \$950,000.00
 
 XXI. Sociedades Distribuidoras de Acciones de Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades Distribuidoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará conforme a lo siguiente:
 
-a). Que actúen como referenciadoras: \$23,721.00
+a). Que actúen como referenciadoras: \$35,000.00
 
-b). Que actúen como integrales: \$54,743.00
+b). Que actúen como integrales: \$70,000.00
+
+Para efectos de lo previsto en esta fracción, se entenderá que pertenecen al sector de Sociedades Distribuidoras de Acciones de Sociedades de Inversión las instituciones de crédito, casas de bolsa, instituciones de seguros, organizaciones auxiliares del crédito, casas de cambio, sociedades financieras de objeto limitado y sociedades operadoras de sociedades de inversión, que proporcionen de manera directa a las sociedades de inversión servicios de distribución de acciones.
 
 XXII. Sociedades Operadoras de Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades Operadoras de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará conforme a lo siguiente:
 
-a). De renta variable y de inversión en instrumentos de deuda: \$48,693.00
+a). De renta variable y de inversión en instrumentos de deuda: \$70,340.00
 
-b). De capitales o de objeto limitado: \$41,390.00
+b). De capitales o de objeto limitado: \$59,790.00
 
 XXIII. Sociedades Valuadoras de Acciones de Sociedades de Inversión:
 
-Cada entidad que pertenezca al sector de Sociedades Valuadoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará la cantidad de \$598.00 por cada Fondo valuado.
+Cada entidad que pertenezca al sector de Sociedades Valuadoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará la cantidad de \$684.00 por cada Fondo valuado.
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$27,623.00
 
@@ -1341,7 +1370,7 @@ a). Con sólo acciones inscritas:
 
 1\. Emitidas por sociedades Anónimas Bursátiles:
 
-0.9595 al millar respecto al capital social más reservas de capital, sin que los derechos a pagar por este concepto excedan de: \$477,893.00
+0.7676 al millar respecto al capital social más reservas de capital sin que los derechos a pagar por este concepto excedan de: \$382,314.00
 
 2\. Emitidas por sociedades Anónimas Promotoras de Inversión Bursátil:
 
@@ -1353,15 +1382,19 @@ ii). Que no hayan dado cumplimiento a su programa de adopción progresiva del r�
 
 0.4797 al millar respecto al capital social más reservas de capital, sin que los derechos a pagar por este concepto excedan de: \$238,947.00
 
+3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
+
+0.7676 al millar respecto al capital social más reservas de capital sin que los derechos a pagar por este concepto excedan de: \$382,314.00
+
 b). Con sólo títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
 0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de \$269,843.00
 
 c). Co n acciones y títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
-Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 y 2 de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles, sin que los derechos a pagar por este concepto
+Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles sin que los derechos a pagar por este concepto excedan
 
-excedan de: \$119,473.00
+de: \$119,472.61
 
 d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobiernos de los Estados y Municipios, así como de los organismos y empresas en que estos últimos participen:
 
@@ -1369,15 +1402,19 @@ d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobie
 
 e). Títulos de crédito que representen acciones:
 
-0.6396 al millar, respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de \$101,190.00
+0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de \$80,952.00
 
 f). Otros títulos o valores inscritos distintos a los señalados en los incisos
 
 anteriores: \$89,048.00 por cada emisión.
 
+g). Títulos fiduciarios cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores:
+
+0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,952.00
+
 II. (Se deroga).
 
-III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$13,532.00 por inscripción preventiva.
+III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$10,825.00 por inscripción preventiva.
 
 No computarán para los efectos de la cuota de inspección y vigilancia a que se refiere este artículo, los valores que hayan sido inscritos en el mismo ejercicio fiscal en el cual se paguen dichos derechos, excepto cuando se otorgue la inscripción para la ampliación de plazos, montos de emisión o de capital social.
 
@@ -1433,6 +1470,8 @@ IV. Los derechos por concepto de certificación, autorización, y aprobación re
 
 V. Tratándose de los derechos por el otorgamiento de autorizaciones, así como por la inscripción en el Registro Nacional de Valores, previstas en los artículos 29-A y 29-B de esta Ley, los derechos deberán pagarse en la misma fecha en que se reciba el oficio mediante el cual se notifique el otorgamiento de la inscripción en el Registro Nacional de Valores, o la autorización relativa. En el caso de que los derechos no puedan ser calculados sino hasta el momento de la emisión, podrá comunicarse al interesado la autorización respecto del acto registral correspondiente, quedando éste obligado a informar a la Comisión Nacional Bancaria y de Valores, el día hábil previo a la emisión, las características definitivas de la operación, así como a cubrir los derechos por concepto de inscripción de los títulos de que se trate, a más tardar el día de la emisión. En el caso de emisiones de corto plazo, los derechos de inscripción se causarán por el monto de cada colocación y deberán ser pagados a más tardar el día 17 del mes inmediato posterior a aquél en que se realicen cada una de las mismas.
 
+En el caso de emisiones cuya suscripción se realice en diferentes fechas, el importe de los derechos por concepto de inscripción deberá ser cubierto a más tardar el día de la suscripción o colocación de los valores, con base en el monto colocado.
+
 La falta de pago de dichos derechos en los plazos establecidos, dará lugar a que la inscripción definitiva de los títulos correspondientes, no se lleve a cabo.
 
 VI. Los Organismos Financieros Multilaterales de los que México sea parte, no estarán obligados al pago de los derechos establecidos en los artículos 29-A, 29-B y 29-F de esta Ley, siempre que en el instrumento de constitución del organismo de que se trate, en adhesión posterior o mediante tratado o convenio que tenga suscrito con México, se le exente del pago de gravámenes tributarios.
@@ -1443,11 +1482,7 @@ Las bolsas de valores se abstendrán de inscribir valor alguno, mientras el emis
 
 ##### Artículo 29-M.
 
-Cuando en la determinación del importe de los derechos a pagar señalados en los artículos 29-D y 29-E de esta Ley, resultare un importe menor respecto de aquél pagado en el ejercicio fiscal inmediato anterior, las entidades estarán obligadas a pagar dicha cuota siempre que la diferencia no sea mayor al 5 por ciento entre el importe pagado y el importe determinado para el ejercicio fiscal que corresponda.
-
-En caso de que la diferencia sea mayor al 5 por ciento entre el importe pagado en el ejercicio fiscal inmediato anterior y el importe determinado para el ejercicio fiscal que corresponda, las entidades estarán obligadas a pagar el importe que resulte de restar el 5 por ciento a la cuota pagada en el ejercicio fiscal inmediato anterior.
-
-Lo dispuesto en este artículo no se aplicará a los importes mínimos y cuotas fijas establecidos en los artículos 29-D y 29-E de esta Ley.
+(Se deroga).
 
 ##### Artículo 29-N.
 
@@ -1589,7 +1624,7 @@ Por la presentación del examen de evaluación y certificación de la capacidad 
 
 Las instituciones de fianzas y los establecimientos que conforme a la Ley Federal de Instituciones de Fianzas deban estar sometidos a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, deberán pagar por tal concepto un derecho, de acuerdo con lo siguiente:
 
-I.- Las instituciones de fianzas pagarán el equivalente al 4% de las primas que perciban.
+I. Las instituciones de fianzas pagarán el equivalente al 3.5% de las primas que perciban.
 
 Tratándose de primas por concepto de reafianzamiento recibido de empresas extranjeras, el derecho se causará sobre la prima deducido el importe de la comisión pagada a la empresa extranjera: y
 
@@ -1597,7 +1632,7 @@ II.- Las demás personas y entidades sujetas a la inspección y vigilancia de la
 
 Las cuotas determinadas conforme al presente artículo deberán manifestarse a la Secretaría de Hacienda y Crédito Público dentro de los primeros 15 días de cada bimestre. Al presentarse dichas manifestaciones, exhibirán el comprobante de haber pagado el importe de los derechos causados, a reserva de que se hagan los ajustes que procedan al verificarse las mencionadas manifestaciones mediante las inspecciones respectivas.
 
-Las cuotas que se recauden por los derechos a que se refiere este artículo se depositarán en cuenta especial en el Banco de México, S. A., y quedarán afectados a la Secretaría de Hacienda y Crédito Público.
+(Se deroga último párrafo).
 
 ##### Artículo 31-A.
 
@@ -1649,33 +1684,33 @@ Los ingresos que se obtengan por los derechos a que se refieren los artículos 3
 
 ##### Artículo 31-B.
 
-Las Administradoras de Fondos para el Retiro, las Empresas Operadoras de la Base de Datos Nacional SAR y las Sociedades de Inversión Especializadas de Fondos para el Retiro que operan las primeras, pagarán el derecho de inspección y vigilancia que se efectúa en éstas, conforme a las siguientes cuotas:
+Las Administradoras de Fondos para el Retiro, las instituciones públicas que realicen funciones similares a éstas, las Empresas Operadoras de la Base de Datos Nacional SAR y las Sociedades de Inversión Especializadas de Fondos para el Retiro pagarán el derecho de inspección y vigilancia que se efectúa en éstas, conforme a las siguientes cuotas:
 
-I. Las Administradoras de Fondos para el Retiro \$55,011.17 cuota anual y adicionalmente \$0.1258 anuales por cada \$1,000.00 del saldo total de las subcuentas de retiro, cesantía en edad avanzada y vejez de las cuentas individuales que administren.
+I. Las Administradoras de Fondos para el Retiro y las instituciones públicas que realicen funciones similares, por el capital suscrito y pagado por los trabajadores en las Sociedades de Inversión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, \$55,011.17 por concepto de cuota anual y adicionalmente \$0.1258 anuales por cada \$1,000.00 del saldo total de dicho capital.
 
 II. Las Sociedades de Inversión Especializadas de Fondos para el
 
-Retiro \$52,181.3656 cuota anual.
+Retiro \$52,181.37 cuota anual.
 
-El pago de las cuotas anuales de \$48,713.00 a que se refieren las fracciones I y II anteriores, deberá realizarse a más tardar el día 17 del mes de enero del ejercicio fiscal que transcurra.
+El pago de las cuotas anuales a que se refieren las fracciones I y II anteriores, deberá realizarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra.
 
-Las Administradoras de Fondos para el Retiro o Sociedades de Inversión Especializadas de Fondos para el Retiro que obtengan autorización para organizarse y operar como tales, durante el año calendario, deberán cubrir la cuota anual de \$48,713.00 a que se refieren las fracciones I y II del presente artículo, a más tardar el último día hábil del mes inmediato posterior al mes en que obtengan dicha autorización. El monto de dicha cuota anual será proporcional al número de meses que resten al año calendario de que se trate.
+Las Administradoras de Fondos para el Retiro o Sociedades de Inversión Especializadas de Fondos para el Retiro que obtengan autorización para organizarse y operar como tales o las instituciones públicas que realicen funciones similares que inicien operaciones, durante el año calendario deberán cubrir la cuota anual de \$55,011.17 o de \$52,181.37, según corresponda, a que se refieren las fracciones I y II del presente artículo, a más tardar el último día hábil del mes inmediato posterior al mes en que obtengan dicha autorización o, en su caso, inicien operaciones. El monto de dicha cuota anual será proporcional al número de meses que resten al año calendario de que se trate.
 
-Para los efectos de la cuota anual de \$0.1174 a que se refiere la fracción I anterior, se realizarán pagos provisionales trimestrales en los meses de abril, julio y octubre del ejercicio fiscal de que se trate y enero del siguiente, a más tardar el día 17 del mes respectivo.
+Para los efectos de la cuota anual adicional de \$0.1258 a que se refiere la fracción I anterior, se realizarán pagos provisionales trimestrales en los meses de abril, julio y octubre del ejercicio fiscal de que se trate y enero del siguiente, a más tardar el día 20 del mes respectivo.
 
-Para determinar el monto de cada pago trimestral a que se refiere el párrafo anterior, se deberá multiplicar cada \$1,000.00 del saldo total de las subcuentas de retiro, cesantía en edad avanzada y vejez de las cuentas individuales que administren por la cuota anual de \$0.1174 actualizada a la fecha de pago de conformidad con el artículo 17-A del Código Fiscal de la Federación, dividida entre cuatro, tomando como saldo total de dichas subcuentas el que resulte al último día hábil del mes inmediato anterior al mes en que deba efectuarse el pago de este derecho.
+Para determinar el monto de cada pago trimestral a que se refiere el párrafo anterior se deberá multiplicar cada \$1,000.00 del saldo total del capital suscrito y pagado por los trabajadores invertido en las Sociedades de Inversión Especializadas de Fondos para el Retiro a que se refiere el primer párrafo de la fracción I de este artículo por la cuota anual de \$0.1258, dividida entre cuatro, tomando como total de recursos el valor de dicho capital que resulte al último día hábil del mes inmediato anterior al mes en que deba efectuarse el pago de este derecho.
 
-III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$1,606,800.00 por cada Administradora de Fondos para el Retiro.
+III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$1’606,800.00 por cada Administradora de Fondos para el Retiro y por cada institución pública que realice funciones similares.
 
-El pago de derechos a que se refiere la presente fracción deberá enterarse a más tardar el día 17 del mes de enero del ejercicio fiscal que transcurra. En caso que se incorpore una nueva Administradora de Fondos para el Retiro durante el año calendario el pago por la nueva entidad deberá cubrirse a más tardar el último día hábil del mes inmediato posterior al mes en que se autorice ésta y será proporcional al número de meses que resten al año calendario de que se trate.
+El pago de derechos a que se refiere la presente fracción deberá enterarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra. En caso que se incorpore una nueva Administradora de Fondos para el Retiro o institución pública que realice funciones similares durante el año calendario, el pago por la nueva entidad deberá cubrirse a más tardar el último día hábil del mes inmediato posterior al mes en que se autorice ésta y será proporcional al número de meses que resten al año calendario de que se trate.
 
 ##### Artículo 32.
 
-Por el estudio de la solicitud y, en su caso, el registro o la revalidación del registro de agentes promotores, en el Registro de Agentes Promotores de las Administradoras de Fondos para el Retiro, que proporciona la Comisión Nacional del Sistema de Ahorro para el Retiro, se pagarán derechos conforme a la cuota de: \$177.00
+Por el estudio de la solicitud y, en su caso, el registro o la revalidación del registro de agentes promotores en el Registro de Agentes Promotores de las Administradoras de Fondos para el Retiro o de instituciones públicas que realicen funciones similares, que proporciona la Comisión Nacional del Sistema de Ahorro para el Retiro, se pagarán derechos conforme a la cuota de: \$176.75
 
 ##### Artículo 33.
 
-Por la presentación del examen de postulación a agente promotor o de revalidación del registro de agente promotor, con el cual se evaluarán los conocimientos requeridos para ejercer la actividad de agente promotor en las Administradoras de Fondos para el Retiro, se pagarán derechos conforme a la cuota de: \$268.00
+Por la presentación del examen de postulación a agente promotor o de revalidación del registro de agente promotor, con el cual se evaluarán los conocimientos requeridos para ejercer la actividad de agente promotor en las Administradoras de Fondos para el Retiro o en instituciones públicas que realicen funciones similares, se pagarán derechos conforme a la cuota de: \$267.80
 
 ##### Artículo 33-A.
 
@@ -1737,15 +1772,19 @@ j). Por la inscripción en el Registro de empresas transportistas \$4,083.00
 
 k). Por la autorización para el establecimiento de depósito fiscal para la exposición y ventas de mercancías extranjeras y nacionales \$33,991.00
 
-l) Por la autorización para habilitar instalaciones especiales en los recintos
+I). Por la habilitación de un inmueble en forma exclusiva para la introducción de mercancías bajo el régimen de recinto fiscalizado estratégico y la autorización o prórroga para su
 
-fiscalizados. \$46,969.00
+administración: \$46,968.68
 
 m) Por la inscripción en el registro de empresas certificadas \$17,613.00
 
 n). Por la autorización de mandatario de agente aduanal \$5,950.00
 
-Los derechos a que se refieren los incisos b), c), d), e), h), i), k), l), m) y n) de este artículo, se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g) y j) se pagarán por única vez.
+Los derechos a que se refieren los incisos b), c), d), e), h), k), l), m) y n) de este artículo se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g), i) y j) de este artículo se pagarán
+
+por única vez.
+
+Por la prórroga de las autorizaciones a que se refieren los incisos b), c), h), i), k) y n) de este artículo, así como por la renovación de las autorizaciones a que se refieren los incisos a) y m) de este artículo, se pagarán las mismas cuotas que se establecen para cada inciso.
 
 Los ingresos que se obtengan por la recaudación de los derechos establecidos en este artículo se destinarán al Servicio de Administración Tributaria, para el mejoramiento de la Administración Aduanera.
 
@@ -1853,7 +1892,7 @@ I. Del 8 al millar, sobre el valor que tengan los bienes para los efectos del im
 
 II. Del 1.76 al millar sobre el valor que tengan los bienes, tratándose de la importación temporal de bienes de activo fijo que efectúen las maquiladoras o las empresas que tengan programas de exportación autorizados por la Secretaría de Economía o, en su caso, la maquinaria y equipo que se introduzca al territorio nacional para destinarlos al régimen de elaboración, transformación o reparación en recintos fiscalizados.
 
-III. Tratándose de importaciones temporales de bienes distintos de los señalados en la fracción anterior siempre que sea para elaboración, transformación o reparación en programas de maquila o de exportación \$202.00
+III. Tratándose de importaciones temporales de bienes distintos de los señalados en la fracción anterior siempre que sea para elaboración, transformación o reparación en las empresas con programas autorizados por la Secretaría de Economía (Industria Manufacturera, Maquiladora y de Servicios de Exportación IMMEX): \$201.90
 
 Asimismo, se pagará la cuota señalada en el párrafo anterior, por la introducción al territorio nacional de bienes distintos a los señalados en la fracción II de este artículo, bajo el régimen de elaboración, transformación o reparación en recintos fiscalizados, así como en los retornos respectivos.
 
@@ -2097,7 +2136,7 @@ III. Por la modificación de los títulos de permiso de energía eléctrica, se 
 
 a). El 50 por ciento de la cuota establecida en la fracción I del presente artículo, cuando la modificación implique un análisis técnico, jurídico, financiero o la opinión del suministrador en términos del Reglamento de la Ley del Servicio Público de Energía Eléctrica.
 
-b). Por cualquier otra modificación, se pagará la cuota de: \$20,385.00
+b). (Se deroga).
 
 IV. Por el análisis, evaluación y, en su caso, aprobación, modificación y publicación del catálogo de precios en materia de aportaciones aplicables a los organismos a cargo de la prestación del servicio público de energía eléctrica anualmente: \$500,122.00
 
@@ -2159,7 +2198,7 @@ IV. Por la modificación de los títulos de permiso de gas natural, se pagarán 
 
 a). El 50 por ciento de la cuota establecida en la fracción I del presente artículo, cuando se requiera contar con un análisis técnico, jurídico o financiero por parte de la Comisión Reguladora de Energía o, en su caso, se requiera la intervención de otras autoridades del Gobierno Federal.
 
-b). Por cualquier otra modificación, se pagará la cuota de: \$20,385.00
+b). (Se deroga).
 
 V. Por el análisis, evaluación y, en su caso, renovación de los permisos de distribución, transporte y almacenamiento de gas natural, se pagará el 50 por ciento de los derechos establecidos en la fracción I de este artículo.
 
@@ -2191,7 +2230,7 @@ III. Por la modificación de los títulos de permiso de gas licuado de petróleo
 
 a). El 50 por ciento de la cuota establecida en la fracción I del presente artículo, cuando se requiera contar con un análisis técnico, jurídico o financiero por parte de la Comisión Reguladora de Energía o, en su caso, se requiera la intervención de otras autoridades del Gobierno Federal.
 
-b). Por cualquier otra modificación, se pagará la cuota de: \$20,385.00
+b). (Se deroga).
 
 ##### Artículo 59.
 
@@ -2220,6 +2259,22 @@ II. Laboratorios de prueba y organismos de certificación para el cumplimiento d
 ##### Artículo 61.
 
 Por el análisis de la solicitud, y en su caso, la expedición del oficio de no inconveniente para la importación o comercialización de productos que utilicen Gas L.P., no sujetos a una Norma Oficial Mexicana, se pagará el derecho conforme a la cuota de: \$2,818.00
+
+##### Artículo 61-A.
+
+Por el análisis de la solicitud y, en su caso, por el otorgamiento de los permisos de construcción y operación de las instalaciones a que se refiere el artículo 1 del Reglamento de Trabajos Petroleros, en materia de refinación del petróleo, elaboración y procesamiento del gas y de petroquímicos básicos, y demás actividades relacionadas, se pagará el derecho conforme a la cuota
+
+de: \$4,977.20
+
+##### Artículo 61-B.
+
+Por el análisis de la solicitud y, en su caso, por el otorgamiento de los permisos de desmantelamiento de las instalaciones a que se refiere el artículo 1 del Reglamento de Trabajos Petroleros, en materia de refinación del petróleo, elaboración y procesamiento del gas y de petroquímicos básicos, y demás actividades relacionadas, se pagará el derecho conforme a la cuota
+
+de: \$2,404.70
+
+##### Artículo 61-C.
+
+Por la revisión y verificación en la realización de pruebas hidrostáticas derivadas de la construcción o mantenimiento de ductos, y pruebas hidrostáticas o de hermeticidad para circuitos en instalaciones de transformación industrial en materia de refinación del petróleo, elaboración y procesamiento del gas y de petroquímicos básicos, y demás actividades relacionadas, se pagará el derecho conforme a la cuota de: \$1,434.79
 
 ### CAPITULO VI · De la Secretaría de Comercio y Fomento Industrial
 
@@ -2500,19 +2555,21 @@ Por la recepción, estudio y trámite de cada notificación de concentración a 
 
 ##### Artículo 78.
 
-Por los servicios en materia de acreditación de prestador del servicio de certificación de firma electrónica en actos de comercio, se pagarán derechos conforme a las siguientes cuotas:
+Por los servicios en materia de acreditación de prestador de servicio de certificación para la emisión de certificados digitales, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el trámite y estudio de la solicitud para acreditación como prestador del servicio de certificación de firma electrónica \$32,829.00
+I. Por el trámite y estudio de la solicitud para acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$32,828.75
 
-II. Por la acreditación como prestador del servicio de certificación de firma
+II. Por la acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$157,311.49
 
-electrónica \$157,311.00
+III. Por el cese voluntario como prestador del servicio de certificación para la emisión de certificados digitales \$115,312.82
 
-III. Por el cese voluntario como prestador del servicio de certificación de firma
+IV. Por el examen para encargado de identificación como prestador del servicio de certificación para la emisión de certificados digitales \$3,286.26
 
-electrónica \$115,313.00
+V. Por el trámite y estudio de la solicitud para la acreditación de un prestador de servicios de certificación para la emisión de certificados digitales, para el servicio de conservación de mensajes de datos u otros servicios adicionales relativos a la firma
 
-IV. Por el examen para encargado de identificación como prestador del servicio de certificación de firma electrónica \$3,286.00
+electrónica \$17,150.00
+
+VI. Por la acreditación de un prestador de servicios de certificación para la emisión de certificados digitales, para el servicio de conservación de mensajes de datos u otros servicios adicionales relativos a la firma electrónica \$105,300.00
 
 #### Sección Octava · Verificación de Instrumentos de Medir
 
@@ -2602,17 +2659,7 @@ Cuando por causas no imputables a la Secretaría de Agricultura, Ganadería, Des
 
 ##### Artículo 85-A.
 
-Por los servicios de verificación, inspección, control y vigilancia sanitaria de la importación de animales, sus productos o subproductos, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por la importación de productos o subproductos de origen animal por cada tonelada
-
-o fracción \$311.00
-
-II. Por la importación de animales vivos:
-
-a) Por cada ejemplar de la especie bovina: \$54.00
-
-b) Por cada ejemplar de la especie caprina, ovina, porcina o equina \$13.00
+(Se deroga).
 
 ##### Artículo 86.
 
@@ -3083,6 +3130,8 @@ I. Por el estudio de la solicitud de asignación \$4,290.00
 II. Por el otorgamiento del título de asignación \$5,171.00
 
 III. Por la autorización de modificaciones o ampliaciones al título de asignación \$3,062.00
+
+Los estudios para la asignación de las frecuencias que vayan a ser utilizadas durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores estarán exentas del pago del derecho previsto en este artículo.
 
 ##### Artículo 106.
 
@@ -4212,25 +4261,25 @@ Por el otorgamiento de autorización de vuelos de traslado, se pagarán derechos
 
 Por el Registro Público Marítimo Nacional, se pagará el derecho de registro marítimo nacional conforme a las siguientes cuotas:
 
-A.- Tratándose de Buques:
+A. Tratándose de Buques, por el estudio y trámite de la solicitud y, en su caso, inscripción de:
 
-I.- Por la inscripción de los certificados de las matrículas de las embarcaciones y artefactos navales mexicanos \$565.00
+I. Los certificados de las matrículas de las embarcaciones y artefactos navales
 
-II.- Por contratos de adquisición, enajenación o cesión, así como los actos constitutivos de derechos reales, traslativos o extintivos de propiedad, sus modalidades, hipotecas, gravámenes y privilegios marítimos sobre las embarcaciones y artefactos navales mexicanos \$317.00
+mexicanos \$565.00
 
-III.- Por contratos de arrendamiento o fletamento a casco desnudo de embarcaciones
+II. Los contratos de adquisición, enajenación o cesión, así como los actos constitutivos de derechos reales, traslativos o extintivos de propiedad, sus modalidades, hipotecas, gravámenes y privilegios marítimos sobre las embarcaciones y artefactos navales
 
-mexicanas \$342.00
+mexicanos \$317.00
 
-IV.- Por contratos de construcción, de embarcaciones en México o de aquellas que se construyan en el extranjero y se pretendan abanderar como mexicanas \$342.00
+III. Los contratos de arrendamiento o fletamento a casco desnudo de embarcaciones
 
-V.- (Se deroga).
+mexicanas . \$342.00
 
-VI. Por la cancelación de cualquiera de los actos especificados en este apartado \$555.00
+IV. Los contratos de construcción, de embarcaciones en México o de aquellas que se construyan en el extranjero y se pretendan abanderar como mexicanas \$342.00
 
-VII.- (Se deroga).
+V. De la cancelación de cualquiera de los actos especificados en este apartado \$555.00
 
-B.- Por la inscripción de los navieros y agentes mexicanos, así como de los operadores, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota de \$1,055.00
+B. Por el estudio y trámite de la solicitud y, en su caso, la inscripción de los navieros y agentes mexicanos, así como de los operadores, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota de \$1,054.83
 
 C.- Cualquier contrato o documento relativo a embarcaciones, comercio marítimo y actividad portuaria que no se encuentre comprendido en los apartados de este artículo se pagará por concepto de derecho de Registro Marítimo Nacional \$318.00
 
@@ -4446,7 +4495,7 @@ II.- Las pertenecientes al Gobierno Federal, que estén dedicadas a servicios of
 
 ##### Artículo 167.
 
-Por el estudio, trámite y, en su caso, expedición de concesiones, permisos o autorizaciones para el uso o aprovechamiento de obras marítimo portuarias; así como para la prestación de servicios portuarios en las vías generales de comunicación por agua, se pagará el derecho de solicitud de concesión, permiso o autorización, conforme a las siguientes cuotas:
+Por el estudio y trámite de la solicitud y, en su caso, expedición, prórroga, renovación, modificación, ampliación o cesión de concesiones, permisos o autorizaciones para el uso o aprovechamiento de obras marítimo portuarias; así como para la prestación de servicios portuarios en las vías generales de comunicación por agua, se pagará el derecho de solicitud correspondiente, conforme a las siguientes cuotas:
 
 I. Concesión de bienes sujetos al régimen de dominio público de la Federación, destinados a la administración portuaria integral o a la construcción, operación y explotación de terminales marinas e instalaciones portuarias \$38,930.00
 
@@ -4888,7 +4937,7 @@ VI.- Expedición de refrendos de títulos a oficialidad de la marina mercante \$
 
 ##### Artículo 171-A.
 
-Por la autorización para ejercer como Agente Naviero Consignatario de Buques, o Agente Naviero General, se pagará el derecho de agente naviero, conforme a las siguientes cuotas:
+Por la autorización para ejercer como Agente Naviero Consignatario de Buques, Agente Naviero General o Agente Naviero Protector, se pagará el derecho de agente naviero, conforme a las siguientes cuotas:
 
 I. Por la expedición de la autorización de Agente Naviero Consignatario de Buques en:
 
@@ -4900,9 +4949,7 @@ c) Pesca comercial \$4,244.00
 
 d) Recreo \$4,244.00
 
-II. Por la expedición de la autorización para actuar como Agente Naviero
-
-General \$11,887.00
+II. Por la expedición de la autorización para actuar como Agente Naviero General o Agente Naviero Protector \$11,887.09
 
 ##### Artículo 171-B.
 
@@ -5658,7 +5705,7 @@ b) De educación secundaria y de educación media superior \$33.00
 
 c).- De capacitación para el trabajo industrial \$23.00
 
-IX.- Por la expedición del certificado de terminación de estudios de tipo medio superior en la modalidad escolarizada \$247.00
+IX. (Se deroga).
 
 X.- Por la solicitud de acreditación y certificación de conocimientos, por cada certificado de competencia ocupacional en capacitación para el trabajo industrial \$369.00
 
@@ -5758,9 +5805,9 @@ Por los servicios que presta el Registro Agrario Nacional, relativos a la inscri
 
 A.- Por la inscripción de:
 
-I.- Documentos públicos o privados por virtud de los cuales se reconozcan, creen, modifiquen, transmitan o extingan derechos sobre tierras ejidales o comunales, siempre que no provengan del Programa de Certificación de Derechos Ejidales y Titulación de
+I. Documentos públicos o privados por virtud de los cuales se reconozcan, creen, modifiquen, transmitan o extingan derechos sobre tierras ejidales o comunales, siempre que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin
 
-Solares \$188.00
+Regularizar \$187.53
 
 II.- Cancelación o rectificación de las inscripciones \$34.00
 
@@ -5780,7 +5827,9 @@ V.- Documentos públicos o privados por los que se constituyan, modifiquen, liqu
 
 VI.- Conversión del régimen de dominio pleno al ejidal \$192.00
 
-VII.- Planos generales e internos, así como los de las grandes áreas de ejidos y comunidades que no provengan del Programa de Certificación de Derechos Ejidales y Titulación de Solares \$43.00
+VII. Planos generales e internos, así como los de las grandes áreas de ejidos y comunidades que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin
+
+Regularizar \$42.70
 
 VIII.- Acuerdo de asamblea a que se refieren las fracciones I a VI y XV del artículo 23 de la Ley Agraria, así como su modificación, por cada uno \$43.00
 
@@ -5796,7 +5845,7 @@ No se pagará el derecho establecido en la fracción I, de este Apartado, tratá
 
 B.- Por la expedición de los siguientes certificados y títulos de propiedad:
 
-I.- Certificados y títulos de propiedad por actos jurídicos que no provengan del Programa de Certificación de Derechos Ejidales y Titulación de Solares \$85.00
+I. Certificados y títulos de propiedad por actos jurídicos que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin Regularizar \$85.49
 
 II.- Títulos de dominio pleno de colonias, siempre y cuando no provengan del Programa de Regularización de Colonias \$85.00
 
@@ -5818,7 +5867,7 @@ III.- Listado de ejidatarios o comuneros con derechos vigentes \$164.00
 
 E.- Por la asistencia técnica y catastral:
 
-I.- Trabajos de campo, topográficos o fotogramétricos que no correspondan al Programa de Certificación de Derechos Ejidales y Titulación de Solares, o del Programa de Regularización de Colonias.
+I. Trabajos de campo, topográficos o fotogramétricos que no correspondan al Fondo de Apoyo para los Núcleos Agrarios sin Regularizar o del Programa de Regularización de Colonias.
 
 a) De 0.1 a 10 hectáreas \$481.75 por hectárea.
 
@@ -5850,7 +5899,7 @@ II.- Por la apertura de lista de sucesión \$25.00
 
 III.- Por las anotaciones preventivas, su rectificación o cancelación \$43.00
 
-IV.- Búsqueda, compulsa, y en su caso, expedición de la certificación de expediente relativo a acción agraria, por cada hoja tamaño carta u oficio \$33.00
+IV. Por la expedición de copias certificadas de cada plano tamaño carta u oficio \$12.40
 
 No se pagará el derecho establecido en esta fracción cuando el servicio sea solicitado por la Federación, el Distrito Federal, Estados y Municipios en relación con asuntos oficiales y de su competencia, siempre que esta solicitud no derive de la petición de un particular. Tampoco se pagará este derecho cuando se trate de la expedición de copias certificadas para la substanciación del juicio de amparo.
 
@@ -6020,29 +6069,9 @@ V.- (Se deroga).
 
 Por los permisos de excepción para pesca, por cada embarcación extranjera y por cada viaje hasta de 60 días, se pagará el derecho de pesca, conforme a la cuota de \$2,260.00
 
-##### Artículo 191-D.
+##### Articulo 191-D.
 
-Por la expedición de permisos para embarcaciones destinadas a la pesca deportiva, se pagará el derecho de pesca, anualmente conforme a las siguientes cuotas:
-
-I.- Embarcaciones de propiedad y uso particular:
-
-a) Hasta 7.00 metros de eslora \$367.00
-
-b) De 7.01 a 9.00 metros de eslora \$734.00
-
-c) De 9.01 metros de eslora en adelante \$1,101.00
-
-II.- Embarcaciones de prestadores de servicios:
-
-a) En aguas marinas:
-
-1\. De hasta 3 toneladas brutas de registro \$787.00
-
-2\. De más de 3 toneladas brutas de registro \$2,361.00
-
-b) En aguas distintas de las marinas \$787.00
-
-c) Embarcaciones extranjeras por tonelada bruta de registro o fracción \$2,016.00
+(Se deroga).
 
 ##### Artículo 191-E.
 
@@ -6113,6 +6142,8 @@ Los usuarios que utilicen la página electrónica de la Comisión Nacional del A
 Por los servicios a que se refiere esta fracción, no se pagará el derecho establecido en la fracción IV de este artículo.
 
 IV.- Por la expedición de certificados o constancias de las inscripciones o documentos que obren en el Registro Público, por cada uno \$124.00
+
+V. Por la emisión de mapas con información registral, a cargo de la Comisión Nacional del Agua, por cada uno \$204.00
 
 ##### Artículo 192-D.
 
@@ -6421,7 +6452,7 @@ III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$4,630.00
 
 IV. De más de 5,000 metros cúbicos en adelante \$5,929.00
 
-Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda.
+Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
 No se pagarán los derechos establecidos en el presente artículo, cuando se cumpla alguno de los siguientes supuestos:
 
@@ -6447,7 +6478,7 @@ III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$2,892.00
 
 IV. De más de 3,000 metros cúbicos \$3,749.00
 
-Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda.
+Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
 No se pagarán los derechos establecidos en el presente artículo, cuando se cumpla alguno de los siguientes supuestos:
 
@@ -6557,37 +6588,41 @@ I. Operación de unidades para la recolección y transporte de residuos
 
 peligrosos \$2,685.00
 
-II. Instalación y operación de sistemas de acopio y almacenamiento de residuos
+II. Instalación y operación de centros de acopio y almacenamiento de residuos
 
-peligrosos \$2,683.00
+peligrosos \$2,683.31
 
-III. Instalación y operación de sistemas de reciclaje de residuos peligrosos \$1,694.00
+III. Instalación y operación de sistemas de reciclaje o coprocesamiento de residuos
 
-IV. Instalación y operación de sistemas de utilización y reutilización de residuos
+peligrosos \$1,693.95
 
-peligrosos \$1,694.00
+IV. Instalación y operación de sistemas de reutilización de residuos peligrosos \$1,693.95
 
 V. Instalación y operación de sistemas de tratamiento de residuos peligrosos \$4,423.00
 
 VI. Instalación y operación de sistemas de incineración de residuos peligrosos \$35,649.00
 
-VII. Instalación y operación de sistemas para el confinamiento de residuos
+VII. Instalación y operación de sistemas para el confinamiento o disposición final de residuos peligrosos \$58,699.56
 
-peligrosos \$58,700.00
+VIII. Prestación de servicios de manejo y condiciones particulares de manejo de residuos
 
-VIII. Prestación de servicios de manejo de residuos peligrosos \$4,195.00
+peligrosos \$4,194.82
 
 Por las solicitudes de transferencia, modificación o prórroga de la autorización otorgada, se pagará el 50% de la cuota establecida en el presente artículo.
 
-##### Artículo194-T-1.
+Los contribuyentes que utilicen microgeneradores organizados y que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
 
-Por la recepción, estudio de la solicitud y, en su caso, autorización por primera vez para importar y exportar residuos peligrosos, se pagarán derechos, conforme a las siguientes cuotas:
+##### Artículo 194-T-1.
 
-I. Para importar residuos peligrosos \$1,362.00
+Por la recepción, estudio de la solicitud y, en su caso, autorización por primera vez para importar y exportar residuos peligrosos y otros residuos que se encuentren previstos en tratados internacionales de los que México sea parte, que no tengan características de peligrosidad, se pagarán derechos, conforme a las siguientes cuotas:
+
+I. Para importar residuos peligrosos o residuos que no tienen características de
+
+peligrosidad \$1,361.79
 
 II. Para exportar residuos peligrosos \$640.00
 
-Por los trámites subsecuentes y solicitudes de prórroga, se pagará el 50% de la cuota establecida en este artículo.
+Por los trámites subsecuentes y solicitudes de prórroga y modificación a la autorización se pagará el 50% de la cuota establecida en este artículo.
 
 ##### Artículo 194-T-2.
 
@@ -6610,6 +6645,24 @@ Por la solicitud de modificación o ampliación de las resoluciones del estudio 
 ##### Artículo 194-T-4.
 
 Por la recepción, análisis y, en su caso, autorización de la solicitud para exportar materiales peligrosos, se pagará la cuota de: \$625.00
+
+##### Artículo 194-T-5.
+
+Por la recepción, análisis y, en su caso, registro de cada plan de manejo de residuos peligrosos, se pagará la cuota de \$1,000.00
+
+Por la solicitud de modificación o integración al registro, se pagará el 50% de la cuota establecida en el presente artículo.
+
+##### Artículo 194-T-6.
+
+Por la recepción, análisis y, en su caso, aprobación del programa de remediación de pasivos ambientales, se pagará la cuota de:
+
+I. Pasivo ambiental \$35,000.00
+
+II. Emergencia ambiental \$1,000.00
+
+Tratándose de la solicitud de autorización para la transferencia de sitios contaminados se pagará
+
+la cuota de \$3,000.00
 
 #### Sección Décima · De la Inspección y Vigilancia
 
@@ -6650,6 +6703,10 @@ II. Personas morales. \$14,091.00
 ##### Artículo 194-W.
 
 Los ingresos que se obtengan por la recaudación de los derechos contenidos de la Sección Quinta a la Novena del presente Capítulo, se destinarán a la Secretaría de Medio Ambiente y Recursos Naturales, para el mantenimiento, conservación y operación de los servicios señalados en dichas Secciones. Cuando dichos servicios o trámites se encuentren descentralizados a los Estados o al Distrito Federal, por medio de convenios específicos para la asunción de funciones celebrados con la Secretaría de Medio Ambiente y Recursos Naturales, se destinarán al estado o, en su caso, al Distrito Federal, que haya prestado el servicio o realizado el trámite, siempre que dicha función permanezca descentralizada.
+
+##### Artículo 194-X.
+
+Cuando los solicitantes, con base en el artículo 109-Bis 1 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y conforme a los lineamientos de carácter general que emita la Secretaría de Medio Ambiente y Recursos Naturales, presenten una solicitud única para dos o más trámites o servicios establecidos de la Sección Quinta a la Sección Novena del presente Capítulo para la autorización de un proyecto, sólo pagarán el derecho más alto que corresponda a los trámites y servicios solicitados.
 
 ### CAPITULO XIV · De la Secretaría de Salud
 
@@ -6717,19 +6774,21 @@ Por las autorizaciones, permisos, solicitudes y registros que implican análisis
 
 I. Por la solicitud y, en su caso, el registro de Medicamentos Alopáticos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Medicamento nuevo \$39,525.00
+a). Medicamento nuevo \$74,000.00
 
-b). Medicamento genérico \$28,684.00
+b). Medicamento genérico \$44,000.00
 
-II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno, el derecho conforme a la cuota de \$6,776.00
+c). Medicamento molécula nueva \$80,000.00
+
+II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$12,000.00
 
 III. Por la solicitud y, en su caso, el registro de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, productos higiénicos e insumos de uso odontológico que no sean medicamentos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Clase I \$4,517.00
+a). Clase I \$7,500.00
 
-b). Clase II \$6,776.00
+b). Clase II \$11,000.00
 
-c). Clase III \$9,034.00
+c). Clase III \$14,000.00
 
 IV. Por la solicitud y, en su caso, el registro de plaguicidas, se pagará el derecho de registro por cada producto, conforme a las siguientes cuotas:
 
@@ -7559,7 +7618,7 @@ Parque Nacional Arrecife de Xcalak
 
 Parque Nacional Isla Isabel
 
-Área de Protección de Flora y Fauna Islas del Golfo de California, excepto las islas Venados, Lobos y Pájaros, frente al Puerto de Mazatlán, Sinaloa
+Área de Protección de Flora y Fauna Islas del Golfo de California, excepto las islas Venados, Lobos y Pájaros, frente al Puerto de Mazatlán, Sinaloa, mismas que cubrirán la cuota establecida en la fracción II de este artículo.
 
 Reserva de la Biosfera Banco Chinchorro
 
@@ -7599,7 +7658,7 @@ Parque Nacional Constitución de 1857
 
 Parque Nacional Cascada de Baseasseachic
 
-Parque Nacional Yaxchilán
+Monumento Natural Yaxchilán
 
 Reserva de la Biosfera Maderas del Carmen
 
@@ -9839,7 +9898,7 @@ La determinación del pago del derecho cuando la concesión o asignación cubra 
 
 Para los efectos del cálculo del derecho a que se refiere este artículo, se entenderá que la vigencia de las concesiones y asignaciones mineras coincide con el año calendario. Para el caso de las nuevas concesiones mineras, el primer año de su vigencia será el periodo comprendido desde la fecha de inscripción en el Registro Público de Minería hasta el 31 de diciembre del año de que se trate. Tratándose de nuevas asignaciones mineras, el primer año de su vigencia será el periodo comprendido desde la fecha de su publicación en el Diario Oficial de la Federación hasta el 31 de diciembre del año de que se trate.
 
-En el caso de sustitución de concesiones o asignaciones por las causas previstas en la Ley Minera, la vigencia para efectos del pago del derecho sobre minería se computará, para las concesiones a partir de la fecha de inscripción en el Registro Público de Minería y para las asignaciones a partir de la fecha de su publicación en el Diario Oficial de la Federación.
+En el caso de sustitución de concesiones o asignaciones por las causas previstas en la Ley Minera, la vigencia para efectos del pago del derecho sobre minería se computará para las concesiones a partir de la fecha de inscripción en el Registro Público de Minería de la concesión original que se sustituye y para las asignaciones, a partir de la fecha de su publicación en el Diario Oficial de la Federación.
 
 Los titulares de concesiones mineras que al amparo de dichas concesiones exploten sales y los subproductos que se obtengan de salinas formadas por aguas provenientes de mares actuales, superficiales o subterráneos, de modo natural o artificial, estarán a lo dispuesto en el Capítulo V denominado "Salinas", de este Título.
 
@@ -9897,81 +9956,63 @@ Los Estados y el Distrito Federal participarán en los ingresos del derecho sobr
 
 ##### Artículo 276.
 
-Están obligados a pagar el derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, las personas físicas o morales que descarguen en forma permanente, intermitente o fortuita aguas residuales en ríos, cuencas, cauces, vasos, aguas marinas y demás depósitos o corrientes de agua, así como los que descarguen aguas residuales en los suelos las infiltren en terrenos que sean bienes nacionales o que puedan contaminar el subsuelo o los acuíferos, en términos de lo dispuesto en esta Ley.
+Están obligados a pagar el derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, las personas físicas o morales que descarguen en forma permanente, intermitente o fortuita aguas residuales en ríos, cuencas, cauces, vasos, aguas marinas y demás depósitos o corrientes de agua, así como los que descarguen aguas residuales en los suelos o las infiltren en terrenos que sean bienes nacionales o que puedan contaminar el subsuelo o los acuíferos, en términos de lo dispuesto en esta Ley.
 
 ##### Artículo 277.
 
 Para los efectos del presente Capítulo se consideran:
 
-I.- Aguas residuales: Las aguas de composición variada provenientes de las descargas de usos municipales, industriales, comerciales, de servicios, agrícolas, pecuarios, domésticos, incluyendo fraccionamientos y en general de cualquier otro uso, así como la mezcla de ellas.
+I. Acuífero: Cualquier formación geológica o conjunto de formaciones geológicas hidráulicamente conectados entre si, por las que circulan o se almacenan aguas del subsuelo que puedan ser extraídas para su explotación, uso o aprovechamiento y cuyos límites laterales y verticales se definen convencionalmente para fines de evaluación, manejo y administración de las aguas nacionales del subsuelo.
 
-Cuando el contribuyente no separe en la descarga de agua residual el agua que no tiene este carácter, toda la descarga se considerará de agua residual para los efectos de esta Ley;
+II. Aguas residuales: Las aguas de composición variada provenientes de las descargas municipales y no municipales, tales como las industriales, comerciales, de servicios, agrícolas, pecuarias, domésticas, incluyendo fraccionamientos y, en general, de cualquier otro uso, así como la mezcla de ellas. Cuando el contribuyente no separe en la descarga de agua residual el agua que no tiene este carácter, toda la descarga se considerará de agua residual para los efectos de esta Ley.
 
-II.- Carga de Contaminante: Cantidad de un contaminante expresada en unidades de masa sobre unidad de tiempo, aportada en una descarga de aguas residuales.
+III. Aguas Costeras: Las aguas de los mares territoriales en la extensión y términos que fija el derecho internacional; así como las aguas marinas interiores, las lagunas y esteros que se comuniquen permanente o intermitentemente con el mar.
 
-III.- Cianuros: Suma de las concentraciones de todas las formas químicas simples y complejas que contengan el ion cianuro;
+IV. Carga de Contaminante: La cantidad de un contaminante expresada en unidades de masa sobre unidad de tiempo, aportada en una descarga de aguas residuales.
 
-IV.- Coliformes Fecales: Bacterias aerobias Gram-negativas, no formadoras de esporas, de forma bacilar, y que incubadas a 44.5ºC en un término de 48 horas, fermentan la lactosa con producción de gas, pudiendo ser residentes del tracto digestivo humano y de animales de sangre caliente;
+V. Cuerpo Receptor: Las corrientes, depósitos naturales de agua, ríos, aguas costeras, suelo, estuarios, humedales naturales, embalses, cauces o bienes nacionales donde se descargan aguas residuales, así como los terrenos en donde se infiltran o inyectan dichas aguas, cuando puedan contaminar el suelo, subsuelo o los acuíferos.
 
-V.- Cuerpo Receptor: Corrientes, depósitos naturales de agua, presas, cauces, zonas marinas o bienes nacionales donde se descargan aguas residuales, así como los terrenos en donde se infiltran o inyectan dichas aguas, cuando puedan contaminar el suelo o los acuíferos;
+VI. Demanda Química de Oxígeno: La medida del oxígeno consumido por la oxidación de la materia orgánica e inorgánica en una prueba específica.
 
-VI.- Demanda Bioquímica de Oxígeno5: Cantidad de oxígeno consumido por la actividad metabólica de microorganismos, en un periodo de cinco días, a 20oC, considerando la suma de las concentraciones solubles y en suspensión;
+VII Descarga: La acción de verter, infiltrar, depositar o inyectar aguas residuales a un cuerpo receptor en forma continua, intermitente o fortuita.
 
-VII.- Descarga: Acción de verter, infiltrar, depositar o inyectar aguas residuales a un cuerpo receptor en forma continua, intermitente o fortuita.
+VIII. Embalse Artificial: El vaso de formación artificial que se origina por la construcción de un bordo o cortina y que es alimentado por uno o varios ríos o agua subterránea o pluvial.
 
-VIII.- Fósforo Total: Suma de las concentraciones de fosfatos, ortofosfatos, polifosfatos, fósforo inorgánico y fosfatos orgánicos;
+IX. Embalse Natural: El vaso de formación natural que es alimentado por uno o varios ríos o agua subterránea o pluvial.
 
-IX.- Grasas y Aceites: Cualquier material que puede ser recuperado como una sustancia soluble, en los siguientes solventes: n-hexano, triclorotrifluoroetano o una mezcla de 80% de n-hexano y 20% de metilterbutileter;
+X. Estuario: El tramo del curso de agua, bajo la influencia de las mareas, que se extiende desde la línea de costa hasta el punto donde la concentración de cloruros en el agua es de 250 miligramos por litro.
 
-X.- Indice de Incumplimiento: Cantidad de veces que la concentración de cada contaminante en las descargas de aguas residuales vertidas, rebasa los límites máximos permisibles establecidos en esta Ley, la cual se obtiene de la diferencia entre la concentración de contaminantes de las descargas de aguas residuales y la concentración establecida como límite máximo permisible, dividida entre esta última;
+XI. Humedales Naturales: Las zonas de transición entre los sistemas acuáticos y terrestres que constituyen áreas de inundación temporal o permanente, sujetas o no a la influencia de mareas, como pantanos, ciénegas y marismas, cuyos límites los constituyen el tipo de vegetación hidrófila de presencia permanente o estacional; las áreas donde el suelo es predominantemente hídrico, y las áreas lacustres o de suelos permanentemente húmedos, originados por la descarga natural de acuíferos.
 
-XI.- Límite Máximo Permisible: Valor o rango asignado a un parámetro, el cual no debe ser excedido en la descarga de aguas residuales;
+XII. Límite Máximo Permisible: El valor o rango asignado a un parámetro, el cual no debe ser excedido en la descarga de aguas residuales.
 
-XII.- Metales Pesados: Suma de las concentraciones de los metales en solución o disueltos y en suspensión;
+XIII. Población: El número de habitantes indicado en el Censo General de Población y Vivienda más reciente.
 
-XIII.- Nitrógeno Total: Suma de las concentraciones de nitrógeno Kjeldahl, nitritos y nitratos;
+XIV. Río: La corriente de agua natural, perenne o intermitente, que desemboca a otras corrientes o a un embalse natural o artificial, o al mar.
 
-XIV.- Población: Corresponde al número de habitantes indicado en el Censo General de Población y Vivienda de 1990.
+XV. Sólidos Suspendidos Totales: La concentración de partículas que son retenidas en un medio filtrante de microfibra de vidrio, con un diámetro de poro de 1.5 micrómetros o su equivalente.
 
-XV.- Potencial Hidrógeno (pH): Concentración de iones Hidrógeno expresada como logaritmo negativo que representa la acidez o alcalinidad del agua;
+XVI. Suelo: El material no consolidado compuesto por partículas inorgánicas, materia orgánica, agua, aire y organismos, que comprende desde la capa superior terrestre hasta diferentes niveles de profundidad.
 
-XVI.- Tipos de contaminantes:
+XVII. Uso Consuntivo: El volumen de agua de una calidad determinada que se consume al llevar a cabo una actividad específica, el cual se determina como la diferencia del volumen de una calidad determinada que se extrae, menos el volumen de una calidad también determinada que se descarga, y que se señalan en el título respectivo.
 
-a) Contaminantes Básicos: Son aquellos compuestos y parámetros que se presentan en las descargas de aguas residuales y que pueden ser removidos o estabilizados mediante tratamientos convencionales. En lo que corresponde a esta Ley, sólo se consideran grasas y aceites, sólidos suspendidos totales, demanda bioquímica de oxígeno5, nitrógeno total (suma de las concentraciones de nitrógeno Kjeldahl, de nitritos y de nitratos, expresadas en miligramos por litro como nitrógeno), fósforo total y pH;
-
-b) Contaminantes Patógenos y Parasitarios: Son aquellos microorganismos, quistes y huevos de parásitos que pueden estar presentes en las aguas residuales y que representan un riesgo para la salud humana, flora o fauna. En lo que corresponde a esta Ley, se consideran los coliformes fecales; expresados como número más probable de organismos por 100 mililitros;
-
-c) Metales Pesados y Cianuros: Son aquellos que en concentraciones por encima de determinados límites, pueden producir efectos negativos en la salud humana, flora o fauna. En lo que corresponde a esta Ley, se consideran los siguientes: arsénico, cadmio, cobre, cromo, mercurio, níquel, plomo, zinc y cianuros expresados en su forma total.
-
-XVII.- Sólidos Suspendidos Totales: Concentración de partículas que son retenidas en un medio filtrante de microfibra de vidrio, con un diámetro de poro de 1.5 micrómetros o su equivalente;
-
-XVIII.- Uso Consuntivo: Volumen de agua de una calidad determinada que se consume al llevar a cabo una actividad específica, el cual se determina como la diferencia del volumen de una calidad determinada que se extrae, menos el volumen de una calidad también determinada que se descarga, y que se señalan en el título respectivo.
-
-XIX.- Embalse Artificial: Vaso de formación artificial que se origina por la construcción de un bordo o cortina y que es alimentado por uno o varios ríos o agua subterránea o pluvial.
-
-XX.- Embalse Natural: Vaso de formación natural que es alimentado por uno o varios ríos o agua subterránea o pluvial.
-
-XXI.- Estuario: Es el tramo del curso de agua, bajo la influencia de las mareas que se extiende desde la línea de costa hasta el punto donde la concentración de cloruros en el agua es de 250 miligramos por litro.
-
-XXII.- Humedales Naturales: Las zonas de transición entre los sistemas acuáticos y terrestres que constituyen áreas de inundación temporal o permanente, sujetas o no a la influencia de mareas, como pantanos, ciénegas y marismas, cuyos límites los constituyen el tipo de vegetación hidrófila de presencia permanente o estacional; las áreas donde el suelo es predominantemente hídrico; y las áreas lacustres o de suelos permanentemente húmedos, originados por la descarga natural de acuíferos.
-
-XXIII.- Riego no Restringido: La utilización del agua residual destinada a la actividad de siembra, cultivo y cosecha de productos agrícolas en forma ilimitada como forrajes, granos, frutas, legumbres y verduras.
-
-XXIV.- Riego Restringido: La utilización del agua residual destinada a la actividad de siembra, cultivo y cosecha de productos agrícolas, excepto legumbres y verduras que se consumen crudas.
+XVIII. Uso Doméstico: La aplicación de agua nacional para el uso particular de las personas y del hogar, riego de sus jardines y de árboles de ornato, incluyendo el abrevadero de animales domésticos que no constituya una actividad lucrativa, cuyo servicio se preste en términos del inciso a), de la fracción III, del artículo 115 de la Constitución Política de los Estados Unidos Mexicanos.
 
 ##### Artículo 278.
 
 Por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, se causará el derecho de acuerdo con el tipo del cuerpo receptor en donde se realice la descarga, conforme al volumen de agua descargada y los contaminantes vertidos, en lo que rebasen los límites máximos permisibles establecidos en la presente Ley.
 
-Los responsables de las descargas de aguas residuales no deberán exceder los límites máximos permisibles establecidos en esta Ley.
+El pago del derecho a que se refiere este artículo no exime a los responsables de las descargas de aguas residuales de cumplir con los límites máximos permisibles establecidos en las Normas Oficiales Mexicanas y con las condiciones particulares de sus descargas, de conformidad con la Ley de Aguas Nacionales.
 
 ##### Artículo 278-A.
 
 Los cuerpos de propiedad nacional, receptores de las descargas de aguas residuales, se clasifican como sigue:
 
-Se consideran tipo A, todos los que no se señalan como tipos B o C: se consideran tipo B todos los Estuarios y Humedales Naturales.
+CUERPOS RECEPTORES TIPO "A":
 
-Asimismo, se consideran tipo B, todos los Embalses Naturales o Artificiales, a excepción de los que se clasifican como tipo C.
+Todos los que no se señalan como tipos B o C; así como los suelos y terrenos referidos en el artículo 276 de esta Ley.
+
+Tratándose de las descargas efectuadas desde plataformas marinas o fuentes móviles se aplicarán las cuotas establecidas para los cuerpos receptores tipo A.
 
 CUERPOS RECEPTORES TIPO "B":
 
@@ -10037,6 +10078,8 @@ Yucatán: Acuífero en los municipios de Baca, Bokobá, Calotmul, Cansahcab, Can
 
 Zacatecas: Río Tenayuca en los municipios de Nochistlán y Apulco tramo aguas abajo Presa López Portillo hasta los límites del Estado de Jalisco; Río San Antonio en el municipio de Chalchihuites, en el tramo población de Gualterio hasta su confluencia con el Río San José; Arroyo de Enmedio en el municipio General Enrique Estrada; Río San Pedro en los municipios de Genaro Codina y Ciudad Cuauhtémoc dentro del tramo cabecera municipal de Genaro Codina hasta antes de la Presa San Pedro Piedra Gorda; Acuíferos Sabinas e Hidalgo en los municipios de Chalchihuites y Sombrerete; Acuífero Corrales en los municipios de Chalchihuites, Jiménez del Teúl, Sombrerete y Valparaíso; Acuífero Valparaíso en los municipios de Monte Escobedo, Susticacán y Valparaíso; Acuífero Jerez en los municipios de Jerez, Tepetongo, Susticacán y Fresnillo; Acuífero Tlaltenango-Tepechitlán en los municipios de Momax, Atolinga, Tlaltenango de Sánchez Román, Tepechitlán, General Joaquín Amaro, Teúl de González Ortega y Benito Juárez; Acuífero García de la Cadena en los municipios de Trinidad García de la Cadena, Teúl de González Ortega y Benito Juárez; Acuífero Nochistlán en los municipios de Nochistlán de Mejía y Apulco; Acuífero Jalpa-Juchipila en los municipios de Villanueva, Tabasco, Huanusco, Jalpa, Apozol, Juchipila, Moyahua de Estrada, General Joaquín Amaro, Tlaltenango de Sánchez Román, Tepechitlán, Teúl de González Ortega, Mezquital del Oro y Nochistlán de Mejía; Acuífero Benito Juárez en los municipios de Zacatecas, Genaro Codina y Villanueva; Acuífero Villanueva en los municipios de Genaro Codina, Villanueva, Jerez y Tepetongo; Acuífero Ojocaliente en los municipios de Cuauhtémoc, Genaro Codina, Luis Moya, Ojocaliente y Guadalupe; Acuífero Villa García en los municipios de Villa García y Loreto; Acuífero de Aguanaval en los municipios de Fresnillo, Sain Alto y Cañitas de Felipe Pescador; Acuífero Ábrego en los municipios de Sombrerete, Sain Alto y Fresnillo; Acuífero Sain Alto en los municipios de Sain Alto y Sombrerete; Acuífero de El Palmar en los municipios de General Francisco R. Murguía, Miguel Auza, Juan Aldama, Río Grande, Sombrerete y Sain Alto; Acuífero Cedros en los municipios de Melchor Ocampo y Mazapil; Acuífero El Salvador en los municipios de El Salvador y Concepción del Oro; Acuífero Guadalupe en el municipio de Mazapil; Acuífero Garzón en el municipio de Concepción del Oro; Acuífero Camacho Chaires en los municipios de Mazapil y General Francisco R. Murguía; Acuífero El Cardito en los municipios de Mazapil y Villa de Cos; Acuífero Guadalupe de las Corrientes en los municipios de Mazapil, Villa de Cos, General Francisco R. Murguía, Cañitas de Felipe Pescador y Fresnillo; Acuífero Puerto Madero en el municipio de Villa de Cos; Acuífero Calera en los municipios de Fresnillo, Calera, General Enrique Estrada, Morelos, Pánuco y Zacatecas; Acuífero Chupaderos en los municipios de Villa de Cos, Pánuco, Fresnillo, Vetagrande y Guadalupe; Acuífero Guadalupe-Bañuelos en el municipio de Guadalupe; Acuífero La Blanca en los municipios de General Pánfilo Natera, Ojocaliente y Villa González Ortega; Acuífero Loreto en los municipios de Loreto, Ojocaliente, Noria de Ángeles y Villa González Ortega; Acuífero Villa Hidalgo en los municipios de Noria de Ángeles, Loreto, Pinos, Villa González Ortega y Villa Hidalgo; Acuífero Pinos en el municipio de Pinos; Acuífero Espíritu Santo, en los municipios de Villa Hidalgo y Pinos; Acuíferos Saldaña y Pino Suárez en el municipio de Pinos.
 
+Todos los Estuarios y Humedales Naturales, y todos los Embalses Naturales o Artificiales, a excepción de los que se clasifican como tipo C.
+
 CUERPOS RECEPTORES TIPO "C"
 
 Aguascalientes: Presa Plutarco Elías Calles en el municipio de San José de Gracia; Presa Abelardo L. Rodríquez en el municipio de Jesús María; Presa Pabellón en el municipio de Rincón de Romos.
@@ -10089,7 +10132,7 @@ Yucatán: Acuífero en los municipios de Abalá, Conkal, Mérida, Kanasín, Teco
 
 Zacatecas: Presa José López Portillo (Tenayuca) en los municipios de Nochistlán de Mejía y Apulco.
 
-Tratándose de las descargas efectuadas desde plataformas marinas se aplicarán las cuotas establecidas para los cuerpos receptores tipo A, referidos como aguas costeras con explotación pesquera, navegación y otros usos.
+(Se deroga último párrafo).
 
 ##### Artículo 278-B.
 
@@ -10097,58 +10140,19 @@ El volumen de agua residual y las concentraciones de contaminantes descargados a
 
 I.- Volumen:
 
-a).- Cuando el caudal de la descarga se efectúe en forma continua, intermitente o fortuita, y sea igual o mayor a 9,000 metros cúbicos en un trimestre, el contribuyente deberá instalar medidores totalizadores o de registro continuo en cada una de las descargas de agua residual. El volumen de cada descarga corresponderá a la diferencia entre la lectura tomada el último día del trimestre de que se trate y la lectura efectuada el último día del trimestre anterior.
+a). Cuando el caudal de la descarga se efectúe en forma continua o intermitente, y sea igual o mayor a 9,000 metros cúbicos en un trimestre, el contribuyente deberá instalar medidores totalizadores o de registro continuo en cada una de las descargas de agua residual. El volumen de cada descarga corresponderá a la diferencia entre la lectura tomada el último día del trimestre de que se trate y la lectura efectuada el último día del trimestre anterior.
 
-b).- Cuando el caudal de descarga sea continuo, intermitente o fortuito y menor a 9,000 metros cúbicos en un trimestre, el usuario podrá optar entre instalar medidores o efectuar cada trimestre bajo su responsabilidad la determinación del volumen con otros dispositivos de aforo. Dicha determinación se deberá manifestar bajo protesta de decir verdad en la declaración correspondiente.
+b). Cuando el caudal de descarga sea continuo o intermitente y menor a 9,000 metros cúbicos en un trimestre, el usuario podrá optar entre instalar medidores o efectuar cada trimestre bajo su responsabilidad la determinación del volumen con otros dispositivos de aforo. Dicha determinación se deberá manifestar bajo protesta de decir verdad en la declaración correspondiente.
 
-En caso de que no se pueda medir el volumen de agua descargada, a falta de medidor o como consecuencia de la descompostura de éste, por causas no imputables al contribuyente, o cuando no se hubiere reparado o repuesto dentro de los tres meses siguientes a su descompostura, el volumen a declarar no podrá ser inferior al que resulte de aplicar el procedimiento previsto en el artículo 285, fracción I de esta Ley.
+En caso de que no se pueda medir el volumen de agua descargada, a falta de medidor o como consecuencia de la descompostura de éste, el volumen a declarar no podrá ser inferior al que resulte de aplicar el procedimiento previsto en el artículo 285, fracción I, incisos a) y d) de esta Ley.
 
-II.- Concentración promedio de contaminantes:
+II. Las concentraciones de contaminantes descargados al cuerpo receptor se determinarán, conforme a lo que se indica en los párrafos siguientes.
 
-El responsable de la descarga tendrá la obligación de realizar el muestreo y análisis de la calidad del agua descargada, en muestras de cada una de sus descargas que reflejen cuantitativa y cualitativamente el proceso más representativo de las actividades que den origen a la descarga y para todos los contaminantes que genere, establecidos en esta Ley.
+El responsable de la descarga tendrá la obligación de realizar el muestreo y análisis de la calidad del agua descargada, en muestras de cada una de sus descargas para verificar las concentraciones de los contaminantes a que se refiere esta Ley.
 
-(Se deroga tercer párrafo).
+Los reportes que presente el responsable de la descarga estarán basados en determinaciones analíticas realizadas por un laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
-Para cada descarga, el contribuyente determinará, conforme al promedio de las muestras tomadas, la concentración promedio de contaminantes básicos, metales pesados y cianuros en miligramos por litro. En caso de los parámetros potencial Hidrógeno y coliformes fecales, se determinarán en sus respectivas unidades. Lo anterior, conforme lo señalado en el procedimiento obligatorio de muestreo de descargas.
-
-En el caso de que el agua de abastecimiento registre alguna concentración promedio mensual de los parámetros referidos en la tabla 1 del presente artículo, se podrá restar de la concentración de la descarga, siempre y cuando se notifique por escrito a la Comisión Nacional del Agua.
-
-Una vez determinadas las concentraciones de los contaminantes básicos, metales pesados y cianuros, coliformes fecales y potencial Hidrógeno, expresados en miligramos por litro o en las unidades respectivas, se compararán con los valores correspondientes a los límites máximos permisibles por cada contaminante, previstos en el presente Capítulo. En caso de que las concentraciones sean superiores a dichos límites, se causará el derecho, por el excedente del contaminante correspondiente.
-
-Tabla I
-
-|   |   |   |   |   |   |   |   |   |   |
-|---|---|---|---|---|---|---|---|---|---|
-| LÍMITES MÁXIMOS PERMISIBLES PARA CONTAMINANTES BÁSICOS, METALES PESADOS Y CIANUROS |  |  |  |  |  |  |  |  |  |
-|  | CUERPOS RECEPTORES |  |  |  |  |  |  |  |  |
-|  | TIPO A | TIPO B | TIPO C |  |  |  |  |  |  |
-| PARÁMETROS<br>(miligramos por litro) | Ríos con Uso en riego agrícola; Acuíferos | Aguas Costeras con explotación pesquera, navegación y otros usos | Suelo con Uso en riego agrícola | Ríos con Uso público urbano; Acuíferos | Embalses naturales y Artificiales con Uso en riego agrícola | Aguas Costeras con Uso en recreación | Estuarios | Humedales Naturales | Ríos con Uso en protección de vida acuática; Embalses Naturales y Artificiales con Uso público urbano, Acuíferos |
-|  | P.M. | P.M. | P.M. | P.M. | P.M. | P.M. | P.M. | P.M. | P.M. |
-| Grasas y Aceites | 15.0 | 15.0 | 15.0 | 15.0 | 15.0 | 15.0 | 15.0 | 15.0 | 15.0 |
-| Sólidos Suspendidos Totales | 150.0 | 150.0 | N.A. | 75.0 | 75.0 | 75.0 | 75.0 | 75.0 | 40.0 |
-| Demanda Bioquímica de Oxígeno5 | 150.0 | 150.0 | N.A. | 75.0 | 75.0 | 75.0 | 75.0 | 75.0 | 30.0 |
-| Nitrógeno (\*) | 40.0 | N.A. | N.A. | 40.0 | 40.0 | N.A. | 15.0 | N.A. | 15.0 |
-| Fósforo (\*) | 20.0 | N.A. | N.A. | 20.0 | 20.0 | N.A. | 5.0 | N.A. | 5.0 |
-| Arsénico (\*) | 0.2 | 0.1 | 0.2 | 0.1 | 0.2 | 0.2 | 0.1 | 0.1 | 0.1 |
-| Cadmio (\*) | 0.2 | 0.1 | 0.05 | 0.2 | 0.2 | 0.2 | 0.1 | 0.1 | 0.1 |
-| Cianuros (\*) | 1.0 | 1.0 | 2.0 | 1.0 | 2.0 | 2.0 | 1.0 | 1.0 | 1.0 |
-| Cobre (\*) | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 | 4.0 |
-| Cromo (\*) | 1.0 | 0.5 | 0.5 | 0.5 | 1.0 | 1.0 | 0.5 | 0.5 | 0.5 |
-| Mercurio (\*) | 0.01 | 0.01 | 0.005 | 0.005 | 0.01 | 0.01 | 0.01 | 0.005 | 0.005 |
-| Níquel (\*) | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 | 2.0 |
-| Plomo (\*) | 0.5 | 0.2 | 5.0 | 0.2 | 0.5 | 0.5 | 0.2 | 0.2 | 0.2 |
-| Zinc (\*) | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 | 10.0 |
-| (\*) Medidos de manera total<br>N.A.: No Aplica<br>P.M.: Promedio Mensual<br>P.D.: Promedio Diario |  |  |  |  |  |  |  |  |  |
-
-Para los efectos de la Tabla I, se entiende que la concentración de los contaminantes nitrógeno, fósforo, arsénico, cadmio, cianuros, cobre, cromo, mercurio, níquel, plomo y zinc, debe ser medida de manera total.
-
-Para coliformes fecales, si la descarga presenta un valor que supere el límite máximo permisible de 1,000 como número más probable (NMP) de coliformes fecales por cada 100 mililitros, se causará el derecho conforme a las disposiciones del presente Capítulo.
-
-Para el potencial Hidrógeno (pH), si la descarga presenta un valor superior a 10 o inferior a 5 unidades, se causará el derecho conforme a las disposiciones del presente Capítulo.
-
-(Se deroga último párrafo).
-
-III.- Para el Procedimiento Obligatorio del Muestreo de las Descargas, se entenderá por:
+III. En el Procedimiento Obligatorio del Muestreo de las Descargas, se entenderá por:
 
 a) Muestra Compuesta: La que resulta de mezclar el número de muestras simples, según lo indicado en la tabla de frecuencia de muestreo. Para conformar la muestra compuesta, el volumen de cada una de las muestras simples deberá ser proporcional al caudal de la descarga en el momento de su toma.
 
@@ -10164,7 +10168,7 @@ Tabla A.- Frecuencia de Muestreo
 | Mayor que 12 y hasta 18 | 6 | 2 | 3 |
 | Mayor que 18 y hasta 24 | 6 | 3 | 4 |
 
-b) Muestra Simple: La que se tome en el punto de descarga, de manera continua, en día normal de operación que refleje cuantitativa y cualitativamente el o los procesos más representativos de las actividades que generan la descarga, durante el tiempo necesario para completar cuando menos, un volumen suficiente para que se lleven a cabo los análisis necesarios para conocer su composición, aforando el caudal descargado en el sitio y en el momento del muestreo.
+b). Muestra Simple: La que se tome en el punto de descarga, de manera continua, en día normal de operación durante el tiempo necesario para completar, cuando menos, un volumen suficiente para que se lleven a cabo los análisis necesarios para conocer su composición, aforando el caudal descargado en el sitio y en el momento del muestreo.
 
 El volumen de cada muestra simple necesario para formar la muestra compuesta se determina mediante la siguiente ecuación:
 
@@ -10180,11 +10184,9 @@ Qt = \*Qi hasta Qn, litros por segundo.
 
 c) Parámetro: Variable que se utiliza como referencia para determinar la calidad física, química y biológica del agua.
 
-d) Promedio Diario: El valor que resulta del análisis de una muestra compuesta. En el caso del parámetro grasas y aceites, es el promedio ponderado en función del caudal, y la media geométrica para los coliformes fecales, de los valores que resulten del análisis de cada una de las muestras simples tomadas para formar la muestra compuesta. Las unidades de pH no deberán estar fuera del rango permisible, en ninguna de las muestras simples, definido en el presente artículo.
+d). Promedio Diario: El valor que resulta del análisis de una muestra compuesta.
 
-Cuando los valores de pH estén dentro del rango permisible en todas las muestras simples, se reportará el valor promedio ponderado en función del caudal. En caso de que existan valores fuera del rango permisible en cualquiera de las muestras simples, se reportará el valor más alejado del rango permisible.
-
-e) Promedio Mensual: El valor que resulta de calcular el promedio ponderado en función del caudal, de los valores que resulten del análisis de al menos dos muestras compuestas promedio diario. En el caso del pH, cuando los valores estén dentro del rango permisible en todas las muestras simples, se reportará el valor promedio ponderado en función del caudal. En caso de que existan valores fuera del rango permisible en cualquiera de las muestras simples, se reportará el valor más alejado del rango permisible.
+e). Promedio Mensual: El valor que resulta de calcular el promedio ponderado en función del caudal, de los valores que resulten del análisis de al menos dos muestras compuestas promedio diario. En caso de que existan valores fuera del rango permisible en cualquiera de las muestras simples, se reportará el valor más alejado del rango permisible.
 
 IV.- El muestreo, análisis y reporte de la calidad de las descargas, se efectuará como a continuación se indica:
 
@@ -10207,14 +10209,14 @@ Tabla C. Efluentes no Municipales
 
 |   |   |   |   |
 |---|---|---|---|
-| Demanda Bioquímica de Oxígeno (DBO5) Toneladas/día | Sólidos Suspendidos Totales Toneladas/día | Frecuencia de Muestreo y Análisis | Frecuencia de Reporte de Datos |
-| Mayor de 3.0 | Mayor de 3.0 | mensual | Trimestral |
-| De 1.2 a 3.0 | De 1.2 a 3.0 | trimestral | Trimestral |
-| Menor de 1.2 | Menor de 1.2 | semestral | Semestral |
+| Demanda Química de Oxígeno Toneladas/día | Sólidos Suspendidos Totales Toneladas/día | Frecuencia de Muestreo y Análisis | Frecuencia de Reporte de Datos |
+| Mayor de 3.0 | Mayor de 3.0 | Mensual | Trimestral |
+| De 1.2 a 3.0 | De 1.2 a 3.0 | Trimestral | Trimestral |
+| Menor de 1.2 | Menor de 1.2 | Semestral | Semestral |
 
-Los parámetros a ser considerados en el muestreo y análisis, así como en el reporte de datos son los que se indican en el presente Capítulo y en la Tabla I de este artículo.
+Los parámetros a ser considerados en el muestreo y análisis, así como en el reporte de datos son los que se indican en el presente Capítulo y en la Tabla D de este artículo.
 
-El responsable de la descarga estará exento de realizar el muestreo y análisis de alguno o varios de los parámetros que se señalan en la Tabla I del presente artículo, cuando demuestre que, por las características del proceso productivo o el uso que le dé al agua, no genera o concentra los contaminantes a eximir, manifestándolo ante la Comisión Nacional del Agua, por escrito y bajo protesta de decir verdad. La autoridad podrá verificar la veracidad de lo manifestado por el usuario. En caso de falsedad, el responsable quedará sujeto a lo dispuesto en los ordenamientos legales aplicables.
+(Se deroga último párrafo).
 
 c) Cálculo de los Valores: En el muestreo y análisis y reporte de datos del parámetro o parámetros requeridos, se debe considerar el valor del promedio mensual de acuerdo a la definición dada en este procedimiento, y debe considerar días hábiles de actividad o producción normal.
 
@@ -10228,88 +10230,83 @@ El muestreo y análisis del parámetro o parámetros requeridos en la frecuencia
 
 El reporte de los resultados del muestreo y análisis del parámetro o parámetros requeridos, deberá ser hecho en una frecuencia trimestral, conforme a lo señalado en el artículo 283 de esta Ley.
 
-El reporte del trimestre, para la frecuencia mensual de muestreo y análisis, será el promedio aritmético de los valores que resulten del análisis de cada mes. Para coliformes fecales, será la media geométrica de los valores mensuales. En el caso del pH, cuando los valores estén dentro del rango permisible en todas las muestras simples, se reportará el valor promedio aritmético. En caso de que existan valores fuera del rango permisible en cualquiera de las muestras simples, se reportará el valor más alejado del rango permisible.
+El reporte del trimestre, para la frecuencia mensual de muestreo y análisis, será el promedio aritmético de los valores que resulten del análisis de cada mes.
 
 En el caso de la frecuencia semestral del muestreo y análisis, para el reporte del trimestre donde no se realice el muestreo y análisis, se podrá repetir el reporte del trimestre inmediato anterior.
 
-El cumplimiento de lo anterior, sin menoscabo de la observancia de las demás disposiciones legales y normativas en materia de descargas de aguas residuales a cuerpos de aguas nacionales y bienes públicos inherentes.
+El cumplimiento de lo anterior, es sin menoscabo de la observancia a las disposiciones legales y normativas aplicables en materia de descargas de aguas residuales a cuerpos de aguas nacionales y bienes públicos inherentes.
 
-V.- Método de Prueba: Para la toma de muestras y la determinación de los valores y concentraciones de los parámetros establecidos en este procedimiento, se deberá aplicar el método de prueba indicado en la fracción IV de este artículo y las normas mexicanas correspondientes.
+d). Método de Prueba: Para la toma de muestras y la determinación de los valores y concentraciones de los parámetros establecidos en este procedimiento, se deberá aplicar el método de prueba indicado en esta fracción y en las normas oficiales mexicanas y normas mexicanas, correspondientes.
 
-Los reportes que presente el responsable de la descarga estarán basados en determinaciones analíticas hechas por un laboratorio acreditado ante el Sistema Nacional de Acreditamiento de Laboratorios de Prueba de la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
+V. Para cada descarga el contribuyente determinará, conforme al promedio de las muestras tomadas, la concentración promedio de contaminantes en miligramos por litro, conforme al procedimiento obligatorio de muestreo de descargas establecido en este artículo.
 
-##### Artículo 278-C.
+VI. En caso de que el agua de abastecimiento registre alguna concentración promedio mensual de los parámetros referidos en la tabla D del presente artículo, se podrá restar de la concentración de la descarga, siempre y cuando lo acredite ante la Comisión Nacional del Agua, a través de un análisis de calidad del agua efectuado por un laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
-Para calcular el monto del derecho a pagar por cada tipo de contaminante que rebase los límites máximos permisibles, se considerará el volumen de aguas residuales descargadas por trimestre y la carga de los contaminantes respectivos, de la siguiente forma:
+El informe referido en el párrafo anterior podrá ser presentado dentro del primer trimestre del ejercicio de que se trate y será válido durante dicho ejercicio. En caso de ser solicitado con posterioridad al plazo antes señalado el informe será válido a partir del momento en que se presente.
 
-I.- Para coliformes fecales, el importe del derecho se determinará conforme a lo siguiente: si la descarga presenta un valor que supere el límite máximo permisible de 1,000 como número más probable (NMP) de coliformes fecales por cada 100 mililitros, el volumen descargado a que se refiere la fracción I, del artículo 278-B, de esta Ley, se multiplicará cada metro cúbico descargado al trimestre por \$1.1338 por metro cúbico, si se trata de un cuerpo receptor tipo A y por \$0.5663 por metro cúbico, para un cuerpo receptor tipo B o C.
+La Comisión Nacional del Agua estará facultada para revisar la veracidad de los datos del informe presentado.
 
-II.- Para el potencial Hidrógeno (pH), el importe del derecho se determinará de acuerdo con las cuotas indicadas en la Tabla II de este Capítulo, para ello, si la descarga se encuentra fuera de los límites máximos permisibles, superior a 10 o inferior a 5 unidades, el volumen descargado a que se refiere la fracción I, del artículo 278-B de esta Ley, se multiplicará por la cuota que corresponda según el rango en unidades de pH a que se refiere la citada Tabla.
+VII. Una vez determinadas las concentraciones de los contaminantes expresados en miligramos por litro se compararán con los valores correspondientes a los límites máximos permisibles por cada contaminante, previstos en la siguiente tabla:
+
+Tabla D
 
 |   |   |   |   |
 |---|---|---|---|
-| TABLA II<br>CUOTAS EN PESOS POR METRO CÚBICO PARA POTENCIAL HIDROGENO (pH). |  |  |  |
-| Rango en unidades de pH | Cuota por cada metro cúbico descargado | Rango en unidades<br>de pH | Cuota por cada metro cúbico descargado |
-| Menor de 5 y hasta 4 | \$0.043 | Mayor de 10 y hasta 11 | \$0.248 |
-| Menor de 4 y hasta 3 | \$0.156 | Mayor de 11 y hasta 12 | \$0.777 |
-| Menor de 3 y hasta 2 | \$0.499 | Mayor de 12 y hasta 13 | \$1.107 |
-| Menor de 2 y hasta 1 | \$1.462 | Mayor de 13 | \$1.574 |
-| Menor de 1 | \$2.033 |  |  |
+| LÍMITES MÁXIMOS PERMISIBLES |  |  |  |
+| PARÁMETROS (miligramos por litro) | CUERPOS RECEPTORES |  |  |
+|  | TIPO A | TIPO B | TIPO C |
+|  | Ríos<br>Aguas Costeras<br>Suelo | Ríos<br>Embalses<br>Aguas Costeras<br>Estuarios<br>Humedales Naturales | Ríos y Embalses |
+|  | P.M. | P.M. | P.M. |
+| Sólidos<br>Suspendidos<br>Totales | 150.0 | 75.0 | 40.0 |
+| Demanda<br>Química de Oxígeno | 320 | 200 | 100 |
 
-III.- Para los contaminantes básicos, metales pesados o cianuros, las concentraciones de cada uno de ellos que rebasen los límites máximos permisibles, expresadas en miligramos por litro, obtenidas conforme al artículo anterior, se multiplicarán por el factor de 0.001, para convertirlas a kilogramos por metro cúbico. Este resultado, a su vez, se multiplicará por el volumen de aguas residuales, en metros cúbicos descargados en el trimestre correspondiente, obteniéndose así, la carga de contaminantes, expresada en kilogramos por trimestre descargado al cuerpo receptor.
+P.M.: Promedio Mensual
 
-Para determinar el índice de incumplimiento y la cuota en pesos por kilogramo, a efecto de obtener el monto del derecho para cada uno de los contaminantes básicos, metales pesados o cianuros, se procederá conforme a lo siguiente:
+En caso de que las concentraciones de contaminantes sean superiores a dichos límites se pagará el derecho conforme a lo dispuesto en el artículo 278-C de esta Ley.
 
-a).- Para cada contaminante que rebase los límites señalados, a la concentración del contaminante correspondiente, se le restará el límite máximo permisible respectivo, cuyo resultado deberá dividirse entre el mismo límite máximo permisible, obteniéndose así el índice de incumplimiento del contaminante correspondiente.
+VIII. Los laboratorios acreditados ante la entidad autorizada por la Secretaría de Economía y aprobados por la Comisión Nacional del Agua, deberán de informar semestralmente a dicha Comisión de los resultados de los análisis efectuados en ese periodo a los contribuyentes a que se refiere el presente Capítulo.
 
-b).- Con el índice de incumplimiento, determinado para cada contaminante conforme al inciso anterior, se seleccionará el rango que le corresponda de la Tabla III de este Capítulo y se procederá a identificar la cuota en pesos por kilogramo de contaminante que se utilizará para el cálculo del monto del derecho.
+En caso de que la Comisión Nacional del Agua determine que los laboratorios no cumplieron con la obligación establecida en esta fracción notificará el incumplimiento al laboratorio y lo apercibirá de que en caso de reincidencia quedará sin efectos la aprobación que le otorgó.
 
-c).- Para obtener el monto a pagar por cada contaminante, conforme al tipo de cuerpo receptor de que se trate, se multiplicarán los kilogramos de contaminante por trimestre, obtenidos de acuerdo con esta fracción, por la cuota en pesos por kilogramo que corresponda a su índice de incumplimiento, de acuerdo con la Tabla III de este Capítulo, obteniéndose así el monto del derecho.
+##### Artículo 278-C.
 
-Para los contaminantes básicos, el resultado se multiplicará por 0.56 cuando la descarga sea a un cuerpo receptor tipo “A”; por 1.0 cuando la descarga sea a un cuerpo receptor tipo “B”; y por 1.2 cuando la descarga sea a un cuerpo receptor tipo “C”.
+Para calcular el monto del derecho a pagar por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales se considerará, trimestralmente, el volumen de las aguas residuales descargadas, las concentraciones de contaminantes que rebasen los límites máximos permisibles establecidos, así como el tipo de cuerpo receptor donde se efectúen, de la siguiente forma:
 
-TABLA III
+I. La concentración de contaminantes que rebasen los límites máximos permisibles expresados en miligramos por litro se multiplicará por el factor de 0.001, para convertirla a kilogramos por metro cúbico.
 
-CUOTA EN PESOS POR KILOGRAMO POR ÍNDICE DE INCUMPLIMIENTO DE LA DESCARGA.
+II. El resultado obtenido se multiplicará por el volumen trimestral de aguas residuales descargadas en metros cúbicos, obteniéndose así la carga de contaminantes, expresada en kilogramos por trimestre, descargada al cuerpo receptor.
 
-|   |   |   |   |   |   |
-|---|---|---|---|---|---|
-| Rango de incumplimiento | Cuota por kilogramo | Rango de incumplimiento | Cuota por kilogramo |  |  |
-|  | Contaminantes Básicos | Metales Pesados y Cianuros |  | Contaminantes Básicos | Metales Pesados y Cianuros |
-| mayor de 0.0 y hasta 0.10 | \$0.00 | \$0.00 | mayor de 2.60 y hasta 2.70 | \$4.68 | \$192.95 |
-| mayor de 0.10 y hasta 0.20 | \$2.01 | \$86.09 | mayor de 2.70 y hasta 2.80 | \$4.72 | \$194.78 |
-| mayor de 0.20 y hasta 0.30 | \$2.41 | \$102.19 | mayor de 2.80 y hasta 2.90 | \$4.78 | \$196.53 |
-| mayor de 0.30 y hasta 0.40 | \$2.69 | \$113.04 | mayor de 2.90 y hasta 3.00 | \$4.82 | \$198.25 |
-| mayor de 0.40 y hasta 0.50 | \$2.88 | \$121.39 | mayor de 3.00 y hasta 3.10 | \$4.89 | \$199.91 |
-| mayor de 0.50 y hasta 0.60 | \$3.08 | \$128.27 | mayor de 3.10 y hasta 3.20 | \$4.92 | \$201.56 |
-| mayor de 0.60 y hasta 0.70 | \$3.21 | \$134.17 | mayor de 3.20 y hasta 3.30 | \$4.96 | \$203.16 |
-| mayor de 0.70 y hasta 0.80 | \$3.35 | \$139.41 | mayor de 3.30 y hasta 3.40 | \$4.99 | \$204.71 |
-| mayor de 0.80 y hasta 0.90 | \$3.41 | \$144.11 | mayor de 3.40 y hasta 3.50 | \$5.03 | \$206.23 |
-| mayor de 0.90 y hasta 1.00 | \$3.58 | \$148.40 | mayor de 3.50 y hasta 3.60 | \$5.07 | \$207.69 |
-| mayor de 1.00 y hasta 1.10 | \$3.64 | \$152.27 | mayor de 3.60 y hasta 3.70 | \$5.08 | \$209.11 |
-| mayor de 1.10 y hasta 1.20 | \$3.78 | \$155.95 | mayor de 3.70 y hasta 3.80 | \$5.12 | \$210.58 |
-| mayor de 1.20 y hasta 1.30 | \$3.85 | \$159.36 | mayor de 3.80 y hasta 3.90 | \$5.17 | \$211.94 |
-| mayor de 1.30 y hasta 1.40 | \$3.90 | \$162.55 | mayor de 3.90 y hasta 4.00 | \$5.18 | \$213.32 |
-| mayor de 1.40 y hasta 1.50 | \$4.04 | \$165.52 | mayor de 4.00 y hasta 4.10 | \$5.21 | \$214.66 |
-| mayor de 1.50 y hasta 1.60 | \$4.08 | \$168.40 | mayor de 4.10 y hasta 4.20 | \$5.23 | \$216.00 |
-| mayor de 1.60 y hasta 1.70 | \$4.11 | \$171.11 | mayor de 4.20 y hasta 4.30 | \$5.30 | \$217.25 |
-| mayor de 1.70 y hasta 1.80 | \$4.20 | \$173.71 | mayor de 4.30 y hasta 4.40 | \$5.32 | \$218.55 |
-| mayor de 1.80 y hasta 1.90 | \$4.25 | \$176.19 | mayor de 4.40 y hasta 4.50 | \$5.35 | \$219.81 |
-| mayor de 1.90 y hasta 2.00 | \$4.27 | \$178.52 | mayor de 4.50 y hasta 4.60 | \$5.41 | \$221.03 |
-| mayor de 2.00 y hasta 2.10 | \$4.42 | \$180.82 | mayor de 4.60 y hasta 4.70 | \$5.44 | \$222.21 |
-| mayor de 2.10 y hasta 2.20 | \$4.47 | \$183.01 | mayor de 4.70 y hasta 4.80 | \$5.45 | \$223.40 |
-| mayor de 2.20 y hasta 2.30 | \$4.51 | \$185.14 | mayor de 4.80 y hasta 4.90 | \$5.48 | \$224.61 |
-| mayor de 2.30 y hasta 2.40 | \$4.55 | \$187.20 | mayor de 4.90 y hasta 5.00 | \$5.50 | \$225.76 |
-| mayor de 2.40 y hasta 2.50 | \$4.58 | \$189.21 | mayor de 5.00 | \$5.53 | \$226.89 |
-| mayor de 2.50 y hasta 2.60 | \$4.63 | \$191.11 |  |  |  |
+III. Para obtener el monto correspondiente por cada contaminante que rebase los límites máximos permisibles, conforme al tipo de cuerpo receptor de que se trate, se multiplicarán los kilogramos de contaminante por trimestre, por la cuota en pesos por kilogramo que corresponda, de acuerdo con la siguiente Tabla:
 
-IV.- Una vez efectuado el cálculo trimestral del derecho por cada contaminante, el contribuyente estará obligado a pagar únicamente el monto que resulte mayor para el trimestre que corresponda.
+TABLA II
 
-Los ingresos que se obtengan por la recaudación de estos derechos, se destinarán a la Comisión Nacional del Agua para obras de infraestructura de saneamiento por cuenca hidrológica.
+|   |   |   |   |
+|---|---|---|---|
+| Cuota en pesos por kilogramo de contaminante al trimestre |  |  |  |
+| Tipo de contaminante | Cuerpo Receptor |  |  |
+|  | Tipo “A” | Tipo “B” | Tipo “C” |
+| Demanda Química de Oxígeno | \$0.2953 | \$0.3302 | \$0.3475 |
+| Sólidos Suspendidos<br>Totales | \$0.5072 | \$0.5669 | \$0.5968 |
+
+El monto del derecho a pagar será enterado por el contribuyente en los términos del artículo 283 de esta Ley.
 
 ##### Artículo 279.
 
-(Se deroga).
+Los ingresos que se obtengan por concepto del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, correspondientes al artículo 278-C de esta Ley, se destinarán a la Comisión Nacional del Agua para la realización de los programas que al efecto establezca dicha Comisión, en una cantidad equivalente hasta por el monto cubierto, en el ejercicio de que se trate, para la realización de obras y acciones de saneamiento y dotación de infraestructura para el tratamiento de aguas residuales, conforme a lo siguiente:
+
+Los contribuyentes del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales podrán solicitar a la Comisión Nacional del Agua autorización para realizar un programa de acciones en materia de saneamiento y tratamiento de aguas residuales y, en su caso, dicha Comisión les asignará recursos para su realización, siempre que no exceda el monto cubierto por el contribuyente de conformidad con el artículo 278-C de esta Ley.
+
+El programa de acciones referido en el párrafo anterior, tendrá como fin mejorar la calidad de las aguas residuales, ya sea mediante cambios en los procesos productivos o para el control o tratamiento de las descargas, a fin de no rebasar los límites máximos permisibles establecidos en esta Ley, y mantener o mejorar la calidad de sus descargas de aguas residuales.
+
+Para los efectos del párrafo anterior, los contribuyentes están obligados a presentar ante la Comisión Nacional del Agua, un informe, bajo protesta de decir verdad, de los avances del programa de acciones presentado ante dicho órgano desconcentrado, en los primeros diez días de los meses de julio del mismo año y enero del siguiente, en las formas establecidas para ello.
+
+La Comisión Nacional del Agua en términos del instructivo para la presentación y seguimiento del programa de acciones que para tal efecto publique en el Diario Oficial de la Federación, vigilará el cumplimiento en el avance de las acciones comprometidas por los contribuyentes.
+
+En el caso de que los contribuyentes no presenten alguno de los informes señalados en el párrafo anterior, en los plazos establecidos para ello, no gozarán del beneficio contenido en este artículo, por lo que hace al periodo omitido.
+
+La Comisión Nacional del Agua vigilará que los recursos entregados se ejerzan para los fines establecidos en el presente artículo y en caso de que los contribuyentes no acrediten tal situación, deberán reintegrar a la Comisión los recursos asignados, dentro de los 30 días siguientes a la fecha en que dicha autoridad se lo comunique a los contribuyentes, para lo cual se señalará en la resolución correspondiente el importe respectivo, con la actualización y recargos causados a partir de la fecha en que recibieron los recursos, en términos de los artículos 17-A, 21 y demás aplicables del Código Fiscal de la Federación.
+
+Cuando los recursos asignados no sean devueltos por el contribuyente en el plazo establecido para tal efecto, el importe señalado en la resolución dictada, tendrá el carácter de crédito fiscal y será exigible a través del procedimiento administrativo de ejecución, de conformidad con las disposiciones fiscales aplicables.
 
 ##### Artículo 280.
 
@@ -10323,9 +10320,9 @@ Los ingresos que se obtengan por la recaudación de estos derechos, se destinar�
 
 Los contribuyentes del derecho a que se refiere el presente Capítulo, al momento de presentar sus declaraciones podrán disminuir del pago del derecho respectivo, el costo comprobado de los aparatos de medición y de su instalación, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones.
 
-A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra del aparato de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra de los aparatos de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
-El monto a acreditar, deberá efectuarse en la declaración provisional trimestral o bien en la declaración del ejercicio fiscal que corresponda. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones provisionales trimestrales o anuales.
+El monto a acreditar, deberá asentarse en la declaración provisional trimestral o bien en la declaración del ejercicio fiscal que corresponda, debiendo precisar en la declaración respectiva la fecha de adquisición y el costo total de los aparatos de medición y de su instalación debidamente comprobado. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones provisionales trimestrales o anuales.
 
 ##### Artículo 282.
 
@@ -10339,31 +10336,17 @@ III.- Quienes descarguen aguas residuales a redes de drenaje o alcantarillado qu
 
 IV.- Quienes viertan agua residual a la fuente de donde originalmente se realizó su extracción, siempre que tengan el certificado que expedirá la Comisión Nacional del Agua en el que se precisará que no sufrió degradación en su calidad ni alteración en su temperatura. Una copia de dicho certificado se deberá acompañar a la declaración del ejercicio.
 
-V.- Las poblaciones rurales de hasta 2,500 habitantes y los organismos operadores de agua potable y alcantarillado, públicos o privados, por las descargas provenientes de aquéllas.
+V. Las poblaciones rurales de hasta 2,500 habitantes, de conformidad con el último Censo General de Población y Vivienda y los organismos operadores de agua potable y alcantarillado, públicos o privados, por las descargas provenientes de aquéllas.
 
 VI.- Por las descargas provenientes del riego agrícola.
 
-VII.- Las entidades públicas o privadas, que sin fines de lucro presten servicios de asistencia médica, servicio social o de impartición de educación escolar gratuita en beneficio de poblaciones rurales de hasta 2,500 habitantes.
+VII. Las entidades públicas o privadas, que sin fines de lucro presten servicios de asistencia médica, servicio social o de impartición de educación escolar gratuita en beneficio de poblaciones rurales de hasta 2,500 habitantes, de acuerdo con el último Censo General de Población y Vivienda
 
 VIII.- Los usuarios domésticos que se ubiquen en localidades que carezcan de sistemas de alcantarillado, por las aguas residuales que se generen en su casa habitación.
 
 ##### Artículo 282-A.
 
-No pagarán el derecho a que se refiere este Capítulo, aquellos usuarios cuyas descargas contengan contaminantes que rebasen los límites máximos permisibles establecidos en la presente Ley, siempre y cuando presenten ante la Comisión Nacional del Agua, un programa de acciones y cumplan con el mismo, para mejorar la calidad de sus aguas residuales, ya sea mediante cambios en sus procesos productivos o para el control o tratamiento de sus descargas, a fin de no rebasar dichos límites, y mantengan o mejoren la calidad de sus descargas de aguas residuales.
-
-Para los efectos del párrafo anterior, la Comisión Nacional del Agua en términos del instructivo para la presentación y seguimiento del programa de acciones publicado en el Diario Oficial de la Federación, vigilará el cumplimiento en el avance de las acciones comprometidas por los usuarios, en estos casos, el contribuyente estará obligado a efectuar el cálculo de su pago y a presentar sus declaraciones trimestrales conforme a lo establecido en esta Ley, sin enterar el pago del derecho, señalando en su declaración correspondiente la siguiente leyenda "Sin pago de conformidad con lo establecido en el párrafo primero del artículo 282-A de la Ley Federal de Derechos".
-
-Los contribuyentes están obligados a presentar ante la Comisión Nacional del Agua, un informe, bajo protesta de decir verdad, de los avances del programa de acciones presentado ante dicho órgano desconcentrado, en los primeros diez días de los meses de julio y enero y en las formas establecidas para ello.
-
-En el caso de que los contribuyentes no presenten alguno de los informes señalados en el párrafo anterior, en los meses establecidos para ello, estarán obligados al pago del derecho que le hubiere correspondido pagar en los dos trimestres inmediatos anteriores.
-
-Los contribuyentes que no cumplan con los avances programados, estarán obligados a efectuar el pago de los derechos que corresponden a este Capítulo, generados a partir de la fecha del incumplimiento, así como de aquellos que se hubieren generado con anterioridad, con los accesorios de Ley correspondientes.
-
-Si al término del programa los contribuyentes cumplen con los objetivos previstos, tendrán derecho a la recuperación del monto histórico del Derecho que hubieren pagado por incumplimiento de las metas parciales.
-
-A partir del 1o. de enero de 1997 y hasta la fecha de vencimiento para la ejecución de los programas para el control de la calidad de sus descargas, los usuarios que hayan presentado su programa de acciones no deberán descargar concentraciones de contaminantes mayores de las que descargaron durante los últimos tres años, o menos, si empezaron a descargar posteriormente. Aquellos usuarios que no cumplan con esta disposición, estarán obligados al pago del derecho a que se refiere este Capítulo.
-
-Aquellos usuarios que cuenten con programa de acciones vigente y realicen el cierre de operaciones de las actividades que den origen a la descarga de aguas residuales, deberán dar aviso a la Comisión Nacional del Agua, presentando un informe de las acciones realizadas a la fecha de cierre en el que se observe el cumplimiento del programa. En caso contrario estarán obligados al pago a partir de la fecha de presentación del programa a la fecha de cierre de operaciones.
+(Se deroga).
 
 ##### Artículo 282-B.
 
@@ -10379,22 +10362,20 @@ TABLA IV
 
 |   |   |   |
 |---|---|---|
-| Descuento en el pago del derecho por uso o aprovechamiento de aguas nacionales. |  |  |
+| Descuento en el pago del derecho por uso o aprovechamiento de aguas nacionales |  |  |
 | Calidad establecida para descargas a cuerpos receptores tipo | Tipo de calidad de la descarga | % de descuento |
-| A | B ríos con uso público urbano | 12 |
+| A | B | 12 |
 | A | C | 18 |
 | A | NOM-127-SSA1-1994 | 44 |
 | B | C | 6 |
 | B | NOM-127-SSA1-1994 | 32 |
 | C | NOM-127-SSA1-1994 | 26 |
 
-Este porcentaje de descuento se aplicará al monto del derecho a que se refiere el Capítulo VIII del Título II de esta Ley, sin incluir el que corresponda al uso consuntivo del agua. En este caso, a la declaración del pago del derecho por uso o aprovechamiento de aguas nacionales, se deberán acompañar los resultados de la calidad del agua, emitidos por un laboratorio acreditado ante el Sistema Nacional de Acreditamiento de Laboratorio de Prueba de la Secretaría de Comercio y Fomento Industrial y aprobado por la Comisión Nacional del Agua.
+Este porcentaje de descuento se aplicará al monto del derecho a que se refiere el Capítulo VIII del Título II de esta Ley sin incluir el que corresponda al uso consuntivo del agua. En este caso, a la declaración del pago del derecho por uso o aprovechamiento de aguas nacionales, se deberán acompañar los resultados de la calidad del agua, emitidos por un laboratorio acreditado ante la entidad de acreditamiento autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
 ##### Artículo 282-D.
 
-Los usuarios que con posterioridad al 7 de enero de 1997, hayan iniciado o inicien operaciones que originen descargas de aguas residuales y aquellos que incrementen la carga de contaminantes en su descarga, como consecuencia de la realización de una ampliación a su planta productiva o para el caso de localidades que incorporen usuarios industriales a su sistema de alcantarillado que previamente hayan descargado a un cuerpo receptor nacional, no deberán rebasar los límites máximos permisibles de contaminantes establecidos en la presente Ley. En caso contrario, deberán pagar el derecho conforme a lo señalado en el presente Capítulo.
-
-Asimismo, los usuarios que cuenten con planta de tratamiento, cuando su descarga no cumpla con los límites máximos permisibles establecidos en la presente Ley, están obligados a operar y mantener dicha infraestructura de saneamiento. Los que se encuentren en este supuesto y que descarguen una calidad de agua superior a la que están obligados, podrán gozar del beneficio citado en el artículo 282-C de este Capítulo, si es el caso. Si el usuario deja de operar la infraestructura, pagará el derecho a que se refiere este Capítulo.
+(Se deroga).
 
 ##### Artículo 283.
 
@@ -10402,7 +10383,7 @@ El usuario calculará el derecho federal a que se refiere el presente Capítulo 
 
 El derecho del ejercicio, deducidos los pagos provisionales, se pagará mediante declaración que se presentará en las oficinas antes citadas, dentro de los tres meses siguientes del cierre del mismo ejercicio.
 
-Los contribuyentes que efectúen descargas permanentes o intermitentes estarán obligados a presentar la declaración a que se refiere el párrafo anterior, aun cuando no resulte pago del derecho a su cargo.
+Los contribuyentes que efectúen descargas permanentes o intermitentes estarán obligados a presentar la declaración a que se refiere el párrafo anterior.
 
 Las personas que efectúen descargas fortuitas de aguas residuales, deberán presentar la declaración aun cuando no resulte pago a su cargo, dentro del mes siguiente a aquél en que se realizó la descarga, misma que se considerará definitiva.
 
@@ -10410,11 +10391,11 @@ El contribuyente estará obligado a presentar en términos de lo dispuesto en es
 
 ##### Artículo 284.
 
-Procederá la determinación presuntiva del derecho federal a que se refiere el presente Capítulo, en los siguientes casos:
+La Comisión Nacional del Agua o el Servicio de Administración Tributaria procederán a la determinación presuntiva del derecho federal a que se refiere el presente Capítulo, en los siguientes casos:
 
-I.- No se tenga instalado aparato de medición, cuando exista obligación de instalarlos o el mismo no funcione.
+I. No se tenga instalado aparato de medición o el mismo no funcione.
 
-II.- Cuando el cálculo que efectúe el usuario bajo su responsabilidad sea menor al que resulte de aplicar el mismo procedimiento que se señala en la Ley, en la vista de inspección o verificación de contaminación en la descarga de agua residual, que sobre el particular podrá efectuar en cualquier momento la Comisión Nacional del Agua.
+II. Cuando el cálculo que efectúe el usuario bajo su responsabilidad sea menor al que resulte de aplicar el mismo procedimiento que se señala en la Ley, en la visita de inspección o verificación de contaminación en la descarga de agua residual o en ejercicio de las facultades de comprobación que al efecto se lleven a cabo.
 
 III.- Se oponga u obstaculice la iniciación o desarrollo de las facultades de comprobación, verificación y medición que efectúe la Comisión Nacional del Agua, o no presente la documentación que ésta le solicite.
 
@@ -10422,35 +10403,59 @@ IV.- El usuario no efectúe el pago del derecho en los términos del artículo a
 
 V.- Cuando se efectúe en forma fortuita una descarga de aguas residuales o contaminadas, por quienes normalmente no son contribuyentes del derecho a que se refiere el presente Capítulo, y que causen daño ecológico conforme a dictamen que al efecto emita la autoridad ecológica competente.
 
-VI. Cuando el usuario no presente sus reportes de análisis de la calidad de las descargas de aguas residuales.
+VI. Cuando el usuario no presente sus reportes de análisis de la calidad de las descargas de aguas residuales, emitidos por un laboratorio acreditado ante la entidad autorizada por la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
-La determinación presuntiva a que se refiere este artículo procederá independientemente de las sanciones a que haya lugar.
+La determinación presuntiva a que se refiere este artículo procederá independientemente de las sanciones a que haya lugar, previstas en las disposiciones aplicables.
 
 ##### Artículo 285.
 
-Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, se calculará el derecho considerando indistintamente:
+Para los efectos de la determinación presuntiva a que se refiere el artículo anterior, la autoridad fiscal estará a lo siguiente:
 
-I.- El volumen de agua residual que aparezca en el permiso de descarga respectivo, o en su defecto, el que corresponda al volumen señalado en el título de asignación, concesión, autorización o permiso para la explotación, el uso o aprovechamiento de aguas nacionales que originan la descarga, y a falta de éste, se seguirá el procedimiento establecido en el artículo 229, fracción III.
+I. Para la determinación del volumen de agua residual vertida, se considerará lo siguiente:
 
-II.- El cálculo que efectúe la Comisión Nacional del Agua, aplicando el procedimiento que conforme a la presente Ley, debe efectuar el contribuyente para medir la descarga de agua residual para efectos del pago del derecho a que se refiere el presente Capítulo.
+a). El señalado en el permiso de descarga respectivo.
 
-III. Los volúmenes que señalen los registros de las lecturas de sus medidores, los que a la entrada o a la salida señale su aparato de medición o que se desprendan de alguna de las declaraciones trimestrales o anuales presentadas del mismo ejercicio o de cualquier otro, con las modificaciones que, en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
+b). El que señalen los registros de las lecturas de sus dispositivos de medición o que se desprendan de alguna de las declaraciones trimestrales o anuales presentadas del mismo ejercicio o de cualquier otro, con las modificaciones que, en su caso, hubieran tenido con motivo del ejercicio de las facultades de comprobación.
 
-IV.- La información que se proporcione sobre el particular por las autoridades fiscales o por las autoridades competentes en materia de equilibrio ecológico y protección al ambiente, en el ejercicio de sus respectivas facultades.
+c). El que proporcionen las autoridades administrativas, fiscales o las competentes en materia de equilibrio ecológico y protección al ambiente, en el ejercicio de sus respectivas atribuciones.
 
-V.- La cuantificación del daño ecológico a los bienes nacionales a que se refiere el presente Capítulo, realizada por autoridades ecológicas, en el ámbito de su competencia.
+d). El señalado en el título de asignación, concesión, autorización o permiso para la explotación, el uso o el aprovechamiento de aguas nacionales que originan la descarga.
 
-VI.- Los medios indirectos de la investigación económica o de cualquier otra clase.
+e). El que resulte del procedimiento establecido en el artículo 229, fracción III de esta Ley.
 
-(Se deroga el segundo párrafo).
+f). El que resulte de los medios indirectos de la investigación económica o de cualquier otra clase.
 
-VII. El cálculo que resulte de aplicar como factor de contaminación uno igual al del rubro de coliformes fecales a que se refiere la fracción I del artículo 278-C de esta Ley, como número más probable (NMP) el de 1001 por cada 100 mililitros, al volumen descargado por la tarifa correspondiente, de acuerdo al tipo de cuerpo receptor de que se trate.
+g). El que resulte de cualquier otra información que obtenga la autoridad fiscal distinta a las anteriores.
 
-VIII.- Cualquier otra información que obtenga la autoridad fiscal distinta a las anteriores.
+Cuando el volumen señalado en el permiso de descargas, resulte menor al que se obtenga de la información y documentación con que cuenten la Comisión Nacional del Agua o el Servicio de Administración Tributaria, se deberán considerar estas últimas.
 
-En el caso de descargas fortuitas a que se refiere la fracción V del artículo anterior se podrá utilizar como monto del derecho respectivo, la cuantificación del daño a que se refiere la fracción V de este artículo, sin deducción alguna.
+En caso de que no se cuente con permiso de descarga y la autoridad fiscal cuente con más de un volumen presuntivo, considerará aquél que resulte mayor.
 
-La Secretaría de Hacienda y Crédito Público exigirá su pago con base en la determinación del derecho que efectúe la Comisión Nacional del Agua, en los términos del presente artículo.
+II. Para la concentración de los contaminantes, trimestralmente se considerarán presuntivamente las siguientes concentraciones:
+
+a). Para descargas municipales:
+
+Tabla I
+
+|   |   |
+|---|---|
+| Tipo de contaminante | CONCENTRACIÓN PRESUNTIVA |
+| Demanda Química de Oxígeno | 700 mg/L |
+| Sólidos Suspendidos<br>Totales | 400 mg/L |
+
+b). Para descargas no municipales:
+
+Tabla II
+
+|   |   |
+|---|---|
+| Tipo de contaminante | CONCENTRACIÓN PRESUNTIVA |
+| Demanda Química de Oxígeno | 7,000 mg/L |
+| Sólidos Suspendidos<br>Totales | 3,000 mg/L |
+
+En caso de que la autoridad fiscal cuente con información proporcionada por las autoridades administrativas competentes en la cual se determine la concentración de contaminantes, deberá considerarse ésta para la determinación correspondiente y no la señalada en las tablas anteriores.
+
+III. Una vez determinado el volumen presuntivo de la descarga de aguas residuales, así como la concentración presuntiva de los contaminantes en los términos antes señalados, para calcular el monto del derecho a pagar por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, la autoridad fiscal aplicará el procedimiento establecido en el artículo 278-C de esta Ley.
 
 ##### Artículo 286.
 
@@ -10586,6 +10591,42 @@ El pago del derecho a que se refiere este precepto deberá hacerse previo al ing
 
 No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos.
 
+##### Artículo 288-A-2.
+
+Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Consejo Nacional para la Cultura y las Artes, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
+
+I. Museo Nacional de Culturas Populares \$10.00
+
+II. Museo Nacional de los Ferrocarriles Mexicanos \$10.00
+
+El pago del derecho a que se refiere este precepto deberá hacerse previo al ingreso a los recintos correspondientes.
+
+De las 9:00 horas a las 17:00 horas, no pagarán el derecho a que se refiere este artículo las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Consejo Nacional para la Cultura y las Artes para realizar estudios afines a los museos a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho quienes accedan a los museos los domingos.
+
+##### Artículo 288-A-3.
+
+Están obligadas a pagar el derecho por el uso o aprovechamiento de inmuebles, las personas físicas y morales que usen o aprovechen bienes sujetos al régimen del dominio público de la Federación en los museos, bibliotecas, recintos culturales y artísticos y demás inmuebles administrados por el Consejo Nacional para la Cultura y las Artes, conforme a lo que a continuación se señala:
+
+I. \$32.14 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
+
+El pago del derecho a que se refiere esta fracción se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
+
+II. \$32.00 por cada metro cuadrado o fracción que se use, goce o aproveche para actividades de promoción, difusión y comercialización cultural y educativa por parte de entidades de la administración pública paraestatal, previa celebración de un convenio.
+
+El pago del derecho a que se refiere esta fracción se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
+
+III. \$19.28 por cada metro cuadrado o fracción que se use o aproveche para actividades o eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones realizado en espacios exteriores de cualquier tipo.
+
+IV. \$5,356.00 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos, salas y aulas.
+
+V. \$25,000.00 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados en bibliotecas y teatros.
+
+El pago de los derechos a que se refieren las fracciones III, IV y V de este artículo se efectuará previamente a la realización del evento.
+
+Las cuotas a que se refieren las fracciones III, IV y V de este artículo se incrementarán proporcionalmente a partir de la terminación de la cuarta hora de acuerdo con la duración total del evento.
+
+Para los efectos de este artículo, no estarán obligados al pago de los derechos al que el mismo se refiere las instituciones públicas que realicen conjuntamente con el Consejo Nacional para la Cultura y las Artes, eventos culturales, educativos, cívicos o de asistencia social, así como las que realicen actividades de promoción, difusión y comercialización culturales, educativas, cívicas o de asistencia social, previa celebración de un convenio.
+
 ##### Artículo 288-B.
 
 Por el uso, goce o aprovechamiento, para la reproducción de monumentos artísticos con fines comerciales, se pagará el derecho sobre monumentos artísticos, conforme a las siguientes cuotas:
@@ -10632,9 +10673,25 @@ II. Las instituciones públicas dedicadas a la promoción, enseñanza o investig
 
 No pagarán los derechos establecidos en este artículo, las autoridades e instituciones públicas competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos, en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
 
+##### Artículo 288-D-1.
+
+Por el uso, goce o aprovechamiento, con fines comerciales para filmación, videograbación y tomas fotográficas de museos, bibliotecas, recintos culturales y artísticos y demás inmuebles administrados por el Consejo Nacional para la Cultura y las Artes se pagará el derecho de filmación y tomas fotográficas conforme a las siguientes cuotas:
+
+A. Filmaciones o videograbaciones:
+
+I. Por día \$6,961.66
+
+II. Por día, cuando se trata de locaciones \$45,000.00
+
+El cobro de este derecho es independiente a los que se causen por el uso o aprovechamiento de los inmuebles.
+
+B. Tratándose de tomas fotográficas \$3,480.79 por día.
+
+No pagarán los derechos establecidos en este artículo las instituciones públicas que realicen conjuntamente con el Consejo Nacional para la Cultura y las Artes, eventos culturales, educativos, cívicos o de asistencia social, así como las que realicen actividades de promoción, difusión y comercialización culturales, educativas, cívicas o de asistencia social, previa celebración de un convenio.
+
 ##### Artículo 288-E.
 
-Por el uso, goce o aprovechamiento, para uso o reproducción por fotografía impresa o en soporte digital, de fotografías a cargo de los Institutos Nacionales de Antropología e Historia y de Bellas Artes y Literatura, para fines sancionados por las autoridades competentes de los mismos institutos, se pagarán derechos conforme a las siguientes cuotas:
+Por el uso, goce o aprovechamiento, para uso o reproducción por fotografía impresa o en soporte digital, de fotografías a cargo del Instituto Nacional de Antropología e Historia y del Consejo Nacional para la Cultura y las Artes, para fines sancionados por las autoridades competentes del mismo Instituto así como del citado Consejo, se pagarán derechos conforme a las siguientes cuotas:
 
 I. Instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, por fotografía \$214.00
 
@@ -10656,7 +10713,7 @@ No pagarán los derechos establecidos en este artículo las autoridades competen
 
 ##### Artículo 288-G.
 
-Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente Capítulo, se destinarán al Instituto Nacional de Antropología e Historia y al Instituto Nacional de Bellas Artes y Literatura, según corresponda, para la investigación, restauración, conservación, mantenimiento, administración y vigilancia de las unidades generadoras de los mismos.
+Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente Capítulo, se destinarán al Instituto Nacional de Antropología e Historia, al Instituto Nacional de Bellas Artes y Literatura y al Consejo Nacional para la Cultura y las Artes, según corresponda, para la investigación, restauración, conservación, mantenimiento, administración y vigilancia de las unidades generadoras de los mismos y, en un 5%, respecto de los ingresos generados por los derechos a que se refiere el artículo 288 de esta Ley, a los municipios en donde se genere el derecho, a fin de ser aplicados en obras de infraestructura y seguridad de las zonas, con base en los convenios que al efecto se celebren con las entidades federativas y los municipios respectivos.
 
 ### CAPÍTULO XVII · Derecho por el Uso, Goce o Aprovechamiento del Espacio Aéreo Mexicano
 
@@ -14430,7 +14487,7 @@ México, D.F., a 20 de diciembre de 2006.- El Jefe del Servicio de Administraci�
 
 Los pagos provisionales a cuenta de este derecho, establecidos en el artículo 255 de esta Ley, se calcularán aplicando la tasa anterior, según el año que corresponda.
 
-**Artículo Quinto.** La disminución en el pago por concepto del derecho ordinario sobre hidrocarburos que obtenga PEMEX Exploración y Producción, derivada de la aplicación del régimen fiscal contenido en el presente Decreto, en comparación con los montos que hubiera cubierto con el régimen vigente hasta el 2007, se destinará a gastos de inversión de Petróleos Mexicanos en la industria petrolera, de conformidad con lo que establezca el Presupuesto de Egresos de la Federación.
+**Artículo Quinto.** La disminución en el pago por concepto del derecho ordinario sobre hidrocarburos que obtenga PEMEX Exploración y Producción, derivada de la aplicación del régimen fiscal contenido en el presente Decreto, en comparación con los montos que hubiera cubierto con el régimen vigente hasta el 2007, se destinará a inversión en infraestructura de Petróleos Mexicanos en la industria petrolera, de conformidad con lo que establezca el Presupuesto de Egresos de la Federación.
 
 **Artículo Sexto.** A partir de la entrada en vigor de este Decreto y hasta el año 2011 el derecho para la investigación científica y tecnológica en materia de energía a que se refiere el artículo 254 Bis de la Ley Federal de Derechos se determinará conforme a las siguientes disposiciones:
 
@@ -14580,3 +14637,147 @@ Para efectos del párrafo anterior, Petróleos Mexicanos y sus organismos subsid
 México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Maria del Carmen Salvatori Bronca, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2007*
+
+**ARTÍCULO PRIMERO.** Se REFORMAN los artículos 8o., último párrafo; 12; 16; 18-A; 20, fracciones II y III, segundo y el actual último párrafos; 24, fracción III; 29, fracción VII; 29-B, fracciones I, incisos a), numeral 1, segundo párrafo, b), numerales 1, segundo párrafo, 2, segundo párrafo y 3, segundo párrafo, c), segundo párrafo, d), segundo párrafo, e), segundo párrafo, f), segundo párrafo, g), segundo párrafo, h), segundo párrafo, i), numerales 1, segundo párrafo y 2, segundo párrafo, j), numeral 1, segundo párrafo y k), primer párrafo, y IV, primer párrafo; 29-D, fracciones I, incisos a) y b), II, incisos a), b) y c), III, incisos a) y b) y último párrafo, IV, incisos a) y b) y último párrafo, V, incisos a), b) y c) y último párrafo, VI, incisos a) y b) y último párrafo, VII, incisos a), b) y c), VIII, segundo párrafo, X, incisos, a), b) y c), XI, inciso a), y tercer párrafo, XII, incisos, a), b) y c) y último párrafo, XIII, incisos, a), b) y c) y último párrafo, XIV, inciso b), XV, inciso b) y último párrafo, XVI, inciso b), XVII, inciso b), XVIII, incisos, a), b) y c) y tercer párrafo, y XIX, segundo párrafo; 29-E, fracciones II, segundo párrafo, III, segundo párrafo, IV, segundo párrafo, V, segundo párrafo, VI, segundo párrafo, XI, segundo párrafo, XII, segundo párrafo, XIV, segundo párrafo, XVIII, segundo párrafo, XX, segundo párrafo, XXI, incisos a) y b), XXII, incisos a) y b) y XXIII, segundo párrafo; 29-F, fracciones I, incisos a), numeral 1, segundo párrafo, c), segundo párrafo y e), segundo párrafo y III; 31, fracción I, primer párrafo; 31-B; 32; 33; 40, inciso l) y segundo párrafo; 49, fracción III, primer párrafo; 78; 162, apartados A y B; 167, primer párrafo; 171-A, primer párrafo y fracción II; 187, apartados A, fracciones I y VII, B, fracción I, E, fracción I, primer párrafo y F, fracción IV; 194-K, segundo párrafo; 194-L, segundo párrafo; 194-T, fracciones II, III, IV, VII y VIII; 194-T-1, primer párrafo, fracción I y último párrafo; 195-A, fracciones I, incisos a) y b), II y III, incisos a), b) y c); 198, fracción I, en el apartado correspondiente al Área de Protección de Flora y Fauna Islas del Golfo de California; 198-A, fracción I y la denominación del Parque Nacional Yaxchilán; 263, penúltimo párrafo; 276; 277; 278, segundo párrafo; 278-B, fracciones I, incisos a) y b), II, III, primer párrafo, incisos b), primer párrafo, d) y e), IV, incisos b), Tabla C “Efluentes no Municipales” y segundo párrafo y c), cuarto y sexto párrafos, y V; 278-C; 281-A, segundo y tercer párrafos; 282, fracciones V y VII; 282-C, Tabla IV y último párrafo; 283; 284, primer párrafo, fracciones I, II y VI, y último párrafo; 285; 288-E, primer párrafo, y 288-G; se ADICIONAN los artículos 8o. fracción IX y último párrafo; 20, fracción I y último párrafo, pasando el actual último párrafo a ser penúltimo párrafo; 29, fracciones XXI y XXII; 29-B, fracción I, inciso a), numeral 3 e inciso l); 29-E, fracciones XVI, incisos a) y b) y XXI, último párrafo; 29-F, fracción I, incisos a), numeral 3 y g); 29-K, fracción V, penúltimo párrafo; 40, penúltimo párrafo; 61-A; 61-B; 61-C; 105, último párrafo; 192-C, fracción V; 194-T, último párrafo; 194-T-5; 194-T-6; 194-X; 195-A, fracción I, inciso c); 278-A, rubro denominado “CUERPOS RECEPTORES TIPO A” comprendiendo primero y segundo párrafos y un último párrafo al rubro denominado “CUERPOS RECEPTORES TIPO B”; 278-B, fracciones IV, inciso d), VI, VII y VIII; 279; 288-A-2; 288-A-3, y 288-D-1, y se DEROGAN los artículos 4o., décimo primero, décimo segundo, décimo tercero y décimo cuarto párrafos; 29-E, fracción XVI, segundo párrafo; 29-M; 31, último párrafo; 56, fracción III, inciso b); 57, fracción IV, inciso b); 58, fracción III, inciso b); 85-A; 186, fracción IX; 191-D; 278-A, último párrafo; 278-B, fracción IV, inciso b), último párrafo; 282-A, y 282-D, de la Ley Federal de Derechos para quedar como sigue:
+
+..........
+
+**ARTÍCULO SEGUNDO.** Se REFORMA el artículo Quinto Transitorio del Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Derechos, en materia de hidrocarburos y se derogan y reforman diversas disposiciones del “Decreto que reforma diversas disposiciones del Título Segundo, Capítulo XII, de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 21 de diciembre de 2005”, el cual a su vez fue publicado en ese órgano de difusión el 1 de octubre de 2007, en la siguiente forma:
+
+..........
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2008, con excepción de la adición de la fracción IX y del último párrafo al artículo 8o., así como la reforma al artículo 16, ambos de la Ley Federal de Derechos, mismos que entrarán en vigor a partir del 1 de julio de 2008.
+
+**Segundo.** Durante el año de 2008, se aplicarán en materia de derechos las siguientes disposiciones:
+
+I. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se extraigan y utilicen en los Municipios de Coatzacoalcos y Minatitlán del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 7 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+II. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se utilicen en los Municipios de Lázaro Cárdenas del Estado de Michoacán y Hueyapan de Ocampo del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 9 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+III. Para los efectos de lo dispuesto en el artículo 232, fracción IV de la Ley Federal de Derechos, las personas físicas y las morales que usen o aprovechen los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, que realicen actividades agrícolas o pecuarias pagarán el 30% de la cuota del derecho establecida en dicha fracción.
+
+IV. No pagarán el derecho a que se refiere el artículo 8o., fracción I de la Ley Federal de Derechos, aquellos turistas que visiten el país por vía terrestre, cuya estancia no exceda de siete días en el territorio nacional. Para el caso que se exceda dicho periodo, el derecho se pagará al momento de la salida del territorio nacional.
+
+Asimismo, no pagarán el derecho a que se refiere la fracción IX del artículo 8o. de la Ley Federal de Derechos, los visitantes locales que ingresen al país por vía terrestre.
+
+V. En relación al registro de título de técnico o profesional técnico, técnico superior universitario o profesional asociado, se aplicarán en materia de derechos las siguientes disposiciones:
+
+a). Por el registro de título de técnico o profesional técnico, expedidos por Instituciones del Sistema Educativo Nacional que impartan educación del tipo medio superior, así como la expedición de la respectiva cédula profesional, se pagará el 30% del monto a que se refieren las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+b). Por el registro de título de técnico superior universitario o profesional asociado, expedidos por Instituciones del Sistema Educativo Nacional que impartan educación de tipo superior, así como por la expedición de la respectiva cédula, se pagará el 50% del monto a que se refieren las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+VI. Para los efectos de los artículos 198, fracción III, 198-A, fracción III y 238-C, fracción II, la cuota del derecho a pagar por persona, por año, para todas las áreas naturales protegidas será de \$260.00.
+
+VII. No se pagará el derecho por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado B de la Ley Federal de Derechos, cuando el concesionario entregue agua para uso público urbano a municipios o a organismos operadores municipales de agua potable, alcantarillado y saneamiento. En este caso, el concesionario podrá descontar del pago del derecho que le corresponda por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado A de la referida Ley, el costo comprobado de instalación y operación de la infraestructura utilizada para la entrega de agua de uso público urbano, sin que en ningún caso exceda del monto del derecho a pagar. Lo anterior, previa aprobación de la Comisión Nacional del Agua.
+
+**Tercero.** No estarán obligados al pago del derecho a que se refiere el artículo 288-A-3 de la Ley, los concesionarios o permisionarios cuyos títulos se encuentren vigentes a la fecha de entrada en vigor del presente Decreto, durante su periodo de vigencia.
+
+**Cuarto.** Para los efectos de lo dispuesto en el artículo 231 de la Ley Federal de Derechos, el pago del derecho por el uso o aprovechamiento de aguas nacionales utilizadas en los municipios del territorio mexicano que a continuación se señalan, durante el ejercicio fiscal de 2008 se efectuará de conformidad con las zonas de disponibilidad de agua como a continuación se indica:
+
+ZONA 6.
+
+Estado de Oaxaca: Excepto los municipios comprendidos en las zonas 4, 5, 7, 8 y 9.
+
+ZONA 7.
+
+Estado de Oaxaca: Abejones, Concepción Papalo, Guelatao de Juárez, Natividad, Nuevo Zoquiapam, San Francisco Telixtlahuaca, San Juan Atepec, San Jerónimo Sosola, San Juan Bautista Atatlahuca, San Juan Bautista Jayacatlán, San Juan del Estado, San Juan Evangelista Analco, San Juan Chicomezuchil, San Juan Quiotepec, San Juan Tepeuxila, San Miguel Aloapam, San Miguel Amatlán, San Miguel Chicahua, San Miguel Huautla, San Miguel del Río, San Pablo Macuiltiangis, San Pedro Jaltepetongo, San Pedro Jocotipac, Santa Ana Yareni, Santa Catarina Ixtepeji, Santa Catarina Lachatao, Santa María Apazco, Santa María Ixcatlán, Santa María Jaltianguis, Santa María Papalo, Santa María Texcaltitlán, Santa María Yavesia, Santiago Apoala, Santiago Huauclilla, Santiago Nacaltepec, Santiago Tenango, Santiago Xiacui, Santos Reyes Pápalo, Tecocuilco de Marcos Pérez, Teotitlán del Valle y Valerio Trujano.
+
+ZONA 8.
+
+Estado de Oaxaca: Loma Bonita.
+
+Estado de Puebla: Chalchicomula de Sesma y Esperanza.
+
+Estado de Tabasco: Jalpa de Méndez, Nacajuca y Paraíso.
+
+ZONA 9.
+
+Todos los municipios del Estado de Chiapas.
+
+Estado de Oaxaca: Acatlán de Pérez Figueroa, Asunción Cacalotepec, Ayotzintepec, Capulalpam de Méndez, Chiquihuitlán de Benito Juárez, Cosolopa, Cuyamecalco Villa de Zaragoza, Eloxochitlán de Flores Magón, Huautepec, Huautla de Jiménez, Ixtlán de Juárez, Mazatlán Villa de Flores, Mixitlán de la Reforma, San Andrés Solaga, San Andrés Teotilalpam, San Andrés Yaá, San Baltazar Yatzachi El Bajo, San Bartolomé Ayautla, San Bartolomé Zoogocho, San Cristóbal Lachirioag, San Felipe Jalapa de Díaz, San Felipe Usila, San Francisco Cajonos, San Francisco Chapulapa, San Francisco Huehuetlan, San Ildefonso Villa Alta, San Jerónimo Tecoatl, San José Chiltepec, San José Independencia, San José Tenango, San Juan Bautista Tlacoatzin, San Juan Bautista Tuxtepec, San Juan Bautista Valle Naci, San Juan Coatzospam, San Juan Comaltepec, San Juan Cotzocon, San Juan Juquila Vijanos, San Juan Lalana, San Juan Petlapa, San Juan Tabaá, San Juan Yae, San Juan Yatzona, San Lorenzo Cuaunecuiltitla, San Lucas Camotlán, San Lucas Ojitlán, San Lucas Zoquiapam, San Mateo Cajonos, San Mateo Yoloxochitlán, San Melchor Betaza, San Miguel Quetzaltepec, San Miguel Santa Flor, San Miguel Soyaltepec, San Miguel Yotao, San Pablo Yoganiza, San Pedro Cajonos, San Pedro Ixcatlán, San Pedro Ocopetatillo, San Pedro Ocotepec, San Pedro Sochiapam, San Pedro Teutila, San Pedro y San Pablo Ayutla, San Pedro Yaneri, San Pedro Yolox, Santa Ana Ateixtlahuaca, Santa Ana Cuauhtémoc, Santa Cruz Acatepec, Santa María Alotepec, Santa María Chilchotla, Santa María Jacatepec, Santa María La Asunción, Santa María Temaxcalapa, Santa María Teopoxco, Santa María Tlahuitoltepec, Santa María Tlalixtac, Santa María Yalina, Santiago Atitlán, Santiago Camotlán, Santiago Choapam, Santiago Comaltepec, Santiago Jocotepec, Santiago Lalopa, Santiago Laxopa, Santiago Texcalcingo, Santiago Yaveo, Santiago Zacatepec, Santiago Zoochila, Santo Domingo Albarradas, Santo Domingo Roayaga, Santo Domingo Xagacía, Tamazulapam Del Espíritu Santo, Tanetze De Zaragoza, Totontepec Villa De Morelos, Villa Díaz Ordaz, Villa Hidalgo y Villa Talea De Castro.
+
+Estado de Puebla: Coyomeapan, Eloxochitlan, San Sebastián Tlacotepec, Zoquitlan.
+
+Estado de Tabasco: Balancan, Cárdenas, Centro, Cunduacán, Centla, Comalcalco, Emiliano Zapata, Huimanguillo, Jalapa, Jonuta, Macuspana, Tacotalpa, Teapa y Tenosique.
+
+Estado de Veracruz: Alvarado, Ángel R. Cabada, Catemaco, Ignacio De La Llave, Ixmatlahuacan, José Azueta, Lerdo De Tejada, Omealca, Saltabarranca, Tatahuicapan De Juárez, Tierra Blanca y Tlalixcoyan y los municipios que no estén comprendidos en las zonas 6, 7 y 8.
+
+**Quinto.** Para los efectos de lo dispuesto en el Capítulo XIV del Título II de la Ley, se estará a lo siguiente:
+
+I. Durante el ejercicio fiscal de 2008, las personas físicas y las morales que usen o aprovechen bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, pagarán el 50% del derecho establecido en el artículo 278-C de la Ley.
+
+II. Aquellos contribuyentes que se hayan acogido a lo dispuesto por el artículo 282-A de la Ley Federal de Derechos vigente hasta el ejercicio fiscal de 2007, seguirán gozando de los beneficios que en el mismo se establecen, para lo cual deberán cumplir con las obligaciones señaladas en dicho precepto.
+
+En caso de incumplimiento de las obligaciones contraídas por el contribuyente, éste deberá determinar el derecho a su cargo conforme a las disposiciones vigentes a la fecha de dicho incumplimiento y enterarlo.
+
+Al término del programa de acciones, si se rebasan los límites máximos permisibles, el contribuyente estará obligado a pagar el derecho en los términos de las disposiciones legales vigentes.
+
+III. Aquellos prestadores de servicio a poblaciones de 2,501 a 20,000 habitantes, que se hayan acogido a los beneficios del “Decreto por el que se condonan y eximen contribuciones y accesorios en materia de derechos por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales a los contribuyentes que se indican”, publicado en el Diario Oficial de la Federación el 17 de noviembre de 2004, seguirán gozando de los beneficios que en el mismo se establecen, para lo cual deberán cumplir con las obligaciones señaladas en dicho ordenamiento.
+
+En caso de incumplimiento de las obligaciones contraídas por los prestadores de servicio referidos, deberán determinar el derecho a su cargo por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, conforme a las disposiciones vigentes a la fecha de dicho incumplimiento y enterarlo.
+
+Al término del programa de acciones de saneamiento, si se rebasan los límites máximos permisibles, el contribuyente estará obligado a pagar el derecho en los términos de las disposiciones legales vigentes.
+
+IV. Aquellos contribuyentes que opten por acogerse a los beneficios del artículo 279 de la Ley Federal de Derechos, con el fin de mejorar la calidad de las aguas residuales, ya sea mediante cambios en los procesos productivos o para el control o tratamiento de las descargas, para no rebasar los límites máximos permisibles establecidos en esta Ley, y mantener o mejorar la calidad de las descargas de aguas residuales, podrán obtener la condonación de los créditos fiscales a su cargo, determinados o autodeterminados que se hayan causado hasta el ejercicio fiscal de 2007, por concepto del derecho por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales.
+
+Al momento de presentar la solicitud a que se refiere el párrafo segundo del artículo 279 de esta Ley, el contribuyente deberá señalar los créditos fiscales a su cargo que constituirán el 100 por ciento de los adeudos sujetos a condonación, los cuales se condonarán en proporción con los avances del programa de acciones autorizado por la Comisión Nacional del Agua, aplicando dicha condonación en primer término a los adeudos más antiguos.
+
+En caso de que en ejercicio de las facultades de comprobación en esta materia, las autoridades fiscales determinen créditos fiscales que se hubieren causado hasta el ejercicio fiscal de 2007, y que no hayan sido contemplados en la información proporcionada por el contribuyente, éstos podrán incorporarse al monto señalado por él y gozar de los beneficios referidos en el párrafo que antecede.
+
+Tratándose de créditos fiscales que hubiesen sido impugnados por algún medio de defensa, al momento de señalar los créditos fiscales en términos del segundo párrafo de esta fracción, el contribuyente deberá acompañar copia sellada del desistimiento correspondiente y copia certificada del acuerdo o resolución que ponga fin a dicho medio de defensa, dictados por la autoridad u órgano jurisdiccional que conozca del asunto.
+
+La conclusión del programa de acciones no podrá exceder del 31 de diciembre de 2012, en caso de que no se concluya dicho programa en esta fecha, únicamente se condonarán los créditos fiscales en la proporción de los avances realizados y el contribuyente deberá cubrir los adeudos no condonados con sus accesorios correspondientes.
+
+En el caso de que las autoridades fiscales hayan iniciado procedimiento administrativo de ejecución, con motivo de los créditos fiscales generados por concepto del derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de descargas de aguas residuales, aquél será suspendido una vez que la Comisión Nacional del Agua autorice el programa de acciones presentado. Durante todo el periodo que dure la suspensión a que se refiere este párrafo, se interrumpirá el término para que se consuma la prescripción a que se refiere el artículo 146 del Código Fiscal de la Federación, relacionado con los créditos fiscales correspondientes.
+
+En ningún caso procederá la devolución de las cantidades que se hayan pagado por el derecho por uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de descargas de aguas residuales y accesorios, que se hayan causado antes de la entrada en vigor de este Decreto.
+
+La Comisión Nacional de Agua dentro de los siguientes 90 días a la entrada en vigor del presente Decreto, deberá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación del presente programa de condonación.
+
+V. Para los efectos de la asignación de los recursos por concepto de los derechos por el uso o aprovechamiento de bienes del dominio público de la Nación como cuerpos receptores de las descargas de aguas residuales, a que se refiere el segundo párrafo del artículo 279 de la Ley Federal de Derechos, la Comisión Nacional del Agua dentro de los siguientes 90 días a la entrada en vigor del presente Decreto, deberá emitir la Reglas de Operación correspondientes.
+
+Los usuarios municipales que se hayan acogido a los beneficios de la fracción IV de este artículo, serán elegibles para el programa federal que la Comisión Nacional del Agua establezca en materia de la realización de obras y acciones de saneamiento y tratamiento de aguas residuales.
+
+**Sexto.** A las cuotas de los derechos por servicios prestados por oficinas autorizadas en el extranjero, contenidas en las fracciones I, II y III del artículo 20 de la Ley Federal de Derechos, reformadas mediante el presente Decreto, no les será aplicable el Artículo Cuarto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 1 de diciembre de 2004.
+
+Las cuotas de los derechos por servicios prestados por oficinas autorizadas en el extranjero a que se refiere el párrafo anterior, deberán ajustarse a partir del 1 de enero de 2008, en la misma proporción en que fluctúe el valor de la moneda extranjera en relación con la nacional, tomando como referencia inicial el tipo de cambio publicado por el Banco de México el día 26 de diciembre de 2007. Para los ajustes subsecuentes, se tomará como referencia el tipo de cambio con el que se calculó la fluctuación del último ajuste que se haya efectuado.
+
+Las cuotas de los derechos por servicios prestados por oficinas autorizadas en el extranjero a que se refiere este artículo, no se actualizarán de conformidad con el artículo 1o. de la Ley Federal de Derechos.
+
+**Séptimo.** A partir del 1 de enero de 2008, para los efectos del artículo 288 de la Ley, las cuotas de los derechos aplicables, serán las siguientes:
+
+Áreas tipo AAA \$48.00 y después del horario normal de operación \$160.00
+
+Áreas tipo AA \$46.00
+
+Áreas tipo A \$39.00
+
+Áreas tipo B \$35.00
+
+Áreas tipo C \$29.00
+
+México, D.F., a 30 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de diciembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### ANEXO 19 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2007, publicada el 31 de diciembre de 2007.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2008*
+
+Anexo 19 de la Resolución Miscelánea Fiscal para 2007
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2008
+
+..........
+
+Atentamente
+
+México, D.F., a 18 de diciembre de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
