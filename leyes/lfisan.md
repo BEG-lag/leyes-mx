@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2007-11-07
+last_reform_dof: 2008-01-09
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
-archived: https://web.archive.org/web/20071122232409/http://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
-source_sha256: 40b197af28f78f3bdede428a499da564afdde7ad933958a6f1247f7296d3067e
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20080313050304/http://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
+source_sha256: fb2d1e04d61b91c5049ad266536d16122561b38902f1e340a9cb31ee4a25d0e5
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 27-12-2006
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 07-11-2007
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 09-01-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,13 +159,13 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$156,135.00. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$162,255.49. En el precio mencionado no se considerará el impuesto al valor agregado.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008*
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre \$156,135.01 y hasta \$197,771.00, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$162,255.50 y hasta \$205,523.62, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008*
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -445,3 +445,19 @@ F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente
 
 México, D.F., a 23 de octubre de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
+
+### ANEXOS 1, 5, 7, 8, 9, 11, 14, 15, 17, 25 y 26 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2007, publicada el 31 de diciembre de 2007.
+
+*Publicados en el Diario Oficial de la Federación el 9 de enero de 2008*
+
+Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2007
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2008.
+
+**Artículo 8o.** fracción II primer párrafo: \$162,255.49
+
+**Artículo 8o.** fracción II segundo párrafo: \$162,255.50 y hasta \$205,523.62
+
+Atentamente
+
+México, D.F., a 18 de diciembre de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
