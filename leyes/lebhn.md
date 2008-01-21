@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2007-10-20
+last_reform_dof: 2008-01-21
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-archived: https://web.archive.org/web/20071213045701/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-source_sha256: 996a1f84130bf0d81e05c4ff0ffefd8197ba12781631897a2baac5c0d1262243
-retrieved: 2007-12-13
+archived: https://web.archive.org/web/20080313044826/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
+source_sha256: 3f14e7fa3b8ee7d44a1c4eb60d160cbe9d6d6bbdc93533975268b8534c7ab8ab
+retrieved: 2008-03-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-10-2007
+Última reforma publicada DOF 21-01-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,13 +65,17 @@ La letra y música del Himno Nacional son las que aparecen en el capítulo espec
 
 ### ARTÍCULO 5o.
 
-Toda reproducción del Escudo Nacional deberá corresponder fielmente al modelo a que se refiere el Artículo 2o. de esta Ley.
+Toda reproducción del Escudo Nacional deberá corresponder fielmente al modelo a que se refiere el Artículo 2o. de esta Ley, el cual no podrá variarse o alterarse bajo ninguna circunstancia.
+
+*Artículo reformado DOF 21-01-2008*
 
 ### ARTÍCULO 6o.
 
 Con motivo de su uso en monedas, medallas oficiales, sellos, papel oficial y similares, en el Escudo Nacional sólo podrán figurar, por disposiciones de la Ley o de la Autoridad, las palabras "Estados Unidos Mexicanos", que formarán el semicírculo superior.
 
-El Escudo Nacional sólo podrá figurar en los vehículos que use el Presidente de la República, en el papel de las dependencias de los Poderes Federales y Estatales, así como de las municipalidades, pero queda prohibido utilizarlo para documentos particulares. El Escudo Nacional sólo podrá imprimirse y usarse en la papelería oficial, por acuerdo de la autoridad correspondiente.
+El Escudo Nacional sólo podrá figurar en los vehículos que use el Presidente de la República, en el papel de las dependencias de los Poderes Federales y Estatales, así como de las municipalidades, pero queda prohibido utilizarlo para documentos particulares. El Escudo Nacional sólo podrá imprimirse y usarse en la papelería oficial, por acuerdo de la autoridad correspondiente apegándose estrictamente a lo establecido por los artículos 2o. y 5o. de la presente Ley.
+
+*Párrafo reformado DOF 21-01-2008*
 
 ## CAPITULO CUARTO · Del Uso, Difusión y Honores de la Bandera Nacional
 
@@ -866,3 +870,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de octubre de 2007.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de octubre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforma la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 21 de enero de 2008*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 5o. y 6o. último párrafo, de la Ley sobre el Escudo, la Bandera y el Himno Nacionales para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 11 de diciembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
