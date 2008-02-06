@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2007-06-28
-articles: 256
+last_reform_dof: 2008-02-06
+articles: 321
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-archived: https://web.archive.org/web/20071122211055/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-source_sha256: 6b5286f0d2eba7b675756bf9678b0eea9fc6ebb37262bb3037c70e69b7c7d503
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20080611022708/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
+source_sha256: 1bd321417dd7586cc34bf703daa1b6d0af2bebb420cf7225818392c0f843f555
+retrieved: 2008-06-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,13 +19,15 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-06-2007
+Última reforma publicada DOF 06-02-2008
 
-> Nota: Con relación a esta Ley y de conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
+> Notas de vigencia:
+> Con relación a esta Ley y de conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
 >
-> 1\. Las reformas a: la fracción I del artículo 45-A; el primer párrafo del artículo 45-B; el segundo párrafo del artículo 45-D; el primer párrafo y las fracciones II y IV del artículo 45-I; el primer párrafo del artículo 45-N; el primero y tercer párrafos del artículo 85-Bis; el primer párrafo del artículo 108; el tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno, décimo primero y décimo segundo párrafos del artículo 115.
+> Las reformas a: la fracción I del artículo 45-A; el primer párrafo del artículo 45-B; el segundo párrafo del artículo 45-D; el primer párrafo del artículo 45-N; el primero y tercer párrafos del artículo 85-Bis; el tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno y décimo primer párrafos del artículo 115.
+> Las derogaciones de: el párrafo séptimo del artículo 45-K; el segundo párrafo del artículo 85 Bis; la fracción IV y el penúltimo y último párrafos del artículo 103 y el último párrafo del artículo 116.
 >
-> 2\. Las derogaciones de: el párrafo séptimo del artículo 45-K; el segundo párrafo del artículo 85 Bis; la fracción IV y el penúltimo y último párrafos del artículo 103 y el último párrafo del artículo 116.
+> El inciso h) que se adiciona a la fracción XIX del artículo 106 de esta Ley, publicado en el Diario Oficial de la Federación el 6 de febrero de 2008, entrará en vigor “en la misma fecha en la que entre en vigor el Reglamento que se expida de conformidad con lo previsto en el artículo 63 de la Ley Federal de Protección al Consumidor”.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +45,9 @@ LEY DE INSTITUCIONES DE CREDITO
 
 ##### Artículo 1o.
 
-La presente Ley tiene por objeto regular el servicio de banca y crédito; la organización y funcionamiento de las instituciones de crédito; las actividades y operaciones que las mismas podrán realizar; su sano y equilibrado desarrollo; la protección de los intereses del público; y los términos en que el Estado ejercerá la rectoría financiera del Sistema Bancario Mexicano.
+La presente Ley es de orden público y observancia general en los Estados Unidos Mexicanos y tiene por objeto regular el servicio de banca y crédito, la organización y funcionamiento de las instituciones de crédito, las actividades y operaciones que las mismas podrán realizar, su sano y equilibrado desarrollo, la protección de los intereses del público y los términos en que el Estado ejercerá la rectoría financiera del Sistema Bancario Mexicano.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 2o.
 
@@ -67,7 +71,13 @@ Para efectos de este artículo y del artículo 103 se entenderá que existe capt
 
 ##### Artículo 3o.
 
-El Sistema Bancario Mexicano estará integrado por el Banco de México, las instituciones de banca múltiple, las instituciones de banca de desarrollo, el Patronato del Ahorro Nacional y los fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico, así como aquéllos que para el desempeño de las funciones que la ley encomienda al Banco de México, con tal carácter se constituyan.
+El Sistema Bancario Mexicano estará integrado por el Banco de México, las instituciones de banca múltiple, las instituciones de banca de desarrollo y los fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico que realicen actividades financieras, así como los organismos auto regulatorios bancarios.
+
+Para efectos de lo dispuesto en el párrafo anterior, se entenderá que realizan actividades financieras los fideicomisos públicos para el fomento económico cuyo objeto o finalidad principal sea la realización habitual y profesional de operaciones de crédito, incluyendo la asunción de obligaciones por cuenta de terceros. Dichas operaciones deberán representar el cincuenta por ciento o más de los activos totales promedio durante el ejercicio fiscal inmediato anterior a la fecha de determinación a que se refiere el artículo 134 Bis 4 de esta Ley.
+
+A todos los fideicomisos públicos para el fomento económico se les podrán otorgar concesiones en los mismos términos que a las entidades paraestatales.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 4o.
 
@@ -91,7 +101,9 @@ Asimismo, la Secretaría podrá consultar a la Comisión Nacional para la Protec
 
 ##### Artículo 5 Bis 1.
 
-Salvo que en las disposiciones específicas se establezca otro plazo, éste no podrá exceder de tres meses para que las autoridades administrativas resuelvan lo que corresponda. Transcurrido el plazo aplicable se entenderán las resoluciones en sentido negativo al promovente, a menos que en las disposiciones aplicables se prevea lo contrario. A petición del interesado, se deberá expedir constancia de tal circunstancia, dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante la autoridad competente que deba resolver, conforme al Reglamento Interior respectivo. Igual constancia deberá expedirse cuando las disposiciones específicas prevean que transcurrido el plazo aplicable la resolución deba entenderse en sentido positivo. De no expedirse la constancia mencionada dentro del plazo citado, se fincará en su caso, la responsabilidad que resulte aplicable.
+Salvo que en las disposiciones específicas se establezca otro plazo, éste no podrá exceder de noventa días para que las autoridades administrativas resuelvan lo que corresponda. Transcurrido el plazo aplicable, se entenderán las resoluciones en sentido negativo al promovente, a menos que, en las disposiciones aplicables, se prevea lo contrario. A petición del interesado, se deberá expedir constancia de tal circunstancia, dentro de los dos días hábiles siguientes a la presentación de la solicitud respectiva ante la autoridad competente que deba resolver, conforme al Reglamento Interior respectivo. Igual constancia deberá expedirse cuando las disposiciones específicas prevean que, transcurrido el plazo aplicable, la resolución deba entenderse en sentido positivo. De no expedirse la constancia mencionada dentro del plazo citado, se fincará en su caso, la responsabilidad que resulte aplicable.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Los requisitos de presentación y plazos, así como otra información relevante aplicables a las promociones que realicen las instituciones de crédito deberán precisarse en disposiciones de carácter general.
 
@@ -107,9 +119,9 @@ Salvo disposición expresa en contrario, los plazos para que las autoridades con
 
 ##### Artículo 5 Bis 2.
 
-El plazo a que se refiere el artículo anterior no será aplicable a las promociones donde por disposición expresa de esta Ley las autoridades administrativas deban escuchar la opinión de otras autoridades, además de aquéllas relacionadas con las autorizaciones relativas a la constitución, fusión, escisión y liquidación de instituciones de crédito. En estos casos no podrá exceder de seis meses el plazo para que las autoridades administrativas resuelvan lo que corresponda, siendo aplicables las demás reglas que señala el artículo 5 Bis 1 de esta Ley.
+El plazo a que se refiere el artículo anterior no será aplicable a las promociones donde por disposición expresa de esta Ley las autoridades administrativas deban escuchar la opinión de otras autoridades, además de aquéllas relacionadas con las autorizaciones relativas a la constitución, fusión, escisión y liquidación de instituciones de crédito. En estos casos, no podrá exceder de ciento ochenta días el plazo para que las autoridades administrativas resuelvan lo que corresponda, y serán aplicables las demás reglas que señala el artículo 5 Bis 1 de esta Ley.
 
-*Artículo adicionado DOF 04-06-2001*
+*Artículo adicionado DOF 04-06-2001. Reformado DOF 01-02-2008*
 
 ##### Artículo 5 Bis 3.
 
@@ -123,6 +135,12 @@ No se les aplicará lo establecido en los artículos 5 Bis 1, 5 Bis 2 y 5 Bis 3 
 
 *Artículo adicionado DOF 04-06-2001*
 
+##### Artículo 5 Bis 5.
+
+Para efectos de la presente Ley, los plazos fijados en días se entenderán en días naturales, salvo que expresamente se señale que se trata de días hábiles. En los casos en que se haga referencia a un plazo en días hábiles, si éste vence en un día inhábil, se entenderá concluido el primer día hábil siguiente.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ##### Artículo 6o.
 
 En lo no previsto por la presente Ley y por la Ley Orgánica del Banco de México, a las instituciones de banca múltiple se les aplicarán en el orden siguiente:
@@ -131,31 +149,93 @@ I. La legislación mercantil;
 
 II. Los usos y prácticas bancarios y mercantiles, y
 
-III. El Código Civil para el Distrito Federal;
+III. La legislación civil federal.
 
-IV. El Código Fiscal de la Federación, para efectos de las notificaciones y los recursos a que se refieren los artículos 25 y 110 de esta Ley.
+*Fracción reformada DOF 06-02-2008*
 
-*Fracción adicionada DOF 09-06-1992*
+IV. La Ley Federal de Procedimiento Administrativo respecto de la tramitación de los recursos a que se refiere esta Ley, y
+
+*Fracción adicionada DOF 09-06-1992. Reformada DOF 06-02-2008*
+
+V. El Código Fiscal de la Federación respecto de la actualización de multas.
+
+*Fracción adicionada DOF 06-02-2008*
 
 Las instituciones de banca de desarrollo, se regirán por su respectiva ley orgánica y, en su defecto, por lo dispuesto en este artículo.
 
 ##### Artículo 7o.
 
-La Secretaría de Hacienda y Crédito Público podrá autorizar, el establecimiento en el territorio nacional de oficinas de representación de entidades financieras del exterior. Estas oficinas no podrán realizar en el mercado nacional ninguna actividad de intermediación financiera que requiera de autorización por parte del Gobierno Federal, y por tanto se abstendrán de actuar, directamente o a través de interpósita persona, en operaciones de captación de recursos del público, ya sea por cuenta propia o ajena, y de proporcionar información o hacer gestión o trámite alguno para este tipo de operaciones.
+La Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno, podrá autorizar el establecimiento en el territorio nacional de oficinas de representación de entidades financieras del exterior. Estas oficinas no podrán realizar en el mercado nacional ninguna actividad de intermediación financiera que requiera de autorización por parte del Gobierno Federal y se abstendrán de actuar, directamente o a través de interpósita persona, en operaciones de captación de recursos del público, ya sea por cuenta propia o ajena. No obstante lo anterior, dichas oficinas podrán proporcionar, a petición de sus clientes, información sobre las operaciones que las entidades financieras del exterior que representan celebren en su país de origen, en el entendido de que tales oficinas no podrán difundir publicidad o propaganda al público en general respecto de operaciones pasivas.
 
-Las actividades que realicen las oficinas de representación se sujetarán a las reglas que expida la Secretaría de Hacienda y Crédito Público, y a las orientaciones que de acuerdo con la política financiera señalen la propia Secretaría y el Banco de México.
+Las actividades que realicen las oficinas de representación se sujetarán a las reglas que expida la Secretaría de Hacienda y Crédito Público, la que, para ello, escuchará la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores.
 
-La propia Secretaría podrá autorizar el establecimiento en la República de sucursales de bancos extranjeros de primer orden, cuyas operaciones activas y pasivas podrán efectuarse exclusivamente con residentes fuera del país.
+La Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno, podrá declarar la revocación de las autorizaciones correspondientes cuando las referidas oficinas no se ajusten a las disposiciones a que se refiere este artículo, sin perjuicio de la aplicación de las sanciones establecidas en la presente Ley y en los demás ordenamientos legales.
 
-El establecimiento de las mencionadas sucursales se sujetará a las reglas de carácter general que dicte la Secretaría de Hacienda y Crédito Público, y las operaciones que a éstas autorice la propia Dependencia se sujetarán a las disposiciones que emita el Banco de México.
+Las oficinas se sujetarán a la inspección y vigilancia de la Comisión Nacional Bancaria y de Valores, y cubrirán las cuotas que por estos conceptos determinen las disposiciones aplicables.
 
-Los bancos extranjeros de referencia, sin perjuicio de la obligación de responder ilimitadamente con todos sus bienes por las operaciones que practiquen en la República, mantendrán afecto a las sucursales citadas el capital mínimo que detemrine la Secretaría de Hacienda y Crédito Público, tomando en cuenta los usos internacionales relativos a esas operaciones.
+*Artículo reformado DOF 01-02-2008*
 
-La Secretaría de Hacienda y Crédito Público podrá declarar la revocación de las autorizaciones correspondientes, cuando las referidas sucursales y oficinas no se ajusten a las disposiciones a que se refiere este artículo, sin perjuicio de la aplicación de las sanciones establecidas en la presente Ley y en los demás ordenamientos legales.
+##### Artículo 7 Bis.
 
-Al ejercer las atribuciones que le confiere este artículo la Secretaría de Hacienda y Crédito Público escuchará la opinión del Banco de México y de la Comisión Nacional Bancaria.
+Los organismos autorregulatorios bancarios tendrán por objeto implementar estándares de conducta y operación entre sus agremiados, a fin de contribuir al sano desarrollo de las instituciones de crédito. Dichos organismos podrán ser de diverso tipo acorde con las actividades que realicen.
 
-Las oficinas y sucursales se sujetarán a la inspección y vigilancia de la Comisión Nacional Bancaria, y cubrirán las cuotas que por estos conceptos determine la Secretaría de Hacienda y Crédito Público.
+Tendrán el carácter de organismos autorregulatorios bancarios las asociaciones o sociedades gremiales de instituciones de crédito que, a solicitud de aquellas, sean reconocidas con tal carácter por la Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 7 Bis 1.
+
+Los organismos autorregulatorios bancarios podrán, en términos de sus estatutos y sujetándose a lo previsto en el artículo 7 Bis 2 de esta Ley, emitir normas relativas a:
+
+I. Los requisitos de ingreso, exclusión y separación de sus agremiados;
+
+II. Las políticas y lineamientos que deban seguir sus agremiados en la contratación con la clientela a la cual presten sus servicios;
+
+III. La revelación al público de información distinta o adicional a la que derive de esta Ley;
+
+IV. Las políticas y lineamientos de conducta tendientes a que sus agremiados y otras personas vinculadas a éstos con motivo de un empleo, cargo o comisión en ellos, conozcan y se apeguen a la normativa aplicable, así como a los sanos usos y prácticas bancarias;
+
+V. Los requisitos de calidad técnica, honorabilidad e historial crediticio satisfactorio aplicables al personal de sus agremiados;
+
+VI. La procuración de la eficiencia y transparencia en las actividades bancarias;
+
+VII. El proceso para la adopción de normas y la verificación de su cumplimiento;
+
+VIII. Las medidas disciplinarias y correctivas que se aplicarán a sus agremiados en caso de incumplimiento, así como el procedimiento para hacerlas efectivas, y
+
+IX. Los usos y prácticas bancarias.
+
+Además, las asociaciones o sociedades gremiales de instituciones de crédito que obtengan el reconocimiento de organismo autorregulatorio bancario por parte de la Comisión Nacional Bancaria y de Valores podrán llevar a cabo certificaciones de capacidad técnica de empleados, funcionarios y directivos de las instituciones de crédito, así como de sus apoderados, cuando así lo prevean las normas a que se refiere este artículo.
+
+Los organismos autorregulatorios bancarios deberán llevar a cabo evaluaciones periódicas a sus agremiados, sobre el cumplimiento de las normas que expidan dichos organismos para el otorgamiento de las certificaciones a que se refiere el párrafo anterior. Cuando de los resultados de dichas evaluaciones puedan derivar infracciones administrativas o delitos, a juicio del organismo de que se trate, éste deberá informar de ello a la Comisión Nacional Bancaria y de Valores, sin perjuicio de las facultades de supervisión que corresponda ejercer a la propia Comisión. Asimismo, dichos organismos deberán llevar un registro de las medidas correctivas y disciplinarias que apliquen a las personas certificadas por ellos, el cual estará a disposición de la propia Comisión.
+
+Las normas autorregulatorias que se expidan en términos de lo previsto en este artículo no podrán contravenir o exceptuar lo establecido en la presente Ley y demás disposiciones aplicables.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 7 Bis 2.
+
+La Comisión Nacional Bancaria y de Valores expedirá disposiciones de carácter general en las que establezca los requisitos que deberán cumplir las asociaciones o sociedades gremiales de instituciones de crédito para obtener, acorde con su tipo, el reconocimiento de organismo autorregulatorio a que se refiere el artículo 7 Bis de esta Ley, así como para regular su funcionamiento.
+
+Las referidas disposiciones de carácter general preverán requisitos relacionados con la organización y funcionamiento interno de las asociaciones y sociedades gremiales que quieran ser reconocidos como organismos de autorregulación, a fin de propiciar que sus órganos sociales se integren en forma equitativa, por personas con honorabilidad y capacidad técnica, se conduzcan con independencia y cuenten con la representativa del gremio para el ejercicio de sus actividades, así como cualquier otro que contribuya a su sano desarrollo.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 7 Bis 3.
+
+La Comisión Nacional Bancaria y de Valores tendrá facultades para:
+
+I. Vetar las normas de autorregulación que expidan los organismos autorregulatorios bancarios, cuando la propia Comisión considere que éstas puedan afectar el sano y equilibrado desarrollo del sistema financiero, en protección de los intereses del público, en cuyo caso tales normas no iniciarán su vigencia o quedarán sin efectos;
+
+II. Ordenar la suspensión, remoción o destitución de los consejeros y directivos de los organismos autorregulatorios bancarios, así como imponer veto de tres meses hasta cinco años, a las personas antes mencionadas, cuando cometan infracciones graves o reiteradas a esta Ley y demás disposiciones de carácter general que emanen de ella, con independencia de las sanciones económicas que correspondan conforme a esta u otras leyes, y
+
+III. Revocar el reconocimiento de organismos autorregulatorios bancarios cuando cometan infracciones graves o reiteradas a lo previsto en esta u otras leyes y demás disposiciones de carácter general que emanen de las mismas.
+
+Para proceder en términos de lo previsto en las fracciones II y III de este artículo, dicha Comisión deberá contar con el previo acuerdo de su Junta de Gobierno. Antes de dictar la resolución correspondiente, la Comisión deberá escuchar al interesado y al organismo de que se trate.
+
+Las resoluciones a que se refiere este artículo podrán ser recurridas ante la Comisión Nacional Bancaria y de Valores dentro de los quince días hábiles siguientes a la fecha en que se hubieren notificado. La propia Comisión, con aprobación de su Junta de Gobierno, podrá revocar, modificar o confirmar la resolución recurrida, previa audiencia del afectado.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ## TITULO SEGUNDO · DE LAS INSTITUCIONES DE CREDITO
 
@@ -167,9 +247,23 @@ Las oficinas y sucursales se sujetarán a la inspección y vigilancia de la Comi
 
 ##### Artículo 8o.
 
-Para organizarse y operar como institución de banca múltiple se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria. Por su naturaleza, estas autorizaciones serán intransmisibles.
+Para organizarse y operar como institución de banca múltiple se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno y opinión favorable del Banco de México. Por su naturaleza, estas autorizaciones serán intransmisibles.
 
-Las autorizaciones que al efecto se otorguen, así como sus modificaciones, se publicarán en el Diario Oficial de la Federación y en dos periódicos de amplia circulación del domicilio social de la institución de que se trate.
+Dentro de los cinco días hábiles siguientes a la fecha en que la Junta de Gobierno de la Comisión Nacional Bancaria y de Valores haya resuelto otorgar la autorización a que se refiere el párrafo anterior, dicha Comisión notificará la resolución, así como su opinión favorable respecto del proyecto de estatutos de la sociedad de que se trate, a fin de que se realicen los actos tendientes a su constitución o a la transformación de su organización y funcionamiento, según corresponda. El promovente, en un plazo de noventa días contado a partir de dicha notificación, deberá presentar a la propia Comisión, para su aprobación, el instrumento público en que consten los estatutos de la sociedad en términos de esta Ley para posteriormente proceder a su inscripción en el Registro Público de Comercio sin que se requiera mandamiento judicial al respecto.
+
+La autorización que se otorgue conforme a este artículo, quedará sujeta a la condición de que se obtenga la autorización para iniciar las operaciones respectivas en términos del artículo 46 Bis de esta Ley, la que deberá solicitarse dentro de un plazo de ciento ochenta días contado a partir de la aprobación del instrumento público a que se refiere el párrafo anterior. Al efectuarse la citada inscripción del instrumento público, deberá hacerse constar que la autorización para organizarse y operar como institución de banca múltiple se encuentra sujeta a la condición señalada en este párrafo.
+
+Las autorizaciones para organizarse y operar como institución de banca múltiple, así como sus modificaciones, se publicarán, a costa de la institución de que se trate, en el Diario Oficial de la Federación y en dos periódicos de amplia circulación de su domicilio social.
+
+*Artículo reformado DOF 01-02-2008*
+
+##### Artículo 8 Bis.
+
+Sin perjuicio de lo señalado en el artículo anterior, hasta en tanto entre en vigor la autorización para organizarse y operar como institución de banca múltiple, la sociedad correspondiente, una vez que se haya recibido la notificación mencionada en dicho artículo, podrá celebrar los actos necesarios para cumplir con los requisitos establecidos en el artículo 46 Bis de esta Ley para el inicio de operaciones, sin que, durante dicho periodo, pueda celebrar ninguna de las operaciones señaladas en el artículo 46 de esta Ley, excepto las previstas en su fracción XXIII. Durante el periodo antes referido, la sociedad de que se trate estará exceptuada de la aplicación de lo dispuesto en el primer párrafo del artículo 105 de esta Ley.
+
+La autorización para organizarse y operar como institución de banca múltiple conforme a esta Ley no surtirá sus efectos, sin que para ello sea necesaria declaración de autoridad alguna, cuando no se cumpla la condición referida.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 9o.
 
@@ -183,35 +277,63 @@ III. Deberán contar con el capital social y el capital mínimo que corresponda 
 
 IV. Su domicilio social estará en el territorio nacional.
 
-La escritura constitutiva y cualquier modificación de la misma, deberá ser sometida a la aprobación de la Secretaría de Hacienda y Crédito Público. Una vez aprobadas la escritura o sus reformas deberán inscribirse en el Registro Público de Comercio sin que sea preciso mandamiento judicial.
+Los estatutos sociales, así como cualquier modificación a los mismos, deberán ser sometidos a la aprobación de la Comisión Nacional Bancaria y de Valores. Una vez aprobados los estatutos sociales o sus reformas, el instrumento público en el que consten deberá inscribirse en el Registro Público de Comercio sin que sea preciso mandamiento judicial.
+
+*Párrafo reformado DOF 01-02-2008*
 
 ##### Artículo 10.
 
 Las solicitudes de autorización para organizarse y operar como institución de banca múltiple deberán acompañarse de lo siguiente:
 
-I. Proyecto de estatutos de la sociedad en el que deberá contemplarse lo previsto por el último párrafo de la fracción II del artículo 122 de esta Ley, y relación de los socios, indicando el capital que suscribirán, así como de probables consejeros y directivos;
+I. Proyecto de estatutos de la sociedad que deberá considerar el objeto social y señalar expresa e individualmente las operaciones que pretenda realizar conforme a lo dispuesto por el artículo 46 de esta Ley, así como satisfacer los requisitos que, en términos de la presente Ley y de las demás disposiciones aplicables, deban contenerse;
 
-II. Plan general de funcionamiento de la sociedad que comprenda por lo menos:
+II. Relación e información de las personas que directa o indirectamente pretendan mantener una participación en el capital social de la institución de banca múltiple a constituir, que deberá contener, de conformidad con las disposiciones de carácter general que al efecto expida la Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno, lo siguiente:
 
-a) Los programas de captación de recursos y de otorgamiento de créditos en los que se definan las políticas de diversificación de operaciones pasivas y activas, así como los segmentos del mercado que preferentemente atenderán;
+a) El monto del capital social que cada una de ellas suscribirá y el origen de los recursos que utilizará para tal efecto;
 
-b) Las previsiones de cobertura geográfica;
+b) La situación patrimonial, tratándose de personas físicas, o los estados financieros, tratándose de personas morales, en ambos casos de los últimos tres años, y
 
-c) Las bases para aplicar utilidades, en la inteligencia de que las sociedades a las que se autorice a operar como instituciones de banca múltiple, no podrán repartir dividendos, durante sus tres primeros ejercicios, debiendo aplicarse las utilidades netas a reservas, y
+c) Aquélla que permita verificar que cuentan con honorabilidad e historial crediticio y de negocios satisfactorio.
 
-d) Las bases relativas a su organización y control interno;
+III. Relación de los probables consejeros, director general y principales directivos de la sociedad, acompañada de la información que acredite que dichas personas cumplen con los requisitos que esta Ley establece para dichos cargos.
 
-III. Comprobante de depósito de moneda nacional constituido en institución de crédito o de valores gubernamentales por su valor de mercado, a favor de la Tesorería de la Federación por una cantidad igual al diez por ciento del capital mínimo con que deba operar la sociedad conforme a la presente Ley, y
+IV. Plan general de funcionamiento de la sociedad que comprenda por lo menos:
 
-IV. La demás documentación e información que a juicio de la Secretaría de Hacienda y Crédito Público se requiera para el efecto.
+a) Las operaciones a realizar de conformidad con el artículo 46 de esta Ley;
 
-En los casos de revocación a que se refieren las fracciones I y II del artículo 28 de esta Ley, se hará efectiva la garantía por el importe original del depósito mencionado en la fracción III de este artículo.
+b) Las medidas de seguridad para preservar la integridad de la información;
 
-En los supuestos de que se niegue la autorización, se desista el interesado o se inicien operaciones en los términos previstos en esta Ley, se devolverá al solicitante el principal y accesorios del depósito a que se refiere la citada fracción III.
+c) Los programas de captación de recursos y de otorgamiento de créditos en los que se refleje la diversificación de operaciones pasivas y activas de conformidad con la normativa aplicable, así como los segmentos del mercado que se atenderán preferentemente;
 
-Al ejercer las facultades que le confiere este artículo, la Secretaría de Hacienda y Crédito Público, con sujeción a lo dispuesto en el Plan Nacional de Desarrollo, promoverá una adecuada descentralización del Sistema Bancario Mexicano, evitando una excesiva concentración de instituciones de crédito en una misma región.
+d) Las previsiones de cobertura geográfica, en las que se señalen las regiones y plazas en las que se pretenda operar;
 
-*Párrafo reformado DOF 23-12-1993*
+e) El estudio de viabilidad financiera de la sociedad;
+
+f) Las bases para aplicar utilidades, en la inteligencia de que las sociedades a las que se autorice para organizarse y operar como instituciones de banca múltiple no podrán repartir dividendos durante sus tres primeros ejercicios sociales y que, en ese mismo periodo, deberán aplicar sus utilidades netas a reservas. La restricción anterior no será aplicable a las instituciones de banca múltiple que cuenten con un índice de capitalización superior en diez puntos porcentuales al requerido conforme a lo dispuesto en el artículo 50 de la presente Ley, y
+
+g) Las bases relativas a su organización, administración y control interno;
+
+V. Comprobante de depósito en garantía en moneda nacional constituido en institución de crédito o de valores gubernamentales por su valor de mercado, a favor de la Tesorería de la Federación, por una cantidad igual al diez por ciento del capital mínimo con que deba operar la sociedad conforme a la presente Ley, y
+
+VI. La demás documentación e información relacionada, que la Comisión Nacional Bancaria y de Valores requiera para el efecto.
+
+La Comisión Nacional Bancaria y de Valores tendrá la facultad de verificar que la solicitud a que se refiere el presente artículo cumpla con lo previsto en esta Ley, para lo cual dicha Comisión contará con facultades para corroborar la veracidad de la información proporcionada y, en tal virtud, las dependencias y entidades de la Administración Pública Federal, así como las demás instancias federales, entregarán la información relacionada. Asimismo, la Comisión podrá solicitar a organismos extranjeros con funciones de supervisión o regulación similares corroborar la información que al efecto se le proporcione.
+
+Cuando no se presente el instrumento público en el que consten los estatutos de la sociedad, para su aprobación, dentro del plazo de noventa días señalado en el segundo párrafo del artículo 8o. de esta Ley; no se obtenga o no se solicite la autorización para iniciar operaciones en términos de los artículos 8o. y 46 Bis de esta Ley, respectivamente; la sociedad inicie operaciones distintas a las señaladas en el artículo 8 Bis de esta misma Ley sin contar con dicha autorización, o se revoque la autorización para organizarse y operar como institución de banca múltiple al amparo de la fracción I del artículo 28 de esta Ley; la Comisión Nacional Bancaria y de Valores instruirá a la Tesorería de la Federación para hacer efectiva la garantía por el importe original del depósito mencionado en la fracción V de este artículo.
+
+En los supuestos de que se niegue la autorización, se desista el interesado o la institución de banca múltiple de que se trate inicie operaciones en los términos previstos en esta Ley, se devolverá el comprobante de depósito a que se refiere la citada fracción V.
+
+Una vez que se haya hecho la notificación a que se refiere el artículo 8o. de la presente Ley y se haya otorgado la aprobación de los estatutos prevista en ese mismo artículo, el inicio de operaciones de la institución de banca múltiple deberá sujetarse a lo dispuesto en el artículo 46 Bis de esta Ley.
+
+*Artículo reformado DOF 23-12-1993, 01-02-2008*
+
+##### Artículo 10 Bis.
+
+Las sociedades ya constituidas que, conforme al artículo 8o. de esta Ley, soliciten autorización para organizarse y operar como institución de banca múltiple deberán acompañar a la solicitud correspondiente la información y documentación señalada en el artículo 10 de esta Ley, así como el proyecto de acuerdo de su órgano de gobierno, que incluya lo relativo a la transformación de su régimen de organización y funcionamiento y la consecuente modificación de sus estatutos sociales.
+
+En el evento en que la Comisión Nacional Bancaria y de Valores otorgue su autorización en términos del artículo 8 de esta Ley a sociedades que, al momento en que dicha autorización entre en vigor, gocen de otra autorización para constituirse, organizarse, funcionar y operar, según sea el caso, como entidades financieras de otra naturaleza, esa otra autorización quedará sin efectos por ministerio de ley, sin que resulte necesaria la emisión de una declaratoria expresa al respecto, por parte de la autoridad que la haya otorgado.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 11.
 
@@ -227,7 +349,9 @@ En su caso, el capital social adicional estará representado por acciones serie 
 
 ##### Artículo 12.
 
-Las acciones serán de igual valor; dentro de cada serie, conferirán a sus tenedores los mismos derechos, y deberán pagarse íntegramente en efectivo en el acto de ser suscritas. Las mencionadas acciones se mantendrán en depósito en alguna de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, quienes en ningún caso se encontrarán obligadas a entregarlas a los titulares.
+Las acciones serán de igual valor; dentro de cada serie, conferirán a sus tenedores los mismos derechos, y deberán pagarse íntegramente en efectivo en el acto de ser suscritas, o bien, en especie si, en este último caso, así lo autoriza la Comisión Nacional Bancaria y de Valores considerando la situación financiera de la institución y velando por su liquidez y solvencia. Las mencionadas acciones se mantendrán en depósito en alguna de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, las que en ningún caso se encontrarán obligadas a entregarlas a los titulares.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Las acciones serie "L" serán de voto limitado y otorgarán derecho de voto únicamente en los asuntos relativos a cambio de objeto, fusión, escisión, trasformación, disolución y liquidación, los actos corporativos referidos en los artículos 29 Bis, 29 Bis 2 y 122 Bis 9 de esta Ley y cancelación de su inscripción en cualesquiera bolsas de valores.
 
@@ -251,9 +375,9 @@ No podrán participar en forma alguna en el capital social de las instituciones 
 
 ##### Artículo 14.
 
-Las personas que adquieran o transmitan acciones de la serie "O" por más del dos por ciento del capital social de una institución de banca múltiple, deberán dar aviso a la Secretaría de Hacienda y Crédito Público dentro de los tres días hábiles siguientes a la adquisición o transmisión.
+Las personas que adquieran o transmitan acciones de la serie "O" por más del dos por ciento del capital social pagado de una institución de banca múltiple, deberán dar aviso de ello a la Comisión Nacional Bancaria y de Valores dentro de los tres días hábiles siguientes a la adquisición o transmisión.
 
-*Artículo reformado DOF 15-02-1995, 19-01-1999*
+*Artículo reformado DOF 15-02-1995, 19-01-1999, 01-02-2008*
 
 ##### Artículo 15.
 
@@ -285,57 +409,25 @@ En el orden del día se deberán listar todos los asuntos a tratar en la asamble
 
 ##### Artículo 17.
 
-Cualquier persona física o moral podrá adquirir mediante una o varias operaciones simultáneas o sucesivas, el control de acciones de la serie "O" del capital social de una institución de banca múltiple, en el entendido de que dichas operaciones deberán obtener la autorización previa de la Secretaría de Hacienda y Crédito Público, escuchando la opinión de la Comisión Nacional Bancaria y de Valores, cuando excedan del cinco por ciento de dicho capital social, sin perjuicio de lo establecido por el artículo 13 de la presente Ley.
+Cualquier persona física o moral podrá, mediante una o varias operaciones simultáneas o sucesivas, adquirir acciones de la serie "O" del capital social de una institución de banca múltiple, siempre y cuando se sujete a lo dispuesto por este artículo.
 
-*Párrafo reformado DOF 09-06-1992, 23-12-1993, 15-02-1995, 19-01-1999, 04-06-2001*
+Cuando se pretenda adquirir directa o indirectamente más del cinco por ciento del capital social ordinario pagado, o bien, otorgar garantía sobre las acciones que representen dicho porcentaje, se deberá obtener previamente la autorización de la Comisión Nacional Bancaria y de Valores, la que podrá otorgarla discrecionalmente, para lo cual deberá escuchar la opinión del Banco de México. En estos casos, las personas que pretendan realizar la adquisición o afectación mencionada deberán acreditar que cumplen con los requisitos establecidos en la fracción II del artículo 10 de esta Ley, así como proporcionar a la propia Comisión la información que, para tal efecto y previo acuerdo de su Junta de Gobierno, establezca mediante reglas de carácter general buscando preservar el sano desarrollo del sistema bancario.
 
-En el supuesto de que uno o más accionistas pretendan obtener el control de la administración en una Institución, deberá acompañar a su solicitud, según corresponda:
+En el supuesto de que una persona o un grupo de personas, accionistas o no, pretenda adquirir el veinte por ciento o más de las acciones representativas de la serie "O" del capital social de la institución de banca múltiple u obtener el control de la propia institución, se deberá solicitar previamente autorización de la Comisión Nacional Bancaria y de Valores, la que podrá otorgarla discrecionalmente, previa opinión favorable del Banco de México. Para efectos de lo descrito en este artículo, se entenderá por control lo dispuesto en la fracción II del artículo 22 Bis de esta Ley.
 
-*Párrafo reformado DOF 04-06-2001*
+Dicha solicitud deberá contener lo siguiente:
 
-I. Relación de las personas que, en su caso, pretendan adquirir el control de la institución de banca múltiple de que se trate indicando el capital que suscribirán, la forma en que lo pagarán, así como el origen de los recursos con los que se realizará dicho pago;
+I. Relación o información de la persona o personas que pretenden obtener el control de la institución de banca múltiple de que se trate, a la que se deberá acompañar la información que acredite cumplir con los requisitos establecidos en la fracción II del artículo 10 de esta Ley, así como aquélla otra prevista en las reglas de carácter general señaladas en el segundo párrafo del presente artículo;
 
-*Fracción reformada DOF 04-06-2001*
+II. Relación de los consejeros y directivos que nombrarían en la institución de banca múltiple de la que pretenden adquirir el porcentaje aludido u obtener el control, a la que deberá adjuntarse la información que acredite que dichas personas cumplen con los requisitos que esta Ley establece para dichos cargos;
 
-II. Relación de los consejeros y directivos que nombrarían en la institución de banca múltiple de la que pretenden adquirir el control;
+III. Plan general de funcionamiento de la institución de banca múltiple de que se trate, el cual deberá contemplar los aspectos señalados en el artículo 10, fracción IV, de esta Ley, y
 
-*Fracción reformada DOF 09-06-1992, 23-12-1993, 15-02-1995, 04-06-2001*
+IV. Programa estratégico para la organización, administración y control interno de la institución de que se trate.
 
-III. Plan general de funcionamiento de la institución de banca múltiple de que se trate, el cual deberá contemplar los aspectos señalados en el artículo 10 fracción II;
+La demás documentación conexa que requiera la Comisión Nacional Bancaria y de Valores a efectos de evaluar la solicitud correspondiente.
 
-*Fracción reformada DOF 04-06-2001*
-
-IV. Programa estratégico para la implementación del gobierno corporativo, y
-
-*Fracción reformada DOF 04-06-2001*
-
-V. La demás documentación conexa que requiera la Secretaría de Hacienda y Crédito Público a efecto de evaluar la solicitud correspondiente.
-
-*Fracción reformada DOF 04-06-2001*
-
-VI.- (Se deroga)
-
-*Fracción reformada DOF 19-01-1999. Derogada DOF 04-06-2001*
-
-VII.- (Se deroga)
-
-*Fracción adicionada DOF 23-12-1993. Reformada DOF 15-02-1995, 19-01-1999. Derogada DOF 04-06-2001*
-
-VIII.- (Se deroga)
-
-*Fracción adicionada DOF 19-01-1999. Derogada DOF 04-06-2001*
-
-(Se deroga el penúltimo párrafo).
-
-*Párrafo adicionado DOF 15-02-1995. Derogado DOF 19-01-1999*
-
-Para efectos de lo dispuesto en el párrafo anterior, se entenderá que se obtiene el control de una institución de banca múltiple cuando se adquiera el treinta por ciento o más de las acciones representativas del capital social de la propia institución, se tenga el control de la asamblea general de accionistas, se esté en posibilidad de nombrar a la mayoría de los miembros del consejo de administración, o por cualquier otro medio se controle a la institución de banca múltiple de que se trate.
-
-*Párrafo reformado DOF 04-06-2001*
-
-Las instituciones deberán proporcionar a la Comisión Nacional Bancaria y de Valores, la información que ésta les requiera con respecto a las personas que directa o indirectamente hayan adquirido las acciones representativas de su capital social, en la forma y sujetándose a las condiciones que establezca la propia Comisión mediante reglas de carácter general.
-
-*Párrafo adicionado DOF 04-06-2001*
+*Artículo reformado DOF 09-06-1992, 23-12-1993, 15-02-1995, 19-01-1999, 04-06-2001, 01-02-2008*
 
 ##### Artículo 17 Bis.
 
@@ -345,39 +437,33 @@ Las instituciones deberán proporcionar a la Comisión Nacional Bancaria y de Va
 
 ##### Artículo 18.
 
-La institución se abstendrá de inscribir en el registro de sus acciones las transmisiones que se efectúen en contravención de lo dispuesto por los artículos 13, 14, 17, 17 Bis, 45-G y 45-H de esta Ley, debiendo rechazar su inscripción e informar sobre la transmisión a la Secretaría de Hacienda y Crédito Público, dentro de los cinco días hábiles siguientes a la fecha en que tenga conocimiento de ello.
+Las instituciones de banca múltiple se abstendrán, en su caso, de efectuar la inscripción en el registro a que se refieren los artículos 128 y 129 de la Ley General de Sociedades Mercantiles de las transmisiones de acciones que se efectúen en contravención de lo dispuesto por los artículos 13, 17, 45-G y 45-H de esta ley, y deberán informar tal circunstancia a la Comisión Nacional Bancaria y de Valores, dentro de los cinco días hábiles siguientes a la fecha en que tengan conocimiento de ello.
 
-*Párrafo reformado DOF 23-12-1993, 15-02-1995*
+La abstención referida en el párrafo anterior no dará lugar a la responsabilidad a que se refiere el artículo 129 de la Ley General de Sociedades Mercantiles.
 
-Las personas que contravengan lo previsto en los artículos señalados en el párrafo anterior, serán sancionadas por la Secretaría de Hacienda y Crédito Público, la cual oyendo previamente al interesado, determinará en su caso, que se vendan a la propia institución las acciones que excedan de los límites fijados al cincuenta por ciento del menor de los valores siguientes:
+Las adquisiciones de acciones y demás actos jurídicos para obtener el control de una institución de banca múltiple, que se realicen en contravención a lo dispuesto por los artículos 17, 45-G y 45-H de esta Ley, estarán afectos de nulidad y no surtirán efectos hasta que se acredite que se ha obtenido la autorización que corresponda, de modo que las personas que las hubieren adquirido o los hayan celebrado no podrán ejercer los derechos corporativos y patrimoniales respectivos. Una vez obtenidas las autorizaciones correspondientes, las adquisiciones y actos antes referidos serán convalidados.
 
-I. El valor en libros de dichas acciones, según el último estado financiero aprobado al efecto por el consejo de administración y revisado por la Comisión Nacional Bancaria, y
-
-II. El valor de mercado de esas acciones.
-
-La mencionada venta deberá efectuarse dentro de los diez días hábiles siguientes a la fecha en que así lo requiera la Secretaría de Hacienda y Crédito Público, y el beneficio que se obtenga, será entregado por la institución al Gobierno Federal.
-
-Lo anterior, sin perjuicio de la imposición de las sanciones que conforme a ésta u otras leyes fueren aplicables.
-
-Las acciones así reembolsadas deberán convertirse en acciones de tesorería.
+*Artículo reformado DOF 23-12-1993, 15-02-1995, 01-02-2008*
 
 ##### Artículo 19.
 
-El capital mínimo de cada una de las instituciones de banca múltiple será la cantidad equivalente al 0.12 por ciento de la suma del capital neto que alcancen en su conjunto dichas instituciones al 31 de diciembre del año inmediato anterior.
+El capital mínimo suscrito y pagado para las instituciones de banca múltiple que tengan expresamente contempladas en sus estatutos sociales todas las operaciones previstas en el artículo 46 de esta Ley será el equivalente en moneda nacional al valor de noventa millones de Unidades de Inversión. La Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno, determinará mediante disposiciones de carácter general el importe del capital mínimo con que deberán contar las instituciones de banca múltiple, en función de las operaciones que tengan expresamente contempladas en sus estatutos sociales, la infraestructura necesaria para su desarrollo, los mercados en que pretendan participar y los riesgos que conlleve, entre otros.
 
-*Párrafo reformado DOF 23-12-1993*
+En ningún caso el capital mínimo suscrito y pagado aplicable a una institución de banca múltiple podrá ser inferior al equivalente al cuarenta por ciento del capital mínimo previsto para las instituciones que realicen todas las operaciones previstas en el artículo 46 de esta Ley.
 
-En el transcurso del primer trimestre de cada año, la Comisión Nacional Bancaria y de Valores dará a conocer mediante publicación en el Diario Oficial de la Federación, el monto del capital mínimo con el que deberán contar las instituciones, a más tardar el último día hábil del año de que se trate.
+El monto del capital mínimo con el que deberán contar las instituciones tendrá que estar suscrito y pagado a más tardar el último día hábil del año de que se trate. Al efecto, se considerará el valor de las Unidades de Inversión correspondientes al 31 de diciembre del año inmediato anterior.
 
-*Párrafo reformado DOF 04-06-2001*
-
-El capital mínimo deberá estar íntegramente pagado. Cuando el capital social exceda del mínimo, deberá estar pagado por lo menos en un cincuenta por ciento, siempre que este porcentaje no sea inferior al mínimo establecido.
+El capital mínimo deberá estar íntegramente pagado. Cuando el capital social exceda del mínimo, deberá estar pagado, por lo menos, en un cincuenta por ciento, siempre que este porcentaje no sea inferior al mínimo establecido.
 
 Cuando una institución de banca múltiple anuncie su capital social, deberá al mismo tiempo anunciar su capital pagado.
 
-Las instituciones de banca múltiple sólo estarán obligadas a constituir las reservas de capital previstas en la presente Ley y en las disposiciones administrativas expedidas con base en la misma.
+Las instituciones de banca múltiple sólo estarán obligadas a constituir las reservas de capital previstas en la presente Ley y en las disposiciones administrativas expedidas con base en la misma para procurar la solvencia de las instituciones, proteger al sistema de pagos y al público ahorrador.
 
-La Secretaría de Hacienda y Crédito Público establecerá los casos y condiciones en que las instituciones de banca múltiple podrán adquirir transitoriamente las acciones representativas de su propio capital.
+Para cumplir con el capital mínimo, las instituciones, en función de las operaciones que tengan expresamente contempladas en sus estatutos sociales, podrán considerar el capital neto con que cuenten conforme a lo dispuesto en el artículo 50 de esta Ley. El capital neto en ningún momento podrá ser inferior al capital mínimo que les resulte aplicable conforme a lo establecido en el primer párrafo del presente artículo.
+
+La Comisión Nacional Bancaria y de Valores establecerá los casos y condiciones en que las instituciones de banca múltiple podrán adquirir transitoriamente las acciones representativas de su propio capital, sin perjuicio de los casos aplicables conforme a la Ley del Mercado de Valores, y procurando el sano desarrollo del sistema bancario y no afectar la liquidez de las instituciones.
+
+*Artículo reformado DOF 23-12-1993, 04-06-2001, 01-02-2008*
 
 ##### Artículo 20.
 
@@ -405,65 +491,77 @@ El director general deberá en todos los casos proporcionar datos e informes pre
 
 ##### Artículo 22.
 
-El consejo de administración de las instituciones de banca múltiple estará integrado por un mínimo de cinco y un máximo de quince consejeros propietarios, de los cuales cuando menos el veinticinco por ciento deberán ser independientes. Por cada consejero propietario se designará a su respectivo suplente, en el entendido de que los consejeros suplentes de los consejeros independientes, deberán tener este mismo carácter.
+El consejo de administración de las instituciones de banca múltiple estará integrado por un mínimo de cinco y un máximo de quince consejeros propietarios, de los cuales los que integren cuando menos el veinticinco por ciento deberán ser independientes. Por cada consejero propietario se podrá designar a un suplente, en el entendido de que los consejeros suplentes de los consejeros independientes deberán tener este mismo carácter.
 
-*Párrafo reformado DOF 04-06-2001*
-
-Por consejero independiente, deberá entenderse a la persona que sea ajena a la administración de la institución de banca múltiple respectiva, y que reúna los requisitos y condiciones que determine la Comisión Nacional Bancaria y de Valores, mediante disposiciones de carácter general, en las que igualmente se establecerán los supuestos bajo los cuales, se considerará que un consejero deja de ser independiente, para los efectos de este artículo.
-
-*Párrafo adicionado DOF 04-06-2001*
+Por consejero independiente deberá entenderse a la persona que sea ajena a la administración de la institución de banca múltiple respectiva, y que reúna los requisitos y condiciones que determine la Comisión Nacional Bancaria y de Valores, mediante disposiciones de carácter general, en las que igualmente se establecerán los supuestos bajo los cuales se considerará que un consejero deja de ser independiente para los efectos de este artículo.
 
 En ningún caso podrán ser consejeros independientes:
 
-*Párrafo adicionado DOF 04-06-2001*
-
 I. Empleados o directivos de la institución;
 
-*Fracción adicionada DOF 04-06-2001*
+II. Personas que se encuentren en alguno de los supuestos previstos en el artículo 73 de esta Ley, o tengan poder de mando;
 
-II. Accionistas que sin ser empleados o directivos de la institución, tengan poder de mando sobre los directivos de la misma;
+III. Socios o personas que ocupen un empleo, cargo o comisión en sociedades o asociaciones importantes que presten servicios a la institución o a las empresas que pertenezcan al mismo grupo empresarial del cual forme parte ésta.
 
-*Fracción adicionada DOF 04-06-2001*
+Se considera que una sociedad o asociación es importante cuando los ingresos que recibe por la prestación de servicios a la institución o al mismo grupo empresarial del cual forme parte ésta, representan más del cinco por ciento de los ingresos totales de la sociedad o asociación de que se trate;
 
-III. Socios o empleados de sociedades o asociaciones que presten servicios de asesoría o consultoría a la institución o a las empresas que pertenezcan al mismo grupo económico del cual forme parte ésta, cuyos ingresos representen el diez por ciento o más de sus ingresos;
+IV. Clientes, proveedores, prestadores de servicios, deudores, acreedores, socios, consejeros o empleados de una sociedad que sea cliente, proveedor, prestador de servicios, deudor o acreedor importante de la institución.
 
-*Fracción adicionada DOF 04-06-2001*
-
-IV. Clientes, proveedores, deudores, acreedores, socios, consejeros o empleados de una sociedad que sea cliente, proveedor, deudor o acreedor importante de la institución.
-
-Se considera que un cliente o proveedor es importante cuando los servicios que le preste la institución o las ventas que le haga a ésta, representan más del diez por ciento de los servicios o ventas totales del cliente o del proveedor, respectivamente. Asimismo, se considera que un deudor o acreedor es importante cuando el importe del crédito es mayor al quince por ciento de los activos de la institución o de su contraparte;
-
-*Fracción adicionada DOF 04-06-2001*
+Se considera que un cliente, proveedor o prestador de servicios es importante cuando los servicios que le preste la institución o las ventas que aquél le haga a ésta representen más del diez por ciento de los servicios o ventas totales del cliente, del proveedor o del prestador de servicios, respectivamente. Asimismo, se considera que un deudor o acreedor es importante cuando el importe de la operación respectiva sea mayor al quince por ciento de los activos de la institución o de su contraparte;
 
 V. Empleados de una fundación, asociación o sociedad civiles que reciban donativos importantes de la institución.
 
-Se consideran donativos importantes a aquellos que representen más del quince por ciento del total de donativos recibidos por la fundación, asociación o sociedad civiles de que se trate;
-
-*Fracción adicionada DOF 04-06-2001*
+Se consideran donativos importantes a aquéllos que representen más del quince por ciento del total de donativos recibidos por la fundación, asociación o sociedad civiles de que se trate;
 
 VI. Directores generales o directivos de alto nivel de una sociedad en cuyo consejo de administración participe el director general o un directivo de alto nivel de la institución;
 
-*Fracción adicionada DOF 04-06-2001*
+VII. Directores generales o empleados de las empresas que pertenezcan al grupo financiero al que pertenezca la propia institución;
 
-VII. Cónyuges o concubinarios, así como los parientes por consanguinidad, afinidad o civil hasta el primer grado respecto de alguna de las personas mencionadas en las fracciones III a VI anteriores, o bien, hasta el tercer grado, en relación con las señaladas en las fracciones I, II y VIII de este artículo, y
+VIII. Cónyuges, concubinas o concubinarios, así como los parientes por consanguinidad, afinidad o civil hasta el primer grado, de alguna de las personas mencionadas en las fracciones III a VII anteriores, o bien, hasta el tercer grado de alguna de las señaladas en las fracciones I, II, IX y X de este artículo;
 
-*Fracción adicionada DOF 04-06-2001*
+IX. Directores o empleados de empresas en las que los accionistas de la institución ejerzan el control;
 
-VIII. Quienes hayan ocupado un cargo de dirección o administrativo en la institución o en el grupo financiero al que, en su caso, pertenezca la propia institución, durante el año anterior al momento en que se pretenda hacer su designación.
+X. Quienes tengan conflictos de interés o estén supeditados a intereses personales, patrimoniales o económicos de cualquiera de las personas que mantengan el control de la institución o del consorcio o grupo empresarial al que pertenezca la institución, o el poder de mando en cualquiera de éstos, y
 
-*Fracción adicionada DOF 04-06-2001*
+XI. Quienes hayan estado comprendidos en alguno de los supuestos anteriores, durante el año anterior al momento en que se pretenda hacer su designación.
 
-El consejo deberá reunirse por lo menos trimestralmente y en forma extraordinaria, cuando sea convocado por el Presidente del consejo, al menos el veinticinco por ciento de los consejeros, o cualquiera de los comisarios de la institución. Para la celebración de las sesiones ordinarias y extraordinarias del consejo de administración se deberá contar con la asistencia de cuando menos el cincuenta y uno por ciento de los consejeros, de los cuales por lo menos uno deberá ser consejero independiente.
+El consejo deberá reunirse por lo menos trimestralmente, y en forma extraordinaria, cuando sea convocado por su presidente o por los consejeros que representen, al menos, el veinticinco por ciento del total de miembros del consejo o por cualquiera de los comisarios de la institución. Para la celebración de las sesiones ordinarias y extraordinarias del consejo de administración, se deberá contar con la asistencia de los consejeros que representen, cuando menos, el cincuenta y uno por ciento de todos los miembros del consejo, de los cuales por lo menos uno deberá ser consejero independiente.
 
-*Párrafo adicionado DOF 04-06-2001*
-
-Los accionistas que representen cuando menos un diez por ciento del capital pagado ordinario de la institución, tendrán derecho a designar un consejero. Sólo podrá revocarse el nombramiento de los consejeros de minoría, cuando se revoque el de todos los demás.
+Los accionistas que representen, cuando menos, un diez por ciento del capital pagado ordinario de la institución tendrán derecho a designar un consejero. Únicamente podrá revocarse el nombramiento de los consejeros de minoría, cuando se revoque el de todos los demás.
 
 El Presidente del consejo tendrá voto de calidad en caso de empate.
 
-*Párrafo reformado DOF 04-06-2001*
+*Artículo reformado DOF 09-06-1992, 23-07-1993, 15-02-1995, 19-01-1999, 04-06-2001, 01-02-2008*
 
-*Artículo reformado DOF 09-06-1992, 23-07-1993, 15-02-1995, 19-01-1999*
+##### Artículo 22 Bis.
+
+Para efectos del artículo 22 de esta Ley, se entenderá por:
+
+I. Consorcio, el conjunto de personas morales vinculadas entre sí por una o más personas físicas que integrando un grupo de personas, tengan el control de las primeras;
+
+II. Control, a la capacidad de imponer, directa o indirectamente, decisiones en las asambleas generales de accionistas de la institución; el mantener la titularidad de derechos que permitan, directa o indirectamente, ejercer el voto respecto de más del cincuenta por ciento del capital social de la institución, dirigir, directa o indirectamente, la administración, la estrategia o las principales políticas de la institución, ya sea a través de la propiedad de valores o por cualquier otro acto jurídico;
+
+III. Directivo relevante, el director general de las instituciones de crédito, así como las personas físicas que, ocupando un empleo, cargo o comisión en aquéllas o en las personas morales que controlen dichas instituciones o que la controlen, adopten decisiones que trasciendan de forma significativa en la situación administrativa, financiera, operacional o jurídica de la propia institución o del grupo empresarial al que ésta pertenezca, sin que queden comprendidos dentro de esta definición los consejeros de dichas instituciones de crédito;
+
+IV. Grupo de personas, las personas que tengan acuerdos, de cualquier naturaleza, para tomar decisiones en un mismo sentido. Se presume, salvo prueba en contrario, que constituyen un grupo de personas:
+
+a) Las personas que tengan parentesco por consanguinidad, afinidad o civil hasta el cuarto grado, los cónyuges, la concubina y el concubinario.
+
+b) Las sociedades que formen parte de un mismo consorcio o grupo empresarial y la persona o conjunto de personas que tengan el control de dichas sociedades.
+
+V. Grupo empresarial, el conjunto de personas morales organizadas bajo esquemas de participación directa o indirecta del capital social, en las que una misma sociedad mantiene el control de dichas personas morales. Asimismo, se considerarán como grupo empresarial a los grupos financieros constituidos conforme a la Ley para Regular las Agrupaciones Financieras, y
+
+VI. Poder de mando, la capacidad de hecho de influir de manera decisiva en los acuerdos adoptados en las asambleas de accionistas o sesiones del consejo de administración o en la gestión, conducción y ejecución de los negocios de la institución de banca múltiple de que se trate o de las personas morales que ésta controle. Se presume que tienen poder de mando en una institución de banca múltiple, salvo prueba en contrario, las personas que se ubiquen en cualquiera de los supuestos siguientes:
+
+a) Los accionistas que tengan el control de la administración.
+
+b) Los individuos que tengan vínculos con la institución de banca múltiple o las personas morales que integran el grupo empresarial o consorcio al que aquella pertenezca, a través de cargos vitalicios, honoríficos o con cualquier otro título análogo o semejante a los anteriores.
+
+c) Las personas que hayan transmitido el control de la institución de banca múltiple bajo cualquier título y de manera gratuita o a un valor inferior al de mercado o contable, en favor de individuos con los que tengan parentesco por consanguinidad, afinidad o civil hasta el cuarto grado, el cónyuge, la concubina o el concubinario.
+
+d) Quienes instruyan a consejeros o directivos relevantes de la institución de banca múltiple, la toma de decisiones o la ejecución de operaciones en la propia institución o en las personas morales que ésta controle.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 23.
 
@@ -481,9 +579,9 @@ I. Los funcionarios y empleados de la institución, con excepción del director 
 
 *Fracción reformada DOF 09-06-1992*
 
-II. El cónyuge. Las personas que tengan parentesco por consanguinidad o afinidad hasta el segundo grado, o civil, con más de dos consejeros;
+II. El cónyuge, concubina o concubinario de cualquiera de las personas a que se refiere la fracción anterior. Las personas que tengan parentesco por consanguinidad o afinidad hasta el segundo grado, o civil, con más de dos consejeros;
 
-*Fracción reformada DOF 09-06-1992*
+*Fracción reformada DOF 09-06-1992, 01-02-2008*
 
 III. Las personas que tengan litigio pendiente con la institución de que se trate;
 
@@ -493,17 +591,21 @@ V. Los quebrados y concursados que no hayan sido rehabilitados;
 
 VI. Quienes realicen funciones de inspección y vigilancia de las instituciones de crédito, y
 
-VII.- Quienes realicen funciones de regulación de las instituciones de crédito, salvo que exista participación del Gobierno Federal en el capital de las mismas, o reciban apoyos del Fondo Bancario de Protección al Ahorro.
+VII. Quienes realicen funciones de regulación y supervisión de las instituciones de crédito, salvo que exista participación del Gobierno Federal o del Instituto para la Protección al Ahorro Bancario en el capital de las mismas, o reciban apoyos de este último, y
 
-*Fracción reformada DOF 15-02-1995*
+*Fracción reformada DOF 15-02-1995, 01-02-2008*
 
-VIII. Quienes participen en el consejo de administración de entidades financieras pertenecientes, en su caso, a otros grupos financieros, o de las sociedades controladoras de los mismos, así como de otras entidades financieras no agrupadas.
+VIII. Quienes participen en el consejo de administración de otra institución de banca múltiple o de una sociedad controladora de un grupo financiero al que pertenezca una institución de banca múltiple.
 
-*Fracción adicionada DOF 04-06-2001*
+*Fracción adicionada DOF 04-06-2001, 01-02-2008*
 
 La mayoría de los consejeros deberán ser mexicanos o extranjeros residentes en el territorio nacional.
 
 *Párrafo reformado DOF 15-02-1995, 19-01-1999*
+
+La persona que vaya a ser designada como consejero de una institución de banca múltiple y sea consejero de otra entidad financiera deberá revelar dicha circunstancia a la asamblea de accionistas de dicha institución para el acto de su designación.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 ##### Artículo 24.
 
@@ -523,9 +625,9 @@ III. No tener alguno de los impedimentos que para ser consejero señalan las fra
 
 IV. No estar realizando funciones de regulación de las instituciones de crédito.
 
-Los comisarios de las instituciones deberán cumplir con el requisito establecido en la fracción I anterior.
+Los comisarios de las instituciones deberán contar con calidad técnica, honorabilidad e historial crediticio satisfactorio en términos de las disposiciones a que se refiere la fracción II del artículo 10 de esta Ley, así como con amplios conocimientos y experiencia en materia financiera, contable, legal o administrativa y, además, deberán cumplir con el requisito establecido en la fracción I del presente artículo.
 
-*Párrafo reformado DOF 04-06-2001*
+*Párrafo reformado DOF 04-06-2001, 01-02-2008*
 
 (Se deroga el último párrafo)
 
@@ -549,41 +651,21 @@ Las instituciones de banca múltiple deberán informar a la Comisión Nacional B
 
 ##### Artículo 25.
 
-La Comisión Nacional Bancaria y de Valores, con acuerdo de su Junta de Gobierno, podrá en todo tiempo determinar que se proceda a la remoción o suspensión de los miembros del consejo de administración, directores generales, comisarios, directores y gerentes, delegados fiduciarios y funcionarios que puedan obligar con su firma a la institución, así como imponer veto de seis meses hasta cinco años a las personas antes mencionadas, cuando considere que no cuentan con la suficiente calidad técnica, honorabilidad e historial crediticio satisfactorio para el desempeño de sus funciones, no reúnan los requisitos al efecto establecidos o incurran de manera grave o reiterada en infracciones a la presente Ley o a las disposiciones de carácter general que de ella deriven. En los dos últimos supuestos, la propia Comisión podrá además, inhabilitar a las citadas personas para desempeñar un empleo, cargo o comisión dentro del sistema financiero mexicano, por el mismo periodo de seis meses hasta cinco años, sin perjuicio de las sanciones que conforme a éste u otros ordenamientos legales fueren aplicables. Antes de dictar la resolución correspondiente, la citada Comisión deberá escuchar al interesado y a la institución de banca múltiple de que se trate.
+La Comisión Nacional Bancaria y de Valores, con acuerdo de su Junta de Gobierno, podrá en todo tiempo determinar que se proceda a la remoción de los miembros del consejo de administración, directores generales, comisarios, directores y gerentes, delegados fiduciarios y funcionarios que puedan obligar con su firma a la institución, así como suspender de tres meses hasta cinco años a las personas antes mencionadas, cuando considere que no cuentan con la suficiente calidad técnica, honorabilidad e historial crediticio satisfactorio para el desempeño de sus funciones, no reúnan los requisitos al efecto establecidos o incurran de manera grave o reiterada en infracciones a la presente Ley o a las disposiciones de carácter general que de ella deriven.
 
-*Párrafo reformado DOF 04-06-2001*
+En los dos últimos supuestos, la propia Comisión Nacional Bancaria y de Valores podrá además, inhabilitar a las citadas personas para desempeñar un empleo, cargo o comisión dentro del sistema financiero mexicano, por el mismo periodo de tres meses hasta cinco años, sin perjuicio de las sanciones que conforme a éste u otros ordenamientos legales fueren aplicables. Antes de dictar la resolución correspondiente, la citada Comisión deberá escuchar al interesado y a la institución de banca múltiple de que se trate.
 
-La propia Comisión podrá, también con el acuerdo de su Junta de Gobierno, ordenar la remoción o suspensión de los auditores externos independientes de las instituciones de banca múltiple, así como imponer veto a dichas personas por el periodo señalado en el párrafo anterior, cuando incurran de manera grave o reiterada en infracciones a esta Ley o las disposiciones de carácter general que de la misma emanen, sin perjuicio de las sanciones a que pudieran hacerse acreedores.
+La propia Comisión podrá, también con el acuerdo de su Junta de Gobierno, ordenar la remoción de los auditores externos independientes de las instituciones de banca múltiple, así como suspender a dichas personas por el período señalado en el párrafo anterior, cuando incurran de manera grave o reiterada en infracciones a esta Ley o las disposiciones de carácter general que de la misma emanen, sin perjuicio de las sanciones a que pudieran hacerse acreedores.
 
-*Párrafo reformado DOF 04-06-2001*
+Para los efectos de este artículo se entenderá por:
 
-Para el ejercicio de las atribuciones que le confiere este artículo, la Comisión Nacional Bancaria y de Valores llevará un listado de las personas cuya participación en el sector financiero, por razón de sus antecedentes, no se considere conveniente.
+a) Suspensión, a la interrupción temporal en el desempeño de las funciones que el infractor tuviere dentro de la entidad financiera en el momento en que se haya cometido o se detecte la infracción; pudiendo realizar funciones distintas a aquellas que dieron origen a la sanción, siempre y cuando no se encuentren relacionados directa o indirectamente con el cargo o actividad que dio origen a la suspensión.
 
-*Párrafo adicionado DOF 04-06-2001*
+b) Remoción, a la separación del infractor del empleo, cargo o comisión que tuviere en la entidad financiera al momento en que se haya cometido o se detecte la infracción;
 
-I. (Se deroga)
+c) Inhabilitación, al impedimento temporal en el ejercicio de un empleo, cargo o comisión dentro del sistema financiero mexicano.
 
-*Fracción derogada DOF 04-06-2001*
-
-II. (Se deroga)
-
-*Fracción derogada DOF 04-06-2001*
-
-III. (Se deroga)
-
-*Fracción derogada DOF 04-06-2001*
-
-IV. (Se deroga)
-
-*Fracción derogada DOF 04-06-2001*
-
-V. (Se deroga)
-
-*Fracción derogada DOF 04-06-2001*
-
-Las resoluciones a que se refiere este artículo, podrán ser recurridas ante la Secretaría de Hacienda y Crédito Público dentro de los quince días siguientes a la fecha en que se hubieren notificado. La propia Secretaría podrá revocar, modificar o confirmar la resolución recurrida, previa audiencia de las partes.
-
-*Párrafo reformado DOF 04-06-2001*
+*Artículo reformado DOF 04-06-2001, 01-02-2008, 06-02-2008*
 
 ##### Artículo 26.
 
@@ -593,41 +675,45 @@ El órgano de vigilancia de las instituciones de banca múltiple, estará integr
 
 ##### Artículo 27.
 
-Para la fusión de dos o más instituciones de banca múltiple, o de cualquier sociedad con una institución de banca múltiple, se requerirá autorización previa de la Secretaría de Hacienda y Crédito Público, quien oirá la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores y se efectuará de acuerdo a las bases siguientes:
+Para la fusión de dos o más instituciones de banca múltiple, o de cualquier sociedad o entidad financiera con una institución de banca múltiple, se requerirá autorización previa de la Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno, previa opinión de la Comisión Federal de Competencia y opinión favorable del Banco de México, en el ámbito de sus respectivas atribuciones, y se efectuará de acuerdo con las bases siguientes:
 
-*Párrafo reformado DOF 30-04-1996*
+I. Las sociedades respectivas presentarán a la Comisión Nacional Bancaria y de Valores los proyectos de los acuerdos de las asambleas de accionistas relativos a la fusión, del convenio de fusión, y de las modificaciones que correspondería realizar a los estatutos de las propias sociedades y al convenio de responsabilidades a que se refiere la Ley para Regular las Agrupaciones Financieras; el plan de fusión de dichas sociedades, con indicación de las etapas en que deberá llevarse a cabo; los estados contables que presenten la situación de las sociedades y que servirán de base para la asamblea que autorice la fusión; los estados financieros proyectados de la sociedad resultante de la fusión y la información a que se refieren las fracciones I, II, III y IV del artículo 10 de esta Ley, así como la demás documentación e información relacionada que la Comisión Nacional Bancaria y de Valores requiera para el efecto;
 
-I. Las sociedades presentarán a la propia Secretaría los proyectos de los acuerdos de las asambleas de accionistas relativos a la fusión, el convenio de fusión, plan de fusión de las sociedades respectivas con indicación de las etapas en que deberá llevarse a cabo, estados contables que presenten la situación de las sociedades, estados financieros proyectados de la sociedad resultante de la fusión y la información a que se refieren las fracciones I, II y IV del artículo 10 de esta Ley;
+II. La autorización a que se refiere este artículo, así como el instrumento público en el que consten los acuerdos y el convenio de fusión, se inscribirán en el Registro Público de Comercio.
 
-*Fracción reformada DOF 30-04-1996, 04-06-2001*
+La institución de banca múltiple que subsista quedará obligada a continuar con los trámites de la fusión y asumirá las obligaciones de la fusionada desde el momento en que la fusión haya sido acordada, siempre y cuando dicho acto haya sido autorizado en los términos del presente artículo.
 
-II. La propia Secretaría al autorizar la fusión, cuidará en todo tiempo la adecuada protección de los intereses del público, así como de los trabajadores de las sociedades, en lo que corresponda a sus derechos;
+La fusión surtirá efectos frente a terceros cuando se hayan inscrito la autorización y el instrumento público en el que consten los acuerdos de fusión ante el Registro Público de Comercio;
 
-III. La autorización a que se refiere este artículo y los acuerdos de fusión, se inscribirán en el Registro Público de Comercio. A partir de la fecha en que se inscriban surtirá efectos la fusión;
+III. Una vez hecha la inscripción a que se refiere la fracción II de este artículo, los acuerdos de fusión adoptados por las respectivas asambleas de accionistas se publicarán en el Diario Oficial de la Federación y en dos periódicos de amplia circulación en la plaza en que tengan su domicilio las sociedades;
 
-IV. Una vez hecha la inscripción anterior, los acuerdos de fusión adoptados por las respectivas asambleas de accionistas se publicarán en el Diario Oficial de la Federación y en dos periódicos de amplia circulación en la plaza en que tengan su domicilio las sociedades, y
+IV. La autorización que otorgue la Comisión Nacional Bancaria y de Valores para la fusión de una institución de banca múltiple como fusionada, dejará sin efectos la autorización otorgada a ésta para organizarse y operar como tal, sin que, para ello, resulte necesaria la emisión de una declaratoria expresa por parte de la autoridad que la haya otorgado, y
 
-V. Durante los noventa días naturales siguientes a partir de la fecha de publicación, los acreedores de las sociedades podrán oponerse judicialmente a la misma, con el único objeto de obtener el pago de sus créditos, sin que esta oposición suspenda la fusión.
+V. Durante los noventa días siguientes a partir de la fecha de la publicación a que se refiere la fracción IV de este artículo, los acreedores de cualquiera de las sociedades, incluso de las demás entidades financieras del o de los grupos financieros a los que pertenezcan las sociedades objeto de la fusión, podrán oponerse judicialmente a la misma, con el único objeto de obtener el pago de sus créditos, sin que esta oposición suspenda la fusión.
+
+La fusión de una institución de banca múltiple que pertenezca a un grupo financiero, sea como fusionante o fusionada, se sujetará a lo dispuesto por este artículo y no le será aplicable lo previsto en el artículo 10 de la Ley para Regular las Agrupaciones Financieras.
+
+*Artículo reformado DOF 30-04-1996, 04-06-2001, 01-02-2008*
 
 ##### Artículo 27 Bis.
 
-Para la escisión de una institución de banca múltiple, se requerirá autorización previa de la Secretaría de Hacienda y Crédito Público, quien oirá la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores.
+Para la escisión de una institución de banca múltiple, se requerirá autorización previa de la Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno y después de escuchar la opinión del Banco de México.
 
-La sociedad escindente presentará a la Secretaría de Hacienda y Crédito Público el proyecto de acta de asamblea que contenga los acuerdos de su asamblea general extraordinaria de accionistas relativos a su escisión, proyecto de reformas estatutarias de la sociedad escindente, proyecto de estatutos sociales de la sociedad escindida, estados contables que presenten la situación de la sociedad escindente, estados financieros proyectados de las sociedades que resulten de la escisión, y la demás documentación conexa que requiera la Secretaría de Hacienda y Crédito Público a efecto de evaluar la solicitud respectiva.
+La sociedad escindente presentará a la Comisión Nacional Bancaria y de Valores el proyecto de acta que contenga los acuerdos de su asamblea general extraordinaria de accionistas relativos a su escisión, proyecto de reformas estatutarias de la sociedad escindente, proyecto de estatutos sociales de la sociedad escindida, estados contables que presenten la situación de la sociedad escindente y que servirán de base para la asamblea que autorice la escisión, estados financieros proyectados de las sociedades que resulten de la escisión y la demás documentación conexa que requiera la Comisión Nacional Bancaria y de Valores a efecto de evaluar la solicitud respectiva y cumplir con sus funciones de supervisión y regulación en el ámbito de su competencia.
 
-La propia Secretaría, al autorizar la escisión, cuidará en todo tiempo la adecuada protección de los intereses del público, así como de los trabajadores de las sociedades, en lo que corresponda a sus derechos.
-
-La autorización a que se refiere este artículo y los acuerdos de la asamblea de accionistas relativos a la escisión y la escritura constitutiva de la escindida, se inscribirán en el Registro Público de Comercio. A partir de la fecha en que se inscriban surtirá efectos la escisión.
+La autorización a que se refiere este artículo y los acuerdos de la asamblea de accionistas relativos a la escisión y la escritura constitutiva de la escindida se inscribirán en el Registro Público de Comercio. A partir de la fecha en que se inscriban surtirá efectos la escisión.
 
 Una vez hecha la inscripción anterior, los acuerdos de escisión adoptados por la asamblea de accionistas de la sociedad escindente se publicarán en el Diario Oficial de la Federación y en dos periódicos de amplia circulación en la plaza en que tenga su domicilio social la escindente.
 
 Durante los noventa días naturales siguientes a partir de la fecha de publicación a que se refiere la fracción anterior, los acreedores de la sociedad escindente podrán oponerse judicialmente a la misma, con el objeto de obtener el pago de sus créditos, sin que esta oposición suspenda la escisión.
 
-La sociedad escindida no se entenderá autorizada para organizarse y operar como institución de banca múltiple.
+La sociedad escindida no se entenderá autorizada para organizarse y operar como institución de banca múltiple y la sociedad escindente que subsista conservará la autorización que se le haya otorgado para esos efectos.
 
-Con motivo de la escisión, a la sociedad escindida no se le podrán transmitir operaciones activas ni pasivas de las instituciones de crédito, salvo en los casos en que lo autorice la Secretaría de Hacienda y Crédito Público.
+Con motivo de la escisión, a la sociedad escindida sólo se le transmitirán operaciones activas, pasivas y fideicomisos, mandatos o comisiones de la institución de banca múltiple escindente, en los casos en que lo autorice la Comisión Nacional Bancaria y de Valores, cuando considere que no se afectan adversamente los intereses de las contrapartes de las instituciones en las operaciones respectivas y no exista oposición de acreedores. Los fideicomisos, mandatos o comisiones, sólo podrán transmitirse cuando el causahabiente final sea una entidad financiera autorizada para llevar a cabo este tipo de actividades.
 
-*Artículo adicionado DOF 04-06-2001*
+En el evento de que la escisión produzca la extinción de la institución de banca múltiple escindente, la autorización otorgada para organizarse y operar como tal quedará sin efectos, sin que resulte necesaria la emisión de una declaratoria expresa al respecto.
+
+*Artículo adicionado DOF 04-06-2001. Reformado DOF 01-02-2008*
 
 #### SECCIÓN SEGUNDA · De las Instituciones de Banca Múltiple Organizadas y Operadas por el Instituto para la Protección al Ahorro Bancario
 
@@ -635,7 +721,9 @@ Con motivo de la escisión, a la sociedad escindida no se le podrán transmitir 
 
 ##### Artículo 27 Bis 1.
 
-El Instituto para la Protección al Ahorro Bancario podrá organizar y operar instituciones de banca múltiple exclusivamente con el objeto de celebrar operaciones de transferencia de activos y pasivos de las instituciones de crédito en liquidación en términos de lo previsto en el artículo 122 Bis 29 de esta Ley. Las instituciones organizadas y operadas en términos de este artículo podrán prestar el servicio de banca y crédito a que se refiere el artículo 2 de la presente Ley a partir de su constitución, sin requerir de la autorización expresa de la Secretaría de Hacienda y Crédito Público. Para tales efectos, la citada Dependencia emitirá la constancia correspondiente, a solicitud del Instituto para la Protección al Ahorro Bancario, siempre que su Junta de Gobierno haya determinado en el método de resolución correspondiente a la respectiva institución de crédito en liquidación, la transferencia de activos y pasivos en términos del artículo 122 Bis 29 de esta Ley. El Instituto para la Protección al Ahorro Bancario deberá publicar la citada constancia en el Diario Oficial de la Federación y en dos periódicos de amplia circulación nacional.
+El Instituto para la Protección al Ahorro Bancario podrá organizar y operar instituciones de banca múltiple, exclusivamente con el objeto de celebrar operaciones de transferencia de activos y pasivos de las instituciones de crédito en liquidación en términos de lo previsto en el artículo 122 Bis 29 de esta Ley. Las instituciones organizadas y operadas en términos de este artículo, podrán prestar el servicio de banca y crédito a que se refiere el artículo 2 de la presente Ley a partir de su constitución, sin requerir de la autorización expresa de la Comisión Nacional Bancaria y de Valores. Para tales efectos, la citada Comisión emitirá la constancia correspondiente, a solicitud del Instituto para la Protección al Ahorro Bancario, siempre que la Junta de Gobierno de este último haya determinado en el método de resolución correspondiente a la respectiva institución de crédito en liquidación, la transferencia de activos y pasivos en términos del artículo 122 Bis 29 de esta Ley. El Instituto para la Protección al Ahorro Bancario deberá publicar la citada constancia en el Diario Oficial de la Federación y en dos periódicos de amplia circulación nacional.
+
+*Párrafo reformado DOF 01-02-2008*
 
 En los estatutos sociales de las instituciones de banca múltiple que organice y opere el Instituto para la Protección al Ahorro Bancario conforme a la presente Sección deberá expresarse el capital social a suscribirse por éste, así como las personas que actuarán como consejeros y directivos de la institución de banca múltiple de que se trate.
 
@@ -657,7 +745,9 @@ Las instituciones de banca múltiple que organice y opere el Instituto para la P
 
 Durante la operación de la institución de banca múltiple organizada y operada por el Instituto para la Protección al Ahorro Bancario de acuerdo con lo previsto en la presente Sección, se podrán realizar los siguientes actos:
 
-I. Transmitir las acciones representativas del capital social de la institución de que se trate a otra institución de banca múltiple autorizada, en cuyo caso deberán fusionarse ambas sociedades previa autorización de la Secretaría de Hacienda y Crédito Público, o
+I. Transmitir las acciones representativas del capital social de la institución de que se trate a otra institución de banca múltiple autorizada, en cuyo caso deberán fusionarse ambas sociedades previa autorización de la Comisión Nacional Bancaria y de Valores en los términos del artículo 27 de esta Ley, o
+
+*Fracción reformada DOF 01-02-2008*
 
 II. Transferir los activos y pasivos a otra u otras instituciones de banca múltiple autorizadas para organizarse y operar con tal carácter o bien, transferir los activos a cualquier persona física o moral que esté en posibilidad legal de adquirirlos. Tratándose de instituciones en operación, éstas deberán cumplir con los requerimientos de capitalización previstos en el artículo 50 de esta Ley para que se les puedan transferir los activos y pasivos en términos de esta fracción.
 
@@ -691,11 +781,17 @@ Sin perjuicio de lo dispuesto por el artículo 232, primer párrafo, de la Ley G
 
 ##### Artículo 28.
 
-La Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores, podrá declarar la revocación de la autorización otorgada para organizarse y operar como institución de banca múltiple en los casos siguientes:
+La Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno, después de escuchar a la institución de banca múltiple afectada, así como la opinión del Banco de México y del Instituto para la Protección al Ahorro Bancario, podrá declarar la revocación de la autorización que le haya otorgado a aquélla para organizarse y operar con tal carácter, en los casos siguientes:
 
-I. Si la institución de banca múltiple de que se trate no presenta la escritura constitutiva para su aprobación dentro de los tres meses siguientes posteriores a la fecha en que se haya notificado la autorización de que se trate; si inicia operaciones sin que haya presentado dicha escritura para su aprobación; si no inicia operaciones dentro del plazo de seis meses a partir de la fecha en que haya surtido efectos la aprobación de la escritura o, si al darse esta última, no estuviere pagado el capital mínimo;
+*Párrafo reformado DOF 01-02-2008*
 
-II. Si la asamblea general de accionistas de la institución de banca múltiple de que se trate, mediante decisión adoptada en sesión extraordinaria, resuelve solicitarla. En aquellos casos en que la institución solicite además que la liquidación se lleve de conformidad con lo previsto en el Apartado C de la Sección Segunda del Capítulo II del Título Sexto de esta Ley, la Secretaría de Hacienda y Crédito Público solicitará la opinión del Instituto para la Protección al Ahorro Bancario al respecto;
+I. Si no inicia sus operaciones dentro del plazo de treinta días a partir de la fecha en que se notifique la autorización a que se refiere el artículo 46 Bis de esta Ley;
+
+*Fracción reformada DOF 01-02-2008*
+
+II. Si la asamblea general de accionistas de la institución de banca múltiple de que se trate, mediante decisión adoptada en sesión extraordinaria, resuelve solicitarla. En aquellos casos en que la institución solicite además que la liquidación se lleve de conformidad con lo previsto en el Apartado C de la Sección Segunda del Capítulo II del Título Sexto de esta Ley, la Comisión Nacional Bancaria y de Valores escuchará la opinión del Instituto para la Protección al Ahorro Bancario al respecto;
+
+*Fracción reformada DOF 01-02-2008*
 
 III. Si la institución de banca múltiple de que se trate se disuelve, entra en estado de liquidación o concurso mercantil en los términos de las disposiciones aplicables;
 
@@ -717,11 +813,23 @@ i) No liquide a uno o más participantes los saldos que resulten a su cargo de c
 
 ii) No pague en las ventanillas de dos o más de sus sucursales los retiros de depósitos bancarios de dinero que efectúen cien o más de sus clientes y que en su conjunto alcancen el monto citado en el primer párrafo de este inciso. Al efecto, cualquier depositante podrá informar a la Comisión Nacional Bancaria y de Valores de este hecho, para que ésta, de considerarlo procedente, realice visitas de inspección en las sucursales de la institución, a fin de verificar si se encuentra en tal supuesto.
 
-Lo previsto en la presente fracción no será aplicable cuando la institución de que se trate demuestre ante la Secretaría de Hacienda y Crédito Público que cuenta con los recursos líquidos necesarios para hacer frente a las obligaciones de pago de que se trate o bien, cuando la obligación de pago respectiva se encuentre sujeta a controversia judicial, a un procedimiento arbitral o a un procedimiento de conciliación ante la autoridad competente.
+Lo previsto en la presente fracción no será aplicable cuando la institución de que se trate demuestre ante la Comisión Nacional Bancaria y de Valores que cuenta con los recursos líquidos necesarios para hacer frente a las obligaciones de pago que correspondan, o bien, cuando la obligación de pago respectiva se encuentre sujeta a controversia judicial, a un procedimiento arbitral o a un procedimiento de conciliación ante la autoridad competente.
 
-Las cámaras de compensación, las contrapartes centrales, las instituciones para el depósito de valores, la Comisión Nacional Bancaria y de Valores, el Banco de México, así como cualquier acreedor de la institución, podrán informar a la Secretaría de Hacienda y Crédito Público cuando la institución se ubique en alguno de los supuestos a que se refiere esta fracción.
+*Párrafo reformado DOF 01-02-2008*
 
-La declaración de revocación se publicará en el Diario Oficial de la Federación y en dos periódicos de amplia circulación en el país, se inscribirá en la oficina del Registro Público de Comercio que corresponda al domicilio social de la institución de que se trate y pondrá en estado de disolución y liquidación a la sociedad, sin necesidad del acuerdo de la asamblea de accionistas, conforme a lo previsto en la Sección Segunda del Capítulo II del Título Sexto de esta Ley. La Secretaría de Hacienda y Crédito Público deberá hacer del conocimiento del Instituto para la Protección al Ahorro Bancario la declaración de revocación.
+Las cámaras de compensación, las contrapartes centrales, las instituciones para el depósito de valores, el Banco de México, así como cualquier acreedor de la institución, podrán informar a la Comisión Nacional Bancaria y de Valores cuando la institución se ubique en alguno de los supuestos a que se refiere esta fracción.
+
+*Párrafo reformado DOF 01-02-2008*
+
+VII. Si la institución reincide en la realización de operaciones prohibidas previstas en el artículo 106 de esta Ley y sancionadas conforme al artículo 108 Bis de la misma, o si se ubica por reincidencia en el supuesto previsto en el inciso b) de la fracción IV del artículo 108 de esta Ley.
+
+Se considerará que la institución reincide en las infracciones señaladas en el párrafo anterior, cuando habiendo incurrido en una infracción que haya sido sancionada, cometa otra del mismo tipo o naturaleza, dentro de los dos años inmediatos siguientes a la fecha en que haya quedado firme la resolución correspondiente.
+
+*Fracción adicionada DOF 06-02-2008*
+
+La declaración de revocación se publicará en el Diario Oficial de la Federación y en dos periódicos de amplia circulación en el país, se inscribirá en el Registro Público de Comercio y pondrá en estado de disolución y liquidación a la sociedad, sin necesidad del acuerdo de la asamblea de accionistas, conforme a lo previsto en la Sección Segunda del Capítulo II del Título Sexto de esta Ley. La Comisión Nacional Bancaria y de Valores deberá hacer del conocimiento del Instituto para la Protección al Ahorro Bancario la declaración de revocación.
+
+*Párrafo reformado DOF 01-02-2008*
 
 *Artículo reformado DOF 23-07-1993, 19-01-1999, 04-06-2001, 16-06-2004, 06-07-2006*
 
@@ -733,7 +841,9 @@ Se deroga.
 
 ##### Artículo 29 Bis.
 
-Cuando la Secretaría de Hacienda y Crédito Público tenga conocimiento de que una institución de banca múltiple ha incurrido en alguno de los supuestos previstos en el artículo 28 de esta Ley, le notificará dicha situación para que, en un plazo de quince días hábiles contados a partir de la fecha en que surta efectos la notificación respectiva, la propia institución manifieste por escrito lo que a su derecho convenga y presente los elementos que, a su juicio, acrediten que se han subsanado los hechos u omisiones señalados en la notificación, o bien, para que formule la solicitud a que se refiere el artículo 29 Bis 2 de esta Ley.
+Cuando la Comisión Nacional Bancaria y de Valores tenga conocimiento de que una institución de banca múltiple ha incurrido en alguno de los supuestos previstos en el artículo 28 de esta Ley, le notificará dicha situación para que, en un plazo de quince días hábiles contados a partir de la fecha en que surta efectos la notificación respectiva, la propia institución manifieste por escrito lo que a su derecho convenga y presente los elementos que, a su juicio, acrediten que se han subsanado los hechos u omisiones señalados en la notificación, o bien, para que formule la solicitud a que se refiere el artículo 29 Bis 2 de esta Ley.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Las instituciones de banca múltiple que hayan incurrido en la causal de revocación prevista en la fracción V del artículo 28 de esta Ley podrán, dentro del plazo señalado en el párrafo anterior, reintegrar el capital en la cantidad necesaria para mantener sus operaciones dentro de los límites respectivos en términos de esta Ley. Al efecto, el aumento de capital deberá quedar íntegramente suscrito y pagado en la misma fecha en que se celebre la asamblea de accionistas de conformidad con lo dispuesto por el artículo 29 Bis 1 de esta Ley.
 
@@ -761,9 +871,13 @@ En protección de los intereses del público ahorrador, la impugnación de la co
 
 ##### Artículo 29 Bis 2.
 
-Respecto de aquella institución que incurra en la causal de revocación a que se refiere la fracción V del artículo 28 de la presente Ley, la Secretaría de Hacienda y Crédito Público, una vez que haya oído la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores, podrá abstenerse de revocar la autorización respectiva, con el propósito de que dicha institución continúe operando en términos de lo previsto en la presente Sección.
+Respecto de aquella institución que incurra en la causal de revocación a que se refiere la fracción V del artículo 28 de la presente Ley, la Comisión Nacional Bancaria y de Valores, una vez que haya escuchado la opinión del Banco de México y del Instituto para la Protección al Ahorro Bancario, podrá abstenerse de revocar la autorización respectiva, con el propósito de que dicha institución continúe operando en términos de lo previsto en la presente Sección.
 
-Lo dispuesto en el párrafo anterior procederá siempre y cuando la institución de que se trate, previa aprobación de su asamblea de accionistas celebrada de conformidad con lo dispuesto por el artículo 29 Bis 1 de esta Ley, lo solicite por escrito a la Secretaría de Hacienda y Crédito Público y acredite ante ésta, dentro del plazo a que se refiere el artículo 29 Bis de este mismo ordenamiento, la ejecución de los siguientes actos aprobados por dicha asamblea:
+*Párrafo reformado DOF 01-02-2008*
+
+Lo dispuesto en el párrafo anterior procederá siempre y cuando la institución de que se trate, previa aprobación de su asamblea de accionistas celebrada de conformidad con lo dispuesto por el artículo 29 Bis 1 de esta Ley, lo solicite por escrito a la Comisión Nacional Bancaria y de Valores, y acredite ante ésta, dentro del plazo a que se refiere el artículo 29 Bis de este mismo ordenamiento, la ejecución de los siguientes actos aprobados por dicha asamblea:
+
+*Párrafo reformado DOF 01-02-2008*
 
 I. La afectación de acciones que representen cuando menos el setenta y cinco por ciento del capital social de esa misma institución a un fideicomiso irrevocable que se constituya conforme a lo previsto en el artículo 29 Bis 4 de esta Ley, y
 
@@ -803,7 +917,9 @@ a) La Junta de Gobierno de la Comisión Nacional Bancaria y de Valores no aprueb
 
 b) A pesar de que la institución de banca múltiple respectiva se haya acogido al régimen de operación condicionada señalada en la presente Sección, la Comisión Nacional Bancaria y de Valores informe a la fiduciaria que dicha institución presenta un índice de capitalización igual o menor al cincuenta por ciento del requerido conforme a las disposiciones a que se refiere el artículo 50 de esta Ley, o
 
-c) La institución de banca múltiple respectiva incurra en alguno de los supuestos previstos en las fracciones IV y VI del artículo 28 de esta Ley, en cuyo caso la Secretaría de Hacienda y Crédito Público procederá conforme a lo dispuesto por el artículo 29 Bis de esta Ley, con el fin de que dicha institución manifieste lo que a su derecho convenga y presente los elementos que, a su juicio, acrediten que se han subsanado los hechos u omisiones señalados en la notificación respectiva;
+c) La institución de banca múltiple respectiva incurra en alguno de los supuestos previstos en las fracciones IV y VI del artículo 28 de esta Ley, en cuyo caso la Comisión Nacional Bancaria y de Valores procederá conforme a lo dispuesto por el artículo 29 Bis de esta Ley, con el fin de que dicha institución manifieste lo que a su derecho convenga y presente los elementos que, a su juicio, acrediten que se han subsanado los hechos u omisiones señalados en la notificación respectiva;
+
+*Inciso reformado DOF 01-02-2008*
 
 VI. El acuerdo de la asamblea de accionistas de la institución de banca múltiple en términos de lo dispuesto por el artículo 29 Bis 2, que contenga la instrucción a la fiduciaria para que enajene las acciones afectas al fideicomiso en el caso y bajo las condiciones a que se refiere el artículo 122 Bis 5 de esta Ley;
 
@@ -829,11 +945,15 @@ En beneficio del interés público, en los estatutos sociales y en los títulos 
 
 Cuando, en el ejercicio de sus funciones de inspección y vigilancia, la Comisión Nacional Bancaria y de Valores detecte la actualización de cualquiera de los supuestos previstos en la fracción V del artículo 29 Bis 4 de esta Ley, deberá comunicar dicha situación a la Secretaría de Hacienda y Crédito Público, al Banco de México, al Instituto para la Protección al Ahorro Bancario y a la institución fiduciaria en el fideicomiso que se haya constituido conforme a dicho artículo.
 
-La Secretaría de Hacienda y Crédito Público deberá proceder a declarar la revocación de la autorización para organizarse y operar como institución de banca múltiple, cuando tenga conocimiento de que la institución de que se trate hubiere incurrido en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción V del artículo anterior, salvo que la propia Dependencia, la Comisión Nacional Bancaria y de Valores, el Banco de México o el Instituto para la Protección al Ahorro Bancario soliciten que se convoque a sesión del Comité de Estabilidad Financiera a que se refiere la Sección Quinta del presente Capítulo, en cuyo caso se estará a lo dispuesto por el artículo 29 Bis 12 de la presente Ley.
+La Comisión Nacional Bancaria y de Valores deberá proceder a declarar la revocación de la autorización para organizarse y operar como institución de banca múltiple, cuando tenga conocimiento de que la institución de que se trate hubiere incurrido en cualquiera de los supuestos a que se refieren los incisos a), b) y c) de la fracción V del artículo anterior, salvo que la propia Comisión, la Secretaría de Hacienda y Crédito Público, el Banco de México o el Instituto para la Protección al Ahorro Bancario soliciten que se convoque a sesión del Comité de Estabilidad Financiera a que se refiere la Sección Quinta del presente Capítulo, en cuyo caso se estará a lo dispuesto por el artículo 29 Bis 12 de la presente Ley.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Cuando el Instituto para la Protección al Ahorro Bancario tenga conocimiento de la actualización de cualquiera de los supuestos a que se refiere la fracción V citada en el párrafo anterior, deberá proceder de conformidad con esta Ley y con la Ley de Protección al Ahorro Bancario.
 
-Asimismo, en caso que se actualice el supuesto previsto en el inciso c) de la fracción VII del artículo 29 Bis 4 de esta Ley, la Secretaría de Hacienda y Crédito Público procederá a declarar la revocación de la autorización señalada en ese mismo precepto.
+Asimismo, en caso de que se actualice el supuesto previsto en el inciso c) de la fracción VII del artículo 29 Bis 4 de esta Ley, la Comisión Nacional Bancaria y de Valores procederá a declarar la revocación de la autorización señalada en ese mismo precepto.
+
+*Párrafo reformado DOF 01-02-2008*
 
 *Artículo adicionado DOF 06-07-2006*
 
@@ -927,7 +1047,9 @@ En los procedimientos de responsabilidad que, en su caso, se lleven a cabo en co
 
 En aquellos casos en los que el Comité de Estabilidad Financiera determine que una institución de banca múltiple se ubica en alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley, en protección de los intereses del público ahorrador y del interés público, deberá procederse conforme a lo previsto en la fracción II del artículo 122 Bis de esta Ley.
 
-Cuando el Comité de Estabilidad Financiera determine que una institución no se ubica en alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley, la Secretaría de Hacienda y Crédito Público revocará la autorización para organizarse y operar como institución de banca múltiple y el Instituto para la Protección al Ahorro Bancario procederá en términos de lo dispuesto por la Sección Segunda del Capítulo II del Título Sexto de esta Ley.
+Cuando el Comité de Estabilidad Financiera determine que una institución no se ubica en alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley, la Comisión Nacional Bancaria y de Valores revocará la autorización para organizarse y operar como institución de banca múltiple y el Instituto para la Protección al Ahorro Bancario procederá en términos de lo dispuesto por la Sección Segunda del Capítulo II del Título Sexto de esta Ley.
+
+*Párrafo reformado DOF 01-02-2008*
 
 *Artículo adicionado DOF 06-07-2006*
 
@@ -942,6 +1064,18 @@ La Secretaría de Hacienda y Crédito Público expedirá el reglamento orgánico
 Las instituciones de banca de desarrollo tienen como objeto fundamental facilitar el acceso al financiamiento a personas físicas y morales, así como proporcionarles asistencia técnica y capacitación en términos de sus respectivas leyes orgánicas. En el desarrollo de sus funciones las instituciones referidas deberán preservar y mantener su capital, garantizando la sustentabilidad de su operación, mediante la canalización eficiente, prudente y transparente de recursos.
 
 *Párrafo adicionado DOF 24-06-2002*
+
+Las instituciones de banca de desarrollo, en las contrataciones de servicios que requieran para realizar las operaciones y servicios previstos en los artículos 46 y 47 de esta Ley, no estarán sujetas a la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
+
+*Párrafo adicionado DOF 01-02-2008*
+
+Las contrataciones que realicen las instituciones de banca de desarrollo relativas al gasto asociado con materiales y suministros, servicios generales, e inversión física en bienes muebles e inmuebles, conforme al artículo 30 del Reglamento de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, se sujetarán a lo dispuesto en la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
+
+*Párrafo adicionado DOF 01-02-2008*
+
+Para efectos de lo dispuesto en los párrafos anteriores la Secretaría de Hacienda y Crédito Público estará facultada para emitir lineamientos generales conforme a lo dispuesto en el presente artículo, así como resolver consultas sobre contrataciones específicas privilegiando en todo momento la eficiencia, eficacia y debida oportunidad en los servicios que presta la banca de desarrollo.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 El reglamento orgánico y sus modificaciones deberán publicarse en el Diario Oficial de la Federación e inscribirse en el Registro Público de Comercio.
 
@@ -1033,21 +1167,31 @@ Las utilidades sólo podrán repartirse después de aprobado el balance general,
 
 La administración de las instituciones de banca de desarrollo estará encomendada a un consejo directivo y a un director general, en los términos de sus propias leyes orgánicas.
 
+El consejo directivo deberá contar con un comité de auditoría, que tendrá carácter consultivo. La Comisión Nacional Bancaria y de Valores establecerá, mediante disposiciones de carácter general, las atribuciones que, como mínimo, deberá ejercer dicho comité de auditoría, así como la forma en que el propio comité deberá quedar integrado, la periodicidad de sus sesiones y la oportunidad y suficiencia de la información que deba considerar.
+
+*Párrafo adicionado DOF 01-02-2008*
+
+El comité de auditoría podrá someter directamente a la consideración del consejo directivo los proyectos, programas y demás asuntos relacionados con las facultades a que se refiere el párrafo anterior, y deberá comunicarle las diferencias de opinión que existieran entre la administración de la institución de banca de desarrollo de que se trate y el propio comité de auditoría.
+
+*Párrafo adicionado DOF 01-02-2008*
+
 ##### Artículo 41.
 
-La Secretaría de Hacienda y Crédito Público fijará las bases de carácter general para establecer la remuneración que corresponda los consejeros de las instituciones de banca de desarrollo.
+La Secretaría de Hacienda y Crédito Público fijará las bases de carácter general para establecer la remuneración que corresponda a los consejeros externos con carácter de independientes y comisarios de las instituciones de banca de desarrollo que sean designados por los titulares de los certificados de aportación patrimonial de la serie "B".
 
-Las designaciones de consejeros en las instituciones de banca de desarrollo, se realizarán de conformidad con sus respectivas leyes orgánicas.
+Las instituciones de banca de desarrollo contarán con un comité de recursos humanos y desarrollo institucional. Sin perjuicio de las demás atribuciones que correspondan a dicho comité, éste recomendará al consejo directivo el monto de la remuneración que corresponda a los consejeros externos con carácter de independientes y comisarios antes referidos, de conformidad con lo establecido en el primer párrafo de este artículo. También propondrá las remuneraciones a los expertos que participen en los comités de apoyo constituidos por el consejo.
 
-*Párrafo reformado DOF 24-06-2002*
+Las designaciones de consejeros en las instituciones de banca de desarrollo se realizarán de conformidad con sus respectivas leyes orgánicas, así como con lo previsto en el presente artículo.
 
-El cargo de consejero es personal y no podrá desempeñarse por medio de representantes.
+Los consejeros externos con carácter de independientes deberán observar los requisitos a que se refiere el artículo 22, así como lo dispuesto en el artículo 23 segundo párrafo y fracciones II a VI, ambos de esta Ley.
 
-En ningún caso podrán ser consejeros el director general y los servidores públicos de la institución que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquél, así como las personas a que se refieren las fracciones II a VI del artículo 23 de esta Ley.
+Los consejeros externos con carácter de independientes no tendrán suplentes y prestarán sus servicios por un período de cuatro años. Los períodos de dichos consejeros serán escalonados y se sucederán cada año. Las personas que funjan como tales podrán ser designadas con ese carácter más de una vez.
+
+La vacante que se produzca de algún consejero externo con carácter de independiente será cubierta por el nuevo miembro que se designe para integrar el consejo directivo y durará con tal carácter sólo por el tiempo que faltare desempeñar al sustituido.
 
 Al tomar posesión del cargo, cada consejero deberá suscribir un documento elaborado por la institución de banca de desarrollo de que se trate, en donde declare bajo protesta de decir verdad que no tiene impedimento alguno para desempeñarse como consejero en dicha institución, y en donde acepte los derechos y obligaciones derivados de tal cargo.
 
-*Párrafo adicionado DOF 24-06-2002. Fe de erratas DOF 08-07-2002*
+*Artículo reformado DOF 24-06-2002. Fe de erratas DOF 08-07-2002. Reformado DOF 01-02-2008*
 
 ##### Artículo 42.
 
@@ -1057,15 +1201,15 @@ El consejo directivo en representación de la institución, podrá acordar la re
 
 Serán facultades indelegables del consejo:
 
-I. Nombrar y remover, a propuesta del director general, a los servidores públicos de la institución que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquél, a los delegados fiduciarios y a los demás que señale el reglamento orgánico, así como concederles licencias;
+I. Nombrar y remover, a propuesta del director general, a los servidores públicos de la institución que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquél, y a los demás que señale el reglamento orgánico, así como concederles licencias;
+
+*Fracción reformada DOF 01-02-2008*
 
 II. Nombrar y remover al secretario y al prosecretario del consejo;
 
-III. Aprobar el establecimiento de sucursales, agencias y oficinas en el extranjero.
+III. Aprobar el establecimiento, reubicación y clausura de sucursales, agencias y oficinas en el país y en el extranjero;
 
-Asimismo, le corresponde aprobar el establecimiento de sucursales, agencias y oficinas en el país, así como su reubicación y clausura, en el país o en el extranjero, debiendo informar a la Secretaría de Hacienda y Crédito Público;
-
-*Fracción reformada DOF 24-06-2002*
+*Fracción reformada DOF 24-06-2002, 01-02-2008*
 
 IV. Acordar la creación de comités de crédito, el de recursos humanos y desarrollo institucional, de administración integral de riesgos, así como los que considere necesarios para el cumplimiento de su objeto;
 
@@ -1073,7 +1217,9 @@ IV. Acordar la creación de comités de crédito, el de recursos humanos y desar
 
 V. Determinar las facultades de los distintos órganos y de los servidores públicos de la institución, para el otorgamiento de créditos;
 
-VI. Aprobar, en su caso, previo dictamen de los comisarios, el balance general anual de la institución;
+VI. Aprobar los estados financieros de la institución para proceder a su publicación. Los estados financieros anuales se aprobarán previo dictamen de los comisarios y deberán estar suscritos por el director general, el responsable de la contabilidad de la institución y el responsable de las funciones de auditoría interna, conforme a su competencia, previo a su aprobación;
+
+*Fracción reformada DOF 01-02-2008*
 
 VII. Aprobar en su caso, la constitución de reservas;
 
@@ -1083,7 +1229,9 @@ VII bis. Aprobar en su caso, la aplicación de utilidades, así como la forma y 
 
 *Fracción adicionada DOF 24-06-2002*
 
-VIII. Autorizar, conforme a las disposiciones aplicables, la publicación de los estados financieros;
+VIII. Se deroga.
+
+*Fracción derogada DOF 01-02-2008*
 
 VIII bis. Aprobar los presupuestos generales de gasto e inversión, sin someterse a lo dispuesto en el artículo 31, fracción XXIV de la Ley Orgánica de la Administración Pública Federal;
 
@@ -1097,9 +1245,17 @@ IX bis. Aprobar las estimaciones de ingresos anuales, su programa financiero, y 
 
 *Fracción adicionada DOF 24-06-2002*
 
-X. Aprobar los programas anuales de adquisición, arrendamiento y enajenación de bienes muebles e inmuebles, de realización de obras y prestación de servicios, que la institución requiera, así como las políticas y bases generales que regulen los convenios, contratos, pedidos o acuerdos que deba celebrar la institución con terceros, en estas materias, de conformidad con las normas aplicables;
+X. Aprobar los programas anuales de adquisición, arrendamiento y enajenación de bienes muebles e inmuebles, de realización de obras y prestación de servicios, que la institución requiera, así como las políticas y bases generales que regulen los convenios, contratos o acuerdos que deba celebrar la institución con terceros, en estas materias, de conformidad con las normas aplicables y sin que dichos programas, políticas y bases relativos a sus sucursales sean objeto del ejercicio de las atribuciones a que se refiere el artículo 37, fracciones XX y XXIII, de la Ley Orgánica de la Administración Pública Federal en materia de arrendamiento de bienes inmuebles;
 
-XI. Proponer a la Secretaría de Hacienda y Crédito Público las modificaciones al reglamento orgánico y aprobar la cesión de activos y pasivos;
+*Fracción reformada DOF 01-02-2008*
+
+XI. Proponer a la Secretaría de Hacienda y Crédito Público las modificaciones al reglamento orgánico;
+
+*Fracción reformada DOF 01-02-2008*
+
+XI bis. Aprobar la cesión de activos y pasivos;
+
+*Fracción adicionada DOF 01-02-2008*
 
 XII. Aprobar la emisión de certificados de aportación patrimonial, provisionales o definitivos;
 
@@ -1109,15 +1265,17 @@ XIV. Acordar los aumentos de capital pagado de la institución, así como fijar 
 
 XV. Acordar la emisión de obligaciones subordinadas;
 
-XVI. Aprobar las inversiones en el capital de las empresas a que se refieren los artículos 75, 88 y 89 de esta Ley;
+XVI. Aprobar las inversiones en el capital de las empresas a que se refieren los artículos 75, 88 y 89 de esta Ley, así como su enajenación;
+
+*Fracción reformada DOF 01-02-2008*
 
 XVII. Aprobar los programas anuales de publicidad y propaganda de la institución, sin que se requiera autorización de la Secretaría de Gobernación;
 
 *Fracción reformada DOF 24-06-2002*
 
-XVIII. Aprobar la estructura orgánica, niveles de empleo, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad, a propuesta del director general oyendo la opinión del comité de recursos humanos y desarrollo institucional, como excepción a lo dispuesto en los artículos 31 fracción XXIV y 37 fracciones VIII y XVIII de la Ley Orgánica de la Administración Pública Federal;
+XVIII. Aprobar la estructura orgánica, niveles de empleo, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la sociedad, así como las condiciones generales de trabajo de la institución, a propuesta del director general, y tomando en cuenta la opinión del sindicato correspondiente, de conformidad con el artículo 18 de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, y la remuneración de los consejeros y comisarios designados por los titulares de los certificados de aportación patrimonial de la serie "B", por recomendación del comité de recursos humanos y desarrollo institucional, como excepción a lo dispuesto por los artículos 31, fracción XXIV, y 37, fracciones VIII, XVIII y XVIII bis, de la Ley Orgánica de la Administración Pública Federal;
 
-*Fracción reformada DOF 24-06-2002*
+*Fracción reformada DOF 24-06-2002, 01-02-2008*
 
 XIX. Opinar sobre las condiciones generales de trabajo de la institución;
 
@@ -1129,17 +1287,21 @@ XXI. Autorizar la tenencia por cuenta propia de títulos inscritos en el Registr
 
 *Fracción adicionada DOF 24-06-2002*
 
-XXII. Autorizar las operaciones crediticias superiores a la cantidad que fije la Secretaría de Hacienda y Crédito Público, para cada sociedad nacional de crédito con personas físicas o morales o que pertenezcan a un grupo de intereses comunes, distintas a las que se realizan con intermediarios financieros, y
+XXII. Autorizar el programa de financiamiento acorde con las metas que, para la institución de banca de desarrollo de que se trate, fije al efecto la Secretaría de Hacienda y Crédito Público;
 
-*Fracción adicionada DOF 24-06-2002*
+*Fracción adicionada DOF 24-06-2002. Reformada DOF 01-02-2008*
 
-XXIII. Conocer y en su caso aprobar los informes que le presente el comité de administración integral de riesgos, así como los límites prudenciales de riesgos que al efecto le proponga éste.
+XXIII. Conocer y, en su caso, aprobar los informes que le presente el comité de administración integral de riesgos, así como los límites prudenciales de riesgos que al efecto le proponga éste, y
 
-*Fracción adicionada DOF 24-06-2002*
+*Fracción adicionada DOF 24-06-2002. Reformada DOF 01-02-2008*
 
-En los supuestos establecidos en las fracciones III párrafo primero, VII, IX, XV y XVI se requerirá de la autorización expresa de la Secretaría de Hacienda y Crédito Público.
+XXIV. Analizar y aprobar, en su caso, los asuntos que someta a su consideración el comité de auditoría y dictar las medidas aplicables o procedentes en materia de control interno.
 
-*Párrafo reformado DOF 24-06-2002*
+*Fracción adicionada DOF 01-02-2008*
+
+En los supuestos establecidos en las fracciones III, VII, IX y XV de este artículo se requerirá de la autorización expresa de la Secretaría de Hacienda y Crédito Público.
+
+*Párrafo reformado DOF 24-06-2002, 01-02-2008*
 
 En el ejercicio de las atribuciones que se confieren a los consejos directivos en el presente artículo, sólo se sujetarán a lo dispuesto por sus leyes orgánicas, esta Ley y a los lineamientos que emita la Secretaría de Hacienda y Crédito Público.
 
@@ -1147,15 +1309,15 @@ En el ejercicio de las atribuciones que se confieren a los consejos directivos e
 
 El director general, dentro de sus funciones administrativas, someterá a la consideración del consejo directivo los proyectos y programas relacionados con las facultades que al propio consejo confiere el artículo anterior.
 
-El director general será designado por el Ejecutivo Federal, a través del Secretario de Hacienda y Crédito Público, debiendo recaer tal nombramiento en la persona que reúna los requisitos señalados en el artículo 24 de esta Ley.
+Además de las señaladas en esta y otras leyes, es facultad del director general la de designar y remover delegados fiduciarios.
 
-Los mismos requisitos deberán reunir los servidores públicos de la institución que ocupen cargos con las dos jerarquías administrativas inferiores a la del director general y los que para estos efectos determine el reglamento orgánico. Su designación se hará con base en los méritos obtenidos en la institución y, con sujeción a lo dispuesto por el citado artículo 24. Cuando a criterio de la Secretaría de Hacienda y Crédito Público, los servidores públicos que ocupen cargos con las dos jerarquías administrativas inferiores no realicen funciones de carácter sustantivo, los podrá eximir de los requisitos contenidos en la fracción II del artículo 24 de esta Ley.
+El director general será designado por el Ejecutivo Federal, a través del Secretario de Hacienda y Crédito Público, y tal nombramiento deberá recaer en la persona que reúna los requisitos señalados en el artículo 24 de esta Ley.
 
-*Párrafo reformado DOF 24-06-2002*
+Los mismos requisitos deberán reunir los servidores públicos de la institución que ocupen cargos con las dos jerarquías administrativas inferiores a la del director general y los que para estos efectos determine el reglamento orgánico. Su designación se hará con base en los méritos obtenidos y con sujeción a lo dispuesto por el citado artículo 24. Cuando a criterio de la Secretaría de Hacienda y Crédito Público, los servidores públicos que ocupen cargos con las dos jerarquías administrativas inferiores no realicen funciones de carácter sustantivo, los podrá eximir de los requisitos contenidos en la fracción II del artículo 24 de esta Ley.
 
-La Comisión Nacional Bancaria y de Valores, con acuerdo de su junta de gobierno podrá determinar que se proceda a la remoción o suspensión de los delegados fiduciarios y servidores públicos que puedan obligar con su firma a la institución, con excepción del director general, cuando considere que tales personas no cuenten con la suficiente calidad técnica o moral para el desempeño de sus funciones o que en el desempeño de éstas no se hayan ajustado a las disposiciones legales y administrativas aplicables, oyendo previamente al interesado. Las resoluciones de remoción o suspensión podrán ser recurridas ante la Secretaría de Hacienda y Crédito Público dentro de los quince días que sigan a la fecha en que la misma se hubiere notificado. La propia Comisión podrá recomendar al Ejecutivo Federal, a través de la mencionada Secretaría, la remoción del director general de la institución, cuando considere que éste, en el desempeño de sus funciones no se ha ajustado a las disposiciones legales y administrativas aplicables, o bien no haya conducido la institución con base a sanas prácticas bancarias.
+La Comisión Nacional Bancaria y de Valores, con acuerdo de su Junta de Gobierno y después de escuchar al interesado, podrá determinar que se proceda a la remoción o suspensión de los delegados fiduciarios y servidores públicos que puedan obligar con su firma a la institución, con excepción del director general, cuando considere que tales personas no cuentan con la suficiente calidad técnica o moral para el desempeño de sus funciones o que en el desempeño de éstas no se hayan ajustado a las disposiciones legales y administrativas aplicables. Las resoluciones de remoción o suspensión podrán ser recurridas ante la Comisión Nacional Bancaria y de Valores, la cual resolverá a través de su Junta de Gobierno dentro de los quince días hábiles que sigan a la fecha en que la misma se hubiere notificado. La propia Comisión podrá recomendar al Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, la remoción del director general de la institución, cuando considere que éste, en el desempeño de sus funciones, no se ha ajustado a las disposiciones legales y administrativas aplicables, o bien, no haya conducido la institución con base en las sanas prácticas bancarias.
 
-*Párrafo reformado DOF 24-06-2002*
+*Artículo reformado DOF 24-06-2002, 01-02-2008*
 
 ##### Artículo 43 bis.
 
@@ -1165,9 +1327,11 @@ El Consejo Directivo, así como los servidores públicos de las instituciones de
 
 ##### Artículo 44.
 
-El órgano de vigilancia de las instituciones de banca de desarrollo, estará integrado por dos comisarios, nombrados, uno por la Secretaría de Contraloría y Desarrollo Administrativo y otro por los consejeros de la serie “B”. Por cada comisario propietario se nombrará el respectivo suplente. Los comisarios tendrán las más amplias facultades para examinar los libros de contabilidad y demás documentación de la Sociedad, incluida la del consejo, así como para llevar a cabo todos los demás actos que requiera el adecuado cumplimiento de sus funciones, teniendo el derecho de asistir a las juntas del Consejo Directivo con voz.
+El órgano de vigilancia de las instituciones de banca de desarrollo estará integrado por dos comisarios, de los cuales uno será nombrado por la Secretaría de la Función Pública y el otro por los titulares de los certificados de aportación patrimonial de la serie "B". Por cada comisario propietario se nombrará el respectivo suplente. Los comisarios tendrán las más amplias facultades para examinar los libros de contabilidad y demás documentación de la sociedad nacional de crédito de que se trate, incluida la de su consejo, así como para llevar a cabo todos los demás actos que requiera el adecuado cumplimiento de sus funciones, y tendrá el derecho de asistir a las juntas del consejo directivo con voz.
 
-*Artículo reformado DOF 24-06-2002*
+La designación de comisarios que realicen los tenedores de los certificados de aportación patrimonial de la serie "B" corresponderá a quien o quienes en su conjunto mantengan la mayoría de dicha serie. En el supuesto de que el titular sea el Gobierno Federal, la designación correspondiente la realizará el Secretario de Hacienda y Crédito Público.
+
+*Artículo reformado DOF 24-06-2002, 01-02-2008*
 
 ##### Artículo 45.
 
@@ -1219,7 +1383,9 @@ La Secretaría de Hacienda y Crédito Público estará facultada para interpreta
 
 ##### Artículo 45-C.
 
-Para organizarse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria. Por su naturaleza estas autorizaciones serán intransmisibles.
+Para organizarse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno, después de escuchar la opinión del Banco de México. Por su naturaleza estas autorizaciones serán intransmisibles.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Las autorizaciones que al efecto se otorguen, así como sus modificaciones, se publicarán en el Diario Oficial de la Federación y en dos periódicos de amplia circulación del domicilio social de la Filial de que se trate.
 
@@ -1269,7 +1435,9 @@ Las acciones de la serie "B" de las instituciones de banca múltiple Filiales se
 
 *Párrafo reformado DOF 17-11-1995, 19-01-1999*
 
-Las acciones serán de igual valor, dentro de cada serie, conferirán a sus tenedores los mismos derechos, y deberán pagarse íntegramente en efectivo en el acto de ser suscritas. Las mencionadas acciones se mantendrán en depósito en alguna de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, quienes en ningún caso se encontrarán obligadas a entregarlas a los titulares.
+Las acciones serán de igual valor; dentro de cada serie, conferirán a sus tenedores los mismos derechos, y deberán pagarse íntegramente en el acto de ser suscritas, en términos del artículo 12 de esta Ley. Las mencionadas acciones se mantendrán en depósito en alguna de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, las que en ningún caso se encontrarán obligadas a entregarlas a los titulares.
+
+*Párrafo reformado DOF 01-02-2008*
 
 (Se deroga el último párrafo).
 
@@ -1279,39 +1447,41 @@ Las acciones serán de igual valor, dentro de cada serie, conferirán a sus tene
 
 ##### Artículo 45-H.
 
-Las acciones serie “F” representativas del capital social de una Filial, únicamente podrán ser enajenadas previa autorización de la Secretaría de Hacienda y Crédito Público.
-
-*Párrafo reformado DOF 15-02-1995, 17-11-1995*
+Las acciones serie "F" representativas del capital social de una Filial, únicamente podrán ser enajenadas previa autorización de la Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno.
 
 Salvo en el caso en que el adquirente sea una Institución Financiera del Exterior, una Sociedad Controladora Filial o una Filial, para llevar a cabo la enajenación deberán modificarse los estatutos sociales de la Filial cuyas acciones sean objeto de la operación. Tratándose de instituciones de banca múltiple Filiales, deberá cumplirse con lo dispuesto en el Capítulo I del presente Título.
 
 Cuando el adquirente sea una Institución Financiera del Exterior, una Sociedad Controladora Filial o una Filial, deberá observarse lo dispuesto en las fracciones I, III y IV del artículo 45-I. Cuando estas personas adquieran acciones representativas del capital social de una institución de banca múltiple Filial deberá también observarse lo dispuesto en la fracción V del mencionado artículo 45-I.
 
-No se requerirá autorización de la Secretaría de Hacienda y Crédito Público ni modificación de estatutos cuando la transmisión de acciones sea, en garantía o propiedad, al Fondo Bancario de Protección al Ahorro.
+No se requerirá autorización de la Comisión Nacional Bancaria y de Valores, ni modificación de estatutos cuando la transmisión de acciones sea, en garantía o propiedad, al Instituto para la Protección al Ahorro Bancario.
 
-*Artículo adicionado DOF 23-12-1993*
+Las personas que pretendan adquirir, directa o indirectamente, acciones serie "F" representativas del capital social de una institución de banca múltiple Filial, deberán obtener previamente la autorización de la Comisión Nacional Bancaria y de Valores, quien podrá otorgarla discrecionalmente, después de escuchar la opinión del Banco de México.
+
+Las autorizaciones anteriores estarán sujetas a las disposiciones de carácter general que emita dicha Comisión propiciando el sano desarrollo del sistema bancario, y se otorgarán, en su caso, sin perjuicio de lo establecido por el artículo 17.
+
+*Artículo reformado DOF 23-12-1993, 15-02-1995, 17-11-1995, 01-02-2008*
 
 ##### Artículo 45-I.
 
-La Secretaría de Hacienda y Crédito Público podrá autorizar a las Instituciones Financieras del Exterior, a las Sociedades Controladoras Filiales o a las Filiales, la adquisición de acciones representativas del capital social de una o más instituciones de banca múltiple, siempre y cuando se cumplan los siguientes requisitos:
+La Comisión Nacional Bancaria y de Valores, con aprobación de su Junta de Gobierno y después de escuchar la opinión del Banco de México, podrá autorizar a las Instituciones Financieras del Exterior, a las Sociedades Controladoras Filiales o a las Filiales la adquisición de acciones representativas del capital social de una o más instituciones de banca múltiple, siempre y cuando se cumplan los siguientes requisitos:
 
-*Párrafo reformado DOF 04-06-2001, 18-07-2006*
+*Párrafo reformado DOF 04-06-2001, 18-07-2006, 01-02-2008*
 
 I.- La Institución Financiera del Exterior, la Sociedad Controladora Filial o la Filial, según sea el caso, deberá adquirir acciones que representen cuando menos el cincuenta y uno por ciento del capital social;
 
 *Fracción reformada DOF 15-02-1995, 17-11-1995*
 
-II. Deberán modificarse los estatutos sociales de la institución de banca múltiple, cuyas acciones sean objeto de enajenación, a efecto de cumplir con lo dispuesto en el presente capítulo;
+II. En caso que se pretenda convertir la institución en Filial, deberán modificarse los estatutos sociales de la citada institución cuyas acciones sean objeto de enajenación, a efecto de cumplir con lo dispuesto en el presente capítulo;
 
-*Fracción reformada DOF 18-07-2006*
+*Fracción reformada DOF 18-07-2006, 01-02-2008*
 
 III. (Se deroga)
 
 *Fracción derogada DOF 04-06-2001*
 
-IV. Cuando, el adquirente sea una Filial deberá fusionarse con la institución de banca múltiple que haya sido adquirida; y
+IV. Se deroga.
 
-*Fracción reformada DOF 18-07-2006*
+*Fracción reformada DOF 18-07-2006. Derogada DOF 01-02-2008*
 
 V. (Se deroga)
 
@@ -1322,20 +1492,6 @@ V. (Se deroga)
 *Párrafo adicionado DOF 19-01-1999. Derogado DOF 04-06-2001*
 
 *Artículo adicionado DOF 23-12-1993*
-
-> Texto del primer párrafo y las fracciones II y IV del artículo 45-I de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 45-I.- La Secretaría de Hacienda y Crédito Público podrá autorizar a las Instituciones Financieras del Exterior, a las Sociedades Controladoras Filiales o a las Filiales, la adquisición de acciones representativas del capital social de una o más instituciones de banca múltiple o de una o más sociedades financieras de objeto limitado, según corresponda, siempre y cuando se cumplan los siguientes requisitos:
->
-> I.- ..........
->
-> II. Deberán modificarse los estatutos sociales de la institución de banca múltiple o de la sociedad financiera de objeto limitado, cuyas acciones sean objeto de enajenación, a efecto de cumplir con lo dispuesto en el presente capítulo;
->
-> III. ..........
->
-> IV. Cuando el adquirente sea una Filial deberá fusionarse con la institución de banca múltiple o sociedad financiera de objeto limitado que haya sido adquirida; y
->
-> V. ..........
 
 ##### Artículo 45-J.
 
@@ -1475,6 +1631,86 @@ A solicitud de la Comisión Nacional Bancaria y de Valores, las autoridades que 
 >
 > ..........
 
+### Capítulo IV · De las instituciones de banca múltiple que tengan vínculos de negocio o patrimoniales con personas morales que realicen actividades empresariales
+
+*Capítulo adicionado DOF 01-02-2008*
+
+##### Artículo 45-O.
+
+Las instituciones de banca múltiple que mantengan vínculos de negocio o patrimoniales con personas morales que realicen actividades empresariales, se regirán por lo previsto en el presente capítulo y las demás disposiciones contenidas en esta Ley.
+
+Sin perjuicio de lo anterior, las disposiciones contenidas en este Capítulo, no serán aplicables a:
+
+I. Instituciones de banca múltiple que formen parte de un grupo financiero constituido en términos de la Ley para Regular las Agrupaciones Financieras, respecto de las sociedades integrantes del grupo financiero y sus subsidiarias, incluyendo a la sociedad controladora, y
+
+II. Instituciones de banca múltiple que no sean integrantes de un grupo financiero respecto de aquellas entidades financieras reguladas por las leyes financieras vigentes que pertenezcan al mismo Grupo empresarial o Consorcio al que pertenezca la institución de banca múltiple.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 45-P.
+
+Para los efectos de este Capítulo, se entenderá por consorcio, control, directivo relevante, grupo de personas, grupo empresarial y poder de mando, lo señalado en el artículo 22 Bis de esta Ley. Adicionalmente por:
+
+I. Actividad empresarial, la señalada en el artículo 16 del Código Fiscal de la Federación. Quedarán excluidas las actividades habituales y profesionales de crédito que en un ejercicio representen la proporción de activos crediticios o ingresos asociados a dicha actividad, conforme a lo señalado en el artículo 8 de la Ley del Impuesto sobre la Renta.
+
+II. Influencia significativa, la titularidad de derechos que permitan, directa o indirectamente ejercer el voto respecto de cuando menos el veinte por ciento del capital social de una persona moral.
+
+III. Vínculo de negocio, el que derive de la celebración de convenios de inversión en el capital de otras personas morales, en virtud de los cuales se obtenga influencia significativa, quedando incluidos cualquier otro tipo de actos jurídicos que produzcan efectos similares a tales convenios de inversión.
+
+IV. Vínculo patrimonial, el que derive de la pertenencia por parte de la institución de banca múltiple a un consorcio o grupo empresarial, al que también pertenezca la persona moral.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 45-Q.
+
+Las instituciones de banca múltiple que mantengan vínculos de negocio o patrimoniales con personas morales que realicen actividades empresariales, deberán ajustarse a lo siguiente:
+
+I. Adoptar las medidas de control interno y contar con sistemas informáticos y de contabilidad, que aseguren su independencia operativa con respecto a cualquiera de los demás integrantes del consorcio o grupo empresarial al que pertenezcan, o bien, de sus asociados.
+
+II. Contar con instalaciones que aseguren la independencia de los espacios físicos de sus oficinas administrativas con respecto a cualquiera de los demás integrantes del consorcio o grupo empresarial al que pertenezcan, o bien, de sus asociados. Sin perjuicio de lo anterior, los espacios físicos habilitados para la atención al público, tales como sucursales, podrán ubicarse en un mismo inmueble, siempre que el acceso al área interna de trabajo en la sucursal, se permita únicamente al personal de la institución.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 45-R.
+
+Los accionistas de las instituciones de banca múltiple a que se refiere este Capítulo, designarán a los miembros del consejo de administración.
+
+La mayoría de los consejeros podrán estar vinculados con la persona o grupo de personas que tengan el control del consorcio o grupo empresarial que realice actividades empresariales y mantenga vínculos de negocio o patrimoniales con la institución de banca múltiple. La mencionada mayoría se establecerá con las siguientes personas:
+
+A) Aquellas que tengan algún vínculo con el consorcio o grupo empresarial controlado por la persona o grupo de personas de referencia, esto es:
+
+I. Personas físicas que tengan cualquier empleo, cargo o comisión por virtud del cual puedan adoptar decisiones que trasciendan de forma significativa en la situación administrativa, financiera, operacional o jurídica de la persona moral, o del consorcio o grupo empresarial al que ésta pertenezca. Lo anterior, será aplicable también a las personas que hayan tenido dichos empleos, cargos o comisiones, durante los doce meses anteriores a la fecha del nombramiento o de la sesión correspondiente.
+
+II. Personas físicas que tengan influencia significativa o poder de mando, en el consorcio o grupo empresarial al que pertenezca la institución.
+
+III. Clientes, prestadores de servicios, proveedores, deudores, acreedores, socios, consejeros o empleados de una persona moral que realice actividades empresariales, que sea cliente, prestador de servicios, proveedor, deudor o acreedor importante de la persona moral.
+
+Se considera que un cliente, prestador de servicios o proveedor es importante, cuando las ventas de la sociedad representen más del diez por ciento de las ventas totales del cliente, del prestador de servicios o del proveedor, durante los doce meses anteriores a la fecha del nombramiento o de la sesión correspondiente. Asimismo, se considera que un deudor o acreedor es importante, cuando el importe del crédito es mayor al quince por ciento de los activos de la propia sociedad o de su contraparte.
+
+IV. Personas que tengan parentesco por consanguinidad, afinidad o civil hasta el segundo grado, así como los cónyuges, la concubina y el concubinario, de cualquiera de las personas físicas referidas en las fracciones I a III de este artículo.
+
+B) Funcionarios de la institución de banca múltiple de que se trate.
+
+La mayoría a que se refiere este artículo sólo podrá ser conformada por una combinación de las personas físicas descritas en los incisos A) y B) anteriores, de tal forma, que las personas a que se refiere el inciso A) no sean mayoría.
+
+Sin perjuicio de lo anterior, la integración del consejo de administración deberá cumplir con los porcentajes de consejeros a que se refieren los artículos 22 y 23 de esta ley, así como con las demás disposiciones establecidas en el presente ordenamiento.
+
+Las instituciones de banca múltiple no podrán designar como director general o como funcionarios o directivos que ocupen las dos jerarquías inmediatas inferiores a aquél, a personas que ocupen un empleo, cargo o comisión de cualquier tipo, en alguno de los integrantes del consorcio o grupo empresarial al que pertenezca la institución o en personas morales que realicen actividades empresariales con las cuales la institución mantenga vínculos de negocio. Lo señalado en este párrafo, no será aplicable a los consejeros ni a los secretarios del consejo de las instituciones de banca múltiple.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 45-S.
+
+El consejo de administración de las instituciones de banca múltiple, o bien, un comité que al afecto establezca dicho órgano social, integrado por al menos un consejero independiente, quien lo presidirá, deberá aprobar la celebración de operaciones de cualquier naturaleza con alguno de los integrantes del grupo empresarial o consorcio al que las instituciones pertenezcan, o con personas morales que realicen actividades empresariales con las cuales la institución mantenga vínculos de negocio.
+
+La celebración de tales operaciones deberá pactarse en condiciones de mercado. Adicionalmente, las operaciones que por su importancia relativa sean significativas para la institución de banca múltiple, deberán celebrarse con base en estudios de precios de transferencia, elaborado por un experto de reconocido prestigio e independiente al grupo empresarial o consorcio al que pertenezca la institución. La información a que se refiere este párrafo, deberá estar disponible en todo momento para la Comisión Nacional Bancaria y de Valores.
+
+Las instituciones de banca múltiple deberán elaborar y entregar a la Comisión, durante el primer trimestre de cada año, un estudio anual de los precios de transferencia utilizados para la celebración de las operaciones a que se refiere este artículo, llevadas a cabo durante el año calendario inmediato anterior.
+
+Cuando se realicen operaciones que impliquen una transferencia de riesgos con importancia relativa en el patrimonio de la institución de banca múltiple de que se trate, por parte de algún integrante del consorcio o grupo empresarial al que ésta pertenezca, el director general deberá elaborar un informe al respecto y presentarlo a la Comisión Nacional Bancaria y de Valores dentro de los veinte días hábiles siguientes a la fecha de celebración de dichas operaciones.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ## TITULO TERCERO · De las Operaciones
 
 ### CAPITULO I · De las Reglas Generales
@@ -1521,6 +1757,10 @@ XIV. Expedir cartas de crédito previa recepción de su importe, hacer efectivos
 
 XV. Practicar las operaciones de fideicomiso a que se refiere la Ley General de Títulos y Operaciones de Crédito, y llevar a cabo mandatos y comisiones;
 
+Las instituciones de crédito podrán celebrar operaciones consigo mismas en el cumplimiento de fideicomisos, mandatos o comisiones, cuando el Banco de México lo autorice mediante disposiciones de carácter general, en las que se establezcan requisitos, términos y condiciones que promuevan que las operaciones de referencia se realicen en congruencia con las condiciones de mercado al tiempo de su celebración, así como que se eviten conflictos de interés;
+
+*Párrafo adicionado DOF 01-02-2008*
+
 XVI. Recibir depósitos en administración o custodia, o en garantía por cuenta de terceros, de títulos o valores y en general de documentos mercantiles;
 
 XVII. Actuar como representante común de los tenedores de títulos de crédito;
@@ -1545,33 +1785,151 @@ XXIV. Celebrar contratos de arrendamiento financiero y adquirir los bienes que s
 
 *Fracción adicionada DOF 23-07-1993*
 
-XXV. Realizar operaciones financieras conocidas como derivadas, sujetándose a las disposiciones que expida el Banco de México escuchando la opinión de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional Bancaria y de Valores;
+XXV. Realizar operaciones derivadas, sujetándose a las disposiciones técnicas y operativas que expida el Banco de México, en las cuales se establezcan las características de dichas operaciones, tales como tipos, plazos, contrapartes, subyacentes, garantías y formas de liquidación;
 
-*Fracción reformada DOF 23-07-1993 (se recorre), 04-06-2001*
+*Fracción reformada DOF 23-07-1993 (se recorre), 04-06-2001, 01-02-2008*
 
-XXVI. Efectuar operaciones de factoraje financiero, y
+XXVI. Efectuar operaciones de factoraje financiero;
 
-*Fracción adicionada DOF 04-06-2001*
+*Fracción adicionada DOF 04-06-2001. Reformada DOF 01-02-2008*
 
-XXVII. Las análogas o conexas que autorice la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores.
+XXVI bis. Emitir y poner en circulación cualquier medio de pago que determine el Banco de México, sujetándose a las disposiciones técnicas y operativas que éste expida, en las cuales se establezcan entre otras características, las relativas a su uso, monto y vigencia, a fin de propiciar el uso de diversos medios de pago;
 
-*Fracción adicionada DOF 04-06-2001*
+*Fracción adicionada DOF 01-02-2008*
 
-La realización de las operaciones señaladas en las fracciones XXIV y XXVI de este artículo, así como el cumplimiento de las obligaciones de las partes, se sujetarán a lo previsto por esta Ley y, en lo que no se oponga a ella, por la Ley General de Títulos y Operaciones de Crédito.
+XXVII. Intervenir en la contratación de seguros para lo cual deberán cumplir con lo establecido en la Ley General de Instituciones y Sociedades Mutualistas de Seguros y en las disposiciones de carácter general que de la misma emanen, y
 
-*Párrafo adicionado DOF 04-06-2001. Reformado DOF 18-07-2006*
+*Fracción adicionada DOF 01-02-2008*
+
+XXVIII. Las análogas o conexas que autorice la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores.
+
+*Fracción adicionada DOF 04-06-2001. Reformada DOF 01-02-2008 (se recorre)*
+
+Las instituciones de banca múltiple únicamente podrán realizar aquellas operaciones previstas en las fracciones anteriores que estén expresamente contempladas en sus estatutos sociales, previa aprobación de la Comisión Nacional Bancaria y de Valores en términos de lo dispuesto por los artículos 9o. y 46 Bis de la presente Ley.
+
+*Párrafo adicionado DOF 04-06-2001. Reformado DOF 18-07-2006, 01-02-2008*
+
+La Secretaría de Hacienda y Crédito Público, la Comisión Nacional Bancaria y de Valores y el Banco de México, dentro de la regulación que deban emitir en el ámbito de su competencia, deberán considerar las operaciones que las instituciones de banca múltiple estén autorizadas a realizar conforme a lo previsto en los artículos 8o., 10 y 46 Bis de esta Ley, y diferenciar, cuando lo estimen procedente, dicha regulación en aspectos tales como la infraestructura con que deberán contar y la información que deberán proporcionar, entre otros.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 ##### Artículo 46 Bis.
 
-Las instituciones de crédito, conforme a las disposiciones de carácter general que al efecto expida la Comisión Nacional Bancaria y de Valores, podrán contratar con terceros e incluso con otras instituciones de crédito, la prestación de los servicios necesarios para su operación. A quienes presten los servicios referidos, les serán aplicables las disposiciones legales relativas a los secretos previstos en los artículos 117 y 118 de esta misma Ley.
+La Comisión Nacional Bancaria y de Valores autorizará a las instituciones de banca múltiple el inicio de operaciones o la realización de otras adicionales a las que le hayan sido autorizadas, de entre las señaladas en el artículo 46 de esta Ley, cuando acrediten el cumplimiento de lo siguiente:
 
-*Artículo adicionado DOF 13-06-2003*
+I. Que las operaciones de que se trate se encuentren expresamente señaladas en sus estatutos sociales;
+
+II. Que cuenten con el capital mínimo que les corresponda conforme a lo establecido en el artículo 19 de esta Ley, en función de las operaciones que pretendan realizar;
+
+III. Que cuenten con los órganos de gobierno y la estructura corporativa adecuados para realizar las operaciones que pretendan llevar a cabo, de acuerdo con lo establecido en esta Ley y en las disposiciones técnicas u operativas de carácter general emitidas por la Comisión Nacional Bancaria y de Valores tendientes a procurar el buen funcionamiento de las instituciones;
+
+IV. Que cuenten con la infraestructura y los controles internos necesarios para realizar las operaciones que pretendan llevar a cabo, tales como sistemas operativos, contables y de seguridad, oficinas, así como los manuales respectivos, conforme a las disposiciones aplicables, y
+
+V. Que se encuentren al corriente en el pago de las sanciones impuestas por incumplimiento a esta Ley que hayan quedado firmes, así como en el cumplimiento de las observaciones y acciones correctivas que, en ejercicio de sus funciones, hubieren dictado la citada Comisión y el Banco de México.
+
+La Comisión Nacional Bancaria y de Valores practicará las visitas de inspección que considere necesarias a efecto de verificar el cumplimiento de los requisitos a que se refieren las fracciones I a IV de este artículo. La Comisión consultará con el Banco de México el cumplimiento de las medidas y sanciones que éste hubiere impuestos en el ámbito de su competencia.
+
+La institución de que se trate deberá inscribir en el Registro Público de Comercio, para efectos declarativos, la autorización que se le haya otorgado para el inicio de operaciones en términos del presente artículo, a más tardar a los treinta días posteriores a que le haya sido notificada.
+
+*Artículo adicionado DOF 13-06-2003. Reformado DOF 01-02-2008*
+
+##### Artículo 46 Bis 1.
+
+Las instituciones de crédito podrán pactar con terceros, incluyendo a otras instituciones de crédito o entidades financieras, la prestación de servicios necesarios para su operación, así como comisiones para realizar las operaciones previstas en el artículo 46 de esta Ley, de conformidad con las disposiciones de carácter general que expida la Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno.
+
+Las operaciones que lleven a cabo los comisionistas deberán realizarse a nombre y por cuenta de las instituciones de crédito con las que celebren los actos jurídicos mencionados en el primer párrafo de este artículo. Asimismo, los instrumentos jurídicos que documenten las comisiones deberán prever que las instituciones de crédito responderán por las operaciones que los comisionistas celebren por cuenta de dichas instituciones, aun cuando éstas se lleven a cabo en términos distintos a los previstos en tales instrumentos jurídicos. Las disposiciones de carácter general a que se refiere el primer párrafo de este artículo, deberán contener, entre otros, los siguientes elementos:
+
+I. Los lineamientos técnicos y operativos que deberán observarse para la realización de tales operaciones, así como para salvaguardar la confidencialidad de la información de los usuarios del sistema bancario y proveer que en la celebración de dichas operaciones se cumplan las disposiciones aplicables;
+
+II. Las características de las personas físicas o morales que podrán ser contratadas por las instituciones como terceros en términos del presente artículo. Tratándose de entidades de la Administración Pública Federal o Estatal, las reglas sólo podrán incluir aquellas facultadas expresamente por su ley o reglamento para prestar los servicios o comisiones de que se trate;
+
+III. Los requisitos respecto de los procesos operativos y de control que las instituciones deberán exigir a los terceros contratados;
+
+IV. El tipo de operaciones que podrán realizarse a través de terceros, quedando facultada la Comisión Nacional Bancaria y de Valores para señalar el tipo de operaciones en los que se requerirá de su autorización previa;
+
+V. Los contratos de prestación de servicios o comisiones que celebren en términos de este artículo que la Comisión determine que deberán serle entregados por las instituciones de banca múltiple, así como la forma, condiciones y plazos de dicha entrega;
+
+VI. Los límites individuales y agregados aplicables a las operaciones que podrán llevarse a cabo a través de terceros, tratándose de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley;
+
+VII. Las políticas y procedimientos con que deberán contar las instituciones de crédito para vigilar el desempeño de los terceros que sean contratados, así como el cumplimiento de sus obligaciones contractuales, entre las cuales deberá preverse la obligación de dichos terceros de proporcionar a la Comisión Nacional Bancaria y de Valores, y a los auditores externos de las instituciones, a solicitud de éstas, los registros, la información y el apoyo técnico relativos a los servicios prestados a la institución, y
+
+VIII. Las operaciones y servicios que las instituciones no podrán pactar que los terceros les proporcionen en forma exclusiva.
+
+Lo dispuesto en el artículo 117 de esta Ley le será también aplicable a los terceros a que se refiere el presente artículo, así como los representantes, directivos y empleados de dichos terceros, aún cuando dejen de laborar o prestar sus servicios a tales terceros.
+
+La Comisión Nacional Bancaria y de Valores, previo derecho de audiencia que se otorgue a la institución de crédito, podrá ordenar la suspensión parcial o total, temporal o definitiva, de la prestación de los servicios o comisiones a través del tercero de que se trate, cuando se incumplan las disposiciones que se mencionan en este artículo o pueda verse afectada la continuidad operativa de la institución de crédito o en protección de los intereses del público. Lo anterior, salvo que la propia Comisión apruebe un programa de regularización que reúna los requisitos que al efecto se establezcan en las disposiciones de carácter general referidas.
+
+La Comisión Nacional Bancaria y de Valores formulará directamente a las instituciones de crédito los requerimientos de información y, en su caso, las observaciones y medidas correctivas que deriven de la supervisión que realice con motivo de las actividades que las instituciones lleven a cabo a través de prestadores de servicios o comisionistas conforme a lo previsto en el presente artículo, para asegurar la continuidad de los servicios que las instituciones proporcionan a sus clientes, la integridad de la información y el apego a lo establecido en esta ley. Asimismo, la Comisión estará facultada, en todo momento, para efectuar actos de supervisión, inspección y vigilancia respecto de los prestadores de servicios o comisionistas que las instituciones contraten en términos de este artículo, así como practicar inspecciones a los terceros que contraten las instituciones de crédito con respecto de las actividades contratadas, o bien, ordenar a las instituciones realizar auditorías a dichos terceros, quedando obligada la propia institución a rendir un informe a la Comisión al respecto.
+
+La Comisión deberá especificar el objeto de las inspecciones o auditorías, las cuales deberán circunscribirse a la materia del servicio contratado y al cumplimiento de lo previsto en esta Ley y las disposiciones que de ella emanen. Al efecto, las instituciones deberán pactar en los contratos mediante los cuales se formalice la prestación de estos servicios o comisiones, la estipulación expresa del tercero contratado de que acepta apegarse a lo establecido en el presente artículo.
+
+Las empresas a las que se refiere el artículo 88 de la presente Ley, así como las entidades integrantes del grupo financiero al que pertenezca la institución, incluyendo a la sociedad controladora y a las subsidiarias del propio grupo financiero, no estarán sujetas a lo dispuesto en el presente artículo. Sin perjuicio de lo anterior, dichas empresas deberán sujetarse a las disposiciones de carácter general que le sean aplicables.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 46 Bis 2.
+
+La contratación de los servicios o comisiones a que se refiere el artículo 46 Bis 1 de esta Ley no eximirá a las instituciones de crédito, ni a sus directivos, delegados fiduciarios, empleados y demás personas que ocupen un empleo, cargo o comisión en la institución, de la obligación de observar lo establecido en el presente ordenamiento legal y en las disposiciones de carácter general que emanen de éste.
+
+La Comisión Nacional Bancaria y de Valores podrá solicitar a los prestadores de los servicios o comisionistas a que se refiere el artículo 46 Bis 1 anterior, por conducto de las instituciones de crédito, información, incluyendo libros, registros y documentos, respecto de los servicios que les provean, así como realizar visitas de inspección y decretar las medidas que las instituciones de crédito deberán observar para asegurar la continuidad de los servicios que éstas proporcionan a sus clientes, la integridad de la información y el apego a lo establecido en esta Ley.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 46 Bis 3.
+
+Las instituciones de crédito al celebrar operaciones en las que puedan resultar deudores de éstas sus funcionarios o empleados o las personas que ostenten algún cargo, mandato, comisión o cualquier otro título jurídico que las propias instituciones otorguen para la realización de las actividades que le son propias, deberán ajustarse a lo siguiente:
+
+I. Sólo podrán celebrar tales operaciones, cuando correspondan a prestaciones de carácter laboral otorgadas de manera general, o
+
+II. Cuando se trate de créditos denominados en moneda nacional documentados en tarjetas de crédito; para la adquisición de bienes de consumo duradero o destinados a la vivienda, siempre que en cualquiera de los casos señalados se celebren en las mismas condiciones que la institución de crédito tenga establecidas para el público en general.
+
+La restricción a que se refiere este artículo, resulta igualmente aplicable a las operaciones que pretendan celebrar las instituciones de crédito con el o los comisarios propietarios o suplentes de la propia institución, así como los auditores externos independientes.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 46 Bis 4.
+
+Las instituciones de crédito podrán otorgar fianzas o cauciones sólo cuando no puedan ser atendidas por las instituciones de fianzas en virtud de su cuantía y previa autorización de la Comisión Nacional Bancaria y de Valores. La autorización que expida la Comisión sólo podrá aprobar garantías por cantidad determinada y, siempre y cuando, las instituciones de crédito acrediten que exigieron contragarantía en efectivo o en valores de los que puedan adquirir las instituciones de crédito conforme a esta Ley.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 46 Bis 5.
+
+A las instituciones de crédito también les está permitido:
+
+I. Dar en garantía sus propiedades en los casos que autorice la Comisión Nacional Bancaria y de Valores, siempre y cuando ello coadyuve a la estabilidad de las instituciones de crédito o del sistema bancario.
+
+II. Dar en garantía, incluyendo prenda, prenda bursátil o fideicomiso de garantía, efectivo, derechos de crédito a su favor o los títulos o valores de su cartera, en operaciones que se realicen con el Banco de México, con las instituciones de banca de desarrollo, con el Instituto para la Protección al Ahorro Bancario o los fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico. El Banco de México, mediante disposiciones de carácter general, podrá autorizar el otorgamiento de dichas garantías en términos distintos a los antes señalados, para lo cual deberá establecer entre otros aspectos, el tipo de operaciones a garantizar.
+
+III. Pagar anticipadamente, en todo o en parte, obligaciones a su cargo derivadas de depósitos bancarios de dinero, préstamos o créditos, cuando lo autorice el Banco de México mediante disposiciones de carácter general, en las cuales se establezcan los requisitos, así como los términos y condiciones conforme a los que procederán los respectivos pagos anticipados.
+
+IV. Pagar anticipadamente operaciones de reporto celebradas con el Banco de México, instituciones de crédito, casas de bolsa, así como con las demás personas que autorice el Banco de México mediante disposiciones de carácter general, en las cuales se establezcan los requisitos conforme a los cuales podrá realizarse el pago anticipado de estas operaciones.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 46 Bis 6.
+
+Las órdenes, actos y operaciones realizados a través de sistemas de pagos del exterior relativos a la ejecución, procesamiento, compensación y liquidación respecto de transferencias de recursos que sean solicitadas o realizadas por instituciones de crédito participantes a fin de que sean llevadas a cabo a través de dichos sistemas de pagos que, de conformidad con la legislación sustantiva aplicable en términos de las disposiciones que rijan al sistema de pagos de que se trate, sean consideradas firmes, irrevocables, exigibles u oponibles frente a terceros, tendrán dicho carácter en términos de la legislación mexicana. Lo antes señalado, también será aplicable a cualquier acto que, en términos de las normas internas de dicho sistema de pagos, se realice respecto de las referidas órdenes y operaciones de transferencias de recursos.
+
+Para efectos de lo dispuesto en el párrafo anterior, no se considerarán las normas conflictuales del derecho que rija al sistema de pagos del exterior, que hagan aplicables las normas sustantivas mexicanas o de un tercer estado.
+
+Cualquier resolución judicial o administrativa, incluido el embargo y otros actos de ejecución, así como las derivadas de la aplicación de normas de naturaleza concursal o de procedimientos que impliquen la liquidación o disolución de una institución participante en los citados sistemas de pagos del exterior, que tengan por objeto prohibir, suspender o de cualquier forma limitar los pagos o transferencias de recursos que las instituciones de crédito participantes realicen o instruyan a través de los referidos sistemas, sólo surtirá sus efectos y, por tanto, será obligatoria y ejecutable, a partir del día hábil bancario siguiente a aquél en que sea notificada al administrador del sistema de pagos de que se trate.
+
+Al surtir efectos las notificaciones el día hábil bancario siguiente al día en que la notificación sea realizada conforme a las disposiciones legales aplicables, dichas notificaciones no impedirán que se efectúe a través de tales sistemas de pagos, el procesamiento, la compensación y la liquidación de las órdenes ingresadas u operaciones realizadas en el mismo con anterioridad a que surtan efectos dichas notificaciones, ni afectará la firmeza de dichos actos.
+
+En su caso, los recursos o bienes que reciba la institución participante de que se trate, como contraprestación por el cumplimiento de la operación respectiva, formarán parte de su patrimonio a fin de que sean utilizados por el liquidador o síndico, según corresponda, para pagar los pasivos de la institución en el orden de pago establecido en el artículo 122 Bis 24 de esta Ley.
+
+Las cuentas que los administradores de los sistemas de pagos del exterior referidos en el primer párrafo del presente artículo mantengan en el Banco de México serán inembargables en los mismos términos de lo señalado en el segundo párrafo del artículo 15 de la Ley de Sistemas de Pagos.
+
+No obstante lo dispuesto en los párrafos anteriores, los acreedores, los órganos concursales o cualquier tercero con interés jurídico podrán exigir de los participantes en los sistemas de pago, a través del ejercicio de las acciones legales conducentes, las prestaciones, indemnizaciones y responsabilidades que procedan conforme a derecho.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 47.
 
-Las instituciones de banca de desarrollo realizarán, además de las señaladas en el artículo 46 de esta Ley, las operaciones necesarias para la adecuada atención del correspondiente sector de la economía nacional y el cumplimiento de las funciones y objetivos que les sean propios, conforme a las modalidades y excepciones que respecto a las previstas en ésta u otras leyes determinen sus leyes orgánicas. Por lo que corresponde a los sistemas de registro y contabilidad de las operaciones bancarias no será aplicable lo dispuesto en la fracción VIII de la Ley Orgánica de la Administración Pública Federal.
+Las instituciones de banca de desarrollo realizarán, además de las señaladas en el artículo 46 de esta Ley, las operaciones necesarias para la adecuada atención del correspondiente sector de la economía nacional y el cumplimiento de las funciones y objetivos que les sean propios, conforme a las modalidades y excepciones que, respecto a las previstas en ésta u otras leyes, determinen sus leyes orgánicas. Por lo que corresponde a los sistemas de registro y contabilidad de las operaciones bancarias, no será aplicable lo dispuesto en la fracción VIII del artículo 37 de la Ley Orgánica de la Administración Pública Federal.
 
-*Párrafo reformado DOF 24-06-2002, 13-06-2003*
+*Párrafo reformado DOF 24-06-2002, 13-06-2003, 01-02-2008*
 
 Las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley, las realizarán las instituciones de banca de desarrollo con vistas a facilitar a los beneficiarios de sus actividades el acceso al servicio de banca y crédito y propiciar en ellos el hábito del ahorro y el uso de los servicios que presta el Sistema Bancario Mexicano, de manera que no se produzcan desajustes en los sistemas de captación de los recursos del público.
 
@@ -1580,6 +1938,10 @@ Las operaciones a que se refieren las fracciones I y II del artículo 46 de esta
 Los bonos bancarios que emitan las instituciones de banca de desarrollo, deberán propiciar el desarrollo del mercado de capitales y la inversión institucional.
 
 La Secretaría de Hacienda y Crédito Público dictará los lineamientos y establecerá las medidas y mecanismos que procuren el mejor aprovechamiento y la canalización más adecuada de los recursos de las instituciones de banca de desarrollo, considerando planes coordinados de financiamiento entre este tipo de instituciones, las organizaciones nacionales auxiliares del crédito, los fondos y fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico, y las instituciones de banca múltiple.
+
+Adicionalmente, las instituciones de banca de desarrollo, para la realización de las operaciones y servicios bancarios previstos en el artículo 46 de esta ley, sólo por excepción otorgada por la Secretaría de Hacienda y Crédito Público, podrán contratar los servicios de terceros o de otras instituciones de crédito a que hace referencia el artículo 46 Bis 1 de este ordenamiento.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 ##### Artículo 48.
 
@@ -1649,15 +2011,21 @@ Derogado
 
 ##### Artículo 50.
 
-Las instituciones de crédito deberán mantener un capital neto en relación con los riesgos de mercado, de crédito y otros en que incurran en su operación, que no podrá ser inferior a la cantidad que resulte de sumar los requerimientos de capital por cada tipo de riesgo, en términos de las disposiciones que establezca la Secretaría de Hacienda y Crédito Público, para las instituciones de banca múltiple por un lado, y para las instituciones de banca de desarrollo por otro.
+Las instituciones de crédito deberán mantener un capital neto en relación con los riesgos de mercado, de crédito y otros en que incurran en su operación, que no podrá ser inferior a la cantidad que resulte de sumar los requerimientos de capital por cada tipo de riesgo, en términos de las disposiciones generales que establezca la Comisión Nacional Bancaria y de Valores con aprobación de su Junta de Gobierno, para las instituciones de banca múltiple, por un lado, y para las instituciones de banca de desarrollo, por el otro.
 
-El capital neto será el que se obtenga conforme a lo que establezca la propia Secretaría en las mencionadas disposiciones.
+*Párrafo reformado DOF 01-02-2008*
 
-Al ejercer las atribuciones que le confiere este artículo, la Secretaría de Hacienda y Crédito Público deberá tomar en cuenta los usos bancarios internacionales respecto a la adecuada capitalización de las instituciones de crédito, y deberá escuchar la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores.
+El capital neto, en su parte básica y complementaria, se determinará conforme a lo que establezca la propia Comisión en las mencionadas disposiciones que deberán salvaguardar la solvencia y estabilidad financiera de las instituciones de crédito y proteger los intereses del público.
 
-La Secretaría de Hacienda y Crédito Público, en las disposiciones a que se refiere el primer párrafo de este artículo, establecerá el procedimiento para el cálculo del índice de capitalización aplicable a las instituciones de crédito.
+*Párrafo reformado DOF 01-02-2008*
 
-*Párrafo adicionado DOF 06-07-2006*
+Al ejercer las atribuciones y expedir las disposiciones de carácter general a que se refiere este artículo, la Comisión Nacional Bancaria y de Valores deberá escuchar la opinión del Banco de México, así como tomar en cuenta los usos bancarios internacionales respecto a la adecuada capitalización de las instituciones de crédito, al tiempo que determinará las clasificaciones de los activos, de las operaciones causantes de pasivo contingente y otras operaciones, en función de su riesgo, determinando los porcentajes de ponderación que corresponda a los distintos grupos de activos y operaciones resultantes de las referidas clasificaciones.
+
+*Párrafo reformado DOF 01-02-2008*
+
+La Comisión Nacional Bancaria y de Valores, en las disposiciones generales a que se refiere el primer párrafo de este artículo, establecerá el procedimiento para el cálculo del índice de capitalización aplicable a las instituciones de crédito.
+
+*Párrafo adicionado DOF 06-07-2006. Reformado DOF 01-02-2008*
 
 Cuando la Comisión Nacional Bancaria y de Valores, con motivo de su función de supervisión, requiera a las instituciones de crédito realizar ajustes a los registros contables relativos a sus operaciones activas y pasivas que, a su vez, puedan derivar en modificaciones a su índice de capitalización, la Comisión deberá llevar a cabo las acciones necesarias para que se realice el cálculo de dicho índice de conformidad con lo previsto en este artículo y en las disposiciones aplicables, en cuyo caso escuchará previamente a la institución de banca múltiple afectada.
 
@@ -1683,13 +2051,17 @@ I. Los porcentajes máximos de los pasivos a cargo de una institución que corre
 
 II. Los límites máximos del importe de las responsabilidades directas y contingentes incluyendo las inversiones en títulos representativos de capital, de una misma persona, entidad o grupo de personas que por sus nexos patrimoniales o de responsabilidad, constituyan riesgos comunes para una institución de crédito.
 
-Estos límites podrán referirse también a entidades o segmentos del mercado que representen una concentración de riesgos.
+En adición a los límites señalados en las fracciones I y II anteriores, las citadas reglas podrán referirse a límites por entidades o segmentos del mercado que representen una concentración de riesgos de crédito, de mercado o incluso de operación. Para este último caso, también podrán preverse límites máximos para transacciones efectuadas con una o más personas que formen parte de un consorcio o grupo empresarial, y que impliquen la adquisición o el derecho al uso, goce o disfrute de bienes o servicios de cualquier tipo, bajo cualquier título jurídico, incluso con motivo de operaciones de fideicomiso.
+
+*Párrafo reformado DOF 01-02-2008*
+
+Para efectos de este artículo, se entenderá por control, consorcio y grupo empresarial, lo establecido en el artículo 22 Bis de esta Ley.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 ##### Artículo 52.
 
-Las instituciones de crédito podrán pactar la celebración de sus operaciones y la prestación de servicios con el público, mediante el uso de equipos, medios electrónicos, ópticos o de cualquier otra tecnología, sistemas automatizados de procesamiento de datos y redes de telecomunicaciones, ya sean privados o públicos, estableciendo en los contratos respectivos las bases para determinar lo siguiente:
-
-*Párrafo reformado DOF 04-06-2001*
+Las instituciones de crédito podrán pactar la celebración de sus operaciones y la prestación de servicios con el público mediante el uso de equipos, medios electrónicos, ópticos o de cualquier otra tecnología, sistemas automatizados de procesamiento de datos y redes de telecomunicaciones, ya sean privados o públicos, y establecerán en los contratos respectivos las bases para determinar lo siguiente:
 
 I. Las operaciones y servicios cuya prestación se pacte;
 
@@ -1697,15 +2069,25 @@ II. Los medios de identificación del usuario y las responsabilidades correspond
 
 III. Los medios por los que se hagan constar la creación, transmisión, modificación o extinción de derechos y obligaciones inherentes a las operaciones y servicios de que se trate.
 
+Cuando así lo acuerden con su clientela, las instituciones podrán suspender o cancelar el trámite de operaciones que aquélla pretenda realizar mediante el uso de equipos o medios a que se refiere el primer párrafo de este artículo, siempre que cuenten con elementos suficientes para presumir que los medios de identificación pactados para tal efecto han sido utilizados en forma indebida. Lo anterior también resultará aplicable cuando las instituciones detecten algún error en la instrucción respectiva.
+
+Asimismo, las instituciones podrán acordar con su clientela que, cuando ésta haya recibido recursos mediante alguno de los equipos o medios señalados en el párrafo anterior y aquéllas cuenten con elementos suficientes para presumir que los medios de identificación pactados para tal efecto han sido utilizados en forma indebida, podrán restringir hasta por quince días hábiles la disposición de tales recursos, a fin de llevar a cabo las investigaciones y las consultas que sean necesarias con otras instituciones de crédito relacionadas con la operación de que se trate. La institución de crédito podrá prorrogar el plazo antes referido hasta por diez días hábiles más, siempre que se haya dado vista a la autoridad competente sobre probables hechos ilícitos cometidos en virtud de la operación respectiva.
+
+No obstante lo dispuesto en el párrafo anterior, cuando las instituciones así lo hayan acordado con su clientela, en los casos en que, por motivo de las investigaciones antes referidas, tengan evidencia de que la cuenta respectiva fue abierta con información o documentación falsa, o bien, que los medios de identificación pactados para la realización de la operación de que se trate fueron utilizados en forma indebida, podrán, bajo su responsabilidad, cargar el importe respectivo con el propósito de que se abone en la cuenta de la que procedieron los recursos correspondientes.
+
+Las instituciones que por error hayan abonado recursos en alguna de las cuentas que lleven a su clientela, podrán cargar el importe respectivo a la cuenta de que se trate con el propósito de corregir el error, siempre que así lo hayan pactado con ella.
+
+En los casos señalados en los cuatro párrafos anteriores, las instituciones deberán notificar al cliente respectivo la realización de cualquiera de las acciones que hayan llevado a cabo de conformidad con lo previsto en los mismos.
+
 El uso de los medios de identificación que se establezcan conforme a lo previsto por este artículo, en sustitución de la firma autógrafa, producirá los mismos efectos que las leyes otorgan a los documentos correspondientes y, en consecuencia, tendrán el mismo valor probatorio.
 
-La instalación y el uso de los equipos y medios señalados en el primer párrafo de este artículo, se sujetarán a las Reglas de carácter general que en su caso, emita la Comisión Nacional Bancaria y de Valores.
+La instalación y el uso de los equipos y medios señalados en el primer párrafo de este artículo se sujetarán a las reglas de carácter general que emita la Comisión Nacional Bancaria y de Valores, sin perjuicio de las facultades con que cuenta el Banco de México para regular las operaciones que efectúen las instituciones de crédito relacionadas con los sistemas de pagos y las de transferencias de fondos en términos de su ley.
 
-*Párrafo adicionado DOF 04-06-2001*
+Las instituciones de crédito podrán intercambiar información en términos de las disposiciones de carácter general a que se refiere el artículo 115 de esta Ley, con el fin de fortalecer las medidas para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos en contra de su clientela o de la propia institución.
 
-Lo anterior, sin perjuicio de las facultades con que cuenta el Banco de México para regular las operaciones que efectúen las instituciones de crédito relacionadas con los sistemas de pagos y las de transferencias de fondos en términos de su ley.
+El intercambio de información a que se refiere el párrafo anterior no implicará trasgresión alguna a lo establecido en el artículo 117 de esta Ley.
 
-*Párrafo adicionado DOF 04-06-2001*
+*Artículo reformado DOF 04-06-2001, 01-02-2008*
 
 ##### Artículo 53.
 
@@ -1747,19 +2129,23 @@ IV. Salvo pacto en contrario, si el día en que el reporto deba liquidarse el re
 
 ##### Artículo 55.
 
-Las inversiones con cargo al capital pagado y reservas de capital de las instituciones de crédito, se sujetarán a las siguientes reglas:
+Las inversiones con cargo a la parte básica del capital neto de la institución, señalado en el artículo 50 de la presente Ley, se sujetarán a los siguientes límites:
 
-I. No excederá del sesenta por ciento del capital pagado y reservas de capital el importe de las inversiones en mobiliario, en inmuebles o en derechos reales que no sean de garantía, más el importe de las inversiones en el capital de las sociedades a que se refiere el artículo 88 de esta Ley;
+I. No excederá del sesenta por ciento de la parte básica del referido capital neto de la institución el importe de las inversiones en mobiliario y equipo, en inmuebles o en derechos reales que no sean de garantía, más el importe de las inversiones en el capital de las sociedades a que se refiere el artículo 88 de esta Ley;
 
-II. El importe de los gastos de instalación no podrá exceder del diez por ciento del capital pagado y reservas de capital. La Comisión Nacional Bancaria podrá aumentar temporalmente en casos individuales este porcentaje, así como el señalado en la fracción que antecede, cuando a su juicio la cantidad resultante, sea insuficiente para el destino indicado;
+II. El importe de las adaptaciones y mejoras al mobiliario e inmuebles no podrá exceder del diez por ciento de la parte básica del propio capital neto de la institución. La Comisión Nacional Bancaria y de Valores podrá aumentar temporalmente en casos individuales este porcentaje, así como el señalado en la fracción que antecede, cuando a su juicio la cantidad resultante sea insuficiente para el destino indicado, y
 
-III. El importe total de inversiones en el capital de sociedades a que se refiere el artículo 89 de esta Ley, no será superior al excedente del capital pagado y reservas de capital de la institución sobre el capital mínimo, ni del cincuenta por ciento de dicho capital pagado y reservas de capital, y
+III. El importe total de inversiones en el capital de sociedades a que se refiere el artículo 89 de esta Ley no podrá exceder del menor de los siguientes montos:
 
-IV. Podrán efectuarse en las demás operaciones activas previstas en esta Ley.
+a) El equivalente al cincuenta por ciento de la parte básica del capital neto de la institución, o
 
-La suma de las inversiones a que se refieren las fracciones I, II y III de este artículo, el monto de las operaciones que exceda los límites previstos para la inversión de sus pasivos, y el valor estimado de los bienes, derechos y títulos que reciban en pago de créditos o como adjudicación, no podrá exceder al capital pagado y reservas de capital de la institución.
+b) El excedente de la parte básica del capital neto de la institución sobre el capital mínimo.
 
-La Secretaría de Hacienda y Crédito Público determinará, mediante disposiciones de carácter general, las reservas de capital computables para los efectos de este artículo.
+La suma de las inversiones a que se refieren las fracciones I y II de este artículo, el monto de las operaciones que exceda los límites previstos para la inversión de sus pasivos, y el valor estimado de los bienes, derechos y títulos que reciban en pago de adeudos o por adjudicación en remate dentro de los juicios relacionados con créditos a su favor, no podrá exceder de la parte básica del capital neto de la institución, señalado en el artículo 50 de la presente Ley.
+
+Asimismo, las instituciones de crédito que reciban bienes, derechos y títulos en pago de adeudos o por adjudicaciones en remate dentro de los juicios relacionados con créditos a su favor, que no deban conservar en su activo, deberán realizar el registro contable y la estimación máxima de valor que la propia Comisión establezca para estos supuestos al amparo de lo previsto en los artículos 99 y 102 de esta Ley.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 55 bis.
 
@@ -1799,39 +2185,33 @@ Si existiere excedente, deberá entregarse en los términos previstos por la leg
 
 ##### Artículo 57.
 
-En las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley, los depositantes o inversionistas podrán autorizar a terceros para hacer disposiciones de dinero, bastando para ello la autorización firmada en los registros especiales que lleve la institución de crédito.
+Los clientes de las instituciones de crédito que mantengan cuentas de depósito o de inversión a las que se refieren las fracciones I y II del artículo 46 de esta Ley podrán autorizar a terceros para que hagan disposiciones de efectivo con cargo a dichas cuentas. Para ello, las instituciones deberán contar con la autorización del titular o titulares de la cuenta.
 
-Las instituciones de crédito podrán cargar a las cuentas de sus clientes, el importe de los pagos que realicen a proveedores de bienes o servicios autorizados por dichos clientes, siempre y cuando:
+Asimismo, los clientes de las instituciones de crédito podrán domiciliar el pago de bienes y servicios en las cuentas de depósito referidas en los incisos a) y c) de la fracción I del artículo 46 de esta Ley. Los clientes podrán autorizar los cargos directamente a la institución de crédito o a los proveedores de los bienes o servicios.
 
-*Párrafo adicionado DOF 04-06-2001*
+Las instituciones de crédito podrán cargar a las mencionadas cuentas los importes correspondientes, siempre y cuando:
 
-I. Cuenten con la autorización del cliente de que se trate, o
+I. Cuenten con la autorización del titular o titulares de la cuenta de que se trate, o
 
-*Fracción adicionada DOF 04-06-2001*
+II. El titular o titulares de la cuenta autoricen los cargos por medio del proveedor y éste, a través de la institución de crédito que le ofrezca el servicio de cobro respectivo, instruya a la institución de crédito que mantenga el depósito correspondiente a realizar los cargos. En este caso, la autorización podrá quedar en poder del proveedor.
 
-II. El cliente autorice directamente al proveedor de bienes o servicios y éste a su vez instruya a la institución de crédito para realizar el cargo respectivo. En este caso, la autorización podrá quedar en poder del proveedor de los bienes o servicios.
+El titular de la cuenta de depósito que desee objetar un cargo de los previstos en el segundo párrafo de este artículo deberá seguir el procedimiento y cumplir los requisitos que, al efecto, establezca el Banco de México mediante disposiciones de carácter general.
 
-*Fracción adicionada DOF 04-06-2001*
+En los supuestos y plazos que señalen las disposiciones mencionadas en el párrafo anterior, cuando una misma institución lleve las cuentas del depositante que objetó el cargo y del proveedor, deberá abonar en la primera el importe total del cargo objetado y posteriormente podrá cargar tal importe a la cuenta que lleve al proveedor. Cuando las aludidas cuentas las lleven instituciones de crédito distintas, la institución que lleve la cuenta del proveedor deberá devolver los recursos correspondientes a la institución que lleve la cuenta al depositante para que los abone a ésta y, posteriormente, la institución que lleve la cuenta al proveedor podrá cargar a ella el importe correspondiente.
 
-En el evento de que el cliente cuya cuenta hubiere sido cargada en términos del párrafo anterior, objete dicho cargo dentro de los noventa días naturales siguientes a la fecha en que éste se haya realizado, la institución de crédito respectiva deberá abonarle en la cuenta de que se trate, a más tardar el día hábil bancario inmediato siguiente a aquél en que se efectúe la objeción, la totalidad de los cargos.
+Previo a la prestación de los servicios de domiciliación a que se refiere este artículo, las instituciones de crédito deberán pactar con los proveedores el procedimiento para efectuar los cargos a que se refiere el párrafo anterior.
 
-*Párrafo adicionado DOF 04-06-2001*
+En cualquier momento, el depositante podrá solicitar la cancelación de la domiciliación a la institución de crédito que le lleve la cuenta, sin importar quién conserve la autorización de los cargos correspondientes. La citada cancelación surtirá efectos en el plazo que establezca el Banco de México en las disposiciones de carácter general a que se refiere el presente artículo, el cual no podrá exceder de los diez días hábiles bancarios siguientes a aquél en que la institución de crédito la reciba, por lo que a partir de dicha fecha deberá rechazar cualquier nuevo cargo en favor del proveedor.
 
-Para efectos de cumplir con la obligación a que se refiere el párrafo anterior, la institución de crédito estará facultada para cargar a la cuenta que lleve al proveedor de los bienes o servicios, el importe correspondiente. Cuando la cuenta del proveedor de bienes o servicios la lleve una institución de crédito distinta, ésta deberá devolver a la institución en que tenga su cuenta el cliente los recursos de que se trate, pudiendo cargar a la cuenta del proveedor de los bienes o servicios respectivo el importe de la reclamación. Para estos efectos, la institución de crédito y el proveedor deberán pactar los términos y condiciones que serán aplicables.
+Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes.
 
-*Párrafo adicionado DOF 04-06-2001*
-
-Las instituciones de crédito deberán pactar con los proveedores el procedimiento para efectuar los cargos a que se refiere el párrafo anterior, cuidando en todo momento que no causen daño al patrimonio de dichas instituciones.
-
-*Párrafo adicionado DOF 04-06-2001*
-
-Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de los medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes, debiendo contar las instituciones de crédito con los registros, archivos u otros medios que les permitan presentar ante la autoridad competente, la fecha y demás características principales de las reclamaciones que, en su caso, presenten los usuarios.
-
-*Párrafo adicionado DOF 04-06-2001*
+*Artículo reformado DOF 04-06-2001, 01-02-2008*
 
 ##### Artículo 58.
 
-Las condiciones generales que se establezcan respecto a los depósitos a la vista, retirables en días preestablecidos y de ahorro, podrán ser modificadas por la institución conforme a las disposiciones aplicables, mediante aviso dado con diez días hábiles de anticipación, por escrito, a través de publicaciones en periódicos de amplia circulación o de su colocación en lugares abiertos al público en las oficinas de la propia institución.
+Las condiciones generales que se establezcan respecto a los depósitos a la vista, retirables en días preestablecidos y de ahorro podrán ser modificadas por la institución conforme a las disposiciones aplicables, mediante aviso dado con treinta días de anticipación, por escrito, a través de publicaciones en periódicos de amplia circulación. Tratándose de incrementos al importe de las comisiones, así como de nuevas comisiones que pretendan cobrar, se estará a lo dispuesto en la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Cuando se cumplan los requisitos para la remisión del estado autorizado de las cantidades abonadas y cargadas a la cuenta, que deberán especificarse en las condiciones generales para los depósitos a la vista y retirables en días preestablecidos, los asientos que figuren en la contabilidad de la institución harán fe, salvo prueba en contrario, en el juicio respectivo.
 
@@ -1839,7 +2219,9 @@ Cuando se cumplan los requisitos para la remisión del estado autorizado de las 
 
 Los depósitos de ahorro son depósitos bancarios de dinero con interés capitalizable. Se comprobarán con las anotaciones en la libreta especial que las instituciones depositarias deberán proporcionar gratuitamente a los depositantes. Las libretas contendrán los datos que señalen las condiciones respectivas y serán título ejecutivo en contra de la institución depositaria, sin necesidad de reconocimiento de firma ni otro requisito previo alguno.
 
-Las cuentas de ahorro podrán ser abiertas a favor de menores de edad. En ese caso, las disposiciones de fondos sólo podrán ser hechas por los representantes del titular.
+Las cuentas de ahorro podrán ser abiertas a favor de menores de edad, sin perjuicio de que, con base en la legislación común, los menores de edad puedan celebrar otros depósitos bancarios de dinero. En todos los casos, las disposiciones de fondos solo podrán ser hechas por los representantes del titular.
+
+*Párrafo reformado DOF 01-02-2008*
 
 ##### Artículo 60.
 
@@ -1847,13 +2229,23 @@ Las cantidades que tengan por lo menos un año de depósito en cuenta de ahorro 
 
 Lo dispuesto en este artículo sólo será aplicable a las cantidades correspondientes a una cuenta por persona, independientemente de que una misma tenga diversas cuentas de ahorro en una o varias instituciones.
 
+Las instituciones no incurrirán en responsabilidad por el cumplimiento de las órdenes de embargo o de liberación de embargo que sean dictadas por las autoridades judiciales o administrativas correspondientes.
+
+*Párrafo adicionado DOF 01-02-2008*
+
 ##### Artículo 61.
 
-Los intereses de los instrumentos bancarios de captación que no tengan fecha de vencimiento, que en el transcurso de cinco años no hayan tenido movimiento por depósitos o retiros y con un saldo que no exceda el equivalente de una vez el salario mínimo general diario vigente en el Distrito Federal elevado al año, podrán ser abonados en una cuenta global que llevará la institución para esos efectos.
+El principal y los intereses de los instrumentos de captación que no tengan fecha de vencimiento, o bien, que teniéndola se renueven en forma automática, así como las transferencias o las inversiones vencidas y no reclamadas, que en el transcurso de tres años no hayan tenido movimiento por depósitos o retiros y, después de que se haya dado aviso por escrito, en el domicilio del cliente que conste en el expediente respectivo, con noventa días de antelación, deberán ser abonados en una cuenta global que llevará cada institución para esos efectos. Con respecto a lo anterior, no se considerarán movimientos a los cobros de comisiones que realicen las instituciones de crédito.
 
-Cuando el depositante o inversionista se presente para actualizar su estado de cuenta o realice un depósito o retiro, la institución deberá retirar de la cuenta global los intereses devengados, a efecto de abonarlos a la cuenta respectiva, actualizando el saldo a la fecha.
+Las instituciones no podrán cobrar comisiones cuando los recursos de los instrumentos bancarios de captación se encuentren en los supuestos a que se refiere este artículo a partir de su inclusión en la cuenta global. Los recursos aportados a dicha cuenta únicamente generarán un interés mensual equivalente al aumento en el Índice Nacional de Precios al Consumidor en el período respectivo.
 
-Los derechos derivados por los depósitos e inversiones y sus intereses a que se refiere este artículo, sin movimiento en el transcurso de cinco años contados a partir de que estos últimos se depositen en la cuenta global, cuyo importe conjunto por operación no sea superior al equivalente a trescientos días de salario mínimo general vigente en el Distrito Federal, prescribirán en favor del patrimonio de la beneficencia pública.
+Cuando el depositante o inversionista se presente para realizar un depósito o retiro, o reclamar la transferencia o inversión, la institución deberá retirar de la cuenta global el importe total, a efecto de abonarlo a la cuenta respectiva o entregárselo.
+
+Los derechos derivados por los depósitos e inversiones y sus intereses a que se refiere este artículo, sin movimiento en el transcurso de tres años contados a partir de que estos últimos se depositen en la cuenta global, cuyo importe no exceda por cuenta, al equivalente a trescientos días de salario mínimo general vigente en el Distrito Federal, prescribirán en favor del patrimonio de la beneficencia pública. Las instituciones estarán obligadas a enterar los recursos correspondientes a la beneficencia pública dentro de un plazo máximo de quince días contados a partir del 31 de diciembre del año en que se cumpla el supuesto previsto en este párrafo.
+
+Las instituciones estarán obligadas a notificar a la Comisión Nacional Bancaria y de Valores sobre el cumplimiento del presente artículo dentro de los dos primeros meses de cada año.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 62.
 
@@ -1931,13 +2323,19 @@ La Comisión Nacional Bancaria y de Valores podrá determinar mediante disposici
 
 ##### Artículo 65.
 
-Para el otorgamiento de sus financiamientos, las instituciones de crédito deberán estimar la viabilidad económica de los proyectos de inversión respectivos, los plazos de recuperación de éstos, las relaciones que guarden entre sí los distintos conceptos de los estados financieros o la situación económica de los acreditados, y la calificación administrativa y moral de estos últimos, sin perjuicio de considerar las garantías que, en su caso, fueren necesarias. Los montos, plazos, regímenes de amortización, y en su caso, periodos de gracia de los financiamientos, deberán tener una relación adecuada con la naturaleza de los proyectos de inversión y con la situación presente y previsible de los acreditados.
+Para el otorgamiento de sus créditos, las instituciones de crédito deberán estimar la viabilidad de pago de los mismos por parte de los acreditados o contrapartes, valiéndose para ello de un análisis a partir de información cuantitativa y cualitativa, que permita establecer su solvencia crediticia y la capacidad de pago en el plazo previsto del crédito. Lo anterior, deberá observarse sin menoscabo de considerar el valor monetario de las garantías que se hubieren ofrecido.
 
-En procesos de reestructuración de operaciones en los que el acreditado se encontrara en insolvencia o sujeto a concurso, suspensión de pagos o quiebra, podrán modificar el plazo, tasa y demás características del crédito, cuando el consejo de administración, a propuesta del responsable del área de crédito, apruebe los nuevos términos del financiamiento, debiendo analizar un estudio que soporte la viabilidad del proyecto o bien el análisis de suficiencia de la fuente de recursos con los que se atenderán las obligaciones contraídas. Para el otorgamiento de recursos adicionales se requerirá autorización expresa del consejo.
+De igual manera, las modificaciones a los contratos de crédito que las instituciones acuerden con sus acreditados, por convenir a sus respectivos intereses, deberán basarse en análisis de viabilidad de pago, a partir de información cuantitativa y cualitativa, en los términos del párrafo anterior.
 
-*Párrafo adicionado DOF 19-01-1999*
+Cuando se presenten o se presuman circunstancias financieras adversas o diferentes de aquellas consideradas en el momento del análisis original, que le impiden al acreditado hacer frente a sus compromisos adquiridos en tiempo y forma, o cuando se mejore la viabilidad de la recuperación, las instituciones de crédito deberán basarse en análisis cuantitativos y cualitativos que reflejen una mejoría en las posibilidades de recuperación del crédito, para sustentar la viabilidad de la reestructura que se acuerde. En estos casos, las instituciones de crédito deberán realizar las gestiones necesarias para la obtención de pagos parciales o garantías adicionales a las originalmente contratadas. Si en la reestructura, además de la modificación de condiciones originales, se requiriera de recursos adicionales, deberá contarse con un estudio que soporte la viabilidad de pago del adeudo agregado bajo las nuevas condiciones.
 
-La Comisión Nacional Bancaria vigilará que las instituciones de crédito observen debidamente lo dispuesto en el presente artículo.
+En todos los casos deberá existir constancia de que los procedimientos de crédito se ajustaron a las políticas y lineamientos que la propia institución de crédito hubiere establecido en los manuales que normen su proceso crediticio. En dichas políticas y lineamientos se deberán incluir los procedimientos relativos a crédito y operaciones con instrumentos financieros derivados no cotizados en bolsa, así como las aplicables a las contrapartes.
+
+Para la adecuada observancia de lo previsto en el presente artículo, las instituciones de crédito se ajustarán a las disposiciones de carácter prudencial que, en materia de crédito y administración de riesgos, expida la Comisión Nacional Bancaria y de Valores para procurar la solvencia de las instituciones de crédito y proteger los intereses del público.
+
+La Comisión Nacional Bancaria y de Valores vigilará que las instituciones de crédito observen debidamente lo dispuesto en el presente artículo.
+
+*Artículo reformado DOF 19-01-1999, 01-02-2008*
 
 ##### Artículo 66.
 
@@ -1953,7 +2351,9 @@ III. Los bienes sobre los cuales se constituya la prenda, en su caso, podrán qu
 
 IV. El deudor podrá usar y disponer de la prenda que quede en su poder, conforme a lo que se pacte en el contrato, y
 
-V. No excederá del cincuenta por ciento la parte de los créditos refaccionarios que se destine a cubrir los pasivos a que se refiere el párrafo segundo el artículo 323 de la Ley General de Títulos y Operaciones de Crédito. La Comisión Nacional Bancaria podrá autorizar, en casos excepcionales, que se exceda este límite.
+V. Podrá exceder del cincuenta por ciento la parte de los créditos refaccionarios que se destine a cubrir los pasivos a que se refiere el párrafo segundo el artículo 323 de la Ley General de Títulos y Operaciones de Crédito, sólo en los casos que la Comisión Nacional Bancaria y de Valores autorice a la institución de crédito para ello, siempre que se acredite el cumplimiento de los requisitos señalados en el artículo 65 de esta Ley.
+
+*Fracción reformada DOF 01-02-2008*
 
 ##### Artículo 67.
 
@@ -1995,9 +2395,43 @@ El deudor se considerará como mandatario del acreedor para el cobro de los cré
 
 ##### Artículo 71.
 
-La apertura de crédito comercial documentario obliga a la persona por cuenta de quien se abre el crédito, a hacer provisión de fondos a la institución que asume el pago, con antelación bastante. El incumplimiento de esta obligación no perjudicará los derechos del beneficiario en caso de crédito irrevocable. El contrato de apertura de crédito será título ejecutivo para exigir el cumplimiento de dicha obligación.
+Las instituciones de crédito, al emitir las cartas de crédito a que se refieren las fracciones VIII y XIV del artículo 46 de esta Ley, se sujetarán a lo señalado en este artículo y, de manera supletoria, a los usos y prácticas que expresamente indiquen las partes en cada una de ellas, sin que resulte aplicable para esta operación lo dispuesto en la Ley General de Títulos y Operaciones de Crédito en materia de cartas de crédito.
 
-Salvo pacto en contrario y en los términos de los usos internacionales a este respecto, ni la institución pagadora, ni sus corresponsales, asumirán riesgo por la calidad, cantidad o peso de las mercancías, por la exactitud, autenticidad o valor legal de los documentos, por retrasos de correo o telégrafo, por fuerza mayor, por incumplimiento por sus corresponsales de las instrucciones transmitidas, ni por aceptar embarques parciales o por mayor cantidad de la estipulada en la apertura de crédito.
+Para efectos de esta Ley, se entenderá por carta de crédito al instrumento por virtud del cual una institución de crédito se obliga a pagar, a la vista o a plazo, a nombre propio o por cuenta de su cliente, directamente o a través de un banco corresponsal, una suma de dinero determinada o determinable a favor del beneficiario, contra la presentación de los documentos respectivos, siempre y cuando se cumplan los términos y condiciones previstos en la propia carta de crédito.
+
+Las cartas de crédito podrán ser emitidas por las instituciones de crédito con base en el otorgamiento de créditos o previa recepción de su importe como prestación de un servicio. En ambos casos, los documentos con base en los cuales se lleve a cabo la emisión de la carta de crédito deberán contener, al menos, los términos y condiciones para el ejercicio del crédito o la prestación del servicio, el pago de principal, accesorios, gastos y comisiones, así como la devolución de las cantidades no utilizadas.
+
+Una vez emitidas las cartas de crédito, la obligación de pago de la institución de crédito emisora será independiente de los derechos y obligaciones que ésta tenga frente a su cliente. Las cartas de crédito deberán establecer un plazo de vigencia determinado o determinable.
+
+Las cartas de crédito irrevocables solo podrán ser modificadas o canceladas con la aceptación expresa de la institución emisora, del beneficiario y, en su caso, de la institución confirmadora.
+
+Para efectos del presente artículo, se entenderá por confirmación el compromiso expreso de pago que asume una institución de crédito respecto de una carta de crédito emitida por otra, a petición de esta última. La confirmación de la carta de crédito que realice una institución de crédito implicará para ella una obligación directa de pago frente al beneficiario, sujeta a que éste cumpla con los términos y condiciones previstos en la propia carta de crédito. Dicha obligación de pago es independiente de los derechos y obligaciones que existan entre la institución de crédito que realiza la confirmación y la institución emisora.
+
+Las instituciones de crédito no serán responsables por:
+
+I. El cumplimiento o incumplimiento del hecho o acto que motive la emisión de la carta de crédito;
+
+II. La exactitud, autenticidad o valor legal de cualquier documento presentado al amparo de la carta de crédito;
+
+III. Los actos u omisiones de terceros, aun si esos terceros son designados por la institución de crédito emisora, incluyendo a bancos que actúen como corresponsales;
+
+IV. La calidad, cantidad, peso, valor o cualquier otra característica de las mercancías o servicios descritos en los documentos;
+
+V. El retraso o extravío en los medios de envío o de comunicación, y
+
+VI. El incumplimiento por caso fortuito o fuerza mayor.
+
+Las cartas de crédito a que se refiere este artículo podrán ser comerciales, así como de garantía o contingentes.
+
+Las cartas de crédito comerciales permiten al beneficiario hacer exigible el pago de una obligación derivada de una operación de comercio, contra la presentación de los documentos en ellas previstos y de conformidad con sus términos y condiciones. Cuando se utilicen las expresiones "crédito documentario", "crédito comercial documentario" y "crédito comercial", se entenderá que se refieren a las cartas de crédito comerciales previstas en este párrafo.
+
+Como excepción a lo dispuesto en la fracción XV del artículo 106 de esta Ley, las instituciones emisoras o confirmadoras podrán pagar anticipadamente obligaciones a su cargo provenientes de cartas de crédito comerciales a plazo y, en su caso, de las aceptaciones a plazo giradas en relación con tales cartas de crédito, cuando los documentos presentados por el beneficiario cumplan con los términos y condiciones previstos en dichas cartas de crédito. Lo anterior no modifica las obligaciones del cliente con la institución emisora.
+
+Las cartas de crédito de garantía o contingentes garantizan el pago de una suma determinada o determinable de dinero, a la presentación del requerimiento de pago y demás documentos previstos en ellas, siempre y cuando se cumplan los requisitos estipulados.
+
+Salvo pacto en contrario, la resolución de controversias relacionadas con las cartas de crédito se sujetará a la jurisdicción de los tribunales competentes del lugar donde se emitan. No obstante lo anterior, la obligación de pago derivada de la confirmación de cartas de crédito, salvo pacto en contrario, será exigible ante los tribunales competentes del lugar donde se efectúe la confirmación.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 72.
 
@@ -2005,15 +2439,33 @@ Se deroga.
 
 *Artículo derogado DOF 13-06-2003*
 
+##### Artículo 72 Bis.
+
+Los clientes de las instituciones de crédito que tengan celebrados contratos de apertura de crédito en cuenta corriente, a los que se refiere la fracción VII del artículo 46 de esta Ley, podrán autorizar a dichas instituciones o a proveedores que se realice el pago de bienes y servicios con cargo a la cuenta que corresponda a dicho contrato.
+
+Para ello, las instituciones de crédito podrán cargar a las mencionadas cuentas los importes correspondientes, siempre y cuando:
+
+I. Cuenten con la autorización del titular o titulares de la cuenta de que se trate, o
+
+II. El titular o titulares de la cuenta autoricen los cargos por medio del proveedor y éste, a través de la institución de crédito que le ofrezca el servicio de cobro respectivo, instruya a la institución de crédito que mantenga la cuenta correspondiente a realizar los cargos. En este caso, la autorización podrá quedar en poder del proveedor.
+
+El titular de la cuenta que desee objetar algún pago deberá seguir el procedimiento que, al efecto, establezca el Banco de México mediante disposiciones de carácter general. Previo a la prestación de los servicios de domiciliación a que se refiere este artículo, las instituciones de crédito deberán pactar con los proveedores el procedimiento para efectuarles dichos cargos.
+
+En cualquier momento el cliente podrá solicitar a la institución de crédito la cancelación de la autorización a que se refiere el presente artículo, independientemente de quién la conserve. La citada cancelación surtirá efectos en el plazo que establezca el Banco de México en las disposiciones de carácter general a que se refiere el párrafo anterior, el cual no podrá exceder de los diez días hábiles bancarios siguientes a aquél en que la institución de crédito la reciba, por lo que, a partir de dicha fecha, deberá rechazar cualquier nuevo cargo a favor del proveedor.
+
+Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ##### Artículo 73.
 
 Las instituciones de banca múltiple requerirán del acuerdo de, por lo menos, tres cuartas partes de los consejeros que estén presentes en las sesiones del consejo de administración, para aprobar la celebración de operaciones con personas relacionadas.
 
 *Párrafo reformado DOF 09-06-1992, 15-02-1995, 19-01-1999, 04-06-2001*
 
-Serán operaciones con personas relacionadas, las celebradas por las instituciones de banca múltiple, en las que resulten o puedan resultar deudores de las mismas, las personas que se indican a continuación:
+Para efectos de esta Ley, se entenderá como operaciones con personas relacionadas aquéllas en las que resulten o puedan resultar deudoras de las instituciones de banca múltiple, cuando se trate, entre otras, de operaciones de depósito u otras disponibilidades o de préstamo, crédito o descuento, otorgadas en forma revocable o irrevocable y documentadas mediante títulos de crédito o convenio, reestructuración, renovación o modificación, quedando incluidas las posiciones netas a favor de la institución por operaciones derivadas y las inversiones en valores distintos a acciones. Serán personas relacionadas las que se indican a continuación:
 
-*Párrafo adicionado DOF 04-06-2001*
+*Párrafo adicionado DOF 04-06-2001. Reformado DOF 01-02-2008*
 
 I. Las personas físicas o morales que posean directa o indirectamente el control del dos por ciento o más de los títulos representativos del capital de la institución, de la sociedad controladora o de las entidades financieras y empresas integrantes del grupo financiero al que, en su caso, pertenezca la propia institución, de acuerdo al registro de accionistas más reciente;
 
@@ -2031,17 +2483,23 @@ IV. Las personas distintas a los funcionarios o empleados que con su firma pueda
 
 V. Las personas morales, así como los consejeros y funcionarios de éstas, en las que la institución o la sociedad controladora del grupo financiero al que, en su caso, pertenezca la propia institución, posean directa o indirectamente el control del diez por ciento o más de los títulos representativos de su capital.
 
-La participación indirecta de las instituciones de crédito y de las sociedades controladoras a través de los inversionistas institucionales que prevé el artículo 15 de esta Ley, no computarán para considerar a la empresa emisora como relacionada;
+La participación indirecta de las instituciones de banca múltiple y de las sociedades controladoras a través de los inversionistas institucionales que prevé el artículo 15 de esta Ley no computarán para considerar a la empresa emisora como relacionada;
+
+*Párrafo reformado DOF 01-02-2008*
 
 *Fracción reformada DOF 04-06-2001*
 
-VI. (Se deroga)
+VI. Las personas morales en las que los funcionarios de las instituciones sean consejeros o administradores u ocupen cualquiera de los tres primeros niveles jerárquicos en dichas personas morales, y
 
-*Fracción derogada DOF 04-06-2001*
+*Fracción derogada DOF 04-06-2001. Adicionada DOF 01-02-2008*
 
-VII. Las personas morales en las que cualesquiera de las personas señaladas en las fracciones anteriores, así como las personas a las que se refiere la fracción VI del artículo 106 de este ordenamiento posean directa o indirectamente el control del diez por ciento o más de los títulos representativos de su capital.
+VII. Las personas morales en las que cualquiera de las personas señaladas en las fracciones anteriores, así como las personas a las que se refiere la fracción VI del artículo 106 de este ordenamiento, posean directa o indirectamente el control del diez por ciento o más de los títulos representativos del capital de dichas personas morales, o bien, en las que tengan poder de mando.
 
-*Fracción reformada DOF 04-06-2001*
+*Fracción reformada DOF 04-06-2001, 01-02-2008*
+
+Asimismo, se considerará una operación con personas relacionadas aquélla que se realice a través de cualquier persona o fideicomiso, cuando la contraparte y fuente de pago de dicha operación dependa de una de las personas relacionadas a que se refiere este artículo.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 Los consejeros y funcionarios se excusarán de participar en las discusiones y se abstendrán de votar en los casos en que tengan un interés directo.
 
@@ -2075,9 +2533,13 @@ En dicho comité no podrá haber más de un consejero que, a la vez, sea funcion
 
 Las resoluciones del comité a que se refiere el párrafo anterior, requerirán del acuerdo de las tres cuartas partes de los miembros presentes en la sesión.
 
-El citado comité deberá presentar un informe de su gestión al consejo de administración con la periodicidad que éste le indique, sin que ésta exceda de seis meses.
+El citado comité deberá presentar un informe de su gestión al consejo de administración con la periodicidad que éste le indique, sin que ésta exceda de ciento ochenta días.
 
-La suma total de los montos de crédito dispuestos, más las líneas de apertura de crédito irrevocable otorgados a personas relacionadas, no podrá exceder del setenta y cinco por ciento de la parte básica del capital neto de la institución, señalado en el artículo 50 de la presente Ley.
+*Párrafo reformado DOF 01-02-2008*
+
+La suma total de las operaciones con personas relacionadas no podrá exceder del cincuenta por ciento de la parte básica del capital neto de la institución, señalado en el artículo 50 de la presente Ley. Tratándose de préstamos o créditos revocables, computará para este límite únicamente la parte dispuesta.
+
+*Párrafo reformado DOF 01-02-2008*
 
 En todos los casos de operaciones con personas relacionadas, se informará al comité de crédito de la institución de que se trate o al consejo de administración, según sea el caso, el monto agregado de otras operaciones de crédito otorgadas a personas que sean consideradas como relacionadas con el funcionario, consejero o accionista de que se trate.
 
@@ -2089,13 +2551,25 @@ Las instituciones deberán solicitar la información correspondiente, a las pers
 
 No se considerarán operaciones con personas relacionadas, las celebradas con:
 
-a) El Gobierno Federal y el Instituto para la Protección al Ahorro Bancario, y
+a) El Gobierno Federal y el Instituto para la Protección al Ahorro Bancario;
 
-b) Las empresas de servicios complementarios o auxiliares de la banca, a que se refiere el artículo 88 de esta Ley.
+*Inciso reformado DOF 01-02-2008*
+
+b) Las empresas de servicios complementarios o auxiliares de la banca, a que se refiere el artículo 88 de esta Ley;
+
+*Inciso reformado DOF 01-02-2008*
 
 c) Las entidades financieras que formen parte del grupo financiero al que, en su caso, pertenezca la institución de banca múltiple, o aquéllas entidades financieras en las que la institución de banca múltiple tengan una participación accionaria, a menos que dichas entidades a su vez otorguen cualquier tipo de financiamiento a las personas señaladas en las fracciones I a VII del artículo 73 y por el monto de dicho financiamiento.
 
 *Inciso adicionado DOF 18-07-2006*
+
+d) Cualquiera de las personas relacionadas señaladas en el artículo 73, que se aprueben utilizando los mismos parámetros aplicables a la clientela en general, hasta por un monto que no exceda del equivalente a 400,000 Unidades de Inversión por persona, y
+
+*Inciso adicionado DOF 01-02-2008*
+
+e) Personas no relacionadas que otorguen en garantía derechos de crédito o valores cuyo obligado sea alguna de las personas a que se refiere el artículo 73 de esta Ley, hasta en tanto no se ejecute dicha garantía, siempre y cuando cuenten con una fuente primaria de pago que sea independiente a la garantía otorgada.
+
+*Inciso adicionado DOF 01-02-2008*
 
 *Artículo adicionado DOF 04-06-2001*
 
@@ -2109,6 +2583,10 @@ b) Funcionarios.- al director general o el cargo equivalente y a los funcionario
 
 c) Interés Directo.- cuando el carácter de deudor en la operación con personas relacionadas, lo tenga el cónyuge del consejero o funcionario, o las personas con las que tenga parentesco, o bien, una persona moral respecto de la cual alguna de las personas antes mencionadas, detente directa o indirectamente el control del diez por ciento o más de los títulos representativos de su capital.
 
+d) Poder de mando.- al supuesto que actualice una persona física acorde con lo establecido en el artículo 22 Bis de esta Ley.
+
+*Inciso adicionado DOF 01-02-2008*
+
 *Artículo adicionado DOF 04-06-2001*
 
 ##### Artículo 74.
@@ -2119,31 +2597,31 @@ Se deroga.
 
 ##### Artículo 75.
 
-Las instituciones de banca múltiple podrán realizar inversiones en títulos representativos del capital de sociedades distintas a las señaladas en los artículos 88 y 89 de esta Ley, conforme a las bases siguientes:
+Las instituciones de banca múltiple, así como las de banca de desarrollo que estén facultadas para ello en sus respectivas leyes orgánicas podrán realizar inversiones, adquirir obligaciones de compra o de venta de títulos representativos del capital o realizar aportaciones futuras de capital de sociedades distintas a las señaladas en los artículos 88 y 89 de esta Ley, conforme a las bases siguientes:
 
 I. Hasta el cinco por ciento del capital pagado de la emisora;
 
-II.- Más del cinco y hasta el quince por ciento del capital pagado de la emisora, durante un plazo que no exceda de tres años, previo acuerdo de la mayoría de los consejeros de la serie "A" o "F", según corresponda y, en su caso, de la mayoría de los de la serie "B". La Secretaría de Hacienda y Crédito Público podrá ampliar el plazo a que se refiere esta fracción, considerando la naturaleza y situación de la empresa de que se trate, y
+II. Más del cinco y hasta el quince por ciento del capital pagado de la emisora, durante un plazo que no exceda de tres años, previo acuerdo de la mayoría de los consejeros de la serie "O" o "F", según corresponda y, en su caso, de la mayoría de los de la serie "B". La Comisión Nacional Bancaria y de Valores podrá ampliar el plazo a que se refiere esta fracción, considerando la naturaleza y situación de la empresa de que se trate, y
 
-*Fracción reformada DOF 09-06-1992, 15-02-1995*
+III. Por porcentajes y plazos mayores, cuando se trate de empresas que desarrollen proyectos nuevos de larga maduración o realicen actividades susceptibles de fomento, previa autorización de la Comisión Nacional Bancaria y de Valores, quien la otorgará o negará discrecionalmente, después de escuchar la opinión del Banco de México. Dicha Comisión fijará las medidas, condiciones y plazos de tenencia de las acciones, de acuerdo con la naturaleza y finalidades de las propias empresas. Cuando la institución mantenga el control de las empresas citadas y, a su vez, éstas realicen inversiones en otras, dichas empresas deberán sujetarse a lo dispuesto en esta fracción y computarán como si fueran realizadas por la institución, para efectos del límite a que se refiere el antepenúltimo párrafo de este artículo.
 
-III. Por porcentajes y plazos mayores, cuando se trate de empresas que desarrollen proyectos nuevos de larga maduración o realicen actividades susceptibles de fomento, previa autorización de la Secretaría de Hacienda y Crédito Público, quien la otorgará o negará discrecionalmente, oyendo la opinión del Banco de México. Dicha Secretaría fijará las condiciones y plazos de tenencia de las acciones, de acuerdo con la naturaleza y finalidades de las propias empresas. Cuando la institución mantenga el control de las empresas citadas y a su vez éstas realicen inversiones en otras, dichas empresas deberán sujetarse a lo dispuesto en esta fracción y computarán como si fueran realizadas por la institución, para efectos del límite a que se refiere el penúltimo párrafo de este artículo.
+Cuando las inversiones de las instituciones de banca de desarrollo referidas en el párrafo primero de este artículo se efectúen respecto de empresas que realicen actividades susceptibles de fomento, la autorización corresponderá a la Secretaría de Hacienda y Crédito Público, la cual ejercerá las facultades que, al respecto, este artículo otorga a la Comisión Nacional Bancaria y de Valores. Para efectos de lo previsto en este párrafo, la Secretaría de Hacienda y Crédito Público determinará qué actividades son de fomento, de conformidad con el objeto asignado a cada una de las instituciones de banca de desarrollo en sus respectivas leyes orgánicas.
 
-*Fracción reformada DOF 09-06-1992*
+Las instituciones de crédito diversificarán las inversiones a que se refiere este artículo de conformidad con las bases previstas en el artículo 51 de esta Ley y, en todo caso, deberán observar los límites que propicien la dispersión de riesgos, así como una sana revolvencia para apoyar a un mayor número de proyectos. Asimismo, dichas inversiones quedarán sujetas a las medidas prudenciales y disposiciones de carácter general que dicte la Comisión Nacional Bancaria y de Valores, sin perjuicio de aquellas otras que, en lo particular, determine la propia Comisión o la Secretaría de Hacienda y Crédito Público, en el ámbito de su competencia conforme a este artículo, para las instituciones respectivas.
 
-Las instituciones de banca múltiple sujetarán estas inversiones a las medidas que dicte la Secretaría de Hacienda y Crédito Público, y las diversificarán de conformidad con las bases previstas en los artículos 49 y 51 de esta Ley, debiendo en todo caso observar los límites que propicien la dispersión de riesgos, así como una sana revolvencia para apoyar a un mayor número de proyectos.
+El importe total de las inversiones que cada institución realice con base en el presente artículo no excederá del treinta por ciento para las inversiones que se realicen en acciones cotizadas en bolsas de valores reconocidas por las autoridades financieras mexicanas, con base en la fracción I del presente artículo; ni del treinta por ciento para las inversiones que se realicen en acciones no cotizadas en las citadas bolsas de valores, con base en la fracción I del presente artículo, así como las realizadas conforme a las fracciones II y III anteriores; ambos porcentajes de la parte básica del capital neto señalado en el artículo 50 de la presente Ley. Para efecto del límite en las inversiones u obligaciones sobre acciones de empresas cotizadas en bolsas de valores, de las contenidas en la fracción I de este artículo, éste se calculará conforme a las disposiciones de carácter general a que se refiere el párrafo anterior, las cuales podrán prever los casos en los que se consideren las posiciones netas.
 
-El importe total de las inversiones que cada institución realice en base a este artículo, no excederá del cinco por ciento de los recursos captados del público en el mercado nacional.
-
-Las inversiones a que se refiere este artículo, que realicen las instituciones de crédito en cuyo capital participe el Gobierno Federal, no computarán para considerar a las emisoras como empresas de participación estatal, y por lo tanto éstas no estarán sujetas a las disposiciones aplicables a las entidades de la Administración Pública Federal.
+Las adquisiciones de acciones por dación en pago o capitalización de pasivos provenientes de personas distintas a las que se refiere el artículo 73 de esta Ley no computarán para determinar el importe total de las inversiones durante los primeros tres años posteriores a que se haya realizado la operación correspondiente.
 
 En ningún caso las instituciones de banca múltiple podrán realizar inversiones en títulos representativos del capital de sociedades que, a su vez, tengan el carácter de accionistas en la propia institución o en la sociedad controladora de ésta. Tal restricción también será aplicable a las inversiones en títulos representativos del capital de sociedades controladas por dichos accionistas o que los controlen.
 
-*Párrafo adicionado DOF 15-02-1995*
+*Artículo reformado DOF 09-06-1992, 15-02-1995, 01-02-2008*
 
 ##### Artículo 76.
 
-La Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria, determinará mediante disposiciones de carácter general, las bases para la calificación de la cartera de créditos de las instituciones de crédito, la documentación e información que éstas recabarán para el otorgamiento, renovación y durante la vigencia de créditos de cualquier naturaleza, con o sin garantía real, los requisitos que dicha documentación habrá de reunir y la periodicidad con que deba obtenerse, así como la integración de las reservas preventivas, que por cada rango de calificación tengan que constituirse.
+La Comisión Nacional Bancaria y de Valores, después de escuchar la opinión del Banco de México, determinará mediante disposiciones técnicas y operativas de carácter general, las bases para la calificación de la cartera de créditos de las instituciones de crédito, la documentación e información que éstas recabarán para el otorgamiento, renovación y, durante la vigencia de créditos de cualquier naturaleza, con o sin garantía real, los requisitos que dicha documentación habrá de reunir y la periodicidad con que deba obtenerse, así como la integración de las reservas preventivas, que tengan que constituirse por cada rango de calificación, buscando asegurar la solvencia y estabilidad de las instituciones y la confiabilidad de su información financiera.
+
+*Artículo reformado DOF 01-02-2008*
 
 ### CAPITULO IV · De los Servicios
 
@@ -2173,11 +2651,11 @@ En el acto constitutivo del fideicomiso o en sus reformas, se podrá prever la f
 
 ##### Artículo 81.
 
-Las operaciones con valores que realicen las instituciones de crédito en cumplimiento de fideicomisos, mandatos, comisiones y contratos de administración, se realizarán en términos de las disposiciones de esta Ley y de la Ley del Mercado de Valores, así como de conformidad con las reglas generales que, en su caso, emita el Banco de México oyendo la opinión de la Comisión Nacional de Valores, con vistas a procurar el desarrollo ordenado del mercado de valores.
+Las operaciones con valores que realicen las instituciones de crédito en cumplimiento de fideicomisos, mandatos, comisiones y contratos de administración, se realizarán en términos de las disposiciones de esta Ley y de la Ley del Mercado de Valores, así como de conformidad con las reglas generales que, en su caso, emita el Banco de México oyendo la opinión de la Comisión Nacional Bancaria y de Valores, con el objeto de procurar el desarrollo ordenado del mercado de valores.
 
-Las instituciones de crédito, con sujeción a las disposiciones de carácter general que expida el Banco de México, podrán realizar operaciones de reporto y préstamo de valores por cuenta de terceros, sin la intermediación de casas de bolsa.
+Las instituciones de crédito, con sujeción a las disposiciones de carácter general que expida el Banco de México, podrán realizar operaciones de reporto y préstamo de valores por cuenta de terceros, sin la intermediación de casas de bolsa. En dichas disposiciones se deberá establecer, entre otros aspectos, sus características, las contrapartes autorizadas, los valores objeto de estas operaciones, los plazos, la forma de liquidación, así como las garantías que, en su caso, podrán otorgarse.
 
-*Párrafo adicionado DOF 30-04-1996. Reformado DOF 04-06-2001*
+*Artículo reformado DOF 30-04-1996, 04-06-2001, 01-02-2008*
 
 ##### Artículo 82.
 
@@ -2197,9 +2675,13 @@ A falta de procedimiento convenido en forma expresa por las partes en el acto co
 
 Cuando la institución de crédito, al ser requerida, no rinda las cuentas de su gestión dentro de un plazo de quince días hábiles, o cuando sea declarada por sentencia ejecutoriada, culpable de las pérdidas o menoscabo que sufran los bienes dados en fideicomiso o responsable de esas pérdidas o menoscabo por negligencia grave, procederá su remoción como fiduciaria.
 
-Las acciones para pedir cuentas, para exigir la responsabilidad de las instituciones de crédito y para pedir la remoción, corresponderán al fideicomisario o a sus representantes legales, y a falta de éstos al ministerio público, sin perjuicio de poder el fideicomitente reservarse en el acto constitutivo del fideicomiso o en las modificaciones del mismo, el derecho para ejercitar esta acción.
+Las acciones para pedir cuentas, para exigir la responsabilidad de las instituciones de crédito y para pedir la remoción corresponderá al o los fideicomisarios o a sus representantes legales, en cualquier caso, en la medida de sus intereses, y a falta de aquéllos, al Ministerio Público, sin perjuicio de que el fideicomitente pueda reservarse, en el acto constitutivo del fideicomiso o en las modificaciones del mismo, el derecho para ejercitar esta acción.
 
-En caso de renuncia o remoción se estará a lo dispuesto en el párrafo final del artículo 350 de la Ley General de Títulos y Operaciones de Crédito.
+*Párrafo reformado DOF 01-02-2008*
+
+En caso de renuncia o remoción, se estará a lo dispuesto en el párrafo final del artículo 385 de la Ley General de Títulos y Operaciones de Crédito.
+
+*Párrafo reformado DOF 01-02-2008*
 
 ##### Artículo 85.
 
@@ -2231,11 +2713,11 @@ Las sociedades a que se refieren las fracciones II, III, IV y VI del artículo 3
 >
 > Las sociedades a que se refieren las fracciones II a V del artículo 399 de la Ley General de Títulos y Operaciones de Crédito, deberán administrar las operaciones de fideicomiso en los términos que para las instituciones de crédito señalan los artículos 79 y 80 de esta Ley.
 
-##### Artículo 85 bis 1.
+##### Artículo 85 Bis 1.
 
-La Comisión Nacional Bancaria y de Valores y la Comisión Nacional de Seguros y Fianzas, según corresponda, podrán suspender, por un período no menor de seis meses, la contratación de nuevas operaciones de fideicomisos de garantía, a las entidades que sean condenadas a pagar en más de una ocasión las indemnizaciones a que se refiere el artículo 410 de la Ley General de Títulos y Operaciones de Crédito.
+La Comisión Nacional Bancaria y de Valores y la Comisión Nacional de Seguros y Fianzas, según corresponda, podrán suspender, por un período no menor a ciento ochenta días, la contratación de nuevas operaciones de fideicomisos de garantía, a las entidades que sean condenadas a pagar en más de una ocasión las indemnizaciones a que se refiere el artículo 393 de la Ley General de Títulos y Operaciones de Crédito.
 
-*Artículo adicionado DOF 23-05-2000*
+*Artículo adicionado DOF 23-05-2000. Reformado DOF 01-02-2008*
 
 ## TITULO CUARTO · De las Disposiciones Generales y de la Contabilidad
 
@@ -2247,19 +2729,19 @@ Mientras los integrantes del Sistema Bancario Mexicano, no se encuentren en liqu
 
 ##### Artículo 87.
 
-Las instituciones de banca múltiple deberán dar aviso a la Secretaría de Hacienda y Crédito Público e insertar en una publicación periódica de amplia circulación regional de la localidad de que se trate, un aviso dirigido al público que contenga la información relativa a la apertura, reubicación o clausura de las sucursales respectivas, con una anticipación de treinta días naturales a la fecha en que se tenga programada.
+Las instituciones de banca múltiple deberán insertar en una publicación periódica de amplia circulación regional de la localidad de que se trate, un aviso dirigido al público que contenga la información relativa a la reubicación o clausura de las sucursales respectivas, con una anticipación de quince días a la fecha en que se tenga programada.
 
-*Párrafo reformado DOF 04-06-2001, 05-11-2004*
+*Párrafo reformado DOF 04-06-2001, 05-11-2004, 01-02-2008*
 
-Las instituciones de crédito requerirán autorización de la Secretaría de Hacienda y Crédito Público para el establecimiento, cambio de ubicación y clausura de cualquier clase de oficinas en el extranjero, así como para la cesión del activo o pasivo de sus sucursales.
+Las instituciones de banca múltiple requerirán autorización de la Comisión Nacional Bancaria y de Valores para el establecimiento, cambio de ubicación y clausura de cualquier clase de oficinas en el extranjero, así como para la cesión del activo o pasivo de sus sucursales.
 
-*Párrafo reformado DOF 04-06-2001*
+*Párrafo reformado DOF 04-06-2001, 01-02-2008*
 
 La Secretaría de Hacienda y Crédito Público podrá autorizar, que las sucursales de instituciones de crédito establecidas en el extranjero realicen operaciones que no estén previstas en las leyes mexicanas, para ajustarse a las condiciones del mercado en que operen, para lo cual tendrán que proporcionar a la mencionada Secretaría los antecedentes, procedimientos, disposiciones y formalidades inherentes a la práctica de cada tipo de operación.
 
-La Secretaría de Hacienda y Crédito Público, oirá la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores, para autorizar lo señalado en los dos párrafos precedentes.
+La Secretaría de Hacienda y Crédito Público escuchará la opinión del Banco de México y de la Comisión Nacional Bancaria y de Valores para autorizar lo señalado en el párrafo precedente.
 
-*Párrafo reformado DOF 04-06-2001*
+*Párrafo reformado DOF 04-06-2001, 01-02-2008*
 
 (Se deroga el quinto párrafo)
 
@@ -2267,37 +2749,31 @@ La Secretaría de Hacienda y Crédito Público, oirá la opinión del Banco de M
 
 ##### Artículo 88.
 
-Las instituciones de banca múltiple requerirán autorización de la Secretaría de Hacienda y Crédito Público, para invertir en títulos representativos del capital social de empresas que les presten servicios complementarios o auxiliares en su administración o en la realización de su objeto, así como de sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a sus oficinas.
+Las instituciones de banca múltiple, así como las de banca de desarrollo que estén facultadas para ello en sus respectivas leyes orgánicas requerirán autorización de la Comisión Nacional Bancaria y de Valores para invertir en títulos representativos del capital social de empresas que les presten servicios complementarios o auxiliares en su administración o en la realización de su objeto, así como de sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a sus oficinas.
 
-Las sociedades a que se refiere el párrafo anterior, se sujetarán a las reglas generales que dicte la misma Secretaría y a la inspección y vigilancia de la Comisión Nacional Bancaria, y en consecuencia deberán cubrir las cuotas de inspección y vigilancia en los términos que determine la propia Secretaría.
+Cuando las inversiones de las instituciones de banca de desarrollo referidas en el párrafo que antecede se efectúen respecto de empresas que les presten servicios complementarios o auxiliares en la realización de su objeto, la autorización corresponderá a la Secretaría de Hacienda y Crédito Público.
+
+Las empresas y sociedades en cuyo capital social participen las instituciones de crédito conforme al presente artículo se sujetarán a las reglas generales que dicte la Comisión Nacional Bancaria y de Valores, las cuales tendrán como finalidad primordial permitir la supervisión del desempeño y situación de las instituciones, así como a la inspección y vigilancia de la misma y, en consecuencia, deberán cubrir las cuotas de inspección y vigilancia correspondientes.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 89.
 
-Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para que las instituciones de crédito inviertan, directa o indirectamente, en títulos representativos del capital social de entidades financieras del exterior.
+Se requerirá autorización de la Comisión Nacional Bancaria y de Valores, previo acuerdo de su Junta de Gobierno, para que las instituciones de banca múltiple y las de banca de desarrollo que estén facultadas para ello en sus respectivas leyes orgánicas inviertan, directa o indirectamente, en títulos representativos del capital social de entidades financieras del exterior.
 
-*Párrafo reformado DOF 23-07-1993*
+Cuando alguna institución de crédito sea propietaria, directa o indirectamente, de acciones con derecho a voto de entidades financieras del exterior que representen, por lo menos, el cincuenta y uno por ciento del capital pagado, tenga el control de las asambleas generales de accionistas, esté en posibilidad de nombrar a la mayoría de los miembros del consejo de administración o sus equivalentes o, por cualquier otro medio, controle a las mencionadas entidades, la institución de crédito correspondiente deberá proveer lo necesario para que la entidad financiera de que se trate realice sus actividades sujetándose a la legislación extranjera que le sea aplicable y a las disposiciones que determinen las autoridades financieras mexicanas.
 
-Cuando alguna institución de crédito sea propietaria, directa o indirectamente, de acciones con derecho a voto de entidades financieras del exterior que representen por lo menos el cincuenta y uno por ciento del capital pagado, tenga el control de las asambleas generales de accionistas, esté en posibilidad de nombrar a la mayoría de los miembros del consejo de administración o sus equivalentes, o por cualquier otro medio controle a las mencionadas entidades, la institución de crédito correspondiente deberá proveer lo necesario para que la entidad financiera de que se trate, realice sus actividades sujetándose a la legislación extranjera que le sea aplicable y, en su caso, a las disposiciones que al efecto determinen las autoridades financieras mexicanas.
+Las instituciones a que se refiere el párrafo primero de este artículo podrán invertir en el capital social de sociedades de inversión, sociedades operadoras de éstas, administradoras de fondos para el retiro, sociedades de inversión especializadas de fondos para el retiro y sociedades financieras de objeto múltiple, sin que, respecto de aquellas instituciones que formen parte de grupos financieros, resulten aplicables los límites a que se refiere el artículo 31 de la Ley para Regular las Agrupaciones Financieras, así como en el de sociedades de información crediticia en los términos de la legislación aplicable. Asimismo, cuando dichas instituciones no formen parte de grupos financieros, podrán invertir en el capital social de organizaciones auxiliares del crédito e intermediarios financieros que no sean instituciones de crédito, casas de bolsa, instituciones y sociedades mutualistas de seguros e instituciones de fianzas, previa autorización de la Comisión Nacional Bancaria y de Valores con aprobación de su Junta de Gobierno.
 
-*Párrafo adicionado DOF 23-07-1993*
-
-Las instituciones de banca múltiple podrán invertir en el capital social de sociedades de inversión, sociedades operadoras de éstas, administradoras de fondos para el retiro, sociedades financieras de objeto múltiple, así como en el de sociedades de inversión especializadas de fondos para el retiro, en los términos de la legislación aplicable y, cuando no formen parte de grupos financieros, en el de organizaciones auxiliares del crédito e intermediarios financieros no bancarios, que no sean casas de bolsa, instituciones y sociedades mutualistas de seguros e instituciones de fianzas, previa autorización de la Secretaría de Hacienda y Crédito Público.
-
-*Párrafo reformado DOF 09-06-1992, 23-05-1996, 04-06-2001, 18-07-2006*
-
-Las solicitudes de autorización de las inversiones a que se refiere el párrafo anterior, deberán acompañarse del documento que precise las políticas para resolver el probable conflicto de interés que en la realización de sus operaciones con el público pudieren presentarse.
+Las solicitudes de autorización de las inversiones a que se refiere este artículo, deberán acompañarse del documento que precise las políticas para resolver el probable conflicto de interés que en la realización de sus operaciones con el público pudieren presentarse.
 
 Las instituciones de crédito y las filiales a que se refiere el tercer párrafo de este artículo en cuyo capital participen, podrán utilizar denominaciones iguales o semejantes, actuar de manera conjunta y ofrecer servicios complementarios.
 
-*Párrafo reformado DOF 23-07-1993*
+Al ejercer las facultades que le confiere este artículo, la Comisión Nacional Bancaria y de Valores escuchará la opinión del Banco de México.
 
-(Se deroga el quinto párrafo).
+Las inversiones a que se refiere este artículo, así como los artículos 75 y 88 de esta Ley, que realicen las instituciones de banca de desarrollo, así como de banca múltiple en cuyo capital participe el Gobierno Federal, no computarán para considerar a las emisoras como empresas de participación estatal, y no estarán sujetas a las disposiciones aplicables a las entidades de la Administración Pública Federal.
 
-*Párrafo derogado DOF 23-07-1993*
-
-Al ejercer las facultades que le confiere este artículo, la Secretaría de Hacienda y Crédito Público oirá la opinión del Banco de México y de la Comisión Nacional Bancaria.
-
-Las inversiones a que se refiere este artículo y el anterior, que realicen las instituciones de banca de desarrollo, así como de banca múltiple en cuyo capital participe el Gobierno Federal, no computarán para considerar a las emisoras como empresas de participación estatal, y por lo tanto éstas no estarán sujetas a las disposiciones aplicables a las entidades de la Administración Pública Federal.
+*Artículo reformado DOF 09-06-1992, 23-07-1993, 23-05-1996, 04-06-2001, 18-07-2006, 01-02-2008*
 
 ##### Artículo 90.
 
@@ -2305,15 +2781,31 @@ Para acreditar la personalidad y facultades de los funcionarios de las instituci
 
 Los poderes que otorguen las instituciones de crédito no requerirán otras inserciones que las relativas al acuerdo del consejo de administración o del consejo directivo, según corresponda, que haya autorizado su otorgamiento, a las facultades que en los estatutos sociales o en sus respectivas leyes orgánicas y reglamentos orgánicos se concedan al mismo consejo y a la comprobación del nombramiento de los consejeros.
 
-Se entenderá que los poderes conferidos de acuerdo con lo dispuesto en los párrafos primero y segundo del artículo 2554 del Código Civil para el Distrito Federal, en materia común, y para toda la República en materia federal, comprenden la facultad de otorgar, suscribir, avalar y endosar títulos de crédito, aun cuando no se mencione expresamente dicha facultad.
+Se entenderá que los poderes conferidos de acuerdo con lo dispuesto en los párrafos primero y segundo del artículo 2554 del Código Civil Federal o de sus correlativos en los estados de la República y el Distrito Federal comprenden la facultad de otorgar, suscribir, avalar y endosar títulos de crédito, aun cuando no se mencione expresamente dicha facultad.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Los nombramientos de los funcionarios bancarios deberán inscribirse en el Registro Público de Comercio, previa ratificación de firmas, ante fedatario público, del documento auténtico en que conste el nombramiento respectivo.
 
-Los nombramientos del secretario y prosecretario del consejo de administración o consejo directivo, deberán protocolizarse ante notario público y ser inscritos en el Registro Público de Comercio.
+Los nombramientos del secretario y prosecretario del consejo de administración o consejo directivo deberán otorgarse en instrumento ante fedatario público y ser inscritos en el Registro Público de Comercio.
+
+*Párrafo reformado DOF 01-02-2008*
+
+##### Artículo 90 Bis.
+
+Las instituciones de crédito, en la celebración de operaciones con el público en general, deberán utilizar los servicios de apoderados, representantes, funcionarios y empleados que cuenten con conocimientos o capacidad técnica respecto de las características de las operaciones que se ofrezcan o celebren. Las instituciones serán responsables de proporcionar capacitación a su personal para cumplir con lo anterior.
+
+La Comisión Nacional Bancaria y de Valores, mediante disposiciones de carácter general, podrá determinar, en protección de los intereses del público ahorrador, las personas que, acorde con sus funciones, deberán acreditar la calidad técnica, honorabilidad e historial crediticio satisfactorio ante algún organismo autorregulatorio bancario.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 91.
 
-Las instituciones de crédito responderán directa e ilimitadamente de los actos realizados por sus funcionarios y empleados en el cumplimiento de sus funciones, sin perjuicio de las responsabilidades civiles o penales en que ellos incurran personalmente.
+Las instituciones de crédito responderán directa e ilimitadamente de los actos realizados por sus funcionarios y empleados en el desempeño de sus funciones, así como por los actos celebrados por quienes ostenten algún cargo, mandato, comisión o cualquier otro título jurídico que aquéllas hubieren otorgado para la realización de sus operaciones. Lo anterior será aplicable sin perjuicio de las responsabilidades civiles o penales en que dichas personas incurran en lo individual.
+
+Las personas que ostenten un cargo, mandato, comisión o cualquier otro título jurídico otorgado por alguna institución de crédito, deberán cumplir con los requisitos y obligaciones que esta Ley impone a los funcionarios y empleados que realicen actividades equivalentes, y les serán aplicables las mismas disposiciones en materia de responsabilidades que a éstos.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 92.
 
@@ -2329,13 +2821,29 @@ IV. En general, llevar a cabo actividades que requieran de autorización por par
 
 Las operaciones invariablemente deberán quedar documentadas a nombre del cliente respectivo.
 
+Las personas que ofrezcan auxilio a clientes de las instituciones de crédito al amparo de un mandato o comisión en términos del presente artículo deberán informar al cliente, al momento de proporcionarle el servicio, que no están autorizadas por el Gobierno Federal ni por las propias instituciones para asumir obligaciones a nombre y por cuenta de estas últimas y que no se encuentran supervisadas ni reguladas por las autoridades financieras, lo cual deberá constar en su publicidad o propaganda y en el contrato o en cualquier otro documento en que conste la encomienda respectiva.
+
+*Párrafo adicionado DOF 01-02-2008*
+
+Las instituciones de crédito que establezcan relaciones o vínculos de negocio, de hecho o de derecho, con algún tercero para la recepción masiva de recursos, en efectivo o en cheques, que impliquen la captación de recursos del público o pago de créditos a favor de las propias instituciones, deberán celebrar con dichos terceros, un contrato de comisión mercantil para que éstos actúen en todo momento frente al público, como sus comisionistas conforme a lo señalado en el artículo 46 Bis 1 de esta Ley.
+
+*Párrafo adicionado DOF 01-02-2008*
+
 *Artículo reformado DOF 23-07-1993*
 
 ##### Artículo 93.
 
-Las instituciones de crédito sólo podrán ceder o descontar su cartera con el Banco de México u otras instituciones de crédito o con los fideicomisos constituidos por el Gobierno Federal para el fomento económico. La Comisión Nacional Bancaria y de Valores podrá, mediante reglas de carácter general autorizar excepciones a este artículo.
+Las instituciones de crédito podrán ceder o descontar su cartera crediticia con cualquier persona.
 
-*Párrafo reformado DOF 04-06-2001*
+*Párrafo reformado DOF 04-06-2001, 01-02-2008*
+
+Tratándose de cesiones o descuentos de cartera crediticia que se celebren con el Banco de México, otras instituciones de crédito, fideicomisos constituidos por el Gobierno Federal para el fomento económico o fideicomisos que tengan por objeto emitir valores, se llevarán a cabo sin restricción alguna.
+
+*Párrafo adicionado DOF 01-02-2008*
+
+Cuando las instituciones de crédito celebren cesiones o descuentos de cartera crediticia con personas distintas de las mencionadas en el párrafo anterior y pretendan responder por la solvencia del deudor, otorgar financiamiento al cesionario o descontatario, o convenir con estos últimos obligaciones o derechos que le permitan readquirir la cartera crediticia cedida o descontada, requerirán de la previa autorización de la Comisión Nacional Bancaria y de Valores, la cual deberá salvaguardar la solvencia y estabilidad financiera de las instituciones de crédito y la protección de los intereses del público. Asimismo, quienes se subroguen en los derechos de dicha cartera, no podrán recibir financiamiento de la propia institución de crédito, respecto de dicha operación o los créditos objeto de la misma, ni tampoco esta institución podrá responder por la solvencia del deudor. A los cesionarios les será aplicable la normatividad que regula a las instituciones financieras en esta materia.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 Las instituciones de crédito no estarán sujetas a lo establecido en el primer párrafo del artículo 117 de esta Ley por lo que hace a la información relacionada con los activos que se mencionan a continuación, cuando ésta sea proporcionada a personas con las que se negocien o celebren las siguientes operaciones:
 
@@ -2355,9 +2863,15 @@ Durante los procesos de negociación a que se refiere este artículo, los partic
 
 ##### Artículo 94.
 
-Derogado
+Las instituciones de banca múltiple que de cualquier forma acuerden con personas morales que realicen actividades empresariales, difundir publicidad en forma conjunta al público en general a través de medios impresos, auditivos, audiovisuales o electrónicos, deberán prever lo necesario para que el contenido de dicha publicidad, evite generar confusión respecto de la independencia entre la institución y la persona moral de que se trate, así como sobre el oferente y las responsabilidades de las partes en la contratación de las operaciones y servicios financieros de la citada institución.
 
-*Artículo derogado DOF 15-06-2007*
+*Artículo derogado DOF 15-06-2007. Adicionado DOF 01-02-2008*
+
+##### Artículo 94 Bis.
+
+La Comisión Nacional Bancaria y de Valores podrá emitir disposiciones de carácter general en las que se definan las actividades que se aparten de las sanas prácticas y usos comerciales en el ofrecimiento y prestación de los servicios financieros de las instituciones de crédito, buscando en todo momento la adecuada protección de los intereses del público.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 95.
 
@@ -2369,15 +2883,25 @@ Los días señalados en los citados términos se podrán considerar inhábiles p
 
 ##### Artículo 96.
 
-Las instituciones de crédito deberán establecer medidas básicas de seguridad que incluyan la instalación y funcionamiento de los dispositivos, mecanismos y equipo indispensable, con objeto de contar con la debida protección en las oficinas bancarias para el público, sus trabajadores y su patrimonio.
+Las instituciones de crédito deberán establecer medidas básicas de seguridad que incluyan la instalación y funcionamiento de los dispositivos, mecanismos y equipo indispensable, con objeto de contar con la debida protección en las oficinas bancarias para el público, factores y dependientes que las ocupen, así como del patrimonio de la institución. Cuando las instituciones contraten a las personas referidas en el artículo 46 Bis 1 de esta Ley, con el objeto de que éstas reciban recursos de sus clientes, en efectivo o cheque, adicionalmente deberán asegurarse que los establecimientos que al efecto utilicen dichas personas para llevar a cabo tales operaciones en representación de las propias instituciones, cuenten con las medidas básicas de seguridad que se establezcan conforme a lo señalado en el presente artículo.
 
-Para el cumplimiento de lo establecido en el párrafo anterior, dichas instituciones deberán contar con una unidad especializada.
+Para implementar lo señalado en el párrafo anterior, dichas instituciones deberán contar con una unidad especializada.
 
-La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y de Valores, podrá dictar mediante reglas de carácter general, los lineamientos a que se sujetarán las medidas básicas de seguridad que establezcan las instituciones de crédito.
+La Comisión Nacional Bancaria y de Valores podrá dictar, mediante reglas de carácter general, los lineamientos a que se sujetarán las medidas básicas de seguridad que deberán establecer las instituciones de crédito y los prestadores de servicios o comisionistas que las instituciones contraten para la recepción de recursos de sus clientes, en efectivo o cheque, en términos del artículo 46 Bis 1 de esta Ley, y vigilará que las instituciones cumplan con las disposiciones aplicables en la materia.
 
-*Párrafo reformado DOF 04-06-2001*
+No se permitirá la contratación de personal al amparo del artículo 46 Bis 1 de esta Ley, para realizar en el interior de las sucursales de atención al público de las instituciones de crédito, cualquiera de las operaciones a que se refiere el artículo 46 de este ordenamiento.
 
-La Comisión Nacional Bancaria vigilará que las instituciones cumplan con las disposiciones aplicables en la materia.
+*Artículo reformado DOF 04-06-2001, 01-02-2008*
+
+##### Artículo 96 Bis.
+
+Las instituciones de crédito y demás personas morales reguladas por esta ley deberán cumplir con las disposiciones generales de carácter prudencial que emita la Comisión Nacional Bancaria y de Valores, así como la demás normativa que, en el ámbito de su competencia, emita el Banco de México, orientadas a preservar la solvencia, liquidez y estabilidad de dichas instituciones y, en su caso, de las personas morales reguladas por esta ley, así como el sano y equilibrado desarrollo de las operaciones que son materia de esta ley.
+
+Las instituciones de crédito que abran cuentas con el objeto de captar recursos cuyo destino sea la asistencia de comunidades, sectores o poblaciones derivada de catástrofes naturales, deberán cumplir con los requerimientos que la Comisión Nacional Bancaria y de Valores establezca a través de disposiciones de carácter general relativas a la transparencia y rendición de cuentas, las cuales incluirán, entre otros aspectos, los relativos al destino específico de los recursos y plazos en que éstos serán entregados.
+
+Para efectos de lo señalado en el párrafo anterior, las instituciones de crédito deberán establecer una adecuada coordinación con el Gobierno Federal y las entidades federativas.
+
+*Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 97.
 
@@ -2395,11 +2919,19 @@ Las operaciones de banca y crédito que realicen las instituciones de crédito y
 
 Las instituciones de crédito estarán obligadas a recabar los datos de su clientela, relativos a su identificación y domicilio, de conformidad con las disposiciones que al efecto dicte la Comisión Nacional Bancaria.
 
+##### Artículo 98 Bis.
+
+La Comisión Nacional Bancaria y de Valores publicará en el Diario Oficial de la Federación las disposiciones y reglas de carácter general que emita en ejercicio de las facultades que esta u otras leyes le otorgan, así como los actos administrativos que, en cumplimiento de las leyes, deban publicarse en el mismo medio.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ### CAPITULO II · De la Contabilidad
 
 ##### Artículo 99.
 
-Todo acto o contrato que signifique variación en el activo o en el pasivo de una institución de crédito o implique obligación directa o contingente, deberá ser registrado en la contabilidad el mismo día en que se efectúen. La contabilidad, los libros y documentos correspondientes y el plazo que deban ser conservados, se regirán por las disposiciones de carácter general que dicte la Comisión Nacional Bancaria.
+Todo acto o contrato que signifique variación en el activo o en el pasivo de una institución de crédito o implique obligación directa o contingente, deberá ser registrado en la contabilidad el mismo día en que se efectúen. La contabilidad, los libros y documentos correspondientes y el plazo que deban ser conservados, se regirán por las disposiciones de carácter general que dicte la Comisión Nacional Bancaria y de Valores tendientes a asegurar la confiabilidad, oportunidad y transparencia de la información contable y financiera de las instituciones.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 99 A.
 
@@ -2413,27 +2945,99 @@ Las instituciones de crédito podrán microfilmar o grabar en discos ópticos, o
 
 Los negativos originales de cámara obtenidos por el sistema de microfilmación y las imágenes grabadas por el sistema de discos ópticos o cualquier otro medio autorizado por la Comisión Nacional Bancaria y de Valores, a que se refiere el párrafo anterior, así como las impresiones obtenidas de dichos sistemas o medios, debidamente certificadas por el funcionario autorizado de la institución de crédito, tendrán en juicio el mismo valor probatorio que los libros, registros y documentos microfilmados o grabados en discos ópticos, o conservados a través de cualquier otro medio autorizado.
 
+Transcurrido el plazo en el que las instituciones de crédito se encuentran obligadas a conservar la contabilidad, libros y demás documentos de conformidad con el artículo 99 de esta Ley y las disposiciones que haya emitido la Comisión Nacional Bancaria y de Valores, los registros que figuren en la contabilidad de la institución harán fe, salvo prueba en contrario, en los juicios respectivos para la fijación de los saldos resultantes de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley.
+
+*Párrafo adicionado DOF 01-02-2008*
+
 *Artículo reformado DOF 30-04-1996*
 
 ##### Artículo 101.
 
-La Comisión Nacional Bancaria y de Valores, mediante disposiciones de carácter general, señalará las bases a que se sujetará la aprobación de los estados financieros por parte de los administradores de las instituciones de crédito; su difusión a través de cualquier medio de comunicación incluyendo a los medios electrónicos, ópticos o de cualquier otra tecnología; así como el procedimiento a que se ajustará la revisión que de los mismos efectúe la propia Comisión.
+La Comisión Nacional Bancaria y de Valores, mediante disposiciones de carácter general que procuren la transparencia y confiabilidad de la información financiera de las instituciones de crédito, señalará los requisitos a que se sujetará la aprobación de los estados financieros por parte de los administradores de las instituciones de crédito; su difusión a través de cualquier medio de comunicación, incluyendo a los medios electrónicos, ópticos o de cualquier otra tecnología; así como el procedimiento a que se ajustará la revisión que de los mismos efectúe la propia Comisión.
 
-La Comisión establecerá mediante disposiciones de carácter general, la forma y el contenido que deberán presentar los estados financieros de las instituciones de crédito, de igual forma podrá ordenar que los estados financieros se difundan con las modificaciones pertinentes y en los plazos que al efecto establezca.
+La Comisión establecerá, mediante disposiciones de carácter general que faciliten la transparencia y confiabilidad de la información financiera de las instituciones de crédito, la forma y el contenido que deberán presentar los estados financieros de las instituciones de crédito; de igual forma, podrá ordena que los estados financieros se difundan con las modificaciones pertinentes y en los plazos que al efecto establezca.
+
+Las instituciones de crédito como excepción a lo dispuesto en el artículo 177 de la Ley General de Sociedades Mercantiles, deberán publicar sus estados financieros en los términos y medios que establezcan las disposiciones de carácter general a que se refiere el párrafo primero de este artículo.
 
 Los estados financieros anuales deberán estar dictaminados por un auditor externo independiente, quien será designado directamente por el consejo de administración de la institución de que se trate.
 
-Los mencionados auditores deberán suministrar a la Comisión Nacional Bancaria y de Valores los informes y demás elementos de juicio en los que sustente sus dictámenes y conclusiones. Si durante la práctica o como resultado de la auditoría encontrara irregularidades que afecten la estabilidad o solvencia de las citadas instituciones, los auditores estarán obligados a comunicar dicha situación a la aludida Comisión.
+La propia Comisión, mediante disposiciones de carácter general que procuren la transparencia y confiabilidad de la información financiera de las instituciones de crédito, podrá establecer las características y requisitos que deberán cumplir los auditores externos independientes, determinar el contenido de sus dictámenes y otros informes, dictar medidas para asegurar una adecuada alternancia de dichos auditores en las instituciones de crédito, así como señalar la información que deberán revelar en sus dictámenes, acerca de otros servicios, y en general, de las relaciones profesionales o de negocios que presten o mantengan con las instituciones de crédito que auditen, o con empresas relacionadas.
 
-La propia Comisión, mediante disposiciones de carácter general, podrá establecer las características y requisitos que deberán cumplir los auditores externos independientes; determinar el contenido de sus dictámenes y otros informes; dictar medidas para asegurar una adecuada alternancia de dichos auditores en las instituciones de crédito, así como señalar la información que deberán revelar en sus dictámenes, acerca de otros servicios y, en general, de las relaciones profesionales o de negocios que presten o mantengan con las instituciones de crédito que auditen, o con empresas relacionadas.
+*Artículo reformado DOF 23-07-1993, 04-06-2001, 01-02-2008*
 
-*Artículo reformado DOF 23-07-1993, 04-06-2001*
+##### Artículo 101 Bis.
+
+Las instituciones de crédito estarán obligadas a poner a disposición del público en general la información corporativa, financiera, administrativa, operacional, económica y jurídica que determine la Comisión Nacional Bancaria y de Valores, mediante reglas de carácter general que emita para tales efectos. Para dictar dichas reglas, la Comisión deberá tomar en consideración la relevancia de esa información para transparentar al público la solvencia, liquidez y seguridad operativa de las instituciones.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 101 Bis 1.
+
+La Comisión Nacional Bancaria y de Valores contará con facultades de inspección y vigilancia, respecto de las personas morales que presten servicios de auditoría externa en términos de esta Ley, incluyendo los socios o empleados de aquéllas que formen parte del equipo de auditoría, a fin de verificar el cumplimiento de esta Ley y la observancia de las disposiciones de carácter general que de ella emanen. Para tal efecto, la citada Comisión podrá:
+
+I. Requerir toda clase de información y documentación relacionada con la prestación de este tipo de servicios;
+
+II. Practicar visitas de inspección;
+
+III. Requerir la comparecencia de socios, representantes y demás empleados de las personas morales que presten servicios de auditoría externa, y
+
+IV. Emitir o reconocer normas y procedimientos de auditoría que deberán observar las personas morales que presten servicios de auditoría externa al dictaminar o emitir opiniones relativas a los estados financieros de las instituciones de crédito.
+
+El ejercicio de las facultades a que se refiere este artículo estará circunscrito a los dictámenes, opiniones y prácticas de auditoría que, en términos de esta Ley, practiquen las personas morales que presten servicios de auditoría externa, así como sus socios o empleados.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 101 Bis 2.
+
+Las instituciones de crédito deberán observar lo dispuesto en los artículos 101 y 101 Bis 3 de esta Ley, respecto a los requisitos que debe cumplir la persona moral que les proporcione los servicios de auditoría externa, así como el auditor externo que suscriba el dictamen y otros informes correspondientes a los estados financieros.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 101 Bis 3.
+
+Los auditores externos que suscriban el dictamen a los estados financieros en representación de las personas morales que proporcionen los servicios de auditoría externa deberán contar con honorabilidad en términos del artículo 10, fracción II, de esta Ley; reunir los requisitos personales y profesionales que establezca la Comisión Nacional Bancaria y de Valores mediante disposiciones de carácter general, y ser socios de una persona moral que preste servicios profesionales de auditoría de estados financieros y que cumpla con los requisitos de control de calidad que al efecto establezca la propia Comisión en las citadas disposiciones.
+
+Además, los citados auditores externos, la persona moral de la cual sean socios y los socios o personas que formen parte del equipo de auditoría no deberán ubicarse en ninguno de los supuestos de falta de independencia que al efecto establezca la Comisión, mediante disposiciones de carácter general, en las que se consideren, entre otros aspectos, vínculos financieros o de dependencia económica, prestación de servicios adicionales al de auditoría y plazos máximos durante los cuales los auditores externos puedan prestar los servicios de auditoría externa a las instituciones de crédito.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 101 Bis 4.
+
+El auditor externo, así como la persona moral de la cual sea socio, estarán obligados a conservar la documentación, información y demás elementos utilizados para elaborar su dictamen, informe u opinión, por un plazo de al menos cinco años. Para tales efectos, se podrán utilizar medios automatizados o digitalizados.
+
+Asimismo, los auditores externos deberán suministrar a la Comisión Nacional Bancaria y de Valores los informes y demás elementos de juicio en los que sustenten sus dictámenes y conclusiones. Si durante la práctica o como resultado de la auditoría encuentran irregularidades que afecten la liquidez, estabilidad o solvencia de alguna de las instituciones de crédito a las que presten sus servicios de auditoría, deberán presentar al comité de auditoría, y en todo caso a la Comisión, un informe detallado sobre la situación observada.
+
+Las personas que proporcionen servicios de auditoría externa responderán por los daños y perjuicios que ocasionen a la institución de crédito que los contrate, cuando:
+
+I. Por negligencia inexcusable, el dictamen u opinión que proporcionen contenga vicios u omisiones que, en razón de su profesión u oficio, debieran formar parte del análisis, evaluación o estudio que dio origen al dictamen u opinión.
+
+II. Intencionalmente, en el dictamen u opinión:
+
+a) Omitan información relevante de la que tengan conocimiento, cuando deba contenerse en su dictamen u opinión;
+
+b) Incorporen información falsa o que induzca a error, o bien, adecuen el resultado con el fin de aparentar una situación distinta de la que corresponda a la realidad;
+
+c) Recomienden la celebración de alguna operación, optando dentro de las alternativas existentes, por aquélla que genere efectos patrimoniales notoriamente perjudiciales para la institución, o
+
+d) Sugieran, acepten, propicien o propongan que una determinada transacción se registre en contravención de los criterios de contabilidad emitidos por la Comisión.
+
+*Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 101 Bis 5.
+
+Las personas a que se refiere el artículo 101 Bis 2 de esta Ley no incurrirán en responsabilidad por los daños o perjuicios que ocasionen, derivados de los servicios u opiniones que emitan, cuando actuando de buena fe y sin dolo se actualice lo siguiente:
+
+I. Rindan su dictamen u opinión con base en información proporcionada por la persona a la que otorguen sus servicios, y
+
+II. Rindan su dictamen u opinión apegándose a las normas, procedimientos y metodologías que deban ser aplicadas para realizar el análisis, evaluación o estudio que corresponda a su profesión u oficio.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 102.
 
-La Comisión Nacional Bancaria y de Valores fijará las reglas para la estimación máxima de los activos de las instituciones de crédito y las reglas para la estimación mínima de sus obligaciones y responsabilidades.
+La Comisión Nacional Bancaria y de Valores fijará las reglas para la estimación máxima de los activos de las instituciones de crédito y las reglas para la estimación mínima de sus obligaciones y responsabilidades, en aras de procurar la adecuada valuación de dichos conceptos en la contabilidad de las instituciones de crédito.
 
-*Artículo reformado DOF 23-12-1993, 04-06-2001*
+*Artículo reformado DOF 23-12-1993, 04-06-2001, 01-02-2008*
 
 ## TITULO QUINTO · De las Prohibiciones, Sanciones Administrativas y Delitos
 
@@ -2507,11 +3111,13 @@ Se exceptúan de la aplicación de lo dispuesto en el párrafo anterior, a los i
 
 A las instituciones de crédito les estará prohibido:
 
-I. Dar en garantía sus propiedades;
+I. Se deroga.
 
-II. Dar en garantía, incluyendo prenda, caución bursátil o fideicomiso de garantía, efectivo, derechos de crédito a su favor o los títulos o valores de su cartera, salvo que se trate de operaciones con el Banco de México, con las instituciones de banca de desarrollo, con el Instituto para la Protección al Ahorro Bancario o los fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico;
+*Fracción derogada DOF 01-02-2008*
 
-*Fracción reformada DOF 24-06-2002, 13-06-2003*
+II. Se deroga.
+
+*Fracción reformada DOF 24-06-2002, 13-06-2003. Derogada DOF 01-02-2008*
 
 III. Dar en garantía títulos de crédito que emitan, acepten o conserven en tesorería;
 
@@ -2521,39 +3127,41 @@ IV. Operar directa o indirectamente sobre los títulos representativos de su cap
 
 V. Celebrar operaciones y otorgar servicios con su clientela en los que se pacten condiciones y términos que se aparten de manera significativa de las condiciones de mercado prevalecientes en el momento de su otorgamiento, de las políticas generales de la institución, y de las sanas prácticas y usos bancarios;
 
-VI. Celebrar operaciones en virtud de las cuales resulten o puedan resultar deudores de la institución sus funcionarios y empleados, salvo que corresponda a prestaciones de carácter laboral otorgadas de manera general; los comisarios propietarios o suplentes; los auditores externos de la institución; o los ascendientes o descendientes en primer grado o cónyuges de las personas anteriormente señaladas. La Secretaría de Hacienda y Crédito Público podrá autorizar excepciones a lo dispuesto en esta fracción, mediante reglas de carácter general;
+VI. Se deroga.
+
+*Fracción derogada DOF 01-02-2008*
 
 VII. Aceptar o pagar documentos o certificar cheques en descubierto, salvo en los casos de apertura de crédito;
 
 VIII. Contraer responsabilidades u obligaciones por cuenta de terceros, distintas de las previstas en la fracción VIII del artículo 46 de esta Ley y con la salvedad a que se contrae la siguiente fracción;
 
-IX. Otorgar fianzas o cauciones, salvo cuando no puedan ser atendidas por las instituciones de fianzas, en virtud de su cuantía y previa autorización de la Secretaría de Hacienda y Crédito Público. Las garantías a que se refiere esta fracción habrán de ser por cantidad determinada y exigirán contragarantía en efectivo o en valores de los que puedan adquirir las instituciones de crédito conforme a esta Ley;
+IX. Se deroga.
+
+*Fracción derogada DOF 01-02-2008*
 
 X. Garantizar el cumplimiento de las obligaciones derivadas de los documentos domiciliados, al ceder su domicilio para pagos o notificaciones. Esta disposición deberá hacerse constar en el texto de los documentos en los cuales se exprese el domicilio convencional;
 
 XI. Comerciar con mercancías de cualquier clase, excepto las operaciones con oro, plata y divisas que puedan realizar en los términos de la presente Ley y de la Ley Orgánica del Banco de México;
 
-XII. Participar en sociedades que no sean de responsabilidad limitada y explotar por su cuenta establecimientos mercantiles o industriales o fincas rústicas, sin perjuicio de la facultad de poseer bonos, obligaciones, acciones u otros títulos de dichas empresas conforme a lo previsto en esta Ley. La Comisión Nacional Bancaria, podrá autorizar que continúen su explotación, cuando las reciban en pago de créditos o para aseguramiento de los ya concertados, sin exceder los plazos a que se refiere la fracción siguiente;
+XII. Participar en sociedades que no sean de responsabilidad limitada y explotar por su cuenta establecimientos mercantiles o industriales o fincas rústicas, sin perjuicio de la facultad de mantener en propiedad bonos, obligaciones, acciones u otros títulos de dichas empresas conforme a lo previsto en esta Ley. La Comisión Nacional Bancaria y de Valores, podrá autorizar mediante disposiciones de carácter general, que continúen su explotación temporal, cuando las reciban en pago de créditos o para aseguramiento de los ya concertados, en cuyo caso la institución de crédito de que se trate, deberá realizar el registro contable y estimación máxima de valor que la propia Comisión establezca para estos casos al amparo de lo previsto en los artículos 99 y 102 de esta Ley.
 
-XIII. Adquirir directa o indirectamente con recursos provenientes de sus pasivos, títulos, valores o bienes de los señalados en las fracciones I y III del artículo 55 de esta Ley. La Secretaría de Hacienda y Crédito Público, podrá autorizar excepciones, mediante reglas de carácter general.
+*Fracción reformada DOF 01-02-2008*
 
-*Párrafo reformado DOF 04-06-2001*
+XIII. Se deroga.
 
-Cuando una institución de crédito reciba en pago de adeudos o por adjudicación en remate dentro de juicios relacionados con créditos a su favor, títulos o valores, que no deba conservar en su activo, así como bienes o derechos de los señalados en esta fracción, deberá sujetarse a las disposiciones de carácter general que establezca la Comisión Nacional Bancaria;
+*Fracción reformada DOF 23-12-1993, 04-06-2001. Derogada DOF 01-02-2008*
 
-*Párrafo reformado DOF 23-12-1993*
+XIV. Se deroga.
 
-XIV. Mantener cuentas de cheques a aquellas personas que en el curso de dos meses hayan librado tres o más de dichos documentos, que presentados en tiempo no hubieren sido pagados por falta de fondos disponibles y suficientes, a no ser que esta falta de fondos se deba a causa no imputable al librador.
+*Fracción derogada DOF 06-02-2008*
 
-Cuando alguna persona incurra en la situación anterior, las instituciones darán a conocer a la Comisión Nacional Bancaria el nombre de la misma, para el efecto de que tal Organismo lo dé a conocer a todas las instituciones de crédito del país, las que en un periodo de un año no podrán abrirle cuenta. El interesado podrá acudir ante la citada Comisión a manifestar lo que a su derecho corresponda;
+XV. Se deroga.
 
-XV. Pagar anticipadamente, en todo o en parte, obligaciones a su cargo derivadas de depósitos bancarios de dinero, préstamos o créditos;
+*Fracción reformada DOF 04-06-2001. Derogada DOF 01-02-2008*
 
-*Fracción reformada DOF 04-06-2001*
+XV Bis. Se deroga.
 
-XV Bis. Pagar anticipadamente operaciones de reporto, salvo aquellas celebradas con el Banco de México, otras instituciones de crédito o casas de bolsa;
-
-*Fracción adicionada DOF 04-06-2001*
+*Fracción adicionada DOF 04-06-2001. Derogada DOF 01-02-2008*
 
 XV Bis 1. Pagar anticipadamente obligaciones a su cargo derivadas de la emisión de bonos bancarios, salvo que cumplan con los requisitos señalados, para tal efecto, en el artículo 63 de esta Ley;
 
@@ -2587,7 +3195,9 @@ XVIII. Celebrar operaciones u ofertas por cuenta propia o de terceros, a sus dep
 
 XIX. En la realización de las operaciones a que se refiere la fracción XV del artículo 46 de esta Ley:
 
-a) Celebrar operaciones con la propia institución en el cumplimiento de fideicomisos, mandatos o comisiones. El Banco de México podrá autorizar, mediante disposiciones de carácter general, la realización de determinadas operaciones cuando no impliquen un conflicto de intereses;
+a) Se deroga.
+
+*Inciso derogado DOF 01-02-2008*
 
 b) Responder a los fideicomitentes, mandantes o comitentes, del incumplimiento de los deudores, por los créditos que se otorguen, o de los emisores, por los valores que se adquieran, salvo que sea por su culpa, según lo dispuesto en la parte final del artículo 391 de la Ley General de Títulos y Operaciones de Crédito, o garantizar la percepción de rendimientos por los fondos cuya inversión se les encomiende.
 
@@ -2609,27 +3219,43 @@ e) Actuar en fideicomisos, mandatos o comisiones a través de los cuales se evad
 
 *Inciso adicionado DOF 13-06-2003*
 
-f) Utilizar fondos o valores de los fideicomisos, mandatos o comisiones destinados al otorgamiento de créditos, en que la fiduciaria tenga la facultad discrecional, en el otorgamiento de los mismos para realizar operaciones en virtud de las cuales resulten o puedan resultar deudores sus delegados fiduciarios; los miembros del consejo de administración o consejo directivo, según corresponda, tanto propietarios como suplentes, estén o no en funciones; los empleados y funcionarios de la institución; los comisarios propietarios o suplentes, estén o no en funciones; los auditores externos de la institución; los miembros del comité técnico del fideicomiso respectivo; los ascendientes o descendientes en primer grado o cónyuges de las personas citadas, las sociedades en cuyas asambleas tengan mayoría dichas personas o las mismas instituciones, asimismo aquellas personas que el Banco de México determine mediante disposiciones de carácter general, y
+f) Utilizar fondos o valores de los fideicomisos, mandatos o comisiones destinados al otorgamiento de créditos, en que la fiduciaria tenga la facultad discrecional, en el otorgamiento de los mismos para realizar operaciones en virtud de las cuales resulten o puedan resultar deudores sus delegados fiduciarios; los miembros del consejo de administración o consejo directivo, según corresponda, tanto propietarios como suplentes, estén o no en funciones; los empleados y funcionarios de la institución; los comisarios propietarios o suplentes, estén o no en funciones; los auditores externos de la institución; los miembros del comité técnico del fideicomiso respectivo; los ascendientes o descendientes en primer grado o cónyuges de las personas citadas, las sociedades en cuyas asambleas tengan mayoría dichas personas o las mismas instituciones, asimismo aquellas personas que el Banco de México determine mediante disposiciones de carácter general;
 
-*Inciso adicionado DOF 13-06-2003*
+*Inciso adicionado DOF 13-06-2003. Reformado DOF 01-02-2008, 06-02-2008*
 
-g) Administrar fincas rústicas, a menos que hayan recibido la administración para distribuir el patrimonio entre herederos, legatarios, asociados o acreedores, o para pagar una obligación o para garantizar su cumplimiento con el valor de la misma finca o de sus productos, y sin que en estos casos la administración exceda del plazo de dos años, salvo los casos de fideicomisos a la producción o fideicomisos de garantía.
+g) Administrar fincas rústicas, a menos que hayan recibido la administración para distribuir el patrimonio entre herederos, legatarios, asociados o acreedores, o para pagar una obligación o para garantizar su cumplimiento con el valor de la misma finca o de sus productos, y sin que en estos casos la administración exceda del plazo de dos años, salvo los casos de fideicomisos a la producción o fideicomisos de garantía, y
+
+*Inciso adicionado DOF 13-06-2003. Reformado DOF 06-02-2008*
+
+h) Celebrar fideicomisos que administren sumas de dinero que aporten periódicamente grupos de consumidores integrados mediante sistemas de comercialización, destinados a la adquisición de determinados bienes o servicios, de los previstos en la Ley Federal de Protección al Consumidor.
+
+*Inciso adicionado DOF 06-02-2008*
 
 Cualquier pacto contrario a lo dispuesto en los incisos anteriores, será nulo.
 
-*Inciso adicionado DOF 13-06-2003*
+*Párrafo adicionado DOF 13-06-2003*
 
-XX. Proporcionar la información que obtengan con motivo de la celebración de operaciones con sus clientes, para la comercialización de productos o servicios, salvo que cuenten con el consentimiento expreso del cliente respectivo.
+XX. Proporcionar, para cualquier fin, incluyendo la comercialización de productos o servicios, la información que obtengan con motivo de la celebración de operaciones con sus clientes, salvo que cuenten con el consentimiento expreso del cliente respectivo, el cual deberá constar en una sección especial dentro de la documentación que deba firmar el cliente para contratar una operación o servicio con una institución de crédito, y siempre que la firma autógrafa de aquél relativa al texto de dicho consentimiento sea adicional a la normalmente requerida por la institución para la celebración de la operación o servicio solicitado. En ningún caso, el otorgamiento de dicho consentimiento será condición para la contratación de dicha operación o servicio, y
 
-*Fracción adicionada DOF 04-06-2001*
+*Fracción adicionada DOF 04-06-2001. Reformada DOF 01-02-2008*
 
-El Banco de México podrá autorizar mediante reglas generales excepciones a lo dispuesto en las fracciones II, XV y XV Bis de este artículo, con vistas a propiciar el sano desarrollo del sistema financiero.
+XXI. Realizar operaciones no autorizadas conforme a lo establecido en el tercer párrafo del artículo 46 de esta Ley.
 
-*Párrafo reformado DOF 15-02-1995, 04-06-2001*
+*Fracción adicionada DOF 01-02-2008*
 
-La Comisión Nacional Bancaria y de Valores podrá autorizar excepciones a lo dispuesto en la fracción I de este artículo siempre y cuando sea para coadyuvar a la estabilidad de las instituciones de crédito o del sistema bancario.
+Penúltimo párrafo.- Se deroga.
 
-*Párrafo adicionado DOF 15-02-1995. Reformado DOF 04-06-2001*
+*Párrafo reformado DOF 15-02-1995, 04-06-2001. Derogado DOF 01-02-2008*
+
+Último párrafo.- Se deroga.
+
+*Párrafo adicionado DOF 15-02-1995. Reformado DOF 04-06-2001. Derogado DOF 01-02-2008*
+
+##### Artículo 106 Bis.
+
+Los actos jurídicos que se celebren en contravención a lo establecido por esta Ley o por las disposiciones que de ella emanen, así como a las condiciones que, en lo particular, se señalen en las autorizaciones que se emitan para que se organicen y operen instituciones de banca múltiple con tal carácter y en los demás actos administrativos, darán lugar a la imposición de las sanciones administrativas y penales que correspondan, sin que dichas contravenciones produzcan la nulidad de los actos, en protección de terceros de buena fe, salvo que esta Ley establezca expresamente lo contrario.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ### CAPITULO II · De las Sanciones Administrativas
 
@@ -2637,79 +3263,435 @@ La Comisión Nacional Bancaria y de Valores podrá autorizar excepciones a lo di
 
 El uso de las palabras a que se refiere el artículo 105 de esta Ley, en el nombre de personas morales y establecimientos distintos a los autorizados para ello conforme al mismo precepto, se castigará por la Comisión Nacional Bancaria con multa por cantidad que no será menor de cien veces ni mayor de cinco mil veces el salario mínimo general diario vigente en el Distrito Federal, y la negociación respectiva será clausurada administrativamente por esa Comisión hasta que su nombre sea cambiado.
 
+##### Artículo 107 Bis.
+
+La Comisión Nacional Bancaria y de Valores, para determinar si la infracción administrativa cometida en términos de lo dispuesto por la presente Ley, se considera como grave, tomará en cuenta cualquiera de los aspectos siguientes:
+
+I. El impacto que en el sistema bancario mexicano puede producir la infracción;
+
+II. El monto del quebranto o perjuicio patrimonial causado;
+
+III. La existencia de un lucro obtenido en forma indebida;
+
+IV. El incumplimiento a los requisitos de honorabilidad impuestos por la Ley y las disposiciones de carácter general que de ella emanen, por parte del infractor;
+
+V. La negligencia inexcusable o dolo con que se hubiere actuado, o
+
+VI. Las demás circunstancias que la Comisión Nacional Bancaria y de Valores estime aplicables para tales efectos.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ##### Artículo 108.
 
-El incumplimiento o la violación de la presente Ley, de la Ley del Banco de México y de las disposiciones que emanen de ellas, por las instituciones de crédito o las personas a que se refieren los artículos 7o., 88, 89 y 92 de esta Ley, serán sancionados con multa que impondrá administrativamente la Comisión Nacional Bancaria y de Valores, hasta del cinco por ciento del capital pagado y reservas de capital de la institución o sociedad de que se trate o hasta cien mil veces el salario mínimo general diario vigente en el Distrito Federal, debiendo notificarse al consejo de administración o consejo directivo correspondiente.
+Las infracciones a esta ley o a las disposiciones que sean emitidas con base en ésta por la Secretaría de Hacienda y Crédito Público o la Comisión Nacional Bancaria y de Valores serán sancionadas con multa administrativa que impondrá la citada Comisión, a razón de días de salario mínimo general vigente para el Distrito Federal, conforme a lo siguiente:
 
-*Párrafo reformado DOF 23-07-1993, 18-07-2006*
+I. Multa de 200 a 2,000 días de salario:
 
-(Se deroga el segundo párrafo).
+a) A las instituciones de crédito, fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico, así como a las personas a que se refieren los artículos 7°, 88, 89 y 92 de esta Ley, que no proporcionen dentro de los plazos establecidos para tal efecto, la información o documentación a que se refiere esta Ley o las disposiciones que emanan de ella, así como por omitir proporcionar la requerida por la Secretaría de Hacienda y Crédito Público o por la Comisión Nacional Bancaria y de Valores.
 
-*Párrafo adicionado DOF 23-07-1993. Derogado DOF 22-07-1994*
+b) A las instituciones de crédito que no cumplan con las obligaciones previstas en el artículo 96 de la presente Ley o en las disposiciones a que dicho artículo se refiere.
 
-En la imposición de estas sanciones, la Comisión Nacional Bancaria tomará en cuenta las medidas correctivas que aplique el Banco de México.
+c) A las instituciones de crédito o las personas a que se refieren el artículo 88 de esta Ley, por no proporcionar los estados financieros mensuales, trimestrales o anuales, dentro de los plazos establecidos en esta Ley o en las disposiciones que emanen de ella para tales efectos. Asimismo, a las citadas instituciones por no publicar los estados financieros trimestrales o anuales, dentro de los plazos establecidos en esta Ley o en las disposiciones que de ella emanen para tales efectos.
 
-El incumplimiento por parte de las instituciones de banca múltiple de cualquiera de las medidas correctivas a que se refieren los artículos 134 Bis y 134 Bis 1 de esta Ley, así como de las establecidas en las reglas de carácter general que de ellos emanen, será sancionado por parte de la Comisión Nacional Bancaria y de Valores con multa equivalente de veinte mil a doscientas mil veces el salario mínimo general diario vigente en el Distrito Federal. Lo anterior es sin perjuicio de la facultad de la Secretaría de Hacienda y Crédito Público para revocar la autorización otorgada para organizarse como institución de banca múltiple y operar con tal carácter, cuando se ubique en el supuesto previsto en la fracción X del artículo 28 de esta Ley.
+d) A los auditores externos independientes y demás profesionistas o expertos que rindan o proporcionen dictámenes u opiniones a las instituciones de crédito y a las personas a que se refieren los artículos 7°, 88, 89 y 92 de esta ley, que incurran en infracciones a la presente Ley o a las disposiciones que emanen de ella para tales efectos.
 
-*Párrafo adicionado DOF 16-06-2004*
+e) A las instituciones de crédito que no cumplan con lo señalado por el artículo 101 de esta Ley o por las disposiciones a que se refiere dicho precepto.
 
-> Texto del primer párrafo del artículo 108 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 108.- El incumplimiento o la violación de la presente Ley, de la Ley Orgánica del Banco de México y de las disposiciones que emanen de ellas, por las instituciones de crédito o las personas a que se refieren los artículos 7o., 88, 89, 92 y 103, fracción IV de esta Ley, serán sancionados con multa que impondrá administrativamente la Comisión Nacional Bancaria, hasta del cinco por ciento del capital pagado y reservas de capital de la institución o sociedad de que se trate o hasta cien mil veces el salario mínimo general diario vigente en el Distrito Federal, debiendo notificarse al consejo de administración o consejo directivo correspondiente.
->
-> ..........
->
-> ..........
+f) A las instituciones de crédito que no cumplan con lo previsto por el artículo 95 de esta Ley así como las disposiciones que emanen de éste.
+
+g) A los accionistas de instituciones de banca múltiple que, en contravención a lo preceptuado por el artículo 12 de esta Ley, omitan pagar en efectivo las acciones de instituciones de banca múltiple que suscriban.
+
+h) A las instituciones de banca múltiple que omitan someter a la aprobación su escritura constitutiva o cualquier modificación a ésta. A las personas que contravengan lo dispuesto por el artículo 14 de esta Ley. A las instituciones de banca múltiple que omitan informar respecto de la adquisición de acciones a que se refieren los artículos 13, 17, 45-G y 45-H de esta Ley, en contravención a lo establecido por el artículo 18 de este mismo ordenamiento legal.
+
+i) A las instituciones de crédito, así como a las demás personas morales reguladas por esta Ley, que incumplan con cualquiera de las disposiciones a que se refiere el artículo 96 Bis de la misma.
+
+II. Multa de 1,000 a 5,000 días de salario:
+
+a) A las instituciones de crédito que, en contravención a lo dispuesto por el artículo 12 de esta Ley, omitan mantener en depósito sus acciones en alguna de las instituciones para el depósito de valores reguladas por la Ley del Mercado de Valores.
+
+b) Al consejero de la institución de banca múltiple que, en contravención a lo dispuesto por el artículo 23 de esta Ley, omita excusarse de participar en la deliberación o votación de cualquier asunto que le implique un conflicto de interés.
+
+c) A las instituciones de crédito que no cumplan con las obligaciones previstas en el artículo 66 de esta Ley.
+
+d) A las instituciones de crédito que no cumplan con las obligaciones previstas en el artículo 79 de esta Ley.
+
+e) A las instituciones de crédito que no cumplan con lo señalado por el artículo 99 o 102 de esta Ley o por las disposiciones a que se refieren dichos preceptos.
+
+III. Multa de 3,000 a 15,000 días de salario:
+
+a) A las instituciones de crédito que no cumplan con lo señalado por el artículo 93 de la presente Ley o las disposiciones a que dicho precepto se refiere.
+
+b) A las instituciones de crédito que no cumplan con lo preceptuado por el artículo 99-A de esta Ley.
+
+c) A las instituciones de banca múltiple que no cumplan con lo preceptuado por el artículo 19 de esta Ley, así como las disposiciones a que dicho precepto se refiere.
+
+d) A las instituciones de crédito y demás personas reguladas por esta Ley que se opongan u obstaculicen el ejercicio de las facultades que ésta y otras disposiciones aplicables le confieren a la Secretaría de Hacienda y Crédito Público o a la Comisión Nacional Bancaria y de Valores. No se entenderá como obstaculización el hacer valer los recursos de defensa que la ley prevé y en cualquier caso, previo a la sanción, se deberá oír al infractor.
+
+e) A las personas que adquieran acciones de una institución de banca múltiple, en contravención a lo establecido en los artículos 13, 17, 45-G y 45-H de esta Ley.
+
+IV. Multa de 5,000 a 20,000 días de salarios:
+
+a) A las instituciones de crédito que den noticias o información de los depósitos, servicios o cualquier tipo de operaciones en contravención a lo dispuesto por el artículo 117 de esta Ley.
+
+b) A las instituciones de crédito que no den cumplimiento a las acciones preventivas y correctivas ordenadas por la Comisión Nacional Bancaria y de Valores, en el ejercicio de sus atribuciones en materia de inspección y vigilancia, excepto aquéllas previstas en la fracción V de este artículo.
+
+c) A las instituciones de crédito que no cumplan con lo preceptuado por el artículo 50 de esta Ley así como las disposiciones que emanan de ésta.
+
+d) A las instituciones de crédito que no cumplan con lo preceptuado por el artículo 55 de esta Ley así como disposiciones que emanan de ésta.
+
+e) A las instituciones de crédito que no cumplan con las obligaciones previstas en el artículo 65 de esta Ley.
+
+f) A las instituciones de crédito que, al realizar operaciones con valores, no cumplan con lo dispuesto por el artículo 53 de esta Ley.
+
+g) A las instituciones de crédito que no cumplan con los lineamientos y requisitos previstos en los artículos 73 y 73 Bis de la presente Ley.
+
+h) A las instituciones de crédito que no cumplan con lo señalado por el artículo 76 de la presente Ley o por las disposiciones a que dicho precepto se refiere.
+
+i) A las instituciones de crédito que no cumplan con lo dispuesto en los párrafos segundo y tercero del artículo 96 Bis de esta Ley.
+
+V. Multa de 20,000 a 100,000 días de salario:
+
+a) A las instituciones de crédito que proporcionen, en forma dolosa, información falsa, imprecisa o incompleta a las autoridades financieras, que tenga como consecuencia que no se refleje su verdadera situación financiera, administrativa, económica o jurídica, siempre y cuando se compruebe que el director general o algún miembro del consejo de administración de la institución correspondiente tuvo conocimiento de tal acto.
+
+b) A las instituciones de banca múltiple que no cumplan con cualquiera de las medidas correctivas a que se refieren los artículos 134 Bis y 134 Bis 1 de esta Ley o las disposiciones que de ellos emanen.
+
+La Comisión Nacional Bancaria y de Valores podrá abstenerse de sancionar a las entidades y personas reguladas por esta ley, siempre y cuando se trate de las conductas infractoras señaladas en las fracciones I y II del presente artículo y, además, justifique la causa de tal abstención y se refieran a hechos, actos u omisiones que no revistan gravedad ni constituyan delito o pongan en peligro los intereses de terceros o del propio sistema financiero.
+
+Articulo reformado DOF 23-07-1993, 22-07-1994, 16-06-2004, 18-07-2006, 01-02-2008, 06-02-2008
+
+##### Artículo 108 Bis.
+
+Las infracciones que consistan en realizar operaciones prohibidas o no autorizadas, conforme a esta ley y las disposiciones que emanan de ella, serán sancionadas con multa que se impondrá, en su caso, a las instituciones de crédito, así como a las personas a que se refieren los artículos 7o, 45-A, fracciones I y III y 89 de la misma, de acuerdo a lo siguiente:
+
+I. Multa por el equivalente del 1% hasta el 4% del importe de la operación de que se trate o, en caso de que no se pueda determinar el monto de la operación, de 5,000 a 10,000 días de salario, a las instituciones de crédito que contravengan lo dispuesto por las fracciones V, VII, VIII, XI, XII, XV Bis 1, XV Bis 2, XVIII, XIX, inciso g, y XX del artículo 106 de esta ley, así como en los artículos 17, primer párrafo, 27, primer párrafo, 27 Bis, primer párrafo, 45-H, 45-I, 75, fracción III, 85 Bis, primer párrafo, 87, segundo y tercer párrafos, 88, primer párrafo y 89, primer párrafo, de la misma.
+
+II. Multa del 5% hasta el 15% del importe de la operación de que se trate o, en caso de que no se pueda determinar el monto de la operación, de 10,000 a 30,000 días de salario, a las instituciones de crédito que contravengan lo dispuesto por las fracciones III, IV, X, XVI, XVII y XIX, incisos b, c, d, e, f y h del artículo 106 de esta Ley.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 108 Bis 1.
+
+Las personas que realicen actividades, servicios u operaciones para las que esta Ley prevé que se requiere una autorización, sin tenerla, serán sancionadas con multa que se les impondrá de acuerdo a lo siguiente:
+
+I. Multa de 1,000 a 5,000 días de salario:
+
+a) A las personas morales y establecimientos distintos a los autorizados que en su nombre usen las palabras banco, crédito, ahorro, fiduciario u otras que expresen ideas semejantes en cualquier idioma, por las que pueda inferirse el ejercicio de la banca y del crédito, salvo aquellas exceptuadas por el segundo párrafo del artículo 105 de esta Ley; y
+
+b) A las personas morales y establecimientos distintos a los autorizados que en su nombre expresen ideas en cualquier idioma, por las que pueda inferirse que se trata de instituciones de banca múltiple, oficinas de representación de entidades financieras del exterior o sociedades controladoras filiales.
+
+II. Multa de 5,000 a 20,000 días de salario:
+
+a) A las oficinas de representación de entidades financieras del exterior que, en contravención a lo dispuesto por el artículo 7o de esta Ley, se establezcan en territorio nacional sin contar con autorización de la Secretaría de Hacienda y Crédito Público;
+
+b) A la persona que, en contravención a lo dispuesto por los artículos 2o, 7o ó 103 de esta Ley, se organicen u operen a efecto de captar recursos del público en el mercado nacional para su colocación en el público, mediante actos causantes de pasivo directo o contingente, obligándose a cubrir el principal y, en su caso, los accesorios financieros de los recursos captados;
+
+c) A las personas que, en contravención a lo dispuesto por el artículo 45-C de esta Ley, se organicen u operen como filiales sin contar con autorización de la Secretaría de Hacienda y Crédito Público.
+
+*Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 109.
 
-La infracción a cualquiera de las disposiciones de esta Ley, que no tengan sanción especialmente señalada, se castigará con multa equivalente de cien a cincuenta mil veces el salario mínimo general diario vigente en el Distrito Federal, que impondrá administrativamente la Comisión Nacional Bancaria.
+La infracción a cualquier otro precepto de esta Ley o de las disposiciones que de ella deriven, distinta de las señaladas expresamente en algún otro artículo de esta Ley y que no tenga sanción especialmente señalada en este ordenamiento será sancionada con multa de 1,000 a 5,000 días de salario, o del 0.1% hasta el 1% de su capital pagado y reservas de capital, dependiendo de la naturaleza de la infracción.
+
+*Artículo reformado DOF 06-02-2008*
+
+##### Artículo 109 Bis.
+
+En los procedimientos administrativos de imposición de sanciones previstos en esta Ley se admitirán toda clase de pruebas. En el caso de la confesional a cargo de autoridades, ésta deberá ser desahogada por escrito.
+
+Una vez desahogado el derecho de audiencia a que se refiere el artículo 109 Bis 2 de esta Ley o bien, presentado el escrito mediante el cual se interponga recurso de revisión, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
+
+La Comisión Nacional Bancaria y de Valores podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 1.
+
+La facultad de la Comisión Nacional Bancaria y de Valores para imponer las sanciones de carácter administrativo previstas en esta ley, así como en las disposiciones que de ella emanen, caducará en un plazo de cinco años, contado a partir del día hábil siguiente al que se realizó la conducta o se actualizó el supuesto de infracción.
+
+El plazo de caducidad señalado en el párrafo inmediato anterior se interrumpirá al iniciarse los procedimientos relativos. Se entenderá que el procedimiento de que se trata ha iniciado a partir de la notificación al presunto infractor del oficio mediante el cual se le concede el derecho de audiencia a que hace referencia la fracción I del artículo 109 Bis 2 de esta ley.
+
+Para calcular el importe de las multas en aquellos supuestos contemplados por esta ley a razón de días de salario, se tendrá como base el salario mínimo general diario vigente en el Distrito Federal el día en que se realice la conducta sancionada o se actualice el supuesto que dé motivo a la sanción correspondiente.
+
+Las multas que la citada Comisión imponga deberán ser pagadas dentro de los quince días hábiles siguientes al de su notificación. Cuando las multas no se paguen dentro del plazo señalado en este párrafo, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, en los mismos términos que establece el Código Fiscal de la Federación para este tipo de supuestos.
+
+En caso de que el infractor pague las multas impuestas por la mencionada Comisión dentro de los quince días referidos en el párrafo anterior, se aplicará una reducción en un veinte por ciento de su monto, siempre y cuando no se hubiere interpuesto medio de defensa alguno en contra de dicha multa.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 2.
+
+La Comisión Nacional Bancaria y de Valores, en la imposición de sanciones de carácter administrativo a que se refiere esta ley, se sujetará a lo siguiente:
+
+I. Se otorgará audiencia al infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La Comisión Nacional Bancaria y de Valores, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+
+II. En caso de que el infractor no hiciere uso del derecho de audiencia dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente.
+
+III. En la imposición de sanciones se tomarán en cuenta, en su caso, lo siguiente:
+
+a) La afectación a terceros o al sistema financiero;
+
+b) La reincidencia, las causas que la originaron y, en su caso, las acciones correctivas aplicadas por el presunto infractor. Se considerará reincidente al que haya incurrido en una infracción que haya sido sancionada y, en adición a aquella, cometa la misma infracción, dentro de los dos años inmediatos siguientes a la fecha en que haya quedado firme la resolución correspondiente;
+
+c) La cuantía de la operación, y
+
+d) La intención de realizar la conducta.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 3.
+
+Las sanciones serán impuestas por la Junta de Gobierno de la Comisión Nacional Bancaria y de Valores, la que podrá delegar esa facultad, en razón de la naturaleza de la infracción o del monto de la multa, al presidente o a los demás servidores públicos de esa Comisión.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 4.
+
+La Comisión Nacional Bancaria y de Valores podrá, atendiendo a las circunstancias de cada caso, imponer la multa que corresponda al infractor en los supuestos señalados en las fracciones I y II del artículo 108 de esta ley, o bien, solamente amonestarlo.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 5.
+
+Las multas a que se refiere el Capítulo II del Título Quinto de esta ley podrán ser impuestas a las instituciones de crédito y personas morales reguladas por la presente ley, así como a los miembros del consejo de administración, directores generales, directivos, funcionarios, empleados o personas que ostenten un cargo, mandato, comisión o cualquier otro título jurídico que las citadas instituciones de crédito otorguen a terceros para la realización de sus operaciones, que hayan incurrido directamente o hayan ordenado la realización de la conducta materia de la infracción. Sin perjuicio de lo anterior, la Comisión Nacional Bancaria y de Valores, atendiendo a las circunstancias de cada caso, podrá proceder conforme a lo previsto en el artículo 25 de esta ley.
+
+Las multas impuestas por la Comisión Nacional Bancaria y de Valores a las instituciones de crédito se harán efectivas mediante cargos del importe respectivo que se hagan en la cuenta que lleva el Banco de México a dichas instituciones. Corresponderá a la Secretaría de Hacienda y Crédito Público hacer efectivas las multas a personas distintas a las instituciones de crédito.
+
+El Banco de México realizará los cargos respectivos cuando la Comisión Nacional Bancaria y de Valores se lo solicite, por tratarse de multas contra las cuales no proceda ya medio de defensa legal alguno o la institución de crédito manifieste por escrito a la citada Comisión, su conformidad para que se realice el referido cargo.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 6.
+
+La Comisión Nacional Bancaria y de Valores considerará como atenuante en la imposición de sanciones administrativas, cuando el presunto infractor, de manera espontánea y previo al inicio del procedimiento de imposición de sanción a que se refiere la presente Ley, informe por escrito de la violación en que hubiere incurrido a la citada Comisión y corrija las omisiones o contravenciones a las normas aplicables en que hubiere incurrido o, en su caso, presente ante la misma Comisión un programa de corrección que tenga por objeto evitar que la institución de crédito o, en su caso, la persona moral regulada por esta ley, se ubique de nueva cuenta en la conducta infractora. Asimismo, se considerará como atenuante la acreditación que el presunto infractor haga ante la Comisión de haber resarcido el daño causado, así como el hecho de que aporte información que coadyuve en el ejercicio de las atribuciones de la Comisión Nacional Bancaria y de Valores en materia de inspección y vigilancia, a efecto de deslindar responsabilidades.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 7.
+
+Los procedimientos para la imposición de las sanciones administrativas a que se refiere esta ley se iniciarán con independencia de la opinión de delito que, en su caso, emita la Comisión Nacional Bancaria y de Valores en términos del artículo 115 del presente ordenamiento legal.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 109 Bis 8.
+
+En ejercicio de sus facultades sancionadoras, la Comisión Nacional Bancaria y de Valores, ajustándose a los lineamientos que apruebe su Junta de Gobierno, deberá hacer del conocimiento del público en general, a través de su portal de Internet, las sanciones que al efecto imponga por infracciones a esta Ley, una vez que dichas resoluciones hayan quedado firmes o sean cosa juzgada, para lo cual deberá señalar exclusivamente la denominación o razón social del infractor, el precepto infringido y la sanción.
+
+*Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 110.
 
-Para la imposición de las sanciones previstas en este capítulo, la Comisión Nacional Bancaria deberá oír previamente al interesado y tomar en cuenta la importancia de la infracción, las condiciones del infractor y la conveniencia de evitar prácticas tendientes a contravenir las disposiciones de esta Ley.
+Los afectados con motivo de los actos de la Comisión Nacional Bancaria y de Valores que pongan fin a los procedimientos de autorizaciones, de modificaciones a los modelos de contratos de adhesión utilizados por las instituciones de crédito o de la imposición de sanciones administrativas, podrán acudir en defensa de sus intereses interponiendo recurso de revisión, cuya interposición será optativa.
 
-Tratándose de reincidencia se podrá aplicar hasta el doble de la sanción prevista.
+El recurso de revisión deberá interponerse por escrito dentro de los quince días hábiles siguientes a la fecha en que surta efectos la notificación del acto respectivo y deberá presentarse ante la Junta de Gobierno de la Comisión Nacional Bancaria y de Valores, cuando el acto haya sido emitido por dicha Junta o por el presidente de esa misma Comisión, o ante este último cuando se trate de actos realizados por otros servidores públicos.
 
-Las sanciones serán impuestas por la Junta de Gobierno de la Comisión quien podrá delegar esa facultad en razón de la naturaleza de la infracción o del monto de la multa, al Presidente o a los demás servidores públicos de la propia Comisión.
+El escrito mediante el cual se interponga el recurso de revisión deberá contener:
 
-*Párrafo reformado DOF 23-07-1993*
+I. El nombre, denominación o razón social del recurrente;
 
-En contra de las sanciones que imponga la Comisión Nacional Bancaria procederá el recurso de revocación ante la misma, el cual deberá interponerse por escrito dentro de los quince días hábiles siguientes al de su notificación. El recurso previsto en este párrafo es de agotamiento obligatorio antes de acudir a otras instancias.
+II. Domicilio para oír y recibir toda clase de citas y notificaciones;
 
-*Párrafo reformado DOF 23-07-1993*
+III. Los documentos con los que se acredita la personalidad de quien promueve;
 
-El recurso señalado en el párrafo anterior deberá interponerse ante el Presidente de la Comisión cuando se trate de sanciones impuestas por los demás servidores públicos de ese órgano desconcentrado, y ante la Junta de Gobierno del mismo, cuando la sanción haya sido impuesta por el Presidente o por la propia Junta.
+IV. El acto que se recurre y la fecha de su notificación;
 
-*Párrafo reformado DOF 23-07-1993*
+V. Los agravios que se le causen con motivo del acto señalado en la fracción IV anterior, y
 
-En el escrito en que la parte afectada interponga el recurso deberán expresarse el acto impugnado y los agravios que el mismo cause, y se acompañarán u ofrecerán, según corresponda, las pruebas que al efecto se juzgue convenientes.
+VI. Las pruebas que se ofrezcan, las cuales deberán tener relación inmediata y directa con el acto impugnado.
 
-*Párrafo adicionado DOF 23-07-1993*
+Cuando el recurrente no cumpla con alguno de los requisitos a que se refieren las fracciones I a VI de este artículo, la Comisión Nacional Bancaria y de Valores lo prevendrá, por escrito y por única ocasión, para que subsane la omisión prevenida dentro de los tres días hábiles siguientes al en que surta efectos la notificación de dicha prevención y, en caso que la omisión no sea subsanada en el plazo indicado en este párrafo, dicha Comisión lo tendrá por no interpuesto. Si se omitieran las pruebas se tendrán por no ofrecidas.
 
-Cuando no se señale el acto impugnado o no se expresen agravios, la autoridad competente desechará por improcedente el recurso interpuesto. Si se omitieron las pruebas se tendrán por no ofrecidas.
+*Artículo reformado DOF 23-07-1993, 06-02-2008*
 
-*Párrafo adicionado DOF 23-07-1993*
+##### Artículo 110 Bis.
 
-La resolución del recurso de revocación podrá desecharlo por improcedente, o bien confirmar, mandar reponer por uno nuevo que lo sustituya, o revocar, el acto impugnado, y deberá ser emitida en un plazo no superior a los cuarenta y cinco días hábiles posteriores a aquél en que se interpuso el recurso, cuando deba ser resuelto por el Presidente de la Comisión, ni de sesenta días hábiles cuando se trate de recursos competencia de la Junta de Gobierno.
+La interposición del recurso de revisión suspenderá los efectos del acto impugnado cuando se trate de multas.
 
-*Párrafo adicionado DOF 23-07-1993*
+*Artículo adicionado DOF 06-02-2008*
 
-Las multas impuestas por la Comisión Nacional Bancaria a las instituciones de crédito se harán efectivas cargando su importe en la cuenta que lleva el Banco de México a dichas instituciones. Corresponderá a la Secretaría de Hacienda y Crédito Público hacer efectivas las multas a personas distintas a las instituciones de crédito.
+##### Artículo 110 Bis 1.
 
-*Párrafo adicionado DOF 23-07-1993*
+El órgano encargado de resolver el recurso de revisión podrá:
 
-El Banco de México realizará los cargos respectivos en la fecha en que la Comisión Nacional Bancaria se lo solicite por tratarse de multas contra las cuales no proceda ya medio de defensa alguno. Para tales efectos, la institución de crédito afectada dará aviso por escrito a la Comisión simultáneamente al ejercicio de cualquier medio de defensa ante la autoridad competente.
+I. Desecharlo por improcedente;
 
-*Párrafo adicionado DOF 23-07-1993*
+II. Sobreseerlo en los casos siguientes:
 
-### CAPITULO III · De los Delitos
+a) Por desistimiento expreso del recurrente.
+
+b) Por sobrevenir una causal de improcedencia.
+
+c) Por haber cesado los efectos del acto impugnado.
+
+d) Las demás que conforme a la ley procedan.
+
+III. Confirmar el acto impugnado;
+
+IV. Revocar total o parcialmente el acto impugnado, y
+
+V. Modificar o mandar reponer el acto impugnado o dictar u ordenar expedir uno nuevo que lo sustituya.
+
+No se podrán revocar o modificar los actos administrativos en la parte no impugnada por el recurrente.
+
+El órgano encargado de resolver el recurso de revisión deberá atenderlo sin la intervención del servidor público de la Comisión Nacional Bancaria y de Valores que haya dictaminado la sanción administrativa que haya dado origen a la imposición del recurso correspondiente.
+
+La resolución de los recursos de revisión deberá ser emitida en un plazo que no exceda a los noventa días hábiles posteriores a la fecha en que se interpuso el recurso, cuando deba ser resuelto por el presidente de la Comisión, ni a los ciento veinte días hábiles cuando se trate de recursos que sean competencia de la Junta de Gobierno.
+
+La Comisión Nacional Bancaria y de Valores deberá prever los mecanismos que eviten conflictos de interés entre el área que emite la resolución objeto del recurso y aquella que lo resuelve.
+
+*Artículo adicionado DOF 06-02-2008*
+
+### Capítulo III · De las Notificaciones
+
+*Capítulo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 2.
+
+Las notificaciones de los requerimientos, visitas de inspección ordinarias y especiales, medidas cautelares, solicitudes de información y documentación, citatorios, emplazamientos, resoluciones de imposición de sanciones administrativas o de cualquier acto que ponga fin a los procedimientos de suspensión, revocación de autorizaciones a que se refiere la presente ley, así como los actos que nieguen las autorizaciones a que se refiere la presente ley y las resoluciones administrativas que le recaigan a los recursos de revisión y a las solicitudes de condonación interpuestos conforme a las leyes aplicables, se podrán realizar de las siguientes maneras:
+
+I. Personalmente, conforme a lo siguiente:
+
+a) En las oficinas de las autoridades financieras, de acuerdo a lo previsto en el artículo 110 Bis 5 de esta Ley.
+
+b) En el domicilio del interesado o de su representante, en términos de lo previsto en los artículos 110 Bis 6 y 110 Bis 9 de esta Ley.
+
+c) En cualquier lugar en el que se encuentre el interesado o su representante, en los supuestos establecidos en el artículo 110 Bis 7 de esta Ley.
+
+II. Mediante oficio entregado por mensajero o por correo certificado, ambos con acuse de recibo;
+
+III. Por edictos, en los supuestos señalados en el artículo 110 Bis 10 de esta Ley, y
+
+IV. Por medio electrónico, en el supuesto previsto en el artículo 110 Bis 11 de esta Ley.
+
+Respecto a la información y documentación que deba exhibirse a los inspectores de la Comisión al amparo de una visita de inspección se deberá observar lo previsto en el reglamento expedido por el Ejecutivo Federal, en materia de supervisión, al amparo de lo establecido en el artículo 5, primer párrafo de la Ley de la Comisión Nacional Bancaria y de Valores.
+
+Para efectos de este Capítulo, se entenderá por autoridades financieras a la Secretaría, Comisión y Banco de México.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 3.
+
+Las autorizaciones, revocaciones de autorizaciones solicitadas por el interesado o su representante, los actos que provengan de trámites promovidos a petición del interesado y demás actos distintos a los señalados en el artículo 110 Bis 2 de esta Ley, podrán notificarse mediante la entrega del oficio en el que conste el acto correspondiente, en las oficinas de la autoridad que realice la notificación, recabando en copia de dicho oficio la firma y nombre de la persona que la reciba.
+
+Asimismo, las autoridades financieras podrán efectuar dichas notificaciones por correo ordinario, telegrama, fax, correo electrónico o mensajería cuando el interesado o su representante se lo soliciten por escrito señalando los datos necesarios para recibir la notificación, dejando constancia en el expediente respectivo, de la fecha y hora en que se realizó.
+
+También, se podrán notificar los actos a que se refiere el primer párrafo del presente artículo por cualquiera de las formas de notificación señaladas en el artículo 110 Bis 2 de esta Ley.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 4.
+
+Las notificaciones de visitas de investigación y de la declaración de intervención a que se refiere esta ley se realizarán en un solo acto y conforme a lo previsto en el reglamento a que hace referencia el penúltimo párrafo del artículo 110 Bis 2 de esta Ley.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 5.
+
+Las notificaciones personales podrán efectuarse en las oficinas de las autoridades financieras solamente cuando el interesado o su representante acuda a las mismas y manifieste su conformidad en recibir las notificaciones; para lo cual quien realice la notificación levantará por duplicado un acta que cumpla con la regulación aplicable a este tipo de actos.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 6.
+
+Las notificaciones personales también podrán practicarse con el interesado o con su representante, en el último domicilio que hubiere proporcionado a la autoridad financiera correspondiente o en el último domicilio que haya señalado ante la propia autoridad en el procedimiento administrativo de que se trate, para lo cual se levantará acta en los términos a que se refiere el penúltimo párrafo de este artículo.
+
+En el supuesto de que el interesado o su representante no se encuentre en el domicilio mencionado, quien lleve a cabo la notificación entregará citatorio a la persona que atienda la diligencia, a fin de que el interesado o su representante lo espere a una hora fija del día hábil siguiente y en tal citatorio apercibirá al citado que de no comparecer a la hora y el día que se fije, la notificación la practicará con quien lo atienda o que en caso de encontrar cerrado dicho domicilio o que se nieguen a recibir la notificación respectiva, la hará mediante instructivo conforme a lo previsto en el artículo 110 Bis 9 de esta Ley. Quien realice la notificación levantará acta en los términos previstos en el penúltimo párrafo de este artículo.
+
+El citatorio de referencia deberá elaborarse por duplicado y dirigirse al interesado o a su representante, señalando lugar y fecha de expedición, fecha y hora fija en que deberá esperar al notificador, quien deberá asentar su nombre, cargo y firma en dicho citatorio, el objeto de la comparecencia y el apercibimiento respectivo, así como el nombre y firma de quien lo recibe. En caso de que esta última no quisiera firmar, se asentará tal circunstancia en el citatorio, sin que ello afecte su validez.
+
+El día y hora fijados para la práctica de la diligencia motivo del citatorio, el encargado de realizar la diligencia se apersonará en el domicilio que corresponda, y encontrando presente al citado, procederá a levantar acta en los términos a que se refiere el penúltimo párrafo de este artículo.
+
+En el caso de que no comparezca el citado, la notificación se entenderá con cualquier persona que se encuentre en el domicilio en el que se realiza la diligencia; para tales efectos se levantará acta en los términos de este artículo.
+
+En todo caso, quien lleve a cabo la notificación levantará por duplicado un acta en la que hará constar, además de las circunstancias antes señaladas, su nombre, cargo y firma, que se cercioró que se constituyó y se apersonó en el domicilio buscado, que notificó al interesado, a su representante o persona que atendió la diligencia, previa identificación de tales personas, el oficio en el que conste el acto administrativo que deba notificarse, asimismo hará constar la designación de los testigos, el lugar, hora y fecha en que se levante, datos de identificación del oficio mencionado, los medios de identificación exhibidos, nombre del interesado, representante legal o persona que atienda la diligencia y de los testigos designados. Si las personas que intervienen se niegan a firmar o a recibir el acta de notificación, se hará constar dicha circunstancia en el acta, sin que esto afecte su validez.
+
+Para la designación de los testigos, quien efectúe la notificación requerirá al interesado, a su representante o persona que atienda la diligencia para que los designe; en caso de negativa o que los testigos designados no aceptaran la designación, la hará el propio notificador.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 7.
+
+En el supuesto de que la persona encargada de realizar la notificación hiciere la búsqueda del interesado o su representante en el domicilio a que se refiere el primer párrafo del artículo 110 Bis 6 de esta Ley, y la persona con quien se entienda la diligencia niegue que es el domicilio de dicho interesado o su representante, quien realice la diligencia levantará acta para hacer constar tal circunstancia. Dicha acta deberá reunir, en lo conducente, los requisitos previstos en el penúltimo párrafo del artículo 110 Bis 6 del presente ordenamiento legal.
+
+En el caso previsto en este precepto, quien efectúe la notificación podrá realizar la notificación personal en cualquier lugar en que se encuentre el interesado o su representante. Para los efectos de esta notificación, quien la realice levantará acta en la que haga constar que la persona notificada es de su conocimiento personal o haberle sido identificada por dos testigos, además de asentar, en lo conducente, lo previsto en el penúltimo párrafo del citado artículo 110 Bis 6, o bien hacer constar la diligencia ante fedatario público.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 8.
+
+Las notificaciones que se efectúen mediante oficio entregado por mensajería o por correo certificado, con acuse de recibo, surtirán sus efectos al día hábil siguiente a aquél que como fecha recepción conste en dicho acuse.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 9.
+
+En el supuesto de que el día y hora señalados en el citatorio que se hubiere dejado en términos del artículo 110 Bis 6 de esta Ley, quien realice la notificación encontrare cerrado el domicilio que corresponda o bien el interesado, su representante o quien atienda la diligencia, se nieguen a recibir el oficio motivo de la notificación, hará efectivo el apercibimiento señalado en el mencionado citatorio. Para tales efectos llevará a cabo la notificación, mediante instructivo que fijará en lugar visible del domicilio, anexando el oficio en el que conste el acto a notificar, ante la presencia de dos testigos que al efecto designe.
+
+El instructivo de referencia se elaborará por duplicado y se dirigirá al interesado o a su representante. En dicho instructivo se harán constar las circunstancias por las cuales resultó necesario practicar la notificación por ese medio, lugar y fecha de expedición; el nombre, cargo y firma de quien levante el instructivo; el nombre, datos de identificación y firma de los testigos; la mención de que quien realice la notificación se cercioró de que se constituyó y se apersonó en el domicilio buscado, y los datos de identificación del oficio en el que conste el acto administrativo que deba notificarse.
+
+El instructivo hará prueba de la existencia de los actos, hechos u omisiones que en él se consignen.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 10.
+
+Las notificaciones por edictos se efectuarán en el supuesto de que el interesado haya desaparecido, hubiere fallecido, se desconozca su domicilio o exista imposibilidad de acceder a él, y no tenga representante conocido o domicilio en territorio nacional o se encuentre en el extranjero sin haber dejado representante.
+
+Para tales efectos, se publicará por tres veces consecutivas un resumen del oficio respectivo, en un periódico de circulación nacional, sin perjuicio de que la autoridad financiera que notifique difunda el edicto en la página electrónica de la red mundial denominada Internet que corresponda a la autoridad financiera que notifique; indicando que el oficio original se encuentra a su disposición en el domicilio que también se señalará en dicho edicto.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 11.
+
+Las notificaciones por medios electrónicos, con acuse de recibo, podrán realizarse siempre y cuando el interesado o su representante así lo haya aceptado o solicitado expresamente por escrito a las autoridades financieras a través de los sistemas automatizados y mecanismos de seguridad que las mismas establezcan.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 12.
+
+Las notificaciones que no fueren efectuadas conforme a este Capítulo, se entenderán legalmente hechas y surtirán sus efectos el día hábil siguiente a aquél en el que el interesado o su representante se manifiesten sabedores de su contenido.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 13.
+
+Para los efectos de esta Ley se tendrá por domicilio para oír y recibir notificaciones relacionadas con los actos relativos al desempeño de su encargo como miembros del consejo de administración, directores generales, comisarios, directores, gerentes, funcionarios, delegados fiduciarios, directivos que ocupen la jerarquía inmediata inferior a la del director general, y demás personas que puedan obligar con su firma a las sociedades reguladas por esta ley, el del lugar en donde se encuentre ubicada la sociedad a la cual presten sus servicios, salvo que dichas personas señalen por escrito a la Comisión un domicilio distinto, el cual deberá ubicarse dentro del territorio nacional.
+
+En los supuestos señalados en el párrafo anterior, la notificación se podrá realizar con cualquier persona que se encuentre en el citado domicilio.
+
+Para lo previsto en este artículo, se considerará como domicilio de la sociedad el último que hubiere proporcionado ante la propia Comisión o en el procedimiento administrativo de que se trate.
+
+*Artículo adicionado DOF 06-02-2008*
+
+##### Artículo 110 Bis 14.
+
+Las notificaciones a que se refiere este capítulo surtirán sus efectos al día hábil siguiente al que:
+
+I. Se hubieren efectuado personalmente;
+
+II. Se hubiere entregado el oficio respectivo en los supuestos previstos en los artículos 110 Bis 2 y 110 Bis 11;
+
+III. Se hubiere efectuado la última publicación a que se refiere el artículo 110 Bis 10, y
+
+IV. Se hubiere efectuado por correo ordinario, telegrama, fax, medio electrónico o mensajería.
+
+*Artículo adicionado DOF 06-02-2008*
+
+### Capítulo IV · De los Delitos
+
+*Capítulo reubicado DOF 06-02-2008 (se recorre, antes Capítulo III)*
 
 ##### Artículo 111.
 
 Serán sancionados con prisión de cinco a quince años y multa de quinientas a cincuenta mil veces el salario mínimo general vigente en el Distrito Federal, las personas físicas, consejeros, funcionarios y administradores de personas morales que realicen operaciones en contravención a lo dispuesto por los artículos 2o. o 103 de esta ley.
 
 *Artículo reformado DOF 09-06-1992, 17-05-1999*
+
+##### Artículo 111 bis.
+
+Serán sancionados con prisión de uno a seis años las personas que por sí o a través de otra persona o por medio de nombres comerciales, por cualquier medio de publicidad se ostenten frente al público como intermediario o entidad financiera, sin contar con la autorización para constituirse, funcionar, organizarse u operar con tal carácter, según sea el caso, emitida por la autoridad competente.
+
+*Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 112.
 
@@ -2725,6 +3707,10 @@ Considerando el monto de la operación, quebranto o perjuicio patrimonial, las s
 
 I. Las personas que con el propósito de obtener un crédito, proporcionen a una institución de crédito, datos falsos sobre el monto de activos o pasivos de una entidad o persona física o moral, si como consecuencia de ello resulta quebranto o perjuicio patrimonial para la institución;
 
+Serán sancionados hasta en una mitad más de las penas previstas en este artículo, aquéllos funcionarios, empleados o comisionistas de terceros intermediarios o de constructoras, desarrolladoras de inmuebles y/o agentes inmobiliarios o comerciales, que participen en la solicitud y/o trámite para el otorgamiento del crédito, y conozcan la falsedad de los datos sobre los montos de los activos o pasivos de los acreditados, o que directa o indirectamente alteren o sustituyan la información mencionada, para ocultar los datos reales sobre dichos activos o pasivos;
+
+*Párrafo adicionado DOF 06-02-2008*
+
 II. Las personas que para obtener créditos de una institución de crédito, presenten avalúos que no correspondan a la realidad, resultando como consecuencia de ello quebranto o perjuicio patrimonial para la institución;
 
 III. Los consejeros, funcionarios, empleados de la Institución de crédito o quienes intervengan directamente en la autorización o realización de operaciones, a sabiendas de que éstas resultarán en quebranto o perjuicio al patrimonio de la institución.
@@ -2737,9 +3723,15 @@ b) Que para liberar a un deudor, otorguen créditos a una o varias personas fís
 
 c) Que otorguen créditos a personas físicas o morales cuyo estado de insolvencia les sea conocido, si resulta previsible al realizar la operación, que carecen de capacidad económica para pagar o responder por el importe de las sumas acreditadas, produciendo quebranto o perjuicio patrimonial a la Institución;
 
-d) Que renueven créditos vencidos parcial o totalmente a las personas físicas o morales a que se refiere el inciso anterior, y
+d) Que renueven créditos vencidos parcial o totalmente a las personas físicas o morales a que se refiere el inciso anterior si resulta previsible al realizar la operación, que carecen de capacidad económica para pagar o responder por el importe de las sumas acreditadas, produciendo quebranto o perjuicio patrimonial a la Institución, y
+
+*Inciso reformado DOF 01-02-2008*
 
 e) Que a sabiendas, permitan a un deudor desviar el importe del crédito en beneficio propio o de terceros, y como consecuencia de ello, resulte quebranto o perjuicio patrimonial a la institución;
+
+Para efectos de lo previsto en el primer párrafo de la presente fracción, no se considera que causen un quebranto o perjuicio al patrimonio de la institución las operaciones que se celebren como parte de procesos de reestructuración de operaciones de pago que se realicen en términos del artículo 65 de esta Ley.
+
+*Párrafo adicionado DOF 01-02-2008*
 
 IV. Los deudores que no destinen el importe del crédito a los fines pactados, y como consecuencia de ello resulte quebranto o perjuicio patrimonial a la institución, y
 
@@ -2767,13 +3759,33 @@ La pena que corresponda podrá aumentarse hasta en una mitad más, si quien real
 
 Serán sancionados con prisión de dos a diez años y multa de quinientos a cincuenta mil días de salario, los consejeros, funcionarios o empleados de las instituciones de crédito o quienes intervengan directamente en el otorgamiento del crédito:
 
-I. Que dolosamente omitan u ordenen omitir registrar en los términos del artículo 99 de esta ley, las operaciones efectuadas por la institución de que se trate, o que mediante maniobras alteren u ordenen alterar los registros para ocultar la verdadera naturaleza de las operaciones realizadas, afectando la composición de activos, pasivos, cuentas contingentes o resultados;
+I. Que omitan u ordenen omitir registrar en los términos del artículo 99 de esta Ley, las operaciones efectuadas por la institución de que se trate, o que alteren u ordenen alterar los registros para ocultar la verdadera naturaleza de las operaciones realizadas, afectando la composición de activos, pasivos, cuentas contingentes o resultados;
 
-II. Que dolosamente presenten a la Comisión Nacional Bancaria y de Valores datos falsos sobre la solvencia del deudor o sobre el valor de las garantías que protegen los créditos;
+*Fracción reformada DOF 06-02-2008*
 
-III. Que conociendo la falsedad sobre el monto de los activos o pasivos, concedan el crédito, y
+II. Que presenten a la Comisión Nacional Bancaria y de Valores datos, informes o documentos falsos o alterados sobre la solvencia del deudor o sobre el valor de las garantías que protegen los créditos;
 
-IV. Que conociendo los vicios que señala la fracción II del artículo 112 de esta ley, concedan el crédito, si el monto de la alteración hubiere sido determinante para concederlo.
+*Fracción reformada DOF 06-02-2008*
+
+III. Que, conociendo la falsedad sobre el monto de los activos o pasivos, concedan el crédito;
+
+*Fracción reformada DOF 06-02-2008*
+
+IV. Que conociendo los vicios que señala la fracción II del artículo 112 de esta Ley, concedan el crédito, si el monto de la alteración hubiere sido determinante para concederlo;
+
+*Fracción reformada DOF 06-02-2008*
+
+V. Que proporcionen o permitan que se incluyan datos falsos en los documentos, informes, dictámenes, opiniones, estudios o calificación crediticia, que deban presentarse a la Comisión Nacional Bancaria y de Valores en cumplimiento de lo previsto en esta Ley;
+
+*Fracción adicionada DOF 06-02-2008*
+
+VI. Que destruyan u ordenen que se destruyan total o parcialmente, los sistemas o registros contables o la documentación soporte que dé origen a los asientos contables respectivos, con anterioridad al vencimiento de los plazos legales de conservación, y
+
+*Fracción adicionada DOF 06-02-2008*
+
+VII. Que destruyan u ordenen que se destruyan total o parcialmente, información, documentos o archivos, incluso electrónicos, con el propósito de impedir u obstruir los actos de supervisión y vigilancia de la Comisión Nacional Bancaria y de Valores.
+
+*Fracción adicionada DOF 06-02-2008*
 
 *Artículo reformado DOF 17-05-1999*
 
@@ -2815,11 +3827,11 @@ Igual sanción se impondrá al servidor público de la Comisión Nacional Bancar
 
 *Artículo adicionado DOF 17-05-1999*
 
-##### Artículo 113 Bis 4.
+##### Artículo 113 bis 4.
 
-Se sancionará con prisión de tres años a nueve años y con multa de treinta mil a trescientos mil días de salario al que, con motivo de la realización del estudio técnico a que se refiere el artículo 122 Bis 26 de esta Ley, utilice la información a la que tenga acceso para fines distintos a los establecidos en dicha disposición.
+Serán sancionados con prisión de dos a siete años todo aquél que habiendo sido removido, suspendido o inhabilitado, por resolución firme de la Comisión Nacional Bancaria y de Valores, en términos de lo previsto en el artículo 25 de esta ley, continúe desempeñando las funciones respecto de las cuales fue removido o suspendido o bien, ocupe un empleo, cargo o comisión, dentro del sistema financiero mexicano, a pesar de encontrarse suspendido o inhabilitado para ello.
 
-*Artículo adicionado DOF 06-07-2006*
+*Artículo adicionado DOF 06-07-2006. Reformado DOF 06-02-2008*
 
 ##### Artículo 114.
 
@@ -2827,11 +3839,17 @@ Los consejeros, funcionarios o empleados de las instituciones de crédito que, c
 
 *Artículo reformado DOF 17-05-1999*
 
+##### Artículo 114 Bis.
+
+Las penas previstas en esta Ley, se reducirán a un tercio cuando se acredite haber reparado el daño o haber resarcido el perjuicio ocasionado.
+
+*Artículo adicionado DOF 06-02-2008*
+
 ##### Artículo 115.
 
-En los casos previstos en los artículos 111 al 114 de esta ley, se procederá a petición de la Secretaría de Hacienda y Crédito Público, quien escuchará la opinión de la Comisión Nacional Bancaria y de Valores; también se procederá a petición de la institución de crédito de que se trate, o de quien tenga interés jurídico.
+En los casos previstos en los artículos 111 al 114 de esta Ley, se procederá indistintamente a petición de la Secretaría de Hacienda y Crédito Público, quien requerirá la opinión previa de la Comisión Nacional Bancaria y de Valores o bien, a petición de la institución de crédito de que se trate, o de quien tenga interés jurídico.
 
-*Párrafo reformado DOF 17-05-1999*
+*Párrafo reformado DOF 17-05-1999, 06-02-2008*
 
 (Se deroga el segundo párrafo).
 
@@ -2895,19 +3913,19 @@ Las disposiciones de carácter general a que se refiere este artículo deberán 
 
 *Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
 
-La violación a las disposiciones a que se refiere este artículo será sancionada por la Comisión Nacional Bancaria y de Valores conforme al procedimiento previsto en el artículo 110 de la presente Ley, con multa de hasta 100,000 días de salario mínimo general diario vigente en el Distrito Federal.
+La violación a las disposiciones a que se refiere este artículo será sancionada por la Comisión Nacional Bancaria y de Valores conforme al procedimiento previsto en el artículo 110 de la presente ley, con multa equivalente del 10% al 100% de la operación inusual no reportada, y en los demás casos con multa de hasta 100,000 días de salario mínimo general vigente en el Distrito Federal.
 
-*Párrafo adicionado DOF 28-01-2004*
+*Párrafo adicionado DOF 28-01-2004. Reformado DOF 06-02-2008*
 
-Las mencionadas multas podrán ser impuestas, tanto a las instituciones de crédito, así como a los miembros del consejo de administración, directivos, funcionarios, empleados y apoderados respectivos, y a las personas físicas y morales que, en razón de sus actos, ocasionen o intervengan para que dichas instituciones de crédito incurran en la irregularidad o resulten responsables de la misma. Sin perjuicio de lo anterior, la Comisión Nacional Bancaria y de Valores, atendiendo a las circunstancias de cada caso, podrá proceder conforme a lo previsto en el artículo 25 de esta Ley.
+Décimo Primer párrafo.- Se deroga.
 
-*Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
+*Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006. Derogado DOF 06-02-2008*
 
 Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional Bancaria y de Valores, las instituciones de crédito, sus miembros del consejo de administración, directivos, funcionarios, empleados y apoderados, deberán abstenerse de dar noticia de los reportes y demás documentación e información a que se refiere este artículo, a personas o autoridades distintas a las facultadas expresamente en los ordenamientos relativos para requerir, recibir o conservar tal documentación e información. La violación a estas obligaciones será sancionada en los términos de las leyes correspondientes.
 
 *Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
 
-> Texto del tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno, décimo primero y décimo segundo párrafos del artículo 115 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
+> Texto del tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno y décimo primer párrafos del artículo 115 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
 >
 > Artículo 115.- ..........
 >
@@ -2939,9 +3957,15 @@ Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de 
 >
 > ..........
 >
-> Las mencionadas multas podrán ser impuestas, tanto a las instituciones de crédito y sociedades financieras de objeto limitado, así como a los miembros del consejo de administración, directivos, funcionarios, empleados y apoderados respectivos, y a las personas físicas y morales que, en razón de sus actos, ocasionen o intervengan para que dichas entidades financieras incurran en la irregularidad o resulten responsables de la misma. Sin perjuicio de lo anterior, la Comisión Nacional Bancaria y de Valores, atendiendo a las circunstancias de cada caso, podrá proceder conforme a lo previsto en el artículo 25 de esta Ley.
->
 > Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional Bancaria y de Valores, las instituciones de crédito y sociedades financieras de objeto limitado, sus miembros del consejo de administración, directivos, funcionarios, empleados y apoderados, deberán abstenerse de dar noticia de los reportes y demás documentación e información a que se refiere este artículo, a personas o autoridades distintas a las facultadas expresamente en los ordenamientos relativos para requerir, recibir o conservar tal documentación e información. La violación a estas obligaciones será sancionada en los términos de las leyes correspondientes.
+
+##### Artículo 115 Bis.
+
+Las instituciones de crédito podrán intercambiar información en términos de las disposiciones de carácter general a que se refiere el artículo 115 de esta Ley, con el fin de fortalecer las medidas para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión del delito previsto en el artículo 139 del Código Penal Federal, o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código.
+
+El cumplimiento de las obligaciones y el intercambio de información a que se refiere este artículo no implicará trasgresión alguna a lo establecido en el artículo 117 de esta Ley.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 116.
 
@@ -2965,9 +3989,15 @@ Se deroga, último párrafo
 
 ##### Artículo 116 bis.
 
-La acción penal en los casos previstos en esta ley perseguibles por petición de la Secretaría de Hacienda y Crédito Público, por la institución de crédito ofendida, o de quien tenga interés jurídico, prescribirá en tres años contados a partir del día en que dicha Secretaría o la institución de crédito tengan conocimiento del delito y del delincuente, y si no tienen ese conocimiento en cinco años que se computarán a partir de la fecha de la comisión del delito. En los demás casos, se estará a las reglas del Código Penal para el Distrito Federal en Materia de Fuero Común y para toda la República en Materia de Fuero Federal.
+Los delitos previstos en esta Ley sólo admitirán comisión dolosa. La acción penal en los casos previstos en esta Ley perseguibles por petición de la Secretaría de Hacienda y Crédito Público, por la institución de crédito ofendida, o por quien tenga interés jurídico, prescribirá en tres años contados a partir del día en que dicha Secretaría o Institución de crédito o quien tenga interés jurídico tengan conocimiento del delito y del probable responsable y, si no tiene ese conocimiento, en cinco años que se computarán conforme a las reglas establecidas en el artículo 102 del Código Penal Federal. Una vez cubierto el requisito de procedibilidad, la prescripción seguirá corriendo según las reglas del Código Penal Federal.
 
-*Artículo adicionado DOF 17-05-1999*
+*Artículo adicionado DOF 17-05-1999. Reformado DOF 06-02-2008*
+
+##### Artículo 116 Bis 1.
+
+Las personas que ostenten algún cargo, mandato, comisión o cualquier otro título jurídico que, para el desempeño de las actividades y operaciones que correspondan a las instituciones de crédito, éstas les hubieren otorgado, serán consideradas como funcionarios o empleados de dichas instituciones, para efectos de las responsabilidades administrativas y penales establecidas en el presente Título.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ## TÍTULO SEXTO · De la Protección de los Intereses del Público
 
@@ -3023,9 +4053,11 @@ La Comisión emitirá disposiciones de carácter general en las que establezca l
 
 ##### Artículo 117 Bis.
 
-La Comisión Nacional Bancaria y de Valores estará facultada para proporcionar a autoridades financieras del exterior, información sobre las operaciones y servicios previstos en el artículo 117, así como en la fracción XV del artículo 46 de esta Ley, que reciba de las instituciones de crédito, siempre que tenga suscritos con dichas autoridades acuerdos de intercambio de información en los que se contemple el principio de reciprocidad, debiendo en todo caso abstenerse de proporcionar la información cuando a su juicio ésta pueda ser usada para fines distintos a los de la supervisión financiera, o bien, por causas de orden público, seguridad nacional o por cualquier otra causa prevista en los acuerdos respectivos.
+La Comisión Nacional Bancaria y de Valores estará facultada para proporcionar a las autoridades financieras del exterior toda clase de información necesaria para atender los requerimientos que le formulen en el ámbito de su competencia, tales como documentos, constancias, registros, declaraciones y demás evidencias que la Comisión tenga en su poder, o que pueda obtener en ejercicio de sus facultades o actuando en coordinación con otras entidades, personas o autoridades.
 
-*Artículo adicionado DOF 04-06-2001*
+Tratándose de intercambios de información protegida por disposiciones de confidencialidad, se deberá tener suscrito un acuerdo de intercambio de información con las autoridades financieras de que se trate, en el que se contemple el principio de reciprocidad. La Comisión podrá abstenerse de proporcionar la información solicitada o requerir la devolución de la información que haya entregado, cuando el uso que se le pretenda dar a la misma sea distinto a aquél para el cual haya sido solicitada, sea contrario al orden público, a la seguridad nacional o a los términos convenidos en el acuerdo de intercambio de información respectivo.
+
+*Artículo adicionado DOF 04-06-2001. Reformado DOF 01-02-2008*
 
 ##### Artículo 118.
 
@@ -3055,9 +4087,17 @@ La Comisión Nacional Bancaria y de Valores podrá ordenar a las instituciones d
 
 ##### Artículo 119.
 
-(Se deroga).
+Las instituciones de banca múltiple que de cualquier forma acuerden llevar a cabo las conductas a que se refieren las fracciones I y II siguientes, con personas morales que realicen actividades empresariales, se constituirán conjuntamente como agentes económicos que den lugar a concentraciones de mercado en términos de la Ley Federal de Competencia Económica, cuando en adición a lo señalado en dicha Ley:
 
-*Artículo reformado DOF 17-11-1995. Derogado DOF 18-01-1999*
+I. Se condicione el acceso a la proveeduría de bienes o servicios de uno u otro agente económico, a la celebración de operaciones con la institución de banca múltiple que se trate.
+
+II. Se establezca en exclusiva o se imponga la apertura de cuentas o el uso de medios de pago de la institución de banca múltiple vinculada a la persona moral de que se trate.
+
+Las instituciones adicionalmente deberán observar lo previsto en el artículo 17 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.
+
+La Comisión Nacional Bancaria y de Valores dará vista a la Comisión Federal de Competencia, cuando en el ejercicio de sus facultades detecte la existencia de alguna de las prácticas mencionadas en este artículo, a efecto de que esta última en el ámbito de su competencia, resuelva lo que conforme a derecho corresponda.
+
+*Artículo reformado DOF 17-11-1995. Derogado DOF 18-01-1999. Adicionado DOF 01-02-2008*
 
 ##### Artículo 120.
 
@@ -3091,19 +4131,27 @@ Disposiciones Comunes
 
 ##### Artículo 122 Bis.
 
-La resolución de una institución de banca múltiple procederá cuando la Secretaría de Hacienda y Crédito Público haya revocado la autorización que le haya otorgado para organizarse y operar con tal carácter, o bien, cuando el Comité de Estabilidad Financiera determine que se podría actualizar alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley.
+La resolución de una institución de banca múltiple procederá cuando la Comisión Nacional Bancaria y de Valores haya revocado la autorización que le haya otorgado para organizarse y operar con tal carácter, o bien, cuando el Comité de Estabilidad Financiera determine que se podría actualizar alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley.
+
+*Párrafo reformado DOF 01-02-2008*
 
 La resolución de una institución de banca múltiple se llevará a cabo conforme a lo siguiente:
 
-I. Cuando la Secretaría de Hacienda y Crédito Público haya revocado la autorización para organizarse y operar como institución de banca múltiple, la Junta de Gobierno del Instituto para la Protección al Ahorro Bancario determinará que la disolución y liquidación se realice a través de las operaciones previstas en los Apartados A y B de la Sección Segunda de este Capítulo, o
+I. Cuando la Comisión Nacional Bancaria y de Valores haya revocado la autorización para organizarse y operar como institución de banca múltiple, la Junta de Gobierno del Instituto para la Protección al Ahorro Bancario determinará que la disolución y liquidación se realice a través de las operaciones previstas en los Apartados A y B de la Sección Segunda de este Capítulo, o
+
+*Fracción reformada DOF 01-02-2008*
 
 II. Cuando el Comité de Estabilidad Financiera resuelva que la institución de banca múltiple de que se trate podría actualizar alguno de los supuestos del artículo 29 Bis 6 de esta Ley, la Junta de Gobierno del Instituto para la Protección al Ahorro Bancario determinará el método de resolución que corresponda conforme a lo siguiente:
 
-a) El saneamiento de la institución de banca múltiple en los términos previstos en los Apartados B o C de la presente Sección, según corresponda, siempre que el Comité de Estabilidad Financiera haya determinado además que, a fin de evitar que la institución de banca múltiple se ubique en alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley, resulta necesario efectuar el pago total de todas las operaciones a cargo de la institución de que se trate que no sean consideradas como obligaciones garantizadas en términos de la Ley de Protección al Ahorro Bancario, así como de aquellas consideradas como obligaciones garantizadas que rebasen el límite señalado en el artículo 11 de esa misma Ley, con las excepciones previstas en el propio artículo 29 Bis 6, en cuyo caso la Secretaría de Hacienda y Crédito Público se abstendrá de revocar la autorización otorgada a la institución de banca múltiple de que se trate para organizarse y operar con tal carácter, o
+a) El saneamiento de la institución de banca múltiple en los términos previstos en los Apartados B o C de la presente Sección, según corresponda, siempre que el Comité de Estabilidad Financiera haya determinado además que, a fin de evitar que la institución de banca múltiple se ubique en alguno de los supuestos previstos en el artículo 29 Bis 6 de esta Ley, resulta necesario efectuar el pago total de todas las operaciones a cargo de la institución de que se trate que no sean consideradas como obligaciones garantizadas en términos de la Ley de Protección al Ahorro Bancario, así como de aquellas consideradas como obligaciones garantizadas que rebasen el límite señalado en el artículo 11 de esa misma Ley, con las excepciones previstas en el propio artículo 29 Bis 6, en cuyo caso la Comisión Nacional Bancaria y de Valores se abstendrá de revocar la autorización otorgada a la institución de banca múltiple de que se trate para organizarse y operar con tal carácter, o
+
+*Inciso reformado DOF 01-02-2008*
 
 b) La transferencia de activos y pasivos de conformidad con lo dispuesto en el artículo 122 Bis 27 o 122 Bis 29 de este ordenamiento, cuando el Comité de Estabilidad Financiera, en términos del segundo párrafo del artículo 29 Bis 6, haya determinado un porcentaje menor al cien por ciento, y el pago parcial, de acuerdo a dicho porcentaje, de todas las operaciones que no sean consideradas obligaciones garantizadas en términos de la Ley de Protección al Ahorro Bancario y de aquellas obligaciones garantizadas que rebasen el límite señalado en el artículo 11 de esa misma Ley, con excepción de las señaladas en las fracciones II, IV y V del artículo 10 de la Ley de Protección al Ahorro Bancario y de los pasivos derivados de la emisión de obligaciones subordinadas. El pago parcial a que se refiere este artículo se efectuará en los términos y con las limitaciones señaladas en el artículo 122 Bis 20 de esta Ley.
 
-El Instituto para la Protección al Ahorro Bancario deberá notificar a la Secretaría de Hacienda y Crédito Público la adopción del método de resolución a que se refiere este inciso, para efectos de que se lleve a cabo la revocación de la autorización de la institución de que se trate para organizarse y operar con tal carácter.
+El Instituto para la Protección al Ahorro Bancario deberá notificar a la Comisión Nacional Bancaria y de Valores la adopción del método de resolución a que se refiere este inciso, para efectos de que se lleve a cabo la revocación de la autorización de la institución de que se trate para organizarse y operar con tal carácter.
+
+*Párrafo reformado DOF 01-02-2008*
 
 La Junta de Gobierno del Instituto para la Protección al Ahorro Bancario deberá determinar el método de resolución que corresponda por mayoría de los miembros asistentes, y requerirá del voto favorable de al menos uno de los tres primeros vocales a que se refiere el artículo 75 de la Ley de Protección al Ahorro Bancario. Dicha determinación deberá adoptarse en un plazo máximo de diez días hábiles contados a partir de la fecha en que se haya llevado a cabo cualquiera de los actos señalados en el primer párrafo de este artículo.
 
@@ -3717,13 +4765,37 @@ Lo dispuesto en este artículo se aplicará sin perjuicio de la obligación que 
 
 ##### Artículo 133.
 
-La inspección se sujetará al reglamento que al efecto expida el Ejecutivo Federal y se efectuará a través de visitas que tendrán por objeto: revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, sistemas de control y en general, todo lo que pudiendo afectar la posición financiera y legal, conste o deba constar en los registros, a fin de que se ajusten al cumplimiento de las disposiciones que las rigen y a las sanas prácticas de la materia.
+La supervisión de las entidades reguladas por la presente Ley estará a cargo de la Comisión Nacional Bancaria y de Valores, quien la llevará a cabo sujetándose a lo previsto en su Ley, en el Reglamento respectivo y en las demás disposiciones que resulten aplicables. La citada Comisión podrá efectuar visitas a las instituciones de crédito, que tendrán por objeto revisar, verificar, comprobar y evaluar las operaciones, organización, funcionamiento, los procesos, los sistemas de control interno, de administración de riesgos y de información, así como el patrimonio, la adecuación del capital a los riesgos, la calidad de los activos y, en general, todo lo que pudiendo afectar la posición financiera y legal, conste o deba constar en los registros, a fin de que las instituciones de crédito se ajusten al cumplimiento de las disposiciones que las rigen y a las sanas prácticas de la materia.
 
-Las visitas podrán ser ordinarias, especiales y de investigación. Las primeras se llevarán a cabo de conformidad con el programa anual que apruebe el Presidente de la Comisión; las segundas se practicarán siempre que sea necesario a juicio del Presidente para examinar, y en su caso, corregir situaciones especiales operativas, y las de investigación que tendrán por objeto aclarar una situación específica.
+Asimismo, la Comisión Nacional Bancaria y de Valores podrá investigar hechos, actos u omisiones de los cuales pueda presumirse la violación a esta Ley y demás disposiciones que de ella deriven.
 
-Cuando en el ejercicio de la función prevista en este artículo, la Comisión Nacional Bancaria y de Valores así lo requiera, podrá contratar los servicios de auditores y de otros profesionistas que le auxilien en dicha función.
+Las visitas podrán ser ordinarias, especiales y de investigación, las primeras se llevarán a cabo de conformidad con el programa anual que se establezca al efecto; las segundas serán aquellas que sin estar incluidas en el programa anual referido, se practiquen en cualquiera de los supuestos siguientes:
 
-*Párrafo adicionado DOF 04-06-2001*
+I. Para examinar y, en su caso, corregir situaciones especiales operativas.
+
+II. Para dar seguimiento a los resultados obtenidos en una visita de inspección.
+
+III. Cuando se presenten cambios o modificaciones en la situación contable, jurídica, económica, financiera o administrativa de una institución de crédito.
+
+IV. Cuando una institución de crédito inicie operaciones después de la elaboración del programa anual a que se refiere el tercer párrafo de este artículo.
+
+V. Cuando se presenten actos, hechos u omisiones en una institución de crédito que no hayan sido originalmente contempladas en el programa anual a que se refiere el tercer párrafo de este artículo, que motiven la realización de la visita.
+
+VI. Cuando deriven de la cooperación internacional.
+
+Las visitas de investigación se efectuarán siempre que la Comisión tenga indicios de los cuales pueda desprenderse la realización de alguna conducta que presuntamente contravenga lo previsto en esta Ley y demás disposiciones de carácter general que emanen de ella.
+
+En todo caso, las visitas a que se refiere este artículo se sujetarán a lo dispuesto en esta Ley, en la Ley de la Comisión Nacional Bancaria y de Valores, en el Reglamento a que se refiere el primer párrafo de este mismo artículo, así como a las demás disposiciones que resulten aplicables.
+
+Cuando, en el ejercicio de la función prevista en este artículo, la Comisión Nacional Bancaria y de Valores así lo requiera, podrá contratar los servicios de auditores y de otros profesionistas que le auxilien en dicha función.
+
+La vigilancia se efectuará a través del análisis de la información contable, legal, económica, financiera, administrativa, de procesos y de procedimientos que obtenga la Comisión con base en las disposiciones que resulten aplicables, con la finalidad de evaluar el apego a la normativa que rige a las instituciones de crédito, así como la estabilidad y correcto funcionamiento de éstas.
+
+Sin perjuicio de la información y documentación que las instituciones de crédito deban proporcionarle periódicamente, la Comisión Nacional Bancaria y de Valores podrá, dentro del ámbito de las disposiciones aplicables, solicitarles la información y documentación que requiera para poder cumplir con su función de vigilancia.
+
+La Comisión Nacional Bancaria y de Valores como resultado de sus facultades de supervisión, podrá formular observaciones y ordenar la adopción de medidas tendientes a corregir los hechos, actos u omisiones irregulares que haya detectado con motivo de dichas funciones, en términos de esta Ley.
+
+*Artículo reformado DOF 04-06-2001, 01-02-2008*
 
 ##### Artículo 134.
 
@@ -3733,7 +4805,9 @@ Las medidas adoptadas en ejercicio de esta facultad serán preventivas para pres
 
 ##### Artículo 134 Bis.
 
-En ejercicio de sus funciones de inspección y vigilancia, la Comisión Nacional Bancaria y de Valores, mediante las reglas de carácter general que al efecto apruebe su Junta de Gobierno, clasificará a las instituciones de banca múltiple en categorías, tomando como base el índice de capitalización requerido conforme a las disposiciones aplicables a los requerimientos de capitalización, emitidas por la Secretaría de Hacienda y Crédito Público en términos del artículo 50 de esta Ley.
+En ejercicio de sus funciones de inspección y vigilancia, la Comisión Nacional Bancaria y de Valores, mediante las reglas de carácter general que al efecto apruebe su Junta de Gobierno, clasificará a las instituciones de banca múltiple en categorías, tomando como base el índice de capitalización requerido conforme a las disposiciones aplicables a los requerimientos de capitalización, emitidas por dicha Comisión en términos del artículo 50 de esta Ley.
+
+*Párrafo reformado DOF 01-02-2008*
 
 Para efectos de la clasificación a que se refiere el párrafo anterior, la Comisión Nacional Bancaria y de Valores podrá establecer diversas categorías, dependiendo si las instituciones de banca múltiple mantienen un índice de capitalización superior o inferior al requerido de conformidad con las disposiciones que las rijan.
 
@@ -3783,15 +4857,15 @@ Lo dispuesto en el párrafo anterior no será aplicable tratándose del pago de 
 
 d) Suspender los programas de recompra de acciones representativas del capital social de la institución de banca múltiple de que se trate y, en caso de pertenecer a un grupo financiero, también los de la sociedad controladora de dicho grupo;
 
-e) Diferir el pago de intereses y, a juicio de la Comisión Nacional Bancaria y de Valores, diferir el pago de principal o convertir anticipadamente en acciones las obligaciones subordinadas que se encuentren en circulación, hasta por la cantidad que sea necesaria para cubrir el faltante de capital. Esta medida correctiva será aplicable a aquellas obligaciones subordinadas que, en términos de lo previsto en las disposiciones a que se refiere el primer párrafo del artículo 50 de esta Ley, computen como parte del capital neto de las instituciones de banca múltiple.
+e) Diferir o cancelar el pago de intereses y, en su caso, diferir el pago de principal o convertir en acciones hasta por la cantidad que sea necesaria para cubrir el faltante de capital, anticipadamente y a prorrata, las obligaciones subordinadas que se encuentren en circulación, según la naturaleza de tales obligaciones. Esta medida correctiva será aplicable a aquellas obligaciones subordinadas que así lo hayan previsto en sus actas de emisión o documento de emisión.
 
-Las instituciones de banca múltiple que emitan obligaciones subordinadas de las referidas en el párrafo inmediato anterior, deberán incluir en los títulos de crédito correspondientes, en el acta de emisión, en el prospecto informativo, así como en cualquier otro instrumento que documente la emisión, la posibilidad de que sea procedente la implementación de esta medida cuando se actualicen las causales correspondientes conforme a las reglas a que se refiere el artículo 134 Bis de esta Ley, sin que sea causal de incumplimiento por parte de la institución emisora;
+Las instituciones de banca múltiple que emitan obligaciones subordinadas deberán incluir en los títulos de crédito correspondientes, en el acta de emisión, en el prospecto informativo, así como en cualquier otro instrumento que documente la emisión, las características de las mismas y la posibilidad de que sean procedentes algunas de las medidas contempladas en el párrafo anterior cuando se actualicen las causales correspondientes conforme a las reglas a que se refiere el artículo 134 Bis de esta Ley, sin que sea causal de incumplimiento por parte de la institución emisora;
 
-f) Suspender el pago de las compensaciones y bonos extraordinarios adicionales al salario del director general y de los funcionarios de los dos niveles jerárquicos inferiores a éste, así como no otorgar nuevas compensaciones en el futuro para el director general y funcionarios, hasta en tanto la institución de banca múltiple cumpla con los niveles de capitalización requeridos por la Secretaría de Hacienda y Crédito Público en términos de las disposiciones a que se refiere el artículo 50 de esta Ley. Esta previsión deberá contenerse en los contratos y demás documentación que regulen las condiciones de trabajo.
+*Inciso reformado DOF 01-02-2008*
 
-Lo previsto en el presente inciso también será aplicable respecto de pagos que se realicen a personas morales distintas a la institución de banca múltiple de que se trate, cuando dichas personas morales efectúen los pagos a los funcionarios de la institución.
+f) Suspender el pago de las compensaciones y bonos extraordinarios adicionales al salario del director general y de los funcionarios de los dos niveles jerárquicos inferiores a éste, así como no otorgar nuevas compensaciones en el futuro para el director general y funcionarios, hasta en tanto la institución de banca múltiple cumpla con los niveles de capitalización requeridos por la Comisión Nacional Bancaria y de Valores en términos de las disposiciones a que se refiere el artículo 50 de esta Ley. Esta previsión deberá contenerse en los contratos y demás documentación que regulen las condiciones de trabajo.
 
-La medida prevista en este artículo es sin perjuicio de los derechos laborales adquiridos a favor de las personas que conforme a la misma puedan resultar afectadas;
+*Inciso reformado DOF 01-02-2008*
 
 g) Abstenerse de convenir incrementos en los montos vigentes en los créditos otorgados a las personas consideradas como relacionadas en términos del artículo 73 de esta Ley, y
 
@@ -3855,19 +4929,57 @@ El personal del Instituto para la Protección al Ahorro Bancario que intervenga 
 
 *Artículo adicionado DOF 06-07-2006*
 
+##### Artículo 134 Bis 4.
+
+La Secretaría de Hacienda y Crédito Público señalará, en la relación que publique anualmente en atención a lo dispuesto por el artículo 12 de la Ley Federal de las Entidades Paraestatales, aquellos fideicomisos públicos que tengan el carácter de entidades paraestatales y que formen parte del Sistema Bancario Mexicano, de conformidad con el artículo 3o. de la presente Ley.
+
+Para efectos de la integración de la relación a que se refiere el párrafo anterior, las dependencias coordinadoras de sector deberán proporcionar a la Secretaría de Hacienda y Crédito Público la determinación de aquellos fideicomisos públicos constituidos como entidades paraestatales que formen parte del Sistema Bancario Mexicano en términos del artículo 3o. de la presente Ley, y que se encuentren agrupados en el sector coordinado por las mismas.
+
+Los fideicomisos públicos que formen parte del Sistema Bancario Mexicano estarán sujetos a la supervisión de la Comisión Nacional Bancaria y de Valores. La Comisión Nacional Bancaria y de Valores, respecto de aquellos fideicomisos que dejen de formar parte de dicho sistema y que hayan incurrido en incumplimientos de las disposiciones aplicables durante el tiempo en que fueron sujetos a su supervisión, llevará a cabo los actos necesarios para la imposición de las sanciones a que haya lugar, incluso con posterioridad.
+
+La referida Comisión, al ejercer las facultades de supervisión sobre los fideicomisos de que se trata, contará con las mismas atribuciones que le confieren los artículos 133 y 134 de esta Ley, así como las que le otorga la ley que rige dicha Comisión, con respecto a las instituciones de crédito.
+
+La Comisión Nacional Bancaria y de Valores emitirá reglas prudenciales, de registro contable de operaciones, de requerimientos de información financiera, de estimación de activos y pasivos y de constitución de reservas preventivas, aplicables a los fideicomisos a que se refiere este artículo.
+
+*Artículo adicionado DOF 01-02-2008*
+
 ##### Artículo 135.
 
 Las instituciones de crédito y las sociedades sujetas a la inspección y vigilancia de la Comisión, estarán obligadas a prestar a los inspectores todo el apoyo que se les requiera, proporcionando los datos, informes, registros, libros de actas, auxiliares, documentos, correspondencia y en general, la documentación que los mismos estimen necesaria para el cumplimiento de su cometido; pudiendo tener acceso a sus oficinas, locales y demás instalaciones.
 
 ##### Artículo 136.
 
-Los visitadores e inspectores serán personas de notorios conocimientos en materia financiera comprobados en los términos que determine el reglamento interior de la Comisión, y ni ellos ni el resto del personal podrán obtener de las instituciones sujetas a inspección, préstamos o serles deudores por cualquier título bajo la pena de destitución inmediata. Se exceptúan las operaciones que se realicen con la aprobación expresa de la Junta de Gobierno.
+Los servidores públicos de la Comisión Nacional Bancaria y de Valores tendrán prohibido realizar operaciones con las instituciones sujetas a supervisión de esta última, en condiciones preferentes a las ofrecidas al público en general.
+
+Dichos servidores públicos deberán cumplir con los requisitos del perfil del puesto que determine la referida Comisión, conforme a lo dispuesto por la Ley del Servicio Profesional de Carrera en la Administración Pública Federal.
+
+*Artículo reformado DOF 01-02-2008*
 
 ##### Artículo 137.
 
 Se deroga.
 
 *Artículo derogado DOF 06-07-2006*
+
+##### Artículo 137 Bis.
+
+La Comisión Nacional Bancaria y de Valores podrá, previo derecho de audiencia de las instituciones de crédito, suspender o limitar de manera parcial la celebración de las operaciones activas, pasivas y de servicios a que se refiere el artículo 46 de esta Ley, cuando dichas actividades se ubiquen en cualquiera de los supuestos siguientes:
+
+I. No se cuente con la infraestructura o controles internos necesarios para realizar las operaciones y servicios respectivos, conforme a las disposiciones aplicables;
+
+II. Se deje de cumplir o se incumpla con alguno de los requisitos para el inicio de las operaciones y servicios de que se trate;
+
+III. Se realicen operaciones distintas a las autorizadas;
+
+IV. Se incumpla con los requisitos necesarios para realizar operaciones o proporcionar servicios específicos, establecidos en disposiciones de carácter general;
+
+V. Se realicen operaciones o proporcionen servicios que impliquen conflicto de interés en perjuicio de sus clientes o intervengan en actividades que estén prohibidas en esta Ley o en las disposiciones que de ella emanen, y
+
+VI. En los demás casos que señalen ésta u otras leyes.
+
+La orden de suspensión a que se refiere este artículo es sin perjuicio de las sanciones que puedan resultar aplicables en términos de lo previsto en esta Ley y demás disposiciones.
+
+*Artículo adicionado DOF 01-02-2008*
 
 ##### Artículo 138.
 
@@ -3958,6 +5070,28 @@ El administrador cautelar no quedará supeditado en su actuación a la asamblea 
 El Instituto para la Protección al Ahorro Bancario publicará e inscribirá la declaratoria de la administración cautelar en la oficina del Registro Público de Comercio del domicilio social de la institución de que se trate, sin más requisitos que una comunicación de su Secretario Ejecutivo que la contenga. La administración cautelar surtirá plenos efectos a partir de la fecha de su inscripción.
 
 *Artículo reformado DOF 04-06-2001, 06-07-2006*
+
+##### Artículo 143 Bis.
+
+La Comisión Nacional Bancaria y de Valores, en el ejercicio de las facultades a que se refiere esta ley, podrá señalar la forma y términos en que se deberá dar cumplimiento a sus requerimientos.
+
+Asimismo, la citada Comisión, para hacer cumplir sus determinaciones respecto a los sujetos regulados por la presente ley, podrá emplear, indistintamente, los siguientes medios de apremio:
+
+I. Amonestación con apercibimiento;
+
+II. Multa de 2,000 a 5,000 días de salario;
+
+III. Multa adicional de 100 días de salario por cada día que persista la infracción, y
+
+IV. El auxilio de la fuerza pública.
+
+Si fuera insuficiente el apremio, se podrá solicitar a la autoridad competente se proceda contra el rebelde por desobediencia a un mandato legítimo de autoridad competente.
+
+Para efectos de este artículo, las autoridades judiciales o ministeriales federales y los cuerpos de seguridad o policiales federales o locales deberán prestar en forma expedita el apoyo que solicite la Comisión Nacional Bancaria y de Valores.
+
+En los casos de cuerpos de seguridad pública de las entidades federativas o de los municipios, el apoyo se solicitará en los términos de los ordenamientos que regulan la seguridad pública o, en su caso, de conformidad con los acuerdos de colaboración administrativa que se tengan celebrados con la Federación.
+
+*Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 144.
 
@@ -5158,3 +6292,137 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, la Ley General de Títulos y Operaciones de Crédito y la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 1º de febrero de 2008*
+
+**PRIMERO.-** Se REFORMAN los artículos 1o.; 3o.; 5 Bis 1, primer párrafo; 5 Bis 2; 7o.; 8o.; 9o., último párrafo; 10; 12, primer párrafo; 14; 17; 18; 19; 22; 23, fracciones II, VII y VIII; 24, último párrafo; 25, último párrafo; 27; 27 Bis; 27 Bis 1, primer párrafo; 27 Bis 3, fracción I; 28, primer y último párrafos, las fracciones I, II y el segundo y tercer párrafos de la fracción VI; 29 Bis, primer párrafo; 29 Bis 2, primer y segundo párrafos; 29 Bis 4, fracción V, inciso c); 29 Bis 5, segundo y último párrafos; 29 Bis 12, último párrafo; 41; 42, fracciones I, III, VI, X, XI, XVI, XVIII, XXII, XXIII y penúltimo párrafo; 43; 44; 45-C, primer párrafo; 45-G, cuarto párrafo; 45-H; 45-I, primer párrafo y la fracción II; 46, segundo párrafo y las fracciones XXV y XXVI; 46 Bis; 47, primer párrafo; 50, primero, segundo, tercero y cuarto párrafos; 51, segundo párrafo; 52; 55; 57; 58, primer párrafo; 59, último párrafo; 61; 65; 66, fracción V; 71; 73, segundo párrafo, y las fracciones V, segundo párrafo, VI y VII; 73 Bis, sexto y séptimo párrafos, así como los incisos a) y b); 75; 76; 81; 84, penúltimo y último párrafos; 85 Bis 1; 87, primero, segundo y cuarto párrafos; 88; 89; 90, tercero y último párrafos; 91; 93, primer párrafo; 94; 96; 99; 101; 102; 106, fracciones XII, XIX, inciso f) y XX; 108, último párrafo; 112, fracción III, inciso d); 117 Bis; 119; 122 Bis, primer párrafo, la fracción I, el inciso a) y el segundo párrafo del inciso b) de la fracción II; 133; 134 Bis, primer párrafo; 134 Bis 1, fracción I, incisos e) y f), y 136; se ADICIONAN los artículos 5 Bis 5; 7 Bis; 7 Bis 1; 7 Bis 2; 7 Bis 3; 8 Bis; 10 Bis; 22 Bis; 23, con un quinto párrafo; 30, con un cuarto, quinto y sexto párrafos; 40, con un segundo y tercer párrafos; 42, con las fracciones XI bis y XXIV; un Capítulo IV al Título Segundo, denominado "De las instituciones de banca múltiple que tengan vínculos de negocio o patrimoniales con personas morales que realicen actividades empresariales", que contiene los artículos 45-O, 45-P, 45-Q, 45-R y 45-S; 46, fracción XV con segundo párrafo, con las fracciones XXVI bis y XXVII, pasando la actual XXVII a ser la XXVIII, y con un tercer párrafo; 46 Bis 1; 46 Bis 2; 46 Bis 3; 46 Bis 4; 46 Bis 5; 46 Bis 6; 47, con un quinto párrafo; 51, con un tercer párrafo; 60, con un tercer párrafo; 72 Bis; 73, con un tercer párrafo, pasando los actuales párrafos tercero y cuarto a ser los párrafos cuarto y quinto, respectivamente; 73 Bis, con los incisos d) y e); 73 Bis 1, con un inciso d); 90 Bis; 92, con un tercer y un cuarto párrafos; 93, con un segundo y tercer párrafos, pasando los actuales párrafos segundo y tercero a ser los párrafos cuarto y quinto, respectivamente; 94 Bis; 98 Bis; 100, con un tercer párrafo; 101 Bis; 101 Bis 1; 101 Bis 2; 101 Bis 3; 101 Bis 4; 101 Bis 5; 106, con una fracción XXI; 106 Bis; 107 Bis; 112, fracción III, con un tercer párrafo; 115 Bis; 116 Bis 1; 134 Bis 4, y 137 Bis; y se DEROGAN los artículos 42, fracción VIII; 45-I, fracción IV y 106, fracciones I, II, VI, IX, XIII, XV, XV Bis, y el inciso a) de la fracción XIX, y penúltimo y último párrafos, de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+..........
+
+**TERCERO.-** Se DEROGAN las reformas al artículo 45-I de la Ley de Instituciones de Crédito establecidas en artículo tercero del "Decreto por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley de Instituciones de Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley para Regular las Agrupaciones Financieras, Ley de Ahorro y Crédito Popular, Ley de Inversión Extranjera, Ley del Impuesto sobre la Renta, Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación", publicado en el Diario Oficial de la Federación el 18 de julio de 2006.
+
+**CUARTO.-** La facultad que se otorga a la Comisión Nacional Bancaria y de Valores conforme al artículo 98 Bis de la Ley de Instituciones de Crédito que se adiciona por virtud del Artículo Primero del presente Decreto, se entenderá conferida en los mismos términos respecto de aquellas otras disposiciones y reglas de carácter general aplicables a cualesquiera entidades financieras que corresponda expedir al amparo de la Ley de la Comisión Nacional Bancaria y de Valores y demás leyes relativas al sistema financiero mexicano, así como respecto de los demás actos administrativos que, en cumplimiento de las leyes, deban publicarse en el mismo medio.
+
+.........
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación, salvo por lo dispuesto en el artículo Noveno Transitorio del presente Decreto.
+
+**ARTÍCULO SEGUNDO.-** En términos de los artículos 7 y 28 de la Ley de Instituciones de Crédito que se reforman por virtud del presente Decreto y del primer párrafo de su artículo Noveno Transitorio, corresponderá a la Comisión Nacional Bancaria y de Valores, en sustitución de la Secretaría de Hacienda y Crédito Público, ejercer la facultad de revocar aquellas autorizaciones para el establecimiento en el territorio nacional de oficinas de representación de entidades financieras del exterior o para la organización y operación de instituciones de banca múltiple que hayan sido otorgadas con anterioridad a la entrada en vigor de este mismo Decreto, en el evento en que dichas oficinas o instituciones incurran en las causales respectivas a que se refieren esos mismos artículos.
+
+**ARTÍCULO TERCERO.-** Las instituciones de crédito que hayan celebrado operaciones con las personas a que se refiere la fracción VI del artículo 73 de la Ley de Instituciones de Crédito, y que excedan los límites máximos a que se refiere dicho artículo, deberán informarlo a la vicepresidencia de la Comisión Nacional Bancaria y de Valores encargada de su supervisión, a más tardar dentro de los treinta días hábiles siguientes a la fecha de la entrada en vigor de este Decreto, sin que al efecto puedan incrementarlas en el monto o límite establecido en el artículo 73 Bis, salvo que deriven de la capitalización de intereses.
+
+**ARTÍCULO CUARTO.-** Las instituciones de banca múltiple deberán contar con el capital mínimo a que se refiere el artículo 19 de la Ley de Instituciones de Crédito que se reforma conforme a este Decreto, a más tardar el 31 de diciembre de 2007. Entre tanto, deberán contar con el capital mínimo dado a conocer por la Comisión Nacional Bancaria y de Valores en la última publicación en el Diario Oficial de la Federación, en términos de las disposiciones aplicables con anterioridad al presente Decreto.
+
+**ARTÍCULO QUINTO.-** Las instituciones de banca múltiple que mantengan montos de crédito dispuestos y cuenten con líneas de apertura de crédito irrevocables a favor de personas relacionadas, tendrán un plazo de ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto para dar cumplimiento a lo dispuesto en el séptimo párrafo del artículo 73 Bis de esta Ley. El importe de las líneas de crédito que dichas instituciones hubieren otorgado con anterioridad a la entrada en vigor del presente Decreto, que exceda del límite previsto en términos del séptimo párrafo del artículo 73 Bis contenido en el artículo primero de este Decreto, en ningún caso podrá incrementarse.
+
+**ARTÍCULO SEXTO.-** En tanto la Secretaría de Hacienda y Crédito Público, el Banco de México y la Comisión Nacional Bancaria y de Valores emitan las disposiciones de carácter general a que se refieren las reformas contenidas en el presente Decreto, seguirán aplicándose las expedidas con anterioridad a la vigencia de la misma, en las materias correspondientes, en lo que no se oponga al presente Decreto.
+
+Al expedirse las disposiciones a que se refiere este artículo, se señalarán expresamente aquéllas a las que sustituyan o que queden derogadas.
+
+**ARTÍCULO SÉPTIMO.-** Sin perjuicio de lo que dispone el "Decreto por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley de Instituciones de Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley para Regular las Agrupaciones Financieras, Ley de Ahorro y Crédito Popular, Ley de Inversión Extranjera, Ley del Impuesto sobre la Renta, Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación", publicado en el Diario Oficial de la Federación el 18 de julio de 2006, las sociedades financieras de objeto limitado a que se refiere la fracción IV del artículo 103 de la Ley de Instituciones de Crédito estarán a lo siguiente:
+
+I. Las autorizaciones para organizarse y operar como sociedad financiera de objeto limitado que hubiere otorgado la Secretaría de Hacienda y Crédito Público estarán vigentes hasta la fecha de entrada en vigor señalada en el artículo quinto transitorio del Decreto a que se refiere el párrafo primero de este artículo transitorio, por lo que, en esa misma fecha, quedarán sin efecto las citadas autorizaciones por ministerio de Ley. Sin perjuicio de lo anterior, durante el periodo comprendido entre la fecha de entrada en vigor del presente Decreto y la señalada en el artículo quinto transitorio del Decreto antes referido, la Secretaría de Hacienda y Crédito Público, previa audiencia de la sociedad financiera de objeto de limitado de que se trate, podrá revocar la autorización que le haya otorgado en términos de la fracción IV del artículo 103 de la Ley de Instituciones de Crédito cuando dicha sociedad se encuentre en alguno de los supuestos siguientes:
+
+a) No inicie operaciones dentro del plazo de noventa días contado a partir del otorgamiento de la autorización;
+
+b) No cuente con un capital mínimo equivalente a aquél que, para dichas sociedades, dé a conocer la Secretaría de Hacienda y Crédito Público mediante disposiciones de carácter general;
+
+c) Realice alguna de las operaciones o actividades prohibidas por las reglas a que hace referencia el tercer párrafo del artículo 103 de la Ley de Instituciones de Crédito;
+
+d) Su contabilidad y registros no se ajusten a las disposiciones aplicables;
+
+e) En la celebración de sus operaciones, no se ajusten a la Ley de Instituciones de Crédito y demás disposiciones aplicables;
+
+f) Incurra en una violación directa a la Ley, a las reglas o a la autorización emitidas por la Secretaría de Hacienda y Crédito Público al no cumplir adecuadamente con su objeto social o por no otorgar créditos para la actividad o sector señalados en la autorización que le hubiere sido otorgada, por un período mayor a un año;
+
+g) Se disuelva, entre en estado de liquidación o concurso mercantil, o
+
+h) Si los accionistas, en asamblea general extraordinaria, resuelven solicitarla.
+
+Cuando, en virtud de la inspección y vigilancia que efectúe la Comisión Nacional Bancaria y de Valores, se encuentre que las operaciones de alguna sociedad financiera de objeto limitado no se ajustan a las disposiciones aplicables expedidas por la Secretaría de Hacienda y Crédito Público, el Banco de México o la Comisión Nacional Bancaria y de Valores, esta última dictará las medidas necesarias para normalizarlas y señalará un plazo para tal efecto que no excederá de noventa días naturales a partir de la notificación de dichas medidas. Si, transcurrido dicho plazo, la sociedad financiera de objeto limitado no ha regularizado las operaciones en cuestión, la Secretaría de Hacienda y Crédito Público podrá revocar la autorización.
+
+La revocación por las causales señaladas en los incisos a) a f) de la presente fracción pondrá en estado de disolución y liquidación a las sociedades financieras de objeto limitado en términos de las disposiciones de la Ley General de Sociedades Mercantiles.
+
+II. Acorde con lo previsto en el artículo octavo transitorio del Decreto citado en el primer párrafo de este Artículo, las sociedades financieras de objeto limitado en las que se mantengan vínculos patrimoniales, quedarán sujetas, en tanto conserven el carácter de sociedades financieras de objeto limitado, a lo que para las instituciones de crédito disponen los artículos 4, fracciones I a VI, y 6 de la Ley de la Comisión Nacional Bancaria y de Valores, y 24 Bis, 49, 50, 51, 65, 66, 67, 68, 69, 70, 73, 73 Bis, 73 Bis 1, 76, 93, 99, 101, 102, 115 y 115 Bis de la Ley de Instituciones de Crédito, así como las disposiciones que, al amparo del artículo 103 del mismo ordenamiento legal, hubieren expedido o expidan la Secretaría de Hacienda y Crédito Público y el Banco de México.
+
+Se entenderá por vínculo patrimonial, para efectos de las sociedades financieras de objeto limitado, lo establecido en el artículo 87-C de la Ley General de Organizaciones y Actividades Auxiliares del Crédito para las sociedades financieras de objeto múltiple.
+
+III. Las sociedades financieras de objeto limitado deberán presentar la información y documentación que, en el ámbito de sus respectivas competencias, les soliciten la Secretaría de Hacienda y Crédito Público, el Banco de México y la Comisión Nacional Bancaria y de Valores, dentro de los plazos y a través de los medios que las mismas establezcan.
+
+**ARTÍCULO OCTAVO.-** A la entrada en vigor del presente Decreto, la Comisión Nacional Bancaria y de Valores, en los términos del artículo 45-I de la Ley de Instituciones de Crédito previstos en el artículo primero de este mismo Decreto, podrá autorizar a las Instituciones Financieras del Exterior, a las Sociedades Controladoras Filiales o a las Filiales a que dicho artículo se refiere, la adquisición de acciones representativas del capital social de una o más sociedades financieras de objeto limitado, siempre y cuando se cumplan los requisitos señalados en la fracción I de dicho artículo 45-I y se modifiquen los estatutos sociales de aquella sociedad cuyas acciones sean objeto de enajenación, en caso que ésta se pretenda convertir en Filial, a efecto de cumplir con lo dispuesto en el Capítulo III del Título Segundo de dicha Ley.
+
+La vigencia de lo dispuesto en el párrafo anterior concluirá cuando entren en vigor las disposiciones a que se refiere el artículo quinto transitorio del "Decreto por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley de Instituciones de Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley para Regular las Agrupaciones Financieras, Ley de Ahorro y Crédito Popular, Ley de Inversión Extranjera, Ley del Impuesto sobre la Renta, Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación", publicado en el Diario Oficial de la Federación el 18 de julio de 2006.
+
+**ARTÍCULO NOVENO.-** Las facultades que, con anterioridad a la entrada en vigor del presente Decreto, correspondían a la Secretaría de Hacienda y Crédito Público y que, por virtud del mismo, se asignan a la Comisión Nacional Bancaria y de Valores quedarán conferidas a ésta, una vez cumplido el plazo de ciento veinte días naturales contados a partir de la fecha de publicación del presente Decreto.
+
+Durante el plazo a que se refiere el párrafo anterior, la Secretaría de Hacienda y Crédito Público continuará ejerciendo sus facultades de conformidad con las disposiciones en la materia vigentes hasta la entrada en vigor de este Decreto. Asimismo, respecto de aquellas solicitudes de autorización o aprobación que dicha Secretaría reciba dentro del plazo a que se refiere este artículo, corresponderá a ésta darles trámite y resolver lo conducente, para lo cual podrá, aún después de la conclusión de dicho plazo, continuar ejerciendo sus facultades conferidas con fundamento en las disposiciones en la materia vigentes hasta la entrada en vigor de este Decreto. En todo caso, a partir de la entrada en vigor del presente Decreto, las solicitudes que se presenten a la Secretaría de Hacienda y Crédito Público para su trámite y resolución y que se ubiquen en alguno de los supuestos previstos en este párrafo deberán ajustarse a las disposiciones en la materia como se reforman, adicionan y derogan conforme a este Decreto.
+
+**ARTÍCULO DÉCIMO.-** En tanto la Comisión Nacional Bancaria y de Valores emite las disposiciones de carácter general a que se refiere el artículo 46 Bis 1 de la Ley de Instituciones de Crédito que se adiciona mediante el presente Decreto, seguirán aplicándose las emitidas por dicha Comisión, de conformidad con el artículo 46 Bis vigente antes de la entrada en vigor de este Decreto, en lo que no se oponga al presente Decreto.
+
+**ARTÍCULO DÉCIMO PRIMERO.-** Las cesiones o descuentos de cartera que, de conformidad con las disposiciones aplicables, hayan celebrado las instituciones de crédito con anterioridad a la entrada en vigor del presente Decreto, incluyendo aquellas que, por virtud de la autorización genérica de la Comisión Nacional Bancaria y de Valores contenida en las reglas generales emitidas por ésta, hayan sido realizadas con cualquier persona física o moral, nacional o extranjera, distinta del Banco de México, de otras instituciones de crédito o de fideicomisos constituidos por el Gobierno Federal para el fomento económico, en que las primeras instituciones no hayan asumido responsabilidad o riesgo asociado a la cobranza de la cartera respectiva, continuarán siendo válidas y, en consecuencia, producirán todos los efectos que en derecho corresponda.
+
+Asimismo, quedarán incluidas en el supuesto a que se refiere el párrafo anterior aquellas cesiones o descuentos de cartera de instituciones de crédito en las que éstas hayan asumido la responsabilidad o el riesgo a que se refiere este artículo y que, en este caso, hayan sido autorizadas en lo particular por la propia Comisión de conformidad con las disposiciones emitidas al efecto.
+
+**ARTÍCULO DÉCIMO SEGUNDO.-** Lo previsto en el artículo 106 Bis de la Ley de Instituciones de Crédito se establece sin perjuicio de las consecuencias que hayan derivado de la violación de normas o disposiciones de carácter general emitidas o expedidas con anterioridad a la entrada en vigor del presente Decreto.
+
+**ARTÍCULO DÉCIMO TERCERO.-** Hasta en tanto el Banco de México expida las disposiciones de carácter general a que se refieren los artículos 32 y 179 de la Ley General de Títulos y Operaciones de Crédito, seguirá aplicándose lo dispuesto en dichos artículos conforme al texto vigente antes de la entrada en vigor de este Decreto.
+
+**ARTÍCULO DÉCIMO CUARTO.-** Se considerarán como parte del Sistema Bancario Mexicano, por lo que quedarán sujetos a la supervisión de la Comisión Nacional Bancaria y de Valores y les será aplicable la regulación señalada en el artículo 134 Bis 4 de la Ley de Instituciones de Crédito que se adiciona por virtud del presente Decreto, los fideicomisos públicos siguientes:
+
+I. Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura.
+
+II. Fondo de Garantía y Fomento para las Actividades Pesqueras.
+
+III. Fondo Especial de Asistencia Técnica y Garantía para Créditos Agropecuarios.
+
+IV. Fondo Especial para Financiamientos Agropecuarios.
+
+V. Fondo de Operación y Financiamiento Bancario a la Vivienda.
+
+Sin perjuicio de lo anterior, hasta en tanto se realice la publicación prevista en el artículo 134 Bis 4 de la Ley de Instituciones de Crédito, se considerará como parte del Sistema Bancario Mexicano, al Fideicomiso Fondo Nacional de Habitaciones Populares y, en consecuencia, quedará sujeto a la supervisión y regulación de la propia Comisión a que se refiere dicha Ley.
+
+**ARTÍCULO DÉCIMO QUINTO.-** El artículo 112, fracción III de la Ley de Instituciones de Crédito vigente hasta la entrada en vigor del presente Decreto seguirá aplicándose por los hechos realizados durante su vigencia. Asimismo, dicho precepto seguirá aplicándose a las personas procesadas o sentenciadas por los delitos previstos y sancionados por el mismo artículo.
+
+**ARTÍCULO DÉCIMO SEXTO.-** Las instituciones de banca múltiple contarán con un plazo de 120 días naturales a partir de la fecha de publicación del presente Decreto para modificar sus estatutos sociales y los títulos representativos de su capital social, conforme a lo previsto en el mismo. Tratándose de la modificación de los estatutos sociales, éstos deberán someterse a la aprobación de la Secretaría de Hacienda y Crédito Público.
+
+**ARTÍCULO DÉCIMO SÉPTIMO.-** Las instituciones de crédito que tengan vínculos de negocio establecidos con personas que a la entrada en vigor del presente Decreto, se encuentren realizando operaciones al amparo del artículo 92, tendrán un plazo que no podrá exceder de dos meses para adecuarse a lo señalado en dicho artículo y en las disposiciones de carácter general a que se refiere el artículo 46 Bis 1 de esta Ley, a partir del día siguiente al de la entrada en vigor de dichas disposiciones.
+
+**ARTÍCULO DÉCIMO OCTAVO.-** Las instituciones que a la entrada en vigor de este Decreto, se ubiquen en alguno de los supuestos previstos en las fracciones III y IV del artículo 45-P, deberán de ajustarse a lo dispuesto en el Capítulo IV de esta Ley, en un plazo que no podrá exceder de doce meses contados a partir de dicha fecha.
+
+**ARTÍCULO DÉCIMO NOVENO.-** Lo dispuesto en el último párrafo del artículo 45-R de esta Ley, no será aplicable a las designaciones futuras de director general o funcionarios o directivos que ocupen las dos jerarquías inmediatas inferiores a aquel, de instituciones de banca múltiple que se ubiquen en los supuestos previstos en el Capítulo IV del Título Segundo de la presente Ley, sólo respecto al director general o funcionarios o directivos que ocupen las dos jerarquías citadas, que al 31 de octubre de 2007 no cumplían con los requisitos establecidos en dicho último párrafo.
+
+México, D.F., a 11 de diciembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 6 de febrero de 2008*
+
+**Artículo Único.-** Se REFORMAN las fracciones III y IV del artículo 6o, el artículo 25, los incisos f) y g) de la fracción XIX del artículo 106, los artículos 108, 109 y 110, las fracciones I a la IV del artículo 113, el artículo 113 Bis 4, los párrafos primero y décimo del artículo 115, así como el artículo 116 Bis; se ADICIONAN una fracción V al artículo 6o, una fracción VII al artículo 28, el artículo 96 Bis, un inciso h) a la fracción XIX del artículo 106, los artículos 108 Bis y 108 Bis 1, los artículos 109 Bis al 109 Bis 8, los artículos 110 Bis y 110 Bis 1, un Capítulo III, denominado "De las notificaciones", al Título Quinto denominado "De las prohibiciones, Sanciones Administrativas y Delitos", con los artículos 110 Bis 2 al 110 Bis 14, pasando el actual Capítulo III a ser Capítulo IV, denominado "De los Delitos", los artículos 111 Bis, un segundo párrafo a la fracción I del artículo 112, las fracciones V a VII del artículo 113, los artículos 114 Bis y 143 Bis; y se DEROGAN las fracciones I y II, la fracción XIV del artículo 106, las fracciones VI y VII del artículo 112, el párrafo décimo primero del artículo 115 pasando a ser décimo primero el párrafo décimo segundo de dicho artículo, todos de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+..........
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a los sesenta días naturales siguientes a su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las infracciones cometidas con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+**Tercero.-** El inciso h) que se adiciona a la fracción XIX del artículo 106 de la Ley de Instituciones de Crédito, entrará en vigor en la misma fecha en la que entre en vigor el Reglamento que se expida de conformidad con lo previsto en el artículo 63 de la Ley Federal de Protección al Consumidor.
+
+Las instituciones de crédito que a dicha fecha actúen como fiduciarias en fideicomisos de los referidos en el inciso h) antes mencionado, podrán seguir actuando como tales en dichos fideicomisos. Al efecto, deberán cumplir con lo previsto en el artículo Sexto Transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Protección al Consumidor, publicado en el Diario Oficial de la Federación el 4 de febrero de 2004.
+
+**Cuarto.-** A las sociedades financieras de objeto limitado les será aplicable lo dispuesto en los artículos 108, fracción I, inciso c), por no publicar los estados financieros trimestrales o anuales, dentro de los plazos establecidos en la Ley de Instituciones de Crédito o en las disposiciones que de ella emanen para tales efectos, inciso d) e inciso h); 108 Bis; 108 Bis fracción I, cuando dichas sociedades se fusionen, escindan o transformen sin contar con autorización de la Secretaría de Hacienda y Crédito Público; 108 Bis 1, fracción I, inciso b) y 109 Bis 7 de la Ley de Instituciones de Crédito que por virtud del presente Decreto se reforman o adicionan, hasta la fecha en la que de conformidad con el Artículo Quinto Transitorio del Decreto por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Títulos y Operaciones de Crédito, Ley General de Organizaciones y Actividades Auxiliares del Crédito, Ley de Instituciones de Crédito, Ley General de Instituciones y Sociedades Mutualistas de Seguros, Ley Federal de Instituciones de Fianzas, Ley para Regular las Agrupaciones Financieras, Ley de Ahorro y Crédito Popular, Ley de Inversión Extranjera, Ley del Impuesto sobre la Renta, Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación, entren en vigor las reformas, adiciones y derogaciones a los artículos de la Ley de Instituciones de Crédito a que se refiere dicho artículo transitorio.
+
+**Quinto.-** La Comisión Nacional Bancaria y de Valores, deberá emitir las disposiciones de carácter general a que se refiere el segundo párrafo del artículo 96 Bis del presente ordenamiento, en un plazo de 90 días naturales a partir de la entrada en vigor del presente Decreto.
+
+México, D.F., a 12 de diciembre de 2007.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Claudia Sofía Corichi García, Secretaria.- Dip. Maria del Carmen Salvatori Bronca, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
