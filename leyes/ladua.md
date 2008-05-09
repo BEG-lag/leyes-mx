@@ -3,12 +3,12 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2007-05-09
+last_reform_dof: 2008-05-09
 articles: 238
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/12.doc
-archived: https://web.archive.org/web/20070513170726/http://www.diputados.gob.mx/LeyesBiblio/doc/12.doc
-source_sha256: 9cb23eec1c849c87c4bf5fb1bc1fa813977f3959f0ada6c4c6354145de9fa808
-retrieved: 2007-05-13
+archived: https://web.archive.org/web/20080911235422/http://www.diputados.gob.mx/LeyesBiblio/doc/12.doc
+source_sha256: 56d36b6658bd576b1c79881fba6279055e85bd083e5ea66d2877cc813fa0b3e0
+retrieved: 2008-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -21,9 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 02-02-2006
 
-Cantidades y multas actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 09-05-2007
-
-> Nota: La fracción I del artículo 121, reformada por Decreto publicado en el Diario Oficial de la Federación el 2 de febrero de 2006, entrará en vigor “hasta que los establecimientos cuenten con la infraestructura, los medios de control que determine el Servicio de Administración Tributaria y el enlace necesario para su operación”.
+Cantidades y multas actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 09-05-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -339,7 +337,7 @@ I. Tener cinco años de experiencia, prestando los servicios que se vayan a auto
 
 II. Tener un capital social pagado de por lo menos \$1,373,988.00.
 
-Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 III. Cumplir con los requisitos de procedimiento que la Secretaría establezca en la convocatoria que para estos efectos publique en el Diario Oficial de la Federación.
 
@@ -3235,7 +3233,7 @@ La propia Secretaría podrá cambiar la obligación a que se refiere el primer p
 
 En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$183.00 por cada operación.
 
-Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 X. Utilizar los candados oficiales en los vehículos y contenedores que transporten las mercancías cuyo despacho promueva, de conformidad con lo que establezca la Secretaría mediante reglas, así como evitar que los candados fiscales que adquiera de los importadores o fabricantes autorizados, se utilicen en contenedores o vehículos que transporten mercancías cuyo despacho no hubiere promovido.
 
@@ -3375,7 +3373,9 @@ No procederá la suspensión a que se refiere esta fracción, cuando la omisión
 
 VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud alguno de los datos a que se refiere el primer párrafo de la fracción II, del artículo 165 de esta Ley, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$99,342.00.
 
-*Fracción reformada DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 VIII. Carecer por primera y segunda ocasión de bienes suficientes para cubrir créditos fiscales que hayan quedado firmes, y que para su cobro se haya seguido el procedimiento administrativo de ejecución. En este caso, la suspensión será por el tiempo que subsista la causa que la motivó.
 
@@ -3393,7 +3393,9 @@ II. Declarar con inexactitud algún dato en el pedimento, o en la factura tratá
 
 a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$141,917.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
-*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requiera, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3419,7 +3421,9 @@ VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y d
 
 a) La omisión exceda de \$141,917.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
 
-*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3575,7 +3579,9 @@ I. Declarar con inexactitud algún dato en el pedimento, o en la factura tratán
 
 a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$99,342.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
-*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 b) Efectuar los trámites del despacho aduanero sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3597,7 +3603,9 @@ V. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de 
 
 a) La omisión exceda de \$99,342.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
 
-*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3609,7 +3617,9 @@ VI. Cuando cometa alguna de las infracciones previstas en el artículo 176 de es
 
 No será cancelada la autorización de apoderado aduanal siempre que la omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, no represente más de un 10% del total de los que debieron pagarse y dicha omisión no exceda de \$99,342.00.
 
-*Párrafo adicionado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Párrafo adicionado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 Los apoderados aduanales de las personas morales a que se refiere el artículo 172 de esta Ley, serán suspendidos en el ejercicio de sus funciones hasta por noventa días, en los casos en que se ubiquen en alguno de los supuestos a que se refieren las fracciones III, VI y VII del artículo 164 de esta Ley, o por el plazo que resulte cuando se ubiquen en alguno de los supuestos a que se refieren las fracciones I, IV y V del citado artículo.
 
@@ -3737,7 +3747,9 @@ Cuando la infracción a que se refiere esta fracción sea cometida por pasajeros
 
 II. Multa de \$2,838.00 a \$7,096.00 cuando no se haya obtenido el permiso de autoridad competente, tratándose de vehículos.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 III. Multa del 70% al 100% del valor comercial de las mercancías, cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen las importaciones temporales a que se refiere la fracción III.
 
@@ -3855,7 +3867,7 @@ Multa equivalente del 30% al 50% del impuesto general de importación que habrí
 
 II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$1,145.00 a \$1,717.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
 
-Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 No se aplicará la multa a que se refiere el párrafo anterior, a las personas que retornen en forma espontánea los vehículos importados o internados temporalmente.
 
@@ -3873,7 +3885,9 @@ IV. Multa equivalente del 30% al 50% del valor comercial de las mercancías corr
 
 V. Multa de \$42,575.00 a \$56,767.00 en el supuesto a que se refiere la fracción IV.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 VI. Multa equivalente del 70% al 100% del valor en aduana de las mercancías en los supuestos a que se refieren las fracciones V, VI y VII.
 
@@ -3981,11 +3995,15 @@ Se aplicarán las siguientes multas a quienes cometan las infracciones relaciona
 
 I. Multa de \$2,049.00 a \$3,073.00, en caso de omisión a las mencionadas en las fracciones I, II y XVIII. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
 
-Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
+
+10-04-2006, 09-05-2007, 09-05-2008
 
 II. Multa de \$993.00 a \$1,419.00 a la señalada en la fracción III, por cada documento.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 No se aplicará la multa a que se refiere esta fracción, cuando el agente o apoderado aduanal presente la rectificación correspondiente dentro de los diez días siguientes contados a partir del día siguiente a aquél en el que le fuera notificado el escrito o acta correspondiente en el que se haga constar la irregularidad detectada en el reconocimiento o segundo reconocimiento, así como de la revisión de documentos siempre que presente copia del pedimento correspondiente ante la aduana que emitió el escrito o el acta, dentro del plazo de diez días otorgado para el ofrecimiento de pruebas y alegatos. No obstante lo anterior, la aduana procederá a aplicar las multas que correspondan cuando no se rectifiquen todos los datos a que se refiera el escrito o acta.
 
@@ -3993,19 +4011,25 @@ No se aplicará la multa a que se refiere esta fracción, cuando el agente o apo
 
 III. Multa de \$1,716.00 a \$2,861.00 tratándose de la fracción IV.
 
-*Fracción reformada DOF 31-12-1998, 31-12-2000. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998, 31-12-2000. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006,*
+
+09-05-2007, 09-05-2008
 
 IV. Multa de \$2,290.00 a \$3,435.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 V. Multa de \$2,129.00 a \$3,548.00 a la señalada en la fracción VI.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 VI. Multa de \$2,129.00 a \$3,548.00, en el caso señalado en la fracción VII, por cada pedimento.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en la moneda o monedas de que se trate a diez mil dólares de los Estados Unidos de América, a las infracciones establecidas en las fracciones VIII, XV y XVI.
 
@@ -4013,23 +4037,31 @@ VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en
 
 VIII. Multa de \$40,972.00 a \$61,457.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta.
 
-Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
+
+10-04-2006, 09-05-2007, 09-05-2008
 
 IX. Multa de \$114,499.00 a \$171,748.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 X. Multa de \$1,419.00 a \$2,129.00, en el caso señalado en la fracción XI, por cada pedimento.
 
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 XI. Multa de \$4,258.00 a \$5,677.00 en caso de omisión y de \$2,129.00 a \$3,548.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
 
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 XII. Multa de \$710.00 a \$1,419.00, en el caso señalado en la fracción XIII, por cada documento.
 
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a la señalada en la fracción XIV.
 
@@ -4037,7 +4069,7 @@ XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a 
 
 XIV. Multa de \$10,243.00 a \$15,364.00, a la señalada en la fracción XVII por cada periodo de 15 días o fracción que transcurra desde la fecha en que debió presentar el aviso y hasta que el mismo se presente.
 
-*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008*
 
 ##### ARTICULO 185-A.
 
@@ -4049,7 +4081,9 @@ Comete la infracción relacionada con la obligación de llevar los sistemas de c
 
 Se aplicará una multa de \$10,243.00 a \$20,486.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
 
-*Artículo adicionado DOF 31-12-2000. Multa actualizada DOF 01-03-2002. Reformado DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Artículo adicionado DOF 31-12-2000. Multa actualizada DOF 01-03-2002. Reformado DOF 30-12-2002. Multa actualizada DOF 28-04-2003,*
+
+04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 ##### ARTICULO 186.
 
@@ -4129,11 +4163,13 @@ Se aplicarán las siguientes sanciones a quien cometa las infracciones relaciona
 
 I. Multa de \$4,097.00 a \$5,634.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
 
-Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
+
+10-04-2006, 09-05-2007, 09-05-2008
 
 II. Multa de \$1,145.00 a \$1,717.00, a la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensatorias omitidas, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VI.
 
@@ -4141,21 +4177,21 @@ III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensato
 
 IV. Multa de \$11,450.00 a \$17,175.00 a las señaladas en las fracciones IX y X.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 V. Multa de \$6,870.00 a \$9,160.00 a las señaladas en las fracciones Xll y Xlll.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 VI. Multa de \$40,972.00 a \$61,457.00, a la señalada en la fracción VIII.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008*
 
 VII. Clausura del establecimiento por una semana en la primera ocasión, por dos semanas en la segunda ocasión, por tres semanas en la tercera y siguientes ocasiones dentro de cada año de calendario, a la señalada en la fracción XV del artículo 186 de esta Ley.
 
 VIII. Multa de \$22,900.00 a \$45,800.00 a la señalada en la fracción XVl.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 IX. Multa del 3% al 5% del importe total que no se hubiera transferido, a la señalada en la fracción XVIII.
 
@@ -4163,15 +4199,21 @@ IX. Multa del 3% al 5% del importe total que no se hubiera transferido, a la se�
 
 X. Multa de \$56,767.00 a \$78,054.00, a la señalada en la fracción XIX.
 
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 XI. Multa de \$710.00 a \$1,419.00, a la señalada en la fracción XVII.
 
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008
 
 XII. Multa de \$256,072.00 a \$409,716.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
 
-*Fracción adicionada DOF 01-01-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 01-01-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006,*
+
+09-05-2007, 09-05-2008
 
 XIII. Multa equivalente del 80% al 100% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
@@ -4179,11 +4221,11 @@ XIII. Multa equivalente del 80% al 100% de las contribuciones y cuotas compensat
 
 XIV. Multa de \$40,972.00 a \$61,457.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
-*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008*
 
 XV. Multa de \$512,145.00 a \$1,024,289.00 a la señalada en la fracción XXIII.
 
-*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007*
+*Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008*
 
 Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones.
 
@@ -4203,11 +4245,11 @@ Se aplicarán las siguientes sanciones a quien cometa las infracciones a que se 
 
 I. Multa de \$22,900.00 a \$34,350.00, a quien cometa la infracción señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 II. Multa de \$45,800.00 a \$68,699.00, a quien cometa la infracción señalada en la fracción II.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 ##### ARTICULO 190.
 
@@ -4229,19 +4271,19 @@ Se aplicarán las siguientes sanciones a quien cometa las infracciones estableci
 
 I. Multa de \$11,450.00 a \$17,175.00, tratándose de las señaladas en las fracciones l y Il.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 II. Multa de \$22,900.00 a \$34,350.00, tratándose de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 III. Multa de \$2,290.00 a \$3,435.00, tratándose de la señalada en la fracción IV.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 IV. Multa de \$45,800.00 a \$68,699.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4261,15 +4303,15 @@ Se aplicarán las siguientes sanciones a quien cometa las infracciones relaciona
 
 I. Multa de \$6,870.00 a \$9,160.00, a la señalada en la fracción I.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 II. Multa de \$9,160.00 a \$11,450.00 a la señalada en la fracción II, así como reparación del daño causado.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 III. Multa de \$9,160.00 a \$11,450.00, si se trata de la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4333,7 +4375,7 @@ Lo dispuesto en este artículo no será aplicable cuando se den los supuestos de
 
 Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$34,350.00 a \$45,800.00.
 
-Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007
+Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008
 
 ##### ARTICULO 201.
 
@@ -4824,3 +4866,17 @@ Atentamente
 Sufragio Efectivo. No Reelección.
 
 México, D.F., a 17 de abril de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
+
+### ANEXOS 2, 3, 4, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 19, 20, 21, 23, 24, 25 y 26 de las Reglas de Carácter General en Materia de Comercio Exterior para 2008, publicadas el 30 de abril de 2008.
+
+*Publicados en el Diario Oficial de la Federación el 9 de mayo de 2008*
+
+ANEXO 2 DE LAS REGLAS DE CARACTER GENERAL EN MATERIA DE COMERCIO EXTERIOR PARA 2008
+
+Multas y cantidades actualizadas que establece la Ley Aduanera, vigentes a partir del 1 de enero de 2008
+
+> Nota: Se actualizan las multas y cantidades que establecen los artículos 16, fracción II; 160, fracción IX cuarto párrafo; 164, fracción VII; 165, fracciones II inciso a) y VII inciso a); 173, fracciones I inciso a), V inciso a) y VI segundo párrafo; 178, fracción II; 183, fracciones II primer párrafo y V; 185, fracciones I, II primer párrafo, III, IV, V, VI, VIII, IX, X, XI, XII y XIV; 185-B; 187, fracciones I, II, IV, V, VI, VIII, X, XI, XII, XIV y XV; 189, fracciones I y II; 191, fracciones I, II, III y IV; 193, fracciones I, II y III; y 200, de la Ley Aduanera, vigentes a partir del 1 de enero de 2008.
+
+Atentamente
+
+México, D.F., a 22 de abril de 2008.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
