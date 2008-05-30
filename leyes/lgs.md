@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2007-12-18
+last_reform_dof: 2008-05-30
 articles: 552
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20080313040951/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 382895b5fb446eb8e54d08056b0af3213a9fd529c51122dcfa8833d4d9c541d9
-retrieved: 2008-03-13
+archived: https://web.archive.org/web/20080611024702/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 9307eb54890b6cd07ef9d954b0ddcd153bf4c47bca06e58f2c5c80e02c533947
+retrieved: 2008-06-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-12-2007
+Última reforma publicada DOF 30-05-2008
+
+> Nota de vigencia: La derogación de los artículos 188, 189, 190, 275, 276, 277, 277 bis, 308 bis y 309 bis; así como las reformas a los artículos 3o., fracción XIV, 286, 301, 308, penúltimo párrafo, 309 y 421 de esta ley, publicadas en el Diario Oficial de la Federación el 30 de mayo de 2008, entrarán en vigor el 28 de agosto de 2008.
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,7 +95,7 @@ XII. La información relativa a las condiciones, recursos y servicios de salud e
 
 XIII. La educación para la salud;
 
-XIV. La orientación y vigilancia en materia de nutrición;
+XIV. La prevención, orientación, control y vigilancia en materia de nutrición, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
 
 XV. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
 
@@ -2047,25 +2049,15 @@ En el marco del Sistema Nacional de Salud, la Secretaría de Salud coordinará l
 
 #### Artículo 188.
 
-La Secretaría de Salud, los gobiernos de las entidades federativas y el Consejo de Salubridad General, en el ámbito de sus respectivas competencias, se coordinarán para la ejecución del programa contra el tabaquismo, que comprenderá, entre otras, las siguientes acciones:
-
-I. La prevención y el tratamiento de padecimientos originados por el tabaquismo, y
-
-II. La educación sobre los efectos del tabaquismo en la salud, dirigida especialmente a la familia, niños y adolescentes, a través de métodos individuales, colectivos o de comunicación masiva, incluyendo la orientación a la población para que se abstenga de fumar en lugares públicos y la prohibición de fumar en el interior de los edificios públicos propiedad del gobierno federal, en los que alberguen oficinas o dependencias de la Federación y en aquellos en los que se presten servicios públicos de carácter federal, con excepción de las áreas restringidas reservadas en ellos para los fumadores.
+Se deroga.
 
 #### Artículo 189.
 
-Para poner en práctica las acciones contra el tabaquismo, se tendrán en cuenta los siguientes aspectos:
-
-I. La investigación de las causas del tabaquismo y de las acciones para controlarlas, y
-
-II. La educación a la familia para prevenir el consumo de tabaco por parte de niños y adolescentes.
+Se deroga.
 
 #### Artículo 190.
 
-En el marco del Sistema Nacional de Salud, la Secretaría de Salud coordinará las acciones que se desarrollen contra el tabaquismo, promoverá y organizará servicios de orientación y atención a fumadores que deseen abandonar el hábito y desarrollará acciones permanentes para disuadir y evitar el consumo de tabaco por parte de niños y adolescentes.
-
-La coordinación en la adopción de medidas en los ámbitos federal y local se llevará a cabo a través de los acuerdos de coordinación que celebre la Secretaría de Salud con los gobiernos de las entidades federativas.
+Se deroga.
 
 ### CAPITULO IV · Programa Contra la Farmacodependencia
 
@@ -3390,37 +3382,19 @@ En las etiquetas de los envases y empaques en los que se presenten los productos
 
 #### Artículo 275.
 
-Para los efectos de esta Ley, con el nombre de tabaco se designa a la planta "Nicotina Tabacum" y sus sucedáneos, en su forma natural o modificada, en las diferentes presentaciones, que se utilicen para fumar, masticar o aspirar.
+Se deroga.
 
 #### Artículo 276.
 
-En las etiquetas de los empaques y envases en que se expenda o suministre tabaco, además de lo establecido en las normas oficiales mexicanas correspondientes, deberán figurar en forma clara y visible leyendas de advertencia escritas con letra fácilmente legible con colores contrastantes, sin que se invoque o haga referencia a alguna disposición legal, con un tamaño equivalente al veinticinco por ciento por lo menos en cualquiera de las caras frontales o traseras de las cajetillas, en adición a una leyenda de advertencia en una de las caras laterales de las cajetillas, las cuales se alternarán con los contenidos siguientes:
-
-I. Dejar de fumar, reduce importantes riesgos en la salud;
-
-II. Fumar es causa de cáncer y enfisema pulmonar, y
-
-III. Fumar durante el embarazo, aumenta el riesgo de parto prematuro y de bajo peso en el recién nacido.
-
-Las etiquetas de los empaques y envases en que se expenda o suministre tabaco contendrán una inserción perfectamente visible en una de sus caras, con mensajes para orientar al fumador hacia programas de tratamiento para dejar de fumar.
-
-Las disposiciones reglamentarias señalarán los requisitos a que se sujetará el uso de las leyendas y mensajes a que se refiere este artículo.
-
-La Secretaría de Salud, en su caso, publicará en el Diario Oficial de la Federación el acuerdo mediante el cual podrán establecerse otras leyendas precautorias, así como las disposiciones para su aplicación y utilización.
+Se deroga.
 
 #### Artículo 277.
 
-En ningún caso y de ninguna forma se podrá expender o suministrar tabaco a menores de edad.
+Se deroga.
 
-No se venderán o distribuirán cigarros a los consumidores en empaques que contengan menos de catorce cigarros, cigarros sueltos o tabaco picado en bolsas de menos de diez gramos.
+#### Artículo 277 bis.
 
-Por razones de orden público e interés social, no se venderán o distribuirán cigarrillos en farmacias, boticas, hospitales, ni escuelas de nivel preescolar hasta bachillerato o preparatoria.
-
-#### Artículo 277 Bis.
-
-Las unidades hospitalarias y clínicas del Sistema Nacional de Salud, deberán contar con áreas en donde se prohíba el consumo de tabaco. Se consideran como tales las de atención médica, auditorios, aulas y zonas de peligro para la seguridad laboral y colectiva, así como los sitios de trabajo de ambiente cerrado.
-
-La Secretaría de Salud en su caso, los Gobiernos de las Entidades Federativas reglamentarán las áreas restringidas para los fumadores.
+Se deroga.
 
 ### CAPITULO XII · Plaguicidas, Nutrientes Vegetales y Substancias Tóxicas o Peligrosas
 
@@ -3496,7 +3470,7 @@ El importador de los productos a que se refiere este Título, deberá estar domi
 
 #### Artículo 286.
 
-En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos de perfumería, belleza y aseo, tabaco, así como de las materias que se utilicen en su elaboración el Secretario de Salud, mediante acuerdo publicado en el Diario Oficial de la Federación, determinará con base en los riesgos para la salud qué productos o materias primas que requieren autorización previa de importación.
+En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos de perfumería, belleza y aseo, así como de las materias que se utilicen en su elaboración, el Secretario de Salud, mediante acuerdo publicado en el Diario Oficial de la Federación, determinará con base en los riesgos para la salud qué productos o materias primas que requieren autorización previa de importación.
 
 #### Artículo 286 Bis.
 
@@ -3592,7 +3566,7 @@ Con el fin de proteger la salud pública, es competencia de la Secretaría de Sa
 
 #### Artículo 301.
 
-Será objeto de autorización por parte de la Secretaría de Salud, la publicidad que se realice sobre la existencia, calidad y características, así como para promover el uso, venta o consumo en forma directa o indirecta de los insumos para la salud, las bebidas alcohólicas y el tabaco, así como los productos y servicios que se determinen en el reglamento de esta ley en materia de publicidad.
+Será objeto de autorización por parte de la Secretaría de Salud, la publicidad que se realice sobre la existencia, calidad y características, así como para promover el uso, venta o consumo en forma directa o indirecta de los insumos para la salud, las bebidas alcohólicas, así como los productos y servicios que se determinen en el reglamento de esta Ley en materia de publicidad.
 
 #### Artículo 301 bis.
 
@@ -3642,7 +3616,7 @@ La publicidad de alimentos y bebidas no alcohólicas deberá incluir en forma vi
 
 #### Artículo 308.
 
-La publicidad de bebidas alcohólicas y del tabaco deberá ajustarse a los siguientes requisitos:
+La publicidad de bebidas alcohólicas deberá ajustarse a los siguientes requisitos:
 
 I. Se limitará a dar información sobre las características, calidad y técnicas de elaboración de estos productos;
 
@@ -3660,41 +3634,21 @@ VII. En el mensaje no podrán participar personas menores de 25 años, y
 
 VIII. En el mensaje deberán apreciarse fácilmente, en forma visual o auditiva, según el medio publicitario que se emplee, las leyendas a que se refieren los Artículos 218 y 276 de esta Ley.
 
-La Secretaría de Salud podrá dispensar el requisito previsto en la fracción VIII del presente Artículo, cuando en el propio mensaje y en igualdad de circunstancias, calidad, impacto y duración, se promueva la moderación en el consumo de bebidas alcohólicas, desaliente el consumo de tabaco especialmente en la niñez, la adolescencia y la juventud, así como advierta contra los daños a la salud que ocasionan el abuso en el consumo de bebidas alcohólicas y el consumo de tabaco.
+La Secretaría de Salud podrá dispensar el requisito previsto en la fracción VIII del presente artículo, cuando en el propio mensaje y en igualdad de circunstancias, calidad, impacto y duración, se promueva la moderación en el consumo de bebidas alcohólicas, especialmente en la niñez, la adolescencia y la juventud, así como advierta contra los daños a la salud que ocasionan el abuso en el consumo de bebidas alcohólicas.
 
 Las disposiciones reglamentarias señalarán los requisitos a que se sujetará el otorgamiento de la dispensa a que se refiere el párrafo anterior.
 
 #### Artículo 308 bis.
 
-La publicidad de tabaco deberá observar, además de las mencionadas en el artículo 308, los siguientes requisitos:
-
-I.- No podrá asociarse a este producto ideas o imágenes atléticas o deportivas y popularidad; ni mostrar celebridades o figuras públicas, o que éstos participen en su publicidad;
-
-II.- En el mensaje, no podrán manipularse directa o indirectamente los recipientes que contengan a los productos;
-
-III.- No podrán distribuirse, venderse u obsequiarse, directa o indirectamente, ningún artículo promocional que muestre el nombre o logotipo de productos de tabaco, salvo aquellos que sean considerados como artículos para fumadores. La distribución de muestras de productos de tabaco queda restringida a áreas de acceso exclusivo a mayores de 18 años;
-
-IV.- No podrán distribuirse, venderse u obsequiarse a menores de edad artículos promocionales o muestras de estos productos, y
-
-V.- No deberá utilizar en su producción dibujos animados, personajes virtuales o caricaturas.
+Se deroga.
 
 #### Artículo 309.
 
-Los horarios en los que las estaciones de radio y televisión y las salas de exhibición cinematográfica podrán transmitir o proyectar, según el caso, publicidad de bebidas alcohólicas o de tabaco, se ajustarán a lo que establezcan las disposiciones generales aplicables.
+Los horarios en los que las estaciones de radio y televisión y las salas de exhibición cinematográfica podrán transmitir o proyectar, según el caso, publicidad de bebidas alcohólicas, se ajustarán a lo que establezcan las disposiciones generales aplicables.
 
 #### Artículo 309 bis.
 
-La exhibición o exposición de la publicidad de tabaco se sujetará a las siguientes disposiciones:
-
-I.- Queda prohibida toda publicidad de tabaco en revistas dirigidas a niños, adolescentes o aquellas con contenidos educativos, deportivos o de salud, no podrán aparecer en portada, contraportada, tercera y cuarta de forros, de revistas, periódicos o cualquier otra publicación impresa; así como su colocación en lugares, páginas o planas adyacentes a material que resulte atractivo para menores de edad;
-
-II.- Queda prohibida toda publicidad de tabaco en radio y televisión. En salas de proyección cinematográfica queda prohibida toda publicidad de tabaco en las proyecciones a las que puedan asistir menores de edad. Queda prohibida toda publicidad de tabaco en Internet a menos y hasta que se disponga de la tecnología para que cada persona que busque acceso al sitio de Internet en el cual dicha publicidad se pretenda trasmitir, provea la verificación de que el usuario o receptor es mayor de edad;
-
-III.- Ninguna publicidad exterior de tabaco podrá situarse a menos de 200 metros de cualquier escuela de educación inicial, jardines de niños, educación especial, primarias, secundarias y nivel medio superior; así como de hospitales, parques recreativos y clubes deportivos, educativos o familiares. Así mismo, no se podrá localizar publicidad en anuncios exteriores que excedan en su tamaño total 35 metros cuadrados, sea de manera individual o en combinación intencional con otra publicidad;
-
-IV.- Queda prohibida toda publicidad de tabaco en las farmacias, boticas, hospitales y centros de salud, y
-
-V.- Queda prohibido patrocinar a través de publicidad de tabaco, cualquier evento en el que participe o asistan menores de edad.
+Se deroga.
 
 #### Artículo 310.
 
@@ -4648,7 +4602,7 @@ Se sancionará con multa de dos mil hasta seis mil veces el salario mínimo gene
 
 #### Artículo 421.
 
-Se sancionará con una multa equivalente de seis mil hasta doce mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 67, 101, 125, 127, 149, 193, 210, 212, 213, 218, 220, 230, 232, 233, 237, 238, 240, 242, 243, 247, 248, 251, 252, 255, 256, 258, 266, 276, 277, 277 bis, 306, 308, 308 bis, 309, 309 bis, 315, 317, 330, 331, 332, 334, 335, 336, 338, último párrafo, 342, 348, primer párrafo, 350 bis 1, 365, 367, 375, 376, 400, 411 y 413 de esta Ley.
+Se sancionará con una multa equivalente de seis mil hasta doce mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 67, 101, 125, 127, 149, 193, 210, 212, 213, 218, 220, 230, 232, 233, 237, 238, 240, 242, 243, 247, 248, 251, 252, 255, 256, 258, 266, 306, 308, 309, 315, 317, 330, 331, 332, 334, 335, 336, 338, último párrafo, 342, 348, primer párrafo, 350 bis 1, 365, 367, 375, 376, 400, 411 y 413 de esta Ley.
 
 #### Artículo 421 bis.
 
@@ -5745,3 +5699,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 9 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de diciembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General para el Control del Tabaco; y deroga y reforma diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de mayo de 2008*
+
+**ARTÍCULO SEGUNDO.** Se derogan los artículos 188, 189, 190, 275, 276, 277, 277 bis, 308 bis y 309 bis de la Ley General de Salud, así como todas aquellas disposiciones que se opongan al presente Decreto, para quedar como sigue:
+
+……….
+
+**ARTÍCULO TERCERO.** Se reforman los artículos 3o., fracción XIV; 286, 301, 308, penúltimo párrafo, 309 y 421 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**ARTÍCULOS TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor a los 90 días después de su publicación el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se emitirán los reglamentos a los que se refiere esta Ley, a más tardar 180 días después de su publicación en el Diario Oficial de la Federación.
+
+**TERCERO.** Todos los procedimientos, recursos administrativos y demás asuntos relacionados con las materias a que refiere esta Ley, iniciados con anterioridad a la entrada en vigor al presente Decreto, se tramitarán y resolverán conforme a las disposiciones vigentes en ese momento.
+
+**CUARTO.** El gobierno del Distrito Federal, los gobiernos de las entidades federativas y de los municipios, deberán adecuar sus Leyes, reglamentos, bandos y demás disposiciones jurídicas, de acuerdo con las competencias que a cada uno corresponda, para que sean congruentes con la presente Ley.
+
+**QUINTO.** La Secretaría publicará en el Diario Oficial de la Federación las disposiciones para la formulación, aprobación, aplicación, utilización e incorporación de las leyendas, imágenes, pictogramas, fotografías y mensajes sanitarios que se incorporarán en los paquetes de productos del tabaco y en todo empaquetado y etiquetado externo de los mismos, de acuerdo a lo establecido en esta Ley, a más tardar 180 días después de su publicación en el Diario Oficial de la Federación.
+
+**SEXTO.** Todos los empaques de tabaco fabricados en o importados hacia México deberán exhibir las nuevas advertencias de salud en un plazo de 9 meses contados a partir de la fecha en que la Secretaría publique los diseños para las advertencias sanitarias en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de febrero de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
