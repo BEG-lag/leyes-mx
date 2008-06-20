@@ -3,12 +3,12 @@ title: Código Federal de Procedimientos Civiles
 abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
-last_reform_dof: 2003-06-13
+last_reform_dof: 2008-06-20
 articles: 581
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-archived: https://web.archive.org/web/20060820120723/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc
-source_sha256: 635bd989e5cdcd4e232f7505f6377d71beb6ad84fcbbd06a0886e27f46026e67
-retrieved: 2006-08-20
+archived: https://web.archive.org/web/20080912001650/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
+source_sha256: 39208f1f9876a9d83b2236815968b969aee1fe8313cc16553998cec29d5b0af2
+retrieved: 2008-09-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 24 de febrero 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-06-2003
+Última reforma publicada DOF 20-06-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -507,7 +507,9 @@ Son correcciones disciplinarias:
 
 I.- Apercibimiento;
 
-II.- Multa que no exceda de quinientos pesos, y
+II. Multa que no exceda de sesenta días de salario mínimo general vigente en el Distrito Federal, y
+
+*Fracción reformada DOF 20-06-2008*
 
 III.- Suspensión de empleo hasta por quince días.
 
@@ -529,7 +531,13 @@ Los jueces, magistrados y ministros podrán ordenar que se subsane toda omisión
 
 Los tribunales, para hacer cumplir sus determinaciones, pueden emplear, a discreción, los siguientes medios de apremio:
 
-I.- Multa hasta de mil pesos, y
+I. Multa hasta por la cantidad de ciento veinte días de salario mínimo general vigente en el Distrito Federal.
+
+Si el infractor fuese jornalero, obrero o trabajador, no podrá ser sancionado con multa mayor del importe de su jornal o salario de un día.
+
+Tratándose de trabajadores no asalariados, la multa no excederá del equivalente a un día de su ingreso, y
+
+*Fracción reformada DOF 20-06-2008*
 
 II.- El auxilio de la fuerza pública.
 
@@ -1099,9 +1107,9 @@ El perito tercero no está obligado a adoptar alguna de las opiniones de los otr
 
 ###### ARTICULO 153.
 
-Si el perito nombrado por una parte no rinde su dictamen, sin causa justificada, designará el tribunal nuevo perito, en substitución del omiso, e impondrá, a éste, una multa hasta de mil pesos. La omisión hará, además, responsable, al perito, de los daños y perjuicios que por ella se ocasionen a la parte que lo nombró.
+Si el perito nombrado por una parte no rinde su dictamen, sin causa justificada, designará el tribunal nuevo perito, en substitución del omiso, e impondrá, a éste, una multa hasta por la cantidad de ciento veinte días de salario mínimo general vigente en el Distrito Federal. La omisión hará, además, responsable, al perito, de los daños y perjuicios que por ella se ocasionen a la parte que lo nombró.
 
-*Fe de erratas al párrafo DOF 13-03-1943*
+*Fe de erratas al párrafo DOF 13-03-1943. Reformado DOF 20-06-2008*
 
 Si el perito de que se trata no rinde su dictamen dentro del plazo que se le fijó, pero sí antes de que se haya hecho el nuevo nombramiento, sólo se le aplicará la multa señalada en el párrafo precedente.
 
@@ -2277,7 +2285,9 @@ Abierta la audiencia, pondrá el tribunal a discusión, en los puntos que estime
 
 Discutida la prueba documental, se pasará a la discusión de la pericial, en los puntos que el tribunal estime necesarios, si hubiere habido discrepancia entre los peritos, concediéndose a éstos el uso de la palabra, sólo una vez, por un término que no excederá de treinta minutos. Si no hubiere habido discrepancia, se pasará a la discusión de la prueba testimonial, la que se llevará a efecto exclusivamente por interrogatorio directo del tribunal a los testigos y a las partes, puestos en formal careo, para el efecto de aclarar los puntos contradictorios observados en sus declaraciones.
 
-No impedirá la celebración de la audiencia la falta de asistencia de las partes ni la de los peritos o testigos, siendo a cargo de cada parte, en su caso, la presentación de los peritos o testigos que cada una haya designado. La falta de asistencia de los peritos o testigos que el tribunal haya citado para la audiencia, por estimarlo así conveniente, tampoco impedirá la celebración de la audiencia; pero se impondrá a los renuentes una multa hasta de mil pesos.
+No impedirá la celebración de la audiencia la falta de asistencia de las partes ni la de los peritos o testigos, siendo a cargo de cada parte, en su caso, la presentación de los peritos o testigos que cada una haya designado. La falta de asistencia de los peritos o testigos que el tribunal haya citado para la audiencia, por estimarlo así conveniente, tampoco impedirá la celebración de la audiencia; pero se impondrá a los renuentes una multa hasta por la cantidad de ciento veinte días de salario mínimo general vigente en el Distrito Federal.
+
+*Párrafo reformado DOF 20-06-2008*
 
 ###### ARTICULO 344.
 
@@ -4004,3 +4014,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Adela Cerezo Bautista, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 20 de junio de 2008*
+
+**Artículo Único.** Se reforman los artículos 55, fracción II; 59, fracción I; 153; y 343, tercer párrafo, todos del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+.........
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
