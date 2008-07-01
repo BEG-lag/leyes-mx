@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2008-02-06
-articles: 321
+last_reform_dof: 2008-07-01
+articles: 324
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-archived: https://web.archive.org/web/20080611022708/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-source_sha256: 1bd321417dd7586cc34bf703daa1b6d0af2bebb420cf7225818392c0f843f555
-retrieved: 2008-06-11
+archived: https://web.archive.org/web/20081216102625/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
+source_sha256: 037e90327d94a9ac71837395c2f5867a89010325ecf8a107d79516391c7aa436
+retrieved: 2008-12-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,15 +19,13 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-02-2008
+Última reforma publicada DOF 01-07-2008
 
-> Notas de vigencia:
-> Con relación a esta Ley y de conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
+> Nota de vigencia:
+> De conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
 >
 > Las reformas a: la fracción I del artículo 45-A; el primer párrafo del artículo 45-B; el segundo párrafo del artículo 45-D; el primer párrafo del artículo 45-N; el primero y tercer párrafos del artículo 85-Bis; el tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno y décimo primer párrafos del artículo 115.
 > Las derogaciones de: el párrafo séptimo del artículo 45-K; el segundo párrafo del artículo 85 Bis; la fracción IV y el penúltimo y último párrafos del artículo 103 y el último párrafo del artículo 116.
->
-> El inciso h) que se adiciona a la fracción XIX del artículo 106 de esta Ley, publicado en el Diario Oficial de la Federación el 6 de febrero de 2008, entrará en vigor “en la misma fecha en la que entre en vigor el Reglamento que se expida de conformidad con lo previsto en el artículo 63 de la Ley Federal de Protección al Consumidor”.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1351,19 +1349,15 @@ I. Filial: La sociedad mexicana autorizada para organizarse y operar, conforme a
 
 *Fracción reformada DOF 18-07-2006*
 
+> Fracción I, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> I. Filial: La sociedad mexicana autorizada para organizarse y operar, conforme a esta Ley, como institución de banca múltiple o sociedad financiera de objeto limitado, y en cuyo capital participe una Institución Financiera del Exterior o una Sociedad Controladora Filial en los términos del presente capítulo;
+
 II. Institución Financiera del Exterior: La entidad financiera constituida en un país con el que México haya celebrado un tratado o acuerdo internacional en virtud del cual se permita el establecimiento en territorio nacional de Filiales; y
 
 III. Sociedad Controladora Filial: La sociedad mexicana autorizada para constituirse y operar como sociedad controladora en los términos de la Ley para Regular las Agrupaciones Financieras, y en cuyo capital participe una Institución Financiera del Exterior.
 
 *Artículo adicionado DOF 23-12-1993*
-
-> Texto de la fracción I del artículo 45-A de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45-A.- ..........
->
-> I. Filial: La sociedad mexicana autorizada para organizarse y operar, conforme a esta Ley, como institución de banca múltiple o sociedad financiera de objeto limitado, y en cuyo capital participe una Institución Financiera del Exterior o una Sociedad Controladora Filial en los términos del presente capítulo;
->
-> II y III. ..........
 
 ##### Artículo 45-B.
 
@@ -1371,15 +1365,13 @@ Las Filiales se regirán por lo previsto en los tratados o acuerdos internaciona
 
 *Párrafo reformado DOF 18-07-2006*
 
+> Primer párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 45-B.- Las Filiales se regirán por lo previsto en los tratados o acuerdos internacionales correspondientes, el presente capítulo, las disposiciones contenidas en esta Ley aplicables a las instituciones de banca múltiple o a las sociedades financieras de objeto limitado, según corresponda, y las reglas para el establecimiento de Filiales que al efecto expida la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria.
+
 La Secretaría de Hacienda y Crédito Público estará facultada para interpretar para efectos administrativos las disposiciones sobre servicios financieros que se incluyan en los tratados o acuerdos internacionales a que hace mención el párrafo anterior, así como para proveer a su observancia.
 
 *Artículo adicionado DOF 23-12-1993*
-
-> Texto del primer párrafo del artículo 45-B de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45-B.- Las Filiales se regirán por lo previsto en los tratados o acuerdos internacionales correspondientes, el presente capítulo, las disposiciones contenidas en esta Ley aplicables a las instituciones de banca múltiple o a las sociedades financieras de objeto limitado, según corresponda, y las reglas para el establecimiento de Filiales que al efecto expida la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria.
->
-> ..........
 
 ##### Artículo 45-C.
 
@@ -1401,9 +1393,7 @@ Las Filiales podrán realizar las mismas operaciones que las instituciones de ba
 
 *Artículo adicionado DOF 23-12-1993*
 
-> Texto del segundo párrafo del artículo 45-D de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45-D.- ..........
+> Segundo párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Las Filiales podrán realizar las mismas operaciones que las instituciones de banca múltiple o las sociedades financieras de objeto limitado, según corresponda, a menos que el tratado o acuerdo internacional aplicable establezca alguna restricción.
 
@@ -1565,6 +1555,10 @@ Se deroga, séptimo párrafo
 
 *Párrafo adicionado DOF 17-11-1995. Derogado DOF 18-07-2006*
 
+> Párrafo séptimo, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> En el caso de las sociedades financieras de objeto limitado Filiales, el número de consejeros en ningún caso podrá ser inferior a cinco. Los propietarios de la serie “B”, en su caso, tendrán derecho a nombrar por lo menos un consejero. Sólo podrá revocarse el nombramiento de los consejeros de minoría, cuando se revoque el de todos los demás de la misma serie.
+
 El presidente del consejo deberá elegirse de entre los propietarios de la serie "F", y tendrá voto de calidad en caso de empate.
 
 *Párrafo reformado DOF 04-06-2001*
@@ -1576,20 +1570,6 @@ En el caso de las instituciones de banca múltiple Filiales en las cuales cuando
 La mayoría de los consejeros de una Filial deberá residir en territorio nacional.
 
 *Artículo adicionado DOF 23-12-1993. Reformado DOF 15-02-1995*
-
-> Texto del párrafo séptimo del artículo 45-K de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45-K.- ..........
->
-> Párrafos segundo a quinto.- ..........
->
-> I a VIII. ..........
->
-> ..........
->
-> En el caso de las sociedades financieras de objeto limitado Filiales, el número de consejeros en ningún caso podrá ser inferior a cinco. Los propietarios de la serie “B”, en su caso, tendrán derecho a nombrar por lo menos un consejero. Sólo podrá revocarse el nombramiento de los consejeros de minoría, cuando se revoque el de todos los demás de la misma serie.
->
-> Párrafos octavo a décimo.- ..........
 
 ##### Artículo 45-L.
 
@@ -1609,6 +1589,10 @@ Respecto de las Filiales, la Comisión Nacional Bancaria y de Valores tendrá to
 
 *Párrafo reformado DOF 04-06-2001, 18-07-2006*
 
+> Primer, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 45-N.- Respecto de las Filiales, la Comisión Nacional Bancaria y de Valores tendrá todas las facultades que le atribuye la presente Ley en relación con las instituciones de banca múltiple y las sociedades financieras de objeto limitado. Cuando las autoridades supervisoras del país de origen de la Institución Financiera del Exterior propietaria de acciones representativas del capital social de una Filial o de una Sociedad Controladora Filial, según sea el caso, deseen realizar visitas de inspección, deberán solicitarlo a la propia Comisión. A discreción de la misma, las visitas podrán hacerse por su conducto o sin que medie su participación.
+
 La solicitud a que hace mención el párrafo anterior deberá hacerse por escrito, cuando menos con treinta días naturales de anticipación y deberá acompañarse de lo siguiente:
 
 I. Descripción del acto de inspección a ser realizado; y
@@ -1620,16 +1604,6 @@ A solicitud de la Comisión Nacional Bancaria y de Valores, las autoridades que 
 *Párrafo adicionado DOF 04-06-2001*
 
 *Artículo adicionado DOF 23-12-1993*
-
-> Texto del primer párrafo del artículo 45-N de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45-N.- Respecto de las Filiales, la Comisión Nacional Bancaria y de Valores tendrá todas las facultades que le atribuye la presente Ley en relación con las instituciones de banca múltiple y las sociedades financieras de objeto limitado. Cuando las autoridades supervisoras del país de origen de la Institución Financiera del Exterior propietaria de acciones representativas del capital social de una Filial o de una Sociedad Controladora Filial, según sea el caso, deseen realizar visitas de inspección, deberán solicitarlo a la propia Comisión. A discreción de la misma, las visitas podrán hacerse por su conducto o sin que medie su participación.
->
-> ..........
->
-> I y II. ..........
->
-> ..........
 
 ### Capítulo IV · De las instituciones de banca múltiple que tengan vínculos de negocio o patrimoniales con personas morales que realicen actividades empresariales
 
@@ -2695,9 +2669,17 @@ Para poder actuar como fiduciarias de los fideicomisos de garantía, las institu
 
 *Párrafo reformado DOF 04-06-2001, 18-07-2006*
 
+> Párrafo primero, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 85 Bis.- Para poder actuar como fiduciarias de los fideicomisos de garantía las instituciones a que se refieren las fracciones II a V del artículo 399 de la Ley General de Títulos y Operaciones de Crédito, deberán contar con el capital mínimo adicional que, para este efecto, determine la Secretaría de Hacienda y Crédito Público, mediante disposiciones de carácter general, previa opinión de las Comisiones Nacionales Bancaria y de Valores y de Seguros y Fianzas, según corresponda en virtud de la institución de que se trate, así como con la autorización que otorgará discrecionalmente el Gobierno Federal, a través de dicha Secretaría.
+
 Se deroga, segundo párrafo
 
 *Párrafo derogado DOF 18-07-2006*
+
+> Párrafo segundo, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las sociedades financieras de objeto limitado que cumplan con los requisitos señalados en el párrafo anterior, sólo podrán aceptar el desempeño de fideicomisos cuyos bienes afectos, deriven de las operaciones inherentes a su objeto social.
 
 Las sociedades a que se refieren las fracciones II, III, IV y VI del artículo 395 de la Ley General de Títulos y Operaciones de Crédito deberán administrar las operaciones de fideicomiso objeto de dicho artículo en los términos que, para las instituciones de crédito, señalan los artículos 79 y 80 de esta Ley.
 
@@ -2705,11 +2687,7 @@ Las sociedades a que se refieren las fracciones II, III, IV y VI del artículo 3
 
 *Artículo adicionado DOF 23-05-2000*
 
-> Texto del artículo 85-Bis de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 85 Bis.- Para poder actuar como fiduciarias de los fideicomisos de garantía las instituciones a que se refieren las fracciones II a V del artículo 399 de la Ley General de Títulos y Operaciones de Crédito, deberán contar con el capital mínimo adicional que, para este efecto, determine la Secretaría de Hacienda y Crédito Público, mediante disposiciones de carácter general, previa opinión de las Comisiones Nacionales Bancaria y de Valores y de Seguros y Fianzas, según corresponda en virtud de la institución de que se trate, así como con la autorización que otorgará discrecionalmente el Gobierno Federal, a través de dicha Secretaría.
->
-> Las sociedades financieras de objeto limitado que cumplan con los requisitos señalados en el párrafo anterior, sólo podrán aceptar el desempeño de fideicomisos cuyos bienes afectos, deriven de las operaciones inherentes a su objeto social.
+> Párrafo tercero, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Las sociedades a que se refieren las fracciones II a V del artículo 399 de la Ley General de Títulos y Operaciones de Crédito, deberán administrar las operaciones de fideicomiso en los términos que para las instituciones de crédito señalan los artículos 79 y 80 de esta Ley.
 
@@ -3065,6 +3043,10 @@ IV. Se deroga.
 
 *Fracción adicionada DOF 09-06-1992. Reformada DOF 23-12-1993. Derogada DOF 18-07-2006*
 
+> Fracción IV, derogada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> IV. Las sociedades financieras de objeto limitado autorizadas por la Secretaría de Hacienda y Crédito Público que capten recursos provenientes de la colocación de instrumentos inscritos en el Registro Nacional de Valores e Intermediarios y otorguen créditos para determinada actividad o sector.
+
 Los emisores a que se refiere la fracción II, que utilicen los recursos provenientes de la colocación para otorgar crédito, deberán ajustarse a las disposiciones de carácter general que, en su caso, expida la Comisión Nacional Bancaria y de Valores en materia de información financiera, administrativa, económica, contable y legal, que deberán dar a conocer al público en los términos de la Ley del Mercado de Valores.
 
 *Párrafo adicionado DOF 30-11-2005*
@@ -3073,23 +3055,15 @@ Se deroga, penúltimo párrafo
 
 *Párrafo adicionado DOF 09-06-1992. Reformado DOF 23-07-1993. Derogado DOF 18-07-2006*
 
+> Penúltimo párrafo, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las personas morales a que se refiere la fracción IV de este artículo, contarán en todo momento con participación mexicana mayoritaria en su capital social, debiendo sujetarse en cada caso a las reglas que al efecto expida la propia Secretaría y a las disposiciones que respecto de sus operaciones emita el Banco de México, así como a la inspección y vigilancia de la Comisión Nacional Bancaria.
+
 Se deroga, último párrafo
 
 *Párrafo reformado DOF 09-06-1992, 30-04-1996. Derogado DOF 18-07-2006*
 
-> Texto de la fracción IV y el penúltimo y último párrafos del artículo 103 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 103.- ..........
->
-> ..........
->
-> I a III. ..........
->
-> IV. Las sociedades financieras de objeto limitado autorizadas por la Secretaría de Hacienda y Crédito Público que capten recursos provenientes de la colocación de instrumentos inscritos en el Registro Nacional de Valores e Intermediarios y otorguen créditos para determinada actividad o sector.
->
-> ..........
->
-> Las personas morales a que se refiere la fracción IV de este artículo, contarán en todo momento con participación mexicana mayoritaria en su capital social, debiendo sujetarse en cada caso a las reglas que al efecto expida la propia Secretaría y a las disposiciones que respecto de sus operaciones emita el Banco de México, así como a la inspección y vigilancia de la Comisión Nacional Bancaria.
+> Último párrafo, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > La escritura constitutiva de las sociedades financieras de objeto limitado y cualquier modificación a la misma, deberá ser sometida a la aprobación previa de la Secretaría de Hacienda y Crédito Público. Una vez aprobada la escritura o sus reformas, deberán inscribirse en el Registro Público de Comercio.
 
@@ -3741,19 +3715,43 @@ V. Los acreditados que desvíen un crédito concedido por alguna institución a 
 
 ##### Artículo 112 Bis.
 
-Se sancionará con prisión de tres a nueve años y de treinta mil a trescientos mil días multa, al que:
+Se sancionará con prisión de tres a nueve años y de treinta mil a trescientos mil días multa, al que sin causa legítima o sin consentimiento de quien esté facultado para ello, respecto de tarjetas de crédito, de débito, cheques, formatos o esqueletos de cheques o en general cualquier otro instrumento de pago, de los utilizados o emitidos por instituciones de crédito del país o del extranjero:
 
-I. Produzca, reproduzca, introduzca al país, imprima o comercie tarjetas de crédito, de débito, formatos o esqueletos de cheques, o en general instrumentos de pago utilizados por el sistema bancario, sin consentimiento de quien esté facultado para ello;
+I. Produzca, fabrique, reproduzca, introduzca al país, imprima, enajene, aun gratuitamente, comercie o altere, cualquiera de los objetos a que se refiere el párrafo primero de este artículo;
 
-II. Posea, utilice o distribuya tarjetas de crédito, de débito, formatos o esqueletos de cheques, o en general instrumentos de pago utilizados por el sistema bancario, a sabiendas de que son falsos;
+II. Adquiera, posea, detente, utilice o distribuya cualquiera de los objetos a que se refiere el párrafo primero de este artículo;
 
-III. Altere el medio de identificación electrónica y acceda a los equipos electromagnéticos del sistema bancario, con el propósito de disponer indebidamente de recursos económicos, u
+III. Obtenga, comercialice o use la información sobre clientes, cuentas u operaciones de las instituciones de crédito emisoras de cualquiera de los objetos a que se refiere el párrafo primero de este artículo;
 
-IV. Obtenga o use indebidamente la información sobre clientes u operaciones del sistema bancario, y sin contar con la autorización correspondiente.
+IV. Altere, copie o reproduzca la banda magnética o el medio de identificación electrónica, óptica o de cualquier otra tecnología, de cualquiera de los objetos a que se refiere el párrafo primero de este artículo;
 
-La pena que corresponda podrá aumentarse hasta en una mitad más, si quien realice cualquiera de las conductas señaladas en las fracciones anteriores tiene el carácter de consejero, funcionario o empleado de cualquier institución de crédito.
+V. Sustraiga, copie o reproduzca información contenida en alguno de los objetos a que se refiere el párrafo primero de este artículo, o
 
-*Artículo adicionado DOF 17-05-1999*
+VI. Posea, adquiera, utilice o comercialice equipos o medios electrónicos, ópticos o de cualquier otra tecnología para sustraer, copiar o reproducir información contenida en alguno de los objetos a que se refiere el párrafo primero de este artículo, con el propósito de obtener recursos económicos, información confidencial o reservada.
+
+*Artículo adicionado DOF 17-05-1999. Reformado DOF 26-06-2008*
+
+##### Artículo 112 Ter.
+
+Se sancionará con prisión de tres a nueve años y de treinta mil a trescientos mil días multa, al que posea, adquiera, utilice, comercialice o distribuya, cualquiera de los objetos a que se refiere el párrafo primero del artículo 112 Bis de esta Ley, a sabiendas de que estén alterados o falsificados.
+
+*Artículo adicionado DOF 26-06-2008*
+
+##### Artículo 112 Quáter.
+
+Se sancionará con prisión de tres a nueve años y de treinta mil a trescientos mil días multa, al que sin causa legítima o sin consentimiento de quien esté facultado para ello:
+
+I. Acceda a los equipos o medios electrónicos, ópticos o de cualquier otra tecnología del sistema bancario mexicano, para obtener recursos económicos, información confidencial o reservada, o
+
+II. Altere o modifique el mecanismo de funcionamiento de los equipos o medios electrónicos, ópticos o de cualquier otra tecnología para la disposición de efectivo de los usuarios del sistema bancario mexicano, para obtener recursos económicos, información confidencial o reservada.
+
+*Artículo adicionado DOF 26-06-2008*
+
+##### Artículo 112 Quintus.
+
+La pena que corresponda podrá aumentarse hasta en una mitad más, si quien realice cualquiera de las conductas señaladas en los artículos 112 Bis, 112 Ter y 112 Quáter tiene el carácter de consejero, funcionario, empleado o prestador de servicios de cualquier institución de crédito, o las realice dentro de los dos años siguientes de haberse separado de alguno de dichos cargos, o sea propietario o empleado de cualquier entidad mercantil que a cambio de bienes o servicios reciba como contraprestación el pago a través de cualquiera de los instrumentos mencionados en el artículo 112 Bis.
+
+*Artículo adicionado DOF 26-06-2008*
 
 ##### Artículo 113.
 
@@ -3861,6 +3859,10 @@ Las instituciones de crédito, en términos de las disposiciones de carácter ge
 
 *Párrafo reformado DOF 18-07-2006*
 
+> Párrafo tercero, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las instituciones de crédito y sociedades financieras de objeto limitado, en términos de las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público, escuchando la previa opinión de la Comisión Nacional Bancaria y de Valores, estarán obligadas, en adición a cumplir con las demás obligaciones que les resulten aplicables, a:
+
 I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
 
 *Fracción reformada DOF 28-06-2007*
@@ -3881,15 +3883,27 @@ Asimismo, la Secretaría de Hacienda y Crédito Público en las citadas reglas g
 
 *Párrafo reformado DOF 18-07-2006*
 
+> Párrafo quinto, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Asimismo, la Secretaría de Hacienda y Crédito Público en las citadas reglas generales emitirá los lineamientos sobre el procedimiento y criterios que las instituciones de crédito y sociedades financieras de objeto limitado deberán observar respecto de:
+
 a. El adecuado conocimiento de sus clientes y usuarios, para lo cual aquéllas deberán considerar los antecedentes, condiciones específicas, actividad económica o profesional y las plazas en que operen;
 
 b. La información y documentación que dichas instituciones deban recabar para la apertura de cuentas o celebración de contratos relativos a las operaciones y servicios que ellas presten y que acredite plenamente la identidad de sus clientes;
 
 *Inciso reformado DOF 18-07-2006*
 
+> Párrafo quinto inciso b., reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> b. La información y documentación que dichas instituciones y sociedades deban recabar para la apertura de cuentas o celebración de contratos relativos a las operaciones y servicios que ellas presten y que acredite plenamente la identidad de sus clientes;
+
 c. La forma en que las mismas instituciones deberán resguardar y garantizar la seguridad de la información y documentación relativas a la identificación de sus clientes y usuarios o quienes lo hayan sido, así como la de aquellos actos, operaciones y servicios reportados conforme al presente artículo, y
 
 *Inciso reformado DOF 18-07-2006*
+
+> Párrafo quinto inciso c., reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> c. La forma en que las mismas instituciones y sociedades deberán resguardar y garantizar la seguridad de la información y documentación relativas a la identificación de sus clientes y usuarios o quienes lo hayan sido, así como la de aquellos actos, operaciones y servicios reportados conforme al presente artículo, y
 
 d. Los términos para proporcionar capacitación al interior de las instituciones sobre la materia objeto de este artículo. Las disposiciones de carácter general a que se refiere el presente artículo, señalarán los términos para su debido cumplimiento.
 
@@ -3897,13 +3911,25 @@ d. Los términos para proporcionar capacitación al interior de las institucione
 
 *Párrafo adicionado DOF 07-05-1997. Reformado DOF 28-01-2004*
 
+> Párrafo quinto inciso d., reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> d. Los términos para proporcionar capacitación al interior de las instituciones y sociedades sobre la materia objeto de este artículo. Las disposiciones de carácter general a que se refiere el presente artículo, señalarán los términos para su debido cumplimiento.
+
 Las instituciones de crédito deberán conservar, por al menos diez años, la información y documentación a que se refiere el inciso c) del párrafo anterior, sin perjuicio de lo establecido en éste u otros ordenamientos aplicables.
 
 *Párrafo adicionado DOF 07-05-1997. Reformado DOF 28-01-2004, 18-07-2006*
 
+> Párrafo sexto, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las instituciones de crédito y sociedades financieras de objeto limitado deberán conservar, por al menos diez años, la información y documentación a que se refiere el inciso c) del párrafo anterior, sin perjuicio de lo establecido en éste u otros ordenamientos aplicables.
+
 La Secretaría de Hacienda y Crédito Público estará facultada para requerir y recabar, por conducto de la Comisión Nacional Bancaria y de Valores, a las instituciones de crédito, quienes estarán obligadas a entregar información y documentación relacionada con los actos, operaciones y servicios a que se refiere este artículo. La Secretaría de Hacienda y Crédito Público estará facultada para obtener información adicional de otras personas con el mismo fin y a proporcionar información a las autoridades competentes.
 
 *Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
+
+> Párrafo séptimo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> La Secretaría de Hacienda y Crédito Público estará facultada para requerir y recabar, por conducto de la Comisión Nacional Bancaria y de Valores, a las instituciones de crédito y sociedades financieras de objeto limitado, quienes estarán obligadas a entregar información y documentación relacionada con los actos, operaciones y servicios a que se refiere este artículo. La Secretaría de Hacienda y Crédito Público estará facultada para obtener información adicional de otras personas con el mismo fin y a proporcionar información a las autoridades competentes.
 
 El cumplimiento de las obligaciones señaladas en este artículo no implicará trasgresión alguna a lo establecido en los artículos 117 y 118 de esta Ley.
 
@@ -3912,6 +3938,10 @@ El cumplimiento de las obligaciones señaladas en este artículo no implicará t
 Las disposiciones de carácter general a que se refiere este artículo deberán ser observadas por las instituciones de crédito, así como por los miembros del consejo de administración, directivos, funcionarios, empleados y apoderados respectivos, por lo cual, tanto las entidades como las personas mencionadas serán responsables del estricto cumplimiento de las obligaciones que mediante dichas disposiciones se establezcan.
 
 *Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
+
+> Párrafo noveno, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las disposiciones de carácter general a que se refiere este artículo deberán ser observadas por las instituciones de crédito y sociedades financieras de objeto limitado, así como por los miembros del consejo de administración, directivos, funcionarios, empleados y apoderados respectivos, por lo cual, tanto las entidades como las personas mencionadas serán responsables del estricto cumplimiento de las obligaciones que mediante dichas disposiciones se establezcan.
 
 La violación a las disposiciones a que se refiere este artículo será sancionada por la Comisión Nacional Bancaria y de Valores conforme al procedimiento previsto en el artículo 110 de la presente ley, con multa equivalente del 10% al 100% de la operación inusual no reportada, y en los demás casos con multa de hasta 100,000 días de salario mínimo general vigente en el Distrito Federal.
 
@@ -3925,37 +3955,7 @@ Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de 
 
 *Párrafo adicionado DOF 28-01-2004. Reformado DOF 18-07-2006*
 
-> Texto del tercer párrafo, quinto párrafo y sus incisos b. a d., sexto, séptimo, noveno y décimo primer párrafos del artículo 115 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 115.- ..........
->
-> ..........
->
-> Las instituciones de crédito y sociedades financieras de objeto limitado, en términos de las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público, escuchando la previa opinión de la Comisión Nacional Bancaria y de Valores, estarán obligadas, en adición a cumplir con las demás obligaciones que les resulten aplicables, a:
->
-> I y II. ..........
->
-> ..........
->
-> Asimismo, la Secretaría de Hacienda y Crédito Público en las citadas reglas generales emitirá los lineamientos sobre el procedimiento y criterios que las instituciones de crédito y sociedades financieras de objeto limitado deberán observar respecto de:
->
-> a. ..........
->
-> b. La información y documentación que dichas instituciones y sociedades deban recabar para la apertura de cuentas o celebración de contratos relativos a las operaciones y servicios que ellas presten y que acredite plenamente la identidad de sus clientes;
->
-> c. La forma en que las mismas instituciones y sociedades deberán resguardar y garantizar la seguridad de la información y documentación relativas a la identificación de sus clientes y usuarios o quienes lo hayan sido, así como la de aquellos actos, operaciones y servicios reportados conforme al presente artículo, y
->
-> d. Los términos para proporcionar capacitación al interior de las instituciones y sociedades sobre la materia objeto de este artículo. Las disposiciones de carácter general a que se refiere el presente artículo, señalarán los términos para su debido cumplimiento.
->
-> Las instituciones de crédito y sociedades financieras de objeto limitado deberán conservar, por al menos diez años, la información y documentación a que se refiere el inciso c) del párrafo anterior, sin perjuicio de lo establecido en éste u otros ordenamientos aplicables.
->
-> La Secretaría de Hacienda y Crédito Público estará facultada para requerir y recabar, por conducto de la Comisión Nacional Bancaria y de Valores, a las instituciones de crédito y sociedades financieras de objeto limitado, quienes estarán obligadas a entregar información y documentación relacionada con los actos, operaciones y servicios a que se refiere este artículo. La Secretaría de Hacienda y Crédito Público estará facultada para obtener información adicional de otras personas con el mismo fin y a proporcionar información a las autoridades competentes.
->
-> ..........
->
-> Las disposiciones de carácter general a que se refiere este artículo deberán ser observadas por las instituciones de crédito y sociedades financieras de objeto limitado, así como por los miembros del consejo de administración, directivos, funcionarios, empleados y apoderados respectivos, por lo cual, tanto las entidades como las personas mencionadas serán responsables del estricto cumplimiento de las obligaciones que mediante dichas disposiciones se establezcan.
->
-> ..........
+> Párrafo décimo primero (antes décimo segundo), reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional Bancaria y de Valores, las instituciones de crédito y sociedades financieras de objeto limitado, sus miembros del consejo de administración, directivos, funcionarios, empleados y apoderados, deberán abstenerse de dar noticia de los reportes y demás documentación e información a que se refiere este artículo, a personas o autoridades distintas a las facultadas expresamente en los ordenamientos relativos para requerir, recibir o conservar tal documentación e información. La violación a estas obligaciones será sancionada en los términos de las leyes correspondientes.
 
@@ -3979,11 +3979,7 @@ Se deroga, último párrafo
 
 *Párrafo adicionado DOF 17-05-1999. Derogado DOF 18-07-2006*
 
-> Texto del último párrafo del artículo 116 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 116.- ..........
->
-> ..........
+> Último párrafo, derogado por DOF 18-07-2006,que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Como instituciones de crédito, para los efectos de los delitos contenidos en este capítulo, se entenderán también a las sociedades financieras de objeto limitado.
 
@@ -4031,11 +4027,15 @@ VIII. El titular y los subsecretarios de la Secretaría de la Función Pública,
 
 La solicitud de información y documentación a que se refiere el párrafo anterior, deberá formularse en todo caso, dentro del procedimiento de verificación a que se refieren los artículos 41 y 42 de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y
 
-IX. El Instituto Federal Electoral.
+IX. La Unidad de Fiscalización de los Recursos de los Partidos Políticos, órgano técnico del Consejo General del Instituto Federal Electoral, para el ejercicio de sus atribuciones legales, en los términos establecidos en el Código Federal de Instituciones y Procedimientos Electorales. Las autoridades electorales de las entidades federativas solicitarán y obtendrán la información que resulte necesaria también para el ejercicio de sus atribuciones legales a través de la unidad primeramente mencionada.
+
+*Fracción reformada DOF 01-07-2008*
 
 Las autoridades mencionadas en las fracciones anteriores solicitarán las noticias o información a que se refiere este artículo en el ejercicio de sus facultades y de conformidad con las disposiciones legales que les resulten aplicables.
 
-Las solicitudes a que se refiere el tercer párrafo de este artículo deberán formularse con la debida fundamentación y motivación, por conducto de la Comisión Nacional Bancaria y de Valores. Los servidores públicos y las instituciones señalados en las fracciones I, VII y IX, podrán optar por solicitar a la autoridad judicial que expida la orden correspondiente, a efecto de que la institución de crédito entregue la información requerida, siempre que dichos servidores especifiquen la denominación de la institución, el número de cuenta, nombre del cuentahabiente o usuario y demás datos y elementos que permitan su identificación plena, de acuerdo con la operación de que se trate.
+Las solicitudes a que se refiere el tercer párrafo de este artículo deberán formularse con la debida fundamentación y motivación, por conducto de la Comisión Nacional Bancaria y de Valores. Los servidores públicos y las instituciones señalados en las fracciones I y VII, y la unidad de fiscalización a que se refiere la fracción IX, podrán optar por solicitar a la autoridad judicial que expida la orden correspondiente, a efecto de que la institución de crédito entregue la información requerida, siempre que dichos servidores o autoridades especifiquen la denominación de la institución, el número de cuenta, el nombre del cuentahabiente o usuario y demás datos y elementos que permitan su identificación plena, de acuerdo con la operación de que se trate.
+
+*Párrafo reformado DOF 01-07-2008*
 
 Los empleados y funcionarios de las instituciones de crédito serán responsables, en los términos de las disposiciones aplicables, por violación del secreto que se establece y las instituciones estarán obligadas en caso de revelación indebida del secreto, a reparar los daños y perjuicios que se causen.
 
@@ -6426,3 +6426,39 @@ Las instituciones de crédito que a dicha fecha actúen como fiduciarias en fide
 México, D.F., a 12 de diciembre de 2007.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Claudia Sofía Corichi García, Secretaria.- Dip. Maria del Carmen Salvatori Bronca, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley General de Títulos y Operaciones de Crédito, del Código Federal de Procedimientos Penales y del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación el 26 de junio de 2008*
+
+**Artículo Primero.-** Se reforma el artículo 112 Bis y se adicionan los artículos 112 Ter, 112 Quáter, 112 Quintus de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los delitos previstos en los artículos 112 Bis de la Ley de Instituciones de Crédito y 240 Bis del Código Penal Federal vigentes hasta la entrada en vigor del presente decreto, seguirán aplicándose por los hechos realizados durante su vigencia. Asimismo, dichos preceptos seguirán aplicándose a las personas procesadas o sentenciadas por los delitos previstos y sancionados por los mismos artículos. Lo anterior sin perjuicio de aplicar, cuando proceda, lo previsto en el artículo 56 del citado Código Penal Federal.
+
+**Tercero.** Para los supuestos, sujetos y efectos del artículo anterior, los delitos previstos en el artículo 240 Bis del Código Penal Federal, se seguirán calificando como graves en los términos del artículo 194 del Código Federal de Procedimientos Penales, para todos los efectos legales procedentes.
+
+México, D.F., a 22 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones al Código Fiscal de la Federación y a la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 1º de julio de 2008*
+
+**Artículo Segundo.** Se reforman la fracción IX y el párrafo quinto del artículo 117 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de junio de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
