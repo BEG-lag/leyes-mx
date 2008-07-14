@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2008-05-30
-articles: 552
+last_reform_dof: 2008-07-14
+articles: 554
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20080611024702/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 9307eb54890b6cd07ef9d954b0ddcd153bf4c47bca06e58f2c5c80e02c533947
-retrieved: 2008-06-11
+archived: https://web.archive.org/web/20080912000713/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 9e4ef908175f1f16f9c7912f65b2240726719335e2884a10d39438146df228fc
+retrieved: 2008-09-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-05-2008
-
-> Nota de vigencia: La derogación de los artículos 188, 189, 190, 275, 276, 277, 277 bis, 308 bis y 309 bis; así como las reformas a los artículos 3o., fracción XIV, 286, 301, 308, penúltimo párrafo, 309 y 421 de esta ley, publicadas en el Diario Oficial de la Federación el 30 de mayo de 2008, entrarán en vigor el 28 de agosto de 2008.
+Últimas reformas publicadas DOF 14-07-2008
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -123,7 +121,9 @@ XXVI. El control sanitario de los establecimientos dedicados al proceso de los p
 
 XXVII. El control sanitario de la publicidad de las actividades, productos y servicios a que se refiere esta Ley;
 
-XXVIII. El control sanitario de la disposición de órganos, tejidos y sus componentes, células y cadáveres de seres humanos;
+XXVIII. El control sanitario de la disposición de órganos, tejidos y sus componentes y células;
+
+XXVIII Bis. El control sanitario de cadáveres de seres humanos;
 
 XXIX. La sanidad internacional, y
 
@@ -271,7 +271,7 @@ X. Las demás que sean necesarias para hacer efectivas las facultades anteriores
 
 B. Corresponde a los gobiernos de las entidades federativas, en materia de salubridad general, como autoridades locales y dentro de sus respectivas jurisdicciones territoriales:
 
-I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI Y XXII, del artículo 3o., de esta Ley, de conformidad con las disposiciones aplicables;
+I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI, XXII y XXVIII Bis del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
 
 II. Coadyuvar a la consolidación y funcionamiento del Sistema Nacional de Salud, y planear, organizar y desarrollar sistemas estatales de salud, procurando su participación programática en el primero;
 
@@ -1395,7 +1395,9 @@ III. Podrá efectuarse sólo cuando exista una razonable seguridad de que no exp
 
 IV. Se deberá contar con el consentimiento por escrito del sujeto en quien se realizará la investigación, o de su representante legal en caso de incapacidad legal de aquél, una vez enterado de los objetivos de la experimentación y de las posibles consecuencias positivas o negativas para su salud;
 
-V. Sólo podrá realizarse por profesionales de la salud en instituciones médicas que actúen bajo la vigilancia de las autoridades sanitarias competentes;
+V. Sólo podrá realizarse por profesionales de la salud en instituciones médicas que actúen bajo la vigilancia de las autoridades sanitarias competentes.
+
+La realización de estudios genómicos poblacionales deberá formar parte de un proyecto de investigación;
 
 VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, invalidez o muerte del sujeto en quien se realice la investigación, y
 
@@ -3684,7 +3686,7 @@ Compete a la Secretaría de Salud:
 
 I. El control sanitario de las donaciones y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios, y
 
-II. La regulación y el control sanitario sobre cadáveres.
+II. La regulación sobre cadáveres.
 
 #### Artículo 314.
 
@@ -3743,6 +3745,22 @@ Los establecimientos en los que se extraigan órganos y tejidos o se realicen tr
 Los órganos, tejidos y células no podrán ser sacados del territorio nacional.
 
 Los permisos para que los tejidos puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades de ellos en el país, salvo casos de urgencia.
+
+#### Artículo 317 Bis.
+
+El traslado fuera del territorio nacional de tejidos de seres humanos referidos en el artículo 375 fracción VI de esta Ley que pueda ser fuente de material genético (ácido desoxirribonucleico) y cuyo propósito sea llevar a cabo estudios genómicos poblacionales, estará sujeto a:
+
+I. Formar parte de un proyecto de investigación aprobado por una institución mexicana de investigación científica y conforme a lo establecido en el artículo 100 de la Ley, al Reglamento de la Ley General de Salud en materia de investigación y demás disposiciones aplicables, y
+
+II. Obtener el permiso al que se refiere el artículo 375 de esta Ley.
+
+III. Para efectos de esta Ley, se entiende por estudio genómico poblacional al que tiene como propósito el análisis de uno o más marcadores genéticos en individuos no relacionado que describen la estructura genómica de una población determinada, identifican a un grupo étnico o identifican genes asociados a un rasgo, una enfermedad o la respuesta a fármacos.
+
+La Secretaría, en coordinación con el Instituto Nacional de Medicina Genómica en su carácter de órgano asesor del Gobierno Federal y centro nacional de referencia en la materia, llevará el registro de los permisos que se mencionan en la fracción II de este artículo.
+
+#### Artículo 317 Bis 1.
+
+El material genético a que se refiere el artículo anterior no podrá ser utilizado para finalidades distintas o incompatibles con aquellos que motivaron su obtención.
 
 #### Artículo 318.
 
@@ -4010,11 +4028,11 @@ En el caso del traslado de cadáveres entre entidades federativas se requerirá 
 
 Para la práctica de necropsias en cadáveres de seres humanos se requiere consentimiento del cónyuge, concubinario, concubina, ascendientes, descendientes o de los hermanos, salvo que exista orden por escrito del disponente, o en el caso de la probable comisión de un delito, la orden de la autoridad judicial o el Ministerio Público.
 
-#### Artículo 350 bis 3.
+#### Artículo 350 Bis 3.
 
 Para la utilización de cadáveres o parte de ellos de personas conocidas, con fines de docencia e investigación, se requiere el consentimiento del disponente.
 
-Tratándose de cadáveres de personas desconocidas, las instituciones educativas podrán obtenerlos del Ministerio Público o de establecimientos de prestación de servicios de atención médica o de asistencia social. Para tales efectos, las instituciones educativas deberán dar aviso a la Secretaría de Salud, en los términos de esta Ley y demás disposiciones aplicables.
+Tratándose de cadáveres de personas desconocidas, las instituciones educativas podrán obtenerlos del Ministerio Público o de establecimientos de prestación de servicios de atención médica o de asistencia social. Para tales efectos, las instituciones educativas deberán dar aviso a la autoridad sanitaria competente, en los términos de esta Ley y demás disposiciones aplicables.
 
 #### Artículo 350 bis 4.
 
@@ -4858,7 +4876,9 @@ Si el responsable es un profesional, técnico o auxiliar de las disciplinas para
 
 #### Artículo 461.
 
-Al que saque o pretenda sacar del territorio nacional, órganos, tejidos y sus componentes de seres humanos vivos o de cadáveres, sin permiso de la Secretaría de Salud, se le impondrá prisión de cuatro a quince años y multa por el equivalente de trescientos a setecientos días de salario mínimo general vigente en la zona económica de que se trate.
+Al que traslade o realice actos tendientes a trasladar fuera del territorio nacional, órganos, tejidos y sus componentes de seres humanos vivos o de cadáveres, sin permiso de la Secretaría de Salud, se le impondrá prisión de cuatro a quince años y multa por el equivalente de trescientos a setecientos días de salario mínimo general vigente en la zona económica de que se trate.
+
+Igual sanción se aplicará al que traslade o realice actos tendientes a trasladar fuera del territorio nacional tejidos de seres humanos que puedan ser fuente de material genético (ácido desoxirribonucleico) para estudios genómicos poblacionales en contravención de los artículos 317 Bis y 317 Bis 1 de esta Ley.
 
 Si el responsable es un profesional, técnico o auxiliar de las disciplinas para la salud, a la pena anterior se añadirá suspensión en el ejercicio de su profesión u oficio hasta por siete años.
 
@@ -5729,3 +5749,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de febrero de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3o., fracción XXVIII, 13, Apartado B, fracción I, 313, fracción II y 350 Bis 3, segundo párrafo, y se adiciona la fracción XXVIII Bis al artículo 3o. de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de julio de 2008*
+
+**Artículo Único.** Se reforman los artículos 3o., fracción XXVIII, 13, Apartado B, fracción I; 313, fracción II y 350 Bis 3, segundo párrafo y se adiciona la fracción XXVIII Bis al artículo 3o. de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Artículo Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Olga Patricia Chozas y Chozas, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción V del artículo 100 y el artículo 461, y se adicionan los artículos 317 Bis y 317 Bis 1, todos de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de julio de 2008*
+
+**Artículo Único.** Se reforma la fracción V del artículo 100 y el artículo 461, y se adicionan los artículos 317 Bis y 317 Bis 1, todos de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al siguiente día al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Adrián Rivera Pérez, Secretario.- Dip. Jacinto Gómez Pasillas, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
