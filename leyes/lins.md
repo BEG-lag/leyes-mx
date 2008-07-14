@@ -3,12 +3,12 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2006-06-22
+last_reform_dof: 2008-07-14
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-archived: https://web.archive.org/web/20070217054449/http://www.diputados.gob.mx:80/LeyesBiblio/doc/51.doc
-source_sha256: ef1fcdb2048e3128677beccdcb20c4ab5acd4625068c9c1d5d2c9b0168e1e156
-retrieved: 2007-02-17
+archived: https://web.archive.org/web/20110815145507/http://www.diputados.gob.mx:80/LeyesBiblio/doc/51.doc
+source_sha256: 665a8bc2d1c8f86bf34e488f620bc54543786e76bd9f71d36308650ec83bd468
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-06-2006
+Última reforma publicada DOF 14-07-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -271,11 +271,21 @@ Los directores generales de los Institutos Nacionales de Salud serán designados
 
 I. Ser ciudadano mexicano en pleno ejercicio de sus derechos;
 
-II. Ser médico cirujano, con alguna de las especialidades del Instituto de que se trate. En el caso del titular del Instituto Nacional de Salud Pública podrá ser una persona de reconocidos méritos académicos en las disciplinas médicas y de salud pública y que haya publicado trabajos de investigación en salud pública;
+II. Ser profesional de la salud, con alguna de las especialidades del Instituto de que se trate. En el caso del titular del Instituto Nacional de Salud Pública podrá ser una persona de reconocidos méritos académicos en las disciplinas médicas y de salud pública y que haya publicado trabajos de investigación en salud pública. En el caso de los demás Institutos Nacionales de Salud, haber publicado trabajos de investigación en la especialidad respectiva;
 
-III. Tener amplia experiencia en las áreas médica y académica, así como una trayectoria reconocida en la Medicina, y
+*Fracción reformada DOF 14-07-2008*
 
-IV. No encontrarse en alguno de los impedimentos que señala el artículo 19, fracciones II a V de la Ley Federal de las Entidades Paraestatales.
+III. Tener una trayectoria reconocida en la Medicina y reconocidos méritos académicos;
+
+*Fracción reformada DOF 14-07-2008*
+
+IV. No encontrarse en alguno de los impedimentos que señala el artículo 19, fracciones II a V de la Ley Federal de las Entidades Paraestatales, y
+
+*Fracción reformada DOF 14-07-2008*
+
+V. Tener experiencia en el desempeño de cargos de alto nivel decisorio cuyo ejercicio requiera conocimientos y experiencia en materia administrativa.
+
+*Fracción adicionada DOF 14-07-2008*
 
 #### ARTÍCULO 19.
 
@@ -692,3 +702,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman las fracciones II y III y se adiciona una fracción V al artículo 18 de la Ley de los Institutos Nacionales de Salud.
+
+*Publicado en el Diario Oficial de la federación el 14 de julio de 2008*
+
+**Artículo Único.-** Se reforman las fracciones II y III y se adiciona una fracción V al artículo 18 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
