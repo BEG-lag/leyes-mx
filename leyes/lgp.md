@@ -3,12 +3,12 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 1999-01-04
+last_reform_dof: 2008-07-21
 articles: 158
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-archived: https://web.archive.org/web/20080611025029/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-source_sha256: 4ecd24ae2f6758b56986481fde49178be8de80007d34c8dd3ac889c5ca5b53ee
-retrieved: 2008-06-11
+archived: https://web.archive.org/web/20080911233127/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
+source_sha256: ca578d42bb6358a1226fe7e4b0e1500e4fdeaffecd5ffb7593efcc6b809ba54d
+retrieved: 2008-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-01-1999
+Última reforma publicada DOF 21-07-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -731,35 +731,53 @@ Se impondrá multa hasta de cinco mil pesos al extranjero que no haya cumplido l
 
 ### Artículo 118.
 
-Se impondrá pena hasta de diez años de prisión y multa hasta de cinco mil pesos al extranjero que habiendo sido expulsado se interne nuevamente al territorio nacional sin haber obtenido acuerdo de readmisión. Igual sanción se aplicará al extranjero que no exprese u oculte su condición de expulsado para que se le autorice y obtenga nuevo permiso de internación.
+Se impondrá multa de veinte a cien días de salario mínimo general vigente en el Distrito Federal, al extranjero que:
+
+a) Habiendo sido expulsado se interne nuevamente al territorio nacional sin haber obtenido acuerdo de readmisión;
+
+b) No exprese u oculte su condición de expulsado para que se le autorice y obtenga nuevo permiso de internación;
+
+c) Habiendo obtenido legalmente autorización para internarse al país, por incumplimiento o violación de las disposiciones administrativas o legales a que se condicionó su estancia, se encuentre ilegalmente en el mismo;
+
+d) Realice actividades para las cuales no esté autorizado conforme a esta Ley o al permiso de internación que la Secretaría de Gobernación le haya otorgado;
+
+e) Dolosamente haga uso o se ostente como poseedor de una calidad migratoria distinta de la que la Secretaría de Gobernación le haya otorgado;
+
+f) Se interne al país sin la documentación requerida;
+
+g) Contraiga matrimonio con mexicano en los términos previstos en el artículo 127.
+
+Al extranjero que haga uso de un documento falso o alterado, o que proporcione datos falsos al ser interrogado por la autoridad con relación a su situación migratoria, se le impondrán las sanciones previstas en el Código Penal, sin perjuicio de lo dispuesto en el artículo 125.
+
+El extranjero que haya incurrido en el supuesto comprendido en el inciso c) de este artículo, podrá solicitar la regularización de su situación migratoria.
 
 ### Artículo 119.
 
-Se impondrá pena hasta de seis años de prisión y multa hasta de cinco mil pesos, al extranjero que habiendo obtenido legalmente autorización para internarse al país, por incumplimiento o violación de las disposiciones administrativas o legales a que se condicionó su estancia, se encuentre ilegalmente en el mismo.
+(Se deroga).
 
 ### Artículo 120.
 
-Se impondrá multa hasta de tres mil pesos y pena hasta de dieciocho meses de prisión, al extranjero que realice actividades para las cuales no esté autorizado conforme a esta Ley o al permiso de internación que la Secretaría de Gobernación le haya otorgado.
+(Se deroga).
 
 ### Artículo 121.
 
-Se impondrá pena hasta de dos años de prisión y multa hasta de diez mil pesos, al extranjero que, por la realización de actividades ilícitas o deshonestas, viola los supuestos a que está condicionada su estancia en el país.
+(Se deroga).
 
 ### Artículo 122.
 
-Se impondrá pena hasta de cinco años de prisión y multa hasta de cinco mil pesos, al extranjero que dolosamente haga uso o se ostente como poseedor de una calidad migratoria distinta de la que la Secretaría de Gobernación le haya otorgado.
+(Se deroga).
 
 ### Artículo 123.
 
-Se impondrá pena hasta de dos años de prisión y multa de trescientos a cinco mil pesos, al extranjero que se interne ilegalmente al país.
+(Se deroga).
 
 ### Artículo 124.
 
-Al extranjero que para entrar al país o que ya internado, proporcione a las autoridades datos falsos con relación a su situación migratoria, se le impondrán las sanciones previstas en el Código Penal, sin perjuicio de lo dispuesto en el artículo siguiente.
+(Se deroga).
 
 ### Artículo 125.
 
-Al extranjero que incurra en las hipótesis previstas en los artículos 115, 117, 118, 119, 120, 121, 122, 123, 124, 126, 127 y 138 de esta Ley, se le cancelará la calidad migratoria y será expulsado del país, sin perjuicio de que se le apliquen las penas establecidas en dichos preceptos.
+El extranjero que incurra en las hipótesis previstas en los artículos 115, 116, 117, 118 y 138, será expulsado del país o repatriado a su país de origen si existiese convenio con este último, sin perjuicio de que se le apliquen las penas previstas en dichos preceptos.
 
 ### Artículo 126.
 
@@ -767,7 +785,9 @@ En los casos en que se atente en contra de la soberanía o la seguridad nacional
 
 ### Artículo 127.
 
-Se impondrá pena hasta de cinco años de prisión y multa hasta de cinco mil pesos al mexicano que contraiga matrimonio con extranjero sólo con el objeto de que éste pueda radicar en el país, acogiéndose a los beneficios que la Ley establece para estos casos. Igual sanción se aplicará al extranjero contrayente.
+Se impondrá multa de cien a quinientos días de salario mínimo general vigente en el Distrito Federal al mexicano que contraiga matrimonio con extranjero sólo con el objeto de que éste pueda radicar en el país, acogiéndose a los beneficios que la Ley establece para estos casos.
+
+Para la aplicación de las sanciones previstas en este artículo, será necesario que la intencionalidad sea comprobada de manera fehaciente, para lo que se deberá contar con sentencia firme de carácter irrevocable, dictada por autoridad judicial competente.
 
 ### Artículo 128.
 
@@ -1012,3 +1032,19 @@ Las menciones a la Policía Fiscal Federal que aparezcan en cualquier ordenamien
 México, D.F., a 13 de diciembre de 1998.- Sen. José Ramírez Gamero, Presidente.- Dip. Luis Patiño Pozas, Presidente.- Sen. Gabriel Covarrubias Ibarra, Secretario.- Dip. Martín Contreras Rivera, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de diciembre de mil novecientos noventa y ocho.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Francisco Labastida Ochoa.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 21 de julio de 2008*
+
+**Artículo Único.-** Se reforman los artículos 118, 125 y 127; y se derogan los artículos 119, 120, 121, 122, 123 y 124, de la Ley General de Población, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
