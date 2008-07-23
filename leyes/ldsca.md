@@ -3,12 +3,12 @@ title: Ley de Desarrollo Sustentable de la Caña de Azúcar
 abbreviation: LDSCA
 slug: ldsca
 published_dof: 2005-08-22
-last_reform_dof: 2007-12-07
+last_reform_dof: 2008-07-23
 articles: 150
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-archived: https://web.archive.org/web/20080313041549/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-source_sha256: 5032e8f14bd2f4837cb8f67ddcae2981916586a511f1eb70181b6a5f3e9f570b
-retrieved: 2008-03-13
+archived: https://web.archive.org/web/20080912011751/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
+source_sha256: c5111a4e947d6724a5335ef2ebae3d13c69d768161712cdef8e98b841c0a4728
+retrieved: 2008-09-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldsca.htm
 history_since: 2005-08-22
 ---
@@ -20,6 +20,8 @@ TEXTO VIGENTE
 Nueva Ley publicada en el Diario Oficial de la Federación el 22 de agosto de 2005
 
 Declaración de invalidez de artículos por Sentencia de la SCJN DOF 07-12-2007
+
+Votos Particulares a Sentencia de la SCJN DOF 23-07-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1504,3 +1506,7 @@ Firman el Ministro Presidente de la Suprema Corte de Justicia de la Nación Guil
 Presidente Guillermo I. Ortiz Mayagoitia.- Rúbrica.- Ministro Ponente: Juan N. Silva Meza.- Rúbrica.- El Secretario General de Acuerdos, José Javier Aguilar Domínguez.- Rúbrica.
 
 LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de ochenta y ocho fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia de nueve de julio último dictada en la acción de inconstitucionalidad 27/2005 promovida por el Procurador General de la República en contra del Congreso de la Unión y el Presidente de la República. Se certifica para su publicación en el Diario Oficial de la Federación, en cumplimiento a lo ordenado por el Tribunal Pleno de esta Suprema Corte de Justicia de la Nación en el punto Sexto resolutivo de dicha sentencia.- México, Distrito Federal, a siete de noviembre de dos mil siete.- Conste.- Rúbrica.
+
+### VOTOS particulares que formulan los señores Ministros José Fernando Franco González Salas y Genaro David Góngora Pimentel, en la Acción de Inconstitucionalidad 27/2005, promovida por el Procurador General de la República en contra del Congreso de la Unión y del Presidente de la República.
+
+*Publicados en el Diario Oficial de la Federación el 23 de julio de 2008*
