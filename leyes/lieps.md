@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2007-12-21
+last_reform_dof: 2008-07-24
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-archived: https://web.archive.org/web/20080313042830/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-source_sha256: ffe8ca86352c966bfd10d8e2112c60e623ee53cbb59a1777ff00292cc15af2b5
-retrieved: 2008-03-13
+archived: https://web.archive.org/web/20080911235826/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
+source_sha256: a78dced04c928c8339547039f7d6f37339132618d19e3d9efd140c1c16eb6e30
+retrieved: 2008-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -20,6 +20,10 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 TEXTO VIGENTE
 
 Última reforma publicada DOF 21-12-2007
+
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 11-07-2008
+
+Voto Concurrente a Sentencia de la SCJN DOF 24-07-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -139,7 +143,9 @@ Las cuotas a que se refiere este artículo no computarán para el cálculo del i
 
 Para los efectos anteriores, se considerarán estaciones de servicio todos aquellos establecimientos en que se realice la venta al público en general de gasolina y diesel.
 
-La aplicación de las cuotas a que se refiere esta fracción se suspenderá parcialmente en el territorio de aquellas entidades federativas que en ejercicio de la facultad prevista en el artículo 10-C de la Ley de Coordinación Fiscal establezcan impuestos locales a la venta final de gasolina y diesel. Dicha suspensión se llevará a cabo en la misma proporción que la tasa del impuesto local, por lo que el remanente seguirá aplicando como impuesto federal. La Secretaría de Hacienda y Crédito Público hará la declaratoria de la suspensión del impuesto mencionado, la cual se publicará en el periódico oficial de la entidad federativa de que se trate y en el Diario Oficial de la Federación.
+[La aplicación de las cuotas a que se refiere esta fracción se suspenderá parcialmente en el territorio de aquellas entidades federativas que en ejercicio de la facultad prevista en el artículo 10-C de la Ley de Coordinación Fiscal establezcan impuestos locales a la venta final de gasolina y diesel. Dicha suspensión se llevará a cabo en la misma proporción que la tasa del impuesto local, por lo que el remanente seguirá aplicando como impuesto federal. La Secretaría de Hacienda y Crédito Público hará la declaratoria de la suspensión del impuesto mencionado, la cual se publicará en el periódico oficial de la entidad federativa de que se trate y en el Diario Oficial de la Federación.]
+
+*Nota: Penúltimo párrafo de la fracción II declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
 
 Los recursos que se recauden en términos de esta fracción, se destinarán a las entidades federativas, municipios y demarcaciones territoriales, conforme a lo establecido en la Ley de Coordinación Fiscal.
 
@@ -711,7 +717,11 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 Los Estados adheridos al Sistema Nacional de Coordinación Fiscal no mantendrán impuestos locales o municipales sobre:
 
-I. Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto. Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.
+I. Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto. [Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.]
+
+*Nota: Fracción I declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
+
+(En la porción normativa que señala “…Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.”)
 
 II.- Los actos de organización de los contribuyentes del impuesto establecido en esta Ley.
 
@@ -2072,3 +2082,71 @@ III. A partir del 1o. de enero de 2012, las cuotas previstas en el artículo 2o.
 México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de diciembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### SENTENCIA dictada en la Acción de Inconstitucionalidad 29/2008 promovida por diputados integrantes de la Sexagésima Legislatura del Congreso de la Unión en contra del propio Congreso y del Presidente Constitucional de los Estados Unidos Mexicanos.
+
+*Publicada en el Diario Oficial de la Federación el 11 de julio de 2008*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD 29/2008.
+
+PROMOVENTE: DIPUTADOS INTEGRANTES DE LA SEXAGESIMA LEGISLATURA DEL CONGRESO DE LA UNION.
+
+PONENTE: MINISTRO JOSE FERNANDO FRANCO GONZALEZ SALAS.
+
+SECRETARIOS: ISRAEL FLORES RODRIGUEZ
+
+MAURA ANGELICA SANABRIA MARTINEZ
+
+MARTHA ELBA HURTADO FERRER.
+
+JONATHAN BASS HERRERA
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día doce de mayo de dos mil ocho.
+
+VISTOS; Y RESULTANDO:
+
+PRIMERO A QUINTO. ……….
+
+CONSIDERANDO:
+
+PRIMERO A DECIMO PRIMERO. ……….
+
+Del enlace de las disposiciones transcritas se desprende la obligación de la Suprema Corte de Justicia de la Nación de fijar los efectos y alcances de la sentencia, el plazo para su cumplimiento y que aquéllas surtirán efectos a partir de la fecha que determine este Alto Tribunal, pero no tendrán efectos retroactivos.
+
+Bajo ese enfoque, la declaratoria de invalidez de los artículos 4o.-A, último párrafo, 10-C, fracción VIII, de la Ley de Coordinación Fiscal y 2o.-A, fracción II, penúltimo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, debe hacerse extensiva:
+
+1\) Al artículo 10-D, fracción II, de la Ley de Coordinación Fiscal, exclusivamente en la porción normativa de su primer párrafo que señala “Salvo que se trate de gasolina y diesel”, así como por lo que se refiere a la totalidad del párrafo segundo de la citada fracción.
+
+“II…
+
+Tratándose de gasolina y diesel se considerará que la venta final se lleva a cabo en el territorio de una entidad cuando en el mismo se realice la entrega al consumidor final, con independencia del domicilio fiscal del contribuyente o del consumidor.”
+
+2\) Al artículo 27, fracción I, de la Ley del Impuesto Especial sobre Producción y Servicios, en la porción normativa que señala: “…Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal”; lo anterior, si se toma en consideración que la validez de dicha porción normativa depende de la fracción VIII del artículo 10-C de la Ley de Coordinación Fiscal, cuya invalidez ha sido declarada.
+
+Dicha declaratoria de invalidez surtirá efectos a partir del día en que se notifique al Congreso de la Unión la presente ejecutoria.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es parcialmente procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se sobresee en la presente acción de inconstitucionalidad respecto del artículo 7o., párrafos sexto y séptimo, de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+**TERCERO.** Se reconoce la validez de los artículos 2o.-A, salvo el penúltimo párrafo de su fracción II, 2o.-B, 7o., párrafo quinto, y 8o., fracción I, inciso a), de la Ley del Impuesto Especial sobre Producción y Servicios, y Sexto Transitorio del Decreto publicado el veintiuno de diciembre de dos mil siete en el Diario Oficial de la Federación.
+
+**CUARTO.** Se declara la invalidez de los artículos 4o.-A, último párrafo, 10-C, fracción VIII, y 10-D, fracción II, en la porción normativa indicada al final de esta ejecutoria, de la Ley de Coordinación Fiscal, 2o.-A, fracción II, sólo en el penúltimo párrafo, y 27, fracción I, segunda o última parte, de la Ley del Impuesto Especial sobre Producción y Servicios, contenidos en el Decreto publicado el veintiuno de diciembre de dos mil siete en el Diario Oficial de la Federación.
+
+NOTIFIQUESE; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación, por unanimidad de once votos se aprobaron los Resolutivos Primero; Segundo, excepto por lo que atañe al sobreseimiento respecto de los artículos 2o.-A, fracción I y 2o.-B, de la Ley del Impuesto Especial sobre Producción y Servicios; Tercero, excepto por lo que se refiere al reconocimiento de validez de los artículos 2o.-A, fracción II, salvo su penúltimo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios y 4o.-A, último párrafo de la Ley de Coordinación Fiscal; y Cuarto; por mayoría de nueve votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Sánchez Cordero de García Villegas, Silva Meza y Presidente Ortiz Mayagoitia se resolvió reconocer la validez de los artículos 2o.-A, fracción I, y 2o.-B, de la Ley del Impuesto Especial sobre Producción y Servicios y declarar la invalidez del artículo 4o.-A, último párrafo de la Ley de Coordinación Fiscal, los señores Ministros Franco González Salas y Valls Hernández votaron en favor del proyecto de sobreseer respecto de los artículos 2o.-A, fracción I, y 2o.-B, de la Ley del Impuesto Especial sobre Producción y Servicios y de declarar la validez del artículo 4o.-A, último párrafo de la Ley de Coordinación Fiscal, y el primero de los mencionados reservó su derecho para formular voto particular, al que se adhirió el segundo; por mayoría de diez votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Valls Hernández, Silva Meza y Presidente Ortiz Mayagoitia se aprobó el Resolutivo Tercero en cuanto a reconocer la validez del artículo 2o.-A, fracción II, salvo su penúltimo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, y la señora Ministra Sánchez Cordero de García Villegas votó en contra, por estimar que vulnera el principio de legalidad tributaria, y reservó su derecho para formular voto particular; y el señor Ministro Góngora Pimentel reservó su derecho para formular voto concurrente.
+
+Firman el Presidente, Ponente y el Secretario General de Acuerdos, que autoriza y da fe.
+
+El Presidente: Ministro Guillermo I. Ortiz Mayagoitia.- Rúbrica.- Ponente: Ministro José Fernando Franco González Salas.- Rúbrica.- El Secretario General de Acuerdos: J. Javier Aguilar Domínguez.- Rúbrica.
+
+EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de ciento siete fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia de doce de mayo último dictada en la acción de inconstitucionalidad 29/2008 promovida por diputados integrantes de la Sexagésima Legislatura del Congreso de la Unión en contra del propio Congreso y del Presidente Constitucional de los Estados Unidos Mexicanos. Se certifica para publicarla íntegramente en el Diario Oficial de la Federación, en cumplimiento a lo ordenado por el señor Ministro Guillermo I. Ortiz Mayagoitia Presidente de esta Suprema Corte de Justicia de la Nación.- México, Distrito Federal, a dieciséis de junio de dos mil ocho.- Rúbrica.
+
+### VOTO concurrente que formula el Ministro Genaro David Góngora Pimentel en la Acción de Inconstitucionalidad 29/2008, promovida por diputados integrantes de la Sexagésima Legislatura del Congreso de la Unión.
+
+*Publicado en el Diario Oficial de la Federación el 24 de julio de 2008*
