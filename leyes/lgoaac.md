@@ -3,12 +3,12 @@ title: Ley General de Organizaciones y Actividades Auxiliares del Crédito
 abbreviation: LGOAAC
 slug: lgoaac
 published_dof: 1985-01-14
-last_reform_dof: 2007-06-28
+last_reform_dof: 2008-08-20
 articles: 198
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc
-archived: https://web.archive.org/web/20071122202949/http://www.diputados.gob.mx/LeyesBiblio/doc/139.doc
-source_sha256: 9c449bd23a4ce7bbe75736d21d38ec952e5eb338c5d6fb7d4d7ddd9c54fe1380
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20110815135754/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc
+source_sha256: 75721775b8b9900d28e4f0e712c1a1c2a5a0dbe15a2c9e6930c6679cc6be6ea1
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm
 history_since: 2006-07-18
 ---
@@ -19,13 +19,13 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-06-2007
+Última reforma publicada DOF 20-08-2008
 
-> Nota: Con relación a esta Ley y de conformidad con el primer párrafo del artículo Tercero Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
+> Nota de vigencia:
+> De conformidad con el primer párrafo del artículo Tercero Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
 >
-> 1\. Las reformas a: los párrafos primero, tercero y quinto del artículo 5o.; la fracción I y el párrafo segundo del numeral 1 de la fracción III del artículo 8o.; la fracción XVI del artículo 40; el primer párrafo del artículo 45 Bis 3; el artículo 47; el primer y tercer párrafos del artículo 48; el primero, segundo, tercero y cuarto párrafos y la fracción III del artículo 48-A; el artículo 48-B; el primer párrafo del artículo 78; el artículo 96; las fracciones II a IV del artículo 97; las fracciones I, II en sus incisos a), c) y e), III y IV del artículo 98, y el artículo 99.
->
-> 2\. Las derogaciones de: las fracciones II y V del artículo 3o.; el Capítulo II del Título Segundo con sus artículos del 24 al 38; el Capítulo III Bis del Título Segundo con sus artículos 45-A al 45-T, y el segundo párrafo del artículo 48.
+> Las reformas a: los párrafos primero, tercero y quinto del artículo 5o.; la fracción I y el párrafo segundo del numeral 1 de la fracción III del artículo 8o.; el primer párrafo del artículo 45 Bis 3; el artículo 47; el primer y tercer párrafos del artículo 48; el primero, segundo, tercero y cuarto párrafos y la fracción III del artículo 48-A; el artículo 48-B; el primer párrafo del artículo 78; el artículo 96; las fracciones II a IV del artículo 97; las fracciones I, II en sus incisos a), c) y e), III y IV del artículo 98, y el artículo 99.
+> Las derogaciones de: las fracciones II y V del artículo 3o.; el Capítulo II del Título Segundo con sus artículos del 24 al 38; el Capítulo III Bis del Título Segundo con sus artículos 45-A al 45-T, y el segundo párrafo del artículo 48.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -61,28 +61,23 @@ I. Almacenes generales de depósito;
 
 II. Se deroga.
 
+> Fracción II, derogada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> II. Arrendadoras financieras;
+
 III. (Se deroga).
 
-IV. Uniones de crédito;
+IV. [Uniones de crédito;]
+
+*Nota: Fracción derogada de conformidad con DOF 20-08-2008, por contener referencia a uniones de crédito.*
 
 V. Se deroga.
 
-VI. Las demás que otras leyes consideren como tales.
-
-> Texto de las fracciones II y V del artículo 3o. de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 3o.- ..........
->
-> I. ..........
->
-> II. Arrendadoras financieras;
->
-> III y IV. ..........
->
+> Fracción V, derogada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > V. Empresas de factoraje financiero, y
->
-> VI. ..........
+
+VI. Las demás que otras leyes consideren como tales.
 
 #### Artículo 4o.
 
@@ -94,27 +89,31 @@ II. La realización habitual y profesional de operaciones de crédito, arrendami
 
 #### Artículo 5o.
 
-Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para la constitución y operación de almacenes generales de depósito o de la Comisión Nacional Bancaria y de Valores cuando se trate de uniones de crédito.
+Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para la constitución y operación de almacenes generales de depósito [o de la Comisión Nacional Bancaria y de Valores cuando se trate de uniones de crédito].
+
+> Párrafo primero, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 5o.- Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para la constitución y operación de almacenes generales de depósito, arrendadoras financieras y empresas de factoraje financiero [, o de la Comisión Nacional Bancaria y de Valores cuando se trate de uniones de crédito].
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “o de la Comisión Nacional Bancaria y de Valores cuando se trate de uniones de crédito”, por contener referencia a uniones de crédito.*
 
 Estas autorizaciones podrán ser otorgadas o denegadas discrecionalmente por dicha Secretaría, o la Comisión en su caso, según la apreciación sobre la conveniencia de su establecimiento y serán por su propia naturaleza, intransmisibles.
 
 Para el otorgamiento de las autorizaciones que le corresponde otorgar a la Secretaría de Hacienda y Crédito Público conforme al presente artículo, ésta escuchará la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México.
 
-Dichas autorizaciones deberán publicarse en el Diario Oficial de la Federación, así como las modificaciones a las mismas.
-
-Solo las sociedades que gocen de autorización en los términos de esta Ley podrán operar como almacenes generales de depósito o uniones de crédito.
-
-> Texto de los párrafos primero, tercero y quinto del artículo 5o. de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 5o.- Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para la constitución y operación de almacenes generales de depósito, arrendadoras financieras y empresas de factoraje financiero, o de la Comisión Nacional Bancaria y de Valores cuando se trate de uniones de crédito.
->
-> ..........
+> Párrafo tercero, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Tratándose de almacenes generales de depósito, arrendadoras financieras y empresas de factoraje financiero, la Secretaría de Hacienda y Crédito Público escuchará la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México.
+
+Dichas autorizaciones deberán publicarse en el Diario Oficial de la Federación, así como las modificaciones a las mismas.
+
+Solo las sociedades que gocen de autorización en los términos de esta Ley podrán operar como almacenes generales de depósito [o uniones de crédito].
+
+> Párrafo quinto, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
-> ..........
->
-> Sólo las sociedades que gocen de autorización en los términos de esta Ley, podrán operar como almacenes generales de depósito, arrendadoras financieras, uniones de crédito y empresas de factoraje financiero.
+> Sólo las sociedades que gocen de autorización en los términos de esta Ley, podrán operar como almacenes generales de depósito, arrendadoras financieras [, uniones de crédito] y empresas de factoraje financiero.
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “o uniones de crédito”, por contener referencia a uniones de crédito.*
 
 #### Artículo 5 Bis 1.
 
@@ -150,7 +149,9 @@ En los casos de revocación a que se refiere la fracción I del Artículo 78 de 
 
 #### Artículo 7o.
 
-Las palabras organización auxiliar del crédito, almacén general de depósito, unión de crédito, casa de cambio u otras que expresen ideas semejantes en cualquier idioma, solo podrán ser usadas en la denominación de las sociedades a las que haya sido otorgada la autorización a que se refieren los artículos 5 y 81 de la presente Ley.
+Las palabras organización auxiliar del crédito, almacén general de depósito, [unión de crédito,] casa de cambio u otras que expresen ideas semejantes en cualquier idioma, solo podrán ser usadas en la denominación de las sociedades a las que haya sido otorgada la autorización a que se refieren los artículos 5 y 81 de la presente Ley.
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “unión de crédito”, por contener referencia a uniones de crédito.*
 
 Se exceptúan de la aplicación del párrafo anterior, a las asociaciones de organizaciones auxiliares del crédito o de sociedades que se dediquen a actividades auxiliares del crédito, siempre que no realicen operaciones sujetas a autorización por esta Ley.
 
@@ -160,7 +161,13 @@ Las organizaciones auxiliares del crédito que no tengan el carácter de naciona
 
 Las sociedades que se autoricen para operar como organizaciones auxiliares del crédito y casas de cambio, deberán constituirse en forma de sociedad anónima, organizadas con arreglo a la Ley General de Sociedades Mercantiles y a las siguientes disposiciones que son de aplicación especial:
 
-I. La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México, determinará durante el primer trimestre de cada año, los capitales mínimos necesarios para constituir nuevos almacenes generales de depósito, uniones de crédito y casas de cambio, así como para mantener en operación a los que ya estén autorizados, para lo cual tomará en cuenta el tipo y, en su caso, clase de las organizaciones auxiliares del crédito y casas de cambio así como las circunstancias económicas de cada una de ellas y del país en general, considerando necesariamente el incremento en el nivel del Índice Nacional de Precios al Consumidor que, en su caso, se dé durante el año inmediato anterior.
+I. La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México, determinará durante el primer trimestre de cada año, los capitales mínimos necesarios para constituir nuevos almacenes generales de depósito [, uniones de crédito] y casas de cambio, así como para mantener en operación a los que ya estén autorizados, para lo cual tomará en cuenta el tipo y, en su caso, clase de las organizaciones auxiliares del crédito y casas de cambio así como las circunstancias económicas de cada una de ellas y del país en general, considerando necesariamente el incremento en el nivel del Índice Nacional de Precios al Consumidor que, en su caso, se dé durante el año inmediato anterior.
+
+> Párrafo primero de la fracción I, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> I. La Secretaría de Hacienda y Crédito Público oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México, determinará durante el primer trimestre de cada año, los capitales mínimos necesarios para constituir nuevos almacenes generales de depósito, arrendadoras financieras, [uniones de crédito,] empresas de factoraje financiero y casas de cambio así como para mantener en operación a los que ya estén autorizados para lo cual tomará en cuenta el tipo y, en su caso, clase de las organizaciones auxiliares del crédito y casas de cambio así como las circunstancias económicas de cada una de ellas y del país en general, considerando necesariamente el incremento en el nivel del Indice Nacional de Precios al Consumidor que, en su caso, se dé durante el año inmediato anterior.
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “uniones de crédito”, por contener referencia a uniones de crédito.*
 
 Los capitales mínimos a que se refiere esta fracción, deberán estar totalmente suscritos y pagados. Cuando el capital social exceda del mínimo, deberá estar pagado cuando menos en un 50%, siempre que este porcentaje no sea inferior al mínimo establecido. Tratándose de sociedades de capital variable, el capital mínimo obligatorio estará integrado por acciones sin derecho a retiro. El monto del capital con derecho a retiro, en ningún caso podrá ser superior al capital pagado sin derecho a retiro.
 
@@ -185,6 +192,10 @@ III. En ningún momento podrán participar en el capital social de las organizac
 1.- Personas morales extranjeras que ejerzan funciones de autoridad.
 
 Las entidades financieras del exterior, así como las personas físicas y morales extranjeras, podrán participar en el capital pagado de los almacenes generales de depósito y casas de cambio.
+
+> Párrafo segundo del numeral 1 de la fracción III, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Las entidades financieras del exterior, así como las personas físicas y morales extranjeras, podrán participar en el capital pagado de los almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero y casas de cambio.
 
 La inversión mexicana en todo caso deberá mantener la facultad de determinar el manejo y control efectivo de la empresa. La inversión extranjera deberá hacerse constar en una serie especial de acciones y en ningún caso podrá rebasar el cuarenta y nueve por ciento del capital pagado de la sociedad.
 
@@ -216,7 +227,9 @@ V. Cada accionista, o grupo de accionistas que represente por lo menos un 15% de
 
 Sólo podrá revocarse el nombramiento de estos consejeros cuando se revoque el de todos los demás, sin perjuicio de lo dispuesto por los Artículos 74 y 75 de esta Ley;
 
-VI. El número de administradores no podrá ser inferior de cinco, salvo el caso de uniones de crédito en que no será inferior a siete, y en ambos casos actuarán constituidos en consejo de administración.
+VI. El número de administradores no podrá ser inferior de cinco, [salvo el caso de uniones de crédito en que no será inferior a siete,] y [en ambos casos] actuarán constituidos en consejo de administración.
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se derogan las frases “salvo el caso de uniones de crédito en que no será inferior a siete” y “en ambos casos”, por contener referencias a uniones de crédito.*
 
 VII. Las asambleas y las juntas de consejo de administración se celebrarán en el domicilio social, el cual deberá estar siempre en territorio de la República. Los estatutos podrán establecer que los acuerdos de las asambleas sean válidos en segunda convocatoria, cualquiera que sea el número de votos con que se adopten, excepto cuando se trate de asambleas extraordinarias, en las que se requerirá, por lo menos, el voto del treinta por ciento del capital pagado para la adopción de resoluciones propias de dichas asambleas;
 
@@ -236,32 +249,11 @@ X. No podrán ser comisarios propietarios o suplentes de las organizaciones auxi
 
 El nombramiento de comisarios sólo podrá recaer en personas que reúnan los requisitos que fije la Comisión Nacional Bancaria, mediante reglas de carácter general;
 
-XI. La escritura constitutiva y cualquier modificación de la misma deberán ser sometidas a la previa aprobación de la Secretaría de Hacienda y Crédito Público y en el caso de las uniones de crédito, de la Comisión Nacional Bancaria, a efecto de verificar si se cumple con los requisitos establecidos por la Ley. Una vez aprobada, la escritura o sus reformas, deberán presentarse en un plazo de quince días hábiles ante el Registro Público de Comercio. La sociedad deberá proporcionar a la Secretaría o a la Comisión, según corresponda, los datos de su inscripción respectivos dentro de los quince días hábiles siguientes al otorgamiento del registro; y
+XI. La escritura constitutiva y cualquier modificación de la misma deberán ser sometidas a la previa aprobación de la Secretaría de Hacienda y Crédito Público [y en el caso de las uniones de crédito, de la Comisión Nacional Bancaria], a efecto de verificar si se cumple con los requisitos establecidos por la Ley. Una vez aprobada, la escritura o sus reformas, deberán presentarse en un plazo de quince días hábiles ante el Registro Público de Comercio. La sociedad deberá proporcionar a la Secretaría o a la Comisión, según corresponda, los datos de su inscripción respectivos dentro de los quince días hábiles siguientes al otorgamiento del registro; y
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “y en el caso de las uniones de crédito, de la Comisión Nacional Bancaria”, por contener referencia a uniones de crédito.*
 
 XII. La fusión de dos o más organizaciones auxiliares del crédito o casas de cambio, tendrá efectos en el momento de inscribirse en el Registro Público de Comercio y deberá publicarse en el Diario Oficial de la Federación. Dentro de los noventa días naturales siguientes a partir de la fecha de la publicación, los acreedores podrán oponerse judicialmente para el solo efecto de obtener el pago de sus créditos sin que esta oposición suspenda la fusión.
-
-> Texto de la fracción I y del párrafo segundo del numeral 1 de la fracción III del artículo 8o. de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 8o.- ..........
->
-> I. La Secretaría de Hacienda y Crédito Público oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México, determinará durante el primer trimestre de cada año, los capitales mínimos necesarios para constituir nuevos almacenes generales de depósito, arrendadoras financieras, uniones de crédito, empresas de factoraje financiero y casas de cambio así como para mantener en operación a los que ya estén autorizados para lo cual tomará en cuenta el tipo y, en su caso, clase de las organizaciones auxiliares del crédito y casas de cambio así como las circunstancias económicas de cada una de ellas y del país en general, considerando necesariamente el incremento en el nivel del Indice Nacional de Precios al Consumidor que, en su caso, se dé durante el año inmediato anterior.
->
-> Párrafos segundo a noveno.- ..........
->
-> II. ..........
->
-> III. ..........
->
-> 1.- ..........
->
-> Las entidades financieras del exterior, así como las personas físicas y morales extranjeras, podrán participar en el capital pagado de los almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero y casas de cambio.
->
-> ..........
->
-> 2 a 4.- ..........
->
->
-> IV a XII. ..........
 
 #### Artículo 9o.
 
@@ -465,78 +457,7 @@ VIII. Realizar las demás operaciones que no les estén expresamente autorizadas
 
 Derogado.
 
-#### Artículo 25.
-
-Se deroga.
-
-#### Artículo 26.
-
-Se deroga.
-
-#### Artículo 27.
-
-Se deroga.
-
-#### Artículo 28.
-
-Se deroga.
-
-#### Artículo 29.
-
-Se deroga.
-
-#### Artículo 30.
-
-Se deroga.
-
-#### Artículo 31.
-
-Se deroga.
-
-#### Artículo 32.
-
-Se deroga.
-
-#### Artículo 33.
-
-Se deroga.
-
-#### Artículo 34.
-
-Se deroga.
-
-#### Artículo 35.
-
-Se deroga.
-
-#### Artículo 36.
-
-Se deroga.
-
-#### Artículo 37.
-
-Se deroga.
-
-#### Artículo 37-A.
-
-(Se deroga).
-
-#### Artículo 37-B.
-
-Se deroga.
-
-#### Artículo 37-C.
-
-Se deroga.
-
-#### Artículo 38.
-
-Se deroga.
-
-> Texto del Capítulo II del Título Segundo de esta Ley, con sus artículos 24 al 38, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> CAPITULO II
-> De las Arrendadoras Financieras
+> Artículo 24, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 24.- Las sociedades que disfruten de autorización para operar como arrendadoras financieras, sólo podrán realizar las siguientes operaciones:
 >
@@ -565,16 +486,34 @@ Se deroga.
 > XI. Las demás que en ésta u otras leyes se les autorice; y
 >
 > XII. Las demás operaciones análogas y conexas que, mediante reglas de carácter general, autorice la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México.
+
+#### Artículo 25.
+
+Se deroga.
+
+> Artículo 25, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 25.- Por virtud del contrato de arrendamiento financiero, la arrendadora financiera se obliga a adquirir determinados bienes y a conceder su uso o goce temporal, a plazo forzoso, a una persona física o moral, obligándose ésta a pagar como contraprestación, que se liquidará en pagos parciales, según se convenga, una cantidad en dinero determinada o determinable, que cubra el valor de adquisición de los bienes, las cargas financieras y los demás accesorios, y adoptar al vencimiento del contrato alguna de las opciones terminales a que se refiera el Artículo 27 de esta Ley.
 >
 > Al establecer el plazo forzoso a que hace mención el párrafo anterior, deberán tenerse en cuenta las condiciones de liquidez de la arrendadora financiera, en función de los plazos de los financiamientos que, en su caso, haya contratado para adquirir los bienes.
 >
 > Los contratos de arrendamiento financiero deberán otorgarse por escrito y ratificarse ante la fe de notario público, corredor público titulado, o cualquier otro fedatario público y podrán inscribirse en el Registro Público de Comercio, a solicitud de los contratantes, sin perjuicios de hacerlo en otros Registros que las leyes determinen.
+
+#### Artículo 26.
+
+Se deroga.
+
+> Artículo 26, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 26.- La arrendataria podrá otorgar a la orden de la arrendadora financiera, uno a varios pagarés, según se convenga, cuyo importe total corresponda al precio pactado, por concepto de renta global, siempre que los vencimientos no sean posteriores al plazo del arrendamiento financiero y que se haga constar en tales documentos su procedencia de manera que queden suficientemente identificados. La transmisión de esos títulos implica en todo caso el traspaso de la parte correspondiente de los derechos derivados del contrato de arrendamiento financiero y demás derechos accesorios en la proporción que correspondan.
 >
 > La suscripción y entrega de estos títulos de crédito, no se considerarán como pago de la contraprestación ni de sus parcialidades.
+
+#### Artículo 27.
+
+Se deroga.
+
+> Artículo 27, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 27.- Al concluir el plazo del vencimiento del contrato una vez que se hayan cumplido todas las obligaciones, la arrendataria deberá adoptar alguna de las siguientes opciones terminales:
 >
@@ -589,18 +528,42 @@ Se deroga.
 > En el contrato podrá convenirse la obligación de la arrendataria de adoptar, de antemano, alguna de las opciones antes señaladas, siendo responsable de los daños y perjuicios en caso de incumplimiento. La arrendadora financiera no podrá oponerse al ejercicio de dicha opción.
 >
 > Si en los términos del contrato, queda la arrendataria facultada para adoptar la opción terminal al finalizar el plazo obligatorio, ésta deberá notificar por escrito a la arrendadora financiera, por lo menos con un mes de anticipación al vencimiento del contrato, cuál de ellas va a adoptar, respondiendo de los daños y perjuicios en caso de omisión, con independencia de lo que se convenga en el contrato.
+
+#### Artículo 28.
+
+Se deroga.
+
+> Artículo 28, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 28.- En los contratos de arrendamiento financiero, podrá establecerse que la entrega material de los bienes sea realizada directamente a la arrendataria por el proveedor, fabricante o constructor, en las fechas previamente convenidas, debiendo aquélla entregar constancia del recibo de los bienes a la arrendadora financiera. Salvo pacto en contrario, la obligación de pago del precio del arrendamiento financiero se inicia a partir de la firma del contrato, aunque no se haya hecho la entrega material de los bienes objeto del arrendamiento.
 >
 > En los casos a que se refiere el párrafo anterior, la arrendadora financiera estará obligada a entregar a la arrendataria los documentos necesarios para que la misma quede legitimada a fin de recibirlos directamente.
+
+#### Artículo 29.
+
+Se deroga.
+
+> Artículo 29, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 29.- Salvo pacto en contrario, la arrendataria queda obligada a conservar los bienes en el estado que permita el uso normal que les corresponda, a dar el mantenimiento necesario para este propósito y, consecuentemente, a hacer por su cuenta las reparaciones que se requieran, así como a adquirir las refacciones e implementos necesarios, según se convenga en el contrato. Dichas refacciones, implementos y bienes que se adicionen a los que sean objeto del arrendamiento financiero, se considerarán incorporados a éstos y, consecuentemente, sujetos a los términos del contrato.
 >
 > La arrendataria debe servirse de los bienes solamente para el uso convenido, o conforme a la naturaleza y destino de éstos, siendo responsable de los daños que los bienes sufran por darles otro uso, o por su culpa o negligencia, o la de sus empleados o terceros.
+
+#### Artículo 30.
+
+Se deroga.
+
+> Artículo 30, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 30.- La arrendataria deberá seleccionar al proveedor, fabricante o constructor y autorizar los términos, condiciones y especificaciones que se contengan en el pedido u orden de compra, identificando y describiendo los bienes que se adquirirán.
 >
 > Las arrendadoras financieras no serán responsables de error u omisión en la descripción de los bienes objeto del arrendamiento contenida en el pedido u orden de compra. La firma de la arrendataria en cualquiera de estos últimos documentos implica, entre otros efectos, su conformidad con los términos, condiciones, descripciones y especificaciones ahí consignados.
+
+#### Artículo 31.
+
+Se deroga.
+
+> Artículo 31, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 31.- Salvo pacto en contrario, son a riesgo de la arrendataria:
 >
@@ -611,26 +574,62 @@ Se deroga.
 > III. En general, todos los riesgos, pérdidas, robos, destrucción o daños que sufrieren los bienes dados en arrendamiento financiero.
 >
 > Frente a las eventualidades señaladas, la arrendataria no queda liberada del pago de la contraprestación, debiendo cubrirla en la forma que se haya convenido en el contrato.
+
+#### Artículo 32.
+
+Se deroga.
+
+> Artículo 32, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 32.- En casos de despojo, perturbación o cualquier acto de tercero, que afecten el uso o goce de los bienes, la posesión de los mismos o bien la propiedad, la arrendataria tiene la obligación de realizar las acciones que correspondan para recuperar los bienes o defender el uso o goce de los mismos. Igualmente, estará obligada a ejercer las defensas que procedan, cuando medie cualquier acto o resolución de autoridad que afecten la posesión o la propiedad de los bienes.
 >
 > Cuando ocurra alguna de estas eventualidades, la arrendataria debe notificarlo a la arrendadora financiera, a más tardar el tercero día hábil siguiente al que tenga conocimiento de esas eventualidades, siendo responsable de los daños y perjuicios, si hubiese omisión. La arrendadora financiera, en caso de que no se efectúen o no se ejerciten adecuadamente las acciones o defensas, o por convenir así a sus intereses, podrá ejercitar directamente dichas acciones o defensas, sin perjuicio de las que realice la arrendataria.
 >
 > La arrendadora financiera estará obligada a legitimar a la arrendataria para que, en su representación, ejercite dichas acciones o defensas, cuando ello sea necesario.
+
+#### Artículo 33.
+
+Se deroga.
+
+> Artículo 33, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 33.- En los contratos de arrendamiento financiero, al ser exigible la obligación y, ante el incumplimiento del arrendatario de las obligaciones consignadas en el mismo, la arrendadora financiera podrá pedir judicialmente la posesión de los bienes objeto del arrendamiento. El juez decretará de plano la posesión solicitada, quedando facultada la arrendadora a dar cumplimiento a lo establecido en el segundo párrafo de la fracción VI del artículo 38 de esta Ley. La posesión podrá ser solicitada en la demanda o durante el juicio, siempre que se acompañe el contrato correspondiente debidamente ratificado ante fedatario público y el estado de cuenta certificado por el contador de la organización auxiliar del crédito de que se trate, en los términos del artículo 47.
+
+#### Artículo 34.
+
+Se deroga.
+
+> Artículo 34, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 34.- En los contratos de arrendamiento financiero deberá establecerse la obligación de que se cuente con seguro o garantía que cubra, en los términos que se convengan, por lo menos, los riesgos de construcción, transportación, recepción e instalación, según la naturaleza de los bienes, los daños o pérdidas de los propios bienes, con motivo de su posesión y uso, así como las responsabilidades civiles y profesionales de cualquier naturaleza, susceptibles de causarse en virtud de la explotación o goce de los propios bienes, cuando se trate de bienes que pueda causar daños a terceros, en sus personas o en sus propiedades.
 >
 > En los contratos o documentos en que conste la garantía deberá señalarse como primer beneficiario a la arrendadora financiera, a fin de que, en primer lugar, con el importe de las indemnizaciones se cubran a ésta los saldos pendientes de la obligación concertada, o las responsabilidades a que queda obligada como propietaria de los bienes. Si el importe de las indemnizaciones pagadas, no cubre dichos saldos o responsabilidades, la arrendataria queda obligada al pago de los faltantes.
+
+#### Artículo 35.
+
+Se deroga.
+
+> Artículo 35, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 35.- Las arrendadoras financieras podrán proceder a contratar los seguros a que se refiere el Artículo anterior, en caso de que habiéndose pactado en el contrato que el seguro deba ser contratado por la arrendataria, ésta no realizará la contratación respectiva dentro de los tres días siguientes a la celebración del contrato, sin perjuicio de que contractualmente esta omisión se considere como causa de rescisión.
 >
 > Las primas y los gastos del seguro serán por cuenta de la arrendataria.
+
+#### Artículo 36.
+
+Se deroga.
+
+> Artículo 36, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 36.- Las operaciones a que se refieren las fracciones IV y V del Artículo 24 de esta Ley que celebren las arrendadoras financieras, se someterán en cuanto a sus límites y condiciones, a las reglas de carácter general que en su caso expida el Banco de México.
 >
 > La Secretaría de Hacienda y Crédito Público establecerá, oyendo a la Comisión Nacional Bancaria, mediante disposiciones de carácter general, las obligaciones contingentes que puedan asumir las arrendadoras financieras en los contratos de arrendamiento financiero, cuando dichas obligaciones contingentes sean distintas a las señaladas en la fracción VIII del Artículo 24, señalando además, el monto máximo de estos pasivos que se les autorice contraer.
+
+#### Artículo 37.
+
+Se deroga.
+
+> Artículo 37, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 37.- El importe de capital pagado y reservas de capital de las arrendadoras financieras, deberá estar invertido en operaciones propias del objeto de estas sociedades, así como en los bienes muebles e inmuebles que están autorizadas a adquirir.
 >
@@ -639,16 +638,36 @@ Se deroga.
 > El importe de los gastos de instalación no podrá exceder del diez por ciento del capital pagado y reservas de capital.
 >
 > La Secretaría de Hacienda y Crédito Público determinará mediante disposiciones de carácter general las reservas de capital computables para efectos de este Artículo.
->
-> Artículo 37-A.- (Se deroga).
+
+#### Artículo 37-A.
+
+(Se deroga).
+
+#### Artículo 37-B.
+
+Se deroga.
+
+> Artículo 37-B, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 37-B.- Las arrendadoras financieras, sin perjuicio de mantener el capital mínimo previsto por esta Ley, deberán tener un capital contable por un monto no menor de la cantidad que resulte de aplicar un porcentaje que no será inferior al seis por ciento, a la suma de sus activos y en su caso de sus operaciones causantes de pasivo contingente, expuestos a riesgo significativo. La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México, y tomando en cuenta los usos internacionales en la materia determinará cuáles activos y pasivos contingentes deberán considerarse dentro de la mencionada suma así como el porcentaje aplicable en los términos del presente artículo.
 >
 > Segundo párrafo. (Se deroga).
 >
 > Para efectos de este artículo, la Secretaría de Hacienda y Crédito Público, oyendo previamente a la Comisión Nacional Bancaria y al Banco de México, señalará los conceptos que se considerarán integrantes del capital contable de las arrendadoras financieras.
+
+#### Artículo 37-C.
+
+Se deroga.
+
+> Artículo 37-C, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 37-C.- El importe máximo de las responsabilidades a favor de una arrendadora financiera y a cargo de una sola persona o grupo de personas que, por nexos patrimoniales o de responsabilidad, constituyan riesgos comunes, no excederá de los límites que determine la Secretaría de Hacienda y Crédito Público, oyendo a la Comisión Nacional Bancaria y de Valores.
+
+#### Artículo 38.
+
+Se deroga.
+
+> Artículo 38, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 38.- A las arrendadoras financieras les está prohibido:
 >
@@ -744,75 +763,15 @@ Se deroga.
 
 #### Artículo 39.
 
-Las uniones de crédito a que se refiere este capítulo, gozarán de autorización para operar en las ramas económicas en que se ubiquen las actividades de sus socios.
+(Se deroga).
 
 #### Artículo 40.
 
-Las uniones de crédito en los términos de su autorización, sólo podrán realizar las siguientes actividades:
-
-I. Facilitar el uso del crédito a sus socios y prestar su garantía o aval, conforme a las disposiciones legales y administrativas aplicables, en los créditos que contraten sus socios;
-
-II. Recibir préstamos exclusivamente de sus socios, de instituciones de crédito, de seguros y de fianzas del país o de entidades financieras del exterior así como de sus proveedores.
-
-Las operaciones de préstamo que se garanticen con hipoteca de sus propiedades, deberán acordarse previamente en asamblea general extraordinaria de accionistas por votación que represente por lo menos el setenta y cinco por ciento de su capital pagado, salvo que en sus estatutos tengan establecido un por ciento más elevado;
-
-III. Emitir títulos de crédito, en serie o en masa, para su colocación entre el gran público inversionista, excepto obligaciones subordinadas de cualquier tipo;
-
-IV. Practicar con sus socios operaciones de descuento, préstamo y crédito de toda clase, reembolsables a plazos congruentes con los de las operaciones pasivas que celebren;
-
-V. Descontar, dar en garantía o negociar los títulos de crédito y afectar los derechos provenientes de los contratos de financiamiento que realicen con sus socios o de las operaciones autorizadas a las uniones de crédito, con las personas de las que reciban financiamiento, en términos de la fracción II anterior así como afectar en fideicomiso irrevocable los títulos de crédito y los derechos provenientes de los contratos de financiamiento que celebren con sus socios a efecto de garantizar el pago de las emisiones a que se refiere la fracción III de este Artículo;
-
-VI. Recibir de sus socios depósitos de dinero para el exclusivo objeto de prestar servicios de caja, cuyos saldos podrá depositar la unión en instituciones de crédito o invertirlos en valores gubernamentales;
-
-VII. (Se deroga).
-
-VIII. Adquirir acciones, obligaciones y otros títulos semejantes y aun mantenerlos en cartera;
-
-IX. Tomar a su cargo o contratar la construcción o administración de obras de propiedad de sus socios para uso de los mismos, cuando esas obras sean necesarias para el objeto directo de sus empresas, negociaciones o industrias;
-
-X. Promover la organización y administrar empresas industriales o comerciales para lo cual podrán asociarse con terceras personas. Estas operaciones deberán realizarse con recursos provenientes de su capital pagado y reservas de capital o de préstamos que reciban para ese fin;
-
-XI. Encargarse de la compra y venta de los frutos o productos obtenidos o elaborados por sus socios o por terceros;
-
-XII. Comprar, vender y comercializar insumos, materias primas, mercancías y Artículos diversos así como alquilar bienes de capital necesarios para la explotación agropecuaria o industrial, por cuenta de sus socios o de terceros;
-
-XIII. Adquirir por cuenta propia los bienes a que se refiere la fracción anterior para enajenarlos o rentarlos a sus socios o a terceros;
-
-XIV. Encargarse, por cuenta propia, de la transformación industrial o del beneficio de los productos obtenidos o elaborados por sus socios;
-
-XV. La transformación que se señala en la fracción anterior podrá realizarse en las plantas industriales que adquieran al efecto, con cargo a su capital pagado y reservas de capital o con recursos provenientes de financiamientos de instituciones de crédito;
-
-XVI. Realizar por cuenta de sus socios como factorados operaciones de factoraje financiero, así como recibir bienes en arrendamiento financiero destinados al cumplimiento de su objeto social, y
-
-XVII. Las demás actividades análogas y conexas que, mediante reglas de carácter general autorice la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México.
-
-Las operaciones señaladas en las fracciones XI a XIII de este Artículo que realicen las uniones de crédito con terceros, en ningún caso constituirán su actividad preponderante.
-
-Las actividades a que se refieren las fracciones IX a XIII de este artículo, se efectuarán por medio de departamento especial.
-
-> Texto de la fracción XVI del artículo 40 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 40.- ..........
->
-> I a XV. ..........
->
-> XVI. Realizar por cuenta de sus socios operaciones con empresas de factoraje financiero así como recibir bienes en arrendamiento financiero destinados al cumplimiento de su objeto social; y
->
-> XVII. ..........
->
-> ..........
->
-> ..........
+(Se deroga).
 
 #### Artículo 41.
 
-Las uniones de crédito deberán constituirse como sociedades anónimas de capital variable, de acuerdo con la legislación mercantil, en cuanto no se oponga a las siguientes disposiciones que son de aplicación general;
-
-I. Los socios podrán ser personas físicas o morales;
-
-II. Todas las acciones, ya sean las representativas del capital sin derecho a retiro como las de capital con derecho a retiro, y salvo las características derivadas del tipo de capital que representen, conferirán iguales derechos y obligaciones a los tenedores; y
-
-III. Para la transmisión de las acciones se requerirá indispensablemente la autorización del consejo de administración de la sociedad.
+(Se deroga).
 
 #### Artículo 42.
 
@@ -820,53 +779,11 @@ III. Para la transmisión de las acciones se requerirá indispensablemente la au
 
 #### Artículo 43.
 
-La actividad de las uniones de crédito se someterá a las siguientes disposiciones:
-
-I. El importe total del pasivo real sumado al contingente, no podrá exceder en ningún caso de treinta veces el importe del capital pagado y las reservas de capital. Para tales efectos, se entenderá por pasivo exigible el importe de sus obligaciones y de las responsabilidades solidarias contraídas en garantía de sus socios.
-
-La Comisión Nacional Bancaria fijará límites menores al señalado en el párrafo anterior, cuando considere que las circunstancias financieras y de operación que concurran en algunas uniones de crédito así lo ameriten;
-
-II. (Se deroga).
-
-En los contratos de crédito de habilitación o avío, el acreditante se reservará el derecho de negociar, afectar en garantía o endosar a entidades financieras del país, los títulos que expida el acreditado por las disposiciones que vaya efectuando y se obligará, en su caso, a rescatarlos de acuerdo con lo pactado, a medida que se vayan haciendo los reembolsos del crédito; cada disposición estará de acuerdo con los ciclos de producción; la mora en el pago de una disposición, suspenderá el ejercicio del crédito y los frutos o productos futuros y los nuevos bienes que adquiera el acreditado para servicio de la unidad productiva dentro de la vigencia del contrato, quedarán en garantía sin necesidad de ulteriores anotaciones o inscripciones en el Registro Público que corresponda, salvo que se trate de bienes inmuebles.
-
-Cuando el crédito de habilitación o avío sea complementario de un crédito refaccionario y se formalice en el mismo instrumento, los plazos de aquél podrán ampliarse a los establecidos para el refaccionario, siempre que se observen los requisitos y condiciones señalados en el párrafo anterior.
-
-El importe de todas las operaciones que las uniones de crédito practiquen para ser reembolsadas a plazo superior a trescientos sesenta días, no podrá exceder del 80% de sus obligaciones, entendiéndose por éstas todos los saldos que integren el pasivo real;
-
-III. (Se deroga).
-
-IV. Las operaciones de crédito que practiquen con sus socios, deberán estar relacionadas directamente con las actividades de las empresas o negocios de éstos, y deberán tener las garantías que sean propias de cada tipo de crédito, sin perjuicio de las demás que puedan pactarse.
-
-En las operaciones sin garantía real, excepto las de departamento especial, el importe total de las que practique un socio con la unión, en ningún caso podrá exceder de diez veces la parte del capital de la unión pagada por el socio más la proporción que le corresponda de las reservas de capital, incluyendo el superávit por revalorización de inmuebles.
-
-En las operaciones con garantía real, su importe total podrá alcanzar hasta cuarenta veces la parte del capital de la unión pagada por el socio, más la proporción de las reservas y el superávit a que se refiere el párrafo anterior.
-
-El saldo de las responsabilidades totales a cargo de un socio, incluidas las contraídas por medio de departamento especial, no podrá exceder de cincuenta veces el capital pagado por el propio socio más las reservas y el superávit mencionados en los párrafos precedentes;
-
-V. En el otorgamiento y durante la vigencia de los créditos o préstamos de cualquier naturaleza, se sujetarán a lo dispuesto por el Artículo 73 de esta Ley;
-
-VI. Los valores que constituyan sus inversiones serán los aprobados por la Comisión Nacional de Valores, sin que la inversión en valores de una misma sociedad pueda exceder del 15% del capital pagado de la unión, más las reservas de capital, ni del 10% del capital pagado de la emisora;
-
-VII. (Se deroga).
-
-VIII. No excederá del sesenta por ciento del capital pagado y reservas de capital, el importe de las inversiones en mobiliario, equipo e inmuebles destinados a sus oficinas y bodegas, más el importe de la inversión en acciones de sociedades a que se refiere el Artículo 68 de esta Ley y de aquéllas que se organicen exclusivamente para adquirir el dominio y administrar inmuebles, siempre que en alguno de éstos, propiedad de la sociedad, la unión de crédito tenga establecida o establezca su oficina principal o alguna sucursal u oficina de representación. La inversión en dichas acciones y los requisitos que deban satisfacer las sociedades a que se hace referencia, se sujetarán a las reglas generales que dicte la Secretaría de Hacienda y Crédito Público;
-
-IX. (Se deroga).
-
-X. El importe total de las inversiones en plantas industriales, sumado al señalado en la fracción VIII, menos la parte insoluta de los créditos que reciban las uniones de crédito para el mismo fin, no podrá ser superior al setenta por ciento del capital pagado y reservas de capital;
-
-XI. Cuando tengan saldos insolutos provenientes de créditos destinados a la adquisición de plantas industriales, las uniones de crédito no podrán acordar devoluciones de capital con derecho a retiro;
-
-XII. El importe de los gastos de organización o similares no podrá exceder del diez por ciento del capital pagado y reservas de capital; y
-
-XIII. Los depósitos de sus socios podrán ser retirados mediante recibos, órdenes de pago o cualquier otro documento, no negociables. En ningún caso podrá disponerse de ellos mediante cheques.
+(Se deroga).
 
 #### Artículo 43-A.
 
-Las uniones de crédito que emitan títulos de crédito, en serie o en masa, en los términos de la fracción III del Artículo 40 de esta Ley, sin perjuicio de mantener el capital mínimo previsto por la misma, deberán tener un capital contable por un monto no menor de la cantidad que resulte de aplicar un porcentaje que no será inferior al seis por ciento, a la suma de sus activos y en su caso de sus operaciones causantes de pasivo contingente, expuestos a riesgo significativo. La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México, y tomando en cuenta los usos internacionales en la materia, determinará cuáles activos y pasivos contingentes deberán considerarse dentro de la mencionada suma así como el porcentaje aplicable en los términos del presente Artículo.
-
-Para efectos de este Artículo, la Secretaría de Hacienda y Crédito Público, oyendo previamente a la Comisión Nacional Bancaria y al Banco de México, señalará los conceptos que se consideren integrantes del capital contable de las uniones de crédito.
+(Se deroga).
 
 #### Artículo 44.
 
@@ -874,39 +791,7 @@ Para efectos de este Artículo, la Secretaría de Hacienda y Crédito Público, 
 
 #### Artículo 45.
 
-A las uniones de crédito les estará prohibido:
-
-I. Realizar operaciones de descuento, préstamo o crédito de cualquier clase con personas que no sean socios de la unión, excepto con las personas expresamente autorizadas en el Artículo 40, fracción II de esta Ley;
-
-Por los préstamos o créditos que reciban de sus miembros o asociados, las uniones de crédito sólo podrán expedir documentos negociables exclusivamente con instituciones de crédito del país, debiendo expresarse así en el texto de los documentos;
-
-II. Emitir cualquier clase de valores, salvo las acciones de la unión y los títulos de crédito a que se refiere la fracción III del Artículo 40 de esta Ley; así como garantizar títulos de crédito con excepción de los suscritos en términos de lo dispuesto en dicha fracción III o los emitidos por sus socios, de acuerdo con lo señalado por el Artículo 40 fracción I de esta Ley;
-
-III. Entrar en sociedades de responsabilidad ilimitada y explotar por su cuenta: minas, plantas metalúrgicas, fincas rústicas, y establecimientos mercantiles o industriales, salvo el caso a que se refiere el Artículo 40, fracción XIV de esta Ley, o bien cuando los reciban en pago de créditos o en garantía de los ya concertados, casos en los cuales podrán continuar la explotación de ellos, previa autorización de la Comisión Nacional Bancaria, por un periodo que no exceda de dos años a partir de la fecha de su adquisición.
-
-En casos excepcionales, la Comisión Nacional Bancaria y de Seguros podrá prorrogar ese plazo por una sola vez, por el período que a juicio de la propia Comisión sea estrictamente necesario para el traspaso de los bienes de que se trate, sin que la prórroga exceda de dos años;
-
-IV. Comerciar por cuenta propia o ajena sobre mercancías de cualquier género, salvo lo dispuesto en las fracciones XI, XII, y XIII del Artículo 40 de esta Ley;
-
-V. Adquirir derechos reales que no sean de garantía, muebles e inmuebles distintos a los permitidos para las uniones en este capítulo o en exceso de las proporciones señaladas en la fracción VIII del Artículo 43 de esta Ley, excepto los que reciban en pago de créditos o por adjudicación.
-
-Cuando los bienes y derechos a que se refiere el párrafo anterior, hubieren sido adquiridos en pago de deudas o por adjudicación en remate dentro de juicios relacionados con créditos a favor de la unión, deberán liquidarse, tratándose de bienes muebles, dentro del plazo de un año a partir de su adquisición y en el caso de inmuebles, dentro de un plazo de dos años;
-
-VI. Otorgar fianzas, garantías o cauciones o avales, salvo que sean en favor de sus socios o las garantías a que se refiere la fracción V del Artículo 40 de esta Ley;
-
-VII. (Se deroga).
-
-VIII. Operar sobre sus propias acciones;
-
-IX. Aceptar o pagar letras de cambio o cualquier otro documento, en descubierto, salvo en los casos de apertura de créditos concertada en los términos de ley;
-
-X. Realizar operaciones a futuro de compra y venta de oro y divisas extranjeras;
-
-XI. Hacer operaciones de reporto de cualquier clase; y
-
-XII. Celebrar operaciones en virtud de las cuales puedan resultar deudores directos del establecimiento sus directores generales o gerentes generales, comisarios y auditores externos, a menos que estas operaciones correspondan a préstamos de carácter laboral o sean aprobados por una mayoría de cuatro quintas partes de los votos del consejo de administración. Esta regla se aplicará a los ascendientes, descendientes o cónyuges de las personas indicadas.
-
-Cuando las inversiones hechas en los términos de la fracción VI del Artículo 43 de esta Ley, los derechos reales adquiridos y los excedentes de inversión de conformidad con la fracción III del referido Artículo 43, excedan en total del importe del capital pagado y reservas de capital, la unión procederá, dentro del plazo de noventa días, a partir del requerimiento que al efecto le haga la Comisión Nacional Bancaria, a la liquidación de dicho activo en la parte excedente, o al aumento del capital social necesario para observar la citada parte.
+(Se deroga).
 
 ### CAPITULO III-BIS · De las Empresas de Factoraje Financiero
 
@@ -916,86 +801,7 @@ Cuando las inversiones hechas en los términos de la fracción VI del Artículo 
 
 Se deroga.
 
-#### Artículo 45-B.
-
-Se deroga.
-
-#### Artículo 45-C.
-
-Se deroga.
-
-#### Artículo 45-D.
-
-Se deroga.
-
-#### Artículo 45-E.
-
-Se deroga.
-
-#### Artículo 45-F.
-
-Se deroga.
-
-#### Artículo 45-G.
-
-Se deroga.
-
-#### Artículo 45-H.
-
-Se deroga.
-
-#### Artículo 45-I.
-
-Se deroga.
-
-#### Artículo 45-J.
-
-Se deroga.
-
-#### Artículo 45-K.
-
-Se deroga.
-
-#### Artículo 45-L.
-
-Se deroga.
-
-#### Artículo 45-M.
-
-Se deroga.
-
-#### Artículo 45-N.
-
-(Se deroga).
-
-#### Artículo 45-O.
-
-Se deroga.
-
-#### Artículo 45-P.
-
-Se deroga.
-
-#### Artículo 45-Q.
-
-Se deroga.
-
-#### Artículo 45-R.
-
-Se deroga.
-
-#### Artículo 45-S.
-
-(Se deroga).
-
-#### Artículo 45-T.
-
-Se deroga.
-
-> Texto del Capítulo III Bis del Título Segundo de esta Ley, con sus artículos 45-A al 45-T, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> CAPITULO III BIS
-> De las Empresas de Factoraje Financiero
+> Artículo 45-A, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-A.- Las sociedades que disfruten de autorización para operar como empresa de factoraje financiero, sólo podrán realizar las operaciones siguientes:
 >
@@ -1018,6 +824,12 @@ Se deroga.
 > IX. Las demás que ésta u otras leyes les autoricen; y
 >
 > X. Las demás operaciones análogas y conexas que, mediante reglas de carácter general, autorice la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México.
+
+#### Artículo 45-B.
+
+Se deroga.
+
+> Artículo 45-B, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-B.- Por virtud del contrato de factoraje, la empresa de factoraje financiero conviene con el cliente en adquirir derechos de crédito que éste tenga a su favor por un precio determinado o determinable, en moneda nacional o extranjera, independientemente de la fecha y la forma en que se pague, siendo posible pactar cualquiera de las modalidades siguientes:
 >
@@ -1028,30 +840,84 @@ Se deroga.
 > Los contratos de factoraje en moneda extranjera se sujetarán a las disposiciones y limitaciones previstas en esta Ley y a las que emita el Banco de México.
 >
 > La administración y cobranza de los derechos de crédito, objeto de los contratos de factoraje, deberá ser realizada por la propia empresa de factoraje financiero. La Secretaría de Hacienda y Crédito Público, mediante reglas de carácter general, determinará los requisitos, condiciones y límites que las empresas de factoraje deberán cumplir para que la citada administración y cobranza se realice por terceros.
+
+#### Artículo 45-C.
+
+Se deroga.
+
+> Artículo 45-C, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-C.- Previamente a la celebración de los contratos de factoraje, las empresas de factoraje financiero podrán:
 >
 > I. Celebrar contratos de promesa de factoraje;
 >
 > II. Celebrar contratos con los deudores de derechos de crédito, constituidos a favor de sus proveedores de bienes o servicios, comprometiéndose la empresa de factoraje financiero a adquirir dichos derechos de crédito para el caso de aceptación de los propios proveedores.
+
+#### Artículo 45-D.
+
+Se deroga.
+
+> Artículo 45-D, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-D.- Sólo podrán ser objeto del contrato de factoraje, aquellos derechos de crédito no vencidos que se encuentren documentados en facturas, contrarecibos, títulos de crédito o cualquier otro documento, denominado en moneda nacional o extranjera, que acredite la existencia de dichos derechos de crédito y que los mismos sean el resultado de la proveeduría de bienes, de servicios o de ambos, proporcionados por personas nacionales o extranjeras.
+
+#### Artículo 45-E.
+
+Se deroga.
+
+> Artículo 45-E, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-E.- Los clientes estarán obligados a garantizar la existencia y legitimidad de los derechos de crédito al tiempo de celebrarse el contrato de factoraje financiero, independientemente de la obligación que, en su caso, contraigan conforme a la fracción II del Artículo 45-B de esta Ley.
+
+#### Artículo 45-F.
+
+Se deroga.
+
+> Artículo 45-F, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-F.- Los clientes responderán del detrimento en el valor de los derechos de crédito objeto de los contratos, que sean consecuencia del acto jurídico que les dio origen, salvo los que estén documentados en títulos de crédito aún cuando el contrato de factoraje se haya celebrado en términos de la fracción I del Artículo 45-B.
 >
 > Si del acto jurídico que dio origen a los derechos de crédito se derivan devoluciones, los bienes correspondientes se entregarán al cliente, salvo pacto en contrario.
+
+#### Artículo 45-G.
+
+Se deroga.
+
+> Artículo 45-G, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-G.- Los clientes que celebren contratos de factoraje a los que se refiere la fracción II del Artículo 45-B, podrán suscribir a la orden de la empresa de factoraje, pagarés por el importe total de las obligaciones asumidas por ellos, haciéndose constar en dichos títulos de crédito su procedencia, de manera que queden suficientemente identificados. Estos pagarés deberán ser no negociables, en los términos del Artículo 25 de la Ley General de Títulos y Operaciones de Crédito.
 >
 > La suscripción y entrega de dichos pagarés, no se considerará como pago o dación en pago de las obligaciones que documenten.
+
+#### Artículo 45-H.
+
+Se deroga.
+
+> Artículo 45-H, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-H.- La transmisión de los derechos de crédito a la empresa de factoraje financiero, comprende la de todos los derechos accesorios a ellos, salvo pacto en contrario.
+
+#### Artículo 45-I.
+
+Se deroga.
+
+> Artículo 45-I, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-I.- La transmisión de derechos de crédito a la empresa de factoraje surtirá efectos frente a terceros, desde la fecha en que haya sido notificada al deudor, en los términos del Artículo 45-K, sin necesidad de que sea inscrita en registro alguno u otorgada ante fedatario público.
+
+#### Artículo 45-J.
+
+Se deroga.
+
+> Artículo 45-J, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-J.- El deudor de los derechos de crédito transmitidos a una empresa de factoraje financiero, libera su obligación pagando al acreedor original o al último titular, según corresponda, mientras no se le haya notificado la transmisión. Dicha notificación se hará por la empresa de factoraje financiero en los términos previstos en el siguiente Artículo.
+
+#### Artículo 45-K.
+
+Se deroga.
+
+> Artículo 45-K, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-K.- La transmisión de los derechos de crédito deberá ser notificada al deudor por la empresa de factoraje financiero, en términos de las disposiciones fiscales, a través de cualquiera de las formas siguientes:
 >
@@ -1068,16 +934,42 @@ Se deroga.
 > El pago que realicen los deudores al acreedor original o al último titular después de recibir la notificación a que este precepto se refiere, no los libera ante la empresa de factoraje financiero.
 >
 > La notificación se tendrá por realizada al expedir los deudores contraseña, sello o cualquier signo inequívoco de haberla recibido por alguno de los medios señalados en el presente Artículo.
+
+#### Artículo 45-L.
+
+Se deroga.
+
+> Artículo 45-L, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-L.- Cuando las empresas de factoraje financiero den en prenda los derechos de crédito que hayan adquirido, dicha garantía se constituirá y formalizará mediante contrato que deberá constar por escrito, pudiendo quedar como depositario de los documentos correspondientes, el director general o gerente general de la empresa de factoraje.
+
+#### Artículo 45-M.
+
+Se deroga.
+
+> Artículo 45-M, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-M.- Las operaciones a que se refiere la fracción II del Artículo 45-A de esta Ley que celebren las empresas de factoraje financiero, se someterán en cuento a sus límites y condiciones a las reglas de carácter general que expida, en su caso, el Banco de México.
->
-> Artículo 45-N.- (Se deroga).
+
+#### Artículo 45-N.
+
+(Se deroga).
+
+#### Artículo 45-O.
+
+Se deroga.
+
+> Artículo 45-O, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-O.- Las empresas de factoraje financiero, sin perjuicio de mantener el capital mínimo previsto por esta Ley, deberán tener un capital contable por monto no menor a la cantidad que resulte de aplicar un porcentaje que no será inferior al seis por ciento, a la suma de sus activos y en su caso, de sus operaciones causantes de pasivo contingente, expuestos a riesgo significativo. La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México, determinará cuáles activos y pasivos contingentes deberán considerarse dentro de la mencionada suma así como el porcentaje aplicable en los términos del presente Artículo.
 >
 > Para efectos de este Artículo la Secretaría de Hacienda y Crédito Público, oyendo previamente a la Comisión Nacional Bancaria y al Banco de México, señalará los conceptos que se considerarán para determinar el capital contable de las empresas de factoraje financiero.
+
+#### Artículo 45-P.
+
+Se deroga.
+
+> Artículo 45-P, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-P.- El importe del capital pagado y reservas de capital de las empresas de factoraje financiero, deberá estar invertido en operaciones propias del objeto de estas sociedades.
 >
@@ -1086,12 +978,32 @@ Se deroga.
 > El importe de los gastos de instalación no podrá exceder del diez por ciento del capital pagado y reservas de capital.
 >
 > La Secretaría de Hacienda y Crédito Público determinará mediante disposiciones de carácter general, las reservas de capital computables para efectos de este Artículo.
+
+#### Artículo 45-Q.
+
+Se deroga.
+
+> Artículo 45-Q, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-Q.- El importe máximo de las responsabilidades a favor de una empresa de factoraje financiero y a cargo de una sola persona o grupo de personas que, por nexos patrimoniales o de responsabilidad, constituyen riesgos comunes, no excederá de los límites que determine la Secretaría de Hacienda y Crédito Público oyendo a la Comisión Nacional Bancaria.
+
+#### Artículo 45-R.
+
+Se deroga.
+
+> Artículo 45-R, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-R.- Las empresas de factoraje financiero deberán obtener información sobre la solvencia moral y económica de los deudores en los contratos de factoraje. En sus decisiones, deberán tener en cuenta preferentemente la seguridad, liquidez y rentabilidad de las operaciones que realicen y deberán hacer el análisis de los derechos de crédito que vayan a adquirir. Las operaciones a que se refiere la fracción II del Artículo 45-B, deberán ser congruentes con la capacidad económica real de los clientes y con la naturaleza y clase de los derechos de crédito que se hayan transmitido.
->
-> Artículo 45-S.- (Se deroga).
+
+#### Artículo 45-S.
+
+(Se deroga).
+
+#### Artículo 45-T.
+
+Se deroga.
+
+> Artículo 45-T, derogado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 45-T.- A las empresas de factoraje financiero les está prohibido:
 >
@@ -1139,15 +1051,15 @@ La Secretaría de Hacienda y Crédito Público estará facultada para interpreta
 
 #### Artículo 45-Bis 3.
 
-Para constituirse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México tratándose de almacenes generales de depósito y casas de cambio, o autorización de la Comisión Nacional Bancaria y de Valores cuando se trate de Uniones de Crédito. Por su naturaleza estas autorizaciones serán intransmisibles.
+Para constituirse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar discrecionalmente a la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y de Valores y del Banco de México tratándose de almacenes generales de depósito y casas de cambio [, o autorización de la Comisión Nacional Bancaria y de Valores cuando se trate de Uniones de Crédito]. Por su naturaleza estas autorizaciones serán intransmisibles.
+
+> Primer párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 45 Bis-3.- Para constituirse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar a la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México tratándose de almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero y casas de cambio [, o autorización de la Comisión Nacional Bancaria cuando se trate de Uniones de Crédito]. Por su naturaleza estas autorizaciones serán intransmisibles.
+
+*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “o autorización de la Comisión Nacional Bancaria y de Valores cuando se trate de Uniones de Crédito”, por contener referencia a uniones de crédito.*
 
 Las autorizaciones que al efecto se otorguen, así como sus modificaciones, se publicarán en el Diario Oficial de la Federación.
-
-> Texto del primer párrafo del artículo 45 Bis 3 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 45 Bis-3.- Para constituirse y operar como Filial se requiere autorización del Gobierno Federal, que compete otorgar a la Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional Bancaria y del Banco de México tratándose de almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero y casas de cambio, o autorización de la Comisión Nacional Bancaria cuando se trate de Uniones de Crédito. Por su naturaleza estas autorizaciones serán intransmisibles.
->
-> ..........
 
 #### Artículo 45 Bis-4.
 
@@ -1239,7 +1151,7 @@ En todo caso de anticipo sobre títulos o valores, de prenda sobre ellos, sobre 
 
 En los contratos que celebren las organizaciones auxiliares del crédito en que se pacte que el acreditado o el mutuatario puedan disponer de la suma acreditada o del importe del préstamo en cantidades parciales o estén autorizados para efectuar reembolsos previos al vencimiento del término señalado en el contrato, el estado de cuenta certificado por el contador de la organización auxiliar del crédito acreedora hará fe, salvo prueba en contrario, en el juicio respectivo para la fijación del saldo resultante a cargo del deudor.
 
-> Texto del artículo 47 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
+> Artículo 47, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 47.- En los contratos de arrendamiento financiero, factoraje financiero y en las demás operaciones que celebren las organizaciones auxiliares del crédito en que se pacte que el acreditado o el mutuatario puedan disponer de la suma acreditada o del importe del préstamo en cantidades parciales o estén autorizados para efectuar reembolsos previos al vencimiento del término señalado en el contrato, el estado de cuenta certificado por el contador de la organización auxiliar del crédito acreedora hará fe, salvo prueba en contrario, en el juicio respectivo para la fijación del saldo resultante a cargo del deudor.
 
@@ -1251,7 +1163,7 @@ Se deroga, segundo párrafo.
 
 El estado de cuenta certificado antes citado, deberá contener los datos sobre la identificación del contrato o convenio en donde conste el crédito otorgado; el capital inicial dispuesto; el capital vencido no pagado; el capital pendiente por vencer; las tasas de interés del crédito aplicables a cada período de pago; los intereses moratorios generados; la tasa de interés aplicable a intereses moratorios, y el importe de accesorios generados.
 
-> Texto del artículo 48 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
+> Artículo 48 , reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 48.- El contrato o documento en que se hagan constar los créditos, arrendamientos financieros o factoraje financiero que otorguen las organizaciones auxiliares del crédito correspondientes, junto con la certificación del estado de cuenta a que se refiere el artículo anterior, serán título ejecutivo mercantil sin necesidad de reconocimiento de firma ni de otro requisito alguno.
 >
@@ -1263,11 +1175,19 @@ El estado de cuenta certificado antes citado, deberá contener los datos sobre l
 
 Las obligaciones subordinadas que emitan los almacenes generales de depósito serán títulos de crédito a cargo de estos emisores, obligatoriamente convertibles a capital y producirán acción ejecutiva respecto a las mismas, previo requerimiento de pago ante fedatario público. Se emitirán en serie mediante declaración unilateral de voluntad de la entidad correspondiente, la cual deberá contener:
 
+> Primero párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 48-A.- Las obligaciones subordinadas que emitan las arrendadoras financieras, los almacenes generales de depósito y las empresas de factoraje financiero serán títulos de crédito a cargo de estas emisoras, obligatoriamente convertibles a capital y producirán acción ejecutiva respecto a las mismas, previo requerimiento de pago ante fedatario público. Se emitirán en serie mediante declaración unilateral de voluntad de la entidad correspondiente, la cual deberá contener:
+
 I. La mención de ser obligaciones subordinadas obligatoriamente convertibles a capital;
 
 II. La expresión de lugar y fecha en que se suscriban;
 
 III. El nombre y firma del emisor;
+
+> Fracción III, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> III. El nombre y la firma de la emisora;
 
 IV. El importe de la emisión, con especificación del número y el valor nominal de cada obligación;
 
@@ -1283,39 +1203,31 @@ IX. Los plazos, términos y condiciones del acta de emisión.
 
 Podrán tener anexos cupones para el pago de intereses y, en su caso, para las conversiones parciales. Los títulos podrán amparar una o más obligaciones. Los almacenes generales de depósito se reservarán la facultad de la conversión anticipada.
 
+> Segundo párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Podrán tener anexos cupones para el pago de intereses y, en su caso, para las conversiones parciales. Los títulos podrán amparar una o más obligaciones. Estas organizaciones se reservarán la facultad de la conversión anticipada.
+
 El emisor mantendrá las obligaciones en algunas de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, entregando a los titulares de las mismas, constancia de sus tenencias.
 
+> Tercer párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> La emisora mantendrá las obligaciones en algunas de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, entregando a los titulares de las mismas, constancia de sus tenencias.
+
 En caso de liquidación del emisor, el pago de las obligaciones subordinadas se hará a prorrata después de cubrir todas las demás deudas de la organización, pero antes de repartir a los titulares de las acciones el haber social. En el acta de emisión relativa y en los títulos que se expidan deberá constar en forma notoria, lo dispuesto en este párrafo.
+
+> Cuarto párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> En caso de liquidación de la emisora, el pago de las obligaciones subordinadas se hará a prorrata después de cubrir todas las demás deudas de la organización, pero antes de repartir a los titulares de las acciones el haber social. En el acta de emisión relativa y en los títulos que se expidan deberá constar en forma notoria, lo dispuesto en este párrafo.
 
 Estos títulos podrán emitirse en moneda nacional o extranjera.
 
 En el acta de emisión podrá designarse un representante común de los tenedores de las obligaciones, en cuyo caso, se deberán indicar sus derechos y obligaciones así como los términos y condiciones en que podrá procederse a su remoción y a la designación del nuevo representante. No será aplicable a estos representantes, lo previsto en la Ley General de Títulos y Operaciones de Crédito, para los representantes comunes de obligacionistas.
 
-> Texto del primero, segundo, tercero y cuarto párrafos y la fracción III del artículo 48-A de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 48-A.- Las obligaciones subordinadas que emitan las arrendadoras financieras, los almacenes generales de depósito y las empresas de factoraje financiero serán títulos de crédito a cargo de estas emisoras, obligatoriamente convertibles a capital y producirán acción ejecutiva respecto a las mismas, previo requerimiento de pago ante fedatario público. Se emitirán en serie mediante declaración unilateral de voluntad de la entidad correspondiente, la cual deberá contener:
->
-> I y II. ..........
->
-> III. El nombre y la firma de la emisora;
->
-> IV a IX. ..........
->
-> Podrán tener anexos cupones para el pago de intereses y, en su caso, para las conversiones parciales. Los títulos podrán amparar una o más obligaciones. Estas organizaciones se reservarán la facultad de la conversión anticipada.
->
-> La emisora mantendrá las obligaciones en algunas de las instituciones para el depósito de valores reguladas en la Ley del Mercado de Valores, entregando a los titulares de las mismas, constancia de sus tenencias.
->
-> En caso de liquidación de la emisora, el pago de las obligaciones subordinadas se hará a prorrata después de cubrir todas las demás deudas de la organización, pero antes de repartir a los titulares de las acciones el haber social. En el acta de emisión relativa y en los títulos que se expidan deberá constar en forma notoria, lo dispuesto en este párrafo.
->
-> ..........
->
-> ..........
-
 #### Artículo 48-B.
 
 La emisión de las obligaciones subordinadas convertibles obligatoriamente a capital y demás títulos de crédito, en serie o en masa, a que se refieren los artículos 11 fracción VII, y 40 fracción III, de esta Ley, requerirán del correspondiente dictamen emitido por una institución calificadora de valores.
 
-> Texto del artículo 48-B de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
+> Artículo 48-B, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 48-B.- La emisión de las obligaciones subordinadas convertibles obligatoriamente a capital y demás títulos de crédito, en serie o en masa, a que se refieren los artículos 11 fracción VII, 24 fracción IV-Bis, 40 fracción III y 45-A fracción III, de esta Ley, requerirán del correspondiente dictamen emitido por una institución calificadora de valores.
 
@@ -1585,6 +1497,10 @@ La Comisión Nacional Bancaria podrá proveer lo necesario para que las organiza
 
 La Secretaría de Hacienda y Crédito Público, después de haber escuchado la opinión de la Comisión Nacional Bancaria y de Valores y previa audiencia de la sociedad interesada, podrá declarar la revocación de la autorización otorgada a los almacenes generales de depósito, en los siguientes casos:
 
+> Primer párrafo, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> Artículo 78.- La Secretaría de Hacienda y Crédito Público, después de haber escuchado la opinión de la Comisión Nacional Bancaria y previa audiencia de la sociedad interesada, podrá declarar la revocación de la autorización otorgada a los almacenes generales de depósito, arrendadoras financieras y empresas de factoraje financiero, en los siguientes casos:
+
 I. Si la sociedad respectiva no presenta el testimonio de la escritura constitutiva para su aprobación dentro del término de cuatro meses de otorgada la autorización o si no inicia sus operaciones dentro del plazo de tres meses a partir de la aprobación de la escritura, o si al constituir la sociedad no estuviere suscrito y pagado el capital que determine la Secretaría de Hacienda y Crédito Público;
 
 II. Si no mantiene el capital mínimo pagado previsto en esta Ley, sin perjuicio de los plazos a que se refiere el Artículo 63 de esta misma Ley;
@@ -1607,21 +1523,15 @@ X. En cualquier otro establecido por la Ley.
 
 Segundo párrafo (Se deroga)
 
-Tratándose de uniones de crédito, la Comisión Nacional Bancaria podrá revocar la autorización correspondiente cuando esas organizaciones auxiliares del crédito se ubiquen en cualquiera de los supuestos señalados en las fracciones anteriores de este Artículo, o cuando las mismas no operen conforme a lo dispuesto en el Capítulo III, del Título Segundo de esta Ley. Para los efectos de este párrafo la señalada Comisión deberá escuchar previamente a las uniones de crédito afectadas.
+[Tratándose de uniones de crédito, la Comisión Nacional Bancaria podrá revocar la autorización correspondiente cuando esas organizaciones auxiliares del crédito se ubiquen en cualquiera de los supuestos señalados en las fracciones anteriores de este Artículo, o cuando las mismas no operen conforme a lo dispuesto en el Capítulo III, del Título Segundo de esta Ley. Para los efectos de este párrafo la señalada Comisión deberá escuchar previamente a las uniones de crédito afectadas.]
+
+*Nota: Párrafo derogado de conformidad con DOF 20-08-2008, por contener referencias a uniones de crédito.*
 
 La declaración de revocación se inscribirá en el Registro Público de Comercio, previa orden de la Secretaría de Hacienda y Crédito Público y se publicará en el Diario Oficial de la Federación. La revocación incapacitará a la sociedad para realizar sus operaciones a partir de la fecha en que se notifique la misma y se pondrá en estado de disolución y liquidación.
 
 La Comisión Nacional Bancaria promoverá ante la autoridad judicial para que designe al liquidador, si en el plazo de sesenta días hábiles de publicada la revocación no hubiere sido designado. Cuando la propia Comisión encuentre que existe imposibilidad de llevar a cabo la liquidación de la sociedad, lo hará del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos 360 días naturales a partir del mandamiento judicial.
 
 Los interesados podrán oponerse a esta cancelación dentro del citado plazo de sesenta días hábiles, ante la propia autoridad judicial.
-
-> Texto del primer párrafo del artículo 78 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
->
-> Artículo 78.- La Secretaría de Hacienda y Crédito Público, después de haber escuchado la opinión de la Comisión Nacional Bancaria y previa audiencia de la sociedad interesada, podrá declarar la revocación de la autorización otorgada a los almacenes generales de depósito, arrendadoras financieras y empresas de factoraje financiero, en los siguientes casos:
->
-> I a X. ..........
->
-> Párrafos segundo a quinto.- ..........
 
 #### Artículo 79.
 
@@ -2103,7 +2013,7 @@ Los servidores públicos de la Secretaría de Hacienda y Crédito Público y el 
 
 Se impondrá pena de prisión de tres meses a dos años y multa de treinta a trescientos días de salario a los directores generales o gerentes generales, miembros del consejo de administración, comisarios y auditores externos de las organizaciones auxiliares del crédito o de las casas de cambio que en el ejercicio de sus funciones, incurran en violación de cualquiera de las prohibiciones a que se refieren los artículos 23, fracción VII, 45, fracción XII y 87-A, fracción VII de esta Ley.
 
-> Texto del artículo 96 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
+> Artículo 96, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 96.- Se impondrá pena de prisión de tres meses a dos años y multa de treinta a trescientos días de salario a los directores generales o gerentes generales, miembros del consejo de administración, comisarios y auditores externos de las organizaciones auxiliares del crédito o de las casas de cambio que en el ejercicio de sus funciones, incurran en violación de cualquiera de las prohibiciones a que se refieren los artículos 23, fracción VII, 38, fracción III, 45, fracción XII, 45-T, fracción III y 87-A, fracción VII de esta Ley.
 
@@ -2115,19 +2025,19 @@ I. Que dolosamente omitan u ordenen omitir registrar en los términos del artíc
 
 II. Que conociendo la falsedad sobre el monto de los activos o pasivos, concedan el préstamo o crédito.
 
+> Fracción II, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> II. Que conociendo la falsedad sobre el monto de los activos o pasivos, concedan el préstamo, crédito, o celebren contratos de arrendamiento financiero o de factoraje financiero;
+
 III. Que a sabiendas, presenten a la Comisión Nacional Bancaria y de Valores datos falsos sobre la solvencia del deudor, sobre el valor de las garantías de los créditos, préstamos o derechos de crédito, imposibilitándola a adoptar las medidas necesarias para que se realicen los ajustes correspondientes en los registros de la organización respectiva, y
+
+> Fracción III, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> III. Que a sabiendas, presenten a la Comisión Nacional Bancaria y de Valores datos falsos sobre la solvencia del deudor, arrendatario o de los clientes que transmitan los derechos de crédito, o de los deudores de éstos, sobre el valor de las garantías de los créditos, préstamos, arrendamientos financieros o derechos de crédito, imposibilitándola a adoptar las medidas necesarias para que se realicen los ajustes correspondientes en los registros de la organización respectiva, y
 
 IV. Que, conociendo los vicios que señala la fracción III del artículo 98 de esta ley, concedan el préstamo o crédito.
 
-> Texto de las fracciones II a IV del artículo 97 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 97.- ..........
->
-> I. ..........
->
-> II. Que conociendo la falsedad sobre el monto de los activos o pasivos, concedan el préstamo, crédito, o celebren contratos de arrendamiento financiero o de factoraje financiero;
->
-> III. Que a sabiendas, presenten a la Comisión Nacional Bancaria y de Valores datos falsos sobre la solvencia del deudor, arrendatario o de los clientes que transmitan los derechos de crédito, o de los deudores de éstos, sobre el valor de las garantías de los créditos, préstamos, arrendamientos financieros o derechos de crédito, imposibilitándola a adoptar las medidas necesarias para que se realicen los ajustes correspondientes en los registros de la organización respectiva, y
+> Fracción IV, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > IV. Que, conociendo los vicios que señala la fracción III del artículo 98 de esta ley, concedan el préstamo, crédito o celebren el contrato de arrendamiento financiero o de factoraje financiero.
 
@@ -2145,59 +2055,55 @@ Considerando el monto de la operación, quebranto o perjuicio patrimonial, las s
 
 I. Las personas que con el propósito de obtener un préstamo o crédito proporcionen a una organización auxiliar del crédito, datos falsos sobre el monto de activos o pasivos de una entidad o persona física o moral, si como consecuencia de ello resulta quebranto o perjuicio patrimonial para la organización;
 
+> Fracción I, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> I. Las personas que con el propósito de obtener un préstamo, crédito, o de celebrar un contrato de arrendamiento financiero o de factoraje financiero, proporcionen a una organización auxiliar del crédito, datos falsos sobre el monto de activos o pasivos de una entidad o persona física o moral, si como consecuencia de ello resulta quebranto o perjuicio patrimonial para la organización;
+
 II. Los consejeros, funcionarios, empleados o quienes intervengan directamente en la operación que, falsifiquen, alteren, simulen o a sabiendas realicen operaciones que resulten en quebranto o perjuicio al patrimonio de la organización o casa de cambio.
 
 Se considerarán comprendidos dentro de lo dispuesto en el párrafo anterior y, consecuentemente, sujetos a iguales sanciones, los consejeros, funcionarios o empleados de las organizaciones auxiliares del crédito o casas de cambio o quienes intervengan directamente en las operaciones que:
 
 a) Otorguen préstamos o créditos, a sociedades constituidas a sabiendas de que éstas no han integrado el capital que registren las actas de asamblea respectivas;
 
+> Fracción II inciso a), reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> a) Otorguen préstamos, créditos, bienes en arrendamiento financiero o adquieran derechos de crédito por contratos de factoraje financiero, a sociedades constituidas a sabiendas de que éstas no han integrado el capital que registren las actas de asamblea respectivas;
+
 b) Realicen operaciones propias del objeto social de las organizaciones auxiliares del crédito y casas de cambio con personas físicas o morales cuyo estado de insolvencia les sea conocido, si resulta previsible al realizar la operación que carecen de capacidad económica para pagar o responder por el importe de las operaciones realizadas que resulten en quebranto o perjuicio al patrimonio de las organizaciones o casas de cambio de que se trate;
 
 c) Renueven préstamos o créditos, vencidos parcial o totalmente a las personas físicas o morales a que se refiere el inciso anterior;
+
+> Fracción II inciso c), reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> c) Renueven préstamos, créditos o contratos de arrendamiento financiero, vencidos parcial o totalmente a las personas físicas o morales a que se refiere el inciso anterior;
 
 d) Con objeto de liberar a un deudor otorguen créditos a una o varias personas físicas o morales que se encuentren en estado de insolvencia, sustituyendo en los registros de la organización respectiva unos activos por otros, y
 
 e) A sabiendas, permitan a un deudor desviar el importe del crédito o préstamo, reduciendo notoriamente su capacidad para pagar o responder por el importe de su obligación y, como consecuencia de ello, resulte quebranto o perjuicio patrimonial a la organización.
 
+> Fracción II inciso e), reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> e) A sabiendas, permitan a un deudor desviar el importe del crédito, préstamo o bien arrendado en beneficio de terceros, reduciendo notoriamente su capacidad para pagar o responder por el importe de su obligación y, como consecuencia de ello, resulte quebranto o perjuicio patrimonial a la organización.
+
 III. Las personas que para obtener préstamos o créditos de una organización auxiliar del crédito, presenten avalúos que no correspondan a la realidad, de manera que el valor real de los bienes que se ofrecen en garantía sea inferior al importe del crédito o préstamo, resultando quebranto o perjuicio patrimonial para la organización;
+
+> Fracción III, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
+>
+> III. Las personas que para obtener préstamos o créditos de una organización auxiliar del crédito, o con el fin de celebrar contratos de arrendamiento financiero o de factoraje financiero, presenten avalúos que no correspondan a la realidad, de manera que el valor real de los bienes que se ofrecen en garantía sea inferior al importe del crédito o préstamo, bienes en arrendamiento o derechos del crédito, resultando quebranto o perjuicio patrimonial para la organización;
 
 IV. Los acreditados que desvíen un crédito concedido por alguna organización auxiliar del crédito a fines distintos para los que se otorgó, si dicha finalidad fue determinante para el otorgamiento de condiciones preferenciales en el crédito, y
 
-V. Las personas físicas o morales, así como los consejeros, funcionarios y empleados de éstas, que presenten estados financieros falsos o alterados con el propósito de obtener de un almacén general de depósito la habilitación de locales.
-
-> Texto de las fracciones I, II en sus incisos a), c) y e), III y IV del artículo 98 de esta Ley, que seguirán vigentes hasta el 18 de julio de 2013:
->
-> Artículo 98.- ..........
->
-> Párrafos segundo a quinto.- ..........
->
-> I. Las personas que con el propósito de obtener un préstamo, crédito, o de celebrar un contrato de arrendamiento financiero o de factoraje financiero, proporcionen a una organización auxiliar del crédito, datos falsos sobre el monto de activos o pasivos de una entidad o persona física o moral, si como consecuencia de ello resulta quebranto o perjuicio patrimonial para la organización;
->
-> II. ..........
->
-> ..........
->
-> a) Otorguen préstamos, créditos, bienes en arrendamiento financiero o adquieran derechos de crédito por contratos de factoraje financiero, a sociedades constituidas a sabiendas de que éstas no han integrado el capital que registren las actas de asamblea respectivas;
->
-> b) ..........
->
-> c) Renueven préstamos, créditos o contratos de arrendamiento financiero, vencidos parcial o totalmente a las personas físicas o morales a que se refiere el inciso anterior;
->
-> d) ..........
->
-> e) A sabiendas, permitan a un deudor desviar el importe del crédito, préstamo o bien arrendado en beneficio de terceros, reduciendo notoriamente su capacidad para pagar o responder por el importe de su obligación y, como consecuencia de ello, resulte quebranto o perjuicio patrimonial a la organización.
->
-> III. Las personas que para obtener préstamos o créditos de una organización auxiliar del crédito, o con el fin de celebrar contratos de arrendamiento financiero o de factoraje financiero, presenten avalúos que no correspondan a la realidad, de manera que el valor real de los bienes que se ofrecen en garantía sea inferior al importe del crédito o préstamo, bienes en arrendamiento o derechos del crédito, resultando quebranto o perjuicio patrimonial para la organización;
+> Fracción IV, reformada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > IV. Los acreditados o arrendatarios financieros que desvíen un crédito concedido o un bien dado en arrendamiento financiero por alguna organización auxiliar del crédito, a fines distintos para los que se otorgó, si dicha finalidad fue determinante para el otorgamiento de condiciones preferenciales en el crédito o en el arrendamiento financiero, y
->
-> V. ..........
+
+V. Las personas físicas o morales, así como los consejeros, funcionarios y empleados de éstas, que presenten estados financieros falsos o alterados con el propósito de obtener de un almacén general de depósito la habilitación de locales.
 
 #### Artículo 99.
 
 Los consejeros, funcionarios, empleados de las organizaciones auxiliares del crédito y casas de cambio, o quienes intervengan directamente en la operación, que con independencia de los cargos o intereses fijados por la sociedad respectiva, por sí o por interpósita persona hayan obtenido de los sujetos de crédito o clientes de casas de cambio, beneficios por su participación en el trámite u otorgamiento del crédito o de operaciones de casas de cambio, serán sancionados con pena de prisión de tres meses a tres años cuando el beneficio no sea valuable, o no exceda de quinientos días de salario, en el momento de cometerse el delito y de dos a catorce años de prisión cuando el beneficio exceda de quinientos días del salario referido.
 
-> Texto del artículo 99 de esta Ley, que seguirá vigente hasta el 18 de julio de 2013:
+> Artículo 99, reformado por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > Artículo 99.- Los consejeros, funcionarios, empleados de las organizaciones auxiliares del crédito y casas de cambio, o quienes intervengan directamente en la operación, que con independencia de los cargos o intereses fijados por la sociedad respectiva, por sí o por interpósita persona hayan obtenido de los sujetos de crédito, arrendatarios financieros, clientes de empresas de factoraje o de casas de cambio, beneficios por su participación en el trámite u otorgamiento del crédito, de los bienes objeto del arrendamiento, del contrato de factoraje o de operaciones de casas de cambio, serán sancionados con pena de prisión de tres meses a tres años cuando el beneficio no sea valuable, o no exceda de quinientos días de salario, en el momento de cometerse el delito y de dos a catorce años de prisión cuando el beneficio exceda de quinientos días del salario referido.
 
@@ -2784,3 +2690,57 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Uniones de Crédito y se adiciona y reforma la Ley General de Títulos y Operaciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 20 de agosto de 2008*
+
+> Nota: De conformidad con el artículo Segundo Transitorio de este Decreto, por el que “se deroga el Capítulo III del Título Segundo de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, publicada en el Diario Oficial de la Federación el 14 de enero de 1985, así como toda referencia en dicha Ley a uniones de crédito”, además de derogar el Capítulo III, se realizan las siguientes modificaciones a esta ley: se reforman los artículos 5 párrafos primero y quinto; 7 primer párrafo; 8 fracciones I primer párrafo, VI y XI; 45-Bis 3 primer párrafo; y se derogan los artículos 3 fracción IV, y 78 segundo párrafo.
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se deroga el Capítulo III del Título Segundo de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, publicada en el Diario Oficial de la Federación el 14 de enero de 1985, así como toda referencia en dicha Ley a uniones de crédito.
+
+Las uniones de crédito autorizadas para operar como tales con arreglo a las disposiciones que se derogan, se reputarán autorizadas para operar en los términos del presente Decreto.
+
+Las uniones de crédito autorizadas para operar como tales antes de la entrada en vigor del presente Decreto, únicamente podrán admitir nuevos socios que cumplan con la característica establecida en el primer párrafo del artículo 21 del artículo Primero del presente Decreto. Asimismo, no podrán renovar las operaciones que hayan pactado con los socios que no acrediten la referida característica.
+
+**Tercero.-** En tanto la Comisión Nacional Bancaria y de Valores, emite las disposiciones de carácter general a que se refiere esta Ley, seguirán aplicándose las expedidas con anterioridad a la vigencia de la misma, en las materias correspondientes, en lo que no se opongan al presente Decreto. Al expedirse las disposiciones a que se refiere este artículo, se señalarán expresamente aquéllas a las que sustituyan o queden derogadas.
+
+Sin perjuicio de lo anterior, a la fecha de entrada en vigor del presente Decreto se deroga el Acuerdo por el que se determinan los capitales mínimos con que deberán contar los almacenes generales de depósito, arrendadoras financieras, uniones de crédito, empresas de factoraje financiero y casas de cambio para el año 2008, publicado en el Diario Oficial de la Federación el 31 de marzo de 2008, en todo lo relativo a uniones de crédito.
+
+**Cuarto.-** Las uniones de crédito contarán con un plazo de dos años contados a partir de la entrada en vigor del presente Decreto para ajustarse a las disposiciones a que se refieren los artículos 61 y 62 de la Ley de Uniones de Crédito.
+
+**Quinto.-** Las autorizaciones otorgadas a las uniones de crédito y los demás actos administrativos realizados con fundamento en la Ley General de Organizaciones y Actividades Auxiliares del Crédito, que conforme a lo dispuesto en el presente Decreto corresponda llevar a cabo a la Comisión Nacional Bancaria y de Valores, continuarán en vigor, hasta que, en su caso, sean revocadas o sus términos modificados expresamente por dicha Comisión o bien, dejen de producir sus efectos.
+
+**Sexto.-** Las infracciones y delitos cometidos con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos previstos en el presente Decreto.
+
+**Séptimo.-** Las uniones de crédito contarán con un plazo de ciento ochenta días a partir de la entrada en vigor del presente Decreto para presentar a la Comisión Nacional Bancaria y de Valores, para su aprobación, sus estatutos sociales a fin de que ajusten su operación a lo previsto en el referido Decreto.
+
+**Octavo.-** A la entrada en vigor del presente Decreto todas las uniones de crédito que hayan sido autorizadas para operar como tales en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, serán clasificadas con un nivel de operaciones I.
+
+Las uniones de crédito podrán solicitar a la Comisión Nacional Bancaria y de Valores, que les autorice el cambio de nivel de operaciones previo cumplimiento de los requisitos a que se refieren los artículos 39 y 43 del artículo Primero de este Decreto.
+
+**Noveno.-** Las uniones de crédito que a la entrada en vigor del presente Decreto no cumplan con el capital mínimo previsto en el artículo 18 del artículo Primero del presente Decreto para el nivel de operaciones I, contarán con un plazo de cinco años para integrar el capital mínimo referido.
+
+Transcurrido el plazo citado, las autorizaciones que haya otorgado la Comisión Nacional Bancaria y de Valores para la constitución y operación de uniones de crédito que no cuenten con un capital mínimo equivalente en moneda nacional al valor de 2,000,000 de unidades de inversión, quedarán sin efecto por ministerio de ley, por lo que las sociedades que tengan dicho carácter dejarán de ser uniones de crédito.
+
+Las sociedades señaladas en el párrafo anterior no estarán obligadas a disolverse y liquidarse por el hecho de que, conforme a lo dispuesto por el párrafo anterior, queden sin efecto las autorizaciones respectivas, aunque, para continuar operando, deberán:
+
+I. Reformar sus estatutos sociales a efecto de eliminar cualquier referencia expresa o de la cual se pueda inferir que son uniones de crédito y que se encuentran autorizadas por la Comisión Nacional Bancaria y de Valores para constituirse y funcionar con tal carácter.
+
+II. Presentar a la Comisión Nacional Bancaria y de Valores, a más tardar ciento ochenta días naturales el instrumento público en el que conste la reforma estatutaria referida en la fracción anterior, con los datos de la respectiva inscripción en el Registro Público de Comercio.
+
+Las sociedades que no cumplan con lo dispuesto por la fracción II anterior entrarán, por ministerio de ley, en estado de disolución y liquidación, sin necesidad de acuerdo de asamblea general de accionistas.
+
+La Comisión Nacional Bancaria y de Valores, publicará en el Diario Oficial de la Federación aquéllas autorizaciones que conforme a este artículo queden sin efecto.
+
+**Décimo.-** Se deroga la fracción IV del artículo 6 de la Ley de Inversión Extranjera.
+
+México, D.F., a 30 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Gabino Cué Monteagudo, Secretario.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de agosto de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
