@@ -3,12 +3,12 @@ title: Estatuto de Gobierno del Distrito Federal
 abbreviation: EGDF
 slug: egdf
 published_dof: 1994-07-26
-last_reform_dof: 2008-04-28
+last_reform_dof: 2008-09-26
 articles: 145
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-archived: https://web.archive.org/web/20080611023211/http://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-source_sha256: fdc72fb9c1947698f633012d2b79209df1553ef441434bb97e49bac559318557
-retrieved: 2008-06-11
+archived: https://web.archive.org/web/20081216100331/http://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
+source_sha256: bf0b466c20cf5dcb94352ed49d75dfeeff069c206b0ccc93b7c5fd16cc40a4bb
+retrieved: 2008-12-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm
 history_since: 1999-10-14
 ---
@@ -20,6 +20,8 @@ Nuevo Estatuto publicado en el Diario Oficial de la Federación el 26 de julio d
 TEXTO VIGENTE
 
 Última reforma publicada DOF 28-04-2008
+
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 26-09-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2203,10 +2205,64 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Artículo Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
-**Artículo Segundo.-** La Asamblea Legislativa del Distrito Federal deberá realizar las adecuaciones en las leyes correspondientes, en un plazo máximo de treinta días naturales contados a partir del inicio de la vigencia del presente Decreto. Dentro del mismo plazo, deberá determinar el procedimiento y el número de Consejeros Electorales actualmente en funciones, que serán sujetos de la renovación escalonada a que hace mención el artículo 125 contenido en el presente Decreto.
+**Artículo Segundo.-** La Asamblea Legislativa del Distrito Federal deberá realizar las adecuaciones en las leyes correspondientes, en un plazo máximo de treinta días naturales contados a partir del inicio de la vigencia del presente Decreto. Dentro del mismo plazo, deberá determinar el procedimiento [y el número de Consejeros Electorales actualmente en funciones, que serán sujetos] de la renovación escalonada a que hace mención el artículo 125 contenido en el presente Decreto.
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 26-09-2008 (En la porción normativa que señala “… y el número de Consejeros Electorales actualmente en funciones, que serán sujetos…”)*
 
 **Artículo Tercero.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 México, D.F., a 24 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Jacinto Gómez Pasillas, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de abril de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### SENTENCIA dictada en la Acción de Inconstitucionalidad 80/2008 promovida por el Partido Político Nacional Convergencia, en contra del Congreso de la Unión, del Presidente Constitucional de los Estados Unidos Mexicanos y de otras autoridades, y voto particular que formula el Ministro Juan N. Silva Meza.
+
+*Publicada en el Diario Oficial de la Federación el 26 de septiembre de 2008*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD
+
+NUMERO 80/2008
+
+PROMOVENTE: PARTIDO POLITICO NACIONAL
+
+CONVERGENCIA.
+
+PONENTE:
+
+MINISTRO JOSE FERNANDO FRANCO GONZALEZ SALAS.
+
+SECRETARIA: MAURA ANGELICA SANABRIA MARTINEZ.
+
+COLABORO: JAVIER MIGUEL ORTIZ FLORES
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día nueve de julio de dos mil ocho.
+
+VISTOS; y, RESULTANDO:
+
+PRIMERO A NOVENO.- ……….
+
+CONSIDERANDO:
+
+PRIMERO A NOVENO.- ……….
+
+**DECIMO.-** Efectos. La presente resolución debe surtir efectos a partir de su notificación al Congreso de la Unión, al Presidente Constitucional de los Estados Unidos Mexicanos, Secretario de Gobernación, Director del Diario Oficial de la Federación y Partido Político Nacional Convergencia.
+
+En mérito de lo hasta aquí expuesto, se resuelve:
+
+**PRIMERO.-** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.-** Se reconoce la validez del Decreto por el que se reforman los artículos 37, 106, 120, 121, 122, 123, 124, 125, 132 y 134 del Estatuto de Gobierno del Distrito Federal, publicado en el Diario Oficial de la Federación el 28 de abril de dos mil ocho.
+
+**TERCERO.-** Se declara la invalidez de la porción normativa que dice: “… y el número de Consejeros Electorales actualmente en funciones, que serán sujetos…”, del artículo Segundo Transitorio del Decreto impugnado.-
+
+**CUARTO.-** Publíquese esta sentencia en el Diario Oficial de la Federación, en el Semanario Judicial de la Federación y en la Gaceta del Distrito Federal.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Tribunal Pleno de la Suprema Corte de Justicia de la Nación por unanimidad de once votos de los señores Ministros: Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Valls Hernández, Sánchez Cordero, Silva Meza y Presidente Guillermo I. Ortiz Mayagoitia. El señor Ministro Aguirre Anguiano reservó su derecho para formular voto concurrente en relación con las consideraciones relativas al procedimiento legislativo del Decreto impugnado; y los señores Ministros: Cossío Díaz, Góngora Pimentel, Gudiño Pelayo y Silva Meza reservaron el suyo para formular sendos votos particulares al respecto. Fue Ponente el señor Ministro José Fernando Franco González Salas.
+
+Firman el señor Ministro Presidente, el Ponente y el Secretario General de Acuerdos, que autoriza y da fe.
+
+El Presidente, Ministro Guillermo I. Ortiz Mayagoitia.- Rúbrica.- El Ponente, Ministro José Fernando Franco González Salas.- Rúbrica.- El Secretario General de Acuerdos, José Javier Aguilar Domínguez.- Rúbrica.
