@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2007-02-01
-articles: 134
+last_reform_dof: 2008-10-14
+articles: 135
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20070609113553/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-source_sha256: e415ebe2b714f00a7f561b20387941c65d9755a659d5a6f8af77f0678f69803c
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20081203104531/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
+source_sha256: 50efc454479f027dfe75bb076bed28727278ffb3297c485c7b8a00599912dad6
+retrieved: 2008-12-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-02-2007
+Última reforma publicada DOF 14-10-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -716,6 +716,18 @@ Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de
 Ningún ejemplar de tortuga marina, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, incluyendo sus partes y derivados.
 
 *Artículo adicionado DOF 26-06-2006*
+
+#### Artículo 60 Bis 2.
+
+Ningún ejemplar de ave correspondiente a la familia Psittacidae o psitácido, cuya distribución natural sea dentro del territorio nacional, podrá ser sujeto de aprovechamiento extractivo con fines de subsistencia o comerciales.
+
+La Secretaría sólo podrá otorgar autorizaciones de aprovechamiento extractivo con fines de conservación o investigación científica. Únicamente se otorgarán autorizaciones para investigación científica a instituciones académicas acreditadas.
+
+Queda prohibida la importación, exportación y reexportación de cualquier ejemplar de ave correspondiente a la familia Psittacidae o psitácido, cuya distribución natural sea dentro del territorio nacional.
+
+Las especies de psitácidos no comprendidas en el presente artículo quedan sujetas a las disposiciones previstas en las demás leyes y Tratados Internacionales de los cuales México sea parte.
+
+*Artículo adicionado DOF 14-10-2008*
 
 #### Artículo 60 TER.
 
@@ -1452,3 +1464,56 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 60 Bis 2 a la Ley General de Vida Silvestre
+
+*Publicado en el Diario Oficial de la Federación el 14 de octubre de 2008*
+
+**ARTÍCULO ÚNICO.** Se adiciona un artículo 60 Bis 2 a la Ley General de Vida Silvestre, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Las autorizaciones para el aprovechamiento extractivo de ejemplares de psitácidos, cuya distribución natural sea dentro del territorio nacional, otorgados con anterioridad a la publicación del presente decreto mantendrán su vigencia, pero no podrán renovarse.
+
+**TERCERO.-** Los criaderos de ejemplares de psitácidos cuya distribución natural sea dentro del territorio nacional, legalmente acreditados ante la Secretaría, podrán continuar operando únicamente con fines de conservación en los términos del presente decreto.
+
+**CUARTO.-** Para los efectos del presente decreto son psitácidos de distribución natural dentro del territorio nacional los siguientes:
+
+> Aratinga holochlora
+> Aratinga holochlora brevipes
+> Aratinga holochlora brewsteri
+> Aratinga strenua
+> Aratinga brevipes
+> Aratinga nana
+> Aratinga canicularis
+> Ara militaris
+> Ara macao
+> Rhynchopsitta pachyrhyncha
+> Rhynchopsitta terrisi
+> Bolborhynchus lineola
+> Forpus cyanopygius
+> Forpus cyanopygius insularis
+> Brotogeris jugularis
+> Pionopsitta haematotis
+> Pionus seniles
+> Amazona albifrons
+> Amazona xantholora
+> Amazona viridigenalis
+> Amazona finschi
+> Amazona autumnalis
+> Amazona farinosa
+> Amazona oratrix
+> Amazona oratrix tresmariae
+> Amazona auropalliata
+
+o sus equivalentes de conformidad con la nomenclatura científica aplicable y cualquier otra ave de esta misma familia que fuese descubierta dentro del territorio nacional.
+
+**QUINTO.-** Quedan derogadas todas las disposiciones que se opongan al presente decreto.
+
+México, D.F., a 22 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de octubre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
