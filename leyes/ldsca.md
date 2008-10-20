@@ -3,12 +3,12 @@ title: Ley de Desarrollo Sustentable de la Caña de Azúcar
 abbreviation: LDSCA
 slug: ldsca
 published_dof: 2005-08-22
-last_reform_dof: 2008-07-23
+last_reform_dof: 2008-10-20
 articles: 150
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-archived: https://web.archive.org/web/20080912011751/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
-source_sha256: c5111a4e947d6724a5335ef2ebae3d13c69d768161712cdef8e98b841c0a4728
-retrieved: 2008-09-12
+archived: https://web.archive.org/web/20210422140413/http://www.diputados.gob.mx/LeyesBiblio/doc/LDSCA.doc
+source_sha256: 9f947af21045de98abccfdd65ccde742f49cb84e0ac24bf8d1c6c4577ad5c2cd
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldsca.htm
 history_since: 2005-08-22
 ---
@@ -21,7 +21,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de agosto de 20
 
 Declaración de invalidez de artículos por Sentencia de la SCJN DOF 07-12-2007
 
-Votos Particulares a Sentencia de la SCJN DOF 23-07-2008
+Voto Particular a Sentencia de la SCJN DOF 20-10-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -711,7 +711,7 @@ El Padrón Nacional servirá de base para fomentar y fortalecer los programas y 
 
 El Contrato que deben celebrar los Industriales con los Abastecedores de Caña es el instrumento jurídico que regula las relaciones entre ambos respecto de la siembra, el cultivo, la cosecha y la industrialización de la caña de azúcar; será uniforme para todos los Ingenios del país, se sujetará a los términos que se establecen en esta Ley y requerirá la sanción del Comité correspondiente, entregándose copia del mismo a las partes.
 
-Deberá contener, como mínimo la personalidad de los contratantes, la identificación del Ingenio y del terreno contratado para producción de caña de azúcar, la vigencia del Contrato, la forma de pago de la caña, el pago de intereses ordinarios o moratorios, las causales de rescisión, el sometimiento expreso de las partes a los acuerdos del Comité Nacional y del Comité, así como a la jurisdicción de la Junta Permanente.
+Deberá contener, como mínimo la personalidad de los contratantes, la identificación del Ingenio y del terreno contratado para producción de caña de azúcar, la vigencia del Contrato, la forma de pago de la caña, el pago de intereses ordinarios o moratorios, las causales de rescisión, el sometimiento expreso de las partes a los acuerdos del Comité Nacional y del Comité, [así como a la jurisdicción de la Junta Permanente].
 
 *Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
 
@@ -747,7 +747,7 @@ Los contratos que de manera voluntaria celebren los Ingenios y los Abastecedores
 
 ##### Artículo 56.
 
-Los Ingenios y sus Abastecedores de Caña se someterán expresamente a la jurisdicción de la Junta Permanente con el objeto de dirimir las controversias que surjan con motivo del incumplimiento de lo establecido en la presente Ley y del Contrato que celebren y demás disposiciones derivadas y relacionadas.
+[Los Ingenios y sus Abastecedores de Caña se someterán expresamente a la jurisdicción de la Junta Permanente con el objeto de dirimir las controversias que surjan con motivo del incumplimiento de lo establecido en la presente Ley y del Contrato que celebren y demás disposiciones derivadas y relacionadas.]
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
 
@@ -1243,9 +1243,9 @@ IV. Si alguna de las partes no asiste a la audiencia convocada se tendrá por in
 
 ##### Artículo 125.
 
-Para la resolución de las controversias azucareras que se susciten, los Abastecedores de Caña y los Industriales deberán someterse a la jurisdicción de la Junta Permanente, a petición de parte, en los términos establecidos en esta Ley, en el Contrato y demás disposiciones derivadas.
+[Para la resolución de las controversias azucareras que se susciten, los Abastecedores de Caña y los Industriales deberán someterse a la jurisdicción de la Junta Permanente, a petición de parte, en los términos establecidos en esta Ley, en el Contrato y demás disposiciones derivadas.
 
-Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado.
+Las partes deberán cumplir con las resoluciones que dicte la Junta Permanente, una vez que causen estado.]
 
 *Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 07-12-2007*
 
@@ -1510,3 +1510,7 @@ LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA S
 ### VOTOS particulares que formulan los señores Ministros José Fernando Franco González Salas y Genaro David Góngora Pimentel, en la Acción de Inconstitucionalidad 27/2005, promovida por el Procurador General de la República en contra del Congreso de la Unión y del Presidente de la República.
 
 *Publicados en el Diario Oficial de la Federación el 23 de julio de 2008*
+
+### VOTO particular que formula el Ministro Sergio Salvador Aguirre Anguiano en la Acción de Inconstitucionalidad 27/2005, promovida por el Procurador General de la República en contra del Congreso de la Unión y del Presidente de la República.
+
+*Publicado en el Diario Oficial de la Federación el 20 de octubre de 2008*
