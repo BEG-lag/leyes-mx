@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2008-01-28
-articles: 693
+last_reform_dof: 2008-11-13
+articles: 701
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-archived: https://web.archive.org/web/20081216103323/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-source_sha256: 7ed253d289a6518e077312a54ff602db1791670aff6f0e5b57d83ed5bc460ea3
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20090423183710/http://www.diputados.gob.mx:80/LeyesBiblio/doc/107.doc
+source_sha256: a98fa6a918cd3d5599db94f7d2f23456b3d22ca96a8fae09c90993e0ac25a092
+retrieved: 2009-04-23
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,11 +19,11 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-12-2007
+Últimas reformas publicadas DOF 13-11-2008
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-01-2008
-
-> Nota: Todas las cantidades de esta Ley, que aparecen en negritas, han sido actualizadas para el año 2008 de conformidad con la “cuota con ajuste” del “Anexo 19 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2007”, publicado en el Diario Oficial de la Federación el 28 de enero de 2008. Para las cuotas “sin ajuste” véase el mencionado Anexo 19.
+> Notas:
+> De vigencia: La derogación del artículo 14-A, fracción I, inciso b) y la adición del artículo 14-B, de esta Ley, publicadas en el Diario Oficial de la Federación el 13 de noviembre de 2008, entrarán en vigor el 1 de enero de 2010.
+> Sobre las cantidades: Para la actualización de las cantidades de esta Ley, correspondientes al año 2009, consulte el Anexo 19 de la “Tercera Resolución de modificaciones a la Resolución Miscelánea Fiscal para 2008 y sus anexos 1, 7, 11, 15, 19, 26 y 27”, publicada en el Diario Oficial de la Federación el 26 de diciembre de 2008.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -227,7 +227,7 @@ b).- Por cada prórroga \$225.00
 
 VIII. Transmigrante \$237.00
 
-IX. Visitante Local \$56.00
+IX. (Se deroga).
 
 Por el cambio de característica migratoria dentro de la calidad de no inmigrante, se pagarán los derechos que correspondan al otorgamiento de la nueva característica a adquirir.
 
@@ -237,7 +237,7 @@ No pagarán el derecho por servicios migratorios a que se refiere la fracción I
 
 El pago del derecho previsto en las fracciones I, III y VIII de este artículo, deberá efectuarse al ingreso del extranjero a territorio nacional.
 
-El derecho a que se refiere la fracción IX de este artículo, se recaudará a través de las oficinas autorizadas por el Servicio de Administración Tributaria y su importe se destinará en un 95% a los municipios en proporción al número de visitantes que arriben a los puertos ubicados en cada municipio, a fin de ser aplicado en obras de infraestructura y programas de conservación, mantenimiento, limpieza y vigilancia de las zonas costeras, con base en los convenios que al efecto se celebren con las Entidades Federativas y los municipios respectivos, y en un 5% al Instituto Nacional de Migración para la prestación del servicio a que se refiere la citada fracción.
+(Se deroga último párrafo).
 
 ##### Artículo 9o.
 
@@ -335,15 +335,19 @@ I.- En puertos marítimos:
 
 a).- Por cada revisión de la documentación de la tripulación en embarcaciones cargueras, al desembarque y despacho, respectivamente \$4,044.00
 
-b).- Por cada revisión de la documentación de la tripulación de las embarcaciones turísticas comerciales, al desembarque y despacho, respectivamente, de acuerdo al número de personas a bordo:
+b). (Se deroga).
 
-1\. De 1 a 500 personas \$2,626.00
-
-2\. De 501 a 1000 personas \$3,410.00
-
-3\. De 1001 a 1500 personas \$4,060.00
-
-4\. De 1501 personas, en adelante \$4,618.00
+> Nota: Texto del inciso b) que seguirá en vigor hasta el 31 de diciembre de 2009:
+>
+> b).- Por cada revisión de la documentación de la tripulación de las embarcaciones turísticas comerciales, al desembarque y despacho, respectivamente, de acuerdo al número de personas a bordo:
+>
+> 1\. De 1 a 500 personas \$2,626.00
+>
+> 2\. De 501 a 1000 personas \$3,410.00
+>
+> 3\. De 1001 a 1500 personas \$4,060.00
+>
+> 4\. De 1501 personas, en adelante \$4,618.00
 
 Cuando el servicio migratorio extraordinario en puertos marítimos se preste a embarcaciones fondeadas, se incrementará el derecho correspondiente con un 25% adicional.
 
@@ -357,7 +361,17 @@ No se pagarán los derechos por servicios migratorios extraordinarios, cuando po
 
 ##### Artículo 14-B.
 
-(Se deroga.)
+Por la prestación de servicios relativos a la verificación del cumplimiento de las disposiciones en materia migratoria, las empresas de transporte responsables de las embarcaciones marítimas turísticas comerciales que arriben a los puertos del país pagarán derechos por cada persona a bordo, conforme a la cuota de \$25.00
+
+El derecho a que se refiere este artículo, se destinará en un 80% a los municipios en proporción al número de visitantes que arriben a los puertos ubicados en cada municipio, a fin de ser aplicado en obras de infraestructura y programas de conservación, mantenimiento, limpieza y vigilancia de las zonas costeras, con base en los convenios que al efecto se celebren con las Entidades Federativas y los municipios respectivos, y en un 20% al Instituto Nacional de Migración para la prestación del servicio a que hace referencia el párrafo anterior.
+
+El 80% del derecho asignado a los municipios conforme a lo establecido en el presente artículo podrá afectarse para garantizar sus obligaciones, en caso de incumplimiento, o servir como fuente de pago de dichas obligaciones que contraigan con la Federación, con las instituciones de crédito que operen en territorio nacional o con personas físicas o morales de nacionalidad mexicana, siempre que cuenten con autorización de las legislaturas locales y se inscriban a petición de los municipios, según corresponda, ante la Secretaría de Hacienda y Crédito Público, en el Registro de Obligaciones y Empréstitos de Entidades Federativas y Municipios, así como en el registro único de obligaciones y empréstitos a que se refiere el tercer párrafo del artículo 9o. de la Ley de Coordinación Fiscal.
+
+Los financiamientos que den origen a las obligaciones a que hace referencia el párrafo anterior únicamente podrán destinarse a los fines establecidos en el segundo párrafo del presente artículo. Los municipios que contraigan obligaciones al amparo del párrafo anterior no podrán destinar más del 50% de los recursos que anualmente les correspondan para servir dichas obligaciones.
+
+Tratándose de obligaciones pagaderas en dos o más ejercicios fiscales, para cada año podrá destinarse al servicio de las mismas lo que resulte mayor entre aplicar el porcentaje a que se refiere el párrafo anterior a los recursos correspondientes al año de que se trate o bien, a los recursos correspondientes al año en que las obligaciones hayan sido contratadas.
+
+Los municipios efectuarán los pagos de las obligaciones contraídas, con cargo a los ingresos que les correspondan de los derechos mencionados, a través de mecanismos de garantía o de fuente de pago, sin perjuicio de los instrumentos y sistemas de registro establecidos, en su caso, en las leyes estatales de deuda.
 
 ##### Artículo 15.
 
@@ -377,13 +391,13 @@ No se pagarán derechos por servicios migratorios por el cotejo de documentos pa
 
 ##### Artículo 18-A.
 
-Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 80% al Consejo de Promoción Turística de México para la promoción turística del país, el cual trasferirá el 10% de la recaudación total del derecho al Fondo Nacional de Fomento al Turismo para los estudios, proyectos y la inversión en infraestructura que éste determine con el objeto de mejorar los destinos turísticos del país.
+Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 80% al Consejo de Promoción Turística de México para la promoción turística del país, el cual transferirá el 10% de la recaudación total del derecho al Fondo Nacional de Fomento al Turismo para los estudios, proyectos y la inversión en infraestructura que éste determine con el objeto de iniciar o mejorar los destinos turísticos del país.
 
 Los ingresos que se obtengan por la recaudación de los derechos establecidos en los artículos 8, fracciones II, III, IV, V, VI, VII y VIII, 9, 10, 12, 13, 14 y 14-A de esta Ley, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
 
 ##### Artículo 18-B.
 
-No pagarán los derechos a los que se refiere esta Sección, los extranjeros que tengan la característica de refugiado, con base en la legislación nacional y en los tratados internacionales en los que México es parte, y los hijos de mexicanos nacidos en el extranjero que así lo acrediten.
+No pagarán los derechos a los que se refiere esta Sección los extranjeros que tengan la característica de refugiado, con base en la legislación nacional y en los tratados internacionales en los que México es parte.
 
 #### Sección Segunda · Certificados de Licitud
 
@@ -465,7 +479,17 @@ b).- Por cada programa o conjunto de programas de una misma especie y fuente de 
 
 anterior \$681.00
 
-II.- Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$846.00
+II. Tratándose de programas de concurso:
+
+a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$845.82
+
+b). Por la supervisión de programa de concurso por cada hora o fracción, se pagarán las siguientes cuotas:
+
+1\. Horario ordinario de servicio \$750.00
+
+2\. Fuera de horario ordinario de servicio \$1,050.00
+
+Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
@@ -511,7 +535,17 @@ Por los servicios en materia de radio, cada concesionario o permisionario pagar�
 
 I. Por el trámite y estudio y, en su caso, la autorización anual para transmisión o distribución en México, de programación originada, desarrollada o proveniente del extranjero \$372.00
 
-II. Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$846.00
+II. Tratándose de programas de concurso:
+
+a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$845.82
+
+b). Por la supervisión de programa de concurso por cada hora o fracción, se pagarán las siguientes cuotas:
+
+1\. Horario ordinario de servicio \$750.00
+
+2\. Fuera de horario ordinario de servicio \$1,050.00
+
+Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
@@ -901,13 +935,23 @@ precios: \$177,303.00
 
 XIX. Por el estudio y trámite de la solicitud para obtener el reconocimiento como organismo autorregulatorio: \$25,000.00
 
-XX. Por el estudio y trámite de la solicitud de autorización para la constitución de oficinas de representación de casas de bolsa del exterior: \$15,000.00
+XX. Por el estudio y trámite de la solicitud de autorización para el establecimiento de oficinas de representación de entidades financieras del exterior: \$15,000.00
 
 XXI. Por la autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto
 
 limitado: \$32,136.00
 
 XXII. Por la autorización para el inicio de operaciones de casas de bolsa: \$800,000.00
+
+XXIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de instituciones de banca múltiple: \$34,000.00
+
+XXIV. Por la autorización para la constitución y operación de instituciones de banca
+
+múltiple: \$500,000.00
+
+XXV. Por la autorización para el inicio de operaciones de instituciones de banca
+
+múltiple: \$1’600,000.00
 
 (Se deroga último párrafo).
 
@@ -935,103 +979,111 @@ a). Tratándose de acciones:
 
 1\. Emitidas por Sociedades Anónimas Bursátiles:
 
-1.4191 al millar por los primeros \$520,376,695.00 del capital contable de la emisora, y 0.7096 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$6,122,079.00
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
 
 2\. Emitidas por Sociedades Anónimas Promotoras de Inversión Bursátil:
 
-0.4435 al millar por los primeros \$162,617,717.00 del capital contable de la emisora, y 0.222 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$1,913,150.00
+0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$1’250,000.00
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-1.4191 al millar por los primeros \$520,376,695.00 del capital contable de la emisora, y 0.7096 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$6,122,079.00
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
 
 b). Tratándose de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación sobre bienes o derechos muebles o inmuebles y otros valores:
 
 1\. Con vigencia mayor a un año:
 
-1.0643 al millar por los primeros \$440,746,051.00 sobre el monto emitido, y 0.5322 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$5,185,248.00
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
 
 2\. Con vigencia igual o menor a un año, distintos a los señalados en el numeral 3 de este inciso:
 
-0.5322 al millar por los primeros \$440,939,500.00 del monto emitido, y 0.2661 al millar por el excedente sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan del resultado de multiplicar 0.5322 al millar por los primeros \$440,939,500.00 del monto autorizado, y 0.2661 al millar por el excedente.
+0.5 al millar del monto emitido sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan de: \$700,000.00
 
 3\. En el caso de títulos suscritos o emitidos por instituciones de crédito representativos de un pasivo a su cargo, por tipo de valor, con vigencia igual o menor a un año:
 
-0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$603,163.00
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$700,000.00
 
 c). Tratándose de acciones de sociedades de inversión:
 
-1.5768 al millar respecto del monto total del capital social mínimo fijo.
+1.6 al millar respecto del monto total del capital social mínimo fijo.
 
 d). Tratándose de títulos opcionales emitidos por sociedades anónimas incluyendo casas de bolsa, instituciones de crédito y filiales de entidades financieras del exterior del mismo tipo:
 
-0.5322 al millar respecto al monto total de las primas de emisión.
+0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: .... \$2’500,000.00
 
 e). Tratándose de valores con plazo mayor a un año emitidos por entidades paraestatales de la Administración Pública Federal y/o valores fiduciarios en los que dichas entidades actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.5322 al millar por los primeros \$390,282,521.00 del monto emitido, y 0.2661 al millar por el excedente sin que los derechos a pagar por este concepto excedan de: \$534,103.00
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2’500,000.00
 
 f). Tratándose de valores emitidos por las entidades federativas y municipios, así como por los organismos descentralizados de las entidades federativas o municipios o valores fiduciarios en los que dichas personas morales actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.4435 al millar por los primeros \$406,245,077.00 del monto emitido, y 0.2218 al millar por el excedente.
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2’500,000.00
 
 g). Tratándose de certificados, pagarés y otros valores emitidos o garantizados por el Gobierno Federal, en términos del artículo 93 de la Ley del Mercado de Valores, por tipo de valor:
 
-0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$603,163.00
+de: \$700,000.00
 
 h). Tratándose de bonos de regulación monetaria emitidos por el Banco de México:
 
-0.2661 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$603,163.00
+de: \$700,000.00
 
-i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a) o b) numeral 1, en sustitución de la cuota de inscripción inicial o ampliación señalada en dichos incisos:
+i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a), b) numeral 1, e) y f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en los incisos b), numerales 1 y 2, e) y f), anteriores:
 
 1\. Con vigencia mayor a un año:
 
-0.54 al millar por los primeros \$495,602,793.00 sobre el monto emitido y 0.27 al millar por el excedente sin que los derechos a pagar por este concepto excedan de \$5,830,622.00
+0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de \$2’500,000.00
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
 
-0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$677,996.00
+0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: . \$700,000.00
 
-j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2:
+j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$700,000.00
 
-1\. Emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
+k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
 
-0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$600,368.00
+l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$700,000.00
 
-k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.32 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$6,122,079.00
+m). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones:
 
-l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.24 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$600,368.00
+1\. Con vigencia mayor a un año:
 
-En el caso de valores emitidos por fideicomisos, no resultará aplicable a las emisoras que actúen como fiduciarias lo establecido en los incisos i) y j) de esta fracción, salvo que el fideicomitente sea una emisora que mantenga valores inscritos, o bien, sea fideicomitente en otro fideicomiso que mantenga valores inscritos, en ambos casos, de los señalados en los citados incisos.
+0.9 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
+
+2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no, al amparo de cada programa:
+
+0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$700,000.00
+
+n). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos, sobre bienes distintos de acciones en los que el fideicomitente o fideicomisario mantenga inscritos otros valores de los señalados en los incisos a), b), numeral 1, e) o f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en el inciso m), numerales 1 y 2, anterior:
+
+1\. Con vigencia mayor a un año:
+
+0.45 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$2’500,000.00
+
+2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuados o no, al amparo de cada programa:
+
+0.35 al millar del monto emitido, sin que los derechos a pagar por año excedan de: \$700,000.00
+
+ñ). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$700,000.00
+
+(Se deroga último párrafo).
 
 II. (Se deroga).
 
 III. Cualquier canje de acciones que no implique un aumento en el monto de capital social inscrito, o de títulos de deuda con objeto de actualizar o modificar los datos de inscripción por concepto de capitalización de intereses, el otorgamiento o liberación de garantías, así como la sustitución de fiduciario en el caso de certificados de participación, no causarán derecho alguno por concepto de registro.
 
-IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$11,122.00
+IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$10,000.00
 
 La cuota señalada en esta fracción, se bonificará al 100% contra la cuota que corresponde a la inscripción inicial en el Registro Nacional de Valores, una vez que se sustituya la inscripción preventiva por la inicial.
 
-Tratándose de ampliación de la inscripción de acciones, la base del cobro se determinará respecto de la diferencia resultante entre el aumento del capital social a inscribir y el monto previamente inscrito, tratándose de títulos de deuda, la base de cálculo corresponderá al monto que implica el aumento.
+Tratándose de ampliación de la inscripción de acciones, la base del cobro será la diferencia resultante entre el aumento del capital contable a inscribir y el monto previamente inscrito, tratándose de títulos de deuda, la base de cálculo corresponderá al monto que implica el aumento.
 
 ##### Artículo 29-C.
 
-Por las actuaciones de intervención gerencial de la Comisión Nacional Bancaria y de Valores, entendiendo por tal, las actividades internas desarrolladas por la Comisión que sean necesarias para la ejecución de dichas intervenciones, se pagará a más tardar el primer día hábil de cada mes, el derecho por intervención gerencial, conforme a las siguientes cuotas:
-
-I. Sociedades controladoras de grupos financieros, instituciones de crédito y casas de bolsa:
-
-2 por ciento adicional al importe de la cuota de inspección y vigilancia anual que respectivamente les corresponda, sin que en caso alguno sea inferior a: \$357,014.00
-
-II. Las demás entidades financieras sujetas a la inspección y vigilancia de la Comisión Nacional Bancaria y de Valores:
-
-2 por ciento adicional al importe de la cuota de inspección y vigilancia anual que respectivamente les corresponda, sin que en caso alguno sea inferior a: \$178,507.00
-
-Los derechos a los que se refiere este artículo se causarán desde la notificación formal del inicio de la intervención hasta su conclusión y no incluyen los gastos directos en que se incurra con motivo de la intervención gerencial de que se trate.
+(Se deroga).
 
 ##### Artículo 29-D.
 
@@ -1115,7 +1167,7 @@ La cuota que resulte de conformidad con lo previsto en esta fracción, en ningú
 
 VIII. Inmobiliarias:
 
-Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello aquellas sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a las oficinas de instituciones de crédito o de casas de bolsa, en términos de la Ley de Instituciones de Crédito o de la Ley del Mercado de Valores, según corresponda, pagará una cuota equivalente al resultado de multiplicar 0.432864 al millar, por el valor de su capital contable.
+Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello aquellas sociedades inmobiliarias que sean propietarias o administradoras de bienes destinados a las oficinas de instituciones de crédito, casas de bolsa o uniones de crédito, en términos de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores o de la Ley de Uniones de Crédito, según corresponda, pagará una cuota equivalente al resultado de multiplicar 0.432864 al millar, por el valor de su capital contable.
 
 a). (Se deroga).
 
@@ -1149,11 +1201,11 @@ XI. Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades de Inversión, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable excluyendo a las Sociedades de Inversión Especializadas en Fondos de Ahorro para el Retiro, pagará una cuota equivalente a lo siguiente:
 
-a). El resultado de multiplicar 0.300000 al millar, por el valor de los primeros \$2’000,000,000.00 y 0.150000 al millar por el valor restante del total de las acciones representativas de su capital social en circulación, valuadas a precio corriente en el mercado y, a falta de éste, a su valor contable o precio actualizado de valuación, determinado por la sociedad valuadora o el comité de valuación que corresponda.
+a). El resultado de multiplicar 0.300000 al millar, por el valor total de las acciones representativas de su capital social en circulación, valuadas a precio corriente en el mercado y, a falta de éste, a su valor contable o precio actualizado de valuación, determinado por la sociedad valuadora o por el comité de valuación que corresponda.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a \$30,000.00 sin que pueda ser superior a: \$900,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a \$20,000.00 sin que pueda ser superior a: \$1’500,000.00
 
-Cuando las sociedades de inversión paguen derechos por inscripción de sus acciones en la sección de valores del Registro Nacional de Valores, no se pagarán cuotas adicionales por inspección y vigilancia en el ejercicio fiscal correspondiente.
+Cuando las sociedades de inversión paguen derechos por inscripción de sus acciones en el Registro Nacional de Valores, no se pagarán cuotas adicionales por inspección y vigilancia en el ejercicio fiscal correspondiente.
 
 XII. Sociedades Financieras de Objeto Limitado:
 
@@ -1187,15 +1239,15 @@ a). Una cuota de \$1,606,800.00
 
 b). El resultado de multiplicar 0.240474 al millar, por el total de sus activos.
 
-XV. Fondos y Fideicomisos Públicos:
+XV. Fideicomisos Públicos:
 
-Cada una de las entidades que integran el sector de Fondos y Fideicomisos Públicos, pagarán una cuota equivalente al resultado de la suma de las siguientes cantidades:
+Los fideicomisos públicos, que conforme a la Ley de Instituciones de Crédito formen parte del Sistema Bancario Mexicano, pagarán una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
 a). Una cuota de \$1,561,947.00
 
 b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
 
-Para los efectos de lo previsto en esta fracción, forman parte del sector Fondos y Fideicomisos Públicos, el Fideicomiso de Fomento Minero; el Fondo de Capitalización e Inversión del Sector Rural; el Fondo Nacional de Fomento al Turismo; el Fondo de la Vivienda para los Militares en Activo; el Fondo Especial para Financiamientos Agropecuarios; el Fideicomiso Fondo Nacional de Habitaciones Populares; el Fondo de Garantía para la Agricultura, Ganadería y Avicultura; el Fondo de Garantía y Fomento para las Actividades Pesqueras; el Fondo de Operación y Financiamiento Bancario a la Vivienda; el Fondo Especial de Asistencia Técnica y Garantía para Créditos Agropecuarios; el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y los demás fondos y fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico que la Comisión Nacional Bancaria y de Valores supervise.
+(Se deroga último párrafo).
 
 XVI. Instituto del Fondo Nacional para el Consumo de los Trabajadores:
 
@@ -1225,7 +1277,7 @@ c). El resultado de multiplicar 0.014910 al millar, por el valor de su cartera m
 
 La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$500,000.00
 
-Las entidades a que se refieren las fracciones II, VII y XII de este artículo, que se transformen en sociedades financieras de objeto múltiple reguladas, durante el año, deberán pagar a partir de su transformación la cuota que venían pagando en el ejercicio conforme a las referidas fracciones II, VII y XII, o bien, la cuota establecida en esta fracción, lo que resulte mayor.
+(Se deroga último párrafo).
 
 XIX. Sociedades Controladoras de Grupos Financieros:
 
@@ -1233,7 +1285,23 @@ Cada entidad que pertenezca al sector de sociedades controladoras de grupos fina
 
 La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$700,000.00
 
-En la elaboración de los cálculos aritméticos a que se refieren las fracciones I a XIX del presente artículo, no se considerarán los resultados negativos que, en su caso, se obtengan durante el proceso de cómputo de la cuota, salvo lo dispuesto en el inciso b) de la fracción VI de este artículo.
+XX. Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado:
+
+El Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
+
+a). Una cuota de \$1'561,947.00
+
+b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
+
+XXI. Fondo de la Vivienda Militar:
+
+El Fondo de la Vivienda Militar, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
+
+a). Una cuota de \$1'561,947.00
+
+b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
+
+En la elaboración de los cálculos aritméticos a que se refieren las fracciones I a XXI del presente artículo, no se considerarán los resultados negativos que, en su caso, se obtengan durante el proceso de cómputo de la cuota, salvo lo dispuesto en el inciso b) de la fracción VI de este artículo.
 
 ##### Artículo 29-E.
 
@@ -1291,7 +1359,9 @@ Cada entidad que pertenezca al sector de sociedades que administren sistemas par
 
 XIV. Oficinas de Representación de Entidades Financieras del Exterior:
 
-Cada entidad que pertenezca al sector de Oficinas de Representación de Entidades Financieras del Exterior, pagará la cantidad de: \$55,333.00
+Cada entidad que pertenezca al sector de Oficinas de Representación de Entidades Financieras del Exterior, pagará por cada una de las Entidades que represente la
+
+cantidad de: \$55,333.00
 
 XV. Operadores del Mercado de Futuros y Opciones:
 
@@ -1305,13 +1375,9 @@ Tratándose de instituciones de crédito o casas de bolsa que actúen simultáne
 
 XVI. Organismos Autorregulatorios:
 
-Los Organismos Autorregulatorios debidamente reconocidos conforme a las disposiciones que los rigen, pagarán la cantidad de: \$179,441.00
+a). Cada asociación gremial de instituciones de crédito o de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio bancario o del mercado de valores, pagará la cantidad de: \$358,000.00
 
-a). Cada asociación gremial de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio del mercado de valores, pagará la cantidad
-
-de: \$358,000.00
-
-b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, pagarán la cantidad de: \$1,000,000.00
+b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, o para certificar la capacidad técnica de empleados, funcionarios y directivos de las instituciones de crédito, así como de sus apoderados, pagarán la cantidad de: \$1'000,000.00
 
 XVII. Confederaciones a que se refiere la Ley de Ahorro y Crédito Popular:
 
@@ -1371,51 +1437,51 @@ a). Con sólo acciones inscritas:
 
 1\. Emitidas por sociedades Anónimas Bursátiles:
 
-0.7676 al millar respecto al capital social más reservas de capital sin que los derechos a pagar por este concepto excedan de: \$382,314.00
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$400,000.00
 
 2\. Emitidas por sociedades Anónimas Promotoras de Inversión Bursátil:
 
 i). Que se encuentren en cumplimiento del programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.2398 al millar respecto al capital social más reservas de capital, sin que los derechos a pagar por este concepto excedan de: \$119,473.00
+0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$120,000.00
 
 ii). Que no hayan dado cumplimiento a su programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.4797 al millar respecto al capital social más reservas de capital, sin que los derechos a pagar por este concepto excedan de: \$238,947.00
+0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$240,000.00
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-0.7676 al millar respecto al capital social más reservas de capital sin que los derechos a pagar por este concepto excedan de: \$382,314.00
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$400,000.00
 
 b). Con sólo títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
-0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de \$269,843.00
+0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$300,000.00
 
 c). Co n acciones y títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
 Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles sin que los derechos a pagar por este concepto excedan
 
-de: \$119,473.00
+de: \$120,000.00
 
 d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobiernos de los Estados y Municipios, así como de los organismos y empresas en que estos últimos participen:
 
-0.9595 al millar, respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de \$269,843.00
+0.9595 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$300,000.00
 
 e). Títulos de crédito que representen acciones:
 
-0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de \$80,952.00
+0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,000.00
 
 f). Otros títulos o valores inscritos distintos a los señalados en los incisos
 
-anteriores: \$89,048.00 por cada emisión.
+anteriores: \$80,000.00, por cada emisión.
 
 g). Títulos fiduciarios cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores:
 
-0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,952.00
+0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,000.00
 
 II. (Se deroga).
 
-III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$10,825.00 por inscripción preventiva.
+III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$10,000.00 por inscripción preventiva.
 
 No computarán para los efectos de la cuota de inspección y vigilancia a que se refiere este artículo, los valores que hayan sido inscritos en el mismo ejercicio fiscal en el cual se paguen dichos derechos, excepto cuando se otorgue la inscripción para la ampliación de plazos, montos de emisión o de capital social.
 
@@ -1433,23 +1499,25 @@ Las entidades financieras señaladas en los artículos 29-D y 29-E de esta Ley, 
 
 En el caso de fusión de entidades financieras o de filiales de entidades financieras del exterior, el importe de los derechos por inspección y vigilancia a pagar por la entidad fusionante o la de nueva creación durante el resto del ejercicio en que se produzca este evento, será por la suma de las cuotas que correspondan a las entidades participantes en la fusión. Dichos derechos deberán ser pagados al momento de recibir la autorización correspondiente o, en su caso, a partir de que surta efectos la fusión cuando no se requiera autorización en términos de las disposiciones aplicables.
 
+Cuando una entidad financiera o una filial de entidad financiera del exterior de las referidas en el artículo 29-D de esta Ley se transforme durante el ejercicio fiscal que corresponda, el importe de los derechos por inspección y vigilancia a pagar durante el resto del ejercicio será el que venía pagando en el ejercicio conforme a la fracción que le correspondía antes de su transformación, o bien, la cuota mínima correspondiente a la entidad en la cual se transformó, lo que resulte mayor.
+
 ##### Artículo 29-I.
 
-Para la determinación de los montos de los derechos a pagar correspondientes a los artículos 29-D, fracciones I, II, III, IV, V, VI, VII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII y XVIII, 29-E, fracciones II, III, IV, V y XII, y 29-H de esta Ley, incluyendo en todos estos casos a las filiales de entidades financieras del exterior de cualquier tipo, deberá utilizarse el promedio mensual de los datos o cifras de las variables que según el caso apliquen, correspondientes al periodo comprendido entre los meses de octubre del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste. En su caso, se utilizará la información más reciente con la que cuente la Comisión Nacional Bancaria y de Valores.
+Para la determinación de los montos de los derechos a pagar correspondientes a los artículos 29-D, fracciones I, II, III, IV, V, VI, VII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XX y XXI, 29-E, fracciones II, III, IV, V y XII, y 29-H de esta Ley, incluyendo en todos estos casos a las filiales de entidades financieras del exterior de cualquier tipo, deberá utilizarse el promedio mensual de los datos o cifras de las variables que según el caso apliquen, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste. En su caso, se utilizará la información más reciente con la que cuente la Comisión Nacional Bancaria y de Valores.
 
-Por lo que se refiere a las sociedades comprendidas en la fracción VIII de artículo 29-D, la cuota se determinará utilizando la información más reciente con que cuente la Comisión Nacional Bancaria y de Valores al 31 de octubre del ejercicio fiscal inmediato anterior a aquél en que se realice el cálculo.
+Por lo que se refiere a las sociedades comprendidas en la fracción VIII del artículo 29-D de esta Ley, la cuota se determinará utilizando la información más reciente con que cuente la Comisión Nacional Bancaria y de Valores al 31 de agosto del ejercicio fiscal inmediato anterior a aquél en que se realice el cálculo.
 
 Tratándose de fusiones de entidades financieras o filiales de entidades financieras del exterior de cualquier tipo que se hubieren verificado durante el ejercicio fiscal inmediato anterior, la entidad financiera que subsista de la fusión deberá sumar las cifras resultantes de la aplicación de los factores que le correspondan, más las cifras resultantes de la aplicación de los factores relativos a la entidad fusionada, utilizando el promedio mensual, en términos de lo dispuesto en el primer párrafo de este artículo.
 
-En caso de que la fusión de que se trate se hubiere verificado dentro del periodo a que se refiere el primer párrafo de este artículo, la entidad fusionante o de nueva creación, utilizará el promedio mensual de los datos o cifras de las variables que, según el caso, resulten de sumar a las cifras que se obtengan de la aplicación de los factores que le correspondan, las cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionada, durante el periodo comprendido entre el mes inmediato anterior a aquél en que se hubiere autorizado la fusión y los meses previos a éste conforme al periodo a que se refiere el primer párrafo de este artículo, adicionado con los datos o cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionante o de nueva creación durante el periodo comprendido entre el mes en que se autorice la fusión y el mes de octubre.
+En caso de que la fusión de que se trate se hubiere verificado dentro del periodo a que se refiere el primer párrafo de este artículo, la entidad fusionante o de nueva creación, utilizará el promedio mensual de los datos o cifras de las variables que, según el caso, resulten de sumar a las cifras que se obtengan de la aplicación de los factores que le correspondan, las cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionada, durante el periodo comprendido entre el mes inmediato anterior a aquél en que se hubiere autorizado la fusión y los meses previos a éste conforme al periodo a que se refiere el primer párrafo de este artículo, adicionado con los datos o cifras resultantes de la aplicación de los factores que correspondan a la entidad fusionante o de nueva creación durante el periodo comprendido entre el mes en que se autorice la fusión y el mes de agosto.
 
 En el caso de Emisoras, las cuotas a su cargo deberá determinarse conforme a lo previsto en el artículo 29-F de este Capítulo. Para efectos de lo anterior, deberá emplearse el monto en circulación de las emisiones utilizadas como base del cálculo, al 31 de octubre del ejercicio fiscal inmediato anterior a aquel en que se realice el cálculo. Tratándose de títulos o valores inscritos en el Registro Nacional de Valores durante el último bimestre del ejercicio fiscal inmediato anterior a aquel en que se calcule la cuota, deberá utilizarse como base la información al 31 de diciembre de dicho ejercicio. En el caso de acciones representativas de capital social, se tomarán como base los estados financieros dictaminados de la sociedad emisora, correspondientes al ejercicio fiscal inmediato anterior a aquel en que se efectúe el cálculo, o en su defecto, los estados financieros dictaminados del ejercicio más reciente con que se cuente, que hayan sido proporcionados a la Comisión Nacional Bancaria y de Valores.
 
-Para efectos del párrafo anterior, cuando el cálculo respectivo deba hacerse con base en el capital social y reservas de capital, por el primero se entenderá el monto exhibido más aportaciones para futuros aumentos de capital, y por las segundas, la reserva legal, la prima sobre acciones, positivas o negativas y las demás que por estatutos o voluntariamente haya constituido la asamblea de accionistas como adición al capital y provenientes de las utilidades.
+(Se deroga sexto párrafo).
 
 La Secretaría de Hacienda y Crédito Público dará a conocer a las entidades de los sectores correspondientes, como facilidad administrativa, el resultado de las operaciones aritméticas previstas en los artículos 29-D y 29-E, fracciones II, III, IV, V y XII según la información que le sea proporcionada por la Comisión Nacional Bancaria y de Valores.
 
-Para la determinación de los derechos a pagar por las sociedades comprendidas en la fracción XIX del artículo 29-D de esta Ley, la cuota se determinará utilizando el promedio de la información del penúltimo trimestre del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los tres trimestres previos a éste.
+Para la determinación de los derechos a pagar por las sociedades comprendidas en la fracción XIX del artículo 29-D de esta Ley, la cuota se determinará utilizando el promedio de la información del segundo trimestre del ejercicio fiscal inmediato anterior al año en que se haga el cálculo y los tres trimestres previos a éste.
 
 Tratándose de acciones representativas del capital social de Sociedades Anónimas Bursátiles o de Sociedades Anónimas Promotoras de Inversión Bursátil, deberá considerarse el tipo de sociedad de que se trate y, en su caso, el cumplimiento del programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles al 31 de diciembre del ejercicio inmediato anterior a aquél en que se deba realizar el pago.
 
@@ -1781,11 +1849,21 @@ m) Por la inscripción en el registro de empresas certificadas \$17,613.00
 
 n). Por la autorización de mandatario de agente aduanal \$5,950.00
 
-Los derechos a que se refieren los incisos b), c), d), e), h), k), l), m) y n) de este artículo se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g), i) y j) de este artículo se pagarán
+ñ). Por la autorización para destinar mercancías al régimen de recinto fiscalizado
 
-por única vez.
+estratégico \$17,880.00
 
-Por la prórroga de las autorizaciones a que se refieren los incisos b), c), h), i), k) y n) de este artículo, así como por la renovación de las autorizaciones a que se refieren los incisos a) y m) de este artículo, se pagarán las mismas cuotas que se establecen para cada inciso.
+o). Por la autorización para prevalidar electrónicamente los datos contenidos en los pedimentos \$6,040.00
+
+p). Por la autorización para el procesamiento electrónico de datos necesarios para llevar a cabo el control de la importación temporal de remolques, semirremolques y portacontenedores \$6,040.00
+
+q). Por la autorización para que dentro de los recintos fiscalizados, las mercancías en ellos almacenadas puedan ser objeto de elaboración, transformación o
+
+reparación \$6,040.00
+
+Los derechos a que se refieren los incisos b), c), d), e), h), k), l), m), n), ñ), o), p) y q) de este artículo se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g), i) y j) de este artículo se pagarán por única vez.
+
+Por la prórroga de las autorizaciones a que se refieren los incisos b), c), h), i), k), n), ñ), o) y p) de este artículo, así como por la renovación de las autorizaciones a que se refieren los incisos a) y m) de este artículo, se pagarán las mismas cuotas que se establecen para cada inciso.
 
 Los ingresos que se obtengan por la recaudación de los derechos establecidos en este artículo se destinarán al Servicio de Administración Tributaria, para el mejoramiento de la Administración Aduanera.
 
@@ -2235,31 +2313,33 @@ b). (Se deroga).
 
 ##### Artículo 59.
 
-Por los servicios que proporciona la Dirección General de Gas L.P., referentes a la recepción y análisis de solicitudes y expedición de aprobaciones, autorizaciones, permisos y certificaciones, se pagarán derechos conforme a las siguientes cuotas:
+Por los servicios que proporciona la Dirección General de Gas L.P., referentes a la recepción y análisis de solicitudes y expedición de registros, autorizaciones, permisos y certificaciones, se pagarán derechos conforme a las siguientes cuotas:
 
 I. Por el otorgamiento del certificado de cumplimiento de las Normas Oficiales Mexicanas a través de pruebas periódicas al producto o verificación mediante el sistema de calidad de la línea de producción \$4,479.00
 
-II. Por el análisis de la solicitud y, en su caso, por el otorgamiento de autorizaciones y permisos señalados en el Reglamento de Gas L.P., con excepción de los otorgados por la Comisión Reguladora de Energía \$16,213.00
+II. Por el análisis de la solicitud y, en su caso, por el otorgamiento de permisos señalados en el Reglamento de Gas Licuado de Petróleo, con excepción de los otorgados por la Comisión Reguladora de Energía \$16,213.39
 
-III. Por la modificación de las condiciones originales a los permisos otorgados, derivadas de los avisos a cargo de los permisionarios \$1,186.00
+III. Por la modificación de las condiciones originales a los permisos otorgados, derivadas de cada uno de los avisos, así como por el análisis de cada solicitud y, en su caso, el otorgamiento de autorizaciones \$1,185.65
+
+Tratándose de la autorización para instalar bodegas de distribución adicionales, se pagarán derechos por cada solicitud, independientemente del número de bodegas que se incluyan en la misma.
 
 IV. Por los servicios de verificación establecidos en la Ley Reglamentaria del Artículo 27 Constitucional en el ramo del Petróleo, pagarán derechos por hora de
 
 verificación \$648.00
 
+V. Por el estudio y trámite y, en su caso, la obtención del registro como empresa con equipo certificado, taller de equipos de carburación o centros de destrucción \$1,175.00
+
 ##### Artículo 60.
 
-Por el análisis de la solicitud y, en su caso, por el otorgamiento de aprobaciones, se pagarán derechos conforme a las siguientes cuotas:
+Por el análisis de la solicitud y, en su caso, por el otorgamiento de aprobaciones que emita la Dirección General de Gas L.P., como Unidades de Verificación, Laboratorios de Pruebas u Organismos de Certificación, para el cumplimiento de las normas oficiales mexicanas, se pagarán derechos por cada solicitud, independientemente del número de aprobaciones
 
-I. Unidades de Verificación para el cumplimiento de las Normas Oficiales
-
-Mexicanas \$5,991.00
-
-II. Laboratorios de prueba y organismos de certificación para el cumplimiento de las Normas Oficiales Mexicanas \$6,043.00
+emitidas: \$3,157.00
 
 ##### Artículo 61.
 
-Por el análisis de la solicitud, y en su caso, la expedición del oficio de no inconveniente para la importación o comercialización de productos que utilicen Gas L.P., no sujetos a una Norma Oficial Mexicana, se pagará el derecho conforme a la cuota de: \$2,818.00
+Por el análisis de la solicitud y, en su caso, la autorización que emita la Dirección General de Gas L.P., para utilizar o aplicar materiales, equipos, procesos, métodos de prueba, mecanismos, procedimientos o tecnologías alternativos en las normas oficiales mexicanas a que se refiere el artículo 49 de la Ley Federal sobre Metrología y Normalización se pagarán derechos con la siguiente
+
+cuota \$1,950.00
 
 ##### Artículo 61-A.
 
@@ -2820,7 +2900,7 @@ I. Por la expedición de certificado de origen para exportación, por cada uno \
 
 II. Por la expedición de certificados de calidad, por etiqueta \$0.9866
 
-III. Por la autorización a personas físicas o morales como organismos de certificados de semillas:
+III. Por la autorización a personas físicas o morales como organismos de certificación de semillas o como mantenedores de la identidad varietal:
 
 a) Autorización \$6,810.00
 
@@ -4256,7 +4336,11 @@ Por el otorgamiento de autorización de vuelos de traslado, se pagarán derechos
 
 ##### Artículo 161.
 
-(Se deroga).
+Por los servicios relacionados con los exámenes de conocimientos de aviación civil, para los permisos de formación o capacitación, así como para la obtención, convalidación y recuperación de licencias y certificados de capacidad, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por el examen para el permiso de formación o capacitación, por cada uno \$700.00
+
+II. Por los exámenes para la obtención, convalidación y recuperación de licencias y certificados de capacidad, por cada uno \$1,550.00
 
 #### Sección Séptima · Registro Público Marítimo Nacional y Servicios Marítimos
 
@@ -4284,7 +4368,7 @@ V. De la cancelación de cualquiera de los actos especificados en este apartado 
 
 B. Por el estudio y trámite de la solicitud y, en su caso, la inscripción de los navieros y agentes mexicanos, así como de los operadores, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota de \$1,055.00
 
-C.- Cualquier contrato o documento relativo a embarcaciones, comercio marítimo y actividad portuaria que no se encuentre comprendido en los apartados de este artículo se pagará por concepto de derecho de Registro Marítimo Nacional \$318.00
+C. Por el estudio de la solicitud y, en su caso, la inscripción de cualquier contrato o documento relativo a embarcaciones, comercio marítimo y actividad portuaria que no se encuentre comprendido en los apartados de este artículo, se pagará por concepto de derecho de Registro Marítimo Nacional \$318.43
 
 I.- Por el registro de los contratos de cesión parcial de derechos y de prestación de servicios que celebran los administradores portuarios integrales, así como los contratos que celebren con terceros, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota
 
@@ -4300,11 +4384,13 @@ E.- (Se deroga).
 
 ##### Artículo 163.
 
-No se pagarán los derechos a que se refiere el artículo anterior:
+No se pagarán los derechos a que se refiere el artículo anterior cuando se trate de:
 
-I.- Cuando se trate de inscripciones relativas a transmisión o adquisición de buques o derechos reales en que intervengan la Federación o las Entidades Federativas. Esta disposición es aplicable también cuando se trate de informes o expedición de certificados que soliciten dichas Instituciones.
+I. Inscripciones relativas a la transmisión o adquisición de buques o derechos reales, y demás actos en los que intervengan la Federación, Entidades Federativas y municipios, o en caso de que soliciten información o expedición de certificados.
 
-II.- (Se deroga).
+II. Inscripciones a requerimiento de autoridades judiciales federales y estatales, autoridades del trabajo y administrativas, que actúan en el ejercicio de sus funciones.
+
+III. Actos relacionados con instituciones educativas públicas.
 
 ##### Artículo 164.
 
@@ -5506,17 +5592,15 @@ c).- Cualquier caso de anuncio no especificado \$62.00
 
 Por los servicios que se presten en materia de derechos de autor, se pagarán derechos, conforme a las siguientes cuotas:
 
-I. Recepción, examen, estudio y, en su caso, registro de cada obra literaria o artística, o de una obra derivada o versión \$148.00
+I. Recepción, examen, estudio y, en su caso, registro de cada obra literaria o artística, o de una obra derivada o versión \$177.00
 
-II. Recepción, examen, estudio y, en su caso, registro de las características gráficas y distintivas de cada obra \$148.00
+II. Recepción, examen, estudio y, en su caso, registro de las características gráficas y distintivas de cada obra \$177.00
 
 III. Recepción, examen, estudio y, en su caso, registro de cada fonograma, videograma o
 
-libro \$148.00
+libro \$177.00
 
-IV. Búsqueda y expedición de cada constancia de antecedentes o datos de registro o de
-
-inscripción \$92.00
+IV. Búsqueda y expedición de cada constancia de antecedentes o datos de registro o de inscripción \$126.00
 
 V. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o
 
@@ -5540,7 +5624,13 @@ XI. Inscripción de cada poder que autorice la gestión individual de derechos
 
 patrimoniales \$1,059.00
 
-XII. Solicitud e inicio del procedimiento de avenencia \$213.00
+XII. Por el procedimiento de avenencia, se pagarán los siguientes derechos:
+
+a). Por la solicitud e inicio del procedimiento de avenencia \$324.00
+
+b). Por la primera junta de avenencia ....... \$324.00
+
+Tratándose de las subsecuentes juntas de avenencia, por la celebración de cada una se pagará el 50% de la cuota establecida en este inciso.
 
 XIII. Presentación del escrito que dé inicio al procedimiento de infracción administrativa en materia de derechos de autor \$1,271.00
 
@@ -5552,17 +5642,15 @@ XVI. Solicitud y dictamen de reservas de derechos al uso exclusivo de personajes
 
 XVII. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$1,313.00
 
-XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos
-
-artísticos \$122.00
+XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos \$148.00
 
 XIX. Solicitud de análisis y búsqueda de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones publicitarias \$216.00
 
 XX. Solicitud y dictamen de anotaciones marginales en los expedientes de reservas de derechos al uso exclusivo \$667.00
 
-XXI. Otorgamiento de números relativos al Número Internacional Normalizado del Libro
+XXI. Otorgamiento de números relativos al Número Internacional Normalizado
 
-(ISBN) \$108.00
+del Libro (ISBN) \$152.00
 
 XXII. Solicitud de declaración administrativa de nulidad de reservas de derechos al uso
 
@@ -5575,6 +5663,8 @@ exclusivo \$1,267.00
 XXIV. Recepción, examen, estudio y, en su caso, inscripción de la anotación marginal correspondiente, de cualquier acto o instrumento que tenga por efecto la revocación del poder otorgado, previamente inscrito \$1,180.00
 
 XXV. Solicitud, dictamen y, en su caso, expedición de la autorización de apoderado para la gestión individual de derechos patrimoniales \$1,244.00
+
+XXVI. Solicitud de práctica de visita de inspección a establecimientos comerciales a petición de parte \$551.00
 
 No se pagará el derecho por registro de obras a que se refiere este artículo, cuando se trate de libros de texto editados por la Federación, las entidades federativas, los municipios o por sus organismos descentralizados.
 
@@ -5812,6 +5902,8 @@ I. Documentos públicos o privados por virtud de los cuales se reconozcan, creen
 
 Regularizar \$188.00
 
+No se pagará el derecho establecido en esta fracción cuando la inscripción se ordene en resolución firme emitida por los tribunales competentes.
+
 II.- Cancelación o rectificación de las inscripciones \$34.00
 
 III.- Acuerdo de asamblea que apruebe:
@@ -5858,6 +5950,8 @@ C.- Por la reposición de:
 
 I.- Certificados parcelarios o de derechos sobre tierras de uso común; así como de certificados de derechos agrarios expedidos por resolución jurisdiccional \$85.00
 
+En este supuesto no se pagará el derecho establecido en el apartado A, fracción II de este artículo.
+
 D.- Por la expedición de otros documentos:
 
 I.- Constancias \$85.00
@@ -5865,6 +5959,8 @@ I.- Constancias \$85.00
 No se pagará el derecho establecido en esta fracción por la expedición de constancias que sean solicitadas por la Federación, estados y municipios y por las organizaciones campesinas, en este último caso, cuando acrediten que actúan en representación legal de los núcleos de población o de sus integrantes.
 
 II.- Oficios informativos sobre ubicación de predios \$112.00
+
+Tratándose de solicitudes de oficios informativos que impliquen la asistencia técnica y catastral, se pagarán adicionalmente, los derechos señalados en el apartado E, fracción I de este artículo.
 
 III.- Listado de ejidatarios o comuneros con derechos vigentes \$164.00
 
@@ -6344,9 +6440,11 @@ Por la reposición de la licencia referida en esta fracción, se pagará la cuot
 
 III. Por la expedición de cintillo de aprovechamiento cinegético \$193.00
 
-IV. Por cada licencia de caza deportiva \$375.00
+IV. Por la expedición o reposición de cada licencia de caza deportiva:
 
-Por la reposición de la licencia de caza deportiva se pagará la cuota a que se refiere esta fracción.
+a). De modalidad anual \$374.92
+
+b). De modalidad indefinida \$1,287.00
 
 V. (Se deroga).
 
@@ -6617,7 +6715,7 @@ peligrosos \$4,195.00
 
 Por las solicitudes de transferencia, modificación o prórroga de la autorización otorgada, se pagará el 50% de la cuota establecida en el presente artículo.
 
-Los contribuyentes que utilicen microgeneradores organizados y que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
+Los microgeneradores organizados que presenten las solicitudes a que se refiere la fracción I del presente artículo pagarán el 50% de la cuota establecida en este artículo.
 
 ##### Artículo 194-T-1.
 
@@ -6651,19 +6749,27 @@ Por la solicitud de modificación o ampliación de las resoluciones del estudio 
 
 ##### Artículo 194-T-4.
 
-Por la recepción, análisis y, en su caso, autorización de la solicitud para exportar materiales peligrosos, se pagará la cuota de: \$625.00
+Por la recepción, análisis y, en su caso, autorización de la solicitud para importar y exportar materiales peligrosos, se pagará la cuota de: \$625.54
 
 ##### Artículo 194-T-5.
 
-Por la recepción, análisis y, en su caso, registro de cada plan de manejo de residuos peligrosos, se pagará la cuota de \$1,000.00
+Por la recepción, análisis y, en su caso, registro de cada plan de manejo o de condiciones particulares de manejo de residuos peligrosos, de grandes generadores, se pagará la
 
-Por la solicitud de modificación o integración al registro, se pagará el 50% de la cuota establecida en el presente artículo.
+cuota de \$500.00
+
+No se pagará el derecho establecido en el presente artículo por las solicitudes de modificación o integración al registro de planes de manejo.
 
 ##### Artículo 194-T-6.
 
-Por la recepción, análisis y, en su caso, aprobación del programa de remediación de pasivos ambientales, se pagará la cuota de:
+Por la recepción, análisis y, en su caso, aprobación de la propuesta de remediación, se pagará la cuota de:
 
-I. Pasivo ambiental \$35,000.00
+I. Pasivo ambiental:
+
+a). Por volumen de suelo hasta por 1000 m3 \$1,000.00
+
+b). Por metro cúbico adicional \$1.50
+
+El monto del derecho a que se refiere esta fracción no podrá exceder de \$35,000.00
 
 II. Emergencia ambiental \$1,000.00
 
@@ -6675,11 +6781,11 @@ la cuota de \$3,000.00
 
 ##### Artículo 194-U.
 
-Por el otorgamiento de actas, constancias, registros de verificación o certificación, que efectúe la Procuraduría Federal de Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
+Por el otorgamiento de actas, constancias, certificaciones o registros de verificación, que efectúe la Procuraduría Federal de Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el registro de verificación del cumplimiento de restricciones no arancelarias a la importación o exportación de flora y fauna silvestre, sus productos y subproductos; recursos acuáticos, pesqueros y marinos; productos y subproductos forestales; materiales o residuos peligrosos, cuyo objetivo final es el comercio o la industrialización de los mismos \$435.00
+I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$435.16
 
-II. Por el registro de verificación del cumplimiento de restricciones no arancelarias a la importación o exportación de flora y fauna silvestre, sus productos y subproductos; recursos acuáticos, pesqueros y marinos; productos y subproductos forestales; materiales o residuos peligrosos, cuyo objetivo final es distinto del comercio o la industrialización \$117.00
+II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$116.67
 
 III. Por la constancia de cumplimiento de la inspección ocular de las envolturas, tarimas y embalajes de madera que se importan como soporte de mercancías \$121.00
 
@@ -6695,7 +6801,9 @@ VII. Por la revisión, evaluación y certificación excepcional de vehículos nu
 
 vehículo \$302.00
 
-VIII. Por la expedición del certificado de aprobación para los Laboratorios de Prueba, por cada laboratorio \$10,841.00
+VIII. Por el análisis de la solicitud y, en su caso, la expedición del certificado de aprobación como Unidad de Verificación, Laboratorio de Prueba u Organismo de Certificación,
+
+se pagarán derechos por cada solicitud, independientemente del número de certificados de aprobación emitidos \$10,841.28
 
 El 60% de los ingresos que se obtengan por la recaudación del derecho a que se refieren las fracciones I, II, III, VI, VII y VIII, se destinarán a la Procuraduría Federal de Protección al Ambiente para el fortalecimiento de los servicios de inspección y vigilancia.
 
@@ -6725,17 +6833,17 @@ Por los servicios que presta la autoridad sanitaria para actividades reguladas p
 
 I. Por el trámite y, en su caso, expedición del permiso sanitario en materia de publicidad vinculada a las actividades, productos, bienes y servicios a los que se refiere la Ley General de Salud, se pagará el derecho de permiso sanitario en materia de publicidad, por cada producto y tipo de mensaje, de conformidad con las siguientes cuotas:
 
-a). Televisión, video en lugares públicos cerrados y en medios de transporte
+a). Televisión e Internet \$10,390.00
 
-público \$5,195.00
+b). Cine, video en lugares públicos cerrados y en medios de transporte
 
-b). Cine \$2,146.00
+público \$2,145.67
 
 c). Radio \$1,525.00
 
 d). Prensa \$508.00
 
-e). Folletos, catálogos, carteles, internet y otros medios similares \$350.00
+e). Folletos, catálogos, carteles y otros medios similares \$350.08
 
 f). Anuncios en exteriores \$2,710.00
 
@@ -6747,15 +6855,13 @@ Cuando la publicidad se refiera a suplementos alimenticios, se pagará el derech
 
 No pagarán los derechos a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, por la publicidad para programas o campañas para la prevención de riesgos en materia de salud.
 
-II. Por el estudio y trámite y, en su caso, autorización o certificación de personas físicas o morales como unidades de verificación, organismos de certificación, laboratorios de prueba y terceros autorizados, se pagará por cada solicitud de autorización \$2,936.00
+II. (Se deroga).
 
-Quedan exceptuados del pago del derecho establecido en esta fracción, las instituciones de educación superior públicas.
+III. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de insumos para la salud, o por cada solicitud de visita de verificación sanitaria en el extranjero para certificación de buenas prácticas de fabricación de fármacos, medicamentos y otros insumos para la salud, se pagará el derecho conforme a las siguientes cuotas:
 
-III. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de insumos para la salud, se pagará el derecho conforme a las siguientes cuotas:
+a). Por fábrica o laboratorio \$63,187.00
 
-a). Por fábrica o laboratorio \$16,939.00
-
-b). Por almacén de depósito y distribución \$3,953.00
+b). Por almacén de depósito y distribución \$20,470.00
 
 c). Por farmacia o botica \$903.00
 
@@ -6781,11 +6887,9 @@ Por las autorizaciones, permisos, solicitudes y registros que implican análisis
 
 I. Por la solicitud y, en su caso, el registro de Medicamentos Alopáticos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Medicamento nuevo \$74,000.00
+a). Medicamento genérico \$53,608.00
 
-b). Medicamento genérico \$44,000.00
-
-c). Medicamento molécula nueva \$80,000.00
+b). Medicamento molécula nueva \$95,854.00
 
 II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$12,000.00
 
@@ -6829,7 +6933,7 @@ d). Categoría toxicológica IV (Ligeramente Tóxico) \$1,526.00
 
 No se pagarán los derechos a que se refiere esta fracción, cuando los permisos de importación sean solicitados por instituciones educativas en el país reconocidas oficialmente para la investigación y cuando lo soliciten la Federación, el Distrito Federal, los estados y los municipios, para las campañas fitozoosanitarias, sanitarias y ecológicas.
 
-Por la modificación a la autorización de permiso para importación de plaguicidas, se pagará el 75% del derecho conforme a la categoría que corresponda.
+(Se deroga tercer párrafo).
 
 VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria de Bancos de Sangre, se pagará el derecho conforme a la cuota de \$7,498.00
 
@@ -6837,7 +6941,7 @@ Por la modificación a la licencia sanitaria de bancos de sangre se pagará el 7
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
 
-IX. Por cada solicitud y, en su caso, autorización del permiso de importación para suplementos alimenticios, se pagará el derecho conforme a la cuota de \$2,823.00
+IX. Por cada solicitud y, en su caso, autorización del permiso de importación para suplementos alimenticios, se pagará el derecho conforme a la cuota de: \$3,400.00
 
 Por las modificaciones o prórrogas que se soliciten a los permisos señalados en esta fracción, se pagará el 75% del derecho que corresponda.
 
@@ -6885,9 +6989,9 @@ Por los servicios de verificación o fomento sanitario, para evaluar o supervisa
 
 I. Por cada solicitud de visita de verificación sanitaria para la certificación de buenas prácticas sanitarias con fines de exportación en establecimientos donde se procesen alimentos, bebidas no alcohólicas y alcohólicas, tabaco, productos de aseo, limpieza, perfumería y belleza, y de las materias primas y aditivos que intervengan en su elaboración, por tipo de producto, se pagará la cuota de \$1,581.00
 
-II.- Por cada solicitud de visita de evaluación para la autorización de las unidades de verificación, organismos de certificación, laboratorios de prueba y terceros
+II. Por el análisis de la solicitud y, en su caso, por la autorización a personas físicas y morales como Unidades de Verificación, Laboratorios de Pruebas, Organismos de Certificación o terceros autorizados, se pagarán derechos por cada solicitud, independientemente del número de autorizaciones emitidas, conforme a la cuota de \$5,978.00
 
-autorizados \$3,042.00
+Quedan exceptuados del pago del derecho establecido en esta fracción, las instituciones de educación superior públicas.
 
 III. Por cada solicitud de visita de verificación para estupefacientes o psicotrópicos por:
 
@@ -6963,7 +7067,7 @@ Por los servicios prestados, con motivo de trámites de solicitudes, expedición
 
 I. De alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y belleza, así como por las materias primas y aditivos que intervengan en su elaboración:
 
-a). Por cada solicitud de permiso de importación \$1,673.00
+a). Por cada solicitud de permiso de importación \$3,400.00
 
 b) Por cada solicitud de prórroga, corrección o de cualquier otra modificación relacionada con el permiso sanitario previo de importación \$576.00
 
@@ -6973,19 +7077,17 @@ importación \$1,368.00
 
 d). Por cualquier otra modalidad relacionada con la autorización sanitaria previa de importación no especificada \$205.00
 
-II.- De materias primas y productos terminados de medicamentos:
+II. De materias primas y productos terminados de medicamentos que no sean o contengan estupefacientes o psicotrópicos:
 
 a). Por cada solicitud del permiso sanitario de importación de materia
 
-prima \$2,936.00
+prima \$3,525.00
 
-b). Por cada solicitud de permiso sanitario de importación de producto
+b). Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$2,936.00
+terminado \$3,525.00
 
-c) Por cada solicitud del permiso sanitario de importación para uso personal o
-
-donación \$193.00
+c). (Se deroga).
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
@@ -7013,13 +7115,29 @@ IV.- Por cada solicitud del permiso sanitario previo de exportación de insumos 
 
 a). De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$1,363.00
 
-b) De materia prima y producto terminado de hemoderivados \$1,363.00
+b). (Se deroga).
 
 c) Por la modificación, corrección o prórroga en el permiso sanitario previo de
 
 exportación \$193.00
 
-El derecho por los servicios previstos en la fracción I inciso c) de este artículo, se pagará cuando se conozca la resolución respectiva.
+V. De materias primas y productos terminados de medicamentos que sean o contengan estupefacientes o psicotrópicos:
+
+a). Por cada solicitud del permiso sanitario de importación de materia
+
+prima \$6,866.00
+
+b). Por cada solicitud del permiso sanitario de importación de producto
+
+terminado \$6,866.00
+
+c). Por cada solicitud del permiso sanitario de importación para uso
+
+personal \$193.00
+
+d). Por la modificación o prórroga en el permiso sanitario de importación \$193.00
+
+(Se deroga último párrafo).
 
 ##### Artículo 195-H.
 
@@ -7041,7 +7159,7 @@ Por los servicios de trámite de cada solicitud de los permisos, expedición de 
 
 I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$1,214.00
 
-II. Por el permiso sanitario de liberación para la venta o distribución de materia prima y producto terminado de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$1,232.00
+II. Por la solicitud de liberación para la venta o distribución de materia prima y producto terminado por cada lote o partida de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$1,231.74
 
 III.- (Se deroga)
 
@@ -7053,11 +7171,13 @@ b). Por la reposición de cada registro sanitario \$939.00
 
 V. (Se deroga).
 
-VI.- Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$3,585.00
+VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$3,584.85
 
 VII. Por cada solicitud de autorización de la clave alfanumérica de remedios herbolarios, se
 
 pagará \$2,739.00
+
+Por las modificaciones solicitadas a las autorizaciones señaladas en las fracciones VI y VII de este artículo se pagará el 75% del derecho que corresponda.
 
 ##### Artículo 195-J.
 
@@ -7549,11 +7669,7 @@ Por la modificación de la opinión respectiva \$3,063.00
 
 ##### Artículo 195-Y.
 
-Por la inscripción y registro anual en el Registro Federal de Especialistas de Concursos Mercantiles, para visitador, conciliador o síndico, en lo individual o en su conjunto se pagarán derechos conforme a la cuota de \$2,475.00
-
-Por la renovación anual, se pagará la misma cuota.
-
-Los ingresos que se obtengan por la recaudación de los derechos a que se refiere el presente artículo, se destinarán al Instituto Federal de Especialistas de Concursos Mercantiles.
+(Se deroga).
 
 ### CAPÍTULO XX · De la Secretaría de Marina
 
@@ -7638,6 +7754,10 @@ Reserva de la Biosfera Arrecifes de Sian Ka’an
 Reserva de la Biosfera Archipiélago de Revillagigedo
 
 Reserva de la Biosfera Isla Guadalupe
+
+Parque Nacional Zona Marina del Archipiélago de Espíritu Santo
+
+Reserva de la Biosfera Bahía de los Ángeles, canales de Ballenas y Salsipuedes
 
 II. Por las demás Áreas Naturales Protegidas no enlistadas en la fracción I, por persona, por día, por Área Natural Protegida: \$21.00
 
@@ -8406,7 +8526,11 @@ Para los efectos de este artículo el contribuyente deberá presentar una declar
 
 Cuando no se pueda medir el volumen de agua, como consecuencia del cambio o descompostura del medidor, por causas no imputables al contribuyente, el derecho se pagará conforme a la cantidad de metros cúbicos extraídos en promedio durante los cuatro últimos trimestres.
 
-Cuando no exista medidor o no se hubiere reparado o repuesto dentro de los tres meses siguientes a su descompostura o cambio, el pago del derecho por el uso o aprovechamiento de aguas nacionales, no podrá ser inferior al que resulte de calcular el uso o aprovechamiento aplicando el volumen que resulte mayor entre el máximo autorizado en la asignación, concesión, permiso o autorización respectiva, y el determinado de acuerdo con el procedimiento previsto en la fracción III del artículo 229 de esta Ley.
+Cuando no exista medidor o no se hubiere reparado o repuesto dentro de los tres meses siguientes a su descompostura o cambio, el pago del derecho por el uso o aprovechamiento de aguas nacionales, se efectuará conforme a lo siguiente:
+
+a). Para aquellos usuarios que cuenten con título de asignación, concesión, permiso o autorización, se aplicará el volumen autorizado.
+
+b). Para aquellos usuarios que no cuenten con el título antes referido, se estará al procedimiento previsto en la fracción III del artículo 229 de esta Ley.
 
 ##### Artículo 228.
 
@@ -8896,6 +9020,7 @@ Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmueb
 | ZONA VIII | \$10.01 | \$0.095 | \$28.82 |
 | ZONA IX | \$13.38 | \$0.095 | \$38.45 |
 | ZONA X | \$26.85 | \$0.095 | \$76.98 |
+| ZONA XI | Subzona A \$13.38<br>Subzona B \$ 26.85 | Subzona A \$0.095<br>Subzona B \$0.095 | Subzona A \$48.06<br>Subzona B \$96.22 |
 
 Se considerará como uso de protección, el que se dé a aquellas superficies ocupadas que mantengan el estado natural de la superficie concesionada, no realizando construcción alguna y donde no se realicen actividades de lucro. Se exceptúan las obras de protección contra fenómenos naturales.
 
@@ -8907,7 +9032,7 @@ En aquellos casos en que las entidades federativas y municipios hayan celebrado 
 
 La Federación, las entidades federativas y los municipios que hayan convenido en dar el destino a los ingresos obtenidos conforme a lo señalado en el párrafo anterior, también podrán convenir en crear fondos para cumplir con los fines señalados en el mismo párrafo. La aportación a dichos fondos, se hará por la entidad federativa, por el municipio o cuando así lo acuerden por ambos, en un equivalente a dos veces el monto aportado por la Federación. En ningún caso la aportación de la Federación excederá del porcentaje que le corresponda como participación derivada del convenio de colaboración administrativa en materia fiscal federal y sólo se efectuará respecto de los ingresos que provengan de derechos efectivamente pagados y que hayan quedado firmes.
 
-(Se deroga último párrafo).
+Tratándose de la zona XI de la tabla contenida en este artículo, previo a la conformación de los fondos mencionados en el párrafo anterior, sin perjuicio de los porcentajes que en términos de los convenios celebrados para la creación de tales fondos deban destinarse a la vigilancia, administración, mantenimiento, preservación y limpieza de la zona federal marítimo terrestre a que se refiere el párrafo que antecede, cuando menos el 25% de los ingresos recaudados por el derecho que corresponda cubrir en términos de este precepto deberá destinarse única y exclusivamente a la recuperación, conservación y mantenimiento de las playas ubicadas en dicha zona, incluso para el pago de adeudos generados con motivo de los financiamientos contratados para la realización de dichas actividades.
 
 ##### Artículo 232-D.
 
@@ -8929,9 +9054,11 @@ ZONA VII. Estado de Baja California; Tijuana; Estado de Baja California Sur; Mul
 
 ZONA VIII. Estado de Baja California: Playas de Rosarito; Estado de Baja California Sur: Loreto; Estado de Colima: Manzanillo; Estado de Oaxaca: San Pedro Mixtepec; Estado de Quintana Roo: Isla Mujeres; Estado de Nayarit: Bahía de Banderas; Estado de Sinaloa: Mazatlán; Estado de Sonora: Puerto Peñasco; Estado de Veracruz: Boca del Río y Veracruz.
 
-ZONA IX. Estado de Baja California Sur: La Paz; Estado de Guerrero: José Azueta; Estado de Oaxaca: Santa María Huatulco; Estado de Quintana Roo: Cozumel.
+ZONA IX. Estado de Baja California Sur: La Paz; Estado de Guerrero: José Azueta; Estado de Oaxaca: Santa María Huatulco.
 
-ZONA X. Estado de Baja California Sur: Los Cabos; Estado de Guerrero: Acapulco de Juárez; Estado de Jalisco: Puerto Vallarta; Estado de Quintana Roo: Benito Juárez y Solidaridad.
+ZONA X. Estado de Baja California Sur: Los Cabos; Estado de Guerrero: Acapulco de Juárez; Estado de Jalisco: Puerto Vallarta.
+
+ZONA XI. Subzona A. Estado de Quintana Roo: Cozumel. Subzona B. Estado de Quintana Roo: Benito Juárez, Solidaridad y Tulum.
 
 ##### Artículo 232-D-1.
 
@@ -9361,58 +9488,11 @@ Cuando se reutilicen las frecuencias a que se refieren las fracciones anteriores
 
 ##### Artículo 243.
 
-(Se deroga).
-
-##### Artículo 243-A.
-
-(Se deroga).
-
-##### Artículo 243-B.
-
-(Se deroga).
-
-##### Artículo 243-C.
-
-(Se deroga).
-
-##### Artículo 243-D.
-
-(Se deroga).
-
-##### Artículo 244.
-
-El derecho por el uso del espectro radioeléctrico, por el servicio de televisión restringida de servicio fijo de distribución terrenal punto a multipunto, de señales codificadas de audio y video por microondas, por cada megahertz concesionado, se pagará de conformidad con la tabla siguiente:
+Por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, para prestar el servicio de televisión restringida de servicio fijo de distribución terrenal punto a multipunto, de señales codificadas de audio y video por microondas, se pagará por cada megahertz concesionado, la cuota que corresponda de conformidad con la tabla siguiente:
 
 |   |   |
 |---|---|
-| Área Básica de Servicio denominada | \$ Cuota por MHz concesionado |
-| 1\. Culiacán | \$2,305.71 |
-| 2\. Hermosillo | \$1,948.34 |
-| 3\. Juárez | \$3,354.87 |
-| 4\. Torreón | \$1,717.76 |
-| 5\. Monterrey | \$10,873.16 |
-| 6\. Saltillo | \$1,149.95 |
-| 7\. Mérida | \$1,537.61 |
-| 8\. Tuxtla Gutiérrez | \$1,637.06 |
-| 9\. Villahermosa | \$2,184.69 |
-| 10\. Guadalajara | \$10,514.31 |
-| 11\. León | \$4,073.98 |
-| 12\. San Luis Potosí | \$1,844.55 |
-| 13\. Querétaro | \$3,980.32 |
-| 14\. Puebla | \$4,506.35 |
-| 15\. Veracruz | \$1,576.54 |
-| 16\. Oaxaca de Juárez | \$1,918.07 |
-| 17\. Ciudad de México | \$57,563.94 |
-| 18\. Toluca | \$3,253.97 |
-| 19\. Pachuca de Soto | \$1,601.01 |
-
-El área básica de servicio comprende a la zona geográfica especificada en los títulos de concesión correspondientes.
-
-Para las concesiones que tengan un área de cobertura diferente a la señalada en la tabla anterior, se pagarán cuotas de acuerdo con la tabla siguiente:
-
-|   |   |
-|---|---|
-| Entidad Federativa | Cuota por cada megahertz<br>concesionado o permisionado |
+| Entidad Federativa | Cuota por cada megahertz concesionado o permisionado |
 | Aguascalientes | \$1,825.32 |
 | Baja California | \$7,829.78 |
 | Baja California Sur | \$1,055.34 |
@@ -9446,13 +9526,29 @@ Para las concesiones que tengan un área de cobertura diferente a la señalada e
 | Yucatán | \$1,524.79 |
 | Zacatecas | \$1,291.40 |
 
-En los casos en que el área de cobertura no abarque la totalidad del territorio de una entidad federativa, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla anterior corresponda a la entidad federativa en la que se ubique la concesión, por la proporción que represente la población total del área en la que se ubique la concesión entre la población total de la entidad federativa. Para estos cálculos se deberán utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente de población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
+En los casos en que el área de cobertura no abarque la totalidad del territorio de una entidad federativa, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla anterior corresponda a la entidad federativa en la que la concesión autorice prestar los servicios, por la proporción que represente la población total del área en la que la concesión autorice prestar los servicios entre la población total de la entidad federativa. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población derivados de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
-Para los casos en que el área de cobertura de una concesión o permiso cubra más de una entidad federativa, se deberá realizar para cada entidad federativa, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas procedentes que correspondan.
+Para los casos en que el área de cobertura de una concesión cubra más de una entidad federativa, las operaciones señaladas en el párrafo que antecede se realizarán por cada entidad federativa y el monto del derecho a pagar será la suma de las cantidades que se obtengan de dichas operaciones.
 
-En el caso de que para una misma región se puedan calcular el monto del derecho a pagar con cualquiera de las dos tablas que se incluyen en este artículo y de cada tabla se obtenga un monto a pagar diferente, el monto del derecho a pagar será el que resulte menor.
+##### Artículo 243-A.
 
-La cuota del derecho a pagar a que se refiere este artículo, será por cada megahertz concesionado, permisionado o asignado, según la tabla que corresponda.
+(Se deroga).
+
+##### Artículo 243-B.
+
+(Se deroga).
+
+##### Artículo 243-C.
+
+(Se deroga).
+
+##### Artículo 243-D.
+
+(Se deroga).
+
+##### Artículo 244.
+
+(Se deroga).
 
 ##### Artículo 244-A.
 
@@ -9844,6 +9940,204 @@ La recaudación anual que genere la aplicación del derecho a que se refiere est
 
 En el marco de una política energética de largo plazo y a propuesta del Ejecutivo Federal, el Congreso de la Unión aprobará cada año en la Ley de Ingresos la estimación de las plataformas máximas de extracción y de exportación de hidrocarburos.
 
+##### Artículo 257 Bis.
+
+Por la extracción de petróleo crudo y gas natural de los campos en el Paleocanal de Chicontepec y de los campos en aguas profundas, PEMEX Exploración y Producción estará obligado al pago anual del derecho sobre extracción de hidrocarburos.
+
+Para calcular el pago anual del derecho sobre extracción de hidrocarburos a que se refiere este artículo, se aplicará la tasa que corresponda conforme a la siguiente tabla, según el rango en el que se ubique el precio promedio ponderado anual del barril de petróleo crudo exportado, al valor anual del petróleo crudo y gas natural extraídos en el año de los campos en el Paleocanal de Chicontepec y de los campos en aguas profundas, incluyendo el consumo que de estos productos efectúe PEMEX Exploración y Producción, así como las mermas por derramas o quema de dichos productos.
+
+TABLA
+
+|   |   |
+|---|---|
+| Rango de precio promedio ponderado anual del barril de petróleo crudo exportado (Dólares de los Estados Unidos de América) | Tasa para el cálculo del derecho sobre extracción de hidrocarburos (porcentaje) |
+| 00.01-40.00 | 10.00 |
+| 40.01-60.00 | t |
+| 60.01 en adelante | 20.00 |
+
+Para los efectos de la tabla anterior t, en porcentaje, se determinará por la fórmula siguiente:
+
+[Imagen en el documento original: su contenido no se incluye en este texto]
+
+t= 0.1 + P – 40 x 100
+
+200
+
+donde, P es el precio promedio ponderado en el ejercicio de que se trate del barril de petróleo crudo exportado expresado en dólares de los Estados Unidos de América.
+
+El pago del derecho sobre extracción de hidrocarburos se hará mediante declaración anual que se presentará a más tardar el último día hábil del mes de marzo del año siguiente al ejercicio de que se trate, en la que se podrán acreditar los pagos provisionales mensuales efectivamente pagados de ese derecho correspondientes al ejercicio a que se refiera la declaración anual.
+
+La recaudación anual del derecho a que se refiere este artículo se destinará al Fondo de Estabilización de los Ingresos Petroleros.
+
+A cuenta del derecho sobre extracción de hidrocarburos se harán pagos provisionales mensuales que se pagarán a más tardar el último día hábil del mes posterior a aquél al que correspondan dichos pagos provisionales.
+
+El pago provisional se calculará aplicando al valor del petróleo crudo y gas natural extraídos de los campos en el Paleocanal de Chicontepec y de los campos en aguas profundas, desde el inicio del ejercicio y hasta el último día del mes al que corresponda el pago, incluyendo el consumo que de estos productos hubiera realizado PEMEX Exploración y Producción, la tasa que corresponda de acuerdo con la tabla prevista en este artículo conforme al precio promedio ponderado del barril de petróleo crudo exportado en el mismo periodo. Al pago provisional así determinado, se le restarán los pagos provisionales efectivamente pagados del derecho sobre extracción de hidrocarburos, realizados en los meses anteriores correspondientes a dicho ejercicio y la diferencia será el pago provisional a enterar.
+
+Para la determinación del monto a pagar por el derecho sobre hidrocarburos para el fondo de estabilización a que se refiere el artículo 256 de esta Ley, así como de sus pagos provisionales, no se considerará el valor del petróleo crudo y gas natural extraídos de los campos en el Paleocanal de Chicontepec y de los campos en aguas profundas.
+
+##### Artículo 257 Ter.
+
+Por la extracción de petróleo crudo y gas natural de los campos en el Paleocanal de Chicontepec, PEMEX Exploración y Producción estará obligado al pago anual del derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec, que se calculará aplicando la tasa de 71.5% a la diferencia que resulte entre el valor anual del petróleo crudo y gas natural extraídos en el año de los campos en el Paleocanal de Chicontepec, incluyendo el consumo que de estos productos efectúe PEMEX Exploración y Producción, así como las mermas por derramas o quema de dichos productos, y las deducciones permitidas en este artículo, mediante declaración anual que se presentará a más tardar el último día hábil del mes de marzo del año siguiente al ejercicio de que se trate.
+
+Para la determinación de la base del derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec, serán deducibles los siguientes conceptos:
+
+I. El 100% del monto original de las inversiones realizadas para la exploración, recuperación secundaria, recuperación mejorada y pruebas tecnológicas, en el ejercicio en el que se efectúen;
+
+II. El 16.7% del monto original de las inversiones realizadas para el desarrollo y explotación de yacimientos de petróleo crudo o gas natural, en cada ejercicio, hasta agotar el monto de la inversión;
+
+III. El 5% del monto original de las inversiones realizadas en oleoductos, gasoductos, terminales, transporte o tanques de almacenamiento, en cada ejercicio, hasta agotar el monto de la inversión;
+
+IV. Los costos y gastos, considerándose como costos las erogaciones necesarias para la explotación de los campos de extracción de petróleo crudo y/o gas natural determinados de conformidad con las Normas de Información Financiera mexicanas, excepto las inversiones a que se refieren las fracciones I, II y III de este artículo y como gastos los de exploración, transportación o entrega de los hidrocarburos. Los costos y gastos se deducirán siempre y cuando hayan sido efectivamente pagados en el periodo al que corresponda el pago;
+
+V. La parte del derecho para la investigación científica y tecnológica en materia de energía a que se refiere el artículo 254 Bis de esta Ley que corresponda al valor de los hidrocarburos extraídos de los campos en el Paleocanal de Chicontepec;
+
+VI. La parte del derecho para la fiscalización petrolera a que se refiere el artículo 254 Ter de esta Ley que corresponda al valor de los hidrocarburos extraídos de los campos en el Paleocanal de Chicontepec, y
+
+VII. La parte del derecho sobre extracción de hidrocarburos a que se refiere el artículo 257 Bis de esta Ley que corresponda al valor de los hidrocarburos extraídos de los campos en el Paleocanal de Chicontepec.
+
+Las deducciones a que se refieren las fracciones II y III de este artículo deberán ser ajustadas conforme a lo establecido en la Ley del Impuesto sobre la Renta.
+
+El monto original de las inversiones a que se refieren las fracciones I, II y III de este artículo comprenderá, además del precio de las mismas, únicamente los impuestos al comercio exterior efectivamente pagados con motivo de tales inversiones.
+
+La deducción del monto original de las inversiones se podrá iniciar a partir de que PEMEX Exploración y Producción realice las erogaciones correspondientes o a partir de que utilice los bienes de que se trate. En ningún caso las deducciones por dichas inversiones, antes de realizar el ajuste a que se refiere el tercer párrafo de este artículo, rebasarán el 100% de su monto original.
+
+Cuando las inversiones, costos y gastos a que se refieren las fracciones I a IV de este artículo se refieran a bienes, obras o servicios utilizados o que beneficien a campos en el Paleocanal de Chicontepec, así como a campos ubicados fuera de dicho Paleocanal, para los efectos del derecho previsto en este artículo sólo podrá deducirse el monto que resulte de aplicar al monto original de las inversiones, costos y gastos, según corresponda, el por ciento que represente la producción de petróleo crudo y gas natural de los campos en el Paleocanal de Chicontepec, respecto del total de la producción de petróleo crudo y gas natural de todos los campos en los que se utilicen dichos bienes, obras y servicios.
+
+Los montos que se deduzcan conforme al presente artículo no podrán deducirse en términos del artículo 254 de esta Ley.
+
+El monto de la deducción por concepto de los costos, gastos e inversiones, relacionados con el petróleo crudo y gas natural asociado extraídos de los campos en el Paleocanal de Chicontepec, sin considerar los señalados en las fracciones V a VII del presente artículo, no excederá de 11 dólares de los Estados Unidos de América por barril de petróleo crudo.
+
+El monto de la deducción por concepto de los costos, gastos e inversiones relacionados con el gas natural no asociado extraído de los campos en el Paleocanal de Chicontepec, sin considerar los señalados en las fracciones V a VII de este artículo, no excederá de 2.70 dólares de los Estados Unidos de América por cada 1000 pies cúbicos de gas natural no asociado del volumen total extraído en el año de que se trate.
+
+La parte deducible de los gastos, costos e inversiones que rebase el monto máximo de deducción conforme a los dos párrafos anteriores, se podrá deducir en los 7 ejercicios inmediatos posteriores a aquél al que correspondan, de conformidad con las disposiciones de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+La Secretaría de Hacienda y Crédito Público podrá, mediante disposiciones de carácter general, definir los conceptos que formarán parte de las deducciones autorizadas en las fracciones I a IV de este artículo.
+
+Para la determinación del monto a pagar por el derecho ordinario sobre hidrocarburos a que se refiere el artículo 254 de esta Ley, así como de los pagos provisionales a que se refiere el artículo 255 de este ordenamiento, no se considerará el valor del petróleo crudo y gas natural extraídos de los campos en el Paleocanal de Chicontepec.
+
+En ningún caso serán deducibles los intereses de cualquier tipo a cargo de PEMEX Exploración y Producción, la reserva de exploración, los gastos de venta y los pagos por pensiones que se hagan con cargo a la reserva laboral. En el caso de que la reserva laboral tenga remanentes en el ejercicio, dicho remanente se reducirá de las deducciones realizadas en el mismo ejercicio.
+
+PEMEX Exploración y Producción establecerá un registro de los costos y gastos de la exploración y explotación por cada campo de extracción de petróleo crudo y/o gas natural en el Paleocanal de Chicontepec, así como de los tipos específicos de petróleo que se obtengan y deberá enviar a la Cámara de Diputados y al Servicio de Administración Tributaria la información periódica que se incorpore en dicho registro, poniendo a disposición de ambos los datos, estudios, reportes, prospectivas y demás fuentes de información en que se sustente la información incorporada al registro, con objeto de que puedan llevarse a cabo los actos de fiscalización que se consideren pertinentes a través de la Auditoría Superior de la Federación y del Servicio de Administración Tributaria.
+
+##### Artículo 257 Quáter.
+
+Por la extracción de petróleo crudo y gas natural de los campos en aguas profundas PEMEX Exploración y Producción estará obligado al pago anual del derecho especial sobre hidrocarburos para campos en aguas profundas, que se calculará aplicando la tasa que corresponda conforme a la siguiente tabla, según el rango en el que se ubique el precio promedio ponderado anual del barril de petróleo crudo exportado, a la diferencia que resulte entre el valor anual del petróleo crudo y gas natural extraídos en el año de cada campo en aguas profundas, incluyendo el consumo que de estos productos efectúe PEMEX Exploración y Producción, así como las mermas por derramas o quema de dichos productos, y las deducciones permitidas en este artículo.
+
+TABLA
+
+|   |   |   |
+|---|---|---|
+| Rango de precio promedio ponderado anual del barril de petróleo crudo exportado (Dólares de los Estados Unidos de América) | Tasa para el cálculo del derecho especial sobre hidrocarburos para campos en aguas profundas |  |
+| Límite inferior | Límite superior | (porcentaje) |
+| 0.01 | 60.00 | 60.0 |
+| 60.01 | 80.00 | 64.0 |
+| 80.01 | 90.00 | 68.0 |
+| 90.01 | en adelante | 71.5 |
+
+El pago del derecho especial sobre hidrocarburos para campos en aguas profundas se hará mediante declaración anual, por cada campo, que se presentará a más tardar el último día hábil del mes de marzo del año siguiente al ejercicio de que se trate, en la que se podrán acreditar los pagos provisionales mensuales efectivamente pagados de ese derecho correspondientes al ejercicio a que se refiera la declaración anual.
+
+La determinación del derecho especial sobre hidrocarburos para campos en aguas profundas, así como de los pagos provisionales a que se refiere el artículo 257 Quintus de esta Ley, se hará por cada campo de extracción de petróleo crudo y/o gas natural.
+
+Para la determinación de la base del derecho especial sobre hidrocarburos para campos en aguas profundas, serán deducibles los siguientes conceptos para cada campo:
+
+I. El 100% del monto original de las inversiones realizadas para la exploración. Esta deducción se aplicará a partir del ejercicio en que los hidrocarburos extraídos del campo de que se trate formen parte de la producción reportada por PEMEX Exploración y Producción.
+
+Las inversiones realizadas hasta la fecha del descubrimiento del primer campo productor en el área o permiso de exploración correspondiente se deducirán en el cálculo del derecho que establece este precepto correspondiente a dicho campo.
+
+Las inversiones que se realicen con posterioridad a la fecha señalada en el párrafo anterior y hasta que tenga lugar el descubrimiento del segundo campo productor se deducirán en el cálculo del derecho que establece este precepto correspondiente a este último campo. En caso de que se descubran más de dos campos productores en el área o permiso de exploración de que se trate, se aplicará la mecánica prevista en este párrafo para los campos adicionales.
+
+Si las inversiones en exploración conducen al descubrimiento simultáneo de más de un campo productor, el monto de deducción aplicable a cada campo será el que resulte de aplicar al monto original de las inversiones el por ciento que representen las reservas probadas en el campo productor de que se trate respecto del total de reservas probadas en los campos productores descubiertos simultáneamente a la fecha en que cualquiera de ellos inicie su producción;
+
+II. El 100% del monto original de las inversiones realizadas para la recuperación secundaria, en el ejercicio en el que se efectúen;
+
+III. El 16.7% del monto original de las inversiones realizadas para el desarrollo y explotación de yacimientos de petróleo crudo o gas natural, en cada ejercicio, hasta agotar el monto de la inversión;
+
+IV. El 5% del monto original de las inversiones realizadas en oleoductos, gasoductos, terminales, transporte o tanques de almacenamiento, en cada ejercicio, hasta agotar el monto de la inversión;
+
+V. Los costos y gastos, considerándose como costos las erogaciones necesarias para la explotación de los campos de extracción de petróleo crudo y/o gas natural determinados de conformidad con las Normas de Información Financiera mexicanas, excepto las inversiones a que se refieren las fracciones I a IV de este artículo y como gastos los de exploración, transportación o entrega de los hidrocarburos. Los costos y gastos se deducirán siempre y cuando hayan sido efectivamente pagados en el periodo al que corresponda el pago;
+
+VI. La parte del derecho para la investigación científica y tecnológica en materia de energía a que se refiere el artículo 254 Bis de esta Ley que corresponda al valor de los hidrocarburos extraídos en el campo de que se trate;
+
+VII. La parte del derecho para la fiscalización petrolera a que se refiere el artículo 254 Ter de esta Ley que corresponda al valor de los hidrocarburos extraídos en el campo de que se trate, y
+
+VIII. La parte del derecho sobre extracción de hidrocarburos a que se refiere el artículo 257 Bis de esta Ley que corresponda al valor de los hidrocarburos extraídos en el campo de que se trate.
+
+Las deducciones a que se refieren las fracciones III y IV de este artículo deberán ser ajustadas conforme a lo establecido en la Ley del Impuesto sobre la Renta.
+
+El monto original de las inversiones a que se refieren las fracciones I a IV de este artículo comprenderá, además del precio de las mismas, únicamente los impuestos al comercio exterior efectivamente pagados con motivo de tales inversiones.
+
+La deducción del monto original de las inversiones, con excepción de las indicadas en la fracción I de este artículo, se podrá iniciar a partir de que PEMEX Exploración y Producción realice las erogaciones correspondientes o a partir de que utilice los bienes de que se trate. En ningún caso las deducciones por dichas inversiones, antes de realizar el ajuste a que se refiere el quinto párrafo de este artículo, rebasarán el 100% de su monto original.
+
+Cuando las inversiones, costos y gastos a que se refieren las fracciones II a V de este artículo se refieran a bienes, obras o servicios utilizados o que beneficien a dos o más campos, el monto de la deducción aplicable a cada campo en aguas profundas será el que resulte de aplicar a los costos, los gastos o el monto original de las inversiones, el por ciento que las reservas probadas en el campo de que se trate represente respecto del total de reservas probadas en todos los campos en los que se utilicen dichos bienes, obras o servicios, a la fecha en que cualquiera de los campos en aguas profundas que los utilicen inicie su producción.
+
+Los montos que se deduzcan conforme al presente artículo no podrán deducirse en términos del artículo 254 de esta Ley.
+
+El monto de la deducción para cada campo en aguas profundas por concepto de las inversiones a las que se refiere la fracción I del presente artículo, no excederá de 3 dólares de los Estados Unidos de América por barril de petróleo crudo equivalente del volumen total extraído del mismo en el año de que se trate. La parte deducible de estas erogaciones que rebase el monto máximo de deducción en el ejercicio fiscal de que se trate se podrá deducir, en los términos de este párrafo, en los ejercicios posteriores hasta alcanzar el 100% del monto original de las inversiones.
+
+El monto de la deducción por concepto de los costos, gastos e inversiones, relacionados con el petróleo crudo y gas natural asociado extraídos del campo en aguas profundas de que se trate, sin considerar los señalados en las fracciones I y VI a VIII del presente artículo, no excederá de 16.5 dólares de los Estados Unidos de América por barril de petróleo crudo equivalente del volumen total extraído del mismo en el año de que se trate.
+
+El monto de la deducción por concepto de los costos, gastos e inversiones, relacionados con el gas natural no asociado extraído del campo en aguas profundas de que se trate, sin considerar los señalados en las fracciones I y VI a VIII del presente artículo, no excederá de 4 dólares de los Estados Unidos de América por cada 1000 pies cúbicos de gas natural no asociado del volumen total extraído del mismo en el año de que se trate.
+
+La suma de los montos máximos de deducción anual por concepto de los costos, gastos e inversiones deducibles a que se refieren las fracciones I a VIII de este artículo no podrá ser superior al 35% del valor del petróleo crudo y gas natural extraídos en el año del campo en aguas profundas de que se trate.
+
+Sin perjuicio de lo dispuesto por el décimo párrafo de este artículo, la parte deducible de los gastos, costos e inversiones que rebase el monto máximo de deducción conforme a los tres párrafos anteriores, se podrá deducir en los 10 ejercicios inmediatos posteriores a aquél al que correspondan de conformidad con las disposiciones de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público, sin que dicha deducción pueda aplicarse en la determinación de los derechos relativos a otro campo.
+
+La Secretaría de Hacienda y Crédito Público podrá, mediante disposiciones de carácter general, definir los conceptos que formarán parte de las deducciones autorizadas en las fracciones I a V de este artículo.
+
+Para la determinación del monto a pagar por el derecho ordinario sobre hidrocarburos a que se refiere el artículo 254 de esta Ley, así como de los pagos provisionales a que se refiere el artículo 255 de este ordenamiento, no se considerará el valor del petróleo crudo y gas natural extraídos de los campos en aguas profundas a que se refiere este artículo.
+
+En ningún caso serán deducibles los intereses de cualquier tipo a cargo de PEMEX Exploración y Producción, la reserva de exploración, los gastos de venta y los pagos por pensiones que se hagan con cargo a la reserva laboral. En el caso de que la reserva laboral tenga remanentes en el ejercicio, dicho remanente se reducirá de las deducciones realizadas en el mismo ejercicio.
+
+PEMEX Exploración y Producción establecerá un registro de los costos y gastos de la exploración y explotación por cada campo de extracción de petróleo crudo y/o gas natural en aguas profundas, así como de los tipos específicos de petróleo que se obtengan y deberá enviar a la Cámara de Diputados y al Servicio de Administración Tributaria la información periódica que se incorpore en dicho registro, poniendo a disposición de ambos los datos, estudios, reportes, prospectivas y demás fuentes de información en que se sustente la información incorporada al registro, con objeto de que puedan llevarse a cabo los actos de fiscalización que se consideren pertinentes a través de la Auditoría Superior de la Federación y del Servicio de Administración Tributaria.
+
+##### Artículo 257 Quintus.
+
+A cuenta de los derechos a que se refieren los artículos 257 Ter y 257 Quáter de esta Ley, se harán pagos provisionales mensuales, a más tardar el último día hábil del mes posterior a aquél al que correspondan los pagos.
+
+El monto del pago provisional se calculará aplicando la tasa establecida en el primer párrafo del artículo 257 Ter o la tasa que corresponda conforme a la tabla contenida en el artículo 257 Quáter de esta Ley al valor del petróleo crudo y gas natural extraídos de los campos en el Paleocanal de Chicontepec y de los campos en aguas profundas, según se trate, en el periodo comprendido desde el inicio del ejercicio y hasta el último día del mes al que corresponda el pago. De dicho valor se podrá disminuir la parte proporcional de los conceptos deducibles en términos de los artículos señalados, correspondiente al periodo de que se trate.
+
+Tratándose de las inversiones sólo podrá aplicarse la parte proporcional del monto deducible de la inversión que corresponda al número de meses completos en los que el bien o bienes objeto de la inversión hayan sido utilizados por PEMEX Exploración y Producción respecto de 12 meses, en la proporción que el número de meses comprendidos desde el inicio del ejercicio y hasta el último día del mes del periodo al que corresponda el pago representen en el total de meses comprendidos en el año.
+
+Al pago provisional determinado conforme a los párrafos anteriores, se le restarán los pagos provisionales del derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec o del derecho especial sobre hidrocarburos para campos en aguas profundas, según se trate, efectivamente pagados en los meses anteriores correspondientes al ejercicio de que se trate y la diferencia será el pago provisional a enterar.
+
+En la declaración anual del derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec o del derecho especial sobre hidrocarburos para campos en aguas profundas, a que se refieren los artículos 257 Ter y 257 Quáter de esta Ley, se podrán acreditar los pagos provisionales mensuales efectivamente pagados por concepto del derecho respectivo, correspondientes al ejercicio de que se trate.
+
+##### Artículo 257 Sextus.
+
+Para los efectos de los artículos 254, 257 Ter y 257 Quáter de esta Ley los siguientes costos y gastos no son deducibles:
+
+I. Los costos en que se incurra por negligencia o fraude de PEMEX Exploración y Producción o de las personas que actúen por cuenta de éste;
+
+II. Las comisiones pagadas a corredores;
+
+III. Los costos relacionados con la comercialización o transporte de petróleo crudo o gas natural más allá de los puntos de entrega;
+
+IV. Las multas o sanciones económicas en que se incurra por el incumplimiento de obligaciones legales o contractuales;
+
+V. Los gastos relacionados con el empleo de un experto independiente con el propósito de resolver disputas;
+
+VI. Los donativos;
+
+VII. Los costos en que se incurra por servicios jurídicos, excepto aquéllos previstos en las disposiciones de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público;
+
+VIII. Los gastos derivados del incumplimiento de las normas aplicables a la administración de riesgos;
+
+IX. Los gastos relacionados con la capacitación y programas de entrenamiento que no cumplan con las disposiciones de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público;
+
+X. Los gastos derivados del incumplimiento de las condiciones de garantía, así como las que resulten de la adquisición de bienes que no cuenten con una garantía del fabricante o su representante contra los defectos de fabricación de acuerdo con las prácticas generalmente utilizadas por la industria petrolera;
+
+XI. Las disminuciones en el valor de los bienes no usados en la industria petrolera;
+
+XII. Cualquier impuesto asociado de cualquier forma a los trabajadores de PEMEX Exploración y Producción;
+
+XIII. Los montos registrados como provisiones y reservas de los fondos, excepto las que se señalen en las disposiciones de carácter general que al efecto emita la Secretaría de Hacienda y Crédito Público;
+
+XIV. Los créditos a favor de PEMEX Exploración y Producción cuyos deudores se encuentren en suspensión de pagos, hasta la conclusión del juicio correspondiente en el que los deudores sean declarados insolventes;
+
+XV. Los costos legales por cualquier arbitraje que genere una disputa entre PEMEX Exploración y Producción, contratistas o subcontratistas, y
+
+XVI. Aquéllos que no sean estrictamente indispensables para las actividades por las que PEMEX Exploración y Producción está obligado al pago de los derechos establecidos en los artículos 254, 257 Ter y 257 Quáter de esta Ley.
+
 ##### Artículo 258.
 
 Para los efectos de los artículos a que se refiere este Capítulo, se considerará:
@@ -9858,11 +10152,41 @@ Los derechos se deberán pagar sobre la totalidad del petróleo crudo y gas natu
 
 Para los efectos de este Capítulo se entenderá como gas natural extraído, la extracción de la totalidad de gas natural menos el gas natural utilizado para la producción de hidrocarburos.
 
+##### Artículo 258 Bis.
+
+Para los efectos de los artículos 257 Bis, 257 Ter, 257 Quáter y 257 Quintus de esta Ley se considerarán como:
+
+I. Campos en aguas profundas, aquellos campos de extracción de petróleo crudo y/o gas natural que, en promedio, sus pozos se encuentren ubicados en zonas con un tirante de agua superior a 500 metros, y
+
+II. Campos en el Paleocanal de Chicontepec, aquellos campos de extracción de petróleo crudo y/o gas natural ubicados en los municipios de Castillo de Teayo, Coatzintla, Coyutla, Chicontepec, Espinal, Ixhuatlán de Madero, Temapache, Papantla, Poza Rica de Hidalgo, Tepetzintla o Tihuatlán, en el Estado de Veracruz de Ignacio de la Llave, o en los municipios de Francisco Z. Mena, Pantepec o Venustiano Carranza, en el Estado de Puebla.
+
 ##### Artículo 259.
 
 Para los efectos del presente Capítulo, cuando PEMEX Exploración y Producción enajene petróleo crudo o gas natural a partes relacionadas, estará obligado a determinar el valor del petróleo crudo y gas natural, considerando para esas operaciones, los precios y montos de contraprestaciones que hubiera utilizado con o entre partes independientes en operaciones comparables, aplicando para ello el método de precio comparable no controlado establecido en el artículo 216, fracción I de la Ley del Impuesto sobre la Renta.
 
 Tratándose de costos, gastos e inversiones realizados o adquiridos con partes relacionadas, PEMEX Exploración y Producción considerará para esas operaciones, los precios y montos de contraprestaciones que hubiera utilizado con o entre partes independientes en operaciones comparables, aplicando para esos efectos lo dispuesto en los artículos 92, 215 y 216 de la Ley del Impuesto sobre la Renta.
+
+##### Artículo 259 Bis.
+
+PEMEX Exploración y Producción presentará anualmente ante la Secretaría de Hacienda y Crédito Público un reporte anual de las inversiones, costos y gastos que, de conformidad con lo establecido en este capítulo, haya deducido en el ejercicio fiscal de que se trate.
+
+En el reporte a que se refiere este artículo PEMEX Exploración y Producción deberá incluir las inversiones, costos y gastos que haya realizado en el ejercicio de que se trate por cada campo de extracción de hidrocarburos, así como proyecciones de éstas para los dos ejercicios siguientes al que se reporte y en caso de que las inversiones, gastos y costos en los que haya incurrido en el ejercicio fiscal de que se trate hayan presentado más de un 10% de diferencias respecto de los montos proyectados, deberá incluir la justificación correspondiente.
+
+Junto con el reporte a que se refiere el párrafo anterior, PEMEX Exploración y Producción deberá presentar ante la Secretaría de Hacienda y Crédito Público la siguiente información:
+
+I.- Una base de datos que contenga los proyectos de explotación de hidrocarburos en la que se incluyan, por cada campo de extracción, las reservas y la producción de petróleo crudo y/o gas natural, además de los conceptos señalados en el segundo párrafo de este artículo;
+
+II.- La metodología utilizada para elaborar las proyecciones de producción de hidrocarburos, así como de las inversiones, gastos y costos a que se refiere el segundo párrafo de este artículo, y
+
+III.- Las premisas y supuestos empleados en las proyecciones a que se refiere el segundo párrafo de este artículo, entre las que se encuentran, factores de recuperación, interpretación sísmica, número y técnicas de pozos perforados, así como los criterios para la reclasificación de reservas.
+
+La Secretaría de Hacienda y Crédito Público podrá solicitar la información adicional que considere conveniente en relación con el reporte anual y la información a que se refiere este artículo, así como emitir las disposiciones de carácter general que sean necesarias para regular su presentación.
+
+El reporte anual y la información a que se refiere este artículo deberán entregarse a más tardar el 31 de marzo del ejercicio fiscal siguiente a aquél que se reporte.
+
+##### Artículo 259 Ter.
+
+Los registros a que se refieren los artículos 254 último párrafo, 257 Ter último párrafo y 257 Quáter último párrafo, de esta Ley se realizarán conforme a las disposiciones de carácter general que al efecto emita el Servicio de Administración Tributaria.
 
 ##### Artículo 260.
 
@@ -9874,9 +10198,9 @@ II. A cuenta de los pagos provisionales mensuales a que se refiere el artículo 
 
 ##### Artículo 261.
 
-Para los efectos del artículo 2o. de la Ley de Coordinación Fiscal, a la recaudación obtenida por el derecho ordinario sobre hidrocarburos a que se refiere el artículo 254 de esta ley, se le aplicará la tasa de 85.31%; el monto que resulte de esta operación se considerará como recaudación federal participable.
+Para los efectos del artículo 2 de la Ley de Coordinación Fiscal, a la recaudación obtenida por el derecho ordinario sobre hidrocarburos, por el derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec y por el derecho especial sobre hidrocarburos para campos en aguas profundas, a que se refieren los artículos 254, 257 Ter y 257 Quáter de esta Ley, respectivamente, se le aplicará la tasa de 85.31%; el monto que resulte de esta operación se considerará como recaudación federal participable.
 
-Asimismo, el 3.17% de la recaudación obtenida por el derecho ordinario sobre hidrocarburos a que se refiere el artículo 254 de esta Ley, se multiplicará por el factor de 0.0148; el monto que resulte de esta operación, se destinará a los municipios colindantes con la frontera o litorales por los que se realice materialmente la salida del país de los hidrocarburos.
+El 3.17% de la recaudación obtenida por el derecho ordinario sobre hidrocarburos, por el derecho especial sobre hidrocarburos para campos en el Paleocanal de Chicontepec y por el derecho especial sobre hidrocarburos para campos en aguas profundas, a que se refieren los artículos 254, 257 Ter y 257 Quáter de esta Ley, respectivamente, se multiplicará por el factor de 0.0148; el monto que resulte de esta operación se destinará a los municipios colindantes con la frontera o litorales por los que se realice materialmente la salida del país de los hidrocarburos.
 
 PEMEX Exploración y Producción debe informar mensualmente a la Secretaría de Hacienda y Crédito Público los montos y los Municipios a que se refiere el párrafo anterior.
 
@@ -10626,7 +10950,9 @@ El pago del derecho a que se refiere esta fracción se efectuará mensualmente m
 
 III. \$19.28 por cada metro cuadrado o fracción que se use o aproveche para actividades o eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones realizado en espacios exteriores de cualquier tipo.
 
-IV. \$5,356.00 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos, salas y aulas.
+IV. \$5,356.00 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como salas y aulas.
+
+Tratándose de eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en auditorios, vestíbulos, teatros experimentales y foros al aire libre, por cada uno \$15,000.00
 
 V. \$25,000.00 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados en bibliotecas y teatros.
 
@@ -13968,11 +14294,7 @@ XV. Para los efectos de lo dispuesto en el artículo 231, siempre que existan lo
 
 **Tercero.** Los concesionarios que hayan obtenido frecuencias o bandas de frecuencias mediante licitación pública antes del 1o. de enero de 2003, no pagarán los derechos por el uso del espectro a que se refiere el Capítulo XI, del Título II de la Ley Federal de Derechos, correspondiente a las frecuencias o bandas de frecuencias que hubieren licitado y que por ellas se hubiese pagado la totalidad del monto económico a que se refiere el artículo 14 de la Ley Federal de Telecomunicaciones. Lo anterior únicamente aplicará durante el periodo de vigencia de la concesión originalmente otorgada, sin considerar las renovaciones o prórrogas que, en su caso, otorgue la autoridad competente a partir del 1o. de enero de 2003, con excepción de aquellos cuyo título de concesión establezca expresamente la obligación de pagar derechos por el uso, goce o aprovechamiento de bandas de frecuencias del espectro radioeléctrico.
 
-**Cuarto.** Los derechos establecidos en los artículos 244-B y 244-C de la Ley Federal de Derechos, únicamente se aplicarán a las nuevas concesiones que se otorguen a partir del 1o. de enero de 2003; a las bandas de frecuencia en las que se autorice después del 1o. de enero de 2003 proporcionar nuevos servicios; así como a las concesiones y permisos que se prorroguen o renueven, después de esa fecha.
-
-Los concesionarios y permisionarios de las bandas de frecuencia ubicadas en los rangos señalados en los artículos 244-B y 244-C de la Ley Federal de Derechos, deberán cubrir las obligaciones fiscales contenidas en sus respectivos títulos de concesión o permisos, así como los derechos correspondientes.
-
-Los concesionarios y permisionarios que cubran las cuotas señaladas en los artículos 244-B y 244-C de la Ley Federal de Derechos, no estarán obligados al pago de otros derechos por el uso de bandas de frecuencia del espectro radioeléctrico establecidos en la Sección Unica del Capítulo XI del Título II de la mencionada Ley, por las mismas bandas gravadas en los artículos antes citados.
+**Cuarto.** (Se deroga).
 
 **Quinto.** Se condonan los derechos generados durante el ejercicio fiscal de 2002, relativos al aprovechamiento no extractivo de ballenas en zonas federales, originado por el desarrollo de actividades de observación y acercamiento de ballenas a que se refiere el artículo 238-B del Decreto por el que se Reforman, Adicionan y Derogan diversas disposiciones de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 1o. de enero de 2002.
 
@@ -14112,11 +14434,7 @@ Estado de Veracruz: Alvarado, Ángel R. Cabada, Catemaco, Ignacio De La Llave, I
 
 XVI. Queda sin efectos el artículo Cuarto Transitorio del "Decreto por medio del cual se Reforman, Adicionan y Derogan Diversas Disposiciones de la Ley Federal de Derechos y la Ley Federal de Cinematografía", publicado en el Diario Oficial de la Federación el 30 de diciembre de 2002.
 
-XVII. Los derechos establecidos en los artículos 244-B, 244-C y 244-D de la Ley Federal de Derechos, únicamente se aplicarán a las nuevas concesiones que se otorguen a partir del 1º de enero de 2004; así como a las concesiones y permisos que se prorroguen o renueven, después de esa fecha.
-
-Los concesionarios y permisionarios de las bandas de frecuencia ubicadas en los rangos señalados en los artículos 244-B, 244-C y 244-D, deberán cubrir las obligaciones fiscales contenidas en sus respectivos títulos de concesión o permisos, así como los derechos correspondientes.
-
-Los concesionarios y permisionarios que cubran las cuotas señaladas en los artículos 244-B, 244-C y 244-D, no estarán obligados al pago de otros derechos por el uso de bandas de frecuencia del espectro radioeléctrico establecidos en la Sección Única del CAPÍTULO XI del Título II de la Ley Federal de Derechos, por las mismas bandas gravadas en los artículos antes citados.
+XVII. (Se deroga).
 
 XVIII. Se condonan los derechos generados durante el ejercicio fiscal de 2003, relativos al aprovechamiento no extractivo de ballenas en zonas federales, originado por el desarrollo de actividades de observación y acercamiento de ballenas a que se refería el artículo 238-B del Decreto por el que se Reforman, Adicionan y Derogan diversas disposiciones de la Ley Federal de Derechos, publicado en el Diario Oficial de la Federación el 30 de diciembre de 2002.
 
@@ -14496,7 +14814,7 @@ México, D.F., a 20 de diciembre de 2006.- El Jefe del Servicio de Administraci�
 
 Los pagos provisionales a cuenta de este derecho, establecidos en el artículo 255 de esta Ley, se calcularán aplicando la tasa anterior, según el año que corresponda.
 
-**Artículo Quinto.** La disminución en el pago por concepto del derecho ordinario sobre hidrocarburos que obtenga PEMEX Exploración y Producción, derivada de la aplicación del régimen fiscal contenido en el presente Decreto, en comparación con los montos que hubiera cubierto con el régimen vigente hasta el 2007, se destinará a inversión en infraestructura de Petróleos Mexicanos en la industria petrolera, de conformidad con lo que establezca el Presupuesto de Egresos de la Federación.
+**Artículo Quinto.** La disminución en el pago por concepto del derecho ordinario sobre hidrocarburos que obtenga PEMEX Exploración y Producción, derivada de la aplicación del régimen fiscal contenido en el Capítulo XII del Título Segundo de la Ley Federal de Derechos, aplicando la tasa que corresponda a la diferencia que resulte entre el valor anual del petróleo crudo y gas natural extraídos en el año y las deducciones permitidas en el artículo 254 del citado ordenamiento, en comparación con los montos que hubiera cubierto con el régimen fiscal contenido en el citado Capítulo vigente hasta el 2007, se destinará a inversión en infraestructura y a mantenimiento de Petróleos Mexicanos en la industria petrolera, de conformidad con lo que establezca el Presupuesto de Egresos de la Federación.
 
 **Artículo Sexto.** A partir de la entrada en vigor de este Decreto y hasta el año 2011 el derecho para la investigación científica y tecnológica en materia de energía a que se refiere el artículo 254 Bis de la Ley Federal de Derechos se determinará conforme a las siguientes disposiciones:
 
@@ -14579,7 +14897,7 @@ III. Costos de explotación mayores a 13.5 dólares por barril de petróleo crud
 
 Para los campos abandonados, que no hayan sido explotados en los cinco años anteriores al 31 de diciembre de 2006, no se considerará la característica establecida en la fracción III de este artículo.
 
-PEMEX Exploración y Producción presentará para autorización de la Secretaría de Hacienda y Crédito Público un inventario de campos abandonados y en proceso de abandono. El inventario se entregará a más tardar el 31 de marzo de 2008, previa opinión favorable de la Secretaría de Energía.
+PEMEX Exploración y Producción presentará para autorización de la Secretaría de Hacienda y Crédito Público un inventario de campos abandonados y en proceso de abandono. El inventario se entregará a más tardar el 31 de diciembre de 2008, previa opinión favorable de la Secretaría de Energía.
 
 No podrán incorporarse otros campos al inventario a que se refiere el párrafo anterior, una vez que éste haya sido autorizado por la Secretaría de Hacienda y Crédito Público.
 
@@ -14587,9 +14905,9 @@ Los recursos excedentes que obtenga PEMEX Exploración y Producción, después d
 
 El organismo podrá disponer de los recursos del Fondo a que se refiere el párrafo anterior para financiar proyectos registrados ante la Secretaría de Hacienda y Crédito Público y que cuenten con la aprobación de la Secretaría de Energía. Esos recursos deberán destinarse a inversiones en exploración, explotación, almacenamiento y transporte de petróleo y gas.
 
-El derecho a que se refiere este artículo se aplicará para cada campo en proceso de abandono, una vez que la producción adicional sea igual o mayor a un porcentaje de la producción base que se proyecta para esos campos, con base en la declinación observada en los últimos años. Para 2008 dicho porcentaje será 25 y para 2009 y ejercicios fiscales subsecuentes el porcentaje será 50.
+(Se deroga décimo quinto párrafo)
 
-Para efectos del párrafo anterior, el inventario de campos abandonados y en proceso de abandono a que se refiere este artículo deberá incluir la trayectoria anual de las proyecciones de las producciones base de los campos en proceso de abandono por los años desde 2008 hasta 2027. La trayectoria deberá contar con el visto bueno de la Secretaría de Energía y la autorización de la Secretaría de Hacienda y Crédito Público, en los mismos términos que dicho inventario.
+El inventario de campos abandonados y en proceso de abandono a que se refiere este artículo deberá incluir la trayectoria anual de las proyecciones de las producciones base de los campos en proceso de abandono por los años desde 2008 hasta 2027. La trayectoria deberá contar con el visto bueno de la Secretaría de Energía y la autorización de la Secretaría de Hacienda y Crédito Público, en los mismos términos que dicho inventario.
 
 **Artículo Octavo.** El monto de la recaudación federal participable a que se refiere el párrafo primero del artículo 261 de la Ley Federal de Derechos, en el año 2008 se calculará aplicando la tasa de 81.72%. En el año 2009 se calculará con base en una tasa de 82.52%; durante 2010 se calculará aplicando una tasa de 83.28%; y en 2011 se calculará aplicando una tasa de 83.96%.
 
@@ -14790,3 +15108,143 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2008
 Atentamente
 
 México, D.F., a 18 de diciembre de 2007.- El Jefe del Servicio de Administración Tributaria, José María Zubiría Maqueo.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2008*
+
+**ARTÍCULO PRIMERO.** Se REFORMAN los artículos 18-A, primer párrafo; 18-B; 19-E, fracción II; 19-F, fracción II; 29, fracción XX; 29-B, fracciones I, incisos a), numerales 1, segundo párrafo, 2, segundo párrafo y 3, segundo párrafo, b), numerales 1, segundo párrafo, 2, segundo párrafo y 3, segundo párrafo, c), segundo párrafo, d), segundo párrafo, e), segundo párrafo, f), segundo párrafo, g), segundo párrafo, h), segundo párrafo, i), primer párrafo, numerales 1, segundo párrafo y 2, segundo párrafo, j), k) y l) y IV, primer párrafo, y el último párrafo del artículo; 29-D, fracciones VIII, segundo párrafo, XI, inciso a) y XV, primero y segundo párrafos, y el último párrafo del artículo; 29-E, fracciones XIV, segundo párrafo y XVI; 29-F, fracciones I, incisos a), numerales 1, segundo párrafo, 2, incisos i), segundo párrafo y ii), segundo párrafo, y 3, segundo párrafo, b), segundo párrafo, c), segundo párrafo, d), segundo párrafo, e), segundo párrafo, f), g), segundo párrafo y III; 29-I, primero, segundo, cuarto y actual octavo párrafos; 40, segundo y tercer párrafos; 59, en su encabezado y fracciones II y III; 60; 61; 90, fracción III en su encabezado; 162, apartado C, primer párrafo; 163; 184, fracciones I, II, III, IV, XII, XVIII y XXI; 194-F-1, fracción IV; 194-T, tercer párrafo; 194-T-4; 194-T-5; 194-T-6, en su encabezado y fracción I; 194-U, en su encabezado y fracciones I, II y VIII; 195, fracciones I, incisos a), b) y e), y III en su encabezado e incisos a) y b); 195-A, fracciones I y IX, primer párrafo; 195-C, fracción II; 195-G, fracciones I, inciso a) y II en su encabezado e incisos a) y b); 195-I, fracciones II y VI; 227, segundo párrafo; 232-D, en la clasificación de las zonas IX y X, y 288-A-3, fracción IV; se ADICIONAN los artículos 14-B; 29, fracciones XXIII, XXIV y XXV; 29-B, fracción I, incisos m), n) y ñ); 29-D, fracciones XX y XXI; 29-H, segundo párrafo; 40, incisos ñ) o), p) y q); 59, fracción V; 161; 184, fracción XXVI; 187, apartados A, fracción I, con un segundo párrafo, C, fracción I, con un segundo párrafo y D, fracción II, con un segundo párrafo; 195-G, con una fracción V; 195-I con un último párrafo; 198 fracción I con las áreas naturales protegidas, Parque Nacional Zona Marina del Archipiélago de Espíritu Santo y Reserva de la Biosfera Bahía de los Ángeles, canales de Ballenas y Salsipuedes; 232-C, con una zona XI en la tabla de zonas y usos y con un último párrafo; 232-D con una zona XI y 243, y se DEROGAN los artículos 8o., fracción IX, y último párrafo; 14-A, fracción I, inciso b); 29-B, fracción I, último párrafo; 29-C; 29-D, fracciones XV, último párrafo y XVIII, último párrafo; 29-I, sexto párrafo, pasando los actuales séptimo a noveno párrafos a ser sexto a octavo párrafos; 195, fracción II; 195-A, fracción VII, tercer párrafo; 195-G, fracciones II, inciso c), IV, inciso b), y el último párrafo del artículo; 195-Y, y 244, de la Ley Federal de Derechos para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.** Se deroga el transitorio cuarto del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos y de la Ley Federal de Cinematografía", publicado en el mismo órgano de difusión el 30 de diciembre de 2002.
+
+**ARTÍCULO TERCERO.** Se deroga la fracción XVII del artículo décimo del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos, de la Ley Federal del Impuesto sobre Automóviles Nuevos y de la Ley Federal de Derechos", publicado en el Diario Oficial de la Federación el 31 de diciembre de 2003.
+
+**ARTÍCULO CUARTO.** Se reforma el artículo Quinto Transitorio del "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Derechos, en materia de hidrocarburos y se derogan y reforman diversas disposiciones del Decreto que reforma diversas disposiciones del Título Segundo, Capítulo XII, de la Ley Federal de Derechos, publicado el 21 de diciembre de 2005 en el Diario Oficial de la Federación", publicado en el citado órgano de difusión el 1 de octubre de 2007, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2009, salvo la derogación del artículo 14-A, fracción I, inciso b) y la adición del artículo 14-B, de la Ley Federal de Derechos, que entrarán en vigor el 1 de enero de 2010.
+
+**Segundo.** Durante el año de 2009, se aplicarán en materia de derechos las siguientes disposiciones:
+
+I. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se extraigan y utilicen en los municipios de Coatzacoalcos y Minatitlán del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 7 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+II. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se utilicen en los municipios de Lázaro Cárdenas del Estado de Michoacán y Hueyapan de Ocampo del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 9 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+III. Para los efectos de lo dispuesto en el artículo 232, fracción IV de la Ley Federal de Derechos, las personas físicas y las morales que usen o aprovechen los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, que realicen actividades agrícolas o pecuarias pagarán el 30% de la cuota del derecho establecida en dicha fracción.
+
+IV. No pagarán el derecho a que se refiere el artículo 8o., fracción I de la Ley Federal de Derechos, aquellos turistas que visiten el país por vía terrestre, cuya estancia no exceda de siete días en el territorio nacional. Para el caso que se exceda dicho periodo, el derecho se pagará al momento de la salida del territorio nacional.
+
+V. En relación al registro de título de técnico o profesional técnico, técnico superior universitario o profesional asociado, se aplicarán en materia de derechos las siguientes disposiciones:
+
+a). Por el registro de título de técnico o profesional técnico, expedidos por Instituciones del Sistema Educativo Nacional que impartan educación del tipo medio superior, así como la expedición de la respectiva cédula profesional, se pagará el 30% del monto a que se refieren las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+b). Por el registro de título de técnico superior universitario o profesional asociado, expedidos por Instituciones del Sistema Educativo Nacional que impartan educación de tipo superior, así como por la expedición de la respectiva cédula, se pagará el 50% del monto a que se refieren las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+VI. Para los efectos de los derechos por los servicios que presta la Dirección General de Educación Tecnológica Agropecuaria, de conformidad con las fracciones XII y XIV del artículo 186 de la Ley Federal de Derechos, se pagará el 50% del monto establecido en dichas fracciones.
+
+VII. No se pagará el derecho por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado B de la Ley Federal de Derechos, cuando el concesionario entregue agua para uso público urbano a municipios o a organismos operadores municipales de agua potable, alcantarillado y saneamiento. En este caso, el concesionario podrá descontar del pago del derecho que le corresponda por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado A de la referida Ley, el costo comprobado de instalación y operación de la infraestructura utilizada para la entrega de agua de uso público urbano, sin que en ningún caso exceda del monto del derecho a pagar. Lo anterior, previa aprobación del programa que al efecto deberá ser presentado a la Comisión Nacional del Agua.
+
+VIII. Para los efectos de los artículos 198, fracción III, 198-A, fracción III y 238-C, fracción II, la cuota del derecho a pagar por persona, por año, para todas las áreas naturales protegidas será de \$260.00.
+
+**Tercero.** Para los efectos de lo dispuesto en el artículo 231 de la Ley Federal de Derechos, el pago del derecho por el uso o aprovechamiento de aguas nacionales utilizadas en los municipios del territorio mexicano que a continuación se señalan, durante el ejercicio fiscal de 2009 se efectuará de conformidad con las zonas de disponibilidad de agua como a continuación se indica:
+
+ZONA 6.
+
+Estado de Oaxaca: Excepto los municipios comprendidos en las zonas 4, 5, 7, 8 y 9.
+
+ZONA 7.
+
+Estado de Oaxaca: Abejones, Concepción Pápalo, Guelatao de Juárez, Natividad, Nuevo Zoquiapam, San Francisco Telixtlahuaca, San Juan Atepec, San Jerónimo Sosola, San Juan Bautista Atatlahuca, San Juan Bautista Jayacatlán, San Juan del Estado, San Juan Evangelista Analco, San Juan Chicomezúchil, San Juan Quiotepec, San Juan Tepeuxila, San Miguel Aloapam, San Miguel Amatlán, San Miguel Chicahua, San Miguel Huautla, San Miguel del Río, San Pablo Macuiltiangís, San Pedro Jaltepetongo, San Pedro Jocotipac, Santa Ana Yareni, Santa Catarina Ixtepeji, Santa Catarina Lachatao, Santa María Apazco, Santa María Ixcatlán, Santa María Jaltianguis, Santa María Pápalo, Santa María Texcaltitlán, Santa María Yavesía, Santiago Apoala, Santiago Huauclilla, Santiago Nacaltepec, Santiago Tenango, Santiago Xiacui, Santos Reyes Pápalo, Tecocuilco de Marcos Pérez, Teotitlán del Valle y Valerio Trujano.
+
+ZONA 8.
+
+Estado de Oaxaca: Loma Bonita.
+
+Estado de Puebla: Chalchicomula de Sesma y Esperanza.
+
+Estado de Tabasco: Jalpa de Méndez, Nacajuca y Paraíso.
+
+ZONA 9.
+
+Todos los municipios del Estado de Chiapas.
+
+Estado de Oaxaca: Acatlán de Pérez Figueroa, Asunción Cacalotepec, Ayotzintepec, Capulalpam de Méndez, Chiquihuitlán de Benito Juárez, Cosolopa, Cuyamecalco Villa de Zaragoza, Eloxochitlán de Flores Magón, Huautepec, Huautla de Jiménez, Ixtlán de Juárez, Mazatlán Villa de Flores, Mixitlán de la Reforma, San Andrés Solaga, San Andrés Teotilalpam, San Andrés Yaá, San Baltazar Yatzachi El Bajo, San Bartolomé Ayautla, San Bartolomé Zoogocho, San Cristóbal Lachirioag, San Felipe Jalapa de Díaz, San Felipe Usila, San Francisco Cajonos, San Francisco Chapulapa, San Francisco Huehuetlán, San Ildefonso Villa Alta, San Jerónimo Tecoatl, San José Chiltepec, San José Independencia, San José Tenango, San Juan Bautista Tlacoatzin, San Juan Bautista Tuxtepec, San Juan Bautista Valle Naci, San Juan Coatzospam, San Juan Comaltepec, San Juan Cotzocon, San Juan Juquila Vijanos, San Juan Lalana, San Juan Petlapa, San Juan Tabaá, San Juan Yae, San Juan Yatzona, San Lorenzo Cuaunecuiltitla, San Lucas Camotlán, San Lucas Ojitlán, San Lucas Zoquiapam, San Mateo Cajonos, San Mateo Yoloxochitlán, San Melchor Betaza, San Miguel Quetzaltepec, San Miguel Santa Flor, San Miguel Soyaltepec, San Miguel Yotao, San Pablo Yoganiza, San Pedro Cajonos, San Pedro Ixcatlán, San Pedro Ocopetatillo, San Pedro Ocotepec, San Pedro Sochiapam, San Pedro Teutila, San Pedro y San Pablo Ayutla, San Pedro Yaneri, San Pedro Yolox, Santa Ana Ateixtlahuaca, Santa Ana Cuauhtémoc, Santa Cruz Acatepec, Santa María Alotepec, Santa María Chilchotla, Santa María Jacatepec, Santa María La Asunción, Santa María Temaxcalapa, Santa María Teopoxco, Santa María Tlahuitoltepec, Santa María Tlalixtac, Santa María Yalina, Santiago Atitlán, Santiago Camotlán, Santiago Choapam, Santiago Comaltepec, Santiago Jocotepec, Santiago Lalopa, Santiago Laxopa, Santiago Texcalcingo, Santiago Yaveo, Santiago Zacatepec, Santiago Zoochila, Santo Domingo Albarradas, Santo Domingo Roayaga, Santo Domingo Xagacía, Tamazulapam Del Espíritu Santo, Tanetze De Zaragoza, Totontepec Villa De Morelos, Villa Díaz Ordaz, Villa Hidalgo y Villa Talea De Castro.
+
+Estado de Puebla: Coyomeapan, Eloxochitlán, San Sebastián Tlacotepec, Zoquitlán.
+
+Estado de Tabasco: Balancán, Cárdenas, Centro, Cunduacán, Centla, Comalcalco, Emiliano Zapata, Huimanguillo, Jalapa, Jonuta, Macuspana, Tacotalpa, Teapa y Tenosique.
+
+Estado de Veracruz: Alvarado, Ángel R. Cabada, Catemaco, Ignacio De La Llave, Ixmatlahuacán, José Azueta, Lerdo De Tejada, Omealca, Saltabarranca, Tatahuicapan De Juárez, Tierra Blanca y Tlalixcoyan y los municipios que no estén comprendidos en las zonas 6, 7 y 8.
+
+**Cuarto.** Para los efectos del derecho a que se refiere el inciso a) de la fracción I del artículo 195 de la Ley Federal de Derechos, en el año 2010 se pagará la cuota de \$15,000.00 y a partir de 2011 se pagará la cuota de \$18,440.00.
+
+**Quinto.** Las personas físicas o morales que se ubiquen en los supuestos previstos en el artículo 244-A de la Ley Federal de Derechos y hayan obtenido concesiones o permisos para el uso, goce, aprovechamiento o explotación del espectro radioeléctrico antes de la entrada en vigor de la Ley Federal de Telecomunicaciones pagarán los derechos que correspondan conforme al citado precepto.
+
+Los concesionarios o permisionarios de bandas de frecuencias del espectro radioeléctrico cuyos títulos hayan sido otorgados o prorrogados a partir de la entrada en vigor de la Ley Federal de Telecomunicaciones y hasta el 31 de diciembre de 2003 no pagarán los derechos establecidos en los artículos 244-A al 244-D de la Ley Federal de Derechos.
+
+Los concesionarios de bandas de frecuencias del espectro radioeléctrico cuyos títulos hayan sido otorgados o prorrogados con posterioridad al 1 de enero de 2004 o sean otorgados o prorrogados a partir de la entrada en vigor del presente Decreto, pagarán los derechos establecidos en los artículos 244-B, 244-C o 244-D de la Ley Federal de Derechos, según corresponda.
+
+Los concesionarios y permisionarios a los que se refiere este transitorio no estarán obligados al pago de otros derechos por el uso, goce, aprovechamiento o explotación de bandas de frecuencias del espectro radioeléctrico establecidos en la Sección Única del Capítulo XI del Título II de la Ley Federal de Derechos, distintos a los que para cada uno se indican en esta disposición.
+
+El pago de los derechos a que se refieren los párrafos anteriores se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión o permisos.
+
+**Sexto.** A partir del 1 de enero de 2009 y para los efectos del artículo 278-A de la Ley Federal de Derechos, se consideran cuerpos receptores tipo "C", además de los señalados como tales en el artículo antes citado, los siguientes cuerpos de propiedad nacional, receptores de las descargas de aguas residuales ubicados en el Estado de Jalisco: Río San Pedro o Verde y sus afluentes directos e indirectos hasta el sitio de Arcediano, en los municipios de Teocaltiche, Jalostotitlán, Mexticacán, Cañadas de Obregón, San Juan de los Lagos, San Miguel El Alto, Valle de Guadalupe, Yahualica de González Gallo, Cuquio, Tepatitlán de Morelos, Acatic, Zapotlanejo e Ixtlahuacán del Río; Río Santiago y sus afluentes directos e indirectos hasta el sitio de Arcediano, en los municipios de Ocotlán, Poncitlán, Zapotlán del Rey, Chapala, Guadalajara, Ixtlahuacán de los Membrillos, Ixtlahuacán del Río, Juanacatlán, El Salto, Tlajomulco de Zúñiga, Tlaquepaque, Tonalá, Zapopan y Zapotlanejo, y Río Zula o los Sabinos y sus afluentes directos e indirectos en los municipios de Arandas, Atotonilco El Alto, Tototlán y Ocotlán.
+
+México, D.F., a 21 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria del Carmen Pinete Vargas, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Derechos, relativo al régimen fiscal de Petróleos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 13 de noviembre de 2008*
+
+**ARTÍCULO PRIMERO.-** Se REFORMA el artículo 261, primer y segundo párrafos, y se ADICIONAN los artículos 257 Bis; 257 Ter; 257 Quáter; 257 Quintus; 257 Sextus; 258 Bis, 259 Bis y 259 Ter, de la Ley Federal de Derechos, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.** Se REFORMA el Artículo Séptimo transitorio, décimo primer y décimo sexto párrafos, y se DEROGA el Artículo Séptimo transitorio, décimo quinto párrafo, del "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Derechos, en materia de hidrocarburos y se derogan y reforman diversas disposiciones del Decreto que reforma diversas disposiciones del Título Segundo, Capítulo XII, de la Ley Federal de Derechos, publicado el 21 de diciembre de 2005", publicado en el Diario Oficial de la Federación el 1 de octubre de 2007, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** En tanto el Servicio de Administración Tributaria no emita las disposiciones de carácter general a que se refiere el artículo 259 Ter de la Ley Federal de Derechos, PEMEX Exploración y Producción realizará los registros correspondientes en la forma en que hasta la entrada en vigor del presente Decreto ha realizado los registros a que se refiere el artículo 254 último párrafo de la Ley Federal de Derechos.
+
+**Tercero.** Para los efectos de los artículos 257 Ter, 257 Quáter y 257 Quintus de la Ley Federal de Derechos sólo serán deducibles los gastos, costos e inversiones realizadas a partir de la entrada en vigor del presente Decreto, así como el monto original de las inversiones realizadas con anterioridad a dicha fecha que no haya sido deducido de conformidad con el artículo 254 de dicho ordenamiento.
+
+México, D.F., a 21 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### TERCERA Resolución de modificaciones a la Resolución Miscelánea Fiscal para 2008 y sus anexos 1, 7, 11, 15, 19, 26 y 27.
+
+*Publicada en el Diario Oficial de la Federación el 26 de diciembre de 2008*
+
+**Transitorios**
+
+**Primero.** La presente Resolución entrará en vigor al día siguiente de su publicación, excepto la modificación al Glosario en su numeral 23, las reformas a las reglas I.12.1.; I.12.2.; I.12.3.; I.12.4.; I.12.5.; I.12.6.; I.12.7.; I.12.8 del Libro primero y II.12.1., del Libro segundo; así como la derogación de las reglas II.12.2. y II.12.3. del Libro segundo, las cuales entrarán en vigor el 1 de enero de 2009.
+
+**Segundo.** Para los efectos de la regla II.11.2., primer párrafo, el aviso respecto de la información correspondiente al segundo semestre de 2008, se podrá presentar a más tardar el 31 de diciembre de 2008 y respecto de la información correspondiente al primer semestre de 2009, se podrá presentar a más tardar el 31 de marzo de 2009.
+
+Atentamente
+
+México, D.F., a 16 de diciembre de 2008.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+Anexo 19 de la Resolución Miscelánea Fiscal para 2008
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2009
+
+……….
+
+Atentamente
+
+México, D.F., a 16 de diciembre de 2008.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
