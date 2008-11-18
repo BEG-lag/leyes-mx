@@ -3,12 +3,12 @@ title: Ley Federal de Sanidad Vegetal
 abbreviation: LFSV
 slug: lfsv
 published_dof: 1994-01-05
-last_reform_dof: 2007-07-26
+last_reform_dof: 2008-11-18
 articles: 96
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
-archived: https://web.archive.org/web/20071122211630/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
-source_sha256: 33af377ed006984cb3dafafcecb10dbc3b0c66c5187e7487c1ff3a54292222c9
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20101122024734/http://www.diputados.gob.mx:80/LeyesBiblio/doc/117.doc
+source_sha256: 29ef0c813388b8defffd01d6fe44a4cb80bef504eadce49945b34e9a6bbf3de8
+retrieved: 2010-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm
 history_since: 1994-01-05
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1994
 TEXTO VIGENTE
 
 Última reforma publicada DOF 26-07-2007
+
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 18-11-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1341,9 +1343,11 @@ Al que sin tener la autorización o certificación de la autoridad competente, o
 
 #### Artículo 77.
 
-Al que ostente que un vegetal, sus productos o subproductos o actividad relacionada con sistemas de reducción de riesgos de contaminación durante la producción primaria de vegetales, cuenta con la certificación de la autoridad competente, sin comprobarlo, se le impondrá una pena de dos a siete años de prisión y multa de mil quinientos días multa.
+Al que ostente que un vegetal, sus productos o subproductos o actividad relacionada con sistemas de reducción de riesgos de contaminación durante la producción primaria de vegetales, cuenta con la certificación de la autoridad competente, sin comprobarlo, se le impondrá una pena de dos a siete años de prisión [y multa de mil quinientos días multa].
 
-*Artículo adicionado DOF 26-07-2007*
+*Artículo adicionado DOF 26-07-2007. Declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 18-11-2008*
+
+(En la porción normativa que señala “…y multa de mil quinientos días multa”)
 
 ## TRANSITORIOS
 
@@ -1384,3 +1388,53 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los trece días del mes de julio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### SENTENCIA dictada en la Acción de Inconstitucionalidad 157/2007, promovida por el Procurador General de la República, en contra del Congreso de la Unión y otras autoridades.
+
+*Publicada en el Diario Oficial de la Federación el 18 de noviembre de 2008*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD 157/2007.
+
+PROMOVENTE: PROCURADOR GENERAL DE LA REPUBLICA.
+
+MINISTRO PONENTE: GENARO DAVID GONGORA PIMENTEL.
+
+SECRETARIOS: MAKAWI STAINES DIAZ.
+
+FABIANA ESTRADA TENA.
+
+MARAT PAREDES MONTIEL.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al veinte de octubre de dos mil ocho.
+
+VISTOS; y, RESULTANDO:
+
+PRIMERO A OCTAVO.- ……….
+
+CONSIDERANDO:
+
+PRIMERO A QUINTO.- ……….
+
+**SEXTO.-** Efectos. De conformidad con el artículo 105, penúltimo párrafo de la Constitución Federal, la invalidez decretada respecto del artículo 77 de la Ley Federal de Sanidad Vegetal, en la porción normativa anteriormente señalada, por tratarse de una norma en materia penal, surtirá efectos retroactivos al veintiséis de julio de dos mil siete, fecha en que la misma fue publicada en el Diario Oficial de la Federación.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.-** Es procedente y fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.-** Se declara la invalidez del artículo 77 de la Ley Federal de Sanidad Vegetal, publicado en el Diario Oficial de la Federación, el veintiséis de julio de dos mil siete, únicamente en la porción normativa que dice: “…y multa de mil quinientos días multa”, en los términos precisados en el quinto considerando de la presente resolución.
+
+**TERCERO.-** La declaratoria de invalidez de la norma impugnada surtirá efectos en términos del último considerando de esta ejecutoria.
+
+**CUARTO.-** Publíquese esta sentencia en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Tribunal Pleno de la Suprema Corte de Justicia de la Nación por unanimidad de ocho votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Valls Hernández, Sánchez Cordero de García Villegas, Silva Meza y Presidente en funciones Góngora Pimentel. No asistieron los señores Ministros Presidente Guillermo I. Ortiz Mayagoitia, por estar cumpliendo con una comisión de carácter oficial; José de Jesús Gudiño Pelayo, por estar disfrutando de vacaciones por haber integrado la Comisión de Receso del Segundo Periodo de Sesiones de dos mil siete, y Mariano Azuela Güitrón, por licencia concedida, respectivamente.
+
+Firma el señor Ministro Presidente en funciones y Ponente con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Presidente en funciones y Ponente: Ministro Genaro David Góngora Pimentel.- Rúbrica.- El Secretario General de Acuerdos: José Javier Aguilar Domínguez.- Rúbrica.
+
+EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de quince fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia de veinte de octubre último dictada en la acción de inconstitucionalidad 157/2007, promovida por el Procurador General de la República, en contra del Congreso de la Unión y otras autoridades. Se certifica para su publicación en el Diario Oficial de la Federación, en cumplimiento a lo ordenado por el Tribunal Pleno en el Cuarto Resolutivo en la resolución de mérito.- México, Distrito Federal, a cuatro de noviembre de dos mil ocho.- Rúbrica.
