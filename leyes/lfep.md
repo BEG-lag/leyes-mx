@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2006-08-21
+last_reform_dof: 2008-11-28
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/110.doc
-archived: https://web.archive.org/web/20061023073309/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110.doc
-source_sha256: 1342ad0cdc2f71c198188d0950299e731414f77a34bb2bce4114c01fe7c3a9f6
-retrieved: 2006-10-23
+archived: https://web.archive.org/web/20110911065919/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110.doc
+source_sha256: 083bd4a813eb1f023c3c30df7262f40cad4212e5069c057d4e722c35520926ce
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-08-2006
+Última reforma publicada DOF 28-11-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -56,6 +56,10 @@ Las entidades de la Administración Pública Federal que sean reconocidas como C
 La Comisión Nacional de los Derechos Humanos, la Procuraduría Agraria, la Procuraduría Federal del Consumidor y la Agencia de Noticias del Estado Mexicano, atendiendo a sus objetivos y a la naturaleza de sus funciones, quedan excluidas de la observancia del presente ordenamiento.
 
 *Párrafo reformado DOF 24-07-1992, 02-06-2006*
+
+Petróleos Mexicanos y los organismos subsidiarios, creados por ley o decreto expedido por el Ejecutivo Federal, cualquiera que sea la estructura jurídica que adopten, se regularan por sus propias leyes o decretos de creación. Esta Ley se aplicará sólo en lo que no se oponga o en lo no previsto por aquéllas. Los decretos antes referidos que, en su caso, expida el Ejecutivo Federal, invariablemente deberán cumplir y apegarse a lo dispuesto por la Ley de Petróleos Mexicanos y la presente Ley, en lo que resulten compatibles entre sí.
+
+*Párrafo adicionado DOF 28-11-2008*
 
 #### ARTICULO 4o.
 
@@ -748,3 +752,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los quince días del mes de agosto de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Petróleos Mexicanos; se adicionan el artículo 3o. de la Ley Federal de las Entidades Paraestatales; el artículo 1 de la Ley de Obras Públicas y Servicios Relacionados con las Mismas y un párrafo tercero al artículo 1 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
+
+*Publicado en el Diario Oficial de la Federación el 28 de noviembre de 2008*
+
+**ARTÍCULO SEGUNDO.** Se adicionan un cuarto párrafo al artículo 3o. de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan a lo establecido en este Decreto.
+
+……….
+
+México, D.F., a 28 de octubre de 2008.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Fernando Francisco Gómez Mont Urueta.- Rúbrica.
