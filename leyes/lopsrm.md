@@ -3,12 +3,12 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 abbreviation: LOPSRM
 slug: lopsrm
 published_dof: 2000-01-04
-last_reform_dof: 2007-10-01
+last_reform_dof: 2008-11-28
 articles: 91
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-archived: https://web.archive.org/web/20071122213645/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-source_sha256: 262f88d191c72af566b70eb05aa1cb71c7d5b4463d6edcd7380e38d9d0437421
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20081216095616/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
+source_sha256: 0ef402ee6efa81cfceae68e56cb3f1dbe61c2e5c0a597cd14005cf292b990ba1
+retrieved: 2008-12-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
 history_since: 2005-07-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-10-2007
+Última reforma publicada DOF 28-11-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -54,6 +54,10 @@ V. Las empresas de participación estatal mayoritaria y los fideicomisos en los 
 VI. Las entidades federativas, con cargo total o parcial a fondos federales, conforme a los convenios que celebren con el Ejecutivo Federal, con la participación que, en su caso, corresponda a los municipios interesados. No quedan comprendidos los fondos previstos en el capítulo V de la Ley de Coordinación Fiscal.
 
 Las personas de derecho público de carácter federal con autonomía derivada de la Constitución, aplicarán los criterios y procedimientos previstos en esta Ley, en lo que no se contraponga a los ordenamientos legales que los rigen, sujetándose a sus propios órganos de control.
+
+Las obras públicas y servicios relacionados con las mismas, relativos a las actividades sustantivas de carácter productivo a que se refieren los artículos 3o. y 4o. de la Ley Reglamentaría del Artículo 27 Constitucional en el Ramo del Petróleo que realicen Petróleos Mexicanos y sus organismos subsidiarios quedan excluidos de la aplicación de este ordenamiento, por lo que se regirán por lo dispuesto en su Ley, salvo en lo que expresamente ésta remita al presente ordenamiento.
+
+*Párrafo adicionado DOF 28-11-2008*
 
 Los contratos que celebren las dependencias con las entidades, o entre entidades y los actos jurídicos que se celebren entre dependencias, o bien, los que se lleven a cabo entre alguna dependencia o entidad de la Administración Pública Federal con alguna perteneciente a la administración pública de una entidad federativa, no estarán dentro del ámbito de aplicación de esta Ley. Cuando la dependencia o entidad obligada a realizar los trabajos no tenga la capacidad para hacerlo por sí misma y contrate a un tercero para llevarlos a cabo, este acto quedará sujeto a este ordenamiento.
 
@@ -1424,3 +1428,23 @@ LEY DE OBRAS PÚBLICAS Y SERVICIOS RELACIONADOS CON LAS MISMAS
 México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Patricia Villanueva Abrajan, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Petróleos Mexicanos; se adicionan el artículo 3o. de la Ley Federal de las Entidades Paraestatales; el artículo 1 de la Ley de Obras Públicas y Servicios Relacionados con las Mismas y un párrafo tercero al artículo 1 de la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público.
+
+*Publicado en el Diario Oficial de la Federación el 28 de noviembre de 2008*
+
+**ARTÍCULO TERCERO.** Se adiciona un párrafo tercero al artículo 1 de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, y se recorren los restantes párrafos en su orden para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se abrogan o derogan todas las demás disposiciones que se opongan a lo establecido en esta Ley.
+
+……….
+
+México, D.F., a 28 de octubre de 2008.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Fernando Francisco Gómez Mont Urueta.- Rúbrica.
