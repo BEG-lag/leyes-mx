@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2008-07-14
-articles: 554
+last_reform_dof: 2008-12-15
+articles: 555
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20080912000713/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 9e4ef908175f1f16f9c7912f65b2240726719335e2884a10d39438146df228fc
-retrieved: 2008-09-12
+archived: https://web.archive.org/web/20081216100724/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 1c1949654a7a9b4d768d81b20ca0977875bbc4d4f2b61f6db4cb506df7c8f5bd
+retrieved: 2008-12-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 14-07-2008
+Última reforma publicada DOF 15-12-2008
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -100,6 +100,8 @@ XV. La prevención y el control de los efectos nocivos de los factores ambiental
 XVI. La salud ocupacional y el saneamiento básico;
 
 XVII. La prevención y el control de enfermedades transmisibles;
+
+XVII Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e Infecciones de Transmisión Sexual;
 
 XVIII. La prevención y el control de enfermedades no transmisibles y accidentes;
 
@@ -249,7 +251,7 @@ A. Corresponde al Ejecutivo Federal, por conducto de la Secretaría de Salud:
 
 I. Dictar las normas oficiales mexicanas a que quedará sujeta la prestación, en todo el territorio nacional, de servicios de salud en las materias de salubridad general y verificar su cumplimiento;
 
-II. En las materias enumeradas en las fracciones I, III, V, VI, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII Y XXIX, del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
+II. En las materias enumeradas en las fracciones I, III, V, VI, XVII Bis, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII y XXIX, del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
 
 III. Organizar y operar los servicios de salud a su cargo y, en todas las materias de salubridad general, desarrollar temporalmente acciones en las entidades federativas, cuando éstas se lo soliciten, de conformidad con los acuerdos de coordinación que se celebren al efecto;
 
@@ -1812,6 +1814,10 @@ III. Vehículo de enfermedades transmisibles al hombre, a través de sus product
 #### Artículo 157.
 
 Se prohíbe la introducción o el transporte por el territorio nacional de animales que padezcan una enfermedad transmisible al hombre, de cadáveres de aquéllos, así como el comercio con sus productos. Asimismo, se prohíbe la introducción o el transporte de animales que provengan de áreas que la autoridad sanitaria considere infectadas.
+
+#### Artículo 157 Bis.
+
+La Secretaría de Salud y los gobiernos de las entidades federativas en el ámbito de sus respectivas competencias, se coordinarán para la promoción del uso del condón, priorizando a las poblaciones de mayor vulnerabilidad y riesgo de contraer la infección del VIH/SIDA.
 
 ### CAPITULO III · Enfermedades no Transmisibles
 
@@ -5781,3 +5787,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 24 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Adrián Rivera Pérez, Secretario.- Dip. Jacinto Gómez Pasillas, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del Apartado A del artículo 13, y se adiciona una fracción XVII Bis al artículo 3o. y un artículo 157 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 2008*
+
+**Artículo Único.** Se reforma la fracción II del Apartado A del artículo 13, y se adicionan una fracción XVII Bis al artículo 3o. y un artículo 157 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. José González Morfín, Vicepresidente.- Dip. Margarita Arenas Guzmán, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
