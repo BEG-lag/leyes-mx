@@ -3,12 +3,12 @@ title: Código Federal de Procedimientos Civiles
 abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
-last_reform_dof: 2008-06-20
+last_reform_dof: 2008-12-30
 articles: 581
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-archived: https://web.archive.org/web/20080912001650/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-source_sha256: 39208f1f9876a9d83b2236815968b969aee1fe8313cc16553998cec29d5b0af2
-retrieved: 2008-09-12
+archived: https://web.archive.org/web/20110124162048/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc
+source_sha256: 95d5112ca9842d09f591ecabff78107d3fcbb72a98d910a97d1b04a2ec6b599d
+retrieved: 2011-01-24
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 24 de febrero 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-06-2008
+Última reforma publicada DOF 30-12-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -3815,7 +3815,9 @@ I.- Que se hayan satisfecho las formalidades previstas en este Código en materi
 
 II.- Que no hayan sido dictados como consecuencia del ejercicio de una acción real;
 
-III.- Que el juez o tribunal sentenciador haya tenido competencia para conocer y juzgar el asunto de acuerdo con las reglas reconocidas en la esfera internacional que sean compatibles con las adoptadas por este Código;
+III.- Que el juez o tribunal sentenciador haya tenido competencia para conocer y juzgar el asunto de acuerdo con las reglas reconocidas en el derecho internacional que sean compatibles con las adoptadas por este Código. El Juez o tribunal sentenciador extranjero no tiene competencia cuando exista, en los actos jurídicos de que devenga la resolución que se pretenda ejecutar, una cláusula de sometimiento únicamente a la jurisdicción de tribunales mexicanos;
+
+*Fracción reformada DOF 30-12-2008*
 
 IV.- Que el demandado haya sido notificado o emplazado en forma personal a efecto de asegurarle la garantía de audiencia y el ejercicio de sus defensas;
 
@@ -4030,3 +4032,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción III del artículo 1347-A del Código de Comercio y la fracción III del artículo 571 del Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2008*
+
+**SEGUNDO.-** Se reforma la fracción III del artículo 571 del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La ejecución de las sentencias, laudos y resoluciones dictadas con anterioridad a la entrada en vigor del presente decreto, se sujetarán a las disposiciones vigentes al momento de haberse iniciado el procedimiento respectivo.
+
+México, D.F., a 4 de diciembre de 2008.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jaquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Santiago Gustavo Pedro Cortés, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
