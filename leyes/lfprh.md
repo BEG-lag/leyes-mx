@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2008-11-13
+last_reform_dof: 2008-12-31
 articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-archived: https://web.archive.org/web/20081216102151/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-source_sha256: 7fc67d95d23b17d859c61a16a5c9ec96554992a383f81a3be1059800fff233fe
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110303220341/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH.doc
+source_sha256: d2b14c8e94056f292820ef636fc08a975be41f89451458c917364424484a7631
+retrieved: 2011-03-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-11-2008
+Última reforma publicada DOF 31-12-2008
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1529,109 +1529,139 @@ Las entidades federativas, los municipios y las demarcaciones territoriales del 
 
 ## TÍTULO QUINTO · De la Contabilidad Gubernamental
 
+*Título derogado DOF 31-12-2008*
+
 ### CAPÍTULO I · De la Valuación del Patrimonio del Estado
+
+*Capítulo derogado DOF 31-12-2008*
 
 #### Artículo 86.
 
-La contabilidad gubernamental se llevará con base acumulativa. Para ello, los sistemas de contabilidad deben diseñarse y operarse en forma que faciliten el registro y la fiscalización de los activos, pasivos, ingresos, costos y gastos, y contribuyan a medir los avances en la ejecución de programas y proyectos y, en general, que permitan medir la eficacia, economía y eficiencia del gasto público federal, los ingresos, la administración de la deuda incluyendo las obligaciones contingentes y el patrimonio del Estado.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 87.
 
-En materia de gasto, la contabilidad gubernamental debe facilitar la determinación de los gastos y costos históricos; el seguimiento y fiscalización del Presupuesto de Egresos, y proporcionar elementos para la evaluación de los presupuestos y los programas con base en los objetivos, metas y unidades responsables, con un sistema de indicadores, complementario a la información contable, que facilite la medición del impacto del gasto público en el bienestar de la población. La base acumulativa implica el registro de las operaciones devengadas, por lo que la contabilización de las transacciones se deberá realizar conforme a la fecha en que éstas crean valor económico o modifican el patrimonio o su composición, independientemente de la de su pago.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 88.
 
-El sistema de contabilidad gubernamental será definido, desarrollado y supervisado, atendiendo las aportaciones técnicas de la Auditoría y de la Función Pública, por la instancia que determine la Secretaría y comprenderá el conjunto de principios, normas y procedimientos técnicos que permiten registrar, procesar, evaluar e informar sobre las transacciones relativas a la situación financiera de los ejecutores de gasto e ingreso públicos y los que afecten el patrimonio público, comprenderá la captación y el registro de las operaciones financieras, presupuestarias y de consecución de metas, a efecto de suministrar información que coadyuve a la toma de decisiones, la transparencia, la evaluación de las actividades efectuadas y la rendición de cuentas. Corresponderá a la Secretaría operar dicho sistema y emitir disposiciones específicas al respecto, tomando en cuenta las disposiciones que para efectos de fiscalización y auditorías emita la Auditoría.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 89.
 
-La contabilidad de las operaciones deberá estar respaldada por los documentos comprobatorios y justificativos originales. La Secretaría emitirá las disposiciones generales a este respecto, tomando en cuenta las disposiciones que para efectos de fiscalización y auditorías emita la Auditoría.
+(Se deroga)
 
-Los Poderes Legislativo y Judicial y los entes autónomos convendrán con la Secretaría la manera de uniformar la contabilidad de las operaciones efectuadas por los mismos.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 90.
 
-Será responsabilidad de los ejecutores de gasto la confiabilidad de las cifras consignadas en su contabilidad, así como de la representatividad de los saldos de las cuentas de balance, en función de los activos y pasivos reales y contingentes, adoptando para ello las medidas de control y depuración correspondientes.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 91.
 
-El registro de las operaciones y la preparación de informes financieros deberán llevarse a cabo de acuerdo con los principios de contabilidad gubernamental generales y específicos, así como conforme a las disposiciones que emitan la Auditoría, la Secretaría y la Función Pública, en el ámbito de sus respectivas competencias.
+(Se deroga)
 
-En el caso de que los registros presupuestarios y contables impliquen una duplicación en los mismos, la Secretaría podrá reflejar montos netos en dichos registros, así como el monto neto por concepto de intereses derivados del costo financiero de la deuda pública.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 92.
 
-Los estados financieros y demás información financiera, presupuestaria y contable que emanen de las contabilidades de los ejecutores de gasto, serán consolidados por la Secretaría, la que será responsable de formular la Cuenta Pública y someterla a la consideración del titular del Ejecutivo Federal, para su presentación en los términos de la fracción IV del artículo 74 de la Constitución Política de los Estados Unidos Mexicanos.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 ### CAPÍTULO II · De los Catálogos de Cuentas y del Registro Contable de las Operaciones
 
+*Capítulo derogado DOF 31-12-2008*
+
 #### Artículo 93.
 
-Cada ejecutor de gasto reportará sus operaciones a la contabilidad, la cual incluirá las cuentas para registrar tanto los activos, pasivos, capital o patrimonio, cuentas de orden, ingresos, costos, inversiones y gastos, así como las asignaciones, compromisos y ejercicios correspondientes a los programas y cuentas de gasto de su propio presupuesto.
+(Se deroga)
 
-La contabilidad permitirá llevar un registro histórico detallado de las operaciones financieras y presupuestarias.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 94.
 
-La Secretaría establecerá la forma y términos en que se deban llevar los registros auxiliares y contabilidad y, en su caso, la rendición de informes y cuentas para fines de contabilización y consolidación. Asimismo, examinará periódicamente el funcionamiento del sistema y los procedimientos de contabilidad y podrá autorizar su modificación o simplificación. Lo anterior, tomando en cuenta las disposiciones que para efectos de fiscalización y auditorías emita la Auditoría.
+(Se deroga)
 
-Los Poderes Legislativo y Judicial y los entes autónomos, por conducto de sus respectivas unidades de administración, convendrán con la Secretaría la manera de aplicar lo dispuesto en el presente artículo.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 95.
 
-La Secretaría emitirá las disposiciones generales para integrar los catálogos de cuentas a que deberán ajustarse las dependencias y entidades para un registro uniforme de sus operaciones financieras y presupuestarias.
+(Se deroga)
 
-Dichos catálogos deberán enviarse a la Auditoría para su opinión.
-
-Los Poderes Legislativo y Judicial y los entes autónomos, por conducto de sus respectivas unidades de administración, convendrán con la Secretaría la manera de aplicar lo dispuesto en el presente artículo.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 96.
 
-La Secretaría emitirá el catálogo de cuentas de la Administración Pública Federal Centralizada. Asimismo, las entidades deberán enviar sus catálogos de cuentas correspondientes para su autorización en los términos que establezca el Reglamento. Dichos catálogos deberán enviarse a la Auditoría para su opinión.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 97.
 
-La Secretaría podrá emitir disposiciones generales para que las entidades puedan desagregar las cuentas en subcuentas y demás registros complementarios que permitan el suministro de información interna para la toma de decisiones administrativas y para el control en la ejecución de las acciones, de acuerdo con las necesidades específicas de los ejecutores de gasto.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 98.
 
-Las dependencias y entidades contabilizarán las operaciones financieras y presupuestarias en sus libros o sistemas de registro principales de contabilidad, conforme a las disposiciones que emita la Secretaría.
+(Se deroga)
 
-Los Poderes Legislativo y Judicial y los entes autónomos, por conducto de sus respectivas unidades de administración, convendrán con la Secretaría la manera de aplicar lo dispuesto en el presente artículo.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 99.
 
-La contabilidad deberá contener registros auxiliares que muestren los avances presupuestarios y financieros, con objeto de facilitar la evaluación en el ejercicio de gasto público, así como permitir el control y conocimiento individual de los distintos saldos de cada cuenta de balance.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 100.
 
-Los ejecutores de gasto estarán obligados a conservar en su poder y a disposición de la Auditoría, por los plazos que al respecto se establezcan en las disposiciones generales aplicables, los libros, registros auxiliares e información correspondiente, así como los documentos justificativos y comprobatorios de sus operaciones financieras. En el caso de las dependencias y entidades, la documentación citada deberá estar también a disposición de la Secretaría.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 101.
 
-El registro presupuestario de las operaciones de las dependencias y entidades se efectuará en las cuentas que para tal efecto establezca la Secretaría, las cuales reflejarán, entre otros, los siguientes momentos contables: presupuesto aprobado, modificado, comprometido, devengado, ejercido y pagado.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 102.
 
-Para el registro de las operaciones correspondientes a los proyectos de infraestructura productiva de largo plazo contemplados en el artículo 32 de esta Ley, las entidades deberán presentar tanto en la etapa de programación y presupuesto como en su reporte para la Cuenta Pública, el estado de cuenta relativo a cada una de ellos, así como de los pasivos directos y contingentes que al efecto se hayan contraído, los ingresos que hayan generado a la fecha y la proyección de sus pagos e ingresos hasta su total terminación.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 ### CAPÍTULO III · De la Formulación de Estados Financieros
 
+*Capítulo derogado DOF 31-12-2008*
+
 #### Artículo 103.
 
-Las dependencias formularán los siguientes reportes financieros: hoja de trabajo o balanza, análisis de cuentas de erario, estado del ejercicio del presupuesto, analítico de ingresos y análisis de la deuda, y los estados financieros que en su caso establezcan las normas correspondientes.
+(Se deroga)
 
-Las entidades elaborarán los siguientes estados financieros: balance general, estado de resultados, estado de origen y aplicación de recursos y flujo de efectivo.
-
-Lo anterior, para su integración a la Cuenta Pública y al Informe de Avance de Gestión Financiera y a otros documentos especiales que determinen la Secretaría o la Auditoría Superior de la Federación, en el ámbito de sus competencias.
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 104.
 
-La Secretaría, atendiendo las normas aplicables en la materia, emitirá las disposiciones que las dependencias y entidades deberán observar para la conservación, custodia y autorización de baja del Archivo Contable Gubernamental, así como para obtener la autorización del uso del Sistema de Registro Contable.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 #### Artículo 105.
 
-Las dependencias y entidades remitirán anualmente, para efectos de autorización, sus libros o sistemas de registro principales de contabilidad, registrando permanentemente su inventario físico en el libro de inventarios y al cierre de cada ejercicio, éste deberá coincidir con los registros en las cuentas de activo correspondientes.
+(Se deroga)
+
+*Artículo derogado DOF 31-12-2008*
 
 ## TÍTULO SEXTO · De la Información, Transparencia y Evaluación
 
@@ -1986,3 +2016,33 @@ Petróleos Mexicanos, por conducto de su Director General, deberá presentar en 
 México, D.F., a 21 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Rosa Elia Romero Guzman, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General de Contabilidad Gubernamental y se derogan diversas disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 2008*
+
+**Artículo Primero.-** Se expide la Ley General de Contabilidad Gubernamental.
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** La presente Ley entrará en vigor el 1 de enero de 2009.
+
+SEGUNDO A DÉCIMO PRIMERO.- ……….
+
+**DÉCIMO SEGUNDO.-** Cuando, en materia de contabilidad gubernamental, una disposición legal haga referencia a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, se aplicará lo previsto en esta Ley.
+
+**Artículo Segundo.-** Se derogan el Título Quinto De la Contabilidad Gubernamental, los Capítulos I, De la Valuación del Patrimonio del Estado, II De los Catálogos de Cuentas y del Registro Contable de las Operaciones y III De la Formulación de Estados Financieros y los artículos 86 a 105 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el 1 de enero de 2009.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan a lo dispuesto a la Ley que se expide a través del presente Decreto.
+
+México, D.F., a 11 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Manuel Portilla Dieguez, Secretario.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
