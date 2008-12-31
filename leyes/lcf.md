@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2008-07-24
+last_reform_dof: 2008-12-31
 articles: 64
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20080911224611/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-source_sha256: ee811a224a77617b4cd0099e5c97159dbbc971759d0cfbcc1a22046951be2225
-retrieved: 2008-09-11
+archived: https://web.archive.org/web/20090306030820/http://www.diputados.gob.mx:80/LeyesBiblio/doc/31.doc
+source_sha256: 468060bc524613eebfbc15e82fe46d4771b909946970ff983ce5b25b0a47de77
+retrieved: 2009-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,11 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-12-2007
-
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 11-07-2008
-
-Voto Concurrente a Sentencia de la SCJN DOF 24-07-2008
+Última reforma publicada DOF 31-12-2008
 
 > Notas de vigencia:
 > La reforma a los artículos 2o., cuarto párrafo, 6o. tercer párrafo, y 15, tercer párrafo; la adición del artículo 10-E, y la derogación del artículo 2o., noveno párrafo, de esta Ley, por lo que respecta al impuesto sobre tenencia o uso de vehículos, publicadas en el Diario Oficial de la Federación el 21 de diciembre de 2007, entrarán en vigor el 1o. de enero de 2012.
@@ -327,27 +323,27 @@ Los municipios y demarcaciones territoriales recibirán como mínimo el 20% de l
 
 ### Artículo 4o-B.
 
-El Fondo de Extracción de Hidrocarburos estará conformado con el 0.46% del importe obtenido por el derecho ordinario sobre hidrocarburos pagado por Pemex Exploración y Producción, en términos de lo previsto en el artículo 254 de la Ley Federal de Derechos.
+El Fondo de Extracción de Hidrocarburos estará conformado con el 0.6 por ciento del importe obtenido por el derecho ordinario sobre hidrocarburos pagado por Pemex Exploración y Producción, en términos de lo previsto en el artículo 254 de la Ley Federal de Derechos.
 
-El Fondo a que se refiere este artículo será distribuido entre aquellas entidades federativas que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística, Geografía e Informática, de acuerdo a la fórmula siguiente:
+El Fondo a que se refiere este artículo será distribuido entre aquellas entidades federativas que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía, de acuerdo a la fórmula siguiente:
 
 [Imagen en el documento original: su contenido no se incluye en este texto]
 
 En donde FEXHIt se refiere al Fondo de Extracción de Hidrocarburos en el año a repartir.
 
-[imagen] ,
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 es el coeficiente relativo a la extracción de petróleo y gas.
 
-[imagen] ,
+[Imagen en el documento original: su contenido no se incluye en este texto]
 
 es el coeficiente relativo a la producción de gas asociado y no asociado.
 
-EXPi,t-1 es el valor de extracción bruta de los hidrocarburos de la entidad federativa i conforme a la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística, Geografía e Informática.
+EXPi,t-1 es el valor de extracción bruta de los hidrocarburos de la entidad federativa i conforme a la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
-EXGi,t-1 es el valor de producción de gas natural asociado y no asociado de la entidad federativa i, en el año anterior para el cual se realiza el cálculo, según el Sistema de Información Energética.
+EXGi,t-1 es el volumen de producción de gas natural asociado y no asociado de la entidad federativa i, en el año anterior para el cual se realiza el cálculo, según el Sistema de Información Energética.
 
-<!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística, Geografía e Informática.
+[imagen] es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
 La Secretaría de Hacienda y Crédito Público enterará a las entidades federativas las cantidades correspondientes, a más tardar el día 25 del mes posterior a la presentación de los pagos provisionales a que se refiere el artículo 255 de la Ley Federal de Derechos. Asimismo, dicha dependencia efectuará el ajuste que corresponda a los enteros mensuales provisionales, de acuerdo con la declaración definitiva a que se refiere el artículo 254 de dicha Ley.
 
@@ -1846,3 +1842,19 @@ EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACU
 ### VOTO concurrente que formula el Ministro Genaro David Góngora Pimentel en la Acción de Inconstitucionalidad 29/2008, promovida por diputados integrantes de la Sexagésima Legislatura del Congreso de la Unión.
 
 *Publicado en el Diario Oficial de la Federación el 24 de julio de 2008*
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley de Coordinación Fiscal.
+
+*Publicado en el Diario Oficial de la Federación el 31 de diciembre de 2008*
+
+**Artículo Tercero.** Se reforma el primer y segundo párrafos del artículo 4o-B de la Ley de Coordinación Fiscal, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente decreto entrará en vigor el 1o. de enero de 2009.
+
+México, D.F., a 4 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Rosa Elia Romero Guzman, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
