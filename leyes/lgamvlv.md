@@ -3,21 +3,23 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: null
+last_reform_dof: 2009-01-20
 articles: 59
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-archived: https://web.archive.org/web/20070214103253/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc
-source_sha256: d04d398091f10579dd44d42eeb502b46b3de174172ae678ebb2ca0d8a3ef595e
-retrieved: 2007-02-14
+archived: https://web.archive.org/web/20090306104443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc
+source_sha256: 7dab783e2f33f515427f665e8e027162f18eb0bbc892cbf7b01b3d780fb0cb40
+retrieved: 2009-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
 
 # LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1º de febrero de 2007
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1º de febrero de 2007
+Última reforma publicada DOF 20-01-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,13 +43,17 @@ LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA.
 
 ##### ARTÍCULO 1.
 
-La presente ley tiene por objeto establecer la coordinación entre la Federación, las entidades federativas y los municipios para prevenir, sancionar y erradicar la violencia contra las mujeres, así como los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezca su desarrollo y bienestar conforme a los principios de igualdad y de no discriminación, así como para garantizar la democracia, el desarrollo integral y sustentable que fortalezca la soberanía y el régimen democrático establecidos en la Constitución Política de los Estados Unidos Mexicanos.
+La presente ley tiene por objeto establecer la coordinación entre la Federación, las entidades federativas, el Distrito Federal y los municipios para prevenir, sancionar y erradicar la violencia contra las mujeres, así como los principios y modalidades para garantizar su acceso a una vida libre de violencia que favorezca su desarrollo y bienestar conforme a los principios de igualdad y de no discriminación, así como para garantizar la democracia, el desarrollo integral y sustentable que fortalezca la soberanía y el régimen democrático establecidos en la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo reformado DOF 20-01-2009*
 
 Las disposiciones de esta ley son de orden público, interés social y de observancia general en la República Mexicana.
 
 ##### ARTÍCULO 2.
 
-La Federación, las entidades federativas y los municipios, en el ámbito de sus respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, para garantizar el derecho de las mujeres a una vida libre de violencia, de conformidad con los Tratados Internacionales en Materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
+La Federación, las entidades federativas, el Distrito Federal y los municipios, en el ámbito de sus respectivas competencias expedirán las normas legales y tomarán las medidas presupuestales y administrativas correspondientes, para garantizar el derecho de las mujeres a una vida libre de violencia, de conformidad con los Tratados Internacionales en Materia de Derechos Humanos de las Mujeres, ratificados por el Estado mexicano.
+
+*Artículo reformado DOF 20-01-2009*
 
 ##### ARTÍCULO 3.
 
@@ -93,9 +99,13 @@ XI. Misoginia: Son conductas de odio hacia la mujer y se manifiesta en actos vio
 
 ##### ARTÍCULO 6.
 
-Los tipos de Violencia contra las Mujeres son:
+Los tipos de violencia contra las mujeres son:
 
-I. La violencia psicológica.- Es cualquier acto u omisión que dañe la estabilidad psicológica, que puede consistir en: negligencia, abandono, descuido reiterado, celotipia, insultos, humillaciones, devaluación, marginación, desamor, indiferencia, infidelidad, comparaciones destructivas, rechazo, restricción a la autodeterminación y amenazas, las cuales conllevan a la víctima a la depresión, al aislamiento, a la devaluación de su autoestima e incluso al suicidio;
+*Párrafo reformado DOF 20-01-2009*
+
+I. La violencia psicológica. Es cualquier acto u omisión que dañe la estabilidad psicológica, que puede consistir en: negligencia, abandono, descuido reiterado, celotipia, insultos, humillaciones, devaluación, marginación, indiferencia, infidelidad, comparaciones destructivas, rechazo, restricción a la autodeterminación y amenazas, las cuales conllevan a la víctima a la depresión, al aislamiento, a la devaluación de su autoestima e incluso al suicidio;
+
+*Fracción reformada DOF 20-01-2009*
 
 II. La violencia física.- Es cualquier acto que inflige daño no accidental, usando la fuerza física o algún tipo de arma u objeto que pueda provocar o no lesiones ya sean internas, externas, o ambas;
 
@@ -117,7 +127,9 @@ Violencia familiar: Es el acto abusivo de poder u omisión intencional, dirigido
 
 ##### ARTÍCULO 8.
 
-Los modelos de atención, prevención y sanción que establezcan la Federación, las entidades federativas y los municipios, son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar, como parte de la obligación del Estado, de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos. Para ello, deberán tomar en consideración:
+Los modelos de atención, prevención y sanción que establezcan la Federación, las entidades federativas, el Distrito Federal y los municipios, son el conjunto de medidas y acciones para proteger a las víctimas de violencia familiar, como parte de la obligación del Estado, de garantizar a las mujeres su seguridad y el ejercicio pleno de sus derechos humanos. Para ello, deberán tomar en consideración:
+
+*Párrafo reformado DOF 20-01-2009*
 
 I. Proporcionar atención, asesoría jurídica y tratamiento psicológico especializados y gratuitos a las víctimas, que favorezcan su empoderamiento y reparen el daño causado por dicha violencia;
 
@@ -167,7 +179,9 @@ El acoso sexual es una forma de violencia en la que, si bien no existe la subord
 
 ##### ARTÍCULO 14.
 
-Las entidades federativas en función de sus atribuciones tomarán en consideración:
+Las entidades federativas y el Distrito Federal, en función de sus atribuciones, tomarán en consideración:
+
+*Párrafo reformado DOF 20-01-2009*
 
 I. Establecer las políticas públicas que garanticen el derecho de las mujeres a una vida libre de violencia en sus relaciones laborales y/o de docencia;
 
@@ -371,7 +385,11 @@ Las personas mayores de 12 años de edad podrán solicitar a las autoridades com
 
 ##### ARTÍCULO 35.
 
-La Federación, las entidades federativas y los municipios, se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.
+La Federación, las entidades federativas, el Distrito Federal y los municipios,
+
+se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.
+
+*Párrafo reformado DOF 20-01-2009*
 
 Todas las medidas que lleve a cabo el Estado deberán ser realizadas sin discriminación alguna. Por ello, considerará el idioma, edad, condición social, preferencia sexual, o cualquier otra condición, para que puedan acceder a las políticas públicas en la materia.
 
@@ -443,7 +461,9 @@ El Ejecutivo Federal propondrá en el Proyecto de Presupuesto de Egresos de la F
 
 ##### ARTÍCULO 40.
 
-La Federación, las entidades federativas y los municipios, coadyuvarán para el cumplimiento de los objetivos de esta ley de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
+La Federación, las entidades federativas, el Distrito Federal y los municipios, coadyuvarán para el cumplimiento de los objetivos de esta ley de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
+
+*Artículo reformado DOF 20-01-2009*
 
 #### Sección Primera · De la Federación
 
@@ -467,7 +487,9 @@ VII. Vigilar que los usos y costumbres de toda la sociedad no atenten contra los
 
 VIII. Coordinar la creación de Programas de reeducación y reinserción social con perspectiva de género para agresores de mujeres;
 
-IX. Garantizar una adecuada coordinación entre la Federación, las entidades federativas y los municipios, con la finalidad de erradicar la violencia contra las mujeres;
+IX. Garantizar una adecuada coordinación entre la Federación, las entidades federativas, el Distrito Federal y los municipios, con la finalidad de erradicar la violencia contra las mujeres;
+
+*Fracción reformada DOF 20-01-2009*
 
 X. Realizar a través del Instituto Nacional de las Mujeres y con el apoyo de las instancias locales, campañas de información, con énfasis en la doctrina de la protección integral de los derechos humanos de las mujeres, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;
 
@@ -503,7 +525,9 @@ II. Diseñar la política integral con perspectiva de género para promover la c
 
 III. Elaborar el Programa en coordinación con las demás autoridades integrantes del Sistema;
 
-IV. Formular las bases para la coordinación entre las autoridades federales, locales y municipales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres;
+IV. Formular las bases para la coordinación entre las autoridades federales, locales, del Distrito Federal y municipales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres;
+
+*Fracción reformada DOF 20-01-2009*
 
 V. Coordinar y dar seguimiento a las acciones de los tres órdenes de gobierno en materia de protección, atención, sanción y erradicación de la violencia contra las mujeres;
 
@@ -693,7 +717,9 @@ Corresponde al Instituto Nacional de las Mujeres:
 
 I. Fungir como Secretaría Ejecutiva del Sistema, a través de su titular;
 
-II. Integrar las investigaciones promovidas por las dependencias de la Administración Pública Federal sobre las causas, características y consecuencias de la violencia en contra de las mujeres, así como la evaluación de las medidas de prevención, atención y erradicación, y la información derivada a cada una de las instituciones encargadas de promover los derechos humanos de las mujeres en las entidades federativas o municipios. Los resultados de dichas investigaciones serán dados a conocer públicamente para tomar las medidas pertinentes hacia la erradicación de la violencia;
+II. Integrar las investigaciones promovidas por las dependencias de la Administración Pública Federal sobre las causas, características y consecuencias de la violencia en contra de las mujeres, así como la evaluación de las medidas de prevención, atención y erradicación, y la información derivada a cada una de las instituciones encargadas de promover los derechos humanos de las mujeres en las entidades federativas, el Distrito Federal o municipios. Los resultados de dichas investigaciones serán dados a conocer públicamente para tomar las medidas pertinentes hacia la erradicación de la violencia;
+
+*Fracción reformada DOF 20-01-2009*
 
 III. Proponer a las autoridades encargadas de la aplicación de la presente ley, los programas, las medidas y las acciones que consideren pertinentes, con la finalidad de erradicar la violencia contra las mujeres;
 
@@ -715,7 +741,9 @@ X. Las demás previstas para el cumplimiento de la ley.
 
 ##### ARTÍCULO 49.
 
-Corresponde a las entidades federativas, de conformidad con lo dispuesto por esta ley y los ordenamientos locales aplicables en la materia:
+Corresponde a las entidades federativas y al Distrito Federal, de conformidad con lo dispuesto por esta ley y los ordenamientos locales aplicables en la materia:
+
+*Párrafo reformado DOF 20-01-2009*
 
 I. Instrumentar y articular sus políticas públicas en concordancia con la política nacional integral desde la perspectiva de género para prevenir, atender, sancionar y erradicar la violencia contra las mujeres;
 
@@ -910,3 +938,21 @@ En ningún caso se podrá mantener a las víctimas en los refugios en contra de 
 México, D.F., a 19 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 20 de enero de 2009*
+
+**Artículo Único.** Se reforman los artículos 1, primer párrafo, 2, 6, fracción I, 8, primer párrafo, 14, primer párrafo, 35, primer párrafo, 40, 41, fracción IX, 42, fracción IV, 48, fracción II, y 49, primer párrafo, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 2 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
