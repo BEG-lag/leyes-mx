@@ -3,12 +3,12 @@ title: Ley de Aeropuertos
 abbreviation: LAero
 slug: laero
 published_dof: 1995-12-22
-last_reform_dof: 2006-07-05
+last_reform_dof: 2009-01-21
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc
-archived: https://web.archive.org/web/20061102053518/http://www.diputados.gob.mx:80/LeyesBiblio/doc/15.doc
-source_sha256: 922043acb1c7d84acdb1f0fe06e0c89ffa6362cdccdb0658b49750a92c81e11d
-retrieved: 2006-11-02
+archived: https://web.archive.org/web/20130626010331/http://www.diputados.gob.mx/LeyesBiblio/doc/15.doc
+source_sha256: 5ef8f07965b8b6b7f3e07b29f80396be30eec99ee9e823e74e1156f966c58fd3
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/laero.htm
 history_since: 2006-07-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-07-2006
+Última reforma publicada DOF 21-01-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -261,7 +261,9 @@ Cuando la Secretaría resuelva negativamente sobre el otorgamiento de un permiso
 
 La inversión extranjera podrá participar hasta el cuarenta y nueve por ciento en el capital de las sociedades concesionarias o permisionarias de aeródromos de servicio al público.
 
-Se requerirá resolución favorable de la Comisión Nacional de Inversiones Extranjeras para que la inversión a que se refiere el párrafo anterior participe en un porcentaje mayor. Dicha Comisión deberá considerar al resolver, que se propicie el desarrollo regional y tecnológico, y se salvaguarde la integridad soberana de la Nación.
+Se requerirá resolución favorable de la Comisión Nacional de Inversiones Extranjeras para que la inversión a que se refiere el párrafo anterior participe en un porcentaje mayor. Dicha Comisión deberá considerar al resolver, que se propicie el desarrollo regional y tecnológico, y se salvaguarde el equilibrio ecológico y la integridad soberana de la Nación.
+
+*Párrafo reformado DOF 16-01-2009*
 
 #### ARTICULO 20.
 
@@ -437,7 +439,9 @@ El concesionario deberá elaborar un programa maestro de desarrollo, revisable c
 
 #### ARTICULO 39.
 
-El permisionario de un aeródromo de servicio al público deberá elaborar un programa indicativo de inversiones en materia de construcción, conservación y mantenimiento, en el que se incluyan medidas específicas relacionadas con la seguridad y la protección al ambiente, y hacerlo del conocimiento de la Secretaría.
+El permisionario de un aeródromo de servicio al público, deberá elaborar un programa indicativo de inversiones en materia de construcción, conservación y mantenimiento, en el que se incluyan medidas específicas relacionadas con la seguridad y protección del equilibrio ecológico, y hacerlo del conocimiento de la Secretaría.
+
+*Artículo reformado DOF 16-01-2009*
 
 #### ARTICULO 40.
 
@@ -491,7 +495,9 @@ La operación de los aeródromos civiles comprende la prestación de los servici
 
 #### ARTICULO 46.
 
-Corresponderá a los concesionarios o permisionarios, conforme a las disposiciones aplicables y con base en el título de concesión o permiso respectivo, asegurar que los aeródromos civiles cuenten con la infraestructura, instalaciones, equipo, señalización, servicios y sistemas de organización, adecuados y suficientes para que la operación se lleve a cabo sobre bases de seguridad, eficiencia y calidad.
+Corresponderá a los concesionarios o permisionarios, conforme a las disposiciones aplicables y con base en el título de concesión o permiso respectivo, asegurar que los aeródromos civiles cuenten con la infraestructura, instalaciones, equipo, señalización, módulo de primeros auxilios y emergencias médicas, servicios y sistemas de organización, adecuados y suficientes para que la operación y atención al usuario se lleve a cabo sobre bases de seguridad, eficiencia y calidad.
+
+*Artículo reformado DOF 21-01-2009*
 
 #### ARTICULO 47.
 
@@ -832,3 +838,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el se reforman los artículos 19 y 39 de la Ley de Aeropuertos.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2009*
+
+**Artículo Primero.** Se reforma y adiciona el segundo párrafo del artículo 19 de la Ley de Aeropuertos, para quedar como sigue:
+
+……….
+
+**Artículo Segundo.** Se reforma y adiciona el artículo 39 de la Ley de Aeropuertos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 11 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Manuel Portilla Dieguez, Secretario.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 46 de la Ley de Aeropuertos.
+
+*Publicado en el Diario Oficial de la Federación el 21 de enero de 2009*
+
+**Artículo Único.-** Se reforma el artículo 46 de la Ley de Aeropuertos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 11 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Manuel Portilla Dieguez, Secretario.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
