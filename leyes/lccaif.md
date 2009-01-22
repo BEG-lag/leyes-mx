@@ -3,12 +3,12 @@ title: Ley que Establece Bases para la Ejecución en México, por el Poder Ejecu
 abbreviation: LCCAIF
 slug: lccaif
 published_dof: 1960-12-31
-last_reform_dof: 1997-05-07
+last_reform_dof: 2009-01-22
 articles: 11
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc
-archived: https://web.archive.org/web/20070203101314/http://www.diputados.gob.mx:80/LeyesBiblio/doc/199.doc
-source_sha256: a535e829dbcd0241c3ffc2c2a3b3c9239440205dbef405f74db075de3e721404
-retrieved: 2007-02-03
+archived: https://web.archive.org/web/20130626010130/http://www.diputados.gob.mx/LeyesBiblio/doc/199.doc
+source_sha256: 6ac1fd8e15b058c1f04ba88088916172e4a6c6c1389ef8fd706f006efa9445b4
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lccaif.htm
 history_since: 1997-05-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-05-1997
+Última reforma publicada DOF 22-01-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -39,11 +39,11 @@ Se aprueba el Convenio Constitutivo de la Asociación Internacional de Fomento, 
 
 ## ARTICULO 2o.
 
-Se autoriza al Gobierno Federal para que, por conducto del Banco de México, efectúe las siguientes aportaciones a la Asociación Internacional de Fomento, hasta por el equivalente en Derechos Especiales de Giro que a continuación se indican:
+Se autoriza al Gobierno Federal para que por conducto del Banco de México efectúe las siguientes aportaciones a la Asociación Internacional de Fomento hasta por el equivalente en Derechos Especiales de Giro, que a continuación se indican:
 
-a) 5’050,000 (cinco millones cincuenta mil), por concepto de suscripción adicional correspondiente a la Décimo Primera Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país; y
+a) 7’070,000 (siete millones setenta mil), por concepto de suscripción adicional correspondiente a la Decimocuarta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
 
-b) 3’000,000 (tres millones), por concepto de participación al Fondo Fiduciario, Provisional para el ejercicio de 1997.
+b) 10’180,000 (diez millones ciento ochenta mil), por concepto de suscripción adicional correspondiente a la Decimoquinta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
 
 ## ARTICULO 3o.
 
@@ -126,3 +126,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 16 de abril de 1997.- Dip. Netzahualcóyotl de la Vega García, Presidente.- Sen. Judith Murguía Corral, Presidenta.- Dip. Gerardo Roberto Flores González, Secretario.- Sen. José Luis Medina Aguiar, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de abril de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 2 de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento.
+
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2008*
+
+**ARTÍCULO PRIMERO.** Se reforma el Artículo 2 de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1960, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.** Se autoriza al Ejecutivo Federal para actualizar las aportaciones a que se refiere la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, para dar cumplimiento a lo dispuesto en el artículo anterior.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 6 de noviembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 2 de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento.
+
+*Publicado en el Diario Oficial de la Federación el 22 de enero de 2009*
+
+**ARTÍCULO PRIMERO.-** Se reforma el artículo 2 de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1960, modificada por Decretos publicados en el propio Diario Oficial de la Federación el 8 de enero de 1981, 28 de diciembre de 1981, 4 de noviembre de 1983, 24 de diciembre de 1984, 19 de enero de 1988, 26 de julio de 1990, 16 de julio de 1993, 7 de mayo de 1997 y 01 de junio de 2001, para quedar como sigue:
+
+………..
+
+**ARTÍCULO SEGUNDO.** Se autoriza al Ejecutivo Federal para actualizar las aportaciones a que se refiere la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, para dar cumplimiento a lo dispuesto en el artículo anterior.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 11 de diciembre de 2008.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renan C. Zoreda Novelo, Secretario.- Dip. Rosa Elia Romero Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
