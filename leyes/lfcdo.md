@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2007-11-27
-articles: 44
+last_reform_dof: 2009-01-23
+articles: 46
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-archived: https://web.archive.org/web/20071213051404/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-source_sha256: aa9bee67d16f6ed10dd641276db10b844f1b6f97e558627517a062892d34342a
-retrieved: 2007-12-13
+archived: https://web.archive.org/web/20090306124056/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101.doc
+source_sha256: 17e6fdf5ec539ec1ba3c43ddcd920563bc9bd9e30a4b0d323d57a8ac4d15978e
+retrieved: 2009-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-11-2007
+Última reforma publicada DOF 23-01-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,9 @@ La presente Ley tiene por objeto establecer reglas para la investigación, perse
 
 #### Artículo 2o.
 
-Cuando tres o más personas acuerden organizarse o se organicen para realizar, en forma permanente o reiterada, conductas que por sí o unidas a otras, tienen como fin o resultado cometer alguno o algunos de los delitos siguientes, serán sancionadas por ese solo hecho, como miembros de la delincuencia organizada:
+Cuando tres o más personas se organicen de hecho para realizar, en forma permanente o reiterada, conductas que por sí o unidas a otras, tienen como fin o resultado cometer alguno o algunos de los delitos siguientes, serán sancionadas por ese solo hecho, como miembros de la delincuencia organizada:
+
+*Párrafo reformado DOF 23-01-2009*
 
 I. Terrorismo, previsto en los artículos 139 al 139 Ter y terrorismo internacional previsto en los artículos 148 Bis al 148 Quáter; contra la salud, previsto en los artículos 194 y 195, párrafo primero; falsificación o alteración de moneda, previstos en los artículos 234, 236 Y 237; operaciones con recursos de procedencia ilícita, previsto en el artículo 400 Bis; y el previsto en el artículo 424 Bis, todos del Código Penal Federal;
 
@@ -57,9 +59,9 @@ IV. Tráfico de órganos previsto en los artículos 461, 462 y 462 bis de la Ley
 
 *Fracción reformada DOF 27-11-2007*
 
-V. Corrupción de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo previsto en el artículo 201; Pornografía de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en el artículo 202; Turismo sexual en contra de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en los artículos 203 y 203 BIS; Lenocinio de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en el artículo 204; asalto, previsto en los artículos 286 y 287; secuestro, previsto en el artículo 366; tráfico de menores o personas que no tiene capacidad para comprender el significado del hecho, previsto en el artículo 366 Ter, y robo de vehículos, previsto en el artículo 381 bis del Código Penal Federal, o en las disposiciones correspondientes de las legislaciones penales Estatales o del Distrito Federal, y
+V. Corrupción de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo previsto en el artículo 201; Pornografía de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en el artículo 202; Turismo sexual en contra de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en los artículos 203 y 203 Bis; Lenocinio de personas menores de dieciocho años de edad o de personas que no tienen capacidad para comprender el significado del hecho o de personas que no tienen capacidad para resistirlo, previsto en el artículo 204; asalto, previsto en los artículos 286 y 287; secuestro, previsto en el artículo 366; tráfico de menores o personas que no tiene capacidad para comprender el significado del hecho, previsto en el artículo 366 Ter, y robo de vehículos, previsto en los artículos 376 Bis y 377 del Código Penal Federal, o en las disposiciones correspondientes de las legislaciones penales Estatales o del Distrito Federal, y
 
-*Fracción reformada DOF 27-03-2007, 27-11-2007*
+*Fracción reformada DOF 27-03-2007, 27-11-2007, 23-01-2009*
 
 VI. Trata de personas, previsto y sancionado en los artículos 5 y 6 de la Ley para Prevenir y Sancionar la Trata de Personas.
 
@@ -139,11 +141,25 @@ En las averiguaciones previas relativas a los delitos a que se refiere esta Ley,
 
 En estos casos se investigará no sólo a las personas físicas que pertenezcan a esta organización, sino las personas morales de las que se valgan para la realización de sus fines delictivos.
 
+#### Artículo 11 Bis.
+
+El Titular del órgano previsto en el artículo 8 podrá autorizar la reserva de la identidad de los agentes de la policía infiltrados, así como de los que participen en la ejecución de órdenes de aprehensión, detenciones en flagrancia y cateos relacionados con los delitos a que se refiere esta Ley, mediante resolución fundada y teniendo en cuenta el tipo de investigación, imposibilitando que conste en la averiguación previa respectiva su nombre, domicilio, así como cualquier otro dato o circunstancia que pudiera servir para la identificación de los mismos.
+
+En tales casos, se asignará una clave numérica, que sólo será del conocimiento del Procurador General de la República, del Titular del órgano antes citado, del Secretario de Seguridad Pública y del servidor público a quien se asigne la clave.
+
+En las actuaciones de averiguación previa, en el ejercicio de la acción penal y durante el proceso penal, el Ministerio Público y la autoridad judicial citarán la clave numérica en lugar de los datos de identidad del agente. En todo caso, el Ministerio Público acreditará ante la autoridad judicial el acuerdo por el que se haya autorizado el otorgamiento de la clave numérica y que ésta corresponde al servidor público respectivo, preservando la confidencialidad de los datos de identidad del agente. En caso de que el agente de la policía cuya identidad se encuentre reservada tenga que intervenir personalmente en diligencias de desahogo de pruebas, se podrá emplear cualquier procedimiento que garantice la reserva de su identidad.
+
+*Artículo adicionado DOF 23-01-2009*
+
 ### CAPÍTULO SEGUNDO · DE LA DETENCIÓN Y RETENCIÓN DE INDICIADOS
 
 #### Artículo 12.
 
-El juez podrá dictar, a solicitud del Ministerio Público de la Federación y tomando en cuenta las características del hecho imputado y las circunstancias personales del inculpado, el arraigo de éste en el lugar, forma y medios de realización señalados en la solicitud, con vigilancia de la autoridad, la que ejercerá el Ministerio Público de la Federación y sus auxiliares, mismo que se prolongará por el tiempo estrictamente indispensable para la debida integración de la averiguación de que se trate, sin que exceda de noventa días, con el objeto de que el afectado participe en la aclaración de los hechos que se le imputan y pueda abreviarse el tiempo de arraigo.
+El Juez podrá dictar el arraigo, a solicitud del Ministerio Público de la Federación, en los casos previstos en el artículo 2o. de esta Ley y con las modalidades de lugar, tiempo, forma y medios de realización señalados en la solicitud, siempre que sea necesario para el éxito de la investigación, para la protección de personas, de bienes jurídicos o cuando exista riesgo fundado de que el inculpado se sustraiga a la acción de la justicia, sin que esta medida pueda exceder de cuarenta días y se realice con la vigilancia de la autoridad, la que ejercerá el Ministerio Público de la Federación y la Policía que se encuentre bajo su conducción y mando inmediato en la investigación.
+
+La duración del arraigo podrá prolongarse siempre y cuando el Ministerio Público acredite que subsisten las causas que le dieron origen, sin que la duración total de esta medida precautoria exceda de ochenta días.
+
+*Artículo reformado DOF 23-01-2009*
 
 ### CAPÍTULO TERCERO · DE LA RESERVA DE LAS ACTUACIONES EN LA AVERIGUACIÓN PREVIA
 
@@ -161,13 +177,17 @@ Cuando se presuma fundadamente que está en riesgo la integridad de las personas
 
 #### Artículo 15.
 
-Cuando el Ministerio Público de la Federación solicite al juez de distrito una orden de cateo con motivo de la investigación de alguno de los delitos a los que se refiere la presente Ley, dicha petición deberá ser resuelta en los términos de ley dentro de las doce horas siguientes después de recibida por la autoridad judicial.
+Cuando el Ministerio Público de la Federación solicite por cualquier medio al juez de distrito una orden de cateo con motivo de la investigación de alguno de los delitos a los que se refiere el presente ordenamiento, dicha petición deberá ser resuelta en los términos de Ley dentro de las doce horas siguientes después de recibida por la autoridad judicial.
+
+*Párrafo reformado DOF 23-01-2009*
 
 Si dentro del plazo antes indicado, el juez no resuelve sobre el pedimento de cateo, el Ministerio Público de la Federación podrá recurrir al tribunal unitario de circuito correspondiente para que éste resuelva en un plazo igual.
 
 El auto que niegue la autorización, es apelable por el Ministerio Público de la Federación. En estos casos la apelación deberá ser resuelta en un plazo no mayor de cuarenta y ocho horas.
 
-Cuando el juez de distrito competente, acuerde obsequiar una orden de aprehensión, deberá también acompañarla de una autorización de orden de cateo, si procediere, en el caso de que ésta haya sido solicitada por el agente del Ministerio Público de la Federación, debiendo especificar el domicilio del probable responsable o aquél que se señale como el de su posible ubicación, o bien el del lugar que deba catearse por tener relación con el delito, así como los demás requisitos que señala el párrafo octavo del artículo 16 de la Constitución Política de los Estados Unidos Mexicanos.
+Cuando el Juez de Distrito competente, acuerde obsequiar una orden de aprehensión, deberá también acompañarla de una autorización de orden de cateo, si procediere, en el caso de que ésta haya sido solicitada por el agente del Ministerio Público de la Federación, debiendo especificar el domicilio del probable responsable o aquél que se señale como el de su posible ubicación, o bien el del lugar que deba catearse por tener relación con el delito, así como los demás requisitos que señala el artículo 16 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo reformado DOF 23-01-2009*
 
 #### Artículo 16.
 
@@ -353,6 +373,14 @@ Los sentenciados por los delitos a que se refiere la presente Ley no tendrán de
 
 La misma regla se aplicará en relación al tratamiento preliberacional y la remisión parcial de la pena a que se refiere la ley que establece las normas sobre ejecución de penas y medidas de seguridad.
 
+#### Artículo 45.
+
+Los sentenciados por los delitos a que se refiere esta ley no tendrán el derecho de compurgar sus penas en el centro penitenciario más cercano a su domicilio.
+
+La legislación que establezca las normas sobre ejecución de penas y medidas de seguridad preverá la definición de los centros especiales para la reclusión preventiva y la ejecución de sentencias, la restricción de comunicaciones de los inculpados y sentenciados y la imposición de medidas de vigilancia especial a los internos por delincuencia organizada.
+
+*Artículo adicionado DOF 23-01-2009*
+
 ## TRANSITORIO
 
 **ÚNICO.-** Este Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
@@ -446,3 +474,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 2 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de noviembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley que Establece las Normas Mínimas sobre Readaptación Social de Sentenciados, del Código Penal Federal, de la Ley de la Policía Federal Preventiva, de la Ley Orgánica de la Procuraduría General de la República, de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 23 de enero de 2009*
+
+**ARTÍCULO SEGUNDO.-** Se REFORMAN los artículos 2o., párrafo primero y fracción V; 12; 15, párrafos primero y cuarto; y se ADICIONAN los artículos 11 Bis y 45; todos de la Ley Federal Contra la Delincuencia Organizada, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Lo dispuesto en el artículo 133 Bis, del Código Federal de Procedimientos Penales estará vigente hasta en tanto entre en vigor el sistema procesal acusatorio a que se refiere el Decreto por el que se reforman los artículos 16, 17, 18, 19, 20, 21 y 22, las fracciones XXI y XXIII del artículo 73, la fracción VII del artículo 115 y la fracción XIII del apartado B, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 18 de junio de 2008.
+
+**TERCERO.** Dentro de los seis meses siguientes a la entrada en vigor del presente Decreto, las autoridades competentes deberán expedir las disposiciones administrativas necesarias para regular recepción, transmisión y conservación de la información derivada de las detenciones a que se refieren los artículos 193, 193 bis, 193 ter, 193 quáter, 193 quintus y 193 octavus del Código Federal de Procedimientos Penales.
+
+México, D.F., a 9 de diciembre de 2008.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Rosa Elia Romero Guzman, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
