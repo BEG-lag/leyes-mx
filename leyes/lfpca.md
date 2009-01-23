@@ -3,12 +3,12 @@ title: Ley Federal de Procedimiento Contencioso Administrativo
 abbreviation: LFPCA
 slug: lfpca
 published_dof: 2005-12-01
-last_reform_dof: 2006-12-27
+last_reform_dof: 2009-01-23
 articles: 79
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
-archived: https://web.archive.org/web/20070110152229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc
-source_sha256: 736822cce0c85d52338724b86c778b075ae88758d4b505823aaa48972e83aa43
-retrieved: 2007-01-10
+archived: https://web.archive.org/web/20090306124101/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPCA.doc
+source_sha256: 68f308af079bee89ae4d48b9821e037457b1349bb49a8f8f0cb5692babe2b0f6
+retrieved: 2009-03-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm
 history_since: 2005-12-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1º de diciembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-12-2006
+Última reforma publicada DOF 23-01-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -721,6 +721,10 @@ Tratándose de las sentencias que resuelvan sobre la legalidad de la resolución
 
 En el caso de sentencias en que se condene a la autoridad a la restitución de un derecho subjetivo violado o a la devolución de una cantidad, el Tribunal deberá previamente constatar el derecho que tiene el particular, además de la ilegalidad de la resolución impugnada.
 
+Hecha excepción de lo dispuesto en fracción XIII, apartado B, del artículo 123 Constitucional, respecto de los Agentes del Ministerio Público, los Peritos y los Miembros de las Instituciones Policiales de la Federación, que hubiesen promovido el juicio o medio de defensa en el que la autoridad jurisdiccional resuelva que la separación, remoción, baja, cese, destitución o cualquier otra forma de terminación del servicio fue injustificada; casos en los que la autoridad demandada sólo estará obligada a pagar la indemnización y demás prestaciones a que tengan derecho, sin que en ningún caso proceda la reincorporación al servicio.
+
+*Párrafo adicionado DOF 23-01-2009*
+
 #### ARTÍCULO 51.
 
 Se declarará que una resolución administrativa es ilegal cuando se demuestre alguna de las siguientes causales:
@@ -1168,3 +1172,23 @@ LEY FEDERAL DE PROCEDIMIENTO CONTENCIOSO ADMINISTRATIVO
 México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepresidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil seis.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley que Establece las Normas Mínimas sobre Readaptación Social de Sentenciados, del Código Penal Federal, de la Ley de la Policía Federal Preventiva, de la Ley Orgánica de la Procuraduría General de la República, de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, y de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 23 de enero de 2009*
+
+**ARTÍCULO OCTAVO.-** Se ADICIONA el párrafo sexto al artículo 50 de la Ley Federal de Procedimiento Contencioso Administrativo, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Lo dispuesto en el artículo 133 Bis, del Código Federal de Procedimientos Penales estará vigente hasta en tanto entre en vigor el sistema procesal acusatorio a que se refiere el Decreto por el que se reforman los artículos 16, 17, 18, 19, 20, 21 y 22, las fracciones XXI y XXIII del artículo 73, la fracción VII del artículo 115 y la fracción XIII del apartado B, del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 18 de junio de 2008.
+
+**TERCERO.** Dentro de los seis meses siguientes a la entrada en vigor del presente Decreto, las autoridades competentes deberán expedir las disposiciones administrativas necesarias para regular recepción, transmisión y conservación de la información derivada de las detenciones a que se refieren los artículos 193, 193 bis, 193 ter, 193 quáter, 193 quintus y 193 octavus del Código Federal de Procedimientos Penales.
+
+México, D.F., a 9 de diciembre de 2008.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Rosa Elia Romero Guzman, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
