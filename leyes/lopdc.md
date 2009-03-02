@@ -3,12 +3,12 @@ title: Ley Orgánica de la Procuraduría de la Defensa del Contribuyente
 abbreviation: LOPDC
 slug: lopdc
 published_dof: 2006-09-04
-last_reform_dof: 2008-05-28
+last_reform_dof: 2009-03-02
 articles: 28
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc
-archived: https://web.archive.org/web/20080611022622/http://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc
-source_sha256: b8880c5dad784bafcd11978c0fe2ed4856772e5c38c05da5eccdde17113ddbe0
-retrieved: 2008-06-11
+archived: https://web.archive.org/web/20090320083138/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc
+source_sha256: 6c116e9181ab1f68c1d456faf36fc3df98dd47661d731967c26053cee2b05087
+retrieved: 2009-03-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopdc.htm
 history_since: 2006-09-04
 ---
@@ -21,7 +21,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de septiembre de
 
 Declaración de invalidez de artículos por Sentencia de la SCJN DOF 16-05-2008
 
-Voto particular a Sentencia de la SCJN DOF 28-05-2008
+Voto particular a Sentencia de la SCJN DOF 02-03-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -488,3 +488,7 @@ El Presidente, Ministro Guillermo I. Ortíz Mayagoitia.- Rúbrica.- El Ponente, 
 ### VOTO particular que formula el señor Ministro Genaro David Góngora Pimentel en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos
 
 *Publicado en el Diario Oficial de la Federación el 28 de mayo de 2008*
+
+### VOTO particular que formula el Ministro José Ramón Cossío Díaz en la sentencia dictada en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos
+
+*Publicado en el Diario Oficial de la Federación el 2 de marzo de 2009*
