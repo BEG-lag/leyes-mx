@@ -3,12 +3,12 @@ title: Estatuto de Gobierno del Distrito Federal
 abbreviation: EGDF
 slug: egdf
 published_dof: 1994-07-26
-last_reform_dof: 2008-09-26
+last_reform_dof: 2009-04-09
 articles: 145
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-archived: https://web.archive.org/web/20081216100331/http://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-source_sha256: bf0b466c20cf5dcb94352ed49d75dfeeff069c206b0ccc93b7c5fd16cc40a4bb
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20101122020222/http://www.diputados.gob.mx:80/LeyesBiblio/doc/10.doc
+source_sha256: b704dc8b823f0d10c264bc4b5233e653575c6246013fe4af8db1536f34446e9a
+retrieved: 2010-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm
 history_since: 1999-10-14
 ---
@@ -22,6 +22,8 @@ TEXTO VIGENTE
 Última reforma publicada DOF 28-04-2008
 
 Declaración de invalidez de artículos por Sentencia de la SCJN DOF 26-09-2008
+
+Voto Particular a Sentencia de la SCJN DOF 09-04-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2266,3 +2268,7 @@ Así lo resolvió el Tribunal Pleno de la Suprema Corte de Justicia de la Nació
 Firman el señor Ministro Presidente, el Ponente y el Secretario General de Acuerdos, que autoriza y da fe.
 
 El Presidente, Ministro Guillermo I. Ortiz Mayagoitia.- Rúbrica.- El Ponente, Ministro José Fernando Franco González Salas.- Rúbrica.- El Secretario General de Acuerdos, José Javier Aguilar Domínguez.- Rúbrica.
+
+### VOTO particular que formula el Ministro José Ramón Cossío Díaz, en la sentencia dictada en la acción de inconstitucionalidad 80/2008, promovida por el Partido Político Nacional Convergencia, en contra del Congreso de la Unión, del Presidente Constitucional de los Estados Unidos Mexicanos y de otras autoridades.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2009*
