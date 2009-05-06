@@ -3,12 +3,12 @@ title: Ley Orgánica de Nacional Financiera
 abbreviation: LONF
 slug: lonf
 published_dof: 1986-12-26
-last_reform_dof: 2005-08-01
+last_reform_dof: 2009-05-06
 articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/162.doc
-archived: https://web.archive.org/web/20081216103709/http://www.diputados.gob.mx/LeyesBiblio/doc/162.doc
-source_sha256: 97ca7967e2d032ecdcdd13442cfd4fc3149b6cbf5ce36297a76e325204053647
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815143924/http://www.diputados.gob.mx:80/LeyesBiblio/doc/162.doc
+source_sha256: f3425796ab4c2de2aa6ba072b7904b9bc215db0b99c379d2072a8f4dcdf9831b
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lonf.htm
 history_since: 2005-08-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-08-2005
+Última reforma publicada DOF 06-05-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -85,7 +85,9 @@ VIII.- Fomentar la reconversión industrial, la producción de bienes exportable
 
 IX.- Promover el desarrollo integral del mercado de valores;
 
-X.- Propiciar acciones conjuntas de financiamiento y asistencia con otras instituciones de crédito, fondos de fomento, fideicomisos, organizaciones auxiliares de crédito y con los sectores social y privado; y
+X. Propiciar acciones conjuntas de financiamiento y asistencia con otras instituciones de crédito, fondos de fomento, fideicomisos, organizaciones auxiliares de crédito y con los sectores social y privado. En los contratos de crédito que se celebren con el financiamiento, asistencia y apoyo de la sociedad se deberá insertar el siguiente texto en las declaraciones del acreditado: "El acreditado declara conocer que el crédito se otorga con el apoyo de Nacional Financiera, exclusivamente para fines de desarrollo nacional", y
+
+*Fracción reformada DOF 06-05-2009*
 
 XI.- Ser administradora y fiduciaria de los fideicomisos, mandatos y comisiones constituidos por el Gobierno Federal para el fomento de la industria o del mercado de valores.
 
@@ -580,3 +582,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2005.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de mayo de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, y se reforma la fracción X del artículo 5o. de la Ley Orgánica de Nacional Financiera.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2009*
+
+**Artículo Segundo.** Se reforma la fracción X del artículo 5o. de la Ley Orgánica de Nacional Financiera, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Artículo Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
