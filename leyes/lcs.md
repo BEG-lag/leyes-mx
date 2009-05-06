@@ -3,12 +3,12 @@ title: Ley Sobre el Contrato de Seguro
 abbreviation: LCS
 slug: lcs
 published_dof: 1935-08-31
-last_reform_dof: 2006-04-24
+last_reform_dof: 2009-05-06
 articles: 198
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
-archived: https://web.archive.org/web/20070227233214/http://www.diputados.gob.mx:80/LeyesBiblio/doc/211.doc
-source_sha256: d32f2e4574f34b7ecba7cbe2d8be8e5f965c1ddd1b1bbc41e9eaee2d696bf194
-retrieved: 2007-02-27
+archived: https://web.archive.org/web/20110815140550/http://www.diputados.gob.mx:80/LeyesBiblio/doc/211.doc
+source_sha256: 6bedd77d8284a1c8f206b81449fee1dfedfd352d5e4d991aa0ec3041e193ce13
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de agosto de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-04-2006
+Última reforma publicada DOF 06-05-2009
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -479,7 +479,15 @@ Igualmente responderá siempre que el siniestro se cause en cumplimiento de un d
 
 #### Artículo 81.
 
-Todas las acciones que se deriven de un contrato de seguro prescribirán en dos años, contados desde la fecha del acontecimiento que les dió origen.
+Todas las acciones que se deriven de un contrato de seguro prescribirán:
+
+I.- En cinco años, tratándose de la cobertura de fallecimiento en los seguros de vida.
+
+II.- En dos años, en los demás casos.
+
+En todos los casos, los plazos serán contados desde la fecha del acontecimiento que les dio origen.
+
+*Artículo reformado DOF 06-05-2009*
 
 #### Artículo 82.
 
@@ -1309,3 +1317,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 7 de marzo de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de abril de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro y de la Ley de Protección y Defensa al Usuario de Servicios Financieros.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2009*
+
+**ARTÍCULO PRIMERO.-** Se reforma el artículo 81; se adicionan las fracciones I y II al mismo artículo de la Ley sobre el Contrato de Seguro, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto, entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, será la autoridad responsable para los efectos legales conducentes, derivados del Artículo Segundo del presente Decreto.
+
+México, D. F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
