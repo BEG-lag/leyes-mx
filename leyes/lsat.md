@@ -3,12 +3,12 @@ title: Ley del Servicio de Administración Tributaria
 abbreviation: LSAT
 slug: lsat
 published_dof: 1995-12-15
-last_reform_dof: 2003-06-12
-articles: 40
+last_reform_dof: 2009-05-06
+articles: 41
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/93.doc
-archived: https://web.archive.org/web/20081216103803/http://www.diputados.gob.mx/LeyesBiblio/doc/93.doc
-source_sha256: 96fb2662da07de5e5f7cf7b19b1c953f362b5573627d7de9873a89aa43e176fe
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20101122030252/http://www.diputados.gob.mx:80/LeyesBiblio/doc/93.doc
+source_sha256: 8480cfeec6623420ef22e82c244c56b1da00715994393799d4856cd980a1f5b0
+retrieved: 2010-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm
 history_since: 2003-06-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-06-2003
+Última reforma publicada DOF 06-05-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -647,6 +647,18 @@ En los casos de responsabilidad del Servicio de Administración Tributaria, se a
 
 *Artículo adicionado DOF 12-06-2003*
 
+#### Artículo 35.
+
+En el caso de las resoluciones dictadas por los servidores públicos en procedimientos en los cuales se analicen y valoren documentos y pruebas aportadas por los particulares, inclusive en los procedimientos instaurados con motivo de la interposición de algún recurso administrativo de los previstos en las leyes de la materia, no procederá la imposición de sanciones por daño o perjuicio patrimonial, a menos que la resolución emitida:
+
+I. Carezca por completo de fundamentación o motivación,
+
+II. No sea congruente con la cuestión, solicitud o petición efectivamente planteada por el contribuyente, o
+
+III. Se acredite en el procedimiento de responsabilidades que al servidor público le son imputables conductas que atentan contra la independencia de criterio que debió guardar al resolver el procedimiento de que se trate, es decir, que aceptó consignas, presiones, encargos, comisiones, o bien, que realizó cualquier otra acción que genere o implique subordinación respecto del promovente o peticionario, ya sea de manera directa o a través de interpósita persona.
+
+*Artículo adicionado DOF 06-05-2009*
+
 ## Transitorios
 
 **Primero.** La presente Ley entrará en vigor el 1o. de julio de 1997.
@@ -752,3 +764,19 @@ Las medidas anteriores deberán ser cumplidas dentro de los 180 días naturales 
 México, D.F., a 30 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Adela Cerezo Bautista, Secretario.- Sen. Lydia Madero García, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Código Fiscal de la Federación y de la Ley del Servicio de Administración Tributaria.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2009*
+
+**ARTÍCULO SEGUNDO.** Se adiciona el artículo 35 a la Ley del Servicio de Administración Tributaria, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Rosa Elia Romero Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
