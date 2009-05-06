@@ -3,12 +3,12 @@ title: Ley del Mercado de Valores
 abbreviation: LMV
 slug: lmv
 published_dof: 2005-12-30
-last_reform_dof: 2007-06-28
+last_reform_dof: 2009-05-06
 articles: 423
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
-archived: https://web.archive.org/web/20071122210909/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
-source_sha256: 96316f317897c6ceb7006e858ac075f217982b8e3bcf616c1d37c5c2ab7429c3
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20130515114729/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
+source_sha256: 9b3828da0017c7239cbe9eb8e07d9804a2c42caa5d6851617f4d517a83309adc
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
 history_since: 2005-12-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-06-2007
+Última reforma publicada DOF 06-05-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1560,6 +1560,12 @@ Los reportes a que se refiere esta fracción, deberán estar suscritos en los t�
 V. Reportes sobre eventos relevantes, ajustándose a lo establecido en el artículo 105 de esta Ley.
 
 VI. Reportes sobre las políticas y operaciones a que se refiere el artículo 28, fracción III, de esta Ley.
+
+VI. Bis. Reportes sobre las posiciones que mantengan las emisoras en instrumentos financieros derivados, dentro de los cuales se incluya, entre otros elementos que determine la comisión, los subyacentes, los valores nocionales o de referencia y las condiciones de pago de dichas posiciones al momento de la revelación de la información, así como las posibles contingencias que las citadas posiciones representen en la situación financiera de la emisora.
+
+Para efectos de lo dispuesto en esta fracción se entenderá por valor nocional o de referencia del instrumento financiero derivado, al número de unidades especificadas en el contrato tales como el número de títulos o de monedas, unidades de peso o de volumen, entre otros.
+
+*Fracción adicionada DOF 06-05-2009*
 
 VII. Los demás que contengan la información y documentación que determine la Comisión, mediante disposiciones de carácter general.
 
@@ -5280,3 +5286,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción VI Bis al artículo 104 de la Ley del Mercado de Valores.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2009*
+
+**ARTÍCULO ÚNICO.** Se adiciona la fracción VI Bis al artículo 104 de la Ley del Mercado de Valores, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jaquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Manuel Portilla Dieguez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
