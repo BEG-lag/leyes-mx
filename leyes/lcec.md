@@ -3,21 +3,23 @@ title: Ley de Cámaras Empresariales y sus Confederaciones
 abbreviation: LCEC
 slug: lcec
 published_dof: 2005-01-20
-last_reform_dof: null
+last_reform_dof: 2009-06-09
 articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc
-archived: https://web.archive.org/web/20081216100722/http://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc
-source_sha256: c38add6308c1e11b91005ab8ced34bb0206ca9033d474984348e9ebf0405c31c
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20181105065237/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCEC.doc
+source_sha256: d4e310012945e63206c989ed01768c3bc68503ce54d0801fb80dee2324d8fcd8
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcec.htm
 history_since: 2005-01-20
 ---
 
 # LEY DE CÁMARAS EMPRESARIALES Y SUS CONFEDERACIONES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 2005
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 2005
+Última reforma publicada DOF 09-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -341,7 +343,9 @@ IX. Derechos y obligaciones de las delegaciones de las Cámaras;
 
 X. Facultades y funciones en materia de representación, administración, usufructo, prestación de servicios y otras cuestiones vinculadas a su objeto que las Cámaras transfieren a sus delegaciones;
 
-XI. Procedimientos para la solución de controversias para lo cual se insertará una cláusula que establezca la obligación de la Cámara de someterse al arbitraje cuando el afiliado opte por dicho procedimiento;
+XI. Procedimientos para la solución de controversias para lo cual se insertará una cláusula que establezca la obligación de la Cámara de someterse al arbitraje cuando el afiliado opte por dicho procedimiento y de informar a sus afiliados sobre los recursos disponibles en general y conforme a lo estipulado en la fracción VIII del artículo 22 de esta ley, para la promoción de procedimientos por la vía arbitral;
+
+*Fracción reformada DOF 09-06-2009*
 
 XII. Procedimientos de disolución y liquidación, y
 
@@ -503,11 +507,21 @@ VI. Someter a la Asamblea General el balance anual y el estado de resultados de 
 
 VII. Proporcionar la información requerida por la Secretaría y, en su caso, la Confederación respectiva;
 
-VIII. Determinar la sede y circunscripción de las delegaciones;
+VIII. Promover y suscribir convenios con organizaciones que se dediquen a la resolución de controversias mediante procedimientos arbitrales de carácter comercial conforme a lo estipulado en el Código de Comercio, a fin de informar a sus afiliados y fomentar el uso de dichos procedimientos entre éstos;
 
-IX. Analizar y dictaminar, en el caso de las Confederaciones, sobre las solicitudes para la creación de nuevas Cámaras, aprobando o rechazando la solicitud, sometiendo el dictamen correspondiente a la consideración de la Secretaría, y
+*Fracción adicionada DOF 09-06-2009*
 
-X. Las demás que señalen esta Ley y los Estatutos respectivos.
+IX. Determinar la sede y circunscripción de las delegaciones;
+
+*Fracción reformada DOF 09-06-2009 (se recorre)*
+
+X. Analizar y dictaminar, en el caso de las Confederaciones, sobre las solicitudes para la creación de nuevas Cámaras, aprobando o rechazando la solicitud, sometiendo el dictamen correspondiente a la consideración de la Secretaría, y
+
+*Fracción reformada DOF 09-06-2009 (se recorre)*
+
+XI. Las demás que señalen esta Ley y los Estatutos respectivos.
+
+*Fracción reformada DOF 09-06-2009 (se recorre)*
 
 #### Artículo 23.
 
@@ -790,3 +804,21 @@ Las personas afectadas por las resoluciones dictadas por la Secretaría, con fun
 México, D.F., a 14 de diciembre de 2004.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de enero de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Cámaras Empresariales y sus Confederaciones y del Código de Comercio.
+
+*Publicado en el Diario Oficial de la Federación el 9 de junio de 2009*
+
+**Artículo primero.** Se reforman la fracción XI, del artículo 16 y se adiciona una fracción VIII, recorriéndose las fracciones VIII a X, manteniendo su contenido para quedar como fracciones IX, X y XI del artículo 22 de la Ley de Cámaras Empresariales y sus Confederaciones, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
