@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2006-06-30
+last_reform_dof: 2009-06-09
 articles: 132
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-archived: https://web.archive.org/web/20070609121054/http://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-source_sha256: 72023af9827bea4ddd09c7d790cb903fc89bdabac4379d72366ef1f7480ca091
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20090731073447/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60.doc
+source_sha256: 3560ee40dd45547d3f56d596aa1c7bbf1e1eee87603b36afead72dba5bb97ce9
+retrieved: 2009-07-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-06-2006
+Última reforma publicada DOF 09-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -629,29 +629,37 @@ Al premio corresponderá una placa y podrá adicionarse con una entrega en numer
 
 ### Artículo 72.
 
-El Premio Nacional de la Juventud será entregado a jóvenes cuya edad quede comprendida entre los 12 y 29 años, y su conducta o dedicación al trabajo o al estudio cause entusiasmo y admiración entre sus contemporáneos y pueda considerarse ejemplo estimulante para crear y desarrollar motivos de superación personal o de progreso de la comunidad. El Premio Nacional de la Juventud se otorgará en las siguientes distinciones:
+El Premio Nacional de la Juventud será entregado a jóvenes cuya edad quede comprendida entre los 12 y 29 años, y su conducta o dedicación al trabajo o al estudio cause entusiasmo y admiración entre sus contemporáneos y pueda considerarse ejemplo estimulante para crear y desarrollar motivos de superación personal o de progreso de la comunidad.
 
-I.- Actividades Académicas;
+El Premio Nacional de la Juventud se otorgará en dos categorías de edad:
 
-II.- Actividades Artísticas;
+A) De 12 años hasta menos de 18 años.
 
-III.- Méritos Cívicos;
+B) De 18 años hasta 29 años.
 
-IV.- Labor Social;
+En ambas categorías, se concederá en las siguientes distinciones:
 
-V.- Protección al Ambiente;
+I.- Logro académico;
 
-VI.- Actividades Productivas;
+II.- Expresiones artísticas y artes populares;
 
-VII.- Oratoria;
+III.- Compromiso social;
 
-VIII.- Discapacidad e Integración;
+IV.- Fortalecimiento a la cultura indígena;
 
-IX.- Artes Populares, y
+V.- Protección al ambiente;
 
-X.- Aportación a la Cultura Política y la Democracia.
+VI.- Ingenio emprendedor;
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 77), 15-06-2004*
+VII.- Derechos humanos;
+
+VIII.- Discapacidad e integración;
+
+IX.- Aportación a la cultura política y a la democracia, y
+
+X.- Ciencia y tecnología.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 77), 15-06-2004, 09-06-2009*
 
 ### Artículo 73.
 
@@ -1364,3 +1372,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 9 de junio de 2009*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 72 de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 14 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
