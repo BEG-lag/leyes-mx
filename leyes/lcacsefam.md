@@ -3,21 +3,23 @@ title: Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército
 abbreviation: LCACSEFAM
 slug: lcacsefam
 published_dof: 2006-02-09
-last_reform_dof: null
+last_reform_dof: 2009-06-12
 articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc
-archived: https://web.archive.org/web/20070609110511/http://www.diputados.gob.mx/LeyesBiblio/doc/LCACSEFAM.doc
-source_sha256: f851cbb7779077b10bbb55cb8bf5cf8141bd1be0c074e1232ff85bdf5f698ff3
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20181105065231/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCACSEFAM.doc
+source_sha256: 55628a41eced1d05f39eb9cff49badd0885b75732bec527c7700fe92368972e4
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcacsefam.htm
 history_since: 2006-02-09
 ---
 
 # LEY PARA LA COMPROBACIÓN, AJUSTE Y CÓMPUTO DE SERVICIOS EN EL EJÉRCITO Y FUERZA AÉREA MEXICANOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 2006
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 2006
+Última reforma publicada DOF 12-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -143,7 +145,9 @@ Los abonos a que se refiere esta Ley se anotarán al cerrarse las Hojas de Servi
 
 Las deducciones en el tiempo de servicios y de antigüedad procederán en los siguientes casos:
 
-I. A los que hubiesen estado separados del servicio activo por licencia ilimitada o por licencia especial distinta de la prevista en el artículo 20 de esta Ley o que hayan permanecido de hecho sustraídos del servicio por cualquier causa no imputable a la Secretaría de la Defensa Nacional, se les deducirá el tiempo que dure dicha circunstancia.
+I. A los que hubiesen estado separados del servicio activo por licencia ilimitada o por licencia especial distinta de las previstas en el artículo 20 de esta ley o que hayan permanecido de hecho sustraídos del servicio por cualquier causa no imputable a la Secretaría de la Defensa Nacional, se les deducirá el tiempo que dure dicha circunstancia.
+
+*Párrafo reformado DOF 12-06-2009*
 
 Se considera causa imputable a la Secretaría de la Defensa Nacional, el desempeño de una comisión ajena al servicio militar por órdenes de la propia Secretaría, siempre y cuando ésta no haya sido solicitada por el interesado;
 
@@ -167,7 +171,9 @@ No se deducirá del tiempo de servicios ni de antigüedad, el tiempo de la durac
 
 #### Artículo 20.
 
-No se deducirá del tiempo de servicios ni de antigüedad el de duración de una licencia especial para desempeñar cargos de elección popular, de conformidad con la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+No se deducirá del tiempo de servicios ni de antigüedad, el de duración de la licencia especial para desempeñar cargos de elección popular y el de la licencia por edad límite, de conformidad con la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Artículo reformado DOF 12-06-2009*
 
 #### Artículo 21.
 
@@ -404,3 +410,23 @@ Por ningún motivo se contará tiempo anterior al 20 de noviembre de 1910.
 México, D.F., a 15 de diciembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los tres días del mes de febrero de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes Orgánica del Ejército y Fuerza Aérea Mexicanos; de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos; Orgánica de la Armada de México; de Ascensos de la Armada de México; y para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2009*
+
+**Artículo Tercero.-** Se reforman los artículos 18, fracción I, párrafo primero y 20 de la Ley para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a este Decreto.
+
+México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
