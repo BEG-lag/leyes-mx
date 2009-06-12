@@ -3,21 +3,23 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: null
+last_reform_dof: 2009-06-12
 articles: 76
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
-archived: https://web.archive.org/web/20081216100129/http://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
-source_sha256: f5b9097b0ca7f0214a0b6cadba8f4e6479cd53050390718a3516f438df58ceee
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110303220117/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22.doc
+source_sha256: e11e7652b99f2648b94c1c1879bc5329145576f976c77d536b873c02d89f33e2
+retrieved: 2011-03-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
 
 # LEY DE ASCENSOS Y RECOMPENSAS DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2003
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2003
+Última reforma publicada DOF 12-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -459,7 +461,9 @@ Además de los requisitos señalados en el artículo 8 de la presente Ley.
 
 No serán conferidos ascensos a los militares que se encuentren en alguna de las situaciones siguientes:
 
-I. Con licencia ilimitada o especial;
+I. Con licencia ilimitada, especial o por edad límite;
+
+*Fracción reformada DOF 12-06-2009*
 
 II. Retirados del Activo;
 
@@ -639,7 +643,9 @@ IV. De Tercera Clase.
 
 #### ARTÍCULO 60.
 
-La Condecoración de Perseverancia premiará los servicios ininterrumpidos en el activo, de los miembros del Ejército y Fuerza Aérea.
+La condecoración de perseverancia premiará los servicios ininterrumpidos en el activo, a los miembros del Ejército y Fuerza Aérea; para los efectos de este artículo, no se considera como interrupción de servicios, encontrarse el militar gozando de la licencia por edad límite.
+
+*Párrafo reformado DOF 12-06-2009*
 
 Esta condecoración será de nueve clases: “Por la Patria”; “Institucional”; “Extraordinaria”; “Especial”; “Primera”; “Segunda”; “Tercera”; “Cuarta”, y “Quinta”. Se concederá, por su orden, a los militares que cumplan 50, 45, 40, 35, 30, 25, 20, 15 y 10 años de servicios.
 
@@ -754,3 +760,23 @@ Las Citaciones se otorgarán cuando a juicio del Comandante de una Unidad o Jefe
 México, D.F., a 25 de septiembre de 2003.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintinueve días del mes de octubre de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes Orgánica del Ejército y Fuerza Aérea Mexicanos; de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos; Orgánica de la Armada de México; de Ascensos de la Armada de México; y para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2009*
+
+**Artículo Segundo.-** Se reforman los artículos 35, fracción I, y 60, párrafo primero de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a este Decreto.
+
+México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
