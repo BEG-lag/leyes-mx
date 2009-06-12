@@ -3,21 +3,23 @@ title: Ley Federal de Responsabilidad Patrimonial del Estado
 abbreviation: LFRPE
 slug: lfrpe
 published_dof: 2004-12-31
-last_reform_dof: null
+last_reform_dof: 2009-06-12
 articles: 35
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc
-archived: https://web.archive.org/web/20081216103811/http://www.diputados.gob.mx/LeyesBiblio/doc/LFRPE.doc
-source_sha256: de0325bc1721c4f9803775718247c77f62c821124812359acaf93c2637393c52
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20181105065608/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFRPE.doc
+source_sha256: 9a4bcb321e2106875dca3e4352425612f9332d6c96c621b99435d0887583063d
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrpe.htm
 history_since: 2004-12-31
 ---
 
 # LEY FEDERAL DE RESPONSABILIDAD PATRIMONIAL DEL ESTADO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de 2004
+Última reforma publicada DOF 12-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,9 +49,15 @@ Para los efectos de esta Ley, se entenderá por actividad administrativa irregul
 
 Son sujetos de esta Ley, los entes públicos federales. Para los efectos de la misma, se entenderá por entes públicos federales, salvo mención expresa en contrario, a los Poderes Judicial, Legislativo y Ejecutivo de la Federación, organismos constitucionales autónomos, dependencias, entidades de la Administración Pública Federal, la Procuraduría General de la República, los Tribunales Federales Administrativos y cualquier otro ente público de carácter federal.
 
-Los preceptos contenidos en el Capítulo II y demás disposiciones de esta Ley serán aplicables, en lo conducente, para cumplimentar los fallos de la Corte Interamericana de Derechos Humanos, así como las recomendaciones de la Comisión Interamericana de Derechos Humanos, aceptadas estas últimas por el Estado Mexicano, en cuanto se refieran a pago de indemnizaciones.
+Los preceptos contenidos en el Capítulo II y demás disposiciones de esta Ley serán aplicables, en lo conducente, para cumplimentar los fallos de la Corte Interamericana de Derechos Humanos, así como las recomendaciones de la Comisión Nacional de los Derechos Humanos y de la Comisión Interamericana de Derechos Humanos, aceptadas por los entes públicos federales y por el Estado Mexicano en su caso, en cuanto se refieran al pago de indemnizaciones.
+
+*Párrafo reformado DOF 30-04-2009*
 
 La aceptación y cumplimiento de las recomendaciones a que se refiere el párrafo anterior, en su caso, deberá llevarse a cabo por el ente público federal que haya sido declarado responsable; lo mismo deberá observarse para el cumplimiento de los fallos jurisdiccionales de reparación. Será la Secretaría de Relaciones Exteriores el conducto para informar de los cumplimientos respectivos, tanto a la Comisión como a la Corte Interamericana de Derechos Humanos, según corresponda.
+
+La Comisión Nacional de los Derechos Humanos y sus servidores públicos, no son sujetos de responsabilidad patrimonial por las opiniones y recomendaciones que formulen, así como por los actos que realicen en ejercicio de las funciones de su competencia.
+
+*Párrafo adicionado DOF 30-04-2009*
 
 ### ARTÍCULO 3.
 
@@ -157,7 +165,9 @@ Los procedimientos de responsabilidad patrimonial de los entes públicos federal
 
 ### ARTÍCULO 18.
 
-La parte interesada podrá presentar su reclamación ante el Tribunal Federal de Justicia Fiscal y Administrativa, conforme a lo establecido en la Ley Federal de Procedimiento Administrativo.
+La parte interesada deberá presentar su reclamación ante la dependencia o entidad presuntamente responsable u organismo constitucional autónomo, conforme a lo establecido en la Ley Federal de Procedimiento Administrativo.
+
+*Párrafo reformado DOF 12-06-2009*
 
 Los particulares en su demanda, deberán señalar, en su caso, el o los servidores públicos involucrados en la actividad administrativa que se considere irregular.
 
@@ -165,7 +175,9 @@ Si iniciado el procedimiento de responsabilidad patrimonial del Estado, se encon
 
 ### ARTÍCULO 19.
 
-El procedimiento de responsabilidad patrimonial deberá ajustarse, además de lo dispuesto por esta Ley, a lo dispuesto por el Código Fiscal de la Federación, en la vía jurisdiccional.
+El procedimiento de responsabilidad patrimonial deberá ajustarse, además de lo dispuesto por esta Ley, a lo dispuesto por la Ley Federal de Procedimiento Contencioso Administrativo, en la vía jurisdiccional.
+
+*Artículo reformado DOF 12-06-2009*
 
 ### ARTÍCULO 20.
 
@@ -185,17 +197,23 @@ La responsabilidad del Estado deberá probarla el reclamante que considere lesio
 
 ### ARTÍCULO 23.
 
-Las resoluciones que dicte el Tribunal Federal de Justicia Fiscal y Administrativa con motivo de las reclamaciones que prevé la presente Ley, deberán contener como elementos mínimos los siguientes: El relativo a la existencia de la relación de causalidad entre la actividad administrativa y la lesión producida y la valoración del daño o perjuicio causado, así como el monto en dinero o en especie de la indemnización, explicitando los criterios utilizados para su cuantificación. Igualmente en los casos de concurrencia previstos en el Capítulo IV de esta Ley, en dicha resolución se deberán razonar los criterios de imputación y la graduación correspondiente para su aplicación a cada caso en particular.
+Las resoluciones que dicte el ente público federal con motivo de las reclamaciones que prevé la presente Ley, deberán contener como elementos mínimos los siguientes: El relativo a la existencia de la relación de causalidad entre la actividad administrativa y la lesión producida y la valoración del daño o perjuicio causado, así como el monto en dinero o en especie de la indemnización, explicitando los criterios utilizados para su cuantificación. Igualmente en los casos de concurrencia previstos en el Capítulo IV de esta Ley, en dicha resolución se deberán razonar los criterios de imputación y la graduación correspondiente para su aplicación a cada caso en particular.
+
+*Artículo reformado DOF 12-06-2009*
 
 ### ARTÍCULO 24.
 
-Las resoluciones del Tribunal Federal de Justicia Fiscal y Administrativa que nieguen la indemnización o que, por su monto, no satisfagan al reclamante podrán impugnarse directamente por vía jurisdiccional ante el Tribunal Federal de Justicia Fiscal y Administrativa.
+Las resoluciones de la autoridad administrativa que nieguen la indemnización, o que, por su monto, no satisfagan al interesado podrán impugnarse mediante recurso de revisión en vía administrativa o bien, directamente por vía jurisdiccional ante el Tribunal Federal de Justicia Fiscal y Administrativa.
+
+*Artículo reformado DOF 12-06-2009*
 
 ### ARTÍCULO 25.
 
 El derecho a reclamar indemnización prescribe en un año, mismo que se computará a partir del día siguiente a aquel en que se hubiera producido la lesión patrimonial, o a partir del momento en que hubiesen cesado sus efectos lesivos, si fuesen de carácter continuo. Cuando existan daños de carácter físico o psíquico a las personas, el plazo de prescripción será de dos años.
 
-Los plazos de prescripción previstos en este artículo, se interrumpirán al iniciarse el procedimiento de carácter jurisdiccional, a través de los cuales se impugne la legalidad de los actos administrativos que probablemente produjeron los daños o perjuicios.
+Los plazos de prescripción previstos en este artículo, se interrumpirán al iniciarse el procedimiento de reclamación, a través de los cuales se impugne la legalidad de los actos administrativos que probablemente produjeron los daños o perjuicios.
+
+*Párrafo reformado DOF 12-06-2009*
 
 ### ARTÍCULO 26.
 
@@ -270,3 +288,41 @@ Las cantidades que se obtengan con motivo de las sanciones económicas que las a
 México, D.F., a 14 de diciembre de 2004.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma y adiciona el artículo 2 de la Ley Federal de Responsabilidad Patrimonial del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 30 de abril de 2009*
+
+**ARTÍCULO ÚNICO.-** Se reforma el segundo párrafo del artículo 2 de la Ley Federal de Responsabilidad Patrimonial del Estado y se adiciona un cuarto párrafo al mismo artículo, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan todas las disposiciones legales en lo que se opongan al contenido del presente Decreto.
+
+México, D. F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Santiago Gustavo Pedro Cortés, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Responsabilidad Patrimonial del Estado y de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2009*
+
+**ARTÍCULO PRIMERO.-** Se reforman los artículos 18, primer párrafo; 19; 23; 24 y 25, segundo párrafo de la Ley Federal de Responsabilidad Patrimonial del Estado, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Los casos de reclamación presentados ante el Tribunal Federal de Justicia Fiscal y Administrativa que se encuentren en trámite en los términos de la ley que se modifica, deberán resolverse de manera definitiva por el mismo.
+
+México, D.F., a 14 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
