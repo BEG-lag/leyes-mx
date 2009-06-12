@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 1998-01-23
-articles: 210
+last_reform_dof: 2009-06-12
+articles: 211
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
-archived: https://web.archive.org/web/20081216102121/http://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
-source_sha256: b162e18d1a8b535062748882fbdbf903d9f942144c80ab5e7ac796acdafc50ff
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20091007053059/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169.doc
+source_sha256: 831e7a67f5aefc929d7827e0be484d6171be50091ac69ee5f0b004518476326a
+retrieved: 2009-10-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-1998
+Última reforma publicada DOF 12-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1337,7 +1337,9 @@ De las Licencias
 
 ##### ARTICULO 171.
 
-Las licencias para el personal del activo serán: ordinaria, ilimitada o especial.
+Las licencias para el personal del activo serán: ordinaria, ilimitada, especial y por edad límite.
+
+*Artículo reformado DOF 12-06-2009*
 
 ##### ARTICULO 172.
 
@@ -1370,6 +1372,31 @@ Los casos de licencia previstos en las fracciones I y III serán concedidos cuan
 ##### ARTICULO 175.
 
 La reincorporación al servicio del personal al que se refiere la Fracción I del Artículo 174, tendrá lugar al día siguiente en que concluya el cargo de elección popular; la del personal a que se refieren las Fracciones II y III de ese mismo Artículo, tendrá lugar el día siguiente de que fenezca la orden expedida, o la licencia concedida por el Presidente de la República. Cuando no esté fijado el plazo, la Secretaría de la Defensa Nacional dará por terminada la licencia del militar al concluir el mandato constitucional del Presidente de la República, de quien emanó la orden. En todos los casos, el personal al reincorporarse quedará a disposición de la Secretaría de la Defensa Nacional, para que le sea asignado destino.
+
+##### ARTICULO 175 BIS.
+
+La licencia por edad límite es la que se concede a los militares con veinticinco, treinta o más años de servicios efectivos que estén próximos a ser colocados en situación de retiro, por edad límite dispuesta en el artículo 25 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, conforme a la tabla siguiente:
+
+Años de Servicio
+
+|   |   |   |
+|---|---|---|
+| Generales, Jefes y Oficiales | Tropa | Tiempo de la Licencia |
+| 30 años | 25 años | 6 meses |
+| 32 años | 26 años | 7 meses |
+| 34 años | 27 años | 8 meses |
+| 36 años | 28 años | 9 meses |
+| 38 años | 29 años | 10 meses |
+| 40 años | 30 años | 11 meses |
+| 42 o más años | 31 o más años | 12 meses |
+
+Los militares que se ubiquen en cualquiera de los supuestos de este artículo, podrán solicitar a la Secretaría, con treinta días de anticipación a la fecha que les corresponda gozar de esta licencia; en caso de que la petición se realice en forma extemporánea, sólo se concederá este beneficio, en el caso de que sea procedente, por el tiempo que reste para cumplir la edad límite para su permanencia en el activo.
+
+El secretario de la Defensa Nacional, podrá conceder o negar esta licencia, conforme a lo establecido en la primera parte del párrafo segundo del artículo 173 de esta Ley.
+
+Esta licencia será concedida por una sola ocasión, con goce de las percepciones que esté recibiendo el militar, sin interrumpir su tiempo de servicios.
+
+*Artículo adicionado DOF 12-06-2009*
 
 ##### ARTICULO 176.
 
@@ -1880,3 +1907,21 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 México, D.F., a 12 de diciembre de 1997.- Sen. Heladio Ramírez López, Presidente.- Dip. Luis Meneses Murillo, Presidente.- Sen. José Antonio Valdivia, Secretario.- Dip. Jaime Castro López, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes Orgánica del Ejército y Fuerza Aérea Mexicanos; de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos; Orgánica de la Armada de México; de Ascensos de la Armada de México; y para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2009*
+
+**Artículo Primero.-** Se reforma el artículo 171 y se adiciona el artículo 175 Bis de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a este Decreto.
+
+México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
