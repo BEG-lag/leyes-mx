@@ -3,21 +3,22 @@ title: Ley para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de
 abbreviation: LCACSAM
 slug: lcacsam
 published_dof: 2004-06-14
-last_reform_dof: null
+last_reform_dof: 2009-06-12
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/268.doc
-archived: https://web.archive.org/web/20081216100000/http://www.diputados.gob.mx/LeyesBiblio/doc/268.doc
-source_sha256: 33dfdb40829be0e476659c8091124c05cc8f90dcca11a31add6cebdd83baf006
-retrieved: 2008-12-16
+source_sha256: 32db04bb04d6505b0ee77973265d87c7613096b0edde8fe499e4fbdb460fe683
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcacsam.htm
 history_since: 2004-06-14
 ---
 
 # LEY PARA LA COMPROBACIÓN, AJUSTE Y CÓMPUTO DE SERVICIOS DE LA ARMADA DE MÉXICO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 2004
+Última reforma publicada DOF 12-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -247,7 +248,9 @@ No se deducirán del tiempo de servicios, ni de la antigüedad en la jerarquía,
 
 ### ARTÍCULO 24.
 
-A quien se le hubiere concedido licencia extraordinaria para el desempeño de algún cargo de elección popular o pasare a situación de depósito, no se le deducirá del tiempo de servicios ni de la antigüedad en la jerarquía.
+A quien se le hubiere concedido licencia extraordinaria para el desempeño de algún cargo de elección popular, licencia por edad límite o pasare a situación de depósito, no se le deducirá del tiempo de servicios ni de la antigüedad en la jerarquía.
+
+*Artículo reformado DOF 12-06-2009*
 
 ### ARTÍCULO 25.
 
@@ -264,3 +267,23 @@ II.- Por baja que haya sido motivada por resolución de organismo disciplinario.
 México, D.F., a 28 de abril de 2004.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Lydia Madero García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes Orgánica del Ejército y Fuerza Aérea Mexicanos; de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; para la Comprobación, Ajuste y Cómputo de Servicios en el Ejército y Fuerza Aérea Mexicanos; Orgánica de la Armada de México; de Ascensos de la Armada de México; y para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2009*
+
+**Artículo Sexto.-** Se reforma el artículo 24, de la Ley para la Comprobación, Ajuste y Cómputo de Servicios de la Armada de México, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Se derogan todas las disposiciones legales, reglamentarias y administrativas que se opongan a este Decreto.
+
+México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
