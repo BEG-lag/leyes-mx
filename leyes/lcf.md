@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2008-12-31
+last_reform_dof: 2009-06-24
 articles: 64
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20090306030820/http://www.diputados.gob.mx:80/LeyesBiblio/doc/31.doc
-source_sha256: 468060bc524613eebfbc15e82fe46d4771b909946970ff983ce5b25b0a47de77
-retrieved: 2009-03-06
+archived: https://web.archive.org/web/20100911010804/http://www.diputados.gob.mx:80/LeyesBiblio/doc/31.doc
+source_sha256: 6b5f61c871399f1572359598a1d17212afddc4d3ffd200a08edab45fed43232f
+retrieved: 2010-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,11 +19,11 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-12-2008
+Última reforma publicada DOF 24-06-2009
 
 > Notas de vigencia:
-> La reforma a los artículos 2o., cuarto párrafo, 6o. tercer párrafo, y 15, tercer párrafo; la adición del artículo 10-E, y la derogación del artículo 2o., noveno párrafo, de esta Ley, por lo que respecta al impuesto sobre tenencia o uso de vehículos, publicadas en el Diario Oficial de la Federación el 21 de diciembre de 2007, entrarán en vigor el 1o. de enero de 2012.
-> La fracción I del artículo 4o.-A de esta Ley, quedará derogada el 1o. de enero de 2012.
+> La reforma a los artículos 2o., cuarto párrafo, 6o. tercer párrafo, y 15, tercer párrafo; la adición del artículo 10-E, y la derogación del artículo 2o., noveno párrafo, de esta Ley, por lo que respecta al impuesto sobre tenencia o uso de vehículos, publicadas en el Diario Oficial de la Federación el 21 de diciembre de 2007, entrarán en vigor el 1 de enero de 2012.
+> La fracción I del artículo 4o.-A de esta Ley, quedará derogada el 1 de enero de 2012.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1041,7 +1041,7 @@ El Fondo de Aportaciones Múltiples se determinará anualmente en el Presupuesto
 
 ### Artículo 40.
 
-Las aportaciones federales que con cargo al Fondo de Aportaciones Múltiples reciban los Estados de la Federación y el Distrito Federal se destinarán exclusivamente al otorgamiento de desayunos escolares, apoyos alimentarios y de asistencia social a la población en condiciones de pobreza extrema, apoyos a la población en desamparo, así como a la construcción, equipamiento y rehabilitación de infraestructura física de los niveles de educación básica y superior en su modalidad universitaria.
+Las aportaciones federales que con cargo al Fondo de Aportaciones Múltiples reciban los Estados de la Federación y el Distrito Federal se destinarán exclusivamente al otorgamiento de desayunos escolares, apoyos alimentarios y de asistencia social a la población en condiciones de pobreza extrema, apoyos a la población en desamparo, así como a la construcción, equipamiento y rehabilitación de infraestructura física de los niveles de educación básica, media superior y superior en su modalidad universitaria según las necesidades de cada nivel.
 
 ### Artículo 41.
 
@@ -1858,3 +1858,21 @@ EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACU
 México, D.F., a 4 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Rosa Elia Romero Guzman, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 40 de la Ley de Coordinación Fiscal.
+
+*Publicado en el Diario Oficial de la Federación el 24 de junio de 2009*
+
+**Artículo Único.** Se reforma el artículo 40 de la Ley de Coordinación Fiscal, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor el 1 de enero de 2010.
+
+**Segundo.** En la aprobación del Presupuesto de Egresos de la Federación para los ejercicios 2010, 2011, 2012, 2013 y 2014, la Cámara de Diputados proveerá lo conducente a fin de que la asignación de recursos no distribuibles geográficamente del Fondo de Aportaciones múltiples, se incremente para el nivel medio superior.
+
+México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
