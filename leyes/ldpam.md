@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2006-01-26
+last_reform_dof: 2009-06-24
 articles: 50
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
-archived: https://web.archive.org/web/20070609115346/http://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
-source_sha256: 597fab53d86a0059cdc3a289197b9a185b2541c684ff6614e5706c2260e30f03
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20110911071957/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245.doc
+source_sha256: 4a29c2d4b6157277fb028d6fb89355f84a7fb10b3461c3f41004c7fa009240ae
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2006
+Última reforma publicada DOF 24-06-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -581,6 +581,10 @@ XXVIII. Elaborar y proponer al titular del Poder Ejecutivo Federal, los proyecto
 
 XXIX. Expedir su Estatuto Orgánico.
 
+XXX.- Crear un registro único obligatorio de todas las instituciones públicas y privadas de casas hogar, albergues, residencias de día o cualquier centro de atención a las personas adultas mayores.
+
+*Fracción adicionada DOF 24-06-2009*
+
 ### CAPÍTULO II · DE SU GOBIERNO, ADMINISTRACIÓN Y VIGILANCIA
 
 #### Artículo 29.
@@ -814,3 +818,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de noviembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintitrés días del mes de enero de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XXX al artículo 28 de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 24 de junio de 2009*
+
+**Artículo Único.-** Se adiciona una fracción XXX al artículo 28 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor en la fecha de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las acciones que, en cumplimiento a lo dispuesto en este Decreto y en razón de su competencia, corresponda ejecutar al Instituto Nacional de las Personas Adultas Mayores, deberán sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+México, D.F., a 23 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
