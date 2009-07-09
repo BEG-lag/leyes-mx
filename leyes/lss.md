@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2006-08-11
+last_reform_dof: 2009-07-09
 articles: 371
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20060813181353/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92.doc
-source_sha256: 58ca5853ca335e1feb70599773455ff87637c8cc56f5203b1d549bd5a82e78cc
-retrieved: 2006-08-13
+archived: https://web.archive.org/web/20101010185253/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92.doc
+source_sha256: 3daac1cbad452f404ef6ffe9198a046328046febc4b4e92d8b208ff93856d4bc
+retrieved: 2010-10-10
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-08-2006
+Última reforma publicada DOF 09-07-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,7 +77,9 @@ VI. Trabajador permanente: aquél que tenga una relación de trabajo por tiempo 
 
 VII. Trabajador eventual: aquél que tenga una relación de trabajo para obra determinada o por tiempo determinado en los términos de la Ley Federal del Trabajo;
 
-VIII. Sujetos o sujeto obligado: los señalados en los artículos 12, 13, 229, 230, 241 y 250 A, de la Ley, cuando tengan la obligación de retener las cuotas obrero patronales del seguro social o de realizar el pago de las mismas;
+VIII. Sujetos o sujeto obligado: los señalados en los artículos 12, 13, 229, 230, 241 y 250-A de la ley, cuando tengan la obligación de retener las cuotas obrero-patronales del Seguro Social o de realizar el pago de las mismas, y los demás que se establezcan en esta ley;
+
+*Fracción reformada DOF 09-07-2009*
 
 IX. Sujetos o sujeto de aseguramiento: los señalados en los artículos 12, 13, 241 y 250 A, de la Ley;
 
@@ -99,9 +101,9 @@ XVII. Cédulas o cédula de liquidación: el medio magnético, digital, electró
 
 *Fracción reformada DOF 29-04-2005*
 
-XVIII. Salarios o salario: la retribución que la Ley Federal del Trabajo define como tal. Para efectos de esta Ley, el salario base de cotización se integra con los pagos hechos en efectivo por cuota diaria, gratificaciones, percepciones, alimentación, habitación, primas, comisiones, prestaciones en especie y cualquiera otra cantidad o prestación que se entregue al trabajador por su trabajo, con excepción de los conceptos previstos en el artículo 27 de la Ley, y
+XVIII. Salarios o salario: la retribución que la Ley Federal del Trabajo define como tal, y
 
-*Fracción reformada DOF 29-04-2005*
+*Fracción reformada DOF 29-04-2005, 16-01-2009*
 
 XIX. Trabajador eventual del campo: persona física que es contratada para labores de siembra, deshije, cosecha, recolección, preparación de productos para su primera enajenación y otras de análoga naturaleza agrícola, ganadera, forestal o mixta, a cielo abierto o en invernadero. Puede ser contratada por uno o más patrones durante un año, por períodos que en ningún caso podrán ser superiores a veintisiete semanas por cada patrón. En caso de rebasar dicho período por patrón será considerado trabajador permanente. Para calcular las semanas laboradas y determinar la forma de cotización se estará a lo previsto en la ley y en el reglamento respectivo.
 
@@ -261,6 +263,38 @@ Cuando en la contratación de trabajadores para un patrón, a fin de que ejecute
 
 No serán considerados intermediarios, sino patrones, las empresas establecidas que presten servicios a otras, para ejecutarlos con elementos propios y suficientes para cumplir con las obligaciones que deriven de las relaciones con sus trabajadores, en los términos de los artículos 12, 13, 14 y 15 de la Ley Federal del Trabajo.
 
+Sin perjuicio de lo dispuesto en los párrafos anteriores, cuando un patrón o sujeto obligado, cualquiera que sea su personalidad jurídica o su naturaleza económica, en virtud de un contrato, cualquiera que sea su forma o denominación, como parte de las obligaciones contraídas, ponga a disposición trabajadores u otros sujetos de aseguramiento para que ejecuten los servicios o trabajos acordados bajo la dirección del beneficiario de los mismos, en las instalaciones que éste determine, el beneficiario de los trabajos o servicios asumirá las obligaciones establecidas en esta Ley en relación con dichos trabajadores, en el supuesto de que el patrón omita su cumplimiento, siempre y cuando el Instituto hubiese notificado previamente al patrón el requerimiento correspondiente y éste no lo hubiera atendido.
+
+*Párrafo adicionado DOF 09-07-2009*
+
+Asimismo, el Instituto dará aviso al beneficiario de los trabajos o servicios, del requerimiento a que se refiere el párrafo anterior.
+
+*Párrafo adicionado DOF 09-07-2009*
+
+Los contratantes deberán comunicar trimestralmente ante la Subdelegación correspondiente al domicilio del patrón o sujeto obligado, y del beneficiario respectivamente, dentro de los primeros quince días de los meses de enero, abril, julio y octubre, en relación con los contratos celebrados en el trimestre de que se trate la información siguiente:
+
+*Párrafo adicionado DOF 09-07-2009*
+
+I. De las partes en el contrato: Nombre, denominación o razón social; clase de persona moral de que se trate, en su caso; objeto social; domicilio social, fiscal y, en su caso, convencional para efectos del contrato; número del Registro Federal de Contribuyentes y de Registro Patronal ante el IMSS; datos de su acta constitutiva, tales como número de escritura pública, fecha, nombre del notario público que da fe de la misma, número de la notaría y ciudad a la que corresponde, sección, partida, volumen, foja o folio mercantil, en su caso, y fecha de inscripción en el Registro Público de la Propiedad y el Comercio; nombre de los representantes legales de las partes que suscribieron el contrato.
+
+*Fracción adicionada DOF 09-07-2009*
+
+II. Del contrato: Objeto; periodo de vigencia; perfiles, puestos o categorías indicando en este caso si se trata de personal operativo, administrativo o profesional y el número estimado mensual de trabajadores u otros sujetos de aseguramiento que se pondrán a disposición del beneficiario de los servicios o trabajos contratados.
+
+*Fracción adicionada DOF 09-07-2009*
+
+El patrón incorporará por cada uno de sus trabajadores, el nombre del beneficiario de los servicios o trabajos contratados en el sistema de cómputo autorizado por el Instituto.
+
+*Párrafo adicionado DOF 09-07-2009*
+
+Cuando el patrón se obligue a poner a disposición del beneficiario, trabajadores para prestar los servicios o ejecutar los trabajos en varios centros de trabajo ubicados en la circunscripción territorial de más de una subdelegación del Instituto, el patrón y el beneficiario deberán comunicar la información a que se refiere el quinto párrafo de este artículo, únicamente ante la subdelegación dentro de cuya circunscripción se ubique su respectivo domicilio fiscal.
+
+*Párrafo adicionado DOF 09-07-2009*
+
+La información prevista en este artículo podrá ser presentada a través de los medios señalados en el último párrafo del artículo 15 de esta Ley, conforme a las reglas generales que para tal efecto emita el Consejo Técnico.
+
+*Párrafo adicionado DOF 09-07-2009*
+
 Para los efectos de este artículo, el Gobierno Federal, en ningún caso, será considerado como intermediario laboral.
 
 *Artículo adicionado DOF 20-12-2001*
@@ -365,7 +399,9 @@ Las disposiciones de esta Ley, que se refieren a los patrones y a los trabajador
 
 ##### Artículo 27.
 
-Para los efectos de esta Ley, se excluyen como integrantes del salario base de cotización, dada su naturaleza, los siguientes conceptos:
+El salario base de cotización se integra con los pagos hechos en efectivo por cuota diaria, gratificaciones, percepciones, alimentación, habitación, primas, comisiones, prestaciones en especie y cualquiera otra cantidad o prestación que se entregue al trabajador por su trabajo. Se excluyen como integrantes del salario base de cotización, dada su naturaleza, los siguientes conceptos:
+
+*Párrafo reformado DOF 16-01-2009*
 
 I. Los instrumentos de trabajo tales como herramientas, ropa y otros similares;
 
@@ -645,7 +681,9 @@ Enfermedad de trabajo es todo estado patológico derivado de la acción continua
 
 ##### Artículo 44.
 
-Cuando el trabajador asegurado no esté conforme con la calificación que del accidente o enfermedad haga el Instituto de manera definitiva deberá interponer el recurso de inconformidad.
+Cuando el trabajador asegurado no esté conforme con la calificación que del accidente o enfermedad haga el Instituto de manera definitiva, podrá interponer el recurso de inconformidad.
+
+*Párrafo reformado DOF 18-06-2009*
 
 En el supuesto a que se refiere el párrafo anterior, entre tanto se tramita el recurso o el juicio respectivo, el Instituto otorgará al trabajador asegurado o a sus beneficiarios legales las prestaciones a que tuvieran derecho en los seguros de enfermedades y maternidad o invalidez y vida, siempre y cuando se satisfagan los requisitos señalados por esta Ley.
 
@@ -949,6 +987,10 @@ La siniestralidad se fijará conforme al reglamento de la materia.
 ##### Artículo 75.
 
 La determinación de las clases comprenderá una lista de los diversos tipos de actividades y ramas industriales, catalogándolas en razón de la mayor o menor peligrosidad a que están expuestos los trabajadores, y asignando a cada uno de los grupos que formen dicha lista, una clase determinada. Este supuesto sólo se aplicará a las empresas que se inscriben por primera vez en el Instituto o cambien de actividad.
+
+Para efectos de la clasificación en el seguro de riesgos de trabajo, tratándose de los patrones a que se refiere el tercer párrafo del artículo 15-A, de esta Ley, a solicitud del patrón, el Instituto le asignará un registro patronal por cada una de las clases, que así se requiera, de las señaladas en el artículo 73 de esta Ley, con el que realizará la inscripción de sus trabajadores a nivel nacional. Los patrones o sujetos obligados que se hayan clasificado en términos de lo dispuesto en este párrafo, revisarán anualmente su siniestralidad conforme al artículo 74 de esta Ley de manera independiente por cada uno de los registros patronales asignados.
+
+*Párrafo adicionado DOF 09-07-2009*
 
 ##### Artículo 76.
 
@@ -1544,7 +1586,9 @@ El Instituto concederá en los términos de este artículo, las asignaciones fam
 
 Para calcular el aguinaldo anual o las pensiones de viudez, de orfandad o a ascendientes no serán tomadas en cuenta las asignaciones familiares y las ayudas asistenciales que se otorguen.
 
-Los pensionados por retiro, cesantía en edad avanzada y vejez recibirán, incluidas en la pensión que adquieran, las asignaciones familiares y las ayudas asistenciales que se establecen en esta sección, las cuales se financiarán con la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley.
+Los pensionados por retiro, cesantía en edad avanzada y vejez recibirán, incluidas en la pensión que adquieran, las asignaciones familiares y las ayudas asistenciales que se establecen en esta sección, las cuales se financiarán con la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales y del Estado a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales.
+
+*Párrafo reformado DOF 26-05-2009*
 
 ##### Artículo 140.
 
@@ -1764,7 +1808,9 @@ El asegurado que opte por la alternativa prevista en la fracción II podrá, en 
 
 ##### Artículo 165.
 
-El asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio y proveniente de la cuota social aportada por el Gobierno Federal en su cuenta individual, una cantidad equivalente a treinta días de salario mínimo general que rija en el Distrito Federal, conforme a los siguientes requisitos:
+El asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio, una cantidad equivalente a treinta días de salario mínimo general que rija en el Distrito Federal, proveniente de la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales y del Estado a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales, conforme a los siguientes requisitos:
+
+*Párrafo reformado DOF 26-05-2009*
 
 I. Que tenga acreditado un mínimo de ciento cincuenta semanas de cotización en el seguro de retiro, cesantía en edad avanzada y vejez, en la fecha de celebración del matrimonio;
 
@@ -1800,9 +1846,24 @@ II. En los ramos de cesantía en edad avanzada y vejez, a los patrones y a los t
 
 III. En los ramos de cesantía en edad avanzada y vejez la contribución del Estado será igual al siete punto ciento cuarenta y tres por ciento del total de las cuotas patronales de estos ramos, y
 
-IV. Además, el Gobierno Federal aportará mensualmente, por concepto de cuota social, una cantidad inicial equivalente al cinco punto cinco por ciento del salario mínimo general para el Distrito Federal, por cada día de salario cotizado, la que se depositará en la cuenta individual de cada trabajador asegurado. El valor del mencionado importe inicial de la cuota social, se actualizará trimestralmente de conformidad con el Indice Nacional de Precios al Consumidor, en los meses de marzo, junio, septiembre y diciembre de cada año.
+IV. Una cantidad por cada día de salario cotizado, que aporte mensualmente el Gobierno Federal por concepto de cuota social para los trabajadores que ganen hasta quince veces el salario mínimo general vigente en el Distrito Federal, que se depositará en la cuenta individual de cada trabajador asegurado conforme a la tabla siguiente:
 
-Estas cuotas y aportaciones al destinarse, en su caso, al otorgamiento de pensiones, se entenderán destinadas al gasto público en materia de seguridad social.
+|   |   |
+|---|---|
+| Salario base de<br>cotización del trabajador | Cuota social |
+| 1 Salario Mínimo | \$3.87077 |
+| 1.01 a 4 Salarios Mínimos | \$3.70949 |
+| 4.01 a 7 Salarios Mínimos | \$3.54820 |
+| 7.01 a 10 Salarios Mínimos | \$3.38692 |
+| 10.01 a 15.0 Salarios Mínimos | \$3.22564 |
+
+Los valores mencionados del importe de la cuota social, se actualizarán trimestralmente de conformidad con el Índice Nacional de Precios al Consumidor, en los meses de marzo, junio, septiembre y diciembre de cada año.
+
+*Fracción reformada DOF 26-05-2009*
+
+Estas cuotas y aportaciones al destinarse al otorgamiento de pensiones y demás beneficios establecidos en esta Ley, se entenderán destinadas al gasto público en materia de seguridad social.
+
+*Párrafo reformado DOF 26-05-2009*
 
 ##### Artículo 169.
 
@@ -1960,9 +2021,19 @@ Durante el tiempo en que el trabajador deje de estar sujeto a una relación labo
 
 I. Realizar aportaciones a su cuenta individual, y
 
-II. Retirar de su subcuenta de retiro, cesantía en edad avanzada y vejez la cantidad que resulte menor entre setenta y cinco días de su propio salario base de cotización de las últimas doscientas cincuenta semanas o el diez por ciento del saldo de la propia subcuenta, a partir del cuadragésimo sexto día natural contado desde el día en que quedó desempleado.
+II. Retirar parcialmente por situación de desempleo los recursos de la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez, a partir del cuadragésimo sexto día natural contado desde el día en que quedó desempleado, en los siguientes términos:
 
-El derecho consignado en esta fracción sólo podrán ejercerlo los trabajadores, que acrediten con los estados de cuenta correspondientes, no haber efectuado retiros durante los cinco años inmediatos anteriores a la fecha citada. El trabajador deberá presentar la solicitud correspondiente.
+a) Si su cuenta individual tiene al menos tres años de haber sido abierta y tiene un mínimo de doce bimestres de cotización al Instituto acreditados en dicha cuenta, podrá retirar en una exhibición la cantidad que resulte al equivalente a treinta días de su último salario base de cotización, con un límite de diez veces el salario mínimo mensual general que rija en el Distrito Federal, o
+
+b) Si su cuenta individual tiene cinco años o más de haber sido abierta, podrá retirar la cantidad que resulte menor entre noventa días de su propio salario base de cotización de las últimas doscientas cincuenta semanas o las que tuviere, o el once punto cinco por ciento del saldo de la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez.
+
+Las cantidades a que se refiere este inciso se entregarán en un máximo de seis mensualidades, la primera de las cuales podrá ser por un monto de treinta días de su último salario base de cotización a solicitud del trabajador, conforme a las reglas de carácter general que al efecto expida la Comisión Nacional del Sistema de Ahorro para el Retiro. En caso de que el trabajador se reincorpore a laborar durante el plazo de entrega de los recursos, las mensualidades posteriores a su reincorporación se suspenderán.
+
+El trabajador que cumpla con los requisitos de antigüedad de la cuenta a que se refiere el primer párrafo de este inciso, podrá optar, en todo caso, por el beneficio señalado en el inciso a).
+
+El derecho consignado en esta fracción sólo podrán ejercerlo los trabajadores que acrediten con los estados de cuenta correspondientes, no haber efectuado retiros durante los cinco años inmediatos anteriores a la fecha de la solicitud de retiro de recursos.
+
+*Fracción reformada DOF 26-05-2009*
 
 ##### Artículo 192.
 
@@ -2006,9 +2077,13 @@ Las Aseguradoras y las Administradoras de Fondos para el Retiro no podrán reten
 
 ##### Artículo 198.
 
-La disposición que realice el trabajador de los recursos de su cuenta individual por cualquiera de los supuestos previstos por esta Ley, disminuirá en igual proporción a las semanas de cotización efectuadas.
+La disposición que realice el trabajador de los recursos de su cuenta individual por concepto del retiro por situación de desempleo previsto en el artículo 191 fracción II de la presente Ley, disminuirá en igual proporción a las semanas de cotización efectuadas.
 
 La mencionada disminución se calculará dividiendo el monto acumulado de los recursos de la cuenta individual entre el número de semanas cotizadas hasta el momento de realizarse la disposición de dichos recursos. El monto retirado se dividirá entre el cociente resultante de la anterior operación. El resultado se le restará a las semanas cotizadas.
+
+Los trabajadores que retiren recursos de la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez en los términos de lo dispuesto por el mencionado artículo 191 fracción II de la presente Ley, podrán reintegrar total o parcialmente los recursos que hubieren recibido conforme a las disposiciones de carácter general que al efecto expida la Comisión Nacional del Sistema de Ahorro para el Retiro, con el voto favorable del Comité Consultivo y de Vigilancia. En este caso, las semanas de cotización que hubieren sido disminuidas conforme a lo dispuesto en el presente artículo les serán reintegradas proporcionalmente a los recursos que reintegren.
+
+*Artículo reformado DOF 26-05-2009*
 
 ##### Artículo 199.
 
@@ -2940,11 +3015,17 @@ En materia de recaudación y administración de las contribuciones que conforme 
 
 ##### Artículo 272.
 
-El Instituto, en materia de presupuesto, gasto y su contabilidad, se regirá por lo dispuesto en esta Ley y, en lo no previsto expresamente en ella, aplicará la Ley de Presupuesto, Contabilidad y Gasto Público Federal y disposiciones que de ella emanen.
+El Instituto, en materia de presupuesto, gasto y su contabilidad, se regirá por lo dispuesto en esta Ley y, en lo no previsto expresamente en ella, aplicará la Ley Federal de Presupuesto y Responsabilidad Hacendaria y disposiciones que de ella emanen.
 
-Los servidores públicos del Instituto serán responsables de cualquier daño o perjuicio estimable en dinero que afecte a la hacienda pública federal o el patrimonio del propio Instituto, por lo que resultará aplicable la Ley de Presupuesto, Contabilidad y Gasto Público Federal, sin perjuicio de lo dispuesto en la Ley Federal de Responsabilidades de los Servidores Públicos y en la Ley de Fiscalización Superior de la Federación.
+*Párrafo reformado DOF 16-01-2009*
 
-Corresponderá a la Secretaría de Contraloría y Desarrollo Administrativo, por sí o a través del órgano interno de control en el propio Instituto, el ejercicio de las atribuciones que en materia de control, inspección, vigilancia y evaluación le confieren la Ley Orgánica de la Administración Pública Federal y demás ordenamientos legales aplicables, sin perjuicio de las facultades que corresponden a la Auditoría Superior de la Federación.
+Los servidores públicos del Instituto serán responsables de cualquier daño o perjuicio estimable en dinero que afecte a la hacienda pública federal o el patrimonio del propio Instituto, por lo que resultará aplicable la Ley Federal de Presupuesto y Responsabilidad Hacendaria, sin perjuicio de lo dispuesto en la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos y en la Ley de Fiscalización Superior de la Federación.
+
+*Párrafo reformado DOF 16-01-2009*
+
+Corresponderá a la Secretaría de la Función Pública, por sí o a través del órgano interno de control en el propio Instituto, el ejercicio de las atribuciones que en materia de control, inspección, vigilancia y evaluación le confieren la Ley Orgánica de la Administración Pública Federal y demás ordenamientos legales aplicables, sin perjuicio de las facultades que corresponden a la Auditoría Superior de la Federación.
+
+*Párrafo reformado DOF 16-01-2009*
 
 El Instituto deberá formular su proyecto de presupuesto y ejercer el gasto correspondiente, con estricto respeto a los criterios de disciplina, productividad, ahorro, austeridad, eficacia, eficiencia, desregulación presupuestaria y transparencia, debiendo aplicarlos en forma tal que no afecte la atención a sus derechohabientes. El Instituto planeará su gasto de manera que contribuya a mantener su estabilidad y equilibrio financiero en un horizonte de mediano y largo plazo, conforme a las tendencias demográficas y epidemiológicas de su población beneficiaria.
 
@@ -3046,7 +3127,9 @@ Si los ajustes a la baja indicados no fueren suficientes, el Instituto podrá di
 
 Si habiéndose hecho uso de la Reserva indicada en el párrafo anterior, el ajuste al presupuesto de egresos necesario para cumplir con las metas de reservas y fondos establecidos afecta sensiblemente los programas de operación del Instituto, éste podrá, previa autorización del Ejecutivo Federal, por conducto de la Secretaría de Hacienda y Crédito Público, disminuir los montos de reservas o fondos a incrementar.
 
-La Secretaría de Contraloría y Desarrollo Administrativo vigilará el estricto y oportuno cumplimiento de esta disposición.
+La Secretaría de la Función Pública vigilará el estricto y oportuno cumplimiento de esta disposición.
+
+*Párrafo reformado DOF 16-01-2009*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -3088,7 +3171,9 @@ El Instituto tiene la obligación de publicar en el Diario Oficial de la Federac
 
 ##### Artículo 277 E.
 
-Sin perjuicio de lo dispuesto por la Ley de Presupuesto, Contabilidad y Gasto Público Federal, los ingresos y gastos de cada seguro se registrarán contablemente por separado. Los gastos indirectos comunes se sujetarán a las reglas de carácter general para la distribución de costos, al catálogo de cuentas y al manual de contabilización y del ejercicio del gasto que al efecto emita el Consejo Técnico a propuesta del Director General, quien deberá contar con la opinión previa de la Secretaría de Hacienda y Crédito Público.
+Sin perjuicio de lo dispuesto por la Ley Federal de Presupuesto y Responsabilidad Hacendaria, los ingresos y gastos de cada seguro se registrarán contablemente por separado. Los gastos indirectos comunes se sujetarán a las reglas de carácter general para la distribución de costos, al catálogo de cuentas y al manual de contabilización y del ejercicio del gasto que al efecto emita el Consejo Técnico a propuesta del Director General, quien deberá contar con la opinión previa de la Secretaría de Hacienda y Crédito Público.
+
+*Párrafo reformado DOF 16-01-2009*
 
 El catálogo de cuentas y el manual de contabilización y del ejercicio del gasto deberán tomar como base los equivalentes que al efecto se establezcan por las autoridades competentes para las entidades de la administración pública federal, adecuándolos a las características y necesidades del Instituto.
 
@@ -3098,11 +3183,25 @@ Los recursos de cada ramo de seguros a que se refiere esta Ley sólo podrán uti
 
 ##### Artículo 277 F.
 
-En casos debidamente justificados, el Consejo Técnico podrá autorizar que el Instituto celebre, por conducto del Director General y bajo su responsabilidad, contratos de obra pública, adquisiciones o de otra índole que rebasen las asignaciones presupuestarias aprobadas para el año, pero en estos casos los compromisos excedentes no cubiertos quedarán sujetos, para los fines de su ejecución y pago, a la disponibilidad presupuestaria de los años subsecuentes.
+En casos debidamente justificados, el Consejo Técnico podrá autorizar que el Instituto celebre contratos plurianuales de obras públicas, adquisiciones, arrendamientos o servicios durante el ejercicio fiscal, siempre que:
 
-De dichas contrataciones se deberá dar cuenta previamente a la Secretaría de Hacienda y Crédito Público, y el Instituto no podrá celebrar nuevos contratos de ese tipo, si en el criterio razonado y fundado de esa dependencia, los ingresos del Instituto no sean suficientes en los ejercicios subsecuentes, para cubrir los compromisos relativos.
+I. Justifiquen que su celebración representa ventajas económicas o que sus términos o condiciones son más favorables, considerando en su caso, la vigencia de las patentes de los bienes a adquirir;
 
-*Artículo adicionado DOF 20-12-2001*
+II. Justifiquen el plazo de la contratación y que el mismo no afectará negativamente la competencia económica en el sector de que se trate;
+
+III. Identifiquen el gasto corriente o de inversión correspondiente, y
+
+IV. Desglosen el gasto a precios del año tanto para el ejercicio fiscal correspondiente, como para los subsecuentes.
+
+De dichas contrataciones se deberá dar cuenta previamente a la Secretaría de Hacienda y Crédito Público. El Instituto no podrá celebrar nuevos contratos de ese tipo si, en el criterio razonado y fundado de esa dependencia, los ingresos del Instituto no son suficientes en los ejercicios subsecuentes, para cubrir los compromisos relativos.
+
+Los contratos plurianuales serán formalizados por los servidores públicos que establezca su Reglamento Interior.
+
+En el caso de aquellos contratos cuya prestación genere una obligación de pago para el Instituto igual o mayor a 190,150 veces el salario mínimo general vigente para el Distrito Federal en alguno de sus años de vigencia, éstos deberán ser suscritos, de forma indelegable, por el Director General del Instituto.
+
+El Instituto deberá informar a la Secretaría de la Función Pública sobre la celebración de los contratos a que se refiere este artículo, dentro de los 30 días posteriores a su formalización.
+
+*Artículo adicionado DOF 20-12-2001. Reformado DOF 16-01-2009*
 
 ##### Artículo 277 G.
 
@@ -3586,9 +3685,17 @@ XVIII. No comunicar al Instituto por escrito sobre el estallamiento de huelga o 
 
 XIX. Omitir o presentar extemporáneamente el dictamen por contador público autorizado cuando se haya ejercido dicha opción en términos del artículo 16 de esta Ley;
 
-XX. No cumplir o hacerlo extemporáneamente con la obligación de dictaminar por contador público autorizado sus aportaciones ante el Instituto, y
+XX. No cumplir o hacerlo extemporáneamente con la obligación de dictaminar por contador público autorizado sus aportaciones ante el Instituto;
 
-XXI. Notificar en forma extemporánea, hacerlo con datos falsos o incompletos o bien, omitir notificar al Instituto en los términos del reglamento respectivo, el domicilio de cada una de las obras o fase de obra que realicen los patrones que esporádica o permanentemente se dediquen a la industria de la construcción.
+*Fracción reformada DOF 09-07-2009*
+
+XXI. Notificar en forma extemporánea, hacerlo con datos falsos o incompletos o bien, omitir notificar al Instituto en los términos del reglamento respectivo, el domicilio de cada una de las obras o fase de obra que realicen los patrones que esporádica o permanentemente se dediquen a la industria de la construcción, y
+
+*Fracción reformada DOF 09-07-2009*
+
+XXII. No presentar al Instituto la información señalada en el artículo 15-A de esta Ley.
+
+*Fracción adicionada DOF 09-07-2009*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -3602,7 +3709,9 @@ II. Las previstas en las fracciones III, X, XIII y XVIII con multa equivalente a
 
 III. Las previstas en las fracciones VI, IX y XV con multa equivalente al importe de veinte a doscientas diez veces el salario mínimo diario general vigente en el Distrito Federal, y
 
-IV. Las previstas en las fracciones I, II, XII, XIV, XVII, XX y XXI con multa equivalente al importe de veinte a trescientas cincuenta veces el salario mínimo diario general vigente en el Distrito Federal.
+IV. Las previstas en las fracciones I, II, XII, XIV, XVII, XX, XXI y XXII, con multa equivalente al importe de veinte a trescientas cincuenta veces el salario mínimo diario general vigente en el Distrito Federal.
+
+*Fracción reformada DOF 09-07-2009*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -4191,3 +4300,85 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los ocho días del mes de agosto de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el se reforman diversos artículos de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2009*
+
+**Artículo Único.-** Se reforman la fracción XVIII, del artículo 5 A; el primer párrafo del artículo 27; los párrafos primero, segundo y tercero del artículo 272; el cuarto párrafo del artículo 277 A; el primer párrafo del artículo 277 E y el artículo 277 F, todos de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 26 de mayo de 2009*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 139, segundo párrafo, 165, primer párrafo, 168, fracción IV y último párrafo, 191, fracción II, y 198 de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, con excepción de lo dispuesto por el artículo 168, fracción IV, de la Ley del Seguro Social que se reforma, el cual entrará en vigor a partir del bimestre de cotización siguiente a su publicación.
+
+**SEGUNDO.-** Los bimestres y semanas de cotización de los trabajadores anteriores a la fecha de entrada en vigor del presente Decreto, así como la antigüedad de su cuenta individual, deberán ser reconocidos para efecto del cálculo de los plazos a que se refiere el artículo 191, fracción II, de la Ley del Seguro Social que se reforma.
+
+**TERCERO.-** Las erogaciones que se requieran durante el ejercicio fiscal 2009 para dar cumplimiento a lo previsto en el presente Decreto, se cubrirán con cargo a los ahorros que, entre otros, se generen en los términos del artículo 16 del Decreto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2009.
+
+**CUARTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**QUINTO.-** Los trabajadores que hubieren quedado desempleados desde el día primero de octubre de 2008 y que anteriormente a la entrada en vigor del presente Decreto hubieren ejercido el retiro parcial por situación de desempleo, podrán solicitar la diferencia entre la cantidad recibida y la que tengan derecho en los términos del artículo 191, fracción II, de la Ley del Seguro Social, que se reforma.
+
+**SEXTO.-** A todos los trabajadores que hubieren recibido la ayuda para gastos de matrimonio prevista en el artículo 165 de la Ley del Seguro Social desde la entrada en vigor de dicha Ley, les deberán ser reintegradas las semanas de cotización que por ese concepto les hubieran sido disminuidas.
+
+México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de mayo de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 44 de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 18 de junio de 2009*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 44 de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de abril de 2009.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 9 de julio de 2009*
+
+**Artículo Único.** Se REFORMAN la fracción VIII del artículo 5-A, las fracciones XX y XXI, del artículo 304 A y, la fracción IV del artículo 304-B; se ADICIONAN los párrafos tercero, cuarto, quinto, sexto, séptimo y octavo, con lo que el actual tercero pasa a ser noveno, del artículo 15-A; el párrafo segundo del artículo 75, y la fracción XXII del artículo 304-A, de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, con excepción de la reforma al artículo 75, de la Ley del Seguro Social, que se adiciona, cuya vigencia empezará 250 días después de que se haya efectuado dicha publicación.
+
+**ARTÍCULO SEGUNDO.** Para efectos de lo dispuesto en el sexto párrafo del artículo 15-A de la Ley del Seguro Social, el Instituto dentro del plazo de 250 días, autorizará el sistema de cómputo que deberá utilizar el patrón para cumplir con las obligaciones correspondientes.
+
+Durante el plazo señalado, el patrón dentro de la información detallada en el quinto párrafo del artículo 15-A de la Ley del Seguro Social, proporcionará adicionalmente el monto estimado mensual de la nómina de los trabajadores puestos a disposición del beneficiario de los servicios o trabajos contratados y los domicilios de los lugares dónde se prestarán los servicios o se ejecutarán los trabajos contratados; asimismo, deberá señalar si el beneficiario de los servicios es responsable en cuanto a la dirección, supervisión y capacitación de los trabajadores.
+
+La información detallada en el párrafo anterior, deberá ser presentada por una sola vez respecto de cada contrato celebrado.
+
+**ARTÍCULO TERCERO.** Para efectos de lo dispuesto en el segundo párrafo del artículo 75, de la Ley del Seguro Social, que se adiciona, los patrones o sujetos obligados que venían operando con anterioridad a la entrada en vigor del presente Decreto, continuarán clasificados en la misma actividad para efectos del seguro de riesgos de trabajo y aplicando la misma prima determinada conforme al procedimiento establecido por el artículo 74 de esta Ley por los registros patronales que tenían vigentes a esa fecha. Los registros patronales que soliciten con posterioridad a la entrada en vigor del presente Decreto, se clasificarán conforme a lo establecido en el citado segundo párrafo del artículo 75. El Consejo Técnico del Instituto Mexicano del Seguro Social podrá emitir reglas generales para tal efecto.
+
+México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Jacinto Gomez Pasillas, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
