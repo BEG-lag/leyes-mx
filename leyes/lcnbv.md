@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional Bancaria y de Valores
 abbreviation: LCNBV
 slug: lcnbv
 published_dof: 1995-04-28
-last_reform_dof: 2007-06-15
+last_reform_dof: 2009-08-13
 articles: 21
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/46.doc
-archived: https://web.archive.org/web/20071122205547/http://www.diputados.gob.mx/LeyesBiblio/doc/46.doc
-source_sha256: ea51488baa9a3775bdda70ae5a0c93a04f91760959e9be71b96f7c8413a2f04c
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20110815140643/http://www.diputados.gob.mx:80/LeyesBiblio/doc/46.doc
+source_sha256: 60b31c5d401113ac75ee50ee80e2608c0c631b01ffeea8dba048a18707ccd7f6
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcnbv.htm
 history_since: 2005-06-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de abril de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-06-2007
+Última reforma publicada DOF 13-08-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,9 @@ Se crea la Comisión Nacional Bancaria y de Valores como órgano desconcentrado 
 
 #### Artículo 2.
 
-La Comisión tendrá por objeto supervisar y regular, en el ámbito de su competencia, a las entidades financieras, a fin de procurar su estabilidad y correcto funcionamiento, así como mantener y fomentar el sano y equilibrado desarrollo del sistema financiero en su conjunto, en protección de los intereses del público.
+La Comisión tendrá por objeto supervisar y regular en el ámbito de su competencia a las entidades integrantes del sistema financiero mexicano que esta Ley señala, a fin de procurar su estabilidad y correcto funcionamiento, así como mantener y fomentar el sano y equilibrado desarrollo de dicho sistema en su conjunto, en protección de los intereses del público.
+
+*Párrafo reformado DOF 13-08-2009*
 
 También será su objeto supervisar y regular a las personas físicas y demás personas morales, cuando realicen actividades previstas en las leyes relativas al citado sistema financiero.
 
@@ -57,13 +59,21 @@ II.- Junta de Gobierno o Junta, a la Junta de Gobierno de la Comisión;
 
 III.- Presidente, al Presidente de la Comisión, y
 
-IV. Entidades del sector financiero o entidades financieras, a las sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, especialistas bursátiles, bolsas de valores, sociedades de inversión, sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión, almacenes generales de depósito, uniones de crédito, arrendadoras financieras, empresas de factoraje financiero, sociedades de ahorro y préstamo, casas de cambio, sociedades financieras de objeto limitado, instituciones para el depósito de valores, contrapartes centrales, instituciones calificadoras de valores, sociedades de información crediticia, personas que operen con el carácter de entidad de ahorro y crédito popular, así como otras instituciones y fideicomisos públicos que realicen actividades financieras y respecto de los cuales la Comisión ejerza facultades de supervisión.
+IV. Entidades o entidades financieras integrantes del Sistema Financiero Mexicano:
 
-*Fracción reformada DOF 01-06-2001*
+a) A las sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, especialistas bursátiles, bolsas de valores, sociedades de inversión, sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión, almacenes generales de depósito, uniones de crédito, arrendadoras financieras, empresas de factoraje financiero, sociedades de ahorro y préstamo, casas de cambio, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple reguladas, sociedades financieras populares, instituciones para el depósito de valores, contrapartes centrales, instituciones calificadoras de valores, sociedades de información crediticia, sociedades financieras comunitarias, sujetas a la supervisión de la Comisión y los organismos de integración financiera rural, así como otras instituciones y fideicomisos públicos que realicen actividades financieras y respecto de los cuales la Comisión ejerza facultades de supervisión, todas ellas constituidas conforme a las Leyes mercantiles y financieras.
 
-V. Organismos de integración: A las Federaciones y Confederaciones a que se refiere la Ley de Ahorro y Crédito Popular.
+b) A las sociedades cooperativas de ahorro y préstamo, sujetas a la supervisión de la Comisión, a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, integrantes del sector social.
 
-*Fracción adicionada DOF 01-06-2001*
+*Fracción reformada DOF 01-06-2001, 13-08-2009*
+
+V. Federaciones: a las federaciones a que se refiere la Ley de Ahorro y Crédito Popular.
+
+*Fracción adicionada DOF 01-06-2001. Reformada DOF 13-08-2009*
+
+VI. Fondo de protección: Al fondo de protección a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, así como al referido en la Ley de Ahorro y Crédito Popular.
+
+*Fracción adicionada DOF 13-08-2009*
 
 ### CAPITULO II · DE LAS FACULTADES
 
@@ -71,9 +81,11 @@ V. Organismos de integración: A las Federaciones y Confederaciones a que se ref
 
 Corresponde a la Comisión:
 
-I.- Realizar la supervisión de las entidades financieras, los organismos de integración, así como de las personas físicas y demás personas morales cuando realicen actividades previstas en las leyes relativas al sistema financiero;
+I. Realizar la supervisión de las entidades financieras; del fondo de protección a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; de las Federaciones y del fondo de protección a que se refiere la Ley de Ahorro y Crédito Popular, así como de las personas físicas y demás personas morales cuando realicen actividades previstas en las Leyes relativas al sistema financiero.
 
-*Fracción reformada DOF 01-06-2001*
+Tratándose de sociedades cooperativas de ahorro y préstamo, únicamente corresponderá a la Comisión la supervisión de aquellas con niveles de operación I a IV a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo;
+
+*Fracción reformada DOF 01-06-2001, 13-08-2009*
 
 II.- Emitir en el ámbito de su competencia la regulación prudencial a que se sujetarán las entidades;
 
@@ -157,9 +169,9 @@ XXXVI.- Emitir las disposiciones necesarias para el ejercicio de las facultades 
 
 *Fracción reformada DOF 15-06-2007*
 
-XXXVII.- Regular los contratos de adhesión, publicidad y estados de cuenta de que empleen las entidades financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, en los términos señalados en el referido texto legal, y
+XXXVII.- (Se deroga)
 
-*Fracción reformada DOF 15-06-2007*
+*Fracción reformada DOF 15-06-2007. Derogada DOF 25-06-2009*
 
 XXXVIII.- Las demás facultades que le estén atribuidas por esta Ley, por la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos y por otras leyes.
 
@@ -353,7 +365,9 @@ El Presidente y los Vicepresidentes sólo estarán obligados a absolver posicion
 
 #### Artículo 18.
 
-Las entidades del sector financiero, sociedades emisoras, personas físicas y demás personas morales sujetas conforme a ésta y otras leyes a la supervisión de la Comisión, deberán cubrir los derechos correspondientes en los términos de las disposiciones legales aplicables.
+Las entidades del sector financiero y sociedades emisoras, así como sociedades cooperativas de ahorro y préstamo con niveles de operación I a IV, y el fondo de protección a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; las federaciones y el fondo de protección a que se refiere la Ley de Ahorro y Crédito Popular; así como las demás personas físicas o morales, sujetas conforme a esta y otras Leyes a la supervisión de la Comisión, deberán cubrir los derechos correspondientes en los términos de las disposiciones legales aplicables.
+
+*Párrafo reformado DOF 13-08-2009*
 
 Los derechos a que se refiere este artículo se destinarán a cubrir el presupuesto de la Comisión.
 
@@ -566,3 +580,57 @@ IV. El artículo 12. Sin perjuicio de lo anterior cuando las autoridades que res
 México, D.F., 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y la Ley de Protección y Defensa al Usuario de Servicios Financieros.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2009*
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.** Las nuevas atribuciones de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros para emitir disposiciones de carácter general previstas en las reformas y adiciones a la Ley de Instituciones de Crédito y la Ley para la Transparencia y Ordenamiento de los Servicios Financieros previstas en este Decreto entrarán en vigor a los ciento ochenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO TERCERO.** Las reformas, adiciones y derogaciones a la Ley de Protección y Defensa al Usuario de Servicios Financieros entrarán en vigor a los doscientos setenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO CUARTO.** La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros deberá efectuar las gestiones que sean necesarias para contar con una estructura orgánica que le permita dar cumplimiento a lo dispuesto por el presente decreto en los plazos de inicio de su vigencia.
+
+Las infracciones cometidas con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la Ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+**ARTÍCULO QUINTO.** En tanto la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros emita las disposiciones de carácter general a que se refieren las reformas contenidas en el presente Decreto, seguirán aplicándose las expedidas con anterioridad a la vigencia de la misma, en las materias correspondientes, en lo que no se oponga al presente Decreto.
+
+Al expedirse las disposiciones a que se refiere este artículo, se señalarán expresamente aquéllas a las que sustituyan o que queden derogadas.
+
+**ARTÍCULO SEXTO.** Se deroga la fracción XXXVII del artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.
+
+México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Jose Manuel del Rio Virgen, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Sociedades Cooperativas, de la Ley de Ahorro y Crédito Popular, de la Ley de la Comisión Nacional Bancaria y de Valores y de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 13 de agosto de 2009*
+
+**ARTÍCULO CUARTO.-** Se REFORMAN el Artículo 2, primer párrafo, las fracciones IV y V del Artículo 3, la fracción I del Artículo 4 y el primer párrafo del Artículo 18, y ADICIONA la fracción VI al Artículo 3 de la Ley de la Comisión Nacional Bancaria y de Valores para quedar como sigue:
+
+……….
+
+TRANSITORIOS DEL DECRETO
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto por el Artículo Segundo siguiente.
+
+**SEGUNDO.-** Las derogaciones efectuadas por el Artículo TERCERO del presente Decreto a los Artículos 4 Bis, 4 Bis 1, 4 Bis 2 y 4 Bis 3 de la Ley de Ahorro y Crédito Popular, así como por el Artículo SEXTO del presente Decreto al Artículo Séptimo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular” publicado en el Diario Oficial de la Federación el 27 de mayo de 2005, entrarán en vigor a los 180 días naturales siguientes a la publicación del presente Decreto.
+
+**TERCERO.-** En tanto la Comisión Nacional Bancaria y de Valores emite las disposiciones de carácter general a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, seguirán aplicándose las emitidas por dicha Comisión en términos de la Ley de Ahorro y Crédito Popular.
+
+**CUARTO.-** Las referencias que otras Leyes, reglamentos o disposiciones hagan respecto de las Entidades de Ahorro y Crédito Popular, se entenderán efectuadas a las Sociedades Financieras Populares y Sociedades Cooperativas de Ahorro y Préstamo con Niveles de Operación I a IV.
+
+**QUINTO.-** El Ejecutivo Federal realizará sus mejores esfuerzos para difundir los beneficios de la presente reforma entre los ahorradores y las Sociedades Cooperativas de Ahorro y Préstamo.
+
+**SEXTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Margarita Arenas Guzman, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
