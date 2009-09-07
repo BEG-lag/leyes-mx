@@ -3,25 +3,23 @@ title: Ley Orgánica de la Procuraduría de la Defensa del Contribuyente
 abbreviation: LOPDC
 slug: lopdc
 published_dof: 2006-09-04
-last_reform_dof: 2009-03-02
+last_reform_dof: 2009-09-07
 articles: 28
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LOPDC.doc
-archived: https://web.archive.org/web/20090320083138/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc
-source_sha256: 6c116e9181ab1f68c1d456faf36fc3df98dd47661d731967c26053cee2b05087
-retrieved: 2009-03-20
+archived: https://web.archive.org/web/20181105070259/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LOPDC.doc
+source_sha256: 4f2fdab880c2dbc96e22b35ce58d1126c50400c034295b697f05e568c4f4a0dc
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopdc.htm
 history_since: 2006-09-04
 ---
 
 # LEY ORGÁNICA DE LA PROCURADURÍA DE LA DEFENSA DEL CONTRIBUYENTE
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 4 de septiembre de 2006
 
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 16-05-2008
+TEXTO VIGENTE
 
-Voto particular a Sentencia de la SCJN DOF 02-03-2009
+Última reforma publicada DOF 07-09-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,9 +91,9 @@ V.- Promover el estudio, la enseñanza y la divulgación de las disposiciones fi
 
 VI.- Instalar el Servicio Profesional de Carrera para los asesores y personal jurídico, tomando como base los principios de la Ley del Servicio Profesional de Carrera en la Administración Pública Federal;
 
-VII.- Informar anualmente al Congreso de la Unión sobre el ejercicio de su función y comparecer siempre que sea convocado para ese efecto, ante el Pleno o las Comisiones camerales correspondientes;
+VII.- Atender, dentro de los límites legales que en la materia existan para las autoridades fiscales, las obligaciones sobre transparencia e información que impone la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental, difundiendo entre la población en general, a través de la página electrónica que tenga establecida en el sistema "Internet", las principales acciones que haya realizado tanto en defensa de los contribuyentes como para mejorar la relación entre éstos y las autoridades fiscales, en términos estrictos de las facultades que esta Ley le concede. Asimismo y con el objeto de garantizar el cumplimiento de esta Ley, la Procuraduría proporcionará los datos estadísticos más relevantes para que el Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, publique al menos semestralmente en el Diario Oficial de la Federación, la información sobre sus principales actividades administrativas.
 
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008*
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008. Reformada DOF 07-09-2009*
 
 VIII.- Imponer las multas en los supuestos y montos que en esta Ley se establecen;
 
@@ -215,9 +213,13 @@ El Órgano de Gobierno de la Procuraduría es un cuerpo colegiado que se integra
 
 I.- El Procurador de la Defensa del Contribuyente, quien tendrá voto de calidad en caso de empate en las decisiones del Órgano de Gobierno, y
 
-II.- Seis consejeros independientes, los cuales serán designados por el Senado de la República o, en su caso, por la Comisión Permanente del Congreso de la Unión.
+II.- Seis consejeros independientes, los cuales serán designados por el titular del Ejecutivo Federal.
 
-El Senado de la República preservará un adecuado equilibrio al designar a dichos consejeros, tomando en cuenta a los representantes de las principales universidades del país, a los representantes de asociaciones profesionales, así como a las principales cámaras empresariales. Estos nombramientos deberán recaer en personas que cuenten con amplia experiencia en la materia fiscal y contable y quienes por sus conocimientos, honorabilidad, prestigio profesional y experiencia sean ampliamente reconocidos y puedan contribuir a mejorar las funciones de la Procuraduría.
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008. Reformada DOF 07-09-2009*
+
+El Presidente de la República preservará un adecuado equilibrio al designar a dichos consejeros, tomando en cuenta a los representantes de las principales universidades del país, a los representantes de asociaciones profesionales, así como a las principales cámaras empresariales. Estos nombramientos deberán recaer en personas que cuenten con amplia experiencia en la materia tributaria y quienes por sus conocimientos, honorabilidad, prestigio profesional y experiencia sean ampliamente reconocidos y puedan constituir a mejorar las funciones de la Procuraduría.
+
+*Párrafo reformado DOF 07-09-2009*
 
 Al aceptar el cargo cada consejero independiente deberá suscribir un documento donde declare, bajo protesta de decir verdad, que no tiene impedimento alguno para desempeñarse como consejero, así como aceptar los derechos y obligaciones derivados de tal cargo.
 
@@ -230,8 +232,6 @@ El Órgano de Gobierno sesionará de manera ordinaria, cuando menos, una vez cad
 Todos los miembros del Órgano de Gobierno tienen derecho de voz y voto.
 
 Las sesiones del Órgano de Gobierno serán convocadas por el Procurador, o mediante solicitud que formulen a éste cuando menos tres de sus miembros. Las demás reglas para el debido funcionamiento del Órgano de Gobierno se establecerán en el Estatuto Orgánico.
-
-*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-05-2008*
 
 ### Artículo 13.
 
@@ -485,10 +485,26 @@ Firman el Ministro Presidente de la Suprema Corte de Justicia de la Nación y el
 
 El Presidente, Ministro Guillermo I. Ortíz Mayagoitia.- Rúbrica.- El Ponente, Ministro Sergio Salvador Aguirre Anguiano.- Rúbrica.- El Secretario General de Acuerdos, José Javier Aguilar Domínguez.- Rúbrica.
 
-### VOTO particular que formula el señor Ministro Genaro David Góngora Pimentel en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos
+### VOTO particular que formula el señor Ministro Genaro David Góngora Pimentel en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos.
 
 *Publicado en el Diario Oficial de la Federación el 28 de mayo de 2008*
 
-### VOTO particular que formula el Ministro José Ramón Cossío Díaz en la sentencia dictada en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos
+### VOTO particular que formula el Ministro José Ramón Cossío Díaz en la sentencia dictada en la Acción de Inconstitucionalidad 38/2006, promovida por el Procurador General de la República en contra de las Cámaras de Diputados y de Senadores del Congreso de la Unión y del Presidente de los Estados Unidos Mexicanos.
 
 *Publicado en el Diario Oficial de la Federación el 2 de marzo de 2009*
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente.
+
+*Publicado en el Diario Oficial de la Federación el 7 de septiembre de 2009*
+
+**Artículo Único.** Se reforman la fracción VII del artículo 5 y la fracción II y el segundo párrafo del artículo 12 de la Ley Orgánica de la Procuraduría de la Defensa del Contribuyente, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 14 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinte de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
