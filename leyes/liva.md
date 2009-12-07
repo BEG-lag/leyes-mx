@@ -3,12 +3,12 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2007-10-01
+last_reform_dof: 2009-12-07
 articles: 61
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
-archived: https://web.archive.org/web/20071122200744/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
-source_sha256: 6ab4002efdc859fd2e7afb12c4537a2b275de82cdbdfb324e55ba9c33c3b05d2
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20130626004958/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
+source_sha256: 5fc54496d48685e136373ab7df385109fc3cba6519bd564b4411dda79a1aaea2
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-10-2007
+Última reforma publicada DOF 07-12-2009
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -49,9 +49,9 @@ III.- Otorguen el uso o goce temporal de bienes.
 
 IV.- Importen bienes o servicios.
 
-El impuesto se calculará aplicando los valores que señala esta Ley, la tasa del 15%. El impuesto al valor agregado en ningún caso se considerará que forma parte de dichos valores.
+El impuesto se calculará aplicando a los valores que señala esta Ley, la tasa del 16%. El impuesto al valor agregado en ningún caso se considerará que forma parte de dichos valores.
 
-*Párrafo reformado DOF 31-12-1982, 21-11-1991, 27-03-1995*
+*Párrafo reformado DOF 31-12-1982, 21-11-1991, 27-03-1995, 07-12-2009*
 
 El contribuyente trasladará dicho impuesto, en forma expresa y por separado, a las personas que adquieran los bienes, los usen o gocen temporalmente, o reciban los servicios. Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe hacer a dichas personas de un monto equivalente al impuesto establecido en esta Ley, inclusive cuando se retenga en los términos de los artículos 1o.-A o 3o., tercer párrafo de la misma.
 
@@ -139,13 +139,19 @@ III. Los adquirentes de los documentos pendientes de cobro deberán entregar a l
 
 En todo caso, la persona que entregue al deudor los comprobantes de las operaciones que dieron lugar a la emisión de los documentos pendientes de cobro, deberá consignar en dichos comprobantes, la cantidad efectivamente pagada por el deudor, cuando los adquirentes les hayan otorgado descuentos, rebajas o bonificaciones.
 
-IV. Cuando los adquirentes cobren los documentos pendientes de cobro, ya sea en forma total o parcial, deberán manifestar el monto cobrado respecto del documento correspondiente en el estado de cuenta que emitan, con el cual los cedentes de los documentos deberán determinar el impuesto al valor agregado a su cargo, sin descontar de dicho valor, el monto correspondiente al cargo financiero cobrado por el adquirente. Para tales efectos, el impuesto al valor agregado se calculará dividiendo la cantidad manifestada en el estado de cuenta como cobrada por el adquirente entre 1.15 o 1.10, según se trate de documentos que deriven de operaciones afectas a la tasa del 15% o 10%, respectivamente. El resultado obtenido se restará a la cantidad manifestada en el estado de cuenta como cobrada y la diferencia será el impuesto al valor agregado causado a cargo del contribuyente que cedió los documentos pendientes de cobro.
+IV. Cuando los adquirentes cobren los documentos pendientes de cobro, ya sea en forma total o parcial, deberán manifestar el monto cobrado respecto del documento correspondiente en el estado de cuenta que emitan, con el cual los cedentes de los documentos deberán determinar el impuesto al valor agregado a su cargo, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente. Para tales efectos, el impuesto al valor agregado se calculará dividiendo la cantidad manifestada en el estado de cuenta como cobrada por el adquirente entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará a la cantidad manifestada en el estado de cuenta como cobrada y la diferencia será el impuesto al valor agregado causado a cargo del contribuyente que cedió los documentos pendientes de cobro.
 
-V. Cuando hayan transcurrido seis meses a partir de la fecha de exigibilidad del pago de los documentos pendientes de cobro, sin que las cantidades reflejadas en dichos documentos se hayan cobrado por los adquirentes o un tercero directamente al deudor original y no sean exigibles al cedente de los documentos pendientes de cobro, este último considerará causado el impuesto al valor agregado a su cargo, en el primer día del mes siguiente posterior al periodo a que se refiere este párrafo, el cual se calculará dividiendo el monto pagado por el adquirente en la adquisición del documento, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente, entre 1.15 o 1.10, según se trate de documentos que deriven de operaciones afectas a la tasa del 15% o 10%, respectivamente. El resultado obtenido se restará del monto pagado por el adquirente en la adquisición de los citados documentos, sin descontar de dicho valor el monto correspondiente al cargo financiero, y la diferencia será el impuesto al valor agregado a cargo del contribuyente que cedió los documentos pendientes de cobro.
+*Fracción reformada DOF 07-12-2009*
+
+V. Cuando hayan transcurrido seis meses a partir de la fecha de exigibilidad del pago de los documentos pendientes de cobro, sin que las cantidades reflejadas en dichos documentos se hayan cobrado por los adquirentes o un tercero directamente al deudor original y no sean exigibles al cedente de los documentos pendientes de cobro, este último considerará causado el impuesto al valor agregado a su cargo, en el primer día del mes siguiente posterior al periodo a que se refiere este párrafo, el cual se calculará dividiendo el monto pagado por el adquirente en la adquisición del documento, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente, entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará del monto pagado por el adquirente en la adquisición de los citados documentos, sin descontar de dicho valor el monto correspondiente al cargo financiero, y la diferencia será el impuesto al valor agregado a cargo del contribuyente que cedió los documentos pendientes de cobro.
+
+*Párrafo reformado DOF 07-12-2009*
 
 Cuando el adquirente haya efectuado algún cobro parcial a cuenta de la contraprestación total consignada en los documentos pendientes de cobro, el cedente de los documentos mencionados podrá disminuir del impuesto al valor agregado determinado a su cargo conforme al párrafo anterior, el impuesto al valor agregado que haya sido previamente determinado por dicho cobro parcial, conforme a lo señalado en la fracción IV anterior.
 
-VI. Tratándose de recuperaciones posteriores al sexto mes de la fecha de exigibilidad del pago de los documentos pendientes de cobro a que se refiere la fracción V anterior, de cantidades cuyo monto adicionado de las que se hubieran cobrado con anterioridad correspondientes al mismo documento sea mayor a la suma de las cantidades recibidas por el cedente como pago por la enajenación de los documentos pendientes de cobro, sin descontar el cargo financiero, e incluyendo los anticipos que, en su caso, haya recibido, el adquirente deberá reportar dichas recuperaciones en el estado de cuenta del mes en el que las cobre. El contribuyente calculará el impuesto al valor agregado a su cargo por el total de la cantidad cobrada por el adquirente, dividiendo el valor del cobro efectuado entre 1.15 o 1.10, según se trate de documentos que deriven de operaciones afectas a la tasa del 15% o 10%, respectivamente. El resultado obtenido se restará del monto total cobrado y la diferencia será el impuesto al valor agregado a cargo del cedente.
+VI. Tratándose de recuperaciones posteriores al sexto mes de la fecha de exigibilidad del pago de los documentos pendientes de cobro a que se refiere la fracción V anterior, de cantidades cuyo monto adicionado de las que se hubieran cobrado con anterioridad correspondientes al mismo documento sea mayor a la suma de las cantidades recibidas por el cedente como pago por la enajenación de los documentos pendientes de cobro, sin descontar el cargo financiero, e incluyendo los anticipos que, en su caso, haya recibido, el adquirente deberá reportar dichas recuperaciones en el estado de cuenta del mes en el que las cobre. El contribuyente calculará el impuesto al valor agregado a su cargo por el total de la cantidad cobrada por el adquirente, dividiendo el valor del cobro efectuado entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará del monto total cobrado y la diferencia será el impuesto al valor agregado a cargo del cedente.
+
+*Párrafo reformado DOF 07-12-2009*
 
 El impuesto a cargo del contribuyente determinado de conformidad con el párrafo anterior, se disminuirá con el impuesto a cargo que previamente se haya determinado de conformidad con lo establecido en la fracción V de este artículo.
 
@@ -163,11 +169,17 @@ Cuando los contribuyentes ejerzan la opción a que se refiere el segundo párraf
 
 ### Artículo 2o.
 
-El impuesto se calculará aplicando la tasa del 10% a los valores que señala esta Ley, cuando los actos o actividades por los que se deba pagar el impuesto, se realicen por residentes en la región fronteriza, y siempre que la entrega material de los bienes o la prestación de servicios se lleve a cabo en la citada región fronteriza.
+El impuesto se calculará aplicando la tasa del 11% a los valores que señala esta Ley, cuando los actos o actividades por los que se deba pagar el impuesto, se realicen por residentes en la región fronteriza, y siempre que la entrega material de los bienes o la prestación de servicios se lleve a cabo en la citada región fronteriza.
 
-Tratándose de importación, se aplicará la tasa del 10% siempre que los bienes y servicios sean enajenados o prestados en la mencionada región fronteriza.
+*Párrafo reformado DOF 07-12-2009*
 
-Tratándose de la enajenación de inmuebles en la región fronteriza, el impuesto al valor agregado se calculará aplicando al valor que señala esta Ley la tasa del 15%:
+Tratándose de importación, se aplicará la tasa del 11% siempre que los bienes y servicios sean enajenados o prestados en la mencionada región fronteriza.
+
+*Párrafo reformado DOF 07-12-2009*
+
+Tratándose de la enajenación de inmuebles en la región fronteriza, el impuesto al valor agregado se calculará aplicando al valor que señala esta Ley la tasa del 16%.
+
+*Párrafo reformado DOF 07-12-2009*
 
 Para efectos de esta Ley, se considera como región fronteriza, además de la franja fronteriza de 20 kilómetros paralela a las líneas divisorias internacionales del norte y sur del país, todo el territorio de los estados de Baja California, Baja California Sur y Quintana Roo, los municipios de Caborca y de Cananea, Sonora, así como la región parcial del Estado de Sonora comprendida en los siguientes límites: al norte, la línea divisoria internacional desde el cauce del Río Colorado hasta el punto situado en esa línea a 10 kilómetros al oeste del Municipio Plutarco Elías Calles; de ese punto, una línea recta hasta llegar a la costa, a un punto situado a 10 kilómetros, al este de Puerto Peñasco; de ahí, siguiendo el cauce de ese río, hacia el norte hasta encontrar la línea divisoria internacional.
 
@@ -231,9 +243,9 @@ Igualmente se considera que forman parte de los libros, los materiales complemen
 
 *Inciso adicionado DOF 30-12-2002. Reformado DOF 31-12-2003*
 
-Se aplicará la tasa del 15% o del 10%, según corresponda, a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
+Se aplicará la tasa del 16% o del 11%, según corresponda, a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
 
-*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002, 01-10-2007*
+*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002, 01-10-2007, 07-12-2009*
 
 II.- La prestación de servicios independientes:
 
@@ -405,7 +417,9 @@ A las inversiones cuyo acreditamiento se haya realizado conforme a lo dispuesto 
 
 4\. Cuando las inversiones a que se refieren los numerales 1 y 2 de este inciso dejen de destinarse en forma exclusiva a las actividades previstas en dichos numerales, en el mes en el que ello ocurra, se deberá aplicar el ajuste previsto en el artículo 5o.-A de esta Ley.
 
-Cuando el impuesto al valor agregado en la importación se hubiera pagado a la tasa de 10%, dicho impuesto será acreditable en los términos de este artículo siempre que los bienes o servicios importados sean utilizados o enajenados en la región fronteriza.
+Cuando el impuesto al valor agregado en la importación se hubiera pagado a la tasa de 11%, dicho impuesto será acreditable en los términos de este artículo siempre que los bienes o servicios importados sean utilizados o enajenados en la región fronteriza.
+
+*Párrafo reformado DOF 07-12-2009*
 
 *Artículo reformado DOF 30-04-1986, 28-12-1989, 26-12-1990, 21-11-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 31-12-2000, 30-12-2002, 07-06-2005*
 
@@ -691,9 +705,9 @@ b) Reciban o paguen las instituciones de crédito, las uniones de crédito, las 
 
 *Párrafo reformado DOF 28-12-1994, 29-12-1997, 18-07-2006*
 
-No será aplicable lo dispuesto en el párrafo anterior, tratándose de créditos otorgados a personas físicas que no desarrollen actividades empresariales, o no presten servicios personales independientes, o no otorguen el uso o goce temporal de bienes inmuebles. Tratándose de créditos otorgados a personas que realicen las actividades mencionadas, no se pagará el impuesto cuando los mismos sean para la adquisición de bienes de inversión en dichas actividades o se trate de créditos refaccionarios, de habilitación o avío.
+No será aplicable lo dispuesto en el párrafo anterior, tratándose de créditos otorgados a contribuyentes que opten por pagar el impuesto en los términos del artículo 2o.-C de esta Ley, o a personas físicas que no desarrollen actividades empresariales, o no presten servicios personales independientes, o no otorguen el uso o goce temporal de bienes inmuebles. Tratándose de créditos otorgados a personas físicas que realicen las actividades mencionadas, no se pagará el impuesto cuando los mismos sean para la adquisición de bienes de inversión en dichas actividades o se trate de créditos refaccionarios, de habilitación o avío, siempre que dichas personas se encuentren inscritas en el Registro Federal de Contribuyentes.
 
-*Párrafo adicionado DOF 21-11-1991. Reformado 28-12-1994*
+*Párrafo adicionado DOF 21-11-1991. Reformado 28-12-1994, 07-12-2009*
 
 Tampoco será aplicable la exención prevista en el primer párrafo de este inciso tratándose de créditos otorgados a través de tarjetas de crédito.
 
@@ -1139,9 +1153,9 @@ Cuando el comprobante ampare actos o actividades por los que se deba pagar el im
 
 *Párrafo adicionado DOF 30-12-2002*
 
-Cuando el pago de la contraprestación se haga en parcialidades, por el pago que de las mismas se haga con posterioridad a la fecha en la que se hubiera expedido el comprobante a que se refiere el párrafo anterior, los contribuyentes deberán expedir un comprobante por cada una de esas parcialidades, el cual deberá ser impreso en los establecimientos autorizados para tal efecto por el Servicio de Administración Tributaria y contener los requisitos previstos en las fracciones I, II, III y IV del artículo 29-A del Código Fiscal de la Federación, así como anotar el importe de la parcialidad que ampare, la forma como se realizó el pago de la parcialidad, el monto del impuesto trasladado, el monto del impuesto retenido, en su caso, y el número y fecha del documento que se hubiera expedido en los términos del párrafo anterior amparando la enajenación de bienes, el otorgamiento de su uso o goce temporal o la prestación del servicio de que se trate.
+Cuando el pago de la contraprestación se haga en parcialidades, por el pago que de las mismas se haga con posterioridad a la fecha en la que se hubiera expedido el comprobante a que se refiere el párrafo anterior, los contribuyentes deberán expedir un comprobante por cada una de esas parcialidades, el cual deberá contener los requisitos previstos en las fracciones I, II, III, IV y VIII del artículo 29-A del Código Fiscal de la Federación, así como anotar el importe de la parcialidad que ampare, la forma como se realizó el pago de la parcialidad, el monto del impuesto trasladado, el monto del impuesto retenido, en su caso, y el número y fecha del documento que se hubiera expedido en los términos del párrafo anterior amparando la enajenación de bienes, el otorgamiento de su uso o goce temporal o la prestación del servicio de que se trate.
 
-*Párrafo adicionado DOF 30-12-2002*
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 07-12-2009*
 
 Los contribuyentes que ejerzan la opción de anotar el importe de las parcialidades que se paguen, en el reverso del comprobante en los términos del artículo 134, fracción II de la Ley del Impuesto sobre la Renta, deberán anotar la fecha de pago, el monto del impuesto trasladado y, en su caso, el monto del impuesto retenido. En este supuesto, los contribuyentes no estarán obligados a expedir los comprobantes por cada una de las parcialidades.
 
@@ -2748,3 +2762,41 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de septiembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de septiembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de las Leyes del Impuesto sobre la Renta, del Impuesto a los Depósitos en Efectivo y del Impuesto al Valor Agregado, del Código Fiscal de la Federación y del Decreto por el que se establecen las obligaciones que podrán denominarse en Unidades de Inversión; y reforma y adiciona diversas disposiciones del Código Fiscal de la Federación y de la Ley del Impuesto sobre la Renta, publicado el 1 de abril de 1995.
+
+*Publicado en el Diario Oficial de la Federación el 7 de diciembre de 2009*
+
+LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**ARTÍCULO SÉPTIMO.** Se REFORMAN los artículos 1o., segundo párrafo; 1o.-C, fracciones IV, V, primer párrafo y VI, primer párrafo; 2o., primero, segundo y tercer párrafos; 2o.-A, fracción I, último párrafo; 5o., último párrafo; 15, fracción X, inciso b) segundo párrafo, y 32, fracción III, tercer párrafo, de la Ley del Impuesto al Valor Agregado, para quedar como sigue:
+
+……….
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**ARTÍCULO OCTAVO.** En relación con las modificaciones a que se refiere el Artículo Séptimo de este Decreto, se estará a lo siguiente:
+
+I. La reforma al artículo 15, fracción X, inciso b), segundo párrafo de la Ley del Impuesto al Valor Agregado, entrará en vigor a partir del 1 de julio de 2010 y la reforma al artículo 32, fracción III, tercer párrafo del citado ordenamiento, entrará en vigor a partir del 1 de enero de 2011.
+
+II. Para los efectos del artículo 15, fracción X, inciso b), segundo párrafo, de la Ley del Impuesto al Valor Agregado, vigente a partir del 1 de julio de 2010, las personas físicas a que se refiere dicho precepto deberán proporcionar a la institución del sistema financiero de que se trate, entre el 1 de enero y el 1 de julio de 2010, su clave de inscripción en el Registro Federal de Contribuyentes, a efecto de que dichas instituciones verifiquen con el Servicio de Administración Tributaria que las citadas personas físicas se encuentran inscritas en el citado registro y que no son contribuyentes que optaron por pagar el impuesto al valor agregado en los términos del artículo 2o.-C de la Ley del Impuesto al Valor Agregado.
+
+Cuando las personas físicas no proporcionen su clave de inscripción en el Registro Federal de Contribuyentes en los términos del párrafo anterior, se presumirá que no están inscritas en dicho registro o que optaron por pagar el impuesto al valor agregado en los términos del artículo 2o.-C de la Ley del Impuesto al Valor Agregado.
+
+III. Tratándose de la enajenación de bienes, de la prestación de servicios o del otorgamiento del uso o goce temporal de bienes, que se hayan celebrado con anterioridad a la fecha de la entrada en vigor del presente Decreto, las contraprestaciones correspondientes que se cobren con posterioridad a la fecha mencionada, estarán afectas al pago del impuesto al valor agregado de conformidad con las disposiciones vigentes en el momento de su cobro.
+
+No obstante lo señalado en el párrafo anterior, los contribuyentes podrán acogerse a lo siguiente:
+
+a. Tratándose de la enajenación de bienes y de la prestación de servicios que con anterioridad a la fecha de la entrada en vigor del presente Decreto hayan estado afectas a una tasa del impuesto al valor agregado menor a la que deban aplicar con posterioridad a la fecha mencionada, se podrá calcular el impuesto al valor agregado aplicando la tasa que corresponda conforme a las disposiciones vigentes con anterioridad a la fecha de entrada en vigor del presente Decreto, siempre que los bienes o los servicios se hayan entregado o proporcionado antes de la fecha mencionada y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+Se exceptúa del tratamiento establecido en el párrafo anterior a las operaciones que se lleven a cabo entre contribuyentes que sean partes relacionadas de conformidad con lo dispuesto por el artículo 215 de la Ley del Impuesto sobre la Renta, sean o no residentes en México.
+
+b. Tratándose del otorgamiento del uso o goce temporal de bienes, lo dispuesto en el inciso anterior se podrá aplicar a las contraprestaciones que correspondan al periodo en el que la actividad mencionada estuvo afecta al pago del impuesto al valor agregado conforme a la tasa menor, siempre que los bienes se hayan entregado antes de la fecha de la entrada en vigor del presente Decreto y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el 1 de enero de 2010.
+
+México, D.F., a 5 de noviembre de 2009.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
