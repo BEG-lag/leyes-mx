@@ -3,21 +3,23 @@ title: Ley del Servicio Postal Mexicano
 abbreviation: LSPM
 slug: lspm
 published_dof: 1986-12-24
-last_reform_dof: null
-articles: 68
+last_reform_dof: 2010-03-26
+articles: 72
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc
-archived: https://web.archive.org/web/20081216104623/http://www.diputados.gob.mx/LeyesBiblio/doc/98.doc
-source_sha256: cc09aac55876e2ea6a525c8d11ac9e4239047a9509cabb9f56bc0bc5c62867c1
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20130626022837/http://www.diputados.gob.mx/LeyesBiblio/doc/98.doc
+source_sha256: 72f50fe08d51de066ba675132cd235f393c31abe8dffa01d7df7411b6187b3f5
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lspm.htm
 history_since: 1986-12-24
 ---
 
 # LEY DEL SERVICIO POSTAL MEXICANO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de 1986
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de 1986
+Última reforma publicada DOF 26-03-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -535,6 +537,54 @@ Para la prestación de los servicios a su cargo, el Organismo se podrá auxiliar
 
 Los servicios que proporcionen los agentes se llevarán a cabo mediante la celebración de los contratos respectivos, bajo los términos y condiciones que establezca el reglamento.
 
+### CAPITULO XXIV · De las Franquicias Postales
+
+*Capítulo adicionado DOF 26-03-2010*
+
+#### ARTICULO 69.
+
+Sólo podrán establecerse franquicias postales mediante su inserción en la legislación federal y en aquellos casos considerados por el Congreso de la Unión como de interés público.
+
+Una vez establecidas de conformidad con lo dispuesto por el párrafo anterior, la instrumentación de las franquicias deberá ejercerse mediante convenio que se suscriba entre el Organismo y el beneficiario del servicio.
+
+*Artículo adicionado DOF 26-03-2010*
+
+#### ARTICULO 70.
+
+Las disposiciones que expida el Congreso de la Unión para efecto de lo establecido en el artículo anterior, deberán considerar la obligación de los beneficiarios de cubrir el costo de la franquicia postal, o, en su lugar, el mecanismo para financiarlo, a efecto de que en ningún caso sea asumido por el Organismo.
+
+El servicio puede ser utilizado por el Poder Ejecutivo, Legislativo y Judicial, así como por las áreas técnicas, parlamentarias y administrativas; previa observación de que la documentación susceptible de enviarse mediante este beneficio es exclusiva de los trabajos oficiales realizados por la institución que lo solicita.
+
+El costo de la franquicia en cualquiera de sus clasificaciones, deberá ser cubierto, cuando menos, en forma trimestral, de conformidad con el convenio a que se refiere el párrafo segundo del artículo anterior.
+
+*Artículo adicionado DOF 26-03-2010*
+
+#### ARTICULO 71.
+
+Las franquicias postales sólo podrán referirse al servicio gratuito para los beneficiarios de envío ordinario dentro del territorio nacional.
+
+*Artículo adicionado DOF 26-03-2010*
+
+#### ARTICULO 72.
+
+El convenio a que se refiere el párrafo segundo del artículo 69 deberá contener, cuando menos:
+
+I.- La autoridad u órgano que podrá ejercer el servicio contenido en la franquicia;
+
+II.- Los servicios específicos de que podrán hacer uso los beneficiarios de la franquicia, observando lo establecido en el artículo 71;
+
+III.- El tipo de documentación que podrá remitirse mediante el ejercicio de la franquicia y las restricciones especiales, adicionales a las que determina esta Ley;
+
+IV.- La especificación de los documentos que no quedarán integrados al convenio por no considerarse de carácter oficial, ni en apoyo a las encomiendas de interés público;
+
+V.- No serán aceptados documentos que contengan: proselitismo particular y general, propaganda política, felicitaciones, agradecimientos, condolencias, regalos de cualquier tipo, asuntos personales que no conciernan a la labor oficial desarrollada;
+
+VI.- Las reglas específicas de llenado de formatos, número de piezas, destinos, relación de destinatarios con domicilios, empaquetado, muestras de los documentos al ser enviados y presentación de envíos, y
+
+VII.- Las oficinas del Organismo en las que podrán depositarse los envíos, en uso de la franquicia.
+
+*Artículo adicionado DOF 26-03-2010*
+
 ## TRANSITORIOS
 
 **PRIMERO.-** Esta Ley entrará en vigor 90 días después de su publicación en el Diario Oficial de la Federación.
@@ -544,3 +594,21 @@ Los servicios que proporcionen los agentes se llevarán a cabo mediante la celeb
 México, D. F., a 10 de diciembre de 1986.- Sen. Gonzalo Martínez Corbalá, Presidente.- Dip. Reyes Rodolfo Flores Zaragoza, Presidente. -Sen. Fernando Mendoza Contreras, Secretario.- Dip. Ma. Guadalupe Ponce Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los once días del mes de diciembre de mil novecientos ochenta y seis.- Miguel de la Madrid H.- Rúbrica.- El Secretario de Gobernación, Manuel Bartlett D.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona el Capítulo XXIV “De las Franquicias Postales”, con los artículos 69, 70, 71 y 72 a la Ley del Servicio Postal Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 26 de marzo de 2010*
+
+**Artículo Único.-** Se adiciona el Capítulo XXIV “De las Franquicias Postales”, con los artículos 69, 70, 71 y 72 a la Ley del Servicio Postal Mexicano, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor a los 30 días siguientes al día de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 16 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Georgina Trujillo Zentella, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de marzo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
