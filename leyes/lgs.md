@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2008-12-15
-articles: 555
+last_reform_dof: 2010-04-27
+articles: 598
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20081216100724/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 1c1949654a7a9b4d768d81b20ca0977875bbc4d4f2b61f6db4cb506df7c8f5bd
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20101214165929/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
+source_sha256: ed776fd1d62d93d98518d7344b013328d45ae60a1e3a79c50a7001874c68f572
+retrieved: 2010-12-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-12-2008
+Últimas reformas publicadas DOF 27-04-2010
+
+> Nota de Vigencia: La reforma al artículo 222, publicada en el Diario Oficial de la Federación el 27 de abril de 2010, entrará en vigor el 24 de octubre del mismo año.
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -113,7 +115,7 @@ XXI. El programa contra el alcoholismo;
 
 XXII. El programa contra el tabaquismo;
 
-XXIII. El programa contra la farmacodependencia;
+XXIII. La prevención del consumo de estupefacientes y psicotrópicos y el programa contra la farmacodependencia;
 
 XXIV. El control sanitario de productos y servicios y de su importación y exportación;
 
@@ -127,9 +129,11 @@ XXVIII. El control sanitario de la disposición de órganos, tejidos y sus compo
 
 XXVIII Bis. El control sanitario de cadáveres de seres humanos;
 
-XXIX. La sanidad internacional, y
+XXIX. La sanidad internacional;
 
-XXX. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
+XXX. El tratamiento integral del dolor, y
+
+XXXI. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
 
 #### Artículo 4o.
 
@@ -273,7 +277,7 @@ X. Las demás que sean necesarias para hacer efectivas las facultades anteriores
 
 B. Corresponde a los gobiernos de las entidades federativas, en materia de salubridad general, como autoridades locales y dentro de sus respectivas jurisdicciones territoriales:
 
-I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI, XXII y XXVIII Bis del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
+I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI, XXII, XXVIII Bis y XXX del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
 
 II. Coadyuvar a la consolidación y funcionamiento del Sistema Nacional de Salud, y planear, organizar y desarrollar sistemas estatales de salud, procurando su participación programática en el primero;
 
@@ -286,6 +290,8 @@ V. Elaborar información estadística local y proporcionarla a las autoridades f
 VI. Vigilar, en la esfera de su competencia, el cumplimiento de esta Ley y demás disposiciones aplicables, y
 
 VII. Las demás atribuciones específicas que se establezcan en esta Ley y demás disposiciones generales aplicables.
+
+C. Corresponde a la Federación y a las entidades federativas la prevención del consumo de narcóticos, atención a las adicciones y persecución de los delitos contra la salud, en los términos del artículo 474 de esta Ley.
 
 #### Artículo 14.
 
@@ -343,7 +349,7 @@ VI. Ejercer el control y vigilancia sanitarios de los productos señalados en la
 
 VII. Ejercer el control y vigilancia sanitarios de la publicidad de las actividades, productos y servicios a los que se refiere esta Ley y sus reglamentos;
 
-VIII. Ejercer el control y la vigilancia sanitarios de las donaciones y trasplantes de órganos y tejidos y células de seres humanos, salvo a lo dispuesto por los artículos 329, 332, 338 y 339 de esta Ley;
+VIII. Ejercer el control y la vigilancia sanitarios de la disposición y trasplantes de órganos y tejidos y células de seres humanos, salvo lo dispuesto por los artículos 329, 332, 338 y 339 de esta Ley;
 
 IX. Ejercer las atribuciones que esta Ley y sus reglamentos le confieren a la Secretaría de Salud en materia de sanidad internacional, con excepción de lo relativo a personas;
 
@@ -469,7 +475,7 @@ I. La educación para la salud, la promoción del saneamiento básico y el mejor
 
 II. La prevención y el control de las enfermedades transmisibles de atención prioritaria, de las no transmisibles más frecuentes y de los accidentes;
 
-III. La atención médica, que comprende actividades preventivas, curativas y de rehabilitación, incluyendo la atención de urgencias;
+III. La atención médica integral, que comprende actividades preventivas, curativas, paliativas y de rehabilitación, incluyendo la atención de urgencias;
 
 IV. La atención materno-infantil;
 
@@ -515,9 +521,11 @@ Las actividades de atención médica son:
 
 I. Preventivas, que incluyen las de promoción general y las de protección específica;
 
-II. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno, y
+II. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno;
 
-III. De rehabilitación, que incluyen acciones tendientes a corregir las invalideces físicas o mentales.
+III. De rehabilitación, que incluyen acciones tendientes a corregir las invalideces físicas o mentales, y
+
+IV. Paliativas, que incluyen el cuidado integral para preservar la calidad de vida del paciente, a través de la prevención, tratamiento y control del dolor, y otros síntomas físicos y emocionales por parte de un equipo profesional multidisciplinario.
 
 ### CAPITULO III · Prestadores de Servicios de Salud
 
@@ -623,6 +631,22 @@ Para los efectos de esta Ley, se considera usuario de servicios de salud a toda 
 
 Los usuarios tendrán derecho a obtener prestaciones de salud oportunas y de calidad idónea y a recibir atención profesional y éticamente responsable, así como trato respetuoso y digno de los profesionales, técnicos y auxiliares.
 
+Los usuarios tendrán el derecho de elegir, de manera libre y voluntaria, al médico que los atienda de entre los médicos de la unidad del primer nivel de atención que les corresponda por domicilio, en función del horario de labores y de la disponibilidad de espacios del médico elegido y con base en las reglas generales que determine cada institución. En el caso de las instituciones de seguridad social, sólo los asegurados podrán ejercer este derecho, a favor suyo y de sus beneficiarios.
+
+#### Artículo 51 Bis 1.
+
+Los usuarios tendrán derecho a recibir información suficiente, clara, oportuna, y veraz, así como la orientación que sea necesaria respecto de su salud y sobre los riesgos y alternativas de los procedimientos, diagnósticos terapéuticos y quirúrgicos que se le indiquen o apliquen.
+
+#### Artículo 51 Bis 2.
+
+Los usuarios tienen derecho a decidir libremente sobre la aplicación de los procedimientos diagnósticos y terapéuticos ofrecidos. En caso de urgencia o que el usuario se encuentre en estado de incapacidad transitoria o permanente, la autorización para proceder será otorgada por el familiar que lo acompañe o su representante legal; en caso de no ser posible lo anterior, el prestador de servicios de salud procederá de inmediato para preservar la vida y salud del usuario, dejando constancia en el expediente clínico.
+
+Los usuarios de los servicios públicos de salud en general, contarán con facilidades para acceder a una segunda opinión.
+
+#### Artículo 51 Bis 3.
+
+Las quejas que los usuarios presenten por la atención médica recibida, deberán ser atendidas y resueltas en forma oportuna y efectiva por los prestadores de servicios de salud o por las instancias que las instituciones de salud tengan definidas para tal fin, cuando la solución corresponda a su ámbito de competencia.
+
 #### Artículo 52.
 
 Los usuarios deberán ajustarse a las reglamentaciones internas de las instituciones prestadoras de servicios de salud, y dispensar cuidado y diligencia en el uso y conservación de los materiales y equipos médicos que se pongan a su disposición.
@@ -669,7 +693,7 @@ VII. Otras actividades que coadyuven a la protección de la salud.
 
 #### Artículo 59.
 
-Las dependencias y entidades del sector salud y los gobiernos de las entidades federativas, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de invalidez y de rehabilitación de inválidos.
+Las dependencias y entidades del sector salud y los gobiernos de las entidades federativas, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de invalidez y de rehabilitación de inválidos, así como en los cuidados paliativos.
 
 #### Artículo 60.
 
@@ -707,9 +731,11 @@ En la organización y operación de los servicios de salud destinados a la atenc
 
 I. Procedimientos que permitan la participación activa de la familia en la prevención y atención oportuna de los padecimientos de los usuarios;
 
-II. Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la ayuda alimentaria directa tendiente a mejorar el estado nutricional del grupo materno infantil, y
+II. Acciones de orientación y vigilancia institucional, fomento a la lactancia materna y, en su caso, la ayuda alimentaria directa tendiente a mejorar el estado nutricional del grupo materno infantil;
 
-III. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarréicos y las infecciones respiratorias agudas de los menores de 5 años.
+III. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas de los menores de 5 años, y
+
+IV. Acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales, para la atención del embarazo, parto y puerperio.
 
 #### Artículo 65.
 
@@ -975,15 +1001,17 @@ El Sistema de Protección Social en Salud será financiado de manera solidaria p
 
 #### Artículo 77 bis 12.
 
-El Gobierno Federal cubrirá anualmente una cuota social por cada familia beneficiaria del Sistema de Protección Social en Salud equivalente a quince por ciento de un salario mínimo general vigente diario para el Distrito Federal. La cantidad resultante se actualizará trimestralmente de acuerdo a la variación del Índice Nacional de Precios al Consumidor.
+El Gobierno Federal cubrirá anualmente una cuota social por cada persona afiliada al Sistema de Protección Social en Salud, la cual será equivalente al 3.92 por ciento de un salario mínimo general vigente diario para el Distrito Federal. La cantidad resultante se actualizará anualmente de conformidad con la variación anual observada en el índice Nacional de Precios al Consumidor.
 
-Esta aportación se hará efectiva a los estados y al Distrito Federal que cumplan con el artículo siguiente.
+Para los efectos de este artículo, la fecha de inicio para el cálculo de la actualización conforme al Índice Nacional de Precios al Consumidor será el primero de enero de 2009 y el salario mínimo general vigente diario para el Distrito Federal que se tomará en cuenta como punto de partida será el de ese mismo año.
+
+La aportación a que se refiere este artículo se entregará a los estados y al Distrito Federal cuando cumplan con lo previsto en el artículo siguiente.
 
 #### Artículo 77 bis 13.
 
-Para sustentar el Sistema de Protección Social en Salud, el Gobierno Federal y los gobiernos de los estados y del Distrito Federal efectuarán aportaciones solidarias por familia beneficiaria conforme a los siguientes criterios:
+Para sustentar el Sistema de Protección Social en Salud, el Gobierno Federal y los gobiernos de los estados y del Distrito Federal efectuarán aportaciones solidarias por persona beneficiaría conforme a los siguientes criterios:
 
-I. La aportación estatal mínima por familia será equivalente a la mitad de la cuota social a que se refiere el artículo anterior, y
+I. La aportación mínima de los estados y del Distrito Federal por persona será equivalente a la mitad de la cuota social que se determine con base en el artículo anterior, y
 
 II. La aportación solidaria por parte del Gobierno Federal se realizará mediante la distribución del Fondo de Aportaciones para los Servicios de Salud a la Persona de conformidad con la fórmula establecida en las disposiciones reglamentarias de esta Ley. Dicha aportación deberá representar al menos una y media veces el monto de la cuota social que se fija en el artículo anterior.
 
@@ -1495,7 +1523,7 @@ I. Fomentar en la población el desarrollo de actitudes y conductas que le permi
 
 II. Proporcionar a la población los conocimientos sobre las causas de las enfermedades y de los daños provocados por los efectos nocivos del ambiente en la salud, y
 
-III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, riesgos de automedicación, prevención de farmacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, prevención y rehabilitación de la invalidez y detección oportuna de enfermedades.
+III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de fármacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, prevención y rehabilitación de la invalidez y detección oportuna de enfermedades.
 
 #### Artículo 113.
 
@@ -1887,6 +1915,200 @@ La Secretaría de Salud dictará, en el ámbito de su competencia, y sin perjuic
 
 Los servicios de salud que proporcionen las instituciones de seguridad social con motivo de riesgos de trabajo, se regirán por sus propias leyes y las demás disposiciones legales aplicables y se ajustarán a las normas oficiales mexicanas en materia de salud. En este caso, las autoridades sanitarias propiciarán con dichas instituciones la coordinación de acciones en materia de higiene y prevención de accidentes.
 
+## TITULO OCTAVO BIS · De los Cuidados Paliativos a los Enfermos en Situación Terminal
+
+### CAPÍTULO I · Disposiciones Comunes
+
+#### Artículo 166 Bis.
+
+El presente título tiene por objeto:
+
+I. Salvaguardar la dignidad de los enfermos en situación terminal, para garantizar una vida de calidad a través de los cuidados y atenciones médicas, necesarios para ello;
+
+II. Garantizar una muerte natural en condiciones dignas a los enfermos en situación terminal;
+
+III. Establecer y garantizar los derechos del enfermo en situación terminal en relación con su tratamiento;
+
+IV. Dar a conocer los límites entre el tratamiento curativo y el paliativo;
+
+V. Determinar los medios ordinarios y extraordinarios en los tratamientos; y
+
+VI. Establecer los límites entre la defensa de la vida del enfermo en situación terminal y la obstinación terapéutica.
+
+#### Artículo 166 Bis 1.
+
+Para los efectos de este Título, se entenderá por:
+
+I. Enfermedad en estado terminal. A todo padecimiento reconocido, irreversible, progresivo e incurable que se encuentra en estado avanzado y cuyo pronóstico de vida para el paciente sea menor a 6 meses;
+
+II. Cuidados básicos. La higiene, alimentación e hidratación, y en su caso el manejo de la vía aérea permeable;
+
+III. Cuidados Paliativos. Es el cuidado activo y total de aquéllas enfermedades que no responden a tratamiento curativo. El control del dolor, y de otros síntomas, así como la atención de aspectos psicológicos, sociales y espirituales;
+
+IV. Enfermo en situación terminal. Es la persona que tiene una enfermedad incurable e irreversible y que tiene un pronóstico de vida inferior a seis meses;
+
+V. Obstinación terapéutica. La adopción de medidas desproporcionadas o inútiles con el objeto de alargar la vida en situación de agonía;
+
+VI. Medios extraordinarios. Los que constituyen una carga demasiado grave para el enfermo y cuyo perjuicio es mayor que los beneficios; en cuyo caso, se podrán valorar estos medios en comparación al tipo de terapia, el grado de dificultad y de riesgo que comporta, los gastos necesarios y las posibilidades de aplicación respecto del resultado que se puede esperar de todo ello;
+
+VII. Medios ordinarios. Los que son útiles para conservar la vida del enfermo en situación terminal o para curarlo y que no constituyen, para él una carga grave o desproporcionada a los beneficios que se pueden obtener;
+
+VIII. Muerte natural. El proceso de fallecimiento natural de un enfermo en situación terminal, contando con asistencia física, psicológica y en su caso, espiritual; y
+
+IX. Tratamiento del dolor. Todas aquellas medidas proporcionadas por profesionales de la salud, orientadas a reducir los sufrimientos físico y emocional producto de una enfermedad terminal, destinadas a mejorar la calidad de vida.
+
+#### Artículo 166 Bis 2.
+
+Corresponde al Sistema Nacional de Salud garantizar el pleno, libre e informado ejercicio de los derechos que señalan esta Ley y demás ordenamientos aplicables, a los enfermos en situación terminal.
+
+### CAPÍTULO II · De los Derechos de los Enfermos en Situación Terminal
+
+#### Artículo 166 Bis 3.
+
+Los pacientes enfermos en situación terminal tienen los siguientes derechos:
+
+I. Recibir atención médica integral;
+
+II. Ingresar a las instituciones de salud cuando requiera atención médica;
+
+III. Dejar voluntariamente la institución de salud en que esté hospitalizado, de conformidad a las disposiciones aplicables;
+
+IV. Recibir un trato digno, respetuoso y profesional procurando preservar su calidad de vida;
+
+V. Recibir información clara, oportuna y suficiente sobre las condiciones y efectos de su enfermedad y los tipos de tratamientos por los cuales puede optar según la enfermedad que padezca;
+
+VI. Dar su consentimiento informado por escrito para la aplicación o no de tratamientos, medicamentos y cuidados paliativos adecuados a su enfermedad, necesidades y calidad de vida;
+
+VII. Solicitar al médico que le administre medicamentos que mitiguen el dolor;
+
+VIII. Renunciar, abandonar o negarse en cualquier momento a recibir o continuar el tratamiento que considere extraordinario;
+
+IX. Optar por recibir los cuidados paliativos en un domicilio particular;
+
+X. Designar, a algún familiar, representante legal o a una persona de su confianza, para el caso de que, con el avance de la enfermedad, esté impedido a expresar su voluntad, lo haga en su representación;
+
+XI. A recibir los servicios espirituales, cuando lo solicite él, su familia, representante legal o persona de su confianza; y
+
+XII. Los demás que las leyes señalen.
+
+#### Artículo 166 Bis 4.
+
+Toda persona mayor de edad, en pleno uso de sus facultades mentales, puede, en cualquier momento e independientemente de su estado de salud, expresar su voluntad por escrito ante dos testigos, de recibir o no cualquier tratamiento, en caso de que llegase a padecer una enfermedad y estar en situación terminal y no le sea posible manifestar dicha voluntad. Dicho documento podrá ser revocado en cualquier momento.
+
+Para que sea válida la disposición de voluntad referida en el párrafo anterior, deberá apegarse a lo dispuesto en la presente Ley y demás disposiciones aplicables.
+
+#### Artículo 166 Bis 5.
+
+El paciente en situación terminal, mayor de edad y en pleno uso de sus facultades mentales, tiene derecho a la suspensión voluntaria del tratamiento curativo y como consecuencia al inicio de tratamiento estrictamente paliativo en la forma y términos previstos en esta Ley.
+
+#### Artículo 166 Bis 6.
+
+La suspensión voluntaria del tratamiento curativo supone la cancelación de todo medicamento que busque contrarrestar la enfermedad terminal del paciente y el inicio de tratamientos enfocados de manera exclusiva a la disminución del dolor o malestar del paciente.
+
+En este caso, el médico especialista en el padecimiento del paciente terminal interrumpe, suspende o no inicia el tratamiento, la administración de medicamentos, el uso de instrumentos o cualquier procedimiento que contribuya a la prolongación de la vida del paciente en situación terminal dejando que su padecimiento evolucione naturalmente.
+
+#### Artículo 166 Bis 7.
+
+El paciente en situación terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
+
+#### Artículo 166 Bis 8.
+
+Si el enfermo en situación terminal es menor de edad, o se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este título, serán asumidos por los padres o el tutor y a falta de estos por su representante legal, persona de su confianza mayor de edad o juez de conformidad con las disposiciones aplicables.
+
+#### Artículo 166 Bis 9.
+
+Los cuidados paliativos se proporcionarán desde el momento en que se diagnostica el estado terminal de la enfermedad, por el médico especialista.
+
+#### Artículo 166 Bis 10.
+
+Los familiares del enfermo en situación terminal tienen la obligación de respetar la decisión que de manera voluntaria tome el enfermo en los términos de este título.
+
+#### Artículo 166 Bis 11.
+
+En casos de urgencia médica, y que exista incapacidad del enfermo en situación terminal para expresar su consentimiento, y en ausencia de familiares, representante legal, tutor o persona de confianza, la decisión de aplicar un procedimiento médico quirúrgico o tratamiento necesario, será tomada por el médico especialista y/o por el Comité de Bioética de la institución.
+
+#### Artículo 166 Bis 12.
+
+Todos los documentos a que se refiere este título se regirán de acuerdo a lo que se establezca en el reglamento y demás disposiciones aplicables.
+
+### CAPÍTULO III · De las Facultades y Obligaciones de las Instituciones de Salud
+
+#### Artículo 166 Bis 13.
+
+Las Instituciones del Sistema Nacional de Salud:
+
+I. Ofrecerán el servicio para la atención debida a los enfermos en situación terminal;
+
+II. Proporcionarán los servicios de orientación, asesoría y seguimiento al enfermo en situación terminal y o sus familiares o persona de confianza en el caso de que los cuidados paliativos se realicen en el domicilio particular;
+
+III. De igual manera, en el caso de que los cuidados paliativos se realicen en el domicilio particular, la Secretaría pondrá en operación una línea telefónica de acceso gratuito para que se le oriente, asesore y dé seguimiento al enfermo en situación terminal o a sus familiares o persona de su confianza;
+
+IV. Proporcionarán los cuidados paliativos correspondientes al tipo y grado de enfermedad, desde el momento del diagnóstico de la enfermedad terminal hasta el último momento;
+
+V. Fomentarán la creación de áreas especializadas que presten atención a los enfermos en situación terminal; y
+
+VI. Garantizarán la capacitación y actualización permanente de los recursos humanos para la salud, en materia de cuidados paliativos y atención a enfermos en situación terminal.
+
+### CAPÍTULO IV · De los Derechos, Facultades y Obligaciones de los Médicos y Personal Sanitario
+
+#### Artículo 166 Bis 14.
+
+Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
+
+#### Artículo 166 Bis 15.
+
+Los médicos especialistas en las instituciones de segundo y tercer nivel, tendrán las siguientes obligaciones:
+
+I. Proporcionar toda la información que el paciente requiera, así como la que el médico considere necesaria para que el enfermo en situación terminal pueda tomar una decisión libre e informada sobre su atención, tratamiento y cuidados;
+
+II. Pedir el consentimiento informado del enfermo en situación terminal, por escrito ante dos testigos, para los tratamientos o medidas a tomar respecto de la enfermedad terminal;
+
+III. Informar oportunamente al enfermo en situación terminal, cuando el tratamiento curativo no dé resultados;
+
+IV. Informar al enfermo en situación terminal, sobre las opciones que existan de cuidados paliativos;
+
+V. Respetar la decisión del enfermo en situación terminal en cuanto al tratamiento curativo y cuidados paliativos, una vez que se le haya explicado en términos sencillos las consecuencias de su decisión;
+
+VI. Garantizar que se brinden los cuidados básicos o tratamiento al paciente en todo momento;
+
+VII. Procurar las medidas mínimas necesaria para preservar la calidad de vida de los enfermos en situación terminal;
+
+VIII. Respetar y aplicar todas y cada una de las medidas y procedimientos para los casos que señala esta ley;
+
+IX. Hacer saber al enfermo, de inmediato y antes de su aplicación, si el tratamiento a seguir para aliviar el dolor y los síntomas de su enfermedad tenga como posibles efectos secundarios disminuir el tiempo de vida;
+
+X. Solicitar una segunda opinión a otro médico especialista, cuando su diagnóstico sea una enfermedad terminal; y
+
+XI. Las demás que le señalen ésta y otras leyes.
+
+#### Artículo 166 Bis 16.
+
+Los médicos tratantes podrán suministrar fármacos paliativos a un enfermo en situación terminal, aún cuando con ello se pierda estado de alerta o se acorte la vida del paciente, siempre y cuando se suministren dichos fármacos paliativos con el objeto de aliviar el dolor del paciente.
+
+Podrán hacer uso, de ser necesario de acuerdo con lo estipulado en la presente Ley de analgésicos del grupo de los opioides. En estos casos será necesario el consentimiento del enfermo.
+
+En ningún caso se suministrarán tales fármacos con la finalidad de acortar o terminar la vida del paciente, en tal caso se estará sujeto a las disposiciones penales aplicables.
+
+#### Articulo 166 Bis 17.
+
+Los médicos tratantes, en ningún caso y por ningún motivo implementaran medios extraordinarios al enfermo en situación terminal, sin su consentimiento.
+
+#### Artículo 166 Bis 18.
+
+Para garantizar una vida de calidad y el respeto a la dignidad del enfermo en situación terminal, el personal médico no deberá aplicar tratamientos o medidas consideradas como obstinación terapéutica ni medios extraordinarios.
+
+#### Artículo 166 Bis 19.
+
+El personal médico que deje de proporcionar los cuidados básicos a los enfermos en situación terminal, será sancionado conforme lo establecido por las leyes aplicables.
+
+#### Artículo 166 Bis 20.
+
+El personal médico que, por decisión propia, deje de proporcionar cualquier tratamiento o cuidado sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, el de su familia o persona de confianza, será sancionado conforme lo establecido por las leyes aplicables.
+
+#### Artículo 166 Bis 21.
+
+Queda prohibida, la práctica de la eutanasia, entendida como homicidio por piedad así como el suicidio asistido conforme lo señala el Código Penal Federal, bajo el amparo de esta ley. En tal caso se estará a lo que señalan las disposiciones penales aplicables.
+
 ## TITULO NOVENO · Asistencia Social, Prevención de Invalidez y Rehabilitación de Inválidos
 
 ### CAPITULO UNICO
@@ -2003,7 +2225,7 @@ Cuando hubieren desaparecido las causas que hayan originado la declaración de q
 
 #### Artículo 184.
 
-La acción extraordinaria en materia de salubridad general será ejercida por la Secretaría de Salud, la que podrá integrar brigadas especiales que actuarán bajo su dirección y responsabilidad y tendrán las atribuciones siguientes:
+La acción extraordinaria en materia de salubridad general será ejercida por la Secretaría de Salud, la que deberá integrar y mantener permanentemente capacitadas y actualizadas brigadas especiales que actuarán bajo su dirección y responsabilidad y tendrán las atribuciones siguientes:
 
 I. Encomendar a las autoridades federales, estatales y municipales, así como a los profesionales, técnicos y auxiliares de las disciplinas para la salud, el desempeño de las actividades que estime necesarias y obtener para ese fin la participación de los particulares;
 
@@ -2079,13 +2301,107 @@ II. La educación sobre los efectos del uso de estupefacientes, substancias psic
 
 III. La educación e instrucción a la familia y a la comunidad sobre la forma de reconocer los síntomas de la farmacodependencia y adoptar las medidas oportunas para su prevención y tratamiento.
 
+La información que reciba la población deberá estar basada en estudios científicos y alertar de manera clara sobre los efectos y daños físicos y psicológicos del consumo de estupefacientes y psicotrópicos.
+
 #### Artículo 192.
 
-La Secretaría de Salud elaborará un programa nacional contra la farmacodependencia, y lo ejecutará en coordinación con dependencias y entidades del sector salud y con los gobiernos de las entidades federativas.
+La Secretaría de Salud elaborará un programa nacional para la prevención y tratamiento de la farmacodependencia, y lo ejecutará en coordinación con dependencias y entidades del sector salud y con los gobiernos de las entidades federativas.
+
+Este programa establecerá los procedimientos y criterios para la prevención, tratamiento y control de las adicciones y será de observancia obligatoria para los prestadores de servicios de salud del Sistema Nacional de Salud en todo el territorio nacional y en los establecimientos de los sectores público, privado y social que realicen actividades preventivas, de tratamiento y de control de las adicciones y la farmacodependencia.
+
+Las campañas de información y sensibilización que reciba la población deberán estar basadas en estudios científicos y alertar de manera adecuada sobre los efectos y daños físicos y psicológicos del consumo de estupefacientes y psicotrópicos.
+
+De conformidad con los términos establecidos por el programa nacional para la prevención y tratamiento de la farmacodependencia, los gobiernos de las entidades federativas serán responsables de:
+
+I. Promover y llevar a cabo campañas permanentes de información y orientación al público, para la prevención de daños a la salud provocados por el consumo de estupefacientes y psicotrópicos; y
+
+II. Proporcionar información y brindar la atención médica y los tratamientos que se requieran a las personas que consuman estupefacientes y psicotrópicos.
+
+#### Artículo 192 bis.
+
+Para los efectos del programa nacional se entiende por:
+
+I. Farmacodependiente: Toda persona que presenta algún signo o síntoma de dependencia a estupefacientes o psicotrópicos;
+
+II. Consumidor: Toda persona que consume o utilice estupefacientes o psicotrópicos y que no presente signos ni síntomas de dependencia;
+
+III. Farmacodependiente en recuperación: Toda persona que está en tratamiento para dejar de utilizar narcóticos y está en un proceso de superación de la farmacodependencia;
+
+IV. Atención médica: Al conjunto de servicios que se proporcionan al individuo, con el fin de proteger, promover y restaurar su salud;
+
+V. Detección temprana: Corresponde a una estrategia de prevención secundaria que tiene como propósito identificar en una fase inicial el consumo de narcóticos a fin de aplicar medidas terapéuticas de carácter médico, psicológico y social lo más temprano posible;
+
+VI. Prevención: El conjunto de acciones dirigidas a evitar o reducir el consumo de narcóticos, a disminuir situaciones de riesgo y limitar los daños asociados al consumo de dichas sustancias;
+
+VII. Tratamiento: El conjunto de acciones que tienen por objeto conseguir la abstinencia o, en su caso, la reducción del consumo de narcóticos, reducir los riesgos y daños que implican el uso y abuso de dichas sustancias, abatir los padecimientos asociados al consumo, e incrementar el grado de bienestar físico, mental y social, tanto del que usa, abusa o depende de esas sustancias, como de su familia;
+
+VIII. Investigación en materia de farmacodependencia: Tiene por objeto determinar las características y tendencias del problema, así como su magnitud e impacto en lo individual, familiar y colectivo; construyendo las bases científicas para la construcción de políticas públicas y los tratamientos adecuados para los diversos tipos y niveles de adicción; respetando los derechos humanos y su integridad, y
+
+IX. Suspensión de la farmacodependencia: Proceso mediante el cual el farmacodependiente participa en la superación de su farmacodependencia con el apoyo del entorno comunitario en la identificación y solución de problemas comunes que provocaron la farmacodependencia.
+
+#### Artículo 192 Ter.
+
+En materia de prevención se ofrecerá a la población un modelo de intervención temprana que considere desde la prevención y promoción de una vida saludable, hasta el tratamiento ambulatorio de calidad, de la farmacodependencia, el programa nacional fortalecerá la responsabilidad del Estado, principalmente de la Secretaría de Salud, ofreciendo una visión integral y objetiva del problema para:
+
+I. Desarrollar campañas de educación para prevención de adicciones, con base en esquemas novedosos y creativos de comunicación que permitan la producción y difusión de mensajes de alto impacto social, con el fin de reforzar los conocimientos de daños y riesgos de la farmacodependencia, especialmente dirigirá sus esfuerzos hacia los sectores más vulnerables, a través de centros de educación básica;
+
+II. Coordinar y promover con los sectores público, privado y social, las acciones para prevenir la farmacodependencia, con base en la información y en el desarrollo de habilidades para proteger, promover, restaurar, cuidar la salud individual, familiar, laboral, escolar y colectiva;
+
+III. Proporcionar atención integral a grupos de alto riesgo en los que se ha demostrado, a través de diversas investigaciones y estudios, que, por sus características biopsicosociales, tienen mayor probabilidad de uso, abuso o dependencia a narcóticos, y
+
+IV. Realizar las acciones de prevención necesarias con base en la percepción de riesgo de consumo de sustancias en general, la sustancia psicoactiva de uso; las características de los individuos; los patrones de consumo; los problemas asociados a las drogas; así como los aspectos culturales y las tradiciones de los distintos grupos sociales.
+
+#### Artículo 192 Quáter.
+
+Para el tratamiento de los farmacodependientes, las dependencias y entidades de la administración pública en materia de salubridad general, tanto federales como locales, deberán crear centros especializados en tratamiento, atención, y rehabilitación, con base en sistemas modernos de tratamiento y rehabilitación, fundamentados en el respeto a la integridad y a la libre decisión del farmacodependiente.
+
+La ubicación de los centros se basará en estudios rigurosos del impacto de las adicciones en cada región del país y deberá:
+
+I. Crear un padrón de instituciones y organismos públicos y privados que realicen actividades de prevención, tratamiento, atención y reinserción social en materia de farmacodependencia, que contenga las características de atención, condiciones y requisitos para acceder a los servicios que ofrecen, y
+
+II. Celebrar convenios de colaboración con instituciones nacionales e internacionales de los sectores social y privado, y con personas físicas que se dediquen a la prevención, tratamiento, atención y reinserción social en materia de farmacodependencia, con el fin de que quienes requieran de asistencia, puedan, conforme a sus necesidades, características, posibilidades económicas, acceder a los servicios que todas estas instituciones o personas físicas ofrecen.
+
+#### Artículo 192 Quintus.
+
+La Secretaría de Salud realizará procesos de investigación en materia de farmacodependencia para:
+
+I. Determinar las características y tendencias del problema, así como su magnitud e impacto en lo individual, familiar y colectivo;
+
+II. Contar con una base científica que permita diseñar e instrumentar políticas públicas eficaces en materia de farmacodependencia;
+
+III. Evaluar el impacto de los programas preventivos, así como de tratamiento y rehabilitación, estableciendo el nivel de costo-efectividad de las acciones;
+
+IV. Identificar grupos y factores de riesgo y orientar la toma de decisiones;
+
+V. Desarrollar estrategias de investigación y monitoreo que permitan conocer suficientemente, las características de la demanda de atención para problemas derivados del consumo de sustancias psicoactivas, la disponibilidad de recursos para su atención y la manera como éstos se organizan, así como los resultados que se obtienen de las intervenciones;
+
+VI. Realizar convenios de colaboración a nivel internacional que permita fortalecer el intercambio de experiencias novedosas y efectivas en la prevención y tratamiento, así como el conocimiento y avances sobre la materia, y
+
+VII. En toda investigación en que el ser humano sea sujeto de estudio, deberá prevalecer el criterio del respeto a su dignidad, la protección de sus derechos y su bienestar.
+
+En el diseño y desarrollo de este tipo de investigaciones se debe obtener el consentimiento informado y por escrito de la persona y, en su caso, del familiar más cercano en vínculo, o representante legal, según sea el caso, a quienes deberán proporcionárseles todos los elementos para decidir su participación.
+
+#### Artículo 192 Sextus.
+
+El proceso de superación de la farmacodependencia debe:
+
+I. Fomentar la participación comunitaria y familiar en la prevención y tratamiento, en coordinación con las autoridades locales, y las instituciones públicas o privadas, involucradas en los mismos, para la planeación, programación, ejecución y evaluación de los programas y acciones;
+
+II. Fortalecer la responsabilidad social, la autogestión y el auto cuidado de la salud, fomentando la conformación de estilos de vida y entornos saludables que permitan desarrollar el potencial de cada persona, propiciando condiciones que eleven la calidad de vida de las familias y de las comunidades;
+
+III. Reconocer a las comunidades terapéuticas, para la rehabilitación de farmacodependientes, en la que sin necesidad de internamiento, se pueda hacer posible la reinserción social, a través del apoyo mutuo, y
+
+IV. Reconocer la importancia de los diversos grupos de ayuda mutua, que ofrecen servicios gratuitos en apoyo a los farmacodependientes en recuperación, con base en experiencias vivenciales compartidas entre los miembros del grupo, para lograr la abstinencia en el uso de narcóticos.
 
 #### Artículo 193.
 
 Los profesionales de la salud, al prescribir medicamentos que contengan substancias que puedan producir dependencia, se atendrán a lo previsto en los Capítulos V y VI del Título Décimosegundo de esta Ley, en lo relativo a prescripción de estupefacientes y substancias psicotrópicas.
+
+#### Artículo 193 Bis.
+
+Cuando el centro o institución reciba reporte del no ejercicio de la acción penal, en términos del artículo 478 de esta Ley, las autoridades de salud deberán citar al farmacodependiente o consumidor, a efecto de proporcionarle orientación y conminarlo a tomar parte en los programas contra la farmacodependencia o en aquellos preventivos de la misma.
+
+Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente será obligatorio.
 
 ## TITULO DECIMO SEGUNDO · Control Sanitario de Productos y Servicios de su Importación y Exportación
 
@@ -2207,6 +2523,8 @@ El titular de la autorización de un producto podrá permitir que éste sea elab
 
 Los medicamentos y otros insumos para la salud, los estupefacientes, substancias psicotrópicas y productos que los contengan, así como los plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas, para su venta o suministro deberán contar con autorización sanitaria, en los términos de esta ley y demás disposiciones aplicables.
 
+Las autoridades de seguridad pública de los tres órdenes de gobierno participarán en la prevención y combate a las actividades de posesión, comercio o suministro de estupefacientes y psicotrópicos cuando dichas actividades se realicen en lugares públicos, y actuarán conforme a sus atribuciones.
+
 #### Artículo 205.
 
 El proceso de los productos a que se refiere este Título deberá realizarse en condiciones higiénicas, sin adulteración, contaminación o alteración, y de conformidad con las disposiciones de esta Ley y demás aplicables.
@@ -2325,7 +2643,21 @@ V. Materiales: los insumos necesarios para el envase y empaque de los medicament
 
 #### Artículo 222.
 
-La Secretaría de Salud sólo concederá la autorización correspondiente a los medicamentos, cuando se demuestre que las substancias que contengan reúnan las características de seguridad y eficacia exigidas, y tomarán en cuenta, en su caso, lo dispuesto por el Artículo 428 de esta Ley.
+La Secretaría de Salud sólo concederá la autorización correspondiente a los medicamentos, cuando se demuestre que éstos, sus procesos de producción y las sustancias que contengan reúnan las características de seguridad, eficacia y calidad exigidas, que cumple con lo establecido en esta Ley y demás disposiciones generales, y tomará en cuenta, en su caso, lo dispuesto por el artículo 428 de esta Ley.
+
+Para el otorgamiento de registro sanitario a cualquier medicamento, se verificará previamente el cumplimiento de las buenas prácticas de fabricación y del proceso de producción del medicamento así como la certificación de sus principios activos. Las verificaciones se llevarán a cabo por la Secretaría o sus terceros autorizados o, de ser el caso, se dará reconocimiento al certificado respectivo expedido por la autoridad competente del país de origen, siempre y cuando existan acuerdos de reconocimiento en esta materia entre las autoridades competentes de ambos países.
+
+#### Artículo 222 Bis.
+
+Para efectos de esta Ley, se considera medicamento biotecnológico toda sustancia que haya sido producida por biotecnología molecular, que tenga efecto terapéutico, preventivo o rehabilitatorio, que se presente en forma farmacéutica, que se identifique como tal por su actividad farmacológica y propiedades físicas, químicas y biológicas. Los medicamentos biotecnológicos innovadores podrán ser referencia para los medicamentos biotecnológicos no innovadores, a los cuales se les denominará biocomparables. La forma de identificación de estos productos será determinada en las disposiciones reglamentarias.
+
+Para la obtención del registro sanitario de medicamentos biotecnológicos, el solicitante deberá cumplir con los requisitos y pruebas que demuestren la calidad, seguridad y eficacia del producto, de conformidad con las disposiciones de esta Ley, sus reglamentos y demás disposiciones jurídicas aplicables y una vez comercializado el medicamento biotecnológico se deberá realizar la farmacovigilancia de éste conforme la normatividad correspondiente.
+
+El solicitante de registro sanitario de medicamentos biocomparables que sustente su solicitud en un medicamento biotecnológico de referencia, deberá presentar los estudios clínicos y, en su caso in- vitro que sean necesarios para demostrar la seguridad, eficacia y calidad del producto.
+
+En caso de que no se hubieren emitido las disposiciones sobre los estudios necesarios y sus características a que hace referencia este artículo, éstos se definirán caso por caso, tomando en cuenta la opinión del Comité de Moléculas Nuevas, el que para efectos de lo dispuesto en este artículo contará con un Subcomité de Evaluación de Productos Biotecnológicos que estará integrado por especialistas y científicos en materia de biotecnología farmacéutica.
+
+Los medicamentos biotecnológicos deberán incluir en sus etiquetas el fabricante del biofármaco y su origen, el lugar del envasado y en su caso el importador, debiendo asignarse la misma Denominación Común Internacional que al medicamento de referencia correspondiente sin que esto implique una separación en las claves del Cuadro Básico y de los catálogos de medicamentos de las instituciones de salud asignadas para estos.
 
 #### Artículo 223.
 
@@ -3690,9 +4022,11 @@ La Secretaría de Salud determinará en qué casos la publicidad de productos y 
 
 Compete a la Secretaría de Salud:
 
-I. El control sanitario de las donaciones y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios, y
+I. El control sanitario de la disposición y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios;
 
-II. La regulación sobre cadáveres.
+II. La regulación sobre cadáveres, en los términos de esta Ley, y
+
+III. Establecer y dirigir las políticas en salud en materia de donación y trasplantes de órganos, tejidos y células, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea.
 
 #### Artículo 314.
 
@@ -3708,9 +4042,9 @@ IV. Componentes sanguíneos, a los elementos de la sangre y demás sustancias qu
 
 V. Destino final, a la conservación permanente, inhumación, incineración, desintegración e inactivación de órganos, tejidos, células y derivados, productos y cadáveres de seres humanos, incluyendo los de embriones y fetos, en condiciones sanitarias permitidas por esta Ley y demás disposiciones aplicables;
 
-VI. Disponente, a aquél que conforme a los términos de la ley le corresponde decidir sobre su cuerpo o cualquiera de sus componentes en vida y para después de su muerte;
+VI. Donador o disponente, al que tácita o expresamente consiente la disposición en vida o para después de su muerte, de su cuerpo, o de sus órganos, tejidos y células, conforme a lo dispuesto por esta Ley y demás disposiciones jurídicas aplicables;
 
-VII. Donador o donante, al que tácita o expresamente consiente la disposición de su cuerpo o componentes para su utilización en trasplantes; .
+VII. Se deroga.
 
 VIII. Embrión, al producto de la concepción a partir de ésta, y hasta el término de la duodécima semana gestacional;
 
@@ -3722,9 +4056,15 @@ XI. Producto, a todo tejido o sustancia extruida, excretada o expelida por el cu
 
 XII. Receptor, a la persona que recibe para su uso terapéutico un órgano, tejido, células o productos;
 
-XIII. Tejido, a la entidad morfológica compuesta por la agrupación de células de la misma naturaleza, ordenadas con regularidad y que desempeñen una misma función, y
+XIII. Tejido, a la entidad morfológica compuesta por la agrupación de células de la misma naturaleza, ordenadas con regularidad y que desempeñen una misma función;
 
-XIV. Trasplante, a la transferencia de un órgano, tejido o células de una parte del cuerpo a otra, o de un individuo a otro y que se integren al organismo.
+XIV. Trasplante, a la transferencia de un órgano, tejido o células de una parte del cuerpo a otra, o de un individuo a otro y que se integren al organismo;
+
+XV. Banco de tejidos con fines de trasplante, establecimiento autorizado que tenga como finalidad primordial mantener el depósito temporal de tejidos para su preservación y suministro terapéutico;
+
+XVI. Disponente secundario, alguna de las siguientes personas; él o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme a la prelación señalada, y
+
+XVII. Disposición, el conjunto de actividades relativas a la obtención, recolección, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, componentes de tejidos, células, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación.
 
 #### Artículo 315.
 
@@ -3742,9 +4082,15 @@ La Secretaría otorgará la autorización a que se refiere el presente artículo
 
 #### Artículo 316.
 
-Los establecimientos a que se refiere el artículo anterior contarán con un responsable sanitario, quien deberá presentar aviso ante la Secretaría de Salud.
+Los establecimientos a que se refiere el artículo anterior contarán con un responsable sanitario, de quien deberán dar aviso ante la Secretaría de Salud.
 
-Los establecimientos en los que se extraigan órganos y tejidos o se realicen trasplantes, adicionalmente, deberán contar con un comité interno de trasplantes y con un coordinador de estas acciones, que serán supervisadas por el comité institucional de bioética respectivo.
+Los establecimientos en los que se extraigan órganos, tejidos y células, deberán de contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos o células, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
+
+A su vez, los establecimientos que realicen actos de trasplantes, deberán contar con un Comité Interno de Trasplantes que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales, y será responsable de hacer la selección de disponentes y receptores para trasplante, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables. Los establecimientos en los que se extraigan órganos y tejidos y se realicen trasplantes, únicamente deberán contar con un Comité Interno de Trasplantes.
+
+El Comité Interno de Trasplantes deberá coordinarse con el comité de bioética de la institución en los asuntos de su competencia.
+
+Los establecimientos que realicen actos de disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas, deberán contar con un Comité de Medicina Transfusional, el cual se sujetará a las disposiciones que para tal efecto emita la Secretaría de Salud.
 
 #### Artículo 317.
 
@@ -3792,7 +4138,11 @@ La donación expresa constará por escrito y podrá ser amplia cuando se refiera
 
 En la donación expresa podrá señalarse que ésta se hace a favor de determinadas personas o instituciones. También podrá expresar el donante las circunstancias de modo, lugar y tiempo y cualquier otra que condicione la donación.
 
+Los disponentes secundarios, podrán otorgar el consentimiento a que se refieren los párrafos anteriores, cuando el donante no pueda manifestar su voluntad al respecto.
+
 La donación expresa, cuando corresponda a mayores de edad con capacidad jurídica, no podrá ser revocada por terceros, pero el donante podrá revocar su consentimiento en cualquier momento, sin responsabilidad de su parte.
+
+En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, componentes sanguíneos y células progenitoras hematopoyéticas se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
 
 #### Artículo 323.
 
@@ -3834,7 +4184,7 @@ Sólo en caso de que la pérdida de la vida del donante esté relacionada con la
 
 #### Artículo 329.
 
-El Centro Nacional de Trasplantes hará constar el mérito y altruismo del donador y de su familia, mediante la expedición del testimonio correspondiente que los reconozca como benefactores de la sociedad.
+El Centro Nacional de Trasplantes hará constar el mérito y altruismo del donador y de su familia.
 
 De igual forma el Centro Nacional de Trasplantes se encargará de expedir el documento oficial mediante el cual se manifieste el consentimiento expreso de todas aquellas personas cuya voluntad sea donar sus órganos, después de su muerte para que éstos sean utilizados en trasplantes.
 
@@ -3902,15 +4252,17 @@ Los profesionales de las disciplinas para la salud que intervengan en la extracc
 
 #### Artículo 336.
 
-Para la asignación de órganos y tejidos de donador no vivo, se tomará en cuenta la gravedad del receptor, la oportunidad del trasplante, los beneficios esperados, la compatibilidad con el receptor y los demás criterios médicos aceptados.
+Para la asignación de órganos y tejidos de donador no vivo, se tomará en cuenta la gravedad del receptor, la oportunidad del trasplante, los beneficios esperados, la compatibilidad con el receptor y los demás criterios médicos aceptados, así como la ubicación hospitalaria e institucional del donador.
 
-Cuando no exista urgencia o razón médica para asignar preferentemente un órgano o tejido, ésta se sujetará estrictamente a listas que se integrarán con los datos de los mexicanos en espera, y que estarán a cargo del Centro Nacional de Trasplantes.
+Cuando no exista urgencia o razón médica para asignar preferentemente un órgano o tejido, ésta se sujetará estrictamente a las bases de datos hospitalarias, institucionales, estatales y nacional que se integrarán con los datos de los pacientes registrados en el Centro Nacional de Trasplantes.
 
 #### Artículo 337.
 
 Los concesionarios de los diversos medios de transporte otorgarán todas las facilidades que requiera el traslado de órganos y tejidos destinados a trasplantes, conforme a las disposiciones reglamentarias aplicables y las normas oficiales mexicanas que emitan conjuntamente las secretarías de Comunicaciones y Transportes y de Salud.
 
 El traslado, la preservación, conservación, manejo, etiquetado, claves de identificación y los costos asociados al manejo de órganos, tejidos y células que se destinen a trasplantes, se ajustarán a lo que establezcan las disposiciones generales aplicables.
+
+El traslado de órganos, tejidos y células adecuadamente etiquetados e identificados, podrá realizarse en cualquier medio de transporte por personal debidamente acreditado bajo la responsabilidad del establecimiento autorizado para realizar trasplantes o para la disposición de órganos, tejidos y células.
 
 #### Artículo 338.
 
@@ -3922,17 +4274,21 @@ II. Los establecimientos autorizados conforme al artículo 315 de esta Ley;
 
 III. Los profesionales de las disciplinas para la salud que intervengan en trasplantes;
 
-IV. Los pacientes en espera de algún órgano o tejido, integrados en listas estatales y nacional, y
+IV. Los pacientes en espera de algún órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
 
-V. Los casos de muerte cerebral.
+V. Los casos de muerte encefálica.
 
 En los términos que precisen las disposiciones reglamentarias, los establecimientos a que se refiere el artículo 315 de esta Ley y los profesionales de las disciplinas para la salud que intervengan en trasplantes deberán proporcionar la información relativa a las fracciones I, III, IV y V de este artículo.
 
 #### Artículo 339.
 
-El Centro Nacional de Trasplantes, cuya integración y funcionamiento quedará establecido en las disposiciones reglamentarias que para efectos de esta Ley se emitan, así como los Centros Estatales de Trasplantes que establezcan los gobiernos de las entidades federativas, decidirán y vigilarán la asignación de órganos, tejidos y células, dentro de sus respectivos ámbitos de competencia. Asimismo, actuarán coordinadamente en el fomento y promoción de la cultura de la donación, para lo cual, participarán con el Consejo Nacional de Trasplantes, cuyas funciones, integración y organización se determinarán en el reglamento respectivo.
+La distribución y asignación de órganos, tejidos y células en el país, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios y procedimientos emitidos por el Centro Nacional de Trasplantes.
 
-Los centros estatales proporcionarán al Registro Nacional de Trasplantes la información correspondiente a su entidad, y su actualización, en los términos de los acuerdos de coordinación respectivos.
+El Centro Nacional de Trasplantes supervisará y dará seguimiento dentro del ámbito de su competencia a los procedimientos señalados en el párrafo anterior, mismos que deberán ser atendidos por los Centros Estatales de Trasplantes que establezcan los gobiernos de las entidades federativas y por los comités internos correspondientes en cada establecimiento de salud.
+
+El Centro Nacional de Trasplantes dará aviso a la Comisión Federal para la Protección contra Riesgos Sanitarios, en caso de detectar irregularidades en el desarrollo de las atribuciones en el ámbito de su competencia.
+
+Asimismo, el Centro Nacional de Trasplantes fomentará la cultura de la donación, en coordinación con el Consejo Nacional de Trasplantes y los centros estatales de trasplantes.
 
 #### Artículo 340.
 
@@ -3942,6 +4298,12 @@ El control sanitario de la disposición de sangre lo ejercerá la Secretaría de
 
 La disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas con fines terapéuticos estará a cargo de bancos de sangre y servicios de transfusión que se instalarán y funcionarán de acuerdo con las disposiciones aplicables. La sangre será considerada como tejido.
 
+#### Artículo 341 Bis.
+
+La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de células progenitoras hematopoyéticas, para coadyuvar en el tratamiento o curación de los pacientes que las requieran, asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
+
+La Secretaría de Salud, emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células progenitoras hematopoyéticas, como la obtención, procesamiento y distribución de dichas células.
+
 #### Artículo 342.
 
 Cualquier órgano o tejido que haya sido extraído, desprendido o seccionado por intervención quirúrgica, accidente o hecho ilícito y que sanitariamente constituya un deshecho, deberá ser manejado en condiciones higiénicas y su destino final se hará conforme a las disposiciones generales aplicables, salvo que se requiera para fines terapéuticos, de docencia o de investigación, en cuyo caso los establecimientos de salud podrán disponer de ellos o remitirlos a instituciones docentes autorizadas por la Secretaría de Salud, en los términos de esta Ley y demás disposiciones generales aplicables.
@@ -3950,41 +4312,29 @@ Cualquier órgano o tejido que haya sido extraído, desprendido o seccionado por
 
 #### Artículo 343.
 
-Para efectos de este Título, la pérdida de la vida ocurre cuando:
+Para efectos de este Título, la pérdida de la vida ocurre cuando se presentan la muerte encefálica o el paro cardíaco irreversible.
 
-I. Se presente la muerte cerebral, o
+La muerte encefálica se determina cuando se verifican los siguientes signos:
 
-II. Se presenten los siguientes signos de muerte:
+I. Ausencia completa y permanente de conciencia;
 
-a. La ausencia completa y permanente de conciencia;
+II. Ausencia permanente de respiración espontánea, y
 
-b. La ausencia permanente de respiración espontánea;
-
-c. La ausencia de los reflejos del tallo cerebral, y
-
-d. El paro cardiaco irreversible.
-
-#### Artículo 344.
-
-La muerte cerebral se presenta cuando existen los siguientes signos:
-
-I. Pérdida permanente e irreversible de conciencia y de respuesta a estímulos sensoriales;
-
-II. Ausencia de automatismo respiratorio, y
-
-III. Evidencia de daño irreversible del tallo cerebral, manifestado por arreflexia pupilar, ausencia de movimientos oculares en pruebas vestibulares y ausencia de respuesta a estímulos nociceptivos.
+III. Ausencia de los reflejos del tallo cerebral, manifestado por arreflexia pupilar, ausencia de movimientos oculares en pruebas vestibulares y ausencia de respuesta a estímulos nocioceptivos.
 
 Se deberá descartar que dichos signos sean producto de intoxicación aguda por narcóticos, sedantes, barbitúricos o sustancias neurotrópicas.
 
-Los signos señalados en las fracciones anteriores deberán corroborarse por cualquiera de las siguientes pruebas:
+#### Artículo 344.
 
-I. Angiografía cerebral bilateral que demuestre ausencia de circulación cerebral, o
+Los signos clínicos de la muerte encefálica deberán corroborarse por cualquiera de las siguientes pruebas:
 
-II. Electroencefalograma que demuestre ausencia total de actividad eléctrica cerebral en dos ocasiones diferentes con espacio de cinco horas.
+I. Electroencefalograma que demuestre ausencia total de actividad eléctrica, corroborado por un médico especialista;
+
+II. Cualquier otro estudio de gabinete que demuestre en forma documental la ausencia permanente de flujo encefálico arterial.
 
 #### Artículo 345.
 
-No existirá impedimento alguno para que a solicitud o autorización de las siguientes personas: el o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme al orden expresado; se prescinda de los medios artificiales que evitan que en aquel que presenta muerte cerebral comprobada se manifiesten los demás signos de muerte a que se refiere la fracción II del artículo 343.
+No existirá impedimento alguno para que a solicitud y con la autorización de las siguientes personas: el o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme al orden expresado; se prescinda de los medios artificiales cuando se presente la muerte encefálica comprobada y se manifiesten los demás signos de muerte a que se refiere el artículo 343.
 
 ### CAPITULO V · Cadáveres
 
@@ -4630,7 +4980,7 @@ Se sancionará con una multa equivalente de seis mil hasta doce mil veces el sal
 
 #### Artículo 421 bis.
 
-Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos, 100, 122, 126, 146, 205, 235, 254, 264, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
+Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 100, 122, 126, 146, 166 Bis 19, 166 Bis 20, 205, 235, 254, 264, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
 
 #### Artículo 422.
 
@@ -4924,11 +5274,11 @@ Cuando la conducta descrita en el párrafo anterior sea producto de negligencia,
 
 En materia de medicamentos se aplicarán las penas que a continuación se mencionan, a la persona o personas que realicen las siguientes conductas delictivas:
 
-I.- A quien adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de medicamentos, fármacos, materias primas o aditivos para uso o consumo humanos o los fabrique sin los registros, licencias o autorizaciones que señala esta Ley, se le aplicará una pena de uno a nueve años de prisión y multa equivalente a cien mil días de salario mínimo general vigente en la zona económica de que se trate;
+I.- A quien adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de medicamentos, fármacos, materias primas o aditivos, de sus envases finales para uso o consumo humanos o los fabrique sin los registros, licencias o autorizaciones que señala esta Ley, se le aplicará una pena de tres a quince años de prisión y multa de cincuenta mil a cien mil días de salario mínimo general vigente en la zona económica de que se trate;
 
-II.- A quien falsifique o adultere o permita la adulteración o falsificación de material para envase o empaque de medicamentos, sus leyendas, la información que contengan o sus números o claves de identificación, se le aplicará una pena de uno a cinco años de prisión y multa equivalente a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate, y
+II.- A quien falsifique o adultere o permita la adulteración o falsificación de material para envase o empaque de medicamentos, etiquetado, sus leyendas, la información que contenga o sus números o claves de identificación, se le aplicará una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate, y
 
-III.- A quien venda u ofrezca en venta, comercie, distribuya o transporte medicamentos, fármacos, materias primas o aditivos falsificados, alterados o adulterados, ya sea en establecimientos o en cualquier otro lugar, o bien venda u ofrezca en venta, comercie, distribuya o transporte materiales para envase o empaque de medicamentos, fármacos, materias primas o aditivos, sus leyendas, información que contengan o números o claves de identificación, que se encuentran falsificados, alterados o adulterados, le será impuesta una pena de uno a cinco años de prisión y multa equivalente a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate.
+III.- A quien venda u ofrezca en venta, comercie, distribuya o transporte medicamentos, fármacos, materias primas o aditivos falsificados, alterados, contaminados o adulterados, ya sea en establecimientos o en cualquier otro lugar, o bien venda u ofrezca en venta, comercie, distribuya o transporte materiales para envase o empaque de medicamentos, fármacos, materias primas o aditivos, sus leyendas, información que contenga números o claves de identificación, que se encuentran falsificados, alterados o adulterados, le será impuesta una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate.
 
 Para los efectos del presente artículo, se entenderá por medicamento, fármaco, materia prima, aditivo y material, lo preceptuado en las fracciones I, II, III, IV y V del artículo 221 de esta Ley; y se entenderá por adulteración, contaminación, alteración y falsificación, lo previsto en los artículos 206, 207, 208 y 208 bis de esta Ley.
 
@@ -4971,6 +5321,130 @@ Las penas previstas en este Capítulo se aplicarán independientemente de las qu
 #### Artículo 472.
 
 A las personas morales involucradas en la comisión de cualquiera de los delitos previstos en este Capítulo, se les aplicará, a juicio de la autoridad, lo dispuesto en materia de suspensión o disolución en el Código Penal.
+
+### CAPÍTULO VII · Delitos Contra la Salud en su modalidad de Narcomenudeo
+
+#### Artículo 473.
+
+Para los efectos de este capítulo se entenderá por:
+
+I. Comercio: la venta, compra, adquisición o enajenación de algún narcótico;
+
+II. Farmacodependencia: Es el conjunto de fenómenos de comportamiento, cognoscitivos y fisiológicos, que se desarrollan luego del consumo repetido de estupefacientes o psicotrópicos de los previstos en los artículos 237 y 245, fracciones I a III, de esta Ley;
+
+III. Farmacodependiente: Toda persona que presenta algún signo o síntoma de dependencia a estupefacientes o psicotrópicos;
+
+IV. Consumidor: Toda persona que consume o utilice estupefacientes o psicotrópicos y que no presente signos ni síntomas de dependencia;
+
+V. Narcóticos: los estupefacientes, psicotrópicos y demás sustancias o vegetales que determinen esta Ley, los convenios y tratados internacionales de observancia obligatoria en México y los que señalen las demás disposiciones legales aplicables en la materia;
+
+VI. Posesión: la tenencia material de narcóticos o cuando éstos están dentro del radio de acción y disponibilidad de la persona;
+
+VII. Suministro: la transmisión material de forma directa o indirecta, por cualquier concepto, de la tenencia de narcóticos, y
+
+VIII. Tabla: la relación de narcóticos y la orientación de dosis máximas de consumo personal e inmediato prevista en el artículo 479 de esta Ley.
+
+#### Artículo 474.
+
+Las autoridades de seguridad pública, procuración e impartición de justicia, así como de ejecución de sanciones de las entidades federativas, conocerán y resolverán de los delitos o ejecutarán las sanciones y medidas de seguridad a que se refiere este capítulo, cuando los narcóticos objeto de los mismos estén previstos en la tabla, siempre y cuando la cantidad de que se trate sea inferior a la que resulte de multiplicar por mil el monto de las previstas en dicha tabla y no existan elementos suficientes para presumir delincuencia organizada.
+
+Las autoridades federales conocerán de los delitos en cualquiera de los casos siguientes:
+
+I. En los casos de delincuencia organizada.
+
+II. La cantidad del narcótico sea igual o mayor a la referida en el primer párrafo de este artículo.
+
+III. El narcótico no esté contemplado en la tabla.
+
+IV. Independientemente de la cantidad del narcótico el Ministerio Público de la Federación:
+
+a) Prevenga en el conocimiento del asunto, o
+
+b) Solicite al Ministerio Público del fuero común la remisión de la investigación.
+
+La autoridad federal conocerá de los casos previstos en las fracciones II y III anteriores, de conformidad con el Código Penal Federal y demás disposiciones aplicables. En los casos de la fracción IV de este artículo se aplicará este capítulo y demás disposiciones aplicables.
+
+Para efecto de lo dispuesto en el inciso b) de la fracción IV anterior, bastará con que el Ministerio Público de la Federación solicite a la autoridad competente de la entidad federativa, le remita la investigación correspondiente. Las diligencias desahogadas hasta ese momento por las autoridades de las entidades federativas gozarán de plena validez.
+
+En la instrumentación y ejecución de los operativos policíacos que se realicen para cumplir con dichas obligaciones las autoridades se coordinarán en los términos que establece la Ley General del Sistema Nacional de Seguridad Pública y demás disposiciones aplicables.
+
+El Ministerio Público de la Federación podrá solicitar a las autoridades de seguridad pública de las entidades federativas, le remitan informes relativos a la investigación de los delitos a que se refiere este capítulo.
+
+El Ministerio Público de las entidades federativas deberá informar oportunamente al Ministerio Público de la Federación del inicio de las averiguaciones previas, a efecto de que éste cuente con los elementos necesarios para, en su caso, solicitar la remisión de la investigación en términos de la fracción IV inciso b) de este artículo.
+
+En los casos a que se refiere el segundo párrafo de este artículo, el Ministerio Público del fuero común podrá practicar las diligencias de averiguación previa que correspondan y remitirá al Ministerio Público de la Federación, dentro de los tres días de haberlas concluido, el acta o actas levantadas y todo lo que con ellas se relacione.
+
+Si hubiese detenidos, la remisión se hará sin demora y se observarán las disposiciones relativas a la retención ministerial por flagrancia.
+
+Cuando el Ministerio Público de la Federación conozca de los delitos previstos en este capítulo podrá remitir al Ministerio Público de las entidades federativas la investigación para los efectos del primer párrafo de este artículo, siempre que los narcóticos objeto de los mismos estén previstos en la tabla, la cantidad de que se trate sea inferior a la que resulte de multiplicar por mil el monto de las previstas en dicha tabla y no se trate de casos de la delincuencia organizada.
+
+Si de las constancias del procedimiento se advierte la incompetencia de las autoridades del fuero común, remitirá el expediente al Ministerio Público de la Federación o al juez federal que corresponda, dependiendo de la etapa procesal en que se encuentre, a fin de que se continúe el procedimiento, para lo cual las diligencias desahogadas hasta ese momento por la autoridad considerada incompetente gozarán de plena validez.
+
+#### Artículo 475.
+
+Se impondrá prisión de cuatro a ocho años y de doscientos a cuatrocientos días multa, a quien sin autorización comercie o suministre, aún gratuitamente, narcóticos previstos en la tabla, en cantidad inferior a la que resulte de multiplicar por mil el monto de las previstas en dicha tabla.
+
+Cuando la víctima fuere persona menor de edad o que no tenga capacidad para comprender la relevancia de la conducta o para resistir al agente; o que aquélla fuese utilizada para la comisión de los mismos se aplicará una pena de siete a quince años de prisión y de doscientos a cuatrocientos días multa.
+
+Las penas que en su caso resulten aplicables por este delito serán aumentadas en una mitad, cuando:
+
+I. Se cometan por servidores públicos encargados de prevenir, denunciar, investigar, juzgar o ejecutar las sanciones por la comisión de conductas prohibidas en el presente capítulo. Además, en este caso, se impondrá a dichos servidores públicos destitución e inhabilitación hasta por un tiempo igual al de la pena de prisión impuesta;
+
+II. Se cometan en centros educativos, asistenciales, policiales o de reclusión, o dentro del espacio comprendido en un radio que diste a menos de trescientos metros de los límites de la colindancia del mismo con quienes a ellos acudan, o
+
+III. La conducta sea realizada por profesionistas, técnicos, auxiliares o personal relacionado con las disciplinas de la salud en cualesquiera de sus ramas y se valgan de esta situación para cometerlos. En este caso se impondrá, además, suspensión e inhabilitación de derechos o funciones para el ejercicio profesional u oficio hasta por cinco años. En caso de reincidencia podrá imponerse, además, suspensión definitiva para el ejercicio profesional, a juicio de la autoridad judicial.
+
+#### Artículo 476.
+
+Se impondrá de tres a seis años de prisión y de ochenta a trescientos días multa, al que posea algún narcótico de los señalados en la tabla, en cantidad inferior a la que resulte de multiplicar por mil las cantidades previstas en dicha tabla, sin la autorización correspondiente a que se refiere esta Ley, siempre y cuando esa posesión sea con la finalidad de comerciarlos o suministrarlos, aún gratuitamente.
+
+#### Artículo 477.
+
+Se aplicará pena de diez meses a tres años de prisión y hasta ochenta días multa al que posea alguno de los narcóticos señalados en la tabla en cantidad inferior a la que resulte de multiplicar por mil las previstas en dicha tabla, sin la autorización a que se refiere esta Ley, cuando por las circunstancias del hecho tal posesión no pueda considerarse destinada a comercializarlos o suministrarlos, aún gratuitamente.
+
+No se procederá penalmente por este delito en contra de quien posea medicamentos que contengan alguno de los narcóticos previstos en la tabla, cuya venta al público se encuentre supeditada a requisitos especiales de adquisición, cuando por su naturaleza y cantidad dichos medicamentos sean los necesarios para el tratamiento de la persona que los posea o de otras personas sujetas a la custodia o asistencia de quien los tiene en su poder.
+
+#### Artículo 478.
+
+El Ministerio Público no ejercerá acción penal por el delito previsto en el artículo anterior, en contra de quien sea farmacodependiente o consumidor y posea alguno de los narcóticos señalados en la tabla, en igual o inferior cantidad a la prevista en la misma, para su estricto consumo personal y fuera de los lugares señalados en la fracción II del artículo 475 de esta Ley. La autoridad ministerial informará al consumidor la ubicación de las instituciones o centros para el tratamiento médico o de orientación para la prevención de la farmacodependencia.
+
+El Ministerio Público hará reporte del no ejercicio de la acción penal a la autoridad sanitaria de la entidad federativa donde se adopte la resolución con el propósito de que ésta promueva la correspondiente orientación médica o de prevención. La información recibida por la autoridad sanitaria no deberá hacerse pública pero podrá usarse, sin señalar identidades, para fines estadísticos.
+
+#### Artículo 479.
+
+Para los efectos de este capítulo se entiende que el narcótico está destinado para su estricto e inmediato consumo personal, cuando la cantidad del mismo, en cualquiera de sus formas, derivados o preparaciones no exceda de las previstas en el listado siguiente:
+
+|   |   |   |
+|---|---|---|
+| Tabla de Orientación de Dosis Máximas de Consumo Personal e Inmediato |  |  |
+| Narcótico | Dosis máxima de consumo personal e inmediato |  |
+| Opio | 2 gr. |  |
+| Diacetilmorfina o Heroína | 50 mg. |  |
+| Cannabis Sativa, Indica o Mariguana | 5 gr. |  |
+| Cocaína | 500 mg. |  |
+| Lisergida (LSD) | 0.015 mg. |  |
+| MDA,<br>Metilendioxianfetamina | Polvo, granulado o cristal | Tabletas o cápsulas |
+|  | 40 mg. | Una unidad con peso no mayor a 200 mg. |
+| MDMA, dl-34-metilendioxi-n-dimetilfeniletilamina | 40 mg. | Una unidad con peso no mayor a 200 mg. |
+| Metanfetamina | 40 mg. | Una unidad con peso no mayor a 200 mg. |
+
+#### Artículo 480.
+
+Los procedimientos penales y, en su caso, la ejecución de las sanciones por delitos a que se refiere este capítulo, se regirán por las disposiciones locales respectivas, salvo en los casos del destino y destrucción de narcóticos y la clasificación de los delitos como graves para fines del otorgamiento de la libertad provisional bajo caución, en los cuales se observarán las disposiciones del Código Federal de Procedimientos Penales.
+
+#### Artículo 481.
+
+El Ministerio Público o la autoridad judicial del conocimiento, tan pronto identifique que una persona relacionada con un procedimiento es farmacodependiente, deberá informar de inmediato y, en su caso, dar intervención a las autoridades sanitarias competentes, para los efectos del tratamiento que corresponda.
+
+En todo centro de reclusión se prestarán servicios de rehabilitación al farmacodependiente.
+
+Para el otorgamiento de la condena condicional o del beneficio de la libertad preparatoria, cuando procedan, no se considerará como antecedente de mala conducta el relativo a que se le haya considerado farmacodependiente, pero sí se exigirá en todo caso que el sentenciado se someta al tratamiento médico correspondiente para su rehabilitación, bajo vigilancia de la autoridad ejecutora.
+
+#### Artículo 482.
+
+Cuando el Ministerio Público tenga conocimiento que el propietario, poseedor, arrendatario o usufructuario de un establecimiento de cualquier naturaleza lo empleare para realizar cualquiera de las conductas sancionadas en el presente capítulo o que permitiere su realización por terceros, informará a la autoridad administrativa competente para que, en ejercicio de sus atribuciones, realice la clausura del establecimiento, sin perjuicio de las sanciones que resulten por la aplicación de los ordenamientos correspondientes.
+
+Lo mismo se observará respecto de los delitos de comercio, suministro y posesión de narcóticos previstos en los artículos 194, fracción I, 195 y 195 bis del Código Penal Federal.
 
 ## TRANSITORIOS
 
@@ -5803,3 +6277,203 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. José González Morfín, Vicepresidente.- Dip. Margarita Arenas Guzmán, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 184 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 5 de enero de 2009*
+
+**Artículo Único.-** Se reforma el artículo 184 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 27 de noviembre de 2008.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Jacinto Gómez Pasillas, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona la Ley General de Salud en Materia de Cuidados Paliativos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de enero de 2009*
+
+**Artículo Primero.** Se reforma la fracción I del inciso B del artículo 13; la fracción III del artículo 27; el artículo 59; la fracción III del artículo 112, y el artículo 421 bis; se adiciona la fracción XXX recorriéndose las demás al artículo 3o., y la fracción IV al artículo 33, todos de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Artículo Segundo.** Se crea un Título Octavo Bis denominado “De los Cuidados Paliativos a los Enfermos en Situación Terminal”.
+
+**Transitorios**
+
+**Artículo Primero.-** La Secretaría de Salud deberá emitir los reglamentos y Normas Oficiales Mexicanas que sean necesarios para garantizar el ejercicio de los derechos que concede este Título.
+
+**Artículo Segundo.-** La Secretaría de Salud tendrá 180 días naturales para expedir el Reglamento respectivo de este Título, contados a partir de la entrada en vigor del presente Decreto.
+
+**Artículo Tercero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 25 de noviembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Rosa Elia Romero Guzman, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 51 y se adicionan los artículos 51 Bis 1, 51 Bis 2 y 51 Bis 3 a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 17 de abril de 2009*
+
+**ÚNICO.** Se reforma el artículo 51 y se adicionan los artículos 51 Bis 1, 51 Bis 2 y 51 Bis 3 a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Artículo Primero.-** El derecho al que se refiere el artículo 51 podrá ser ejercido por los asegurados del Sistema Nacional de Salud una vez que transcurran 12 meses a partir de la entrada en vigor del presente Decreto, a efecto de que dichos organismos efectúen la reorganización que corresponda en los ámbitos médicos y administrativos.
+
+**Artículo Segundo.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 5 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Jacinto Gomez Pasillas, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción IV al artículo 64 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 31 de mayo de 2009*
+
+**Artículo Único.** Se adiciona la fracción IV al artículo 64 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La implementación de las acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales a que se refiere el presente Decreto estará sujeta a los recursos que al efecto autorice la Cámara de Diputados en el Presupuesto de Egresos de cada ejercicio fiscal.
+
+México, D. F., a 2 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gabino Cué Monteagudo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de mayo de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 222 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 11 de junio de 2009*
+
+**Artículo Único.-** Se adiciona un artículo 222 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor a los 90 días posteriores a su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Secretaría de Salud contará con 180 días posteriores a su publicación en el Diario Oficial de la Federación para emitir las disposiciones jurídicas necesarias para la aplicación del presente Decreto.
+
+**Tercero.** La Secretaría de Salud en términos de lo que establece la Ley Federal sobre Metrología y Normalización, deberá adecuar a lo establecido por este Decreto, las normas oficiales mexicanas relacionadas.
+
+**Cuarto.** El Subcomité de Evaluación de Productos Biotecnológicos al que hace referencia el artículo 222 Bis, contará con al menos cinco integrantes de entre los cuales deberá asegurarse la inclusión de un representante de cada una de las siguientes instituciones: Instituto Nacional de Medicina Genómica, Universidad Nacional Autónoma de México e Instituto Politécnico Nacional, además de la representación por parte de la autoridad sanitaria y del Consejo de Salubridad General, y deberá establecerse dentro de los 90 días posteriores a su publicación en el Diario Oficial de la Federación.
+
+**Quinto.** El Reglamento del Comité de Moléculas Nuevas deberá expedirse antes de los 90 días posteriores a la publicación del presente Decreto.
+
+México, D.F., a 16 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Maria del Carmen Pinete Vargas, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma, adiciona y deroga diversas disposiciones de la Ley General de Salud en materia de trasplantes y donación de órganos.
+
+*Publicado en el Diario Oficial de la Federación el 11 de junio de 2009*
+
+**Artículo Único.** Se reforman los artículos 17 bis, fracción VIII; 313; 314, fracciones VI, XIII y XIV; 316; 329, primer párrafo; 336; 338, fracciones IV y V; 339; 343; 344; 345; se adicionan las fracciones XV, XVI y XVII al artículo 314; un tercero y quinto párrafos, recorriéndose el actual tercero para pasar a ser cuarto al artículo 322; un tercer párrafo al artículo 337; un artículo 341 Bis, y se deroga la fracción VII del artículo 314 de la Ley de General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Por lo que se refiere a los establecimientos del sector público, la creación y funcionamiento de los Comités a que se refiere el presente Decreto se sujetarán a los recursos humanos (incluyendo el personal médico y administrativo), materiales y financieros con que cuentan actualmente.
+
+México, D.F., a 23 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzmán, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud, del Código Penal Federal y del Código Federal de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de agosto de 2009*
+
+**Artículo Primero.** Se REFORMA la fracción XXIII del artículo 3; el párrafo primero del artículo 192; y se ADICIONA un apartado C al artículo 13, un párrafo segundo al artículo 191, los párrafos segundo, tercero y cuarto con dos fracciones al artículo 192; el artículo 192 Bis; el artículo 192 Ter; el artículo 192 Quáter; el artículo 192 Quintus; el artículo 192 Sextus; el artículo 193 Bis; un párrafo segundo al artículo 204; un Capítulo VII denominado "Delitos Contra la Salud en su modalidad de Narcomenudeo" al Título Décimo Octavo; los artículos 473 a 482, todos de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Para efecto de lo dispuesto en el artículo 474 de la Ley General de Salud, las legislaturas locales y la Asamblea Legislativa del Distrito Federal contarán con el plazo de un año a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a la legislación que corresponda.
+
+La Federación y las entidades federativas contarán con el plazo de tres años a partir de la entrada en vigor del presente Decreto, para realizar las acciones necesarias, según sea el caso, a fin de dar el debido cumplimiento a las atribuciones contenidas en el mismo.
+
+**SEGUNDO.-** Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+
+**TERCERO.-** A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, incluidas las procesadas o sentenciadas, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+
+**CUARTO.-** Las autoridades competentes financiaran las acciones derivadas del cumplimiento del presente Decreto con los recursos que anualmente se prevea en el Presupuesto de Egresos de la Federación, sin menoscabo de los recursos que para tales efectos aporten las entidades federativas.
+
+**QUINTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+México, D.F., a 30 de Abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. José Manuel del Río Virgen, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 77 Bis 12 y 77 Bis 13 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2009*
+
+**Artículo Único.-** Se reforman los artículos 77 bis 12 y 77 bis 13, primer párrafo y fracción I, de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el día 1 de enero del 2010.
+
+**Segundo.-** El Ejecutivo Federal procederá a reformar y adicionar el Reglamento de la Ley General de Salud en materia de Protección Social en Salud, en un plazo que no excederá de nueve meses contados a partir de la entrada en vigor del presente Decreto. Mientras tanto las disposiciones de aquel se seguirán aplicando en lo que no se oponga al presente Decreto.
+
+**Tercero.-** A partir de la entrada en vigor de este Decreto, se podrán incorporar al Sistema de Protección Social en Salud la Población susceptible de nueva incorporación, con el fin de alcanzar el 100% de la cobertura en el año 2011.
+
+México, D.F., a 8 de diciembre de 2009.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de diciembre de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 222 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 27 de abril de 2010*
+
+**Artículo Único.-** Se reforma el artículo 222 de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor a los ciento ochenta días de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se otorgan noventa días a la Secretaría de Salud, para que ajuste el Reglamento de Insumos para la Salud.
+
+**TERCERO.** Se otorgan ciento ochenta días a la Secretaría de Salud, para crear la Norma Oficial Mexicana correspondiente.
+
+México, D. F., a 23 de marzo de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de abril de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 464 Ter de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 27 de abril de 2010*
+
+**Artículo Único.-** Se reforman las fracciones I, II y III del artículo 464 Ter de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor a los sesenta días de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 23 de marzo de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Georgina Trujillo Zentella, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de abril de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
