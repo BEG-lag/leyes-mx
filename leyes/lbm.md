@@ -3,12 +3,12 @@ title: Ley del Banco de México
 abbreviation: LBM
 slug: lbm
 published_dof: 1993-12-23
-last_reform_dof: 2000-12-31
+last_reform_dof: 2010-05-25
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc
-archived: https://web.archive.org/web/20081216105241/http://www.diputados.gob.mx/LeyesBiblio/doc/74.doc
-source_sha256: 9a575401adca919fc08e951c6ad96ee9edc6c7abd1f68376820467c3f1ac1f32
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20101122030127/http://www.diputados.gob.mx:80/LeyesBiblio/doc/74.doc
+source_sha256: bc8e7cc23ff280dc525643bc9d3476cc65f782badbe760b9ede519f6c1600b45
+retrieved: 2010-11-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm
 history_since: 2000-12-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-12-2000
+Última reforma publicada DOF 25-05-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -251,7 +251,11 @@ El Banco de México determinará las condiciones en que las instituciones de cr�
 
 Las características de las operaciones activas, pasivas y de servicios que realicen las instituciones de crédito, así como las de crédito, préstamo o reporto que celebren los intermediarios bursátiles, se ajustarán a las disposiciones que expida el Banco Central.
 
-Lo dispuesto en este artículo será aplicable también a los fideicomisos, mandatos o comisiones de los intermediarios bursátiles y de las instituciones de seguros y de fianzas.
+El Banco de México regulará las comisiones y tasas de interés, activas y pasivas, así como cualquier otro concepto de cobro de las operaciones celebradas por las entidades financieras con clientes. Para el ejercicio de dichas atribuciones el Banco de México podrá solicitar la opinión de la Comisión Nacional Bancaria y de Valores, de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros o de la Comisión Federal de Competencia y observará para estos fines lo dispuesto en la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.
+
+*Párrafo adicionado DOF 25-05-2010*
+
+Lo dispuesto en este artículo será aplicable también a los fideicomisos, mandatos o comisiones de los intermediaros bursátiles y de las instituciones de seguros y de fianzas.
 
 ### ARTICULO 27.
 
@@ -332,6 +336,10 @@ El Banco de México podrá suspender todas o algunas de sus operaciones con los 
 El ejercicio de las funciones y la administración del Banco de México estarán encomendados, en el ámbito de sus respectivas competencias, a una Junta de Gobierno y a un Gobernador.
 
 La Junta de Gobierno estará integrada por cinco miembros, designados conforme a lo previsto en el párrafo séptimo del artículo 28 constitucional. De entre éstos, el Ejecutivo Federal nombrará al Gobernador del Banco, quien presidirá a la Junta de Gobierno; los demás miembros se denominarán Subgobernadores.
+
+Podrán ser sujetos de juicio político conforme a lo establecido en los artículos 108 y 110 de la Constitución Política de los Estados Unidos Mexicanos, los servidores públicos que incumplan con las disposiciones contenidas en esta Ley.
+
+*Párrafo adicionado DOF 25-05-2010*
 
 ### ARTICULO 39.
 
@@ -469,9 +477,17 @@ IX. Designar a los Subgobernadores que deban desempeñar cargos o comisiones en 
 
 X. Designar y remover a los apoderados y delegados fiduciarios;
 
-XI. Nombrar y remover al personal del Banco, excepto el referido en la fracción XIX del artículo 46, y
+XI. Nombrar y remover al personal del Banco, excepto el referido en la fracción XIX del artículo 46;
 
-XII. Fijar, conforme a los tabuladores aprobados por la Junta de Gobierno, los sueldos del personal y aprobar los programas que deban aplicarse para su capacitación y adiestramiento.
+*Fracción reformada DOF 25-05-2010*
+
+XII. Fijar, conforme a los tabuladores aprobados por la Junta de Gobierno, los sueldos del personal y aprobar los programas que deban aplicarse para su capacitación y adiestramiento, y
+
+*Fracción reformada DOF 25-05-2010*
+
+XIII. Comparecer ante comisiones del Senado de la República cada año, durante el segundo periodo ordinario de sesiones, a rendir un informe del cumplimiento del mandato.
+
+*Fracción adicionada DOF 25-05-2010*
 
 ### ARTICULO 48.
 
@@ -500,6 +516,10 @@ I. En enero de cada año, una exposición sobre la política monetaria a seguir 
 II. En septiembre de cada año, un informe sobre la ejecución de la política monetaria durante el primer semestre del ejercicio de que se trate, y
 
 III. En abril de cada año, un informe sobre la ejecución de la política monetaria durante el segundo semestre del ejercicio inmediato anterior y, en general, sobre las actividades del Banco en el conjunto de dicho ejercicio, en el contexto de la situación económica nacional e internacional.
+
+Adicionalmente, el Banco enviará un informe trimestral al Congreso de la Unión, sobre la inflación, la evolución económica y el comportamiento de los indicadores económicos del país.
+
+*Párrafo adicionado DOF 25-05-2010*
 
 ### ARTICULO 52.
 
@@ -832,3 +852,33 @@ III. Se reforma la denominación del Tribunal Fiscal de la Federación por la de
 México, D.F., a 28 de diciembre de 2000.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ricardo Francisco García Cervantes, Presidente.- Sen. Yolanda González Hernández, Secretario.- Dip. Manuel Medellín Milán, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintinueve días del mes de diciembre de dos mil.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley de Instituciones de Crédito, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, y de la Ley del Banco de México.
+
+*Publicado en el Diario Oficial de la Federación el 25 de mayo de 2010*
+
+**ARTÍCULO QUINTO.** Se adiciona un segundo párrafo y se recorre el subsecuente del artículo 26; un tercer párrafo al artículo 38; la fracción XIII al artículo 47; y un último párrafo al artículo 51 de la Ley del Banco de México, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Banco de México expedirá las disposiciones de carácter general a que se refiere el artículo 4 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros en un plazo de sesenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto.
+
+**Tercero.** Las Entidades contarán con un plazo de noventa días naturales, contados a partir del día siguiente a la entrada en vigor del presente Decreto, para dar cumplimiento a lo dispuesto por el artículo 4 Bis 1 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y 48 Bis 2 de la Ley de Instituciones de Crédito en materia de producto básico de tarjeta de crédito.
+
+**Cuarto.** Las Personas que operen antes de la entrada en vigor del presente Decreto como Cámaras de Compensación en términos de lo dispuesto por los artículos 19 y 19 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, tendrán un plazo de noventa días naturales contados a partir de la fecha en que entren en vigor las disposiciones de carácter general que se emitan al amparo de los citados preceptos, para presentar la solicitud de autorización respectiva.
+
+**Quinto.** Las Sociedades contarán con un plazo de ciento ochenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto para cumplir con las obligaciones a que se refieren los artículos 2 y 36 Bis de la Ley para Regular las Sociedades de Información Crediticia.
+
+Las Sociedades de Información Crediticia contarán con un plazo de hasta ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto para presentar a la Comisión el acuerdo mencionado en el artículo 36 de la citada Ley.
+
+Las sociedades de información crediticia deberán obtener la autorización de la Comisión Nacional Bancaria y de Valores respecto de las tarifas que dichas sociedades deberán ofrecer a sus Usuarios por los reportes de crédito, en términos del artículo 36 Bis de la Ley para Regular las Sociedades de Información Crediticia dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Sexto.** Para los efectos del artículo 20, las Sociedades deberán eliminar, en un plazo no mayor a 90 días naturales, de sus bases de datos los registros cuyo origen no haya sido informado por los Usuarios con anterioridad a la presente reforma. Para su reinscripción, los Usuarios deberán especificar las fechas de origen del crédito y de su primer incumplimiento, éste último no podrá ser mayor a 72 meses.
+
+México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
