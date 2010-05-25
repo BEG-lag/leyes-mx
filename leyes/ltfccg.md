@@ -3,12 +3,12 @@ title: Ley de Transparencia y de Fomento a la Competencia en el Crédito Garanti
 abbreviation: LTFCCG
 slug: ltfccg
 published_dof: 2002-12-30
-last_reform_dof: 2007-06-15
-articles: 21
+last_reform_dof: 2010-05-25
+articles: 22
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-archived: https://web.archive.org/web/20071122202344/http://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-source_sha256: c04f611598b8eabab4d658c14caa23ee7517d9878ff8256eebb8404c9a355381
-retrieved: 2007-11-22
+archived: https://web.archive.org/web/20130515133714/http://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
+source_sha256: ba9d2ecf73cb14ea3dcc5d10df293a64e7f7cb858c54404c22e02ee24803b416
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltfccg.htm
 history_since: 2005-02-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-06-2007
+Última reforma publicada DOF 25-05-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -327,6 +327,16 @@ La Comisión Nacional Bancaria y de Valores respecto de las entidades financiera
 
 A efecto de lograr plenamente el objetivo de disminuir los costos de transacción para la Subrogación de Deudor y la Subrogación de Acreedor conforme a los artículos 13, 14 y 15 de la presente Ley, la Secretaría de Economía podrá celebrar convenios de coordinación con los Estados y Municipios para eliminar los costos registrales y los aranceles notariales, procurando que en los casos de subrogación no se carguen los mismos costos de una nueva transacción, y si es posible, eliminarlos. Lo anterior, con el objeto de beneficiar a los acreditados incentivar la reactivación del crédito.
 
+#### Artículo 19-Bis.
+
+En los Créditos con garantía hipotecaria, las Entidades deberán otorgar ante el fedatario público que corresponda, la escritura donde conste la extinción de dicho gravamen una vez que el acreditado haya pagado el saldo insoluto garantizado o por cualquier causa el referido crédito se haya extinguido.
+
+La Entidad deberá poner a disposición del acreditado el primer testimonio del instrumento público respectivo dentro de los sesenta días hábiles siguientes a la fecha en que se haya extinguido el referido crédito.
+
+En el caso de que la ley de la materia no exija instrumento público para la liberación del gravamen, la Entidad en un lapso no mayor a veinte días deberá de hacer entrega al acreditado de la constancia de liberación de la obligación a su cargo, por cumplimiento para su inscripción en el Registro Público de la Propiedad y del Comercio, corriendo a cargo de la Entidad las certificaciones o ratificaciones de firma ante notario para la cancelación.
+
+*Artículo adicionado DOF 25-05-2010*
+
 ## TRANSITORIOS
 
 **PRIMERO.** La presente Ley entrará en vigor el 1o. de enero de 2003. Lo dispuesto en la Ley no aplicará a los créditos contratados con anterioridad a su entrada en vigor.
@@ -412,3 +422,33 @@ IV. El artículo 12. Sin perjuicio de lo anterior cuando las autoridades que res
 México, D.F., 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Antonio Xavier Lopez Adame, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley de Instituciones de Crédito, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, y de la Ley del Banco de México.
+
+*Publicado en el Diario Oficial de la Federación el 25 de mayo de 2010*
+
+**ARTÍCULO CUARTO.** Se adiciona el artículo 19-Bis de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Banco de México expedirá las disposiciones de carácter general a que se refiere el artículo 4 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros en un plazo de sesenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto.
+
+**Tercero.** Las Entidades contarán con un plazo de noventa días naturales, contados a partir del día siguiente a la entrada en vigor del presente Decreto, para dar cumplimiento a lo dispuesto por el artículo 4 Bis 1 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y 48 Bis 2 de la Ley de Instituciones de Crédito en materia de producto básico de tarjeta de crédito.
+
+**Cuarto.** Las Personas que operen antes de la entrada en vigor del presente Decreto como Cámaras de Compensación en términos de lo dispuesto por los artículos 19 y 19 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, tendrán un plazo de noventa días naturales contados a partir de la fecha en que entren en vigor las disposiciones de carácter general que se emitan al amparo de los citados preceptos, para presentar la solicitud de autorización respectiva.
+
+**Quinto.** Las Sociedades contarán con un plazo de ciento ochenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto para cumplir con las obligaciones a que se refieren los artículos 2 y 36 Bis de la Ley para Regular las Sociedades de Información Crediticia.
+
+Las Sociedades de Información Crediticia contarán con un plazo de hasta ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto para presentar a la Comisión el acuerdo mencionado en el artículo 36 de la citada Ley.
+
+Las sociedades de información crediticia deberán obtener la autorización de la Comisión Nacional Bancaria y de Valores respecto de las tarifas que dichas sociedades deberán ofrecer a sus Usuarios por los reportes de crédito, en términos del artículo 36 Bis de la Ley para Regular las Sociedades de Información Crediticia dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Sexto.** Para los efectos del artículo 20, las Sociedades deberán eliminar, en un plazo no mayor a 90 días naturales, de sus bases de datos los registros cuyo origen no haya sido informado por los Usuarios con anterioridad a la presente reforma. Para su reinscripción, los Usuarios deberán especificar las fechas de origen del crédito y de su primer incumplimiento, éste último no podrá ser mayor a 72 meses.
+
+México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
