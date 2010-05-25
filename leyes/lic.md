@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2008-07-01
-articles: 324
+last_reform_dof: 2010-05-25
+articles: 328
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-archived: https://web.archive.org/web/20081216102625/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
-source_sha256: 037e90327d94a9ac71837395c2f5867a89010325ecf8a107d79516391c7aa436
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20130515110849/http://www.diputados.gob.mx/LeyesBiblio/doc/43.doc
+source_sha256: 30d3cdb3c0a3cebd7739d2f92089965aec71cd2941f0b5ec6f16fa6d6ab8b7a7
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-07-2008
+Última reforma publicada DOF 25-05-2010
 
 > Nota de vigencia:
 > De conformidad con el primer párrafo del artículo Quinto Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
@@ -1083,7 +1083,9 @@ Las instituciones de banca de desarrollo formularán anualmente sus programas op
 
 Los programas deberán formularse conforme a los lineamientos y objetivos del Plan Nacional de Desarrollo, así como el Programa Nacional de Financiamiento para el Desarrollo y los demás programas sectoriales del propio Plan. En el marco de los planes mencionados, cada institución de banca de desarrollo, deberá elaborar sus programas institucionales, mismos que contendrán un apartado relativo a la forma en que se coordinarán con las demás instituciones de banca de desarrollo.
 
-Las instituciones de banca de desarrollo, proporcionarán a las autoridades y al público en general, información referente a sus operaciones utilizando medios electrónicos, ópticos o cualquier otra tecnología que les permita dar a conocer dicha información de acuerdo a las reglas de carácter general que la Secretaría de Hacienda y Crédito Público emita para tal efecto. En el cumplimiento de esta obligación, las instituciones de banca de desarrollo observarán lo dispuesto en el artículo 117 de la Ley de Instituciones de Crédito.
+Las instituciones de banca de desarrollo y los fideicomisos públicos de fomento económico proporcionarán a las autoridades y al público en general información referente a sus operaciones, así como indicadores que midan los servicios con los que cada institución y fideicomiso atiende a los sectores que establecen sus respectivas leyes orgánicas y contratos constitutivos, de acuerdo con los lineamientos que para tal efecto emita la Secretaría de Hacienda y Crédito Público, utilizando medios electrónicos, ópticos o cualquier otra tecnología que les permita dar a conocer dicha información de acuerdo a las reglas de carácter general que la Secretaría de Hacienda y Crédito Público emita para tal efecto. En el cumplimiento de esta obligación, las instituciones de banca de desarrollo observarán lo dispuesto en el artículo 117 de la Ley de Instituciones de Crédito.
+
+*Párrafo reformado DOF 06-05-2009*
 
 Asimismo, cada sociedad nacional de crédito, a través de los medios electrónicos con los que cuente, dará a conocer los programas de créditos y garantías, indicando las políticas y criterios conforme a los cuales realizarán tales operaciones; los informes sobre el presupuesto de gasto corriente y de inversión; las contingencias derivadas de las garantías otorgadas por la sociedad nacional de crédito, así como las contingencias laborales, o de cualquier otro tipo que impliquen un riesgo para la institución.
 
@@ -1823,7 +1825,23 @@ IV. El tipo de operaciones que podrán realizarse a través de terceros, quedand
 
 V. Los contratos de prestación de servicios o comisiones que celebren en términos de este artículo que la Comisión determine que deberán serle entregados por las instituciones de banca múltiple, así como la forma, condiciones y plazos de dicha entrega;
 
-VI. Los límites individuales y agregados aplicables a las operaciones que podrán llevarse a cabo a través de terceros, tratándose de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley;
+VI. Los límites aplicables a las operaciones que podrán llevarse a cabo a través de terceros por cuenta de la propia institución, observando en todo caso, respecto de las operaciones previstas en las fracciones I y II del artículo 46 de esta Ley, lo siguiente:
+
+a) Individuales, por tipo de operación y cliente, los cuales no excederán por comisionista de un monto diario equivalente en moneda nacional a 1,500 Unidades de Inversión, por cada tipo de inversión y cuenta, tratándose de retiros en efectivo y pago de cheques, así como del equivalente en moneda nacional a 4,000 Unidades de Inversión respecto de depósitos en efectivo, y
+
+b) Agregados, que no excederán por comisionista de un monto mensual equivalente al cincuenta por ciento del importe total de las operaciones realizadas en el período por la institución de que se trate. El límite a que se refiere este inciso, será de sesenta y cinco por ciento, durante los primeros dieciocho meses de operación con el comisionista. Para efectos de lo anterior se entenderá como un sólo comisionista a un Grupo empresarial de conformidad con la definición a que se refiere la fracción V del artículo 22 Bis de esta Ley.
+
+La celebración de las operaciones que podrán llevarse a cabo a través de terceros por cuenta de la propia institución a que se refieren las fracciones I y II del artículo 46 de esta Ley serán sujetas de la autorización a que se refiere la fracción IV de este artículo.
+
+Los límites a que se refiere la presente fracción no serán aplicables cuando:
+
+i) El tercero sea una entidad de la Administración Pública Federal, Estatal o Municipal;
+
+ii) Se trate de operaciones relacionadas con la fracción XXVI Bis del artículo 46 de esta Ley;
+
+iii) Los terceros con los que se contrate sean instituciones de crédito, casas de bolsa o entidades de ahorro y crédito popular.
+
+*Fracción reformada DOF 25-06-2009*
 
 VII. Las políticas y procedimientos con que deberán contar las instituciones de crédito para vigilar el desempeño de los terceros que sean contratados, así como el cumplimiento de sus obligaciones contractuales, entre las cuales deberá preverse la obligación de dichos terceros de proporcionar a la Comisión Nacional Bancaria y de Valores, y a los auditores externos de las instituciones, a solicitud de éstas, los registros, la información y el apoyo técnico relativos a los servicios prestados a la institución, y
 
@@ -1957,11 +1975,19 @@ Contra las resoluciones por las que el Banco de México imponga alguna multa, pr
 
 ##### Artículo 48 Bis 2.
 
-Las instituciones de crédito que reciban depósitos bancarios de dinero a la vista de personas físicas, estarán obligadas a ofrecer un producto básico bancario de depósito, incluyendo un producto de nómina, en los términos y condiciones que determine el Banco de México mediante disposiciones de carácter general, considerando que aquellas cuentas cuyo abono mensual no exceda el importe equivalente a ciento sesenta y cinco salarios mínimos diarios vigente en el Distrito Federal, estén exentas de cualquier comisión por apertura, retiros y consultas en la institución que otorgue la cuenta.
+Las instituciones de crédito que reciban depósitos bancarios de dinero a la vista de personas físicas, estarán obligadas a ofrecer un producto básico bancario de nómina de depósito o ahorro, en los términos y condiciones que determine el Banco de México mediante disposiciones de carácter general, considerando que aquellas cuentas cuyo abono mensual no exceda el importe equivalente a ciento sesenta y cinco salarios mínimos diarios vigente en el Distrito Federal, estén exentas de cualquier comisión por apertura, retiros y consultas o por cualquier otro concepto en la institución que otorgue la cuenta. Además, estarán obligadas a ofrecer un producto con las mismas características para el público en general.
 
 El Banco de México, considerará la opinión que las instituciones de crédito obligadas, le presenten sobre el diseño y oferta al público del producto señalado en el párrafo que antecede.
 
-*Artículo adicionado DOF 15-06-2007*
+Las instituciones de crédito que otorguen a personas físicas aperturas de crédito en cuenta corriente asociados a tarjetas de crédito, estarán obligadas a mantener a disposición de sus clientes que sean elegibles como acreditados, un producto básico de tarjeta de crédito cuya finalidad sea únicamente la adquisición de bienes o servicios, con las siguientes características:
+
+I. Su límite de crédito será de hasta doscientas veces el salario mínimo general diario vigente en el Distrito Federal;
+
+II. Estarán exentos de comisión por anualidad o cualquier otro concepto; y
+
+III. Las instituciones no estarán obligadas a incorporar atributos adicionales a la línea de crédito de dicho producto básico.
+
+*Artículo adicionado DOF 15-06-2007. Reformado DOF 25-05-2010*
 
 ##### Artículo 48 Bis 3.
 
@@ -1977,11 +2003,31 @@ Para garantizar la protección de los intereses del público, la determinación 
 
 *Artículo adicionado DOF 15-06-2007*
 
+##### Artículo 48 Bis 5.
+
+Las instituciones de crédito están obligadas a realizar las acciones conducentes para que sus clientes puedan dar por terminados los contratos de adhesión que hubieren celebrado con las mismas en operaciones activas y pasivas, mediante escrito en el que manifieste su voluntad de dar por terminada la relación jurídica con esa institución. Los clientes podrán en todo momento celebrar dichas operaciones con otra institución de crédito.
+
+Para efectos de lo dispuesto en el presente artículo, tratándose de operaciones pasivas que no sean líquidas y exigibles, la solicitud de cancelación surtirá efectos a su vencimiento.
+
+Por lo que respecta a la liquidación de operaciones activas, la institución receptora una vez cubierta la deuda respectiva, será acreedora del cliente por el importe correspondiente.
+
+La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros establecerá mediante disposiciones de carácter general los requisitos y procedimientos para llevar a cabo la mecánica de terminación de operaciones, así como los trámites de liquidación y cancelación por parte de la institución receptora. Dicha Comisión atenderá las reclamaciones que se susciten por la aplicación de este artículo en términos de la Ley de Protección y Defensa al Usuario de Servicios Financieros.
+
+*Artículo adicionado DOF 25-06-2009*
+
 ##### Artículo 49.
 
-Derogado
+Las instituciones de crédito deberán recibir los requerimientos de sus clientes para dar por terminados los contratos de adhesión que hubieren celebrado y, en su caso, liquidar las operaciones activas o pasivas pendientes, en términos de la normatividad aplicable, en cualquier sucursal o en las oficinas de la institución de crédito correspondiente, cuando ésta no cuente con sucursales para la atención al público.
 
-*Artículo derogado DOF 04-06-2001. Adicionado DOF 28-01-2004. Reformado DOF 18-07-2006. Derogado DOF 15-06-2007*
+El cliente, siempre y cuando así se hubiere pactado con la institución de crédito, podrá presentar la citada manifestación a través de equipos, medios electrónicos, ópticos o de cualquier otra tecnología, sistemas automatizados de procesamiento de datos y redes de telecomunicaciones, ya sean privados o públicos.
+
+Los clientes de las instituciones de crédito podrán realizar los requerimientos a que se refiere este artículo por medio de otra institución de crédito que vaya a actuar como receptora de las operaciones respectivas, en cuyo caso podrá efectuar los trámites para llevar a cabo la cancelación de los referidos contratos y, en su caso, la liquidación de las operaciones, bajo su responsabilidad y sin comisión por tales gestiones. Para los efectos de lo dispuesto en este párrafo la institución receptora deberá recibir las solicitudes por escrito en la sucursal.
+
+La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, establecerá mediante disposiciones de carácter general, los requisitos y procedimientos para llevar a cabo lo dispuesto en el párrafo anterior.
+
+*Artículo derogado DOF 04-06-2001. Adicionado DOF 28-01-2004. Reformado DOF 18-07-2006. Derogado DOF 15-06-2007.*
+
+*Adicionado DOF 25-05-2010*
 
 ##### Artículo 50.
 
@@ -2129,11 +2175,15 @@ La cuota al millar sobre la que se calcularán las aportaciones al fideicomiso, 
 
 *Artículo adicionado DOF 24-06-2002*
 
-##### Artículo 55 bis 1.
+##### Artículo 55 Bis 1.
 
-Las instituciones de banca de desarrollo enviarán al Ejecutivo Federal por conducto de la Secretaría de Hacienda y Crédito Público, y ésta a su vez al Congreso de la Unión, junto con los Informes sobre la Situación Económica, las Finanzas Públicas y la Deuda Pública y en los recesos de éste, a la Comisión Permanente, lo siguiente:
+Las instituciones de banca de desarrollo y los fideicomisos públicos de fomento económico enviarán al Ejecutivo Federal, por conducto de la Secretaría de Hacienda y Crédito Público, y ésta a su vez al Congreso de la Unión, junto con los informes sobre la situación económica, las finanzas públicas y la deuda pública y en los recesos de éste, a la Comisión Permanente, lo siguiente:
 
-I. En el informe de enero a marzo de cada año, una exposición sobre los programas de créditos, de garantías, transferencias de subsidios y transferencias de recursos fiscales, así como aquellos gastos que pudieran ser objeto de subsidios o transferencias de recursos fiscales durante el ejercicio respectivo, sustentado en los hechos acontecidos en el ejercicio anterior con la mejor información disponible, indicando las políticas y criterios conforme a los cuales realizarán sus operaciones a fin de coadyuvar al cumplimiento del Plan Nacional de Desarrollo, así como un informe sobre su presupuesto de gasto corriente y de inversión, correspondiente al ejercicio en curso. En este informe también deberá darse cuenta sobre las contingencias derivadas de las garantías otorgadas por la institución de banca de desarrollo de que se trate y el Gobierno Federal, así como las contingencias laborales que ésta pudiere enfrentar, al amparo de un estudio efectuado por una calificadora de prestigio, en el ejercicio anterior.
+*Párrafo reformado DOF 06-05-2009*
+
+I. En el informe de enero a marzo de cada año, una exposición sobre los programas de créditos, de garantías, transferencias de subsidios y transferencias de recursos fiscales, así como aquellos gastos que pudieran ser objeto de subsidios o transferencias de recursos fiscales durante el ejercicio respectivo, sustentado en los hechos acontecidos en el ejercicio anterior con la mejor información disponible, indicando las políticas y criterios conforme a los cuales realizarán sus operaciones a fin de coadyuvar al cumplimiento del Plan Nacional de Desarrollo, así como un informe sobre su presupuesto de gasto corriente y de inversión, correspondiente al ejercicio en curso. En este informe también deberá darse cuenta sobre las contingencias derivadas de las garantías otorgadas por la institución de banca de desarrollo o fideicomiso público de fomento económico de que se trate y el Gobierno Federal, así como las contingencias laborales que pudieren enfrentar, al amparo de un estudio efectuado por una calificadora de prestigio, en el ejercicio anterior; asimismo, se deberán incluir indicadores que midan los servicios con los que atienden a los sectores que establecen sus respectivas leyes orgánicas o contratos constitutivos, de acuerdo con los lineamientos que para tal efecto emita la Secretaría de Hacienda y Crédito Público.
+
+*Fracción reformada DOF 06-05-2009*
 
 II. Dentro de los ciento veinte días siguientes al cierre de cada ejercicio, las instituciones de banca de desarrollo emitirán un informe anual sobre el cumplimiento de los programas anuales del citado ejercicio y en general, sobre el gasto corriente y de inversión, así como de las actividades de éstas en el transcurso de dicho ejercicio. Asimismo, se integrará a este informe el o los reportes elaborados por la Comisión Nacional Bancaria y de Valores, que envíe a la Secretaría de Hacienda y Crédito Público, relativos a la situación financiera y del nivel de riesgo de cada una de las instituciones de banca de desarrollo, y
 
@@ -2143,19 +2193,31 @@ Asimismo, cada institución de banca de desarrollo deberá publicar trimestralme
 
 *Artículo adicionado DOF 24-06-2002*
 
+##### Artículo 55 Bis 2.
+
+La Secretaría de Hacienda y Crédito Público deberá publicar anualmente dos estudios realizados a instituciones de la banca de desarrollo o fideicomisos públicos de fomento económico, con el propósito de evaluar que:
+
+I. Promueven el financiamiento a los sectores que definen sus leyes orgánicas y contratos constitutivos, que los intermediarios financieros privados no atienden;
+
+II. Cuenten con mecanismos para canalizar a los intermediarios financieros privados a quienes ya pueden ser sujetos de crédito por parte de esos intermediarios, y
+
+III. Armonicen acciones con otras entidades del sector público para hacer un uso más efectivo de los recursos.
+
+En la elaboración de dichos estudios deberán participar al menos dos instituciones académicas de prestigio en el país. Sus resultados deberán darse a conocer a las Comisiones de Hacienda y Crédito Público de ambas Cámaras del Congreso de la Unión a más tardar en el mes de abril posterior al ejercicio evaluado.
+
+*Artículo adicionado DOF 06-05-2009*
+
 ### CAPITULO II · De las Operaciones Pasivas
 
 ##### Artículo 56.
 
-El titular de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley, así como de depósitos bancarios en administración de títulos o valores a cargo de instituciones de crédito, podrá en cualquier tiempo designar o sustituir beneficiarios, así como, modificar en su caso, la proporción correspondiente a cada uno de ellos.
+El titular de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley, así como de depósitos bancarios en administración de títulos o valores a cargo de instituciones de crédito, deberá designar beneficiarios y podrá en cualquier tiempo sustituirlos, así como modificar, en su caso, la proporción correspondiente a cada uno de ellos.
 
-En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a los beneficiarios que el titular haya designado expresamente y por escrito para tal efecto, sin exceder el mayor de los límites siguientes:
+En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.
 
-I. El equivalente a veinte veces el salario mínimo general diario vigente en el Distrito Federal elevado al año, por operación, o
+Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.
 
-II. El equivalente al setenta y cinco por ciento del importe de cada operación.
-
-Si existiere excedente, deberá entregarse en los términos previstos por la legislación común.
+*Artículo reformado DOF 23-03-2009*
 
 ##### Artículo 57.
 
@@ -2631,6 +2693,14 @@ Las instituciones de crédito, con sujeción a las disposiciones de carácter ge
 
 *Artículo reformado DOF 30-04-1996, 04-06-2001, 01-02-2008*
 
+##### Artículo 81 Bis.
+
+Las instituciones de crédito deberán contar con lineamientos y políticas tendientes a identificar y conocer a sus clientes, así como para determinar sus objetivos de inversión respecto de las operaciones con valores y operaciones derivadas que realicen en cumplimiento de fideicomisos, mandatos, comisiones y contratos de administración. Asimismo, las instituciones de crédito deberán proporcionar a su clientela la información necesaria para la toma de decisiones de inversión, considerando los perfiles que definan al efecto ajustándose a las disposiciones de carácter general que expida la Comisión Nacional Bancaria y de Valores.
+
+Las instituciones de crédito al celebrar las operaciones a que se refiere el párrafo anterior con sus clientes se ajustarán al perfil que corresponda a cada uno de ellos. Cuando se contraten operaciones y servicios que no sean acordes con el perfil del cliente, deberá contarse con el consentimiento expreso del mismo. Las instituciones de crédito, serán responsables de los daños y perjuicios ocasionados al cliente por el incumplimiento a lo previsto en este párrafo.
+
+*Artículo adicionado DOF 25-06-2009*
+
 ##### Artículo 82.
 
 El personal que las instituciones de crédito utilicen directa o exclusivamente para la realización de fideicomisos, no formará parte del personal de la institución, sino que, según los casos se considerará al servicio del patrimonio dado en fideicomiso. Sin embargo, cualesquier derechos que asistan a esas personas conforme a la ley, los ejercitarán contra la institución de crédito, la que, en su caso, para cumplir con las resoluciones que la autoridad competente dicte afectará, en la medida que sea necesaria, los bienes materia del fideicomiso.
@@ -2847,9 +2917,9 @@ Las instituciones de banca múltiple que de cualquier forma acuerden con persona
 
 ##### Artículo 94 Bis.
 
-La Comisión Nacional Bancaria y de Valores podrá emitir disposiciones de carácter general en las que se definan las actividades que se aparten de las sanas prácticas y usos comerciales en el ofrecimiento y prestación de los servicios financieros de las instituciones de crédito, buscando en todo momento la adecuada protección de los intereses del público.
+La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros podrá emitir disposiciones de carácter general en las que se definan las actividades que se aparten de las sanas prácticas y usos relativos al ofrecimiento y comercialización de las operaciones y servicios financieros por parte de las instituciones de crédito, buscando en todo momento la adecuada protección de los intereses del público.
 
-*Artículo adicionado DOF 01-02-2008*
+*Artículo adicionado DOF 01-02-2008. Reformado DOF 25-06-2009*
 
 ##### Artículo 95.
 
@@ -2875,11 +2945,13 @@ No se permitirá la contratación de personal al amparo del artículo 46 Bis 1 d
 
 Las instituciones de crédito y demás personas morales reguladas por esta ley deberán cumplir con las disposiciones generales de carácter prudencial que emita la Comisión Nacional Bancaria y de Valores, así como la demás normativa que, en el ámbito de su competencia, emita el Banco de México, orientadas a preservar la solvencia, liquidez y estabilidad de dichas instituciones y, en su caso, de las personas morales reguladas por esta ley, así como el sano y equilibrado desarrollo de las operaciones que son materia de esta ley.
 
-Las instituciones de crédito que abran cuentas con el objeto de captar recursos cuyo destino sea la asistencia de comunidades, sectores o poblaciones derivada de catástrofes naturales, deberán cumplir con los requerimientos que la Comisión Nacional Bancaria y de Valores establezca a través de disposiciones de carácter general relativas a la transparencia y rendición de cuentas, las cuales incluirán, entre otros aspectos, los relativos al destino específico de los recursos y plazos en que éstos serán entregados.
+Asimismo, las instituciones de crédito y demás personas reguladas por este ordenamiento legal deberán cumplir con las disposiciones generales que emita la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, en el ámbito de su competencia.
+
+Las instituciones de crédito que abran cuentas propias con el objeto de captar recursos cuyo destino sea la asistencia de comunidades, sectores o poblaciones derivada de catástrofes naturales, deberán cumplir con los requerimientos que la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros establezca a través de disposiciones de carácter general relativas a la transparencia y rendición de cuentas, las cuales incluirán, entre otros aspectos, los relativos al destino específico de los recursos y plazos en que éstos serán entregados.
 
 Para efectos de lo señalado en el párrafo anterior, las instituciones de crédito deberán establecer una adecuada coordinación con el Gobierno Federal y las entidades federativas.
 
-*Artículo adicionado DOF 06-02-2008*
+*Artículo adicionado DOF 06-02-2008. Reformado DOF 25-06-2009*
 
 ##### Artículo 97.
 
@@ -2899,9 +2971,9 @@ Las instituciones de crédito estarán obligadas a recabar los datos de su clien
 
 ##### Artículo 98 Bis.
 
-La Comisión Nacional Bancaria y de Valores publicará en el Diario Oficial de la Federación las disposiciones y reglas de carácter general que emita en ejercicio de las facultades que esta u otras leyes le otorgan, así como los actos administrativos que, en cumplimiento de las leyes, deban publicarse en el mismo medio.
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros publicarán en el Diario Oficial de la Federación las disposiciones y reglas de carácter general que emitan en ejercicio de las facultades que esta u otras leyes les otorgan, así como los actos administrativos que, en cumplimiento de las leyes, deban publicarse en el mismo medio.
 
-*Artículo adicionado DOF 01-02-2008*
+*Artículo adicionado DOF 01-02-2008. Reformado DOF 25-06-2009*
 
 ### CAPITULO II · De la Contabilidad
 
@@ -3046,6 +3118,20 @@ IV. Se deroga.
 > Fracción IV, derogada por DOF 18-07-2006, que seguirá vigente hasta el 18 de julio de 2013:
 >
 > IV. Las sociedades financieras de objeto limitado autorizadas por la Secretaría de Hacienda y Crédito Público que capten recursos provenientes de la colocación de instrumentos inscritos en el Registro Nacional de Valores e Intermediarios y otorguen créditos para determinada actividad o sector.
+
+V. Las Sociedades Cooperativas de Ahorro y Préstamo a que se refiere la Ley General de Sociedades Cooperativas.
+
+*Fracción adicionada DOF 13-08-2009*
+
+VI. Las asociaciones y sociedades, así como los grupos de personas físicas que capten recursos exclusivamente de sus asociados, socios o integrantes, respectivamente, para su colocación entre éstos, que cumplan con los requisitos siguientes:
+
+a) La colocación y entrega de los recursos captados por las asociaciones y sociedades, así como por los grupos de personas físicas citados, sólo podrá llevarse a cabo a través de alguna persona integrante de la propia asociación, Sociedad o grupo de personas físicas;
+
+b) Sus activos no podrán ser superiores a 350,000 UDIS, y
+
+c) Se abstendrán de promover la captación de recursos a persona indeterminada o mediante medios masivos de comunicación.
+
+*Fracción adicionada DOF 13-08-2009*
 
 Los emisores a que se refiere la fracción II, que utilicen los recursos provenientes de la colocación para otorgar crédito, deberán ajustarse a las disposiciones de carácter general que, en su caso, expida la Comisión Nacional Bancaria y de Valores en materia de información financiera, administrativa, económica, contable y legal, que deberán dar a conocer al público en los términos de la Ley del Mercado de Valores.
 
@@ -3209,9 +3295,9 @@ Cualquier pacto contrario a lo dispuesto en los incisos anteriores, será nulo.
 
 *Párrafo adicionado DOF 13-06-2003*
 
-XX. Proporcionar, para cualquier fin, incluyendo la comercialización de productos o servicios, la información que obtengan con motivo de la celebración de operaciones con sus clientes, salvo que cuenten con el consentimiento expreso del cliente respectivo, el cual deberá constar en una sección especial dentro de la documentación que deba firmar el cliente para contratar una operación o servicio con una institución de crédito, y siempre que la firma autógrafa de aquél relativa al texto de dicho consentimiento sea adicional a la normalmente requerida por la institución para la celebración de la operación o servicio solicitado. En ningún caso, el otorgamiento de dicho consentimiento será condición para la contratación de dicha operación o servicio, y
+XX. Proporcionar, para cualquier fin, incluyendo la comercialización de productos o servicios, la información que obtengan con motivo de la celebración de operaciones con sus clientes, salvo que cuenten con el consentimiento expreso del cliente respectivo, el cual deberá constar en una sección especial dentro de la documentación a través de la cual se contrate una operación o servicio con una institución de crédito, y siempre que dicho consentimiento sea adicional al normalmente requerido por la institución para la celebración de la operación o servicio solicitado. En ningún caso, el otorgamiento de dicho consentimiento será condición para la contratación de dicha operación o servicio, y
 
-*Fracción adicionada DOF 04-06-2001. Reformada DOF 01-02-2008*
+*Fracción adicionada DOF 04-06-2001. Reformada DOF 01-02-2008, 25-06-2009*
 
 XXI. Realizar operaciones no autorizadas conforme a lo establecido en el tercer párrafo del artículo 46 de esta Ley.
 
@@ -3239,7 +3325,9 @@ El uso de las palabras a que se refiere el artículo 105 de esta Ley, en el nomb
 
 ##### Artículo 107 Bis.
 
-La Comisión Nacional Bancaria y de Valores, para determinar si la infracción administrativa cometida en términos de lo dispuesto por la presente Ley, se considera como grave, tomará en cuenta cualquiera de los aspectos siguientes:
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, en el ámbito de sus respectivas competencias, para determinar si la infracción administrativa cometida en términos de lo dispuesto por la presente Ley, se considera como grave, tomarán en cuenta cualquiera de los aspectos siguientes:
+
+*Párrafo reformado DOF 25-06-2009*
 
 I. El impacto que en el sistema bancario mexicano puede producir la infracción;
 
@@ -3251,7 +3339,9 @@ IV. El incumplimiento a los requisitos de honorabilidad impuestos por la Ley y l
 
 V. La negligencia inexcusable o dolo con que se hubiere actuado, o
 
-VI. Las demás circunstancias que la Comisión Nacional Bancaria y de Valores estime aplicables para tales efectos.
+VI. Las demás circunstancias que las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros estimen aplicables para tales efectos.
+
+*Fracción reformada DOF 25-06-2009*
 
 *Artículo adicionado DOF 01-02-2008*
 
@@ -3321,7 +3411,9 @@ g) A las instituciones de crédito que no cumplan con los lineamientos y requisi
 
 h) A las instituciones de crédito que no cumplan con lo señalado por el artículo 76 de la presente Ley o por las disposiciones a que dicho precepto se refiere.
 
-i) A las instituciones de crédito que no cumplan con lo dispuesto en los párrafos segundo y tercero del artículo 96 Bis de esta Ley.
+i) Se deroga
+
+*Inciso derogado DOF 25-06-2009*
 
 V. Multa de 20,000 a 100,000 días de salario:
 
@@ -3363,6 +3455,24 @@ c) A las personas que, en contravención a lo dispuesto por el artículo 45-C de
 
 *Artículo adicionado DOF 06-02-2008*
 
+##### Artículo 108 Bis 2.
+
+Las infracciones a esta ley o a las disposiciones que sean emitidas con base en ésta por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros serán sancionadas con multa administrativa que impondrá la citada Comisión, a razón de días de salario mínimo general vigente para el Distrito Federal, conforme a lo siguiente:
+
+I. Multa de 200 a 2,000 días de salario:
+
+a) A las instituciones de crédito que no cumplan con las disposiciones previstas en el artículo 48 Bis 5 de la presente Ley, así como las disposiciones que de éste emanen, y
+
+b) A las instituciones de crédito que no cumplan con las obligaciones previstas en el artículo 94 Bis de la presente Ley o en las disposiciones a que dicho artículo se refiere.
+
+II. Multa de 5,000 a 20,000 días de salario a las instituciones de crédito que no cumplan con lo dispuesto en los párrafos tercero y cuarto del artículo 96 Bis de esta Ley.
+
+La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros podrá abstenerse de sancionar a las entidades reguladas por esta Ley, siempre y cuando justifique la causa de tal abstención y se refiera a hechos, actos u omisiones que no revistan gravedad ni constituyan delito o pongan en peligro los intereses de terceros.
+
+Cuando una institución de crédito, por una acción u omisión, incurra en una infracción que se refleje en múltiples operaciones o documentos, se considerará como una sola infracción, para efectos de la sanción.
+
+*Artículo adicionado DOF 25-06-2009*
+
 ##### Artículo 109.
 
 La infracción a cualquier otro precepto de esta Ley o de las disposiciones que de ella deriven, distinta de las señaladas expresamente en algún otro artículo de esta Ley y que no tenga sanción especialmente señalada en este ordenamiento será sancionada con multa de 1,000 a 5,000 días de salario, o del 0.1% hasta el 1% de su capital pagado y reservas de capital, dependiendo de la naturaleza de la infracción.
@@ -3375,29 +3485,41 @@ En los procedimientos administrativos de imposición de sanciones previstos en e
 
 Una vez desahogado el derecho de audiencia a que se refiere el artículo 109 Bis 2 de esta Ley o bien, presentado el escrito mediante el cual se interponga recurso de revisión, únicamente se admitirán pruebas supervenientes, siempre y cuando no se haya emitido la resolución correspondiente.
 
-La Comisión Nacional Bancaria y de Valores podrá allegarse de los medios de prueba que considere necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros podrán allegarse de los medios de prueba que consideren necesarios, así como acordar sobre la admisibilidad de las pruebas ofrecidas. Sólo podrán rechazarse las pruebas aportadas por los interesados cuando no fuesen ofrecidas conforme a derecho, no tengan relación con el fondo del asunto, sean improcedentes, innecesarias o contrarias a la moral o al derecho. La valoración de las pruebas se hará conforme a lo establecido por el Código Federal de Procedimientos Civiles.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 109 Bis 1.
 
-La facultad de la Comisión Nacional Bancaria y de Valores para imponer las sanciones de carácter administrativo previstas en esta ley, así como en las disposiciones que de ella emanen, caducará en un plazo de cinco años, contado a partir del día hábil siguiente al que se realizó la conducta o se actualizó el supuesto de infracción.
+Las facultades de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros para imponer las sanciones de carácter administrativo previstas en esta ley, así como en las disposiciones que de ella emanen, caducará en un plazo de cinco años, contado a partir del día hábil siguiente a aquél en que se realizó la conducta o se actualizó el supuesto de infracción.
+
+*Párrafo reformado DOF 25-06-2009*
 
 El plazo de caducidad señalado en el párrafo inmediato anterior se interrumpirá al iniciarse los procedimientos relativos. Se entenderá que el procedimiento de que se trata ha iniciado a partir de la notificación al presunto infractor del oficio mediante el cual se le concede el derecho de audiencia a que hace referencia la fracción I del artículo 109 Bis 2 de esta ley.
 
 Para calcular el importe de las multas en aquellos supuestos contemplados por esta ley a razón de días de salario, se tendrá como base el salario mínimo general diario vigente en el Distrito Federal el día en que se realice la conducta sancionada o se actualice el supuesto que dé motivo a la sanción correspondiente.
 
-Las multas que la citada Comisión imponga deberán ser pagadas dentro de los quince días hábiles siguientes al de su notificación. Cuando las multas no se paguen dentro del plazo señalado en este párrafo, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, en los mismos términos que establece el Código Fiscal de la Federación para este tipo de supuestos.
+Las multas que las citadas Comisiones impongan deberán ser pagadas dentro de los quince días hábiles siguientes al de su notificación. Cuando las multas no se paguen dentro del plazo señalado en este párrafo, su monto se actualizará desde el mes en que debió hacerse el pago y hasta que el mismo se efectúe, en los mismos términos que establece el Código Fiscal de la Federación para este tipo de supuestos.
 
-En caso de que el infractor pague las multas impuestas por la mencionada Comisión dentro de los quince días referidos en el párrafo anterior, se aplicará una reducción en un veinte por ciento de su monto, siempre y cuando no se hubiere interpuesto medio de defensa alguno en contra de dicha multa.
+*Párrafo reformado DOF 25-06-2009*
+
+En caso de que el infractor pague las multas impuestas por las mencionadas Comisiones dentro de los quince días referidos en el párrafo anterior, se aplicará una reducción en un veinte por ciento de su monto, siempre y cuando no se hubiere interpuesto medio de defensa alguno en contra de dicha multa.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 109 Bis 2.
 
-La Comisión Nacional Bancaria y de Valores, en la imposición de sanciones de carácter administrativo a que se refiere esta ley, se sujetará a lo siguiente:
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, en la imposición de sanciones de carácter administrativo a que se refiere esta ley, se sujetarán a lo siguiente:
 
-I. Se otorgará audiencia al infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. La Comisión Nacional Bancaria y de Valores, a petición de parte, podrá ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+*Párrafo reformado DOF 25-06-2009*
+
+I. Se otorgará audiencia al infractor, quien, en un plazo de diez días hábiles contado a partir del día hábil siguiente a aquél en que surta efectos la notificación correspondiente, deberá manifestar por escrito lo que a su interés convenga, ofrecer pruebas y formular alegatos. Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, a petición de parte, podrán ampliar por una sola ocasión el plazo a que se refiere esta fracción, hasta por el mismo lapso, para lo cual considerará las circunstancias particulares del caso. La notificación surtirá efectos al día hábil siguiente a aquél en que se practique.
+
+*Fracción reformada DOF 25-06-2009*
 
 II. En caso de que el infractor no hiciere uso del derecho de audiencia dentro del plazo concedido o bien, habiéndolo ejercido no lograre desvanecer las imputaciones vertidas en su contra, se tendrán por acreditadas las infracciones imputadas y se procederá a la imposición de la sanción administrativa correspondiente.
 
@@ -3415,9 +3537,9 @@ d) La intención de realizar la conducta.
 
 ##### Artículo 109 Bis 3.
 
-Las sanciones serán impuestas por la Junta de Gobierno de la Comisión Nacional Bancaria y de Valores, la que podrá delegar esa facultad, en razón de la naturaleza de la infracción o del monto de la multa, al presidente o a los demás servidores públicos de esa Comisión.
+Las sanciones serán impuestas por las Juntas de Gobierno de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, según corresponda, las que podrán delegar esa facultad, en razón de la naturaleza de la infracción o del monto de la multa, al presidente o a los demás servidores públicos de esas Comisiones.
 
-*Artículo adicionado DOF 06-02-2008*
+*Artículo adicionado DOF 06-02-2008. Reformado DOF 25-06-2009*
 
 ##### Artículo 109 Bis 4.
 
@@ -3429,17 +3551,21 @@ La Comisión Nacional Bancaria y de Valores podrá, atendiendo a las circunstanc
 
 Las multas a que se refiere el Capítulo II del Título Quinto de esta ley podrán ser impuestas a las instituciones de crédito y personas morales reguladas por la presente ley, así como a los miembros del consejo de administración, directores generales, directivos, funcionarios, empleados o personas que ostenten un cargo, mandato, comisión o cualquier otro título jurídico que las citadas instituciones de crédito otorguen a terceros para la realización de sus operaciones, que hayan incurrido directamente o hayan ordenado la realización de la conducta materia de la infracción. Sin perjuicio de lo anterior, la Comisión Nacional Bancaria y de Valores, atendiendo a las circunstancias de cada caso, podrá proceder conforme a lo previsto en el artículo 25 de esta ley.
 
-Las multas impuestas por la Comisión Nacional Bancaria y de Valores a las instituciones de crédito se harán efectivas mediante cargos del importe respectivo que se hagan en la cuenta que lleva el Banco de México a dichas instituciones. Corresponderá a la Secretaría de Hacienda y Crédito Público hacer efectivas las multas a personas distintas a las instituciones de crédito.
+Las multas impuestas por las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros a las instituciones de crédito se harán efectivas mediante cargos del importe respectivo que se hagan en la cuenta que lleva el Banco de México a dichas instituciones. Corresponderá a la Secretaría de Hacienda y Crédito Público hacer efectivas las multas a personas distintas a las instituciones de crédito.
 
-El Banco de México realizará los cargos respectivos cuando la Comisión Nacional Bancaria y de Valores se lo solicite, por tratarse de multas contra las cuales no proceda ya medio de defensa legal alguno o la institución de crédito manifieste por escrito a la citada Comisión, su conformidad para que se realice el referido cargo.
+*Párrafo reformado DOF 25-06-2009*
+
+El Banco de México realizará los cargos respectivos cuando las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros se lo soliciten, por tratarse de multas contra las cuales no proceda ya medio de defensa legal alguno o la institución de crédito manifieste por escrito a las citadas Comisiones, según corresponda, su conformidad para que se realice el referido cargo.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo adicionado DOF 06-02-2008*
 
 ##### Artículo 109 Bis 6.
 
-La Comisión Nacional Bancaria y de Valores considerará como atenuante en la imposición de sanciones administrativas, cuando el presunto infractor, de manera espontánea y previo al inicio del procedimiento de imposición de sanción a que se refiere la presente Ley, informe por escrito de la violación en que hubiere incurrido a la citada Comisión y corrija las omisiones o contravenciones a las normas aplicables en que hubiere incurrido o, en su caso, presente ante la misma Comisión un programa de corrección que tenga por objeto evitar que la institución de crédito o, en su caso, la persona moral regulada por esta ley, se ubique de nueva cuenta en la conducta infractora. Asimismo, se considerará como atenuante la acreditación que el presunto infractor haga ante la Comisión de haber resarcido el daño causado, así como el hecho de que aporte información que coadyuve en el ejercicio de las atribuciones de la Comisión Nacional Bancaria y de Valores en materia de inspección y vigilancia, a efecto de deslindar responsabilidades.
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros considerarán como atenuante en la imposición de sanciones administrativas, cuando el presunto infractor, de manera espontánea y previo al inicio del procedimiento de imposición de sanción a que se refiere la presente Ley, informe por escrito de la violación en que hubiere incurrido a la Comisión correspondiente y corrija las omisiones o contravenciones a las normas aplicables en que hubiere incurrido o, en su caso, presente ante la Comisión que corresponda, un programa de corrección que tenga por objeto evitar que la institución de crédito o, en su caso, la persona moral regulada por esta ley, se ubique de nueva cuenta en la conducta infractora. Asimismo, se considerará como atenuante la acreditación que el presunto infractor haga ante las Comisiones de haber resarcido el daño causado, así como el hecho de que aporte información que coadyuve en el ejercicio de las atribuciones de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros en materia de inspección y vigilancia, a efecto de deslindar responsabilidades.
 
-*Artículo adicionado DOF 06-02-2008*
+*Artículo adicionado DOF 06-02-2008. Reformado DOF 25-06-2009*
 
 ##### Artículo 109 Bis 7.
 
@@ -3449,15 +3575,19 @@ Los procedimientos para la imposición de las sanciones administrativas a que se
 
 ##### Artículo 109 Bis 8.
 
-En ejercicio de sus facultades sancionadoras, la Comisión Nacional Bancaria y de Valores, ajustándose a los lineamientos que apruebe su Junta de Gobierno, deberá hacer del conocimiento del público en general, a través de su portal de Internet, las sanciones que al efecto imponga por infracciones a esta Ley, una vez que dichas resoluciones hayan quedado firmes o sean cosa juzgada, para lo cual deberá señalar exclusivamente la denominación o razón social del infractor, el precepto infringido y la sanción.
+En ejercicio de sus facultades sancionadoras, las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, ajustándose a los lineamientos que aprueben sus Juntas de Gobierno, deberán hacer del conocimiento del público en general, a través de su portal de Internet, las sanciones que al efecto impongan por infracciones a esta Ley, una vez que dichas resoluciones hayan quedado firmes o sean cosa juzgada, para lo cual deberán señalar exclusivamente la denominación o razón social del infractor, el precepto infringido y la sanción.
 
-*Artículo adicionado DOF 06-02-2008*
+*Artículo adicionado DOF 06-02-2008. Reformado DOF 25-06-2009*
 
 ##### Artículo 110.
 
-Los afectados con motivo de los actos de la Comisión Nacional Bancaria y de Valores que pongan fin a los procedimientos de autorizaciones, de modificaciones a los modelos de contratos de adhesión utilizados por las instituciones de crédito o de la imposición de sanciones administrativas, podrán acudir en defensa de sus intereses interponiendo recurso de revisión, cuya interposición será optativa.
+Los afectados con motivo de los actos de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, según corresponda, que pongan fin a los procedimientos de autorizaciones, de modificaciones a los modelos de contratos de adhesión utilizados por las instituciones de crédito o de la imposición de sanciones administrativas, podrán acudir en defensa de sus intereses interponiendo recurso de revisión, cuya interposición será optativa.
 
-El recurso de revisión deberá interponerse por escrito dentro de los quince días hábiles siguientes a la fecha en que surta efectos la notificación del acto respectivo y deberá presentarse ante la Junta de Gobierno de la Comisión Nacional Bancaria y de Valores, cuando el acto haya sido emitido por dicha Junta o por el presidente de esa misma Comisión, o ante este último cuando se trate de actos realizados por otros servidores públicos.
+*Párrafo reformado DOF 25-06-2009*
+
+El recurso de revisión deberá interponerse por escrito dentro de los quince días hábiles siguientes a la fecha en que surta efectos la notificación del acto respectivo y deberá presentarse ante la Junta de Gobierno de la Comisión que corresponda, cuando el acto haya sido emitido por dicha Junta o por el presidente de esa misma Comisión, o ante este último cuando se trate de actos realizados por otros servidores públicos.
+
+*Párrafo reformado DOF 25-06-2009*
 
 El escrito mediante el cual se interponga el recurso de revisión deberá contener:
 
@@ -3473,7 +3603,9 @@ V. Los agravios que se le causen con motivo del acto señalado en la fracción I
 
 VI. Las pruebas que se ofrezcan, las cuales deberán tener relación inmediata y directa con el acto impugnado.
 
-Cuando el recurrente no cumpla con alguno de los requisitos a que se refieren las fracciones I a VI de este artículo, la Comisión Nacional Bancaria y de Valores lo prevendrá, por escrito y por única ocasión, para que subsane la omisión prevenida dentro de los tres días hábiles siguientes al en que surta efectos la notificación de dicha prevención y, en caso que la omisión no sea subsanada en el plazo indicado en este párrafo, dicha Comisión lo tendrá por no interpuesto. Si se omitieran las pruebas se tendrán por no ofrecidas.
+Cuando el recurrente no cumpla con alguno de los requisitos a que se refieren las fracciones I a VI de este artículo, las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, según sea el caso, lo prevendrán, por escrito y por única ocasión, para que subsane la omisión prevenida dentro de los tres días hábiles siguientes al en que surta efectos la notificación de dicha prevención y, en caso que la omisión no sea subsanada en el plazo indicado en este párrafo, dicha Comisión lo tendrá por no interpuesto. Si se omitieran las pruebas se tendrán por no ofrecidas.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo reformado DOF 23-07-1993, 06-02-2008*
 
@@ -3507,11 +3639,17 @@ V. Modificar o mandar reponer el acto impugnado o dictar u ordenar expedir uno n
 
 No se podrán revocar o modificar los actos administrativos en la parte no impugnada por el recurrente.
 
-El órgano encargado de resolver el recurso de revisión deberá atenderlo sin la intervención del servidor público de la Comisión Nacional Bancaria y de Valores que haya dictaminado la sanción administrativa que haya dado origen a la imposición del recurso correspondiente.
+El órgano encargado de resolver el recurso de revisión deberá atenderlo sin la intervención del servidor público de la Comisión Nacional Bancaria y de Valores o de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros que haya dictaminado la sanción administrativa que haya dado origen a la imposición del recurso correspondiente.
 
-La resolución de los recursos de revisión deberá ser emitida en un plazo que no exceda a los noventa días hábiles posteriores a la fecha en que se interpuso el recurso, cuando deba ser resuelto por el presidente de la Comisión, ni a los ciento veinte días hábiles cuando se trate de recursos que sean competencia de la Junta de Gobierno.
+*Párrafo reformado DOF 25-06-2009*
 
-La Comisión Nacional Bancaria y de Valores deberá prever los mecanismos que eviten conflictos de interés entre el área que emite la resolución objeto del recurso y aquella que lo resuelve.
+La resolución de los recursos de revisión deberá ser emitida en un plazo que no exceda a los noventa días hábiles posteriores a la fecha en que se interpuso el recurso, cuando deba ser resuelto por los presidentes de las Comisiones, según corresponda, ni a los ciento veinte días hábiles cuando se trate de recursos que sean competencia de sus Juntas de Gobierno.
+
+*Párrafo reformado DOF 25-06-2009*
+
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros deberán prever los mecanismos que eviten conflictos de interés entre el área que emite la resolución objeto del recurso y aquella que lo resuelve.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo adicionado DOF 06-02-2008*
 
@@ -4065,19 +4203,11 @@ Se deroga.
 
 *Artículo derogado DOF 30-12-2005*
 
-##### Artículo 118-A.
+##### Artículo 118 A.
 
-La Comisión Nacional Bancaria y de Valores podrá revisar los modelos de contrato de adhesión utilizados por las instituciones de crédito.
+Se deroga
 
-Para efectos de este artículo se entenderá por contrato de adhesión aquél elaborado unilateralmente por una institución, que conste en documentos de contenido uniforme en los que se establezcan los términos y condiciones aplicables a las operaciones activas que celebre la institución.
-
-La revisión tendrá por objeto determinar que los modelos de contrato se ajusten a la presente Ley, a las disposiciones emitidas conforme a ella y a los demás ordenamientos aplicables, así como verificar que dichos instrumentos no contengan estipulaciones confusas o que no permitan a la clientela conocer claramente el alcance de las obligaciones de los contratantes.
-
-La Comisión podrá ordenar que se modifiquen los modelos de contratos de adhesión y, en su caso, suspender su utilización hasta en tanto sean modificados.
-
-La Comisión Nacional Bancaria y de Valores podrá ordenar a las instituciones de crédito que publiquen las características de las operaciones que formalicen con contratos de adhesión, en los términos que la propia Comisión indique.
-
-*Artículo adicionado DOF 17-11-1995*
+*Artículo adicionado DOF 17-11-1995. Derogado DOF 25-06-2009*
 
 ##### Artículo 118-B.
 
@@ -4095,7 +4225,9 @@ II. Se establezca en exclusiva o se imponga la apertura de cuentas o el uso de m
 
 Las instituciones adicionalmente deberán observar lo previsto en el artículo 17 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.
 
-La Comisión Nacional Bancaria y de Valores dará vista a la Comisión Federal de Competencia, cuando en el ejercicio de sus facultades detecte la existencia de alguna de las prácticas mencionadas en este artículo, a efecto de que esta última en el ámbito de su competencia, resuelva lo que conforme a derecho corresponda.
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros darán vista a la Comisión Federal de Competencia, cuando en el ejercicio de sus facultades detecten la existencia de alguna de las prácticas mencionadas en este artículo, a efecto de que esta última en el ámbito de su competencia, resuelva lo que conforme a derecho corresponda.
+
+*Párrafo reformado DOF 25-06-2009*
 
 *Artículo reformado DOF 17-11-1995. Derogado DOF 18-01-1999. Adicionado DOF 01-02-2008*
 
@@ -4767,9 +4899,11 @@ Lo dispuesto en este artículo se aplicará sin perjuicio de la obligación que 
 
 La supervisión de las entidades reguladas por la presente Ley estará a cargo de la Comisión Nacional Bancaria y de Valores, quien la llevará a cabo sujetándose a lo previsto en su Ley, en el Reglamento respectivo y en las demás disposiciones que resulten aplicables. La citada Comisión podrá efectuar visitas a las instituciones de crédito, que tendrán por objeto revisar, verificar, comprobar y evaluar las operaciones, organización, funcionamiento, los procesos, los sistemas de control interno, de administración de riesgos y de información, así como el patrimonio, la adecuación del capital a los riesgos, la calidad de los activos y, en general, todo lo que pudiendo afectar la posición financiera y legal, conste o deba constar en los registros, a fin de que las instituciones de crédito se ajusten al cumplimiento de las disposiciones que las rigen y a las sanas prácticas de la materia.
 
-Asimismo, la Comisión Nacional Bancaria y de Valores podrá investigar hechos, actos u omisiones de los cuales pueda presumirse la violación a esta Ley y demás disposiciones que de ella deriven.
+La supervisión de las entidades reguladas por la presente Ley respecto de lo previsto por los artículos 48 Bis 5, 94 Bis y 96 Bis, párrafos segundo, tercero y cuarto, así como de las materias expresamente conferidas por otras Leyes, estará a cargo de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, quien la llevará a cabo sujetándose a lo previsto en la Ley de Protección y Defensa al Usuario de Servicios Financieros, en el Reglamento respectivo y en las demás disposiciones que resulten aplicables. La Comisión Nacional Bancaria y de Valores a solicitud de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros efectuará visitas a las instituciones de crédito, que tendrán por objeto revisar, verificar, comprobar y evaluar que las instituciones de crédito se ajusten al cumplimiento de las disposiciones a que se refiere este párrafo.
 
-Las visitas podrán ser ordinarias, especiales y de investigación, las primeras se llevarán a cabo de conformidad con el programa anual que se establezca al efecto; las segundas serán aquellas que sin estar incluidas en el programa anual referido, se practiquen en cualquiera de los supuestos siguientes:
+Asimismo, las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, en sus respectivas competencias, podrán investigar hechos, actos u omisiones de los cuales pueda presumirse la violación a esta Ley y demás disposiciones que de ella deriven.
+
+Las visitas que efectúe la Comisión Nacional Bancaria y de Valores podrán ser ordinarias, especiales y de investigación, las primeras se llevarán a cabo de conformidad con el programa anual que se establezca al efecto; las segundas serán aquellas que sin estar incluidas en el programa anual referido, se practiquen en cualquiera de los supuestos siguientes:
 
 I. Para examinar y, en su caso, corregir situaciones especiales operativas.
 
@@ -4783,25 +4917,33 @@ V. Cuando se presenten actos, hechos u omisiones en una institución de crédito
 
 VI. Cuando deriven de la cooperación internacional.
 
-Las visitas de investigación se efectuarán siempre que la Comisión tenga indicios de los cuales pueda desprenderse la realización de alguna conducta que presuntamente contravenga lo previsto en esta Ley y demás disposiciones de carácter general que emanen de ella.
+Las visitas de investigación se efectuarán siempre que la Comisión Nacional Bancaria y de Valores tenga indicios de los cuales pueda desprenderse la realización de alguna conducta que presuntamente contravenga lo previsto en esta Ley y demás disposiciones de carácter general que emanen de ella.
 
-En todo caso, las visitas a que se refiere este artículo se sujetarán a lo dispuesto en esta Ley, en la Ley de la Comisión Nacional Bancaria y de Valores, en el Reglamento a que se refiere el primer párrafo de este mismo artículo, así como a las demás disposiciones que resulten aplicables.
+En todo caso, las visitas a que se refiere este artículo se sujetarán a lo dispuesto en esta Ley, en la Ley de la Comisión Nacional Bancaria y de Valores, en los Reglamentos a que se refiere el primer y segundo párrafos de este mismo artículo, así como a las demás disposiciones que resulten aplicables.
 
 Cuando, en el ejercicio de la función prevista en este artículo, la Comisión Nacional Bancaria y de Valores así lo requiera, podrá contratar los servicios de auditores y de otros profesionistas que le auxilien en dicha función.
 
-La vigilancia se efectuará a través del análisis de la información contable, legal, económica, financiera, administrativa, de procesos y de procedimientos que obtenga la Comisión con base en las disposiciones que resulten aplicables, con la finalidad de evaluar el apego a la normativa que rige a las instituciones de crédito, así como la estabilidad y correcto funcionamiento de éstas.
+La vigilancia por parte de la Comisión Nacional Bancaria y de Valores se efectuará a través del análisis de la información contable, legal, económica, financiera, administrativa, de procesos y de procedimientos que obtenga dicha Comisión con base en las disposiciones que resulten aplicables, con la finalidad de evaluar el apego a la normativa que rige a las instituciones de crédito, así como la estabilidad y correcto funcionamiento de éstas.
+
+La vigilancia por parte de la Comisión para la Protección y Defensa de los Usuarios de Servicios Financieros se efectuará a través del análisis de la información que obtenga dicha Comisión con base en las disposiciones que resulten aplicables, con la finalidad de evaluar el apego a las normas jurídicas que sean de su competencia que rigen a las instituciones de crédito, así como la adecuada protección de los usuarios de servicios financieros.
 
 Sin perjuicio de la información y documentación que las instituciones de crédito deban proporcionarle periódicamente, la Comisión Nacional Bancaria y de Valores podrá, dentro del ámbito de las disposiciones aplicables, solicitarles la información y documentación que requiera para poder cumplir con su función de vigilancia.
 
-La Comisión Nacional Bancaria y de Valores como resultado de sus facultades de supervisión, podrá formular observaciones y ordenar la adopción de medidas tendientes a corregir los hechos, actos u omisiones irregulares que haya detectado con motivo de dichas funciones, en términos de esta Ley.
+Las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros como resultado de sus facultades de supervisión, podrán formular observaciones y ordenar la adopción de medidas tendientes a corregir los hechos, actos u omisiones irregulares que hayan detectado con motivo de dichas funciones, en términos de esta Ley.
 
-*Artículo reformado DOF 04-06-2001, 01-02-2008*
+La Secretaría de Hacienda y Crédito Público en ejercicio de las atribuciones que le confiere el artículo 5o. de la presente Ley, resolverá las consultas que se presenten respecto del ámbito de competencia en materia de supervisión que corresponde a las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros.
+
+*Artículo reformado DOF 04-06-2001, 01-02-2008, 25-06-2009*
 
 ##### Artículo 134.
 
-La vigilancia consistirá en cuidar que las instituciones cumplan con las disposiciones de esta Ley y las que deriven de la misma, y atiendan las observaciones e indicaciones de la Comisión, como resultado de las visitas de inspección practicadas.
+La vigilancia consistirá en cuidar que las instituciones cumplan con las disposiciones de esta Ley y las que deriven de la misma, y atiendan las observaciones e indicaciones de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, como resultado de las visitas de inspección practicadas por la Comisión Nacional Bancaria y de Valores.
 
-Las medidas adoptadas en ejercicio de esta facultad serán preventivas para preservar la estabilidad y solvencia de las instituciones, y normativas para definir criterios y establecer reglas y procedimientos a los que deban ajustar su funcionamiento, conforme a lo previsto en esta Ley.
+Las medidas adoptadas por la Comisión Nacional Bancaria y de Valores en ejercicio de esta facultad serán preventivas para preservar la estabilidad y solvencia de las instituciones, y normativas para definir criterios y establecer reglas y procedimientos a los que deban ajustar su funcionamiento, conforme a lo previsto en esta Ley.
+
+Las medidas adoptadas por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros en ejercicio de su facultad de supervisión serán preventivas para la adecuada protección de los usuarios de servicios financieros, conforme a lo previsto en esta y otras Leyes.
+
+*Artículo reformado DOF 25-06-2009*
 
 ##### Artículo 134 Bis.
 
@@ -4945,11 +5087,15 @@ La Comisión Nacional Bancaria y de Valores emitirá reglas prudenciales, de reg
 
 ##### Artículo 135.
 
-Las instituciones de crédito y las sociedades sujetas a la inspección y vigilancia de la Comisión, estarán obligadas a prestar a los inspectores todo el apoyo que se les requiera, proporcionando los datos, informes, registros, libros de actas, auxiliares, documentos, correspondencia y en general, la documentación que los mismos estimen necesaria para el cumplimiento de su cometido; pudiendo tener acceso a sus oficinas, locales y demás instalaciones.
+Las instituciones de crédito y las sociedades sujetas a la inspección y vigilancia de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros, estarán obligadas a prestar a los inspectores todo el apoyo que se les requiera, proporcionando los datos, informes, registros, libros de actas, auxiliares, documentos, correspondencia y en general, la documentación que los mismos estimen necesaria para el cumplimiento de su cometido; pudiendo tener la Comisión Nacional Bancaria y de Valores acceso a sus oficinas, locales y demás instalaciones.
+
+*Artículo reformado DOF 25-06-2009*
 
 ##### Artículo 136.
 
-Los servidores públicos de la Comisión Nacional Bancaria y de Valores tendrán prohibido realizar operaciones con las instituciones sujetas a supervisión de esta última, en condiciones preferentes a las ofrecidas al público en general.
+Los servidores públicos de las Comisiones Nacionales Bancaria y de Valores y para la Protección y Defensa de los Usuarios de Servicios Financieros tendrán prohibido realizar operaciones con las instituciones sujetas a supervisión de dichas comisiones, en condiciones preferentes a las ofrecidas al público en general.
+
+*Párrafo reformado DOF 25-06-2009*
 
 Dichos servidores públicos deberán cumplir con los requisitos del perfil del puesto que determine la referida Comisión, conforme a lo dispuesto por la Ley del Servicio Profesional de Carrera en la Administración Pública Federal.
 
@@ -6462,3 +6608,143 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de junio de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 56 de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 23 de marzo de 2009*
+
+**ÚNICO.-** Se reforma el artículo 56 del Capítulo II “De las Operaciones Pasivas” de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+..........
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de febrero de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de marzo de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, y se reforma la fracción X del artículo 5o. de la Ley Orgánica de Nacional Financiera.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2009*
+
+**Artículo Primero.** Se reforman los artículos 31, tercer párrafo, y 55 Bis 1; y se adiciona el artículo 55 Bis 2 a la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Artículo Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Instituciones de Crédito, la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y la Ley de Protección y Defensa al Usuario de Servicios Financieros.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2009*
+
+**ARTÍCULO PRIMERO.-** Se reforman los artículos; 94 Bis; 96 Bis; 98 Bis; 106, fracción XX; 107 Bis, primer párrafo y fracción VI; 109 Bis, último párrafo; 109 Bis 1, primero, cuarto y último párrafos; 109 Bis 2, primer párrafo y fracción I; 109 Bis 3; 109 Bis 5, segundo y último párrafos; 109 Bis 6; 109 Bis 8; 110, primero, segundo y último párrafos; 110 Bis 1, tercero, cuarto y último párrafos; 119, último párrafo; 133; 134; 135 y 136 primer párrafo; se adicionan los artículos 48 Bis 5; 81 Bis; 108 Bis 2; y se deroga el inciso i) de la fracción IV del artículo 108, y 118-A de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.** Las nuevas atribuciones de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros para emitir disposiciones de carácter general previstas en las reformas y adiciones a la Ley de Instituciones de Crédito y la Ley para la Transparencia y Ordenamiento de los Servicios Financieros previstas en este Decreto entrarán en vigor a los ciento ochenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO TERCERO.** Las reformas, adiciones y derogaciones a la Ley de Protección y Defensa al Usuario de Servicios Financieros entrarán en vigor a los doscientos setenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO CUARTO.** La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros deberá efectuar las gestiones que sean necesarias para contar con una estructura orgánica que le permita dar cumplimiento a lo dispuesto por el presente decreto en los plazos de inicio de su vigencia.
+
+Las infracciones cometidas con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la Ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+**ARTÍCULO QUINTO.** En tanto la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros emita las disposiciones de carácter general a que se refieren las reformas contenidas en el presente Decreto, seguirán aplicándose las expedidas con anterioridad a la vigencia de la misma, en las materias correspondientes, en lo que no se oponga al presente Decreto.
+
+Al expedirse las disposiciones a que se refiere este artículo, se señalarán expresamente aquéllas a las que sustituyan o que queden derogadas.
+
+**ARTÍCULO SEXTO.** Se deroga la fracción XXXVII del artículo 4 de la Ley de la Comisión Nacional Bancaria y de Valores.
+
+México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Jose Manuel del Rio Virgen, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VI del artículo 46 Bis 1, de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2009*
+
+**Artículo Único.-** Se reforma la fracción VI del artículo 46 Bis 1, de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Sociedades Cooperativas, de la Ley de Ahorro y Crédito Popular, de la Ley de la Comisión Nacional Bancaria y de Valores y de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 13 de agosto de 2009*
+
+**ARTÍCULO QUINTO.** Se ADICIONAN las fracciones V y VI al Artículo 103 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+TRANSITORIO DEL ARTÍCULO QUINTO
+
+**ÚNICO.-** El presente Artículo entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+TRANSITORIOS DEL DECRETO
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto por el Artículo Segundo siguiente.
+
+**SEGUNDO.-** Las derogaciones efectuadas por el Artículo TERCERO del presente Decreto a los Artículos 4 Bis, 4 Bis 1, 4 Bis 2 y 4 Bis 3 de la Ley de Ahorro y Crédito Popular, así como por el Artículo SEXTO del presente Decreto al Artículo Séptimo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular” publicado en el Diario Oficial de la Federación el 27 de mayo de 2005, entrarán en vigor a los 180 días naturales siguientes a la publicación del presente Decreto.
+
+**TERCERO.-** En tanto la Comisión Nacional Bancaria y de Valores emite las disposiciones de carácter general a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, seguirán aplicándose las emitidas por dicha Comisión en términos de la Ley de Ahorro y Crédito Popular.
+
+**CUARTO.-** Las referencias que otras Leyes, reglamentos o disposiciones hagan respecto de las Entidades de Ahorro y Crédito Popular, se entenderán efectuadas a las Sociedades Financieras Populares y Sociedades Cooperativas de Ahorro y Préstamo con Niveles de Operación I a IV.
+
+**QUINTO.-** El Ejecutivo Federal realizará sus mejores esfuerzos para difundir los beneficios de la presente reforma entre los ahorradores y las Sociedades Cooperativas de Ahorro y Préstamo.
+
+**SEXTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Margarita Arenas Guzman, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley de Instituciones de Crédito, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, y de la Ley del Banco de México.
+
+*Publicado en el Diario Oficial de la Federación el 25 de mayo de 2010*
+
+**ARTÍCULO SEGUNDO.** Se reforman los artículos 48 Bis 2 y 49 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Banco de México expedirá las disposiciones de carácter general a que se refiere el artículo 4 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros en un plazo de sesenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto.
+
+**Tercero.** Las Entidades contarán con un plazo de noventa días naturales, contados a partir del día siguiente a la entrada en vigor del presente Decreto, para dar cumplimiento a lo dispuesto por el artículo 4 Bis 1 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros y 48 Bis 2 de la Ley de Instituciones de Crédito en materia de producto básico de tarjeta de crédito.
+
+**Cuarto.** Las Personas que operen antes de la entrada en vigor del presente Decreto como Cámaras de Compensación en términos de lo dispuesto por los artículos 19 y 19 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, tendrán un plazo de noventa días naturales contados a partir de la fecha en que entren en vigor las disposiciones de carácter general que se emitan al amparo de los citados preceptos, para presentar la solicitud de autorización respectiva.
+
+**Quinto.** Las Sociedades contarán con un plazo de ciento ochenta días naturales contados a partir del día siguiente de la entrada en vigor del presente Decreto para cumplir con las obligaciones a que se refieren los artículos 2 y 36 Bis de la Ley para Regular las Sociedades de Información Crediticia.
+
+Las Sociedades de Información Crediticia contarán con un plazo de hasta ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto para presentar a la Comisión el acuerdo mencionado en el artículo 36 de la citada Ley.
+
+Las sociedades de información crediticia deberán obtener la autorización de la Comisión Nacional Bancaria y de Valores respecto de las tarifas que dichas sociedades deberán ofrecer a sus Usuarios por los reportes de crédito, en términos del artículo 36 Bis de la Ley para Regular las Sociedades de Información Crediticia dentro de los ciento ochenta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+**Sexto.** Para los efectos del artículo 20, las Sociedades deberán eliminar, en un plazo no mayor a 90 días naturales, de sus bases de datos los registros cuyo origen no haya sido informado por los Usuarios con anterioridad a la presente reforma. Para su reinscripción, los Usuarios deberán especificar las fechas de origen del crédito y de su primer incumplimiento, éste último no podrá ser mayor a 72 meses.
+
+México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
