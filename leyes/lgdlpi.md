@@ -3,21 +3,23 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: null
+last_reform_dof: 2010-06-18
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
-archived: https://web.archive.org/web/20081216101251/http://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
-source_sha256: 79141aea0d11467ab6445b941a3381be52784a956568cf8a5251a6e1ccf22c9c
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815145451/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257.doc
+source_sha256: 5c96d21e2b47cae55779abf9d61651608c445002b88392d914438ede90211759
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
 
 # LEY GENERAL DE DERECHOS LINGÜÍSTICOS DE LOS PUEBLOS INDÍGENAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 2003
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 2003
+Últimas reformas publicadas DOF 18-06-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,9 +129,17 @@ XI. Apoyar la formación y acreditación profesional de intérpretes y traductor
 
 XII. Garantizar que las instituciones, dependencias y oficinas públicas cuenten con personal que tenga conocimientos de las lenguas indígenas nacionales requeridas en sus respectivos territorios;
 
-XIII. Establecer políticas, acciones y vías para proteger y preservar el uso de las lenguas y culturas nacionales de los migrantes indígenas en el territorio nacional y en el extranjero, y
+XIII. Establecer políticas, acciones y vías para proteger y preservar el uso de las lenguas y culturas nacionales de los migrantes indígenas en el territorio nacional y en el extranjero;
 
-XIV. Propiciar y fomentar que los hablantes de las lenguas indígenas nacionales participen en las políticas que promuevan los estudios que se realicen en los diversos órdenes de gobierno, espacios académicos y de investigación.
+*Fracción reformada DOF 06-04-2010*
+
+XIV. Propiciar y fomentar que los hablantes de las lenguas indígenas nacionales participen en las políticas que promuevan los estudios que se realicen en los diversos órdenes de gobierno, espacios académicos y de investigación, y
+
+*Fracción reformada DOF 06-04-2010*
+
+XV. Instrumentar las medidas necesarias para que en los municipios indígenas del país, las señales informativas de nomenclatura oficial así como sus topónimos, sean inscritos en español y en las lenguas originarias de uso en el territorio.
+
+*Fracción adicionada DOF 06-04-2010*
 
 ## Capítulo IV · DEL INSTITUTO NACIONAL DE LENGUAS INDÍGENAS
 
@@ -143,7 +153,9 @@ b) Promover programas, proyectos y acciones para vigorizar el conocimiento de la
 
 c) Ampliar el ámbito social de uso de las lenguas indígenas nacionales y promover el acceso a su conocimiento; estimular la preservación, conocimiento y aprecio de las lenguas indígenas en los espacios públicos y los medios de comunicación, de acuerdo a la normatividad en la materia.
 
-d) Establecer la normatividad y formular programas para certificar y acreditar a técnicos y profesionales bilingües. Impulsar la formación de especialistas en la materia, que asimismo sean conocedores de la cultura de que se trate, vinculando sus actividades y programas de licenciatura y postgrado, así como a diplomados y cursos de especialización, actualización y capacitación.
+d) Establecer la normatividad y formular programas para certificar y acreditar a técnicos, intérpretes, traductores y profesionales bilingües. Impulsar la formación de especialistas en la materia, que asimismo sean conocedores de la cultura de que se trate, vinculando sus actividades y programas de licenciatura y postgrado, así como a diplomados y cursos de especialización, actualización y capacitación.
+
+*Inciso reformado DOF 18-06-2010*
 
 e) Formular y realizar proyectos de desarrollo lingüístico, literario y educativo.
 
@@ -221,7 +233,9 @@ Para garantizar el cumplimiento de las obligaciones y atribuciones señaladas en
 
 ### ARTÍCULO 23.
 
-Las relaciones laborales del Instituto Nacional de Lenguas Indígenas y sus trabajadores se regirán por la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del Apartado A del artículo 123 Constitucional.
+Las relaciones laborales del Instituto Nacional de Lenguas Indígenas y sus trabajadores se regirán por la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B del artículo 123 Constitucional.
+
+*Artículo reformado DOF 18-06-2010*
 
 ### ARTÍCULO 24.
 
@@ -254,3 +268,53 @@ Las autoridades, instituciones, servidores y funcionarios públicos que contrave
 México, D.F., a 15 de diciembre de 2002.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Adela Cerezo Bautista, Secretario.- Rúbricas.
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de marzo de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona una fracción XV al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 6 de abril de 2010*
+
+**Artículo Único.-** Se adiciona una fracción XV al artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 23 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Georgina Trujillo Zentella, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de marzo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 18 de junio de 2010*
+
+**Artículo Único.** Se reforma el inciso d) del artículo 14 de la Ley General de Derechos Lingüísticos de los pueblos indígenas para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**ÚNICO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 23 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 18 de junio de 2010*
+
+**Artículo Único.-** Se reforma el artículo 23 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 6 de abril de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Terán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
