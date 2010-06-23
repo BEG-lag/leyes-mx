@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2008-01-21
+last_reform_dof: 2010-06-23
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-archived: https://web.archive.org/web/20080313044826/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-source_sha256: 3f14e7fa3b8ee7d44a1c4eb60d160cbe9d6d6bbdc93533975268b8534c7ab8ab
-retrieved: 2008-03-13
+archived: https://web.archive.org/web/20110815150519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213.doc
+source_sha256: 35122a4434aa3ae2fbbb3765e31f0fee4526c02489b32624988b783f47bfde35
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-01-2008
+Última reforma publicada DOF 23-06-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -431,7 +431,9 @@ Los ejemplares de la Bandera Nacional destinados al comercio, deberán satisface
 
 ### ARTÍCULO 34.
 
-La Banda Presidencial constituye una forma de presentación de la Bandera Nacional y es emblema del Poder Ejecutivo Federal, por lo que sólo podrá ser portada por el Presidente de la República, y tendrá los colores de la Bandera Nacional en franjas de igual anchura colocadas longitudinalmente, correspondiendo el color de verde a la franja superior. Llevará el Escudo Nacional sobre los tres colores, bordado en hilo dorado, a la altura del pecho del portador, y los extremos de la Banda rematarán con un fleco dorado.
+La banda presidencial constituye una forma de presentación de la Bandera Nacional y es emblema del Poder Ejecutivo Federal, por lo que sólo podrá ser portada por el Presidente de la República, y tendrá los colores de la Bandera Nacional en franjas de igual anchura colocadas longitudinalmente, correspondiendo el color rojo a la franja superior. Llevará el Escudo Nacional sobre los tres colores, bordado en hilo dorado, a la altura del pecho del portador, y los extremos de la banda rematarán con un fleco dorado.
+
+*Artículo reformado DOF 23-06-2010*
 
 ### ARTÍCULO 35.
 
@@ -886,3 +888,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 11 de diciembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Jacinto Gomez Pasillas, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 34 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 23 de junio de 2010*
+
+**Artículo Único.** Se reforma el artículo 34 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
