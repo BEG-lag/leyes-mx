@@ -3,12 +3,12 @@ title: Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio
 abbreviation: LRART5 PROF
 slug: lrart5_prof
 published_dof: 1945-05-26
-last_reform_dof: 1993-12-22
+last_reform_dof: 2010-08-19
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc
-archived: https://web.archive.org/web/20081216105039/http://www.diputados.gob.mx/LeyesBiblio/doc/208.doc
-source_sha256: 00c899ee82c4f39284d277c5a9c4b3a1b279f4cecb361ed8f153c91627400b9d
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20130626055603/http://www.diputados.gob.mx/LeyesBiblio/doc/208.doc
+source_sha256: bb6dd58fddcfe4a58a255e52d6e2f1959087894200087fd0364d57f867a6ac85
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart5_prof.htm
 history_since: 1993-12-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 1945
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-1993
+Última reforma publicada DOF 19-08-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -213,9 +213,17 @@ XI.- Anotar los datos relativos a las universidades o escuelas profesionales ext
 
 XII.- Publicar, en el mes de enero de cada año, la lista de los profesionistas titulados en los planteles de preparación profesional durante el año anterior;
 
-XIII.- Proporcionar a los interesados informes en asuntos de la competencia de la Dirección, y
+XIII.- Proporcionar a los interesados informes en asuntos de la competencia de la Dirección;
 
-XIV.- Las demás que le fijen las leyes y reglamentos.
+*Fracción reformada DOF 19-08-2010*
+
+XIV.- Integrar y mantener una base de datos actualizada con la información señalada en las fracciones II, V y VII de este artículo, misma que deberá ser compartido en los términos de la Ley General del Sistema Nacional de Seguridad Pública, y
+
+*Fracción adicionada DOF 19-08-2010*
+
+XV.- Las demás que le fijen las leyes y reglamentos.
+
+*Fracción recorrida DOF 19-08-2010*
 
 ## CAPITULO V · Del ejercicio profesional
 
@@ -716,3 +724,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de diciembre de 1993.- Dip. Cuauhtémoc López Sánchez, Presidente.- Sen. Eduardo Robledo Rincón, Presidente.- Dip. Juan Adrián Ramírez García, Secretario.- Sen. Israel Soberanis Nogueda, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los quince días del mes de diciembre de mil novecientos noventa y tres.- Carlos Salinas de Gortari.- Rúbrica.- El Secretario de Gobernación, José Patrocinio González Blanco Garrido.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes; de la Ley General de Educación; de la Ley de Asociaciones Religiosas y Culto Público; de la Ley Federal de Protección al Consumidor y de la Ley Reglamentaria del Artículo 5 Constitucional relativo al ejercicio de las profesiones en el Distrito Federal.
+
+*Publicado en el Diario Oficial de la Federación el 19 de agosto de 2010*
+
+**ARTÍCULO SÉPTIMO.-** Se adiciona la fracción XIV, recorriéndose la actual fracción XIV para ser fracción XV al artículo 23 de la Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en el Distrito Federal, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las acciones que, en su caso, deba realizar la Secretaría de Educación Pública para dar cumplimiento a lo dispuesto por el presente Decreto, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vázquez Aguilar, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de agosto de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
