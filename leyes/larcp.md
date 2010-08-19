@@ -3,12 +3,12 @@ title: Ley de Asociaciones Religiosas y Culto Público
 abbreviation: LARCP
 slug: larcp
 published_dof: 1992-07-15
-last_reform_dof: 2006-04-24
-articles: 36
+last_reform_dof: 2010-08-19
+articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/24.doc
-archived: https://web.archive.org/web/20070110200426/http://www.diputados.gob.mx:80/LeyesBiblio/doc/24.doc
-source_sha256: a6d030e82037895babd6b71c4144791978ed44fd95d471df5ba4dbbdd1411e9d
-retrieved: 2007-01-10
+archived: https://web.archive.org/web/20110206100409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/24.doc
+source_sha256: c9088d8619377d14064a622c4a5a258a8d9ae59d1e59b8d94b33b201d0f42b32
+retrieved: 2011-02-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larcp.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-04-2006
+Última reforma publicada DOF 19-08-2010
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,7 +61,13 @@ f) Asociarse o reunirse pacíficamente con fines religiosos.
 
 #### ARTICULO 3o.
 
-El Estado mexicano es laico. El mismo ejercerá su autoridad sobre toda manifestación religiosa, individual o colectiva, sólo en lo relativo a la observancia de las leyes, conservación del orden y la moral públicos y la tutela de derechos de terceros. El Estado no podrá establecer ningún tipo de preferencia o privilegio en favor de religión alguna. Tampoco a favor o en contra de ninguna iglesia ni agrupación religiosa.
+El Estado mexicano es laico. El mismo ejercerá su autoridad sobre toda manifestación religiosa, individual o colectiva, sólo en lo relativo a la observancia de la Constitución, Tratados Internacionales ratificados por México y demás legislación aplicable y la tutela de derechos de terceros.
+
+*Párrafo reformado DOF 19-08-2010*
+
+El Estado no podrá establecer ningún tipo de preferencia o privilegio en favor de religión alguna. Tampoco a favor o en contra de ninguna iglesia ni agrupación religiosa.
+
+*Párrafo adicionado DOF 19-08-2010*
 
 Los documentos oficiales de identificación no contendrán mención sobre las creencias religiosas del individuo.
 
@@ -111,13 +117,17 @@ I. Sujetarse siempre a la Constitución y a las leyes que de ella emanan, y resp
 
 *Fracción reformada DOF 24-04-2006*
 
-II. Abstenerse de perseguir fines de lucro o preponderantemente económicos, y
+II.- Abstenerse de perseguir fines de lucro o preponderantemente económicos;
 
-*Fracción reformada DOF 24-04-2006*
+*Fracción reformada DOF 24-04-2006, 19-08-2010*
 
-III. Respetar en todo momento los cultos y doctrinas ajenos a su religión, así como fomentar el diálogo, la tolerancia y la convivencia entre las distintas religiones y credos con presencia en el país.
+III. Respetar en todo momento los cultos y doctrinas ajenos a su religión, así como fomentar el diálogo, la tolerancia y la convivencia entre las distintas religiones y credos con presencia en el país, y
 
-*Fracción adicionada DOF 24-04-2006*
+*Fracción adicionada DOF 24-04-2006. Reformada DOF 19-08-2010*
+
+IV. Propiciar y asegurar el respeto integral de los derechos humanos de las personas.
+
+*Fracción adicionada DOF 19-08-2010*
 
 #### ARTICULO 9o.
 
@@ -154,6 +164,14 @@ Los representantes de las asociaciones religiosas deberán ser mexicanos y mayor
 #### ARTICULO 12.
 
 Para los efectos de esta Ley, se consideran ministros de culto a todas aquellas personas mayores de edad a quienes las asociaciones religiosas a que pertenezcan confieran ese carácter. Las asociaciones religiosas deberán notificar a la Secretaría de Gobernación su decisión al respecto. En caso de que las asociaciones religiosas omitan esa notificación, o en tratándose de iglesias o agrupaciones religiosas, se tendrán como ministros de culto a quienes ejerzan en ellas como principal ocupación, funciones de dirección, representación u organización.
+
+#### ARTICULO 12 Bis.
+
+Los ministros de culto, los asociados y los representantes de las asociaciones religiosas, incluyendo al personal que labore, apoye o auxilie, de manera remunerada o voluntaria, en las actividades religiosas de dichas asociaciones, deberán informar en forma inmediata a la autoridad correspondiente la probable comisión de delitos, cometidos en ejercicio de su culto o en sus instalaciones.
+
+Cuando se cometa un delito en contra de niñas, niños o adolescentes, las personas a que se refiere el párrafo anterior deberán informar esos mismos hechos en forma inmediata a los tutores o a quienes ejerzan la patria potestad de aquellos.
+
+*Artículo adicionado DOF 19-08-2010*
 
 #### ARTICULO 13.
 
@@ -311,9 +329,21 @@ IX. Convertir un acto religioso en reunión de carácter político;
 
 X. Oponerse a las Leyes del País o a sus instituciones en reuniones públicas;
 
-XI. Realizar actos o permitir aquellos que atenten contra la integridad, salvaguarda y preservación de los bienes que componen el patrimonio cultural del país, y que están en uso de las iglesias, agrupaciones o asociaciones religiosas, así como omitir las acciones que sean necesarias para lograr que dichos bienes sean preservados en su integridad y valor; y,
+XI.- Realizar actos o permitir aquellos que atenten contra la integridad, salvaguarda y preservación de los bienes que componen el patrimonio cultural del país, y que están en uso de las iglesias, agrupaciones o asociaciones religiosas, así como omitir las acciones que sean necesarias para lograr que dichos bienes sean preservados en su integridad y valor;
 
-XII. Las demás que se establecen en la presente ley y otros ordenamientos aplicables.
+*Fracción reformada DOF 19-08-2010*
+
+XII.- Omitir las acciones contempladas en el artículo 12 Bis de la presente ley;
+
+*Fracción adicionada DOF 19-08-2010*
+
+XIII.- La comisión de delitos cometidos en ejercicio de su culto o en sus instalaciones, y
+
+*Fracción adicionada DOF 19-08-2010*
+
+XIV. Las demás que se establecen en la presente ley y otros ordenamientos aplicables.
+
+*Fracción recorrida DOF 19-08-2010*
 
 #### ARTICULO 30.
 
@@ -333,9 +363,17 @@ I. Naturaleza y gravedad de la falta o infracción;
 
 II. La posible alteración de la tranquilidad social y el orden público que suscite la infracción;
 
-III. Situación económica y grado de instrucción del infractor; y,
+III.- Situación económica y grado de instrucción del infractor;
 
-IV. La reincidencia, si la hubiere.
+*Fracción reformada DOF 19-08-2010*
+
+IV. La reincidencia, si la hubiere, y
+
+*Fracción reformada DOF 19-08-2010*
+
+V. El daño causado.
+
+*Fracción adicionada DOF 19-08-2010*
 
 #### ARTICULO 32.
 
@@ -420,3 +458,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciocho días del mes de abril de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Código Penal Federal; del Código Federal de Procedimientos Penales; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes; de la Ley General de Educación; de la Ley de Asociaciones Religiosas y Culto Público; de la Ley Federal de Protección al Consumidor y de la Ley Reglamentaria del Artículo 5 Constitucional relativo al ejercicio de las profesiones en el Distrito Federal.
+
+*Publicado en el Diario Oficial de la Federación el 19 de agosto de 2010*
+
+**ARTÍCULO QUINTO.-** Se reforma el artículo 3o. y se adiciona una fracción IV al artículo 8o.; un artículo 12 Bis; las fracciones XII y XIII al artículo 29, recorriéndose la actual fracción XII para pasar a ser XIV y una fracción V al artículo 31, todos de la Ley de Asociaciones Religiosas y Culto Público, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vázquez Aguilar, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de agosto de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
