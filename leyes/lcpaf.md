@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2005-10-25
+last_reform_dof: 2010-11-04
 articles: 84
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-archived: https://web.archive.org/web/20081216103631/http://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-source_sha256: b42188d36ac504f851bd1c93f45c1fe916d2e4e495e051f969de6f070ffe7f99
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815140629/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27.doc
+source_sha256: 9f252b46f9645c8550023d7204ceaee7c8b553d83adc0366db3e5bab84428f6f
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-10-2005
+Última reforma publicada DOF 04-11-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -145,7 +145,9 @@ Se requiere de concesión para construir, operar, explotar, conservar y mantener
 
 Las concesiones se otorgarán a mexicanos o sociedades constituidas conforme a las leyes mexicanas, en los términos que establezcan esta Ley y los reglamentos respectivos.
 
-Las concesiones se otorgarán hasta por un plazo de 30 años, y podrán ser prorrogadas hasta por un plazo equivalente al señalado originalmente, siempre que el concesionario hubiere cumplido con las condiciones impuestas y lo solicite durante la última quinta parte de su vigencia y a más tardar un año antes de su conclusión.
+Las concesiones se otorgarán hasta por un plazo de 30 años. Éstas podrán ser prorrogadas, hasta por un plazo equivalente al señalado originalmente, en cualquier momento después del primer tercio de la vigencia de las mismas, cuando a juicio de la Secretaría, se justifique la necesidad de realizar inversiones que no se hubiesen previsto en las condiciones originales de los títulos de concesión respectivos. También podrán ser prorrogadas, en cualquier momento durante su vigencia, cuando se presenten causas que lo justifiquen, no atribuibles a los concesionarios, entre los que se incluyan demoras en la liberación del derecho de vía. A fin de que la prórroga pueda ser considerada, el concesionario deberá haber cumplido con las condiciones impuestas. En ambos casos, la Secretaría deberá obtener el registro a que se refieren las fracciones II y III del artículo 34 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Párrafo reformado DOF 04-11-2010*
 
 La Secretaría contestará en definitiva las solicitudes de prórroga a que se refiere el párrafo anterior, dentro de un plazo de 60 días naturales contado a partir de la fecha de presentación de la misma debidamente requisitada y establecerá las nuevas condiciones de la concesión, para lo cual deberá tomar en cuenta la inversión, los costos futuros de ampliación y mejoramiento y las demás proyecciones financieras y operativas que considere la rentabilidad de la concesión.
 
@@ -930,3 +932,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 8 de septiembre de 2005.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Micaela Aguilar González, Secretario.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veinte días del mes de octubre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforma el tercer párrafo del artículo 6o. de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 4 de noviembre de 2010*
+
+**Único.-** Se reforma el tercer párrafo del artículo 6o. de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas aquellas disposiciones legales y administrativas que se opongan al presente Decreto.
+
+México, D. F., a 14 de octubre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de noviembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
