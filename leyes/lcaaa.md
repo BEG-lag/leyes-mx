@@ -3,25 +3,25 @@ title: Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociac
 abbreviation: LCAAA
 slug: lcaaa
 published_dof: 1932-08-27
-last_reform_dof: 1936-05-12
+last_reform_dof: 2010-11-30
 articles: 19
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc
-archived: https://web.archive.org/web/20081216095650/http://www.diputados.gob.mx/LeyesBiblio/doc/23.doc
-source_sha256: 1484d9820a6c86f28707dd90cd21019337e63f1a875ac4d86e32a41c8e66cc8e
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815145425/http://www.diputados.gob.mx:80/LeyesBiblio/doc/23.doc
+source_sha256: 02afc9c89b19361bf58d2322bf3fa29610d435a7e7a4e923f01dff0128bda331
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa.htm
 history_since: 1936-05-12
 ---
 
-# LEY DE ASOCIACIONES AGRÍCOLAS
+# LEY SOBRE CÁMARAS AGRÍCOLAS, QUE EN LO SUCESIVO SE DENOMINARÁN ASOCIACIONES AGRÍCOLAS
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 27 de agosto de 1932
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-05-1936
+Última reforma publicada DOF 30-11-2010
 
-> Nota: El artículo segundo transitorio de la Ley de Asociaciones Ganaderas, publicada en el Diario Oficial de la Federación el 12 de mayo de 1936, derogó la presente Ley de Asociaciones Agrícolas “únicamente por lo que se refiere a la constitución, organización y funcionamiento general, de las asociaciones e instituciones filiales a ellas, que dediquen sus actividades a la Industria Animal”.
+> Nota: El Artículo Segundo Transitorio de la Ley de Asociaciones Ganaderas, publicada en el Diario Oficial de la Federación el 12 de mayo de 1936, derogó la presente Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas “únicamente por lo que se refiere a la constitución, organización y funcionamiento general, de las asociaciones e instituciones filiales a ellas, que dediquen sus actividades a la Industria Animal”.
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -31,7 +31,7 @@ PASCUAL ORTIZ RUBIO, Presidente Constitucional de los Estados Unidos Mexicanos, 
 
 Que en uso de las facultades que me ha concedido el Congreso de la Unión por Decreto del 21 de enero del año en curso, he tenido a bien expedir la siguiente
 
-LEY SOBRE CAMARAS AGRICOLAS, QUE EN LO SUCESIVO SE DENOMINARÁN ASOCIACIONES AGRICOLAS
+LEY SOBRE CAMARAS AGRICOLAS, QUE EN LO SUCESIVO SE DENOMINARAN ASOCIACIONES AGRICOLAS
 
 ## CAPITULO I · Constitución y objeto de las Asociaciones Agrícolas
 
@@ -41,11 +41,13 @@ La presente Ley se expide para fijar las bases de la organización y del funcion
 
 ### ARTICULO 2º.
 
-Las Asociaciones Agrícolas se constituirán con la unión de los productores agrícolas del país a fin de promover en general al desarrollo de las actividades agrícolas de la Nación, así como a la protección de los intereses económicos de sus agremiados, de acuerdo con las finalidades indicadas en el artículo siguiente.
+Las Asociaciones Agrícolas se constituirán con la unión de los productores agrícolas del país a fin de promover en general al desarrollo de las actividades agrícolas de la Nación, así como a la protección de los intereses económicos de sus agremiados, para ello deberán constituirse con apego al primer párrafo del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos y de la Ley de Desarrollo Rural Sustentable, de acuerdo con las finalidades indicadas en el artículo siguiente.
+
+*Artículo reformado DOF 30-11-2010*
 
 ### ARTICULO 3º.
 
-Las Asociaciones Agrícolas constituídas en los términos de está Ley tendrán las siguientes finalidades:
+Las Asociaciones Agrícolas constituidas en los términos de esta Ley tendrán las siguientes finalidades:
 
 I.- Organizar la producción agrícola dentro de normas racionales que propendan a mejorar la calidad de los productos, así como a la mejor distribución de ellos, para lo cual se procurará la implantación de métodos científicos más adecuados de explotación agrícola.
 
@@ -61,6 +63,10 @@ VI.- Fomentar, cuando las condiciones sociales y económicas de los productores 
 
 VII.- Representar ante las autoridades los intereses comunes de sus asociados y proponer las medidas que estimen más adecuadas para la protección y defensa de dichos intereses.
 
+VIII.- Impulsar la participación de las mujeres en el desarrollo económico, a través de la organización de cadenas productivas y comercializadoras de productos agrícolas, constituidas por mujeres; o en igualdad de trato y oportunidades entre mujeres y hombres.
+
+*Fracción adicionada DOF 30-11-2010*
+
 ## CAPITULO II · Organización de las Asociaciones Agrícolas
 
 ### ARTICULO 4º.
@@ -69,9 +75,9 @@ Los productores agrícolas de la República podrán reunirse en asociaciones de 
 
 ### ARTICULO 5º.
 
-Las Asociaciones Locales se denominarán "Asociaciones Agrícolas Locales", y estarán integradas por productores especializados. Para los efectos de este artículo, se entiende por productores especializados aquellos cuya actividad predominante se dedique a un cultivo o a una rama especiales de la economía rural.
+Las Asociaciones Locales se denominarán “Asociaciones Agrícolas Locales”, y estarán integradas por productores especializados. Para los efectos de este artículo, se entiende por productores especializados a las mujeres y hombres cuya actividad predominante se dedique a un cultivo o a una rama especial de la economía rural.
 
-*Fe de erratas al artículo DOF 01-09-1932*
+*Fe de erratas al artículo DOF 01-09-1932. Reformado DOF 30-11-2010*
 
 ### ARTICULO 6º.
 
@@ -104,6 +110,10 @@ Se entiende por región agrícola la que, por la similaridad de actividades rura
 ### ARTICULO 12.
 
 La Confederación Nacional de Productores Agrícolas radicará en la capital de la República y funcionará con dos delegados propietarios y dos suplentes debidamente acreditados ante ella por las Uniones Regionales Agrícolas.
+
+Las Uniones Regionales Agrícolas también podrán acreditar ante esta Confederación la participación de delegadas propietarias y suplentes, para que en ella se encuentren representadas las Asociaciones Agrícolas conformadas por mujeres.
+
+*Párrafo adicionado DOF 30-11-2010*
 
 ### ARTICULO 13.
 
@@ -198,3 +208,21 @@ Si se insiste en el uso ilegal de alguna de las denominaciones a que antes se ha
 **SEGUNDO.-** Se derogan: La Ley de Asociaciones Agrícolas de 19 de agosto de 1932, únicamente por lo que se refiere a la constitución, organización y funcionamiento general, de las asociaciones e instituciones filiales a ellas, que dediquen sus actividades a la Industria Animal, así como todas las demás disposiciones que se opongan a los términos de la presente ley.
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, promulgo la presente ley en la residencia del Poder Ejecutivo Federal, en la ciudad de México, a los siete días del mes de abril de mil novecientos treinta y seis.- Lázaro Cárdenas.- Rúbrica.- El Secretario de Estado y del Despacho de Agricultura y Fomento, Saturnino Cedillo.- Rúbrica.- Al C. Lic. Silvano Barba González, Secretario de Gobernación.-Presente.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Asociaciones Agrícolas.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2010*
+
+**Artículo Único.** Se reforman los artículos 2o. y 5o. y se adiciona una fracción VIII al artículo 3o. y un segundo párrafo al artículo 12 de la Ley de Asociaciones Agrícolas, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las Uniones Regionales Agrícolas deberán acreditar en un plazo de noventa días posteriores a la fecha de su constitución, a las delegadas propietarias y suplentes, ante la Confederación Nacional de Productores Agrícolas, y las ya existentes, a partir de la entrada en vigor del presente Decreto.
+
+México, D.F., a 5 de octubre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de noviembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
