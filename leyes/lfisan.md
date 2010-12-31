@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2008-12-26
+last_reform_dof: 2010-12-31
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
-archived: https://web.archive.org/web/20090320081802/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123.doc
-source_sha256: 9f57d7b5e8799cde087cb1b72fbe030515068f0b62c24ea6ddd9d94df11b2f08
-retrieved: 2009-03-20
+archived: https://web.archive.org/web/20110301080659/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123.doc
+source_sha256: 5dc20ce48a865a3b1504ffb400993bd77a065e46d56b74c83b279d60f4289454
+retrieved: 2011-03-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 27-12-2006
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 26-12-2008
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 31-12-2010
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,7 @@ LEY FEDERAL DEL IMPUESTO SOBRE AUTOMOVILES NUEVOS
 
 ## Artículo 1o.
 
-“Están obligados al pago del impuesto sobre automóviles nuevos establecido en esta Ley, las personas físicas y las morales que realicen los actos siguientes:
+Están obligados al pago del impuesto sobre automóviles nuevos establecido en esta Ley, las personas físicas y las morales que realicen los actos siguientes:
 
 I. Enajenen automóviles nuevos. Se entiende por automóvil nuevo el que se enajena por primera vez al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos.
 
@@ -83,7 +83,7 @@ El valor a que se refiere el párrafo anterior, se aplicará aun en el caso de q
 
 En el caso de vehículos a que se refiere la fracción II del artículo 3o. de esta Ley, el impuesto se calculará aplicando la tasa señalada en esa fracción al precio de enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o importador.
 
-## ARTICULO 3o.
+## Artículo 3o.
 
 Para los efectos del artículo 2o. de esta Ley, se estará a lo siguiente:
 
@@ -159,13 +159,17 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$172,364.01. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$186,732.90. En el precio mencionado no se considerará el impuesto al valor agregado.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$172,364.02 y hasta \$218,327.74, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+28-12-2009, 09-12-2010, 31-12-2010
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008*
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$186,732.91 y hasta \$236,528.34, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
+
+28-12-2009, 09-12-2010, 31-12-2010
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -497,3 +501,117 @@ F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente
 
 México, D.F., a 16 de diciembre de 2008.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### ANEXO 15 de la Primera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2009, publicada el 7 de agosto de 2009.
+
+*Publicado en el Diario Oficial de la Federación el 17 de agosto de 2009*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2009
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2009.
+
+**Artículo 8o.** fracción II primer párrafo: \$172,364.01
+
+**Artículo 8o.** fracción II segundo párrafo: \$172,364.02 y hasta \$218,327.74
+
+………
+
+Atentamente
+
+México, D.F., a 4 de agosto de 2009.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### TERCERA Resolución de modificaciones a la Resolución Miscelánea Fiscal para 2009 y sus anexos 5, 8, 15 y 19.
+
+*Publicada en el Diario Oficial de la Federación el 28 de diciembre de 2009*
+
+**Transitorios**
+
+**Primero.** La presente Resolución entrará en vigor el 1 de enero de 2010.
+
+**Segundo.** Los contribuyentes que de conformidad con el contenido de las reglas 2.10.19., vigente en la Resolución Miscelánea Fiscal para 2001 y 2.9.8., vigente en la Resolución Miscelánea Fiscal para 2002, 2003, 2004 y 2005, que hubieran efectuado el pago, provisional, definitivo o del ejercicio, del ISR, IMPAC, IVA, IEPS, IVBSS o impuesto sustitutivo del crédito al salario, incluyendo retenciones, mediante transferencia electrónica de fondos, sin haber presentado a través de transmisión electrónica de datos o mediante formas oficiales, la declaración correspondiente a dicha transferencia, podrán asignar el pago realizado respecto de las obligaciones fiscales que corresponda.
+
+I. Para tal efecto, los contribuyentes a que se refiere el párrafo anterior deberán cumplir con lo siguiente:
+
+a) Que las obligaciones fiscales a las cuales se asignará el pago realizado mediante transferencia electrónica de fondos, correspondan al mismo periodo por el que se hizo originalmente dicha transferencia.
+
+b) Que la cantidad a pagar y el número de folio a 18 posiciones de la operación realizada que se asiente en el recuadro de la forma oficial a que se refiere la fracción II del presente artículo, sea igual a la cantidad pagada mediante el sistema de transferencia electrónica de fondos y al folio asignado.
+
+c) Que el pago total realizado mediante la transferencia electrónica de fondos, se asigne por única vez a las obligaciones fiscales que correspondan a través de la forma oficial respectiva, en los términos del presente artículo, debiéndose presentar una forma oficial por cada transferencia a asignar.
+
+d) Que la transferencia electrónica de fondos se haya realizado antes del 29 de agosto de 2005.
+
+Los saldos a favor que, en su caso, se declaren en las formas oficiales a que se refiere el presente artículo, se tendrán por manifestados en la fecha en que las mismas sean presentadas de conformidad con las fracciones anteriores. Asimismo, para efectos del cumplimiento de obligaciones fiscales, se considerará como fecha de presentación de la declaración, aquella en que sea recibida la forma oficial que contenga la declaración correspondiente, presentada para efectos de la asignación del pago de conformidad con la presente regla.
+
+II. El pago efectuado mediante transferencia electrónica de fondos, se deberá asignar mediante la presentación de las formas oficiales siguientes:
+
+a) Tratándose de pagos provisionales y definitivos de los impuestos citados, se utilizarán las formas oficiales 1-E, 1-D, 1-D1 y 17, contenidas en el Anexo 1, debiendo anotar el número de folio de la citada transferencia en el espacio designado para ello en la forma oficial.
+
+b) Tratándose de declaraciones del ejercicio anteriores a 2002 de los citados impuestos, se utilizarán las formas oficiales 2, 2-A, 3, 4, 13 y 13-A, contenidas en el Anexo 1, anotando el número de folio de la transferencia en el espacio designado para ello en la forma oficial.
+
+La asignación de transferencias electrónicas de fondos que se efectúe de conformidad con el procedimiento anterior, que hubieran sido pagadas dentro de los plazos establecidos en las disposiciones fiscales, no dará lugar a la actualización de contribuciones ni a la causación de recargos por las obligaciones fiscales que se dejaron de asignar mediante la declaración correspondiente. Tratándose de la asignación de transferencias electrónicas de fondos, que correspondan a declaraciones complementarias, extemporáneas o de corrección fiscal, únicamente procederá su asignación cuando la transferencia efectuada contenga la actualización, recargos y, en su caso, la multa por corrección, correspondientes a la fecha en que se realizó la transferencia electrónica de fondos, sin que en este caso dé lugar a actualización de contribuciones ni a la causación de recargos por dicha asignación.
+
+III. La forma oficial en la cual se hace la asignación de pagos a que se refiere la fracción anterior, se deberá presentar ante la ALSC que corresponda al domicilio fiscal del contribuyente.
+
+Lo dispuesto en este artículo, también será aplicable a los contribuyentes que estando obligados a realizar pagos provisionales o definitivos de julio de 2002 al 29 de agosto de 2005, fecha de publicación de la Cuarta Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2005, publicada en el DOF el 29 de agosto de 2005 y de los ejercicios de 2002, 2003 y 2004 del ISR, IMPAC, IVA, IEPS, IVBSS o impuesto sustitutivo de crédito al salario, incluyendo retenciones, según corresponda de conformidad con lo dispuesto en los Capítulos 2.14. a 2.19., lo hubieran efectuado mediante transferencia electrónica de fondos en los términos de la regla 2.9.8., vigente hasta el 29 de agosto de 2005, sin haber presentado, a través de transmisión electrónica de datos o mediante formas oficiales, la declaración correspondiente a dicha transferencia.
+
+Los contribuyentes a que se refiere este Artículo, podrán asignar hasta el 31 de diciembre de 2010, el pago realizado respecto de las obligaciones fiscales que corresponda mediante el procedimiento mencionado.
+
+**Tercero.** Los contribuyentes que de julio de 2002 al 29 de agosto de 2005, fecha de publicación de la Cuarta Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2005, hubieran efectuado indebidamente el pago de alguna de sus obligaciones fiscales correspondientes a dicho periodo o a los ejercicios de 2002, 2003 o 2004, mediante transferencia electrónica de fondos de conformidad con la regla 2.9.8., vigente en la Resolución Miscelánea Fiscal para 2002, 2003, 2004 y hasta el 29 de agosto de 2005 y que hubieran presentado declaración complementaria a través de los desarrollos electrónicos a que se refieren los Capítulos 2.14. a 2.19., podrán asignar el pago realizado mediante dicha transferencia, siempre que lo realicen de conformidad con lo dispuesto en el Artículo Transitorio anteriormente señalado.
+
+Los contribuyentes a que se refiere este Artículo, podrán asignar hasta el 31 de diciembre de 2010, el pago realizado respecto de las obligaciones fiscales que corresponda mediante el procedimiento mencionado.
+
+Atentamente.
+
+México, D. F., a 21 de diciembre de 2009.- En ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en el artículo 8 del Reglamento Interior del Servicio de Administración Tributaria, firma Jesús Rojas Ibañez, Administrador General Jurídico.- Rúbrica.
+
+……….
+
+Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2009
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2010.
+
+**Artículo 8o.** fracción II primer párrafo: \$179,017.26
+
+**Artículo 8o.** fracción II segundo párrafo: \$179,017.27 y hasta \$226,755.19
+
+……….
+
+Atentamente.
+
+México, D. F., a 21 de diciembre de 2009.- En ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en el artículo 8 del Reglamento Interior del Servicio de Administración Tributaria, firma Jesús Rojas Ibañez, Administrador General Jurídico.- Rúbrica.
+
+### ANEXO 15 de la Segunda Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2010, publicada el 3 de diciembre de 2010.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2010*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2010
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2010.
+
+**Artículo 8o.** fracción II primer párrafo: \$179,017.26
+
+**Artículo 8o.** fracción II segundo párrafo: \$179,017.27 y hasta \$226,755.19
+
+……….
+
+Atentamente
+
+México, D.F., a 18 de noviembre de 2010.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### ANEXOS 5, 7, 8, 10, 15, 17 y 19 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2010, publicada el 28 de diciembre de 2010.
+
+*Publicados en el Diario Oficial de la Federación el 31 de diciembre de 2010*
+
+Modificación al Anexo 15 de la Resolución Miscelánea Fiscal para 2010
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2011.
+
+**Artículo 8o.** fracción II primer párrafo: \$186,732.90
+
+**Artículo 8o.** fracción II segundo párrafo: \$186,732.91 y hasta \$236,528.34
+
+……….
+
+Atentamente.
+
+México, D. F., a 21 de diciembre de 2010.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en los artículos 2, apartado B, fracción V y 8, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, publicado en el Diario Oficial de la Federación el 22 de octubre de 2007, en vigor a partir del 23 de diciembre del mismo año, reformado mediante Decreto publicado en el mismo órgano informativo el 29 de abril de 2010, firma el Administrador General Jurídico, Jesús Rojas Ibáñez.- Rúbrica.
