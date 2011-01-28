@@ -3,21 +3,23 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: null
+last_reform_dof: 2011-01-28
 articles: 32
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-archived: https://web.archive.org/web/20081216103721/http://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-source_sha256: f11d2c405223cb8bd362e34850666ba9b7271360847110ff93a0cdfb91b87e98
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815144021/http://www.diputados.gob.mx:80/LeyesBiblio/doc/266.doc
+source_sha256: 2a33c78fa38e2394fb20e554d61a7fed2f26529301f3ffddcd2daa47bc2aa95c
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
 
 # LEY FEDERAL DE FOMENTO A LAS ACTIVIDADES REALIZADAS POR ORGANIZACIONES DE LA SOCIEDAD CIVIL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 2004
+Última reforma publicada DOF 28-01-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -87,7 +89,9 @@ Las organizaciones de la sociedad civil constituidas conforme a las leyes extran
 
 ### Artículo 5.
 
-Para efectos de esta ley, las actividades de las organizaciones de la sociedad civil objeto de fomento son las siguientes:
+Para los efectos de esta ley, las actividades de las organizaciones de la sociedad civil objeto de fomento son las siguientes:
+
+*Párrafo reformado DOF 28-01-2011*
 
 I. Asistencia social, conforme a lo establecido en la Ley Sobre el Sistema Nacional de Asistencia Social y en la Ley General de Salud;
 
@@ -119,9 +123,17 @@ XIV. Fomento de acciones para mejorar la economía popular;
 
 XV. Participación en acciones de protección civil;
 
-XVI. Prestación de servicios de apoyo a la creación y fortalecimiento de organizaciones que realicen actividades objeto de fomento por esta ley, y
+XVI. Prestación de servicios de apoyo a la creación y fortalecimiento de organizaciones que realicen actividades objeto de fomento por esta ley;
 
-XVII. Las que determinen otras leyes.
+*Fracción reformada DOF 28-01-2011*
+
+XVII. Promoción y defensa de los derechos de los consumidores, y
+
+*Fracción adicionada DOF 28-01-2011*
+
+XVIII. Las que determinen otras leyes.
+
+*Fracción recorrida DOF 28-01-2011*
 
 ### Artículo 6.
 
@@ -470,3 +482,21 @@ También por única ocasión, el primer grupo durará en su encargo un año, el 
 México, D.F., a 15 de diciembre de 2003.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Yolanda E. González Hernández, Secretario.- Dip. Amalín Yabur Elías, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de enero de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Protección al Consumidor y de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2011*
+
+**Artículo Segundo.** Se adiciona una fracción XVII, recorriéndose la actual en su orden, al artículo 5 de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de noviembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
