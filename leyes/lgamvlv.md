@@ -3,12 +3,12 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2009-01-20
-articles: 59
+last_reform_dof: 2011-01-28
+articles: 60
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-archived: https://web.archive.org/web/20090306104443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc
-source_sha256: 7dab783e2f33f515427f665e8e027162f18eb0bbc892cbf7b01b3d780fb0cb40
-retrieved: 2009-03-06
+archived: https://web.archive.org/web/20110409013618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc
+source_sha256: bbf695c11066cf10efd2bff77620bf33bd3ccd65c194a83b546e959b33324af1
+retrieved: 2011-04-09
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1º de febrero de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-01-2009
+Última reforma publicada DOF 28-01-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -539,7 +539,9 @@ VIII. Ejecutar y dar seguimiento a las acciones del Programa, con la finalidad d
 
 IX. Diseñar, con una visión transversal, la política integral orientada a la prevención, atención, sanción y erradicación de los delitos violentos contra las mujeres;
 
-X. Vigilar que los medios de comunicación favorezcan la erradicación de todos los tipos de violencia y se fortalezca la dignidad de las mujeres;
+X. Vigilar y promover directrices para que los medios de comunicación favorezcan la erradicación de todos los tipos de violencia y se fortalezca la dignidad y el respeto hacia las mujeres;
+
+*Fracción reformada DOF 28-01-2011*
 
 XI. Sancionar conforme a la ley a los medios de comunicación que no cumplan con lo estipulado en la fracción anterior;
 
@@ -611,7 +613,9 @@ Corresponde a la Secretaría de Educación Pública:
 
 I. Definir en las políticas educativas los principios de igualdad, equidad y no discriminación entre mujeres y hombres y el respeto pleno a los derechos humanos;
 
-II. Desarrollar programas educativos, en todos los niveles de escolaridad, que fomenten la cultura de una vida libre de violencia contra las mujeres, así como el respeto a su dignidad;
+II. Desarrollar programas educativos, en todos los niveles de escolaridad, que fomenten la cultura de una vida libre de violencia contra las mujeres y el respeto a su dignidad; así como la comprensión adecuada al ejercicio del derecho a una paternidad y maternidad libre, responsable e informada, como función social y el reconocimiento de la responsabilidad compartida de hombres y mujeres en cuanto a la educación y el desarrollo de sus hijos;
+
+*Fracción reformada DOF 28-01-2011*
 
 III. Garantizar acciones y mecanismos que favorezcan el adelanto de las mujeres en todas las etapas del proceso educativo;
 
@@ -651,7 +655,9 @@ I. En el marco de la política de salud integral de las mujeres, diseñar con pe
 
 II. Brindar por medio de las instituciones del sector salud de manera integral e interdisciplinaria atención médica y psicológica con perspectiva de género a las víctimas;
 
-III. Crear programas de capacitación para el personal del sector salud, respecto de la violencia contra las mujeres y se garanticen la atención a las víctimas y la aplicación de la NOM 190-SSA1-1999: Prestación de servicios de salud. Criterios para la atención médica de la violencia familiar;
+III. Crear programas de capacitación para el personal del sector salud, respecto de la violencia contra las mujeres y se garanticen la atención a las víctimas y la aplicación de las normas oficiales mexicanas vigentes en la materia;
+
+*Fracción reformada DOF 28-01-2011*
 
 IV. Establecer programas y servicios profesionales y eficaces, con horario de veinticuatro horas en las dependencias públicas relacionadas con la atención de la violencia contra las mujeres;
 
@@ -753,7 +759,9 @@ III. Coadyuvar en la adopción y consolidación del Sistema;
 
 IV. Participar en la elaboración del Programa;
 
-V. Reforzar a las instituciones públicas y privadas que prestan atención a las víctimas;
+V. Fortalecer e impulsar la creación de las instituciones públicas y privadas que prestan atención a las víctimas;
+
+*Fracción reformada DOF 28-01-2011*
 
 VI. Integrar el Sistema Estatal de Prevención, Erradicación y Sanción de la Violencia contra las Mujeres e incorporar su contenido al Sistema;
 
@@ -851,9 +859,21 @@ V. Recibir información médica y psicológica;
 
 VI. Contar con un refugio, mientras lo necesite;
 
-VII. Ser valoradas y educadas libres de estereotipos de comportamiento y prácticas sociales y culturales basadas en conceptos de inferioridad o subordinación, y
+VII. Ser valoradas y educadas libres de estereotipos de comportamiento y prácticas sociales y culturales basadas en conceptos de inferioridad o subordinación;
 
-VIII. En los casos de violencia familiar, las mujeres que tengan hijas y/o hijos podrán acudir a los refugios con éstos.
+*Fracción reformada DOF 28-01-2011*
+
+VIII. En los casos de violencia familiar, las mujeres que tengan hijas y/o hijos podrán acudir a los refugios con éstos, y
+
+*Fracción reformada DOF 28-01-2011*
+
+IX. La víctima no será obligada a participar en mecanismos de conciliación con su agresor.
+
+*Fracción adicionada DOF 28-01-2011*
+
+Las mujeres indígenas serán asistidas gratuitamente en todo tiempo por intérpretes y defensores de oficio que tengan conocimiento de su lengua y cultura.
+
+*Párrafo adicionado DOF 28-01-2011*
 
 ##### ARTÍCULO 53.
 
@@ -917,6 +937,20 @@ Para efectos del artículo anterior, el personal médico, psicológico y jurídi
 
 En ningún caso se podrá mantener a las víctimas en los refugios en contra de su voluntad.
 
+## Título IV · De las Responsabilidades y Sanciones
+
+*Título adicionado DOF 28-01-2011*
+
+### Capítulo Único · De las Responsabilidades y Sanciones
+
+*Capítulo adicionado DOF 28-01-2011*
+
+##### ARTÍCULO 60.
+
+Será causa de responsabilidad administrativa el incumplimiento de esta ley y se sancionará conforme a las leyes en la materia.
+
+*Artículo adicionado DOF 28-01-2011*
+
 ## TRANSITORIOS
 
 **ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
@@ -956,3 +990,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 2 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Claudia Sofía Corichi García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2011*
+
+**ÚNICO.-** Se reforman las fracciones X del artículo 42, II del artículo 45, III del artículo 46 y V del artículo 49; se adicionan la fracción IX y un último párrafo al artículo 52 y un Título IV “De las Responsabilidades y Sanciones”, con un Capítulo Único, que comprende el artículo 60, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Balfre Vargas Cortez, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
