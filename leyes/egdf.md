@@ -3,12 +3,12 @@ title: Estatuto de Gobierno del Distrito Federal
 abbreviation: EGDF
 slug: egdf
 published_dof: 1994-07-26
-last_reform_dof: 2009-04-09
+last_reform_dof: 2011-01-28
 articles: 145
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-archived: https://web.archive.org/web/20101122020222/http://www.diputados.gob.mx:80/LeyesBiblio/doc/10.doc
-source_sha256: b704dc8b823f0d10c264bc4b5233e653575c6246013fe4af8db1536f34446e9a
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20110911065839/http://www.diputados.gob.mx:80/LeyesBiblio/doc/10.doc
+source_sha256: f977d105556af8e4d95342c7b3086d6141b175cfef97cc182de5c50e8dcddcac
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm
 history_since: 1999-10-14
 ---
@@ -19,11 +19,7 @@ Nuevo Estatuto publicado en el Diario Oficial de la Federación el 26 de julio d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-04-2008
-
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 26-09-2008
-
-Voto Particular a Sentencia de la SCJN DOF 09-04-2009
+Última reforma publicada DOF 28-01-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1181,9 +1177,9 @@ Para ser Magistrado del Tribunal Superior de Justicia se deberán reunir los mis
 
 *Párrafo reformado DOF 04-12-1997*
 
-En la designación de los magistrados, el Jefe del Distrito Federal deberá escuchar la opinión previa del Consejo de la Judicatura del Distrito Federal, el cual verificará que se cumpla con los requisitos a que se refiere el artículo 122, fracción VII de la Constitución Política de los Estados Unidos Mexicanos, así como las condiciones previstas en el párrafo anterior.
+En la designación de los Magistrados, el Jefe del Gobierno del Distrito Federal deberá escuchar la opinión previa del Consejo de la Judicatura del Distrito Federal, el cual verificará que se cumplan los requisitos a que se refiere la fracción I, Base Cuarta, Apartado C, del artículo 122 de la Constitución Política de los Estados Unidos Mexicanos, así como las condiciones previstas en el párrafo anterior.
 
-*Párrafo adicionado DOF 12-12-1995*
+*Párrafo adicionado DOF 12-12-1995. Reformado DOF 28-01-2011*
 
 Para cubrir las vacantes de Magistrados del Tribunal Superior de Justicia, el Jefe de Gobierno del Distrito Federal someterá la propuesta respectiva a la decisión de la Asamblea Legislativa.
 
@@ -1205,9 +1201,9 @@ En la ratificación de magistrados intervendrán las mismas autoridades y se seg
 
 La administración, vigilancia y disciplina del Tribunal Superior de Justicia, de los juzgados y demás órganos judiciales estarán a cargo del Consejo de la Judicatura del Distrito Federal, en los términos que, conforme a las bases que señalan la Constitución Política de los Estados Unidos Mexicanos y este Estatuto, establezca la ley orgánica respectiva.
 
-El Consejo se integrará por siete miembros, de los cuales, uno será el Presidente del Tribunal Superior de Justicia, quien también lo será del Consejo; un magistrado, un juez de primera instancia y un juez de paz, electos mediante insaculación; dos consejeros designados por la Asamblea Legislativa y uno por el Jefe de Gobierno. Los tres últimos deberán ser personas que se hayan distinguido por su capacidad, honestidad y honorabilidad en el ejercicio de las actividades jurídicas. Los Consejeros deberán reunir los requisitos que para ser magistrado establece la ley.
+El Consejo se integrará por siete miembros, de los cuales uno será el Presidente del Tribunal Superior de Justicia, quien también lo será del Consejo; un Magistrado y dos Jueces elegidos por mayoría de votos de las dos terceras partes del Pleno de Magistrados; dos consejeros designados por la Asamblea Legislativa y uno por el Jefe de Gobierno. Todos los Consejeros deberán reunir los requisitos exigidos para ser Magistrado y serán personas que se hayan distinguido por su capacidad profesional y administrativa, honestidad y honorabilidad en el ejercicio de sus actividades. En el caso de los elegidos por el Pleno de Magistrados deberán gozar, además, de reconocimiento por sus méritos profesionales en el ámbito judicial.
 
-*Párrafo reformado DOF 04-12-1997*
+*Párrafo reformado DOF 04-12-1997, 28-01-2011*
 
 Los Consejeros durarán cinco años en su cargo, serán substituidos de manera escalonada, y no podrán ser nombrados para un nuevo período.
 
@@ -1215,7 +1211,9 @@ Los Consejeros ejercerán su función con independencia e imparcialidad. Durante
 
 El Consejo estará facultado para expedir acuerdos generales para el adecuado ejercicio de sus funciones, de conformidad con lo que establezca la ley.
 
-El Consejo, actuando en Pleno, opinará sobre la designación y ratificación de magistrados; resolverá sobre la adscripción y remoción de magistrados; designará, adscribirá y removerá a los jueces de primera instancia, a los jueces de paz y a los que con cualquier otra denominación se creen en el Distrito Federal; todo ello en los términos que la ley prevea en materia de carrera judicial.
+El Consejo, actuando en Pleno, opinará sobre la designación y ratificación de magistrados; resolverá sobre la adscripción y remoción de magistrados; y designará, adscribirá y removerá a los jueces del Distrito Federal; todo ello en los términos que la ley prevea en materia de carrera judicial. También determinará el número y especialización por materia de las salas del tribunal y juzgados que integran el Poder Judicial del Distrito Federal, de conformidad con lo que establezca el propio Consejo.
+
+*Párrafo reformado DOF 28-01-2011*
 
 El Pleno y las Salas del Tribunal Superior de Justicia, así como los jueces y demás órganos judiciales, nombrarán y removerán a sus funcionarios y empleados conforme a lo que establezca la ley en materia de carrera judicial.
 
@@ -2272,3 +2270,23 @@ El Presidente, Ministro Guillermo I. Ortiz Mayagoitia.- Rúbrica.- El Ponente, M
 ### VOTO particular que formula el Ministro José Ramón Cossío Díaz, en la sentencia dictada en la acción de inconstitucionalidad 80/2008, promovida por el Partido Político Nacional Convergencia, en contra del Congreso de la Unión, del Presidente Constitucional de los Estados Unidos Mexicanos y de otras autoridades.
 
 *Publicado en el Diario Oficial de la Federación el 9 de abril de 2009*
+
+### DECRETO por el que se reforman los artículos 80 y 83 del Estatuto de Gobierno del Distrito Federal.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2011*
+
+**ÚNICO.-** Se reforman los artículos 80, segundo párrafo, y 83, segundo y sexto párrafos del Estatuto de Gobierno del Distrito Federal, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los Consejeros de la Judicatura del Distrito Federal que hubieren sido electos mediante el procedimiento de insaculación concluirán sus respectivos encargos en las fechas establecidas al momento de su designación.
+
+**Tercero.** La Asamblea Legislativa del Distrito Federal, a fin de que cobre plena vigencia el presente Decreto, habrá de realizar adecuaciones a las disposiciones legales a que haya lugar, a más tardar dentro de los 30 días naturales posteriores a la entrada en vigor del presente Decreto.
+
+México, D.F., a 14 de diciembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
