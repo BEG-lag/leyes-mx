@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2008-11-20
+last_reform_dof: 2011-02-04
 articles: 229
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-archived: https://web.archive.org/web/20081216100655/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-source_sha256: 5c730ef3d687e983105b9ad04b4af777ec859d97f56dea44f489dad2158371e9
-retrieved: 2008-12-16
+archived: https://web.archive.org/web/20110815145524/http://www.diputados.gob.mx:80/LeyesBiblio/doc/84.doc
+source_sha256: 0a1af19babeb50b16e483a9d546859ed036a9ca39bad8e5ab00c40964a40f013
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-11-2008
+Última reforma publicada DOF 04-02-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -469,19 +469,19 @@ Los Generales procedentes de las Armas del Ejército, de la Fuerza Aérea y los 
 
 Los militares que por resolución definitiva pasen a situación de retiro, ascenderán al grado inmediato únicamente para ese fin y para el cálculo del beneficio económico correspondiente, considerando los años de servicios en relación con el tiempo en el grado, de acuerdo con la tabla siguiente:
 
-Años de Servicios Años en el Grado
+|   |   |
+|---|---|
+| Años de Servicios | Años en el Grado |
+| 20 | 10 |
+| 22 | 9 |
+| 24 | 8 |
+| 26 | 7 |
+| 28 | 6 |
+| 30 | 5 |
+| 35 | 4 |
+| 40 o más | 3 |
 
-20 10
-
-22 9
-
-24 8
-
-26 7
-
-28 6
-
-30 o más 5
+*Artículo reformado DOF 04-02-2011*
 
 #### Artículo 28.
 
@@ -2906,3 +2906,19 @@ e) La aportación del 15% que el Gobierno Federal realice en términos del artí
 México, D.F., a 30 de octubre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. José González Morfín, Vicepresidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 27 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 4 de febrero de 2011*
+
+**Artículo Único.** Se reforma el artículo 27 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor, al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
