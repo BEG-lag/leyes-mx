@@ -3,12 +3,12 @@ title: Código Federal de Procedimientos Civiles
 abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
-last_reform_dof: 2008-12-30
+last_reform_dof: 2011-05-24
 articles: 581
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-archived: https://web.archive.org/web/20110124162048/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc
-source_sha256: 95d5112ca9842d09f591ecabff78107d3fcbb72a98d910a97d1b04a2ec6b599d
-retrieved: 2011-01-24
+archived: https://web.archive.org/web/20110911085654/http://www.diputados.gob.mx:80/LeyesBiblio/doc/6.doc
+source_sha256: 5e809395c026e8e477c3d3a1ef6c8cafbfdbd468d6d26d67269fdf3b9f652492
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 24 de febrero 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-12-2008
+Última reforma publicada DOF 24-05-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -815,6 +815,10 @@ Cuando el que haya de absolver posiciones fuere indígena y no hable el español
 
 *Párrafo adicionado DOF 18-12-2002*
 
+Cuando el absolvente tuviese alguna discapacidad visual, auditiva o de locución, el juez de la causa deberá a petición de la parte que lo requiera, ordenar la asistencia necesaria en materia de estenografía proyectada, en los términos de la fracción VI del artículo 2 de la Ley General de las Personas con Discapacidad, de un traductor o intérprete.
+
+*Párrafo adicionado DOF 24-05-2011*
+
 *Fe de erratas al artículo DOF 13-03-1943*
 
 ###### ARTICULO 108.
@@ -1254,6 +1258,10 @@ Si el testigo no habla el castellano, rendirá su declaración por medio de int�
 Si el testigo fuere indígena y no hable el español, o hablándolo no lo supiera leer, deberá asistirle un intérprete con conocimiento de su lengua y cultura, a fin de que rinda su testimonio, sea en su propia lengua o en español; pero en cualquier caso, el mismo deberá asentarse en ambos idiomas.
 
 *Párrafo adicionado DOF 18-12-2002*
+
+Cuando el testigo tuviese alguna discapacidad visual, auditiva o de locución, el juez de la causa deberá ordenar a petición del oferente de la prueba o de la persona que dará testimonio, la asistencia necesaria en materia de estenografía proyectada, en los términos de la fracción VI del artículo 2 de la Ley General de las Personas con Discapacidad o de un traductor o intérprete.
+
+*Párrafo adicionado DOF 24-05-2011*
 
 ###### ARTICULO 181.
 
@@ -1821,6 +1829,10 @@ Las promociones que los pueblos o comunidades indígenas o los indígenas en lo 
 
 Las fechas y cantidades se escribirán con letra.
 
+En las actuaciones dictadas en los juicios en los que una o ambas partes tengan alguna discapacidad visual, auditiva o de locución, el tribunal deberá a petición de la parte que lo requiera, otorgar la asistencia necesaria en materia de estenografía proyectada o de ayuda técnica respectiva.
+
+*Párrafo adicionado DOF 24-05-2011*
+
 ###### ARTICULO 272.
 
 En las actuaciones judiciales, no se emplearán abreviaturas ni se rasparán las frases equivocadas, sobre las que sólo se pondrá una línea delgada, salvándose, al fin, con toda precisión, el error cometido. Igualmente se salvarán las frases escritas entre renglones.
@@ -1840,6 +1852,10 @@ El acuerdo será reservado.
 ###### ARTÍCULO 274 bis.
 
 En los procedimientos en que intervengan personas que aleguen tener la calidad de indígenas, la misma se acreditará con la sola manifestación de quien la haga. Cuando el juez tenga duda de ella o fuere cuestionada en juicio, se solicitará a las autoridades comunitarias la expedición de la constancia que acredite la pertenencia del individuo a un determinado pueblo o comunidad.
+
+Tratándose de procedimientos en los que una o ambas partes afirmen tener la calidad de personas con discapacidad visual, auditiva o silente, la misma se acreditará con la sola manifestación de quien lo haga. En caso de que la parte contraria objete la calidad de la persona con discapacidad, el juez solicitará la expedición de una constancia a la institución pública correspondiente.
+
+*Párrafo adicionado DOF 24-05-2011*
 
 *Artículo adicionado DOF 18-12-2002*
 
@@ -2276,6 +2292,18 @@ Cuando no haya controversia sobre los hechos, pero sí sobre el derecho, se cita
 ###### ARTICULO 342.
 
 Concluida la recepción de las pruebas ofrecidas por las partes y de las decretadas por el tribunal, en su caso, el último día del término de prueba se verificará la audiencia final del juicio, con arreglo a los artículos siguientes, concurran o no las partes.
+
+Si alguna de las partes fuera indígena y no hablara el español, o hablándolo no lo supiera leer, deberá asistirle un intérprete con conocimiento de su lengua y cultura, a fin de que se conozcan fehacientemente todas las actuaciones judiciales que tengan lugar en dicha audiencia, sea en su propia lengua o en español; en cualquier caso, la misma deberá asentarse en ambos idiomas, si la naturaleza de la lengua lo permite.
+
+*Párrafo adicionado DOF 24-05-2011*
+
+En caso de que una de las partes o ambas tengan alguna discapacidad visual, auditiva o de locución, será obligación del juez ordenar a petición de quien lo requiera, la asistencia necesaria en materia de estenografía proyectada, en los términos de la fracción VI del artículo 2 de la Ley General de las Personas con Discapacidad o de traductor, a fin de que se conozcan fehacientemente todas y cada una de las actuaciones judiciales que tengan lugar en dicha audiencia.
+
+*Párrafo adicionado DOF 24-05-2011*
+
+Si para el desahogo de la audiencia no es posible contar con la asistencia requerida para los indígenas y para los discapacitados visuales, auditivos o silentes ésta deberá suspenderse y ordenarse lo conducente para que tenga lugar en fecha posterior, a efecto de que se cumpla con tal disposición.
+
+*Párrafo adicionado DOF 24-05-2011*
 
 ###### ARTICULO 343.
 
@@ -4050,3 +4078,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de diciembre de 2008.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jaquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Santiago Gustavo Pedro Cortés, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones al Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 24 de mayo de 2011*
+
+**Artículo Único.-** Se adicionan los artículos 107, con un tercer párrafo; 180, con un tercer párrafo; 271, con un quinto párrafo; 274 bis, con un segundo párrafo y 342, con un segundo, tercero y cuarto párrafos, todos del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
