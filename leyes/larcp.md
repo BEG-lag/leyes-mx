@@ -3,12 +3,12 @@ title: Ley de Asociaciones Religiosas y Culto Público
 abbreviation: LARCP
 slug: larcp
 published_dof: 1992-07-15
-last_reform_dof: 2010-08-19
+last_reform_dof: 2011-05-25
 articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/24.doc
-archived: https://web.archive.org/web/20110206100409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/24.doc
-source_sha256: c9088d8619377d14064a622c4a5a258a8d9ae59d1e59b8d94b33b201d0f42b32
-retrieved: 2011-02-06
+archived: https://web.archive.org/web/20130626052043/http://www.diputados.gob.mx/LeyesBiblio/doc/24.doc
+source_sha256: ca1fccb7a1e4d6cab653de097e5be22455583cade5105f5cafa9b6356185b962
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larcp.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-08-2010
+Última reforma publicada DOF 25-05-2011
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -175,7 +175,9 @@ Cuando se cometa un delito en contra de niñas, niños o adolescentes, las perso
 
 #### ARTICULO 13.
 
-Los mexicanos podrán ejercer el ministerio de cualquier culto. Igualmente podrán hacerlo los extranjeros siempre que comprueben su legal internación y permanencia en el país y que su calidad migratoria no les impida la realización de actividades de tipo religioso, en los términos de la Ley General de Población.
+Los mexicanos podrán ejercer el ministerio de cualquier culto. Igualmente podrán hacerlo los extranjeros siempre que comprueben su situación migratoria regular en el país, en los términos de la Ley de Migración.
+
+*Artículo reformado DOF 25-05-2011*
 
 #### ARTICULO 14.
 
@@ -474,3 +476,27 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vázquez Aguilar, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de agosto de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Migración y se reforman, derogan y adicionan diversas disposiciones de la Ley General de Población, del Código Penal Federal, del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, de la Ley de la Policía Federal, de la Ley de Asociaciones Religiosas y Culto Público, de la Ley de Inversión Extranjera, y de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 25 de mayo de 2011*
+
+**ARTÍCULO SÉPTIMO.** Se reforma el artículo 13 de la Ley de Asociaciones Religiosas y Culto Público, para quedar como sigue:
+
+……….
+
+TRANSITORIOS DEL DECRETO POR EL QUE EXPIDE LA LEY DE MIGRACIÓN Y SE REFORMAN, DEROGAN Y ADICIONAN DIVERSAS DISPOSICIONES DE LA LEY GENERAL DE POBLACIÓN, DEL CÓDIGO PENAL FEDERAL, DEL CÓDIGO FEDERAL DE PROCEDIMIENTOS PENALES, DE LA LEY FEDERAL CONTRA LA DELINCUENCIA ORGANIZADA, DE LA LEY DE LA POLICÍA FEDERAL, DE LA LEY DE ASOCIACIONES RELIGIOSAS Y CULTO PÚBLICO, DE LA LEY DE INVERSIÓN EXTRANJERA, Y DE LA LEY GENERAL DE TURISMO.
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las reformas a la Ley General de Población entrarán en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, excepto las derogaciones a las fracciones VII y VIII del artículo 3o. y a los artículos 7 a 75, que entrarán en vigor hasta que se encuentre vigente el Reglamento de la Ley de Migración.
+
+Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de Inversión Extranjera y la Ley General de Turismo, entrarán en vigor hasta que se encuentre vigente el Reglamento de la Ley de Migración.
+
+**TERCERO.** Las referencias que en otras leyes y demás disposiciones jurídicas se realicen a la Ley General de Población por lo que hace a cuestiones de carácter migratorio, se entenderán referidas a la Ley de Migración.
+
+**CUARTO.** Las resoluciones dictadas por la autoridad migratoria durante la vigencia de las disposiciones de la Ley General de Población que se derogan, surtirán sus plenos efectos jurídicos.
+
+México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
