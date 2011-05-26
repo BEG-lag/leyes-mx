@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2007-02-02
-articles: 191
+last_reform_dof: 2011-05-26
+articles: 193
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-archived: https://web.archive.org/web/20070513170621/http://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-source_sha256: 877930348d8e612b7ced964f7031fba455bdcdb87ac1eaab26ef755a499c0a50
-retrieved: 2007-05-13
+archived: https://web.archive.org/web/20110815150529/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235.doc
+source_sha256: 6f78ae8e610ebaa0eaebe555fb6526c25cb6630284484d4b60427a8c0635287b
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-02-2007
+Última reforma publicada DOF 26-05-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,39 +81,77 @@ XIV. Desarrollo Rural Sustentable. El mejoramiento integral del bienestar social
 
 XV. Desertificación. La pérdida de la capacidad productiva de las tierras, causada por el hombre, en cualquiera de los ecosistemas existentes en el territorio de la República Mexicana;
 
-XVI. Entidades Federativas. Los estados de la federación y el Distrito Federal;
+XVI. Difusión. La promoción nacional mediante los medios de información masiva escritos y electrónicos, libros, folletos y cualquier otro material idóneo que permitan dar a conocer los diversos programas y beneficios económicos que se deriven de la aplicación del Programa Especial Concurrente para el Desarrollo Rural Sustentable;
 
-XVII. Estado. Los Poderes de la Unión, de las entidades federativas y de los municipios;
+*Fracción adicionada DOF 27-01-2011*
 
-XVIII. Estímulos Fiscales. Los incentivos otorgados por el Estado a través de beneficios preferentes en el ejercicio de la tributación;
+XVII. Entidades Federativas. Los estados de la federación y el Distrito Federal;
 
-XIX. Marginalidad. La definida de acuerdo con los criterios dictados por el Instituto Nacional de Estadística, Geografía e Informática;
+*Fracción recorrida DOF 27-01-2011*
 
-XX. Órdenes de Gobierno. Los gobiernos federal, de las entidades federativas y de los municipios;
+XVIII. Estado. Los Poderes de la Unión, de las entidades federativas y de los municipios;
 
-XXI. Organismos Genéticamente Modificados. Cualquier organismo que posea una combinación de material genético que se haya obtenido mediante la aplicación de biotecnología moderna;
+*Fracción recorrida DOF 27-01-2011*
 
-XXII. Productos Básicos y Estratégicos. Aquellos alimentos que son parte de la dieta de la mayoría de la población en general o diferenciada por regiones, y los productos agropecuarios cuyo proceso productivo se relaciona con segmentos significativos de la población rural u objetivos estratégicos nacionales;
+XIX. Estímulos Fiscales. Los incentivos otorgados por el Estado a través de beneficios preferentes en el ejercicio de la tributación;
 
-XXIII. Programa Especial Concurrente. El programa Especial Concurrente para el Desarrollo Rural Sustentable, que incluye el conjunto de Programas Sectoriales relacionados con las materias motivo de esta Ley;
+*Fracción recorrida DOF 27-01-2011*
 
-XXIV. Programas Sectoriales. Los programas específicos del Gobierno Federal que establecen las políticas, objetivos, presupuestos e instrumentos para cada uno de los ámbitos del Desarrollo Rural Sustentable;
+XX. Marginalidad. La definida de acuerdo con los criterios dictados por el Instituto Nacional de Estadística, Geografía e Informática;
 
-XXV. Recursos Naturales. Todos aquellos bienes naturales renovables y no renovables susceptibles de aprovechamiento a través de los procesos productivos rurales y proveedores de servicios ambientales: tierras, bosques, recursos minerales, agua, comunidades vegetativas y animales y recursos genéticos;
+*Fracción recorrida DOF 27-01-2011*
 
-XXVI. Secretaría. La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+XXI. Órdenes de Gobierno. Los gobiernos federales, de las entidades federativas y de los municipios;
 
-XXVII. Seguridad Alimentaria. El abasto oportuno, suficiente e incluyente de alimentos a la población;
+*Fracción reformada (y recorrida) DOF 27-01-2011*
 
-XXVIII. Servicio. Institución pública responsable de la ejecución de programas y acciones específicas en una materia;
+XXII. Organismos Genéticamente Modificados. Cualquier organismo que posea una combinación de material genético que se haya obtenido mediante la aplicación de biotecnología moderna;
 
-XXIX. Servicios Ambientales (sinónimo: beneficios ambientales). Los beneficios que obtiene la sociedad de los recursos naturales, tales como la provisión y calidad del agua, la captura de contaminantes, la mitigación del efecto de los fenómenos naturales adversos, el paisaje y la recreación, entre otros;
+*Fracción recorrida DOF 27-01-2011*
 
-XXX. Sistema. Mecanismo de concurrencia y coordinación de las funciones de las diversas dependencias e instancias públicas y privadas, en donde cada una de ellas participa de acuerdo con sus atribuciones y competencia para lograr un determinado propósito;
+XXIII. Productos Básicos y Estratégicos. Aquellos alimentos que son parte de la dieta de la mayoría de la población en general o diferenciada por regiones, y los productos agropecuarios cuyo proceso productivo se relaciona con segmentos significativos de la población rural u objetivos estratégicos nacionales;
 
-XXXI. Sistema-Producto. El conjunto de elementos y agentes concurrentes de los procesos productivos de productos agropecuarios, incluidos el abastecimiento de equipo técnico, insumos productivos, recursos financieros, la producción primaria, acopio, transformación, distribución y comercialización; y
+*Fracción recorrida DOF 27-01-2011*
 
-XXXII. Soberanía Alimentaria. La libre determinación del país en materia de producción, abasto y acceso de alimentos a toda la población, basada fundamentalmente en la producción nacional.
+XXIV. Programa Especial Concurrente. El Programa Especial Concurrente para el Desarrollo Rural Sustentable, que incluye el conjunto de Programas Sectoriales relacionados con las materias motivo de esta Ley;
+
+*Fracción reformada (y recorrida) DOF 27-01-2011*
+
+XXV. Programas Sectoriales. Los programas específicos del Gobierno Federal que establecen las políticas, objetivos, presupuestos e instrumentos para cada uno de los ámbitos del Desarrollo Rural Sustentable;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXVI. Recursos Naturales. Todos aquellos bienes naturales renovables y no renovables susceptibles de aprovechamiento a través de los procesos productivos rurales y proveedores de servicios ambientales: tierras, bosques, recursos minerales, agua, comunidades vegetativas y animales y recursos genéticos;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXVII. Secretaría. La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXVIII. Seguridad Alimentaria. El abasto oportuno, suficiente e incluyente de alimentos a la población;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXIX. Servicio. Institución pública responsable de la ejecución de programas y acciones específicas en una materia;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXX. Servicios Ambientales (sinónimo: beneficios ambientales). Los beneficios que obtiene la sociedad de los recursos naturales, tales como la provisión y calidad del agua, la captura de contaminantes, la mitigación del efecto de los fenómenos naturales adversos, el paisaje y la recreación, entre otros;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXXI. Sistema. Mecanismo de concurrencia y coordinación de las funciones de las diversas dependencias e instancias públicas y privadas, en donde cada una de ellas participa de acuerdo con sus atribuciones y competencia para lograr un determinado propósito;
+
+*Fracción recorrida DOF 27-01-2011*
+
+XXXII. Sistema-Producto. El conjunto de elementos y agentes concurrentes de los procesos productivos de productos agropecuarios, incluidos el abastecimiento de equipo técnico, insumos productivos, recursos financieros, la producción primaria, acopio, transformación, distribución y comercialización, y
+
+*Fracción reformada (y recorrida) DOF 27-01-2011*
+
+XXXIII. Soberanía Alimentaria. La libre determinación del país en materia de producción, abasto y acceso de alimentos a toda la población, basada fundamentalmente en la producción nacional.
+
+*Fracción recorrida DOF 27-01-2011*
 
 #### Artículo 4o.
 
@@ -123,7 +161,9 @@ Para lograr el desarrollo rural sustentable el Estado, con el concurso de los di
 
 En el marco previsto en la Constitución Política de los Estados Unidos Mexicanos, el Estado, a través del Gobierno Federal y en coordinación con los gobiernos de las entidades federativas y municipales, impulsará políticas, acciones y programas en el medio rural que serán considerados prioritarios para el desarrollo del país y que estarán orientados a los siguientes objetivos:
 
-I. Promover el bienestar social y económico de los productores, de sus comunidades, de los trabajadores del campo y, en general, de los agentes de la sociedad rural, mediante la diversificación y la generación de empleo, incluyendo el no agropecuario en el medio rural, así como el incremento del ingreso;
+I. Promover y favorecer el bienestar social y económico de los productores, de sus comunidades, de los trabajadores del campo y, en general, de los agentes de la sociedad rural con la participación de organizaciones o asociaciones, especialmente la de aquellas que estén integradas por sujetos que formen parte de los grupos vulnerables referidos en el artículo 154 de la presente Ley, mediante la diversificación y la generación de empleo, incluyendo el no agropecuario en el medio rural, así como el incremento del ingreso;
+
+*Fracción reformada DOF 09-12-2010*
 
 II. Corregir disparidades de desarrollo regional a través de la atención diferenciada a las regiones de mayor rezago, mediante una acción integral del Estado que impulse su transformación y la reconversión productiva y económica, con un enfoque productivo de desarrollo rural sustentable;
 
@@ -253,9 +293,17 @@ XV. Protección a los trabajadores rurales en general y a los jornaleros agríco
 
 XVI. Impulso a los programas de protección civil para la prevención, auxilio, recuperación y apoyo a la población rural en situaciones de desastre;
 
-XVII. Impulso a los programas orientados a la paz social; y
+XVII. Impulso a los programas orientados a la paz social;
 
-XVIII. Las demás que determine el Ejecutivo Federal.
+*Fracción reformada DOF 27-01-2011*
+
+XVIII. Difusión nacional sobre su contenido, y
+
+*Fracción adicionada DOF 27-01-2011*
+
+XIX. Las demás que determine el Ejecutivo Federal.
+
+*Fracción recorrida DOF 27-01-2011*
 
 #### Artículo 16.
 
@@ -285,7 +333,9 @@ El Ejecutivo Federal, mediante los convenios que al respecto celebre con los gob
 
 #### Artículo 20.
 
-La Comisión Intersecretarial será responsable de atender, coordinar y dar el seguimiento correspondiente a los programas sectoriales y especiales que tengan como propósito impulsar el desarrollo rural sustentable. Asimismo, será la responsable de promover y coordinar las acciones y la concertación de la asignación de responsabilidades a las dependencias y entidades federales competentes en las materias de la presente Ley.
+La Comisión Intersecretarial será responsable de atender, difundir, coordinar y dar el seguimiento correspondiente a los programas sectoriales y especiales que tengan como propósito impulsar el desarrollo rural sustentable. Asimismo, será la responsable de promover y coordinar las acciones y la concertación de la asignación de responsabilidades a las dependencias y entidades federales competentes en las materias de la presente Ley.
+
+*Artículo reformado DOF 27-01-2011*
 
 #### Artículo 21.
 
@@ -374,6 +424,16 @@ Las dependencias y entidades de la administración pública federal darán curso
 Con apego a los principios de federalización, se integrarán Consejos para el Desarrollo Rural Sustentable, homologados al Consejo Mexicano, en los municipios, en los Distritos de Desarrollo Rural y en las entidades federativas. Los convenios que celebre la Secretaría con los gobiernos de las entidades federativas preverán la creación de estos Consejos, los cuales serán además, instancias para la participación de los productores y demás agentes de la sociedad rural en la definición de prioridades regionales, la planeación y distribución de los recursos que la Federación, las entidades federativas y los municipios destinen al apoyo de las inversiones productivas, y para el desarrollo rural sustentable conforme al presente ordenamiento.
 
 Los Consejos estatales de varias entidades federativas que coincidan en una región común o cuenca hidrológica, podrán integrar consejos regionales interestatales en dichos territorios.
+
+#### Artículo 24 Bis.
+
+Se podrán integrar, dentro de los consejos mexicano, estatales, distritales y municipales, cuando así se considere necesario, comités consultivos alimentarios, cuya finalidad será opinar al seno de los consejos mexicano, estatales, distritales y municipales en materia de producción agropecuaria, utilizando criterios de factibilidad técnica y económica, considerando principalmente las características agroecológicas, económicas, sociales y culturales del ámbito territorial en cuestión.
+
+La creación de los comités se realizará dentro de los estatutos orgánicos de cada Consejo.
+
+Podrán participar en los comités consultivos alimentarios, adicionalmente a los integrantes de los consejos mexicano, estatales, distritales y municipales, profesionistas inscritos en el padrón de prestadores de servicios del sector rural perteneciente al Sistema Nacional de Capacitación y Asistencia Técnica Rural Integral al que hace referencia esta Ley en el Capítulo Tercero del Título Tercero, en su carácter de expertos en los temas abordados por los comités consultivos alimentarios, con la finalidad de reforzar la opinión técnica que dichos comités puedan emitir en el seno de los consejos mexicano, estatales, distritales y municipales. Las opiniones de los especialistas deberán ser presentadas al Consejo Mexicano para el Desarrollo Rural Sustentable para que sean valoradas y tomadas en cuenta en la toma de decisiones en materia alimentaria.
+
+*Artículo adicionado DOF 09-12-2010*
 
 #### Artículo 25.
 
@@ -523,9 +583,17 @@ XIV. Las demás que se deriven del cumplimiento de esta Ley.
 
 #### Artículo 33.
 
-La Comisión Intersecretarial, con la participación del Consejo Mexicano, integrará la Política Nacional de Investigación para el Desarrollo Rural Sustentable, la cual será de carácter multidisciplinario e interinstitucional considerando las prioridades nacionales, estatales y regionales; asimismo, llevará a cabo la programación y coordinación nacional en esta materia, con base en lo dispuesto en la Ley Orgánica de la Administración Pública Federal, en la Ley para el Fomento de la Investigación Científica y Tecnológica y en el Plan Nacional de Desarrollo y en los demás ordenamientos aplicables, tomando en consideración las necesidades que planteen los productores y demás agentes de la sociedad rural.
+La Comisión Intersecretarial, con la participación del Consejo Mexicano, integrará la Política Nacional de Investigación para el Desarrollo Rural Sustentable, la cual será de carácter multidisciplinario e interinstitucional considerando las prioridades nacionales, estatales y regionales; asimismo, llevará a cabo la programación y coordinación nacional en esta materia, con base en lo dispuesto en la Ley Orgánica de la Administración Pública Federal, en la Ley de Ciencia y Tecnología y en el Plan Nacional de Desarrollo y en los demás ordenamientos aplicables, tomando en consideración las necesidades que planteen los productores y demás agentes de la sociedad rural.
 
-La política nacional de investigación para el desarrollo rural sustentable, con base en las instituciones competentes y utilizando los recursos existentes, incluirá las medidas para disponer de una instancia con capacidad operativa, autonomía efectiva y autoridad moral para emitir los dictámenes y resoluciones arbitrales que se requieran; asimismo, tenderá a contar con un adecuado diagnóstico permanente de los diferentes aspectos necesarios para la planeación del desarrollo rural sustentable y a la búsqueda de soluciones técnicas acordes a los objetivos soberanos de la producción nacional.
+*Párrafo reformado DOF 09-12-2010*
+
+La Política Nacional de Investigación para el Desarrollo Rural Sustentable, con base en las instituciones competentes y utilizando los recursos existentes, incluirá las medidas para disponer de una instancia con capacidad operativa, autonomía efectiva y autoridad moral para emitir los dictámenes y resoluciones arbitrales que se requieran, para cuya elaboración deberá tomarse en cuenta las recomendaciones que para tal efecto emita el Consejo Nacional de Ciencia y Tecnología; asimismo, tenderá a contar con un adecuado diagnóstico permanente de los diferentes aspectos necesarios para la planeación del desarrollo rural sustentable y a la búsqueda de soluciones técnicas acordes a los objetivos soberanos de la producción nacional.
+
+*Párrafo reformado DOF 09-12-2010*
+
+La política nacional de investigación contemplará el uso de las tecnologías de información y comunicación tanto para su formulación como la difusión de avances, con los diversos actores de la sociedad rural.
+
+*Párrafo adicionado DOF 18-06-2010*
 
 #### Artículo 34.
 
@@ -571,7 +639,9 @@ La Secretaría, a través de las dependencias correspondientes sancionará los c
 
 El Sistema Nacional de Investigación y Transferencia Tecnológica para el Desarrollo Rural Sustentable deberá atender las demandas de los sectores social y privado en la materia, siendo sus propósitos fundamentales los siguientes:
 
-I. Cubrir las necesidades de ciencia y tecnología de los productores y demás agentes de las cadenas productivas agropecuarias y agroindustriales y aquellas de carácter no agropecuario que se desarrollan en el medio rural;
+I. Atender las necesidades en materia de ciencia y tecnología de los productores y demás agentes de las cadenas productivas agropecuarias y agroindustriales y aquellas de carácter no agropecuario que se desarrollan en el medio rural;
+
+*Fracción reformada DOF 18-06-2010*
 
 II. Promover la generación, apropiación, validación y transferencia de tecnología agropecuaria;
 
@@ -657,6 +727,10 @@ X. Contribuir a elevar el nivel educativo y tecnológico en el medio rural.
 
 Para el logro de los propósitos enunciados en el artículo anterior, se establece el Sistema Nacional de Capacitación y Asistencia Técnica Rural Integral, como una instancia de articulación, aprovechamiento y vinculación de las capacidades que en esta materia poseen las dependencias y entidades del sector público y los sectores social y privado.
 
+El Sistema Nacional de Capacitación y Asistencia Técnica Rural Integral deberá contemplar el uso de las tecnologías de información y comunicación para el cumplimiento de sus propósitos.
+
+*Párrafo adicionado DOF 18-06-2010*
+
 #### Artículo 44.
 
 El Sistema Nacional de Capacitación y Asistencia Técnica Rural Integral será coordinado por la Secretaría y se conformará por:
@@ -675,9 +749,17 @@ VI. Los organismos evaluadores y certificadores de la competencia laboral;
 
 VII. Los organismos de capacitación, extensión y asistencia técnica del sector público;
 
-VIII. Los organismos de educación técnica y de capacitación de la Secretaría de Educación Pública; y
+VIII. Las instituciones públicas de educación que desarrollan actividades en la materia;
 
-IX. Los mecanismos y estructuras que se deberán establecer para este fin en los Distritos de Desarrollo Rural.
+*Fracción adicionada DOF 18-06-2010*
+
+IX. Los organismos de educación técnica y de capacitación de la Secretaría de Educación Pública, y
+
+*Fracción reformada DOF 18-06-2010 (se recorre)*
+
+X. Los mecanismos y estructuras que se deberán establecer para este fin en los distritos de desarrollo rural.
+
+*Fracción reformada DOF 18-06-2010 (se recorre)*
 
 #### Artículo 45.
 
@@ -997,9 +1079,15 @@ Para tal fin, concertará con los gobiernos de las entidades federativas y las o
 
 #### Artículo 84.
 
-El Gobierno Federal, a través de las dependencias y entidades competentes, y en coordinación con los gobiernos de las entidades federativas, promoverá el desarrollo de la electrificación y los caminos rurales y obras de conservación de suelos y agua considerándolos como elementos básicos para el mejoramiento de las condiciones de vida de los habitantes del medio rural y de la infraestructura productiva del campo.
+El gobierno federal, a través de las dependencias y entidades competentes, en coordinación con los gobiernos de las entidades federativas y con la participación de los productores beneficiarios, promoverá el desarrollo de la electrificación y los caminos rurales y obras de conservación de suelos y agua, considerándolos como elementos básicos para el mejoramiento de las condiciones de vida de los habitantes del medio rural y de la infraestructura productiva del campo.
+
+*Párrafo reformado DOF 18-06-2010*
 
 La infraestructura de comunicación rural buscará abatir los rezagos de aislamiento, incomunicación y deficiencias que las regiones rurales tienen en relación con el resto del país. Para ello, se impulsarán la construcción y mantenimiento de caminos rurales, de sistemas de telecomunicaciones y telefonía rural, de sistemas rurales de transporte de personas y de productos.
+
+La infraestructura de comunicación rural deberá ser la adecuada a las condiciones geográficas y climatológicas de la zona, así como con la calidad requerida para ser usada por transporte de personas, productos, insumos y maquinaria necesarios para las tareas agrícolas y pecuarias, incidiendo en la producción y en las condiciones de bienestar de la población rural.
+
+*Párrafo adicionado DOF 18-06-2010*
 
 #### Artículo 85.
 
@@ -1202,6 +1290,14 @@ Con base en lo previsto en los convenios internacionales y en términos de recip
 El Gobierno Federal, promoverá la constitución, integración, consolidación y capitalización de las empresas comercializadoras de los sectores social y privado dedicadas al acopio y venta de productos ofertados por los agentes de la sociedad rural y en especial los procesos de acondicionamiento y transformación industrial que las mismas realicen.
 
 Además, el Gobierno Federal apoyará la realización de estudios de mercado y la promoción de productos en los mercados nacional y extranjero. Asimismo, brindará a los productores rurales asistencia de asesoría y capacitación en operaciones de exportación, contratación, transportes y cobranza, entre otros aspectos.
+
+#### Artículo 115 Bis.
+
+El Gobierno Federal, en coordinación con los gobiernos de las entidades federativas y con la participación de las organizaciones de productores y los comités sistema-producto conformará un padrón de comercializadores confiables dedicados a la compra y venta de productos agrícolas, pecuarios, acuícolas, pesqueros y sus derivados, con los requisitos que al efecto se determinen; el cual deberá ser actualizado cada año y publicado en el Diario Oficial de la Federación y estará disponible para su consulta en la página web de las dependencias que intervengan en su integración.
+
+En concordancia con las atribuciones conferidas en la Ley Orgánica de la Administración Pública Federal y en esta Ley, la Secretaría de Economía, en coordinación con la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación y con las demás dependencias que determine la Comisión Intersecretarial integrará, administrará y actualizará el Padrón de Comercializadores Confiables, de conformidad con las disposiciones jurídicas que emita para tal efecto la Secretaría de Economía.
+
+*Artículo adicionado DOF 28-01-2011*
 
 ### CAPÍTULO XI · Del Sistema Nacional de Financiamiento Rural
 
@@ -1823,7 +1919,9 @@ Los proyectos de Presupuesto de Egresos que formule el Ejecutivo Federal deberá
 
 #### Artículo 190.
 
-Para los efectos del artículo anterior, y de acuerdo a lo dispuesto por los artículos 4 y 13 de la Ley de Presupuesto, Contabilidad y Gasto Público Federal, las previsiones presupuestales podrán comprender los siguientes rubros:
+Para los efectos del artículo anterior, y de acuerdo a lo dispuesto por los artículos 24 y 25 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, las previsiones presupuestales podrán comprender los siguientes rubros:
+
+*Párrafo reformado DOF 26-05-2011*
 
 I. Apoyos para la adquisición de activos privados para la inversión e insumos en las unidades de los propios productores y pagos por empleo temporal aplicados al mejoramiento de sus activos; apoyos para el desarrollo forestal y de plantaciones; y, apoyos directos al campo, en los términos que definan los programas y de acuerdo a lo establecido en esta Ley;
 
@@ -1900,3 +1998,137 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de diciembre de 2006.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Antonio Xavier Lopez Adame, Secretario.- Sen. Rodolfo Dorador Pérez Gavilán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 37, fracción I; y se adicionan los artículos 33, con un tercer párrafo, 43, con un segundo párrafo, y 44, con una fracción VIII, recorriéndose las subsecuentes, a la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 18 de junio de 2010*
+
+**ARTÍCULO ÚNICO.** Se reforma el artículo 37, fracción I; y se adicionan los artículos 33, con un tercer párrafo, 43, con un segundo párrafo, y 44, con una fracción VIII, recorriéndose las subsecuentes, a la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ÚNICO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de abril de 2010.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Maria Dolores del Rio Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo y se adiciona un tercer párrafo al artículo 84 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 18 de junio de 2010*
+
+**ARTÍCULO ÚNICO.** Se reforma el primer párrafo y se adiciona un tercer párrafo al artículo 84 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ÚNICO.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de abril de 2010.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Georgina Trujillo Zentella, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I del artículo 5o. de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2010*
+
+**Artículo Único.** Se reforma la fracción I del artículo 5o. de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de noviembre de 2010.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. María Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 8 de diciembre de 2010.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 24 Bis a la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2010*
+
+**Artículo Único.** Se adiciona un artículo 24 Bis a la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que, en su caso, deban realizarse a fin de dar cumplimiento al presente Decreto, se sujetarán a los recursos aprobados para tales fines por la Cámara de Diputados, las legislaturas de los Estados, así como la Asamblea Legislativa del Distrito Federal, en sus respectivos presupuestos.
+
+México, D. F., a 26 de octubre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 8 de diciembre de 2010.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 33 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2010*
+
+**Artículo Único.** Se reforman el primer y segundo párrafos del artículo 33 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de noviembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 8 de diciembre de 2010.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2011*
+
+**Artículo Único.-** Se reforma el artículo 20; y se adicionan una fracción XVI al artículo 3o, recorriéndose en su orden las demás fracciones, y una fracción XVIII al artículo 15, recorriéndose en su orden las demás fracciones, a la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 28 de septiembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 115 Bis a la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2011*
+
+**Artículo Único.-** Se adiciona un artículo 115 Bis a la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** El Gobierno Federal conformará el Padrón de Comercializadores dentro de los 180 días siguientes a la publicación del presente decreto en el Diario Oficial de la Federación.
+
+**ARTÍCULO TERCERO.-** La integración, administración y actualización del Padrón de Comercializadores Confiables, se llevarán a cabo a través de las unidades administrativas ya existentes a partir de la entrada en vigor del presente Decreto y con los recursos presupuestales autorizados para tal efecto, en el Presupuesto de Egresos de la Federación correspondiente.
+
+México, D.F., a 9 de diciembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 190 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 26 de mayo de 2011*
+
+**Artículo Único.-** Se reforma el artículo 190 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
