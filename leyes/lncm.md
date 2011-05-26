@@ -3,21 +3,23 @@ title: Ley de Navegación y Comercio Marítimos
 abbreviation: LNCM
 slug: lncm
 published_dof: 2006-06-01
-last_reform_dof: null
+last_reform_dof: 2011-05-26
 articles: 328
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-archived: https://web.archive.org/web/20070609105911/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-source_sha256: 5143f07ee73b646016d35240a4374ccc09c446c78fb435899431dfe0717875ce
-retrieved: 2007-06-09
+archived: https://web.archive.org/web/20110815145847/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNCM.doc
+source_sha256: 39b5c920cdea93dc0cf150cd1e7af7bbde86e5ce362b8323f506f57202f9e364
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm
 history_since: 2006-06-01
 ---
 
 # LEY DE NAVEGACIÓN Y COMERCIO MARÍTIMOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2006
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1º de junio de 2006
+Última reforma publicada DOF 26-05-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2617,11 +2619,15 @@ III. Los capitanes y patrones de embarcaciones por no utilizar el servicio de pi
 
 IV. Los propietarios de las embarcaciones o los navieros por:
 
-a. Proceder al desguace en contravención con lo establecido por el artículo 89;
+a. Proceder al desguace en contravención con lo establecido por el artículo 90;
+
+*Inciso reformado DOF 26-05-2011*
 
 b. No efectuar en el plazo que fije la autoridad marítima, la señalización, remoción o extracción de embarcaciones, aeronaves o artefactos navales a la deriva, hundidos o varados;
 
-c. Por prestar los servicios a que se refiere el artículo 41 sin permiso de la Secretaría;
+c. Por prestar los servicios a que se refiere el artículo 42 sin permiso de la Secretaría;
+
+*Inciso reformado DOF 26-05-2011*
 
 d. Por no cumplir con lo dispuesto por el artículo 177; y
 
@@ -2666,3 +2672,23 @@ El reglamento respectivo establecerá los regímenes de navegación permitidos p
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Yolanda E. González Hernández, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los incisos a. y c. de la fracción IV del artículo 328 de la Ley de Navegación y Comercio Marítimos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de mayo de 2011*
+
+**Artículo Único.-** Se reforman los incisos a. y c. de la fracción IV del artículo 328 de la Ley de Navegación y Comercio Marítimos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** Dentro de un plazo de sesenta días contados a partir de la vigencia del presente Decreto, el Ejecutivo Federal publicará las modificaciones reglamentarias que correspondan.
+
+México, D.F., a 22 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
