@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2009-07-09
+last_reform_dof: 2011-05-27
 articles: 371
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20101010185253/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92.doc
-source_sha256: 3daac1cbad452f404ef6ffe9198a046328046febc4b4e92d8b208ff93856d4bc
-retrieved: 2010-10-10
+archived: https://web.archive.org/web/20110911072111/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92.doc
+source_sha256: 6c7d1154f2eda67c741e03b3f2bc60a2b294402549aefd57b13002fc6a0fddd0
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-07-2009
+Última reforma publicada DOF 27-05-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -877,7 +877,9 @@ Deberá otorgarse o extenderse el goce de esta pensión, en los términos del re
 
 V. En el caso de las dos fracciones anteriores, si posteriormente falleciera el otro progenitor, la pensión de orfandad se aumentará del veinte al treinta por ciento, a partir de la fecha del fallecimiento del segundo progenitor y se extinguirá en los términos establecidos en las mismas fracciones, y
 
-VI. A cada uno de los huérfanos, cuando lo sean de padre y madre, menores de dieciséis años o hasta veinticinco años si se encuentran estudiando en los planteles del sistema educativo nacional, o en tanto se encuentren totalmente incapacitados debido a una enfermedad crónica, defecto físico o psíquico, se les otorgará una pensión equivalente al treinta por ciento de la que hubiera correspondido al asegurado tratándose de incapacidad permanente total.
+VI. A cada uno de los huérfanos, cuando lo sean de padre y madre, menores de dieciséis años o hasta veinticinco años si se encuentran estudiando en los planteles del sistema educativo nacional, o en tanto se encuentren totalmente incapacitados debido a una enfermedad crónica o discapacidad por deficiencias físicas, mentales, intelectuales o sensoriales, que les impida mantenerse por su propio trabajo se les otorgará una pensión equivalente al treinta por ciento de la que hubiera correspondido al asegurado tratándose de incapacidad permanente total.
+
+*Fracción reformada DOF 27-05-2011*
 
 El derecho al goce de las pensiones a que se refiere el párrafo anterior, se extinguirá en los mismos términos expresados en las fracciones III y IV de este precepto.
 
@@ -1124,7 +1126,9 @@ Del mismo derecho gozará el esposo de la pensionada o a falta de éste el concu
 
 V. Los hijos menores de dieciséis años del asegurado y de los pensionados, en los términos consignados en las fracciones anteriores;
 
-VI. Los hijos del asegurado cuando no puedan mantenerse por su propio trabajo debido a una enfermedad crónica, defecto físico o psíquico, hasta en tanto no desaparezca la incapacidad que padecen o hasta la edad de veinticinco años cuando realicen estudios en planteles del sistema educativo nacional;
+VI. Los hijos del asegurado cuando no puedan mantenerse por su propio trabajo debido a una enfermedad crónica o discapacidad por deficiencias físicas, mentales, intelectuales o sensoriales, hasta en tanto no desaparezca la incapacidad que padecen o hasta la edad de veinticinco años cuando realicen estudios en planteles del sistema educativo nacional;
+
+*Fracción reformada DOF 27-05-2011*
 
 VII. Los hijos mayores de dieciséis años de los pensionados por invalidez, cesantía en edad avanzada y vejez, que se encuentren disfrutando de asignaciones familiares, así como los de los pensionados por incapacidad permanente, en los mismos casos y condiciones establecidos en el artículo 136;
 
@@ -4382,3 +4386,19 @@ La información detallada en el párrafo anterior, deberá ser presentada por un
 México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Jacinto Gomez Pasillas, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 6 y 134 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, y 64 y 84 de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 27 de mayo de 2011*
+
+**Artículo Segundo.-** Se reforman los artículos 64, fracción VI y 84 fracción VI de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
