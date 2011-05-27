@@ -3,21 +3,23 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: null
+last_reform_dof: 2011-05-27
 articles: 254
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20110616214439/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: ecbbf37c6addabe9014d6101bb89c839e591878c4414168d5ef9a32161b9d267
-retrieved: 2011-06-16
+archived: https://web.archive.org/web/20110911072219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: 024bcdbec55c3d8936c5dfd0a60a6d2018249216014c6a836a6bafd629fed800
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
 
 # LEY DEL INSTITUTO DE SEGURIDAD Y SERVICIOS SOCIALES DE LOS TRABAJADORES DEL ESTADO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 2007
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 2007
+Última reforma publicada DOF 27-05-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -149,13 +151,17 @@ X. Entidades, los organismos descentralizados, empresas de participación estata
 
 XI. Entidades Federativas, a los estados de la República y el Distrito Federal;
 
-XII. Familiares Derechohabientes a:
+XII. Familiares derechohabientes a:
+
+*Párrafo reformado DOF 27-05-2011*
 
 a) El cónyuge, o a falta de éste, el varón o la mujer con quien, la Trabajadora o la Pensionada con relación al primero, o el Trabajador o el Pensionado, con relación a la segunda, ha vivido como si fuera su cónyuge durante los cinco años anteriores o con quien tuviese uno o más hijos(as), siempre que ambos permanezcan libres de matrimonio. Si el Trabajador o el Pensionado, tiene varias concubinas o concubinarios, según sea el caso, ninguno de estos dos últimos sujetos tendrá derecho a los seguros, prestaciones y servicios previstos en esta Ley;
 
 b) Los hijos del Trabajador menores de dieciocho años;
 
-c) Los hijos del Trabajador o Pensionado mayores de dieciocho años, cuando no puedan mantenerse por su propio trabajo debido a una enfermedad crónica, defecto físico o psíquico, hasta en tanto no desaparezca la incapacidad que padecen, lo que se comprobará mediante certificado médico expedido por el Instituto y por medios legales procedentes; o hasta la edad de veinticinco años, previa comprobación de que están realizando estudios del nivel medio superior o superior, de cualquier rama del conocimiento en planteles oficiales o reconocidos, y que no tengan un trabajo, y
+c) Los hijos del Trabajador o Pensionado mayores de dieciocho años, cuando no puedan mantenerse por su propio trabajo debido a una enfermedad crónica o discapacidad por deficiencias físicas, mentales, intelectuales o sensoriales, hasta en tanto no desaparezca la incapacidad que padecen, lo que se comprobará mediante certificado médico, expedido por el Instituto y por medios legales procedentes; o hasta la edad de veinticinco años, previa comprobación de que están realizando estudios de nivel medio superior o superior, de cualquier rama del conocimiento en planteles oficiales o reconocidos, y que no tengan un trabajo, y
+
+*Inciso reformado DOF 27-05-2011*
 
 d) Los ascendientes que dependan económicamente del Trabajador o Pensionado.
 
@@ -1367,7 +1373,9 @@ Cuando un solicitante, ostentándose como cónyuge supérstite del Trabajador o 
 
 ##### Artículo 134.
 
-Si el Pensionado por orfandad llegaré a los dieciocho años y no pudiere mantenerse por su propio trabajo debido a una enfermedad duradera, defectos físicos o enfermedad psíquica, el pago de la Pensión por orfandad se prorrogará por el tiempo que subsista su inhabilitación, previa comprobación anual mediante dictamen medico emitido por el propio Instituto para efecto de determinar su estado de invalidez, haciéndose acreedor, en caso contrario, a la suspensión de la Pensión; asimismo continuarán disfrutando de la Pensión los hijos solteros hasta los veinticinco años de edad, previa comprobación de que están realizando estudios de nivel medio o superior en planteles oficiales o reconocidos y que no tengan un trabajo.
+Si el Pensionado por orfandad llegare a los dieciocho años y no pudiere mantenerse por su propio trabajo debido a una enfermedad duradera o discapacidad por deficiencias físicas, mentales, intelectuales o sensoriales, el pago de la Pensión por orfandad se prorrogará por el tiempo que subsista su inhabilitación, previa comprobación anual mediante dictamen médico emitido por el propio Instituto para efecto de determinar su estado de invalidez, haciéndose acreedor, en caso contrario, a la suspensión de la Pensión; asimismo continuarán disfrutando de la Pensión los hijos solteros hasta los veinticinco años de edad, previa comprobación de que están realizando estudios de nivel medio o superior en planteles oficiales o reconocidos y que no tengan un trabajo.
+
+*Artículo reformado DOF 27-05-2011*
 
 ##### Artículo 135.
 
@@ -3078,3 +3086,21 @@ Asimismo, se les incorporará con los Tabuladores aplicables en la Dependencia o
 México, D.F., 28 de marzo de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Lilia Gpe. Merodio Reza, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de marzo de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 6 y 134 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, y 64 y 84 de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 27 de mayo de 2011*
+
+**Artículo Primero.-** Se reforman los artículos 6, fracción XII, inciso c) y 134 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
