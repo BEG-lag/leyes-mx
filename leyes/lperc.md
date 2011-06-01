@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2009-06-09
+last_reform_dof: 2011-06-01
 articles: 132
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-archived: https://web.archive.org/web/20090731073447/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60.doc
-source_sha256: 3560ee40dd45547d3f56d596aa1c7bbf1e1eee87603b36afead72dba5bb97ce9
-retrieved: 2009-07-31
+archived: https://web.archive.org/web/20110815150601/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60.doc
+source_sha256: a411330dcd1e081ef60c8d3236e1123548da46682f99820566cc87f49bc6f33b
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-06-2009
+Última reforma publicada DOF 01-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -371,35 +371,59 @@ La entrega de premios tendrá lugar, como homenaje al Padre de la Patria, de pre
 
 ### Artículo 40.
 
-La Orden Mexicana del "Aguila Azteca" es la distinción que se otorga a extranjeros, con el objeto de reconocer los servicios prominentes prestados a la Nación Mexicana o a la humanidad, y corresponder por cortesía, en casos excepcionales, a las distinciones de que sean objeto los funcionarios mexicanos.
+La Orden Mexicana del Águila Azteca es la distinción que se otorga a extranjeros, con el objeto de reconocer los servicios prominentes prestados a la Nación Mexicana o a la humanidad, y para corresponder a las distinciones de que sean objeto los servidores públicos mexicanos.
 
-Esta Condecoración se tramitará en la Secretaría de Relaciones Exteriores, por conducto de un Consejo presidido por los Secretarios de Relaciones Exteriores y de la Defensa Nacional, teniendo como vocales a los subsecretarios respectivos; fungirá como Secretario del Consejo el Director General del Servicio Diplomático de la Secretaría de Relaciones Exteriores.
+Esta Condecoración se tramitará ante la Secretaría de Relaciones Exteriores por conducto de un Consejo presidido por el Secretario de Relaciones Exteriores, teniendo como vocales a los Subsecretarios competentes por razón geográfica o por materia, y como Secretario del Consejo, al Director General que establezca el Reglamento Interior de la Secretaría de Relaciones Exteriores.
+
+La Condecoración de la Orden Mexicana del Águila Azteca se otorgará, principalmente, durante las visitas de Estado u oficiales que se programen entre los países de la comunidad internacional, cuando se acuerden intercambios de condecoraciones entre los jefes de Estado, jefes de Gobierno o Primeros Ministros.
+
+*Artículo reformado DOF 01-06-2011*
 
 ### Artículo 41.
 
-La Orden Mexicana del Aguila Azteca se otorgará:
+La Orden Mexicana del Águila Azteca se otorgará en los grados de:
 
-I.- El Collar, a jefes de estado,
+*Párrafo reformado DOF 01-06-2011*
 
-II.- La Cruz, a jefes de Gobierno o a primeros ministros;
+I. Collar, a jefes de estado;
 
-III.- La Banda, a ministros, secretarios de estado o embajadores;
+*Fracción reformada DOF 01-06-2011*
 
-IV.- La Medalla, a subsecretarios o sus equivalentes y enviados extraordinarios y ministros plenipotenciarios;
+II. Se deroga;
 
-V.- La Placa, a encargados de negocios ad-hoc y a funcionarios equivalentes de las cancillerías extranjeras;
+*Fracción derogada DOF 01-06-2011*
 
-VI.- La Venera, a encargados de negocios ad-interim, a funcionarios equivalentes de las cancillerías extranjeras y a miembros de misiones diplomáticas; y
+III. Banda en Categoría Especial, a jefes de gobierno, a príncipes herederos, consortes de jefes de Estado y personas cuya categoría equivalga a las citadas;
 
-VII.- La Insignia, en los demás casos que el Consejo estime pertinente.
+*Fracción reformada DOF 01-06-2011*
+
+IV. Banda, a ministros o secretarios de estado, miembros de familias reales, embajadores o personas cuya categoría equivalga a las citadas;
+
+*Fracción reformada DOF 01-06-2011*
+
+V. Placa, a subsecretarios o viceministros de Estado, a encargados de negocios ad hoc, cónsules generales, generales brigadieres, contralmirantes, vicealmirantes, así como aquellos cuya categoría equivalga a las citadas;
+
+*Fracción reformada DOF 01-06-2011*
+
+VI. Venera, a ministros residentes, encargados de negocios titulares, coroneles y tenientes coroneles, capitanes de navío, fragata o corbeta, así como a aquellos cuya categoría equivalga a las citadas, y
+
+*Fracción reformada DOF 01-06-2011*
+
+VII. Insignia, a consejeros, primeros, segundos y terceros secretarios de Embajada, capitanes, tenientes de navío, a aquellos cuya categoría equivalga a los citados y a los demás casos que el Consejo estime pertinente.
+
+*Fracción reformada DOF 01-06-2011*
 
 ### Artículo 42.
 
-En casos especiales a juicio del Consejo, podrán conferirse a extranjeros distinguidos, según sus méritos, los diferentes grados de la Orden Mexicana del Aguila Azteca, excepción hecha del Collar de la Cruz.
+En casos especiales, a juicio del Consejo, podrá conferirse la Orden Mexicana del Águila Azteca en sus diferentes grados a extranjeros distinguidos, según sus méritos, excepción hecha de grado del Collar.
+
+*Artículo reformado DOF 01-06-2011*
 
 ### Artículo 43.
 
-A los diplomáticos extranjeros acreditados en México, sólo se les otorgará la Orden al término de su misión, cuando hayan permanecido en el país dos años continuos como mínimo.
+A los diplomáticos extranjeros acreditados en México, sólo se les otorgará la Orden al término de su misión, siempre que hayan permanecido en el país dos años continuos como mínimo. El Consejo otorgará la Condecoración con base en la valoración de la labor desempeñada en el país.
+
+*Artículo reformado DOF 01-06-2011*
 
 ## CAPITULO VII · Premio Nacional de Ciencias y Artes
 
@@ -1388,3 +1412,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 14 de abril de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Claudia S. Corichi Garcia, Secretaria.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 40, 41, 42 y 43; se adiciona el artículo 40 con un tercer párrafo y se deroga el artículo 41, fracción II, de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2011*
+
+**Artículo Único.-** Se reforman los artículos 40, 41, 42 y 43; se adiciona el artículo 40 con un tercer párrafo y se deroga el artículo 41, fracción II, de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 23 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
