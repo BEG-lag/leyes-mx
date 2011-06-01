@@ -3,21 +3,23 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: null
+last_reform_dof: 2011-06-01
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-archived: https://web.archive.org/web/20101122030055/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270.doc
-source_sha256: 37f118663f767b53a18529d0c094750096f609a702716a499d30ed72532e9837
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20110911083534/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270.doc
+source_sha256: fb188662f522ed2723828e89d270b2bbdfdac875ccdaa8e8e6e82a9d9ab1ddf0
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
 
 # LEY DE ASISTENCIA SOCIAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de 2004
+Última reforma publicada DOF 01-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -187,15 +189,21 @@ Se entienden como servicios básicos de salud en materia de asistencia social lo
 
 I. Los señalados en el Artículo 168 de la Ley General de Salud:
 
-a) La atención a personas que, por sus carencias socio-económicas o por problemas de invalidez, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
+a) La atención a personas que, por sus carencias socio-económicas o por condiciones de discapacidad, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
 
-b) La atención en establecimientos especializados a menores y adultos mayores en estado de abandono o desamparo e inválidos sin recursos;
+*Inciso reformado DOF 01-06-2011*
+
+b) La atención en establecimientos especializados a menores y adultos mayores en estado de abandono o desamparo y personas con discapacidad sin recursos;
+
+*Inciso reformado DOF 01-06-2011*
 
 c) La promoción del bienestar del adulto mayor y el desarrollo de acciones de preparación para la senectud;
 
 d) El ejercicio de la tutela de los menores, en los términos de las disposiciones legales aplicables;
 
-e) La prestación de servicios de asistencia jurídica y de orientación social, especialmente a menores, adultos mayores e inválidos sin recursos;
+e) La prestación de servicios de asistencia jurídica y de orientación social, especialmente a menores, adultos mayores y personas con discapacidad sin recursos;
+
+*Inciso reformado DOF 01-06-2011*
 
 f) La realización de investigaciones sobre las causas y efectos de los problemas prioritarios de asistencia social;
 
@@ -225,7 +233,9 @@ X. El apoyo a mujeres en períodos de gestación o lactancia, con especial atenc
 
 XI. La prevención al desamparo o abandono y la protección a los sujetos que lo padecen;
 
-XII. La prevención de invalidez y la rehabilitación e integración a la vida productiva o activa de personas con algún tipo de discapacidad;
+XII. La prevención de la discapacidad, la habilitación y la rehabilitación e integración a la vida productiva o activa de personas con algún tipo de discapacidad;
+
+*Fracción reformada DOF 01-06-2011*
 
 XIII. La promoción de acciones y de la participación social para el mejoramiento comunitario, y
 
@@ -734,3 +744,21 @@ Las personas afectadas por las resoluciones dictadas con fundamento en esta Ley 
 México, D.F., a 29 de abril de 2004.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Sara I. Castellanos Cortés, Secretario.- Dip. Amalín Yabur Elías, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, al primer día del mes de septiembre de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma el artículo 12, fracciones I y XII de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforma el Artículo 12, fracciones I, incisos a), b) y e), y XII de la Ley de Asistencia Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
