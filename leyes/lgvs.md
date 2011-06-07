@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2008-10-14
-articles: 135
+last_reform_dof: 2011-06-07
+articles: 137
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20081203104531/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
-source_sha256: 50efc454479f027dfe75bb076bed28727278ffb3297c485c7b8a00599912dad6
-retrieved: 2008-12-03
+archived: https://web.archive.org/web/20110815135759/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
+source_sha256: 5bdba15c895a496fe3016d0ef65212bd12346ecdd76bb1960a76b085c407401e
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-10-2008
+Última reforma publicada DOF 07-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -83,65 +83,127 @@ XV. Ejemplares o poblaciones nativos: Aquellos pertenecientes a especies silvest
 
 XVI. Ejemplares o poblaciones que se tornen perjudiciales: Aquellos pertenecientes a especies silvestres o domésticas que por modificaciones a su hábitat o a su biología, o que por encontrarse fuera de su área de distribución natural, tengan efectos negativos para el ambiente natural, otras especies o el hombre, y por lo tanto requieran de la aplicación de medidas especiales de manejo o control.
 
-XVII. Especies y poblaciones prioritarias para la conservación: Aquellas determinadas por la Secretaría de acuerdo con los criterios establecidos en la presente Ley, para canalizar y optimizar esfuerzos de conservación y recuperación.
+XVII. Especie exótica invasora: Es aquella especie o población que no es nativa, que se encuentra fuera de su ámbito de distribución natural, que es capaz de sobrevivir, reproducirse y establecerse en hábitat y ecosistemas naturales y que amenaza la diversidad biológica nativa, la economía o la salud pública.
 
-XVIII. Especies y poblaciones en riesgo: Aquellas identificadas por la Secretaría como probablemente extintas en el medio silvestre, en peligro de extinción, amenazadas o sujetas a protección especial, con arreglo a esta Ley.
+*Fracción adicionada DOF 06-04-2010*
 
-XIX. Especies y poblaciones migratorias: Aquellas que se desplazan latitudinal, longitudinal o altitudinalmente de manera periódica como parte de su ciclo biológico.
+XVIII. Especies y poblaciones prioritarias para la conservación: Aquellas determinadas por la Secretaría de acuerdo con los criterios establecidos en la presente Ley, para canalizar y optimizar esfuerzos de conservación y recuperación.
 
-XX. Estudio de poblaciones: Aquel que se realiza con el objeto de conocer sus parámetros demográficos, tales como el tamaño y densidad; la proporción de sexos y edades; y las tasas de natalidad, mortalidad y crecimiento durante un período determinado, así como la adición de cualquier otra información relevante.
+*Fracción recorrida DOF 06-04-2010*
 
-XXI. Hábitat: El sitio específico en un medio ambiente físico, ocupado por un organismo, por una población, por una especie o por comunidades de especies en un tiempo determinado.
+XIX. Especies y poblaciones en riesgo: Aquellas identificadas por la Secretaría como probablemente extintas en el medio silvestre, en peligro de extinción, amenazadas o sujetas a protección especial, con arreglo a esta Ley.
 
-XXII. Licencia de caza: El documento mediante el cual la autoridad competente acredita que una persona está calificada, tanto por sus conocimientos sobre los instrumentos y medios de las actividades cinegéticas, como de las regulaciones en la materia, para realizar la caza deportiva en el territorio nacional.
+*Fracción recorrida DOF 06-04-2010*
 
-XXIII. Legítimo poseedor: El poseedor de buena fe en los términos del Código Civil para el Distrito Federal en Materia Común y para toda la República en Materia Federal.
+XX. Especies y poblaciones migratorias: Aquellas que se desplazan latitudinal, longitudinal o altitudinalmente de manera periódica como parte de su ciclo biológico.
 
-XXIV. Manejo: Aplicación de métodos y técnicas para la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat.
+*Fracción recorrida DOF 06-04-2010*
 
-XXV. Manejo en vida libre: El que se hace con ejemplares o poblaciones de especies que se desarrollan en condiciones naturales, sin imponer restricciones a sus movimientos.
+XXI. Estudio de poblaciones: Aquel que se realiza con el objeto de conocer sus parámetros demográficos, tales como el tamaño y densidad; la proporción de sexos y edades; y las tasas de natalidad, mortalidad y crecimiento durante un período determinado, así como la adición de cualquier otra información relevante.
 
-XXVI. Manejo intensivo: Aquel que se realiza sobre ejemplares o poblaciones de especies silvestres en condiciones de cautiverio o confinamiento.
+*Fracción recorrida DOF 06-04-2010*
 
-XXVII. Manejo de hábitat: Aquel que se realiza sobre la vegetación, el suelo y otros elementos o características fisiográficas en áreas definidas, con metas específicas de conservación, mantenimiento, mejoramiento o restauración.
+XXII. Hábitat: El sitio específico en un medio ambiente físico, ocupado por un organismo, por una población, por una especie o por comunidades de especies en un tiempo determinado.
 
-XXVIII. Manejo integral: Aquel que considera de manera relacionada aspectos biológicos, sociales, económicos y culturales vinculados con la vida silvestre y su hábitat.
+*Fracción recorrida DOF 06-04-2010*
 
-XXIX. Marca: El método de identificación, aprobado por la autoridad competente, que conforme a lo establecido en la Ley Federal sobre Metrología y Normalización, puede demostrar la legal procedencia de ejemplares, partes o derivados.
+XXIII. Licencia de caza: El documento mediante el cual la autoridad competente acredita que una persona está calificada, tanto por sus conocimientos sobre los instrumentos y medios de las actividades cinegéticas, como de las regulaciones en la materia, para realizar la caza deportiva en el territorio nacional.
 
-XXX. Muestreo: El levantamiento sistemático de datos indicadores de las características generales, la magnitud, la estructura y las tendencias de una población o de su hábitat, con el fin de diagnosticar su estado actual y proyectar los escenarios que podría enfrentar en el futuro.
+*Fracción recorrida DOF 06-04-2010*
 
-XXXI. Parte: La porción, fragmento o componente de un ejemplar. Para efectos de las disposiciones que se aplican al comercio exterior, se considerarán productos las partes no transformadas y subproductos aquellas que han sido sujetas a algún proceso de transformación.
+XXIV. Legítimo poseedor: El poseedor de buena fe en los términos del Código Civil Federal.
 
-XXXII. Plan de manejo: El documento técnico operativo de las Unidades de Manejo para la Conservación de Vida Silvestre sujeto a aprobación de la Secretaría, que describe y programa actividades para el manejo de especies silvestres particulares y sus hábitats y establece metas e indicadores de éxito en función del hábitat y las poblaciones.
+*Fracción reformada y recorrida DOF 06-04-2010*
 
-XXXIII. Población: El conjunto de individuos de una especie silvestre que comparten el mismo hábitat. Se considera la unidad básica de manejo de las especies silvestres en vida libre.
+XXV. Manejo: Aplicación de métodos y técnicas para la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat.
 
-XXXIV. Predio: Unidad territorial delimitada por un polígono que puede contener cuerpos de agua o ser parte de ellos.
+*Fracción recorrida DOF 06-04-2010*
 
-XXXV. Recuperación: El restablecimiento de los procesos naturales y de los parámetros genéticos, demográficos o ecológicos de una población o especie, con referencia a su estado al iniciar las actividades de recuperación, así como a su abundancia local, estructura y dinámica en el pasado, para retornar a cumplir con su papel ecológico y evolutivo con la consecuente mejoría en la calidad del hábitat.
+XXVI. Manejo en vida libre: El que se hace con ejemplares o poblaciones de especies que se desarrollan en condiciones naturales, sin imponer restricciones a sus movimientos.
 
-XXXVI. Recursos forestales maderables: Los constituidos por árboles.
+*Fracción recorrida DOF 06-04-2010*
 
-XXXVII. Reintroducción: La liberación planificada al hábitat natural de ejemplares de la misma subespecie silvestre o, si no se hubiera determinado la existencia de subespecies, de la misma especie silvestre, que se realiza con el objeto de restituir una población desaparecida.
+XXVII. Manejo intensivo: Aquel que se realiza sobre ejemplares o poblaciones de especies silvestres en condiciones de cautiverio o confinamiento.
 
-XXXVIII. Repoblación: La liberación planificada al hábitat natural de ejemplares de la misma subespecie silvestre o, si no se hubiera determinado la existencia de subespecies, de la misma especie silvestre, con el objeto de reforzar una población disminuida.
+*Fracción recorrida DOF 06-04-2010*
 
-XXXIX. Reproducción controlada: El manejo planificado de ejemplares, poblaciones o hábitats de la vida silvestre para asegurar el incremento en el número de individuos, que se realiza bajo condiciones de protección, de seguimiento sistemático permanente o de reproducción asistida.
+XXVIII. Manejo de hábitat: Aquel que se realiza sobre la vegetación, el suelo y otros elementos o características fisiográficas en áreas definidas, con metas específicas de conservación, mantenimiento, mejoramiento o restauración.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXIX. Manejo integral: Aquel que considera de manera relacionada aspectos biológicos, sociales, económicos y culturales vinculados con la vida silvestre y su hábitat.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXX. Marca: El método de identificación, aprobado por la autoridad competente, que conforme a lo establecido en la Ley Federal sobre Metrología y Normalización, puede demostrar la legal procedencia de ejemplares, partes o derivados.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXI. Muestreo: El levantamiento sistemático de datos indicadores de las características generales, la magnitud, la estructura y las tendencias de una población o de su hábitat, con el fin de diagnosticar su estado actual y proyectar los escenarios que podría enfrentar en el futuro.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXII. Parte: La porción, fragmento o componente de un ejemplar. Para efectos de las disposiciones que se aplican al comercio exterior, se considerarán productos las partes no transformadas y subproductos aquellas que han sido sujetas a algún proceso de transformación.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXIII. Plan de manejo: El documento técnico operativo de las Unidades de Manejo para la Conservación de Vida Silvestre sujeto a aprobación de la Secretaría, que describe y programa actividades para el manejo de especies silvestres particulares y sus hábitats y establece metas e indicadores de éxito en función del hábitat y las poblaciones.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXIV. Población: El conjunto de individuos de una especie silvestre que comparten el mismo hábitat. Se considera la unidad básica de manejo de las especies silvestres en vida libre.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXV. Predio: Unidad territorial delimitada por un polígono que puede contener cuerpos de agua o ser parte de ellos.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXVI. Recuperación: El restablecimiento de los procesos naturales y de los parámetros genéticos, demográficos o ecológicos de una población o especie, con referencia a su estado al iniciar las actividades de recuperación, así como a su abundancia local, estructura y dinámica en el pasado, para retornar a cumplir con su papel ecológico y evolutivo con la consecuente mejoría en la calidad del hábitat.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXVII. Recursos forestales maderables: Los constituidos por árboles.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXVIII. Reintroducción: La liberación planificada al hábitat natural de ejemplares de la misma subespecie silvestre o, si no se hubiera determinado la existencia de subespecies, de la misma especie silvestre, que se realiza con el objeto de restituir una población desaparecida.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XXXIX. Repoblación: La liberación planificada al hábitat natural de ejemplares de la misma subespecie silvestre o, si no se hubiera determinado la existencia de subespecies, de la misma especie silvestre, con el objeto de reforzar una población disminuida.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XL. Reproducción controlada: El manejo planificado de ejemplares, poblaciones o hábitats de la vida silvestre para asegurar el incremento en el número de individuos, que se realiza bajo condiciones de protección, de seguimiento sistemático permanente o de reproducción asistida.
 
 Se entenderá por reproducción asistida, la forma de reproducción de ejemplares de la vida silvestre en confinamiento, consistente en un conjunto de técnicas encaminadas a la inducción, aceleración o modificación de ciertas fases de sus procesos reproductivos.
 
-XL. Secretaría: La Secretaría de Medio Ambiente, Recursos Naturales y Pesca.
+*Fracción recorrida DOF 06-04-2010*
 
-XLI. Servicios ambientales: Los beneficios de interés social que se derivan de la vida silvestre y su hábitat, tales como la regulación climática, la conservación de los ciclos hidrológicos, la fijación de nitrógeno, la formación de suelo, la captura de carbono, el control de la erosión, la polinización de plantas, el control biológico de plagas o la degradación de desechos orgánicos.
+XLI. Secretaría: La Secretaría de Medio Ambiente y Recursos Naturales.
 
-XLII. Tasa de aprovechamiento: La cantidad de ejemplares, partes o derivados que se pueden extraer dentro de un área y un período determinados, de manera que no se afecte el mantenimiento del recurso y su potencial productivo en el largo plazo.
+*Fracción reformada y recorrida DOF 06-04-2010*
 
-XLIII. Traslocación: La liberación planificada al hábitat natural de ejemplares de la misma especie, que se realiza para sustituir poblaciones desaparecidas de una subespecie silvestre distinta y de la cual ya no existen ejemplares en condiciones de ser liberados.
+XLII. Servicios ambientales: Los beneficios de interés social que se derivan de la vida silvestre y su hábitat, tales como la regulación climática, la conservación de los ciclos hidrológicos, la fijación de nitrógeno, la formación de suelo, la captura de carbono, el control de la erosión, la polinización de plantas, el control biológico de plagas o la degradación de desechos orgánicos.
 
-XLIV. Unidades de manejo para la conservación de vida silvestre: Los predios e instalaciones registrados que operan de conformidad con un plan de manejo aprobado y dentro de los cuales se da seguimiento permanente al estado del hábitat y de poblaciones o ejemplares que ahí se distribuyen.
+*Fracción recorrida DOF 06-04-2010*
 
-XLV. Vida silvestre: Los organismos que subsisten sujetos a los procesos de evolución natural y que se desarrollan libremente en su hábitat, incluyendo sus poblaciones menores e individuos que se encuentran bajo el control del hombre, así como los ferales.
+XLIII. Tasa de aprovechamiento: La cantidad de ejemplares, partes o derivados que se pueden extraer dentro de un área y un período determinados, de manera que no se afecte el mantenimiento del recurso y su potencial productivo en el largo plazo.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XLIV. Traslocación: La liberación planificada al hábitat natural de ejemplares de la misma especie, que se realiza para sustituir poblaciones desaparecidas de una subespecie silvestre distinta y de la cual ya no existen ejemplares en condiciones de ser liberados.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XLV. Unidades de manejo para la conservación de vida silvestre: Los predios e instalaciones registrados que operan de conformidad con un plan de manejo aprobado y dentro de los cuales se da seguimiento permanente al estado del hábitat y de poblaciones o ejemplares que ahí se distribuyen.
+
+*Fracción recorrida DOF 06-04-2010*
+
+XLVI. Vida Silvestre: Los organismos que subsisten sujetos a los procesos de evolución natural y que se desarrollan libremente en su hábitat, incluyendo sus poblaciones menores e individuos que se encuentran bajo el control del hombre, así como los ferales.
+
+*Fracción recorrida DOF 06-04-2010*
 
 #### Artículo 4o.
 
@@ -419,6 +481,22 @@ La Secretaría determinará, a través de las normas oficiales mexicanas corresp
 
 El manejo de ejemplares y poblaciones exóticos sólo se podrá llevar a cabo en condiciones de confinamiento, de acuerdo con un plan de manejo que deberá ser previamente aprobado por la Secretaría y en el que se establecerán las condiciones de seguridad y de contingencia, para evitar los efectos negativos que los ejemplares y poblaciones exóticos pudieran tener para la conservación de los ejemplares y poblaciones nativos de la vida silvestre y su hábitat.
 
+#### Artículo 27 Bis.
+
+No se permitirá la liberación o introducción a los hábitats y ecosistemas naturales de especies exóticas invasoras.
+
+La Secretaría determinará dentro de normas oficiales mexicanas y/o acuerdos secretariales las listas de especies exóticas invasoras. Las listas respectivas serán revisadas y actualizadas cada 3 años o antes si se presenta información suficiente para la inclusión de alguna especie o población. Las listas y sus actualizaciones indicarán el género, la especie y, en su caso, la subespecie y serán publicadas en el Diario Oficial de la Federación y en la Gaceta Ecológica.
+
+Asimismo, expedirá las normas oficiales mexicanas y/o acuerdos secretariales relativos a la prevención de la entrada de especies exóticas invasoras, así como el manejo, control y erradicación de aquéllas que ya se encuentren establecidas en el país o en los casos de introducción fortuita, accidental o ilegal.
+
+*Artículo adicionado DOF 06-04-2010*
+
+#### Artículo 27 Bis 1.
+
+No se autorizará la importación de especies exóticas invasoras o especies silvestres que sean portadoras de dichas especies invasoras que representen una amenaza para la biodiversidad, la economía o salud pública.
+
+*Artículo adicionado DOF 06-04-2010*
+
 #### Artículo 28.
 
 El establecimiento de confinamientos sólo se podrá realizar de conformidad con lo establecido en las disposiciones aplicables, con la finalidad de prevenir y minimizar los efectos negativos sobre los procesos biológicos y ecológicos, así como la sustitución o desplazamiento de poblaciones de especies nativas que se distribuyan de manera natural en el sitio.
@@ -491,21 +569,25 @@ El plan de manejo deberá contener:
 
 a) Sus objetivos específicos; metas a corto, mediano y largo plazos; e indicadores de éxito.
 
-b) La descripción física y biológica del área y su infraestructura.
+b) Información biológica de la o las especies sujetas a plan de manejo.
 
-c) Los métodos de muestreo.
+c) La descripción física y biológica del área y su infraestructura.
 
-d) El calendario de actividades.
+d) Los métodos de muestreo.
 
-e) Las medidas de manejo del hábitat, poblaciones y ejemplares.
+e) El calendario de actividades.
 
-f) Las medidas de contingencia.
+f) Las medidas de manejo del hábitat, poblaciones y ejemplares.
 
-g) Los mecanismos de vigilancia.
+g) Las medidas de contingencia.
 
-h) En su caso, los medios y formas de aprovechamiento y el sistema de marca para identificar los ejemplares, partes y derivados que sean aprovechados de manera sustentable.
+h) Los mecanismos de vigilancia.
 
-El plan de manejo deberá ser elaborado por el responsable técnico, quien será responsable solidario con el titular de la unidad registrada, de la conservación de la vida silvestre y su hábitat, en caso de otorgarse la autorización y efectuarse el registro.
+i) En su caso, los medios y formas de aprovechamiento y el sistema de marca para identificar los ejemplares, partes y derivados que sean aprovechados de manera sustentable.
+
+El plan de manejo deberá ser elaborado por el responsable técnico, quien será responsable solidario con el titular de la unidad registrada, del aprovechamiento sustentable de la vida silvestre, su conservación y la de su hábitat, en caso de otorgarse la autorización y efectuarse el registro.
+
+*Artículo reformado DOF 07-06-2011*
 
 #### Artículo 41.
 
@@ -659,9 +741,9 @@ La importación, exportación y reexportación de ejemplares, partes y derivados
 
 #### Artículo 55 bis.
 
-Queda prohibida la importación, exportación y reexportación de ejemplares de cualquier especie de mamífero marino y primate, así como de sus partes y derivados, con excepción de aquéllos destinados a la investigación científica, previa autorización de la Secretaría.
+Queda prohibida la importación, exportación y reexportación de ejemplares de cualquier especie de mamífero marino y primate, así como de sus partes y derivados, con excepción de aquéllos destinados a la investigación científica, y las muestras de líquidos, tejidos o células reproductivas de aquellos ejemplares que se encuentren en cautiverio, previa autorización de la Secretaría.
 
-*Artículo adicionado DOF 26-01-2006*
+*Artículo adicionado DOF 26-01-2006. Reformado DOF 30-11-2010*
 
 ## TÍTULO VI · CONSERVACIÓN DE LA VIDA SILVESTRE
 
@@ -763,9 +845,11 @@ La información relativa a los proyectos de conservación y recuperación de esp
 
 #### Artículo 63.
 
-La conservación del hábitat natural de la vida silvestre es de utilidad pública.
+La conservación del hábitat natural de la vida silvestre es de interés público.
 
-La Secretaría, previa opinión del Consejo, podrá declarar la existencia de hábitats críticos para la conservación de la vida silvestre, cuando se trate de:
+Los hábitats críticos para la conservación de la vida silvestre son áreas específicas terrestres o acuáticas, en las que ocurren procesos biológicos, físicos y químicos esenciales, ya sea para la supervivencia de especies en categoría de riesgo, ya sea para una especie, o para una de sus poblaciones, y que por tanto requieren manejo y protección especial. Son áreas que regularmente son utilizadas para alimentación, depredación, forrajeo, descanso, crianza o reproducción, o rutas de migración.
+
+La Secretaría podrá establecer, mediante acuerdo Secretarial, hábitats críticos para la conservación de la vida silvestre, cuando se trate de:
 
 a) Áreas específicas dentro de la superficie en la cual se distribuya una especie o población en riesgo al momento de ser listada, en las cuales se desarrollen procesos biológicos esenciales para su conservación.
 
@@ -773,13 +857,19 @@ b) Áreas específicas que debido a los procesos de deterioro han disminuido dr�
 
 c) Áreas específicas en las que existe un ecosistema en riesgo de desaparecer, si siguen actuando los factores que lo han llevado a reducir su superficie histórica.
 
+d) Áreas específicas en las que se desarrollen procesos biológicos esenciales, y existan especies sensibles a riesgos específicos, como cierto tipo de contaminación, ya sea física, química o acústica, o riesgo de colisiones con vehículos terrestres o acuáticos, que puedan llevar a afectar las poblaciones.
+
+*Artículo reformado DOF 02-09-2010*
+
 #### Artículo 64.
 
-La Secretaría acordará con los propietarios o legítimos poseedores de predios en los que existan hábitats críticos, medidas especiales de manejo y conservación.
+La Secretaría acordará con los propietarios o legítimos poseedores de predios en los que existan hábitats críticos, medidas especiales de manejo, mitigación de impactos y conservación.
 
 La realización de cualquier obra pública o privada, así como de aquellas actividades que puedan afectar la protección, recuperación y restablecimiento de los elementos naturales en los hábitats críticos, deberá quedar sujeta a las condiciones que se establezcan como medidas especiales de manejo y conservación en los planes de manejo de que se trate, así como del informe preventivo correspondiente, de conformidad con lo establecido en el reglamento.
 
 En todo momento el Ejecutivo Federal podrá imponer limitaciones de los derechos de dominio en los predios que abarquen dicho hábitat, de conformidad con los artículos 1o., fracción X y 2o. de la Ley de Expropiación, con el objeto de dar cumplimiento a las medidas necesarias para su manejo y conservación.
+
+*Artículo reformado DOF 02-09-2010*
 
 ### CAPÍTULO III · ÁREAS DE REFUGIO PARA PROTEGER ESPECIES ACUÁTICAS
 
@@ -801,9 +891,11 @@ II. Aquellas especies nativas de la vida silvestre que se desarrollen en medio a
 
 III. Aquellas especies nativas de la vida silvestre que se desarrollen en medio acuático no excluidas específicamente por dicho instrumento; o
 
-IV. Ejemplares con características específicas, de poblaciones, especies o grupos de especies nativas de la vida silvestre que se desarrollen en medio acuático, que sean afectados en forma negativa por el uso de determinados medios de aprovechamiento.
+IV. Ejemplares con características específicas, de poblaciones, especies o grupos de especies nativas de la vida silvestre que se desarrollen en medio acuático, que sean afectados en forma negativa por el uso de determinados medios de aprovechamiento; por contaminación física, química o acústica, o por colisiones con embarcaciones.
 
-Previo a la expedición del acuerdo, la Secretaría elaborará los estudios justificativos, mismos que deberán contener, de conformidad con lo establecido en el reglamento, información general, diagnóstico, descripción de las características físicas del área, justificación y aspectos socioeconómicos.
+Previo a la expedición del acuerdo, la Secretaría elaborará los estudios justificativos, mismos que deberán contener, de conformidad con lo establecido en el reglamento, información general, diagnóstico, descripción de las características físicas del área, justificación y aspectos socioeconómicos; para lo cual podrá solicitar la opinión de las dependencias de la Administración Pública Federal competentes.
+
+*Artículo reformado DOF 02-07-2010*
 
 #### Artículo 68.
 
@@ -1465,7 +1557,7 @@ México, D.F., a 21 de diciembre de 2006.- Sen. Francisco Arroyo Vieyra, Vicepre
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de enero de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
 
-### DECRETO por el que se adiciona un artículo 60 Bis 2 a la Ley General de Vida Silvestre
+### DECRETO por el que se adiciona un artículo 60 Bis 2 a la Ley General de Vida Silvestre.
 
 *Publicado en el Diario Oficial de la Federación el 14 de octubre de 2008*
 
@@ -1517,3 +1609,87 @@ o sus equivalentes de conformidad con la nomenclatura científica aplicable y cu
 México, D.F., a 22 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de octubre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 6 de abril de 2010*
+
+**ARTÍCULO SEGUNDO.-** Se reforman las actuales fracciones XXIII y XL del artículo 3o. y se adicionan una fracción XVII, recorriéndose en su orden las demás fracciones al artículo 3o.; un artículo 27 Bis y un artículo 27 Bis 1 todos de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 16 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Jaime Arturo Vázquez Aguilar, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de marzo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 67 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 2 de julio de 2010*
+
+**ARTÍCULO ÚNICO.-** Se reforman la fracción IV y el último párrafo del artículo 67 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ARTÍCULO ÚNICO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 27 de abril de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 63 y 64 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 2 de septiembre de 2010*
+
+**ARTÍCULO ÚNICO.-** Se reforman los párrafos primero y segundo, y se adicionan un párrafo tercero y un inciso d) al artículo 63, y se reforma el párrafo primero del artículo 64 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.** El Ejecutivo Federal deberá hacer las modificaciones pertinentes en el Reglamento de la Ley General de Vida Silvestre en un plazo no mayor de 180 días naturales a partir de la publicación de este Decreto.
+
+México, D.F., a 8 de abril de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de septiembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 55 bis de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2010*
+
+**Artículo Único.-** Se reforma el artículo 55 bis de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 28 de septiembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de noviembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 40 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2011*
+
+**Artículo Único.-** Se adiciona un inciso y se reforma el último párrafo del artículo 40 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El titular del Poder Ejecutivo Federal en un plazo no mayor de 120 días hábiles, posteriores a la entrada en vigor del presente Decreto, deberá publicar las reformas necesarias al Reglamento de la Ley General de Vida Silvestre.
+
+México, D.F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
