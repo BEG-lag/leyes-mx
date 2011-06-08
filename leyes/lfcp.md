@@ -3,12 +3,12 @@ title: Ley Federal de Correduría Pública
 abbreviation: LFCP
 slug: lfcp
 published_dof: 1992-12-29
-last_reform_dof: 2006-05-23
+last_reform_dof: 2011-06-08
 articles: 23
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc
-archived: https://web.archive.org/web/20060817055907/http://www.diputados.gob.mx/LeyesBiblio/doc/105.doc
-source_sha256: a2a645c04106533e289fe73e0023528cfd1f50ff8f6cec5035fd40cd9b6e6c12
-retrieved: 2006-08-17
+archived: https://web.archive.org/web/20110815150411/http://www.diputados.gob.mx:80/LeyesBiblio/doc/105.doc
+source_sha256: 1bb51315ac0d2885681a51728ee72d848261d22b461cd7e46be7e7aba8b2ed04
+retrieved: 2011-08-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcp.htm
 history_since: 2006-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-05-2006
+Última reforma publicada DOF 08-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,15 +39,19 @@ La presente ley es de orden público y de observancia en toda la República. Su 
 
 ## ARTICULO 2o.
 
-La aplicación de la presente ley corresponde al Ejecutivo Federal, a través de la Secretaría de Comercio y Fomento Industrial, con la participación que corresponda a las autoridades estatales.
+La aplicación de la presente ley corresponde al Ejecutivo Federal, a través de la Secretaría de Economía, con la participación que corresponda a las autoridades estatales.
 
-Cuando esta ley haga referencia a la Secretaría, se entenderá la Secretaría de Comercio y Fomento Industrial.
+Cuando esta ley haga referencia a la Secretaría, se entenderá la Secretaría de Economía.
+
+*Artículo reformado DOF 08-06-2011*
 
 ## ARTICULO 3o.
 
 Corresponde a la Secretaría:
 
-I.- Asegurar la eficacia del servicio que prestan los corredores públicos como auxiliares del comercio, cuidando siempre la seguridad jurídica en los actos en que intervengan;
+I.- Asegurar la eficacia del servicio que prestan los corredores públicos, como auxiliares del comercio y como fedatarios públicos en la materia que esta ley les autoriza, cuidando siempre la seguridad jurídica en los actos en que intervengan;
+
+*Fracción reformada DOF 08-06-2011*
 
 II.- Examinar a las personas que deseen obtener la calidad de aspirantes a corredores o a ejercer como corredores públicos, asegurándose de que éstos sean personas dotadas de alta calidad profesional y reconocida honorabilidad;
 
@@ -141,7 +145,9 @@ c) Presentar la solicitud correspondiente, observándose en lo conducente lo que
 
 El examen definitivo será sustentado ante un jurado que se integrará como sigue:
 
-I.- Un representante de la Secretaría, el cual deberá tener por lo menos nivel de director general o contar con designación específica del Secretario de Comercio y Fomento Industrial, y sin cuya presencia no podrá celebrarse el examen;
+I.- Un representante de la Secretaría, el cual deberá tener por lo menos nivel de director general o contar con designación específica del Secretario de Economía, y sin cuya presencia no podrá celebrarse el examen;
+
+*Fracción reformada DOF 08-06-2011*
 
 II.- Un representante del Gobernador del Estado o del Jefe del Departamento del Distrito Federal, según corresponda; y
 
@@ -209,9 +215,13 @@ X.- Las demás que dispongan las leyes y reglamentos.
 
 ## ARTICULO 16.
 
-Los corredores diariamente, por orden de fecha y bajo numeración progresiva, formarán archivo de las pólizas y actas de los actos en que intervengan y en el mismo orden asentarán el extracto de las pólizas en el libro especial que llevarán al efecto y que se denominará de registro, el cual no deberá tener raspaduras, enmendaduras, interlineaciones o abreviaturas.
+Los corredores diariamente, por orden de fecha y bajo numeración progresiva, formarán archivo de las pólizas y actas de los actos en que intervengan y en el mismo orden asentarán el extracto de las pólizas en un libro especial que llevarán al efecto y que se denominará de registro, el cual deberá estar formado por volúmenes de doscientas cincuenta hojas foliadas y que no deberá tener raspaduras, enmendaduras, o abreviaturas.
 
-El libro de registro y el archivo deberán llevarse con estricto apego a lo dispuesto por el reglamento de esta ley. Cuando se trate de cualquiera de los actos a que se refiere la fracción VI del artículo 6o. de esta ley, se estará, en lo conducente, a lo dispuesto en la Sección Cuarta del Capítulo Tercero de la Ley del Notariado para el Distrito Federal y el Reglamento de esta Ley.
+El libro de registro y el archivo deberán llevarse con estricto apego a lo dispuesto por esta ley y su reglamento.
+
+Además de los libros descritos en los dos párrafos anteriores, los corredores públicos integrarán y trasmitirán los archivos electrónicos de los mismos bajo las características de orden y contenido similares a las versiones que señalan los dos párrafos anteriores y conforme a las disposiciones que se prevean en el reglamento de esta ley y los criterios que al efecto emita la Secretaría.
+
+*Artículo reformado DOF 08-06-2011*
 
 ## ARTICULO 17.
 
@@ -223,7 +233,9 @@ Póliza es el instrumento redactado por el corredor para hacer constar en él un
 
 Acta es la relación escrita de un hecho jurídico de naturaleza mercantil.
 
-Las actas y pólizas autorizadas por los corredores son instrumentos públicos y los asientos de su libro de registro y las copias certificadas que expida de las pólizas, actas y asientos, son documentos que hacen prueba plena de los contratos, actos jurídicos y hechos de naturaleza mercantil respectivos.
+Las actas y pólizas autorizadas por los corredores son instrumentos públicos y los asientos de su libro de registro y las copias certificadas y demás ejemplares que expida de las pólizas, actas y asientos, en los que esté autorizado a intervenir como fedatario, son documentos públicos que hacen prueba plena de los contratos, actos jurídicos y hechos respectivos.
+
+*Párrafo reformado DOF 08-06-2011*
 
 El corredor podrá expedir copias certificadas de las pólizas y actas en que haya intervenido, siempre que obren en su archivo y en el libro de registro correspondiente.
 
@@ -241,7 +253,13 @@ III.- Ser redactados con claridad, precisión y concisión;
 
 IV.- Dejar acreditada la personalidad de las partes o comparecientes, así como los datos de quien comparezca en representación de otros, relacionando o insertando los documentos respectivos, o agregándolos en copia cotejada al archivo, con mención de ello en el instrumento correspondiente;
 
-V.- Elaborarse en español, incluidos los documentos que se presenten en idioma extranjero;
+V.- Elaborarse en español.
+
+Podrán asentarse palabras en otro idioma que sean generalmente usadas como términos de ciencia o arte, o que sean usadas como nombre o marca o aviso comercial, o en actas y pólizas cuando se trate de transcripciones literales o de lo percibido por el corredor público respectivamente.
+
+Los documentos que se le presenten en idioma extranjero deberán ser traducidos por perito traductor reconocido por alguna autoridad. No se requerirá traducción cuando se trate de documentos presentados para cotejo, o cuando se trate de dar fe de hechos de la entrega o recepción de documentos o para realizar el reconocimiento o puesta de firmas, siempre y cuando las partes declaren conocer y entender su contenido y alcance y el corredor comprenda cabalmente el contenido y alcance del mismo;
+
+*Fracción reformada DOF 08-06-2011*
 
 VI.- Hacer constar que el corredor se aseguró de la identidad de las partes contratantes o ratificantes y que, a su juicio, tienen capacidad legal;
 
@@ -398,3 +416,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciocho días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos de la Ley Federal de Correduría Pública.
+
+*Publicado en el Diario Oficial de la Federación el 8 de junio de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 2o; 3o, fracción I; 10, fracción I; 16; 18; 19, fracción V; y se adicionan un tercer párrafo al artículo 16; dos párrafos a la fracción V del artículo 19 de la Ley Federal de Correduría Pública, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Ejecutivo Federal, contará con un plazo de 180 días a partir de la entrada en vigor del presente Decreto para expedir las modificaciones necesarias al Reglamento de esta Ley.
+
+México, D.F., a 1 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
