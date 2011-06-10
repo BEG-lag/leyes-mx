@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2010-04-27
+last_reform_dof: 2011-06-10
 articles: 598
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20101214165929/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
-source_sha256: ed776fd1d62d93d98518d7344b013328d45ae60a1e3a79c50a7001874c68f572
-retrieved: 2010-12-14
+archived: https://web.archive.org/web/20110911083406/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
+source_sha256: f0f675220e483b7bc8073c7e06654cef9818af03723b1e4615c4f2299019d012
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 27-04-2010
-
-> Nota de Vigencia: La reforma al artículo 222, publicada en el Diario Oficial de la Federación el 27 de abril de 2010, entrará en vigor el 24 de octubre del mismo año.
+Última reforma publicada DOF 10-06-2011
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -77,63 +75,63 @@ IV. La atención materno-infantil;
 
 IV Bis. El programa de nutrición materno-infantil en los pueblos y comunidades indígenas;
 
-V. La salud visual.
+IV Bis 1. La salud visual;
 
-VI. La salud auditiva.
+IV Bis 2. La salud auditiva;
 
-VII. La planificación familiar;
+V. La planificación familiar;
 
-VIII. La salud mental;
+VI. La salud mental;
 
-IX. La organización, coordinación y vigilancia del ejercicio de las actividades profesionales, técnicas y auxiliares para la salud;
+VII. La organización, coordinación y vigilancia del ejercicio de las actividades profesionales, técnicas y auxiliares para la salud;
 
-X. La promoción de la formación de recursos humanos para la salud;
+VIII. La promoción de la formación de recursos humanos para la salud;
 
-XI. La coordinación de la investigación para la salud y el control de ésta en los seres humanos;
+IX. La coordinación de la investigación para la salud y el control de ésta en los seres humanos;
 
-XII. La información relativa a las condiciones, recursos y servicios de salud en el país;
+X. La información relativa a las condiciones, recursos y servicios de salud en el país;
 
-XIII. La educación para la salud;
+XI. La educación para la salud;
 
-XIV. La prevención, orientación, control y vigilancia en materia de nutrición, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
+XII. La prevención, orientación, control y vigilancia en materia de nutrición, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
 
-XV. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
+XIII. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
 
-XVI. La salud ocupacional y el saneamiento básico;
+XIV. La salud ocupacional y el saneamiento básico;
 
-XVII. La prevención y el control de enfermedades transmisibles;
+XV. La prevención y el control de enfermedades transmisibles;
 
-XVII Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e Infecciones de Transmisión Sexual;
+XV Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e Infecciones de Transmisión Sexual;
 
-XVIII. La prevención y el control de enfermedades no transmisibles y accidentes;
+XVI. La prevención y el control de enfermedades no transmisibles y accidentes;
 
-XIX. La prevención de la invalidez y la rehabilitación de los inválidos;
+XVII. La prevención de la invalidez y la rehabilitación de los inválidos;
 
-XX. La asistencia social;
+XVIII. La asistencia social;
 
-XXI. El programa contra el alcoholismo;
+XIX. El programa contra el alcoholismo;
 
-XXII. El programa contra el tabaquismo;
+XX. El programa contra el tabaquismo;
 
-XXIII. La prevención del consumo de estupefacientes y psicotrópicos y el programa contra la farmacodependencia;
+XXI. La prevención del consumo de estupefacientes y psicotrópicos y el programa contra la farmacodependencia;
 
-XXIV. El control sanitario de productos y servicios y de su importación y exportación;
+XXII. El control sanitario de productos y servicios y de su importación y exportación;
 
-XXV. El control sanitario del proceso, uso, mantenimiento, importación, exportación y disposición final de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, materiales quirúrgicos, de curación y productos higiénicos;
+XXIII. El control sanitario del proceso, uso, mantenimiento, importación, exportación y disposición final de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, materiales quirúrgicos, de curación y productos higiénicos;
 
-XXVI. El control sanitario de los establecimientos dedicados al proceso de los productos incluidos en la fracción XXII y XXIII;
+XXIV. El control sanitario de los establecimientos dedicados al proceso de los productos incluidos en las fracciones XXII y XXIII;
 
-XXVII. El control sanitario de la publicidad de las actividades, productos y servicios a que se refiere esta Ley;
+XXV. El control sanitario de la publicidad de las actividades, productos y servicios a que se refiere esta Ley;
 
-XXVIII. El control sanitario de la disposición de órganos, tejidos y sus componentes y células;
+XXVI. El control sanitario de la disposición de órganos, tejidos y sus componentes y células;
 
-XXVIII Bis. El control sanitario de cadáveres de seres humanos;
+XXVI Bis. El control sanitario de cadáveres de seres humanos;
 
-XXIX. La sanidad internacional;
+XXVII. La sanidad internacional;
 
-XXX. El tratamiento integral del dolor, y
+XXVII Bis. El tratamiento integral del dolor, y
 
-XXXI. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
+XXVIII. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
 
 #### Artículo 4o.
 
@@ -255,7 +253,7 @@ A. Corresponde al Ejecutivo Federal, por conducto de la Secretaría de Salud:
 
 I. Dictar las normas oficiales mexicanas a que quedará sujeta la prestación, en todo el territorio nacional, de servicios de salud en las materias de salubridad general y verificar su cumplimiento;
 
-II. En las materias enumeradas en las fracciones I, III, V, VI, XVII Bis, XXIII, XXIV, XXV, XXVI, XXVII, XXVIII y XXIX, del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
+II. En las materias enumeradas en las fracciones I, III, XV Bis, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
 
 III. Organizar y operar los servicios de salud a su cargo y, en todas las materias de salubridad general, desarrollar temporalmente acciones en las entidades federativas, cuando éstas se lo soliciten, de conformidad con los acuerdos de coordinación que se celebren al efecto;
 
@@ -277,7 +275,7 @@ X. Las demás que sean necesarias para hacer efectivas las facultades anteriores
 
 B. Corresponde a los gobiernos de las entidades federativas, en materia de salubridad general, como autoridades locales y dentro de sus respectivas jurisdicciones territoriales:
 
-I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, IV, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXI, XXII, XXVIII Bis y XXX del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
+I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, II Bis, IV, IV Bis, IV Bis 1, IV Bis 2, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXVI Bis y XXVII Bis, del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
 
 II. Coadyuvar a la consolidación y funcionamiento del Sistema Nacional de Salud, y planear, organizar y desarrollar sistemas estatales de salud, procurando su participación programática en el primero;
 
@@ -337,7 +335,7 @@ Para efectos de lo dispuesto en el párrafo anterior compete a la Comisión Fede
 
 I. Efectuar la evaluación de riesgos a la salud en las materias de su competencia, así como identificar y evaluar los riesgos para la salud humana que generen los sitios en donde se manejen residuos peligrosos;
 
-II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos de perfumería, belleza y aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud del hombre, salud ocupacional y saneamiento básico;
+II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos cosméticos; productos de aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud del hombre, salud ocupacional y saneamiento básico;
 
 III. Elaborar y expedir las normas oficiales mexicanas relativas a los productos, actividades, servicios y establecimientos materia de su competencia, salvo en las materias a que se refieren las fracciones I y XXVI del artículo 3o. de esta Ley;
 
@@ -2413,7 +2411,7 @@ Para efectos de este título, se entiende por control sanitario, el conjunto de 
 
 El ejercicio del control sanitario será aplicable al:
 
-I. Proceso, importación y exportación de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos de perfumería, belleza y aseo, tabaco, así como de las materias primas y, en su caso, aditivos que intervengan en su elaboración;
+I. Proceso, importación y exportación de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos cosméticos, productos de aseo, tabaco, así como de las materias primas y, en su caso, aditivos que intervengan en su elaboración;
 
 II. Proceso, uso, mantenimiento, importación, exportación, y disposición final de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, materiales quirúrgicos, de curación y productos higiénicos, y
 
@@ -3556,7 +3554,7 @@ VIII. Droguería: El establecimiento que se dedica a la preparación y expendio 
 
 IX. Botica: El establecimiento que se dedica a la comercialización de especialidades farmacéuticas, incluyendo aquéllas que contengan estupefacientes y psicotrópicos o demás insumos para la salud;
 
-X. Farmacia: El establecimiento que se dedica a la comercialización de especialidades farmacéuticas, incluyendo aquéllas que contengan estupefacientes y psicotrópicos, insumos para la salud en general y productos de perfumería, belleza y aseo;
+X. Farmacia: El establecimiento que se dedica a la comercialización de especialidades farmacéuticas, incluyendo aquéllas que contengan estupefacientes y psicotrópicos, insumos para la salud en general, así como productos cosméticos, y productos de aseo;
 
 XI. Establecimientos destinados al proceso de medicamentos para uso veterinario, y
 
@@ -3660,23 +3658,27 @@ Queda prohibido realizar tatuajes, micro pigmentaciones y perforaciones a person
 
 La violación de esta disposición se sancionará en los términos previstos en el artículo 419 de esta Ley, y conllevará a la revocación definitiva de la autorización respectiva.
 
-### CAPITULO IX · Productos de Perfumería y Belleza
+### CAPÍTULO IX · PRODUCTOS COSMÉTICOS
 
 #### Artículo 269.
 
-Para los efectos de esta Ley, se consideran productos de perfumería y belleza:
+Para los efectos de esta Ley, se consideran productos cosméticos las sustancias o formulaciones destinadas a ser puestas en contacto con las partes superficiales del cuerpo humano: epidermis, sistema piloso y capilar, uñas, labios y órganos genitales externos, o con los dientes y mucosas bucales con el fin exclusivo o principal de limpiarlos, perfumarlos, ayudar a modificar su aspecto, protegerlos, mantenerlos en buen estado o corregir los olores corporales o atenuar o prevenir deficiencias o alteraciones en el funcionamiento de la piel sana.
 
-I. Los productos de cualquier origen, independientemente de su estado físico, destinados a modificar el olor natural del cuerpo humano:
+No se considerará producto cosmético una sustancia o mezcla destinada a ser ingerida, inhalada, inyectada o implantada en el cuerpo humano.
 
-II. Los productos o preparaciones de uso externo destinados a preservar o mejorar la apariencia personal:
+La secretaría dará a conocer mediante Acuerdo o listados todas aquellas sustancias restringidas o prohibidas para la elaboración de productos cosméticos.
 
-III. Los productos o preparados destinados al aseo de las personas, y
-
-IV. Los repelentes que se apliquen directamente a la piel.
+En la elaboración de productos cosméticos se podrán utilizar de manera inmediata aquellas sustancias que hayan sido evaluadas y aprobadas por la Secretaría, independientemente de su posterior inclusión en el Acuerdo o listados para uso general.
 
 #### Artículo 270.
 
-No podrá atribuirse a los productos de perfumería y belleza ninguna acción terapéutica, ya sea en el nombre, indicaciones, instrucciones para su empleo o publicidad.
+No podrán atribuirse a los productos cosméticos acciones propias de los medicamentos, tales como curar o ser una solución definitiva de enfermedades, regular el peso o combatir la obesidad ya sea en el nombre, indicaciones, instrucciones para su empleo o publicidad.
+
+Los fabricantes, importadores y comercializadores de productos cosméticos deberán contar con los estudios de seguridad, eficacia y todos los demás que se establezcan en diversos ordenamientos y normas aplicables, entregándolos a la Secretaría, en caso de que los requiera.
+
+Los responsables de la publicidad de productos cosméticos deberán presentar aviso a la Secretaría para publicitar sus productos; el aviso se dará por marca de producto en base a los requisitos establecidos en el Reglamento y deberán al menos contener la siguiente información:
+
+Nombre y domicilio del fabricante, nombre y domicilio del importador y distribuidor, marca, nombre y Registro Federal de Contribuyentes del responsable del producto y de la publicidad.
 
 #### Artículo 271.
 
@@ -3687,6 +3689,8 @@ Cualquier cirugía estética y cosmética relacionada con cambiar o corregir el 
 #### Artículo 272.
 
 En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere este Capítulo, además de lo establecido en el Artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
+
+Para la declaración de ingredientes se utilizarán las nomenclaturas técnicas internacionales que determine la normatividad aplicable.
 
 ### CAPITULO X · Productos de Aseo
 
@@ -3810,7 +3814,7 @@ El importador de los productos a que se refiere este Título, deberá estar domi
 
 #### Artículo 286.
 
-En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos de perfumería, belleza y aseo, así como de las materias que se utilicen en su elaboración, el Secretario de Salud, mediante acuerdo publicado en el Diario Oficial de la Federación, determinará con base en los riesgos para la salud qué productos o materias primas que requieren autorización previa de importación.
+En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos cosméticos, productos de aseo, así como de las materias que se utilicen en su elaboración, el Secretario de Salud, mediante acuerdo publicado en el Diario Oficial de la Federación, determinará con base en los riesgos para la salud qué productos o materias primas que requieren autorización previa de importación.
 
 #### Artículo 286 Bis.
 
@@ -4926,7 +4930,7 @@ Los productos perecederos que no se reclamen por los interesados dentro de las v
 
 #### Artículo 414 Bis.
 
-Será procedente la acción de aseguramiento prevista en el artículo 414 como medida de seguridad, para el caso de que se comercialicen remedios herbolarios, suplementos alimenticios o productos de perfumería y belleza que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales.
+Será procedente la acción de aseguramiento prevista en el artículo 414 como medida de seguridad, para el caso de que se comercialicen remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales.
 
 En caso de que se actualice el supuesto previsto en el párrafo anterior, la medida de seguridad se aplicará respecto de los productos que tenga almacenados el fabricante, así como de los que se encuentren en poder de distribuidores, comercializadores o comerciantes para efectos de su venta al público.
 
@@ -6477,3 +6481,43 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 23 de marzo de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Georgina Trujillo Zentella, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de abril de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos de la Ley General de Salud, en materia de cosméticos.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2011*
+
+**Artículo Único.** Se reforman los artículos 17 Bis, fracción II; 194, fracción I; 257, fracción X; 269; 270; 286; 414 Bis primer párrafo y la denominación del Capítulo IX, para quedar como "Productos cosméticos", del Título Décimo Segundo y se adiciona un segundo párrafo al artículo 272 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Las referencias que las disposiciones jurídicas o administrativas hagan a los productos de perfumería y belleza, se entenderán realizadas a los productos cosméticos. Asimismo, las disposiciones emitidas con anterioridad para los productos de perfumería y belleza mantendrán su vigencia.
+
+**TERCERO.-** El Poder Ejecutivo Federal, a través de las instancias competentes, emitirá en el Diario Oficial de la Federación las disposiciones aplicables para la verificación de las buenas prácticas de fabricación para este tipo de productos.
+
+México, D.F., a 29 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Arturo Herviz Reyes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3 y 13, fracciones II del Apartado A y I del Apartado B, de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 10 de junio de 2011*
+
+**Artículo Primero.-** Se reforma el artículo 3o. de la Ley General de Salud, pasando las actuales fracciones V y VI a ser IV Bis 1 y IV Bis 2, recorriéndose las subsecuentes, para quedar como sigue:
+
+……….
+
+**Artículo Segundo.-** Se reforma la fracción II del apartado A y la fracción I del apartado B del artículo 13 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de abril de 2011.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. María de Jesús Aguirre Maldonado, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
