@@ -3,21 +3,23 @@ title: Ley de Vivienda
 abbreviation: LViv
 slug: lviv
 published_dof: 2006-06-27
-last_reform_dof: null
+last_reform_dof: 2011-06-16
 articles: 97
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
-archived: https://web.archive.org/web/20101122030344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv.doc
-source_sha256: 8600f4316fe9e5b8bbb96f7a0c74e7f131b8d22b6637f76acd54577c0d3ad4ae
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20130626023211/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
+source_sha256: e8c070d7c9cfa463cb87b2ba64ec1cdf6f9a559c1a162286cd81b5dfcfd22004
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
 history_since: 2006-06-27
 ---
 
 # LEY DE VIVIENDA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 2006
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 2006
+Última reforma publicada DOF 16-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -53,7 +55,9 @@ Se considerará vivienda digna y decorosa la que cumpla con las disposiciones ju
 
 #### ARTÍCULO 3.
 
-Las disposiciones de esta Ley deberán aplicarse bajo principios de equidad e inclusión social de manera que toda persona, sin importar su origen étnico o nacional, el género, la edad, las capacidades diferentes, la condición social o económica, las condiciones de salud, la religión, las opiniones, las preferencias o el estado civil pueda ejercer su derecho constitucional a la vivienda.
+Las disposiciones de esta Ley deberán aplicarse bajo principios de equidad e inclusión social de manera que toda persona, sin importar su origen étnico o nacional, el género, la edad, la discapacidad, la condición social o económica, las condiciones de salud, la religión, las opiniones, las preferencias o el estado civil pueda ejercer su derecho constitucional a la vivienda.
+
+*Párrafo reformado DOF 16-06-2011*
 
 Las políticas y programas, así como los instrumentos y apoyos a la vivienda a que se refiere este ordenamiento, se regirán bajo los principios de respeto a la legalidad y protección jurídica a la legítima tenencia, así como el combate a la invasión de predios y al crecimiento irregular de las ciudades.
 
@@ -1030,3 +1034,21 @@ Toda persona tendrá derecho al acceso a la información pública sobre vivienda
 México, D.F., a 25 de abril de 2006.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcela González Salas P., Presidenta.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Patricia Garduño Morales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres, la Ley de Vivienda y la Ley Federal de Fomento a las Actividades realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 16 de junio de 2011*
+
+**Artículo Segundo.-** Se reforma el párrafo primero del artículo 3 de la Ley de Vivienda, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
