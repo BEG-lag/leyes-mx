@@ -3,12 +3,12 @@ title: Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banc
 abbreviation: LMCCBDC
 slug: lmccbdc
 published_dof: 1982-01-05
-last_reform_dof: 1991-12-24
+last_reform_dof: 2011-06-16
 articles: 10
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc
-archived: https://web.archive.org/web/20110815140534/http://www.diputados.gob.mx:80/LeyesBiblio/doc/187.doc
-source_sha256: 4074ed4a4d27324dc8a40ec02e98deef7768839030795be655c2bbaf32714356
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626032448/http://www.diputados.gob.mx/LeyesBiblio/doc/187.doc
+source_sha256: 1b6b2eac573198c4ce25584a24191680f2a06b1d934793f4a4a2a27fba65051d
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmccbdc.htm
 history_since: 1991-12-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1982
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-12-1991
+Última reforma publicada DOF 16-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,19 +51,9 @@ De igual manera, el Banco de México hará, con la Garantía del Gobierno Federa
 
 ## ARTICULO 4o.
 
-El Banco de México, S. A., cubrirá con la garantía del Gobierno Federal, el equivalente de U. S. dls. 7.000,000.00 (siete millones de dólares, moneda de los Estados Unidos de América) correspondiente a la contribución de México al Fondo Especial para el Desarrollo del Banco de Desarrollo del Caribe, a que se refiere el Artículo 8° del Convenio Constitutivo del propio Banco, mediante 5 (cinco) pagos anuales por el equivalente al 20% (veinte por ciento) cada uno.
+El Ejecutivo Federal por conducto del Banco de México cubrirá, el equivalente a 3,000,000.00 (tres millones) de dólares de los Estados Unidos de América, correspondiente a la última reposición de capital del Fondo Especial para el Desarrollo del Banco de Desarrollo del Caribe, a que se refiere el artículo 8o del Convenio Constitutivo del propio Banco. En consecuencia, el monto total aportado por México al Fondo Especial para el Desarrollo asciende a la cantidad de 29,333,000.00 (veintinueve millones trescientos treinta y tres mil) dólares de los Estados Unidos de América.
 
-Asimismo, el Banco de México cubrirá, con la garantía del Gobierno Federal, el equivalente a U. S. Dls. 5'000,000.00 (cinco millones de dólares moneda de los Estados Unidos de América) correspondientes a la primera reposición de capital al citado Fondo Especial para el Desarrollo, mediante cinco pagos anuales a partir de 1985.
-
-*Párrafo adicionado DOF 14-01-1985*
-
-Asimismo el Banco de México cubrirá, con la garantía del Gobierno Federal, el equivalente a U.S. Dls. 3'333,000.00 (tres millones trescientos treinta y tres mil) dólares de los Estados Unidos de América, correspondientes a la segunda reposición adicional de capital al citado Fondo Especial de Desarrollo, mediante cuatro pagos anuales a partir de 1988.
-
-*Párrafo adicionado DOF 19-01-1988*
-
-De igual manera, el Banco de México cubrirá, con la garantía del Gobierno Federal, el equivalente a 5.000,000.00 (cinco millones) de dólares de los Estados Unidos de América, correspondiente a la tercera reposición adicional de capital al citado Fondo Especial de Desarrollo, mediante cuatro pagos anuales, iguales y sucesivos a partir de 1992.
-
-*Párrafo adicionado DOF 24-12-1991*
+*Artículo reformado DOF 14-01-1985, 19-01-1988, 24-12-1991, 16-06-2011*
 
 ## ARTICULO 5o.
 
@@ -172,3 +162,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 13 de diciembre de 1991.- Sen. Artemio Iglesias Miramontes, Presidente.- Dip. José Camilo Valenzuela, Presidente.- Sen. Antonio Melgar Aranda, Secretario.- Dip. Irma Piñeiro Arias, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de diciembre de mil novecientos noventa y uno.- Carlos Salinas de Gortari.- Rúbrica.- El Secretario de Gobernación.- Fernando Gutiérrez Barrios.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 4o. de la Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución.
+
+*Publicado en el Diario Oficial de la Federación el 16 de junio de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 4o. de la Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución, para quedar en los siguientes términos:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 23 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
