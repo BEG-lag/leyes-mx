@@ -3,21 +3,23 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: null
+last_reform_dof: 2011-06-16
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20110815141051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH.doc
-source_sha256: bbf3a49770e2f4d927c8811d36e68e5a2fd39a63173c6808e3a6742c8014be57
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20111018001406/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: feca2faa8a8c873e65b05ca09b616819e2cfd2c0f6b8e95d68a28c9840be88af
+retrieved: 2011-10-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
 
 # LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 2006
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 2006
+Última reforma publicada DOF 16-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,7 +47,9 @@ Son principios rectores de la presente Ley: la igualdad, la no discriminación, 
 
 #### Artículo 3.
 
-Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio nacional, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o capacidades diferentes, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
+Son sujetos de los derechos que establece esta Ley, las mujeres y los hombres que se encuentren en territorio nacional, que por razón de su sexo, independientemente de su edad, estado civil, profesión, cultura, origen étnico o nacional, condición social, salud, religión, opinión o discapacidad, se encuentren con algún tipo de desventaja ante la violación del principio de igualdad que esta Ley tutela.
+
+*Párrafo reformado DOF 16-06-2011*
 
 La trasgresión a los principios y programas que la misma prevé será sancionada de acuerdo a lo dispuesto por la Ley Federal de Responsabilidades de los Servidores Públicos y, en su caso, por las Leyes aplicables de las Entidades Federativas, que regulen esta materia.
 
@@ -486,3 +490,21 @@ De acuerdo con lo establecido en la Ley de la Comisión Nacional de los Derechos
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Saúl López Sollano, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de julio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres, la Ley de Vivienda y la Ley Federal de Fomento a las Actividades realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 16 de junio de 2011*
+
+**Artículo Primero.-** Se reforma el párrafo primero del artículo 3 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
