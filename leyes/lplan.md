@@ -3,12 +3,12 @@ title: Ley de Planeación
 abbreviation: LPlan
 slug: lplan
 published_dof: 1983-01-05
-last_reform_dof: 2003-06-13
+last_reform_dof: 2011-06-20
 articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc
-archived: https://web.archive.org/web/20081010042309/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59.doc
-source_sha256: e5d3b694ef20d4bbda2c27211884f6a30b1418af7d318bf1b33b35815051bcea
-retrieved: 2008-10-10
+archived: https://web.archive.org/web/20110911072047/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59.doc
+source_sha256: bfc6cca059c3d8b11b85f613d41a94fdf1575e7b2946c2d2630646b747033049
+retrieved: 2011-09-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1983
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-06-2003
+Última reforma publicada DOF 20-06-2011
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,15 +61,23 @@ I.- El fortalecimiento de la soberanía, la independencia y autodeterminación n
 
 II.- La preservación y el perfeccionamiento del régimen democrático, republicano, federal y representativo que la Constitución establece; y la consolidación de la democracia como sistema de vida, fundado en el constante mejoramiento económico, social y cultural del pueblo, impulsando su participación activa en la planeación y ejecución de las actividades del gobierno;
 
-III.- La igualdad de derechos, la atención de las necesidades básicas de la población y la mejoría, en todos los aspectos, de la calidad de la vida, para lograr una sociedad más igualitaria, garantizando un ambiente adecuado para el desarrollo de la población;
+III.- La igualdad de derechos entre mujeres y hombres, la atención de las necesidades básicas de la población y la mejoría, en todos los aspectos de la calidad de la vida, para lograr una sociedad más igualitaria, garantizando un ambiente adecuado para el desarrollo de la población;
 
-*Fracción reformada DOF 23-05-2002*
+*Fracción reformada DOF 23-05-2002, 20-06-2011*
 
 IV.- El respeto irrestricto de las garantías individuales, y de las libertades y derechos sociales y políticos;
 
-V.- El fortalecimiento del pacto federal y del Municipio libre, para lograr un desarrollo equilibrado del país, promoviendo la descentralización de la vida nacional; y
+V.- El fortalecimiento del pacto federal y del Municipio libre, para lograr un desarrollo equilibrado del país, promoviendo la descentralización de la vida nacional;
 
-VI.- El equilibrio de los factores de la producción, que proteja y promueva el empleo; en un marco de estabilidad económica y social.
+*Fracción reformada DOF 20-06-2011*
+
+VI.- El equilibrio de los factores de la producción, que proteja y promueva el empleo; en un marco de estabilidad económica y social, y
+
+*Fracción reformada DOF 20-06-2011*
+
+VII.- La perspectiva de género, para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo.
+
+*Fracción adicionada DOF 20-06-2011*
 
 ### Artículo 3o.
 
@@ -109,9 +117,9 @@ Los Secretarios de Estado y los Jefes de los Departamentos Administrativos, al d
 
 *Párrafo reformado DOF 23-05-2002*
 
-Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social y ambiental, en función de dichos objetivos y prioridades.
+Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social y ambiental, en función de dichos objetivos y prioridades, precisando el impacto específico y diferencial que generen en mujeres y hombres.
 
-*Párrafo adicionado DOF 23-05-2002*
+*Párrafo adicionado DOF 23-05-2002. Reformado DOF 20-06-2011*
 
 En su caso, explicarán las desviaciones ocurridas y las medidas que se adopten para corregirlas.
 
@@ -119,9 +127,9 @@ Los funcionarios a que alude el primer párrafo de este artículo y los Director
 
 ### Artículo 9o.
 
-Las dependencias de la administración pública centralizada deberán planear y conducir sus actividades con sujeción a los objetivos y prioridades de la planeación nacional de desarrollo, a fin de cumplir con la obligación del Estado de garantizar que éste sea integral y sustentable.
+Las dependencias de la administración pública centralizada deberán planear y conducir sus actividades con perspectiva de género y con sujeción a los objetivos y prioridades de la planeación nacional de desarrollo, a fin de cumplir con la obligación del Estado de garantizar que éste sea equitativo, integral y sustentable.
 
-*Párrafo reformado DOF 23-05-2002*
+*Párrafo reformado DOF 23-05-2002, 20-06-2011*
 
 Lo dispuesto en el párrafo anterior será aplicable a las entidades de la administración pública paraestatal. A este efecto, los titulares de las Secretarías de Estado y Departamentos Administrativos, proveerán lo conducente en el ejercicio de las atribuciones que como coordinadores de sector les confiere la ley.
 
@@ -157,9 +165,9 @@ La Secretaría de Hacienda y Crédito Público tendrá las siguientes atribucion
 
 I.- Coordinar las actividades de Planeación Nacional del Desarrollo;
 
-II. Elaborar el Plan Nacional de Desarrollo, tomando en cuenta las propuestas de las dependencias y entidades de la administración pública federal y de los gobiernos de los estados, así como los planteamientos que se formulen por los grupos sociales y por los pueblos y comunidades indígenas interesados;
+II.- Elaborar el Plan Nacional de Desarrollo, tomando en cuenta las propuestas de las dependencias y entidades de la Administración Pública Federal y de los gobiernos de los estados, los planteamientos que se formulen por los grupos sociales y por los pueblos y comunidades indígenas interesados, así como la perspectiva de género;
 
-*Fracción reformada DOF 13-06-2003*
+*Fracción reformada DOF 13-06-2003, 20-06-2011*
 
 III. Proyectar y coordinar la planeación regional con la participación que corresponda a los gobiernos estatales y municipales; así como consultar a los grupos sociales y los pueblos indígenas y, en su caso, incorporar las recomendaciones y propuestas que realicen; y elaborar los programas especiales que señale el Presidente de la República;
 
@@ -169,9 +177,17 @@ IV.- Cuidar que el Plan y los programas que se generen en el Sistema, mantengan 
 
 V.- Coordinar las actividades que en materia de investigación y capacitación para la planeación realicen las dependencias de la Administración Pública Federal;
 
-VI.- Elaborar los programas anuales globales para la ejecución del Plan y los programas regionales y especiales, tomando en cuenta las propuestas que para el efecto realicen las dependencias coordinadoras de sector, y los respectivos gobiernos estatales; y
+VI.- Elaborar los programas anuales globales para la ejecución del Plan y los programas regionales y especiales, tomando en cuenta las propuestas que para el efecto realicen las dependencias coordinadoras de sector, y los respectivos gobiernos estatales;
 
-VII.- Verificar, periódicamente, la relación que guarden los programas y presupuestos de las diversas dependencias y entidades de la Administración Pública Federal, así como los resultados de su ejecución, con los objetivos y prioridades del Plan y los programas regionales y especiales a que se refiere esta Ley, a fin de adoptar las medidas necesarias para corregir las desviaciones detectadas y reformar, en su caso, el Plan y los programas respectivos.
+*Fracción reformada DOF 20-06-2011*
+
+VII.- Verificar, periódicamente, la relación que guarden los programas y presupuestos de las diversas dependencias y entidades de la Administración Pública Federal, así como los resultados de su ejecución, con los objetivos y prioridades del Plan y los programas regionales y especiales a que se refiere esta Ley, a fin de adoptar las medidas necesarias para corregir las desviaciones detectadas y reformar, en su caso, el Plan y los programas respectivos, y
+
+*Fracción reformada DOF 20-06-2011*
+
+VIII.- Promover la incorporación de indicadores que faciliten el diagnóstico del impacto de los programas en mujeres y hombres.
+
+*Fracción adicionada DOF 20-06-2011*
 
 ### Artículo 15.
 
@@ -502,3 +518,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 3 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. María de las Nieves García Fernández, Secretario.- Sen. Yolanda González Hernández, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Planeación.
+
+*Publicado en el Diario Oficial de la Federación el 20 de junio de 2011*
+
+**Artículo Único.-** Se reforman las fracciones III, V y VI del artículo 2o.; el segundo párrafo del artículo 8o.; el primer párrafo del artículo 9o.; las fracciones II, VI y VII del artículo 14, y se adicionan una fracción VII al artículo 2o. y una fracción VIII al artículo 14 de la Ley de Planeación, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 27 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
