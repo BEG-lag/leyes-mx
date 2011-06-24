@@ -3,12 +3,12 @@ title: Ley de la Policía Federal
 abbreviation: LPF
 slug: lpf
 published_dof: 2009-06-01
-last_reform_dof: 2011-05-25
+last_reform_dof: 2011-06-24
 articles: 55
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc
-archived: https://web.archive.org/web/20110911085844/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LPF.doc
-source_sha256: 9f4b9069ea0a2a50afb8562c52a8910969fdd3fd1a0a5fc4ad44a2b9d8680332
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20210422185108/http://www.diputados.gob.mx/LeyesBiblio/doc/LPF.doc
+source_sha256: 7f27878b72c4fd887a85c0bd4f3c77ae4574f88e2a7305ec9f2be9f08bb58baf
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpf.htm
 history_since: 2009-06-01
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2009
 TEXTO VIGENTE
 
 Última reforma publicada DOF 25-05-2011
+
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 24-06-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -345,7 +347,11 @@ Para ingresar o permanecer en la Policía Federal se requiere:
 
 A. Para el ingreso:
 
-I. Ser ciudadano mexicano por nacimiento en pleno ejercicio de sus derechos políticos y civiles, sin tener otra nacionalidad;
+I. Ser ciudadano mexicano [por nacimiento] en pleno ejercicio de sus derechos políticos y civiles, [sin tener otra nacionalidad];
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-06-2011*
+
+(en las porciones normativas que señalan “por nacimiento” y “sin tener otra nacionalidad”)
 
 II. Ser de notoria buena conducta, no haber sido condenado por sentencia irrevocable por delito doloso, ni estar sujeto a proceso penal;
 
@@ -968,3 +974,91 @@ Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de I
 México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno en la Acción de Inconstitucionalidad 48/2009, promovida por la Comisión Nacional de los Derechos Humanos, así como voto particular formulado por el Ministro Sergio A. Valls Hernández.
+
+*Publicada en el Diario Oficial de la Federación el 24 de junio de 2011*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD 48/2009.
+
+PROMOVENTE: COMISION NACIONAL DE LOS DERECHOS HUMANOS.
+
+MINISTRO PONENTE: SERGIO A. VALLS HERNANDEZ.
+
+SECRETARIA: LAURA GARCIA VELASCO.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al catorce de abril de dos mil once.
+
+VISTOS; Y RESULTANDO:
+
+PRIMERO A OCTAVO.- ..........
+
+CONSIDERANDO:
+
+PRIMERO A OCTAVO.- ………..
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.-** Es procedente y parcialmente fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.-** Se desestima la presente acción de inconstitucionalidad en relación con el concepto de invalidez relativo a que el artículo 7o., fracción I, de la Ley de la Policía Federal es violatorio del artículo 1o. constitucional, al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento.
+
+**TERCERO.-** Se declara la invalidez de los artículos 17, apartado A, fracción I, de la Ley de la Policía Federal, 23, párrafo segundo, inciso a), 34, fracción I, inciso a), 35, fracción I, inciso a) y 36, fracción I, inciso a), de la Ley Orgánica de la Procuraduría General de la República, en las respectivas porciones normativas que indican “por nacimiento”; así como 17, apartado A, fracción I, de la Ley de la Policía Federal y 35, fracción I, inciso a), de la Ley Orgánica de la Procuraduría General de la República, en las porciones normativas que indican: “sin tener otra nacionalidad”, la que surtirá efectos a partir de la fecha de notificación de los presentes puntos resolutivos al Congreso de la Unión.
+
+**CUARTO.-** Se reconoce la validez de los artículos 7o., fracción I, en la porción normativa que indica: “no tenga otra nacionalidad”, 8o., fracción VII, 10, fracción XII y 22, fracción I, inciso a), de la Ley de la Policía Federal; y 18, fracción I y 36, fracción I, inciso a), salvo en la porción normativa indicada en el resolutivo anterior, de la Ley Orgánica de la Procuraduría General de la República, así como 87 de la Ley de Fiscalización y Rendición de Cuentas de la Federación, en términos de los considerandos quinto, sexto y séptimo de esta resolución.
+
+**QUINTO.-** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta”.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el punto resolutivo Primero:
+
+Se aprobó por unanimidad de votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza.
+
+En relación con el punto resolutivo Segundo:
+
+Los señores Ministros Aguirre Anguiano, Cossío Díaz, Zaldívar Lelo de Larrea, Valls Hernández, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron a favor de declarar fundado el concepto de invalidez relativo a que el artículo 7o., fracción I, de la Ley de la Policía Federal, es violatorio del artículo 1o. constitucional, al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento. Los señores Ministros Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales y Ortiz Mayagoitia votaron en contra del proyecto.
+
+Por tanto, dada la votación de seis votos a favor de la propuesta de declarar fundado el concepto de invalidez relativo a que el artículo 7o., fracción I, de la Ley de la Policía Federal, es violatorio del artículo 1o. constitucional, al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento, de conformidad con lo dispuesto en los artículos 105, fracción II, párrafo último, de la Constitución Política de los Estados Unidos Mexicanos y 72 de la Ley Reglamentaria de las Fracciones I y II del artículo 105 constitucional, se desestimó la acción de inconstitucionalidad al no haberse obtenido una mayoría calificada de ocho votos.
+
+En relación con el punto resolutivo Tercero:
+
+Por mayoría de diez votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza, en cuanto a declarar la invalidez del artículo 17, apartado A, fracción I, de la Ley de la Policía Federal, en la porción normativa que indica “por nacimiento”, al ser violatorio del artículo 1o. constitucional al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento. El señor Ministro Franco González Salas votó en contra.
+
+Por mayoría de nueve votos de los señores Ministros Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza, en cuanto a declarar la invalidez del artículo 23, párrafo segundo, inciso a), de la Ley Orgánica de la Procuraduría General de la República en la porción normativa que indica: “por nacimiento”, al ser violatorio del artículo 1o. constitucional al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento. Los señores Ministros Aguirre Anguiano y Franco González Salas votaron en contra del proyecto.
+
+Por mayoría de diez votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza, en cuanto a declarar la invalidez de los artículos 34, fracción I, inciso a), 35, fracción I, inciso a) y 36, fracción I, inciso a), de la Ley Orgánica de la Procuraduría General de la República, en sus porciones normativas que indican “por nacimiento”, al ser violatorios del artículo 1o. constitucional al discriminar a los mexicanos por naturalización respecto de los mexicanos por nacimiento, votaron a favor. El señor Ministro Franco González Salas votó en contra del proyecto.
+
+Por mayoría de ocho votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas y Presidente Silva Meza, en cuanto a declarar la invalidez del artículo 17, apartado A, fracción I, de la Ley de la Policía Federal, en la porción normativa que indica “sin tener otra nacionalidad”. Los señores Ministros Franco González Salas, Valls Hernández y Ortiz Mayagoitia votaron en contra.
+
+Por mayoría de nueve votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza, en cuanto a declarar la invalidez del artículo 35, fracción I, inciso a), de la Ley Orgánica de la Procuraduría General de la República que indica “sin tener otra nacionalidad”. Los señores Ministros Franco González Salas y Valls Hernández votaron en contra.
+
+En relación con el punto resolutivo Cuarto:
+
+Por mayoría de seis votos de los señores Ministros Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Valls Hernández y Ortiz Mayagoitia, en cuanto al reconocimiento de validez del artículo 7o., fracción I, de la Ley de la Policía Federal, en su porción normativa que indica “no tenga otra nacionalidad”. Los señores Ministros Aguirre Anguiano, Cossío Díaz, Zaldívar Lelo de Larrea, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron en contra.
+
+Por mayoría de seis votos de los señores Ministros Aguirre Anguiano, Luna Ramos, Pardo Rebolledo, Aguilar Morales, Valls Hernández y Ortiz Mayagoitia, en cuanto al reconocimiento de validez de los artículos 8o., fracción VII y 10, fracción II, de la Ley de la Policía Federal. Los señores Ministros Cossío Díaz, Zaldívar Lelo de Larrea, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron en contra (El señor Ministro Franco González Salas estuvo ausente durante la votación de estos preceptos).
+
+Por unanimidad de once votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza, en cuanto al reconocimiento de validez del artículo 22, fracción I, inciso a), de la Ley de la Policía Federal.
+
+Por mayoría de seis votos de los señores Ministros Aguirre Anguiano, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales y Ortiz Mayagoitia, en cuanto al reconocimiento de validez del artículo 18, fracción I, de la Ley Orgánica de la Procuraduría General de la República. Los señores Ministros Cossío Díaz, Zaldívar Lelo de Larrea, Valls Hernández, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron en contra.
+
+Por mayoría de seis votos de los señores Ministros Aguirre Anguiano, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales y Ortiz Mayagoitia, en cuanto al reconocimiento de validez del artículo 36, fracción I, inciso a), de la Ley Orgánica de la Procuraduría General de la República, sin tomar en cuenta la porción normativa que indica “por nacimiento”. Los señores Ministros Cossío Díaz, Zaldívar Lelo de Larrea, Valls Hernández, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron en contra.
+
+Por mayoría de siete votos de los señores Ministros Aguirre Anguiano, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales y Ortiz Mayagoitia, en cuanto al reconocimiento de validez del artículo 87 de la Ley de Fiscalización y Rendición de Cuentas de la Federación. Los señores Ministros Cossío Díaz, Valls Hernández, Sánchez Cordero de García Villegas y Presidente Silva Meza votaron en contra.
+
+En relación con el punto resolutivo Quinto:
+
+Se aprobó por unanimidad de votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Ortiz Mayagoitia y Presidente Silva Meza.
+
+Los señores Ministros Aguirre Anguiano, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Valls Hernández, Sánchez Cordero de García Villegas y Presidente Silva Meza, reservaron su derecho para formular votos particulares, de minoría o concurrentes.
+
+El señor Ministro Presidente Juan N. Silva Meza declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+El Ministro Presidente, Juan N. Silva Meza.- Rúbrica.- El Ministro Ponente, Sergio A. Valls Hernández.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de ciento doce fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia del catorce de abril de dos mil once, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 48/2009, promovida por la Comisión Nacional de los Derechos Humanos. Se certifica para su publicación en el Diario Oficial de la Federación.- México, Distrito Federal, a ocho de junio de dos mil once.- Rúbrica.
