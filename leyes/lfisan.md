@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2010-12-31
+last_reform_dof: 2011-07-15
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
-archived: https://web.archive.org/web/20110301080659/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123.doc
-source_sha256: 5dc20ce48a865a3b1504ffb400993bd77a065e46d56b74c83b279d60f4289454
-retrieved: 2011-03-01
+archived: https://web.archive.org/web/20111017223714/http://www.diputados.gob.mx/LeyesBiblio/doc/123.doc
+source_sha256: 59e1d287a07192232483b3dc8e2d38bb5dc883d34a801773fe545de851dcdbb2
+retrieved: 2011-10-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 27-12-2006
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 31-12-2010
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 15-07-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -163,13 +163,13 @@ II. En la enajenación al consumidor por el fabricante, ensamblador, distribuido
 
 *Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
 
-28-12-2009, 09-12-2010, 31-12-2010
+28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011
 
 Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$186,732.91 y hasta \$236,528.34, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
 *Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
 
-28-12-2009, 09-12-2010, 31-12-2010
+28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
@@ -615,3 +615,21 @@ F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente.
 
 México, D. F., a 21 de diciembre de 2010.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en los artículos 2, apartado B, fracción V y 8, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, publicado en el Diario Oficial de la Federación el 22 de octubre de 2007, en vigor a partir del 23 de diciembre del mismo año, reformado mediante Decreto publicado en el mismo órgano informativo el 29 de abril de 2010, firma el Administrador General Jurídico, Jesús Rojas Ibáñez.- Rúbrica.
+
+### ANEXOS 7 y 15 de la Resolución Miscelánea Fiscal para 2011, publicada el 1 de julio de 2011.
+
+*Publicados en el Diario Oficial de la Federación el 15 de julio de 2011*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2011
+
+F. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2011.
+
+**Artículo 8o.** fracción II primer párrafo: \$186,732.90
+
+**Artículo 8o.** fracción II segundo párrafo: \$186,732.91 y hasta \$236,528.34
+
+……….
+
+Atentamente
+
+México, D.F., a 31 de mayo de 2011.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
