@@ -3,12 +3,12 @@ title: Ley General de Organizaciones y Actividades Auxiliares del Crédito
 abbreviation: LGOAAC
 slug: lgoaac
 published_dof: 1985-01-14
-last_reform_dof: 2008-08-20
-articles: 198
+last_reform_dof: 2011-08-03
+articles: 202
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc
-archived: https://web.archive.org/web/20110815135754/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc
-source_sha256: 75721775b8b9900d28e4f0e712c1a1c2a5a0dbe15a2c9e6930c6679cc6be6ea1
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626025522/http://www.diputados.gob.mx/LeyesBiblio/doc/139.doc
+source_sha256: 3622bae0883f1f5536c86147ebc0671dd25dc2401a4309e4c61d180552eebfae
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-08-2008
+Última reforma publicada DOF 03-08-2011
 
 > Nota de vigencia:
 > De conformidad con el primer párrafo del artículo Tercero Transitorio del Decreto publicado en el Diario Oficial de la Federación el 18 de julio de 2006, entrarán en vigor a partir del 18 de julio de 2013 (“a los siete años de la publicación” del Decreto señalado):
@@ -83,9 +83,11 @@ VI. Las demás que otras leyes consideren como tales.
 
 Se consideran actividades auxiliares del crédito:
 
-I. La compra-venta habitual y profesional de divisas, y
+I. La compra-venta habitual y profesional de divisas;
 
-II. La realización habitual y profesional de operaciones de crédito, arrendamiento financiero o factoraje financiero.
+II. La realización habitual y profesional de operaciones de crédito, arrendamiento financiero o factoraje financiero, y
+
+III. La transmisión de fondos.
 
 #### Artículo 5o.
 
@@ -149,13 +151,13 @@ En los casos de revocación a que se refiere la fracción I del Artículo 78 de 
 
 #### Artículo 7o.
 
-Las palabras organización auxiliar del crédito, almacén general de depósito, [unión de crédito,] casa de cambio u otras que expresen ideas semejantes en cualquier idioma, solo podrán ser usadas en la denominación de las sociedades a las que haya sido otorgada la autorización a que se refieren los artículos 5 y 81 de la presente Ley.
+Las palabras organización auxiliar del crédito, almacén general de depósito, casa de cambio, centro cambiario o transmisor de dinero, así como otras que expresen ideas semejantes en cualquier idioma, solo podrán ser usadas en la denominación de las sociedades a las que les haya sido otorgada la autorización o bien, se encuentren registradas, según corresponda, en términos de lo dispuesto por los artículos 5o., 81 y 81-B de la presente Ley.
 
-*Nota: Párrafo reformado de conformidad con DOF 20-08-2008. Se deroga la frase “unión de crédito”, por contener referencia a uniones de crédito.*
+Se exceptúan de la aplicación del párrafo anterior a las asociaciones de organizaciones auxiliares del crédito o de sociedades que se dediquen a actividades auxiliares del crédito, las demás personas que sean autorizadas por la Comisión Nacional para la Protección y Defensa al Usuario de Servicios Financieros para estos efectos, así como a las que agrupen a centros cambiarios o transmisores de dinero, siempre que no realicen operaciones sujetas a autorización o registro, en los términos previstos en esta Ley.
 
-Se exceptúan de la aplicación del párrafo anterior, a las asociaciones de organizaciones auxiliares del crédito o de sociedades que se dediquen a actividades auxiliares del crédito, siempre que no realicen operaciones sujetas a autorización por esta Ley.
+Las organizaciones auxiliares del crédito que no tengan el carácter de nacionales no podrán incluir el término nacional en su denominación.
 
-Las organizaciones auxiliares del crédito que no tengan el carácter de nacionales, no podrán incluir el término nacional en su denominación.
+Asimismo, las palabras cambio, compra o venta de divisas, transmisión de fondos, así como otras que expresen ideas semejantes en cualquier idioma, ya sea que se refieran a divisas en general o a un tipo específico de éstas, no podrán ser usadas en el nombre o denominación de personas físicas cuyo régimen fiscal sea de ingresos por actividades empresariales, personas morales o establecimientos distintos de las casas de cambio, centros cambiarios, transmisores de dinero o aquellas instituciones financieras que conforme a las leyes que las rigen se encuentren facultadas para realizar operaciones de cambio o compra y venta de divisas, así como transmisión de fondos.
 
 #### Artículo 8o.
 
@@ -1327,21 +1329,29 @@ Cuando de los estados de situación mensual que las organizaciones están obliga
 
 #### Artículo 56.
 
-La inspección y vigilancia de las organizaciones auxiliares del crédito y casas de cambio queda confiada a la Comisión Nacional Bancaria, la que tendrá en lo que no se oponga a esta Ley, respecto de dichas organizaciones auxiliares del crédito y casas de cambio, todas las facultades que en materia de inspección y vigilancia le confiere la Ley de Instituciones de Crédito.
+La inspección y vigilancia de las organizaciones auxiliares del crédito y casas de cambio queda confiada a la Comisión Nacional Bancaria y de Valores, la que tendrá, en lo que no se oponga a esta Ley, respecto de dichas organizaciones auxiliares del crédito y casas de cambio, todas las facultades que en materia de inspección y vigilancia le confiere la Ley de Instituciones de Crédito.
 
-Las organizaciones auxiliares del crédito y casas de cambio deberán rendir a la Secretaría de Hacienda y Crédito Público y a la Comisión Nacional Bancaria, en la forma y términos que al efecto establezcan, los informes, documentos y pruebas que sobre su organización, operaciones, contabilidad, inversiones o patrimonio les soliciten para fines de regulación, supervisión, control, inspección, vigilancia, estadística y demás funciones que conforme a esta Ley u otras disposiciones legales y administrativas, les corresponda ejercer.
+En lo que respecta a las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero, la inspección y vigilancia de estas sociedades, se llevará a cabo por la mencionada Comisión, exclusivamente para verificar el cumplimiento de los preceptos a que se refiere el artículo 95 Bis de esta Ley y las disposiciones de carácter general que de éste deriven.
+
+Las organizaciones auxiliares del crédito y casas de cambio deberán rendir a la Secretaría de Hacienda y Crédito Público y a la Comisión Nacional Bancaria y de Valores, en la forma y términos que al efecto establezcan, los informes, documentos y pruebas que sobre su organización, operaciones, contabilidad, inversiones o patrimonio les soliciten para fines de regulación, supervisión, control, inspección, vigilancia, estadística y demás funciones que, conforme a esta Ley u otras disposiciones legales y administrativas, les corresponda ejercer.
 
 #### Artículo 57.
 
-Las organizaciones auxiliares del crédito y casas de cambio están obligadas a permitir las visitas de inspección. El visitador o inspector de la Comisión Nacional Bancaria que tenga a su cargo la inspección, deberá ser atendido por el principal funcionario de la organización o casa de cambio de que se trate y en ausencia de éste, por el funcionario que lo supla o por el de jerarquía inmediata inferior que se encuentre.
+Las organizaciones auxiliares del crédito y casas de cambio estarán obligadas a permitir las visitas de inspección que sean efectuadas por la Comisión Nacional Bancaria y de Valores en términos de las disposiciones previstas en esta Ley.
 
-La Comisión Nacional Bancaria no está obligada a llevar a cabo visitas de inspección a solicitud de particulares ni a proporcionar a éstos ninguna información sobre dichas inspecciones.
+Asimismo, las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero estarán obligados a permitir las visitas de inspección que la Comisión Nacional Bancaria y de Valores efectúe, exclusivamente para verificar el cumplimiento de los preceptos a que se refiere el artículo 95 Bis de esta Ley y las disposiciones de carácter general que de éste deriven.
 
-La inspección se efectuará a través de visitas que tendrán por objeto: revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, sistemas de control y en general, todo lo que pudiendo afectar la posición financiera y legal, conste o deba constar en los registros, a fin de que se ajusten al cumplimiento de las disposiciones que las rigen y a las sanas prácticas de la materia.
+El principal funcionario de la organización auxiliar del crédito, casa de cambio, centro cambiario, transmisor de dinero o sociedad financiera de objeto múltiple no regulada de que se trate deberá atender al inspector de la Comisión Nacional Bancaria y de Valores que tenga a su cargo la inspección que corresponda en términos de los dos párrafos anteriores y, en ausencia de dicho funcionario, deberá atenderlo aquel que lo supla o el de la jerarquía inmediata inferior que se encuentre en el establecimiento respectivo.
 
-Las visitas podrán ser ordinarias, especiales y de investigación. Las primeras se llevarán a cabo de conformidad con el programa anual que apruebe el Presidente de la Comisión. Las segundas, se practicarán siempre que sea necesario a juicio del Presidente de la Comisión para examinar, y en su caso, corregir situaciones especiales operativas, y las de investigación que tendrán por objeto aclarar una situación específica.
+La Comisión Nacional Bancaria y de Valores no está obligada a llevar a cabo visitas de inspección a solicitud de particulares ni a proporcionar a estos ninguna información sobre dichas inspecciones.
 
-Las organizaciones auxiliares del crédito y casas de cambio deberán justificar, en cualquier momento, la existencia de los activos en que se encuentren invertidos sus recursos, en la forma, términos y con los documentos que determine la Comisión Nacional Bancaria.
+La inspección a las organizaciones auxiliares del crédito y casas de cambio se efectuará a través de visitas, que tendrán por objeto revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, sistemas de control y, en general, todo lo que pueda afectar la posición financiera y legal que conste o deba constar en los registros, a fin de que se ajusten al cumplimiento de lo previsto en esta Ley, las disposiciones de carácter general que de ella deriven y a las sanas prácticas de la materia.
+
+Por su parte, en las visitas de inspección que realice la Comisión Nacional Bancaria y de Valores a los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas, para verificar el cumplimiento de los preceptos a que se refiere el artículo 95 Bis de esta Ley y las disposiciones de carácter general que de éste deriven, deberá tener acceso a los libros, registros y documentos sobre las operaciones que realicen.
+
+Las visitas a que se refiere este artículo podrán ser ordinarias, especiales y de investigación. Las primeras se llevarán a cabo de conformidad con el programa anual de la Comisión Nacional Bancaria y de Valores. Las segundas se practicarán siempre que sea necesario a juicio del Presidente de la citada Comisión, para examinar y, en su caso, corregir situaciones especiales operativas, y las de investigación que tendrán por objeto aclarar una situación específica.
+
+Las organizaciones auxiliares del crédito y casas de cambio deberán justificar, en cualquier momento, la existencia de los activos en que se encuentren invertidos sus recursos, en la forma, términos y con los documentos que determine la Comisión Nacional Bancaria y de Valores.
 
 #### Artículo 57-A.
 
@@ -1383,9 +1393,19 @@ Si transcurrido el lapso a que se refiere el párrafo anterior no se hubiere int
 
 #### Artículo 64.
 
-Cuando la Comisión Nacional Bancaria presuma que una persona física o moral está realizando operaciones de las reservadas a las organizaciones auxiliares del crédito o a las casas de cambio, sin contar con la autorización de la Secretaría de Hacienda y Crédito Público, podrá nombrar un inspector y los auxiliares necesarios para que revisen la contabilidad y demás documentación de la negociación, empresa o establecimiento de la persona física o moral, a fin de verificar si efectivamente está celebrando las operaciones mencionadas en violación a lo dispuesto por esta Ley, en cuyo caso la Comisión Nacional Bancaria podrá ordenar la suspensión inmediata de operaciones o proceder a la clausura de la negociación, empresa o establecimiento de la persona física o moral de que se trate.
+Cuando la Comisión Nacional Bancaria y de Valores presuma que una persona física o moral está realizando operaciones de las reservadas a las organizaciones auxiliares del crédito o casas de cambio sin contar con la autorización de la Secretaría de Hacienda y Crédito Público, podrá nombrar a un inspector y los auxiliares necesarios para que revisen la contabilidad y demás documentación de la negociación, empresa o establecimiento de la persona física o moral, a fin de verificar si efectivamente está celebrando las operaciones mencionadas en violación a lo dispuesto por esta Ley, en cuyo caso la Comisión Nacional Bancaria y de Valores podrá ordenar la suspensión inmediata de operaciones o proceder a la clausura de la negociación, empresa o establecimiento de la persona física o moral de que se trate.
 
-Los procedimientos de inspección, suspensión y clausura a que se refiere el párrafo anterior son de interés público. Los afectados podrán ocurrir en defensa de sus intereses ante la Comisión Nacional Bancaria, dentro de los quince días hábiles siguientes a la fecha en que tengan conocimiento del acto o actos que reclamen sin que ello suspenda tales procedimientos. En caso de que se ofrezcan pruebas, éstas se desahogarán en el término de diez días hábiles.
+Si la Comisión Nacional Bancaria y de Valores presume que una persona física, incluyendo aquellas cuyo régimen fiscal sea de ingresos por actividades empresariales, o moral, se encuentra realizando operaciones de las reservadas a los centros cambiarios o a los transmisores de dinero sin contar con el registro a que se refiere el artículo 81-B de esta Ley, notificará a la persona física o al representante legal de la persona moral de que se trate, a fin de que suspenda de forma inmediata la realización de las mencionadas actividades reservadas.
+
+De no efectuarse la suspensión de actividades a que se refiere el párrafo anterior, la Comisión Nacional Bancaria y de Valores podrá ordenar la clausura de la negociación, empresa o establecimiento de la persona física o moral de que se trate. Lo anterior, con independencia de las sanciones administrativas a que se hubiere hecho acreedor una vez que, mediante la revisión que lleve a cabo el inspector y auxiliares nombrados por la propia Comisión, ésta verifique que dicha persona efectivamente está realizando las operaciones antes señaladas en violación a lo dispuesto por esta Ley.
+
+Sin perjuicio de lo anterior, si la Comisión presume que los centros cambiarios o transmisores de dinero se encuentran realizando operaciones en contravención a lo previsto en esta Ley, una vez que, mediante la revisión que lleve a cabo el inspector y auxiliares nombrados por la propia Comisión, ésta verifique que dicha persona efectivamente está realizando operaciones en violación a lo dispuesto por esta Ley, podrá ordenar la suspensión inmediata de operaciones o clausurar a dichas sociedades, con independencia de la cancelación del registro en términos del artículo 81-D de esta Ley.
+
+Asimismo, la citada Comisión, podrá ordenar a las instituciones de crédito, casas de bolsa y casas de cambio con las que operen las personas morales a que se refieren los párrafos anteriores, que suspendan o cancelen los contratos que tengan celebrados con dichas personas morales y se abstengan de realizar nuevas operaciones.
+
+Lo anterior será procedente, con independencia de la opinión de delito que, en su caso, emita la Comisión Nacional Bancaria y de Valores en términos del artículo 95 del presente ordenamiento legal.
+
+Los procedimientos de inspección, suspensión y clausura a que se refiere este artículo son de interés público. Los afectados podrán ocurrir en defensa de sus intereses ante la Comisión Nacional Bancaria y de Valores dentro de los quince días hábiles siguientes a la fecha en que tengan conocimiento del acto o actos que reclamen sin que ello suspenda tales procedimientos. En caso de que se ofrezcan pruebas, estas se desahogarán en el término de diez días hábiles.
 
 ## TITULO CUARTO · De las Facultades de las Autoridades
 
@@ -1553,35 +1573,105 @@ III. La Comisión Nacional Bancaria podrá solicitar la suspensión de pagos en 
 
 #### Artículo 81.
 
-Se requerirá autorización de la Secretaría de Hacienda y Crédito Público, para realizar en forma habitual y profesional operaciones de compra, venta y cambio de divisas, incluyendo las que se lleven a cabo mediante transferencia o transmisión de fondos, con el público dentro del territorio nacional, excepción hecha de los casos previstos en este artículo y en el artículo 81-A.
+Se requerirá autorización de la Secretaría de Hacienda y Crédito Público para realizar, en forma habitual y profesional, operaciones de compra, venta y cambio de divisas, incluyendo las que se lleven a cabo mediante transferencia o transmisión de fondos, con el público dentro del territorio nacional, salvo en los casos previstos en este artículo.
 
-Estas autorizaciones serán otorgadas o denegadas discrecionalmente por la Secretaría de Hacienda y Crédito Público, oyendo la opinión del Banco de México y de la Comisión Nacional Bancaria y serán por su propia naturaleza intransmisibles.
+Estas autorizaciones serán otorgadas o denegadas discrecionalmente por la Secretaría de Hacienda y Crédito Público, después de escuchar las opiniones del Banco de México y de la Comisión Nacional Bancaria y de Valores. En todo caso, dichas autorizaciones solo podrán ser otorgadas a las sociedades anónimas a que se refiere el artículo 82 de esta Ley y, por su propia naturaleza, serán intransmisibles.
 
-Dichas autorizaciones así como sus modificaciones se publicarán en el Diario Oficial de la Federación.
+Las autorizaciones para realizar las operaciones a que se refiere el primer párrafo de este artículo, así como sus modificaciones, se publicarán, a costa del interesado, en el Diario Oficial de la Federación y en dos periódicos de amplia circulación nacional.
 
-Las instituciones de crédito y las casas de bolsa no requerirán de la autorización citada, debiendo sujetarse en sus operaciones con divisas a las disposiciones legales aplicables.
+Las entidades financieras que, conforme a las leyes que las rijan, puedan celebrar las operaciones a que se refiere el primer párrafo de este artículo no requerirán de la autorización citada y, en sus operaciones con divisas, deberán sujetarse a las disposiciones legales aplicables.
 
-Para los efectos de la presente Ley, no se consideran actividades habituales y profesionales, las operaciones con divisas conexas a la prestación de servicios, ni la captación de divisas por venta de bienes, que realicen establecimientos ubicados en las franjas fronterizas y zonas libres del país, y demás empresas que por sus actividades normales celebren operaciones con extranjeros.
+Tampoco requerirán de la autorización a que se refiere este artículo las sociedades anónimas registradas como centros cambiarios ante la Comisión Nacional Bancaria y de Valores conforme a lo dispuesto por el artículo 81-B de esta Ley.
+
+Para los efectos de la presente Ley, no se consideran actividades habituales y profesionales las operaciones con divisas conexas al pago por la venta de bienes o prestación de servicios que lleven a cabo personas físicas o morales cuya actividad u objeto social no sea la compra, venta o cambio de divisas a través de cualquier medio. Las operaciones a que se refiere el presente artículo deberán sujetarse en todo momento a lo dispuesto por la Ley Monetaria de los Estados Unidos Mexicanos.
+
+Asimismo, para efectos de lo previsto en esta Ley, por divisas se entenderán las mencionadas en el primer párrafo del artículo 20 de la Ley del Banco de México.
 
 #### Artículo 81-A.
 
-No se requerirá la autorización a que se refiere el Artículo anterior cuando única y exclusivamente se realicen con divisas las operaciones siguientes:
+Exclusivamente las sociedades anónimas organizadas de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles, que se encuentren registradas como centro cambiario ante la Comisión Nacional Bancaria y de Valores, en términos de lo dispuesto en el artículo 81-B de esta Ley, podrán realizar, en forma habitual y profesional, cualesquiera de las operaciones siguientes:
 
-I. Compra y venta de billetes así como piezas acuñadas y metales comunes, con curso legal en el país de emisión, hasta por un monto equivalente no superior a diez mil dólares diarios de los Estados Unidos de América por cada cliente;
+I. Compra y venta de billetes, así como piezas acuñadas y metales comunes, con curso legal en el país de emisión, hasta por un monto no superior al equivalente en moneda nacional a diez mil dólares de los Estados Unidos de América por cada cliente en un mismo día;
 
-II. Compra y venta de cheques de viajero denominados en moneda extranjera, hasta por un monto equivalente no superior a diez mil dólares diarios de los Estados Unidos de América por cada cliente;
+II. Compra y venta de cheques de viajero denominados en moneda extranjera, hasta por un monto no superior al equivalente en moneda nacional a diez mil dólares de los Estados Unidos de América por cada cliente en un mismo día;
 
-III. Compra y venta de piezas metálicas acuñadas en forma de moneda, hasta por un monto equivalente no superior a diez mil dólares diarios de los Estados Unidos de América por cada cliente, y
+III. Compra y venta de piezas metálicas acuñadas en forma de moneda, hasta por un monto no superior al equivalente en moneda nacional a diez mil dólares de los Estados Unidos de América por cada cliente en un mismo día, y
 
-IV. Compra de documentos a la vista denominados y pagaderos en moneda extranjera, a cargo de entidades financieras hasta por un monto equivalente no superior a diez mil dólares diarios de los Estados Unidos de América por cada cliente. Estos documentos sólo podrán venderlos a las instituciones de crédito y casas de cambio.
+IV. Compra de documentos a la vista denominados y pagaderos en moneda extranjera, a cargo de entidades financieras, hasta por un monto no superior al equivalente a diez mil dólares de los Estados Unidos de América por cada cliente en un mismo día. Al respecto, los centros cambiarios solo podrán vender estos documentos a las instituciones de crédito y casas de cambio.
 
-V. (Se deroga).
+En la celebración de las operaciones descritas en las fracciones anteriores, el contravalor deberá entregarse en el mismo acto en que aquellas se lleven a cabo, y únicamente podrán liquidarse mediante la entrega de efectivo, cheques de viajero o cheques denominados en moneda nacional, sin que, en ningún caso, se comprenda la transferencia o transmisión de fondos. Los centros cambiarios no podrán liquidar por anticipado las operaciones que un mismo usuario pretenda realizar en días subsecuentes.
 
-En la celebración de las operaciones descritas en las fracciones I a IV anteriores, el contravalor deberá entregarse en el mismo acto en que se lleven a cabo y únicamente podrán liquidarse mediante la entrega de efectivo, cheques de viajero o cheques denominados en moneda nacional, sin que en ningún caso se comprenda la transferencia o transmisión de fondos.
+En ningún caso, los centros cambiarios podrán llevar a cabo operaciones de compra, venta y cambio de divisas mediante transferencia o transmisión de fondos, ya sea por medio de cualquiera de los sistemas de pagos o a través de abonos a cuentas.
+
+Lo dispuesto en este artículo no resultará aplicable a las casas de cambio y entidades financieras que, conforme a las leyes que las rijan, puedan celebrar las operaciones de compra, venta y cambio de divisas.
+
+#### Artículo 81-A Bis.
+
+Para efectos de lo previsto en la presente Ley y en las disposiciones que de esta emanen, se entenderá por transmisor de dinero, exclusivamente a la sociedad anónima organizada de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles que, entre otras actividades, y de manera habitual y a cambio del pago de una contraprestación, comisión, beneficio o ganancia, recibe en el territorio nacional derechos o recursos en moneda nacional o divisas, directamente en sus oficinas o por cable, facsímil, servicios de mensajería, medios electrónicos, transferencia electrónica de fondos o por cualquier vía, para que de acuerdo a las instrucciones del remisor, los transfiera al extranjero, a otro lugar dentro del territorio nacional o para entregarlos en el lugar en el que sean recibidos, al beneficiario designado.
+
+Al efecto, únicamente las sociedades anónimas que cuenten con un registro vigente como transmisor de dinero ante la Comisión Nacional Bancaria y de Valores podrán realizar las operaciones señaladas en el párrafo anterior, las cuales se considerarán como transmisión de fondos.
+
+Lo dispuesto en este artículo no resultará aplicable a las entidades financieras que, conforme a las leyes que las rijan, puedan celebrar las operaciones a que se refiere el primer párrafo del presente artículo.
+
+En ningún caso, los transmisores de dinero podrán llevar a cabo las operaciones a que se refiere el artículo 81-A de la presente Ley.
+
+#### Artículo 81-B.
+
+Para operar como centro cambiario, así como transmisor de dinero, las sociedades anónimas deberán organizarse de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles, así como registrarse ante la Comisión Nacional Bancaria y de Valores, para lo cual deberán ajustarse a los requisitos siguientes:
+
+I. Que, tratándose de centros cambiarios, su objeto social sea exclusivamente la realización, en forma habitual y profesional, de las operaciones a que se refiere el artículo 81-A de esta Ley. En el caso de transmisores de dinero, el objeto social no estará limitado a la realización de las operaciones a que se refiere el artículo 81-A Bis de esta Ley, con excepción de lo dispuesto en el artículo 81-A de la misma Ley.
+
+En el caso de centros cambiarios, estas sociedades deberán agregar a su denominación social la expresión "centro cambiario". Por su parte, los transmisores de dinero deberán incluir en cualquier propaganda y anuncio, la referencia de que se trata de un "transmisor de dinero".
+
+II. Que, en sus estatutos sociales, se prevea que, en la realización de su objeto, la sociedad deberá ajustarse a lo previsto en la presente Ley y en las demás disposiciones aplicables.
+
+III. Que cuenten con establecimientos físicos destinados exclusivamente a la realización de su objeto social.
+
+IV. Que acompañen a su solicitud la relación e información de las personas que directa o indirectamente pretendan mantener una participación en el capital social del centro cambiario o transmisor de dinero a registrar, la cual deberá contener el monto del capital social que cada una de ellas suscribirá.
+
+V. Que, dentro de los tres días hábiles siguientes a que la sociedad de que se trate haya inscrito en el registro señalado en el artículo 128 de la Ley General de Sociedades Mercantiles la transmisión de cualquiera de sus acciones por más del dos por ciento de su capital social pagado, den aviso a la Comisión Nacional Bancaria y de Valores de dicha transmisión.
+
+Las sociedades a las que se les hubiere otorgado el mencionado registro deberán presentar a la Comisión Nacional Bancaria y de Valores los datos de su inscripción ante el Registro Público de Comercio, en un plazo que no deberá exceder de quince días hábiles contados a partir del otorgamiento del mismo.
+
+El registro que lleve la Comisión Nacional Bancaria y de Valores de acuerdo con lo dispuesto por este artículo será público, por lo que dicha Comisión le dará difusión a través de su página electrónica en Internet, y contendrá anotaciones, respecto de cada centro cambiario o transmisor de dinero, que podrán referirse, entre otras, a la suspensión de operaciones, los procedimientos de clausura y a la suspensión o cancelación de los contratos a que se hace referencia en los artículos 64 y 95 Bis de esta Ley, así como a la cancelación del registro para operar como centro cambiario o como transmisor de dinero, conforme a lo establecido en el artículo 81-D de esta Ley.
+
+#### Artículo 81-C.
+
+Los centros cambiarios y los transmisores de dinero podrán agruparse en las respectivas asociaciones gremiales, las cuales podrán llevar a cabo, entre otras funciones, el desarrollo y la implementación de estándares de conducta y operación que deberán cumplir sus agremiados, a fin de contribuir al sano desarrollo de las mencionadas sociedades.
+
+Las asociaciones gremiales de centros cambiarios o transmisores de dinero, en términos de sus estatutos, podrán emitir, entre otras, normas relativas a:
+
+I. Los requisitos de ingreso, exclusión y separación de sus agremiados;
+
+II. El proceso para la adopción de normas y la verificación de su cumplimiento, y
+
+III. Los estándares y políticas para un adecuado cumplimiento de las disposiciones de carácter general a que se refiere el artículo 95 Bis de esta Ley.
+
+Las asociaciones gremiales podrán llevar a cabo evaluaciones periódicas a sus agremiados sobre el cumplimiento de las normas que expidan dichas asociaciones. Cuando de los resultados de dichas evaluaciones tengan conocimiento del incumplimiento a lo dispuesto en la presente Ley y en las disposiciones de carácter general a que se refiere la fracción III anterior, dichas asociaciones deberán informarlo a la Comisión Nacional Bancaria y de Valores, sin perjuicio de las facultades de supervisión que corresponda ejercer a la propia Comisión. Asimismo, dichas asociaciones deberán llevar un registro de las medidas correctivas y disciplinarias que apliquen a sus agremiados, el cual estará a disposición de la Comisión Nacional Bancaria y de Valores.
+
+Las normas autorregulatorias que se expidan en términos de lo previsto en este artículo no podrán contravenir o exceptuar lo establecido en la presente Ley y demás disposiciones aplicables.
+
+#### Artículo 81-D.
+
+La Comisión Nacional Bancaria y de Valores, previa audiencia de la sociedad interesada, podrá declarar la cancelación del registro a que se refiere el artículo 81-B de esta Ley, en los siguientes casos:
+
+I. Si la sociedad de que se trate efectúa operaciones en contravención a lo dispuesto por esta Ley o a las disposiciones que emanen de ella;
+
+II. Si la sociedad no realiza las operaciones para las cuales le fue otorgado el registro a que se refiere el artículo 81-B de la presente Ley;
+
+III. Si sus administradores han intervenido en operaciones que infrinjan las disposiciones de esta Ley o las que deriven del artículo 95 Bis de la misma, y
+
+IV. Si la sociedad de que se trate, por conducto de su representante legal, así lo solicita.
+
+La cancelación del registro incapacitará a la sociedad para realizar las operaciones a que se refieren los artículos 81-A y 81-A Bis, según corresponda, a partir de la fecha en que se notifique la misma. Tratándose de centros cambiarios, a partir de ese momento, se pondrán en estado de disolución y liquidación.
+
+La Comisión Nacional Bancaria y de Valores promoverá ante la autoridad judicial para que designe al liquidador, si en el plazo de sesenta días hábiles de haber notificado la cancelación del registro, éste no hubiere sido designado. Cuando la propia Comisión encuentre que existe imposibilidad de llevar a cabo la liquidación de la sociedad, lo hará del conocimiento del juez competente para que ordene la cancelación de su inscripción en el Registro Público de Comercio, la que surtirá sus efectos transcurridos trescientos sesenta días naturales a partir del mandamiento judicial.
+
+Los interesados podrán oponerse a esta cancelación dentro del citado plazo de sesenta días hábiles, ante la propia autoridad judicial.
 
 #### Artículo 82.
 
-Las sociedades anónimas a quienes se otorgue la autorización a que se refiere el Artículo 81 de esta Ley, se denominarán casas de cambio y deberán organizarse con arreglo a la Ley General de Sociedades Mercantiles y ajustarse a los siguientes requisitos:
+Solo gozarán de la autorización a que se refiere el artículo 81 de esta Ley, las sociedades anónimas organizadas de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles, que se denominarán casas de cambio y se ajusten a los siguientes requisitos:
 
 I. Que su objeto social sea exclusivamente la realización, en forma habitual y profesional, de las operaciones siguientes:
 
@@ -1595,7 +1685,7 @@ d) Las señaladas en el Artículo 81-A de esta Ley, y
 
 e) Las demás que autorice el Banco de México, mediante disposiciones de carácter general.
 
-Para efectos de lo previsto en este capítulo, por divisas se entenderán las mencionadas en el primer párrafo del Artículo 13 de la Ley Orgánica del Banco de México.
+(Último párrafo de fracción I. Se deroga)
 
 II. En los estatutos sociales deberá indicarse que en la realización de su objeto, la sociedad deberá ajustarse a lo previsto en la presente Ley y a las demás disposiciones aplicables; y
 
@@ -1643,9 +1733,9 @@ El importe del capital pagado y reservas de capital de las casas de cambio, debe
 
 #### Artículo 86.
 
-Queda prohibida cualquier propaganda en territorio nacional, relacionada con la compra, venta y cambio de divisas de manera habitual y profesional, que se realice por personas o sociedades que no cuenten con la autorización correspondiente, conforme a la presente Ley o a las demás disposiciones aplicables.
+Queda prohibido el uso de cualquier propaganda o realización de actividad alguna en territorio nacional relacionada con la compra, venta o cambio de divisas, así como de transferencia de fondos de manera habitual y profesional, que se efectúe por personas o sociedades que no cuenten con la autorización correspondiente conforme a la presente Ley o a las demás disposiciones aplicables, o no se encuentren registradas ante la Comisión Nacional Bancaria y de Valores en términos del artículo 81-B de la presente Ley.
 
-Las casas de cambio deberán mantener a la vista del público, en los locales donde celebren operaciones, copia del oficio de autorización que la Secretaría de Hacienda y Crédito Público les haya otorgado e incluir en toda clase de publicidad y propaganda, la fecha y número del mismo.
+Las casas de cambio, los centros cambiarios y los transmisores de dinero deberán mantener a la vista del público, en los locales donde celebren operaciones, copia del oficio de autorización que la Secretaría de Hacienda y Crédito Público les haya otorgado, o del registro ante la Comisión Nacional Bancaria y de Valores, según corresponda, e incluir en toda clase de publicidad y propaganda, la fecha y número de dicho oficio o registro.
 
 #### Artículo 86 Bis.
 
@@ -1709,7 +1799,9 @@ II. Sociedades financieras de objeto múltiple no reguladas.
 
 Las sociedades señaladas en la fracción I anterior serán aquellas en las que, en los términos de esta ley, mantengan vínculos patrimoniales instituciones de crédito o sociedades controladoras de grupos financieros de los que formen parte instituciones de crédito. Estas sociedades deberán agregar a su denominación social la expresión "sociedad financiera de objeto múltiple" o su acrónimo "SOFOM", seguido de las palabras "entidad regulada" o su abreviatura "E.R.". Las sociedades financieras de objeto múltiple reguladas estarán sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores.
 
-Las sociedades previstas en la fracción II de este artículo serán aquellas en cuyo capital no participen, en los términos y condiciones antes señalados, cualesquiera de las entidades a que se refiere el párrafo anterior. Estas sociedades deberán agregar a su denominación social la expresión "sociedad financiera de objeto múltiple" o su acrónimo "SOFOM", seguido de las palabras "entidad no regulada" o su abreviatura "E.N.R.". Las sociedades financieras de objeto múltiple no reguladas no estarán sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores.
+Las sociedades previstas en la fracción II de este artículo serán aquellas en cuyo capital no participen, en los términos y condiciones antes señalados, cualesquiera de las entidades a que se refiere el párrafo anterior. Estas sociedades deberán agregar a su denominación social la expresión "sociedad financiera de objeto múltiple" o su acrónimo "SOFOM", seguido de las palabras "entidad no regulada" o su abreviatura "E.N.R.".
+
+Las sociedades financieras de objeto múltiple no reguladas estarán sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores, de conformidad con lo dispuesto en el artículo 56 de esta Ley, para lo cual, la mencionada Comisión tomará como base la información a que se refiere el segundo párrafo del artículo 87 -K de la misma Ley.
 
 #### Artículo 87-C.
 
@@ -1859,7 +1951,7 @@ Cuando no se señale el acto impugnado o no se expresen agravios, la autoridad c
 
 La resolución del recurso de revocación podrá ser desechando, confirmando, mandando reponer por uno nuevo que lo sustituya o revocando el acto impugnado y deberá ser emitida en un plazo no superior a los cuarenta y cinco días hábiles posteriores a aquél en que se interpuso el recurso, cuando deba ser resuelto por el Presidente de la Comisión, ni de sesenta días hábiles cuando se trate de recursos competencia de la Junta de Gobierno.
 
-Lo dispuesto en este Artículo no excluye la imposición de las sanciones que, conforme a ésta u otras leyes, fueren aplicables por la comisión de delitos, ni la revocación de las autorizaciones otorgadas a las sociedades a que alude esta Ley.
+Lo dispuesto en este artículo no excluye la imposición de las sanciones que, conforme a esta u otras leyes, fueren aplicables por la comisión de delitos, ni la revocación de las autorizaciones o cancelación de registros otorgados a las sociedades a que alude esta Ley.
 
 #### Artículo 89.
 
@@ -1969,45 +2061,47 @@ Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de 
 
 #### Artículo 95 Bis.
 
-Las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero, en términos de las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público, escuchando la previa opinión del Servicio de Administración Tributaria, estarán obligadas, en adición a cumplir con las demás obligaciones que les resulten aplicables, a:
+Las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero, en términos de las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público, después de escuchar la previa opinión de la Comisión Nacional Bancaria y de Valores, estarán obligados, en adición a cumplir con las demás obligaciones que les resulten aplicables, a:
 
-I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código, y
+I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos previstos en los artículos 139 ó 148 Bis del Código Penal Federal o que pudieran ubicarse en los supuestos del artículo 400 Bis del mismo Código;
 
-II. Presentar a la Secretaría de Hacienda y Crédito Público, por conducto del Servicio de Administración Tributaria, reportes sobre:
+II. Presentar a la Secretaría de Hacienda y Crédito Público, por conducto de la Comisión Nacional Bancaria y de Valores, reportes sobre:
 
 a. Los actos, operaciones y servicios que realicen con sus clientes y usuarios, relativos a la fracción anterior, y
 
 b. Todo acto, operación o servicio, que pudiesen ubicarse en el supuesto previsto en la fracción I de este artículo o que, en su caso, pudiesen contravenir o vulnerar la adecuada aplicación de las disposiciones señaladas en la misma, que realice o en el que intervenga algún miembro del consejo de administración, administrador, directivo, funcionario, empleados, factor y apoderado.
 
-Para efectos de lo previsto por este artículo, se entenderá por transmisor de dinero, a la persona que, de manera habitual y a cambio del pago de una contraprestación, comisión, beneficio o ganancia, recibe en el territorio nacional derechos o recursos en moneda nacional o divisas, directamente en sus oficinas, o por cable, facsímil, servicios de mensajería, medios electrónicos o transferencia electrónica de fondos, para que de acuerdo a las instrucciones del remisor, los transfiera al extranjero, a otro lugar dentro del territorio nacional o para entregarlos en el lugar en el que los recibe, al beneficiario designado.
+III. Registrar en su contabilidad cada una de las operaciones o actos que celebren con sus clientes o usuarios, así como de las operaciones que celebren con instituciones financieras.
 
 Los reportes a que se refiere la fracción II de este artículo, de conformidad con las disposiciones de carácter general previstas en el mismo, se elaborarán y presentarán tomando en consideración, cuando menos, las modalidades que al efecto estén referidas en dichas disposiciones; las características que deban reunir los actos, operaciones y servicios a que se refiere este artículo para ser reportados, teniendo en cuenta sus montos, frecuencia y naturaleza, los instrumentos monetarios y financieros con que se realicen, y las prácticas comerciales que se observen en las plazas donde se efectúen; así como la periodicidad y los sistemas a través de los cuales habrá de transmitirse la información.
 
-Asimismo, la Secretaría de Hacienda y Crédito Público en las citadas reglas generales emitirá los lineamientos sobre el procedimiento y criterios que las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero deberán observar respecto de:
+Asimismo, la Secretaría de Hacienda y Crédito Público, en las citadas disposiciones de carácter general, emitirá los lineamientos sobre el procedimiento y criterios que las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero deberán observar respecto de:
 
 a. El adecuado conocimiento de sus clientes y usuarios, para lo cual aquéllas deberán considerar los antecedentes, condiciones específicas, actividad económica o profesional y las plazas en que operen;
 
-b. La información y documentación que dichas sociedades financieras de objeto múltiple, personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero deban recabar para la apertura de cuentas o celebración de contratos relativos a las operaciones y servicios que ellas presten y que acrediten plenamente la identidad de sus clientes;
+b. La información y documentación que dichas sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero deban recabar para la celebración de las operaciones y servicios que ellas presten y que acrediten plenamente la identidad de sus clientes;
 
-c. La forma en que las mismas sociedades financieras de objeto múltiple, personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero deberán resguardar y garantizar la seguridad de la información y documentación relativas a la identificación de sus clientes y usuarios o quienes lo hayan sido, así como la de aquellos actos, operaciones y servicios reportados conforme al presente artículo, y
+c. La forma en que las mismas sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero deberán resguardar y garantizar la seguridad de la información y documentación relativas a la identificación de sus clientes y usuarios o quienes lo hayan sido, así como la de aquellos actos, operaciones y servicios reportados conforme al presente artículo, y
 
-d. Los términos para proporcionar capacitación al interior de sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero sobre la materia objeto de este artículo. Las disposiciones de carácter general a que se refiere el presente artículo, señalarán los términos para su debido cumplimiento.
+d. Los términos para proporcionar capacitación al interior de sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero sobre la materia objeto de este artículo. Las disposiciones de carácter general a que se refiere el presente artículo señalarán los términos para su debido cumplimiento.
 
-Las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero deberán conservar, por al menos diez años, la información y documentación a que se refiere el inciso c) del párrafo anterior, sin perjuicio de lo establecido en éste u otros ordenamientos aplicables.
+Las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero, en términos de las disposiciones de carácter general previstas en el primer párrafo de este artículo, deberán conservar, por al menos diez años, la información y documentación a que se refiere el inciso c) del párrafo anterior, sin perjuicio de lo establecido en éste u otros ordenamientos aplicables.
 
-La Secretaría de Hacienda y Crédito Público estará facultada para requerir y recabar, por conducto del Servicio de Administración Tributaria, información y documentación relacionada con los actos, operaciones y servicios a que se refiere la fracción II de este artículo. Las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero, quienes estarán obligadas a proporcionar dicha información y documentación.
+La Secretaría de Hacienda y Crédito Público estará facultada para requerir y recabar, por conducto de la Comisión Nacional Bancaria y de Valores, información y documentación relacionada con los actos, operaciones y servicios a que se refiere la fracción II de este artículo. Las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero estarán obligados a proporcionar dicha información y documentación.
 
 El cumplimiento de las obligaciones señaladas en este artículo no implicará trasgresión alguna a la obligación de confidencialidad legal, ni constituirá violación a las restricciones sobre revelación de información establecidas por vía contractual.
 
-Las disposiciones de carácter general a que se refiere este artículo deberán ser observadas por las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero, así como por los miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados respectivos, por lo cual, tanto las entidades como las personas mencionadas serán responsables del estricto cumplimiento de las obligaciones que mediante dichas disposiciones se establezcan.
+Las disposiciones de carácter general a que se refiere este artículo deberán ser observadas por las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero, así como por los miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados respectivos, por lo cual, tanto las sociedades como las personas mencionadas serán responsables del estricto cumplimiento de las obligaciones que mediante dichas disposiciones se establezcan.
 
-La violación a las disposiciones a que se refiere este artículo será sancionada por el Servicio de Administración Tributaria, con multa de hasta 100,000 días de salario mínimo general diario vigente en el Distrito Federal, en términos de su Ley.
+La violación a las disposiciones a que se refiere este artículo será sancionada por la Comisión Nacional Bancaria y de Valores con multa de 200 hasta 100,000 días de salario mínimo general diario vigente en el Distrito Federal, en términos de esta Ley y de aquellas otras que resulten aplicables.
 
-Las mencionadas multas podrán ser impuestas, a las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero, así como a sus miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados respectivos, así como a las personas físicas y morales que, en razón de sus actos, hayan ocasionado o intervenido para que dichas entidades financieras incurran en la irregularidad o resulten responsables de la misma.
+Las mencionadas sanciones podrán ser impuestas a las sociedades financieras de objeto múltiple no reguladas, los centros cambiarios y los transmisores de dinero, así como a sus miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados respectivos, así como a las personas físicas y morales que, en razón de sus actos, hayan ocasionado o intervenido para que dichas entidades financieras incurran en la irregularidad o resulten responsables de la misma.
 
-El Servicio de Administración Tributaria tendrá la facultad de supervisar, vigilar e inspeccionar el cumplimiento y observancia de lo dispuesto por este artículo, así como por las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público en términos del mismo.
+La Comisión Nacional Bancaria y de Valores tendrá la facultad de supervisar, vigilar e inspeccionar el cumplimiento y observancia de lo dispuesto por este artículo, así como por las disposiciones de carácter general que emita la Secretaría de Hacienda y Crédito Público en términos del mismo.
 
-Los servidores públicos de la Secretaría de Hacienda y Crédito Público y el Servicio de Administración Tributaria, las sociedades financieras de objeto múltiple, las personas que realicen las actividades a que se refiere el artículo 81-A y los transmisores de dinero, sus miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados, deberán abstenerse de dar noticia de los reportes y demás documentación e información a que se refiere este artículo, a personas o autoridades distintas a las facultadas expresamente en los ordenamientos relativos para requerir, recibir o conservar tal documentación e información. La violación a estas obligaciones será sancionada en los términos de las leyes correspondientes.
+Asimismo, la Comisión Nacional Bancaria y de Valores podrá ordenar a las instituciones de crédito, casas de bolsa y casas de cambio con las que operen los centros cambiarios y los transmisores de dinero, que suspendan o cancelen los contratos que tengan celebrados con dichas personas y se abstengan de realizar nuevas operaciones, cuando presuma que se encuentran violando lo previsto en este artículo o las disposiciones de carácter general que de éste emanen.
+
+Los servidores públicos de la Secretaría de Hacienda y Crédito Público y de la Comisión Nacional Bancaria y de Valores, los centros cambiarios, las sociedades financieras de objeto múltiple no reguladas y los transmisores de dinero, sus miembros del consejo de administración, administradores, directivos, funcionarios, empleados, factores y apoderados, deberán abstenerse de dar noticia de los reportes y demás documentación e información a que se refiere este artículo, a personas o autoridades distintas a las facultadas expresamente en los ordenamientos relativos para requerir, recibir o conservar tal documentación e información. La violación a estas obligaciones será sancionada en los términos de las leyes correspondientes.
 
 #### Artículo 96.
 
@@ -2121,7 +2215,7 @@ II. Las personas que sin causa justificada se nieguen a entregar, sustraigan, di
 
 #### Artículo 101.
 
-Serán sancionados con penas de prisión de tres a quince años y multa hasta de cien mil días de salario, las personas físicas, consejeros, funcionarios o administradores de personas morales que lleven a cabo operaciones de las reservadas para las organizaciones auxiliares del crédito y casas de cambio, sin contar con las autorizaciones previstas en la ley.
+Serán sancionados con penas de prisión de tres a quince años y multa hasta de 100,000 días de salario, las personas físicas, incluyendo aquellas personas físicas cuyo régimen fiscal sea de ingresos por actividades empresariales, consejeros, funcionarios o administradores de personas morales que lleven a cabo operaciones de las reservadas para las organizaciones auxiliares del crédito, casas de cambio, centros cambiarios y transmisores de dinero, sin contar con las autorizaciones o registros, según corresponda, previstos en la ley.
 
 #### Artículo 101 bis.
 
@@ -2744,3 +2838,55 @@ La Comisión Nacional Bancaria y de Valores, publicará en el Diario Oficial de 
 México, D.F., a 30 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Gabino Cué Monteagudo, Secretario.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de agosto de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Organizaciones y Actividades Auxiliares del Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 3 de agosto de 2011*
+
+**ARTÍCULO ÚNICO.-** Se REFORMAN los artículos 4o.; 7o.; 56; 57; 64; 81; 81-A; 82, primer párrafo; 86; 87-B, párrafo cuarto; 88, último párrafo; 95 Bis y 101; se ADICIONAN los artículos 81-A Bis; 81-B; 81-C; 81-D; 87-B con un quinto párrafo, y se DEROGA el último párrafo de la fracción I del artículo 82, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Las facultades que a través del presente decreto se otorgan a la Comisión Nacional Bancaria y de Valores, en materia de centros cambiarios y transmisores de dinero, quedarán conferidas a la propia Comisión, una vez transcurridos doscientos cuarenta días naturales contados a partir de la fecha de entrada en vigor este Decreto.
+
+**ARTÍCULO TERCERO.-** Durante el plazo mencionado en el Artículo Segundo Transitorio anterior, el Servicio de Administración Tributaria continuará ejerciendo las funciones de supervisión, inspección, vigilancia y en su caso sanción, con respecto a las obligaciones a cargo de los centros cambiarios y transmisores de dinero establecidas en las disposiciones de carácter general a que hace referencia el artículo 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito. Con objeto de ejercer las citadas facultades y realizar los procedimientos correspondientes, el Servicio de Administración Tributaria podrá llevar a cabo visitas de inspección a los domicilios, locales o establecimientos de los citados centros cambiarios y transmisores de dinero.
+
+Para los mencionados procedimientos de supervisión, visitas de inspección, vigilancia y sanción, el Servicio de Administración Tributaria continuará aplicando las disposiciones y facultades legales en materia de comprobación y revisión, así como los reglamentos y demás normatividad de carácter administrativo que le sea aplicable. Dicho órgano desconcentrado podrá designar a los inspectores, auxiliares y personal de apoyo que se considere adecuado en cada caso y solicitar la información y documentación de carácter financiero, económico, contable, legal, operativo y administrativo que proceda, independientemente del medio en el que la misma se resguarde o conserve.
+
+**ARTÍCULO CUARTO.-** Con respecto a la facultad prevista en el artículo 64, párrafo cuarto reformado por este decreto, si durante el término mencionado en el Artículo Segundo Transitorio del presente Decreto, el Servicio de Administración Tributaria tuviere indicios de la realización de operaciones de las reservadas a los centros cambiarios o a los transmisores de dinero por personas morales que no se encuentren registradas ante ese Órgano desconcentrado, o por personas físicas, incluyendo aquellas personas físicas cuyo régimen fiscal sea de ingresos por actividades empresariales, el Servicio de Administración Tributaria podrá solicitar a la Comisión Nacional Bancaria y de Valores que ordene a las instituciones de crédito, casas de bolsa y casas de cambio con las que operen las mencionadas personas, la suspensión o cancelación, en su caso, de los contratos que tengan celebrados con éstas, y se abstengan de realizar nuevas operaciones.
+
+**ARTÍCULO QUINTO.-** Asimismo, dentro del plazo mencionado en el Artículo Segundo Transitorio anterior, las sociedades que pretendan registrarse como centros cambiarios o transmisores de dinero en términos de lo dispuesto por el artículo 81-B, que se adiciona por virtud de este Decreto, deberán efectuar el registro correspondiente ante el Servicio de Administración Tributaria, en lugar de la Comisión Nacional Bancaria y de Valores.
+
+Los demás actos que los particulares deban realizar frente a la Comisión Nacional Bancaria y de Valores, en términos de los artículos 57, 81-B y 81-C, incluidos en el presente Decreto, deberán realizarse frente al Servicio de Administración Tributaria, en lugar de dicha Comisión, y producirán los mismos efectos que los previstos en dichos artículos o derivados de estos.
+
+**ARTÍCULO SEXTO.-** Las personas que hubiesen presentado el Aviso previsto en la Resolución por la que se expiden las reglas para el llenado del formato oficial para presentar el aviso que señala la Resolución por la que se expiden las Disposiciones de carácter general a que se refiere el artículo 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito aplicables a las personas que realicen las operaciones a que se refiere el artículo 81-A del mismo ordenamiento y la Resolución por la que se expiden las Disposiciones de carácter general a que se refiere el artículo 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito aplicables a los denominados transmisores de dinero por dicho ordenamiento, publicada en el Diario Oficial de la Federación del 10 de febrero de 2006, contarán con un plazo de noventa días naturales a partir de la entrada en vigor del presente Decreto, para que, una vez constituida la sociedad anónima de que se trate en términos del presente Decreto, presenten nuevamente el aviso correspondiente para, en caso procedente, obtener el registro a que se refiere el artículo 81-B de este Decreto, el cual será otorgado por el Servicio de Administración Tributaria.
+
+Asimismo, aquellas personas morales y físicas que con anterioridad a la entrada en vigor del presente Decreto hayan presentado el referido Aviso y obtenido cada una más de un registro con objeto de realizar las actividades a que se refiere el párrafo anterior, contarán con el plazo de noventa días señalado en el párrafo anterior para que, una vez constituida la sociedad mercantil de que se trate o haber modificado los estatutos y objeto social de la sociedad ya constituida para cumplir con lo dispuesto por el presente Decreto, presenten el aviso correspondiente para obtener, en caso procedente, el registro a que se refiere el artículo 81-B del mismo, que será otorgado por el Servicio de Administración Tributaria.
+
+Hasta en tanto se cumpla el citado plazo de noventa días o se efectúe el registro conforme a lo previsto en los párrafos anteriores del presente artículo, lo que ocurra primero, las personas que hubiesen presentado el aviso señalado en los mismos, y que hayan venido operando como transmisores de dinero o realizando las operaciones a que se refiere el artículo 81-A de la Ley General de Organizaciones y Actividades Auxiliares del Crédito antes de la entrada en vigor del presente Decreto, podrán continuar realizando, durante dicho periodo, las actividades a que se refieren los artículos 81-A y 95 Bis de la citada Ley vigentes hasta el día anterior a la entrada en vigor del presente Decreto.
+
+**ARTÍCULO SÉPTIMO.-** En un plazo de doscientos días naturales contados a partir de la entrada en vigor del presente Decreto, el Servicio de Administración Tributaria deberá iniciar la remisión a la Comisión Nacional Bancaria y de Valores de los expedientes, así como de los padrones y bases de datos, que contengan la información relacionada con los centros cambiarios y transmisores de dinero que se encuentren registrados.
+
+Para el efecto señalado en el párrafo anterior, la Comisión Nacional Bancaria y de Valores y el Servicio de Administración Tributaria determinarán conjuntamente el medio y los sistemas más apropiados para la transmisión segura y oportuna de la información y documentación correspondiente.
+
+Una vez transcurrido el periodo a que se refiere el Artículo Segundo Transitorio de este Decreto, la Comisión Nacional Bancaria y de Valores deberá contar con la totalidad de los expedientes, padrones y bases de datos respectivos a fin de estar en posibilidad de iniciar el ejercicio de las facultades que por medio del presente Decreto se le otorgan.
+
+**ARTÍCULO OCTAVO.-** Una vez cumplido el plazo a que se refiere el Artículo Segundo Transitorio anterior, las sociedades que se encuentren registradas como centros cambiarios o transmisores de dinero ante el Servicio de Administración Tributaria quedarán registradas, por ministerio de Ley, ante la Comisión Nacional Bancaria y de Valores.
+
+**ARTÍCULO NOVENO.-** En tanto la Secretaría de Hacienda y Crédito Público emita las disposiciones de carácter general a que se refieren las reformas contenidas en el presente Decreto, seguirán aplicándose las expedidas con anterioridad a la vigencia de las mismas, en las materias correspondientes, en lo que no se oponga al presente Decreto.
+
+**ARTÍCULO DÉCIMO.-** Las infracciones o delitos cometidos con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a las disposiciones vigentes al momento de cometerse las citadas infracciones o delitos, por las autoridades competentes para imponer las sanciones correspondientes en ese momento.
+
+En los procedimientos administrativos que se encuentren en trámite, excepto por aquellos a que se refiere el artículo 81-D que se adiciona por virtud de este Decreto, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la implementación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+**ARTÍCULO DÉCIMO PRIMERO.-** La sanción penal a que se refiere el artículo 101 de la Ley General de Organizaciones y Actividades Auxiliares del Crédito será aplicable con excepción de todas aquellas personas que a la fecha de entrada en vigor del presente Decreto, suspendan la realización de las operaciones reservadas a centros cambiarios y transmisores de dinero establecidas en los artículos 81-A y 81-A Bis, respectivamente, y que en un plazo que no deberá exceder de noventa días naturales contados a partir de la fecha antes mencionada, se registren ante el Servicio de Administración Tributaria en términos de lo señalado en este Decreto.
+
+Lo anterior, con independencia de las sanciones administrativas a que las citadas personas se hubieren hecho acreedoras por el incumplimiento de lo establecido en la Ley que por medio de este Decreto se reforma.
+
+México, D.F., a 29 de abril de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
