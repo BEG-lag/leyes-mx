@@ -3,12 +3,12 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2009-06-12
-articles: 76
+last_reform_dof: 2011-08-05
+articles: 77
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
-archived: https://web.archive.org/web/20110303220117/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22.doc
-source_sha256: e11e7652b99f2648b94c1c1879bc5329145576f976c77d536b873c02d89f33e2
-retrieved: 2011-03-03
+archived: https://web.archive.org/web/20130626041352/http://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
+source_sha256: a887eeeb23074f0c515a947cf708de7b67b8984092620802bd602028bb0fb02e
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-06-2009
+Última reforma publicada DOF 05-08-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,9 +61,17 @@ VIII. Ascenso, el acto de mando mediante el cual es conferido al militar un grad
 
 IX. Recompensas, las condecoraciones, menciones honoríficas, distinciones y citaciones que se otorgan a las personas civiles o militares, unidades o dependencias del Ejército y Fuerza Aérea, para premiar su heroísmo, capacidad profesional, servicios a la Patria o demás hechos meritorios;
 
-X. Concursante, el militar con jerarquía hasta de Mayor del Ejército o de la Fuerza Aérea que sustenta exámenes para cubrir una vacante en el grado inmediato superior, y
+X. Concursante, el militar con jerarquía hasta de Mayor del Ejército o de la Fuerza Aérea que sustenta exámenes para cubrir una vacante en el grado inmediato superior;
 
-XI. Participante, el militar que es evaluado con el fin de ser propuesto para un ascenso.
+*Fracción reformada DOF 05-08-2011*
+
+XI. Participante, el militar que es evaluado con el fin de ser propuesto para un ascenso, y
+
+*Fracción reformada DOF 05-08-2011*
+
+XII. Militares, son las mujeres y los hombres que legalmente pertenecen al Ejército y Fuerza Aérea, con un grado de la escala jerárquica. Estarán sujetos a las obligaciones y derechos que para ellos establecen la Constitución, la presente Ley y demás ordenamientos castrenses.
+
+*Fracción adicionada DOF 05-08-2011*
 
 ## TÍTULO SEGUNDO · De los ascensos
 
@@ -127,7 +135,9 @@ I. Por propuesta, previo concurso en cada Organismo, para cubrir las plazas de C
 
 II. Por egreso de algún establecimiento de educación militar, al aprobar satisfactoriamente el curso respectivo, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
 
-III. Por aprobar satisfactoriamente el cuarto y quinto año en las carreras de la Escuela Militar de Ingenieros y de la carrera en la Escuela Médico Militar, respectivamente, y, en su caso, ser considerados como pasantes, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
+III. Por aprobar satisfactoriamente el cuarto año en las carreras que imparten las Escuelas Militar de Ingenieros y Médico Militar, y ser considerados como pasantes, de conformidad con lo establecido en el Reglamento Interior de cada plantel militar;
+
+*Fracción reformada DOF 01-06-2011*
 
 IV. Por acreditación de la aptitud profesional en la promoción especial para Subtenientes egresados de las escuelas de formación;
 
@@ -223,11 +233,21 @@ II. Tener en el grado que ostente una antigüedad mínima de:
 
 a. Subtenientes: 3 años;
 
-b. Tenientes: 3 años;
+b. Subtenientes que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley o que hayan egresado de otras Instituciones Educativas Militares con estudios de tipo Superior de Nivel Licenciatura: 2 años;
 
-c. Capitanes Segundos: 3 años, y
+*Inciso adicionado DOF 01-06-2011*
 
-d. Capitanes Primeros: 3 años.
+c. Tenientes: 3 años;
+
+*Inciso recorrido DOF 01-06-2011*
+
+d. Capitanes Segundos: 3 años, y
+
+*Inciso recorrido DOF 01-06-2011*
+
+e. Capitanes Primeros: 3 años.
+
+*Inciso recorrido DOF 01-06-2011*
 
 III. Haber prestado sus servicios en el grado de la siguiente forma:
 
@@ -236,6 +256,10 @@ A. Los Subtenientes:
 a. De Arma, encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea, y
 
 b. De Servicio, en los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en las unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
+
+c. Los que hayan obtenido su grado conforme a la fracción III del artículo 9 de esta Ley, como discentes en dichas Instituciones Educativas Militares o en actividades militares propias de su especialidad.
+
+*Subinciso adicionado DOF 01-06-2011*
 
 B. Los Tenientes:
 
@@ -291,25 +315,37 @@ El resto del tiempo, en su caso, en otras actividades militares propias de su es
 
 IV. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
 
-V. Haber aprobado los cursos a que se refiere la fracción V del artículo 8;
+V. Haber aprobado los cursos a que se refiere la fracción V del artículo 8 de esta Ley;
+
+*Fracción reformada DOF 01-06-2011*
 
 VI. Acreditar buena conducta militar y civil, y
 
-VII. No encontrarse en alguno de los supuestos previstos en el artículo 35.
+VII. No encontrarse en alguno de los supuestos previstos en el artículo 35 de esta Ley.
+
+*Fracción reformada DOF 01-06-2011*
 
 #### ARTÍCULO 19.
 
-Los Subtenientes egresados de las Escuelas o Cursos de Formación de Oficiales, podrán ser ascendidos fuera de concurso al grado de Teniente, una vez cumplidos tres años de su egreso, siempre que reúnan además los requisitos siguientes:
+Los Subtenientes egresados de las Instituciones Educativas Militares o Cursos de Formación de Oficiales o que hayan obtenido su grado en términos de la fracción III del artículo 9 de esta Ley, podrán participar por una sola ocasión en la Promoción Especial para ascender al grado de Teniente, en los casos siguientes:
 
-I. Haber servido durante ese lapso precisamente en las unidades del Ejército ejerciendo el mando o en unidades de vuelo de la Fuerza Aérea, si se trata de Pilotos Aviadores; tratándose de Oficiales de Servicio, en los Servicios Orgánicos de las Unidades del Ejército, de unidades de vuelo de la Fuerza Aérea o en unidades de sus Servicios no encuadradas; y, en aquellos servicios en que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+A. Una vez cumplidos dos años de su egreso, para el personal cuyos estudios tengan una duración de cuatro años, o tres si la duración de éstos fue de tres años.
 
-II. Alcanzar la puntuación aprobatoria en la Promoción especial;
+Lo anterior, siempre que hayan servido durante ese tiempo en las unidades del Ejército ejerciendo el mando o en unidades de vuelo de la Fuerza Aérea, si se trata de Pilotos Aviadores; tratándose de Oficiales de servicio, en los Servicios Orgánicos de las Unidades del Ejército, de unidades de vuelo de la Fuerza Aérea o en unidades de sus Servicios no encuadradas; y, en aquellos Servicios en que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad.
 
-III. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
+B. Una vez cumplidos dos años de antigüedad en el grado, del ascenso obtenido conforme a la fracción III del artículo 9 de esta Ley.
 
-IV. Acreditar buena conducta militar y civil, y
+En todo caso, el personal al que se refiere este artículo también deberá reunir los requisitos siguientes:
 
-V. No encontrarse en alguno de los supuestos previstos en el artículo 35.
+I. Alcanzar la puntuación aprobatoria en la Promoción Especial;
+
+II. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
+
+III. Acreditar buena conducta militar y civil, y
+
+IV. No encontrarse en alguno de los supuestos previstos en el artículo 35 de esta Ley.
+
+*Artículo reformado DOF 01-06-2011*
 
 #### ARTÍCULO 20.
 
@@ -407,13 +443,27 @@ Cuando, de conformidad a lo ordenado por el artículo 28, dos o más militares h
 
 Independientemente de lo establecido por los artículos 8 y 9 de la presente Ley, también podrán ser promovidos al grado inmediato superior los militares que:
 
-I. Ejecuten con riesgo de su vida un acto excepcionalmente meritorio, y
+I. Ejecuten con riesgo de su vida un acto excepcionalmente meritorio, o
+
+*Fracción reformada DOF 01-06-2011*
 
 II. Sean autores de un invento o innovación de verdadera utilidad y de gran importancia para la capacitación profesional del elemento militar o para la defensa de la Nación.
 
 En tales casos, la Secretaría designará un jurado idóneo que investigue y juzgue sobre dichos actos, inventos o innovaciones. El dictamen del jurado será sometido a consideración del Presidente de la República, quien resolverá en definitiva sobre el ascenso del interesado.
 
 Los ascendidos en esta forma tendrán obligación de concurrir posteriormente a los cursos que marque la normativa vigente en materia de educación militar, sin cuyo requisito no podrán tomar parte en promociones ulteriores.
+
+#### ARTÍCULO 31 Bis.
+
+Cuando algún militar en servicio activo, pierda la vida a consecuencia de actos excepcionalmente meritorios, ya sea producto de su liderazgo, valor, lealtad a las instituciones, conducta o entrega total al cumplimiento del deber; se constituirá la Comisión de Evaluación de la Promoción Superior a que se refiere el artículo 33 de esta Ley.
+
+La Comisión de Evaluación de la Promoción Superior reunirá los elementos de juicio que acrediten las circunstancias extraordinarias y, de ser el caso, propondrá al Secretario el ascenso post mortem del militar. De estimarlo procedente, el Secretario presentará a consideración del Presidente de la República el ascenso en cuestión.
+
+La Secretaría remitirá al Senado de la República, un informe que contenga las consideraciones y valoraciones para el otorgamiento de este tipo de ascensos, dentro de los tres meses siguientes al mismo.
+
+Los derechohabientes de los militares ascendidos en los términos del presente artículo, tendrán derecho a las prestaciones sociales correspondientes al grado inmediato superior concedido, independientemente de los años de servicio y años en el grado que haya cumplido.
+
+*Artículo adicionado DOF 01-06-2011*
 
 #### ARTÍCULO 32.
 
@@ -780,3 +830,61 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Margarita Arenas Guzman, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I del artículo 31 y se adiciona un artículo 31 Bis, a la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos; y se adiciona un artículo 44 Bis, a la Ley de Ascensos de la Armada de México.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2011*
+
+**ARTÍCULO PRIMERO.-** Se reforma la fracción I del artículo 31 y se adiciona un artículo 31 Bis, a la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Presidente de la República podrá conferir ascensos post mortem que estén motivados por actos realizados con anterioridad a la entrada del presente Decreto, con sujeción a las disposiciones del mismo.
+
+México, D. F., a 27 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. María de Jesús Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos y de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2011*
+
+**Artículo Segundo.-** Se reforman los artículos 9, fracción III; 18, fracciones V y VII y 19; y se adicionan el inciso b a la fracción II del artículo 18, recorriéndose los actuales b, c y d para ser c, d y e, respectivamente y el subinciso c al inciso A de la fracción III del artículo 18 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La reforma de los artículos 191, 193 y 195 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, no aplicará a los discentes que en la fecha de entrada en vigor del presente Decreto, ya hayan iniciado estudios de tipo superior de nivel licenciatura, en Instituciones Educativas Militares.
+
+**Tercero.-** Los discentes que se encuentren en el supuesto que antecede, una vez que culminen satisfactoriamente sus estudios y aprueben el examen profesional correspondiente, obtendrán la jerarquía que se preveía antes de la entrada en vigor del presente Decreto.
+
+**Cuarto.-** El Ejecutivo Federal reformará los reglamentos de las Instituciones Educativas Militares que impartan estudios tipo superior de nivel licenciatura y el Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, en un plazo no mayor a 180 días de la entrada en vigor del presente Decreto.
+
+**Quinto.-** Las erogaciones que deriven de la aplicación del presente Decreto serán realizadas mediante movimientos compensados, por lo que la Secretaría de la Defensa Nacional, debe sujetarse a su presupuesto autorizado para el presente ejercicio fiscal y no incrementar su presupuesto regularizable.
+
+México, D.F., a 28 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XII al artículo 2 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de agosto de 2011*
+
+**ARTÍCULO ÚNICO.-** Se adiciona una fracción XII al artículo 2 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
