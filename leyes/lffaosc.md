@@ -3,12 +3,12 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: 2011-01-28
+last_reform_dof: 2011-08-05
 articles: 32
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-archived: https://web.archive.org/web/20110815144021/http://www.diputados.gob.mx:80/LeyesBiblio/doc/266.doc
-source_sha256: 2a33c78fa38e2394fb20e554d61a7fed2f26529301f3ffddcd2daa47bc2aa95c
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20111017213811/http://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
+source_sha256: 12863c0b8fd665a4841659f83ba4037cde31d900fc546140bf645509722b0036
+retrieved: 2011-10-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-01-2011
+Última reforma publicada DOF 05-08-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,9 +89,9 @@ Las organizaciones de la sociedad civil constituidas conforme a las leyes extran
 
 ### Artículo 5.
 
-Para los efectos de esta ley, las actividades de las organizaciones de la sociedad civil objeto de fomento son las siguientes:
+Para efectos de esta ley, las actividades de las organizaciones de la sociedad civil objeto de fomento son las siguientes:
 
-*Párrafo reformado DOF 28-01-2011*
+*Párrafo reformado DOF 28-01-2011, 16-06-2011*
 
 I. Asistencia social, conforme a lo establecido en la Ley Sobre el Sistema Nacional de Asistencia Social y en la Ley General de Salud;
 
@@ -105,7 +105,9 @@ V. Apoyo para el desarrollo de los pueblos y comunidades indígenas;
 
 VI. Promoción de la equidad de género;
 
-VII. Aportación de servicios para la atención a grupos sociales con capacidades diferentes;
+VII. Aportación de servicios para la atención a grupos sociales con discapacidad;
+
+*Fracción reformada DOF 16-06-2011*
 
 VIII. Cooperación para el desarrollo comunitario;
 
@@ -149,7 +151,9 @@ IV. Participar en los mecanismos de contraloría social que establezcan u operen
 
 V. Acceder a los apoyos y estímulos públicos que para fomento de las actividades previstas en el artículo 5 de esta ley, establezcan las disposiciones jurídicas y administrativas aplicables;
 
-VI. Gozar de los incentivos fiscales y demás apoyos económicos y administrativos, que permitan las disposiciones jurídicas en la materia;
+VI.- Gozar de los incentivos fiscales y demás apoyos económicos y administrativos, que establezcan las disposiciones jurídicas en la materia;
+
+*Fracción reformada DOF 05-08-2011*
 
 VII. Recibir donativos y aportaciones, en términos de las disposiciones fiscales y demás ordenamientos aplicables;
 
@@ -227,7 +231,9 @@ IV. Secretaría de Relaciones Exteriores.
 
 Las demás dependencias o entidades de la Administración Pública Federal participarán a invitación de la Comisión, cuando se traten asuntos de su competencia.
 
-La Secretaría Técnica estará a cargo de la dependencia que determine el titular del Poder Ejecutivo Federal, entre las secretarías señaladas en las fracciones I y II de este artículo.
+La Secretaría Técnica estará a cargo de la Secretaría de Desarrollo Social. Esta dependencia tendrá la facultad de interpretación de esta Ley, para efectos administrativos.
+
+*Párrafo reformado DOF 05-08-2011*
 
 ### Artículo 11.
 
@@ -251,7 +257,9 @@ La Secretaría de Desarrollo Social será la encargada de coordinar a las depend
 
 ### Artículo 13.
 
-Las dependencias y las entidades podrán fomentar las actividades de las organizaciones de la sociedad civil establecidas en el artículo 5 de esta ley, mediante alguna o varias de las siguientes acciones:
+Las dependencias y las entidades, para garantizar el ejercicio de los derechos a que se refiere el artículo 6, fomentarán las actividades de las organizaciones mediante alguna o varias de las siguientes acciones:
+
+*Párrafo reformado DOF 05-08-2011*
 
 I. Otorgamiento de apoyos y estímulos para los fines de fomento que correspondan, conforme a lo previsto por esta ley y las demás disposiciones legales y administrativas aplicables;
 
@@ -373,7 +381,11 @@ Las dependencias y entidades que otorguen apoyos y estímulos a las organizacion
 
 ### Artículo 26.
 
-El Consejo es un órgano de asesoría y consulta, de carácter honorífico, que tendrá por objeto proponer, opinar y emitir recomendaciones respecto de la administración, dirección y operación del Registro, así como concurrir anualmente con la Comisión para realizar una evaluación conjunta de las políticas y acciones de fomento.
+El Consejo es un órgano de asesoría y consulta, de carácter honorífico, que tendrá por objeto proponer, opinar y emitir recomendaciones respecto de la aplicación y cumplimiento de esta Ley.
+
+El Consejo concurrirá anualmente con la Comisión para realizar una evaluación conjunta de las políticas y acciones de fomento de las dependencias y entidades de la Administración Pública Federal.
+
+*Artículo reformado DOF 05-08-2011*
 
 ### Artículo 27.
 
@@ -387,7 +399,9 @@ III. Cuatro representantes de los sectores académico, profesional, científico 
 
 IV. Dos representantes del Poder Legislativo Federal, uno por cada Cámara, cuyo desempeño legislativo sea afín a la materia que regula esta ley, y
 
-V. Un Secretario Ejecutivo, designado por el Consejo a propuesta del Presidente del mismo.
+V. Un Secretario Ejecutivo, designado por el Presidente del Consejo con base en la terna propuesta por los integrantes del mismo.
+
+*Fracción reformada DOF 05-08-2011*
 
 ### Artículo 28.
 
@@ -407,7 +421,9 @@ IV. Sugerir la adopción de medidas administrativas y operativas que permitan el
 
 V. Coadyuvar en la aplicación de la presente ley;
 
-VI. Emitir recomendaciones para la determinación de infracciones y su correspondiente sanción, en los términos de esta ley. Las recomendaciones carecen de carácter vinculatorio, y
+VI. Emitir recomendaciones para la determinación de infracciones y su correspondiente sanción, en los términos de esta Ley, y
+
+*Fracción reformada DOF 05-08-2011*
 
 VII. Expedir el Manual de Operación conforme al cual regulará su organización y funcionamiento.
 
@@ -500,3 +516,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de noviembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres, la Ley de Vivienda y la Ley Federal de Fomento a las Actividades realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 16 de junio de 2011*
+
+**Artículo Tercero.-** Se reforma la fracción VII del artículo 5 de la Ley Federal de Fomento a las Actividades realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 5 de agosto de 2011*
+
+**Artículo Único.-** Se reforman los artículos 6, fracción VI; 10, último párrafo; 13, primer párrafo; 26; 27, fracción V y 29, fracción VI, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
