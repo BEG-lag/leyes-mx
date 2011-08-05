@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2006-06-06
+last_reform_dof: 2011-08-05
 articles: 26
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
-archived: https://web.archive.org/web/20110815150535/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247.doc
-source_sha256: 60c1dfccfd87eda423cba4b1bf3e5283dc7aa11e1fc17b5456158091cbc5b556
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20111017230749/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
+source_sha256: 7f9cf34eeb210e995f0d7c3b4c26e9fc34a60f146dfc639fd3ca269fdbefce90
+retrieved: 2011-10-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-06-2006
+Última reforma publicada DOF 05-08-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -48,6 +48,10 @@ La Ley es de observancia general en toda la República y sus disposiciones son d
 La autoridad encargada de la aplicación de esta Ley es la Secretaría de Economía quien, en el ámbito de su competencia, celebrará convenios para establecer los procedimientos de coordinación en materia de apoyo a la micro, pequeña y mediana empresa, entre las Autoridades Federales, Estatales, del Distrito Federal y Municipales, para propiciar la planeación del desarrollo integral de cada Entidad Federativa, del Distrito Federal y de los Municipios, en congruencia con la planeación nacional.
 
 La Secretaría de Economía en el ámbito de su competencia, podrá convenir con particulares para concertar las acciones necesarias para la coordinación en materia de apoyos a la micro, pequeña y mediana empresa.
+
+El presupuesto de egresos de la Federación que se destina para apoyar a la micro, pequeña y mediana empresa no podrá ser inferior, en términos reales, al presupuesto autorizado en el ejercicio fiscal anterior.
+
+*Párrafo adicionado DOF 05-08-2011*
 
 ### Artículo 3.
 
@@ -466,3 +470,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de mayo de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo tercero al artículo 2 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 5 de agosto de 2011*
+
+**Artículo Único.** Se adiciona un párrafo tercero al artículo 2 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 9 de noviembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. María de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
