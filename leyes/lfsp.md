@@ -3,21 +3,23 @@ title: Ley Federal de Seguridad Privada
 abbreviation: LFSP
 slug: lfsp
 published_dof: 2006-07-06
-last_reform_dof: null
-articles: 44
+last_reform_dof: 2011-08-05
+articles: 50
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc
-archived: https://web.archive.org/web/20070226134216/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSP.doc
-source_sha256: 63bcec79fb3ef2b737025dfef926d767748a1e9d1011e86bb1f0e9286b3b750d
-retrieved: 2007-02-26
+archived: https://web.archive.org/web/20111017233619/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc
+source_sha256: 4bec77930ee2bd2c84fbcb66290ca74f2cc2956103ea7e38dc655d9bc8c27d64
+retrieved: 2011-10-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp.htm
 history_since: 2006-07-06
 ---
 
 # LEY FEDERAL DE SEGURIDAD PRIVADA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 6 de julio de 2006
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 6 de julio de 2006
+Última reforma publicada DOF 05-08-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,6 +47,10 @@ La presente ley tiene por objeto regular la prestación de servicios de segurida
 
 Los servicios de seguridad privada que se presten sólo dentro del territorio de una entidad federativa, estarán regulados como lo establezcan las leyes locales correspondientes.
 
+Los servicios se prestarán tomando en cuenta los principios de integridad y dignidad; protección y trato correcto a las personas, evitando en todo momento arbitrariedades y violencia, actuando en congruencia y proporcionalidad en la utilización de sus facultades y medios disponibles.
+
+*Párrafo adicionado DOF 27-01-2011*
+
 #### Artículo 2.
 
 Para los efectos de esta ley, se entenderá por:
@@ -71,9 +77,27 @@ X. Modificación.- El acto administrativo por el que se amplía o restringe el �
 
 XI. Prestatario.- La persona física o moral que recibe los servicios de seguridad privada.
 
-XII. Reglamento.- El Reglamento de los Servicios de Seguridad Privada.
+XII. Reglamento. El Reglamento de la Ley Federal de Seguridad Privada.
+
+*Fracción reformada DOF 27-01-2011*
 
 XIII. Entidades Federativas.- Los Estados y el Distrito Federal.
+
+XIV. Sistemas de alarmas. Son sistemas que constan de diversos dispositivos electrónicos instalados en muebles e inmuebles cuya función es disuadir y detectar incidencias. Para el caso de que se haya contratado el servicio de monitoreo electrónico, el sistema las reportará automáticamente a una central de monitoreo.
+
+*Fracción adicionada DOF 05-08-2011*
+
+XV. Monitoreo electrónico. Consiste en la recepción, clasificación seguimiento y administración de señales emitidas por sistemas de alarma, así como, dar aviso de las mismas, tanto a las autoridades correspondientes como a los usuarios de los sistemas.
+
+*Fracción adicionada DOF 05-08-2011*
+
+XVI. Central de monitoreo. Es el lugar donde se reciben las señales emitidas por los sistemas de alarma, que cuenta con la infraestructura y el personal necesario para realizar las funciones de los servicios de monitoreo.
+
+*Fracción adicionada DOF 05-08-2011*
+
+XVII. Sistema de redundancia. Es la acción a través de respaldos físicos y tecnológicos para casos de contingencia, fallas de equipos o sistemas, fallas en las comunicaciones o en él suministro eléctrico que asegure la continuidad de la prestación del servicio de monitoreo.
+
+*Fracción adicionada DOF 05-08-2011*
 
 #### Artículo 3.
 
@@ -95,7 +119,9 @@ VII. Procurar políticas, lineamientos y acciones, mediante la suscripción de c
 
 #### Artículo 4.
 
-En todo lo no previsto por la presente Ley, serán aplicables en forma supletoria, la Ley General que Establece las Bases de Coordinación del Sistema Nacional de Seguridad Pública, la Ley Federal de Procedimiento Administrativo y la Ley Federal de Armas de Fuego y Explosivos.
+En todo lo no previsto por la presente ley, serán aplicables en forma supletoria, la Ley General del Sistema Nacional de Seguridad Pública, la Ley Federal de Procedimiento Administrativo y la Ley Federal de Armas de Fuego y Explosivos.
+
+*Artículo reformado DOF 27-01-2011*
 
 ## TÍTULO SEGUNDO · De la Secretaría de Seguridad Pública y la Coordinación Interinstitucional
 
@@ -219,11 +245,21 @@ II. SEGURIDAD PRIVADA EN LOS BIENES. Se refiere al cuidado y protección de bien
 
 III. SEGURIDAD PRIVADA EN EL TRASLADO DE BIENES O VALORES. Consiste en la prestación de servicios de custodia, vigilancia, cuidado y protección de bienes muebles o valores, incluyendo su traslado;
 
-IV. SEGURIDAD DE LA INFORMACIÓN. Consiste en la preservación, integridad y disponibilidad de la información del prestatario, a través de sistemas de administración de seguridad, de bases de datos, redes locales, corporativas y globales, sistemas de cómputo, transacciones electrónicas, así como respaldo y recuperación de dicha información, sea ésta documental, electrónica o multimedia.
+IV. Servicios de alarmas y de monitoreo electrónico. La instalación de sistemas de alarma en vehículos, casas, oficinas, empresas y en todo tipo de lugares que se quiera proteger y vigilar, a partir del aviso de los prestatarios, así como recibir y administrar las señales enviadas a la central de monitoreo por los sistemas, y dar aviso de las mismas, tanto a las autoridades correspondientes como a los usuarios de los sistemas y equipos, así como a los prestatarios, en forma inmediata;
 
-V. SISTEMAS DE PREVENCIÓN Y RESPONSABILIDADES. Se refieren a la prestación de servicios para obtener informes de antecedentes, solvencia, localización o actividades de personas, y
+*Fracción adicionada DOF 05-08-2011*
 
-VI. ACTIVIDAD VINCULADA CON SERVICIOS DE SEGURIDAD PRIVADA. Se refiere a la actividad relacionada directa o indirectamente con la instalación o comercialización de sistemas de blindaje en todo tipo de vehículos automotores, y de los equipos, dispositivos, aparatos, sistemas o procedimientos técnicos especializados.
+V. Seguridad de la información. Consiste en la preservación, integridad y disponibilidad de la información del prestatario, a través de sistemas de administración de seguridad, de bases de datos, redes locales, corporativas y globales, sistemas de cómputo, transacciones electrónicas, así como respaldo y recuperación de dicha información, sea ésta documental, electrónica o multimedia;
+
+*Fracción reformada y recorrida DOF 05-08-2011*
+
+VI. Sistemas de prevención y responsabilidades. Se refieren a la prestación de servicios para obtener informes de antecedentes, solvencia, localización o actividades de personas, y
+
+*Fracción reformada y recorrida DOF 05-08-2011*
+
+VII. Actividad vinculada con servicios de seguridad privada. Se refiere a la actividad relacionada directa o indirectamente con la instalación o comercialización de sistemas de blindaje en todo tipo de vehículos automotores, y de los equipos, dispositivos, aparatos, sistemas o procedimientos técnicos especializados.
+
+*Fracción reformada y recorrida DOF 05-08-2011*
 
 ### Capítulo II · De la Autorización, Revalidación y Modificación
 
@@ -231,7 +267,9 @@ VI. ACTIVIDAD VINCULADA CON SERVICIOS DE SEGURIDAD PRIVADA. Se refiere a la acti
 
 Para prestar servicios de seguridad privada en dos o más entidades federativas, se requiere autorización previa de la Dirección General, para lo cual el prestador de servicios, deberá ser persona física o moral de nacionalidad mexicana y cumplir con los requisitos establecidos en el título tercero de esta Ley.
 
-Una vez que la Dirección General reciba la solicitud de autorización, deberá solicitar a la entidad federativa en que el prestador de servicios tenga establecida o pretenda establecer su oficina matriz, un informe sobre los antecedentes profesionales, de imagen e impacto social del peticionario. Dicho informe deberá ser remitido por la autoridad local en un plazo máximo de quince días hábiles, y será tomado en cuenta por la Dirección General, al momento de resolver lo procedente.
+Una vez que la Dirección General reciba la solicitud de autorización, deberá solicitar a la entidad federativa en que el prestador de servicios tenga establecida o pretenda establecer su oficina matriz, un informe sobre los antecedentes profesionales, de imagen e impacto social del peticionario. Dicho informe deberá ser remitido por la autoridad local en un plazo máximo de quince días hábiles y será tomado en cuenta por la Dirección General al momento de resolver lo procedente, de no recibirse el informe en el plazo establecido, se entenderá que no hay objeción alguna por parte de la entidad que corresponda.
+
+*Párrafo reformado DOF 27-01-2011*
 
 #### Artículo 17.
 
@@ -243,7 +281,9 @@ Si el peticionario de la autorización no exhibe con su solicitud la totalidad d
 
 #### Artículo 19.
 
-Para revalidar la autorización otorgada, bastará que el prestador de servicios, cuando menos con veinte días hábiles de anticipación a la extinción de la vigencia de la autorización, lo solicite y manifieste, bajo protesta de decir verdad, no haber variado las condiciones existentes al momento de haber sido otorgada, o en su caso, actualice aquellas documentales que así lo ameriten, tales como inventarios, movimientos de personal, pago de derechos, póliza de fianza, modificaciones a la constitución de la empresa y representación de la misma, Planes y Programas de Capacitación y Adiestramiento, y demás requisitos que por su naturaleza lo requieran.
+Para revalidar la autorización otorgada, bastará que el prestador de servicios, cuando menos con treinta días hábiles de anticipación a la extinción de la vigencia de la autorización, lo solicite y manifieste, bajo protesta de decir verdad, no haber variado las condiciones existentes al momento de haber sido otorgada, o, en su caso, actualice aquellas documentales que así lo ameriten, tales como inventarios, movimientos de personal, pago de derechos, póliza de fianza, modificaciones a la constitución de la empresa y representación de la misma, planes y programas de capacitación y adiestramiento, y demás requisitos que por su naturaleza lo requieran.
+
+*Artículo reformado DOF 27-01-2011*
 
 #### Artículo 20.
 
@@ -285,11 +325,21 @@ IV. Presentar copia simple, acompañada del original y comprobante del pago de d
 
 a). Acta de nacimiento, para el caso de personas físicas;
 
-b). Escritura en la que se contenga el Acta Constitutiva y modificaciones, si las tuviere, para el caso de las personas morales, y
+b). Escritura en la que se contenga el Acta Constitutiva y modificaciones, si las tuviere, para el caso de las personas morales;
 
-c). En su caso, poder notarial en el que se acredite la personalidad del solicitante;
+*Inciso reformado DOF 05-08-2011*
 
-V. Señalar el domicilio de la matriz y en su caso de las sucursales, precisando el nombre y puesto del encargado en cada una de ellas, además de adjuntar los comprobantes de domicilio correspondientes;
+c) En su caso, poder notarial en el que se acredite la personalidad del solicitante, y
+
+*Inciso reformado DOF 05-08-2011*
+
+d) Copia de la cédula del registro federal de contribuyentes, expedida por la Secretaría de Hacienda y Crédito Público;
+
+*Inciso adicionado DOF 05-08-2011*
+
+V. Señalar el domicilio de la matriz y en su caso de las sucursales, precisando el nombre y puesto del encargado en cada una de ellas, además de adjuntar los comprobantes de domicilio correspondientes, y acompañarse de fotografías a color de la fachada de los inmuebles antes referidos las cuales deberán actualizarse cada vez que sufra alguna modificación de cualquier índole;
+
+*Fracción reformada DOF 05-08-2011*
 
 VI. Acreditar en los términos que señale el Reglamento, que se cuenta con los medios humanos, de formación, técnicos, financieros y materiales que le permitan llevar a cabo la prestación de servicios de seguridad privada en forma adecuada, en las modalidades y ámbito territorial solicitados;
 
@@ -309,11 +359,15 @@ XIII. Adjuntar el formato de credencial que se expedirá al personal;
 
 XIV. Fotografías del uniforme a utilizar, en las que se aprecien sus cuatro vistas, conteniendo colores, logotipos o emblemas, mismos que no podrán ser iguales o similares a los utilizados por las corporaciones policiales o por las fuerzas armadas;
 
-XV. Relación de bienes muebles e inmuebles que se utilicen para el servicio, incluido equipo de radiocomunicación, armamento, vehículos, equipo en general, así como los aditamentos complementarios al uniforme, en los formatos que para tal efecto establezca la Dirección General;
+XV. Relación de bienes muebles e inmuebles que se utilicen para el servicio, incluido equipo de radio y telecomunicaciones, armamento, vehículos, semovientes, así como los aditamentos complementarios al uniforme, en los formatos que para tal efecto establezca la Dirección General;
+
+*Fracción reformada DOF 27-01-2011*
 
 XVI. Relación, en su caso, de perros, adjuntando copia certificada de los documentos que acrediten que el instructor se encuentra capacitado para desempeñar ese trabajo; asimismo se anexará listado que contenga los datos de identificación de cada animal, como son: raza, edad, color, peso, tamaño, nombre y documentos que acrediten el adiestramiento y su estado de salud, expedido por la autoridad correspondiente;
 
-XVII. Copias certificadas del permiso para operar frecuencia de radiocomunicación o contrato celebrado con concesionaria autorizada;
+XVII. Copias certificadas del permiso para operar frecuencia de radio y telecomunicación o contrato celebrado con concesionaria autorizada;
+
+*Fracción reformada DOF 27-01-2011*
 
 XVIII. Fotografías de los costados, frente, parte posterior y toldo del tipo de vehículos que se utilicen en la prestación de los servicios, las cuales deberán mostrar claramente los colores, logotipos o emblemas, y que no podrán ser iguales o similares a los oficiales utilizados por las corporaciones policiales o por las Fuerzas Armadas; además deberán presentar rotulada la denominación del Prestador del Servicio, y la leyenda "seguridad privada"; asimismo, deberán apreciarse las defensas reforzadas, torretas y otros aditamentos que tengan dichas unidades;
 
@@ -385,13 +439,17 @@ VI. No ser miembros en activo de alguna institución de seguridad pública feder
 
 #### Artículo 29.
 
-Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá llevarse a cabo en las instituciones educativas de la Secretaría, en las academias estatales o en los centros de capacitación privados, mismos que deberán ser autorizados y revalidados anualmente por la Dirección General. El Reglamento establecerá los tiempos, formas y plazos para ello.
+Los prestadores de servicios estarán obligados a capacitar a su personal operativo. Dicha capacitación podrá llevarse a cabo en las instituciones educativas de la Secretaría, en las academias estatales o en los centros de capacitación privados, que deberán ser verificados, autorizados y revalidados anualmente por la Dirección General. El Reglamento establecerá los tiempos, formas y plazos para ello.
+
+*Párrafo reformado DOF 27-01-2011*
 
 La capacitación que se imparta será acorde a las modalidades en que se autorice el servicio, y tendrá como fin que los elementos se conduzcan bajo los principios de legalidad, eficiencia, profesionalismo y honradez señalados en la Ley General que Establece las Bases de Coordinación del Sistema Nacional de Seguridad Pública.
 
 #### Artículo 30.
 
-La Dirección General podrá concertar acuerdos con los prestadores de servicios para la instrumentación y modificación a sus planes y programas de capacitación y adiestramiento.
+La Dirección General podrá concertar acuerdos con los prestadores de servicios para colaborar en la instrumentación y modificación a sus planes y programas de capacitación y adiestramiento.
+
+*Artículo reformado DOF 27-01-2011*
 
 #### Artículo 31.
 
@@ -403,7 +461,9 @@ El prestador de servicios deberá registrar ante la Secretaría del Trabajo y Pr
 
 #### Artículo 32.
 
-Son obligaciones de los Prestadores de servicios:
+Son obligaciones de los prestadores de servicios:
+
+*Párrafo reformado DOF 27-01-2011*
 
 I. Prestar los servicios de seguridad privada en los términos y condiciones establecidos en la autorización que les haya sido otorgada o, en su caso, en su revalidación o modificación;
 
@@ -477,9 +537,29 @@ XXVII. Informar a la autoridad que regule los servicios de seguridad privada en 
 
 XXVIII. Implementar los mecanismos que garanticen que el personal operativo de seguridad privada, cumpla con las obligaciones que se señalan en el artículo 33 de la presente Ley;
 
-XXIX. Tratándose de prestadores de servicios que operen en la modalidad prevista en la fracción III del artículo 15 de la presente Ley, y específicamente para el traslado de valores, se deberán utilizar vehículos blindados, y
+XXIX. Tratándose de prestadores de servicios que operen en la modalidad prevista en la fracción III del artículo 15 de la presente Ley, y específicamente para el traslado de valores, se deberán utilizar vehículos blindados;
 
-XXX. Registrar ante la Dirección General los animales con que operen y sujetar su utilización a las normas aplicables.
+*Fracción reformada DOF 27-01-2011*
+
+XXX. Registrar ante la Dirección General los animales con que operen y sujetar su utilización a las normas aplicables;
+
+*Fracción reformada DOF 27-01-2011*
+
+XXXI. Evitar la utilización de medios materiales o técnicos cuando pudieran causar daño o perjuicios a terceros o poner en peligro a la sociedad;
+
+*Fracción adicionada DOF 27-01-2011. Reformada DOF 05-08-2011*
+
+XXXI Bis. Tratándose de prestadores de servicios que operen en la modalidad prevista en la fracción IV del artículo 15, deberán cumplir con lo previsto en el Título Séptimo de la presente ley, y
+
+*Fracción adicionada DOF 05-08-2011*
+
+XXXII. Tratándose de prestadores de servicios que operen en la modalidad prevista en la fracción VI del artículo 15 de la presente Ley, deberán crear y mantener un registro de compradores y usuarios, el cual deberá contener datos personales del usuario y la persona o empresa que suministró el equipo.
+
+*Fracción adicionada DOF 27-01-2011*
+
+Dicho registro de compradores y usuarios deberá presentarse semestralmente ante la Dirección General y se aplicarán las disposiciones relativas al Registro Nacional de Empresas, Personal y Equipo de Seguridad Privada contenidas en el Título Segundo, capítulo III de la presente Ley.
+
+*Párrafo adicionado DOF 27-01-2011*
 
 #### Artículo 33.
 
@@ -487,7 +567,9 @@ Son obligaciones del personal operativo de seguridad privada:
 
 I. Prestar los servicios en los términos establecidos en la autorización, revalidación o la modificación de cualquiera de éstas;
 
-II. Utilizar únicamente el equipo de radiocomunicación, en los términos del permiso otorgado por autoridad competente o concesionaria autorizada;
+II. Utilizar, únicamente el equipo de radio y telecomunicación en los términos del permiso otorgado por autoridad competente o concesionaria autorizada;
+
+*Fracción reformada DOF 27-01-2011*
 
 III. Utilizar el uniforme, vehículos, vehículos blindados, perros, armas de fuego y demás equipo, acorde a las modalidades autorizadas para prestar el servicio, apegándose al estricto cumplimiento de las Normas Oficiales Mexicanas correspondientes en los casos que les apliquen;
 
@@ -515,7 +597,11 @@ Además de las obligaciones previstas en la presente Ley, los prestadores de ser
 
 #### Artículo 36.
 
-La Dirección General podrá ordenar en cualquier momento la práctica de visitas de verificación, y los prestadores de servicios estarán obligados a permitir el acceso y dar las facilidades e informes que los verificadores requieran para el desarrollo de su labor.
+La Dirección General podrá ordenar en cualquier momento la práctica de visitas de verificación, inclusive de manera previa para otorgar una autorización con el fin de comprobar que se cuenta con los medios humanos, de formación, técnicos, financieros y materiales para brindar los servicios de forma adecuada.
+
+Para estos efectos podrá celebrar convenios de colaboración con las autoridades competentes de las entidades federativas.
+
+*Artículo reformado DOF 27-01-2011*
 
 #### Artículo 37.
 
@@ -575,13 +661,59 @@ I. Amonestación, con difusión pública en la página de Internet de la Secreta
 
 II. Multa de un mil hasta cinco mil veces el salario mínimo general vigente en la entidad federativa en que se localice la oficina matriz del prestador de servicios;
 
-III. Suspensión de los efectos de la autorización de uno a seis meses, en este caso, la suspensión abarcará el ámbito territorial que tenga autorizado, incluida su oficina matriz;
+III. Suspensión de los efectos de la autorización de uno a seis meses, en este caso, la suspensión abarcará el ámbito territorial que tenga autorizado, incluida su oficina matriz, en los siguientes casos:
+
+a) Omitir el cumplimiento de las obligaciones previstas en las fracciones III, V, VI, VII, IX, XIII, XIV, XVI, XVIII, XIX, XXIII, XXIV, XXV, XXVII, XXVIII, XXX, XXXI y XXXII del artículo 32 de esta Ley.
+
+b) Abstenerse de cumplir la sanción pecuniaria impuesta.
+
+c) No presentar en tiempo la solicitud de revalidación de autorización.
+
+d) Suspender la prestación del servicio sin dar el aviso a que se refiere la fracción XXIII del artículo 32 de esta Ley.
+
+La duración de la suspensión temporal no podrá exceder de 30 días hábiles y, en todo caso, el prestador del servicio o realizador de actividades deberá subsanar las irregularidades que la originaron, cuya omisión dará lugar a la continuación de la suspensión por un plazo igual y a la aplicación de las sanciones que procedan.
+
+La suspensión temporal se aplicará independientemente de las sanciones a que hayan dado lugar las irregularidades.
+
+*Fracción reformada DOF 27-01-2011*
 
 IV. Clausura del establecimiento donde el prestador del servicio tenga su oficina matriz o el domicilio legal que hubiere registrado, así como de las sucursales que tuviera en el interior de la República, y
 
-V. Revocación de la autorización.
+V. Revocación de la autorización, en los siguientes casos:
 
-La Secretaría, en su caso, podrá imponer simultáneamente una o más de las sanciones administrativas señaladas en las fracciones anteriores.
+a) Cuando el titular de la autorización, no efectúe el pago de los derechos correspondientes por la expedición o revalidación;
+
+b) Cuando se exhiba documentación apócrifa, o se proporcionen informes o datos falsos a la Secretaría a que está obligado derivados de la autorización;
+
+c) Asignar elementos operativos, para prestar servicios o realizar actividades de seguridad privada, sin que estos cuenten con la autorización vigente o en trámite, expedida por la Secretaría;
+
+d) Cuando el titular del permiso, autorización o licencia no subsane las irregularidades que originaron la suspensión temporal;
+
+e) Transgredir lo previsto en el artículo 26 de esta Ley;
+
+f) Transferir, gravar o enajenar en cualquier forma el permiso, autorización o licencia expedidos;
+
+g) No subsanar las irregularidades que hubieran ameritado la aplicación de una sanción;
+
+h) Transgredir lo previsto en las fracciones IV, VIII, X, XI, XXII, XXIX del artículo 32 de esta Ley;
+
+i) Haberse resuelto por autoridad judicial la comisión de ilícitos en contra de la persona o bienes del prestatario o de terceros, por parte de los prestadores del servicio;
+
+j) Negarse el titular de la autorización, a reparar daños causados a usuarios, o terceros por el prestador del servicio, derivada de resolución de la autoridad competente;
+
+k) Poner en riesgo la seguridad pública, protección civil o salud de los habitantes de las entidades federativas donde se de la seguridad privada;
+
+l) Suspender sin causa justificada, la actividad por un término de noventa días hábiles;
+
+m) No iniciar la prestación de servicios o realización de actividades sin causa justificada, en un plazo de treinta días hábiles contados a partir de la fecha en que se hubiere recibido el permiso o autorización correspondiente, y
+
+n) Haber obtenido la autorización mediante documentos, declaraciones, datos falsos o bien con dolo o mala fe.
+
+*Fracción reformada DOF 27-01-2011*
+
+La Secretaría, en su caso, podrá imponer simultáneamente una o más de las sanciones administrativas señaladas en las fracciones anteriores y, en su caso, tendrá interés jurídico para acudir a otras instancias legales en asuntos relacionados con la prestación del servicio de seguridad privada, derivado de omisiones o transgresiones a esta Ley.
+
+*Párrafo reformado DOF 27-01-2011*
 
 En todos los casos se dará difusión pública a las sanciones, la cual se hará a costa del infractor, en el Diario Oficial de la Federación y en uno de los diarios de mayor circulación nacional, identificando claramente al infractor, el tipo de sanción, el número de su autorización y el domicilio de su establecimiento en su caso.
 
@@ -596,6 +728,84 @@ Las sanciones a que se refiere este capítulo, serán aplicadas por la Secretar�
 #### Artículo 44.
 
 Los afectados por los actos o resoluciones de la Secretaría, podrán interponer el Recurso de Revisión, el cual se tramitará y resolverá de acuerdo a lo dispuesto en la Ley Federal de Procedimiento Administrativo.
+
+## TÍTULO SÉPTIMO
+
+*Título adicionado DOF 05-08-2011*
+
+### Capitulo Único · De los prestadores de servicio de alarma y monitoreo
+
+*Capítulo adicionado DOF 05-08-2011*
+
+#### Artículo 45.
+
+Los prestadores de servicios deberán colocar en lugar visible y de acceso al público, en los inmuebles de los prestatarios y en los propios, de manera clara y permanente, la siguiente información:
+
+I. Logotipo;
+
+II. Nombre o razón social;
+
+III. Domicilio, teléfono, y
+
+IV. Número o registro de autorización oficial otorgado en favor de la empresa privada.
+
+*Artículo adicionado DOF 05-08-2011*
+
+#### Artículo 46.
+
+La autorización otorgada por la Dirección General sólo es de operador del servicio de alarma y monitoreo electrónico, el prestador de servicio no cumple funciones de empresa de seguros de bienes, en ninguno de sus tipos.
+
+*Artículo adicionado DOF 05-08-2011*
+
+#### Artículo 47.
+
+La central de monitoreo para la atención de las señales, deberá cumplir con los siguientes lineamientos:
+
+I. Establecer un inmueble dedicado exclusivamente a la supervisión, control y administración de las señales, el cual no será lugar de paso a sectores asignados a otras actividades y contará como mínimo con dos puertas previas de acceso, antes de ingresar a dicho recinto;
+
+II. Contará en todo momento con protección física, electrónica y mecánica, evitando la observación directa desde el exterior;
+
+III. Tener como mínimo un equipo de recepción de señales, las cuales son generadas por los sistemas instalados en vehículos, casas, oficinas, empresas y en diversos lugares; además de que este equipo podrá ser de naturaleza análoga o digital, garantizando una correspondencia inequívoca entre las señales recibidas;
+
+IV. Cumplir con los reglamentos y normas de seguridad emitidas para la seguridad y sanidad;
+
+V. Contar con equipos y programas informáticos de gestión de supervisión de alarmas y eventos, que permitan llevar un adecuado registro de dichas señales;
+
+VI. Tener un generador de energía eléctrica de servicio continuo y/o sistema alternativo que garantice un servicio de energía ininterrumpido, así como sistemas de iluminación de emergencia;
+
+VII. Tener de manera obligatoria un mínimo de dos operadores por turno, destinados a las tareas específicas de supervisión, administración y control de las señales;
+
+VIII. Mantener el sistema de redundancia para asegurar la continuidad de la prestación del servicio, y
+
+IX. Contar por lo menos con 3 líneas activas de teléfono, exclusivas cada una para las siguientes funciones:
+
+a) La recepción de señales;
+
+b) El reporte a las autoridades competentes y a los usuarios de las señales recibidas, y
+
+c) La atención de llamadas del público en general.
+
+*Artículo adicionado DOF 05-08-2011*
+
+#### Artículo 48.
+
+Los prestadores de servicio a que se refiere el presente Capítulo exhibirán ante la Dirección General copia certificada del modelo de contrato de servicios presentado ante la Procuraduría Federal de Protección al Consumidor, de igual forma, darán aviso cada vez que sea necesaria su renovación, y exhibir el nuevo contrato autorizado.
+
+*Artículo adicionado DOF 05-08-2011*
+
+#### Artículo 49.
+
+En caso de que un prestador de servicios subcontrate el servicio de monitoreo, la responsabilidad recae sobre el prestador que contrató el prestatario.
+
+El prestador de servicios subcontratado deberá cumplir con lo establecido en la presente ley.
+
+*Artículo adicionado DOF 05-08-2011*
+
+#### Artículo 50.
+
+El prestador de servicios deberá informar por escrito en un plazo no mayor a cinco días hábiles, a la Dirección General, sobre cualquier suspensión temporal o definitiva de labores, así como de la disolución o liquidación del prestador de servicios y de cualquier procedimiento jurisdiccional que pueda tener como consecuencia la interrupción de sus actividades, en perjuicio de los prestatarios de dicho servicio.
+
+*Artículo adicionado DOF 05-08-2011*
 
 ## TRANSITORIOS
 
@@ -618,3 +828,41 @@ Los afectados por los actos o resoluciones de la Secretaría, podrán interponer
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Seguridad Privada.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2011*
+
+**Artículo Único.** Se reforman los artículos 2, fracción XII; 4; 16, segundo párrafo; 19; 25, fracciones XV y XVII; 29, primer párrafo; 30; 33, fracción II; 36; 42, fracciones III y V, y segundo párrafo; se adicionan un párrafo tercero al artículo 1; las fracciones XXXI y XXXII y un último párrafo al artículo 32 de la Ley Federal de Seguridad Privada, para quedar como siguen:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir de los 30 días siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las personas físicas o morales dispondrán de un término de 60 días naturales, contados a partir de la entrada en vigor del presente Decreto, para regularizar su situación conforme a las reformas contenidas en éste.
+
+**Tercero.** El Reglamento de la presente Ley deberá adecuarse conforme a las reformas contenidas en el presente Decreto, dentro de un plazo no mayor de noventa días hábiles siguientes a la fecha de su entrada en vigor.
+
+México, D.F., a 28 de octubre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Seguridad Privada.
+
+*Publicado en el Diario Oficial de la Federación el 5 de agosto de 2011*
+
+**Artículo Único.** Se adicionan las fracciones XIV, XV, XVI y XVII del artículo 2; una fracción IV recorriéndose la numeración de las fracciones al artículo 15; se adiciona el inciso d) a la fracción IV y se reforma la fracción V del artículo 25; se adiciona al artículo 32 una fracción XXXI bis; se adiciona el Título Séptimo, con Capítulo Único denominado De los prestadores de servicios de alarma y monitoreo, artículos 45, 46, 47, 48, 49 y 50 de la Ley Federal de Seguridad Privada, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**ÚNICO.** El presente decreto entrará en vigor a los quince días de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de ABRIL de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
