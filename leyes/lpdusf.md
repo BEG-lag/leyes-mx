@@ -3,12 +3,12 @@ title: Ley de Protección y Defensa al Usuario de Servicios Financieros
 abbreviation: LPDUSF
 slug: lpdusf
 published_dof: 1999-01-18
-last_reform_dof: 2009-06-25
+last_reform_dof: 2011-08-30
 articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-archived: https://web.archive.org/web/20110815144036/http://www.diputados.gob.mx:80/LeyesBiblio/doc/64.doc
-source_sha256: 80d3bb358c2eff761e28c9aadda7c1bcc28611dabbd037d28640b300afae1fee
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120417135211/http://www.diputados.gob.mx:80/LeyesBiblio/doc/64.doc
+source_sha256: 1ac139a89e55dab3fa7750960735b741c4a1091269ab9d1dd2b9f67856191da4
+retrieved: 2012-04-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-06-2009
+Última reforma publicada DOF 30-08-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -154,6 +154,10 @@ IV. Actuar como árbitro en amigable composición o en juicio arbitral de estric
 V. De conformidad con lo señalado por el artículo 86 de esta Ley, procurar, proteger y representar individualmente los intereses de los Usuarios, en las controversias entre éstos y las Instituciones Financieras mediante el ejercicio de las acciones, recursos, trámites o gestiones que procedan ante autoridades administrativas y jurisdiccionales, con motivo de operaciones o servicios que los primeros hayan contratado por montos inferiores a tres millones de unidades de inversión, salvo tratándose de reclamaciones en contra de instituciones de seguros en cuyo caso la cuantía deberá de ser inferior a seis millones de unidades de inversión.
 
 *Fracción reformada DOF 12-05-2005, 25-06-2009*
+
+V Bis.- Ejercitar la acción colectiva de conformidad con lo dispuesto en el Libro Quinto del Código Federal de Procedimientos Civiles, cuando se realicen actos, hechos u omisiones que vulneren los derechos e intereses de una colectividad de usuarios.
+
+*Fracción adicionada DOF 30-08-2011*
 
 VI. Promover y proteger los derechos del Usuario, así como aplicar las medidas necesarias para propiciar la seguridad jurídica en las relaciones entre Instituciones Financieras y Usuarios;
 
@@ -1155,11 +1159,17 @@ VII. En general, llevar a cabo todas aquellas acciones que coadyuven a la mejor 
 
 #### Artículo 91.
 
-Los Defensores, durante el tiempo que desempeñen dicho cargo, no podrán dedicarse al libre ejercicio de la profesión, salvo que se trate de actividades docentes.
+Los defensores, durante el tiempo que desempeñen dicho cargo, no podrán dedicarse al libre ejercicio de la profesión, salvo que se trate de actividades docentes.
+
+En caso de que un asunto represente, en cualquier forma, un conflicto de intereses para el defensor asignado por la Comisión Nacional, aquél deberá excusarse para hacerse cargo del mismo, y solicitar la asignación de otro defensor.
+
+*Artículo reformado DOF 30-08-2011*
 
 #### Artículo 92.
 
-En caso de que un asunto represente, en cualquier forma, un conflicto de intereses para el Defensor asignado por la Comisión Nacional, aquél deberá excusarse para hacerse cargo del mismo, y solicitar la asignación de otro Defensor.
+Cuando se realicen actos, hechos u omisiones que vulneren derechos e intereses de una colectividad de Usuarios, la Comisión Nacional, así como cualquier legitimado a que se refiere el artículo 585 del Código Federal de Procedimientos Civiles, podrán ejercitar la acción colectiva de conformidad con lo dispuesto en el Libro Quinto de dicho Código.
+
+*Artículo reformado DOF 30-08-2011*
 
 ## TÍTULO SÉPTIMO · DE LA SUPERVISIÓN
 
@@ -1592,3 +1602,29 @@ Al expedirse las disposiciones a que se refiere este artículo, se señalarán e
 México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Jose Manuel del Rio Virgen, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan el Código Federal de Procedimientos Civiles, el Código Civil Federal, la Ley Federal de Competencia Económica, la Ley Federal de Protección al Consumidor, la Ley Orgánica del Poder Judicial de la Federación, la Ley General del Equilibrio Ecológico y la Protección al Ambiente y la Ley de Protección y Defensa al Usuario de Servicios Financieros.
+
+*Publicado en el Diario Oficial de la Federación el 30 de agosto de 2011*
+
+**ARTÍCULO SÉPTIMO.-** Se adiciona una nueva fracción V Bis al artículo 11; se adiciona un segundo párrafo al artículo 91 y se reforma el artículo 92 de la Ley de Protección y Defensa al Usuario de Servicios Financieros, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor a los seis meses siguientes al día de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
+
+**TERCERO.-** La Cámara de Diputados aprobará las modificaciones presupuestales necesarias a efecto de lograr el efectivo cumplimiento del presente Decreto.
+
+**CUARTO.-** El Consejo de la Judicatura Federal, en el ámbito de las atribuciones que le han sido conferidas, dictará las medidas necesarias para lograr el efectivo cumplimiento del presente Decreto.
+
+**QUINTO.-** El Consejo de la Judicatura Federal deberá crear el Registro dentro de los noventa días siguientes a la entrada en vigor del presente decreto. El requisito previsto en la fracción II del artículo 620 del Código Federal de Procedimientos Civiles no será aplicable sino hasta después del primer año de entrada en vigor del presente Decreto.
+
+**SEXTO.-** El Consejo de la Judicatura Federal deberá crear el Fondo a que se refiere el Capítulo XI del Título Único del Libro Quinto del Código Federal de Procedimientos Civiles dentro de los noventa días siguientes a la entrada en vigor del presente decreto. Mientras el Fondo no sea creado, los recursos que deriven de los procedimientos colectivos serán depositados en una institución bancaria y serán controlados directamente por el juez de la causa.
+
+México, D. F., a 28 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de agosto de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
