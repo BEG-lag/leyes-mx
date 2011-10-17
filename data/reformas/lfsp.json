@@ -1,0 +1,35 @@
+{
+  "slug": "lfsp",
+  "title": "Ley Federal de Seguridad Privada",
+  "abbreviation": "LFSP",
+  "published_dof": "2006-07-06",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp.htm",
+  "original": {
+    "dof_date": "2006-07-06",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_orig_06jul06.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Seguridad Privada.",
+      "dof_date": "2011-01-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref01_27ene11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref01_27ene11.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Seguridad Privada.",
+      "dof_date": "2011-08-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref02_05ago11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref02_05ago11.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman las fracciones XV y XVII, y se adicionan las fracciones XXII y XXIII al artículo 25 de la Ley Federal de Seguridad Privada.",
+      "dof_date": "2011-10-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref03_17oct11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp/LFSP_ref03_17oct11.doc"
+    }
+  ]
+}
