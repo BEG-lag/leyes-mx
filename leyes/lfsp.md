@@ -3,12 +3,11 @@ title: Ley Federal de Seguridad Privada
 abbreviation: LFSP
 slug: lfsp
 published_dof: 2006-07-06
-last_reform_dof: 2011-08-05
+last_reform_dof: 2011-10-17
 articles: 50
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc
-archived: https://web.archive.org/web/20111017233619/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSP.doc
-source_sha256: 4bec77930ee2bd2c84fbcb66290ca74f2cc2956103ea7e38dc655d9bc8c27d64
-retrieved: 2011-10-17
+source_sha256: 818ac955df6c55cddedae0b66fb6fa80a0b8ebe53fc917d8836bf386ee691edb
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsp.htm
 history_since: 2006-07-06
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de julio de 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-08-2011
+Última reforma publicada DOF 17-10-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -361,13 +360,13 @@ XIV. Fotografías del uniforme a utilizar, en las que se aprecien sus cuatro vis
 
 XV. Relación de bienes muebles e inmuebles que se utilicen para el servicio, incluido equipo de radio y telecomunicaciones, armamento, vehículos, semovientes, así como los aditamentos complementarios al uniforme, en los formatos que para tal efecto establezca la Dirección General;
 
-*Fracción reformada DOF 27-01-2011*
+*Fracción reformada DOF 27-01-2011, 17-10-2011*
 
 XVI. Relación, en su caso, de perros, adjuntando copia certificada de los documentos que acrediten que el instructor se encuentra capacitado para desempeñar ese trabajo; asimismo se anexará listado que contenga los datos de identificación de cada animal, como son: raza, edad, color, peso, tamaño, nombre y documentos que acrediten el adiestramiento y su estado de salud, expedido por la autoridad correspondiente;
 
-XVII. Copias certificadas del permiso para operar frecuencia de radio y telecomunicación o contrato celebrado con concesionaria autorizada;
+XVII. Copias certificadas del permiso para operar frecuencia de radio o red de telecomunicaciones, o contrato celebrado con concesionaria autorizada;
 
-*Fracción reformada DOF 27-01-2011*
+*Fracción reformada DOF 27-01-2011, 17-10-2011*
 
 XVIII. Fotografías de los costados, frente, parte posterior y toldo del tipo de vehículos que se utilicen en la prestación de los servicios, las cuales deberán mostrar claramente los colores, logotipos o emblemas, y que no podrán ser iguales o similares a los oficiales utilizados por las corporaciones policiales o por las Fuerzas Armadas; además deberán presentar rotulada la denominación del Prestador del Servicio, y la leyenda "seguridad privada"; asimismo, deberán apreciarse las defensas reforzadas, torretas y otros aditamentos que tengan dichas unidades;
 
@@ -376,6 +375,14 @@ XIX. Muestra física de las insignias, divisas, logotipos, emblemas o cualquier 
 XX. En caso de que se utilicen vehículos blindados en la prestación del servicio, independientemente de la modalidad de que se trate, se deberá exhibir constancia expedida por el proveedor del servicio de blindaje, con la que acredite el nivel del mismo, y
 
 XXI. Tratándose de prestadores de servicios que operen en la modalidad prevista en la fracción III del artículo 15 de la presente Ley, y específicamente para el traslado de valores, será indispensable contar con vehículos blindados, y exhibir constancia expedida por el proveedor del servicio de blindaje, con la que se acredite el nivel del mismo.
+
+XXII. Tratándose de prestadores de servicios que operen en la modalidad VII del artículo 15 de la presente Ley, y específicamente en dispositivos, sistemas o procedimientos técnicos especializados, será requisito indispensable presentar una relación y muestra física de los equipos que utilicen para el servicio;
+
+*Fracción adicionada DOF 17-10-2011*
+
+XXIII. Registro sanitario de los dispositivos de identificación personal, asimismo para su almacenamiento y transportación deberán cumplir con los requisitos establecidos en el Reglamento de Salud aplicable.
+
+*Fracción adicionada DOF 17-10-2011*
 
 #### Artículo 26.
 
@@ -866,3 +873,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de ABRIL de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman las fracciones XV y XVII, y se adicionan las fracciones XXII y XXIII al artículo 25 de la Ley Federal de Seguridad Privada.
+
+*Publicado en el Diario Oficial de la Federación el 17 de octubre de 2011*
+
+**Artículo Único.-** Se reforman las fracciones XV y XVII, y se adicionan las fracciones XXII y XXIII al artículo 25 de la Ley Federal de Seguridad Privada, para quedar como sigue:
+
+………..
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de octubre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
