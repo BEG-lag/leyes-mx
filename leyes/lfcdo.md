@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2011-05-25
+last_reform_dof: 2011-11-15
 articles: 46
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-archived: https://web.archive.org/web/20110911065844/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101.doc
-source_sha256: f19f74b194cc2c3c313e702f94b00f926f5e020ff651894d0874a79578834012
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20120511162717/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
+source_sha256: 8b6d058e6d6a842272038129ab19e758479d0e8d60aeba20e7a78a4118cf098a
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2011
+Última reforma publicada DOF 15-11-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,9 +47,9 @@ Cuando tres o más personas se organicen de hecho para realizar, en forma perman
 
 *Párrafo reformado DOF 23-01-2009*
 
-I. Terrorismo, previsto en los artículos 139 al 139 Ter y terrorismo internacional previsto en los artículos 148 Bis al 148 Quáter; contra la salud, previsto en los artículos 194 y 195, párrafo primero; falsificación o alteración de moneda, previstos en los artículos 234, 236 Y 237; operaciones con recursos de procedencia ilícita, previsto en el artículo 400 Bis; y el previsto en el artículo 424 Bis, todos del Código Penal Federal;
+I. Terrorismo, previsto en los artículos 139 a 139 Ter y terrorismo internacional previsto en los artículos 148 Bis al 148 Quáter; contra la salud, previsto en los artículos 194 y 195, párrafo primero; falsificación o alteración de moneda, previstos en los artículos 234, 236 y 237; el previsto en la fracción IV del artículo 368 Quáter en materia de hidrocarburos; operaciones con recursos de procedencia ilícita, previsto en el artículo 400 Bis; y el previsto en el artículo 424 Bis, todos del Código Penal Federal;
 
-*Fracción reformada DOF 11-05-2004, 28-06-2007*
+*Fracción reformada DOF 11-05-2004, 28-06-2007, 24-10-2011*
 
 II. Acopio y tráfico de armas, previstos en los artículos 83 bis y 84 de la Ley Federal de Armas de Fuego y Explosivos;
 
@@ -191,7 +191,9 @@ Cuando el Ministerio Público de la Federación solicite por cualquier medio al 
 
 *Párrafo reformado DOF 23-01-2009*
 
-Si dentro del plazo antes indicado, el juez no resuelve sobre el pedimento de cateo, el Ministerio Público de la Federación podrá recurrir al tribunal unitario de circuito correspondiente para que éste resuelva en un plazo igual.
+Si dentro del plazo antes indicado, el juez no resuelve sobre el pedimento de cateo, el Ministerio Público de la Federación deberá recurrir al tribunal unitario de circuito correspondiente para que éste substancie y resuelva en un plazo igual.
+
+*Párrafo reformado DOF 15-11-2011*
 
 El auto que niegue la autorización, es apelable por el Ministerio Público de la Federación. En estos casos la apelación deberá ser resuelta en un plazo no mayor de cuarenta y ocho horas.
 
@@ -229,7 +231,9 @@ Las intervenciones realizadas sin las autorizaciones antes citadas o fuera de lo
 
 #### Artículo 19.
 
-Si en los plazos indicados en los dos artículos anteriores, el juez de distrito no resuelve sobre la solicitud de autorización o de sus prórrogas, el Ministerio Público de la Federación podrá recurrir al tribunal unitario de circuito correspondiente, para que éste resuelva en un plazo igual.
+Si en los plazos indicados en los dos artículos anteriores, el juez de distrito no resuelve sobre la solicitud de autorización o de sus prórrogas, el Ministerio Público de la Federación deberá recurrir al tribunal unitario de circuito correspondiente, para que éste substancie y resuelva en un plazo igual.
+
+*Párrafo reformado DOF 15-11-2011*
 
 El auto que niegue la autorización o la prórroga, es apelable por el Ministerio Público de la Federación. En estos casos la apelación deberá ser resuelta en un plazo no mayor de cuarenta y ocho horas.
 
@@ -566,3 +570,35 @@ Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de I
 México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Código Penal Federal, del Código Federal de Procedimientos Penales y de la Ley Federal contra la Delincuencia Organizada.
+
+*Publicado en el Diario Oficial de la Federación el 24 de octubre de 2011*
+
+**Artículo Tercero.** Se reforma la fracción I del artículo 2o. de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de septiembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Cleominio Zoreda Novelo, Secretario.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de octubre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 15 párrafo segundo y 19 párrafo primero, de la Ley Federal contra la Delincuencia Organizada.
+
+*Publicado en el Diario Oficial de la Federación el 15 de noviembre de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 15, párrafo segundo y 19, párrafo primero, de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de septiembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
