@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2011-06-07
+last_reform_dof: 2011-11-16
 articles: 137
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20110815135759/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
-source_sha256: 5bdba15c895a496fe3016d0ef65212bd12346ecdd76bb1960a76b085c407401e
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511154716/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
+source_sha256: 1eb3091ef8a162962f222f29eeb4419673fc3efe5284188ed0fa679eeef025a7
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2011
+Última reforma publicada DOF 16-11-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -786,6 +786,10 @@ La Secretaría suscribirá convenios y acuerdos de concertación y coordinación
 Ningún ejemplar de mamífero marino, cualquiera que sea la especie podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, con excepción de la captura que tenga por objeto la investigación científica y la educación superior de instituciones acreditadas.
 
 El promovente de una autorización para la captura de mamíferos marinos a los que se refiere este artículo, deberá entregar a la autoridad correspondiente un protocolo completo que sustente su solicitud. El resto del trámite quedará sujeto a las disposiciones de la presente Ley y demás ordenamientos aplicables.
+
+Para el caso de varamientos de mamíferos marinos se procederá siempre a lo determinado en el “Protocolo de atención para varamiento de mamíferos marinos”.
+
+*Párrafo adicionado DOF 16-11-2011*
 
 Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial. Sólo se podrá autorizar la captura para actividades de restauración, repoblamiento y de reintroducción de dichas especies en su hábitat natural.
 
@@ -1693,3 +1697,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo tercero al artículo 60 Bis de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 16 de noviembre de 2011*
+
+**Artículo Único.-** Se adiciona un párrafo tercero y se recorre el subsecuente al artículo 60 Bis de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Titular del Poder Ejecutivo Federal en un plazo no mayor de 180 días posteriores a la entrada en vigor del presente Decreto, deberá publicar las reformas necesarias al Reglamento de la Ley General de Vida Silvestre y el Protocolo de atención para varamiento de mamíferos marinos.
+
+**TERCERO.** Quedan derogadas todas las disposiciones que se opongan al presente Decreto.
+
+México, D. F., a 18 de octubre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Arturo Herviz Reyes, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
