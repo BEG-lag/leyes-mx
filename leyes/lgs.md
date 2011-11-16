@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2011-09-01
-articles: 603
+last_reform_dof: 2011-11-16
+articles: 612
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20111018001349/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: 56cf28cb8ebe8b5b04497bb070cb61971d0edffe897483978aebab220c011b89
-retrieved: 2011-10-18
+archived: https://web.archive.org/web/20111125090852/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
+source_sha256: 9e8ca92015ff283dba5599dfef3ad6030522b441f02b8aa69d0213e0f9c4ad49
+retrieved: 2011-11-25
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-09-2011
+Última reforma publicada DOF 16-11-2011
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -88,6 +88,8 @@ VII. La organización, coordinación y vigilancia del ejercicio de las actividad
 VIII. La promoción de la formación de recursos humanos para la salud;
 
 IX. La coordinación de la investigación para la salud y el control de ésta en los seres humanos;
+
+IX Bis. El genoma humano;
 
 X. La información relativa a las condiciones, recursos y servicios de salud en el país;
 
@@ -1492,6 +1494,44 @@ V. Carta de aceptación de la institución donde se efectúe la investigación y
 #### Artículo 103.
 
 En el tratamiento de una persona enferma, el médico, podrá utilizar nuevos recursos terapéuticos o de diagnóstico, cuando exista posibilidad fundada de salvar la vida, restablecer la salud o disminuir el sufrimiento del pariente, siempre que cuente con el consentimiento por escrito de éste, de su representante legal, en su caso, o del familiar más cercano en vínculo, y sin perjuicio de cumplir con los demás requisitos que determine esta Ley y otras disposiciones aplicables.
+
+## TÍTULO QUINTO BIS · El Genoma Humano
+
+### CAPÍTULO ÚNICO
+
+#### Artículo 103 Bis.
+
+El genoma humano es el material genético que caracteriza a la especie humana y que contiene toda la información genética del individuo, considerándosele como la base de la unidad biológica fundamental del ser humano y su diversidad.
+
+#### Artículo 103 Bis 1.
+
+El genoma humano y el conocimiento sobre este es patrimonio de la humanidad. El genoma individual de cada ser humano pertenece a cada individuo.
+
+#### Artículo 103 Bis 2.
+
+Nadie podrá ser objeto de discriminación, conculcación de derechos, libertades o dignidad con motivo de sus caracteres genéticos.
+
+#### Artículo 103 Bis 3.
+
+Todo estudio en este campo deberá contar con la aceptación expresa de la persona sujeta al mismo o de su representante legal en términos de la legislación aplicable.
+
+En el manejo de la información deberá salvaguardarse la confidencialidad de los datos genéticos de todo grupo o individuo, obtenidos o conservados con fines de diagnóstico y prevención, investigación, terapéuticos o cualquier otro propósito, salvo en los casos que exista orden judicial.
+
+#### Artículo 103 Bis 4.
+
+Se debe respetar el derecho de toda persona a decidir, incluso por tercera persona legalmente autorizada, que se le informe o no de los resultados de su examen genético y sus consecuencias.
+
+#### Artículo 103 Bis 5.
+
+La investigación científica, innovación, desarrollo tecnológico y aplicaciones del genoma humano, estarán orientadas a la protección de la salud, prevaleciendo el respeto a los derechos humanos, la libertad y la dignidad del individuo; quedando sujetos al marco normativo respectivo.
+
+#### Artículo 103 Bis 6.
+
+A efecto de preservar el interés público y sentido ético, en el estudio, investigación y desarrollo del genoma humano como materia de salubridad general la Secretaría de Salud establecerá aquellos casos en los que se requiera control en la materia, asegurándose de no limitar la libertad en la investigación correspondiente de conformidad con el artículo 3o. constitucional.
+
+#### Artículo 103 Bis 7.
+
+Quien infrinja los preceptos de este Capítulo, se hará acreedor a las sanciones que establezca la Ley.
 
 ## TITULO SEXTO · Información para la Salud
 
@@ -5050,6 +5090,10 @@ Se sancionará con una multa equivalente de seis mil hasta doce mil veces el sal
 
 Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 100, 122, 126, 146, 166 Bis 19, 166 Bis 20, 205, 235, 254, 264, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
 
+#### Artículo 421 Ter.
+
+Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate e inhabilitación de siete a diez años, en el desempeño de empleo, profesión o cargo público, a quien infrinja las disposiciones contenidas en el Capítulo Único del Título Quinto Bis de esta Ley, o la cancelación de Cédula con Efectos de Patente, la concesión o autorización respectiva según sea el caso. Lo anterior, sin afectar el derecho del o los afectados, de presentar denuncia por el delito o delitos de que se trate.
+
 #### Artículo 422.
 
 Las infracciones no previstas en este Capítulo serán sancionadas con multa equivalente hasta por dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, atendiendo las reglas de calificación que se establecen en el artículo 418 de esta Ley.
@@ -6621,3 +6665,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de agosto de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción IX Bis al artículo 3o.; se adiciona un Título Quinto Bis y su Capítulo Unico; y el artículo 421 Ter de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 16 de noviembre de 2011*
+
+**Artículo Único.** Se adiciona una fracción IX Bis al artículo 3o.; se adiciona un Título Quinto Bis y su Capítulo Único denominado “El Genoma Humano” con los artículos 103 Bis, 103 Bis 1, 103 Bis 2, 103 Bis 3, 103 Bis 4, 103 Bis 5, 103 Bis 6 y 103 Bis 7, y el artículo 421 Ter, a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de octubre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
