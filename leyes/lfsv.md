@@ -3,12 +3,12 @@ title: Ley Federal de Sanidad Vegetal
 abbreviation: LFSV
 slug: lfsv
 published_dof: 1994-01-05
-last_reform_dof: 2008-11-18
+last_reform_dof: 2011-11-16
 articles: 96
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
-archived: https://web.archive.org/web/20101122024734/http://www.diputados.gob.mx:80/LeyesBiblio/doc/117.doc
-source_sha256: 29ef0c813388b8defffd01d6fe44a4cb80bef504eadce49945b34e9a6bbf3de8
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20150315084427/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
+source_sha256: cd3bfc59112e0dc8747bd10bd04e08f689558a43147112c5dc730566cc3907c2
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm
 history_since: 1994-01-05
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1994
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-07-2007
-
-Declaración de invalidez de artículos por Sentencia de la SCJN DOF 18-11-2008
+Última reforma publicada DOF 16-11-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -565,9 +563,7 @@ IV. Cancelarse cuando ya no exista base científica que las sustente.
 
 *Fracción reformada DOF 26-07-2007*
 
-(Se deroga el último párrafo).
-
-*Párrafo derogado DOF 26-07-2007*
+*Reforma DOF 26-07-2007: Derogó del artículo el entonces último párrafo*
 
 #### Artículo 21.
 
@@ -991,13 +987,11 @@ La Secretaría podrá autorizar a profesionales fitosanitarios como coadyuvantes
 
 *Párrafo reformado DOF 26-07-2007*
 
-(Se deroga el tercer párrafo).
-
-*Párrafo derogado DOF 26-07-2007*
-
 En ningún caso las personas aprobadas podrán certificar o verificar el cumplimiento de normas oficiales mexicanas así mismas o cuando tengan un interés directo.
 
 *Párrafo reformado DOF 26-07-2007*
+
+*Reforma DOF 26-07-2007: Derogó del artículo el entonces párrafo tercero*
 
 #### Artículo 49.
 
@@ -1343,11 +1337,11 @@ Al que sin tener la autorización o certificación de la autoridad competente, o
 
 #### Artículo 77.
 
-Al que ostente que un vegetal, sus productos o subproductos o actividad relacionada con sistemas de reducción de riesgos de contaminación durante la producción primaria de vegetales, cuenta con la certificación de la autoridad competente, sin comprobarlo, se le impondrá una pena de dos a siete años de prisión [y multa de mil quinientos días multa].
+Al que ostente que un vegetal, sus productos o subproductos o actividad relacionada con sistemas de reducción de riesgos de contaminación durante la producción primaria de vegetales, cuenta con la certificación de la autoridad competente, sin comprobarlo, se le impondrá una pena de dos a siete años de prisión y multa de hasta mil quinientos días multa.
 
-*Artículo adicionado DOF 26-07-2007. Declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 18-11-2008*
+*Artículo adicionado DOF 26-07-2007. Declarado parcialmente inválido por sentencia de la SCJN a Acción de Inconstitucionalidad*
 
-(En la porción normativa que señala “…y multa de mil quinientos días multa”)
+DOF 18-11-2008. Reformado DOF 16-11-2011
 
 ## TRANSITORIOS
 
@@ -1438,3 +1432,19 @@ Firma el señor Ministro Presidente en funciones y Ponente con el Secretario Gen
 El Presidente en funciones y Ponente: Ministro Genaro David Góngora Pimentel.- Rúbrica.- El Secretario General de Acuerdos: José Javier Aguilar Domínguez.- Rúbrica.
 
 EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de quince fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia de veinte de octubre último dictada en la acción de inconstitucionalidad 157/2007, promovida por el Procurador General de la República, en contra del Congreso de la Unión y otras autoridades. Se certifica para su publicación en el Diario Oficial de la Federación, en cumplimiento a lo ordenado por el Tribunal Pleno en el Cuarto Resolutivo en la resolución de mérito.- México, Distrito Federal, a cuatro de noviembre de dos mil ocho.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 77 de la Ley Federal de Sanidad Vegetal.
+
+*Publicado en el Diario Oficial de la Federación el 16 de noviembre de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 77, de la Ley Federal de Sanidad Vegetal, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Artículo Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
