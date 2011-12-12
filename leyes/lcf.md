@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2009-06-24
+last_reform_dof: 2011-12-12
 articles: 64
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20100911010804/http://www.diputados.gob.mx:80/LeyesBiblio/doc/31.doc
-source_sha256: 6b5f61c871399f1572359598a1d17212afddc4d3ffd200a08edab45fed43232f
-retrieved: 2010-09-11
+archived: https://web.archive.org/web/20130626005327/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
+source_sha256: 9e928391d1004ff28c998d9e9218580b206642bc73fe3ec262fb086dae1a5eb0
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,11 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-06-2009
+Última reforma publicada DOF 12-12-2011
 
-> Notas de vigencia:
-> La reforma a los artículos 2o., cuarto párrafo, 6o. tercer párrafo, y 15, tercer párrafo; la adición del artículo 10-E, y la derogación del artículo 2o., noveno párrafo, de esta Ley, por lo que respecta al impuesto sobre tenencia o uso de vehículos, publicadas en el Diario Oficial de la Federación el 21 de diciembre de 2007, entrarán en vigor el 1 de enero de 2012.
-> La fracción I del artículo 4o.-A de esta Ley, quedará derogada el 1 de enero de 2012.
+> Nota de vigencia: La fracción I del artículo 4o.-A de esta Ley, quedará derogada el 1 de enero de 2015, de conformidad con el Artículo Segundo, fracción III, tercer párrafo, del Decreto publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007 y reformado el 12 de diciembre de 2011.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1743,13 +1741,9 @@ Sin perjuicio de lo señalado en el párrafo anterior y de conformidad con las r
 
 III. El artículo 4o.-A de la Ley de Coordinación Fiscal entrará en vigor a los quince días naturales siguientes a la publicación del presente Decreto en el Diario Oficial de la Federación.
 
-Las entidades federativas que celebren los convenios de coordinación a que se refiere
+Las entidades federativas que celebren los convenios de coordinación a que se refiere el artículo 4o.-A, fracción I de la Ley de Coordinación Fiscal, dentro de los 30 días naturales siguientes a la fecha de entrada en vigor de dicha fracción, recibirán los recursos previstos en el mismo desde el inicio de la aplicación de las cuotas correspondientes y, en caso contrario, sobre la recaudación obtenida a partir del mes siguiente a aquél en que se celebre el convenio de coordinación.
 
-el artículo 4o.-A, fracción I de la Ley de Coordinación Fiscal, dentro de los 30 días naturales siguientes a la fecha de entrada en vigor de dicha fracción, recibirán los recursos previstos
-
-en el mismo desde el inicio de la aplicación de las cuotas correspondientes y, en caso contrario, sobre la recaudación obtenida a partir del mes siguiente a aquél en que se celebre el convenio de coordinación.
-
-El 1o. de enero de 2012, quedará derogada la fracción I del artículo 4o.-A de la Ley de Coordinación Fiscal. A partir de esa fecha, las cuotas federales aplicables a la venta final de gasolina y diesel, previstas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, se disminuirán en 9/11. El remanente de 2/11 se destinará al Fondo de Compensación a que se refiere la fracción II del primer artículo mencionado.
+El 1 de enero de 2015, quedará derogada la fracción I del artículo 4o.-A de la Ley de Coordinación Fiscal. A partir de esa fecha, las cuotas federales aplicables a la venta final de gasolinas y diesel, previstas en el artículo 2o.-A, fracción II, de la Ley del Impuesto Especial sobre Producción y Servicios, se disminuirán en 9/11. El remanente de 2/11 se destinará al Fondo de Compensación a que se refiere la fracción II del primer artículo mencionado.
 
 IV. Hasta en tanto la Secretaría de Educación Pública determine el índice de calidad educativa a que se refiere la variable ICi,t contenida en el artículo 27 de esta Ley, el porcentaje asignado a este coeficiente se adicionará al coeficiente de la matrícula.
 
@@ -1876,3 +1870,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos del Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios, publicado el 21 de diciembre de 2007.
+
+*Publicado en el Diario Oficial de la Federación el 12 de diciembre de 2011*
+
+**Artículo Único.** Se reforman los artículos Segundo, fracción III, tercer párrafo y Sexto, fracción III, del “Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios.”, publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación
+
+México, D.F., a 27 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
