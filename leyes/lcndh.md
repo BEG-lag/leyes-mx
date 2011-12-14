@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2006-06-30
+last_reform_dof: 2011-12-14
 articles: 76
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-archived: https://web.archive.org/web/20110815140649/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47.doc
-source_sha256: b4d83a8299cfec2f78bc066ac8c90583a4c3edb4fb1c797fa107f50197d2f616
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511150654/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
+source_sha256: 1c3284fe7780e5b2b079691c2f859cfe0889e4df8211cac96580f9c8e6a6e9c8
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-06-2006
+Última reforma publicada DOF 14-12-2011
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -473,7 +473,9 @@ En contra de las Recomendaciones, acuerdos o resoluciones definitivas de la Comi
 
 #### Artículo 48.
 
-La Comisión Nacional no estará obligada a entregar ninguna de sus pruebas a la autoridad a la cual dirigió una Recomendación o a algún particular. Si dichas pruebas le son solicitadas, discrecionalmente determinará si son de entregarse o no.
+La Comisión Nacional no estará obligada a entregar ninguna de sus pruebas a la autoridad a la cual dirigió una Recomendación o a algún particular. Si dichas pruebas le son solicitadas, resolverá si son de entregarse o no, excepto en los casos en que el quejoso o sus familiares en línea ascendente o descendente en cualquier grado o colaterales hasta el segundo grado, ofrezcan como medio de convicción en un procedimiento jurisdiccional las pruebas o constancias que integraron la queja ventilada ante la propia Comisión Nacional.
+
+*Artículo reformado DOF 14-12-2011*
 
 #### Artículo 49.
 
@@ -774,3 +776,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 48 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 14 de diciembre de 2011*
+
+**Artículo Único.-** Se reforma el artículo 48 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
