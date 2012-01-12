@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2011-05-26
+last_reform_dof: 2012-01-12
 articles: 193
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-archived: https://web.archive.org/web/20110815150529/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235.doc
-source_sha256: 6f78ae8e610ebaa0eaebe555fb6526c25cb6630284484d4b60427a8c0635287b
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626042234/http://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
+source_sha256: ca9f97c46dcd7e857caebed43e0b456c663e0f8c837221cfcd08809c81541b9e
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-05-2011
+Última reforma publicada DOF 12-01-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -442,6 +442,10 @@ Los Consejos Estatales podrán ser presididos por los gobernadores de las entida
 Serán miembros permanentes de los Consejos Distritales, los representantes de las dependencias y entidades presentes en el área correspondiente, que forman parte de la Comisión Intersecretarial, los funcionarios de las entidades federativas que las mismas determinen y los representantes de cada uno de los consejos municipales, así como los representantes de las organizaciones sociales y privadas de carácter económico y social del sector rural, en forma similar a la integración que se adopta para el Consejo Mexicano.
 
 Serán miembros permanentes de los Consejos Municipales: los presidentes municipales, quienes los podrán presidir; los representantes en el municipio correspondiente de las dependencias y de las entidades participantes, que formen parte de la Comisión Intersecretarial, los funcionarios de las Entidades Federativas que las mismas determinen y los representantes de las organizaciones sociales y privadas de carácter económico y social del sector rural en el municipio correspondiente, en forma similar a la integración que se adopta para el Consejo Mexicano.
+
+Los representantes de las organizaciones sociales y privadas de carácter económico y social del sector rural, que integran los Consejos Estatales, Distritales y Municipales a los que se refiere el presente artículo deberán estar debidamente acreditados en los términos de la normatividad aplicable.
+
+*Párrafo adicionado DOF 12-01-2012*
 
 La integración de los Consejos estatales deberá ser representativa de la composición económica y social de la entidad y en ellos las legislaturas locales podrán participar en los términos en que sean convocadas a través de sus Comisiones.
 
@@ -2132,3 +2136,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona el párrafo cuarto al artículo 25 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 12 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona el párrafo cuarto al artículo 25 de la Ley de Desarrollo Rural Sustentable y se recorren los subsecuentes, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 6 de diciembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
