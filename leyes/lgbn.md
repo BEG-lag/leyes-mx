@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2007-08-31
-articles: 152
+last_reform_dof: 2012-01-16
+articles: 156
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
-archived: https://web.archive.org/web/20110303220127/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267.doc
-source_sha256: d620b6b81f0f1b24ad83f27b57e5f9128241d346cea2644c3dbc65db0c7733d3
-retrieved: 2011-03-03
+archived: https://web.archive.org/web/20121115135746/http://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
+source_sha256: 9fccff975bbd930e3aeed2a7f380e7265fff52c6dd5276aa48f592bd6baa32eb
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-08-2007
+Última reforma publicada DOF 16-01-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -679,6 +679,10 @@ De no ser posible o conveniente destinar un inmueble federal a la entidad intere
 
 La adquisición de derechos de dominio o de uso a título oneroso sobre inmuebles ubicados en territorio nacional para el servicio de las dependencias, la Procuraduría General de la República o las unidades administrativas de la Presidencia de la República, sólo procederá cuando no existan inmuebles federales disponibles o existiendo, éstos no fueran adecuados o convenientes para el fin que se requieran.
 
+Para efectos de lo dispuesto en el párrafo anterior, los responsables inmobiliarios de las dependencias, bajo su responsabilidad, harán constar que no existen inmuebles federales disponibles o que los existentes no son adecuados o convenientes para los fines requeridos, mediante consulta electrónica del Inventario del Patrimonio Inmobiliario Federal y Paraestatal.
+
+*Párrafo adicionado DOF 16-01-2012*
+
 Para adquirir derechos de dominio sobre inmuebles, las dependencias, la Procuraduría General de la República o las unidades administrativas de la Presidencia de la República, deberán realizar las siguientes acciones:
 
 I.- Localizar el inmueble más adecuado a sus necesidades, considerando las características del bien;
@@ -701,11 +705,17 @@ Las dependencias, la Procuraduría General de la República o las unidades admin
 
 ##### ARTÍCULO 51.
 
-Cuando se pretenda adquirir el dominio de un inmueble, incluyendo los casos a que se refiere el último párrafo del artículo 50 de esta Ley, una vez seleccionado el más apropiado y siempre que exista previsión y suficiencia presupuestaria en la partida correspondiente de la dependencia, la Procuraduría General de la República o la unidad administrativa de la Presidencia de la República interesada, ésta solicitará a la Secretaría que proceda, en nombre y representación de la Federación, a realizar la operación de adquisición del inmueble para el servicio de la institución pública de que se trate, así como a realizar las gestiones necesarias para la firma, registro y custodia de la escritura pública de propiedad correspondiente, quedando a cargo de dicha institución pública realizar el pago del precio y demás gastos que origine la adquisición. En este caso se considerará que el inmueble ha quedado destinado a la institución solicitante, sin que se requiera acuerdo de destino.
+Cuando se pretenda adquirir el dominio de un inmueble, incluyendo los casos a que se refiere el último párrafo del artículo 50 de esta Ley, una vez seleccionado el más apropiado y siempre que exista previsión y suficiencia presupuestaria en la partida correspondiente, las dependencias, la Procuraduría General de la República o la unidad administrativa de Presidencia de la República, según sea el caso, procederán a firmar, en nombre y representación de la Federación, la escritura pública correspondiente, quedando a cargo de éstas realizar el pago del precio y demás gastos que origine la adquisición. En este caso se considerará que el inmueble ha quedado destinado a la institución que realizó la adquisición, sin que se requiera acuerdo de destino.
+
+La institución destinataria del inmueble tramitará la inscripción de la escritura en los registros correspondientes y remitirá ésta a la Secretaría para su custodia.
+
+*Artículo reformado DOF 16-01-2012*
 
 ##### ARTÍCULO 52.
 
-Cuando la Secretaría, a nombre de la Federación, adquiera en los términos del derecho privado un inmueble para cumplir con finalidades de orden público, la institución destinataria podrá convenir con los poseedores derivados, la forma y términos conforme a los cuales se darán por terminados los contratos de arrendamiento, comodato o cualquier otro tipo de relación jurídica que les otorgue la posesión derivada del bien, pudiendo cubrirse en cada caso una compensación, tomando en cuenta la naturaleza y vigencia de los derechos derivados de los actos jurídicos correspondientes a favor de los poseedores, así como los gastos de mudanza que tengan que erogar. El término para la desocupación y entrega del inmueble no deberá exceder de un año.
+Cuando las dependencias, la Procuraduría General de la República o las unidades administrativas de Presidencia de la República, a nombre de la Federación, adquieran en los términos del derecho privado un inmueble para cumplir con finalidades de orden público, podrán convenir con los poseedores derivados, la forma y términos conforme a los cuales se darán por terminados los contratos de arrendamiento, comodato o cualquier otro tipo de relación jurídica que les otorgue la posesión derivada del bien, pudiendo cubrirse en cada caso una compensación, tomando en cuenta la naturaleza y vigencia de los derechos derivados de los actos jurídicos correspondientes a favor de los poseedores, así como los gastos de mudanza que tengan que erogar. El término para la desocupación y entrega del inmueble no deberá exceder de un año.
+
+*Artículo reformado DOF 16-01-2012*
 
 ##### ARTÍCULO 53.
 
@@ -713,11 +723,41 @@ Las dependencias, la Procuraduría General de la República y las unidades admin
 
 ##### ARTÍCULO 54.
 
-Cuando se trate de adquisiciones por expropiación de inmuebles, corresponderá a la autoridad del ramo respectivo determinar la utilidad pública y a la Secretaría determinar el procedimiento encaminado a la ocupación administrativa del bien y fijar el monto de la indemnización, salvo lo dispuesto por la Ley Agraria.
+Las dependencias y entidades podrán adquirir los inmuebles, bienes y derechos necesarios para la ejecución de los proyectos y programas que tengan a su cargo mediante negociación con los titulares legítimos de los mismos.
 
-El decreto expropiatorio será refrendado por los titulares de las secretarías que hayan determinado la causa de utilidad pública, de la Secretaría y, en caso de que la indemnización se cubra con cargo al Presupuesto de Egresos de la Federación, de la Secretaría de Hacienda y Crédito Público. En este caso, no será necesaria la expedición de una escritura pública.
+Las negociaciones podrán incluir, con estricta responsabilidad de los servidores públicos que las lleven a cabo y previo acuerdo de su superior jerárquico, a titulares de otros derechos reales, arrendatarios, derechos posesorios, derechos litigiosos o a quienes demuestren fehacientemente tener un interés económico legítimo y directo.
 
-Los propietarios o quien tenga derecho a demandar la reversión de los bienes expropiados, tendrán un plazo de dos años para ejercer sus derechos contados a partir de la fecha en que aquella sea exigible.
+*Artículo reformado DOF 16-01-2012*
+
+##### ARTÍCULO 54 Bis.
+
+Para efecto de determinar el valor de los inmuebles respecto de los cuales las dependencias y entidades pretendan adquirir la propiedad por cualquier medio, dichas dependencias y entidades podrán solicitar los avalúos correspondientes a la Secretaría de la Función Pública, a las instituciones de crédito o a corredores públicos.
+
+Dicha Secretaría emitirá las normas, procedimientos, criterios y metodologías de carácter técnico, conforme a los cuales se realizarán los avalúos, considerando la diversidad de bienes y derechos objeto de valuación, así como sus posibles usos y demás características particulares.
+
+*Artículo adicionado DOF 16-01-2012*
+
+##### ARTÍCULO 54 Ter.
+
+Si las negociaciones se realizan con distintas contrapartes, los montos que se cubran en cada negociación no podrán exceder, en su conjunto, de la suma a que se refiere el artículo anterior.
+
+Las dependencias y entidades podrán utilizar cualquier forma o esquema de pago, compensación o permuta en términos de la legislación civil.
+
+*Artículo adicionado DOF 16-01-2012*
+
+##### ARTÍCULO 54 Quáter.
+
+En las negociaciones, las dependencias o entidades podrán cubrir, contra la posesión del inmueble, bien o derecho, anticipos hasta por el equivalente a un cincuenta por ciento del precio acordado.
+
+Asimismo, una vez en posesión, podrán cubrir anticipos adicionales con cargo al precio pactado, para pagar por cuenta del enajenante los costos generados por la enajenación.
+
+*Artículo adicionado DOF 16-01-2012*
+
+##### ARTÍCULO 54 Quintus.
+
+Las dependencias y entidades integrarán un expediente de las negociaciones que realicen para la adquisición de inmuebles, bienes y derechos, en el que constarán los avalúos y documentos relativos a las mismas que el Reglamento señale.
+
+*Artículo adicionado DOF 16-01-2012*
 
 ##### ARTÍCULO 55.
 
@@ -1085,7 +1125,9 @@ II.- Colaborar con la Secretaría y, en su caso, ejercer las acciones legales y 
 
 III.- Presentar en forma coordinada con la Secretaría o directamente, las denuncias en el orden penal a que haya lugar para salvaguardar los inmuebles federales a que se refiere este artículo;
 
-IV.- Revisar y, en su caso, aprobar los proyectos de obras que le presente la asociación religiosa usuaria de cada inmueble, para su mantenimiento, conservación y óptimo aprovechamiento, así como vigilar y supervisar la ejecución de dichas obras;
+IV.- Revisar, aprobar y, en su caso, ejecutar los proyectos de obra que le presente la asociación religiosa usuaria de cada inmueble, para su mantenimiento, conservación y óptimo aprovechamiento, así como vigilar y supervisar la ejecución de dichas obras;
+
+*Fracción reformada DOF 10-01-2012*
 
 V.- Requerir a los representantes de las asociaciones religiosas o a los responsables de los templos, la realización de obras de mantenimiento y conservación, así como tomar las medidas necesarias para tal efecto;
 
@@ -1141,7 +1183,9 @@ V.- Entregar a la Secretaría los inmuebles cuando dejen de utilizarse para fine
 
 VI.- Realizar a su costa las obras de construcción, reparación, restauración, ampliación, remodelación, conservación, mantenimiento y demolición de dichos bienes, debiendo obtener las licencias y permisos correspondientes.
 
-En el caso de inmuebles federales considerados monumentos históricos o artísticos conforme a la ley de la materia o la declaratoria correspondiente, las asociaciones religiosas deberán obtener las autorizaciones procedentes de la Secretaría de Educación Pública, por conducto del Instituto Nacional de Antropología e Historia o del Instituto Nacional de Bellas Artes y Literatura, según corresponda, así como sujetarse a los requisitos que éstos señalen para la conservación y protección del valor artístico o histórico del inmueble de que se trate;
+En el caso de inmuebles federales considerados monumentos históricos o artísticos conforme a la ley de la materia o la declaratoria correspondiente, las asociaciones religiosas deberán obtener las autorizaciones procedentes de la Secretaría de Educación Pública, por conducto del Instituto Nacional de Antropología e Historia o del Instituto Nacional de Bellas Artes y Literatura, según corresponda, así como sujetarse a los requisitos que éstos señalen para la conservación y protección del valor artístico o histórico del inmueble de que se trate, atendiendo a lo que se refiere la fracción IV del artículo 81, así como al artículo 105 de esta Ley.
+
+*Párrafo reformado DOF 10-01-2012*
 
 VII.- Construir con sus propios recursos, cuando las características del inmueble lo permitan, columbarios para el depósito de restos humanos áridos y cenizas, debiendo obtener previamente la autorización de la Secretaría y, en su caso, de la Secretaría de Educación Pública, así como cubrir los derechos que por este concepto establece la Ley Federal de Derechos;
 
@@ -1171,7 +1215,9 @@ VI.- Enajenación onerosa o aportación al patrimonio de entidades;
 
 VII.- Afectación a fondos de fideicomisos públicos en los que el Gobierno Federal sea fideicomitente o fideicomisario;
 
-VIII.- Indemnización como pago en especie por las expropiaciones y afectaciones previstas en el artículo 90 de esta Ley;
+VIII. Indemnización como pago en especie por las expropiaciones y afectaciones;
+
+*Fracción reformada DOF 16-01-2012*
 
 IX.- Enajenación al último propietario del inmueble que se hubiere adquirido por vías de derecho público, cuando vaya a ser vendido;
 
@@ -1243,11 +1289,9 @@ En los contratos respectivos deberá estipularse que la falta de pago de tres me
 
 ##### ARTÍCULO 90.
 
-En el caso de adquisiciones por vía de derecho público, el Ejecutivo Federal podrá convenir con los afectados la indemnización correspondiente mediante la entrega de bienes similares a los expropiados, y donar al afectado la diferencia que pudiera resultar en los valores. Esta donación sólo procederá a favor de personas que perciban ingresos no mayores a cuatro veces el salario mínimo general del área geográfica en la que se localice el inmueble expropiado, y que éste se estuviera utilizando como habitación o para alojar un pequeño comercio, un taller o una industria familiar propiedad del afectado.
+(Se deroga)
 
-Cuando a campesinos de escasos recursos económicos se entreguen terrenos de riego en substitución de los que les hayan sido afectados como consecuencia de la ejecución de obras hidráulicas o de reacomodo o relocalización de tierras en zonas de riego, la autoridad competente podrá dejar de reclamar las diferencias de valor que resulten a su favor.
-
-En los casos a que se refiere este artículo, la dependencia que corresponda dará la intervención previa que competa a la Secretaría, conforme a esta Ley.
+*Artículo derogado DOF 16-01-2012*
 
 ##### ARTÍCULO 91.
 
@@ -1297,7 +1341,9 @@ A solicitud de la dependencia, la Procuraduría General de la República, una de
 
 ##### ARTÍCULO 98.
 
-Los Notarios del Patrimonio Inmobiliario Federal formalizarán los actos adquisitivos o traslativos de dominio de inmuebles que otorguen la Federación o las entidades, y tanto ellos como los notarios públicos que formalicen actos otorgados por las entidades, serán responsables de que los actos que se celebren ante su fe cumplan con lo dispuesto en esta Ley y las demás disposiciones jurídicas aplicables. Salvo en los casos de los actos jurídicos que celebren las entidades, se deberá obtener la aprobación previa de la Secretaría respecto del proyecto de escritura pública correspondiente.
+Los Notarios del Patrimonio Inmobiliario Federal formalizarán los actos adquisitivos o traslativos de dominio de inmuebles que otorguen la Federación o las entidades, y tanto ellos como los notarios públicos que formalicen actos otorgados por las entidades, serán responsables de que los actos que se celebren ante su fe cumplan con lo dispuesto en esta Ley y las demás disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 16-01-2012*
 
 Los Notarios del Patrimonio Inmobiliario Federal y los notarios públicos estarán obligados a hacer las gestiones correspondientes para obtener la inscripción de las escrituras relativas en el Registro Público de la Propiedad Federal y en el Registro Público de la Propiedad que corresponda a la ubicación del bien, y a remitir a la Secretaría el testimonio respectivo debidamente inscrito, en un plazo no mayor de seis meses contados a partir de la fecha en la que hayan autorizado cada escritura, salvo en casos debidamente justificados. En caso de incumplimiento, incurrirán en responsabilidad y serán sancionados en los términos de esta Ley.
 
@@ -1375,7 +1421,9 @@ Para la realización de obras en inmuebles federales considerados como monumento
 
 ##### ARTÍCULO 105.
 
-Las instituciones destinatarias realizarán las obras de construcción, reconstrucción, restauración, modificación, adaptación y de aprovechamiento de espacios de los inmuebles destinados, de acuerdo con los proyectos que formulen y, en su caso, las normas y criterios técnicos que emita la Secretaría o la Secretaría de Educación Pública, según corresponda. La institución destinataria interesada, podrá tramitar la adecuación presupuestaria respectiva para que, en su caso, la Secretaría realice tales obras, conforme al convenio que al efecto suscriban con sujeción a las disposiciones aplicables.
+Las instituciones destinatarias realizarán las obras de construcción, reconstrucción, restauración, modificación, adaptación y de aprovechamiento de espacios de los inmuebles destinados, de acuerdo con los proyectos que formulen y, en su caso, las normas y criterios técnicos que emita la Secretaría o la Secretaría de Educación Pública, según corresponda. La institución destinataria interesada, podrá tramitar la adecuación presupuestaria respectiva para que, en su caso, la Secretaría o la Secretaría de Educación Pública en el caso de los monumentos históricos o artísticos, a través de sus órganos competentes, realicen tales obras, conforme al convenio que al efecto suscriban con sujeción a las disposiciones aplicables.
+
+*Artículo reformado DOF 10-01-2012*
 
 ##### ARTÍCULO 106.
 
@@ -1914,3 +1962,47 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de agosto de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2012*
+
+**Artículo Único.-** Se reforman la fracción IV del artículo 81, el segundo párrafo de la fracción VI del artículo 83 y el artículo 105 de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de noviembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Balfre Vargas Cortez, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Asociaciones Público Privadas, y se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público; la Ley de Expropiación; la Ley General de Bienes Nacionales y el Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2012*
+
+**Artículo Quinto.** Se reforman los artículos 51; 52; 54; 84, fracción VIII, y el párrafo primero del artículo 98; y se adicionan un segundo párrafo al artículo 50 pasando a ser los actuales párrafos segundo, tercero, cuarto y quinto a ser tercero, cuarto, quinto y sexto, respectivamente, los artículos 54 Bis, 54 Ter, 54 Quáter y 54 Quintus, y se deroga el artículo 90 de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo por lo dispuesto en el transitorio QUINTO siguiente.
+
+**SEGUNDO.** Los proyectos equiparables a los de asociación público-privada, que se hayan iniciado con anterioridad y se encuentren en procedimiento de contratación, ejecución o desarrollo a la entrada en vigor del presente decreto, continuarán rigiéndose conforme a las disposiciones vigentes con anterioridad a la entrada en vigor del mismo.
+
+En caso de proyectos de asociación público-privada que se encuentren en la etapa de preparación a la entrada en vigor del presente decreto, las dependencias y entidades se sujetarán a las disposiciones de la Ley de Asociaciones Público Privadas, con absoluto respeto de los derechos adquiridos por terceros interesados en la contratación.
+
+**TERCERO.** El Ejecutivo federal, para la expedición del reglamento correspondiente, contará con un plazo de doce meses a partir de la entrada en vigor del presente Decreto. La preparación e inicio de los proyectos a que se refiere la presente ley, quedará sujeta a la expedición de los lineamientos correspondientes por parte de la Secretaría de Hacienda y Crédito Público.
+
+**CUARTO.** Las Secretarías de Estado podrán aplicar las medidas a que se refiere este decreto dentro de los procedimientos de expropiación en curso a la entrada en vigor del presente decreto.
+
+**QUINTO.** La reforma al artículo 50 de la Ley General de Bienes Nacionales entrará en vigor cuando el mecanismo de consulta electrónica del Inventario del Patrimonio Inmobiliario Federal y Paraestatal esté en funcionamiento, lo cual tendrá verificativo en un plazo no mayor a 180 días contados a partir del día siguiente a la publicación del Decreto en el Diario Oficial de la Federación. Para tal efecto, la Secretaría de la Función Pública publicará en el Diario Oficial de la Federación el aviso respectivo.
+
+**SEXTO.** Se deroga el Capítulo IV del Título Primero del Libro Tercero del Código Federal de Procedimientos Civiles que incluye los artículos 521 al 529 de dicho ordenamiento.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
