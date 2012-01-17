@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2010-06-23
+last_reform_dof: 2012-01-17
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-archived: https://web.archive.org/web/20110815150519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213.doc
-source_sha256: 35122a4434aa3ae2fbbb3765e31f0fee4526c02489b32624988b783f47bfde35
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511140540/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
+source_sha256: bd70b4f1c367fbbdeb132876678899fadadfb8f99290a8911e758b8fe964fa04
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-06-2010
+Última reforma publicada DOF 17-01-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -171,7 +171,9 @@ Aniversario de la Expropiación Petrolera, en 1938.
 
 21 de marzo:
 
-Aniversario del nacimiento de Benito Juárez en 1806.
+Aniversario del nacimiento de Benito Juárez, en 1806.
+
+*Párrafo reformado DOF 17-06-2011*
 
 26 de marzo:
 
@@ -179,7 +181,9 @@ Día de la Promulgación del Plan de Guadalupe.
 
 2 de abril:
 
-Aniversario de la Toma de Puebla en 1867.
+Aniversario de la Toma de Puebla, en 1867.
+
+*Párrafo reformado DOF 17-06-2011*
 
 (15 de abril.- Derogado)
 
@@ -191,23 +195,37 @@ Fecha adicionada DOF 09-01-1991. Derogada DOF 09-05-1995
 
 5 de mayo:
 
-Aniversario de la Victoria sobre el ejército francés en Puebla en 1862.
+Aniversario de la Victoria sobre el Ejército Francés en Puebla, en 1862.
+
+*Párrafo reformado DOF 17-06-2011*
 
 8 de mayo:
 
-Aniversario del nacimiento en 1753 de Miguel Hidalgo y Costilla, iniciador de la Independencia de México.
+Aniversario del nacimiento, en 1753, de Miguel Hidalgo y Costilla, iniciador de la Independencia de México.
+
+*Párrafo reformado DOF 17-06-2011*
 
 15 de mayo:
 
 Aniversario de la Toma de Querétaro, por las Fuerzas de la República, en 1867.
 
-1o. de junio:
+1 de junio:
 
 “Día de la Marina Nacional”.
 
+*Párrafo reformado DOF 17-06-2011*
+
 21 de junio:
 
-Aniversario de la Victoria de las armas nacionales sobre el Imperio en 1867.
+Aniversario de la Victoria de las armas nacionales sobre el Imperio, en 1867.
+
+*Párrafo reformado DOF 17-06-2011*
+
+19 de agosto:
+
+Aniversario de la instalación de la Suprema Junta Nacional Americana de Zitácuaro, en 1811.
+
+Fecha adicionada DOF 17-01-2012
 
 1o. de septiembre:
 
@@ -215,9 +233,17 @@ Apertura del primer período de sesiones ordinarias del Congreso de la Unión.
 
 Fecha derogada DOF 09-01-1991. Adicionada DOF 09-05-1995
 
+11 de septiembre:
+
+Aniversario de la Victoria sobre el Ejército Español en Tampico, en 1829.
+
+Fecha adicionada DOF 17-06-2011
+
 14 de septiembre:
 
-Incorporación del Estado de Chiapas, al Pacto Federal.
+Incorporación del estado de Chiapas al Pacto Federal.
+
+*Párrafo reformado DOF 17-06-2011*
 
 15 de septiembre:
 
@@ -338,6 +364,12 @@ Conmemoración de la gesta heroica del Batallón de San Patricio en 1847.
 13 de septiembre:
 
 Aniversario del sacrificio de los Niños Héroes de Chapultepec, en 1847.
+
+2 de octubre:
+
+Aniversario de los caídos en la lucha por la democracia de la Plaza de las Tres Culturas en Tlatelolco, en 1968.
+
+Fecha adicionada DOF 20-12-2011
 
 7 de octubre:
 
@@ -904,3 +936,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo al inciso a) del artículo 18, de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 17 de junio de 2011*
+
+**Artículo Único.-** Se adiciona el artículo 18, inciso a) de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, incluyéndose la fecha de conmemoración propuesta en el orden cronológico correspondiente, recorriéndose las demás fechas posteriores a dicha fecha para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Artículo Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 23 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Terán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona la fecha “2 de Octubre, Aniversario de los caídos en la lucha por la democracia de la Plaza de las Tres Culturas en Tlatelolco, en 1968”, al inciso b) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 20 de diciembre de 2011*
+
+**Artículo Único.-** Se adiciona un párrafo décimo tercero, y se recorren los actuales décimo tercero y décimo cuarto para quedar como décimo cuarto y décimo quinto, respectivamente, al artículo 18, inciso b) de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona la fecha 19 de agosto, Aniversario de la instalación de la Suprema Junta Nacional Americana de Zitácuaro, en 1811, al inciso a) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 17 de enero de 2012*
+
+**ARTÍCULO ÚNICO.** Se adiciona la fecha 19 de agosto, Aniversario de la instalación de la Suprema Junta Nacional Americana de Zitácuaro, en 1811, al inciso a) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Carlos Samuel Moreno Teran, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
