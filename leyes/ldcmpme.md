@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2011-08-05
+last_reform_dof: 2012-01-18
 articles: 26
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
-archived: https://web.archive.org/web/20111017230749/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
-source_sha256: 7f9cf34eeb210e995f0d7c3b4c26e9fc34a60f146dfc639fd3ca269fdbefce90
-retrieved: 2011-10-17
+archived: https://web.archive.org/web/20130626054941/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
+source_sha256: 144f300c1393334d6ded8fd7c9fadac6507e4d699aa9f61ed68d9b2d05ba8112
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-08-2011
+Última reforma publicada DOF 18-01-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -249,9 +249,17 @@ II. La celebración de acuerdos con las dependencias y entidades de la Administr
 
 III. Participar en el desarrollo de un sistema general de información y consulta para la planeación sobre los sectores productivos y Cadenas Productivas;
 
-IV. El diseño de esquemas que fomenten el desarrollo de proveedores y distribuidores locales del sector público y de los Sectores, y
+IV. El diseño de esquemas que fomenten el desarrollo de proveedores y distribuidores locales del sector público y de los Sectores;
 
-V. La generación de políticas y Programas de apoyo a las MIPYMES en sus respectivos ámbitos de competencia.
+*Fracción reformada DOF 18-01-2012*
+
+V. La generación de políticas y Programas de apoyo a las MIPYMES en sus respectivos ámbitos de competencia, y
+
+*Fracción reformada DOF 18-01-2012*
+
+VI. Impulsar la creación, desarrollo y crecimiento de MIPYMES localizadas en regiones turísticas, a fin de incrementar su productividad y competitividad.
+
+*Fracción adicionada DOF 18-01-2012*
 
 ### Artículo 14.
 
@@ -486,3 +494,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 9 de noviembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. María de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción VI al artículo 13 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 18 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona la fracción VI al artículo 13 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 13 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
