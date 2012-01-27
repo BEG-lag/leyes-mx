@@ -1,0 +1,56 @@
+{
+  "slug": "lexp",
+  "title": "Ley de Expropiación",
+  "abbreviation": "LEXP",
+  "published_dof": "1936-11-25",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp.htm",
+  "original": {
+    "dof_date": "1936-11-25",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_orig_25nov36_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que adiciona la fracción III del artículo 1º de la Ley de Expropiación.",
+      "dof_date": "1949-12-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref01_30dic49_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO que reforma, adiciona y deroga disposiciones de diversas leyes relacionadas con el Tratado de Libre Comercio de América del Norte.",
+      "dof_date": "1993-12-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref02_22dic93.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref02_22dic93.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto de Gobierno del Distrito Federal; de la Ley Federal de Responsabilidades de los Servidores Públicos; de la Ley de Expropiación y de la Ley Orgánica de la Administración Pública Federal.",
+      "dof_date": "1997-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref03_04dic97.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref03_04dic97.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman los artículos 2o, 3o, 4o, 5o, 6o, 7o, 8o, 20 y 20 bis y se adicionan un primer párrafo, recorriéndose los demás párrafos, y una fracción III Bis al artículo 1o todos de la Ley de Expropiación.",
+      "dof_date": "2009-06-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref04_05jun09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref04_05jun09.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se expide la Ley de Asociaciones Público Privadas, y se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público; la Ley de Expropiación; la Ley General de Bienes Nacionales y el Código Federal de Procedimientos Civiles.",
+      "dof_date": "2012-01-16",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref05_16ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref05_16ene12.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman el artículo 6o. y el segundo párrafo del artículo 20 BIS de la Ley de Expropiación.",
+      "dof_date": "2012-01-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref06_27ene12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lexp/LExp_ref06_27ene12.doc"
+    }
+  ]
+}
