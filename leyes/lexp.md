@@ -3,12 +3,11 @@ title: Ley de Expropiación
 abbreviation: LEXP
 slug: lexp
 published_dof: 1936-11-25
-last_reform_dof: 2009-06-05
-articles: 22
+last_reform_dof: 2012-01-27
+articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/35.doc
-archived: https://web.archive.org/web/20110911072034/http://www.diputados.gob.mx:80/LeyesBiblio/doc/35.doc
-source_sha256: e015c1c4ade04b14f7a815da4109462833efda1fc55c838d5b8ccb18c4348fcf
-retrieved: 2011-09-11
+source_sha256: 299ac537783d6f4aecc8e8219935f61b3cf2a7bcdadc6fb3ae74de7d485acca0
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lexp.htm
 history_since: 1997-12-04
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-06-2009
+Última reforma publicada DOF 27-01-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +72,9 @@ XII.- Los demás casos previstos por leyes especiales.
 
 ## Artículo 2o.
 
-En los casos comprendidos en el artículo anterior, la Secretaría de Estado competente emitirá la declaratoria de utilidad pública, conforme a lo siguiente:
+Para los casos de expropiación comprendidos en el artículo anterior, la secretaría de Estado competente emitirá la declaratoria de utilidad pública, conforme a lo siguiente:
+
+*Párrafo reformado DOF 16-01-2012*
 
 I. La causa de utilidad pública se acreditará con base en los dictámenes técnicos correspondientes.
 
@@ -92,6 +93,16 @@ VI. La resolución a que se refiere la fracción anterior no admitirá recurso a
 VII. El Ejecutivo Federal deberá decretar la expropiación a que se refiere el artículo 4o de esta Ley, dentro de los treinta días hábiles siguientes a que se haya dictado la resolución señalada en la fracción V que antecede. Transcurrido el plazo sin que se haya emitido el decreto respectivo, la declaratoria de utilidad pública quedará sin efectos. En caso de que se interponga el juicio de amparo, se interrumpirá el plazo a que se refiere esta fracción, hasta en tanto se dicte resolución en el mismo.
 
 *Artículo reformado DOF 05-06-2009*
+
+## Artículo 2 Bis.
+
+Procederá la ocupación temporal, ya sea total o parcial, o la simple limitación de los derechos de dominio para los fines del Estado o en interés de la colectividad, en los supuestos señalados en el artículo 1 de esta ley.
+
+El Ejecutivo federal hará la declaratoria de utilidad pública, decretará la medida correspondiente y ordenará su ejecución inmediata.
+
+La indemnización que, en su caso, proceda por la ocupación temporal o por la limitación de dominio consistirá en una compensación a valor de mercado.
+
+*Artículo adicionado DOF 16-01-2012*
 
 ## Artículo 3o.
 
@@ -123,9 +134,9 @@ El único objeto del procedimiento a que se refiere el párrafo anterior será c
 
 ## Artículo 6o.
 
-De cuestionarse la titularidad del bien o derecho expropiado, la indemnización correspondiente será depositada y puesta a disposición de la autoridad que conozca del recurso respectivo, para que la asigne a quienes resulten titulares legítimos del bien o derecho, en los montos que corresponda.
+De cuestionarse la titularidad del bien o derecho expropiado, la indemnización correspondiente será depositada y puesta a disposición de la autoridad que conozca del procedimiento respectivo, para que la asigne a quienes resulten titulares legítimos del bien o derecho, en los montos que corresponda.
 
-*Artículo reformado DOF 05-06-2009*
+*Artículo reformado DOF 05-06-2009, 27-01-2012*
 
 ## Artículo 7o.
 
@@ -139,13 +150,19 @@ El decreto en el que se ordene la ocupación temporal o la limitación de domini
 
 ## Artículo 8o.
 
-En los casos a que se refieren las fracciones III Bis, V, VI y X del artículo 1o. de esta ley, el Ejecutivo Federal hará la declaratoria de utilidad pública, decretará la expropiación, ocupación temporal o limitación de dominio y ordenará la ejecución inmediata de la medida de que se trate. Tratándose de la expropiación, no será aplicable lo dispuesto en las fracciones III a VII del artículo 2o de esta Ley.
+En los casos a que se refieren las fracciones V, VI y X del artículo 1o. de esta ley, el Ejecutivo federal hará la declaratoria de utilidad pública, decretará la expropiación y ordenará la ejecución inmediata de la medida de que se trate. Tratándose de la expropiación, no será aplicable lo dispuesto en las fracciones III a VII del artículo 2o. de esta Ley.
 
 Esta resolución no admitirá recurso administrativo alguno y solamente podrá ser impugnada a través del juicio de amparo.
 
-En los casos a que se refiere el primer párrafo de este artículo, durante la tramitación del juicio de amparo que en su caso se instaure, no podrá suspenderse la ejecución de la expropiación, la ocupación temporal o la limitación de dominio.
+En los casos a que se refiere el primer párrafo de este artículo, así como el artículo 2 Bis, durante la tramitación del juicio de amparo que en su caso se instaure, no podrá suspenderse la ejecución de la expropiación, la ocupación temporal o la limitación de dominio.
 
-*Artículo reformado DOF 05-06-2009*
+*Artículo reformado DOF 05-06-2009, 16-01-2012*
+
+## Artículo 8 Bis.
+
+Las medidas a que se refiere esta Ley no requerirán formalizarse en escritura pública. Los decretos respectivos se inscribirán en el Registro Público de la Propiedad Federal y en el registro público de la propiedad que corresponda.
+
+*Artículo adicionado DOF 16-01-2012*
 
 ## Artículo 9o.
 
@@ -157,9 +174,39 @@ El derecho que se confiere al propietario en este Artículo, deberá ejercerlo d
 
 *Artículo reformado DOF 22-12-1993*
 
+## Artículo 9 Bis.
+
+Según las particularidades del caso, la expropiación podrá realizarse conforme a las previsiones siguientes:
+
+I. Si el bien objeto de la expropiación tiene algún gravamen de naturaleza real, la indemnización se consignará ante la autoridad competente, a fin de que ésta determine la parte que corresponda a cada uno de los titulares de los derechos que resulten afectados.
+
+En estos casos, de la indemnización al propietario se disminuirá la que corresponda al gravamen de que se trate, de manera que el importe de ambas no exceda del valor que el bien hubiere tenido libre de gravamen.
+
+II. Cuando se expropie parte de un inmueble y la explotación o aprovechamiento de la superficie restante ya no resulte viable económicamente para el propietario, éste podrá solicitar a la Secretaría de Estado competente, dentro del plazo previsto en el artículo 2, fracción III, de esta ley, la expropiación de dicha superficie, aportando los elementos de prueba que estime procedentes.
+
+La Secretaría de Estado competente resolverá la solicitud en el mismo acto a que se refiere el artículo 2, fracción V, de esta ley, para lo cual deberá considerar, entre otros aspectos, la compatibilidad de la expropiación de la superficie solicitada con la causa de utilidad pública.
+
+En los casos de las expropiaciones previstas en el artículo 8 de esta ley, el propietario podrá realizar la solicitud dentro del plazo de diez días hábiles siguientes a la fecha de publicación del decreto en el Diario Oficial de la Federación. La Secretaría de Estado resolverá la solicitud en un plazo máximo de quince días hábiles, contados a partir de la recepción de la misma o, en su caso, de la fecha en que hubiere concluido el desahogo de pruebas;
+
+III. La Secretaría de Estado competente podrá convenir la ocupación previa de los bienes y derechos afectados por una declaratoria de utilidad pública con los titulares de los mismos, en tanto se tramita el decreto de expropiación; y
+
+IV. La Secretaría de Estado competente podrá convenir con los afectados la indemnización correspondiente mediante la entrega de bienes similares a los expropiados, y donar a los afectados la diferencia que pudiera resultar en los valores, de conformidad con los lineamientos que para tal efecto expida la Secretaría de la Función Pública.
+
+Cuando a campesinos de escasos recursos económicos se entreguen terrenos de riego en substitución de los que les hayan sido afectados como consecuencia de la ejecución de obras hidráulicas o de reacomodo o relocalización de tierras en zonas de riego, la autoridad competente podrá dejar de reclamar las diferencias de valor que resulten a su favor.
+
+*Artículo adicionado DOF 16-01-2012*
+
 ## Artículo 10.
 
 El precio que se fijará como indemnización por el bien expropiado, será equivalente al valor comercial que se fije sin que pueda ser inferior, en el caso de bienes inmuebles, al valor fiscal que figure en las oficinas catastrales o recaudadoras.
+
+El monto de la indemnización por la expropiación, la ocupación temporal o la limitación de dominio se fijará por el Instituto de Administración y Avalúos de Bienes Nacionales o Instituciones de crédito o corredores públicos o profesionistas con posgrado en valuación, que se encuentren autorizados en los términos que indique el Reglamento.
+
+*Párrafo adicionado DOF 16-01-2012*
+
+La Secretaría de la Función Pública emitirá las normas, procedimientos, criterios y metodologías de carácter técnico, conforme a los cuales se realizarán los avalúos, considerando la diversidad de bienes y derechos objeto de valuación, así como sus posibles usos y demás características particulares.
+
+*Párrafo adicionado DOF 16-01-2012*
 
 *Artículo reformado DOF 22-12-1993*
 
@@ -189,7 +236,9 @@ Si los peritos estuvieren de acuerdo en la fijación del valor de las mejoras o 
 
 ## Artículo 17.
 
-Contra la resolución judicial que fije el monto de la indemnización, no cabrá ningún recurso y se procederá al otorgamiento de la escritura respectiva que será firmada por el interesado o en su rebeldía por el juez.
+Contra la resolución judicial que fije el monto de la indemnización, no cabrá ningún recurso.
+
+*Artículo reformado DOF 16-01-2012*
 
 ## Artículo 18.
 
@@ -219,9 +268,9 @@ La indemnización por la ocupación temporal o por la limitación de dominio con
 
 El Jefe de Gobierno del Distrito Federal, en los términos de esta ley, podrá declarar la expropiación, ocupación temporal, total o parcial, o la simple limitación de los derechos de dominio, en los casos en que se tienda a alcanzar un fin cuya realización competa al gobierno local del Distrito Federal conforme a sus atribuciones y facultades constitucionales y legales.
 
-La declaratoria de expropiación se hará en los términos previstos en esta ley.
+La declaratoria se hará mediante el decreto que se publicará en la Gaceta Oficial del Distrito Federal y será notificada personalmente a los interesados. La notificación se hará dentro de los quince días hábiles posteriores a la fecha de publicación del decreto; en caso de que no pudiere notificarse personalmente, por ignorarse quiénes son las personas o su domicilio o localización, surtirá los mismos efectos en una segunda publicación en la Gaceta Oficial del Distrito Federal, misma que deberá realizarse dentro de los cinco días hábiles siguientes a la primera publicación.
 
-*Párrafo reformado DOF 05-06-2009*
+*Párrafo reformado DOF 05-06-2009, 27-01-2012*
 
 La Ley Orgánica de la Administración Pública del Distrito Federal, señalará la dependencia a la que corresponda tramitar el expediente de expropiación, de ocupación temporal o de limitación de dominio, la que conocerá del procedimiento a que se refiere el artículo 2o de esta ley.
 
@@ -326,3 +375,47 @@ No obstante lo anterior, las dependencias y entidades que dentro de los procedim
 México, D. F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. José Manuel del Río Virgen, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Asociaciones Público Privadas, y se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público; la Ley de Expropiación; la Ley General de Bienes Nacionales y el Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2012*
+
+**Artículo Cuarto.** Se reforman los artículos 2, párrafo primero, 8 y 17; y se adicionan los artículos 2 Bis; 8 Bis, 9 Bis, y los párrafos segundo y tercero al artículo 10 todos de la Ley de Expropiación, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo por lo dispuesto en el transitorio QUINTO siguiente.
+
+**SEGUNDO.** Los proyectos equiparables a los de asociación público-privada, que se hayan iniciado con anterioridad y se encuentren en procedimiento de contratación, ejecución o desarrollo a la entrada en vigor del presente decreto, continuarán rigiéndose conforme a las disposiciones vigentes con anterioridad a la entrada en vigor del mismo.
+
+En caso de proyectos de asociación público-privada que se encuentren en la etapa de preparación a la entrada en vigor del presente decreto, las dependencias y entidades se sujetarán a las disposiciones de la Ley de Asociaciones Público Privadas, con absoluto respeto de los derechos adquiridos por terceros interesados en la contratación.
+
+**TERCERO.** El Ejecutivo federal, para la expedición del reglamento correspondiente, contará con un plazo de doce meses a partir de la entrada en vigor del presente Decreto. La preparación e inicio de los proyectos a que se refiere la presente ley, quedará sujeta a la expedición de los lineamientos correspondientes por parte de la Secretaría de Hacienda y Crédito Público.
+
+**CUARTO.** Las Secretarías de Estado podrán aplicar las medidas a que se refiere este decreto dentro de los procedimientos de expropiación en curso a la entrada en vigor del presente decreto.
+
+**QUINTO.** La reforma al artículo 50 de la Ley General de Bienes Nacionales entrará en vigor cuando el mecanismo de consulta electrónica del Inventario del Patrimonio Inmobiliario Federal y Paraestatal esté en funcionamiento, lo cual tendrá verificativo en un plazo no mayor a 180 días contados a partir del día siguiente a la publicación del Decreto en el Diario Oficial de la Federación. Para tal efecto, la Secretaría de la Función Pública publicará en el Diario Oficial de la Federación el aviso respectivo.
+
+**SEXTO.** Se deroga el Capítulo IV del Título Primero del Libro Tercero del Código Federal de Procedimientos Civiles que incluye los artículos 521 al 529 de dicho ordenamiento.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman el artículo 6o. y el segundo párrafo del artículo 20 BIS de la Ley de Expropiación.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2012*
+
+**ARTÍCULO ÚNICO.** Se reforman el artículo 6o y el segundo párrafo del artículo 20 BIS de la Ley de Expropiación, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 18 de enero de 2012.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
