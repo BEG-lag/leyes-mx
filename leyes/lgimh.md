@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2011-06-16
+last_reform_dof: 2012-03-06
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20111018001406/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: feca2faa8a8c873e65b05ca09b616819e2cfd2c0f6b8e95d68a28c9840be88af
-retrieved: 2011-10-18
+archived: https://web.archive.org/web/20130626003135/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: df9bf18887aa27d59c542251624f7522c0668e6d86ffc899aed6e50e5b831eff
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-06-2011
+Última reforma publicada DOF 06-03-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -144,6 +144,10 @@ Los Congresos de los Estados, con base en sus respectivas Constituciones, y la A
 Corresponde a las y los titulares de los Gobiernos Estatales y del Distrito Federal:
 
 I. Conducir la política local en materia de igualdad entre mujeres y hombres;
+
+I Bis. Incorporar en los presupuestos de egresos de la entidad federativa y del Distrito Federal, la asignación de recursos para el cumplimiento de la política local en materia de igualdad;
+
+*Fracción adicionada DOF 06-03-2012*
 
 II. Crear y fortalecer los mecanismos institucionales de promoción y procuración de la igualdad entre mujeres y hombres, mediante las instancias administrativas que, se ocupen del adelanto de las mujeres en los Estados y el Distrito Federal;
 
@@ -508,3 +512,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción I Bis al artículo 15 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 6 de marzo de 2012*
+
+**Artículo Único.** Se adiciona la fracción I Bis al artículo 15 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 1 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Gloria Romero León, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica
