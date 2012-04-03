@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2011-02-04
+last_reform_dof: 2012-04-03
 articles: 229
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-archived: https://web.archive.org/web/20110815145524/http://www.diputados.gob.mx:80/LeyesBiblio/doc/84.doc
-source_sha256: 0a1af19babeb50b16e483a9d546859ed036a9ca39bad8e5ab00c40964a40f013
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511144239/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
+source_sha256: 46a370712955a27d8fb9d86a0bb6be4d4f8a2069c91fc5cf0a06c933cf244685
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-02-2011
+Última reforma publicada DOF 03-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -211,9 +211,9 @@ V. Conocer y determinar los montos máximos de los créditos que se otorguen, as
 
 VI. Autorizar créditos a plazo mayor de 10 y hasta 20 años con cargo al Fondo de la Vivienda para los miembros del activo del Ejército, Fuerza Aérea y Armada cuando se destinen a la adquisición o construcción de casas habitación. La Junta Directiva tendrá también facultad para autorizar créditos a plazo menor de 10 años cuando se destinen a la reparación, ampliación o mejoramiento de las casas habitación o al pago de los pasivos en los términos del inciso c) de la fracción II del artículo 100 de esta Ley;
 
-VII. Aprobar y poner en vigor el Reglamento Interno y expedir los manuales, normas y procedimientos que se hagan necesarios para el adecuado funcionamiento del Instituto;
+VII. Aprobar y poner en vigor el Estatuto Orgánico y expedir los manuales, normas y procedimientos que se hagan necesarios para el adecuado funcionamiento del Instituto;
 
-*Fracción reformada DOF 20-11-2008*
+*Fracción reformada DOF 20-11-2008, 03-04-2012*
 
 VIII. Establecer o suprimir delegaciones del Instituto en los estados;
 
@@ -354,6 +354,10 @@ Las Secretarías de la Defensa Nacional y de Marina, tramitarán ante el Institu
 Es facultad del militar afiliar a sus derechohabientes y designar a sus beneficiarios, y su obligación mantener actualizada dicha afiliación y designación.
 
 *Párrafo adicionado DOF 20-11-2008*
+
+El Instituto afiliará a los hijos menores del militar, con la sola presentación de copia certificada del acta de nacimiento del hijo de que se trate, o por mandamiento judicial.
+
+*Párrafo adicionado DOF 03-04-2012*
 
 #### Artículo 20.
 
@@ -527,11 +531,21 @@ I. Haber de retiro, se tomará como base el porcentaje del haber del grado con q
 
 II. La compensación por tiempo de servicios o por fallecimiento, se integrará con los conceptos señalados en la fracción I, tomando como base el haber del grado que haya ostentado el militar en servicio activo;
 
-III. A los militares que pasan a situación de retiro con 30 ó más años de servicios efectivos, se les fijará el haber de retiro como se indicó en la fracción I, aumentando los porcentajes que se indican en la tabla siguiente:
+III. A los militares que pasan a situación de retiro y se les computen 20 o más años de servicios efectivos, se les fijará el haber de retiro como se indicó en la fracción I, aumentando los porcentajes que se indican en la tabla siguiente:
 
 |   |   |
 |---|---|
 | Años de servicios | Tanto por ciento |
+| 20 | 50% |
+| 21 | 51% |
+| 22 | 52% |
+| 23 | 53% |
+| 24 | 54% |
+| 25 | 55% |
+| 26 | 56% |
+| 27 | 57% |
+| 28 | 58% |
+| 29 | 59% |
 | 30 | 60% |
 | 31 | 62% |
 | 32 | 64% |
@@ -548,6 +562,8 @@ III. A los militares que pasan a situación de retiro con 30 ó más años de se
 | 43 | 86% |
 | 44 | 88% |
 | 45 ó más | 90% |
+
+*Fracción reformada DOF 03-04-2012*
 
 IV. Para la integración de la pensión por fallecimiento del militar fuera de actos del servicio, se tomará como base el porcentaje del haber del grado que le hubiere correspondido al militar en caso de retiro y se adicionará a éste el 80% de dicho haber, más las primas complementarias por condecoraciones de perseverancia ya otorgadas, así como las asignaciones de técnico, de vuelo, de salto o técnico especial y aquellas otras asignaciones de técnico y que estuviere percibiendo el militar a la fecha del fallecimiento;
 
@@ -702,6 +718,10 @@ Los familiares mencionados en cada una de las fracciones del artículo anterior,
 #### Artículo 40.
 
 Los familiares del militar muerto en el activo en actos del servicio o como consecuencia de ellos, tienen derecho a una pensión equivalente al 100% del haber del grado que le hubiera correspondido para efectos de retiro y el 100% del sobrehaber, de las primas complementarias por condecoración de perseverancia y de las asignaciones de técnico que estuviere percibiendo el militar al ocurrir el fallecimiento. En caso de que haya fallecido fuera de actos del servicio, los familiares tendrán derecho a una pensión o compensación integrada como lo señala el artículo 31 de esta Ley.
+
+En el supuesto de que el militar haya muerto en acción de armas, la pensión en ningún momento será inferior al equivalente a 180 días de salario mínimo vigente en el Distrito Federal.
+
+*Párrafo adicionado DOF 03-04-2012*
 
 Se considerará como consecuencia de actos del servicio, el fallecimiento del militar durante el traslado de su domicilio al lugar donde prestaba sus servicios o viceversa.
 
@@ -1311,6 +1331,10 @@ Los recursos del fondo se destinarán:
 
 I. Al otorgamiento de créditos a los militares en activo del Ejército, Fuerza Aérea y Armada que estén percibiendo haberes, que sean titulares de depósitos constituidos a su favor en el Instituto. El importe de estos créditos deberá aplicarse conforme al artículo 100, fracción II, de esta Ley;
 
+En caso de fallecimiento de un militar o de incapacidad en primera o segunda categorías, en acción de armas, sin importar el número de años de servicios y de los depósitos que haya constituido a su favor, a la viuda o viudo, concubina o concubinario con derecho a pensión o al militar incapacitado con haber de retiro, se les podrá otorgar un crédito hipotecario a juicio de la Junta Directiva del Instituto, en los mismos términos y condiciones que al resto de los militares en activo del Ejército, Fuerza Aérea y Armada.
+
+*Párrafo adicionado DOF 03-04-2012*
+
 II. Al financiamiento de la construcción de conjuntos habitacionales para ser adquiridos por militares en activo del Ejército, Fuerza Aérea y Armada que estén percibiendo haberes mediante créditos que les otorgue el Instituto con cargo al fondo. Estos financiamientos sólo se concederán por concurso tratándose de programas habitacionales aprobados por el Instituto y que se ajusten a las disposiciones aplicables en materia de construcción.
 
 El Instituto en todos los financiamientos que otorgue con cargo al fondo, para la realización de conjuntos habitacionales, establecerá la obligación para quienes los construyan, de adquirir con preferencia, los materiales que provengan de empresas ejidales, cuando se encuentren de igual o mejor calidad y precio a los que ofrezcan otros proveedores.
@@ -1381,7 +1405,9 @@ Para otorgar y fijar los créditos a los militares en el activo se tomará en cu
 
 I. Tiempo de servicios;
 
-II. Tener depósitos al fondo de por lo menos 10 años a su favor;
+II. Tener depósitos al fondo de por lo menos 6 años a su favor, excepción hecha de los casos previstos en el párrafo segundo de la fracción I del artículo 102 de esta Ley;
+
+*Fracción reformada DOF 03-04-2012*
 
 III. Antecedentes militares;
 
@@ -1545,7 +1571,9 @@ Con la finalidad de proporcionar hospedaje a militares en tránsito con motivo d
 
 #### Artículo 135.
 
-El Instituto establecerá casas hogar en poblaciones adecuadas por sus medios de comunicación, buen clima y otros atractivos, en la medida de sus posibilidades económicas, para que los militares retirados que lo soliciten, las habiten previo el cumplimiento de los requisitos que se fijen y el pago de una cuota mensual, cuyo monto satisfaga los gastos de administración y asistencia.
+El Instituto establecerá casas hogar en poblaciones adecuadas por sus medios de comunicación, buen clima y otros atractivos, en la medida de sus posibilidades económicas, para que los militares retirados que lo soliciten, las habiten por sí solos o con su cónyuge, concubina o concubinario previo al cumplimiento de los requisitos que se fijen y el pago de una cuota mensual por cada uno de los usuarios, cuyo monto satisfaga los gastos de administración y asistencia.
+
+*Artículo reformado DOF 03-04-2012*
 
 #### Artículo 136.
 
@@ -2177,7 +2205,9 @@ Las anteriores resoluciones, junto con toda la documentación del caso, serán r
 
 #### Artículo 214.
 
-Las controversias judiciales que surjan sobre la aplicación de esta Ley, así como todas aquellas en que el Instituto tuviere el carácter de actor o demandado, serán de la competencia de los Tribunales Federales.
+Las controversias que surjan sobre la aplicación de esta Ley, así como aquellas en que el Instituto tuviere el carácter de actor o demandado, serán de la competencia de los Tribunales Federales, a excepción de aquellos asuntos que atendiendo a su naturaleza sean competencia de los Tribunales Locales.
+
+*Artículo reformado DOF 03-04-2012*
 
 #### Artículo 215.
 
@@ -2922,3 +2952,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de diciembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 12, fracción VII; 31, fracción III; 108, fracción II; 135; 214, y se adicionan un párrafo tercero al artículo 19; un segundo párrafo al artículo 40, recorriéndose el subsecuente en su orden; y un segundo párrafo a la fracción I del artículo 102 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 3 de abril de 2012*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 12, fracción VII; 31, fracción III; 108, fracción II; 135; 214, y se adicionan un párrafo tercero al artículo 19; un segundo párrafo al artículo 40, recorriéndose el subsecuente en su orden; y un segundo párrafo a la fracción I del artículo 102 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en el transitorio siguiente.
+
+**SEGUNDO.-** Los militares que pasen a situación de retiro y los que se encuentren en dicha situación con 20 hasta 29 años de servicios efectivos, a partir del mes de enero de 2016 percibirán su haber de retiro con el total del porcentaje adicional que se establece en la fracción III del artículo 31, para dicho efecto, a partir del mes de enero de 2012 se aplicará al monto del haber de retiro integrado con la suma de los conceptos a los que se refiere la fracción I del citado numeral, el porcentaje que para cada año se indica en la tabla siguiente:
+
+|   |   |   |   |   |   |
+|---|---|---|---|---|---|
+| Años de servicios | 2012 | 2013 | 2014 | 2015 | 2016 |
+| 20 | 12.00% | 20.00% | 30.00% | 40.00% | 50.00% |
+| 21 | 12.00% | 20.00% | 30.00% | 40.00% | 51.00% |
+| 22 | 12.00% | 20.00% | 30.00% | 40.00% | 52.00% |
+| 23 | 12.00% | 20.00% | 30.00% | 40.00% | 53.00% |
+| 24 | 12.00% | 20.00% | 30.00% | 40.00% | 54.00% |
+| 25 | 12.00% | 20.00% | 30.00% | 42.00% | 55.00% |
+| 26 | 12.00% | 20.00% | 30.00% | 42.00% | 56.00% |
+| 27 | 12.00% | 20.00% | 30.00% | 42.00% | 57.00% |
+| 28 | 12.00% | 20.00% | 30.00% | 44.00% | 58.00% |
+| 29 | 12.00% | 20.00% | 30.00% | 44.00% | 59.00% |
+
+**TERCERO.** El porcentaje correspondiente al año 2012, será proporcionado del presupuesto de las Secretarías de la Defensa Nacional y de Marina, según corresponda.
+
+México, D.F., a 16 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Ludivina Menchaca Castellanos, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
