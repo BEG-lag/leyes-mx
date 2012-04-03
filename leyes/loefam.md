@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2011-06-01
+last_reform_dof: 2012-04-03
 articles: 211
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
-archived: https://web.archive.org/web/20110815150454/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169.doc
-source_sha256: 1b7a7190fbdec824e7149377ed7c9ca18bb6fe24db7d3c1e0e187ec1d4bb91aa
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626034412/http://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
+source_sha256: a36f8e4bc748d46e1d0a3dc2d6eba57c0ffb88afbe0f8a1057e32870c9438655
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2011
+Última reforma publicada DOF 03-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +103,7 @@ Los edificios e instalaciones en el Ejército y Fuerza Aérea están destinados 
 
 ##### ARTICULO 10.
 
-El Ejército y Fuerza Aérea Mexicanos conforman una organización que realiza sus operaciones mediante una estructura jerárquica que comprende los siguientes niveles de mando.
+El Ejército y Fuerza Aérea Mexicanos conforman una organización que realiza sus operaciones mediante una estructura jerárquica que comprende los siguientes niveles de mando:
 
 I. Mando Supremo;
 
@@ -112,6 +112,10 @@ II. Alto Mando;
 III. Mandos Superiores; y
 
 IV. Mandos de Unidades.
+
+Sin distinción de género, los miembros del Ejército y Fuerza Aérea Mexicanos podrán acceder a todos los niveles de mando, incluyendo a los órganos del Alto Mando del Ejército y la Fuerza Aérea.
+
+*Artículo reformado DOF 09-11-2011*
 
 ### CAPITULO II · MANDO SUPREMO
 
@@ -943,6 +947,10 @@ III. Escuelas, Centros o Cursos de Aplicación, Perfeccionamiento, Capacitación
 
 IV. Escuelas, Centros o Cursos Superiores.
 
+En los sistemas de selección no podrán existir más diferencias por razón de sexo, que las derivadas de las distintas condiciones físicas que, en su caso, puedan considerarse en el cuadro de condiciones exigibles para el ingreso.
+
+*Artículo reformado DOF 09-11-2011*
+
 ##### ARTICULO 123.
 
 El Plan General de Educación Militar, determinará los Cursos que deban impartirse en los diversos establecimientos de Educación Militar, así como en las Unidades y Dependencias del Ejército y Fuerza Aérea.
@@ -1079,7 +1087,9 @@ Los grados y las insignias en el Ejército y Fuerza Aérea son de su uso exclusi
 
 ##### ARTICULO 132.
 
-Militares son los individuos que legalmente pertenecen a las Fuerzas Armadas Mexicanas, con un grado de la escala jerárquica. Estarán sujetos a las obligaciones y derechos que para ellos establecen la Constitución, la presente Ley y demás ordenamientos castrenses.
+Militares son las mujeres y los hombres que legalmente pertenecen a las Fuerzas Armadas Mexicanas, con un grado de la escala jerárquica. Estarán sujetos a las obligaciones y derechos que para ellos establecen la Constitución, la presente Ley y demás ordenamientos castrenses.
+
+*Artículo reformado DOF 09-11-2011*
 
 ##### ARTICULO 133.
 
@@ -1407,13 +1417,16 @@ La reincorporación al servicio del personal al que se refiere la Fracción I de
 
 ##### ARTICULO 175 BIS.
 
-La licencia por edad límite es la que se concede a los militares con veinticinco, treinta o más años de servicios efectivos que estén próximos a ser colocados en situación de retiro, por edad límite dispuesta en el artículo 25 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, conforme a la tabla siguiente:
+La licencia por edad límite es la que se concede a los militares con veinte, o más años de servicios efectivos que estén próximos a ser colocados en situación de retiro, por edad límite dispuesta en el artículo 25 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, conforme a la tabla siguiente:
 
 Años de Servicio
 
 |   |   |   |
 |---|---|---|
 | Generales, Jefes y Oficiales | Tropa | Tiempo de la Licencia |
+| 25 años | 20 años | 3 meses |
+| 26 años | 22 años | 4 meses |
+| 28 años | 24 años | 5 meses |
 | 30 años | 25 años | 6 meses |
 | 32 años | 26 años | 7 meses |
 | 34 años | 27 años | 8 meses |
@@ -1421,6 +1434,8 @@ Años de Servicio
 | 38 años | 29 años | 10 meses |
 | 40 años | 30 años | 11 meses |
 | 42 o más años | 31 o más años | 12 meses |
+
+*Párrafo reformado DOF 03-04-2012*
 
 Los militares que se ubiquen en cualquiera de los supuestos de este artículo, podrán solicitar a la Secretaría, con treinta días de anticipación a la fecha que les corresponda gozar de esta licencia; en caso de que la petición se realice en forma extemporánea, sólo se concederá este beneficio, en el caso de que sea procedente, por el tiempo que reste para cumplir la edad límite para su permanencia en el activo.
 
@@ -2011,3 +2026,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 28 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo segundo a los artículos 10 y 122; y se reforma el artículo 132 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 9 de noviembre de 2011*
+
+**Artículo Único.-** Se adiciona un párrafo segundo a los artículos 10 y 122; y se reforma el artículo 132 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Artículo Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 27 de septiembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a ocho de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 81 Bis de la Ley Orgánica de la Armada de México y el primer párrafo del artículo 175 Bis de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 3 de abril de 2012*
+
+**Artículo Segundo.-** Se reforma el primer párrafo del artículo 175 BIS de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 16 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Herón Escobar García, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
