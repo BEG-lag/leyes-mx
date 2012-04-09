@@ -3,12 +3,12 @@ title: Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal
 abbreviation: LFFMAA
 slug: lffmaa
 published_dof: 1988-01-26
-last_reform_dof: 1991-07-22
+last_reform_dof: 2012-04-09
 articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/127.doc
-archived: https://web.archive.org/web/20110815150432/http://www.diputados.gob.mx:80/LeyesBiblio/doc/127.doc
-source_sha256: c0079d8bdd307ea9c38c9f89d92927570ee9acb028f278b459508eac1b97cf9a
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20210422142735/http://www.diputados.gob.mx/LeyesBiblio/doc/127.doc
+source_sha256: be8810709d51a9555ab75b94de1064bbf6a6c2a22cb761bfaa02d8ef7f788aff
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffmaa.htm
 history_since: 1991-07-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-07-1991
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,9 +45,11 @@ La presente Ley es de orden público y de interés social, sus disposiciones se 
 
 ### ARTICULO 2o.
 
-La aplicación de esta Ley en la esfera administrativa corresponde a la Secretaría de Comercio y Fomento Industrial, sin perjuicio de las atribuciones que las demás leyes otorguen a otras autoridades federales, en cuanto no se prevean en forma expresa en esta propia Ley.
+La aplicación de esta Ley en la esfera administrativa corresponde a la Secretaría de Economía, sin perjuicio de las atribuciones que las demás leyes otorguen a otras autoridades federales, en cuanto no se prevean en forma expresa en esta propia Ley.
 
-Cuando en el presente ordenamiento se mencione a "La Secretaría", se entenderá que se trata de la citada Secretaría de Comercio y Fomento Industrial.
+Cuando en el presente ordenamiento se mencione a “La Secretaría”, se entenderá que se trata de la citada Secretaría de Economía.
+
+*Artículo reformado DOF 15-12-2011, 09-04-2012*
 
 ### ARTICULO 3o.
 
@@ -85,9 +87,15 @@ II.- Fomentar la agrupación de empresas de microindustrias para obtener financi
 
 III.- Elaborar programas de difusión, gestión, formación y capacitación empresarial, así como de servicios de extensionismo, para identificar y resolver problemas relacionados con la organización, producción y mercado de las microindustrias;
 
-IV.- Impulsar las tareas de investigación y de aplicación de técnicas de mejoramiento para el fomento y desarrollo de la producción artesanal.
+IV.- Impulsar las tareas de investigación y de aplicación de técnicas de mejoramiento para el fomento y desarrollo de la producción artesanal; y
 
-*Fracción adicionada DOF 22-07-1991*
+*Fracción adicionada DOF 22-07-1991. Reformada DOF 18-01-2012*
+
+V.- Promoverá la participación del sector turístico en el desarrollo de acciones que permitan a las microindustrias en regiones turísticas mejorar su desempeño en la producción artesanal.
+
+*Fracción adicionada DOF 15-12-2011. Reformada DOF 18-01-2012*
+
+> Nota: El Decreto DOF 15-12-2011 determinó la “adición” de una fracción V al artículo 7o. Posteriormente el Decreto DOF 18-01-2012 estableció nuevamente la “adición” de la fracción V al artículo 7o., sin embargo este último decreto en el articulado propuesto no indicó la existencia de la correspondiente fracción VI derivada de recorrer la anterior fracción V, por lo que dejó sin efecto la adición del DOF 15-12-2011.
 
 ## CAPITULO II · De los Empresarios Personas Físicas
 
@@ -103,19 +111,15 @@ Los empresarios deberán indicar su nombre o, en su caso, la denominación comer
 
 ### ARTICULO 10.
 
-Al cancelarse la inscripción y la cédula, el empresario no podrá seguir utilizando el término "empresa microindustrial" o su sigla "MI", y "ART", en su caso, ni solicitar y obtener los beneficios que se conceden a las empresas microindustriales, quedando obligado a devolver la cédula a la Secretaría dentro de un plazo de 15 días hábiles.
+Cuando un empresario desee transmitir la empresa a otra persona, se deberá solicitar previamente de la Secretaría la inscripción del nuevo empresario en el Padrón y el consecuente otorgamiento de la nueva cédula, para que el adquirente pueda disfrutar de los beneficios establecidos para las microindustrias.
 
-*Artículo reformado DOF 22-07-1991*
-
-> Nota: El Artículo Único del Decreto por el que se reforma y adiciona la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, publicado en el Diario Oficial de la Federación el 22 de julio de 1991, establece que “Se REFORMAN.... los artículos... 11...”. Sin embargo, en el articulado del propio Decreto en lugar del artículo 11 aparece reformado el artículo 10, tal como se muestra arriba, sin que a la fecha se haya publicado la fe de erratas correspondiente.
->
-> El texto original del artículo 10, antes de la reforma, es el siguiente:
->
-> “ARTICULO 10.- Cuando un empresario desee transmitir la empresa a otra persona, se deberá solicitar previamente de la Secretaría la inscripción del nuevo empresario en el Padrón y el consecuente otorgamiento de la nueva cédula, para que el adquirente pueda disfrutar de los beneficios establecidos para las microindustrias.”
+*Artículo reformado DOF 22-07-1991, 15-12-2011*
 
 ### ARTICULO 11.
 
-Al cancelarse la inscripción y la cédula, el empresario no podrá seguir utilizando el término "empresa microindustrial" o su sigla "MI", ni solicitar y obtener los beneficios que se conceden a las empresas microindustriales, quedando obligado a devolver la cédula a la Secretaría dentro de un plazo de 15 días hábiles.
+Al cancelarse la inscripción y la cédula, el empresario no podrá seguir utilizando el término "empresa microindustrial" o su sigla "MI", y "ART", en su caso, ni solicitar y obtener los beneficios que se conceden a las empresas microindustriales, quedando obligado a devolver la cédula a la Secretaría dentro de un plazo de 15 días hábiles.
+
+*Párrafo reformado DOF 15-12-2011*
 
 La propia Secretaría comunicará a las autoridades correspondientes la cancelación de la inscripción y la cédula, a fin de que se dejen sin efecto, a partir de la cancelación, los beneficios que se hayan otorgado.
 
@@ -143,11 +147,17 @@ La Secretaría podrá proporcionar a quienes lo soliciten, modelos de contrato s
 
 Una vez formulado y firmado por los socios el contrato social, la Secretaría, o las autoridades en quienes delegue esa función, lo examinarán y harán constar su visto bueno sobre su forma y contenido, u orientarán, en su caso, a los interesados sobre los elementos que se hayan omitido o deban subsanarse.
 
+El Gobierno Federal, a través de la Secretaría de Economía podrá suscribir convenio con los Gobiernos de los Estados para delegar las facultades previstas en el presente artículo y capítulo de la ley y con ello facilitar los procedimientos de constitución de empresas microindustriales.
+
+*Párrafo adicionado DOF 15-12-2011*
+
 ### ARTICULO 16.
 
 Una vez obtenido el visto bueno a que se refiere el artículo anterior, los socios acreditarán su identidad y ratificarán su voluntad de constituir la sociedad y ser suyas las firmas que obren en el contrato social, ante el personal autorizado del Registro Público de Comercio del lugar que corresponda al domicilio social, el que procederá a inscribir sin más trámite a la sociedad a la brevedad posible.
 
-No se requerirá para su constitución y registro de la autorización previa de otras autoridades judiciales o administrativas. Las Secretarías de Comercio y Fomento Industrial y de la Contraloría General de la Federación vigilarán se cumpla lo dispuesto en este artículo y que el registro se efectúe cuanto antes.
+No se requerirá para su constitución y registro de la autorización previa de otras autoridades judiciales o administrativas. Las Secretarías de Economía y de la Función Pública vigilarán se cumpla lo dispuesto en este artículo y que el registro se efectúe cuanto antes.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### ARTICULO 17.
 
@@ -167,7 +177,9 @@ Una vez obtenido el visto bueno, las modificaciones deberán ser inscritas en el
 
 ### ARTICULO 20.
 
-La Secretaría de Comercio y Fomento Industrial integrará el Padrón Nacional de la Microindustria con los datos de estas empresas. En la elaboración y manejo del Padrón podrán participar las autoridades estatales y municipales, en los términos de los acuerdos de coordinación que se celebren conforme al capítulo VII de la presente Ley.
+La Secretaría de Economía integrará el Padrón Nacional de la Microindustria con los datos de estas empresas. En la elaboración y manejo del Padrón podrán participar las autoridades estatales y municipales, en los términos de los acuerdos de coordinación que se celebren conforme al Capítulo VII de la presente Ley.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El Padrón contará con una sección para las personas físicas y morales que se dediquen a la producción de artesanías.
 
@@ -259,9 +271,13 @@ La Comisión será el conducto a través del cual las dependencias y entidades d
 
 ### ARTICULO 36.
 
-La Comisión Intersecretarial para el Fomento de la Microindustria, se integrará por sendos representantes propietarios de las Secretarías de Gobernación, Hacienda y Crédito Público, de Programación y Presupuesto, de la Contraloría General de la Federación, de Energía, Minas e Industria Paraestatal, de Comercio y Fomento Industrial, de Desarrollo Urbano y Ecología, de Educación Pública, de Salud, del Trabajo y Previsión Social y del Departamento del Distrito Federal, así como del Instituto Mexicano del Seguro Social y del Instituto del Fondo Nacional para la Vivienda de los Trabajadores.
+La Comisión Intersecretarial para el Fomento de la Microindustria, se integrará por sendos representantes propietarios de la Secretarías de Gobernación, Hacienda y Crédito Público, de la Función Pública, de Energía, de Economía, de Medio Ambiente y Recursos Naturales, de Educación Pública, de Salud, del Trabajo y Previsión Social y del Gobierno del Distrito Federal, así como del Instituto Mexicano del Seguro Social y del Instituto del Fondo Nacional para la Vivienda de los Trabajadores.
 
-La presidencia de la Comisión corresponderá a la Secretaría de Comercio y Fomento Industrial.
+*Párrafo reformado DOF 09-04-2012*
+
+La presidencia de la Comisión corresponderá a la Secretaría de Economía.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Por cada representante propietario deberá nombrarse además un suplente, que participará en las sesiones en ausencia de aquél.
 
@@ -271,7 +287,9 @@ A propuesta de cualquiera de los integrantes de la Comisión podrá invitarse a 
 
 Para lograr los objetivos y finalidades establecidos en este ordenamiento, la Comisión realizará las siguientes funciones:
 
-I.- Acordar la coordinación de trámites y despacho de los asuntos relacionados con las microindustrias a cargo de las diversas dependencias del Ejecutivo Federal y del Departamento del Distrito Federal, con el fin de simplificar trámites administrativos, eliminar los innecesarios, así como, en general, para conceder facilidades para la operación de estas microindustrias;
+I. Acordar la coordinación de trámites y despacho de los asuntos relacionados con las microindustrias a cargo de las diversas dependencias del Ejecutivo Federal y del Gobierno del Distrito Federal, con el fin de simplificar trámites administrativos, eliminar los innecesarios, así como, en general, para conceder facilidades para la operación de estas microindustrias;
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- Realizar estudios sobre la regulación jurídica relativa a la constitución, instalación y funcionamiento de las microindustrias, así como proponer las medidas administrativas o modificaciones a disposiciones legales tendientes a alcanzar los fines a que se refiere esta ley;
 
@@ -300,6 +318,10 @@ C). Promover la celebración de acuerdos de coordinación con las entidades fede
 D). Propiciar la concentración regional de la producción artesanal con el fin de facilitar su promoción, a través de la celebración de ferias y exposiciones artesanales, a nivel nacional e internacional, conforme a las disposiciones aplicables.
 
 *Fracción adicionada DOF 22-07-1991*
+
+X. Proponer los apoyos y estímulos que se estimen apropiados para el fomento y desarrollo de microindustrias en regiones turísticas.
+
+*Fracción adicionada DOF 18-01-2012*
 
 ### ARTICULO 38.
 
@@ -422,3 +444,55 @@ días siguientes a la notificación de la cancelación, a la Secretaría o a la 
 México, D. F., a 8 de julio de 1991.- Dip. Sami David David, Presidente.- Sen. Fernando Silva Nieto, Presidente.- Dip. Juan Ugarte Cortes, Secretario.- Sen. Eliseo Rangel Gaspar, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los once días del mes de julio de mil novecientos noventa y uno.- Carlos Salinas de Gortari.- Rúbrica.- El Secretario de Gobernación, Fernando Gutiérrez Barrios.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera, de la Ley General de Sociedades Mercantiles, de la Ley Orgánica de la Administración Pública Federal, de la Ley Federal de Derechos, de la Ley Federal de Procedimiento Administrativo y de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 2011*
+
+**ARTÍCULO SEXTO.-** Se reforman los artículos 2o, 10 y 11, primer párrafo; se adicionan una fracción V al artículo 7°, y un cuarto párrafo al artículo 15 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el primer día del mes de enero de 2012 por lo que se refiere a la Ley General de Sociedades Mercantiles, la Ley Orgánica de la Administración Pública Federal, la Ley Federal de Derechos y la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+**SEGUNDO.-** Las reformas a la Ley de Inversión Extranjera y a la Ley Federal de Procedimiento Administrativo, entrarán en vigor en un plazo de seis meses contados a partir de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción IV del artículo 7o y se adicionan las fracciones V al artículo 7o. y X al artículo 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+*Publicado en el Diario Oficial de la Federación el 18 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción IV del artículo 7o y se adicionan las fracciones V al artículo 7o. y X al artículo 37 de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 13 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO.** Se reforman los artículos 2o.; 16, segundo párrafo; 20, primer párrafo; 36, primer y segundo párrafos; y 37, fracción I, de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
