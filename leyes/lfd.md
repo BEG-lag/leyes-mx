@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2010-12-31
-articles: 712
+last_reform_dof: 2012-04-09
+articles: 713
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-archived: https://web.archive.org/web/20110408234355/http://www.diputados.gob.mx:80/LeyesBiblio/doc/107.doc
-source_sha256: 7f1c3b4fd30b83e999442b45036a2f96d4da5f9145856298d55d79a856b8f84a
-retrieved: 2011-04-08
+archived: https://web.archive.org/web/20120511163143/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
+source_sha256: 39b4076fd5ee1fbffd88fc0e40613f6c6f42342a8c6f0681ad99f5c204eb398a
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,16 +19,13 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 18-11-2010
+Última reforma publicada DOF 09-04-2012
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 31-12-2010
-
-> Nota sobre las Cantidades de la Ley:
-> Para la actualización de todas las cantidades de esta Ley establecidas para el año 2011, véase el ANEXO 19 incluido en los “ANEXOS 5, 7, 8, 10, 15, 17 y 19 de la Tercera Resolución de Modificaciones a la Resolución Miscelánea Fiscal para 2010, publicada el 28 de diciembre de 2010”, publicados a su vez en el Diario Oficial de la Federación el 31 de diciembre de 2010.
->
-> Notas de vigencia:
+> Notas:
+> De vigencia:
 > La adición del artículo 244-E, publicada mediante decreto en el Diario Oficial de la Federación el 27 de noviembre de 2009, entrará en vigor el 1 de enero de 2012 y el 1 de enero de 2013, conforme a lo dispuesto por el artículo primero transitorio del citado decreto.
-> La adición de los artículos 254 Quater y 258 Quintus, publicados en el Diario Oficial de la Federación el 18 de noviembre de 2010, entrarán en vigor el 1 de enero de 2012.
+> Las reformas a los artículos 8o., 9o., 10, 11, 13, 16 y 18-A primer y segundo párrafos, así como la derogación de los artículos 14 y 17, publicadas en el Diario Oficial de la Federación el 12 de diciembre de 2011, entrarán en vigor “una vez que inicie la vigencia del Reglamento de la Ley de Migración”.
+> Sobre las cantidades: Todas las cantidades de esta Ley, correspondientes al año 2012, han sido actualizadas con base en la “cuota sin ajuste” del Anexo 19 de la Resolución Miscelánea Fiscal para 2012, publicado en el Diario Oficial de la Federación el 29 de diciembre de 2011.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -88,11 +85,23 @@ El pago de los derechos que establece esta Ley deberá hacerse por el contribuye
 
 Cuando no se compruebe que el pago de derechos se ha efectuado previamente a la prestación del servicio o del uso, goce o aprovechamiento de bienes de dominio público de la Federación y se trate de derechos que deban pagarse por anticipado, el servicio, uso, goce o aprovechamiento de bienes de dominio público de la Federación no se proporcionará.
 
-Cuando el pago de derechos deba efectuarse en una fecha posterior al inicio de la prestación del servicio o del otorgamiento del uso, goce, explotación o aprovechamiento de bienes de dominio público de la Federación, por tratarse de servicios continuos o porque así se establezca, se dejará de prestar el servicio o se interrumpirá el uso, goce, explotación o aprovechamiento de los bienes, si no se efectúa el pago de la totalidad de la cuota en los plazos que correspondan.
+Cuando el pago de derechos deba efectuarse de forma periódica o en una fecha posterior al inicio de la prestación del servicio o del otorgamiento del uso, goce, explotación o aprovechamiento de bienes de dominio público de la Federación, por tratarse de servicios continuos o porque así se establezca, el contribuyente deberá presentar copia de la declaración del pago de derechos de que se trate ante la dependencia encargada de la prestación de los servicios o de la administración de los bienes del dominio público de la Federación dentro de los plazos que se señalan en esta Ley. Cuando no se presente la copia de la declaración o una vez recibida la misma se observe que el pago del derecho de que se trate no se efectuó por la totalidad de la cuota que corresponda, la dependencia procederá como sigue:
+
+I. Requerirá al contribuyente para que en un plazo no mayor a 10 días presente copia de la declaración o, en su caso, efectúe la aclaración correspondiente.
+
+II. Una vez transcurrido el plazo a que se refiere la fracción anterior, si el contribuyente no hubiere presentado la declaración o aclaración correspondiente o de haberla presentado subsistan las diferencias, sin perjuicio de otros procedimientos de aclaración que se señalen en esta Ley, la dependencia de que se trate procederá a determinar los adeudos en el pago de los derechos y remitirá dicha determinación al Servicio de Administración Tributaria en los formatos y con los documentos que para tal efecto dicho órgano desconcentrado señale mediante reglas de carácter general, a fin de que éste último realice la notificación del adeudo y, en su caso, el requerimiento de pago correspondiente.
+
+III. Deberá suspender el servicio o interrumpir el uso, goce, explotación o aprovechamiento del bien de que se trate.
+
+Al servidor público encargado de la prestación de los servicios o del otorgamiento del uso, goce, explotación o aprovechamiento de los bienes de dominio público de la Nación que incumpla con lo dispuesto en el párrafo anterior se le impondrán las sanciones que correspondan de acuerdo con la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+
+El Servicio de Administración Tributaria proporcionará la asistencia legal a las dependencias de la Administración Pública Federal con el fin de que en el procedimiento a que se refiere el párrafo cuarto de este artículo se cumplan las formalidades aplicables.
+
+Lo dispuesto en el párrafo cuarto de este artículo no será aplicable a los derechos por el uso, explotación o aprovechamiento de bienes de dominio público de la Nación a cargo de la Comisión Nacional del Agua, con excepción de lo establecido en la fracción XI del artículo 192-E de la Ley.
 
 Los servidores públicos encargados de la prestación de los servicios, así como de la administración de los bienes del dominio público de la Nación que regula esta Ley, serán responsables de la vigilancia del pago y, en su caso, del cobro y entero de los derechos previstos en la misma. La omisión total o parcial en el cobro y entero de los derechos, afectará el presupuesto de la dependencia o entidad en un equivalente a dos veces el valor de la omisión efectuada, sin perjuicio de las demás sanciones establecidas en otras Leyes para los citados servidores públicos.
 
-No podrán realizarse convenios ni acuerdo alguno donde se autorice el manejo y administración de los recursos provenientes de los cobros que establece esta Ley, salvo lo previsto en la misma y en los Convenios de Coordinación en materia de Administración de Ingresos Federales, que el Gobierno Federal celebre con las Entidades Federativas.
+(Se deroga actual sexto párrafo).
 
 (Se deroga séptimo párrafo).
 
@@ -100,7 +109,7 @@ Cuando los derechos a que se refiere esta Ley se incrementen en cantidades equiv
 
 Cuando el contribuyente realice el pago de los derechos y por causas imputables al mismo, la autoridad no pueda realizar la prestación del servicio u otorgar el uso o aprovechamiento de bienes del dominio público de la Nación durante el mes inmediato posterior a dicho pago, el contribuyente pagará la diferencia que resulte a su cargo derivado de los incrementos de los derechos que haya en dicho período, salvo en aquellos casos en que la Ley establezca otro período.
 
-En el supuesto de que el contribuyente no haga la presentación de los comprobantes de pago en los plazos que señala esta Ley, la dependencia prestadora del servicio o del uso, goce o aprovechamiento de bienes de dominio público de la Federación, dejará de proporcionarlos.
+(Se deroga actual noveno párrafo).
 
 Los beneficiarios de los destinos específicos a que se refiere esta Ley, estarán sujetos a lo previsto en el artículo 54, tercer párrafo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
@@ -142,21 +151,21 @@ Tratándose de los servicios que a continuación se enumeran que sean prestados 
 
 I.- Expedición de copias certificadas de documentos, por cada hoja tamaño carta u
 
-oficio \$13.69
+oficio \$15.35
 
 Asimismo se pagará el derecho que se estipula en esta fracción, por la expedición de copias certificadas que sean solicitadas al Tribunal Federal de Justicia Fiscal y Administrativa.
 
 II.- Reposición de constancias o duplicados de las misma, así como de
 
-calcomanías \$116.10
+calcomanías \$130.16
 
-III.- Compulsa de documentos, por hoja \$8.04
+III.- Compulsa de documentos, por hoja \$9.01
 
-IV.- Copias de planos certificados, por cada una \$83.78
+IV.- Copias de planos certificados, por cada una \$93.93
 
-V.- Legalización de firmas \$377.82
+V.- Legalización de firmas \$423.57
 
-VI.- Por cualquier otra certificación o expedición de constancias distintas de la señaladas en las fracciones que anteceden \$116.10
+VI.- Por cualquier otra certificación o expedición de constancias distintas de la señaladas en las fracciones que anteceden \$130.16
 
 VII.- Por la prestación de servicios fuera de la población donde radique la autoridad que los proporciona, una cantidad equivalente a los viáticos a que los empleados tengan derecho por el desempeño de su trabajo fuera del lugar de su adscripción, incluidos los gastos de pasaje por el viaje redondo.
 
@@ -204,135 +213,95 @@ Asimismo, las dependencias y entidades a que se refiere el párrafo anterior, de
 
 ##### Artículo 8o.
 
-Por la expedición de autorización en la que se otorga calidad migratoria de No Inmigrante a extranjeros y por las prórrogas correspondientes, en las diversas características migratorias, se pagará el derecho por servicios migratorios, conforme a las siguientes cuotas:
+Por la expedición del documento migratorio que acredita la condición de estancia se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Turista \$261.89
+I. Visitante sin permiso para realizar actividades remuneradas \$295.00
 
-II.- Visitante, con entradas y salidas múltiples:
+II. Visitante con permiso para realizar actividades remuneradas \$2,350.00
 
-a).- Para dedicarse a actividades no lucrativas \$1,294.32
+III. Visitante Regional \$295.00
 
-b).- Para dedicarse a actividades no lucrativas por cada prórroga \$1,294.32
+IV. Visitante Trabajador Fronterizo \$295.00
 
-c).- Para dedicarse a actividades lucrativas \$2,101.52
+V. Visitante con fines de adopción \$2,280.00
 
-d).- Para dedicarse a actividades lucrativas, por cada prórroga \$2,101.52
+VI. Residente Temporal:
 
-III. Visitante Persona de Negocios o Visitante Consejero \$261.89
+a). Hasta un año \$3,130.00
 
-IV.- Asilado político, por la revalidación anual \$1,294.32
+b). Dos años \$4,690.00
 
-V. (Se deroga).
+c). Tres años \$5,940.00
 
-VI.- Visitante provisional \$420.02
+d). Cuatro años \$7,040.00
 
-VII.- Ministro de culto o asociado religioso:
+VII. Residente Permanente \$3,815.00
 
-a).- Por el otorgamiento de la característica \$248.80
+Por la reposición de los documentos a que se refiere este artículo se pagará la misma cuota del derecho según corresponda.
 
-b).- Por cada prórroga \$248.80
+Para efectos de la fracción I de este artículo, la Secretaría de Gobernación fijará el procedimiento para identificar a los Visitantes sin permiso para realizar actividades remuneradas con fines turísticos.
 
-VIII. Transmigrante \$261.89
+No pagarán los derechos por servicios migratorios a que se refieren las fracciones I y II de este artículo los choferes u operadores de vehículos de transporte de carga que se internen en el país con el único objeto de cargar o descargar mercancías en los recintos de las aduanas fronterizas del territorio nacional.
 
-IX. (Se deroga).
-
-Por el cambio de característica migratoria dentro de la calidad de no inmigrante, se pagarán los derechos que correspondan al otorgamiento de la nueva característica a adquirir.
-
-Por la recepción, examen y estudio de la solicitud de cambio de turista a cualquier otra característica migratoria de la calidad de no inmigrante \$490.53
-
-No pagarán el derecho por servicios migratorios a que se refiere la fracción II de este artículo, los choferes u operadores de vehículos de transporte de carga que se internen en el país con el único objeto de cargar o descargar mercancías en los recintos de las aduanas fronterizas del sur del territorio nacional.
-
-El pago del derecho previsto en las fracciones I, III y VIII de este artículo, deberá efectuarse al ingreso del extranjero a territorio nacional.
-
-(Se deroga último párrafo).
+El pago del derecho previsto en las fracciones I y II de este artículo deberá efectuarse a la salida del territorio nacional tratándose de extranjeros que arriben al país vía aérea.
 
 ##### Artículo 9o.
 
-Por la expedición de autorización en la que se otorga calidad migratoria de inmigrantes en sus distintas características a extranjeros, así como por refrendo, se pagará el derecho por servicios migratorios conforme a las siguientes cuotas:
+Por la recepción y estudio de la solicitud y, en su caso, la autorización del cambio de condición de estancia se pagará el derecho conforme a la cuota de \$1,000.00
 
-I.- Autorización como inmigrante en las diferentes características de rentista, inversionista, profesionista, cargo de confianza, científico en actividades lucrativas, técnico, artista, deportista, asimilado y familiares del solicitante \$2,799.71
-
-II.- (Se deroga).
-
-III.- Por el refrendo de calidad migratoria en las diferentes características a que se refiere este artículo, se pagarán derechos conforme a la cuota de \$2,800.85
-
-Por el cambio de característica migratoria dentro de la calidad de inmigrante, se pagarán los derechos que correspondan a la nueva característica a adquirir.
-
-No pagarán los derechos a que se refiere este artículo, los científicos en actividades no lucrativas.
+El pago a que se refiere este artículo será sin perjuicio del derecho que corresponda por el otorgamiento de la nueva condición de estancia a adquirir en términos del artículo 8o. de esta Ley.
 
 ##### Artículo 10.
 
-Para el otorgamiento de la calidad de inmigrado, se pagarán las siguientes cuotas:
+Por la recepción y estudio de la solicitud y, en su caso, la regularización de la situación migratoria en los términos de las disposiciones migratorias se pagará el derecho conforme a la
 
-I. Por la expedición de la declaratoria de inmigrado \$3,414.33
+cuota de \$1,000.00
 
-II. (Se deroga).
+No pagarán los derechos a que se refiere este artículo los extranjeros que soliciten la regularización de su situación migratoria con fundamento en las fracciones III, IV y V del artículo 133 de la Ley de Migración.
 
-III. Por la recepción, examen y estudio de la solicitud de cambio de calidad a
-
-inmigrado \$891.98
+El pago del derecho a que se refiere este artículo será sin perjuicio del derecho que corresponda al otorgamiento de la condición de estancia a adquirir en términos del artículo 8o. de esta Ley.
 
 ##### Artículo 11.
 
-No se pagarán los derechos por la expedición de autorización en la que se otorga a los extranjeros la calidad migratoria de no inmigrantes, en los siguientes casos:
+No se pagarán los derechos señalados en el artículo 8o. de esta Ley cuando los extranjeros permanezcan en territorio nacional en las condiciones de estancia siguientes:
 
-I.- (Se deroga).
+I. Residente Temporal estudiante.
 
-II.- Estudiante.
+II. Visitantes sin permiso para realizar actividades remuneradas que se ubiquen en alguno de los siguientes supuestos:
 
-III.- Visitante distinguido y visitantes locales.
+a). Ingresen a territorio nacional por vía terrestre, siempre que su estancia en el país no exceda de siete días. En caso de que se exceda dicho periodo el derecho se pagará al momento de la salida del territorio nacional.
 
-IV.- Asilado político.
+b). Pasajeros o miembros de la tripulación a bordo de buques de crucero en travesía internacional, que desembarquen para visitar el país en los puertos mexicanos que formen parte de su travesía turística y embarquen en el mismo buque para continuar su viaje, siempre y cuando no excedan de veintiún días, contados a partir del primer arribo
 
-V.- Visitantes sin dedicarse a actividades lucrativas:
+a territorio nacional.
 
-a).- Cuando sean autorizados o se otorgue la prórroga bajo los convenios de cooperación o intercambio educativo, cultural y científico.
+c). Miembros de la tripulación que ingresen al país a bordo de cualquier tipo de buque distinto al previsto en el inciso anterior y desembarquen en puertos mexicanos y embarquen en el mismo buque para continuar su viaje, siempre y cuando no excedan de quince días, contados a partir del primer arribo a territorio nacional.
 
-b).- (Se deroga).
+d). Miembros de la tripulación en activo que ingresen al país a bordo de aeronaves de servicio de transporte aéreo internacional regular de pasajeros, siempre y cuando su estancia en el país no exceda de siete días.
 
-VI.- (Se deroga).
-
-VII.- Refugiado.
-
-VIII.- (Se deroga).
-
-IX.- Corresponsal.
+e). Cuando sean autorizados bajo los convenios de cooperación o intercambio educativo, cultural y científico.
 
 ##### Artículo 12.
 
-Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$52.44
+Por la prestación de los servicios migratorios en aeropuertos a pasajeros de vuelos internacionales que abandonen el territorio nacional, se cobrará la cuota de \$58.79
 
 El derecho de servicios migratorios a que se refiere el presente artículo se pagará a la salida de pasajeros de vuelos internacionales.
 
 ##### Artículo 13.
 
-Por la expedición de permisos, constancias y certificados, o registros a extranjeros, se pagará el derecho de servicios migratorios, conforme a las siguientes cuotas:
+Por la recepción y estudio de la solicitud y, en su caso, la expedición de certificados, permisos o autorizaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Permiso para contraer matrimonio con nacional \$2,657.76
+I. Certificados en los que se haga constar la situación migratoria \$320.00
 
-II. Certificado para realizar trámites judiciales o administrativos con propósitos de divorcio o de nulidad de matrimonio con nacional mexicano \$5,252.90
+II. Permiso de salida y regreso al país \$320.00
 
-III. Permiso para realizar trámites de adopción \$2,042.20
+III. Autorización para realizar actividades remuneradas a Residente Temporal
 
-IV. Permiso para ampliación o cambio de actividad o de empleador \$2,042.16
-
-V. Certificados de legal internación y legal estancia \$287.47
-
-VI.- Permiso de salida y regreso al país \$287.47
-
-VII.- Por cada inscripción en el Registro Nacional de Extranjeros \$668.96
+estudiante \$2,350.00
 
 ##### Artículo 14.
 
-Por la reposición de la forma migratoria respectiva, se pagará el derecho por servicios migratorios conforme a las siguientes cuotas:
-
-I. (Se deroga).
-
-II.- De inmigrante \$840.32
-
-III.- De inmigrado \$1,260.76
-
-IV.- (Se deroga).
+(Se deroga).
 
 ##### Artículo 14-A.
 
@@ -340,23 +309,23 @@ Por los servicios migratorios que se presten en días inhábiles o fuera del hor
 
 I.- En puertos marítimos:
 
-a).- Por cada revisión de la documentación de la tripulación en embarcaciones cargueras, al desembarque y despacho, respectivamente \$4,464.95
+a).- Por cada revisión de la documentación de la tripulación en embarcaciones cargueras, al desembarque y despacho, respectivamente \$5,005.66
 
 b). Por cada revisión de la documentación de la tripulación de las embarcaciones turísticas comerciales, al desembarque y despacho, respectivamente, de acuerdo al número de personas a bordo:
 
-1\. De 1 a 500 personas \$2,899.06
+1\. De 1 a 500 personas \$3,129.25
 
-2\. De 501 a 1000 personas \$3,764.32
+2\. De 501 a 1000 personas \$4,063.21
 
-3\. De 1001 a 1500 personas \$4,482.43
+3\. De 1001 a 1500 personas \$4,838.33
 
-4\. De 1501 personas, en adelante \$5,097.91
+4\. De 1501 personas, en adelante \$5,502.68
 
 Cuando el servicio migratorio extraordinario en puertos marítimos se preste a embarcaciones fondeadas, se incrementará el derecho correspondiente con un 25% adicional.
 
 No se cobrará el derecho por servicios migratorios extraordinarios, cuando se trate de embarcaciones con fines de investigación científica o educativa.
 
-II.- En aeropuertos internacionales, por cada revisión de la documentación de pasajeros en vuelos de fletamento, al ingreso y a la salida del país. \$1,409.21
+II.- En aeropuertos internacionales, por cada revisión de la documentación de pasajeros en vuelos de fletamento, al ingreso y a la salida del país. \$1,521.10
 
 Tratándose de las aeronaves particulares que sin fines de lucro se utilicen para la transportación privada de pasajeros no se pagará el derecho de servicios migratorios extraordinarios a que se refiere esta fracción.
 
@@ -372,11 +341,13 @@ Tratándose de las aeronaves particulares que sin fines de lucro se utilicen par
 
 ##### Artículo 16.
 
-Los asilados políticos, refugiados y visitantes distinguidos, no pagarán los derechos por internación al país, ni por reposición de documentos, establecidos en los artículos precedentes de esta Sección.
+No pagarán los derechos por los servicios contenidos en esta Sección los extranjeros, cuando el tipo de trabajo o servicio a realizar tenga por remuneración el salario mínimo general vigente en la zona donde prestarán sus servicios o ingresos de menor cuantía al mismo, así como tratándose de Visitantes por razones humanitarias.
+
+Los extranjeros a los que se les autorice la condición de estancia bajo los supuestos previstos en la fracción I del artículo 54 de la Ley de Migración, no pagarán los derechos por internación al país ni por el otorgamiento o la reposición de documentos, establecidos en esta Sección.
 
 ##### Artículo 17.
 
-No pagarán los derechos por los servicios a que esta Sección se refiere los extranjeros, cuando el tipo de trabajo o servicio a realizar tenga por remuneración el salario mínimo o ingresos de menor cuantía al mismo, o a quienes se les otorgue la calidad de No Inmigrante, bajo la característica de Visitante en la modalidad de Protección Internacional y Razones Humanitarias.
+(Se deroga).
 
 ##### Artículo 18.
 
@@ -384,9 +355,9 @@ No se pagarán derechos por servicios migratorios por el cotejo de documentos pa
 
 ##### Artículo 18-A.
 
-Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 80% al Consejo de Promoción Turística de México para la promoción turística del país, el cual transferirá el 10% de la recaudación total del derecho al Fondo Nacional de Fomento al Turismo para los estudios, proyectos y la inversión en infraestructura que éste determine con el objeto de iniciar o mejorar los destinos turísticos del país.
+Los ingresos que se obtengan por la recaudación del derecho establecido en la fracción I del artículo 8o. de la presente Ley, por lo que se refiere a los Visitantes sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos, se destinarán en un 20% al Instituto Nacional de Migración para mejorar los servicios que en materia migratoria proporciona, y en un 80% al Consejo de Promoción Turística de México para la promoción turística del país, el cual transferirá el 10% de la recaudación total del derecho al Fondo Nacional de Fomento al Turismo para los estudios, proyectos y la inversión en infraestructura que éste determine con el objeto de iniciar o mejorar los destinos turísticos del país.
 
-Los ingresos que se obtengan por la recaudación de los derechos establecidos en los artículos 8, fracciones II, III, IV, V, VI, VII y VIII, 9, 10, 12, 13, 14 y 14-A de esta Ley, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
+Los demás ingresos que se obtengan por la recaudación de los derechos establecidos en esta Sección, serán destinados a programas de modernización, equipamiento e infraestructura para mejorar el control fronterizo en la línea divisoria internacional del sur del país y a mejorar las instalaciones, equipos, mobiliario, sistemas y la calidad integral de los servicios en materia migratoria que presta el Instituto Nacional de Migración.
 
 Los ingresos que se destinen al Fondo Nacional de Fomento al Turismo de conformidad con el primer párrafo de este artículo podrán ser utilizados para pago de adeudos generados con motivo de los financiamientos contratados para las inversiones en infraestructura a que se refiere dicho párrafo.
 
@@ -400,15 +371,15 @@ No pagarán los derechos a los que se refiere esta Sección los extranjeros que 
 
 Por la expedición de certificados de licitud de título y contenido de publicaciones y revistas y el duplicado de los mismos, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Certificado de licitud de título \$2,177.70
+I.- Certificado de licitud de título \$2,441.42
 
-II.- Certificado de licitud de contenido \$2,722.22
+II.- Certificado de licitud de contenido \$3,051.88
 
-III.- Duplicado de certificado de licitud de título \$1,088.70
+III.- Duplicado de certificado de licitud de título \$1,220.54
 
-IV.- Duplicado de licitud de contenido \$1,360.88
+IV.- Duplicado de licitud de contenido \$1,525.68
 
-V.- Registro de cambio de editor responsable \$1,939.47
+V.- Registro de cambio de editor responsable \$2,174.34
 
 VI. (Se deroga).
 
@@ -422,7 +393,7 @@ VI. (Se deroga).
 
 Por los servicios de publicaciones que se presten en el Diario Oficial de la Federación, se pagará el derecho de publicaciones por octavo de plana, conforme a la cuota
 
-de \$1,372.95
+de \$1,539.21
 
 Los ingresos que se obtengan por el derecho de publicaciones a que se refiere este artículo, se destinarán al Diario Oficial de la Federación.
 
@@ -438,13 +409,13 @@ Los Poderes Legislativo y Judicial, así como las dependencias y entidades de la
 
 Por los servicios en materia de cinematografía se pagará el derecho de cinematografía, conforme a las siguientes cuotas:
 
-I. Por el trámite y estudio de la solicitud y, en su caso, y clasificación de películas destinadas a exhibición pública en cualquier local o para su comercialización, incluidas la renta o venta:
+I. Por la supervisión, clasificación y autorización de cada material cinematográfico en cualquier formato o modalidad:
 
-a).- De 35 milímetros o más, por rollo de 300 metros o fracción \$313.12
+a). Avance publicitario \$595.00
 
-b).- De 16 milímetros, 8 milímetros, Super 8 milímetros, por rollo de 100 metros o
+b). Película destinada a exhibición pública \$4,765.00
 
-fracción \$157.77
+Los contribuyentes podrán optar por pagar el derecho a que se refiere este inciso por cada minuto de duración de la película conforme a la cuota de \$53.00
 
 c).- Videograma o material grabado, en cualquier formato o modalidad, por cada media hora o fracción \$784.23
 
@@ -452,9 +423,9 @@ No pagarán los derechos a que se refiere esta fracción, las instituciones púb
 
 El pago de los derechos previstos en esta fracción, incisos a), b) y c) se destinará en su totalidad al Fondo de Inversión y Estímulos al Cine, para el fomento y promoción de la industria cinematográfica nacional.
 
-II.- Expedición de certificados de origen de material filmado y grabado \$934.60
+II. (Se deroga).
 
-III. Por la autorización del doblaje de películas, para exhibición \$959.21
+III. (Se deroga).
 
 IV. (Se deroga).
 
@@ -468,27 +439,27 @@ Por los servicios en materia de televisión, cada concesionario o permisionario 
 
 I. Por el trámite y estudio y, en su caso, la autorización anual al concesionario o permisionario de un sistema de televisión abierta, por cable, de señal restringida terrestre o satelital, para transmisión o distribución en México, de programación originada, desarrollada o proveniente del extranjero:
 
-a).- Por cada canal cuya programación, en más del 50% de su tiempo, esté en el supuesto de esta fracción \$7,518.01
+a).- Por cada canal cuya programación, en más del 50% de su tiempo, esté en el supuesto de esta fracción \$8,428.44
 
 b).- Por cada programa o conjunto de programas de una misma especie y fuente de derechos de explotación comercial, que no corresponda al supuesto del inciso
 
-anterior \$751.68
+anterior \$842.71
 
 II. Tratándose de programas de concurso:
 
-a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$933.79
+a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$1,046.87
 
 b). Por la supervisión de programa de concurso por cada hora o fracción, se pagarán las siguientes cuotas:
 
-1\. Horario ordinario de servicio \$750.00
+1\. Horario ordinario de servicio \$840.83
 
-2\. Fuera de horario ordinario de servicio \$1,050.00
+2\. Fuera de horario ordinario de servicio \$1,177.16
 
 Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
-extranjero \$933.79
+extranjero \$1,046.87
 
 IV. (Se deroga).
 
@@ -496,13 +467,13 @@ V. (Se deroga).
 
 VI. Por el trámite, estudio y, en su caso, clasificación y autorización de:
 
-a). Películas, por cada una \$1,373.24
+a). Películas, por cada una \$1,539.54
 
 b). Telenovelas y teleteatros grabados destinados a su exhibición en televisión,
 
-por capítulo \$830.84
+por capítulo \$931.45
 
-c). Series filmadas, por capítulo \$612.50
+c). Series filmadas, por capítulo \$686.67
 
 VII. (Se deroga).
 
@@ -510,9 +481,9 @@ VIII. (Se deroga).
 
 IX.- Cuando los servicios a que se refiere la fracción VI de este artículo, se presten fuera del horario ordinario o de las instalaciones de la Dirección General de Radio, Televisión y Cinematografía, se pagarán adicionalmente, por hora de servicio, las siguientes cuotas:
 
-a) Por la primera hora \$238.61
+a) Por la primera hora \$267.51
 
-b) Por cada hora o fracción adicional \$119.28
+b) Por cada hora o fracción adicional \$133.72
 
 Para efectos de esta fracción se entiende como horario ordinario el de 9:00 a 18:00 horas.
 
@@ -522,23 +493,23 @@ Por los servicios en materia de radio, cada concesionario o permisionario pagar�
 
 I. Por el trámite y estudio y, en su caso, la autorización anual para transmisión o distribución en México, de programación originada, desarrollada o proveniente del
 
-extranjero \$410.51
+extranjero \$460.22
 
 II. Tratándose de programas de concurso:
 
-a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$933.79
+a). Por el trámite y estudio y, en su caso, la autorización anual o modificación de las condiciones de programa de concurso \$1,046.87
 
 b). Por la supervisión de programa de concurso por cada hora o fracción, se pagarán las siguientes cuotas:
 
-1\. Horario ordinario de servicio \$750.00
+1\. Horario ordinario de servicio \$840.83
 
-2\. Fuera de horario ordinario de servicio \$1,050.00
+2\. Fuera de horario ordinario de servicio \$1,177.16
 
 Para los efectos de este inciso, se entiende como horario ordinario de servicio el comprendido de las 9:00 a las 18:00 horas, de lunes a viernes.
 
 III. Por el trámite y estudio y, en su caso, la autorización anual por transmisiones en idioma
 
-extranjero \$933.79
+extranjero \$1,046.87
 
 IV. (Se deroga).
 
@@ -548,7 +519,7 @@ IV. (Se deroga).
 
 Por el apostillamiento de documentos públicos federales, por cada
 
-documento \$551.19
+documento \$617.94
 
 No se pagará el derecho por el apostillamiento de documentos públicos que sean solicitados por la Federación, de asuntos oficiales y de su competencia, siempre que no derive de la petición de un particular. Tampoco se pagará este derecho cuando se trate del apostillamiento de documentos para la substanciación del juicio de amparo.
 
@@ -560,11 +531,11 @@ Por el estudio, trámite y, en su caso, el otorgamiento de concesiones en territ
 
 I. (Se deroga).
 
-II. Por el estudio y trámite de la solicitud de concesión en territorio insular \$1,272.80
+II. Por el estudio y trámite de la solicitud de concesión en territorio insular \$1,426.94
 
 III. (Se deroga).
 
-IV. Por la expedición de la concesión en territorio insular \$2,545.79
+IV. Por la expedición de la concesión en territorio insular \$2,854.09
 
 V. (Se deroga).
 
@@ -596,19 +567,19 @@ Por la expedición de cada pasaporte o documento de identidad y viaje, se pagar�
 
 I. Pasaportes ordinarios y documentos de identidad y viaje con validez hasta por
 
-un año \$408.99
+un año \$458.52
 
-II. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a un año y hasta por tres años \$849.84
+II. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a un año y hasta por tres años \$952.76
 
-III. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a tres años y hasta por seis años \$1,168.53
+III. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a tres años y hasta por seis años \$1,310.04
 
-IV.- Pasaportes ordinarios con validez hasta por diez años \$1,796.97
+IV.- Pasaportes ordinarios con validez hasta por diez años \$2,014.58
 
-V.- Pasaportes oficiales con validez hasta por un año \$338.52
+V.- Pasaportes oficiales con validez hasta por un año \$379.51
 
-VI.- Pasaportes oficiales con validez hasta por dos años \$338.52
+VI.- Pasaportes oficiales con validez hasta por dos años \$379.51
 
-VII.- Por el refrendo de pasaportes oficiales \$203.03
+VII.- Por el refrendo de pasaportes oficiales \$227.62
 
 Los derechos que se obtengan por concepto de las fracciones anteriores únicamente se destinarán al gasto de los consulados en los términos del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los servicios que sean prestados en el territorio nacional.
 
@@ -628,21 +599,21 @@ Los Diputados y Senadores del Congreso de la Unión y los miembros del Servicio 
 
 Los derechos por la prestación de servicios consulares se pagarán como sigue:
 
-I.- Actuaciones matrimoniales \$563.51
+I.- Actuaciones matrimoniales \$631.75
 
-II.- Legalización de firmas o sellos \$478.46
+II.- Legalización de firmas o sellos \$536.40
 
 III.- Visas de:
 
 a).- Certificados de análisis, de libre venta, de origen y médicos, por cada
 
-uno \$574.14
+uno \$643.67
 
 b).- (Se deroga).
 
 c).- (Se deroga).
 
-d). Ordinarias en pasaportes extranjeros \$478.46
+d). Ordinarias en pasaportes extranjeros \$536.40
 
 e). (Se deroga).
 
@@ -650,19 +621,19 @@ Los derechos por la expedición de las visas ordinarias en pasaportes extranjero
 
 IV.- Expedición de certificados de:
 
-a).- Constitución de sociedades extranjeras, importación de armas, municiones, detonantes, explosivos y artificios químicos y de pasavantes o patentes provisionales de navegación, por cada uno \$2,403.08
+a).- Constitución de sociedades extranjeras, importación de armas, municiones, detonantes, explosivos y artificios químicos y de pasavantes o patentes provisionales de navegación, por cada uno \$2,694.09
 
-b). Matrícula consular a mexicanos, por cada una \$361.56
+b). Matrícula consular a mexicanos, por cada una \$405.34
 
-c).- Importación de psicotrópicos y estupefacientes \$819.17
+c).- Importación de psicotrópicos y estupefacientes \$918.37
 
-d).- Copia certificada de actas del registro civil, por cada una \$170.07
+d).- Copia certificada de actas del registro civil, por cada una \$190.67
 
-e). De los que se expiden a petición de parte, por cada uno \$818.69
+e). De los que se expiden a petición de parte, por cada uno \$917.83
 
-f) Lista de menaje de casa a mexicanos \$1,252.75
+f) Lista de menaje de casa a mexicanos \$1,404.46
 
-g) Lista de menaje de casa a extranjeros \$1,678.23
+g) Lista de menaje de casa a extranjeros \$1,881.46
 
 Los derechos por la expedición de menajes de casa a extranjeros, podrán exentarse o reducirse por acuerdo de la Secretaría de Relaciones Exteriores, en consideración a aspectos de reciprocidad internacional.
 
@@ -676,27 +647,27 @@ Los derechos que se obtengan por concepto de las fracciones anteriores se destin
 
 Los derechos por la prestación de servicios notariales en las oficinas consulares mexicanas, se pagarán conforme a las siguientes cuotas:
 
-I.- Por la renuncia de derechos hereditarios \$1,520.52
+I.- Por la renuncia de derechos hereditarios \$1,704.65
 
 II.- Por los mandatos o poderes, así como la revocación de los mismos:
 
-a).- Generales o especiales otorgados por personas físicas \$1,520.52
+a).- Generales o especiales otorgados por personas físicas \$1,704.65
 
-b).- Generales o especiales otorgados por personas morales \$2,286.11
+b).- Generales o especiales otorgados por personas morales \$2,562.96
 
-III.- Por cada testamento público abierto \$3,891.75
+III.- Por cada testamento público abierto \$4,363.04
 
-IV.- Por la expedición de subsecuentes Testimonios, por hoja \$95.65
+IV.- Por la expedición de subsecuentes Testimonios, por hoja \$107.23
 
-V.- Por la recepción de cada testamento ológrafo \$1,945.83
+V.- Por la recepción de cada testamento ológrafo \$2,181.47
 
-VI.- Por cada testamento público cerrado \$531.64
+VI.- Por cada testamento público cerrado \$596.02
 
-VII.- Por las autorizaciones que otorguen las personas que ejerzan la patria potestad o la tutela sobre menores o incapaces. \$584.78
+VII.- Por las autorizaciones que otorguen las personas que ejerzan la patria potestad o la tutela sobre menores o incapaces. \$655.60
 
 VIII. Por otras certificaciones distintas a las señaladas en el artículo 22 de esta
 
-Ley \$150.60
+Ley \$168.84
 
 Siempre que una escritura notarial contenga diversos contratos o actos, los derechos se fijarán por cada uno de los contratos o actos principales y en un 50% por los accesorios y complementarios.
 
@@ -758,59 +729,61 @@ IX. Por la expedición de los certificados de presunción de nacionalidad mexica
 
 Por la realización de trámites relacionados con las fracciones I y IV del artículo 27 Constitucional, se pagará derechos conforme a las siguientes cuotas:
 
-I. Por la recepción, examen y resolución de cada solicitud de uso de denominación en la constitución de sociedades y asociaciones \$965.00
+I.- (Se deroga)
 
-II. Por la recepción, examen y resolución de cada solicitud de permiso de cambio de denominación o razón social \$885.00
+II.- (Se deroga)
 
 III.- Por el examen de cada solicitud de permiso a que se refieren las fracciones IV, V,
 
-y VII \$287.96
+y VII \$322.83
 
 IV.- Para la celebración de contratos u obtención de concesiones:
 
 a).- (Se deroga).
 
-b).- Obtención de concesiones del Gobierno Federal o de los gobiernos de las Entidades Federativas o de los Municipios \$5,074.56
+b).- Obtención de concesiones del Gobierno Federal o de los gobiernos de las Entidades Federativas o de los Municipios \$5,689.09
 
 V. Por la expedición de permisos para la constitución de fideicomisos:
 
-a). Por los permisos para constituir fideicomisos a que se refiere el artículo 11 de la Ley de Inversión Extranjera \$10,454.26
+a). Por los permisos para constituir fideicomisos a que se refiere el artículo 11 de la Ley de Inversión Extranjera \$11,720.27
 
-b). Para la modificación de los permisos para la constitución de los fideicomisos a que se refiere el inciso anterior \$4,703.61
+b). Para la modificación de los permisos para la constitución de los fideicomisos a que se refiere el inciso anterior \$5,273.22
 
-c). Por la solicitud extemporánea del permiso para la ampliación de la vigencia de los contratos de fideicomiso, de conformidad con lo dispuesto en la Ley de Inversión Extranjera \$5,125.41
+c). Por la solicitud extemporánea del permiso para la ampliación de la vigencia de los contratos de fideicomiso, de conformidad con lo dispuesto en la Ley de Inversión Extranjera \$5,746.10
 
-d). Para los demás casos no señalados en los incisos anteriores \$345.41
+d). Para los demás casos no señalados en los incisos anteriores \$387.24
 
-VI.- Por la recepción y estudio del escrito de convenio de renuncia, para la adquisición de inmuebles fuera de zona restringida u obtención de concesiones para la exploración y explotación de minas o aguas en el territorio nacional \$5,074.56
+VI.- Por la recepción y estudio del escrito de convenio de renuncia, para la obtención de concesiones para la exploración y explotación de minas o aguas en el territorio
 
-VII.- A cada extranjero para adquirir en territorio nacional fuera de la zona restringida el dominio de tierras, aguas y sus accesiones \$5,074.56
+nacional \$5,689.09
+
+VII.- (Se deroga)
 
 VIII.- (Se deroga).
 
 IX. (Se deroga).
 
-X.- Por la presentación de cada aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$711.63
+X.- Por la presentación de cada aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no residenciales \$797.81
 
 XI.- Por la presentación extemporánea de los siguientes avisos:
 
-a) De uso del permiso para la constitución de sociedades o asociaciones y de cambio de denominación o razón social \$1,410.44
+a) De uso del permiso para la constitución de sociedades o asociaciones y de cambio de denominación o razón social \$1,581.24
 
-b) De liquidación, fusión o escisión de sociedades \$1,410.44
+b) De liquidación, fusión o escisión de sociedades \$1,581.24
 
 c) De modificación de la cláusula de exclusión por la de admisión de
 
-extranjeros \$1,410.44
+extranjeros \$1,581.24
 
 d).- De aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no
 
-residenciales \$5,470.82
+residenciales \$6,133.34
 
 XII.- (Se deroga).
 
 XIII.- (Se deroga).
 
-XIV.- Los no especificados en las fracciones anteriores \$345.41
+XIV.- Los no especificados en las fracciones anteriores \$387.24
 
 ##### Artículo 26.
 
@@ -818,7 +791,7 @@ Por los servicios que se presten en materia de nacionalidad y naturalización, a
 
 I.- Por los documentos expedidos con fundamento en el artículo 30, Apartado A, 32 y 37, Apartado A, de la Constitución Política de los Estados Unidos Mexicanos:
 
-a) Por expedición \$200.64
+a) Por expedición \$224.94
 
 b). (Se deroga).
 
@@ -826,7 +799,7 @@ II.- En las cartas de naturalización a las que se refiere la fracción I del Ap
 
 a). Por la recepción, estudio y, en su caso, expedición de la carta de
 
-naturalización \$3,538.32
+naturalización \$3,966.81
 
 b). (Se deroga).
 
@@ -836,7 +809,7 @@ III. En las cartas de naturalización a que se refiere la fracción II del Apart
 
 a). Por la recepción, estudio y, en su caso, expedición de cada carta de
 
-naturalización \$1,247.52
+naturalización \$1,398.59
 
 b). (Se deroga).
 
@@ -872,75 +845,75 @@ II.- El importe de los estímulos cuando en la disposición en que se otorguen, 
 
 Por los siguientes servicios que presta la Comisión Nacional Bancaria y de Valores, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión y sociedades valuadoras de acciones de sociedades de inversión: \$21,493.94
+I. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión y sociedades valuadoras de acciones de sociedades de inversión: \$24,096.86
 
 II. Por la autorización para la constitución y funcionamiento de sociedades operadoras de sociedades de inversión, sociedades distribuidoras de acciones de sociedades de inversión y sociedades valuadoras de acciones de sociedades de
 
-inversión: \$221,052.94
+inversión: \$247,822.45
 
-III. Por la autorización para la constitución y funcionamiento de sociedades operadoras exclusivamente de sociedades de inversión de capitales o de sociedades de inversión de objeto limitado: \$193,516.51
+III. Por la autorización para la constitución y funcionamiento de sociedades operadoras exclusivamente de sociedades de inversión de capitales o de sociedades de inversión de objeto limitado: \$216,951.36
 
-IV. Por el estudio y trámite de la solicitud para la inversión en sociedades inmobiliarias y empresas de servicios auxiliares o complementarios: \$21,493.94
+IV. Por el estudio y trámite de la solicitud para la inversión en sociedades inmobiliarias y empresas de servicios auxiliares o complementarios: \$24,096.86
 
-V. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de una institución calificadora de valores: \$19,032.98
+V. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de una institución calificadora de valores: \$21,337.87
 
-VI. Por la autorización de una institución calificadora de valores: \$221,052.94
+VI. Por la autorización de una institución calificadora de valores: \$247,822.45
 
-VII. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto limitado: \$17,738.92
+VII. Por el estudio y trámite de la solicitud de autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto limitado: \$19,887.10
 
-VIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de uniones de crédito: \$19,032.96
+VIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de uniones de crédito: \$21,337.85
 
 IX. Por la autorización para la constitución y operación de uniones de
 
-crédito: \$195,742.51
+crédito: \$219,446.93
 
 X. Por cualquier certificación que se expida relativa al Registro Nacional de
 
-Valores: \$370.23
+Valores: \$415.06
 
 XI. Por el estudio y trámite de la solicitud y, en su caso, autorización para la
 
-constitución y operación de las Federaciones a que se refiere la Ley de Ahorro y Crédito Popular. \$29,565.12
+constitución y operación de las Federaciones a que se refiere la Ley de Ahorro y Crédito Popular. \$33,145.46
 
-XII. Por el estudio y trámite de la solicitud y, en su caso, autorización para la constitución y operación de sociedades financieras populares, sociedades financieras comunitarias con niveles de operación I a IV y Organismos de Integración Financiera Rural a que se refiere la Ley de Ahorro y Crédito Popular \$17,739.07
+XII. Por el estudio y trámite de la solicitud y, en su caso, autorización para la constitución y operación de sociedades financieras populares, sociedades financieras comunitarias con niveles de operación I a IV y Organismos de Integración Financiera Rural a que se refiere la Ley de Ahorro y Crédito Popular \$19,887.27
 
 El derecho a que se refiere esta fracción se pagará también por el estudio y trámite de la solicitud y, en su caso, autorización para realizar operaciones de ahorro y préstamo, de sociedades cooperativas de ahorro y préstamo a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo.
 
-XIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de casas de bolsa: \$19,032.96
+XIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de casas de bolsa: \$21,337.85
 
-XIV. Por la autorización para la constitución y operación de casas de bolsa: \$276,000.00
+XIV. Por la autorización para la constitución y operación de casas de bolsa: \$309,423.60
 
 XV. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de sociedades que administran sistemas para facilitar operaciones con
 
-valores: \$19,032.96
+valores: \$21,337.85
 
-XVI. Por la autorización para la constitución y operación de sociedades que administran sistemas para facilitar operaciones con valores: \$195,742.51
+XVI. Por la autorización para la constitución y operación de sociedades que administran sistemas para facilitar operaciones con valores: \$219,446.93
 
-XVII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de proveedores de precios: \$19,032.96
+XVII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de proveedores de precios: \$21,337.85
 
 XVIII. Por la autorización para la constitución y operación de proveedores de
 
-precios: \$195,742.51
+precios: \$219,446.93
 
-XIX. Por el estudio y trámite de la solicitud para obtener el reconocimiento como organismo autorregulatorio: \$27,600.00
+XIX. Por el estudio y trámite de la solicitud para obtener el reconocimiento como organismo autorregulatorio: \$30,942.36
 
-XX. Por el estudio y trámite de la solicitud de autorización para el establecimiento de oficinas de representación de entidades financieras del exterior: \$16,560.00
+XX. Por el estudio y trámite de la solicitud de autorización para el establecimiento de oficinas de representación de entidades financieras del exterior: \$18,565.42
 
 XXI. Por la autorización para la constitución y funcionamiento de sociedades de inversión de renta variable, en instrumentos de deuda, de capitales y de objeto
 
-limitado: \$34,138.07
+limitado: \$38,272.19
 
-XXII. Por la autorización para el inicio de operaciones de casas de bolsa: \$849,840.00
+XXII. Por la autorización para el inicio de operaciones de casas de bolsa: \$952,755.62
 
-XXIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de instituciones de banca múltiple: \$34,000.00
+XXIII. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de instituciones de banca múltiple: \$38,117.40
 
 XXIV. Por la autorización para la constitución y operación de instituciones de banca
 
-múltiple: \$500,000.00
+múltiple: \$560,550.00
 
 XXV. Por la autorización para el inicio de operaciones de instituciones de banca
 
-múltiple: \$1,600,000.00
+múltiple: \$1,793,760.00
 
 (Se deroga último párrafo).
 
@@ -950,11 +923,11 @@ Por el estudio y la tramitación de cualquier solicitud de inscripción de valor
 
 I. Solicitud de inscripción o actualización de la misma y/o autorización de oferta
 
-pública: \$15,707.89
+pública: \$17,610.12
 
 No se pagarán los derechos a que se refiere esta fracción, cuando en términos del primer párrafo del artículo 93 de la Ley del Mercado de Valores, se solicite la inscripción genérica de instrumentos de deuda en el Registro Nacional de Valores.
 
-II. Solicitud de autorización de difusión de información con fines de promoción, comercialización o publicidad sobre valores, dirigida al público en general: \$15,707.89
+II. Solicitud de autorización de difusión de información con fines de promoción, comercialización o publicidad sobre valores, dirigida al público en general: \$17,610.12
 
 No se pagarán los derechos a que se refiere esta fracción, cuando la solicitud se presente conjuntamente con la autorización señalada en la fracción I de este artículo.
 
@@ -968,29 +941,29 @@ a). Tratándose de acciones:
 
 1\. Emitidas por Sociedades Anónimas Bursátiles:
 
-0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
 2\. Emitidas por Sociedades Anónimas Promotoras de Inversión Bursátil:
 
-0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$1,250,000.00
+0.35 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$1,401,375.00
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+0.7 al millar del capital contable de la emisora sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
 b). Tratándose de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación sobre bienes o derechos muebles o inmuebles y otros valores:
 
 1\. Con vigencia mayor a un año:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
 2\. Con vigencia igual o menor a un año, distintos a los señalados en el numeral 3 de este inciso:
 
-0.5 al millar del monto emitido sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan de: \$700,000.00
+0.5 al millar del monto emitido sin que los derechos a pagar en el primer año contado a partir de la obtención de la autorización por programa excedan de: \$784,770.00
 
 3\. En el caso de títulos suscritos o emitidos por instituciones de crédito representativos de un pasivo a su cargo, por tipo de valor, con vigencia igual o menor a un año:
 
-0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$700,000.00
+0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan de: \$784,770.00
 
 c). Tratándose de acciones de sociedades de inversión:
 
@@ -998,65 +971,65 @@ c). Tratándose de acciones de sociedades de inversión:
 
 d). Tratándose de títulos opcionales emitidos por sociedades anónimas incluyendo casas de bolsa, instituciones de crédito y filiales de entidades financieras del exterior del mismo tipo:
 
-0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: .... \$2,500,000.00
+0.5 al millar respecto al monto total de las primas de emisión sin que los derechos a pagar excedan de: .... \$2,802,750.00
 
 e). Tratándose de valores con plazo mayor a un año emitidos por entidades paraestatales de la Administración Pública Federal y/o valores fiduciarios en los que dichas entidades actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2,500,000.00
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2,802,750.00
 
 f). Tratándose de valores emitidos por las entidades federativas y municipios, así como por los organismos descentralizados de las entidades federativas o municipios o valores fiduciarios en los que dichas personas morales actúen exclusivamente en su carácter de fideicomitentes o fideicomisarios:
 
-0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2,500,000.00
+0.7 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: .... \$2,802,750.00
 
 g). Tratándose de certificados, pagarés y otros valores emitidos o garantizados por el Gobierno Federal, en términos del artículo 93 de la Ley del Mercado de Valores, por tipo de valor:
 
 0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$700,000.00
+de: \$784,770.00
 
 h). Tratándose de bonos de regulación monetaria emitidos por el Banco de México:
 
 0.27 al millar del monto emitido por tipo de valor y en proporción a su plazo sin que los derechos a pagar por este concepto en un ejercicio excedan
 
-de: \$700,000.00
+de: \$784,770.00
 
 i). Tratándose de emisores de valores que mantengan inscritos valores de los señalados en los incisos a), b) numeral 1, e) y f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en los incisos b), numerales 1 y 2, e) y f), anteriores:
 
 1\. Con vigencia mayor a un año:
 
-0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de \$2,500,000.00
+0.35 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de \$2,802,750.00
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no al amparo de cada programa:
 
-0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: . \$700,000.00
+0.27 al millar del monto emitido sin que los derechos a pagar por año excedan de: . \$784,770.00
 
-j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$700,000.00
+j). Tratándose de emisoras de valores que al momento de obtener la autorización del programa de emisiones de corto plazo mantengan inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción en sustitución de la cuota de inscripción o ampliación señalada en dicho inciso, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.27 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$784,770.00
 
-k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+k). Tratándose de la inscripción o ampliación de títulos de crédito que representen acciones inscritas en el Registro Nacional de Valores, se pagará una cuota de 0.3 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
-l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$700,000.00
+l). Tratándose de la inscripción o ampliación de valores fiduciarios sobre bienes distintos de acciones, cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores, se pagará una cuota de 0.27 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$784,770.00
 
 m). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones:
 
 1\. Con vigencia mayor a un año:
 
-0.9 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+0.9 al millar sobre el monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuadas o no, al amparo de cada programa:
 
-0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$700,000.00
+0.65 al millar sobre el monto emitido sin que los derechos a pagar por año excedan de: \$784,770.00
 
 n). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos, sobre bienes distintos de acciones en los que el fideicomitente o fideicomisario mantenga inscritos otros valores de los señalados en los incisos a), b), numeral 1, e) o f), de esta fracción, en sustitución de la cuota de inscripción inicial o ampliación señalada en el inciso m), numerales 1 y 2, anterior:
 
 1\. Con vigencia mayor a un año:
 
-0.45 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,500,000.00
+0.45 al millar del monto emitido sin que los derechos a pagar por este concepto excedan de: \$2,802,750.00
 
 2\. En el caso de programas de emisión o emisiones con vigencia igual o menor a un año, efectuados o no, al amparo de cada programa:
 
-0.35 al millar del monto emitido, sin que los derechos a pagar por año excedan de: \$700,000.00
+0.35 al millar del monto emitido, sin que los derechos a pagar por año excedan de: \$784,770.00
 
-ñ). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$700,000.00
+ñ). Tratándose de títulos fiduciarios y demás valores emitidos al amparo de fideicomisos sobre bienes distintos de acciones, de corto plazo, en los que el fideicomitente o fideicomisario al momento de obtener la autorización del programa de emisión de corto plazo mantenga inscritos exclusivamente valores de los señalados en el inciso b), numeral 2, de esta fracción, por las emisiones con vigencia igual o menor a un año efectuadas o no al amparo de cada programa, 0.35 al millar del monto emitido sin que los derechos a pagar por año excedan de: \$784,770.00
 
 (Se deroga último párrafo).
 
@@ -1064,7 +1037,7 @@ II. (Se deroga).
 
 III. Cualquier canje de acciones que no implique un aumento en el monto de capital social inscrito, o de títulos de deuda con objeto de actualizar o modificar los datos de inscripción por concepto de capitalización de intereses, el otorgamiento o liberación de garantías, así como la sustitución de fiduciario en el caso de certificados de participación, no causarán derecho alguno por concepto de registro.
 
-IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$10,000.00
+IV. Inscripción preventiva de acciones en el Registro Nacional de Valores: \$11,211.00
 
 La cuota señalada en esta fracción, se bonificará al 100% contra la cuota que corresponde a la inscripción inicial en el Registro Nacional de Valores, una vez que se sustituya la inscripción preventiva por la inicial.
 
@@ -1086,7 +1059,7 @@ a). El resultado de multiplicar 0.135636 al millar por el valor de los certifica
 
 b). El resultado de multiplicar 1.350500 al millar por el valor de sus otras cuentas por cobrar menos las estimaciones por irrecuperabilidad o difícil cobro de esas otras cuentas por cobrar.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$276,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$309,423.60
 
 II. Arrendadoras Financieras:
 
@@ -1098,7 +1071,7 @@ b). El resultado de multiplicar 7.034000 al millar, por el valor de su cartera d
 
 c). El resultado de multiplicar 0.090500 al millar por el valor del total de su cartera de arrendamiento menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$276,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$309,423.60
 
 III. Banca de Desarrollo:
 
@@ -1108,7 +1081,7 @@ a). El resultado de multiplicar 0.275887 al millar, por el valor del total de lo
 
 b). El resultado de multiplicar 0.021500 al millar, por el valor de sus activos sujetos a riesgo totales.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$5,311,500.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$5,954,722.65
 
 IV. Banca Múltiple:
 
@@ -1118,7 +1091,7 @@ a). El resultado de multiplicar 0.128561 al millar, por el valor del total de pa
 
 b). El resultado de multiplicar 0.007110 al millar, por el valor de sus activos sujetos a riesgo totales.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$3,186,900.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$3,572,833.59
 
 V. Casas de Bolsa:
 
@@ -1140,7 +1113,7 @@ a). El resultado de multiplicar 4.000000 al millar, por el valor de su capital c
 
 b). El resultado de multiplicar 18.750000 al millar, por el importe que resulte de capital contable menos las disponibilidades netas, las cuales serán equivalentes a la suma de caja, billetes y monedas, saldos deudores de bancos, documentos de cobro inmediato, remesas en camino e inversiones en valores, menos los saldos acreedores de bancos. En este caso, cuando las disponibilidades netas sean negativas, la aplicación de la fórmula a que se refiere este inciso será equivalente a sumar el valor absoluto de dichas disponibilidades netas al capital contable.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$424,920.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$476,377.81
 
 VII. Empresas de Factoraje Financiero:
 
@@ -1152,7 +1125,7 @@ b). El resultado de multiplicar 8.363500 al millar, por el valor de su cartera d
 
 c). El resultado de multiplicar 0.138800 al millar, por el valor de su cartera de factoraje menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$276,000.00
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$309,423.60
 
 VIII. Inmobiliarias:
 
@@ -1160,9 +1133,9 @@ Cada entidad que pertenezca al sector de Inmobiliarias, entendiéndose por ello 
 
 a). (Se deroga).
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a \$63,706.92
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a \$71,421.83
 
-IX. Cada Federación constituida en los términos de la Ley de Ahorro y Crédito Popular pagará una cuota de \$2’500,000.00, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural, que supervise:
+IX. Cada Federación constituida en los términos de la Ley de Ahorro y Crédito Popular pagará una cuota de \$2,587,000.00, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural, que supervise:
 
 a). El resultado de multiplicar 0.10000 al millar, por el valor de sus pasivos totales;
 
@@ -1172,9 +1145,9 @@ vencida, y
 
 c). El resultado de multiplicar 0.00800 al millar, por el valor de su cartera de crédito total menos las reservas preventivas.
 
-En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, tal cuota en ningún caso podrá ser inferior a \$20,000.00 por cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural que supervise la Federación de que se trate.
+En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, tal cuota en ningún caso podrá ser inferior a \$20,696.00 por cada una de las sociedades financieras populares, sociedades financieras comunitarias u organismos de integración financiera rural que supervise la Federación de que se trate.
 
-X. El Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores pagará una cuota de \$15’000,000.00, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las Sociedades Cooperativas de Ahorro y Préstamo que supervise:
+X. El Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores pagará una cuota de \$15,522,000.00, o bien, podrá optar por pagar una cuota equivalente al resultado de la suma de las siguientes cantidades relativas a cada una de las Sociedades Cooperativas de Ahorro y Préstamo que supervise:
 
 a). El resultado de multiplicar 0.10000 al millar, por el valor de sus pasivos;
 
@@ -1184,11 +1157,11 @@ vencida, y
 
 c). El resultado de multiplicar 0.00800 al millar, por el valor de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
-En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, en ningún caso dicha cuota podrá ser inferior a \$20,000.00 por cada sociedad que supervise el Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores.
+En caso de optar por pagar la cuota equivalente al resultado de la suma de las cantidades obtenidas de las operaciones contenidas en los incisos a), b) y c) anteriores, en ningún caso dicha cuota podrá ser inferior a \$20,696.00 por cada sociedad que supervise el Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores.
 
-XI. Cada entidad que pertenezca al sector de Sociedades de Inversión, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, excluyendo a las Sociedades de Inversión Especializadas en Fondos de Ahorro para el Retiro, pagará una cuota de \$1’080,000.00, o bien, podrá optar por pagar el equivalente al valor que resulte menor entre el total de las operaciones de venta de activos objeto de inversión que realice la Sociedad de Inversión y el total de las operaciones de compra de dichos activos, multiplicado por 0.0065 al millar.
+XI. Cada entidad que pertenezca al sector de Sociedades de Inversión, entendiéndose para estos efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de la legislación aplicable, excluyendo a las Sociedades de Inversión Especializadas en Fondos de Ahorro para el Retiro, pagará una cuota de \$1,117,584.00, o bien, podrá optar por pagar el equivalente al valor que resulte menor entre el total de las operaciones de venta de activos objeto de inversión que realice la Sociedad de Inversión y el total de las operaciones de compra de dichos activos, multiplicado por 0.0065 al millar.
 
-La cuota que resulte de la aplicación de la opción prevista en esta fracción en ningún caso podrá ser inferior a \$20,000.00.
+La cuota que resulte de la aplicación de la opción prevista en esta fracción en ningún caso podrá ser inferior a \$22,422.00.
 
 Cuando las sociedades de inversión paguen derechos por inscripción de sus acciones en el Registro Nacional de Valores, no se pagarán cuotas adicionales por inspección y vigilancia en el ejercicio fiscal correspondiente.
 
@@ -1202,7 +1175,7 @@ b). El resultado de multiplicar 0.149700 al millar, por el valor de su cartera d
 
 c). El resultado de multiplicar 0.003890 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$531,150.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$595,472.27
 
 XIII. Uniones de Crédito:
 
@@ -1214,13 +1187,13 @@ b). El resultado de multiplicar 0.243000 al millar, por el valor de su cartera d
 
 c). El resultado de multiplicar 0.011650 al millar, por el valor del total de su cartera de crédito menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$169,968.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$190,551.12
 
 XIV. Financiera Rural:
 
 La Financiera Rural, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). Una cuota de \$1,773,907.20
+a). Una cuota de \$1,988,727.36
 
 b). El resultado de multiplicar 0.240474 al millar, por el total de sus activos.
 
@@ -1228,7 +1201,7 @@ XV. Fideicomisos Públicos:
 
 Los fideicomisos públicos, que conforme a la Ley de Instituciones de Crédito formen parte del Sistema Bancario Mexicano, pagarán una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). Una cuota de \$1,724,389.17
+a). Una cuota de \$1,933,212.70
 
 b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
 
@@ -1238,7 +1211,7 @@ XVI. Instituto del Fondo Nacional para el Consumo de los Trabajadores:
 
 El Instituto del Fondo Nacional para el Consumo de los Trabajadores, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). Una cuota de: \$1,609,773.31
+a). Una cuota de: \$1,804,716.86
 
 b). El resultado de multiplicar 0.695726 al millar, por el total de sus activos.
 
@@ -1246,7 +1219,7 @@ XVII. Instituto del Fondo Nacional de la Vivienda para los Trabajadores:
 
 El Instituto del Fondo Nacional de la Vivienda para los Trabajadores, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). Una cuota de: \$1,609,773.31
+a). Una cuota de: \$1,804,716.86
 
 b). El resultado de multiplicar 0.022057 al millar, por el total de sus activos.
 
@@ -1260,7 +1233,7 @@ b). El resultado de multiplicar 0.257000 al millar, por el valor de su cartera v
 
 c). El resultado de multiplicar 0.014910 al millar, por el valor de su cartera menos las estimaciones preventivas para riesgos crediticios.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$531,150.00
+La cuota que resulte de conformidad con lo previsto en esta fracción en ningún caso podrá ser inferior a: \$595,472.27
 
 (Se deroga último párrafo).
 
@@ -1268,13 +1241,13 @@ XIX. Sociedades Controladoras de Grupos Financieros:
 
 Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose por ello a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará la cantidad que resulte de multiplicar 0.008129 al millar por el total del activo del balance general consolidado con subsidiarias.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$772,800.00
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$866,386.08
 
 XX. Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado:
 
 El Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, pagará una cuota equivalente al resultado de la suma de las siguientes cantidades:
 
-a). Una cuota de \$1,561,947.00
+a). Una cuota de \$1,751,098.78
 
 b). El resultado de multiplicar 0.020883 al millar, por el total de sus activos.
 
@@ -1284,31 +1257,31 @@ En la elaboración de los cálculos aritméticos a que se refieren las fraccione
 
 ##### Artículo 29-E.
 
-Las entidades, ya sean personas físicas o morales, o fondos de protección, que se indican a continuación, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, pagarán por los servicios de inspección y vigilancia que presta la Comisión Nacional Bancaria y de Valores, las siguientes cuotas:
+Las entidades, ya sean personas físicas o morales, fondos de protección o sociedades, que se indican a continuación, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, pagarán por los servicios de inspección y vigilancia que presta la Comisión Nacional Bancaria y de Valores, las siguientes cuotas:
 
 I. (Se deroga).
 
 II. Bolsas de Futuros y Opciones:
 
-Cada entidad que pertenezca al sector de Bolsas de Futuros y Opciones, entendiéndose para tales efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de las disposiciones aplicables, pagará la cuota \$3,000,000.00
+Cada entidad que pertenezca al sector de Bolsas de Futuros y Opciones, entendiéndose para tales efectos a las entidades que cuenten con autorización para constituirse y operar como tales en términos de las disposiciones aplicables, pagará la cuota \$3,238,200.00
 
 III. Bolsas de Valores:
 
-Cada entidad que pertenezca al sector de Bolsas de Valores, entendiéndose para tales efectos a las entidades que cuenten con la concesión para constituirse y operar como tales en términos de la legislación aplicable, pagará la cuota de \$7,500,000.00
+Cada entidad que pertenezca al sector de Bolsas de Valores, entendiéndose para tales efectos a las entidades que cuenten con la concesión para constituirse y operar como tales en términos de la legislación aplicable, pagará la cuota de \$8,095,500.00
 
 IV. Cámaras de Compensación:
 
-Cada entidad que pertenezca al sector de Cámaras de Compensación, entendiéndose para tales efectos a las sociedades que cuenten con la autorización correspondiente en términos de la legislación aplicable, pagará la cuota de \$2,500,000.00
+Cada entidad que pertenezca al sector de Cámaras de Compensación, entendiéndose para tales efectos a las sociedades que cuenten con la autorización correspondiente en términos de la legislación aplicable, pagará la cuota de \$2,698,500.00
 
 V. Contrapartes Centrales:
 
-Cada entidad que pertenezca al sector de Contrapartes Centrales, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la cuota de \$2,500,000.00
+Cada entidad que pertenezca al sector de Contrapartes Centrales, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la cuota de \$2,698,500.00
 
 VI. Empresas de Servicios Complementarios:
 
-Cada entidad que pertenezca al sector de Empresas de Servicios Complementarios, entendiéndose por ello a las sociedades que presten servicios complementarios o auxiliares en la administración a entidades financieras en términos de las disposiciones aplicables, o en la realización de su objeto, pagará la cantidad de: \$95,412.60
+Cada entidad que pertenezca al sector de Empresas de Servicios Complementarios, entendiéndose por ello a las sociedades que presten servicios complementarios o auxiliares en la administración a entidades financieras en términos de las disposiciones aplicables, o en la realización de su objeto, pagará la cantidad de: \$106,967.07
 
-VII. (Se deroga).
+VII. Cada sociedad que pertenezca al sector de centros cambiarios, transmisores de dinero o sociedades financieras de objeto múltiple no reguladas a que se refiere la Ley General de Organizaciones y Actividades Auxiliares del Crédito, pagarán por concepto de supervisión del cumplimiento de las disposiciones establecidas en el artículo 95 Bis de la citada ley, la cuota de \$30,000.00
 
 VIII. (Se deroga).
 
@@ -1320,25 +1293,25 @@ XI. Instituciones Calificadoras de Valores:
 
 Cada entidad que pertenezca al sector de Instituciones Calificadoras de Valores, entendiéndose por ello a aquellas sociedades que con tal carácter se constituyan y sean autorizadas en términos de la Ley del Mercado de Valores, deberá
 
-pagar: \$441,643.79
+pagar: \$495,126.85
 
 XII. Instituciones para el Depósito de Valores:
 
-Cada entidad que pertenezca al sector de Instituciones para el Depósito de Valores, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la cuota de \$4,500,000.00
+Cada entidad que pertenezca al sector de Instituciones para el Depósito de Valores, entendiéndose para tales efectos a las sociedades que cuenten con la concesión correspondiente en términos de la legislación aplicable, pagará la cuota de \$4,857,300.00
 
 XIII. Sociedades que administran sistemas para facilitar las operaciones con valores:
 
-Cada entidad que pertenezca al sector de sociedades que administren sistemas para facilitar las operaciones con valores, autorizadas en términos de la Ley del Mercado de Valores pagará la cantidad de: \$359,493.31
+Cada entidad que pertenezca al sector de sociedades que administren sistemas para facilitar las operaciones con valores, autorizadas en términos de la Ley del Mercado de Valores pagará la cantidad de: \$403,027.95
 
 XIV. Oficinas de Representación de Entidades Financieras del Exterior:
 
 Cada entidad que pertenezca al sector de Oficinas de Representación de Entidades Financieras del Exterior, pagará por cada una de las Entidades que represente la
 
-cantidad de: \$58,780.25
+cantidad de: \$65,898.54
 
 XV. Operadores del Mercado de Futuros y Opciones:
 
-Cada entidad que pertenezca al sector de Operadores del Mercado de Futuros y Opciones, pagará la cantidad de: \$82,068.05
+Cada entidad que pertenezca al sector de Operadores del Mercado de Futuros y Opciones, pagará la cantidad de: \$92,006.49
 
 Para efectos de lo previsto en esta fracción, se entenderá que pertenecen al sector de Operadores del Mercado de Futuros y Opciones, las instituciones de crédito, casas de bolsa y demás personas físicas y morales que pueden o no ser socios de la Bolsa de Futuros y Opciones en términos de lo previsto en las disposiciones que regulan a las sociedades y fideicomisos que intervengan en el establecimiento y operación de un mercado de futuros y opciones cotizados en bolsa, y cuya función sea actuar como comisionista de uno o más Socios Liquidadores, en la celebración de contratos de futuros y contratos de opciones, y que pueden tener acceso al sistema electrónico de negociación de la bolsa para la celebración de dichos contratos.
 
@@ -1348,17 +1321,17 @@ Tratándose de instituciones de crédito o casas de bolsa que actúen simultáne
 
 XVI. Organismos Autorregulatorios:
 
-a). Cada asociación gremial de instituciones de crédito o de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio bancario o del mercado de valores, pagará la cantidad de: \$380,303.40
+a). Cada asociación gremial de instituciones de crédito o de intermediarios del mercado de valores y de prestadores de servicios vinculados al mercado de valores que haya obtenido el reconocimiento para actuar como organismo autorregulatorio bancario o del mercado de valores, pagará la cantidad de: \$426,358.14
 
-b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, o para certificar la capacidad técnica de empleados, funcionarios y directivos de las instituciones de crédito, así como de sus apoderados, pagarán la cantidad de: \$1,062,300.00
+b). Los organismos autorregulatorios que hayan obtenido el reconocimiento a que se refiere el inciso a) anterior, que al mismo tiempo cuenten con la autorización para certificar la capacidad técnica de las personas físicas que pretendan actuar como operadores de bolsa o apoderados de intermediarios del mercado de valores para la celebración de operaciones con el público, o para certificar la capacidad técnica de empleados, funcionarios y directivos de las instituciones de crédito, así como de sus apoderados, pagarán la cantidad de: \$1,190,944.53
 
 XVII. El Fondo de Protección de Sociedades Financieras Populares y de Protección a sus Ahorradores a que se refiere la Ley de Ahorro y Crédito Popular pagará
 
-la cuota de: \$20,000.00
+la cuota de: \$20,696.00
 
 XVIII. Proveedores de Precios:
 
-Cada entidad que pertenezca al sector de proveedores de precios, autorizados en términos de la Ley del Mercado de Valores pagará: \$543,357.95
+Cada entidad que pertenezca al sector de proveedores de precios, autorizados en términos de la Ley del Mercado de Valores pagará: \$609,158.60
 
 (Se deroga último párrafo).
 
@@ -1366,15 +1339,15 @@ XIX. (Se deroga).
 
 XX. Sociedades de Información Crediticia:
 
-Cada entidad que pertenezca al sector de Sociedades de Información Crediticia, entendiéndose por ello a las sociedades autorizadas conforme a la Ley para Regular a las Sociedades de Información Crediticia, pagará la cantidad de: \$1,009,185.00
+Cada entidad que pertenezca al sector de Sociedades de Información Crediticia, entendiéndose por ello a las sociedades autorizadas conforme a la Ley para Regular a las Sociedades de Información Crediticia, pagará la cantidad de: \$1,131,397.30
 
 XXI. Sociedades Distribuidoras de Acciones de Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades Distribuidoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará conforme a lo siguiente:
 
-a). Que actúen como referenciadoras: \$37,180.50
+a). Que actúen como referenciadoras: \$41,683.06
 
-b). Que actúen como integrales: \$74,361.00
+b). Que actúen como integrales: \$83,366.12
 
 Para efectos de lo previsto en esta fracción, se entenderá que pertenecen al sector de Sociedades Distribuidoras de Acciones de Sociedades de Inversión las instituciones de crédito, casas de bolsa, instituciones de seguros, organizaciones auxiliares del crédito, casas de cambio, sociedades financieras de objeto limitado y sociedades operadoras de sociedades de inversión, que proporcionen de manera directa a las sociedades de inversión servicios de distribución de acciones.
 
@@ -1382,21 +1355,21 @@ XXII. Sociedades Operadoras de Sociedades de Inversión:
 
 Cada entidad que pertenezca al sector de Sociedades Operadoras de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará conforme a lo siguiente:
 
-a). De renta variable y de inversión en instrumentos de deuda: \$74,722.18
+a). De renta variable y de inversión en instrumentos de deuda: \$83,771.04
 
-b). De capitales o de objeto limitado: \$63,514.92
+b). De capitales o de objeto limitado: \$71,206.58
 
 XXIII. Sociedades Valuadoras de Acciones de Sociedades de Inversión:
 
-Cada entidad que pertenezca al sector de Sociedades Valuadoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará la cantidad de \$726.61 por cada Fondo valuado.
+Cada entidad que pertenezca al sector de Sociedades Valuadoras de Acciones de Sociedades de Inversión, entendiéndose por ello a las sociedades a que con tal carácter se refiere la Ley de Sociedades de Inversión, pagará la cantidad de \$814.60 por cada Fondo valuado.
 
-La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$30,496.23
+La cuota que resulte de conformidad con lo previsto en esta fracción, en ningún caso podrá ser inferior a: \$34,189.32
 
 XXIV. Socios Liquidadores:
 
 Cada entidad que pertenezca al sector de Socios Liquidadores pagará la
 
-cantidad de: \$515,333.33
+cantidad de: \$577,740.20
 
 Para efectos de lo previsto en esta fracción se entenderá que este sector lo conforman los fideicomisos que sean socios de una bolsa y que participen en el patrimonio de una cámara de compensación en términos de lo dispuesto por las Reglas a las que habrán de sujetarse las sociedades y fideicomisos que intervengan en el establecimiento y operación de un mercado de futuros y opciones cotizados en bolsa, teniendo como finalidad liquidar y, en su caso, celebrar por cuenta de clientes, contratos de futuros y contratos de opciones operados en bolsa.
 
@@ -1410,51 +1383,51 @@ a). Con sólo acciones inscritas:
 
 1\. Emitidas por sociedades Anónimas Bursátiles:
 
-0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$400,000.00
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$448,440.00
 
 2\. Emitidas por sociedades Anónimas Promotoras de Inversión Bursátil:
 
 i). Que se encuentren en cumplimiento del programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$120,000.00
+0.1 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$134,532.00
 
 ii). Que no hayan dado cumplimiento a su programa de adopción progresiva del régimen aplicable a las Sociedades Anónimas Bursátiles:
 
-0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$240,000.00
+0.2 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$269,064.00
 
 3\. Emitidas por sociedades controladoras de grupos financieros, instituciones de crédito, casas de bolsa, casas de cambio, almacenes generales de depósito, arrendadoras financieras, empresas de factoraje financiero, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple y demás entidades financieras autorizadas:
 
-0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$400,000.00
+0.3 al millar respecto al capital contable sin que los derechos a pagar por este concepto excedan de: \$448,440.00
 
 b). Con sólo títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
-0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$300,000.00
+0.9595 al millar respecto al monto en circulación de cada emisión, sin que los derechos a pagar por este concepto excedan de: \$336,330.00
 
 c). Co n acciones y títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles:
 
 Por acciones, la cuota señalada en la fracción I, inciso a), numerales 1 a 3, de este artículo, según corresponda y 0.6396 al millar respecto al monto en circulación de cada emisión de títulos de crédito o valores inscritos que otorguen a sus titulares derechos de crédito, de propiedad o de participación, sobre bienes o derechos muebles o inmuebles sin que los derechos a pagar por este concepto excedan
 
-de: \$120,000.00
+de: \$134,532.00
 
 d). Valores emitidos por organismos descentralizados del Gobierno Federal, Gobiernos de los Estados y Municipios, así como de los organismos y empresas en que estos últimos participen:
 
-0.9595 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$300,000.00
+0.9595 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$336,330.00
 
 e). Títulos de crédito que representen acciones:
 
-0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,000.00
+0.5116 al millar, respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$89,688.00
 
 f). Otros títulos o valores inscritos distintos a los señalados en los incisos
 
-anteriores: \$80,000.00, por cada emisión.
+anteriores: \$89,688.00, por cada emisión.
 
 g). Títulos fiduciarios cuyo activo principal se encuentre respaldado por valores inscritos en el Registro Nacional de Valores:
 
-0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$80,000.00
+0.5116 al millar respecto al monto en circulación de cada emisión sin que los derechos a pagar por este concepto excedan de: \$89,688.00
 
 II. (Se deroga).
 
-III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$10,000.00 por inscripción preventiva.
+III. Las personas morales que mantengan sus acciones inscritas con carácter preventivo bajo la modalidad de listado previo pagarán \$11,211.00 por inscripción preventiva.
 
 No computarán para los efectos de la cuota de inspección y vigilancia a que se refiere este artículo, los valores que hayan sido inscritos en el mismo ejercicio fiscal en el cual se paguen dichos derechos, excepto cuando se otorgue la inscripción para la ampliación de plazos, montos de emisión o de capital social.
 
@@ -1466,9 +1439,11 @@ Las personas morales que pertenezcan al sector de sociedades de inversión no pa
 
 En el caso de las entidades financieras de nueva creación, incluyendo las filiales de entidades financieras del exterior de cualquier tipo, los derechos por inspección y vigilancia se comenzarán a cubrir al día hábil siguiente de que inicien operaciones y se causarán proporcionalmente a partir de esta fecha y hasta la conclusión del ejercicio fiscal. Para efectos de la determinación de dichos derechos, se estará a lo dispuesto en el artículo 29-D o 29-E de esta Ley, según corresponda al sector al que pertenezca la entidad de nueva creación.
 
-Las entidades financieras señaladas en los artículos 29-D y 29-E de esta Ley, no estarán obligadas al pago de derechos por concepto de inspección y vigilancia cuando por cualquier acto de la autoridad competente para ello, o por cualquier otra causa prevista en las leyes, pierdan el carácter de entidad supervisada a que se refieren los propios artículos 29-D y 29-E. Lo anterior, aplicará desde el momento en que surta efectos la notificación relativa de la autoridad de que se trate y ésta haya quedado firme, o bien, se actualicen los supuestos previstos en las leyes de que se trate. En caso de que el acto de autoridad a que se refiere este párrafo haya quedado sin efectos por resolución de autoridad competente para ello, las entidades señaladas en los artículos 29-D y 29-E de esta Ley, deberán cubrir las cuotas que hubieren dejado de pagar en términos de las disposiciones aplicables.
+Las entidades financieras o sociedades señaladas en los artículos 29-D y 29-E de esta Ley, no estarán obligadas al pago de derechos por concepto de inspección y vigilancia cuando por cualquier acto de la autoridad competente para ello, o por cualquier otra causa prevista en las leyes, pierdan el carácter de entidad supervisada a que se refieren los propios artículos 29-D y 29-E. Lo anterior, aplicará desde el momento en que surta efectos la notificación respectiva de la autoridad de que se trate y ésta haya quedado firme, o bien, se actualicen los supuestos previstos en las leyes correspondientes. En caso de que el acto de autoridad a que se refiere este párrafo haya quedado sin efectos por resolución de autoridad competente para ello, las entidades señaladas en los artículos 29-D y 29-E de esta Ley deberán cubrir las cuotas que hubieren dejado de pagar en términos de las disposiciones aplicables.
 
 Las Federaciones, así como el Fondo de Supervisión Auxiliar de Sociedades Cooperativas de Ahorro y Préstamo y de Protección a sus Ahorradores que conforme a lo previsto en el artículo 29-D, fracciones IX y X de esta Ley, respectivamente, hayan ejercido la opción establecida en las fracciones antes mencionadas, ajustarán la cuota respectiva en virtud de la incorporación de sociedades u organismos de integración que supervisen y cubrirán la diferencia que corresponda el día hábil siguiente a aquél en que dichas sociedades u organismos inscriban en el Registro Público de Comercio la autorización otorgada por la Comisión Nacional Bancaria y de Valores o queden sujetas a la supervisión de la Federación, según sea el caso. El referido ajuste se realizará proporcionalmente sobre la cuota mínima a que se refiere el artículo 29-D, fracciones IX o X de este ordenamiento, según corresponda, a partir de esa fecha y hasta la conclusión del ejercicio fiscal.
+
+Tratándose de centros cambiarios, transmisores de dinero o sociedades financieras de objeto múltiple no reguladas, los derechos por inspección y vigilancia se comenzarán a cubrir al día hábil siguiente a aquél en el que obtengan el registro ante la Comisión Nacional Bancaria y de Valores o informen a la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros de su constitución, en términos del artículo 87-K de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, según corresponda, y se causarán proporcionalmente a partir de esta fecha y hasta la conclusión del ejercicio fiscal. Para los efectos de la determinación de dichos derechos, se estará a lo dispuesto en la fracción VII del artículo 29-E de esta Ley.
 
 ##### Artículo 29-H.
 
@@ -1480,7 +1455,7 @@ Cuando una entidad financiera o una filial de entidad financiera del exterior de
 
 Para la determinación de los montos de los derechos a pagar correspondientes a los artículos 29-D fracciones I a VIII, XII a XVIII y XX, y 29-H de esta Ley o en caso de haberse ejercido la opción contenida en las fracciones IX y X del citado artículo 29-D, incluyendo en todos estos casos a las filiales de entidades financieras del exterior de cualquier tipo, deberá utilizarse el promedio mensual de los datos o cifras de las variables que según se trate apliquen, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste. En su caso, se utilizará la información más reciente con la que cuente la Comisión Nacional Bancaria y de Valores.
 
-Para la determinación de los montos de los derechos a pagar correspondientes a la fracción XI del artículo 29-D de esta Ley, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, y en caso de que las Sociedades de Inversión hayan ejercido la opción establecida en dicha fracción, se deberá utilizar el total de las operaciones de venta de activos objeto de inversión que realice la Sociedad de Inversión, o el total de las operaciones de compra de dichos activos, según sea el caso, valuadas al precio al cual hayan sido negociadas, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste. En su caso, se utilizará la información más reciente con la que cuente la Comisión Nacional Bancaria y de Valores.
+Para la determinación de los montos de los derechos a pagar correspondientes a la fracción XI del artículo 29-D de esta Ley, incluyendo a las filiales de entidades financieras del exterior de cualquier tipo, y en caso de que las Sociedades de Inversión hayan ejercido la opción establecida en dicha fracción, se deberá utilizar el total de las operaciones registradas como ventas de activos objeto de inversión que realice la Sociedad de Inversión, o el total de las operaciones reportadas como compras de dichos activos, según sea el caso, valuadas al precio al cual hayan sido negociadas, correspondientes al periodo comprendido entre los meses de agosto del ejercicio fiscal inmediato anterior del año en que se haga el cálculo y los once meses previos a éste, utilizando la información financiera que periódicamente envían a la Comisión Nacional Bancaria y de Valores, conforme a las disposiciones aplicables o, en su caso, la información más reciente con la que cuente dicha Comisión.
 
 Por lo que se refiere a las sociedades comprendidas en la fracción VIII del artículo 29-D de esta Ley, la cuota se determinará utilizando la información más reciente con que cuente la Comisión Nacional Bancaria y de Valores al 31 de agosto del ejercicio fiscal inmediato anterior a aquél en que se realice el cálculo.
 
@@ -1594,17 +1569,15 @@ Las sociedades mutualistas pagarán las cuotas de inspección y vigilancia calcu
 
 Los derechos a que se refieren las fracciones anteriores, se pagarán por mensualidades adelantadas.
 
-III.- Los derechos por servicios de inspección y vigilancia que proporcione la Comisión Nacional de Seguros y Fianzas a las sociedades controladoras, de grupos financieros bajo su supervisión, se determinarán en razón del 1 al millar respecto del capital pagado más reservas de capital, sin que los derechos a pagar por este concepto excedan
+III. Las sociedades controladoras de grupos financieros \$550,000.00 anuales.
 
-de \$548,968.96 anuales.
-
-IV.- Empresas de servicios complementarios que formen parte de grupos financieros cuyas sociedades controladoras se encuentren bajo supervisión de la Comisión Nacional de Seguros y Fianzas \$27,448.07
+IV. Cada empresa de servicios complementarios que forme parte de grupos financieros cuyas sociedades controladoras se encuentren bajo supervisión de la Comisión Nacional de Seguros y Fianzas \$30,000.00 anuales.
 
 V. Por los servicios de inspección y vigilancia que se prestan a los intermediarios de
 
-reaseguro \$6,147.27 mensuales.
+reaseguro \$6,891.70 mensuales.
 
-VI. Por los servicios de inspección y vigilancia que se prestan a las oficinas de representación de reaseguradoras extranjeras \$3,688.36 mensuales.
+VI. Por los servicios de inspección y vigilancia que se prestan a las oficinas de representación de reaseguradoras extranjeras \$4,135.02 mensuales.
 
 ##### Artículo 30-A.
 
@@ -1612,41 +1585,41 @@ Por el servicio de autorización de agentes de seguros que proporciona la Comisi
 
 I.- Por la autorización provisional proporcionada a agentes de seguros personas
 
-físicas \$1,492.50
+físicas \$1,673.24
 
-II.- Por la autorización definitiva a agentes de seguros personas físicas para actuar por cuenta propia con vigencia de tres años \$2,347.29
+II.- Por la autorización definitiva a agentes de seguros personas físicas para actuar por cuenta propia con vigencia de tres años \$2,631.55
 
 III. Por el refrendo trianual de las autorizaciones definitivas a agentes personas
 
-físicas \$1,228.10
+físicas \$1,376.82
 
-IV.- Por la autorización a agentes de seguros personas morales \$7,463.61
+IV.- Por la autorización a agentes de seguros personas morales \$8,367.45
 
-V.- Por la autorización para ejercer la actividad de apoderado de un agente de seguros persona moral para intervenir en el asesoramiento y contratación de seguros \$2,347.29
+V.- Por la autorización para ejercer la actividad de apoderado de un agente de seguros persona moral para intervenir en el asesoramiento y contratación de seguros \$2,631.55
 
 VI.- Por el refrendo trianual de la autorización a que se refiere la fracción
 
-anterior \$1,228.10
+anterior \$1,376.82
 
 VII. Por la autorización para ejercer la actividad de agente mandatario de instituciones de
 
-seguros \$115.14
+seguros \$129.08
 
-VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$536.10
+VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$601.02
 
-IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$300.00
+IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de seguros persona física o apoderado de agente de seguros persona moral \$310.44
 
 ##### Artículo 30-B.
 
 Por el servicio de autorización o registro de intermediario de reaseguro que proporciona la Comisión Nacional de Seguros y Fianzas, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por la autorización definitiva como intermediario de reaseguro \$7,463.67
+I.- Por la autorización definitiva como intermediario de reaseguro \$8,367.52
 
-II. Por la autorización para ejercer la actividad de apoderado de intermediario de reaseguro, para intervenir en el asesoramiento y contratación de reaseguro \$2,347.29
+II. Por la autorización para ejercer la actividad de apoderado de intermediario de reaseguro, para intervenir en el asesoramiento y contratación de reaseguro \$2,631.55
 
 III. Por el refrendo quinquenal de la autorización a que se refiere la fracción
 
-anterior \$1,228.10
+anterior \$1,376.82
 
 IV. (Se deroga).
 
@@ -1660,15 +1633,15 @@ Por la presentación de los exámenes de acreditación de conocimientos de los a
 
 I. Por el examen de acreditación de los conocimientos requeridos por los actuarios encargados de la elaboración y firma de las notas técnicas para el registro de los productos de seguros, que ofrezcan al público las instituciones y sociedades mutualistas de
 
-seguros \$1,084.67
+seguros \$1,216.02
 
-II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones y sociedades mutualistas de seguros \$1,084.67
+II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones y sociedades mutualistas de seguros \$1,216.02
 
-III. Por el examen de acreditación de los conocimientos requeridos por los actuarios independientes que realicen los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico, que deben constituir las instituciones y sociedades mutualistas de seguros \$1,084.67
+III. Por el examen de acreditación de los conocimientos requeridos por los actuarios independientes que realicen los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico, que deben constituir las instituciones y sociedades mutualistas de seguros \$1,216.02
 
 ##### Artículo 30-D.
 
-Por la presentación del examen de evaluación y certificación de la capacidad de los empleados o apoderados de la persona moral que celebren con el público operaciones de promoción o venta de productos de seguros, se pagarán derechos conforme a la cuota de: \$474.72
+Por la presentación del examen de evaluación y certificación de la capacidad de los empleados o apoderados de la persona moral que celebren con el público operaciones de promoción o venta de productos de seguros, se pagarán derechos conforme a la cuota de: \$532.21
 
 ##### Artículo 31.
 
@@ -1680,6 +1653,10 @@ Tratándose de primas por concepto de reafianzamiento recibido de empresas extra
 
 II.- Las demás personas y entidades sujetas a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, de acuerdo a lo dispuesto por la Ley Federal de Instituciones de Fianzas, deberán pagar un derecho cuya cuota determinará la Secretaría de Hacienda y Crédito Público a propuesta de la señalada Comisión, tomando en cuenta la estimación de la incidencia que en el presupuesto de esta última tenga el ejercicio de tales funciones.
 
+III. Las sociedades controladoras de grupos financieros \$550,000.00 anuales.
+
+IV. Cada empresa de servicios complementarios que forme parte de grupos financieros cuyas sociedades controladoras se encuentren bajo supervisión de la Comisión Nacional de Seguros y Fianzas \$30,000.00 anuales.
+
 Las cuotas determinadas conforme al presente artículo deberán manifestarse a la Secretaría de Hacienda y Crédito Público dentro de los primeros 15 días de cada bimestre. Al presentarse dichas manifestaciones, exhibirán el comprobante de haber pagado el importe de los derechos causados, a reserva de que se hagan los ajustes que procedan al verificarse las mencionadas manifestaciones mediante las inspecciones respectivas.
 
 (Se deroga último párrafo).
@@ -1688,31 +1665,31 @@ Las cuotas determinadas conforme al presente artículo deberán manifestarse a l
 
 Por el servicio de autorización que proporciona la Comisión Nacional de Seguros y Fianzas respecto de agentes de fianzas, se pagarán derechos de autorización conforme a las siguientes cuotas:
 
-I.- Por la autorización definitiva a agentes de fianzas personas físicas para actuar por cuenta propia con vigencia de tres años \$2,347.29
+I.- Por la autorización definitiva a agentes de fianzas personas físicas para actuar por cuenta propia con vigencia de tres años \$2,631.55
 
 II. Por el refrendo trianual de las autorizaciones definitivas a agentes personas
 
-físicas \$1,228.10
+físicas \$1,376.82
 
-III.- Por la autorización a agentes de fianzas personas morales \$7,462.87
+III.- Por la autorización a agentes de fianzas personas morales \$8,366.62
 
-IV.- Por la autorización para ejercer la actividad de apoderado de un agente de fianzas persona moral para intervenir en el asesoramiento y contratación de fianzas \$2,347.29
+IV.- Por la autorización para ejercer la actividad de apoderado de un agente de fianzas persona moral para intervenir en el asesoramiento y contratación de fianzas \$2,631.55
 
 V. Por el refrendo trianual de la autorización a que se refiere la fracción
 
-anterior \$1,228.10
+anterior \$1,376.82
 
 VI.- Por la autorización provisional proporcionada a agentes de fianzas personas
 
-físicas. \$1,493.49
+físicas. \$1,674.35
 
 VII. Por la autorización para ejercer la actividad de agente mandatario de instituciones de
 
-fianzas \$115.14
+fianzas \$129.08
 
-VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$536.10
+VIII. Por la presentación del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$601.02
 
-IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$300.00
+IX. Por la presentación de una sola prueba del examen de acreditación de la capacidad técnica, para ejercer la actividad de agente de fianzas persona física o apoderado de agente de fianzas persona moral \$310.44
 
 ##### Artículo 31-A-1.
 
@@ -1720,13 +1697,13 @@ Por la presentación de los exámenes de acreditación de conocimientos de los a
 
 I. Por el examen de acreditación de los conocimientos requeridos por los actuarios encargados de la elaboración y firma de las notas técnicas, que registren las instituciones de fianzas para soportar la adecuada operación de los productos que ofrezcan al
 
-público \$1,084.67
+público \$1,216.02
 
-II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones de fianzas \$1,084.67
+II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones de fianzas \$1,216.02
 
 III. Por el examen de acreditación de los conocimientos requeridos por los actuarios independientes que realicen los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico, que deben constituir las instituciones de
 
-fianza \$1,084.67
+fianza \$1,216.02
 
 ##### Artículo 31-A-2.
 
@@ -1738,11 +1715,11 @@ Los ingresos que se obtengan por los derechos a que se refieren los artículos 3
 
 Las Administradoras de Fondos para el Retiro, las instituciones públicas que realicen funciones similares a éstas, las Empresas Operadoras de la Base de Datos Nacional SAR y las Sociedades de Inversión Especializadas de Fondos para el Retiro pagarán el derecho de inspección y vigilancia que se efectúa en éstas, conforme a las siguientes cuotas:
 
-I. Las Administradoras de Fondos para el Retiro y las instituciones públicas que realicen funciones similares, por el capital suscrito y pagado por los trabajadores en las Sociedades de Inversión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, \$60,732.33 por concepto de cuota anual y adicionalmente \$0.1389 anuales por cada \$1,000.00 del saldo total de dicho capital.
+I. Las Administradoras de Fondos para el Retiro y las instituciones públicas que realicen funciones similares, por el capital suscrito y pagado por los trabajadores en las Sociedades de Inversión Especializadas de Fondos para el Retiro que inviertan las cuotas y aportaciones de los seguros de retiro, cesantía en edad avanzada y vejez establecidos en la Ley del Seguro Social y en la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, \$68,087.02 por concepto de cuota anual y adicionalmente \$0.1557 anuales por cada \$1,000.00 del saldo total de dicho capital.
 
 II. Las Sociedades de Inversión Especializadas de Fondos para el
 
-Retiro \$57,608.23 cuota anual.
+Retiro \$64,584.59 cuota anual.
 
 El pago de las cuotas anuales a que se refieren las fracciones I y II anteriores, deberá realizarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra.
 
@@ -1752,13 +1729,13 @@ Para los efectos de la cuota anual adicional de \$0.1258 a que se refiere la fra
 
 Para determinar el monto de cada pago trimestral a que se refiere el párrafo anterior se deberá multiplicar cada \$1,000.00 del saldo total del capital suscrito y pagado por los trabajadores invertido en las Sociedades de Inversión Especializadas de Fondos para el Retiro a que se refiere el primer párrafo de la fracción I de este artículo por la cuota anual de \$0.1258, dividida entre cuatro, tomando como total de recursos el valor de dicho capital que resulte al último día hábil del mes inmediato anterior al mes en que deba efectuarse el pago de este derecho.
 
-III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$1,773,907.20 por cada Administradora de Fondos para el Retiro y por cada institución pública que realice funciones similares.
+III. Las Empresas Operadoras de la Base de Datos Nacional SAR \$1,988,727.36 por cada Administradora de Fondos para el Retiro y por cada institución pública que realice funciones similares.
 
 El pago de derechos a que se refiere la presente fracción deberá enterarse a más tardar el día 20 del mes de enero del ejercicio fiscal que transcurra. En caso que se incorpore una nueva Administradora de Fondos para el Retiro o institución pública que realice funciones similares durante el año calendario, el pago por la nueva entidad deberá cubrirse a más tardar el último día hábil del mes inmediato posterior al mes en que se autorice ésta y será proporcional al número de meses que resten al año calendario de que se trate.
 
 ##### Artículo 32.
 
-(Se deroga).
+Cada entidad que pertenezca al sector de sociedades controladoras de grupos financieros, entendiéndose como tales a las sociedades controladoras previstas en la Ley para Regular las Agrupaciones Financieras, pagará anualmente el derecho de inspección y vigilancia conforme a la cuota de \$300,000.00
 
 ##### Artículo 33.
 
@@ -1770,7 +1747,7 @@ El pago de derechos a que se refiere la presente fracción deberá enterarse a m
 
 ##### Artículo 34.
 
-Por el estudio de la solicitud y, en su caso, autorización para organizarse y operar como Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, cada Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, pagará derechos conforme a la cuota de: \$88,695.36
+Por el estudio de la solicitud y, en su caso, autorización para organizarse y operar como Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, cada Administradora de Fondos para el Retiro o Sociedad de Inversión Especializada de Fondos para el Retiro, pagará derechos conforme a la cuota de: \$99,436.37
 
 ##### Artículo 34-A.
 
@@ -1802,47 +1779,47 @@ Los ingresos que se obtengan por la recaudación de los derechos por los servici
 
 Por el trámite y, en su caso, por el otorgamiento de las inscripciones, concesiones o autorizaciones que a continuación se señalan, se pagará el derecho aduanero de inscripciones, concesiones y autorizaciones, conforme a las siguientes cuotas:
 
-a). Por la inscripción en el registro del despacho de mercancías \$4,234.78
+a). Por la inscripción en el registro del despacho de mercancías \$4,747.61
 
-b). Por la autorización de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos a empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte \$8,606.20
+b). Por la autorización de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos a empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte \$9,648.41
 
-c). Por la autorización para la entrada o salida de mercancías del territorio nacional por lugar distinto al autorizado \$8,332.97
+c). Por la autorización para la entrada o salida de mercancías del territorio nacional por lugar distinto al autorizado \$9,342.09
 
-d). Por la concesión o autorización para prestar los servicios de manejo, almacenaje y custodia de mercancías de comercio exterior. \$45,080.16
+d). Por la concesión o autorización para prestar los servicios de manejo, almacenaje y custodia de mercancías de comercio exterior. \$50,539.37
 
-e). Por la autorización para prestar los servicios de carga, descarga, estiba, acarreo y trasbordo de mercancías en el recinto fiscal \$8,606.20
+e). Por la autorización para prestar los servicios de carga, descarga, estiba, acarreo y trasbordo de mercancías en el recinto fiscal \$9,648.41
 
-f). Por la autorización de apoderado aduanal \$6,830.32
+f). Por la autorización de apoderado aduanal \$7,657.47
 
-g). Por la autorización de dictaminador aduanero \$6,830.32
+g). Por la autorización de dictaminador aduanero \$7,657.47
 
-h). Por la autorización para la entrada y salida de mercancías por tuberías, ductos, cables u otros medios de conducción \$7,513.35
+h). Por la autorización para la entrada y salida de mercancías por tuberías, ductos, cables u otros medios de conducción \$8,423.22
 
-i). Por la autorización de depósito fiscal temporal para locales destinados a exposiciones internacionales de mercancías \$4,098.18
+i). Por la autorización de depósito fiscal temporal para locales destinados a exposiciones internacionales de mercancías \$4,594.47
 
-j). Por la inscripción en el Registro de empresas transportistas \$4,508.00
+j). Por la inscripción en el Registro de empresas transportistas \$5,053.92
 
-k). Por la autorización para el establecimiento de depósito fiscal para la exposición y ventas de mercancías extranjeras y nacionales \$37,525.81
+k). Por la autorización para el establecimiento de depósito fiscal para la exposición y ventas de mercancías extranjeras y nacionales \$42,070.19
 
 I). Por la habilitación de un inmueble en forma exclusiva para la introducción de mercancías bajo el régimen de recinto fiscalizado estratégico y la autorización o prórroga para su
 
-administración: \$51,853.42
+administración: \$58,132.87
 
-m) Por la inscripción en el registro de empresas certificadas \$19,445.03
+m) Por la inscripción en el registro de empresas certificadas \$21,799.82
 
-n). Por la autorización de mandatario de agente aduanal \$6,569.11
+n). Por la autorización de mandatario de agente aduanal \$7,364.63
 
 ñ). Por la autorización para destinar mercancías al régimen de recinto fiscalizado
 
-estratégico \$17,880.00
+estratégico \$20,045.27
 
-o). Por la autorización para prevalidar electrónicamente los datos contenidos en los pedimentos \$6,040.00
+o). Por la autorización para prevalidar electrónicamente los datos contenidos en los pedimentos \$6,771.44
 
-p). Por la autorización para el procesamiento electrónico de datos necesarios para llevar a cabo el control de la importación temporal de remolques, semirremolques y portacontenedores \$6,040.00
+p). Por la autorización para el procesamiento electrónico de datos necesarios para llevar a cabo el control de la importación temporal de remolques, semirremolques y portacontenedores \$6,771.44
 
 q). Por la autorización para que dentro de los recintos fiscalizados, las mercancías en ellos almacenadas puedan ser objeto de elaboración, transformación o
 
-reparación \$6,040.00
+reparación \$6,771.44
 
 Los derechos a que se refieren los incisos b), c), d), e), h), k), l), m), n), ñ), o), p) y q) de este artículo se pagarán anualmente. Los derechos a que se refieren los incisos a), f), g), i) y j) de este artículo se pagarán por única vez.
 
@@ -1874,13 +1851,13 @@ I.- Por cada quinientos kilogramos o fracción y durante:
 
 Diarios
 
-a).- Los primeros quince días naturales \$8.61
+a).- Los primeros quince días naturales \$9.65
 
-b).- Los siguientes treinta días naturales \$16.79
+b).- Los siguientes treinta días naturales \$18.82
 
 c) El tiempo que transcurra después de vencido el plazo señalado en el inciso
 
-anterior .... \$27.20
+anterior .... \$30.49
 
 II.- Se pagará por cada día de almacenaje el doble de las cuotas establecidas en la fracción anterior, cuando se trate de las siguientes mercancías.
 
@@ -1896,7 +1873,7 @@ e) Los animales vivos.
 
 III.- Los equipajes o efectos personales de pasajeros, por cada cien kilogramos o fracción,
 
-diariamente \$13.98
+diariamente \$15.67
 
 Por el almacenaje a que se refiere el último párrafo de los artículos 185 y 195 del Código Fiscal de la Federación, se estará obligado al pago del derecho de almacenaje, conforme a las disposiciones establecidas en esta Sección, el que se causará a partir de la fecha en que se hubieran puesto los bienes a disposición del adquirente o del embargado, según corresponda.
 
@@ -1954,33 +1931,33 @@ I. Del 8 al millar, sobre el valor que tengan los bienes para los efectos del im
 
 II. Del 1.76 al millar sobre el valor que tengan los bienes, tratándose de la importación temporal de bienes de activo fijo que efectúen las maquiladoras o las empresas que tengan programas de exportación autorizados por la Secretaría de Economía o, en su caso, la maquinaria y equipo que se introduzca al territorio nacional para destinarlos al régimen de elaboración, transformación o reparación en recintos fiscalizados.
 
-III. Tratándose de importaciones temporales de bienes distintos de los señalados en la fracción anterior siempre que sea para elaboración, transformación o reparación en las empresas con programas autorizados por la Secretaría de Economía (Industria Manufacturera, Maquiladora y de Servicios de Exportación IMMEX): \$222.90
+III. Tratándose de importaciones temporales de bienes distintos de los señalados en la fracción anterior siempre que sea para elaboración, transformación o reparación en las empresas con programas autorizados por la Secretaría de Economía (Industria Manufacturera, Maquiladora y de Servicios de Exportación IMMEX): \$249.89
 
 Asimismo, se pagará la cuota señalada en el párrafo anterior, por la introducción al territorio nacional de bienes distintos a los señalados en la fracción II de este artículo, bajo el régimen de elaboración, transformación o reparación en recintos fiscalizados, así como en los retornos respectivos.
 
-IV. En el caso de operaciones de importación y exportación de mercancías exentas de los impuestos al comercio exterior conforme a la Ley Aduanera; de retorno de mercancías importadas o exportadas definitivamente; de importaciones o exportaciones temporales para retornar en el mismo estado, así como en el de las operaciones aduaneras que amparen mercancías que de conformidad con las disposiciones aplicables no tengan valor en aduana, por cada operación \$222.90
+IV. En el caso de operaciones de importación y exportación de mercancías exentas de los impuestos al comercio exterior conforme a la Ley Aduanera; de retorno de mercancías importadas o exportadas definitivamente; de importaciones o exportaciones temporales para retornar en el mismo estado, así como en el de las operaciones aduaneras que amparen mercancías que de conformidad con las disposiciones aplicables no tengan valor en aduana, por cada operación \$249.89
 
-V.- En las operaciones de exportación \$223.50
+V.- En las operaciones de exportación \$250.57
 
 Cuando la exportación de mercancías se efectúe mediante pedimento consolidado a que se refiere la Ley Aduanera, el derecho de trámite aduanero se pagará por cada operación al presentarse el pedimento respectivo, debiendo considerarse a cada vehículo de transporte como una operación distinta ante la aduana correspondiente.
 
 También se pagará este derecho por cada operación en que se utilice el pedimento complementario del pedimento de exportación o retorno de mercancías.
 
-VI.- Tratándose de las efectuadas por los Estados extranjeros \$218.58
+VI.- Tratándose de las efectuadas por los Estados extranjeros \$245.05
 
 VII.- Por aquellas operaciones en que se rectifique un pedimento y no se esté en los supuestos de las fracciones anteriores, así como cuando se utilice algunos de los siguientes pedimentos:
 
-a) De tránsito interno \$222.90
+a) De tránsito interno \$249.89
 
-b). De tránsito internacional \$211.68
+b). De tránsito internacional \$237.31
 
-c) De extracción del régimen de depósito fiscal para retorno \$222.90
+c) De extracción del régimen de depósito fiscal para retorno \$249.89
 
-d) La parte II de los pedimentos de importación; exportación o tránsito \$222.90
+d) La parte II de los pedimentos de importación; exportación o tránsito \$249.89
 
-e). Por cada rectificación de pedimento \$222.90
+e). Por cada rectificación de pedimento \$240.60
 
-VIII.- Del 8 al millar, sobre el valor que tenga el oro para los efectos del impuesto general de importación, sin exceder de la cuota de \$2,362.04
+VIII.- Del 8 al millar, sobre el valor que tenga el oro para los efectos del impuesto general de importación, sin exceder de la cuota de \$2,648.08
 
 Cuando la cantidad que resulte de aplicar lo dispuesto en las fracciones I y II de este artículo sea inferior a la señalada en la fracción III, se aplicará esta última.
 
@@ -2018,21 +1995,21 @@ Por los servicios que a continuación se señalan que se presten a los aspirante
 
 I.- Por el examen para aspirante a agente aduanal, apoderado aduanal o dictaminador
 
-aduanero \$6,949.14
+aduanero \$7,790.68
 
-II.- Por la expedición de la patente de agente aduanal \$13,896.22
+II.- Por la expedición de la patente de agente aduanal \$15,579.05
 
 III. Por el examen para aspirante a mandatario de agente aduanal:
 
-a). Correspondiente a la etapa de conocimientos \$3,394.89
+a). Correspondiente a la etapa de conocimientos \$3,806.01
 
-b). Correspondiente a la etapa psicotécnica \$3,394.89
+b). Correspondiente a la etapa psicotécnica \$3,806.01
 
-IV.- Por el estudio y aprobación de las escrituras constitutivas de las sociedades o asociaciones que exploten la patente de agente aduanal \$11,034.04
+IV.- Por el estudio y aprobación de las escrituras constitutivas de las sociedades o asociaciones que exploten la patente de agente aduanal \$12,370.26
 
 ##### Artículo 52.
 
-Por los servicios de análisis de laboratorios derivados del cumplimiento de las obligaciones aduaneras, relativas a mercancías estériles, radioactivas o peligrosas, o bien, a consultas sobre clasificación arancelaria, establecidas en la Ley Aduanera, se pagarán por cada muestra analizada, la cuota de: \$3,065.07
+Por los servicios de análisis de laboratorios derivados del cumplimiento de las obligaciones aduaneras, relativas a mercancías estériles, radioactivas o peligrosas, o bien, a consultas sobre clasificación arancelaria, establecidas en la Ley Aduanera, se pagarán por cada muestra analizada, la cuota de: \$3,436.25
 
 #### Sección Cuarta · Registro Federal de Vehículos
 
@@ -2076,11 +2053,11 @@ Por los servicios de análisis de laboratorios derivados del cumplimiento de las
 
 Por el estudio y trámite de cada solicitud de resolución relativa a los precios o montos de contraprestaciones entre partes relacionadas, se pagarán derechos conforme a la cuota
 
-de \$10,024.10
+de \$11,238.02
 
 ##### Artículo 53-H.
 
-Por cada revisión del informe anual sobre la aplicación de las resoluciones a que se refiere el artículo anterior, se pagarán derechos conforme a la cuota de \$2,004.72
+Por cada revisión del informe anual sobre la aplicación de las resoluciones a que se refiere el artículo anterior, se pagarán derechos conforme a la cuota de \$2,247.49
 
 #### Sección Novena · Otros Servicios
 
@@ -2094,11 +2071,11 @@ Por cada revisión del informe anual sobre la aplicación de las resoluciones a 
 
 ##### Artículo 53-K.
 
-Por la obtención de marbetes que se adhieran a los envases que contengan bebidas alcohólicas a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de marbetes conforme a la cuota de \$0.3078 por cada uno.
+Por la obtención de marbetes que se adhieran a los envases que contengan bebidas alcohólicas a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de marbetes conforme a la cuota de \$0.3451 por cada uno.
 
 ##### Artículo 53-L.
 
-Por la obtención de precintos que se adhieran a los envases que contengan bebidas alcohólicas a granel a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de precintos conforme a la cuota de \$1.13 por cada uno.
+Por la obtención de precintos que se adhieran a los envases que contengan bebidas alcohólicas a granel a que se refiere la Ley del Impuesto Especial sobre Producción y Servicios, se pagará el derecho de precintos conforme a la cuota de \$1.27 por cada uno.
 
 ### CAPITULO IV · De la Secretaría de Programación y Presupuesto
 
@@ -2122,25 +2099,25 @@ Se pagarán derechos en materia de energía eléctrica por los servicios que pre
 
 I. Por el análisis, evaluación de la solicitud y, en su caso, la expedición del título de permiso, con base en la capacidad de autoabastecimiento, cogeneración, pequeña producción, producción independiente, exportación e importación de energía eléctrica solicitada, de conformidad con las siguientes cuotas:
 
-a). Hasta 10 MW: \$76,860.48
+a). Hasta 10 MW: \$86,168.28
 
-b). Mayor a 10 y hasta 50 MW: \$100,301.71
+b). Mayor a 10 y hasta 50 MW: \$112,448.25
 
-c). Mayor a 50 y hasta 200 MW: \$148,314.67
+c). Mayor a 50 y hasta 200 MW: \$166,275.58
 
-d). Mayor a 200 MW: \$627,324.82
+d). Mayor a 200 MW: \$703,293.86
 
 II. Por la supervisión de los permisos de energía eléctrica, se pagará anualmente el derecho de supervisión, conforme a las siguientes cuotas:
 
-a). Hasta 3 MW . \$14,000.00
+a). Hasta 3 MW . \$15,111.60
 
-b). Mayor a 3 y hasta 10 MW \$76,740.00
+b). Mayor a 3 y hasta 10 MW \$82,833.16
 
-c). Mayor a 10 y hasta 50 MW \$189,276.00
+c). Mayor a 10 y hasta 50 MW \$204,304.51
 
-d). Mayor a 50 y hasta 200 MW \$312,772.00
+d). Mayor a 50 y hasta 200 MW \$337,606.10
 
-e). Mayor a 200 MW \$951,265.00
+e). Mayor a 200 MW \$1,026,795.44
 
 III. Por la modificación de los títulos de permiso de energía eléctrica, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -2148,11 +2125,11 @@ a). El 50 por ciento de la cuota establecida en la fracción I del presente art�
 
 b). (Se deroga).
 
-IV. Por el análisis, evaluación y, en su caso, aprobación, modificación y publicación del catálogo de precios en materia de aportaciones aplicables a los organismos a cargo de la prestación del servicio público de energía eléctrica anualmente: \$552,134.69
+IV. Por el análisis, evaluación y, en su caso, aprobación, modificación y publicación del catálogo de precios en materia de aportaciones aplicables a los organismos a cargo de la prestación del servicio público de energía eléctrica anualmente: \$618,998.20
 
 V. Aprobación o modificación de los Modelos de Convenios y Contratos para la realización de actividades reguladas en términos de la Ley de la Comisión Reguladora de
 
-Energía: \$11,042.21
+Energía: \$12,379.42
 
 ##### Artículo 56 Bis.
 
@@ -2164,37 +2141,37 @@ Se pagarán derechos en materia de gas natural por los servicios que presta la C
 
 I. Por el análisis, evaluación de la solicitud y, en su caso, la expedición del título de permiso relacionados con la distribución, almacenamiento o transporte de gas natural, de conformidad con las siguientes cuotas:
 
-a). Permisos de distribución de gas natural \$512,348.00
+a). Permisos de distribución de gas natural \$553,028.43
 
-b). Permisos de transporte de gas natural para usos propios en su modalidad de sociedades de autoabastecimiento \$311,459.00
+b). Permisos de transporte de gas natural para usos propios en su modalidad de sociedades de autoabastecimiento \$336,188.84
 
-c). Permisos de transporte de gas natural de acceso abierto \$512,348.00
+c). Permisos de transporte de gas natural de acceso abierto \$553,028.43
 
-d). Permisos de transporte de gas natural para usos propios \$253,868.00
+d). Permisos de transporte de gas natural para usos propios \$274,025.12
 
-e). Tratándose de permisos para el almacenamiento de gas natural: \$3,312,734.16
+e). Tratándose de permisos para el almacenamiento de gas natural: \$3,713,906.27
 
 f). Tratándose de permisos de almacenamiento de gas natural para usos
 
-propios: \$128,930.64
+propios: \$144,544.14
 
 II. Por la supervisión de los permisos de gas natural, se pagará anualmente el derecho, conforme a las siguientes cuotas:
 
-a). Permisos de distribución de gas natural \$405,277.00
+a). Permisos de distribución de gas natural \$437,455.99
 
-b). Permisos de transporte de gas natural de acceso abierto \$367,708.00
+b). Permisos de transporte de gas natural de acceso abierto \$396,904.02
 
-c). Permisos de almacenamiento de gas natural \$493,183.00
+c). Permisos de almacenamiento de gas natural \$532,341.73
 
-d). Permisos de transporte de gas natural para usos propios \$144,471.00
+d). Permisos de transporte de gas natural para usos propios \$155,942.00
 
-e). Permisos de almacenamiento de gas natural para usos propios \$93,863.00
+e). Permisos de almacenamiento de gas natural para usos propios \$101,315.72
 
-f). Permisos de transporte de gas natural para usos propios en su modalidad de sociedades de autoabastecimiento \$187,032.00
+f). Permisos de transporte de gas natural para usos propios en su modalidad de sociedades de autoabastecimiento \$201,882.34
 
 III. Por la modificación del permiso de distribución, transporte o almacenamiento de gas
 
-natural que por concepto de la revisión periódica al término de cada periodo de cinco años realice la Comisión Reguladora de Energía, de conformidad a las disposiciones legales aplicables \$343,411.00
+natural que por concepto de la revisión periódica al término de cada periodo de cinco años realice la Comisión Reguladora de Energía, de conformidad a las disposiciones legales aplicables \$370,677.83
 
 IV. Por la modificación de los títulos de permiso de gas natural, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -2212,33 +2189,33 @@ I. Por el análisis, evaluación de la solicitud y, en su caso, la expedición d
 
 a). Permisos para la distribución de gas licuado de petróleo por medio
 
-de ductos \$503,844.00
+de ductos \$543,849.21
 
 b). Permisos para el transporte de gas licuado de petróleo por medio
 
-de ductos \$503,844.00
+de ductos \$543,849.21
 
 c). Permisos para el transporte de gas licuado de petróleo por ductos para
 
-autoconsumo \$190,402.00
+autoconsumo \$205,519.92
 
-d). Permisos para el almacenamiento de gas licuado de petróleo mediante planta de suministro o depósito \$503,844.00
+d). Permisos para el almacenamiento de gas licuado de petróleo mediante planta de suministro o depósito \$543,849.21
 
 II. Por la supervisión de los permisos en materia de gas licuado de petróleo, se pagará anualmente el derecho de supervisión conforme a las siguientes cuotas:
 
 a). Permisos para la distribución de gas licuado de petróleo por medio
 
-de ductos \$405,277.00
+de ductos \$437,455.99
 
 b). Permisos para el transporte de gas licuado de petróleo por medio de
 
-ductos \$367,708.00
+ductos \$396,904.02
 
 c). Permisos para el transporte de gas licuado de petróleo por ductos para
 
-autoconsumo \$144,471.00
+autoconsumo \$155,942.00
 
-d). Permisos para el almacenamiento de gas licuado de petróleo mediante planta de suministro o depósito \$493,166.00
+d). Permisos para el almacenamiento de gas licuado de petróleo mediante planta de suministro o depósito \$532,323.38
 
 III. Por la modificación de los títulos de permiso de gas licuado de petróleo, se pagarán derechos conforme a las siguientes cuotas:
 
@@ -2250,53 +2227,53 @@ b). (Se deroga).
 
 Por la supervisión de la operación y el mantenimiento de las actividades de transporte y distribución por medio de ductos de los productos que se obtengan de la refinación del petróleo y de los petroquímicos básicos, así como de los sistemas de almacenamiento que se encuentren directamente vinculados a éstos, Petróleos Mexicanos y sus organismos subsidiarios pagarán anualmente derechos conforme a las siguientes cuotas:
 
-I. Por las terminales de almacenamiento y recepción \$493,166.00
+I. Por las terminales de almacenamiento y recepción \$532,323.38
 
 II. Por los ductos interconectados a las terminales de almacenamiento
 
-y recepción \$397,708.00
+y recepción \$429,286.02
 
-III. Por otros sistemas de transporte por medio de ductos \$144,471.00
+III. Por otros sistemas de transporte por medio de ductos \$155,942.00
 
 ##### Artículo 58-B.
 
 Por el análisis y, en su caso, la expedición de la resolución sobre las propuestas de Petróleos Mexicanos y sus organismos subsidiarios, dichos organismos pagarán derechos conforme a las siguientes cuotas:
 
-I. Respecto de los términos y condiciones de las ventas de primera mano del gas, del combustóleo y de los petroquímicos básicos \$495,275.00
+I. Respecto de los términos y condiciones de las ventas de primera mano del gas, del combustóleo y de los petroquímicos básicos \$534,599.84
 
 II. Respecto de los términos y condiciones del transporte y distribución por medio de ductos de los productos que se obtengan de la refinación del petróleo y de los petroquímicos básicos; así como los sistemas de almacenamiento que se encuentren directamente vinculados
 
-a éstos, o que forman parte integral de las terminales de importación o distribución de dichos productos \$504,464.00
+a éstos, o que forman parte integral de las terminales de importación o distribución de dichos productos \$544,518.44
 
 ##### Artículo 59.
 
 Por los servicios que proporciona la Dirección General de Gas L.P., referentes a la recepción y análisis de solicitudes y expedición de registros, autorizaciones, permisos y certificaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el otorgamiento del certificado de cumplimiento de las Normas Oficiales Mexicanas a través de pruebas periódicas al producto o verificación mediante el sistema de calidad de la línea de producción \$4,944.43
+I. Por el otorgamiento del certificado de cumplimiento de las Normas Oficiales Mexicanas a través de pruebas periódicas al producto o verificación mediante el sistema de calidad de la línea de producción \$5,543.20
 
-II. Por el análisis de la solicitud y, en su caso, por el otorgamiento de permisos señalados en el Reglamento de Gas Licuado de Petróleo, con excepción de los otorgados por la Comisión Reguladora de Energía \$17,899.58
+II. Por el análisis de la solicitud y, en su caso, por el otorgamiento de permisos señalados en el Reglamento de Gas Licuado de Petróleo, con excepción de los otorgados por la Comisión Reguladora de Energía \$20,067.22
 
-III. Por la modificación de las condiciones originales a los permisos otorgados, derivadas de cada uno de los avisos, así como por el análisis de cada solicitud y, en su caso, el otorgamiento de autorizaciones \$1,308.96
+III. Por la modificación de las condiciones originales a los permisos otorgados, derivadas de cada uno de los avisos, así como por el análisis de cada solicitud y, en su caso, el otorgamiento de autorizaciones \$1,467.48
 
 Tratándose de la autorización para instalar bodegas de distribución adicionales, se pagarán derechos por cada solicitud, independientemente del número de bodegas que se incluyan en la misma.
 
 IV. Por los servicios de verificación establecidos en la Ley Reglamentaria del Artículo 27 Constitucional en el ramo del Petróleo, pagarán derechos por hora de
 
-verificación \$715.90
+verificación \$802.60
 
-V. Por el estudio y trámite y, en su caso, la obtención del registro como empresa con equipo certificado, taller de equipos de carburación o centros de destrucción \$1,175.00
+V. Por el estudio y trámite y, en su caso, la obtención del registro como empresa con equipo certificado, taller de equipos de carburación o centros de destrucción \$1,317.29
 
 ##### Artículo 60.
 
 Por el análisis de la solicitud y, en su caso, por el otorgamiento de aprobaciones que emita la Secretaría de Energía, como Unidades de Verificación, Laboratorios de Pruebas u Organismos de Certificación, para el cumplimiento de las normas oficiales mexicanas, se pagarán derechos por cada solicitud, independientemente del número de aprobaciones emitidas, con la siguiente
 
-cuota: \$3,157.00
+cuota: \$3,539.31
 
 ##### Artículo 61.
 
 Por el análisis de la solicitud y, en su caso, la autorización que emita la Secretaría de Energía, para utilizar o aplicar materiales, equipos, procesos, métodos de prueba, mecanismos, procedimientos o tecnologías alternativos en las normas oficiales mexicanas a que se refiere el artículo 49 de la Ley Federal sobre Metrología y Normalización se pagarán derechos con la siguiente
 
-cuota: \$1,950.00
+cuota: \$2,186.15
 
 ##### Artículo 61-A.
 
@@ -2312,11 +2289,11 @@ cuota: \$1,950.00
 
 ##### Artículo 61-D.
 
-Por el análisis, evaluación de la solicitud y, en su caso, la expedición del título de permiso o autorización, de recuperación y aprovechamiento de gas asociado a los yacimientos de carbón mineral, se pagarán derechos conforme a la cuota de: \$50,000.00
+Por el análisis, evaluación de la solicitud y, en su caso, la expedición del título de permiso o autorización, de recuperación y aprovechamiento de gas asociado a los yacimientos de carbón mineral, se pagarán derechos conforme a la cuota de: \$55,070.00
 
 ##### Artículo 61-E.
 
-Por la recepción y análisis de la solicitud y, en su caso, por la expedición de permisos para la producción, almacenamiento, transporte y comercialización de bioenergéticos, se pagarán derechos, por cada uno, conforme a la cuota de \$10,848.00
+Por la recepción y análisis de la solicitud y, en su caso, por la expedición de permisos para la producción, almacenamiento, transporte y comercialización de bioenergéticos, se pagarán derechos, por cada uno, conforme a la cuota de \$11,709.33
 
 Tratándose de solicitudes para la autorización de prórroga, transferencia y modificación de los términos y condiciones originales de los permisos señalados en el párrafo anterior se pagarán derechos, por cada una, conforme a la cuota a que se refiere el citado párrafo.
 
@@ -2339,13 +2316,13 @@ Por el estudio, trámite y resolución de cada solicitud de concesión o asignac
 | Rango de Superficie<br>(Hectáreas) |  |  |  |
 | Límites |  |  |  |
 | Inferior | Superior | Cuota Fija | Cuota Adicional por Hectárea Excedente del Límite Inferior |
-| 1 | 30 | \$443.41 | \$7.21 |
-| 31 | 100 | \$671.46 | \$13.41 |
-| 101 | 500 | \$1,646.32 | \$32.58 |
-| 501 | 1,000 | \$15,371.97 | \$42.48 |
-| 1,001 | 5,000 | \$42,818.30 | \$2.5723 |
-| 5,001 | 50,000 | \$54,348.65 | \$1.8437 |
-| 50,001 | en adelante | \$137,790.24 | \$1.7002 |
+| 1 | 30 | \$497.11 | \$8.08 |
+| 31 | 100 | \$752.77 | \$15.03 |
+| 101 | 500 | \$1,845.69 | \$36.53 |
+| 501 | 1,000 | \$17,233.52 | \$47.62 |
+| 1,001 | 5,000 | \$48,003.60 | \$2.8838 |
+| 5,001 | 50,000 | \$60,930.27 | \$2.0670 |
+| 50,001 | en adelante | \$154,476.64 | \$1.9061 |
 
 Por el estudio, trámite y resolución de cada solicitud de prórroga de concesión minera, se pagará por concepto de derechos el 50% de la cantidad que resulte de aplicar la tabla anterior.
 
@@ -2359,29 +2336,41 @@ Por el estudio y trámite de las solicitudes relativas al ejercicio de los derec
 
 I.- (Se deroga)
 
-II.- Reducción, división, identificación o unificación de superficie \$1,922.02
+II. Reducción, división, identificación o unificación de superficie \$2,000.00
 
-III.- Agrupamiento de concesiones mineras, la incorporación o separación de éstas a uno o más de ellos \$273.01
+III. Agrupamiento de concesiones mineras, la incorporación o separación de éstas a uno o más de ellos \$1,000.00
 
-IV.- Expedición de duplicado del título de concesión o asignación minera \$328.13
+IV. Expedición de duplicado del título de concesión o asignación minera \$500.00
 
-V. (Se deroga).
+V. Inscripción en el registro de peritos mineros \$500.00
 
 ##### Artículo 65.
 
-(Se deroga).
+Por el estudio y trámite de actos, contratos o convenios sujetos a inscripción en el Registro Público de Minería, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Inscripción de actos, contratos o convenios relativos a la transmisión de la titularidad de concesiones mineras o de los derechos que de ellas deriven \$1,000.00
+
+II. Cancelación de las inscripciones relativas a los actos, contratos o convenios a que alude la fracción anterior \$500.00
+
+III. Inscripción de Sociedades mineras \$2,000.00
+
+IV. Inscripción de las modificaciones estatutarias de dichas sociedades \$1,000.00
+
+V. Avisos notariales preventivos \$500.00
+
+VI. Anotaciones preventivas para interrumpir la cancelación de las inscripciones de contratos o convenios sujetos a temporalidad \$500.00
+
+VII. Revisión de la documentación que consigne las correcciones o aclaraciones requeridas para la inscripción o cancelación de los actos, contratos o convenios mencionados en las fracciones anteriores \$500.00
 
 ##### Artículo 66.
 
 Por la expedición de planos de la cartografía minera, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por cada plano a escala 1:50,000 que corresponda a las hojas topográficas del Instituto Nacional de Estadística, Geografía e Informática. \$2,743.98
+I. Por cada plano a escala 1:50,000 que corresponda a las hojas topográficas del Instituto Nacional de Estadística y Geografía \$3,000.00
 
-II.- Por cada porción de las hojas anteriores de 5 minutos de latitud y de
+II. Por cada porción de las hojas anteriores de 5 minutos de latitud y de longitud \$500.00
 
-longitud \$273.01
-
-III.- Por cada porción a que se refiere la fracción anterior a escala 1:25,000 \$1,097.49
+III. Por cada porción a que se refiere la fracción anterior a escala 1:25,000 \$1,900.00
 
 ##### Artículo 67.
 
@@ -2427,29 +2416,29 @@ Por recepción y estudio de solicitudes y expedición de resoluciones específic
 
 I.- Suscripción o adquisición de acciones o partes sociales de sociedades por constituir o ya constituidas y establecimiento de sucursales para realizar actividades o adquisiciones con regulación específica y en las que la inversión extranjera participe en más del
 
-49% \$5,045.53
+49% \$5,656.54
 
-II.- Constitución de fideicomisos de acciones o partes sociales, por virtud de los cuales se deriven derechos en favor de la inversión extranjera \$5,045.53
+II.- Constitución de fideicomisos de acciones o partes sociales, por virtud de los cuales se deriven derechos en favor de la inversión extranjera \$5,656.54
 
-III.- Por afectación de acciones para que instituciones fiduciarias emitan instrumentos de inversión neutra, o la emisión de series especiales de acciones neutras por parte de sociedades mexicanas \$4,894.36
+III.- Por afectación de acciones para que instituciones fiduciarias emitan instrumentos de inversión neutra, o la emisión de series especiales de acciones neutras por parte de sociedades mexicanas \$5,487.07
 
-IV.- Entrada a nuevos campos de actividad económica, en donde se requiera resolución favorable de la Comisión Nacional de Inversiones Extranjeras \$968.32
+IV.- Entrada a nuevos campos de actividad económica, en donde se requiera resolución favorable de la Comisión Nacional de Inversiones Extranjeras \$1,085.58
 
 V.- Autorización para la inscripción de personas morales extranjeras en el Registro Público de la Propiedad y el Comercio, o para su establecimiento en la República
 
-Mexicana \$1,417.13
+Mexicana \$1,588.74
 
-VI.- Replanteamiento a resoluciones específicas o autorizaciones y exención de cumplimiento de programas y compromisos \$4,847.11
+VI.- Replanteamiento a resoluciones específicas o autorizaciones y exención de cumplimiento de programas y compromisos \$5,434.10
 
-VII.- Reconsideraciones o revisiones de resoluciones específicas \$580.92
+VII.- Reconsideraciones o revisiones de resoluciones específicas \$651.27
 
-VIII.- Por recepción, estudio o resolución de consultas o confirmaciones de criterio que se presenten sobre la legislación aplicable en materia de inversión extranjera \$486.43
+VIII.- Por recepción, estudio o resolución de consultas o confirmaciones de criterio que se presenten sobre la legislación aplicable en materia de inversión extranjera \$545.34
 
 IX.- Por recepción y estudio de solicitudes para el otorgamiento de prórrogas:
 
-a).- Por la primera prórroga \$486.43
+a).- Por la primera prórroga \$545.34
 
-b).- Por la segunda y ulteriores prórrogas \$973.03
+b).- Por la segunda y ulteriores prórrogas \$1,090.86
 
 X.- (Se deroga).
 
@@ -2471,7 +2460,7 @@ XIII.- (Se deroga).
 
 ##### Artículo 73-A.
 
-Por el trámite y, en su caso, registro y autorización para el uso de las marcas y contraseñas oficiales, se pagarán derechos conforme a la cuota de: \$448.20
+Por el trámite y, en su caso, registro y autorización para el uso de las marcas y contraseñas oficiales, se pagarán derechos conforme a la cuota de: \$502.48
 
 ##### Artículo 73-B.
 
@@ -2487,23 +2476,13 @@ Cuando para la prestación de los servicios a que se refiere esta Sección, se r
 
 ##### Artículo 73-E.
 
-Por el registro y autorización de técnico responsable para la proyección y construcción de instalaciones que utilicen y aprovechen energía eléctrica, se pagarán las siguientes cuotas:
-
-I.- Ingeniero titulado con estudios de subestaciones, líneas de transmisión y distribución de instalaciones en fuerza y alumbrado \$1,454.95
-
-II.- Pasante de ingeniería o técnico a nivel vocacional con estudios de subestaciones, líneas de transmisión y distribución e instalaciones en fuerza y alumbrado \$1,162.06
-
-III.- Técnico a nivel secundaria con estudios de instalaciones en fuerza y
-
-alumbrado \$727.36
-
-Por el refrendo del registro a que se refiere este artículo se pagará el 50% de la cuota del derecho que corresponda.
+(Se deroga).
 
 ##### Artículo 73-F.
 
 Por la autorización para el uso de hologramas con que marcarán las obras o instalaciones que dictaminen las unidades de verificación acreditadas en materia de gas durante el desarrollo de sus actividades deverificación, se pagará el derecho de normas conforme a la cuota
 
-de \$472.22
+de \$529.41
 
 #### SECCIÓN QUINTA · Permisos de Importación
 
@@ -2545,19 +2524,19 @@ de \$472.22
 
 Por los servicios en materia de acreditación de prestador de servicio de certificación para la emisión de certificados digitales, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el trámite y estudio de la solicitud para acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$36,242.94
+I. Por el trámite y estudio de la solicitud para acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$40,631.96
 
-II. Por la acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$173,671.88
+II. Por la acreditación como prestador del servicio de certificación para la emisión de certificados digitales \$194,703.54
 
-III. Por el cese voluntario como prestador del servicio de certificación para la emisión de certificados digitales \$127,305.35
+III. Por el cese voluntario como prestador del servicio de certificación para la emisión de certificados digitales \$142,722.03
 
-IV. Por el examen para encargado de identificación como prestador del servicio de certificación para la emisión de certificados digitales \$3,628.03
+IV. (Se deroga).
 
 V. Por el trámite y estudio de la solicitud para la acreditación de un prestador de servicios de certificación para la emisión de certificados digitales, para el servicio de conservación de mensajes de datos u otros servicios adicionales relativos a la firma
 
-electrónica \$18,218.45
+electrónica \$20,424.70
 
-VI. Por la acreditación de un prestador de servicios de certificación para la emisión de certificados digitales, para el servicio de conservación de mensajes de datos u otros servicios adicionales relativos a la firma electrónica \$111,860.19
+VI. Por la acreditación de un prestador de servicios de certificación para la emisión de certificados digitales, para el servicio de conservación de mensajes de datos u otros servicios adicionales relativos a la firma electrónica \$125,406.46
 
 #### Sección Octava · Verificación de Instrumentos de Medir
 
@@ -2665,27 +2644,27 @@ IV.- Por el cumplimiento de disposiciones especiales, tendientes a proteger la s
 
 Por la expedición de certificados zoosanitarios y fitosanitarios, se pagará el derecho de certificación en materia de sanidad agropecuaria, conforme a las siguientes cuotas:
 
-I.- Por cada certificado fitosanitario para la movilización nacional de productos y subproductos vegetales sujetos a regulación fitosanitaria \$75.01
+I.- Por cada certificado fitosanitario para la movilización nacional de productos y subproductos vegetales sujetos a regulación fitosanitaria \$84.09
 
-II.- Por cada certificado zoosanitario para la movilización nacional de animales vivos, productos y subproductos animales, sujetos a regulación zoosanitaria \$75.01
+II.- Por cada certificado zoosanitario para la movilización nacional de animales vivos, productos y subproductos animales, sujetos a regulación zoosanitaria \$84.09
 
-III.- Por cada certificado fitosanitario internacional para la exportación de vegetales, sus productos y subproductos \$375.78
+III.- Por cada certificado fitosanitario internacional para la exportación de vegetales, sus productos y subproductos \$421.29
 
-IV.- Por cada certificado zoosanitario para la exportación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$375.78
+IV.- Por cada certificado zoosanitario para la exportación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$421.29
 
-V. Por cada certificado fitosanitario internacional para la importación de vegetales, sus productos y subproductos \$1,620.41
+V. Por cada certificado fitosanitario internacional para la importación de vegetales, sus productos y subproductos \$1,816.64
 
-VI. Por cada certificado zoosanitario internacional para la importación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$1,620.41
+VI. Por cada certificado zoosanitario internacional para la importación de animales vivos, sus productos y subproductos, así como productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales y consumo por éstos \$1,816.64
 
 VII. Por cada certificación de la calidad zoosanitaria de un establecimiento Tipo Inspección Federal, cuando sea realizada por la Comisión Nacional de Sanidad
 
-Agropecuaria \$14,789.93
+Agropecuaria \$16,580.99
 
-VIII.- Por la certificación fitosanitaria de viveros, invernaderos, industrializadoras y empacadoras de productos regulados, despepitadoras de algodón, beneficiadoras de café, unidades de tratamiento hidrotérmico, empresas de tratamiento cuarentenario, centros de acopio de granos y semillas regulados \$726.66
+VIII.- Por la certificación fitosanitaria de viveros, invernaderos, industrializadoras y empacadoras de productos regulados, despepitadoras de algodón, beneficiadoras de café, unidades de tratamiento hidrotérmico, empresas de tratamiento cuarentenario, centros de acopio de granos y semillas regulados \$814.66
 
-Por duplicado o renovación de los certificados a que se refiere este artículo, así como por la renovación de la certificación a que se refieren las fracciones VII y VIII, se pagará el 50% de la cuota correspondiente.
+Por duplicado, renovación o modificación de cada certificado a que se refiere este artículo se pagará el 50% de la cuota correspondiente.
 
-No se pagará el derecho a que se refiere este artículo por los animales y vegetales, así como sus productos y subproductos que se importen o exporten en forma temporal, así como mascotas, animales de compañía, perros guías para invidentes, muestras médicas y comerciales.
+No se pagará el derecho a que se refiere este artículo por los animales y vegetales, sus productos y subproductos que se importen o exporten en forma temporal; mascotas y perros guías para invidentes; muestras médicas y comerciales; así como por las mercancías originarias de México que hubieren sido retornadas por causas no imputables al exportador.
 
 ##### Artículo 86-B.
 
@@ -2697,7 +2676,7 @@ Por los servicios técnicos que soliciten las empresas que realicen actividades 
 
 I.- Por el dictamen técnico de efectividad biológica de plaguicidas agrícolas o
 
-pecuarios. \$1,816.72
+pecuarios. \$2,036.72
 
 II. (Se deroga).
 
@@ -2705,27 +2684,27 @@ III. (Se deroga).
 
 ##### Artículo 86-D.
 
-Por la aprobación para el funcionamiento de los siguientes establecimientos u organismos, se pagará el derecho de aprobación en materia de sanidad agropecuaria, conforme a las siguientes cuotas:
+Por el estudio, trámite y, en su caso, la aprobación o autorización para el funcionamiento de órganos de coadyuvancia se pagará el derecho de aprobación o autorización en materia de sanidad agropecuaria conforme a las siguientes cuotas:
 
-I.- Organismos de normalización \$34,332.85
+I. Personas Físicas: Médico Veterinario Responsable o Tercero Especialista \$626.38
 
-II.- Organismos de certificación \$66,410.34
+II.- Organismos de certificación \$74,452.63
 
 III.- Unidades de verificación:
 
-a).- Personas físicas \$626.38
+a).- Personas físicas \$702.23
 
-b).- Personas morales \$5,072.12
+b).- Personas morales \$5,686.35
 
-IV.- Laboratorios de pruebas \$2,004.72
+IV.- Laboratorios de pruebas \$2,247.49
 
-V.- Médicos veterinarios para brindar servicios de asistencia técnica y capacitación zoosanitaria a los productores \$626.38
+V. (Se deroga).
 
-Por duplicado o refrendo de la aprobación a que se refiere este artículo se pagará el 50% de la cuota correspondiente.
+(Se deroga segundo párrafo).
 
 ##### Artículo 86-D-1.
 
-Por el estudio y análisis de la solicitud y, en su caso, la autorización para funcionar como laboratorio zoosanitario para diagnóstico o laboratorio zoosanitario de constatación, se pagarán derechos conforme a la cuota de \$4,990.00
+Por el estudio y análisis de la solicitud y, en su caso, la autorización para funcionar como laboratorio zoosanitario para diagnóstico o laboratorio zoosanitario de constatación, se pagarán derechos conforme a la cuota de \$5,386.21
 
 ##### Artículo 86-E.
 
@@ -2733,7 +2712,7 @@ Por la expedición de los documentos que contengan los requisitos técnicos fito
 
 I.- Por la expedición del formato de requisitos técnico-fitosanitarios para
 
-importación \$250.49
+importación \$280.82
 
 II. (Se deroga).
 
@@ -2743,7 +2722,7 @@ II. (Se deroga).
 
 ##### Artículo 86-G.
 
-Por cada visita de inspección veterinaria oficial realizada a establecimientos Tipo Inspección Federal para obtener la autorización de exportación de carne y productos cárnicos, se pagará el derecho por inspección veterinaria oficial, conforme a la cuota de \$983.53
+Por cada visita de inspección veterinaria oficial realizada a establecimientos Tipo Inspección Federal para obtener la autorización de exportación de carne y productos cárnicos, se pagará el derecho por inspección veterinaria oficial, conforme a la cuota de \$1,102.64
 
 ##### Artículo 86-H.
 
@@ -2757,37 +2736,37 @@ Por los servicios que se presten al obtentor de variedades vegetales, se pagará
 
 I.- Por el estudio y trámite de la solicitud de protección de derechos del
 
-obtentor \$11,778.37
+obtentor \$13,204.73
 
-II.- Por la expedición de la constancia de presentación \$626.38
+II.- Por la expedición de la constancia de presentación \$702.23
 
-III.- Por la expedición del título del obtentor. \$5,763.76
+III.- Por la expedición del título del obtentor. \$6,461.75
 
-IV.- Por el reconocimiento del derecho de prioridad \$626.38
+IV.- Por el reconocimiento del derecho de prioridad \$702.23
 
-V.- Por cambio de denominación \$1,591.25
+V.- Por cambio de denominación \$1,783.95
 
 ##### Artículo 88.
 
 Por los servicios de registro de actos jurídicos relacionados con el obtentor de variedades vegetales, se pagará el derecho del obtentor, conforme las siguientes cuotas:
 
-I. Por el registro de sucesión de los derechos de protección \$1,113.70
+I. Por el registro de sucesión de los derechos de protección \$1,248.57
 
-II. Por cada copia certificada del título \$318.07
+II. Por cada copia certificada del título \$356.59
 
-III. Por el registro de la transmisión total o parcial del derecho \$585.00
+III. Por el registro de la transmisión total o parcial del derecho \$631.45
 
-IV. Copia de la caracterización de la variedad protegida \$318.11
+IV. Copia de la caracterización de la variedad protegida \$356.63
 
 V. Por la presentación de correcciones e información adicional por causa imputable al
 
-usuario \$206.69
+usuario \$231.72
 
 ##### Artículo 89.
 
 Por el refrendo anual del título de protección de los derechos del obtentor de variedades vegetales de cualquier especie, se pagará el derecho del obtentor, conforme a la cuota
 
-de: \$2,458.04
+de: \$2,755.71
 
 ##### Artículo 89-A.
 
@@ -2801,25 +2780,25 @@ Se pagará el 50% del monto del derecho correspondiente a que se refiere esta Se
 
 Por los servicios de certificación sobre producción de semillas, se pagará el derecho de certificación de semilla conforme a lo siguiente:
 
-I. Por la expedición de certificado de origen para exportación, por cada uno \$276.98
+I. Por la expedición de certificado de origen para exportación, por cada uno \$310.52
 
-II. Por la expedición de certificados de calidad, por etiqueta \$1.0892
+II. Por la expedición de certificados de calidad, por etiqueta \$1.2211
 
 III. Por la autorización a personas físicas o morales como organismos de certificación de semillas o como mantenedores de la identidad varietal:
 
-a) Autorización \$7,518.01
+a) Autorización \$8,428.44
 
-b).- Por refrendo anual \$3,758.93
+b).- Por refrendo anual \$4,214.14
 
 c).- (Se deroga).
 
-IV. Por el estudio de la solicitud y, en su caso, la inscripción en el catálogo de variedades factibles de certificación \$230.98
+IV. Por el estudio de la solicitud y, en su caso, la inscripción en el catálogo de variedades factibles de certificación \$258.95
 
-V. Por la expedición del certificado internacional de calidad de semilla, por etiqueta \$3.00
+V. Por la expedición del certificado internacional de calidad de semilla, por etiqueta \$3.24
 
 VI. Por la expedición de certificado internacional de calidad, para semilla finalmente
 
-no certificada \$300.00
+no certificada \$323.82
 
 #### SECCIÓN CUARTA · Sanidad Acuícola
 
@@ -2827,43 +2806,43 @@ no certificada \$300.00
 
 Por la expedición de cada certificado de sanidad acuícola, se pagará el derecho de certificación de sanidad acuícola, conforme a las siguientes cuotas:
 
-I. Para importación de especies acuáticas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$1,700.00
+I. Para importación de especies acuáticas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$1,834.98
 
 II. Para exportación de especies acuáticas, sus productos y subproductos, así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas
 
-especies \$500.00
+especies \$539.70
 
 III. Para tránsito internacional de especies acuáticas, sus productos y subproductos,
 
-así como productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$415.00
+así como productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$447.95
 
 IV. Para movilización de especies acuícolas vivas, sus productos y subproductos,
 
-así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$400.00
+así como de productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies \$431.76
 
 V. Para establecimientos en operación en los que se produzcan, procesen,
 
-comercialicen, transporten y almacenen, productos y subproductos acuícolas, así como productos químicos, biológicos, farmacéuticos y alimenticios para el uso o consumo de dichas especies \$2,200.00
+comercialicen, transporten y almacenen, productos y subproductos acuícolas, así como productos químicos, biológicos, farmacéuticos y alimenticios para el uso o consumo de dichas especies \$2,374.68
 
 VI. Para uso y aplicación de antibióticos, medicamentos veterinarios, aditivos y demás
 
-sustancias químicas a los organismos de cultivo \$970.00
+sustancias químicas a los organismos de cultivo \$1,047.02
 
 VII. Para introducción de especies acuícolas vivas a un cuerpo de agua de jurisdicción
 
-federal \$400.00
+federal \$431.76
 
-VIII. Para instalaciones en las que se realicen actividades acuícolas \$2,200.00
+VIII. Para instalaciones en las que se realicen actividades acuícolas \$2,374.68
 
 IX. Para especies acuáticas vivas capturadas de poblaciones naturales que se destinen
 
-a la acuacultura \$400.00
+a la acuacultura \$431.76
 
-X. Para unidades de cuarentena \$2,200.00
+X. Para unidades de cuarentena \$2,374.68
 
 ##### Artículo 90-B.
 
-Por el estudio de la solicitud y, en su caso, la expedición del certificado de libre venta o de origen o de regulación vigente para empresas y productos regulados, para especies acuáticas, sus productos y subproductos, productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies, se pagarán derechos, por cada uno, conforme a la cuota de \$400.00
+Por el estudio de la solicitud y, en su caso, la expedición del certificado de libre venta o de origen o de regulación vigente para empresas y productos regulados, para especies acuáticas, sus productos y subproductos, productos biológicos, químicos, farmacéuticos o alimenticios para uso o consumo de dichas especies, se pagarán derechos, por cada uno, conforme a la cuota de \$431.76
 
 ##### Artículo 90-C.
 
@@ -2883,13 +2862,13 @@ Por el estudio de la solicitud y, en su caso, la expedición del certificado de 
 
 Por los servicios de recepción y análisis de la solicitud y, en su caso, la expedición de permisos en materia de organismos genéticamente modificados, se pagará el derecho por actividades relacionadas con la liberación al ambiente, conforme a las siguientes cuotas:
 
-I. Por el permiso de liberación experimental al ambiente de organismos genéticamente modificados, incluyendo su importación \$41,681.00
+I. Por el permiso de liberación experimental al ambiente de organismos genéticamente modificados, incluyendo su importación \$44,990.47
 
-II. Por el permiso de liberación al ambiente en programa piloto de organismos genéticamente modificados, incluyendo su importación \$41,681.00
+II. Por el permiso de liberación al ambiente en programa piloto de organismos genéticamente modificados, incluyendo su importación \$44,990.47
 
-III. Por el permiso de liberación comercial al ambiente de organismos genéticamente modificados, incluyendo su importación \$41,681.00
+III. Por el permiso de liberación comercial al ambiente de organismos genéticamente modificados, incluyendo su importación \$44,990.47
 
-Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota de \$12,990.00
+Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota de \$14,021.41
 
 ##### Artículo 90-G.
 
@@ -2909,7 +2888,7 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 Por la verificación e inspección de las instalaciones que constituyen las redes de los servicios de telecomunicaciones, solicitada expresamente por los concesionarios, permisionarios y asignatarios, se pagará el derecho de verificación, por cada visita, conforme a la cuota
 
-de \$7,106.46
+de \$7,967.05
 
 Las verificaciones realizadas a usuarios del servicio de aficionados o radioaficionados, a usuarios de banda civil o a usuarios de bandas de uso libre, que conforme a esta Ley, no están obligados al pago de derechos por el uso del espectro, no causarán este derecho de verificación.
 
@@ -2925,33 +2904,33 @@ Las verificaciones realizadas a usuarios del servicio de aficionados o radioafic
 
 Por el estudio de la solicitud, expedición de título y prórroga de concesiones para el uso, aprovechamiento o explotación de frecuencias o bandas de frecuencias en el territorio nacional, independientemente de la contraprestación a que se refiere el artículo 14 de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la documentación inherente a la solicitud para obtener uno o más títulos de concesión \$26,664.98
+I. Por el estudio de la documentación inherente a la solicitud para obtener uno o más títulos de concesión \$29,894.11
 
-II. Por la expedición del título de concesión, por cada uno \$19,172.99
+II. Por la expedición del título de concesión, por cada uno \$21,494.84
 
-III. Por el estudio de la solicitud de prórroga del título de concesión \$10,949.14
+III. Por el estudio de la solicitud de prórroga del título de concesión \$12,275.08
 
-IV. Por la autorización de prórroga de concesión \$8,605.61
+IV. Por la autorización de prórroga de concesión \$9,647.75
 
 ##### Artículo 94.
 
 Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la instalación, operación o explotación de redes públicas de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$30,344.94
+I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$34,019.71
 
-II. Por la expedición del título de concesión \$34,319.28
+II. Por la expedición del título de concesión \$38,475.34
 
-III. Por el estudio de la solicitud de prórroga del título de concesión \$21,441.77
+III. Por el estudio de la solicitud de prórroga del título de concesión \$24,038.37
 
-IV.- Por la autorización de prórroga de concesión. \$18,176.27
+IV.- Por la autorización de prórroga de concesión. \$20,377.42
 
 ##### Artículo 94-A.
 
 Por el estudio de la solicitud y, en su caso, expedición del título de concesión para el uso, aprovechamiento o explotación de bandas de frecuencias para uso experimental que operen con carácter privado y sin fines de lucro, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio \$10,722.03
+I. Por el estudio \$12,020.47
 
-II. Por la autorización \$4,924.66
+II. Por la autorización \$5,521.04
 
 No pagarán este derecho las instituciones de enseñanza educativa sin fines de lucro cuando utilicen las bandas de frecuencia para investigación.
 
@@ -2959,25 +2938,25 @@ No pagarán este derecho las instituciones de enseñanza educativa sin fines de 
 
 Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la ocupación de posiciones orbitales geoestacionarias y órbitas satelitales asignadas al país y la explotación de sus respectivas frecuencias o bandas de frecuencias, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$25,102.64
+I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$28,142.57
 
-II. Por la expedición del título de concesión \$16,493.78
+II. Por la expedición del título de concesión \$18,491.18
 
-III. Por el estudio de la solicitud de prórroga del título de concesión \$8,826.77
+III. Por el estudio de la solicitud de prórroga del título de concesión \$9,895.69
 
-IV. Por la autorización de prórroga de concesión \$8,247.63
+IV. Por la autorización de prórroga de concesión \$9,246.42
 
 ##### Artículo 96.
 
 Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la explotación de los derechos de emisión y recepción de señales de frecuencias o bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en el territorio nacional, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$30,760.20
+I.- Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$34,485.26
 
-II.- Por la expedición del título de concesión \$34,475.17
+II.- Por la expedición del título de concesión \$38,650.11
 
-III.- Por el estudio de la solicitud de prórroga del título de concesión. \$18,176.27
+III.- Por el estudio de la solicitud de prórroga del título de concesión. \$20,377.42
 
-IV.- Por la autorización de prórroga de concesión. \$18,176.27
+IV.- Por la autorización de prórroga de concesión. \$20,377.42
 
 ##### Artículo 97.
 
@@ -2985,63 +2964,63 @@ Por el estudio y autorización de la solicitud de modificaciones técnicas, admi
 
 I. Por el registro de representantes o apoderados, después de los primeramente
 
-designados \$6,048.87
+designados \$6,781.39
 
 II. Por cambio en la titularidad de las concesiones:
 
-a) Por el estudio \$27,097.75
+a) Por el estudio \$30,379.29
 
-b) Por la autorización \$10,048.64
+b) Por la autorización \$11,265.53
 
 III. Por cambio en la escritura constitutiva del concesionario:
 
-a) Por el estudio \$15,403.92
+a) Por el estudio \$17,269.33
 
-b) Por la autorización \$6,849.17
+b) Por la autorización \$7,678.60
 
 IV. Por el estudio y, en su caso, autorización para prestar un servicio adicional:
 
-a) Por el estudio \$11,496.44
+a) Por el estudio \$12,888.66
 
-b) Por la autorización \$3,605.11
+b) Por la autorización \$4,041.69
 
 V. Por ampliación al área de cobertura de la red:
 
-a) Por el estudio \$9,956.37
+a) Por el estudio \$11,162.09
 
-b) Por la autorización \$3,605.11
+b) Por la autorización \$4,041.69
 
 VI. Por modificación de las características de uso, aprovechamiento o explotación de frecuencias o bandas de frecuencias concesionadas:
 
-a) Por el estudio \$8,939.73
+a) Por el estudio \$10,022.33
 
-b) Por la autorización \$3,605.11
+b) Por la autorización \$4,041.69
 
-VII. Por el estudio de prórrogas, solicitadas para el cumplimiento de obligaciones establecidas en el título de concesión y, en su caso, por la autorización de las prórrogas \$2,730.06
+VII. Por el estudio de prórrogas, solicitadas para el cumplimiento de obligaciones establecidas en el título de concesión y, en su caso, por la autorización de las prórrogas \$3,060.67
 
 VIII. Por cambio de razón social o cambio en la titularidad de acciones o partes sociales y de aportaciones de capital social de sociedades mercantiles:
 
-a). Por el estudio \$5,783.09
+a). Por el estudio \$6,483.42
 
-b). Por la autorización \$1,845.27
+b). Por la autorización \$2,068.73
 
 IX. Por el estudio y autorización de otras modificaciones de los títulos de concesión, no consideradas en las fracciones anteriores:
 
-a). Por el estudio \$8,735.32
+a). Por el estudio \$9,793.17
 
-b). Por la autorización \$3,522.69
+b). Por la autorización \$3,949.29
 
 ##### Artículo 98.
 
 Por el estudio de la solicitud, expedición y prórroga de permisos para el establecimiento, operación o explotación de una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$17,400.63
+I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$19,507.85
 
-II. Por la expedición del permiso \$19,368.69
+II. Por la expedición del permiso \$21,714.24
 
-III. Por el estudio de la solicitud de prórroga del permiso \$13,769.96
+III. Por el estudio de la solicitud de prórroga del permiso \$15,437.50
 
-IV. Por la autorización de prórroga del permiso \$11,537.83
+IV. Por la autorización de prórroga del permiso \$12,935.06
 
 ##### Artículo 99.
 
@@ -3049,35 +3028,35 @@ Por el estudio y autorización de la solicitud de modificaciones técnicas, admi
 
 I.- Por el registro de representantes o apoderados, después de los primeramente
 
-designados \$7,730.57
+designados \$8,666.74
 
 II.- Por cambio en la titularidad del permiso:
 
-a).- Por el estudio \$13,582.69
+a).- Por el estudio \$15,227.55
 
-b).- Por la autorización \$4,593.47
+b).- Por la autorización \$5,149.74
 
 III.- Por cambios en la escritura constitutiva del permisionario:
 
-a).- Por el estudio \$2,716.40
+a).- Por el estudio \$3,045.36
 
-b).- Por la autorización \$919.61
+b).- Por la autorización \$1,030.97
 
 IV.- Por ampliación al área de cobertura de los servicios:
 
-a) Por el estudio \$11,720.79
+a) Por el estudio \$13,140.18
 
-b) Por la autorización \$5,394.98
+b) Por la autorización \$6,048.31
 
-V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas \$1,606.25
+V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas \$1,800.77
 
 ##### Artículo 100.
 
 Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de permisos o autorizaciones de servicios de radiocomunicación privada incluyendo enlaces, otorgados con anterioridad a la entrada en vigor de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la autorización de modificaciones que requieran estudio técnico \$5,283.60
+I. Por la autorización de modificaciones que requieran estudio técnico \$5,923.44
 
-II. Por la autorización de modificaciones que no requieran estudio técnico \$1,883.66
+II. Por la autorización de modificaciones que no requieran estudio técnico \$2,111.77
 
 ##### Artículo 100-A.
 
@@ -3087,9 +3066,9 @@ II. Por la autorización de modificaciones que no requieran estudio técnico \$1
 
 Por el estudio de la solicitud y por la expedición del permiso para la instalación, operación o explotación de estaciones terrenas transmisoras o transreceptoras, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud y de la documentación técnica administrativa y legal inherente a la misma \$10,825.04
+I. Por el estudio de la solicitud y de la documentación técnica administrativa y legal inherente a la misma \$12,135.95
 
-II. Por la expedición del permiso \$4,949.50
+II. Por la expedición del permiso \$5,548.88
 
 III.- (Se deroga).
 
@@ -3099,27 +3078,27 @@ Por el estudio y autorización de la solicitud de modificaciones técnicas, admi
 
 I.- Por el registro de representantes o apoderados, después de los primeramente
 
-designados \$4,621.77
+designados \$5,181.47
 
 II.- Por cambio en la titularidad del permiso:
 
-a).- Por el estudio \$13,582.69
+a).- Por el estudio \$15,227.55
 
-b).- Por la autorización \$4,593.47
+b).- Por la autorización \$5,149.74
 
 III.- Por cambio en la escritura constitutiva del permisionario:
 
-a).- Por el estudio \$3,648.08
+a).- Por el estudio \$4,089.86
 
-b).- Por la autorización \$919.61
+b).- Por la autorización \$1,030.97
 
 IV.- Por cambio en las características técnicas y de operación del permiso de la estación terrena transmisora:
 
-a).- Por el estudio \$3,932.87
+a).- Por el estudio \$4,409.14
 
-b).- Por la autorización \$1,600.49
+b).- Por la autorización \$1,794.31
 
-V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas . \$1,606.25
+V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas . \$1,800.77
 
 ##### Artículo 103.
 
@@ -3133,11 +3112,11 @@ V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligacione
 
 Por el estudio de la solicitud, por el otorgamiento del título de asignación de frecuencias o bandas de frecuencias para uso oficial, incluyendo las asociadas a la capacidad satelital reservada al Estado y por la autorización de modificaciones o ampliaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud de asignación \$4,736.33
+I. Por el estudio de la solicitud de asignación \$5,309.90
 
-II. Por el otorgamiento del título de asignación \$5,708.41
+II. Por el otorgamiento del título de asignación \$6,399.70
 
-III. Por la autorización de modificaciones o ampliaciones al título de asignación \$3,380.79
+III. Por la autorización de modificaciones o ampliaciones al título de asignación \$3,790.20
 
 Los estudios para la asignación de las frecuencias que vayan a ser utilizadas durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores estarán exentas del pago del derecho previsto en este artículo.
 
@@ -3267,7 +3246,7 @@ Los estudios para la asignación de las frecuencias que vayan a ser utilizadas d
 
 ##### Artículo 120.
 
-Por el estudio de cada solicitud y expedición de la constancia de modificaciones o ampliaciones a permisos, autorizaciones o registros de servicios de telecomunicaciones, incluidos los de valor agregado, que se presten al público y que hayan sido otorgados con anterioridad a la entrada en vigor de la Ley Federal de Telecomunicaciones, se pagará la cuota de \$7,620.79
+Por el estudio de cada solicitud y expedición de la constancia de modificaciones o ampliaciones a permisos, autorizaciones o registros de servicios de telecomunicaciones, incluidos los de valor agregado, que se presten al público y que hayan sido otorgados con anterioridad a la entrada en vigor de la Ley Federal de Telecomunicaciones, se pagará la cuota de \$8,543.67
 
 ##### Artículo 120-A.
 
@@ -3291,49 +3270,49 @@ Por el estudio y autorización de la solicitud de modificaciones técnicas, admi
 
 I.- Modificación del sistema:
 
-a) Por el estudio \$13,989.55
+a) Por el estudio \$15,683.68
 
-b) Por la autorización \$2,257.54
+b) Por la autorización \$2,530.93
 
 II.- Generación de nuevos canales:
 
-a) Por el estudio \$3,223.29
+a) Por el estudio \$3,613.63
 
-b) Por la autorización \$972.03
+b) Por la autorización \$1,089.74
 
 III.- Por cambios en la escritura constitutiva del concesionario:
 
-a) Por el estudio \$3,504.17
+a) Por el estudio \$3,928.52
 
-b) Por la autorización \$1,167.94
+b) Por la autorización \$1,309.38
 
 IV.- Por el registro de representantes o apoderados, después de los primeramente
 
-designados \$1,868.64
+designados \$2,094.93
 
 V.- Por cambio en la titularidad de las concesiones, traspasos, arrendamientos o cesión de derechos en los títulos de concesión:
 
-a) Por el estudio \$7,479.20
+a) Por el estudio \$8,384.93
 
-b) Por la autorización \$807.91
+b) Por la autorización \$905.75
 
 VI.- Por cambio en la titularidad de las acciones o partes sociales y de aportaciones de capital social de sociedades mercantiles:
 
-a) Por el estudio \$5,918.42
+a) Por el estudio \$6,635.14
 
-b) Por la autorización \$1,888.44
+b) Por la autorización \$2,117.13
 
 VII.- Ampliación del sistema de otra población:
 
-a) Por el estudio \$11,367.57
+a) Por el estudio \$12,744.18
 
-b) Por la autorización \$3,471.47
+b) Por la autorización \$3,891.87
 
 VIII.- Por la autorización de prórroga de la concesión:
 
-a) Por el estudio de la solicitud de prórroga del título de concesión \$14,017.64
+a) Por el estudio de la solicitud de prórroga del título de concesión \$15,715.18
 
-b) Por la autorización de prórroga del título de concesión \$4,672.48
+b) Por la autorización de prórroga del título de concesión \$5,238.32
 
 ##### Artículo 123-A.
 
@@ -3371,61 +3350,61 @@ I. Por estaciones de radio en la banda de 535 a 1705 Kilohertz (AM), de 3 a 30 M
 
 a).- Por el estudio de la solicitud y de la documentación inherente a la
 
-misma. \$5,011.96
+misma. \$5,618.91
 
 b) (Se deroga).
 
-c).- Por expedición del título de concesión. \$9,344.93
+c).- Por expedición del título de concesión. \$10,476.60
 
 d).- Por el estudio de la documentación solicitada con motivo de la expedición del título de
 
-concesión \$2,505.91
+concesión \$2,809.38
 
 II. Por cada estudio de solicitud y documentación inherente a la misma, de cambios o modificaciones de características técnicas, administrativas o legales correspondiente a:
 
-a) Equipo de transmisión principal o auxiliar \$3,738.87
+a) Equipo de transmisión principal o auxiliar \$4,191.65
 
-b) Frecuencia \$6,229.87
+b) Frecuencia \$6,984.31
 
-c) Potencia \$6,229.87
+c) Potencia \$6,984.31
 
-d) Ubicación de los estudios \$1,557.36
+d) Ubicación de los estudios \$1,745.96
 
-e) Ubicación de la planta transmisora \$6,229.87
+e) Ubicación de la planta transmisora \$6,984.31
 
-f). Para instalar y operar un equipo complementario de zona de sombra de estaciones de radiodifusoras en FM. \$3,535.95
+f). Para instalar y operar un equipo complementario de zona de sombra de estaciones de radiodifusoras en FM. \$3,964.15
 
-g) Horario de operación de estaciones de radio moduladas en amplitud \$3,114.73
+g) Horario de operación de estaciones de radio moduladas en amplitud \$3,491.92
 
-h) Por estudio de mediciones de intensidad de campo \$54,529.56
+h) Por estudio de mediciones de intensidad de campo \$61,133.09
 
-i) Distintivo de llamada \$1,557.19
+i) Distintivo de llamada \$1,745.77
 
 j) (Se deroga).
 
-k) Escritura constitutiva de sociedades mercantiles \$4,672.24
+k) Escritura constitutiva de sociedades mercantiles \$5,238.05
 
 l) Representante o apoderado legal después del primeramente
 
-aceptado \$1,868.64
+aceptado \$2,094.93
 
-m) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$3,114.73
+m) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$3,491.92
 
-n) Titularidad de los derechos de concesión \$3,114.73
+n) Titularidad de los derechos de concesión \$3,491.92
 
-III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas autorizaciones \$7,269.91
+III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas autorizaciones \$8,150.30
 
-IV.- Por el estudio y revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se solicita refrendar \$7,357.65
+IV.- Por el estudio y revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se solicita refrendar \$8,248.66
 
-V.- Por la expedición del título del refrendo de la concesión \$7,357.65
+V.- Por la expedición del título del refrendo de la concesión \$8,248.66
 
 ##### Artículo 124-A.
 
 Por el otorgamiento de la autorización para uso y aprovechamiento de la subportadora múltiplex subordinada al canal principal de radiodifusión modulada en frecuencia, independientemente de la contraprestación que corresponda conforme al Transitorio Sexto de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por el estudio técnico y legal de la solicitud \$3,738.87
+I.- Por el estudio técnico y legal de la solicitud \$4,191.65
 
-II.- Por la expedición de la autorización \$6,229.94
+II.- Por la expedición de la autorización \$6,984.39
 
 ##### Artículo 125.
 
@@ -3435,69 +3414,69 @@ I. Por estaciones de televisión en las bandas de VHF (canales del 2 al 13) y UH
 
 a) Por el estudio de la solicitud y de la documentación inherente a la
 
-misma. \$5,011.96
+misma. \$5,618.91
 
 b) (Se deroga).
 
-c) Por la expedición del título de concesión \$7,357.65
+c) Por la expedición del título de concesión \$8,248.66
 
 d).- Por el estudio de la documentación solicitada con motivo de la expedición del título de
 
-concesión \$2,505.91
+concesión \$2,809.38
 
 II. Por cada estudio de solicitud y documentación inherente a la misma, de cambios o modificaciones de características técnicas, administrativas o legales, correspondiente a:
 
-a) Cambio de equipo transmisor principal o auxiliar \$7,009.30
+a) Cambio de equipo transmisor principal o auxiliar \$7,858.13
 
-b).- Cambio de canal \$9,344.97
+b).- Cambio de canal \$10,476.65
 
-c). Cambio de potencia radiada aparente \$9,344.97
+c). Cambio de potencia radiada aparente \$10,476.65
 
-d).- Cambio de ubicación de los estudios \$2,336.04
+d).- Cambio de ubicación de los estudios \$2,618.93
 
-e).- Cambio de ubicación de la planta transmisora \$9,344.97
+e).- Cambio de ubicación de la planta transmisora \$10,476.65
 
 f).- (Se deroga).
 
-g). Por estudio de mediciones de intensidad de campo \$54,529.56
+g). Por estudio de mediciones de intensidad de campo \$61,133.09
 
-h). Distintivo de llamada \$2,335.95
+h). Distintivo de llamada \$2,618.83
 
 i) (Se deroga)
 
-j) Escritura constitutiva de sociedades mercantiles \$7,008.66
+j) Escritura constitutiva de sociedades mercantiles \$7,857.41
 
 k) Representante o apoderado legal, después del primeramente
 
-aceptado \$2,335.95
+aceptado \$2,618.83
 
-l) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$4,672.24
+l) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$5,238.05
 
-m) Titularidad de los derechos de concesión \$4,672.24
+m) Titularidad de los derechos de concesión \$5,238.05
 
-III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas autorizaciones \$7,272.41
+III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas autorizaciones \$8,153.10
 
-IV. Por el estudio de cada solicitud y de la documentación técnica, administrativa y legal inherente a la misma, para instalar y operar un equipo complementario de zona de sombra o un canal adicional para las transmisiones de la televisión digital terrestre \$3,835.81
+IV. Por el estudio de cada solicitud y de la documentación técnica, administrativa y legal inherente a la misma, para instalar y operar un equipo complementario de zona de sombra o un canal adicional para las transmisiones de la televisión digital terrestre \$4,300.33
 
-V. Por la revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se pretende refrendar \$9,089.32
+V. Por la revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se pretende refrendar \$10,190.04
 
-VI.- Por la expedición del título de refrendo de la concesión \$9,089.32
+VI.- Por la expedición del título de refrendo de la concesión \$10,190.04
 
 ##### Artículo 125-A.
 
 Por el otorgamiento de la autorización para el uso y aprovechamiento de la subportadora múltiplex subordinada al canal principal de televisión, independientemente de la contraprestación que corresponda conforme al Transitorio Sexto de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por el estudio técnico y legal de la solicitud \$3,738.87
+I.- Por el estudio técnico y legal de la solicitud \$4,191.65
 
-II.- Por la expedición de la autorización \$4,906.69
+II.- Por la expedición de la autorización \$5,500.89
 
 ##### Artículo 126.
 
 Por cada frecuencia solicitada para la utilización de servicios auxiliares a la radiodifusión de enlace estudio-planta y control remoto, así como por sus modificaciones, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el estudio de la solicitud y de la documentación inherente a la misma \$4,954.29
+I. Por el estudio de la solicitud y de la documentación inherente a la misma \$5,554.25
 
-II. Por el estudio de la solicitud y documentación inherente a la misma, por modificación al circuito de enlace estudio-planta o control remoto \$3,656.06
+II. Por el estudio de la solicitud y documentación inherente a la misma, por modificación al circuito de enlace estudio-planta o control remoto \$4,098.81
 
 ##### Artículo 127.
 
@@ -3547,7 +3526,7 @@ Por el otorgamiento del permiso para la instalación y operación de estaciones 
 
 Por la expedición de licencias de estaciones de radio a bordo de barcos
 
-y aviones \$638.23
+y aviones \$660.44
 
 ##### Artículo 132.
 
@@ -3599,101 +3578,101 @@ Por la revisión y estudio de la documentación de la solicitud de homologación
 
 A.- Por el estudio de la solicitud y de la documentación técnica, administrativa, operativa y legal inherente a la misma y, en su caso, por el otorgamiento del certificado de homologación provisional:
 
-I. De conmutadores hasta de 30 líneas \$3,675.15
+I. De conmutadores hasta de 30 líneas \$4,120.21
 
-II. De equipo transreceptor de radioenlace de hasta 30 canales o 2 megabits por segundo (mbps) \$5,495.23
+II. De equipo transreceptor de radioenlace de hasta 30 canales o 2 megabits por segundo (mbps) \$6,160.70
 
-III. De conmutadores de 31 hasta 60 líneas \$6,406.88
+III. De conmutadores de 31 hasta 60 líneas \$7,182.75
 
-IV. De equipo transreceptor de radioenlace de más de 30 y hasta 60 canales o 2x2 megabits por segundo (mbps) \$9,593.62
+IV. De equipo transreceptor de radioenlace de más de 30 y hasta 60 canales o 2x2 megabits por segundo (mbps) \$10,755.41
 
-V. De conmutadores de 61 hasta 120 líneas \$11,873.51
+V. De conmutadores de 61 hasta 120 líneas \$13,311.39
 
-VI. De equipo transreceptor de radioenlace de más de 60 y hasta 120 canales o 4x2 megabits por segundo (mbps) \$17,803.18
+VI. De equipo transreceptor de radioenlace de más de 60 y hasta 120 canales o 4x2 megabits por segundo (mbps) \$19,959.15
 
-VII. De conmutadores de 121 hasta 240 líneas \$17,348.13
+VII. De conmutadores de 121 hasta 240 líneas \$19,448.99
 
-VIII. De equipo transreceptor de radioenlace de más de 120 y hasta 240 canales u 8x2 megabits por segundo (mbps) \$26,001.55
+VIII. De equipo transreceptor de radioenlace de más de 120 y hasta 240 canales u 8x2 megabits por segundo (mbps) \$29,150.34
 
-IX. De conmutadores de más de 240 líneas \$28,738.06
+IX. De conmutadores de más de 240 líneas \$32,218.24
 
-X. De equipo transreceptor de radio enlace de más de 240 canales o de más de 8x2 megabits por segundo (mbps) \$43,096.78
+X. De equipo transreceptor de radio enlace de más de 240 canales o de más de 8x2 megabits por segundo (mbps) \$48,315.80
 
-XI. De centrales telefónicas públicas \$51,525.87
+XI. De centrales telefónicas públicas \$57,765.65
 
-XII. De centrales telefónicas privadas digitales \$11,873.51
+XII. De centrales telefónicas privadas digitales \$13,311.39
 
-XIII. De estaciones terrenas transreceptoras maestras \$28,738.06
+XIII. De estaciones terrenas transreceptoras maestras \$32,218.24
 
-XIV. De estaciones terrenas transreceptoras remotas \$11,873.51
+XIV. De estaciones terrenas transreceptoras remotas \$13,311.39
 
-XV. De estaciones terminales móviles terrestres por satélite \$9,599.99
+XV. De estaciones terminales móviles terrestres por satélite \$10,762.55
 
-XVI. De equipo terminal satelital \$5,495.23
+XVI. De equipo terminal satelital \$6,160.70
 
-XVII. De ruteadores de baja y mediana capacidad \$8,150.57
+XVII. De ruteadores de baja y mediana capacidad \$9,137.60
 
-XVIII. De ruteadores de alta capacidad \$28,738.06
+XVIII. De ruteadores de alta capacidad \$32,218.24
 
 XIX. De conmutadores y multilíneas digitales de baja y mediana
 
-capacidad \$8,150.57
+capacidad \$9,137.60
 
-XX. De conmutadores y multilíneas digitales de alta capacidad \$28,738.06
+XX. De conmutadores y multilíneas digitales de alta capacidad \$32,218.24
 
-XXI. De multiplexores digitales de baja y mediana capacidad \$11,793.95
+XXI. De multiplexores digitales de baja y mediana capacidad \$13,222.20
 
-XXII. De multiplexores digitales de alta capacidad \$11,873.51
+XXII. De multiplexores digitales de alta capacidad \$13,311.39
 
-XXIII. De terminal de datos \$9,599.99
+XXIII. De terminal de datos \$10,762.55
 
-XXIV. De transreceptores de facsímiles y de facsímil-modem \$5,495.23
+XXIV. De transreceptores de facsímiles y de facsímil-modem \$6,160.70
 
-XXV. De teléfonos analógicos alámbricos y accesorios telefónicos \$5,495.23
+XXV. De teléfonos analógicos alámbricos y accesorios telefónicos \$6,160.70
 
 XXVI. De teléfonos inalámbricos, digitales, celulares y sistemas personales de
 
-comunicación \$5,495.23
+comunicación \$6,160.70
 
-XXVII. De módem \$5,495.23
+XXVII. De módem \$6,160.70
 
-XXVIII. De equipo de fibra óptica \$17,803.18
+XXVIII. De equipo de fibra óptica \$19,959.15
 
-XXIX. De centrales celulares \$13,031.34
+XXIX. De centrales celulares \$14,609.44
 
-XXX. De estación base celular \$9,599.99
+XXX. De estación base celular \$10,762.55
 
-XXXI. De equipo transreceptor monocanal base \$9,599.99
+XXXI. De equipo transreceptor monocanal base \$10,762.55
 
-XXXII. De equipo transreceptor monocanal móvil \$5,495.23
+XXXII. De equipo transreceptor monocanal móvil \$6,160.70
 
-XXXIII. De equipo transreceptor monocanal portátil \$2,337.08
+XXXIII. De equipo transreceptor monocanal portátil \$2,620.10
 
-XXXIV. De equipo repetidor fijo \$9,599.99
+XXXIV. De equipo repetidor fijo \$10,762.55
 
-XXXV. De equipo receptor terminal \$5,495.23
+XXXV. De equipo receptor terminal \$6,160.70
 
-XXXVI. De equipo transmisor terminal \$5,495.23
+XXXVI. De equipo transmisor terminal \$6,160.70
 
 XXXVII. De equipo de radiocomunicación que emplea la técnica de espectro
 
-disperso \$5,649.54
+disperso \$6,333.70
 
-XXXVIII. De equipo conmutador telefónico privado con acceso inalámbrico \$9,599.99
+XXXVIII. De equipo conmutador telefónico privado con acceso inalámbrico \$10,762.55
 
-XXXIX. De equipos multilíneas \$9,599.99
+XXXIX. De equipos multilíneas \$10,762.55
 
-XL. Otros equipos no contemplados en este apartado \$4,863.58
+XL. Otros equipos no contemplados en este apartado \$5,452.56
 
 Por la expedición de un certificado de homologación definitivo, con antecedentes de homologación y el solicitante presente pruebas fehacientes del funcionamiento del equipo, estipulado en el proceso de homologación vigente, avaladas por dos peritos en telecomunicaciones o por un laboratorio autorizado por la autoridad competente, se pagará el equivalente al 50% de las cuotas establecidas según el producto a homologar establecido en este apartado.
 
 Por la primera o segunda renovación de un certificado de homologación provisional, cuando no se hayan modificado las características técnicas y operativas autorizadas, se pagará la cuota
 
-de: \$2,306.08
+de: \$2,585.35
 
 Por la expedición de una ampliación a un certificado de homologación provisional o definitivo, cuando el equipo no cambie de normatividad y se trate del mismo equipo homologado, se pagará la cuota
 
-de: \$2,306.08
+de: \$2,585.35
 
 ##### Artículo 139.
 
@@ -3717,11 +3696,11 @@ II.- (Se deroga).
 
 III.- Certificados de aptitud para instalar y operar estaciones radioeléctricas del servicio de aficionados:
 
-a) Expedición \$1,131.14
+a) Expedición \$1,268.12
 
-b) Revalidación \$579.04
+b) Revalidación \$649.16
 
-c) Modificaciones \$579.04
+c) Modificaciones \$649.16
 
 IV.- Radioclubes:
 
@@ -3729,27 +3708,27 @@ a).- Expedición:
 
 1\. (Se deroga).
 
-2.- Permiso para operar estaciones de servicio de aficionados \$1,131.14
+2.- Permiso para operar estaciones de servicio de aficionados \$1,268.12
 
-3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$1,131.14
+3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$1,268.12
 
 b).- Revalidación:
 
 1\. (Se deroga).
 
-2.- Permiso para operar estaciones del servicio de aficionados \$579.04
+2.- Permiso para operar estaciones del servicio de aficionados \$649.16
 
-3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$579.04
+3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$649.16
 
-c).- Modificaciones \$579.04
+c).- Modificaciones \$649.16
 
 V. Constancia de registro de profesional técnico responsable o de radioperadores de estaciones radioeléctricas civiles:
 
-a) Expedición \$1,366.60
+a) Expedición \$1,532.10
 
-b) Revalidación \$696.78
+b) Revalidación \$781.16
 
-c) Responsiva, por cada estación o red pública \$696.78
+c) Responsiva, por cada estación o red pública \$781.16
 
 ##### Artículo 141-B.
 
@@ -3757,13 +3736,13 @@ Por los servicios prestados por las estaciones de la red nacional de radiomonito
 
 I.- Por ajustes de frecuencia, ancho de banda y modulación a estaciones radioeléctricas:
 
-a).- Radiodifusión \$6,378.22
+a).- Radiodifusión \$7,150.62
 
-b).- Servicios privados por cada transreceptor fijo \$1,163.57
+b).- Servicios privados por cada transreceptor fijo \$1,304.48
 
-c).- Servicios privados por cada transreceptor móvil \$387.61
+c).- Servicios privados por cada transreceptor móvil \$434.55
 
-II.- Medición de los parámetros técnicos de la señal de televisión \$7,758.79
+II.- Medición de los parámetros técnicos de la señal de televisión \$8,698.38
 
 #### Sección Cuarta · Servicio de Correos
 
@@ -3817,127 +3796,115 @@ A. Por los servicios relacionados con la expedición de:
 
 I. Permisos:
 
-a). Para la operación y explotación de los servicios de autotransporte federal de pasajeros y turismo, en sus distintas modalidades, carga general, fondos y valores, automóviles sin rodar en vehículo tipo góndola; de carga especializada de materiales y residuos peligrosos; de explosivos; especial por un año para grúas industriales del servicio de autotransporte federal; especial para el autotransporte de objetos voluminosos o de gran peso por un solo viaje por unidad; para complementar la ruta autorizada por concesiones o permisos estatales, por vehículo; para el servicio de paquetería y mensajería; para operar el servicio de arrastre, arrastre y salvamento de vehículos; para operar depósitos de vehículos; para el autotransporte internacional de pasajeros, turismo y carga; para operar servicios transfronterizos de carga y pasaje en sus diversas modalidades; para operar servicios transfronterizos de turismo, por permiso \$475.40
+a). Para la operación y explotación de los servicios de autotransporte federal de pasajeros y turismo, en sus distintas modalidades, carga general, fondos y valores, automóviles sin rodar en vehículo tipo góndola; de carga especializada de materiales y residuos peligrosos; de explosivos; especial por un año para grúas industriales del servicio de autotransporte federal; especial para el autotransporte de objetos voluminosos o de gran peso por un solo viaje por unidad; para complementar la ruta autorizada por concesiones o permisos estatales, por vehículo; para el servicio de paquetería y mensajería; para operar el servicio de arrastre, arrastre y salvamento de vehículos; para operar depósitos de vehículos; para el autotransporte internacional de pasajeros, turismo y carga; para operar servicios transfronterizos de carga y pasaje en sus diversas modalidades; para operar servicios transfronterizos de turismo, por permiso \$532.97
 
-b). Para la construcción, operación y explotación de terminales de pasajeros del autotransporte federal, por permiso \$1,510.18
+Cuando los permisos a que se refiere el presente inciso sean solicitados a través de medios electrónicos, por permiso \$173.00
+
+b). Para la construcción, operación y explotación de terminales de pasajeros del autotransporte federal, por permiso \$1,693.06
 
 II. Autorizaciones:
 
 a). Para la cesión de derechos y obligaciones establecidos en los permisos, por
 
-trámite \$1,590.60
+trámite \$1,783.22
 
 b). Para el traslado de mancuernas, tricuernas, cuatricuernas y pentacuernas, por
 
-permiso \$1,402.57
+permiso \$1,572.42
 
 c). Para el inicio de operación de terminal de autotransporte de pasajeros, por autorización:
 
-1\. Central \$9,128.52
+1\. Central \$10,233.98
 
-2\. Individual \$1,627.26
+2\. Individual \$1,824.32
 
 III. Placas metálicas, calcomanía de identificación vehicular y tarjeta de circulación:
 
-a). Expedición o reposición de placas para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por placa \$650.43
+a). Expedición o reposición de placas para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por placa \$729.20
 
-b). Expedición de calcomanía de identificación vehicular, por calcomanía \$105.26
+b). Expedición de calcomanía de identificación vehicular, por calcomanía \$118.01
 
-c). Expedición o revalidación de la tarjeta de circulación para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por tarjeta \$377.25
+c). Expedición o revalidación de la tarjeta de circulación para automotor, remolque y semirremolque, para los servicios de autotransporte federal en sus diversas modalidades, servicios auxiliares y de arrendamiento, por tarjeta \$422.93
 
-1\. Por la modificación o reposición de la tarjeta de circulación, por tarjeta \$151.37
+1\. Por la modificación o reposición de la tarjeta de circulación, por tarjeta \$169.70
 
 B. Canje de placas metálicas y calcomanías de identificación:
 
 I. Canje de placas metálicas y calcomanías de identificación para automotores del servicio de carga, pasajeros, turismo, servicios auxiliares, arrendamiento y traslado, por
 
-vehículo ... \$1,326.89
+vehículo ... \$1,487.58
 
-II. Canje de placa metálica y calcomanía de identificación para remolque y semirremolque, por vehículo \$661.08
+II. Canje de placa metálica y calcomanía de identificación para remolque y semirremolque, por vehículo \$741.14
 
 C. Licencias para conducir:
 
-a). Expedición \$334.68
+a). Expedición \$375.21
 
-b). Refrendo \$89.88
+b). (Se deroga).
 
-c). Expedición de categoría adicional de licencia \$106.44
+c). Expedición de categoría adicional de licencia \$119.33
 
-d). Renovación \$202.23
+d). Renovación \$226.72
 
-e). Duplicado \$202.23
+e). Duplicado \$226.72
 
 Las cuotas a que se refiere este apartado, se aplicarán por servicio prestado, no debiendo pagarse los refrendos o renovación vencidos.
 
 D. Servicios diversos:
 
-I. Alta de vehículos:
+I. Alta de vehículo automotor, remolque o semirremolque en el permiso de los servicios de autotransporte federal y servicios auxiliares, por unidad; alta de vehículo automotor, remolque o semirremolque y automóvil para uso particular en el registro de arrendamiento, por vehículo \$547.57
 
-a). Alta de vehículo automotor, remolque o semirremolque en el permiso de los servicios de autotransporte federal y servicios auxiliares, por unidad; alta de vehículo automotor, remolque o semirremolque y automóvil para uso particular en el registro de arrendamiento, por vehículo \$488.42
-
-b). Alta de vehículo automotor, remolque o semirremolque en arrendamiento en el permiso de los servicios de autotransporte federal y servicios auxiliares, a través de medios electrónicos, por vehículo \$177.39
+Cuando los permisos a que se refiere la presente fracción sean solicitados a través de medios electrónicos, por vehículo o unidad \$177.00
 
 II. (Se deroga).
 
-III. Suscripción de convenio anual celebrado por la Secretaría de Comunicaciones y Transportes con las empresas fabricantes y distribuidoras de vehículos nuevos y empresas trasladistas, por convenio \$106.44
+III. Suscripción de convenio anual celebrado por la Secretaría de Comunicaciones y Transportes con las empresas fabricantes y distribuidoras de vehículos nuevos y empresas trasladistas, por convenio \$119.33
 
 IV. Expedición y reposición de placas metálicas de identificación de traslado a empresas armadoras o distribuidoras trasladistas de vehículos nuevos:
 
-a). Por el pago de la renta mensual de placas de traslado, por vehículo \$529.81
+a). Por el pago de la renta mensual de placas de traslado, por vehículo \$593.97
 
 b). Expedición o reposición de placa metálica de identificación de traslado,
 
-por vehículo \$643.33
+por vehículo \$721.24
 
 V. Por el otorgamiento de cada juego de calcomanías y certificado de baja emisión de contaminantes, que se entregue a los centros de verificación de emisiones contaminantes
 
-de los vehículos de pasaje y carga \$11.82
+de los vehículos de pasaje y carga \$13.25
 
-VI. Registros:
+VI. (Se deroga).
 
-a). De horario para los servicios de autotransporte federal de pasaje, por ruta \$118.26
+VII. (Se deroga).
 
-b). De escrituras constitutivas o actas de asamblea, incluidas sus modificaciones de empresas de autotransporte federal, de arrendadoras de remolques, semirremolques, automóviles y vehículos automotores con placas del servicio de autotransporte federal, por empresa \$118.26
-
-c). De empresas fabricantes de placas y/o calcomanías, y asignación de número para su control, por empresa \$7,777.99
-
-d). Para la celebración de convenios entre transportistas para la prestación de servicios de una misma clase y enrolar sus servicios en la ruta que tengan autorizada,
-
-por convenio \$1,604.80
-
-VII. Reconocimientos:
-
-a). Reconocimiento para instructores de conductores del servicio de autotransporte federal o transporte privado, por instructor \$164.39
-
-b). Reconocimiento para operar un centro de capacitación y adiestramiento de conductores del servicio de autotransporte federal, y transporte privado, por centro \$868.03
-
-VIII. Por el estudio y, en su caso, aprobación de la instalación de unidades de verificación o laboratorios de prueba, por unidad \$904.69
+VIII. Por el estudio y, en su caso, aprobación de la instalación de unidades de verificación o laboratorios de prueba, por unidad \$1,014.25
 
 ##### Artículo 149.
 
 Por los servicios que se presten para la operación del transporte privado en caminos de jurisdicción federal, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Expedición de permiso para transporte privado, por permiso \$1,354.08
+I. Expedición de permiso para transporte privado, por permiso \$1,518.06
 
-II. Expedición de la tarjeta de circulación para el transporte privado, por tarjeta \$793.53
+II. Expedición de la tarjeta de circulación para el transporte privado, por tarjeta \$889.63
 
 III. Reposición o modificación de la tarjeta de circulación para el transporte privado,
 
-por tarjeta \$242.44
+por tarjeta \$271.80
 
-IV. Revalidación de la tarjeta de circulación para el transporte privado, por tarjeta \$650.43
+IV. Revalidación de la tarjeta de circulación para el transporte privado, por tarjeta \$729.20
 
-V. Alta de vehículo automotor, remolque o semirremolque en el permiso de transporte privado de personas o carga, por vehículo \$488.42
+V. Alta de vehículo automotor, remolque o semirremolque en el permiso de transporte privado de personas o carga, por vehículo \$547.57
+
+Cuando los permisos a que se refiere la presente fracción sean solicitados a través de medios electrónicos, por vehículo \$177.00
 
 VI. Permiso para el transporte de materiales peligrosos y sus residuos, por
 
-permiso \$1,477.07
+permiso \$1,655.94
 
 VII. Permiso especial por un año para el tránsito de grúas industriales del servicio privado,
 
-por vehículo, por permiso \$475.40
+por vehículo, por permiso \$532.97
 
-VIII. Permiso por un solo viaje para vehículos privados de autotransporte de objetos voluminosos o de gran peso, con exceso de peso o dimensión, por permiso \$452.94
+VIII. Permiso por un solo viaje para vehículos privados de autotransporte de objetos voluminosos o de gran peso, con exceso de peso o dimensión, por permiso \$507.79
 
 #### Sección Sexta · Servicios a la Navegación en el Espacio Aéreo Mexicano y Técnico Aeronáuticos
 
@@ -3957,109 +3924,15 @@ VIII. Permiso por un solo viaje para vehículos privados de autotransporte de ob
 
 Por los servicios que presta el órgano desconcentrado denominado Servicios a la Navegación en el Espacio Aéreo Mexicano (SENEAM) fuera del horario oficial de operaciones de los aeropuertos, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por extensión de horario de los servicios de control de tránsito aéreo, por cada minuto o fracción, conforme a la cuota de \$9.97
+I. Por extensión de horario de los servicios de control de tránsito aéreo, por cada minuto o fracción, conforme a la cuota de \$11.18
 
-II. Por extensión de horario de los servicios de información de vuelo, por cada minuto o fracción, conforme a la cuota de \$9.97
+II. Por extensión de horario de los servicios de información de vuelo, por cada minuto o fracción, conforme a la cuota de \$11.18
 
 Tratándose de los derechos a que se refiere este artículo, los usuarios con operaciones no regulares deberán calcular y enterar el pago correspondiente por cada aeronave, mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria, al día siguiente de haberse proporcionado dichos servicios. Asimismo, los contribuyentes con operaciones regulares podrán pagar el derecho mensualmente por cada aeronave mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria dentro de los diez días del mes siguiente a aquél en que se reciban los servicios, anexando un desglose que contenga las operaciones efectuadas en el mes por cada aeronave.
 
 ##### Artículo 151.
 
-Los usuarios que requieran la utilización de los servicios adicionales que presta SENEAM, deberán pagar el derecho que corresponda, conforme a lo siguiente:
-
-A. Servicios de Telecomunicaciones Aeronáuticas. Conexión a la Red Fija de Telecomunicaciones Aeronáuticas (AFTN), los derechos por este servicio incluyen:
-
-El manejo de mensajes, ATA/IATA, OACI y WMO, a razón de 600 caracteres por mensaje (incluye preámbulo, dirección, procedencia y fin del mensaje); informes meteorológicos de aeródromo regulares horarios (METAR); informes meteorológicos de aeródromo especiales (SPECI) de México y de los Estados Unidos de América; pronósticos meteorológicos aeronáuticos terminales de México (FTMX) y de los Estados Unidos de América (FTUS); y pronósticos meteorológicos aeronáuticos de área de México (FAMX) y de los Estados Unidos de América (FAUS).
-
-(Se deroga tercer párrafo).
-
-Por los siguientes servicios, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por instalación a la AFTN (incluye software) \$5,500.34
-
-II. Por cada estación conectada una cuota mensual de \$19,251.21
-
-III. (Se deroga).
-
-B. Servicios al Banco de Imágenes Meteorológicas (BIMA). Para la obtención de imágenes meteorológicas del satélite, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el servicio de acceso hasta 150 consultas mensuales \$4,125.25
-
-II. Por cada consulta adicional \$275.01
-
-C. Por los servicios de asistencia técnica meteorológica, se pagarán previamente los derechos conforme a las siguientes cuotas:
-
-I. Por los datos estadísticos meteorológicos históricos de un aeropuerto correspondientes a un año, se pagará una cuota única de \$3,344.07
-
-II. Por los datos estadísticos meteorológicos históricos de un aeropuerto correspondientes a este apartado de 6 meses o menor, se pagará una cuota única de \$1,631.89
-
-III. Por las tablas estadísticas climatológicas, con información de 6 parámetros meteorológicos de un año de un solo aeropuerto, se pagará una cuota única de \$3,344.07
-
-IV. Por las tablas estadísticas climatológicas, con información de 1 a 3 parámetros meteorológicos de un año de un solo aeropuerto, se pagará una cuota única
-
-de \$1,631.89
-
-V. Por cada imagen meteorológica de satélite impresa a color solicitada al CAPMA de SENEAM, se pagará una cuota única de \$38.2
-
-VI. Por cada imagen meteorológica de satélite impresa en blanco y negro, solicitada al CAPMA de SENEAM, se pagará una cuota única de \$25.51
-
-VII. Por cada carpeta de información meteorológica conteniendo carta de pronóstico de tiempo significativo, cartas de pronóstico de vientos y temperaturas de 500, 300 y 200 milibares, pronóstico terminal, imagen satélite, aviso de huracán e información meteorológica significativa, se pagará una cuota única de \$191.39
-
-D. Por los servicios de asistencia técnica, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por la asistencia técnica a equipos y sistemas de los usuarios que se encuentren ubicados en las instalaciones de SENEAM, se pagará por cada equipo instalado una cuota mensual de \$6,688.16
-
-II. Por la asistencia técnica a circuitos ACARS que se encuentren ubicados en las instalaciones de SENEAM, se pagará por cada equipo instalado una cuota mensual de \$17,924.32
-
-E. Por los servicios de acceso al monitoreo visual de progreso de vuelo, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Cuota por instalación, software y asistencia técnica de 40 horas de teoría y práctica, por una sola vez \$15,833.69
-
-II. Cuota mensual por acceso a este sistema \$33,440.91
-
-F. Para la formación teórica y práctica de controladores de tránsito aéreo, previo a la prestación del servicio, se pagarán derechos por cada alumno y por hora de instrucción, las siguientes cuotas:
-
-I. Por la formación en el servicio de control de tránsito aéreo de control de
-
-aeródromo \$160.51
-
-II. Por la formación en el servicio de control de tránsito aéreo de aproximación no radar y radar en áreas terminales \$240.76
-
-III. Por la formación en el servicio de control de tránsito aéreo de área no radar y
-
-radar \$261.56
-
-IV. Por la formación de supervisores en el servicio de control de tránsito aéreo de
-
-aeródromo \$156.92
-
-V. Por la formación de supervisores en el servicio de control de tránsito aéreo de aproximación radar en áreas terminales \$234.77
-
-VI. Por la formación de supervisores en el servicio de control de tránsito aéreo de radar
-
-ruta \$261.56
-
-VII. Por la actualización de habilidades y conocimientos teórico prácticos de cualquiera de los servicios señalados en las fracciones anteriores \$200.63
-
-G. Por los servicios de capacitación a personal técnico aeronáutico que se describe a continuación, previamente se pagarán los derechos conforme a las siguientes cuotas:
-
-I. Por la exposición, curso, conferencia o seminario de un especialista en meteorología de los siguientes temas: interpretación de imágenes de satélite, ciclones tropicales, sistemas frontales, corriente en chorro, turbulencia, tormentas severas, formación de hielo, corrientes descendentes violentas y fenómeno del niño (Enso), se pagarán derechos por cada
-
-hora \$893.15
-
-II. Por la exposición, curso, conferencia o seminario de un especialista en el área técnica de los siguientes temas: procedimientos terminales y de ruta o servicios de información aeronáutica, se pagarán derechos por cada hora \$893.15
-
-Para los efectos de este artículo, el usuario deberá de solicitar los servicios por escrito a SENEAM, con excepción de los servicios previstos en las fracciones V, VI y VII del Apartado C.
-
-Para determinar el monto de los derechos a que se refieren los Apartados A y B de este artículo, SENEAM dará a conocer al usuario dentro de los tres primeros días del mes siguiente a aquél al que corresponda el pago, los mensajes y consultas adicionales que hubieren generado los usuarios en dicho mes.
-
-Los usuarios que tengan autorizado por SENEAM la prestación de los servicios establecidos en los Apartados A, B y E de este artículo, calcularán y enterarán el derecho, desglosando los conceptos mediante pagos mensuales dentro de los primeros diez días del mes siguiente a aquél en que reciba los servicios por los que se paga el derecho.
-
-Para tener acceso a los sistemas establecidos en los Apartados A, B y E de este artículo, el equipo que utilice el usuario deberá contar con la aprobación previa y por escrito de SENEAM y con el enlace necesario.
-
-No se pagarán los derechos a que se refiere el Apartado C de este artículo, cuando la información se proporcione a las instituciones de enseñanza educativa sin fines de lucro, para investigación.
-
-No se pagará el derecho señalado en el Apartado F de este artículo, siempre y cuando la capacitación se proporcione para la formación teórica y práctica de personal del Gobierno Federal en materia de seguridad nacional y defensa nacional.
+(Se deroga).
 
 ##### Artículo 151-A.
 
@@ -4087,29 +3960,7 @@ VI. Que participen en festivales aéreos organizados por la autoridad aeronáuti
 
 ##### Artículo 153.
 
-Por los servicios relativos a la inscripción en el Registro Aeronáutico Mexicano, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- De aeronaves \$2,505.91
-
-II.- De concesiones o permisos de transporte aéreo, o de los documentos relativos al arrendamiento de aeronaves y motores mexicanos y extranjeros \$666.61
-
-III.- De concesiones o permisos de aeropuertos, helipuertos, aeródromos o
-
-hidroaeródromos \$2,505.91
-
-IV.- De permisos de pistas comunitarias \$501.04
-
-V.- De pólizas de seguros \$1,252.90
-
-VI.- De resoluciones o acuerdos emitidos por autoridad competente \$1,124.24
-
-VII. De contratos de prestación de servicios aeroportuarios y complementarios, así como sus modificaciones \$407.07
-
-VIII. De las certificaciones relativas a las ayudas a la navegación aérea, sea cual fuere su naturaleza, incluyendo las visuales y las electrónicas \$393.40
-
-IX. Por otros servicios prestados por el Registro \$501.04
-
-No se pagará el derecho a que se refiere la fracción VIII de este artículo, por las certificaciones solicitadas por la Secretaría de Comunicaciones y Transportes.
+(Se deroga).
 
 ##### Artículo 153-A.
 
@@ -4119,41 +3970,41 @@ No se pagará el derecho a que se refiere la fracción VIII de este artículo, p
 
 Por el otorgamiento de las concesiones y permisos señalados en la Ley de Aeropuertos, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por cada concesión de aeropuertos \$25,060.41
+I.- Por cada concesión de aeropuertos \$28,095.23
 
-a).- Por su modificación \$3,132.46
+a).- Por su modificación \$3,511.80
 
 II.- Por cada permiso de:
 
 a).- Construcción de aeródromos de servicio particular; aeródromos de servicio particular con contrato con terceros; aeródromos de servicios generales; helipuertos de servicio privado; helipuertos de servicio privado con contrato con terceros o
 
-hidroaeródromos \$6,265.00
+hidroaeródromos \$7,023.69
 
 b).- Explotación de aeródromos de servicio particular; aeródromos de servicio particular con contrato con terceros; aeródromos de servicios generales; helipuertos de servicio privado; helipuertos de servicio privado con contrato con terceros o
 
-hidroaeródromos \$6,265.00
+hidroaeródromos \$7,023.69
 
-c).- Ampliación o remodelación de la infraestructura de aeropuertos; aeródromos de servicio particular; aeródromos de servicio particular con contrato con terceros; aeródromos de servicios generales; helipuertos de servicio privado; helipuertos de servicio privado con contrato con terceros o hidroaeródromos \$6,265.00
+c).- Ampliación o remodelación de la infraestructura de aeropuertos; aeródromos de servicio particular; aeródromos de servicio particular con contrato con terceros; aeródromos de servicios generales; helipuertos de servicio privado; helipuertos de servicio privado con contrato con terceros o hidroaeródromos \$7,023.69
 
-d).- Por la modificación de los permisos a que se refiere esta fracción \$3,132.46
+d).- Por la modificación de los permisos a que se refiere esta fracción \$3,511.80
 
 III.- Por cada permiso de:
 
-a).- Construcción y explotación de aeródromos de servicio comunitario \$626.38
+a).- Construcción y explotación de aeródromos de servicio comunitario \$702.23
 
-b).- Modificación a los aeródromos de servicio comunitario \$250.49
+b).- Modificación a los aeródromos de servicio comunitario \$280.82
 
 IV.- Por cada permiso para proporcionar servicios de almacenamiento y suministro de combustible de aviación:
 
-a).- De uso privado \$3,132.46
+a).- De uso privado \$3,511.80
 
-b).- De uso público \$12,530.14
+b).- De uso público \$14,047.54
 
-c).- Para aviones agrícolas \$1,252.90
+c).- Para aviones agrícolas \$1,404.63
 
-d).- Para aerostatos, aviones ultraligeros u otros análogos \$1,252.90
+d).- Para aerostatos, aviones ultraligeros u otros análogos \$1,404.63
 
-V.- Por la autorización de extensión de horario en los aeródromos civiles, por cada media hora o fracción con tolerancia de cinco minutos posteriores a la media hora \$375.78
+V.- Por la autorización de extensión de horario en los aeródromos civiles, por cada media hora o fracción con tolerancia de cinco minutos posteriores a la media hora \$421.29
 
 Cuando la extensión de horario de servicio de los aeródromos civiles sea solicitado por más de un concesionario, permisionario, autorizado u operador, cada solicitante pagará el 50% de la cuota establecida en esta fracción.
 
@@ -4175,19 +4026,19 @@ Por los servicios de verificación establecidos en la Ley de Aviación Civil y e
 
 I.- Por verificación mayor o verificación a las condiciones de concesiones y
 
-permisos \$5,024.29
+permisos \$5,632.73
 
-II.- Por verificación menor \$1,002.29
+II.- Por verificación menor \$1,123.67
 
-III.- Por la certificación a las verificaciones efectuadas por las unidades de verificación establecidas por terceros \$5,011.96
+III.- Por la certificación a las verificaciones efectuadas por las unidades de verificación establecidas por terceros \$5,618.91
 
-IV.- Por verificación menor a los Centros de Formación, Capacitación y Adiestramiento, a los servicios aéreos especializados bajo la modalidad de fumigador aéreo, a los operadores aéreos y sobre aspectos específicos a concesionarios y permisionarios en especial a las aeronaves, sus partes y refacciones \$318.13
+IV.- Por verificación menor a los Centros de Formación, Capacitación y Adiestramiento, a los servicios aéreos especializados bajo la modalidad de fumigador aéreo, a los operadores aéreos y sobre aspectos específicos a concesionarios y permisionarios en especial a las aeronaves, sus partes y refacciones \$356.66
 
 No se pagará el derecho a que se refiere esta fracción cuando se verifique a los Centros de Formación, Capacitación y Adiestramiento operados por la Secretaría de Comunicaciones y Transportes.
 
 ##### Artículo 156.
 
-Por los servicios de certificación mediante vuelos de inspección de ayudas a la navegación aérea, por cada hora de vuelo, en aeronave verificadora para determinación de sitio y certificación periódica o especial se pagarán derechos conforme a la cuota de \$70,420.01
+Por los servicios de certificación mediante vuelos de inspección de ayudas a la navegación aérea, por cada hora de vuelo, en aeronave verificadora para determinación de sitio y certificación periódica o especial se pagarán derechos conforme a la cuota de \$78,947.87
 
 No se pagará el derecho a que se refiere este artículo por los servicios de certificación mediante vuelos de inspección a las instalaciones de ayudas a la navegación aérea propiedad de la Secretaría de Comunicaciones y Transportes operadas por la misma.
 
@@ -4197,19 +4048,19 @@ Por los servicios relacionados con la expedición de capacidades y licencias al 
 
 I.- Por la expedición de la capacidad y licencia o permiso para:
 
-a).- Personal de vuelo \$1,002.29
+a).- Personal de vuelo \$1,123.67
 
-b).- Personal de tierra \$751.68
+b).- Personal de tierra \$842.71
 
 II.- Por la revalidación de licencia al:
 
-a).- Personal de vuelo \$501.04
+a).- Personal de vuelo \$561.72
 
-b).- Personal de tierra \$375.78
+b).- Personal de tierra \$421.29
 
-III.- Por reposición de la licencia \$375.78
+III.- Por reposición de la licencia \$421.29
 
-No se pagará el derecho a que se refiere este artículo por la expedición de capacidades y licencias al personal técnico aeronáutico de la Secretaría de Comunicaciones y Transportes, con actividades en materia de seguridad nacional.
+No se pagará el derecho a que se refiere la fracción II de este artículo por la revalidación de licencias al personal técnico aeronáutico de la Secretaría de Comunicaciones y Transportes.
 
 ##### Artículo 158.
 
@@ -4217,121 +4068,79 @@ Por los servicios de expedición de los siguientes certificados, se pagarán der
 
 I.- Por la expedición de los siguientes certificados:
 
-a).- De aeronavegabilidad \$1,252.90
+a).- De aeronavegabilidad \$1,404.63
 
-b).- De matrícula \$1,252.90
+b).- De matrícula \$1,404.63
 
-c).- De matrícula provisional. \$1,252.90
+c). (Se deroga).
 
-d).- De aeronavegabilidad o matrículas de aeronaves agrícolas \$751.68
+d).- De aeronavegabilidad o matrículas de aeronaves agrícolas \$842.71
 
 e).- De aeronavegabilidad o matrícula de aerostatos, aeronaves ultraligeras u otros análogos, cuando operen fuera de las áreas geográficas autorizadas a sus
 
-clubes \$751.68
+clubes \$842.71
 
-II.- Por la expedición de certificados de homologación por emisión de ruido. \$751.68
+II.- Por la expedición de certificados de homologación por emisión de ruido. \$842.71
 
 III.- Por la renovación o reposición del certificado de aeronavegabilidad o
 
-matrícula \$1,252.90
+matrícula \$1,404.63
 
-IV. Por la cancelación del certificado de matrícula a petición de parte interesada \$509.51
+IV. (Se deroga).
 
 V. Por la asignación de marcas de nacionalidad y matrícula con siglas
 
-especiales \$16,398.64
+especiales \$18,384.52
 
-Las cuotas de los derechos establecidos en las fracciones I y II ya incluyen la inscripción en el Registro Aeronáutico Mexicano.
+(Se deroga segundo párrafo).
 
 ##### Artículo 159.
 
 Por los servicios relacionados con el otorgamiento de las concesiones, permisos o autorizaciones señalados en la Ley de Aviación Civil, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Concesión \$25,060.41
+I.- Concesión \$28,095.23
 
-II.- Permiso \$12,530.14
+II.- Permiso \$14,047.54
 
 No se pagará el derecho establecido en esta fracción cuando los permisos se otorguen para talleres aeronáuticos o centros de capacitación o adiestramiento que los concesionarios, permisionarios, autorizados u operadores de servicios establezcan con motivo de su propia operación o de la Ley Federal del Trabajo, así como aquellos que son parte de la Secretaría de Comunicaciones y Transportes.
 
-III.- Autorización \$626.38
+III.- Autorización \$702.23
 
-IV.- Permiso de aeronaves para uso agrícola \$6,265.00
+IV.- Permiso de aeronaves para uso agrícola \$7,023.69
 
-V.- Autorización de clubes aéreos y de aeromodelismo \$1,252.90
+V.- Autorización de clubes aéreos y de aeromodelismo \$1,404.63
 
 Por la modificación de las concesiones, permisos o autorizaciones a que se refiere este artículo se pagará únicamente el 25% del monto de la cuota del derecho que corresponda, respectivamente.
 
 ##### Artículo 160.
 
-Por la expedición de cada certificado de aprobación tipo, se pagarán derechos conforme a la cuota de \$1,252.90
+Por la expedición de cada certificado de aprobación tipo, se pagarán derechos conforme a la cuota de \$1,404.63
 
-Por el otorgamiento de autorización de vuelos de traslado, se pagarán derechos conforme a la cuota de \$751.68 por cada vuelo.
+Por el otorgamiento de autorización de vuelos de traslado, se pagarán derechos conforme a la cuota de \$842.71 por cada vuelo.
 
 ##### Artículo 161.
 
 Por los servicios relacionados con los exámenes de conocimientos de aviación civil, para los permisos de formación o capacitación, así como para la obtención, convalidación y recuperación de licencias y certificados de capacidad, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el examen para el permiso de formación o capacitación, por cada uno \$700.00
+I. Por el examen para el permiso de formación o capacitación, por cada uno \$784.77
 
-II. Por los exámenes para la obtención, convalidación y recuperación de licencias y certificados de capacidad, por cada uno \$1,550.00
+II. Por los exámenes para la obtención, convalidación y recuperación de licencias y certificados de capacidad, por cada uno \$1,737.71
 
-No se pagarán los derechos a que se refiere este artículo cuando sean solicitados por el personal de la Secretaría de Comunicaciones y Transportes, con actividades en materia de seguridad nacional.
+No se pagarán los derechos a que se refiere este artículo cuando los servicios correspondientes sean solicitados por el personal de la Secretaría de Comunicaciones y Transportes.
 
 #### Sección Séptima · Registro Público Marítimo Nacional y Servicios Marítimos
 
 ##### Artículo 162.
 
-Por el Registro Público Marítimo Nacional, se pagará el derecho de registro marítimo nacional conforme a las siguientes cuotas:
-
-A. Tratándose de Buques, por el estudio y trámite de la solicitud y, en su caso, inscripción de:
-
-I. Los certificados de las matrículas de las embarcaciones y artefactos navales
-
-mexicanos \$623.45
-
-II. Los contratos de adquisición, enajenación o cesión, así como los actos constitutivos de derechos reales, traslativos o extintivos de propiedad, sus modalidades, hipotecas, gravámenes y privilegios marítimos sobre las embarcaciones y artefactos navales
-
-mexicanos \$349.93
-
-III. Los contratos de arrendamiento o fletamento a casco desnudo de embarcaciones
-
-mexicanas . \$377.02
-
-IV. Los contratos de construcción, de embarcaciones en México o de aquellas que se construyan en el extranjero y se pretendan abanderar como mexicanas \$377.02
-
-V. De la cancelación de cualquiera de los actos especificados en este apartado \$589.57
-
-B. Por el estudio y trámite de la solicitud y, en su caso, la inscripción de los navieros y agentes mexicanos, así como de los operadores, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota de \$1,164.53
-
-C. Por el estudio de la solicitud y, en su caso, la inscripción de cualquier contrato o documento relativo a embarcaciones, comercio marítimo y actividad portuaria que no se encuentre comprendido en los apartados de este artículo, se pagará por concepto de derecho de Registro Marítimo Nacional \$351.55
-
-I.- Por el registro de los contratos de cesión parcial de derechos y de prestación de servicios que celebran los administradores portuarios integrales, así como los contratos que celebren con terceros, se pagará por concepto de derecho de Registro Marítimo Nacional la cuota
-
-de \$367.46
-
-II.- Por la consulta de los asientos registrales contenidas en los folios marítimos, relativos a las inscripciones efectuadas en el Registro Público Marítimo Nacional \$101.76
-
-III.- Por la expedición de certificados de inscripción y no inscripción \$349.93
-
-D.- Por anotaciones relativas a embarcaciones, empresas pesqueras o sociedades cooperativas, se pagará el 60% de las cuotas establecidas en los apartados anteriores.
-
-E.- (Se deroga).
+Por la expedición de certificados de inscripción y no inscripción en el Registro Público Marítimo Nacional se pagará la cuota de . \$392.31
 
 ##### Artículo 163.
 
-No se pagarán los derechos a que se refiere el artículo anterior cuando se trate de:
-
-I. Inscripciones relativas a la transmisión o adquisición de buques o derechos reales, y demás actos en los que intervengan la Federación, Entidades Federativas y municipios, o en caso de que soliciten información o expedición de certificados.
-
-II. Inscripciones a requerimiento de autoridades judiciales federales y estatales, autoridades del trabajo y administrativas, que actúan en el ejercicio de sus funciones.
-
-III. Actos relacionados con instituciones educativas públicas.
+(Se deroga).
 
 ##### Artículo 164.
 
-Cuando un mismo título o documento origine dos o más inscripciones en el Registro Marítimo por contener distintos actos jurídicos u operaciones diferentes, los derechos se pagarán por cada una de las mismas, calculándose separadamente.
-
-Si existe duplicidad en el registro de acto o documento realizado ante la central y cualquiera de las Oficinas Locales del Registro Público Marítimo Nacional, no se hará la devolución de derechos y subsistirá la inscripción hecha en primer término.
+(Se deroga).
 
 ##### Artículo 165.
 
@@ -4339,175 +4148,151 @@ Por los servicios que preste la Secretaría de Comunicaciones y Transportes para
 
 I.- Por el otorgamiento de abanderamiento y dimisión de bandera de embarcaciones, tomando en cuenta el arqueo bruto:
 
-a).- Hasta de 50 toneladas \$474.11
+a).- Hasta de 50 toneladas \$531.52
 
-b).- De más de 50 hasta 500 toneladas \$948.60
+b).- De más de 50 hasta 500 toneladas \$1,063.48
 
-c).- De más de 500 hasta 5,000 toneladas \$1,660.40
+c).- De más de 500 hasta 5,000 toneladas \$1,861.47
 
-d).- De más de 5,000 hasta 15,000 toneladas \$2,372.25
+d).- De más de 5,000 hasta 15,000 toneladas \$2,659.53
 
-e).- De 15,000. 01 hasta 25,000.00 toneladas \$5,931.06
+e).- De 15,000. 01 hasta 25,000.00 toneladas \$6,649.31
 
-f).- De 25,000. 01 hasta 50,000.00 toneladas \$8,303.49
+f).- De 25,000. 01 hasta 50,000.00 toneladas \$9,309.04
 
-g).- De más de 50,000. 01 toneladas \$9,489.83
+g).- De más de 50,000. 01 toneladas \$10,639.05
 
 II.- Por la expedición, revalidación o reposición del certificado de matrícula:
 
 a) Tratándose de embarcaciones para tráfico de recreo:
 
-1\. Hasta de 5 toneladas brutas de arqueo \$474.11
+1\. Hasta de 5 toneladas brutas de arqueo \$531.52
 
-2\. De 5.01 hasta 10 toneladas brutas de arqueo \$712.09
+2\. De 5.01 hasta 10 toneladas brutas de arqueo \$798.32
 
-3\. De 10.01 hasta 20 toneladas brutas de arqueo \$948.31
+3\. De 10.01 hasta 20 toneladas brutas de arqueo \$1,063.15
 
 b) Embarcaciones para tráfico interior de carga, pasajeros o carga y pasajeros:
 
-1\. Hasta de 5 toneladas brutas de arqueo \$236.07
+1\. Hasta de 5 toneladas brutas de arqueo \$264.66
 
-2\. De 5.01 hasta 10 toneladas brutas de arqueo \$356.00
+2\. De 5.01 hasta 10 toneladas brutas de arqueo \$399.11
 
-3\. De 10.01 hasta 20 toneladas brutas de arqueo \$474.11
+3\. De 10.01 hasta 20 toneladas brutas de arqueo \$531.52
 
 c) Tratándose de embarcaciones para remolque, dragado, salvamento y demás relacionados con las comunicaciones por agua o con las obras de los puertos:
 
-1\. Hasta de 5 toneladas brutas de arqueo \$356.00
+1\. Hasta de 5 toneladas brutas de arqueo \$399.11
 
-2\. De 5.01 hasta 10 toneladas brutas de arqueo \$474.11
+2\. De 5.01 hasta 10 toneladas brutas de arqueo \$531.52
 
-3\. De 10.01 hasta 20 toneladas brutas de arqueo \$712.09
+3\. De 10.01 hasta 20 toneladas brutas de arqueo \$798.32
 
 d) Tratándose de embarcaciones pesqueras en cualquier clase de pesca:
 
-1\. Hasta de 5 toneladas brutas de arqueo \$350.55
+1\. Hasta de 5 toneladas brutas de arqueo \$393.00
 
-2\. De 5.01 hasta 10 toneladas brutas de arqueo \$584.93
+2\. De 5.01 hasta 10 toneladas brutas de arqueo \$655.77
 
-3\. De 10.01 hasta 20 toneladas brutas de arqueo \$819.30
+3\. De 10.01 hasta 20 toneladas brutas de arqueo \$918.52
 
 e) Para embarcaciones que efectúen en cualquier clase de tráfico, navegación de altura, cabotaje e interior:
 
-1\. De 20.01 hasta 100 toneladas brutas de arqueo \$964.09
+1\. De 20.01 hasta 100 toneladas brutas de arqueo \$1,080.84
 
-2\. De 100.01 hasta 500 toneladas brutas de arqueo \$1,147.03
+2\. De 100.01 hasta 500 toneladas brutas de arqueo \$1,285.94
 
-3\. De 500.01 hasta 5,000 toneladas brutas de arqueo \$1,328.41
+3\. De 500.01 hasta 5,000 toneladas brutas de arqueo \$1,489.28
 
-4\. De 5,000.01 hasta 15,000 toneladas brutas de arqueo \$1,580.59
+4\. De 5,000.01 hasta 15,000 toneladas brutas de arqueo \$1,772.00
 
-5\. De 15,000.01 hasta 25,000 toneladas brutas de arqueo \$4,393.10
+5\. De 15,000.01 hasta 25,000 toneladas brutas de arqueo \$4,925.10
 
-6\. De 25,000.01 hasta 50,000 toneladas brutas de arqueo \$6,150.02
+6\. De 25,000.01 hasta 50,000 toneladas brutas de arqueo \$6,894.79
 
-7\. De más de 50,000.01 toneladas brutas de arqueo \$7,029.42
+7\. De más de 50,000.01 toneladas brutas de arqueo \$7,880.68
 
-f). Por la cancelación del certificado de matrícula de todo tipo de embarcaciones, exceptuando las señaladas en el siguiente párrafo, se pagará una cuota
+f). (Se deroga).
 
-de \$409.79
-
-Para el caso de las embarcaciones de hasta 10 metros de eslora sin cubierta corrida, destinadas a la pesca ribereña, se pagará la cuota de \$79.52
+Para el caso de las embarcaciones de hasta 10 metros de eslora sin cubierta corrida, destinadas a la pesca ribereña, se pagará la cuota de \$89.15
 
 III. Por la expedición de autorización para la permanencia de artefactos navales y dragas en zonas marinas nacionales, por tonelada bruta o fracción de registro internacional:
 
-a) Hasta 500 toneladas \$6.9011
+a) Hasta 500 toneladas \$7.7368
 
-b) De 500.01 hasta 1,000 toneladas \$5.7057
+b) De 500.01 hasta 1,000 toneladas \$6.3967
 
-c) De 1,000.01 hasta 5,000 toneladas \$4.7407
+c) De 1,000.01 hasta 5,000 toneladas \$5.3148
 
-d) De 5,000.01 hasta 15,000 toneladas \$3.5541
+d) De 5,000.01 hasta 15,000 toneladas \$3.9845
 
-e) De 15,000.01 en adelante \$2.3674
+e) De 15,000.01 en adelante \$2.6541
 
 IV.- Por expedición de pasavantes por tonelaje bruto de arqueo:
 
-a).- Hasta de 5 toneladas \$94.54
+a).- Hasta de 5 toneladas \$105.99
 
-b).- De más de 5 hasta 10 toneladas. \$165.72
+b).- De más de 5 hasta 10 toneladas. \$185.79
 
-c).- De más de 10 hasta 20 toneladas. \$236.83
+c).- De más de 10 hasta 20 toneladas. \$265.51
 
-d).- De 20.01 hasta 100.00 toneladas. \$592.78
+d).- De 20.01 hasta 100.00 toneladas. \$664.57
 
-e).- De 100.01 hasta 500.00 toneladas \$711.38
+e).- De 100.01 hasta 500.00 toneladas \$797.53
 
-f).- De 500.01 hasta 1,000.00 toneladas \$948.60
+f).- De 500.01 hasta 1,000.00 toneladas \$1,063.48
 
-g).- De 1,000.01 hasta 5,000.00 toneladas \$1,660.40
+g).- De 1,000.01 hasta 5,000.00 toneladas \$1,861.47
 
-h).- De 5,000.01 hasta 15,000.00 toneladas \$2,134.86
+h).- De 5,000.01 hasta 15,000.00 toneladas \$2,393.39
 
-i).- De 15,000.01 hasta 25,000.00 toneladas \$2,846.69
+i).- De 15,000.01 hasta 25,000.00 toneladas \$3,191.42
 
-j).- De 25,000.01 hasta 50,000.00 toneladas \$3,558.47
+j).- De 25,000.01 hasta 50,000.00 toneladas \$3,989.40
 
-k).- De más de 50,000.01 toneladas \$4,744.74
+k).- De más de 50,000.01 toneladas \$5,319.33
 
 V.- Por la revisión de los cálculos de arqueo y de la marca de máxima carga o francobordo:
 
-a).- Hasta 1,000 toneladas brutas de arqueo \$2.2448
+a).- Hasta 1,000 toneladas brutas de arqueo \$2.5166
 
-b).- De más de 1,000 hasta 5,000 toneladas, por las primeras 1,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$1.3443
+b).- De más de 1,000 hasta 5,000 toneladas, por las primeras 1,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$1.5071
 
-c).- De más de 5,000 hasta 15,000 toneladas, por las primeras 5,000, la cuota señalada en el inciso anterior y por cada una o fracción de las excedentes \$1.1187
+c).- De más de 5,000 hasta 15,000 toneladas, por las primeras 5,000, la cuota señalada en el inciso anterior y por cada una o fracción de las excedentes \$1.2542
 
-d).- De más de 15,000 toneladas, por las primeras 15,000, la cuota señalada en el inciso anterior y por cada una o fracción de las excedentes \$0.8940
+d).- De más de 15,000 toneladas, por las primeras 15,000, la cuota señalada en el inciso anterior y por cada una o fracción de las excedentes \$1.0023
 
 VI.- Por la expedición del permiso de navegación para embarcaciones mercantes extranjeras de carga en general, o mixto incluyendo el de pasajeros, por tonelada bruta o fracción de registro internacional:
 
-a). Hasta 500 toneladas \$25.81
+a). Hasta 500 toneladas \$28.94
 
-b). De 500.01 hasta 1,000 toneladas \$21.40
+b). De 500.01 hasta 1,000 toneladas \$23.99
 
-c). De 1,000.01 hasta 5,000 toneladas \$17.95
+c). De 1,000.01 hasta 5,000 toneladas \$20.12
 
-d). De 5,000.01 hasta 15,000 toneladas \$13.47
+d). De 5,000.01 hasta 15,000 toneladas \$15.10
 
-e). De 15,000.01 en adelante \$8.96
+e). De 15,000.01 en adelante \$10.05
 
-VII.- Por la expedición del permiso especial para tráfico de pasajeros, a partir de 2 toneladas por tonelada bruta de arqueo o fracción \$6.07
+VII.- Por la expedición del permiso especial para tráfico de pasajeros, a partir de 2 toneladas por tonelada bruta de arqueo o fracción \$6.81
 
-VIII. La expedición de liberación de embarques de cargas a buques mercantes de tercera bandera, que realicen el transporte de mercancías con destino a los puertos de los países con los cuales los Estados Unidos Mexicanos han suscrito convenios bilaterales de transporte marítimo y que no sean operados por los armadores nacionales autorizados por sus respectivos gobiernos en ámbito del convenio que se trate, por toneladas de carga liberada:
+VIII. (Se deroga).
 
-a).- Embarques de hasta 500 toneladas de \$11,009.19
+IX. (Se deroga).
 
-b).- Embarques de 500. 01 hasta 1000 toneladas de carga \$16,544.17
+X. Por la expedición de autorización para la extracción, remoción o reflotación de embarcaciones, aeronaves o artefactos navales \$4,075.36
 
-c).- Embarques de 1000. 01 hasta 3,000 toneladas de carga \$22,259.48
-
-d).- Embarques de 3,000. 01 hasta 9,000 toneladas de carga \$27,674.11
-
-e).- Embarques de 9,000. 01 toneladas de carga en adelante \$33,088.64
-
-IX.- Por la expedición de permisos de amarre temporal \$622.62
-
-X. Por la expedición de autorización para la extracción, remoción o reflotación de embarcaciones, aeronaves o artefactos navales \$3,635.14
-
-XI. Por asignación de la señal distintiva de llamada a las embarcaciones, salvo disposición en contrario establecida en los convenios internacionales en los que México sea
-
-parte \$683.02
+XI. (Se deroga).
 
 XII. Por la autorización para el desguace de embarcaciones o artefactos
 
-navales \$5,054.42
+navales \$5,666.51
 
-XIII. Por autorizar el embarque de técnicos extranjeros en embarcaciones mexicanas y, en su caso, por la renovación de autorización, por cada técnico \$840.11
+XIII. Por autorizar el embarque de técnicos extranjeros en embarcaciones mexicanas y, en su caso, por la renovación de autorización, por cada técnico \$941.85
 
 ##### Artículo 165-A.
 
-Por actos relacionados con el programa de abanderamiento se pagará el derecho de navegación marítima, conforme a las siguientes cuotas:
-
-I.- (Se deroga).
-
-II.- (Se deroga).
-
-III.- Por autorizar la sustitución de cada embarcación inscrita \$1,789.51
-
-IV.- Por la cancelación de inscripción antes del plazo otorgado para su
-
-abanderamiento \$13,278.13
+(Se deroga).
 
 ##### Artículo 166.
 
@@ -4521,11 +4306,11 @@ II.- Las pertenecientes al Gobierno Federal, que estén dedicadas a servicios of
 
 Por el estudio y trámite de la solicitud y, en su caso, expedición, prórroga, renovación, modificación, ampliación o cesión de concesiones, permisos o autorizaciones para el uso o aprovechamiento de obras marítimo portuarias; así como para la prestación de servicios portuarios en las vías generales de comunicación por agua, se pagará el derecho de solicitud correspondiente, conforme a las siguientes cuotas:
 
-I. Concesión de bienes sujetos al régimen de dominio público de la Federación, destinados a la administración portuaria integral o a la construcción, operación y explotación de terminales marinas e instalaciones portuarias \$42,978.34
+I. Concesión de bienes sujetos al régimen de dominio público de la Federación, destinados a la administración portuaria integral o a la construcción, operación y explotación de terminales marinas e instalaciones portuarias \$48,183.02
 
-II. Permiso para la prestación de servicios portuarios o para la construcción y uso de embarcaderos, atracaderos, botaderos y demás similares en las vías generales de comunicación por agua \$10,916.96
+II. Permiso para la prestación de servicios portuarios o para la construcción y uso de embarcaderos, atracaderos, botaderos y demás similares en las vías generales de comunicación por agua \$12,239.00
 
-III. Autorización para la construcción de obras marítimas y de dragado \$34,244.78
+III. Autorización para la construcción de obras marítimas y de dragado \$38,391.82
 
 ##### Artículo 168.
 
@@ -4541,11 +4326,7 @@ IV.- Las instalaciones de señales marítimas y maniobras de rescate.
 
 ##### Artículo 168-A.
 
-Por los servicios relativos a las tarifas de los servicios de transporte por agua en las vías generales de comunicación, se pagarán las siguientes cuotas:
-
-I.- Por el registro de bases tarifarias del servicio regular de transporte de altura de líneas conferenciadas \$655.69
-
-II.- Por la autorización de bases tarifarias del servicio regular de transporte de cabotaje de pasajeros o servicios de transporte de mercancías \$655.69
+(Se deroga).
 
 ##### Artículo 168-B.
 
@@ -4553,55 +4334,45 @@ Por otorgar permisos, o la renovación de éstos, para la explotación de embarc
 
 I. Cruceros turísticos:
 
-a). Embarcaciones menores de pasajeros equipadas para brindar servicios de pernocta, descanso y recreativos a bordo y en puerto \$12,163.51
+a). Embarcaciones menores de pasajeros equipadas para brindar servicios de pernocta, descanso y recreativos a bordo y en puerto \$13,636.51
 
-b). Embarcaciones de 500 hasta 1,000 unidades de arqueo bruto \$25,432.79
+b). Embarcaciones de 500 hasta 1,000 unidades de arqueo bruto \$28,512.70
 
 c). Embarcaciones de 1,000.01 hasta 5,000.00 unidades de arqueo
 
-bruto \$33,726.76
+bruto \$37,811.07
 
-d). Embarcaciones de más de 5,000.01 unidades de arqueo bruto \$39,255.63
+d). Embarcaciones de más de 5,000.01 unidades de arqueo bruto \$44,009.49
 
 II. Transporte de pasajeros:
 
 a). Embarcaciones cuya capacidad sea hasta 3.5 unidades de arqueo
 
-bruto \$540.56
+bruto \$606.02
 
 b). Embarcaciones mayores a 3.5 y menores de 500 unidades de arqueo
 
-bruto \$1,081.13
+bruto \$1,212.05
 
-c). Embarcaciones de 500 o más unidades de arqueo bruto \$2,162.27
+c). Embarcaciones de 500 o más unidades de arqueo bruto \$2,424.12
 
 III. Turismo náutico:
 
 a). Embarcaciones cuya capacidad sea hasta 3.5 unidades de arqueo
 
-bruto \$1,105.76
+bruto \$1,239.67
 
 b). Embarcaciones mayores a 3.5 y menores de 500 unidades de arqueo
 
-bruto \$2,211.53
+bruto \$2,479.35
 
-c). Embarcaciones de 500 o más unidades de arqueo bruto \$3,869.55
+c). Embarcaciones de 500 o más unidades de arqueo bruto \$4,338.15
 
-IV. Seguridad, salvamento y auxilio a la navegación:
-
-a). Embarcaciones cuya capacidad sea hasta 3.5 unidades de arqueo
-
-bruto \$1,081.13
-
-b). Embarcaciones mayores a 3.5 y menores de 500 unidades de arqueo
-
-bruto \$2,162.27
-
-c). Embarcaciones de 500 o más unidades de arqueo bruto \$3,243.43
+IV. (Se deroga).
 
 ##### Artículo 168-C.
 
-Por otorgar permiso o su prórroga para la prestación de servicios en navegación interior, en el que se incluyan hasta cinco embarcaciones, se pagará la cuota anual de. \$2,402.09
+Por otorgar permiso o su prórroga para la prestación de servicios en navegación interior, en el que se incluyan hasta cinco embarcaciones, se pagará la cuota anual de. \$2,692.98
 
 Tratándose de:
 
@@ -4615,73 +4386,59 @@ Por las inspecciones de seguridad para salvaguardar la vida humana en el mar y p
 
 I.- Por reconocimiento:
 
-a) Hasta 10 toneladas \$63.71
+a) Hasta 10 toneladas \$71.43
 
-b) De más de 10 y hasta 20 toneladas \$127.53
+b) De más de 10 y hasta 20 toneladas \$142.97
 
-c) De más de 20 y hasta 50 toneladas \$510.59
+c) De más de 20 y hasta 50 toneladas \$572.42
 
-d) De más de 50 y hasta 75 toneladas \$1,595.73
+d) De más de 50 y hasta 75 toneladas \$1,788.97
 
-e) De más de 75 y hasta 100 toneladas \$1,914.95
+e) De más de 75 y hasta 100 toneladas \$2,146.85
 
-f) De más de 100 y hasta 200 toneladas \$2,872.48
+f) De más de 100 y hasta 200 toneladas \$3,220.34
 
-g) De más de 200 y hasta 300 toneladas \$3,510.80
+g) De más de 200 y hasta 300 toneladas \$3,935.96
 
-h) De más de 300 y hasta 500 toneladas \$5,106.68
+h) De más de 300 y hasta 500 toneladas \$5,725.10
 
-i) De más de 500 y hasta 1,000 toneladas \$7,021.74
+i) De más de 500 y hasta 1,000 toneladas \$7,872.07
 
-j) De más de 1,000 y hasta 2,000 toneladas \$8,298.45
+j) De más de 1,000 y hasta 2,000 toneladas \$9,303.39
 
-k) De más de 2,000 toneladas brutas de arqueo, por las primeras 2,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$2.0732
+k) De más de 2,000 toneladas brutas de arqueo, por las primeras 2,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$2.32
 
 Si se efectúa a la embarcación un segundo o subsecuente reconocimiento, se pagará lo que resulte de aplicar el factor de 0.15 a la cuota correspondiente.
 
-II.- Por certificación o revalidación:
-
-a) Hasta 10 toneladas \$31.82
-
-b) De más de 10 y hasta 20 toneladas \$63.71
-
-c) De más de 20 y hasta 75 toneladas \$255.24
-
-d) De más de 75 y hasta 200 toneladas \$319.06
-
-e) De más de 200 y hasta 1000 toneladas \$446.72
-
-f) De más de 1000 y hasta 2000 toneladas \$510.59
-
-g) De más de 2000 toneladas brutas de arqueo, por las primeras 2000 la cuota señalada en el inciso anterior y por cada una o fracción de las excedentes \$0.08
+II. (Se deroga).
 
 III.- Por la revisión y, en su caso, aprobación de especificaciones técnicas, planos y proyectos de construcción.
 
-a).- En barcos hasta de 100 toneladas \$2,086.38
+a).- En barcos hasta de 100 toneladas \$2,339.04
 
-b).- En barcos de más de 100 hasta 500 toneladas \$2,781.89
+b).- En barcos de más de 100 hasta 500 toneladas \$3,118.78
 
-c).- En barcos de más de 500 hasta 1,000 toneladas \$3,477.50
+c).- En barcos de más de 500 hasta 1,000 toneladas \$3,898.63
 
-d).- En barcos de 1,000 a 5,000 toneladas \$4,520.87
+d).- En barcos de 1,000 a 5,000 toneladas \$5,068.35
 
-e).- En barcos de 5,000 a 10,000 toneladas \$5,564.18
+e).- En barcos de 5,000 a 10,000 toneladas \$6,238.00
 
-f).- En barcos de más de 10,000 toneladas \$6,955.29
+f).- En barcos de más de 10,000 toneladas \$7,797.58
 
 IV.- Por la revisión y, en su caso, aprobación de especificaciones técnicas, planos o proyectos que impliquen reformas o modificaciones:
 
-a).- En barcos hasta de 100 toneladas \$695.19
+a).- En barcos hasta de 100 toneladas \$779.38
 
-b).- En barcos de más de 100 hasta 500 toneladas \$1,390.76
+b).- En barcos de más de 100 hasta 500 toneladas \$1,559.18
 
-c).- En barcos de más de 500 hasta 1,000 toneladas \$2,434.13
+c).- En barcos de más de 500 hasta 1,000 toneladas \$2,728.90
 
-d).- En barcos de 1,000 a 5,000 toneladas \$3,477.50
+d).- En barcos de 1,000 a 5,000 toneladas \$3,898.63
 
-e).- En barcos de 5,000 a 10,000 toneladas \$4,868.70
+e).- En barcos de 5,000 a 10,000 toneladas \$5,458.30
 
-f).- En barcos de más de 10,000 toneladas \$6,259.77
+f).- En barcos de más de 10,000 toneladas \$7,017.83
 
 V.- (Se deroga).
 
@@ -4689,37 +4446,37 @@ VI.- Por el reconocimiento total a una embarcación en construcción o en repara
 
 a).- Hasta 50 toneladas brutas de arqueo comprendiendo 3 inspecciones
 
-parciales \$4,636.69
+parciales \$5,198.19
 
 b).- De más de 50 hasta 100 toneladas brutas de arqueo, comprendiendo 3 inspecciones
 
-parciales \$6,955.29
+parciales \$7,797.58
 
 c).- De más de 100 hasta 200 toneladas brutas de arqueo, comprendiendo 4 inspecciones
 
-parciales \$9,273.92
+parciales \$10,396.99
 
 d).- De más de 200 hasta 300 toneladas brutas de arqueo, comprendiendo 4 inspecciones
 
-parciales \$11,592.45
+parciales \$12,996.30
 
 e).- De más de 300 hasta 500 toneladas brutas de arqueo, comprendiendo 4 inspecciones
 
-parciales \$13,911.10
+parciales \$15,595.73
 
 f).- De más de 500 hasta 1000 toneladas brutas de arqueo, comprendiendo 4 inspecciones
 
-parciales \$18,548.11
+parciales \$20,794.29
 
-g).- De más de 1000 hasta 5000 toneladas brutas de arqueo, comprendiendo 4 inspecciones parciales \$23,185.28
+g).- De más de 1000 hasta 5000 toneladas brutas de arqueo, comprendiendo 4 inspecciones parciales \$25,993.02
 
-h).- De más de 5000 hasta 15000 toneladas brutas de arqueo, comprendiendo 5 inspecciones parciales \$27,822.49
+h).- De más de 5000 hasta 15000 toneladas brutas de arqueo, comprendiendo 5 inspecciones parciales \$31,191.79
 
-i).- De más de 15000 hasta 25000 toneladas brutas de arqueo, comprendiendo 5 reparaciones parciales \$34,778.31
+i).- De más de 15000 hasta 25000 toneladas brutas de arqueo, comprendiendo 5 reparaciones parciales \$38,989.96
 
-j).- De más de 25000 hasta 50000 toneladas brutas de arqueo, comprendiendo 6 inspecciones parciales \$57,963.91
+j).- De más de 25000 hasta 50000 toneladas brutas de arqueo, comprendiendo 6 inspecciones parciales \$64,983.34
 
-k).- De más de 50,000 toneladas brutas de arqueo en adelante, comprendiendo 6 inspecciones parciales, la cuota indicada en el inciso anterior, más \$2.3133 por cada tonelada o fracción excedente.
+k).- De más de 50,000 toneladas brutas de arqueo en adelante, comprendiendo 6 inspecciones parciales, la cuota indicada en el inciso anterior, más \$2.5934 por cada tonelada o fracción excedente.
 
 Tratándose de artefactos navales, se pagarán las cuotas establecidas en las fracciones III, IV y VI de este artículo, según el rango de peso que les corresponda.
 
@@ -4727,41 +4484,41 @@ Tratándose de artefactos navales, se pagarán las cuotas establecidas en las fr
 
 Por la autorización y determinación de señalamiento marítimo con que deben cumplir las instalaciones privadas o concesionadas, se pagará el derecho de señalamiento marítimo, conforme a las siguientes cuotas:
 
-I. Señales en escolleras \$1,817.52
+I. Señales en escolleras \$2,037.62
 
-II. Señales en faros \$7,270.47
+II. Señales en faros \$8,150.92
 
-III. Señales en muelles \$1,817.52
+III. Señales en muelles \$2,037.62
 
-IV. Señales en atracaderos y peines de marinas turísticas \$1,817.52
+IV. Señales en atracaderos y peines de marinas turísticas \$2,037.62
 
-V. Señales de enfilaciones \$3,635.14
+V. Señales de enfilaciones \$4,075.36
 
-VI. Señales flotantes \$1,453.96
+VI. Señales flotantes \$1,630.03
 
-VII. Señales diurnas \$1,817.52
+VII. Señales diurnas \$2,037.62
 
-VIII. Señales laterales fijas \$1,453.96
+VIII. Señales laterales fijas \$1,630.03
 
-IX. Señales acústicas \$2,726.27
+IX. Señales acústicas \$3,056.42
 
-X. Señales radioeléctricas \$4,362.22
+X. Señales radioeléctricas \$4,890.48
 
-XI. Otras señales \$4,907.56
+XI. Otras señales \$5,501.87
 
 ##### Artículo 170.
 
 Por los servicios que presta la Capitanía de Puerto a embarcaciones nacionales o extranjeras en horario ordinario de operación, que efectúen cualquier clase de navegación de altura o cabotaje, se pagará el derecho de capitanía de puerto por cada autorización de arribo, despacho o maniobra de fondeo, conforme a las siguientes cuotas:
 
-I.- De más de 3 hasta 20 unidades de arqueo bruto \$202.85
+I.- De más de 3 hasta 20 unidades de arqueo bruto \$227.42
 
-II.- De más de 20 hasta 100 toneladas brutas de arqueo \$305.60
+II.- De más de 20 hasta 100 toneladas brutas de arqueo \$342.61
 
-III.- De más de 100 hasta 500 toneladas brutas de arqueo \$501.04
+III.- De más de 100 hasta 500 toneladas brutas de arqueo \$561.72
 
-IV.- De más de 500 hasta 1,000 toneladas brutas de arqueo \$1,019.79
+IV.- De más de 500 hasta 1,000 toneladas brutas de arqueo \$1,143.29
 
-V.- De más de 1,000 toneladas brutas de arqueo \$2,039.78
+V.- De más de 1,000 toneladas brutas de arqueo \$2,286.80
 
 En los casos señalados en la fracción I y cuando la embarcación se utilice para el servicio de carga y pasaje en navegación interior, se pagará el 50% de la cuota establecida.
 
@@ -4777,63 +4534,63 @@ No pagarán el derecho a que se refiere este artículo, las embarcaciones nacion
 
 Por los servicios de verificación de las pruebas de estabilidad, banco, botadura, sistemas y equipamiento, pruebas de mar y tirón a punto fijo, se pagará por cada embarcación, conforme a las siguientes cuotas:
 
-I. Hasta 200 unidades de arqueo bruto \$3,798.71
+I. Hasta 200 unidades de arqueo bruto \$4,258.73
 
-II. De más de 200 hasta 300 unidades de arqueo bruto \$4,144.06
+II. De más de 200 hasta 300 unidades de arqueo bruto \$4,645.91
 
-III. De más de 300 hasta 1000 unidades de arqueo bruto \$5,870.86
+III. De más de 300 hasta 1000 unidades de arqueo bruto \$6,581.82
 
-IV. De más de 1000 hasta 5000 unidades de arqueo bruto \$6,906.96
+IV. De más de 1000 hasta 5000 unidades de arqueo bruto \$7,743.39
 
-V. De más de 5000 hasta 10000 unidades de arqueo bruto \$10,360.48
+V. De más de 5000 hasta 10000 unidades de arqueo bruto \$11,615.13
 
-VI. De más de 10000 unidades de arqueo bruto \$13,814.02
+VI. De más de 10000 unidades de arqueo bruto \$15,486.90
 
 VII. Por la revisión del protocolo de la prueba de estabilidad, banco, botadura, sistemas y equipamiento, pruebas de mar y tirón a punto fijo, se pagará por cada
 
-embarcación \$1,223.41
+embarcación \$1,371.56
 
 ##### Artículo 170-B.
 
 Por la revisión de cuadernos de estabilidad, manual de cargas, manual de operación, manual de carga de grano, por aprobación de libros de hidrocarburos o de registro de basuras, plan de emergencia para prevenir la contaminación y, en su caso, por la expedición de la carta de cumplimiento, se pagará por cada documento presentado, el derecho de revisión conforme a las siguientes cuotas:
 
-I. Hasta 200 unidades de arqueo bruto \$3,798.71
+I. Hasta 200 unidades de arqueo bruto \$4,258.73
 
-II. De más de 200 hasta 300 unidades de arqueo bruto \$4,144.06
+II. De más de 200 hasta 300 unidades de arqueo bruto \$4,645.91
 
-III. De más de 300 hasta 1000 unidades de arqueo bruto \$5,870.86
+III. De más de 300 hasta 1000 unidades de arqueo bruto \$6,581.82
 
-IV. De más de 1000 hasta 5000 unidades de arqueo bruto \$6,906.96
+IV. De más de 1000 hasta 5000 unidades de arqueo bruto \$7,743.39
 
-V. De más de 5000 hasta 10000 unidades de arqueo bruto \$10,360.48
+V. De más de 5000 hasta 10000 unidades de arqueo bruto \$11,615.13
 
-VI. De más de 10000 unidades de arqueo bruto \$13,814.02
+VI. De más de 10000 unidades de arqueo bruto \$15,486.90
 
 ##### Artículo 170-C.
 
 Por la revisión del manual de operación de dique flotante y, en su caso, aprobación y expedición de la carta de cumplimiento, se pagará el derecho de revisión anualmente por cada embarcación, conforme a las siguientes cuotas:
 
-I. Dique menor de 150 metros de eslora \$13,814.02
+I. Dique menor de 150 metros de eslora \$15,486.90
 
-II. Dique de 150 metros o más de eslora \$20,721.11
+II. Dique de 150 metros o más de eslora \$23,230.44
 
 ##### Artículo 170-D.
 
-Por la inspección, verificación y, en su caso, certificación del cumplimiento de la normatividad de estaciones de servicio a balsas salvavidas y botes totalmente cerrados, así como a estaciones de servicio para los equipos contra incendio de las embarcaciones, se pagarán derechos, conforme a la cuota de: \$22,351.23
+Por la inspección, verificación y, en su caso, certificación del cumplimiento de la normatividad de estaciones de servicio a balsas salvavidas y botes totalmente cerrados, así como a estaciones de servicio para los equipos contra incendio de las embarcaciones, se pagarán derechos, conforme a la cuota de: \$25,057.96
 
-Por el análisis de la solicitud y, en su caso, autorización del personal técnico distinto o del que sustituya al considerado en el certificado otorgado, se pagará el derecho por cada persona, conforme a la cuota de: \$1,170.78
+Por el análisis de la solicitud y, en su caso, autorización del personal técnico distinto o del que sustituya al considerado en el certificado otorgado, se pagará el derecho por cada persona, conforme a la cuota de: \$1,312.56
 
 ##### Artículo 170-E.
 
 Por la autorización a sociedades clasificadoras de buques, a personas físicas o morales, para realizar a nombre del Gobierno Mexicano, la inspección, reconocimiento o certificación de embarcaciones o artefactos navales, así como la autorización de proyecto de construcción, reparación o modificación, se pagarán anualmente derechos, conforme a las siguientes cuotas:
 
-I. Por persona moral \$17,357.66
+I. Por persona moral \$19,459.67
 
-II. Por persona física \$1,590.91
+II. Por persona física \$1,783.57
 
 ##### Artículo 170-F.
 
-Por la revisión, verificación y, en su caso, autorización a las personas físicas o morales para realizar a nombre del Gobierno Mexicano el servicio de recepción de desechos, de las embarcaciones o artefactos navales, se pagará anualmente el derecho de recepción de desechos conforme a la cuota de: \$32,190.75
+(Se deroga).
 
 ##### Artículo 170-G.
 
@@ -4841,47 +4598,47 @@ Se pagará el derecho de cumplimiento del Código Internacional de Protección d
 
 I. Por la revisión de la evaluación de protección:
 
-a). De más de 10 hasta 200 unidades de arqueo bruto \$3,022.74
+a). De más de 10 hasta 200 unidades de arqueo bruto \$3,388.79
 
-b). De más de 200 hasta 500 unidades de arqueo bruto \$3,767.78
+b). De más de 200 hasta 500 unidades de arqueo bruto \$4,224.06
 
-c). De más de 500 hasta 1,000 unidades de arqueo bruto \$4,506.90
+c). De más de 500 hasta 1,000 unidades de arqueo bruto \$5,052.69
 
-d). De más de 1,000 hasta 5,000 unidades de arqueo bruto \$6,419.17
+d). De más de 1,000 hasta 5,000 unidades de arqueo bruto \$7,196.53
 
-e). De más de 5,000 hasta 10,000 unidades de arqueo bruto \$8,960.59
+e). De más de 5,000 hasta 10,000 unidades de arqueo bruto \$10,045.72
 
-f). De más de 10,000 unidades de arqueo bruto \$14,844.05
+f). De más de 10,000 unidades de arqueo bruto \$16,641.66
 
 II. Por la revisión y, en su caso, aprobación del Plan de Protección:
 
-a). De más de 10 hasta 200 unidades de arqueo bruto \$3,282.91
+a). De más de 10 hasta 200 unidades de arqueo bruto \$3,680.47
 
-b). De más de 200 hasta 500 unidades de arqueo bruto \$4,103.63
+b). De más de 200 hasta 500 unidades de arqueo bruto \$4,600.58
 
-c). De más de 500 hasta 1,000 unidades de arqueo bruto \$4,897.17
+c). De más de 500 hasta 1,000 unidades de arqueo bruto \$5,490.22
 
-d). De más de 1,000 hasta 5,000 unidades de arqueo bruto \$6,977.37
+d). De más de 1,000 hasta 5,000 unidades de arqueo bruto \$7,822.33
 
-e). De más de 5,000 hasta 10,000 unidades de arqueo bruto \$9,741.11
+e). De más de 5,000 hasta 10,000 unidades de arqueo bruto \$10,920.76
 
-f). De más de 10,000 unidades de arqueo bruto \$16,144.92
+f). De más de 10,000 unidades de arqueo bruto \$18,100.07
 
 También se pagarán los derechos establecidos en esta fracción, cuando se lleven a cabo modificaciones en el Plan de Protección de cada buque.
 
 III. Por la verificación de la implantación del Plan de Protección y, en su caso, certificación o renovación anual:
 
-a). De más de 10 y hasta 200 unidades de arqueo bruto \$3,078.32
+a). De más de 10 y hasta 200 unidades de arqueo bruto \$3,451.10
 
-b). De más de 200 y hasta 500 unidades de arqueo bruto \$3,835.19
+b). De más de 200 y hasta 500 unidades de arqueo bruto \$4,299.63
 
-c). De más de 500 y hasta 1,000 unidades de arqueo bruto \$4,588.51
+c). De más de 500 y hasta 1,000 unidades de arqueo bruto \$5,144.18
 
-d). De más de 1,000 y hasta 5,000 unidades de arqueo bruto \$6,536.25
+d). De más de 1,000 y hasta 5,000 unidades de arqueo bruto \$7,327.79
 
-e). De más de 5,000 y hasta 10,000 unidades de arqueo bruto \$9,122.62
+e). De más de 5,000 y hasta 10,000 unidades de arqueo bruto \$10,227.37
 
-f). De más de 10,000 unidades de arqueo bruto \$15,111.32
+f). De más de 10,000 unidades de arqueo bruto \$16,941.30
 
 ##### Artículo 170-H.
 
@@ -4889,45 +4646,45 @@ Se pagará el derecho de cumplimiento del Código Internacional de Gestión de l
 
 I. Por la revisión de documentación y, en su caso, expedición de documento de cumplimiento o certificado, según corresponda:
 
-a). Por empresa \$6,928.88
+a). Por empresa \$7,767.97
 
 b). Por buque:
 
-1\. De 10 hasta 200 unidades de arqueo bruto \$2,529.60
+1\. De 10 hasta 200 unidades de arqueo bruto \$2,835.93
 
-2\. De más de 200 hasta 500 unidades de arqueo bruto \$3,363.32
+2\. De más de 200 hasta 500 unidades de arqueo bruto \$3,770.62
 
-3\. De más de 500 hasta 1,000 unidades de arqueo bruto \$4,025.58
+3\. De más de 500 hasta 1,000 unidades de arqueo bruto \$4,513.08
 
-4\. De más de 1,000 hasta 5,000 unidades de arqueo bruto \$5,018.97
+4\. De más de 1,000 hasta 5,000 unidades de arqueo bruto \$5,626.77
 
-5\. De más de 5,000 hasta 10,000 unidades de arqueo bruto \$7,150.03
+5\. De más de 5,000 hasta 10,000 unidades de arqueo bruto \$8,015.90
 
-6\. De más de 10,000 unidades de arqueo bruto \$9,956.35
+6\. De más de 10,000 unidades de arqueo bruto \$11,162.06
 
 También se pagarán los derechos establecidos en esta fracción, cuando se lleven a cabo modificaciones a los documentos de gestión de la seguridad de la empresa o de cada buque.
 
 II. Por la verificación del cumplimiento del Código Internacional de Gestión de la Seguridad y, en su caso, expedición o renovación anual del documento de cumplimiento o certificado, según corresponda:
 
-a). Por empresa \$19,038.76
+a). Por empresa \$21,344.35
 
 b). Por buque:
 
-1\. De más de 10 y hasta 200 unidades de arqueo bruto \$3,078.32
+1\. De más de 10 y hasta 200 unidades de arqueo bruto \$3,451.10
 
-2\. De más de 200 y hasta 500 unidades de arqueo bruto \$3,835.19
+2\. De más de 200 y hasta 500 unidades de arqueo bruto \$4,299.63
 
-3\. De más de 500 y hasta 1,000 unidades de arqueo bruto \$4,588.51
+3\. De más de 500 y hasta 1,000 unidades de arqueo bruto \$5,144.18
 
-4\. De más de 1,000 y hasta 5,000 unidades de arqueo bruto \$6,536.25
+4\. De más de 1,000 y hasta 5,000 unidades de arqueo bruto \$7,327.79
 
-5\. De más de 5,000 y hasta 10,000 unidades de arqueo bruto \$9,122.62
+5\. De más de 5,000 y hasta 10,000 unidades de arqueo bruto \$10,227.37
 
-6\. De más de 10,000 unidades de arqueo bruto \$15,111.32
+6\. De más de 10,000 unidades de arqueo bruto \$16,941.30
 
 ##### Artículo 170-I.
 
-Por la revisión y, en su caso, aprobación u homologación de chalecos salvavidas, aros salvavidas, dispositivos y medios de salvamento, por cada tipo, se pagará anualmente el derecho conforme a la cuota de: \$2,288.34
+Por la revisión y, en su caso, aprobación u homologación de chalecos salvavidas, aros salvavidas, dispositivos y medios de salvamento, por cada tipo, se pagará anualmente el derecho conforme a la cuota de: \$2,565.46
 
 ##### Artículo 170-J.
 
@@ -4941,23 +4698,23 @@ II. Las pertenecientes al Gobierno Federal, Estados o Municipios, que estén ded
 
 Por la expedición y en su caso reposición de los siguientes documentos, se pagará el derecho de identidad marítima, conforme a las siguientes cuotas:
 
-I.- Expedición y reposición de libretas de mar e identidad marítima \$242.12
+I.- Expedición y reposición de libretas de mar e identidad marítima \$271.44
 
-II.- Títulos profesionales al personal de la marina mercante nacional, tanto de cubierta como de máquinas \$727.04
+II.- Títulos profesionales al personal de la marina mercante nacional, tanto de cubierta como de máquinas \$815.08
 
-III.- Certificados de competencia para mandar embarcaciones, tanto en el departamento de cubierta como en el de máquinas \$484.59
+III.- Certificados de competencia para mandar embarcaciones, tanto en el departamento de cubierta como en el de máquinas \$543.27
 
 IV.- Certificados de competencia especial para mandar o laborar en buques
 
-especializados \$969.54
+especializados \$1,086.95
 
 V.- Documento oficial para poder ejercer como tripulante a bordo de las embarcaciones mercantes mexicanas:
 
-a).- Personal subalterno \$484.59
+a).- Personal subalterno \$543.27
 
-b).- Personal titulado \$727.04
+b).- Personal titulado \$815.08
 
-VI.- Expedición de refrendos de títulos a oficialidad de la marina mercante \$363.36
+VI.- Expedición de refrendos de títulos a oficialidad de la marina mercante \$407.36
 
 ##### Artículo 171-A.
 
@@ -4965,15 +4722,15 @@ Por la autorización para ejercer como Agente Naviero Consignatario de Buques, A
 
 I. Por la expedición de la autorización de Agente Naviero Consignatario de Buques en:
 
-a). Navegación de Altura \$6,453.48
+a). Navegación de Altura \$7,235.00
 
-b). Navegación de Cabotaje \$4,609.41
+b). Navegación de Cabotaje \$5,167.61
 
 c). (Se deroga).
 
 d). (Se deroga).
 
-II. Por la expedición de la autorización para actuar como Agente Naviero General o Agente Naviero Protector \$13,123.35
+II. Por la expedición de la autorización para actuar como Agente Naviero General o Agente Naviero Protector \$14,712.59
 
 ##### Artículo 171-B.
 
@@ -4997,99 +4754,99 @@ II. Por la expedición de la autorización para actuar como Agente Naviero Gener
 
 Por los servicios relacionados con el otorgamiento de permisos para la construcción de obras dentro del derecho de vía de los caminos y puentes de jurisdicción federal, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Estudios técnicos de planos, proyectos y memorias de obra, para obras e instalaciones marginales dentro del derecho de vía en carreteras y puentes de jurisdicción federal, por cada 100 metros o fracción que exceda de dicha longitud \$1,765.90
+I.- Estudios técnicos de planos, proyectos y memorias de obra, para obras e instalaciones marginales dentro del derecho de vía en carreteras y puentes de jurisdicción federal, por cada 100 metros o fracción que exceda de dicha longitud \$1,979.75
 
-II.- Estudios técnicos de planos, proyectos y memorias de obra para construcción de obras por cruzamientos superficiales, subterráneos o aéreos que atraviesen carreteras y puentes de jurisdicción federal \$1,765.90
+II.- Estudios técnicos de planos, proyectos y memorias de obra para construcción de obras por cruzamientos superficiales, subterráneos o aéreos que atraviesen carreteras y puentes de jurisdicción federal \$1,979.75
 
 III.- Por la autorización para la construcción de accesos que afecten el derecho de vía de una carretera, incluyendo la supervisión de la obra, 14% sobre el costo de la misma.
 
 IV.- Por el estudio técnico del proyecto, supervisión y autorización de obras para paradores 1% Sobre el costo total de la obra
 
-V.- Por el estudio técnico de planos, proyectos y memorias de obra y expedición de la autorización para la construcción de obras e instalaciones marginales subterráneas para cables de redes de telecomunicación que se realicen dentro de los derechos de vía de carreteras, puentes o vías férreas, por kilómetro o fracción \$1,055.48
+V.- Por el estudio técnico de planos, proyectos y memorias de obra y expedición de la autorización para la construcción de obras e instalaciones marginales subterráneas para cables de redes de telecomunicación que se realicen dentro de los derechos de vía de carreteras, puentes o vías férreas, por kilómetro o fracción \$1,183.30
 
 VI.- Por el permiso para la construcción de accesos que afecten el derecho de vía de un camino o puente de cuota, incluyendo la supervisión de la obra:
 
-a).- Proyecto a realizar en terreno plano \$17,291.66
+a).- Proyecto a realizar en terreno plano \$19,385.68
 
 b).- Proyecto a realizar en terreno de lomerío con:
 
-1.- Geometría en corte \$19,045.89
+1.- Geometría en corte \$21,352.35
 
-2.- Geometría en terraplén \$20,800.10
+2.- Geometría en terraplén \$23,318.99
 
 c).- Proyecto a realizar en terreno montañoso con:
 
-1.- Geometría en corte \$22,554.33
+1.- Geometría en corte \$25,285.66
 
-2.- Geometría en terraplén \$24,308.60
+2.- Geometría en terraplén \$27,252.37
 
 VII.- Por el estudio técnico del proyecto, supervisión y permiso de obras para paradores en caminos y puentes de cuota:
 
-a).- Con superficie total del proyecto hasta 3,000 M2 \$40,597.96
+a).- Con superficie total del proyecto hasta 3,000 M2 \$45,514.37
 
-b).- Con superficie total del proyecto hasta 5,000 M2 \$48,366.76
+b).- Con superficie total del proyecto hasta 5,000 M2 \$54,223.97
 
-c).- Con superficie total del proyecto hasta 10,000 M2 \$56,636.69
+c).- Con superficie total del proyecto hasta 10,000 M2 \$63,495.39
 
-d).- Con superficie mayor a los 10,000 M2, por cada 1,000 M2 adicionales. \$1,628.79
+d).- Con superficie mayor a los 10,000 M2, por cada 1,000 M2 adicionales. \$1,826.04
 
 VIII.- Por la revisión, permiso y supervisión del proyecto geométrico, estructura de pavimentos, obras hidráulicas y otras que se requieran no contempladas en el proyecto original o que requieran modificación en los caminos y puentes de cuota:
 
-a).- Por obras desarrolladas en un tramo de 1 Km. de longitud \$17,291.66
+a).- Por obras desarrolladas en un tramo de 1 Km. de longitud \$19,385.68
 
-b).- Por obras desarrolladas en un tramo no mayor de 5 Km. de longitud \$20,800.10
+b).- Por obras desarrolladas en un tramo no mayor de 5 Km. de longitud \$23,318.99
 
-c).- Por obras desarrolladas en un tramo no mayor de 20 Km. de longitud \$24,308.60
+c).- Por obras desarrolladas en un tramo no mayor de 20 Km. de longitud \$27,252.37
 
 d).- Por obras desarrolladas en un tramo mayor de 20 Km., por cada kilómetro
 
-adicional \$250.49
+adicional \$280.82
 
 IX.- Por la revisión, permiso y supervisión de señales y dispositivos para el control del tránsito no contempladas en el proyecto original o que requieran modificación en los caminos y puentes de cuota:
 
-a).- Proyecto comprendido en un tramo no mayor de 1 Km. \$3,508.34
+a).- Proyecto comprendido en un tramo no mayor de 1 Km. \$3,933.20
 
-b).- Proyecto comprendido en un tramo no mayor de 5 Km. \$7,016.80
+b).- Proyecto comprendido en un tramo no mayor de 5 Km. \$7,866.53
 
-c).- Proyecto comprendido en un tramo no mayor de 20 Km. \$8,520.44
+c).- Proyecto comprendido en un tramo no mayor de 20 Km. \$9,552.27
 
 d).- Proyecto comprendido en un tramo mayor de 20 Km., por kilómetro
 
-adicional \$250.49
+adicional \$280.82
 
 X.- Por la revisión, permiso y supervisión de forestación no contemplada en el proyecto original o que requiera modificación en los caminos y puentes de cuota:
 
-a).- Proyecto comprendido en un tramo no mayor de 1 Km \$3,508.34
+a).- Proyecto comprendido en un tramo no mayor de 1 Km \$3,933.20
 
-b).- Proyecto comprendido en un tramo no mayor de 5 Km \$5,713.66
+b).- Proyecto comprendido en un tramo no mayor de 5 Km \$6,405.58
 
-c).- Proyecto comprendido en un tramo no mayor de 20 Km \$8,520.44
+c).- Proyecto comprendido en un tramo no mayor de 20 Km \$9,552.27
 
 d).- Proyecto comprendido en un tramo mayor de 20 Km., por kilómetro
 
-adicional \$250.49
+adicional \$280.82
 
 XI.- Por la revisión, permiso y supervisión de estación de casetas de cobro, edificios administrativos u otros servicios auxiliares no contemplados en el proyecto original o que requiera modificación en los caminos y puentes de cuota:
 
-a).- Con superficie total del proyecto no mayor de 100 M2 \$19,045.89
+a).- Con superficie total del proyecto no mayor de 100 M2 \$21,352.35
 
-b).- Con superficie total del proyecto mayor de 100 M2 \$26,814.65
+b).- Con superficie total del proyecto mayor de 100 M2 \$30,061.90
 
 XII.- Por revisión, permiso y supervisión de proyectos de iluminación no contemplada en el proyecto original o que requiera modificación en los caminos y puentes de cuota:
 
-a).- Proyecto comprendido en un tramo no mayor de 1 Km \$3,508.34
+a).- Proyecto comprendido en un tramo no mayor de 1 Km \$3,933.20
 
-b).- Proyecto comprendido en un tramo no mayor de 5 Km \$7,016.80
+b).- Proyecto comprendido en un tramo no mayor de 5 Km \$7,866.53
 
-c).- Proyecto comprendido en un tramo no mayor de 20 Km \$8,520.44
+c).- Proyecto comprendido en un tramo no mayor de 20 Km \$9,552.27
 
 d).- Proyecto comprendido en un tramo mayor de 20 Km., por kilómetro
 
-adicional \$250.49
+adicional \$280.82
 
 XIII.- Por revisión, permiso y supervisión de estudios de aspectos operativos no contemplados en el proyecto original o que requiera modificación en los caminos y puentes de
 
-cuota \$5,262.57
+cuota \$5,899.87
 
 #### Sección Novena · Otros Servicios
 
@@ -5097,93 +4854,93 @@ cuota \$5,262.57
 
 Por el otorgamiento de autorizaciones para el cruzamiento de vías férreas por otras vías de comunicación y obras, se pagará el derecho de autorización de cruzamiento, conforme a las siguientes cuotas:
 
-I.- Subterráneos \$1,308.97
+I.- Subterráneos \$1,467.49
 
-II.- Aéreos \$1,308.97
+II.- Aéreos \$1,467.49
 
-III.- A nivel \$1,794.04
+III.- A nivel \$2,011.30
 
-IV.- A desnivel \$4,461.16
+IV.- A desnivel \$5,001.41
 
-V.- Pasos superiores \$8,874.21
+V.- Pasos superiores \$9,948.88
 
 ##### Artículo 172-B.
 
 Por la autorización para la construcción de obras de vías destinadas al transporte ferroviario, se pagará el derecho de autorización de obras de vías, conforme a las siguientes cuotas:
 
-I.- Laderos o escapes \$1,794.04
+I.- Laderos o escapes \$2,011.30
 
-II.- Espuelas hasta 1,000 metros \$2,666.82
+II.- Espuelas hasta 1,000 metros \$2,989.77
 
-III.- Cortas vías \$1,308.97
+III.- Cortas vías \$1,467.49
 
-IV.- Patios y terminales \$8,874.21
+IV.- Patios y terminales \$9,948.88
 
-V.- Vías particulares \$4,364.19
+V.- Vías particulares \$4,892.69
 
-VI.- Levantamientos de vías \$4,364.19
+VI.- Levantamientos de vías \$4,892.69
 
 ##### Artículo 172-C.
 
 Por las autorizaciones de derecho de vías ferroviarias, se pagará el derecho respectivo, conforme a las siguientes cuotas:
 
-I.- Arrendamientos \$1,308.97
+I.- Arrendamientos \$1,467.49
 
-II.- Enajenaciones \$1,308.97
+II.- Enajenaciones \$1,467.49
 
-III.- Donaciones \$1,794.04
+III.- Donaciones \$2,011.30
 
-IV.- Permutas \$1,790.89
+IV.- Permutas \$2,007.77
 
-V.- Construcciones de edificios \$4,364.19
+V.- Construcciones de edificios \$4,892.69
 
 ##### Artículo 172-D.
 
 Por la autorización para operar el transporte multimodal, se pagará la cuota
 
-de \$2,362.04
+de \$2,648.08
 
 ##### Artículo 172-E.
 
 Por el otorgamiento de los permisos señalados en la Ley Reglamentaria del Servicio Ferroviario, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Para la prestación de servicios auxiliares, por cada uno \$7,518.01
+I.- Para la prestación de servicios auxiliares, por cada uno \$8,428.44
 
-II.- Para construir accesos, cruzamientos e instalaciones marginales en el derecho de vía de las vías férreas \$7,518.01
+II.- Para construir accesos, cruzamientos e instalaciones marginales en el derecho de vía de las vías férreas \$8,428.44
 
 III.- Para instalar anuncios y señales publicitarias en el derecho de vía, por anuncio o señal
 
-publicitaria \$6,377.20
+publicitaria \$7,149.48
 
-IV.- Para construir y operar puentes sobre vías férreas \$15,036.17
+IV.- Para construir y operar puentes sobre vías férreas \$16,857.05
 
 V.- Por el otorgamiento de permisos de maniobras de carga, descarga, estiba, desestiba, alijo, acarreo, almacenaje y transbordo que se ejecuten en el derecho de vía de las vías
 
-férreas \$9,251.56
+férreas \$10,371.92
 
-VI.- Por asignación de inicial y número, o matrícula al equipo ferroviario \$470.86
+VI.- Por asignación de inicial y número, o matrícula al equipo ferroviario \$527.88
 
 ##### Artículo 172-F.
 
 Por los servicios relacionados con el otorgamiento de licencias federales ferroviarias, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por la expedición \$501.04
+I.- Por la expedición \$561.72
 
-II.- Por la revalidación \$501.04
+II.- Por la revalidación \$561.72
 
 ##### Artículo 172-G.
 
 Por los servicios de verificación establecidos en la Ley Reglamentaria del Servicio Ferroviario y su Reglamento, los concesionarios, permisionarios o autorizados, pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por verificación especial a los concesionarios de vías férreas \$1,754.12
+I.- Por verificación especial a los concesionarios de vías férreas \$1,966.54
 
-II.- Por la verificación técnica de las condiciones físicas y mecánicas del equipo ferroviario de los concesionarios del servicio público de transporte ferroviario, por cada unidad tractiva o de arrastre \$751.68
+II.- Por la verificación técnica de las condiciones físicas y mecánicas del equipo ferroviario de los concesionarios del servicio público de transporte ferroviario, por cada unidad tractiva o de arrastre \$842.71
 
-a).- Por la expedición de la constancia de aprobación \$150.22
+a).- Por la expedición de la constancia de aprobación \$168.41
 
-III.- Por verificación para la construcción o reconstrucción de obras ferroviarias. \$1,754.12
+III.- Por verificación para la construcción o reconstrucción de obras ferroviarias. \$1,966.54
 
-IV. Por la verificación de las instalaciones de los servicios auxiliares \$1,616.90
+IV. Por la verificación de las instalaciones de los servicios auxiliares \$1,812.71
 
 ##### Artículo 172-H.
 
@@ -5195,9 +4952,9 @@ Por el otorgamiento de concesiones o asignaciones para la prestación del servic
 
 I.- Para la prestación del servicio público de transporte ferroviario de pasajeros o de carga:
 
-a).- Por la expedición del título \$1,754.12
+a).- Por la expedición del título \$1,966.54
 
-b).- Por la reposición del título \$1,252.90
+b).- Por la reposición del título \$1,404.63
 
 II.- Para la construcción, operación y explotación de vías férreas, que sean vía general de comunicación:
 
@@ -5205,35 +4962,35 @@ II.- Para la construcción, operación y explotación de vías férreas, que sea
 |---|---|---|---|
 | a).- Por la expedición del título: | Hasta 100 kilómetros | De más de 100<br>a 500 kilómetros | De más de 500 kilómetros |
 |  |  |  |  |
-| 1).- Gobiernos estatales, municipios y entidades paraestatales de la Administración Pública Federal ............................. | \$626.38 | \$876.94 | \$1,127.59 |
+| 1).- Gobiernos estatales, municipios y entidades paraestatales de la Administración Pública Federal ............................. | \$702.23 | \$983.14 | \$1,264.14 |
 |  |  |  |  |
-| 2).- Particulares exclusivamente ................ | \$2,756.51 | \$5,262.57 | \$7,768.66 |
+| 2).- Particulares exclusivamente ................ | \$3,090.32 | \$5,899.87 | \$8,709.44 |
 
-III.- Por la autorización para la cesión total o parcial de derechos y obligaciones establecidos en las concesiones o permisos \$1,503.48
+III.- Por la autorización para la cesión total o parcial de derechos y obligaciones establecidos en las concesiones o permisos \$1,685.55
 
-IV.- Por prórroga de la vigencia \$1,754.12
+IV.- Por prórroga de la vigencia \$1,966.54
 
 ##### Artículo 172-J.
 
 Por las autorizaciones de los servicios ferroviarios, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Manuales de sistemas de control de tránsito \$6,383.38
+I.- Manuales de sistemas de control de tránsito \$7,156.41
 
 ##### Artículo 172-K.
 
-Por el otorgamiento del permiso para construir, instalar y operar terminales interiores de carga, se pagará la cuota de \$11,775.45
+Por el otorgamiento del permiso para construir, instalar y operar terminales interiores de carga, se pagará la cuota de \$13,201.46
 
 ##### Artículo 172-L.
 
-Por la verificación para el inicio de la operación de terminales interiores de carga, se pagará la cuota de \$9,849.30
+Por la verificación para el inicio de la operación de terminales interiores de carga, se pagará la cuota de \$11,042.05
 
 ##### Artículo 172-M.
 
-Por el trámite de la solicitud y, en su caso, registro o aprobación de tarifas o reglas de aplicación de los servicios de transporte ferroviario, servicios auxiliares ferroviarios, maniobras en zonas federales terrestres, autotransporte, transporte aéreo, servicios aeroportuarios y complementarios, autopistas y puentes, arrastre, salvamento y depósito de vehículos, cada concesionario, asignatario o permisionario, pagará derechos por cada solicitud, independientemente del número de tarifas o reglas de aplicación contenidas en la misma, conforme a la cuota de: \$749.97
+Por el trámite de la solicitud y, en su caso, registro o aprobación de tarifas o reglas de aplicación de los servicios de transporte ferroviario, servicios auxiliares ferroviarios, maniobras en zonas federales terrestres, autotransporte, transporte aéreo, servicios aeroportuarios y complementarios, autopistas y puentes, arrastre, salvamento y depósito de vehículos, cada concesionario, asignatario o permisionario, pagará derechos por cada solicitud, independientemente del número de tarifas o reglas de aplicación contenidas en la misma, conforme a la cuota de: \$840.79
 
 ##### Artículo 172-N.
 
-Por la autorización para constituir gravámenes sobre los derechos derivados de la concesión del sistema ferroviario, se pagará la cuota de \$12,636.10
+Por la autorización para constituir gravámenes sobre los derechos derivados de la concesión del sistema ferroviario, se pagará la cuota de \$14,166.33
 
 ### CAPITULO IX · De la Secretaría de Desarrollo Social
 
@@ -5347,7 +5104,7 @@ Por la autorización para constituir gravámenes sobre los derechos derivados de
 
 ##### Artículo 176-A.
 
-Por el trámite de la solicitud y, en su caso, el otorgamiento del permiso de exportación temporal de monumentos artísticos que se soliciten al Instituto Nacional de Bellas Artes y Literatura en los términos de la legislación aplicable, se pagará el derecho sobre monumentos artísticos, por pieza, conforme a la cuota de: \$35.90
+Por el trámite de la solicitud y, en su caso, el otorgamiento del permiso de exportación temporal de monumentos artísticos que se soliciten al Instituto Nacional de Bellas Artes y Literatura en los términos de la legislación aplicable, se pagará el derecho sobre monumentos artísticos, por pieza, conforme a la cuota de: \$40.25
 
 No se pagará este derecho por los permisos que soliciten la Federación, las Entidades Federativas o los Municipios.
 
@@ -5355,21 +5112,21 @@ No se pagará este derecho por los permisos que soliciten la Federación, las En
 
 Por los servicios de expedición de cédula individual de registro de objeto, permisos y dictámenes que presta la Secretaría de Educación Pública en materia de monumentos y zonas arqueológicas, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Expedición de cédula individual de registro de objeto \$10.51
+I.- Expedición de cédula individual de registro de objeto \$11.78
 
 Se exceptúa del pago de derechos previsto en esta fracción a las asociaciones civiles, juntas vecinales y uniones de campesinos, autorizados por el Instituto Nacional de Antropología e Historia como órganos auxiliares para preservar el patrimonio cultural de la Nación; así como a dependencias y entidades de los gobiernos Federal, Estatal y Municipal.
 
 II.- Permisos:
 
-a).- De exportación de reproducciones autorizadas, cuando éstas tengan sello o marca autorizada o registrada por el Instituto Nacional de Antropología e Historia, sin límite de objetos y por cada operación \$93.22
+a).- De exportación de reproducciones autorizadas, cuando éstas tengan sello o marca autorizada o registrada por el Instituto Nacional de Antropología e Historia, sin límite de objetos y por cada operación \$104.51
 
-b).- De exportación de reproducción autorizada, cuando ésta carezcan de sello, marca o registro por unidad de empaque \$934.24
+b).- De exportación de reproducción autorizada, cuando ésta carezcan de sello, marca o registro por unidad de empaque \$1,047.38
 
 III.- Dictámenes:
 
-a) Para determinar que un objeto o lote es reproducción, por unidad o empaque hasta veinticinco objetos \$141.09
+a) Para determinar que un objeto o lote es reproducción, por unidad o empaque hasta veinticinco objetos \$158.18
 
-b) Para establecer delimitación de inmuebles privados con monumentos y zonas arqueológicas, a petición de parte \$235.63
+b) Para establecer delimitación de inmuebles privados con monumentos y zonas arqueológicas, a petición de parte \$264.16
 
 ##### Artículo 178.
 
@@ -5391,61 +5148,23 @@ I. (Se deroga).
 
 II.- Permisos.
 
-a).- De exportación temporal para exhibición autorizada de naturaleza no comercial y con fines de difusión hasta por seis meses independientemente de la prima de seguro o garantía que proceda por el valor del monumento histórico o artístico \$311.20
+a).- De exportación temporal para exhibición autorizada de naturaleza no comercial y con fines de difusión hasta por seis meses independientemente de la prima de seguro o garantía que proceda por el valor del monumento histórico o artístico \$348.89
 
 b).- De exportación de reproducciones a persona física o moral:
 
-1.- Cuando los objetos tengan sello, marca autorizada y registrada por los Institutos Nacionales de Antropología e Historia y de Bellas Artes y Literatura, sin límite de objetos y por cada operación \$93.22
+1.- Cuando los objetos tengan sello, marca autorizada y registrada por los Institutos Nacionales de Antropología e Historia y de Bellas Artes y Literatura, sin límite de objetos y por cada operación \$104.51
 
 2.- Cuando carezcan de sello, marca o registro por unidad de empaque, hasta 25
 
-objetos \$934.24
+objetos \$1,047.38
 
 III.- Por el dictamen para certificar el carácter históricos o artístico de un bien mueble o
 
-inmueble. \$93.22
+inmueble. \$104.51
 
 ##### Artículo 180.
 
-Por las autorizaciones para la realización de obras en bienes inmuebles considerados monumentos históricos o artísticos, en inmuebles colindantes a esos monumentos, en edificaciones en zonas de monumentos históricos declarados, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Autorización para la realización de obra nueva:
-
-a).- Para casa habitación y escuelas \$44.51
-
-b).- Para conjuntos de departamentos, la cuota del inciso anterior y además, por cada
-
-unidad \$44.51
-
-c).- Para conjunto de casas las cuotas de los incisos a) y b) y además, por cada
-
-unidad \$224.02
-
-d).- Para edificios de oficinas o mixtos \$55.66
-
-e).- Para edificios industriales, bodegas, talleres, fábricas o servicios de automóviles y estacionamientos \$68.18
-
-f).- Para restaurantes, hoteles, hospitales, teatros y cines \$68.18
-
-g).- Para conjuntos comerciales, supermercados, cabarets y similares \$111.71
-
-II.- Autorización para demolición, ampliación, modificación, restauración o rehabilitación, reestructuración y prórrogas de licencia:
-
-a).- Para demolición \$22.01
-
-b).- Para ampliación \$68.18
-
-c).- Para modificación \$68.18
-
-d).- Cualquier caso de obra no especificado \$68.18
-
-III.- Autorización para la fijación de anuncios:
-
-a).- Adosados al muro \$22.01
-
-b).- En saliente \$69.51
-
-c).- Cualquier caso de anuncio no especificado \$68.18
+(Se deroga).
 
 ##### Artículo 181.
 
@@ -5465,77 +5184,79 @@ c).- Cualquier caso de anuncio no especificado \$68.18
 
 Por los servicios que se presten en materia de derechos de autor, se pagarán derechos, conforme a las siguientes cuotas:
 
-I. Recepción, examen, estudio y, en su caso, registro de cada obra literaria o artística, o de una obra derivada o versión \$177.00
+I. Recepción, examen, estudio y, en su caso, registro de cada obra literaria o artística, o de una obra derivada o versión \$198.43
 
-II. Recepción, examen, estudio y, en su caso, registro de las características gráficas y distintivas de cada obra \$177.00
+II. Recepción, examen, estudio y, en su caso, registro de las características gráficas y distintivas de cada obra \$198.43
 
 III. Recepción, examen, estudio y, en su caso, registro de cada fonograma, videograma o
 
-libro \$177.00
+libro \$198.43
 
-IV. Búsqueda y expedición de cada constancia de antecedentes o datos de registro o de inscripción \$126.00
+IV. Búsqueda y expedición de cada constancia de antecedentes o datos de registro o de inscripción \$141.26
 
 V. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o
 
-contrato \$930.67
+contrato \$1,043.37
 
 VI. Inscripción de cada poder otorgado para gestionar ante el Instituto Nacional del Derecho de Autor, cuando la representación conferida abarque todos los asuntos del
 
-mandante \$930.67
+mandante \$1,043.37
 
-VII. Recepción, examen y estudio de cada acto, documento, convenio o contrato, que en cualquier forma confiera, modifique, transmita, grave o extinga derechos patrimoniales de autor y, en su caso, inscripción de la anotación marginal correspondiente \$1,395.25
+VII. Recepción, examen y estudio de cada acto, documento, convenio o contrato, que en cualquier forma confiera, modifique, transmita, grave o extinga derechos patrimoniales de autor y, en su caso, inscripción de la anotación marginal correspondiente \$1,564.21
 
-VIII. Recepción, examen, estudio y, en su caso, inscripción de cada acta, documento, escritura y estatutos de las sociedades de gestión colectiva \$1,395.25
+VIII. Recepción, examen, estudio y, en su caso, inscripción de cada acta, documento, escritura y estatutos de las sociedades de gestión colectiva \$1,564.21
 
-IX. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o contrato celebrado por las sociedades de gestión colectiva \$1,234.54
+IX. Recepción, examen, estudio y, en su caso, inscripción de cada convenio o contrato celebrado por las sociedades de gestión colectiva \$1,384.04
 
 X. Inscripción de cada poder especial que se otorgue a las sociedades de gestión colectiva para el cobro de percepciones derivadas de los derechos de autor o derechos
 
-conexos \$587.00
+conexos \$658.09
 
 XI. Inscripción de cada poder que autorice la gestión individual de derechos
 
-patrimoniales \$1,169.32
+patrimoniales \$1,310.92
 
 XII. Por la recepción y estudio del escrito de queja dentro del procedimiento de avenencia y, en su caso, por la realización de la primera audiencia en el procedimiento de
 
-avenencia \$324.00
+avenencia \$363.24
 
 Tratándose de las subsecuentes audiencias, por la celebración de cada una se pagará el 50% de la cuota establecida en esta fracción.
 
-XIII. Presentación del escrito que dé inicio al procedimiento de infracción administrativa en materia de derechos de autor \$1,403.18
+XIII. (Se deroga).
 
-XIV. Solicitud y dictamen de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$1,403.18
+XIV. Solicitud y dictamen de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$1,573.11
 
-XV. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$736.56
+XV. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de títulos de publicaciones o difusiones periódicas \$825.76
 
-XVI. Solicitud y dictamen de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos, denominaciones de grupos artísticos o promociones publicitarias \$2,771.43
+XVI. Solicitud y dictamen de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos, denominaciones de grupos artísticos o promociones publicitarias \$3,107.05
 
-XVII. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$1,449.32
+XVII. Solicitud y dictamen de la renovación de reservas de derechos al uso exclusivo de personajes ficticios o simbólicos, personajes humanos de caracterización, nombres artísticos y denominaciones de grupos artísticos \$1,624.83
 
-XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos \$148.00
+XVIII. Solicitud de análisis y búsqueda de antecedentes de títulos, nombres o denominaciones de publicaciones o difusiones periódicas, nombres artísticos o denominaciones de grupos artísticos \$165.92
 
-XIX. Solicitud de análisis y búsqueda de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones publicitarias \$238.61
+XIX. Solicitud de análisis y búsqueda de antecedentes de nombres y características de personajes humanos de caracterización, personajes ficticios o simbólicos, o promociones publicitarias \$267.51
 
-XX. Solicitud y dictamen de anotaciones marginales en los expedientes de reservas de derechos al uso exclusivo \$736.56
+XX. Solicitud y dictamen de anotaciones marginales en los expedientes de reservas de derechos al uso exclusivo \$825.76
 
-XXI. Otorgamiento de números relativos al Número Internacional Normalizado
+XXI. Respecto del Número Internacional Normalizado del Libro (ISBN):
 
-del Libro (ISBN) \$152.00
+a). Por el otorgamiento del ISBN \$170.41
 
-XXII. Solicitud de declaración administrativa de nulidad de reservas de derechos al uso
+b). Por la expedición de cada certificado o constancia \$123.00
 
-exclusivo \$1,396.84
+No se pagarán los derechos a que se refiere esta fracción cuando se trate de reproducciones en formato Braille, siempre que se realicen sin fines de lucro y con el objeto exclusivo de hacerlas accesibles a las personas con discapacidad visual.
 
-XXIII. Solicitud de declaración administrativa de cancelación de los actos emitidos por el Instituto Nacional del Derecho de Autor en los expedientes de reservas de derechos al uso
+XXII. (Se deroga).
 
-exclusivo \$1,398.41
+XXIII. (Se deroga).
 
-XXIV. Recepción, examen, estudio y, en su caso, inscripción de la anotación marginal correspondiente, de cualquier acto o instrumento que tenga por efecto la revocación del poder otorgado, previamente inscrito \$1,302.95
+XXIV. Recepción, examen, estudio y, en su caso, inscripción de la anotación marginal correspondiente, de cualquier acto o instrumento que tenga por efecto la revocación del poder otorgado, previamente inscrito \$1,460.74
 
-XXV. Solicitud, dictamen y, en su caso, expedición de la autorización de apoderado para la gestión individual de derechos patrimoniales \$1,372.95
+XXV. Solicitud, dictamen y, en su caso, expedición de la autorización de apoderado para la gestión individual de derechos patrimoniales \$1,539.21
 
-XXVI. Solicitud de práctica de visita de inspección a establecimientos comerciales a petición de parte \$551.00
+XXVI. Solicitud de práctica de visita de inspección a establecimientos comerciales a petición de parte \$617.73
+
+XXVII. Por la expedición de cada certificado o constancia relacionados con el Número Internacional Normalizado para Publicaciones Periódicas (ISSN) \$123.00
 
 No se pagará el derecho por registro de obras a que se refiere este artículo, cuando se trate de libros de texto editados por la Federación, las entidades federativas, los municipios o por sus organismos descentralizados.
 
@@ -5547,53 +5268,53 @@ Para los efectos de la aplicación de lo señalado en la fracción V de este art
 
 Por los servicios que presta la Secretaría de Educación Pública, en materia de registro y ejercicio profesional, se pagará el derecho de registro y ejercicio profesional conforme a las siguientes cuotas:
 
-I.- Registro de colegio de profesionistas \$6,352.35
+I.- Registro de colegio de profesionistas \$7,121.62
 
-II.- Registro de establecimiento educativo legalmente autorizado para expedir títulos profesionales, diplomas de especialidad o grados académicos \$6,352.35
+II.- Registro de establecimiento educativo legalmente autorizado para expedir títulos profesionales, diplomas de especialidad o grados académicos \$7,121.62
 
 III. Revalidación de título profesional, de diploma de especialidad y de grado
 
-académico \$1,270.11
+académico \$1,423.92
 
 IV. Registro de título profesional, de diploma de especialidad y de grado
 
-académico \$634.91
+académico \$711.80
 
-V. Expedición de autorización para el ejercicio de una especialidad \$636.48
+V. Expedición de autorización para el ejercicio de una especialidad \$713.56
 
-VI.- Expedición de autorización para constituir un colegio de profesionistas \$634.93
+VI.- Expedición de autorización para constituir un colegio de profesionistas \$711.82
 
 VII.- Enmiendas al registro profesional:
 
-a).- En relación con colegios de profesionistas \$634.93
+a).- En relación con colegios de profesionistas \$711.82
 
-b).- En relación con establecimiento educativo \$634.93
+b).- En relación con establecimiento educativo \$711.82
 
-c).- En relación con título profesional o grado académico \$126.68
+c).- En relación con título profesional o grado académico \$142.02
 
 d).- Inscripción de asociado a un colegio de profesionistas que no figuren en el registro
 
-original \$24.97
+original \$27.99
 
-e). En relación con Federaciones de Colegios de Profesionistas. \$765.80
+e). En relación con Federaciones de Colegios de Profesionistas. \$858.54
 
-f). Inscripción de asociado a una Federación de Colegios de Profesionistas que no figure en el registro original \$765.80
+f). Inscripción de asociado a una Federación de Colegios de Profesionistas que no figure en el registro original \$858.54
 
 VIII. Expedición de duplicado de cédula o de autorización para el ejercicio de una
 
-especialidad \$254.96
+especialidad \$285.84
 
 IX. Expedición de cédula profesional con efectos de patente o de cédula de grado
 
-académico \$253.70
+académico \$284.42
 
-X. Expedición de autorización provisional para ejercer por estar el título profesional en trámite o para ejercer como pasante \$253.70
+X. Expedición de autorización provisional para ejercer por estar el título profesional en trámite o para ejercer como pasante \$284.42
 
-XI. Consultas de archivo. \$115.74
+XI. Consultas de archivo. \$129.76
 
-XII. Constancias de antecedentes profesionales. \$252.15
+XII. Constancias de antecedentes profesionales. \$282.69
 
-XIII. Registro de Federación de Colegios de Profesionistas \$8,512.03
+XIII. Registro de Federación de Colegios de Profesionistas \$9,542.84
 
 ##### Artículo 185-A.
 
@@ -5607,147 +5328,133 @@ Se pagarán derechos por los servicios que presta la Secretaría de Educación P
 
 I.- Por solicitud, estudio y resolución del trámite de:
 
-a) Reconocimiento de validez oficial de estudios de tipo superior \$7,159.42
+a) Reconocimiento de validez oficial de estudios de tipo superior \$8,026.43
 
-b) Cambios a cada plan y programa de estudio de tipo superior con reconocimiento de validez oficial \$3,094.42
+b) Cambios a cada plan y programa de estudio de tipo superior con reconocimiento de validez oficial \$3,469.15
 
 c). Cambio o ampliación de domicilio, o establecimiento de un plantel adicional, respecto de cada plan de estudios con reconocimiento de validez
 
-oficial \$2,704.78
+oficial \$3,032.33
 
-II.- Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad \$781.40
+II.- Por solicitud, estudio y resolución del trámite de autorización para impartir educación preescolar, primaria, secundaria, normal y demás para la formación de maestros, sea cual fuere la modalidad \$876.03
 
-III.- Por solicitud, estudio y resolución del trámite de reconocimiento de validez oficial de estudios de los niveles medio superior o equivalente y de formación para el trabajo, sea cual fuere la modalidad \$781.40
+III.- Por solicitud, estudio y resolución del trámite de reconocimiento de validez oficial de estudios de los niveles medio superior o equivalente y de formación para el trabajo, sea cual fuere la modalidad \$876.03
 
 IV.- Acreditación y certificación a estudiantes de preparatoria abierta, por
 
-examen \$48.90
+examen \$54.82
 
 V.- Exámenes profesionales o de grado:
 
-a) De tipo superior \$155.20
+a) De tipo superior \$173.99
 
-b) De tipo medio superior \$77.89
+b) De tipo medio superior \$87.32
 
 VI.- Exámenes a título de suficiencia:
 
-a) De educación primaria \$30.68
+a) De educación primaria \$34.40
 
 b) De educación secundaria y de educación media superior, por
 
-materia \$17.45
+materia \$19.56
 
-c) De tipo superior, por materia \$57.20
+c) De tipo superior, por materia \$64.13
 
-d) Del Instituto Nacional de Bellas Artes y Literatura, por materia \$74.74
+d) Del Instituto Nacional de Bellas Artes y Literatura, por materia \$83.79
 
 e) (Se deroga).
 
 VII. Exámenes extraordinarios, por materia:
 
-a) De educación secundaria y de educación media superior \$14.24
+a) De educación secundaria y de educación media superior \$15.96
 
-b) De tipo superior \$57.22
+b) De tipo superior \$64.15
 
-c) Del Instituto Nacional de Bellas Artes y Literatura \$45.22
+c) Del Instituto Nacional de Bellas Artes y Literatura \$50.70
 
 VIII.- Otorgamiento de diploma, título o grado:
 
-a) De tipo superior \$151.01
+a) De tipo superior \$169.30
 
-b) De educación secundaria y de educación media superior \$36.52
+b) De educación secundaria y de educación media superior \$40.94
 
-c).- De capacitación para el trabajo industrial \$24.95
+c).- De capacitación para el trabajo industrial \$27.97
 
 IX. (Se deroga).
 
-X.- Por la solicitud de acreditación y certificación de conocimientos, por cada certificado de competencia ocupacional en capacitación para el trabajo industrial \$407.35
+X.- Por la solicitud de acreditación y certificación de conocimientos, por cada certificado de competencia ocupacional en capacitación para el trabajo industrial \$456.68
 
 XI.- Expedición de duplicado de certificados de terminación de estudios:
 
-a) De educación básica y de educación media superior \$36.52
+a) De educación básica y de educación media superior \$40.94
 
-b) De tipo superior \$114.72
+b) De tipo superior \$128.61
 
 XII.- Por solicitud de revalidación de estudios:
 
-a).- De educación básica \$24.94
+a).- De educación básica \$27.96
 
-b).- De educación media-superior. \$250.49
+b).- De educación media-superior. \$280.82
 
-c).- De educación superior \$751.68
+c).- De educación superior \$842.71
 
 XIII. Revisión de certificados de estudio, por grado escolar:
 
-a) De educación básica y educación media superior \$9.46
+a) De educación básica y educación media superior \$10.61
 
-b) De tipo superior \$30.03
+b) De tipo superior \$33.67
 
-c) Del Instituto Nacional de Bellas Artes y Literatura \$30.03
+c) Del Instituto Nacional de Bellas Artes y Literatura \$33.67
 
 XIV. Por solicitud de equivalencia de estudios:
 
-a).- De educación básica \$24.94
+a).- De educación básica \$27.96
 
-b).- De educación media-superior. \$250.49
+b).- De educación media-superior. \$280.82
 
-c).- De educación superior. \$751.68
+c).- De educación superior. \$842.71
 
 XV.- Inspección y vigilancia de establecimientos educativos particulares, por alumno inscrito en cada ejercicio escolar:
 
-a) De educación superior \$60.37
+a) De educación superior \$67.68
 
-b) De educación media superior \$26.98
+b) De educación media superior \$30.25
 
-c). De educación secundaria \$25.87
+c). De educación secundaria \$29.00
 
-d). De educación primaria \$5.72
+d). De educación primaria \$6.41
 
 Las escuelas de Instituciones de Asistencia Privada y las que impartan exclusivamente enseñanza especial a personas con o sin discapacidad no causarán el derecho a que se refiere esta fracción.
 
-XVI.- Permiso provisional de práctica de locución \$515.93
+XVI. (Se deroga).
 
 XVII.- (Se deroga).
 
 XVIII.- (Se deroga).
 
-XIX.- Expedición de certificados de aptitud:
+XIX. (Se deroga).
 
-a). De locutor \$388.90
+XX. (Se deroga).
 
-b). De cronista o comentarista \$640.38
+XXI.- Consultas o constancias de archivo \$130.16
 
-XX.- Expedición de duplicado de certificados de aptitud:
+XXII.- Cambio de carrera \$69.26
 
-a). De locutor \$388.90
-
-b). De cronista o comentarista \$640.38
-
-XXI.- Consultas o constancias de archivo \$116.10
-
-XXII.- Cambio de carrera \$61.78
-
-XXIII.- Dictamen psicopedagógico para cambio de carrera \$93.06
+XXIII.- Dictamen psicopedagógico para cambio de carrera \$104.33
 
 XXIV.- Inscripción:
 
-a).- En curso de verano \$124.09
+a).- En curso de verano \$139.12
 
-b).- En curso de regularización \$124.09
+b).- En curso de regularización \$139.12
 
-c).- Cursos de capacitación para el trabajo industrial \$358.01
+c).- Cursos de capacitación para el trabajo industrial \$401.37
 
-XXV.- Materias libres para alumnos inscritos \$57.35
+XXV.- Materias libres para alumnos inscritos \$64.30
 
-XXVI.- Expedición de duplicado de credencial de la preparatoria abierta \$28.75
+XXVI.- Expedición de duplicado de credencial de la preparatoria abierta \$32.23
 
-XXVII. Por los cursos de formación y capacitación para profesionales en producción televisiva y audiovisual educativa:
-
-a). Por cada hora o fracción de curso teórico \$31.17
-
-b). Por cada hora o fracción de curso práctico \$37.40
-
-c). Por cada hora o fracción de curso teórico-práctico \$43.64
+XXVII. (Se deroga).
 
 ### CAPITULO XI · De la Secretaría de la Reforma Agraria
 
@@ -5755,113 +5462,53 @@ c). Por cada hora o fracción de curso teórico-práctico \$43.64
 
 ##### Artículo 187.
 
-Por los servicios que presta el Registro Agrario Nacional, relativos a la inscripción y en su caso expedición de los documentos en que consten las operaciones originales y las modificaciones que sufra la propiedad ejidal y comunal, así como los derechos constituidos respecto de la misma, los relacionados con terrenos de colonias agrícolas y ganaderas, los que se refieran a la constitución de sociedades rurales y sobre propiedades agrícolas, ganaderas o forestales de las sociedades mercantiles y civiles; así como asistencia técnica y catastral, y demás servicios, se pagarán derechos conforme a las siguientes cuotas:
+Por los servicios que presta el Registro Agrario Nacional, relativos a la expedición de los documentos en que consten las operaciones originales y las modificaciones que sufra la propiedad ejidal y comunal, así como los derechos constituidos respecto de la misma, los relacionados con terrenos de colonias agrícolas y ganaderas, los que se refieran a la constitución de sociedades rurales y sobre propiedades agrícolas, ganaderas o forestales de las sociedades mercantiles y civiles, se pagarán derechos conforme a las siguientes cuotas:
 
-A.- Por la inscripción de:
-
-I. Documentos públicos o privados por virtud de los cuales se reconozcan, creen, modifiquen, transmitan o extingan derechos sobre tierras ejidales o comunales, siempre que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin
-
-Regularizar \$207.03
-
-No se pagará el derecho establecido en esta fracción cuando la inscripción se ordene en resolución firme emitida por los tribunales competentes.
-
-II.- Cancelación o rectificación de las inscripciones \$37.5
-
-III.- Acuerdo de asamblea que apruebe:
-
-a) El Reglamento Interno de las Colonias Agrícolas y Ganaderas y sus
-
-modificaciones \$47.66
-
-b) La Adopción de Dominio Pleno de Colonias, que no provengan del Programa de
-
-Regularización \$100.17
-
-IV.- Otorgamiento del usufructo de las tierras de uso común o parceladas, como garantía para respaldar el cumplimiento de los contratos refaccionarios, de habilitación o avío o cualquier otro acto u obligación \$37.58
-
-V.- Documentos públicos o privados por los que se constituyan, modifiquen, liquiden, o extingan sociedades de solidaridad social, uniones de ejidos, sociedades de producción rural, asociaciones rurales de interés colectivo, así como cualquiera otra forma asociativa que constituyan los ejidatarios, comuneros o pequeños propietarios conforme a la Ley Agraria, incluidas las relativas a la explotación de parcelas con destino específico y sus modificaciones \$94.38
-
-VI.- Conversión del régimen de dominio pleno al ejidal \$212.43
-
-VII. Planos generales e internos, así como los de las grandes áreas de ejidos y comunidades que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin
-
-Regularizar \$47.14
-
-VIII.- Acuerdo de asamblea a que se refieren las fracciones I a VI y XV del artículo 23 de la Ley Agraria, así como su modificación, por cada uno \$47.04
-
-IX.- Acuerdo de asamblea a que se refieren las fracciones VII a la XIV del artículo 23 de la Ley Agraria, así como sus modificaciones, por cada uno \$100.17
-
-X.- Documentos públicos o privados por los que se constituyan sociedades civiles o mercantiles, emisoras o tenedoras de acciones o partes sociales serie "T", así como aquellos que hagan constar el aumento o disminución del capital y la emisión de acciones o partes sociales de la serie "T", la adquisición o enajenación de predios rústicos, modificaciones al contrato social, así como su liquidación y extinción \$212.49
-
-XI.- (Se deroga).
-
-XII.- Escritura constitutiva de un nuevo ejido \$212.43
-
-No se pagará el derecho establecido en la fracción I, de este Apartado, tratándose de la inscripción en el Registro Agrario Nacional de las resoluciones que dicten los Tribunales Agrarios, cuando las mismas se refieran a alguna acción agraria de las que se encuentran contempladas dentro del rezago agrario, en términos del Artículo Tercero Transitorio del Decreto por el que se reforma el artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el 6 de enero de 1992 y de la Ley Agraria.
+A. (Se deroga).
 
 B.- Por la expedición de los siguientes certificados y títulos de propiedad:
 
-I. Certificados y títulos de propiedad por actos jurídicos que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin Regularizar \$94.38
+I. Certificados y títulos de propiedad por actos jurídicos que no provengan del Fondo de Apoyo para los Núcleos Agrarios sin Regularizar \$105.81
 
-II.- Títulos de dominio pleno de colonias, siempre y cuando no provengan del Programa de Regularización de Colonias \$94.31
+II.- Títulos de dominio pleno de colonias, siempre y cuando no provengan del Programa de Regularización de Colonias \$105.73
 
-III.- Títulos de propiedad de origen parcelario \$179.72
+III.- Títulos de propiedad de origen parcelario \$201.48
 
-C.- Por la reposición de:
-
-I.- Certificados parcelarios o de derechos sobre tierras de uso común; así como de certificados de derechos agrarios expedidos por resolución jurisdiccional \$94.31
-
-En este supuesto no se pagará el derecho establecido en el apartado A, fracción II de este artículo.
+C. Por la reposición de certificados parcelarios o de derechos sobre tierras de uso común; así como de certificados de derechos agrarios, por cada uno \$105.73
 
 D.- Por la expedición de otros documentos:
 
-I.- Constancias \$94.31
+I.- Constancias \$105.73
 
 No se pagará el derecho establecido en esta fracción por la expedición de constancias que sean solicitadas por la Federación, estados y municipios y por las organizaciones campesinas, en este último caso, cuando acrediten que actúan en representación legal de los núcleos de población o de sus integrantes.
 
-II.- Oficios informativos sobre ubicación de predios \$123.48
+II.- Oficios informativos sobre ubicación de predios \$138.43
 
-Tratándose de solicitudes de oficios informativos que impliquen la asistencia técnica y catastral, se pagarán adicionalmente, los derechos señalados en el apartado E, fracción I de este artículo.
+(Se deroga segundo párrafo).
 
-III.- Listado de ejidatarios o comuneros con derechos vigentes \$181.59
+III.- Listado de ejidatarios o comuneros con derechos vigentes \$203.58
 
-E.- Por la asistencia técnica y catastral:
+IV. Listados prediales referenciados a carta catastral, por cada hoja tamaño carta
 
-I. Trabajos de campo, topográficos o fotogramétricos que no correspondan al Fondo de Apoyo para los Núcleos Agrarios sin Regularizar o del Programa de Regularización de Colonias.
+u oficio \$52.74
 
-a) De 0.1 a 10 hectáreas \$531.85 por hectárea.
-
-b) De 10.1 a 50 hectáreas \$468.01 por hectárea.
-
-c) De 50.1 a 100 hectáreas \$382.87 por hectárea.
-
-d) De 100.1 a 500 hectáreas \$319.06 por hectárea.
-
-e) De 500.1 a 1,500 hectáreas \$191.39 por hectárea.
-
-f) De 1,500.1 a 10,000 hectáreas \$127.53 por hectárea.
-
-g) De 10,000.1 y más hectáreas \$63.71 por hectárea.
-
-II.- Carta Catastral, en términos del artículo 98 del Reglamento Interior del Registro Agrario Nacional, por cada uno \$94.31
-
-III.- Listados prediales referenciados a carta catastral, por hoja tamaño carta u oficio, por cada
-
-una \$47.04
+E. (Se deroga).
 
 F.- Por otros servicios:
 
-I.- Por el depósito de lista de sucesión y expedición de la constancia
+I. (Se deroga).
 
-correspondiente \$27.50
+II. (Se deroga).
 
-II.- Por la apertura de lista de sucesión \$27.50
+III. Por las anotaciones preventivas, su rectificación o cancelación, así como por la cancelación
 
-III.- Por las anotaciones preventivas, su rectificación o cancelación \$47.04
+o rectificación de las inscripciones \$52.74
 
-IV. Por la expedición de copias certificadas de cada plano tamaño carta u oficio \$13.17
+IV. Por la expedición de copias certificadas de cada plano tamaño carta u oficio \$14.76
 
-No se pagará el derecho establecido en esta fracción cuando el servicio sea solicitado por la Federación, el Distrito Federal, Estados y Municipios en relación con asuntos oficiales y de su competencia, siempre que esta solicitud no derive de la petición de un particular. Tampoco se pagará este derecho cuando se trate de la expedición de copias certificadas para la substanciación del juicio de amparo.
+(Se deroga segundo párrafo).
+
+No se pagarán los derechos establecidos en este artículo cuando se trate del cumplimiento de resoluciones judiciales firmes emitidas por los tribunales competentes, así como por las anotaciones preventivas ordenadas por autoridad competente.
 
 #### Sección Segunda · Certificados de Inafectabilidad Agrícola, Ganadera y Agropecuaria
 
@@ -5909,27 +5556,27 @@ VII. (Se deroga).
 
 VIII. (Se deroga).
 
-IX. Expedición de certificados de libertad o existencia de gravámenes \$223.50
+IX. Expedición de certificados de libertad o existencia de gravámenes \$250.57
 
-X. Expedición de certificados de inscripción de propiedad federal \$372.90
+X. Expedición de certificados de inscripción de propiedad federal \$418.06
 
-XI. Expedición de certificados de no inscripción federal \$372.90
+XI. Expedición de certificados de no inscripción federal \$418.06
 
 XII. (Se deroga).
 
-XIII. Expedición de listados computarizados de los inmuebles incorporados al Sistema Nacional de Información Inmobiliaria, por hoja \$18.23
+XIII. Expedición de listados computarizados de los inmuebles incorporados al Sistema Nacional de Información Inmobiliaria, por hoja \$20.44
 
-XIV. Expedición de copia certificada de folio real \$500.92
+XIV. Expedición de copia certificada de folio real \$561.58
 
-XV.- Expedición de copia certificada de documento inscrito \$375.78
+XV.- Expedición de copia certificada de documento inscrito \$421.29
 
 XVI. Otros tipos de asientos registrales en libros o en folio real que soliciten
 
-particulares \$182.65
+particulares \$204.77
 
 XVII.- Otros tipos de asientos registrales en libros o en folio real que soliciten
 
-particulares \$500.92
+particulares \$561.58
 
 El pago de los derechos que establece este artículo comprende la búsqueda de antecedentes registrales y la expedición de las respectivas copias certificadas.
 
@@ -5937,25 +5584,25 @@ No pagarán los derechos a que se refieren las fracciones I, II, III, X, XIII, X
 
 ##### Artículo 190-C.
 
-Por los servicios que presta la Secretaría de Contraloría y Desarrollo Administrativo, derivado de la administración del patrimonio inmobiliario de la Federación, se pagará por cada inmueble el derecho del patrimonio inmobiliario, conforme a las siguientes cuotas:
+Por los servicios que presta la Secretaría de la Función Pública, derivado de la administración del patrimonio inmobiliario de la federación, se pagará por cada inmueble el derecho del patrimonio inmobiliario, conforme a las siguientes cuotas.
 
 I. Por recepción y estudio de solicitudes de concesión o permiso sobre inmuebles del dominio
 
-público \$2,659.67
+público \$2,981.76
 
 II. Por recepción y estudio de solicitudes de enajenación de inmuebles de la
 
-Federación \$726.86
+Federación \$814.88
 
-III. Por otorgamiento o prórroga de concesión o permiso sobre bienes de dominio público de la Federación \$1,329.76
+III. Por otorgamiento o prórroga de concesión o permiso sobre bienes de dominio público de la Federación \$1,490.79
 
-IV.- Por recepción y estudio de solicitudes de autorización de un proyecto de construcción o ampliación de columbarios con nichos para el depósito de restos humanos áridos o cremados en templos de propiedad federal o sus anexidades, \$9,043.20
+IV.- Por recepción y estudio de solicitudes de autorización de un proyecto de construcción o ampliación de columbarios con nichos para el depósito de restos humanos áridos o cremados en templos de propiedad federal o sus anexidades, \$10,138.33
 
 V.- Por aprobación del proyecto de construcción o ampliación de columbarios con nichos para el depósito de restos humanos áridos o cremados en templos de propiedad federal o sus
 
-anexidades \$4,521.54
+anexidades \$5,069.10
 
-VI. Por la recepción, estudio y, en su caso, la autorización de proyectos de obra de construcción, demolición, modificación, ampliación, adaptación o reparación dentro de inmuebles de propiedad federal \$5,647.77
+VI. Por la recepción, estudio y, en su caso, la autorización de proyectos de obra de construcción, demolición, modificación, ampliación, adaptación o reparación dentro de inmuebles de propiedad federal \$6,331.71
 
 #### Sección Segunda · Inspección y Vigilancia
 
@@ -5979,33 +5626,33 @@ Por el otorgamiento de concesiones, permisos y autorizaciones, para pesca o acti
 
 I. Por el otorgamiento o autorización de sustitución de concesiones para la
 
-pesca comercial \$8,184.71
+pesca comercial \$9,175.88
 
 II.- Por la expedición de permisos para:
 
-a).- La pesca comercial \$746.08
+a).- La pesca comercial \$836.43
 
-b).- Para realizar los trabajos pesqueros necesarios para fundamentar la solicitud de las concesiones de pesca comercial \$447.50
+b).- Para realizar los trabajos pesqueros necesarios para fundamentar la solicitud de las concesiones de pesca comercial \$501.69
 
-c).- La pesca de fomento a personas físicas o morales cuya actividad u objeto social sea la captura, comercialización o transformación de productos pesqueros \$448.42
+c).- La pesca de fomento a personas físicas o morales cuya actividad u objeto social sea la captura, comercialización o transformación de productos pesqueros \$502.72
 
 III. Por el otorgamiento de permiso para:
 
-a).- Instalar artes de pesca fija, en aguas de jurisdicción federal \$449.87
+a).- Instalar artes de pesca fija, en aguas de jurisdicción federal \$504.35
 
-b). La recolección del medio natural de reproductores \$713.36
+b). La recolección del medio natural de reproductores \$799.75
 
-c).- La transferencia de permisos de pesca comercial \$724.35
+c).- La transferencia de permisos de pesca comercial \$812.07
 
-d).- Desembarcar productos pesqueros frescos, enhielados o congelados en puertos mexicanos, por embarcaciones extranjeras \$448.42
+d).- Desembarcar productos pesqueros frescos, enhielados o congelados en puertos mexicanos, por embarcaciones extranjeras \$502.72
 
-IV. Por el otorgamiento de una concesión para acuacultura comercial \$10,941.07
+IV. Por el otorgamiento de una concesión para acuacultura comercial \$12,266.03
 
-V. Por la expedición de permiso para acuacultura de fomento \$5,632.56
+V. Por la expedición de permiso para acuacultura de fomento \$6,314.66
 
-VI. Por el otorgamiento de permiso para acuacultura didáctica . \$1,905.60
+VI. Por el otorgamiento de permiso para acuacultura didáctica . \$2,136.37
 
-VII. Por el otorgamiento de autorización para la sustitución de titular de los derechos de la concesión acuícola \$1,406.41
+VII. Por el otorgamiento de autorización para la sustitución de titular de los derechos de la concesión acuícola \$1,576.73
 
 VIII. (Se deroga).
 
@@ -6029,7 +5676,7 @@ V.- (Se deroga).
 
 ##### Artículo 191-C.
 
-Por los permisos de excepción para pesca, por cada embarcación extranjera y por cada viaje hasta de 60 días, se pagará el derecho de pesca, conforme a la cuota de \$2,495.44
+Por los permisos de excepción para pesca, por cada embarcación extranjera y por cada viaje hasta de 60 días, se pagará el derecho de pesca, conforme a la cuota de \$2,797.64
 
 ##### Articulo 191-D.
 
@@ -6049,15 +5696,15 @@ Las Entidades Federativas que hayan celebrado convenio de colaboración administ
 
 Por el estudio, trámite y, en su caso, autorización de la expedición o prórroga de títulos de asignación o concesión, o de permisos o autorizaciones de transmisión que se indican, incluyendo su posterior inscripción por parte de la Comisión Nacional del Agua en el Registro Público de Derechos de Agua, se pagará el derecho de servicios relacionados con el agua, conforme a las siguientes cuotas:
 
-I. Por cada título de asignación o concesión para explotar, usar o aprovechar aguas nacionales incluyendo su registro \$2,744.59
+I. Por cada título de asignación o concesión para explotar, usar o aprovechar aguas nacionales incluyendo su registro \$3,076.96
 
-II. Por cada permiso de descarga de aguas residuales provenientes de procesos industriales a un cuerpo receptor, incluyendo su registro \$3,758.93
+II. Por cada permiso de descarga de aguas residuales provenientes de procesos industriales a un cuerpo receptor, incluyendo su registro \$4,214.14
 
-III. Por cada permiso de descarga de aguas residuales, distintas a las que prevé la fracción anterior, incluyendo su registro \$1,252.90
+III. Por cada permiso de descarga de aguas residuales, distintas a las que prevé la fracción anterior, incluyendo su registro \$1,404.63
 
-IV. Por cada prórroga o modificación, a petición de parte interesada, a las características de los títulos o permisos a que se refieren las fracciones I, II y III de este artículo, respecto a la extracción, derivación, a la explotación, uso o aprovechamiento de aguas nacionales, profundización, sustitución de usuarios, relocalización o reposición de pozos, punto o calidad de descarga o plazo \$1,403.54
+IV. Por cada prórroga o modificación, a petición de parte interesada, a las características de los títulos o permisos a que se refieren las fracciones I, II y III de este artículo, respecto a la extracción, derivación, a la explotación, uso o aprovechamiento de aguas nacionales, profundización, sustitución de usuarios, relocalización o reposición de pozos, punto o calidad de descarga o plazo \$1,573.51
 
-V. Por cada transmisión de títulos de concesión y permisos de descarga cuando se modifiquen las características del título \$2,529.75
+V. Por cada transmisión de títulos de concesión y permisos de descarga cuando se modifiquen las características del título \$2,836.10
 
 Tratándose de los casos previstos en las fracciones IV y V de este artículo, los interesados pagarán además el derecho de la inscripción correspondiente en el Registro Público de Derechos de Agua en términos del artículo 192-C de esta Ley.
 
@@ -6065,19 +5712,19 @@ Tratándose de los casos previstos en las fracciones IV y V de este artículo, l
 
 Por el estudio y trámite y, en su caso, autorización de títulos de concesión y permisos que se indican, incluyendo su posterior inscripción por parte de la Comisión Nacional del Agua en el Registro Público de Derechos de Agua, se pagará el derecho de servicios relacionados con el agua, conforme a las siguientes cuotas:
 
-I. Por cada título de concesión para la extracción de materiales de cauces, vasos y depósitos de propiedad nacional. \$1,162.72
+I. Por cada título de concesión para la extracción de materiales de cauces, vasos y depósitos de propiedad nacional. \$1,303.53
 
-II. Por cada título de concesión para el uso o aprovechamiento de terrenos de cauces, vasos, lagos o lagunas, así como esteros, zonas federales y demás bienes nacionales regulados por la Ley de Aguas Nacionales . \$1,163.36
+II. Por cada título de concesión para el uso o aprovechamiento de terrenos de cauces, vasos, lagos o lagunas, así como esteros, zonas federales y demás bienes nacionales regulados por la Ley de Aguas Nacionales . \$1,304.24
 
 III. Por cada permiso para la construcción de obras hidráulicas destinadas a la explotación, uso o aprovechamiento de aguas nacionales o en zonas de veda y reglamentadas, para perforación de pozos para uso de aguas del subsuelo o para la construcción de obras en zona
 
-federal \$3,551.92
+federal \$3,982.06
 
-IV. Por cada título de concesión para el uso o aprovechamiento de infraestructura hidráulica federal, incluyendo la prestación de los servicios respectivos \$3,738.11
+IV. Por cada título de concesión para el uso o aprovechamiento de infraestructura hidráulica federal, incluyendo la prestación de los servicios respectivos \$4,190.80
 
 V. Por la prórroga o modificación, a petición de parte interesada, a las características de los títulos o permisos a que se refieren las fracciones I a IV de este artículo, respecto a la explotación, uso o aprovechamiento, sustitución de usuario, ubicación o plazo, por
 
-cada uno \$1,403.54
+cada uno \$1,573.51
 
 Los derechos a que se refiere este artículo, se pagarán independientemente de los que corresponden por el uso o goce de inmuebles, conforme al Título II de esta Ley.
 
@@ -6087,9 +5734,9 @@ Tratándose del caso previsto en la fracción V de este artículo, los interesad
 
 Por la expedición de los certificados siguientes, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por la expedición del certificado de calidad del agua, a que se refieren las fracciones V del artículo 224 y IV del artículo 282, por cada uno \$3,633.82
+I.- Por la expedición del certificado de calidad del agua, a que se refieren las fracciones V del artículo 224 y IV del artículo 282, por cada uno \$4,073.88
 
-II.- Por la expedición del certificado sobre el contenido de sólidos disueltos totales de aguas salobres, a que se refiere la fracción VI del artículo 224, por cada uno \$3,633.82
+II.- Por la expedición del certificado sobre el contenido de sólidos disueltos totales de aguas salobres, a que se refiere la fracción VI del artículo 224, por cada uno \$4,073.88
 
 ##### Artículo 192-C.
 
@@ -6099,15 +5746,15 @@ I. (Se deroga).
 
 II. (Se deroga).
 
-III.- Por la constancia de búsqueda o acceso a la información sobre antecedentes registrales, a cargo de la Comisión Nacional del Agua, por cada una \$269.16
+III.- Por la constancia de búsqueda o acceso a la información sobre antecedentes registrales, a cargo de la Comisión Nacional del Agua, por cada una \$301.76
 
 Los usuarios que utilicen la página electrónica de la Comisión Nacional del Agua en internet o utilicen el equipo de cómputo que ponga a disposición del público en general dicha Comisión, para consultar los antecedentes registrales que obran en el Registro Público de Derechos de Agua, no estarán obligados al pago del derecho.
 
 Por los servicios a que se refiere esta fracción, no se pagará el derecho establecido en la fracción IV de este artículo.
 
-IV.- Por la expedición de certificados o constancias de las inscripciones o documentos que obren en el Registro Público, por cada uno \$137.01
+IV.- Por la expedición de certificados o constancias de las inscripciones o documentos que obren en el Registro Público, por cada uno \$153.60
 
-V. Por la emisión de mapas con información registral, a cargo de la Comisión Nacional del Agua, por cada uno \$216.71
+V. Por la emisión de mapas con información registral, a cargo de la Comisión Nacional del Agua, por cada uno \$242.95
 
 ##### Artículo 192-D.
 
@@ -6137,7 +5784,7 @@ IX.- Imponer y condonar multas.
 
 X.- Notificar los créditos fiscales determinados.
 
-XI. (Se deroga).
+XI. Con excepción del uso doméstico amparado en los títulos de concesión y del uso público urbano amparado en los títulos de asignación, la Comisión Nacional del Agua, podrá interrumpir el uso, explotación o aprovechamiento de bienes del dominio público de la Nación cuando no se haya cubierto la totalidad del pago del derecho que corresponda en uno o más trimestres. Para estos efectos, se requerirá al contribuyente la presentación de los comprobantes de pago o, en su caso, los documentos que contengan las aclaraciones correspondientes en un plazo de 10 días hábiles y en el supuesto de que éstos no sean proporcionados o no acrediten el pago total del derecho se procederá a efectuar la interrupción del uso, explotación o aprovechamiento de los bienes del dominio público de la Nación, hasta en tanto se efectúen los pagos correspondientes.
 
 El ejercicio de las facultades a que se refiere este artículo, es independiente y sin menoscabo de las atribuciones que competen a la Secretaría de Hacienda y Crédito Público.
 
@@ -6169,17 +5816,17 @@ El ejercicio de las facultades a que se refiere este artículo, es independiente
 
 Por el otorgamiento de permisos, prórrogas, sustituciones, transferencias o concesiones para el uso o aprovechamiento de elementos y recursos naturales dentro de las áreas naturales protegidas, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por el otorgamiento de la concesión, anualmente \$2,908.09
+I. Por el otorgamiento de la concesión, anualmente \$3,260.26
 
-II. Por el otorgamiento de permiso, por cada uno \$283.32
+II. Por el otorgamiento de permiso, por cada uno \$317.63
 
 III. Por el deslinde y levantamiento topográfico de la zona sujeta a concesión, por metro cuadrado:
 
-a) Hasta 500 metros \$363.36
+a) Hasta 500 metros \$407.36
 
-b) De 501 a 1000 metros \$454.17
+b) De 501 a 1000 metros \$509.17
 
-c) De 1001 en adelante \$508.76
+c) De 1001 en adelante \$570.37
 
 Con base en lo referido en esta fracción, tratándose de actividades turísticas o urbanísticas que se realicen en las citadas áreas, se pagará el 50% de los montos de los derechos señalados en los incisos a), b) y c) de dicha fracción.
 
@@ -6187,21 +5834,21 @@ IV.- Por el otorgamiento de permisos para prestadores de servicios turísticos, 
 
 a) Por unidad de transporte terrestre:
 
-1\. Motorizada \$302.65
+1\. Motorizada \$339.30
 
-2\. No motorizada \$60.19
+2\. No motorizada \$67.48
 
 b) Por unidad de transporte acuática, subacuática o anfibia:
 
-1\. Embarcaciones hasta de 12 metros de eslora, incluyendo vehículos o aparatos sumergibles o anfibios, tablas de oleaje y sus equivalentes \$302.65
+1\. Embarcaciones hasta de 12 metros de eslora, incluyendo vehículos o aparatos sumergibles o anfibios, tablas de oleaje y sus equivalentes \$339.30
 
-2\. Embarcaciones mayores de 12 metros de eslora, incluyendo vehículos o aparatos sumergibles o anfibios y sus equivalentes \$6,058.46
+2\. Embarcaciones mayores de 12 metros de eslora, incluyendo vehículos o aparatos sumergibles o anfibios y sus equivalentes \$6,792.14
 
 3\. Motocicletas acuáticas y subacuáticas y demás aparatos motorizados equivalentes, diferentes a los enunciados en los numerales 1 y 2 de este
 
-inciso \$425.46
+inciso \$476.98
 
-c) Otros vehículos distintos a los señalados en los incisos anteriores \$151.01
+c) Otros vehículos distintos a los señalados en los incisos anteriores \$169.30
 
 d) (Se deroga).
 
@@ -6213,7 +5860,7 @@ Estos derechos se pagarán independientemente de los que correspondan conforme a
 
 ##### Artículo 194-C-1.
 
-Por la expedición de cada constancia o certificado que emita el Registro Nacional de Áreas Naturales Protegidas, se pagará el derecho conforme a la siguiente cuota \$90.63
+Por la expedición de cada constancia o certificado que emita el Registro Nacional de Áreas Naturales Protegidas, se pagará el derecho conforme a la siguiente cuota \$101.61
 
 #### Sección Quinta · De las Playas, la Zona Federal Marítimo Terrestre o los Terrenos Ganados al Mar o a Cualquier otro Depósito de Aguas Marítimas
 
@@ -6223,7 +5870,7 @@ Por los servicios que a continuación se señalan, se pagará el derecho corresp
 
 I.- Por la recepción, estudio de la solicitud y, en su caso, otorgamiento de permisos, autorizaciones, concesiones, acuerdos de destino, desincorporaciones, prórrogas de concesiones o permisos, cesión de derechos o autorización de modificaciones a las condiciones y bases del título de concesión o permisos para el uso, goce o aprovechamiento de las playas, la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas, se pagará el derecho conforme a la siguiente
 
-cuota \$1,759.57
+cuota \$1,972.65
 
 La anterior disposición es aplicable a los establecimientos permanentes. En el caso específico de los permisos para los puestos fijos o semifijos, así como los de los comerciantes que no cuenten con establecimiento permanente, se pagará el 50% de la cuota del derecho a que se refiere el primer párrafo de esta fracción.
 
@@ -6234,22 +5881,22 @@ II.- Por la verificación en campo de levantamiento topográfico presentado por 
 | Rango de superficie<br>(metros cuadrados) |  |  |  |
 | límites |  |  |  |
 | inferior | Superior | Cuota fija | Cuota adicional por m2 excedente del límite inferior |
-| 0.01 | 500.00 | \$1,210.40 | \$0.0000 |
-| 500.01 | 1,000.00 | \$1,210.40 | \$3.3895 |
-| 1,000.01 | 2,500.00 | \$2,905.62 | \$2.5310 |
-| 2,500.01 | 5,000.00 | \$6,703.40 | \$1.3702 |
-| 5,000.01 | 10,000.00 | \$10,131.36 | \$0.8729 |
-| 10,000.01 | 15,000.00 | \$14,500.08 | \$0.6711 |
-| 15,000.01 | 20,000.00 | \$17,861.34 | \$0.5852 |
-| 20,000.01 | 25,000.00 | \$20,791.06 | \$0.5062 |
-| 25,000.01 | 50,000.00 | \$23,326.49 | \$0.4202 |
-| 50,000.01 | 100,000.00 | \$33,859.92 | \$0.2323 |
-| 100,000.01 | 150,000.00 | \$45,533.36 | \$0.1758 |
-| 150,000.01 | En adelante | \$54,363.41 | \$0.1175 |
+| 0.01 | 500.00 | \$1,356.98 | \$0.0000 |
+| 500.01 | 1,000.00 | \$1,356.98 | \$3.3895 |
+| 1,000.01 | 2,500.00 | \$3,257.49 | \$2.5310 |
+| 2,500.01 | 5,000.00 | \$7,515.18 | \$1.3702 |
+| 5,000.01 | 10,000.00 | \$11,358.27 | \$0.8729 |
+| 10,000.01 | 15,000.00 | \$16,256.04 | \$0.6711 |
+| 15,000.01 | 20,000.00 | \$20,024.35 | \$0.5852 |
+| 20,000.01 | 25,000.00 | \$23,308.86 | \$0.5062 |
+| 25,000.01 | 50,000.00 | \$26,151.33 | \$0.4202 |
+| 50,000.01 | 100,000.00 | \$37,960.36 | \$0.2323 |
+| 100,000.01 | 150,000.00 | \$51,047.45 | \$0.1758 |
+| 150,000.01 | En adelante | \$60,946.82 | \$0.1175 |
 
 A partir del límite inferior, a los m2 adicionales se les aplicará el factor correspondiente hasta llegar al límite inferior del siguiente rango.
 
-III. Por la cesión de la concesión entre particulares \$3,952.31
+III. Por la cesión de la concesión entre particulares \$4,430.93
 
 IV. (Se deroga).
 
@@ -6271,17 +5918,17 @@ A. (Se deroga)
 
 B. Por la expedición de permisos, autorizaciones y certificados:
 
-I. Por el trámite y, en su caso, autorización de colecta científica, temporal o definitiva, de material biológico de flora y fauna silvestres, terrestres y acuáticas realizada en el país por extranjeros \$12,061.48
+I. Por el trámite y, en su caso, autorización de colecta científica, temporal o definitiva, de material biológico de flora y fauna silvestres, terrestres y acuáticas realizada en el país por extranjeros \$13,522.13
 
 Las personas que realicen colecta científica en el país, bajo algún convenio con el Gobierno Federal o con alguna institución mexicana, así como con investigadores mexicanos registrados en el sistema nacional de investigadores, no pagarán los derechos a que se refieren las fracciones I y III de este apartado.
 
-II. Por la recepción y trámite de cada solicitud de certificados o autorizaciones relacionados con la exportación, importación o reexportación de ejemplares, productos y subproductos de especies silvestres, incluyendo las contenidas en los listados de los apéndices II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres de la que México forma parte, cualquiera que sea su resolución \$425.05
+II. Por la recepción y trámite de cada solicitud de certificados o autorizaciones relacionados con la exportación, importación o reexportación de ejemplares, productos y subproductos de especies silvestres, incluyendo las contenidas en los listados de los apéndices II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres de la que México forma parte, cualquiera que sea su resolución \$476.52
 
-III. Para colecta de material parental de especies amenazadas o en peligro de extinción y las contenidas en los listados de los apéndices I, II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, de la que México forma parte, para su reproducción o propagación \$505.85
+III. Para colecta de material parental de especies amenazadas o en peligro de extinción y las contenidas en los listados de los apéndices I, II y III de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, de la que México forma parte, para su reproducción o propagación \$567.11
 
 IV. Por la autorización de colecta de recursos biológicos con fines de utilización en
 
-biotecnología. \$12,222.17
+biotecnología. \$13,702.27
 
 V. (Se deroga)
 
@@ -6291,21 +5938,21 @@ VI. (Se deroga)
 
 Por los servicios que presta la Secretaría de Medio Ambiente y Recursos Naturales, en materia de vida silvestre, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por cada solicitud de registro en materia de vida silvestre \$331.20
+I. Por cada solicitud de registro en materia de vida silvestre \$371.31
 
-No pagarán el derecho que se establece en esta fracción, cuando se trate del registro de unidades de manejo para la conservación de vida silvestre, así como el de colecciones científicas o museográficas públicas.
+No se pagará el derecho que se establece en esta fracción cuando se trate del registro de unidades de manejo para la conservación de vida silvestre, de mascotas y aves de presa, de prestadores de servicios en materia de vida silvestre, así como de colecciones científicas o museográficas públicas o privadas.
 
-II. Por el trámite y, en su caso, expedición de cada licencia de prestadores de servicios de aprovechamiento en caza deportiva \$919.32
+II. Por el trámite y, en su caso, expedición de cada licencia de prestadores de servicios de aprovechamiento en caza deportiva \$1,030.65
 
-Por la reposición de la licencia referida en esta fracción, se pagará la cuota de \$402.21
+(Se deroga segundo párrafo).
 
-III. Por la expedición de cintillo de aprovechamiento cinegético \$213.12
+III. Por la expedición de cintillo de aprovechamiento cinegético \$238.93
 
 IV. Por la expedición o reposición de cada licencia de caza deportiva:
 
-a). De modalidad anual \$413.91
+a). De modalidad anual \$464.03
 
-b). De modalidad indefinida \$1,287.00
+b). De modalidad indefinida \$1,442.86
 
 V. (Se deroga).
 
@@ -6313,15 +5960,15 @@ V. (Se deroga).
 
 Por los estudios de flora y fauna silvestre, incluyendo su planificación, manejo y dictamen de impacto ambiental, se pagará el derecho de flora y fauna, por hectárea, conforme a las siguientes cuotas:
 
-I. Distrito Federal, México, Morelos, Puebla, Tlaxcala, Hidalgo y Querétaro \$14.82
+I. Distrito Federal, México, Morelos, Puebla, Tlaxcala, Hidalgo y Querétaro \$16.61
 
 II. Jalisco, Michoacán, Aguascalientes, Guanajuato, Nuevo León, San Luis Potosí y
 
-Zacatecas \$19.98
+Zacatecas \$22.40
 
-III. Baja California, Baja California Sur, Colima, Chihuahua, Durango, Coahuila, Sonora, Nayarit, Tamaulipas, Veracruz, Tabasco, Guerrero, Oaxaca, Chiapas, Campeche, Yucatán, Quintana Roo y Sinaloa \$24.94
+III. Baja California, Baja California Sur, Colima, Chihuahua, Durango, Coahuila, Sonora, Nayarit, Tamaulipas, Veracruz, Tabasco, Guerrero, Oaxaca, Chiapas, Campeche, Yucatán, Quintana Roo y Sinaloa \$27.96
 
-IV. Por supervisión anual, por hectárea \$7.32
+IV. Por supervisión anual, por hectárea \$8.21
 
 #### Sección Séptima · Impacto Ambiental
 
@@ -6329,23 +5976,23 @@ IV. Por supervisión anual, por hectárea \$7.32
 
 Por los servicios que a continuación se señalan, se pagará el derecho de impacto ambiental de obras o actividades cuya evaluación corresponda al Gobierno Federal, conforme a las siguientes cuotas:
 
-I. Por la recepción, evaluación y, en su caso, el otorgamiento de la resolución del informe preventivo \$8,680.32
+I. Por la recepción, evaluación y, en su caso, el otorgamiento de la resolución del informe preventivo \$9,731.51
 
 II. Por la recepción, evaluación y el otorgamiento de la resolución de la manifestación de impacto ambiental, en su modalidad particular, de acuerdo con los criterios ambientales de la TABLA A y la clasificación de la TABLA B:
 
-a). \$23,342.98
+a). \$26,169.81
 
-b). \$46,687.06
+b). \$52,340.86
 
-c). \$70,031.14
+c). \$78,511.91
 
 III. Por la recepción, evaluación y el otorgamiento de la resolución de la manifestación del impacto ambiental, en su modalidad regional, de acuerdo con los criterios ambientales de la TABLA A y la clasificación de la TABLA B:
 
-a). \$30,547.68
+a). \$34,247.00
 
-b). \$61,094.26
+b). \$68,492.77
 
-c). \$91,640.83
+c). \$102,738.53
 
 IV. (Se deroga).
 
@@ -6390,23 +6037,23 @@ El pago de los derechos de las fracciones II y III de este artículo se hará co
 
 V. (Se deroga)
 
-VI. Por la evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental \$6,254.80
+VI. Por la evaluación y resolución de la solicitud de modificación de proyectos autorizados en materia de impacto ambiental \$7,012.26
 
 VII. (Se deroga).
 
-VIII. Por la evaluación de la solicitud de exención de presentación de la manifestación de impacto ambiental de las obras y actividades señaladas en el artículo 6o. del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Evaluación del Impacto Ambiental, se pagará la cuota de: \$2,869.00
+VIII. Por la evaluación de la solicitud de exención de presentación de la manifestación de impacto ambiental de las obras y actividades señaladas en el artículo 6o. del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en Materia de Evaluación del Impacto Ambiental, se pagará la cuota de: \$3,216.44
 
 ##### Artículo 194-I.
 
 Por los servicios de recepción y análisis de la solicitud y, en su caso, la expedición de permisos en materia de organismos genéticamente modificados, se pagará el derecho por actividades relacionadas con la liberación al ambiente, conforme a las siguientes cuotas:
 
-I. Por el permiso de liberación experimental al ambiente de organismos genéticamente modificados, incluyendo su importación \$20,610.00
+I. Por el permiso de liberación experimental al ambiente de organismos genéticamente modificados, incluyendo su importación \$22,246.43
 
-II. Por el permiso de liberación al ambiente en programa piloto de organismos genéticamente modificados, incluyendo su importación \$20,610.00
+II. Por el permiso de liberación al ambiente en programa piloto de organismos genéticamente modificados, incluyendo su importación \$22,246.43
 
-III. Por el permiso de liberación comercial al ambiente de organismos genéticamente modificados, incluyendo su importación \$20,610.00
+III. Por el permiso de liberación comercial al ambiente de organismos genéticamente modificados, incluyendo su importación \$22,246.43
 
-Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota \$17,775.00
+Tratándose de la solicitud de reconsideración de resolución negativa de cada permiso a que se refiere este artículo, se pagará la cuota \$19,186.34
 
 ##### Artículo 194-J.
 
@@ -6420,11 +6067,11 @@ Por la recepción, evaluación y dictamen del programa de manejo forestal y, en 
 
 I. Hasta 500 metros cúbicos Exento
 
-II. De más de 500 metros cúbicos hasta 1,000 metros cúbicos \$3,740.24
+II. De más de 500 metros cúbicos hasta 1,000 metros cúbicos \$4,193.18
 
-III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$5,111.66
+III. De más de 1,000 metros cúbicos hasta 5,000 metros cúbicos \$5,730.68
 
-IV. De más de 5,000 metros cúbicos en adelante \$6,545.43
+IV. De más de 5,000 metros cúbicos en adelante \$7,338.08
 
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
@@ -6446,11 +6093,11 @@ Por la recepción, evaluación y dictamen del programa de manejo forestal y, en 
 
 I. Hasta 500 metros cúbicos Exento
 
-II. De más de 500 metros cúbicos hasta 1,500 metros cúbicos \$2,365.21
+II. De más de 500 metros cúbicos hasta 1,500 metros cúbicos \$2,651.64
 
-III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$3,193.03
+III. De más de 1,500 metros cúbicos hasta 3,000 metros cúbicos \$3,579.71
 
-IV. De más de 3,000 metros cúbicos \$4,139.12
+IV. De más de 3,000 metros cúbicos \$4,640.37
 
 Por la solicitud y, en su caso, autorización de la modificación de los programas de manejo a que se refiere este artículo se pagará el 35% de la cuota según corresponda, tomando como base el total de los volúmenes autorizados pendientes de aprovechar.
 
@@ -6470,41 +6117,41 @@ e). La solicitud de modificación sea para cambiar la cronología de las anualid
 
 Por la recepción, evaluación y dictamen de los estudios técnicos justificativos y, en su caso, la autorización de cambio de uso de suelo en terrenos forestales, se pagará el derecho de cambio de uso de suelo de terrenos forestales, conforme a las siguientes cuotas:
 
-I. Hasta 1 hectárea \$810.39
+I. Hasta 1 hectárea \$908.53
 
-II. De más de 1 hectárea hasta 10 hectáreas \$1,122.07
+II. De más de 1 hectárea hasta 10 hectáreas \$1,257.95
 
-III. De más de 10 hectáreas hasta 50 hectáreas \$2,368.82
+III. De más de 10 hectáreas hasta 50 hectáreas \$2,655.68
 
-IV. De más de 50 hectáreas hasta 200 hectáreas \$4,737.64
+IV. De más de 50 hectáreas hasta 200 hectáreas \$5,311.37
 
-V. De más de 200 hectáreas \$7,231.13
+V. De más de 200 hectáreas \$8,106.82
 
 Cuando la solicitud se refiera a terrenos incendiados que requieran de un dictamen especial, se pagará adicionalmente el 20% de las cuotas establecidas en las fracciones anteriores.
 
 ##### Artículo 194-N.
 
-Por la recepción, evaluación y dictamen del programa de manejo de plantación forestal comercial y, en su caso, autorización de plantación forestal comercial en terrenos preferentemente forestales, en superficies mayores a 800 hectáreas o, en su caso, en sustitución de vegetación nativa, se pagará la cuota de \$5,111.66
+Por la recepción, evaluación y dictamen del programa de manejo de plantación forestal comercial y, en su caso, autorización de plantación forestal comercial en terrenos preferentemente forestales, en superficies mayores a 800 hectáreas o, en su caso, en sustitución de vegetación nativa, se pagará la cuota de \$5,730.68
 
 ##### Artículo 194-N-1.
 
-Por la expedición de los certificados de inscripción o modificación del Registro Forestal Nacional, se pagarán derechos, por cada uno, conforme a la cuota de \$311.69
+Por la expedición de los certificados de inscripción o modificación del Registro Forestal Nacional, se pagarán derechos, por cada uno, conforme a la cuota de \$349.44
 
 ##### Artículo 194-N-2.
 
 Por los servicios que presta la Secretaría de Medio Ambiente y Recursos Naturales, en materia de sanidad forestal, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la expedición de cada certificado fitosanitario para la importación de productos y subproductos forestales fuera de la región y franja fronteriza \$935.07
+I. Por la expedición de cada certificado fitosanitario para la importación de productos y subproductos forestales fuera de la región y franja fronteriza \$1,048.31
 
-II. Por la verificación de la calidad sanitaria de los embarques y, en su caso, la expedición de cada certificado fitosanitario internacional para la exportación de productos y subproductos forestales \$748.05
+II. Por la verificación de la calidad sanitaria de los embarques y, en su caso, la expedición de cada certificado fitosanitario internacional para la exportación o la reexportación de materias primas o productos forestales \$838.64
 
 III. Por la emisión del dictamen técnico de determinación taxonómica de muestras entomológicas o patológicas detectadas en productos y/o subproductos forestales de
 
-importación \$1,059.74
+importación \$1,188.07
 
 ##### Artículo 194-N-3.
 
-Por la recepción y evaluación de la solicitud y, en su caso, la autorización para el funcionamiento de centros de almacenamiento y transformación de materias primas forestales, se pagará el derecho conforme a la cuota de \$1,371.42
+Por la recepción y evaluación de la solicitud y, en su caso, la autorización para el funcionamiento de centros de almacenamiento y transformación de materias primas forestales, se pagará el derecho conforme a la cuota de \$1,537.50
 
 ##### Artículo 194-N-4.
 
@@ -6512,19 +6159,15 @@ Por la recepción y evaluación y, en su caso, la autorización para la colecta 
 
 I. Por colecta de recursos biológicos forestales con fines biotecnológicos
 
-comerciales \$11,007.74
+comerciales \$12,340.78
 
-II. Por colecta de recursos biológicos forestales con fines científicos \$1,264.07
+II. Por colecta de recursos biológicos forestales con fines científicos \$1,417.15
 
 III. (Se deroga).
 
 ##### Artículo 194-N-5.
 
-Por la expedición de documentos que deban utilizar los interesados para acreditar la legal procedencia de materias primas, productos y subproductos forestales, se pagará el derecho conforme a la cuota de:
-
-I. De 1 a 3 documentos: \$9.94
-
-II. A partir del cuarto documento, por cada uno: \$3.31
+(Se deroga).
 
 #### Sección Novena · Prevención y Control de la Contaminación
 
@@ -6532,23 +6175,23 @@ II. A partir del cuarto documento, por cada uno: \$3.31
 
 Por el otorgamiento de la licencia ambiental única para la prevención y control de la contaminación de la atmósfera, a las fuentes fijas de jurisdicción federal que emitan olores, gases o partículas sólidas o líquidas a la atmósfera, se pagará el derecho de prevención y control de la contaminación, conforme a las siguientes cuotas:
 
-I. Por la recepción y evaluación de solicitud de licencia \$1,870.12
+I. Por la recepción y evaluación de solicitud de licencia \$2,096.59
 
-II. Actualización de la licencia de funcionamiento o de la licencia ambiental \$935.07
+II. Actualización de la licencia de funcionamiento o de la licencia ambiental \$1,048.31
 
 III. (Se deroga).
 
 ##### Artículo 194-P.
 
-Por los servicios de verificación y certificación de equipos de medición de contaminantes de vehículos automotores en circulación en centros autorizados, se pagará el derecho de prevención y control de la contaminación conforme a la cuota de \$445.85
+(Se deroga).
 
 ##### Artículo 194-Q.
 
-Por el servicio de certificación y verificación de emisiones contaminantes de vehículos automotores nuevos, a través de la prueba de laboratorio de emisiones vehiculares, por el método "CVS 75", se pagará por cada prueba que se realice el derecho de prevención y control de la contaminación, conforme a la cuota de \$14,654.86
+(Se deroga).
 
 ##### Artículo 194-R.
 
-Por el servicio de evaluación y verificación de la aplicación de métodos, procedimientos, partes, componentes y equipos que reduzcan las emisiones de contaminantes a la atmósfera generados por vehículos automotores, a través de la prueba estática de emisiones vehiculares, se pagará por cada prueba que se realice el derecho de prevención y control de la contaminación, conforme a la cuota \$150.33
+(Se deroga).
 
 ##### Artículo 194-S.
 
@@ -6560,25 +6203,25 @@ Por la evaluación de cada solicitud y, en su caso, autorización de las siguien
 
 I. Operación de unidades para la recolección y transporte de residuos
 
-peligrosos \$2,963.96
+peligrosos \$3,322.90
 
 II. Instalación y operación de centros de acopio y almacenamiento de residuos
 
-peligrosos \$2,962.37
+peligrosos \$3,321.11
 
 III. Instalación y operación de sistemas de reciclaje o coprocesamiento de residuos
 
-peligrosos \$1,870.12
+peligrosos \$2,096.59
 
-IV. Instalación y operación de sistemas de reutilización de residuos peligrosos \$1,870.12
+IV. Instalación y operación de sistemas de reutilización de residuos peligrosos \$2,096.59
 
-V. Instalación y operación de sistemas de tratamiento de residuos peligrosos \$4,882.67
+V. Instalación y operación de sistemas de tratamiento de residuos peligrosos \$5,473.96
 
-VI. Instalación y operación de sistemas de incineración de residuos peligrosos \$39,356.34
+VI. Instalación y operación de sistemas de incineración de residuos peligrosos \$44,122.39
 
-VII. Instalación y operación de sistemas para el confinamiento o disposición final de residuos peligrosos \$64,804.31
+VII. Instalación y operación de sistemas para el confinamiento o disposición final de residuos peligrosos \$72,652.11
 
-VIII. Prestación de servicios de manejo de residuos peligrosos \$4,631.08
+VIII. Prestación de servicios de manejo de residuos peligrosos \$5,191.90
 
 Por las solicitudes de transferencia, modificación o prórroga de la autorización otorgada, se pagará el 50% de la cuota establecida en el presente artículo.
 
@@ -6590,39 +6233,39 @@ Por la recepción, estudio de la solicitud y, en su caso, autorización por prim
 
 I. Para importar residuos peligrosos o residuos que no tienen características de
 
-peligrosidad \$1,503.42
+peligrosidad \$1,685.48
 
-II. Para exportar residuos peligrosos \$706.32
+II. Para exportar residuos peligrosos \$791.86
 
 Por los trámites subsecuentes y solicitudes de prórroga y modificación a la autorización se pagará el 50% de la cuota establecida en este artículo.
 
 ##### Artículo 194-T-2.
 
-Por la evaluación y, en su caso, aprobación de los programas para la prevención de accidentes, para quienes realicen actividades altamente riesgosas, pagarán el derecho, conforme a la cuota de \$1,847.06
+Por la evaluación y, en su caso, aprobación de los programas para la prevención de accidentes, para quienes realicen actividades altamente riesgosas, pagarán el derecho, conforme a la cuota de \$2,070.74
 
 ##### Artículo 194-T-3.
 
 Por la evaluación y emisión de la resolución del estudio de riesgo ambiental, se pagará el derecho de prevención y control de la contaminación conforme a las siguientes cuotas:
 
-I. Estudio de riesgo Nivel 0 \$853.61
+I. Estudio de riesgo Nivel 0 \$956.98
 
-II. Estudio de riesgo Nivel 1 \$1,305.63
+II. Estudio de riesgo Nivel 1 \$1,463.74
 
-III. Estudio de riesgo Nivel 2 \$1,933.56
+III. Estudio de riesgo Nivel 2 \$2,167.71
 
-IV. Estudio de riesgo Nivel 3 \$2,653.06
+IV. Estudio de riesgo Nivel 3 \$2,974.35
 
 Por la solicitud de modificación o ampliación de las resoluciones del estudio de riesgo ambiental se pagará el 50% de la cuota establecida en las fracciones del presente artículo.
 
 ##### Artículo 194-T-4.
 
-Por la recepción, análisis y, en su caso, autorización de la solicitud para importar plaguicidas, nutrientes vegetales y sustancias o materiales tóxicos o peligrosos, así como para exportar materiales peligrosos, se pagará la cuota de: \$1,000.00
+Por la recepción, análisis y, en su caso, autorización de la solicitud para importar plaguicidas, nutrientes vegetales y sustancias o materiales tóxicos o peligrosos, así como para exportar materiales peligrosos, se pagará la cuota de: \$1,034.80
 
 ##### Artículo 194-T-5.
 
 Por la recepción, análisis y, en su caso, registro de cada plan de manejo o de condiciones particulares de manejo de residuos peligrosos, de grandes generadores, se pagará la
 
-cuota de \$500.00
+cuota de \$560.55
 
 No se pagará el derecho establecido en el presente artículo por las solicitudes de modificación o integración al registro de planes de manejo.
 
@@ -6632,17 +6275,17 @@ Por la recepción, análisis y, en su caso, aprobación de la propuesta de remed
 
 I. Pasivo ambiental:
 
-a). Por volumen de suelo hasta por 1000 m3 \$1,000.00
+a). Por volumen de suelo hasta por 1000 m3 \$1,121.10
 
-b). Por metro cúbico adicional \$1.50
+b). Por metro cúbico adicional \$1.68
 
-El monto del derecho a que se refiere esta fracción no podrá exceder de \$35,000.00
+El monto del derecho a que se refiere esta fracción no podrá exceder de \$39,238.50
 
-II. Emergencia ambiental \$1,062.30
+II. Emergencia ambiental \$1,190.94
 
 Tratándose de la solicitud de autorización para la transferencia de sitios contaminados se pagará
 
-la cuota de \$3,186.90
+la cuota de \$3,572.83
 
 #### Sección Décima · De la Inspección y Vigilancia
 
@@ -6650,25 +6293,25 @@ la cuota de \$3,186.90
 
 Por el otorgamiento de actas, constancias, certificaciones o registros de verificación, que efectúe la Procuraduría Federal de Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$480.42
+I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$538.60
 
-II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$128.80
+II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$144.40
 
-III. Por la constancia de cumplimiento de la inspección ocular de las envolturas, tarimas y embalajes de madera que se importan como soporte de mercancías \$133.55
+III. Por la constancia de cumplimiento de la inspección ocular de las envolturas, tarimas y embalajes de madera que se importan como soporte de mercancías \$149.72
 
-IV. Por la expedición del acta para la certificación de dispositivos excluidores de tortugas marinas a embarcaciones mayores dedicadas al aprovechamiento de todas las especies de camarón en aguas marinas de jurisdicción federal, que acrediten la debida instalación de los excluidores, por cada acta \$1,340.40
+IV. Por la expedición del acta para la certificación de dispositivos excluidores de tortugas marinas a embarcaciones mayores dedicadas al aprovechamiento de todas las especies de camarón en aguas marinas de jurisdicción federal, que acrediten la debida instalación de los excluidores, por cada acta \$1,502.72
 
 V. Por la expedición de la constancia de no daño ambiental en la zona federal marítimo
 
-terrestre \$3,179.90
+terrestre \$3,564.99
 
-VI. Por la revisión, evaluación y, en su caso, certificación de vehículos nuevos en planta, por cada vehículo \$15.54
+VI. Por la revisión, evaluación y, en su caso, certificación de vehículos nuevos en planta, por cada vehículo \$17.42
 
 VII. Por la revisión, evaluación y certificación excepcional de vehículos nuevos, por cada
 
-vehículo \$333.14
+vehículo \$373.48
 
-VIII. Por el análisis de la solicitud y, en su caso, la expedición de la aprobación como Organismo de Certificación de Producto, Laboratorio de Ensayo o Prueba y Unidad de Verificación, para evaluar la conformidad de las normas oficiales mexicanas expedidas por la Secretaría de Medio Ambiente y Recursos Naturales, se pagarán derechos por cada solicitud, independientemente del número de aprobaciones emitidas \$11,968.77
+VIII. Por el análisis de la solicitud y, en su caso, la expedición de la aprobación como Organismo de Certificación de Producto, Laboratorio de Ensayo o Prueba y Unidad de Verificación, para evaluar la conformidad de las normas oficiales mexicanas expedidas por la Secretaría de Medio Ambiente y Recursos Naturales, se pagarán derechos por cada solicitud, independientemente del número de aprobaciones emitidas \$13,418.19
 
 Las unidades de verificación que soliciten la aprobación para ser consideradas auditores ambientales dentro del Programa Nacional de Auditoría Ambiental, no pagarán los derechos a que se refiere esta fracción. Dichas unidades de verificación deberán pagar el referido derecho cuando pretendan obtener la aprobación para evaluar la conformidad de una norma oficial mexicana expedida por la Secretaría de Medio Ambiente y Recursos Naturales.
 
@@ -6678,9 +6321,9 @@ El 60% de los ingresos que se obtengan por la recaudación del derecho a que se 
 
 Por el dictamen técnico para determinar los daños o perjuicios ocasionados por la infracción a disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Personas físicas \$10,370.68
+I. Personas físicas \$11,626.57
 
-II. Personas morales. \$15,556.02
+II. Personas morales. \$17,439.85
 
 ##### Artículo 194-W.
 
@@ -6689,6 +6332,12 @@ Los ingresos que se obtengan por la recaudación de los derechos contenidos de l
 ##### Artículo 194-X.
 
 Cuando los solicitantes, con base en el artículo 109-Bis 1 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y conforme a los lineamientos de carácter general que emita la Secretaría de Medio Ambiente y Recursos Naturales, presenten una solicitud única para dos o más trámites o servicios establecidos de la Sección Quinta a la Sección Novena del presente Capítulo para la autorización de un proyecto, sólo pagarán el derecho más alto que corresponda a los trámites y servicios solicitados.
+
+##### Artículo 194-Y.
+
+Por la recepción, evaluación y dictamen del Documento Técnico Unificado y, en su caso, la autorización en Materia de Impacto Ambiental en su modalidad particular y del aprovechamiento de recursos forestales maderables o el refrendo del mismo se pagará una cuota de: \$8,680.00
+
+Por la solicitud y, en su caso, autorización de la modificación del Documento Técnico Unificado a que se refiere este artículo se pagará el 35% de la cuota prevista en el párrafo que antecede.
 
 ### CAPITULO XIV · De la Secretaría de Salud
 
@@ -6700,19 +6349,19 @@ Por los servicios que presta la autoridad sanitaria para actividades reguladas p
 
 I. Por el trámite y, en su caso, expedición del permiso sanitario en materia de publicidad vinculada a las actividades, productos, bienes y servicios a los que se refiere la Ley General de Salud, se pagará el derecho de permiso sanitario en materia de publicidad, por cada producto y tipo de mensaje, de conformidad con las siguientes cuotas:
 
-a). Televisión e Internet \$15,000.00
+a). Televisión e Internet \$19,081.71
 
 b). Cine, video en lugares públicos cerrados y en medios de transporte
 
-público \$2,368.82
+público \$2,655.68
 
-c). Radio \$1,683.11
+c). Radio \$1,886.93
 
-d). Prensa \$561.04
+d). Prensa \$628.98
 
-e). Folletos, catálogos, carteles y otros medios similares \$386.49
+e). Folletos, catálogos, carteles y otros medios similares \$433.29
 
-f). Anuncios en exteriores \$2,992.19
+f). Anuncios en exteriores \$3,354.54
 
 Los derechos que se establecen en esta fracción, se pagarán por cada tipo de mensaje que comprenda la autorización que se otorgue, según el medio publicitario que se utilice de los señalados en los incisos de esta fracción.
 
@@ -6726,13 +6375,13 @@ II. (Se deroga).
 
 III. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de insumos para la salud, o por cada solicitud de visita de verificación sanitaria en el extranjero para certificación de buenas prácticas de fabricación de fármacos, medicamentos y otros insumos para la salud, se pagará el derecho conforme a las siguientes cuotas:
 
-a). Por fábrica o laboratorio \$63,187.00
+a). Por fábrica o laboratorio \$70,838.95
 
-b). Por almacén de depósito y distribución \$20,470.0
+b). Por almacén de depósito y distribución \$22,948.92
 
-c). Por farmacia o botica \$997.40
+c). Por farmacia o botica \$1,118.19
 
-d). Droguerías \$2,493.49
+d). Droguerías \$2,795.45
 
 Tratándose de la licencia sanitaria de establecimientos que realicen actividades de producción, fabricación o importación de productos del tabaco, se pagarán los derechos al doble de las cuotas señaladas en los incisos a) o b) de esta fracción, según corresponda.
 
@@ -6744,7 +6393,7 @@ No pagarán el derecho a que se refiere esta fracción, la Federación, el Distr
 
 IV. Por cada solicitud y, en su caso, expedición de licencia sanitaria de establecimientos de atención médica donde se practiquen actos quirúrgicos u obstétricos, por cada
 
-uno: \$14,572.80
+uno: \$16,337.57
 
 Por la modificación o actualización de la licencia sanitaria señalada en esta fracción, se pagará el 75% de la cuota del derecho.
 
@@ -6756,37 +6405,37 @@ Por las autorizaciones, permisos, solicitudes y registros que implican análisis
 
 I. Por la solicitud y, en su caso, el registro de Medicamentos Alopáticos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Medicamento genérico \$53,608.00
+a). Medicamento genérico \$60,099.93
 
-b). Medicamento molécula nueva \$95,854.00
+b). Medicamento molécula nueva \$107,461.92
 
-II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$12,747.60
+II. Por la solicitud y, en su caso, el registro de medicamentos homeopáticos, herbolarios y vitamínicos, se pagará por cada uno el derecho conforme a la cuota de \$14,291.33
 
 III. Por la solicitud y, en su caso, el registro de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, productos higiénicos e insumos de uso odontológico que no sean medicamentos, se pagará por cada uno, el derecho conforme a las siguientes cuotas:
 
-a). Clase I \$7,967.25
+a). Clase I \$8,932.08
 
-b). Clase II \$11,685.30
+b). Clase II \$13,100.39
 
-c). Clase III \$14,872.20
+c). Clase III \$16,673.22
 
 IV. Por la solicitud y, en su caso, el registro de plaguicidas, según la categoría toxicológica que le corresponda, y nutrientes vegetales, se pagará el derecho de registro por cada producto, conforme a las siguientes cuotas:
 
-a). Categoría toxicológica 1 \$53,217.22
+a). Categoría toxicológica 1 \$59,661.83
 
-b). Categoría toxicológica 2 \$44,347.68
+b). Categoría toxicológica 2 \$49,718.18
 
-c). Categoría toxicológica 3 \$31,168.68
+c). Categoría toxicológica 3 \$34,943.21
 
-d). Categoría toxicológica 4 \$22,469.49
+d). Categoría toxicológica 4 \$25,190.55
 
-e). Categoría toxicológica 5 \$15,713.00
+e). Categoría toxicológica 5 \$16,259.81
 
-f). Nutrientes vegetales \$4,990.89
+f). Nutrientes vegetales \$5,164.57
 
-V. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de alto y mediano riesgo para la salud \$5,855.91
+V. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de alto y mediano riesgo para la salud \$6,565.06
 
-VI. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de bajo riesgo para la salud \$1,170.88
+VI. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de bajo riesgo para la salud \$1,312.67
 
 Por las modificaciones de la razón o denominación social o de propietario, de los registros señalados en las fracciones anteriores de este artículo, se pagará el 50% del derecho de registro que corresponda.
 
@@ -6794,49 +6443,49 @@ Por otras modificaciones, renovación o prórroga que se soliciten a los registr
 
 VII. Por la solicitud y, en su caso, el otorgamiento de cada permiso para la importación de plaguicidas, según la categoría toxicológica que le corresponda, y de nutrientes vegetales y de sustancias tóxicas, se pagarán derechos conforme a las siguientes cuotas:
 
-a). Categoría toxicológica 1 \$19,956.46
+a). Categoría toxicológica 1 \$22,373.19
 
-b). Categoría toxicológica 2 \$10,136.11
+b). Categoría toxicológica 2 \$11,363.59
 
-c). Categoría toxicológica 3 \$4,363.62
+c). Categoría toxicológica 3 \$4,892.05
 
-d). Categoría toxicológica 4 \$1,685.21
+d). Categoría toxicológica 4 \$1,889.29
 
-e). Categoría toxicológica 5 \$1,207.00
+e). Categoría toxicológica 5 \$1,249.00
 
-f). Nutrientes vegetales \$2,988.04
+f). Nutrientes vegetales \$3,092.02
 
-g). Sustancias tóxicas \$2,968.60
+g). Sustancias tóxicas \$3,071.91
 
-VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria de Bancos de Sangre, se pagará el derecho conforme a la cuota de \$8,278.23
+VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria de Bancos de Sangre, se pagará el derecho conforme a la cuota de \$9,280.72
 
 Por la modificación a la licencia sanitaria de bancos de sangre se pagará el 75% del derecho que corresponda.
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
 
-IX. Por cada solicitud y, en su caso, autorización del permiso de importación para suplementos alimenticios, se pagará el derecho conforme a la cuota de: \$3,400.00
+IX. Por cada solicitud y, en su caso, autorización del permiso de importación para suplementos alimenticios, se pagará el derecho conforme a la cuota de: \$3,811.74
 
 Por las modificaciones o prórrogas que se soliciten a los permisos señalados en esta fracción, se pagará el 75% del derecho que corresponda.
 
 X. Por la solicitud y, en su caso, expedición de la licencia sanitaria para:
 
-a). Establecimientos con disposición de órganos, tejidos y células \$7,948.80
+a). Establecimientos con disposición de órganos, tejidos y células \$8,911.40
 
-b). Bancos de órganos, tejidos y células \$7,948.80
+b). Bancos de órganos, tejidos y células \$8,911.40
 
 Por la modificación a la licencia sanitaria a que se refiere esta fracción, se pagará el 75% de la cuota del derecho que corresponda conforme a los incisos anteriores.
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
 
-XI. Por cada solicitud y, en su caso, autorización de la tarjeta de control sanitario para las personas que practiquen procedimientos de modificación a la apariencia física mediante tatuajes, perforación o micropigmentación \$3,643.20
+XI. Por cada solicitud y, en su caso, autorización de la tarjeta de control sanitario para las personas que practiquen procedimientos de modificación a la apariencia física mediante tatuajes, perforación o micropigmentación \$4,084.39
 
 Por la modificación o prórrogas de la tarjeta de control sanitario señalados en esta fracción, se pagará el 75% de la cuota del derecho que corresponda.
 
-XII. Por cada solicitud y, en su caso, autorización para su comercialización e importación para su comercialización de los organismos genéticamente modificados que se destinen al uso o consumo humano o al procesamiento de alimentos para consumo humano o que se destinen a una finalidad de salud pública o a la biorremediación . \$165,600.00
+XII. Por cada solicitud y, en su caso, autorización para su comercialización e importación para su comercialización de los organismos genéticamente modificados que se destinen al uso o consumo humano o al procesamiento de alimentos para consumo humano o que se destinen a una finalidad de salud pública o a la biorremediación . \$185,654.16
 
 XIII. Por la expedición de cada certificado de plaguicidas o nutrientes vegetales, se pagará el derecho de certificados, para libre venta o para exportación conforme a la
 
-cuota de \$2,227.34
+cuota de \$2,304.85
 
 #### Sección Segunda · Servicios de Laboratorio
 
@@ -6850,17 +6499,21 @@ cuota de \$2,227.34
 
 Por los servicios de verificación o fomento sanitario, para evaluar o supervisar sobre las condiciones sanitarias de las actividades, productos y servicios, la aplicación de los métodos de prueba de laboratorios analíticos, procedimientos de verificación o ambos, cuando se realice a solicitud de los particulares, se pagará el derecho de verificación o fomento sanitario, conforme a las siguientes cuotas:
 
-I. Por cada solicitud de visita de verificación sanitaria para la certificación de buenas prácticas sanitarias con fines de exportación en establecimientos donde se procesen alimentos, bebidas no alcohólicas y alcohólicas, tabaco, productos de aseo, limpieza, perfumería y belleza, y de las materias primas y aditivos que intervengan en su elaboración, por tipo de producto, se pagará la cuota de \$1,745.45
+I. Por cada solicitud de visita de verificación sanitaria para la certificación de buenas prácticas sanitarias con fines de exportación en establecimientos donde se procesen alimentos, bebidas no alcohólicas y alcohólicas, tabaco, productos de aseo, limpieza, perfumería y belleza, y de las materias primas y aditivos que intervengan en su elaboración, por tipo de producto, se pagará la cuota de \$1,956.82
 
-II. Por el análisis de la solicitud y, en su caso, por la autorización a personas físicas y morales como Unidades de Verificación, Laboratorios de Pruebas, Organismos de Certificación o terceros autorizados, se pagarán derechos por cada solicitud, independientemente del número de autorizaciones emitidas, conforme a la cuota de \$5,978.00
+II. Por el análisis de la solicitud y, en su caso, por la autorización a personas físicas y morales como Unidades de Verificación, Laboratorios de Pruebas, Organismos de Certificación o terceros autorizados, se pagarán derechos por cada solicitud, independientemente del número de autorizaciones emitidas, conforme a la cuota de \$6,701.94
+
+Por las modificaciones solicitadas a las autorizaciones señaladas en esta fracción se pagará
+
+el 75% de la cuota prevista en el párrafo que antecede.
 
 Quedan exceptuados del pago del derecho establecido en esta fracción, las instituciones de educación superior públicas.
 
 III. Por cada solicitud de visita de verificación para estupefacientes o psicotrópicos por:
 
-a). Constatación de destrucción \$1,765.61
+a). Constatación de destrucción \$1,979.43
 
-b). Enfajillamiento, sello y lacre con fines de exportación \$1,765.61
+b). Enfajillamiento, sello y lacre con fines de exportación \$1,979.43
 
 ##### Artículo 195-D.
 
@@ -6868,19 +6521,19 @@ Por los estudios y análisis sanitarios que se realicen a petición de los parti
 
 I.- Estudios sanitarios de carácter interdisciplinarios que requieren de la intervención de servicios de salud del tercer nivel.
 
-a).- De alto riesgo sanitario \$5,928.56
+a).- De alto riesgo sanitario \$6,646.51
 
-b).- De riesgo medio sanitario \$3,952.31
+b).- De riesgo medio sanitario \$4,430.93
 
-c).- De riesgo bajo sanitario \$1,975.98
+c).- De riesgo bajo sanitario \$2,215.27
 
 II.- Estudios sanitarios interdisciplinarios que requieran de la intervención de servicios de salud del segundo o primer nivel.
 
-a).- De alto riesgo sanitario \$1,185.49
+a).- De alto riesgo sanitario \$1,329.05
 
-b).- De riesgo medio sanitario \$987.75
+b).- De riesgo medio sanitario \$1,107.37
 
-c).- De riesgo bajo sanitario \$790.19
+c).- De riesgo bajo sanitario \$885.88
 
 ##### Artículo 195-D-1.
 
@@ -6892,33 +6545,33 @@ c).- De riesgo bajo sanitario \$790.19
 
 Por la expedición de los certificados y dictámenes de los productos, servicios, uso y consumo de agua potable e industrial, se pagará por cada solicitud de certificado el derecho de certificados sanitarios, conforme a las siguientes cuotas:
 
-I.- Libre venta para exportación de insumos para la salud \$1,431.84
+I.- Libre venta para exportación de insumos para la salud \$1,605.24
 
 II.- (Se deroga).
 
 III.- De transportes, de riesgo alto o medio, directo o indirecto, para la salud
 
-humana \$1,580.75
+humana \$1,772.18
 
-IV.- De transportes de riesgo bajo, directo o indirecto, para la salud humana \$790.19
+IV.- De transportes de riesgo bajo, directo o indirecto, para la salud humana \$885.88
 
 V. Sobre pozos de agua para abastecimiento privado, para determinar su calidad
 
-sanitaria \$4,200.11
+sanitaria \$4,708.74
 
 VI.- Sobre la calidad sanitaria fisicoquímica y bacteriológica del agua de uso y consumo
 
-humano \$1,975.98
+humano \$2,215.27
 
-VII.- Sobre las condiciones sanitarias de las plantas, equipos e instalaciones de tratamiento de agua de uso y consumo humano o industrial, que utilicen como fuente de abastecimiento los pozos de carácter privado \$5,928.56
+VII.- Sobre las condiciones sanitarias de las plantas, equipos e instalaciones de tratamiento de agua de uso y consumo humano o industrial, que utilicen como fuente de abastecimiento los pozos de carácter privado \$6,646.51
 
 VIII.- Equipos e instalaciones para el proceso del agua para uso y consumo humano e
 
-industrial \$3,952.31
+industrial \$4,430.93
 
 IX.- (Se deroga).
 
-X. Por cada certificado de buenas prácticas de fabricación o de manufactura de insumos para la salud \$1,344.30
+X. Por cada certificado de buenas prácticas de fabricación o de manufactura de insumos para la salud \$1,507.09
 
 ##### Artículo 195-F.
 
@@ -6930,73 +6583,73 @@ Por los servicios prestados, con motivo de trámites de solicitudes, expedición
 
 I. De alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y belleza, así como por las materias primas y aditivos que intervengan en su elaboración:
 
-a). Por cada solicitud de permiso de importación \$3,400.00
+a). Por cada solicitud de permiso de importación \$3,811.74
 
-b) Por cada solicitud de prórroga, corrección o de cualquier otra modificación relacionada con el permiso sanitario previo de importación \$636.33
+b) Por cada solicitud de prórroga, corrección o de cualquier otra modificación relacionada con el permiso sanitario previo de importación \$713.39
 
 c). Por el muestreo de los productos señalados en el permiso sanitario previo de
 
-importación \$1,510.22
+importación \$1,693.11
 
-d). Por cualquier otra modalidad relacionada con la autorización sanitaria previa de importación no especificada \$226.86
+d). Por cualquier otra modalidad relacionada con la autorización sanitaria previa de importación no especificada \$254.33
 
 II. De materias primas y productos terminados de medicamentos que no sean o contengan estupefacientes o psicotrópicos:
 
 a). Por cada solicitud del permiso sanitario de importación de materia
 
-prima \$3,525.00
+prima \$3,951.88
 
 b). Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$3,525.00
+terminado \$3,951.88
 
 c). (Se deroga).
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
-importación \$212.70
+importación \$238.46
 
 III.- De materias primas y productos terminados de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, materiales quirúrgicos, de curación, y productos higiénicos:
 
 a). Por cada solicitud del permiso sanitario de importación en materia
 
-prima \$1,505.04
+prima \$1,687.30
 
 b). Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$1,505.04
+terminado \$1,687.30
 
-c). Por cada solicitud del permiso sanitario de importación para donación \$212.70
+c). Por cada solicitud del permiso sanitario de importación para donación \$238.46
 
 d) Por la modificación, corrección o prórroga en el permiso sanitario de
 
-importación \$212.70
+importación \$238.46
 
 IV.- Por cada solicitud del permiso sanitario previo de exportación de insumos para la salud:
 
-a). De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$1,505.04
+a). De materia prima y producto terminado de medicamentos que sean o contengan estupefacientes o sustancias psicotrópicas \$1,687.30
 
 b). (Se deroga).
 
 c) Por la modificación, corrección o prórroga en el permiso sanitario previo de
 
-exportación \$212.70
+exportación \$238.46
 
 V. De materias primas y productos terminados de medicamentos que sean o contengan estupefacientes o psicotrópicos:
 
 a). Por cada solicitud del permiso sanitario de importación de materia
 
-prima \$6,866.00
+prima \$7,697.47
 
 b). Por cada solicitud del permiso sanitario de importación de producto
 
-terminado \$6,866.00
+terminado \$7,697.47
 
 c). Por cada solicitud del permiso sanitario de importación para uso
 
-personal \$193.00
+personal \$216.37
 
-d). Por la modificación o prórroga en el permiso sanitario de importación \$193.00
+d). Por la modificación o prórroga en el permiso sanitario de importación \$216.37
 
 (Se deroga último párrafo).
 
@@ -7004,13 +6657,13 @@ d). Por la modificación o prórroga en el permiso sanitario de importación \$1
 
 Por los servicios prestados con motivo de trámite de solicitudes y certificados para exportación de alimentos, bebidas, tabaco, productos de aseo, limpieza, perfumería y belleza, así como por las materias primas y aditivos que intervengan en su elaboración, se pagará el derecho de certificación sanitaria, conforme a las siguientes cuotas:
 
-I. Por cada uno de los trámites de solicitud de certificado con o sin análisis de laboratorio, así como por cualquier otra modalidad relacionada y no especificada \$726.86
+I. Por cada uno de los trámites de solicitud de certificado con o sin análisis de laboratorio, así como por cualquier otra modalidad relacionada y no especificada \$814.88
 
-II. En caso de certificados que requieran de muestreo para análisis de laboratorio se pagará adicionalmente \$1,180.23
+II. En caso de certificados que requieran de muestreo para análisis de laboratorio se pagará adicionalmente \$1,323.16
 
 III. Por la corrección o modificación de un certificado expedido y que se encuentre
 
-vigente \$545.10
+vigente \$611.11
 
 No se pagará el derecho por los servicios previstos en la fracción II, cuando el análisis de los productos se realice en un laboratorio privado, y que hubiera sido aprobado por la Secretaría de Salud.
 
@@ -7018,25 +6671,25 @@ No se pagará el derecho por los servicios previstos en la fracción II, cuando 
 
 Por los servicios de trámite de cada solicitud de los permisos, expedición de licencias, así como por la autorización de protocolos de investigación y de la clave alfanumérica de remedios herbolarios, se pagará el derecho de trámite sanitario, conforme a las siguientes cuotas:
 
-I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$1,340.40
+I. Por los servicios de trámite de solicitudes de los permisos sanitarios de adquisición en plaza, muestreo y liberación de materia prima, fármacos o medicamentos que contengan estupefacientes o psicotrópicos \$1,502.72
 
-II. Por la solicitud de liberación para la venta o distribución de materia prima y producto terminado por cada lote o partida de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$1,359.84
+II. Por la solicitud de liberación para la venta o distribución de materia prima y producto terminado por cada lote o partida de productos biológicos, biotecnológicos, hemoderivados o antibióticos, se pagará por cada solicitud de liberación \$1,524.52
 
 III.- (Se deroga)
 
 IV.- Por los servicios de reposición de licencias sanitarias y registros sanitarios de insumos para la salud, con motivo de pérdida, robo o extravío, se pagará conforme a la siguiente cuota:
 
-a). Por la reposición de cada licencia sanitaria \$518.53
+a). Por la reposición de cada licencia sanitaria \$581.32
 
-b). Por la reposición de cada registro sanitario \$1,037.05
+b). Por la reposición de cada registro sanitario \$1,162.64
 
 V. (Se deroga).
 
-VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$3,957.67
+VI. Por el servicio de trámite de solicitudes de autorización de protocolos de investigación de cada medicamento o dispositivo médico con fines de registro sanitario, se pagará por cada solicitud de protocolo de investigación \$4,436.94
 
 VII. Por cada solicitud de autorización de la clave alfanumérica de remedios herbolarios, se
 
-pagará \$3,024.33
+pagará \$3,390.58
 
 Por las modificaciones solicitadas a las autorizaciones señaladas en las fracciones VI y VII de este artículo se pagará el 75% del derecho que corresponda.
 
@@ -7044,19 +6697,19 @@ Por las modificaciones solicitadas a las autorizaciones señaladas en las fracci
 
 Por expedición, corrección o modificación del certificado de exportación de establecimientos que produzcan insumos para la salud destinados a la exportación, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la expedición \$5,746.64
+I. Por la expedición \$6,442.56
 
-II.- Por la corrección del certificado sanitario \$236.01
+II.- Por la corrección del certificado sanitario \$264.59
 
-III.- Por cualquier otra modalidad no especificada \$236.01
+III.- Por cualquier otra modalidad no especificada \$264.59
 
 ##### Artículo 195-K.
 
 Por la inscripción de los actos jurídicos en materia sanitaria, se pagará por cada registro, el derecho de inscripción, de conformidad con las siguientes cuotas:
 
-I.- De cesión de derechos de autorizaciones sanitarias entre personas físicas \$97.26
+I.- De cesión de derechos de autorizaciones sanitarias entre personas físicas \$109.04
 
-II.- De cesión de derechos de autorizaciones entre personas morales o entre personas físicas y morales \$487.67
+II.- De cesión de derechos de autorizaciones entre personas morales o entre personas físicas y morales \$546.73
 
 III.- (Se deroga).
 
@@ -7064,11 +6717,11 @@ III.- (Se deroga).
 
 Por la emisión de dictámenes para constituir y operar instituciones de seguros especializadas en salud, se pagarán derechos por cada dictamen, conforme a las siguientes cuotas:
 
-I. Por dictamen provisional \$3,064.77
+I. Por dictamen provisional \$3,435.91
 
-II. Por dictamen definitivo, incluida la visita de inspección y vigilancia \$13,792.32
+II. Por dictamen definitivo, incluida la visita de inspección y vigilancia \$15,462.57
 
-III. Por dictamen anual, incluida la visita de inspección y vigilancia \$9,194.40
+III. Por dictamen anual, incluida la visita de inspección y vigilancia \$10,307.84
 
 ##### Artículo 195-K-2.
 
@@ -7076,11 +6729,11 @@ Por los servicios de trámites relacionados con el Centro Nacional de la Transfu
 
 I. Por cada solicitud y, en su caso, la expedición de licencia sanitaria de Servicios de
 
-Transfusión \$715.68
+Transfusión \$802.35
 
-II. Por la solicitud de permiso de internación o salida de unidades de sangre, componentes y células progenitoras hematopoyéticas \$434.27
+II. Por la solicitud de permiso de internación o salida de unidades de sangre, componentes y células progenitoras hematopoyéticas \$486.86
 
-III. Por la solicitud de autorización de ingresos de sangre y hemocomponentes \$550.94
+III. Por la solicitud de autorización de ingresos de sangre y hemocomponentes \$617.66
 
 Por la modificación a la licencia o permiso indicado en las fracciones de este artículo, se pagarán el 75% del derecho que corresponda.
 
@@ -7088,25 +6741,25 @@ Por la modificación a la licencia o permiso indicado en las fracciones de este 
 
 Por el dictamen sanitario de efectividad bacteriológica de equipos o sustancias germicidas para potabilización de agua tipo doméstico, se pagarán derechos conforme a la cuota
 
-de \$3,240.84
+de \$3,633.31
 
 ##### Artículo 195-K-4.
 
-Por la validación de la calidad sanitaria del agua del área de producción de moluscos bivalvos y de las especies que se cultivan o cosechan, se pagarán derechos conforme a la cuota de \$9,430.83
+Por la validación de la calidad sanitaria del agua del área de producción de moluscos bivalvos y de las especies que se cultivan o cosechan, se pagarán derechos conforme a la cuota de \$10,572.90
 
 ##### Artículo 195-K-5.
 
 Por la acreditación de laboratorio de bacteriología y biotoxinas marinas en apoyo al Programa Mexicano de Sanidad de Moluscos Bivalvos, se pagarán derechos conforme a la cuota
 
-de \$9,346.57
+de \$10,478.44
 
 ##### Artículo 195-K-6.
 
-Por la acreditación de plantas de empacado al Programa Mexicano de Sanidad de Moluscos Bivalvos, se pagarán derechos conforme a la cuota de \$10,759.57
+Por la acreditación de plantas de empacado al Programa Mexicano de Sanidad de Moluscos Bivalvos, se pagarán derechos conforme a la cuota de \$12,062.55
 
 ##### Artículo 195-K-7.
 
-Por el certificado de cumplimiento a la Norma Oficial Mexicana, se pagarán derechos conforme a la cuota de \$2,096.16
+Por el certificado de cumplimiento a la Norma Oficial Mexicana, se pagarán derechos conforme a la cuota de \$2,350.00
 
 ##### Artículo 195-K-8.
 
@@ -7114,17 +6767,17 @@ Por la expedición de licencias sanitarias para servicios urbanos de fumigación
 
 I. Por la licencia sanitaria para servicios urbanos de fumigación y control de
 
-plagas \$3,402.87
+plagas \$3,814.96
 
-II. Por la licencia sanitaria para establecimientos que fabrican sustancias tóxicas o peligrosas para la salud \$10,007.70
+II. Por la licencia sanitaria para establecimientos que fabrican sustancias tóxicas o peligrosas para la salud \$11,219.63
 
-III. Por la licencia sanitaria para establecimientos que fabrican, formulan, mezclan o envasan plaguicidas y nutrientes vegetales \$15,944.93
+III. Por la licencia sanitaria para establecimientos que fabrican, formulan, mezclan o envasan plaguicidas y nutrientes vegetales \$17,875.86
 
 ##### Artículo 195-K-9.
 
 Por la solicitud y, en su caso, expedición de licencia sanitaria para establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico, se pagarán derechos conforme
 
-a la cuota de \$4,576.06
+a la cuota de \$5,130.22
 
 Por la solicitud de modificación a las condiciones de la licencia sanitaria señalada en este artículo se pagará el 75% del derecho que corresponda.
 
@@ -7132,21 +6785,21 @@ Por la solicitud de modificación a las condiciones de la licencia sanitaria se�
 
 Por la expedición y modificación de permiso de responsable de la operación y funcionamiento de establecimientos que utilicen fuentes de radiación para fines médicos o de diagnóstico se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la expedición \$1,950.99
+I. Por la expedición \$2,187.25
 
-II. Por la modificación \$1,069.47
+II. Por la modificación \$1,198.98
 
 ##### Artículo 195-K-11.
 
 Por la expedición y modificación de permiso de asesor especializado en seguridad radiológica para establecimiento de diagnóstico médico con rayos X, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la expedición \$8,478.04
+I. Por la expedición \$9,504.73
 
-II. Por la modificación \$6,902.98
+II. Por la modificación \$7,738.93
 
 ##### Artículo 195-K-12.
 
-Por la expedición del permiso para realizar modificaciones a las instalaciones y establecimientos que manejan sustancias tóxicas o peligrosas determinadas como de alto riesgo, se pagarán derechos conforme a la cuota de \$3,104.71
+Por la expedición del permiso para realizar modificaciones a las instalaciones y establecimientos que manejan sustancias tóxicas o peligrosas determinadas como de alto riesgo, se pagarán derechos conforme a la cuota de \$3,480.69
 
 ##### Artículo 195-L.
 
@@ -7202,71 +6855,71 @@ Por los servicios que se presten en el Registro Nacional de Turismo, se pagará 
 
 I.- Por la inscripción de:
 
-a).- Establecimiento de alimentos y bebidas \$634.08
+a).- Establecimiento de alimentos y bebidas \$710.87
 
-b).- Transportación turística \$686.30
+b).- Transportación turística \$769.41
 
-c).- Agencias de viajes \$507.20
+c).- Agencias de viajes \$568.62
 
 d).- Establecimiento de hospedaje, campamentos y paradores de casas
 
-rodantes \$895.36
+rodantes \$1,003.79
 
-e).- Operadores de marinas turísticas \$1,343.15
+e).- Operadores de marinas turísticas \$1,505.81
 
-f).- Guías de turistas \$372.91
+f).- Guías de turistas \$418.07
 
 g).- (Se deroga).
 
-h).- Empresas de sistemas de intercambio de servicios turísticos \$505.36
+h).- Empresas de sistemas de intercambio de servicios turísticos \$566.56
 
-i).- Operadoras turísticas de buceo \$373.05
+i).- Operadoras turísticas de buceo \$418.23
 
 II.- Por la reposición de comprobantes de inscripción:
 
-a).- Establecimientos de alimentos y bebidas \$410.22
+a).- Establecimientos de alimentos y bebidas \$459.90
 
-b).- Transportación turística \$238.45
+b).- Transportación turística \$267.33
 
-c).- Agencias de viajes \$283.30
+c).- Agencias de viajes \$317.61
 
 d).- Establecimientos de hospedaje, campamentos y paradores de casas
 
-rodantes \$671.36
+rodantes \$752.66
 
-e).- Operadores de marinas turísticas \$746.08
+e).- Operadores de marinas turísticas \$836.43
 
-f).- Guías de turistas \$223.50
+f).- Guías de turistas \$250.57
 
 g).- (Se deroga).
 
-h).- Empresas de sistemas de intercambio de servicios turísticos \$283.30
+h).- Empresas de sistemas de intercambio de servicios turísticos \$317.61
 
-i).- Operadoras turísticas de buceo \$221.83
+i).- Operadoras turísticas de buceo \$248.69
 
 ##### Artículo 195-Q.
 
 Por la expedición de la constancia de inscripción en el Registro Nacional de Turismo, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Establecimientos de alimentos y bebidas \$634.08
+I.- Establecimientos de alimentos y bebidas \$710.87
 
-II.- Transportación turística \$686.30
+II.- Transportación turística \$769.41
 
-III.- Agencias de viajes \$511.46
+III.- Agencias de viajes \$573.40
 
 IV.- Establecimientos de hospedaje, campamentos y paradores de casas
 
-rodantes \$895.36
+rodantes \$1,003.79
 
-V.- Operadores de marinas turísticas \$1,492.50
+V.- Operadores de marinas turísticas \$1,673.24
 
-VI.- Guías de turistas \$372.91
+VI.- Guías de turistas \$418.07
 
 VII.- (Se deroga).
 
-VIII.- Empresas de sistemas de intercambio de servicios turísticos \$510.04
+VIII.- Empresas de sistemas de intercambio de servicios turísticos \$571.81
 
-IX.- Operadoras turísticas de buceo. \$373.05
+IX.- Operadoras turísticas de buceo. \$418.23
 
 ##### Artículo 195-R.
 
@@ -7288,95 +6941,95 @@ Por los servicios relacionados con armas y municiones, se pagarán derechos conf
 
 A.- Por la expedición o revalidación de cada uno de los siguientes permisos generales:
 
-I.- Para la fabricación de armas de fuego, cartuchos, cartuchos de fuego central, armas deportivas o municiones esféricas de plomo \$5,453.03
+I.- Para la fabricación de armas de fuego, cartuchos, cartuchos de fuego central, armas deportivas o municiones esféricas de plomo \$6,113.39
 
-II.- Para la fabricación, importación y exportación de partes de escopeta \$5,453.03
+II.- Para la fabricación, importación y exportación de partes de escopeta \$6,113.39
 
-III.- Para la compra y consumo de cartuchos industriales, de salva o deportivos \$5,453.03
+III.- Para la compra y consumo de cartuchos industriales, de salva o deportivos \$6,113.39
 
-IV.- Para talleres dedicados a la reparación de armas de fuego o gas \$5,370.34
+IV.- Para talleres dedicados a la reparación de armas de fuego o gas \$6,020.69
 
 B.- Por la expedición de cada uno de los siguientes permisos ordinarios:
 
 I.- De importación o exportación de armas, cartuchos y elementos
 
-constitutivos \$3,773.99
+constitutivos \$4,231.02
 
-II.- Para la compra de cartuchos deportivos a los expendios autorizados \$583.78
+II.- Para la compra de cartuchos deportivos a los expendios autorizados \$654.48
 
-III. Por la ampliación de vigencia de un permiso ordinario de importación o exportación de armas y municiones \$1,699.22
+III. Por la ampliación de vigencia de un permiso ordinario de importación o exportación de armas y municiones \$1,905.00
 
 IV. Por la modificación de un permiso ordinario de importación o exportación de armas y
 
-municiones \$1,785.60
+municiones \$2,001.84
 
 Para el caso de la modificación del permiso por cambio de destino, se pagará el derecho establecido en la fracción I de este Apartado.
 
 C.- Por la expedición de cada uno de los siguientes permisos extraordinarios:
 
-I.- Para la importación o exportación de armas y cartuchos \$3,388.03
+I.- Para la importación o exportación de armas y cartuchos \$3,798.32
 
-II.- Para la compra-venta, donación o permuta de armas o cartuchos \$85.04
+II.- Para la compra-venta, donación o permuta de armas o cartuchos \$95.34
 
-III. Para la importación o exportación temporal de armas de fuego y cartuchos, con fines cinegéticos o de tiro \$683.02
+III. Para la importación o exportación temporal de armas de fuego y cartuchos, con fines cinegéticos o de tiro \$765.73
 
 IV.- Para la transportación de armas:
 
-a). Hasta por tres armas \$314.70
+a). Hasta por tres armas \$352.81
 
-b). Por cada arma adicional \$104.66
+b). Por cada arma adicional \$117.33
 
-V. Por la ampliación de vigencia de un permiso extraordinario de importación o exportación de armas y municiones \$1,699.22
+V. Por la ampliación de vigencia de un permiso extraordinario de importación o exportación de armas y municiones \$1,905.00
 
-VI. Por la modificación de un permiso extraordinario de importación o exportación de armas y municiones \$1,785.60
+VI. Por la modificación de un permiso extraordinario de importación o exportación de armas y municiones \$2,001.84
 
 Para el caso de la modificación del permiso por cambio de destino, se pagará el derecho establecido en la fracción I de este Apartado.
 
 D.- Por los servicios prestados a coleccionistas o museos de armas de fuego:
 
-I.- Por el permiso para coleccionista o museo de armas de fuego \$2,731.46
+I.- Por el permiso para coleccionista o museo de armas de fuego \$3,062.24
 
 II.- Por la autorización para la adquisición y posesión de nuevas armas destinadas al enriquecimiento de una colección o de un museo, e inscripción en el mismo
 
-permiso \$250.49
+permiso \$280.82
 
 E.- Por el trámite de cada registro:
 
 I.- Por el registro inicial para organizador cinegético o criador de fauna
 
-silvestre \$6,881.49
+silvestre \$7,714.84
 
-a) Por su revalidación \$3,520.85
+a) Por su revalidación \$3,947.22
 
-II.- Anual para club o asociación de deportistas de tiro y cacería \$5,092.17
+II.- Anual para club o asociación de deportistas de tiro y cacería \$5,708.83
 
-III.- Por el registro de un arma de fuego \$34.97
+III.- Por el registro de un arma de fuego \$39.20
 
-IV.- Por la expedición de cada constancia de registro \$107.61
+IV.- Por la expedición de cada constancia de registro \$120.64
 
 F.- Por la expedición o revalidación de cada licencia para la portación de arma de fuego:
 
 I.- Por la expedición de:
 
-a) Licencia particular individual \$1,648.81
+a) Licencia particular individual \$1,848.48
 
-b) Licencia particular colectiva \$25,621.78
+b) Licencia particular colectiva \$28,724.58
 
-c) Licencia oficial colectiva \$13,910.95
+c) Licencia oficial colectiva \$15,595.57
 
 II.- Por la revalidación de:
 
-a) Licencia particular individual \$1,648.81
+a) Licencia particular individual \$1,848.48
 
-b) Licencia particular colectiva \$25,621.78
+b) Licencia particular colectiva \$28,724.58
 
-III.- Por la modificación de licencia particular colectiva u oficial colectiva \$1,939.56
+III.- Por la modificación de licencia particular colectiva u oficial colectiva \$2,174.44
 
-IV. Por baja de armamento de las licencias oficiales colectivas y particulares colectivas, por robo, extravío o destrucción \$3,889.71
+IV. Por baja de armamento de las licencias oficiales colectivas y particulares colectivas, por robo, extravío o destrucción \$4,360.75
 
 V. Por baja de personal de las licencias oficiales colectivas y particulares
 
-colectivas \$3,560.51
+colectivas \$3,991.69
 
 Cuando se paguen los derechos a que se refieren las fracciones IV o V de este Apartado, no se estará obligado al pago del derecho establecido en la fracción III del mismo.
 
@@ -7388,39 +7041,39 @@ A.- Por la expedición o revalidación de cada uno de los siguientes permisos ge
 
 I.- Para la compra, almacenamiento y consumo o compra-consumo de materiales
 
-explosivos \$10,084.25
+explosivos \$11,305.45
 
 II.- Para la fabricación de explosivos o sustancias químicas relacionadas con éstos, así como para la adquisición y almacenamiento de materia prima y productos
 
-terminados \$10,084.25
+terminados \$11,305.45
 
-III.- Para la compra-venta, compra-consumo o almacenamiento de explosivos o sustancias químicas relacionadas con éstos \$10,282.20
+III.- Para la compra-venta, compra-consumo o almacenamiento de explosivos o sustancias químicas relacionadas con éstos \$11,527.37
 
-IV.- Para la compra, almacenamiento y consumo de sustancias químicas en la fabricación y venta de artificios pirotécnicos \$1,460.91
+IV.- Para la compra, almacenamiento y consumo de sustancias químicas en la fabricación y venta de artificios pirotécnicos \$1,637.83
 
-V.- Por intervenciones para importación o exportación de armas, municiones, explosivos y sustancias químicas, a partir de la segunda intervención \$233.94
+V.- Por intervenciones para importación o exportación de armas, municiones, explosivos y sustancias químicas, a partir de la segunda intervención \$262.27
 
-Por la inspección para el reinicio de actividades de un permiso general suspendido a solicitud del interesado, se pagará el derecho conforme a la cuota de \$3,032.19
+Por la inspección para el reinicio de actividades de un permiso general suspendido a solicitud del interesado, se pagará el derecho conforme a la cuota de \$3,399.39
 
 B.- Por la expedición de cada uno de los siguientes permisos ordinarios:
 
-I.- Para la compra de material explosivo o sustancias químicas \$887.02
+I.- Para la compra de material explosivo o sustancias químicas \$994.44
 
 II.- De importación o exportación de explosivos o sustancias químicas relacionadas con
 
-éstos \$3,443.18
+éstos \$3,860.15
 
-a).- Por su modificación \$3,443.18
+a).- Por su modificación \$3,860.15
 
 C.- Por la expedición de cada uno de los siguientes permisos extraordinarios:
 
 I.- Para la compra-consumo, importación o exportación de material explosivo o sustancias
 
-químicas \$10,084.25
+químicas \$11,305.45
 
-II.- Por la modificación a un permiso extraordinario de importación o exportación de explosivos o sustancias químicas relacionados con éstos \$3,443.18
+II.- Por la modificación a un permiso extraordinario de importación o exportación de explosivos o sustancias químicas relacionados con éstos \$3,860.15
 
-III.- Para la compra-venta de artificios pirotécnicos \$887.02
+III.- Para la compra-venta de artificios pirotécnicos \$994.44
 
 ##### Artículo 195-V.
 
@@ -7428,19 +7081,19 @@ Por los servicios relacionados con explosivos, sustancias químicas, armas o mun
 
 I.- Por la expedición de cada permiso general para el transporte especializado de explosivos, sustancias químicas relacionadas con éstos, artificios, armamento o
 
-municiones \$10,242.13
+municiones \$11,482.45
 
 II.- Por el trámite de autorización:
 
 a).- De libros de compras y ventas a personas físicas o morales con permiso
 
-general \$132.69
+general \$148.76
 
-b).- Para cambio de razón social a un permiso general \$1,528.51
+b).- Para cambio de razón social a un permiso general \$1,713.61
 
 III.- Por la autorización para modificar un permiso general en cualquiera de sus condiciones, por ubicación, técnica de trabajo u otro motivo que no afecte la clase de producción
 
-permitida. \$10,154.38
+permitida. \$11,384.08
 
 #### Sección Tercera · Servicio Militar Nacional
 
@@ -7448,17 +7101,17 @@ permitida. \$10,154.38
 
 Por los servicios relacionados con el servicio militar nacional, se pagarán los siguientes derechos:
 
-I.- Por el permiso para salir del país \$145.23
+I.- Por el permiso para salir del país \$162.82
 
 II.- (Se deroga).
 
-III.- Por corrección de los datos base de la cartilla \$145.23
+III.- Por corrección de los datos base de la cartilla \$162.82
 
 IV.- (Se deroga).
 
-V.- Por expedición de duplicado de cartilla. \$145.23
+V.- Por expedición de duplicado de cartilla. \$162.82
 
-VI.- Por la elaboración de oficios, cuando siendo mayor de 40 años no obtuvo la cartilla del Servicio Militar Nacional \$285.57
+VI.- Por la elaboración de oficios, cuando siendo mayor de 40 años no obtuvo la cartilla del Servicio Militar Nacional \$320.15
 
 ### CAPITULO XVIII · De la Secretaría de Seguridad Pública
 
@@ -7470,47 +7123,47 @@ Por la prestación de servicios privados de seguridad que realizan los particula
 
 I.- Por el estudio y trámite de la solicitud para la autorización o para su revalidación:
 
-a). Para prestar servicios de seguridad privada en los bienes \$12,530.14
+a). Para prestar servicios de seguridad privada en los bienes \$14,047.54
 
 b). Para prestar los servicios de seguridad privada en el traslado de bienes
 
-o valores \$12,325.43
+o valores \$13,818.04
 
-c). Para prestar los servicios de seguridad privada a personas \$12,530.14
+c). Para prestar los servicios de seguridad privada a personas \$14,047.54
 
 d). Para prestar los servicios de sistemas de prevención y
 
-responsabilidades \$11,673.30
+responsabilidades \$13,086.94
 
-e). Para prestar los servicios de seguridad de la información y por cualquier actividad vinculada con los servicios de seguridad privada \$11,673.30
+e). Para prestar los servicios de seguridad de la información y por cualquier actividad vinculada con los servicios de seguridad privada \$13,086.94
 
 f). (Se deroga).
 
-II.- Por la expedición de la autorización o de su revalidación \$3,759.48
+II.- Por la expedición de la autorización o de su revalidación \$4,214.75
 
-III.- Por la inscripción de cada persona que preste los servicios a que se refiere este artículo, en el Registro Nacional del Personal de Seguridad Público \$125.62
+III.- Por la inscripción de cada persona que preste los servicios a que se refiere este artículo, en el Registro Nacional del Personal de Seguridad Público \$140.83
 
-IV. Por la inscripción de cada arma de fuego o equipo utilizado por las personas físicas o morales a que se refiere este artículo, en el Registro Nacional de Empresas de Seguridad Privada \$38.11
+IV. Por la inscripción de cada arma de fuego o equipo utilizado por las personas físicas o morales a que se refiere este artículo, en el Registro Nacional de Empresas de Seguridad Privada \$42.73
 
-V.- Por la consulta de antecedentes policiales en el Registro Nacional del Personal de Seguridad Pública, respecto del personal con que cuentan las instituciones que presten los servicios de seguridad privada, por cada integrante \$37.40
+V.- Por la consulta de antecedentes policiales en el Registro Nacional del Personal de Seguridad Pública, respecto del personal con que cuentan las instituciones que presten los servicios de seguridad privada, por cada integrante \$41.93
 
-VI.- Por la modificación de la autorización o, en su caso, de la revalidación, a que se refiere este artículo \$2,207.51
+VI.- Por la modificación de la autorización o, en su caso, de la revalidación, a que se refiere este artículo \$2,474.84
 
-VII.- Por la expedición de cada cédula de identificación del personal, con el registro asignado en su inscripción \$35.49
+VII.- Por la expedición de cada cédula de identificación del personal, con el registro asignado en su inscripción \$39.79
 
-VIII. Por cambio de representante legal \$5,587.20
+VIII. Por cambio de representante legal \$6,263.81
 
-IX. Por cambio en la titularidad de las acciones o partes sociales \$5,587.20
+IX. Por cambio en la titularidad de las acciones o partes sociales \$6,263.81
 
 ##### Artículo 195-X-1.
 
-Por el estudio de la solicitud y, en su caso, la expedición o revalidación de cada licencia oficial individual de portación de armas de fuego a empleados federales, se pagarán derechos conforme a la siguiente cuota \$327.68
+Por el estudio de la solicitud y, en su caso, la expedición o revalidación de cada licencia oficial individual de portación de armas de fuego a empleados federales, se pagarán derechos conforme a la siguiente cuota \$367.36
 
 ##### Artículo 195-X-2.
 
-Por el estudio de la solicitud y la expedición de la opinión respectiva, sobre la justificación de la necesidad de que el personal de las empresas autorizadas que prestan el servicio de seguridad privada, porten armas de fuego, se pagarán derechos conforme a la cuota de \$3,381.46
+Por el estudio de la solicitud y la expedición de la opinión respectiva, sobre la justificación de la necesidad de que el personal de las empresas autorizadas que prestan el servicio de seguridad privada, porten armas de fuego, se pagarán derechos conforme a la cuota de \$3,790.95
 
-Por la modificación de la opinión respectiva \$3,381.46
+Por la modificación de la opinión respectiva \$3,790.95
 
 ### CAPÍTULO XIX · Del Poder Judicial de la Federación
 
@@ -7538,21 +7191,21 @@ Por el aprovechamiento de bosques nacionales en terrenos pertenecientes al Gobie
 
 I.- Por el aprovechamiento de la vegetación arbórea:
 
-a).- Maderas, por metro cúbico rollo fustal sin corteza autorizado de: caoba, cedro rojo, primavera, fresno, nogal, guayacán y otras especies similares \$2,012.65
+a).- Maderas, por metro cúbico rollo fustal sin corteza autorizado de: caoba, cedro rojo, primavera, fresno, nogal, guayacán y otras especies similares \$2,256.38
 
-b).- Maderas, por metro cúbico rollo fustal sin corteza autorizado de: chacáguanacastle, ceiba, bojón, cedrillo y especies similares \$379.20
+b).- Maderas, por metro cúbico rollo fustal sin corteza autorizado de: chacáguanacastle, ceiba, bojón, cedrillo y especies similares \$425.12
 
 c).- (Se deroga).
 
 d).- (Se deroga).
 
-e).- Chicle, por tonelada autorizada. \$5,227.89
+e).- Chicle, por tonelada autorizada. \$5,860.99
 
 II.- Por el aprovechamiento de la vegetación herbácea para pastoreo, por cabeza-mes.
 
-a) De ganado mayor \$12.66
+a) De ganado mayor \$14.19
 
-b) De ganado menor \$6.11
+b) De ganado menor \$6.85
 
 Los ingresos que se obtengan por la recaudación de los derechos a que se refiere este artículo, se destinarán a la Comisión Nacional Forestal para los programas de restauración forestal con especies nativas.
 
@@ -7562,7 +7215,7 @@ El derecho sobre bosques se pagará previamente al aprovechamiento de bosques, e
 
 ##### Artículo 197-A.
 
-Por la explotación de la vegetación arbórea en los cauces y zona federal de los ríos, se pagará el derecho de aprovechamiento forestal conforme a la cuota de \$109.66 por metro cúbico de rollo de árbol autorizado.
+Por la explotación de la vegetación arbórea en los cauces y zona federal de los ríos, se pagará el derecho de aprovechamiento forestal conforme a la cuota de \$122.94 por metro cúbico de rollo de árbol autorizado.
 
 El pago del derecho a que este artículo se refiere, se haré previamente al aprovechamiento forestal ante las oficinas que al efecto autorice la Secretaría de Hacienda y Crédito Público.
 
@@ -7574,7 +7227,7 @@ Por el uso o aprovechamiento de los elementos naturales marinos e insulares suje
 
 I. Por persona, por día, por cada Área Natural Protegida o Zona de Área Natural Protegida, consideradas como de baja capacidad de carga de conformidad con la siguiente
 
-lista: \$50.00
+lista: \$53.97
 
 Parque Nacional Cabo Pulmo
 
@@ -7608,11 +7261,11 @@ Parque Nacional Zona Marina del Archipiélago de Espíritu Santo
 
 Reserva de la Biosfera Bahía de los Ángeles, canales de Ballenas y Salsipuedes
 
-II. Por las demás Áreas Naturales Protegidas no enlistadas en la fracción I, por persona, por día, por Área Natural Protegida: \$25.00
+II. Por las demás Áreas Naturales Protegidas no enlistadas en la fracción I, por persona, por día, por Área Natural Protegida: \$26.99
 
 No pagarán el derecho establecido en esta fracción, las personas que hayan pagado el derecho señalado en la fracción I de este artículo, siempre y cuando la visita se realice el mismo día.
 
-III. Las personas podrán optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas: \$260.00
+III. Las personas podrán optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas: \$280.64
 
 La obligación del pago de los derechos previstos en las fracciones I y II de este artículo, será de los titulares de registros, autorizaciones, permisos o concesiones para la prestación de servicios náutico-recreativos o acuático-recreativos. En los casos en que las actividades a las que se refieren las fracciones de este artículo, se realicen sin la participación de los titulares mencionados, la obligación del pago será de cada individuo.
 
@@ -7626,7 +7279,7 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 Por el uso o aprovechamiento no extractivo de elementos naturales y escénicos que se realiza dentro de las Áreas Naturales Protegidas terrestres, derivado de las actividades turísticas, deportivas y recreativas como ciclismo, paseo a caballo, rappel, montañismo, excursionismo, alta montaña, campismo, pernocta, observación de aves y otra fauna y flora silvestre, espeleología, escalada en roca, visitas guiadas y no guiadas, descenso de ríos, uso de kayak y otras embarcaciones a remo o motorizadas y recorridos en vehículos motorizados, pagarán este derecho, conforme a las siguientes cuotas:
 
-I. \$50.00 por día, por persona, por cada Área Natural Protegida o Zona de Área Natural Protegida, consideradas como de baja capacidad de carga de conformidad con la siguiente lista:
+I. \$53.97 por día, por persona, por cada Área Natural Protegida o Zona de Área Natural Protegida, consideradas como de baja capacidad de carga de conformidad con la siguiente lista:
 
 Parque Nacional San Pedro Mártir
 
@@ -7648,11 +7301,11 @@ Reserva de la Biosfera el Vizcaíno (en su porción terrestre)
 
 Reserva de la Biosfera Calakmul
 
-II. Por las demás Áreas Naturales Protegidas terrestres no enlistadas en la fracción anterior, por persona, por día: \$25.00
+II. Por las demás Áreas Naturales Protegidas terrestres no enlistadas en la fracción anterior, por persona, por día: \$26.99
 
 No pagarán el derecho establecido en esta fracción las personas que hayan pagado el derecho señalado en la fracción I de este artículo, siempre y cuando la visita se realice el mismo día.
 
-III. Se podrá optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas a una cuota de: \$260.00
+III. Se podrá optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todas las Áreas Naturales Protegidas a una cuota de: \$280.64
 
 La obligación del pago de los derechos a que se refieren las fracciones I y II de este artículo, será de los titulares de registros, autorizaciones, permisos o concesiones para la prestación de servicios turísticos, deportivos y recreativos. En los casos en que las actividades a las que se refieren las fracciones de este artículo, se realicen sin la participación de los titulares mencionados, la obligación del pago será de cada individuo.
 
@@ -7678,7 +7331,7 @@ El pago del derecho a que se refiere este artículo, no exime a los obligados de
 
 ##### Artículo 199.
 
-Las personas físicas y morales que al amparo de permisos excepcionales, realicen la pesca con embarcaciones de matrícula extranjera dentro de la zona económica exclusiva situada fuera del mar territorial, pagarán el derecho de pesca por tonelada neta de registro o fracción del barco, por cada viaje hasta de 60 días, conforme a la cuota de \$2,118.63
+Las personas físicas y morales que al amparo de permisos excepcionales, realicen la pesca con embarcaciones de matrícula extranjera dentro de la zona económica exclusiva situada fuera del mar territorial, pagarán el derecho de pesca por tonelada neta de registro o fracción del barco, por cada viaje hasta de 60 días, conforme a la cuota de \$2,375.20
 
 En los casos en que para practicar la pesca se requiera la captura de especies que sirvan de carnada, las personas físicas y morales a que se refiere el primer párrafo de este artículo pagarán un 25% adicional del derecho de pesca a su cargo.
 
@@ -7694,34 +7347,34 @@ Las personas físicas y morales mexicanas que en su caso y conforme a la Ley de 
 |---|---|---|
 | ESPECIE | CUOTA ANUAL POR TONELADA NETA O FRACCIÓN DE REGISTRO DE LA EMBARCACIÓN | DE ARTES O EQUIPOS |
 |  |  |  |
-| I.- ABULÓN | \$598.84 |  |
-| II.- SARGAZO | \$80.04 | \$2,167.60 |
-| III.- ALGAS MARINAS | \$3,683.75 | \$2,167.60 |
-| IV.- ALMEJAS. | \$503.58 | \$2,167.60 |
-| V.- ANCHOVETA | \$54.98 |  |
-| VI. CALAMAR | \$81.59 |  |
-| VII.- CAMARÓN DE ALTAMAR | \$37.44 |  |
-| VIII.- CAMARÓN DE AGUAS PROTEGIDAS | \$77.54 |  |
-| IX.- CANGREJO | \$65.00 |  |
-| X.- CARACOL | \$273.01 |  |
-| XI.- ERIZO | \$1,257.90 |  |
-| XII.- JAIBA | \$42.46 |  |
-| XIII.- ESPECIES MARINAS DE ESCAMA | \$54.98 |  |
-| XIV.- ESPECIES DE ESCAMA DE AGUA DULCE | \$27.40 |  |
-| XV.- LANGOSTA | \$260.46 |  |
-| XVI.- LANGOSTINO | \$42.46 |  |
-| XVII.- OSTIÓN | \$54.98 |  |
-| XVIII.- PICUDOS | \$47.45 |  |
-| XIX.- PULPO | \$155.24 | \$210.37 |
-| XX.- SARDINA | \$54.98 |  |
-| XXI. TIBURÓN | \$13.79 | \$13.25 |
-| XXII.- TÚNIDOS | \$37.44 |  |
-| XXIII.- OTRAS PESQUERÍAS MARINAS | \$49.99 | \$210.37 |
-| XXIV.- OTRAS PESQUERÍAS DE AGUA DULCE | \$27.40 | \$210.37 |
+| I.- ABULÓN | \$671.36 |  |
+| II.- SARGAZO | \$89.73 | \$2,430.10 |
+| III.- ALGAS MARINAS | \$4,129.85 | \$2,430.10 |
+| IV.- ALMEJAS. | \$564.56 | \$2,430.10 |
+| V.- ANCHOVETA | \$61.64 |  |
+| VI. CALAMAR | \$91.47 |  |
+| VII.- CAMARÓN DE ALTAMAR | \$41.97 |  |
+| VIII.- CAMARÓN DE AGUAS PROTEGIDAS | \$86.93 |  |
+| IX.- CANGREJO | \$72.87 |  |
+| X.- CARACOL | \$306.07 |  |
+| XI.- ERIZO | \$1,410.23 |  |
+| XII.- JAIBA | \$47.60 |  |
+| XIII.- ESPECIES MARINAS DE ESCAMA | \$61.64 |  |
+| XIV.- ESPECIES DE ESCAMA DE AGUA DULCE | \$30.72 |  |
+| XV.- LANGOSTA | \$292.00 |  |
+| XVI.- LANGOSTINO | \$47.60 |  |
+| XVII.- OSTIÓN | \$61.64 |  |
+| XVIII.- PICUDOS | \$53.20 |  |
+| XIX.- PULPO | \$174.04 | \$235.85 |
+| XX.- SARDINA | \$61.64 |  |
+| XXI. TIBURÓN | \$15.46 |  |
+| XXII.- TÚNIDOS | \$41.97 |  |
+| XXIII.- OTRAS PESQUERÍAS MARINAS | \$56.04 | \$235.85 |
+| XXIV.- OTRAS PESQUERÍAS DE AGUA DULCE | \$30.72 | \$235.85 |
 
 XXV.- Por la extracción de organismos adultos de especies de la fauna acuática del medio natural, para utilizarlos como pie de cría o reproductores, se pagará la cuota anual por tonelada neta de registro establecida para la especie de que se trate.
 
-XXVI.- Por la extracción de larvas y postlarvas de camarón del medio natural, para abastecer unidades de producción acuícola, se pagará la cuota de \$576.22 por cada millón de organismos autorizados.
+XXVI.- Por la extracción de larvas y postlarvas de camarón del medio natural, para abastecer unidades de producción acuícola, se pagará la cuota de \$646.00 por cada millón de organismos autorizados.
 
 XXVII.- Por la extracción de larvas, postlarvas, crías, huevos, semillas o alevines de otras especies de la flora y fauna acuáticas distintas al camarón del medio natural, para abastecer unidades de producción acuícola, se pagará la cuota anual por tonelada neta de registro establecida para la especie de que se trate.
 
@@ -7733,15 +7386,15 @@ El pago se efectuará atendiendo a la vigencia y fecha de expedición de los per
 
 Por el aprovechamiento de los recursos pesqueros en la pesca deportivo-recreativa, se pagará, el derecho de pesca, por permiso individual, conforme a las siguientes cuotas:
 
-I.- Por un día. \$98.32
+I.- Por un día. \$110.23
 
-II.- Por una semana. \$246.47
+II.- Por una semana. \$276.32
 
-III.- Por un mes. \$369.77
+III.- Por un mes. \$414.55
 
-IV.- Por un año. \$493.17
+IV.- Por un año. \$552.89
 
-V.- Para excursiones de pesca deportiva procedentes del extranjero, por cada integrante y por viaje de más de tres días y hasta por un año \$701.56
+V.- Para excursiones de pesca deportiva procedentes del extranjero, por cada integrante y por viaje de más de tres días y hasta por un año \$786.52
 
 En este último caso, si son menores a tres días, se pagará la cuota señalada por día, multiplicada por el número de días de viaje.
 
@@ -7751,19 +7404,19 @@ Las Entidades Federativas que hayan celebrado convenio de colaboración administ
 
 ##### Artículo 200.
 
-Las personas físicas y morales que usen los puertos nacionales o las terminales de uso público fuera de puerto habilitado, pagarán por cada embarcación en tráfico de altura que entre a los mismos, el derecho de puerto de altura conforme a la cuota de \$4.98, por unidad de arqueo bruto o fracción.
+Las personas físicas y morales que usen los puertos nacionales o las terminales de uso público fuera de puerto habilitado, pagarán por cada embarcación en tráfico de altura que entre a los mismos, el derecho de puerto de altura conforme a la cuota de \$5.58, por unidad de arqueo bruto o fracción.
 
 Tratándose de embarcaciones que realicen tráfico mixto, se pagará el 90% de la cuota correspondiente al derecho de puerto de altura, por cada puerto o terminal de uso público fuera de puerto habilitado en que entren.
 
 ##### Artículo 200-A.
 
-Las personas físicas y morales cuyas embarcaciones entren a los puertos nacionales o a las terminales de uso público fuera de puerto habilitado pagarán, por cada embarcación de altura dedicada exclusivamente a actividades turísticas, el derecho de puerto de altura, conforme a la cuota de \$2.20, por unidad de arqueo bruto o fracción.
+Las personas físicas y morales cuyas embarcaciones entren a los puertos nacionales o a las terminales de uso público fuera de puerto habilitado pagarán, por cada embarcación de altura dedicada exclusivamente a actividades turísticas, el derecho de puerto de altura, conforme a la cuota de \$2.47, por unidad de arqueo bruto o fracción.
 
 Tratándose de las embarcaciones que realicen exclusivamente actividades turísticas y que en un viaje entren a diversos puertos nacionales, se pagará el 90% de la cuota a que se refiere el párrafo anterior, por cada uno de los puertos o terminales de uso público fuera de puerto habilitado, siguientes al primero.
 
 ##### Artículo 201.
 
-Las personas físicas y morales cuyas embarcaciones usen los puertos nacionales o las terminales de uso público fuera de puerto habilitado, pagarán por cada embarcación en tráfico de cabotaje que entre a los mismos, el derecho de puerto de cabotaje conforme a la cuota de \$1.58, por unidad de arqueo bruto o fracción.
+Las personas físicas y morales cuyas embarcaciones usen los puertos nacionales o las terminales de uso público fuera de puerto habilitado, pagarán por cada embarcación en tráfico de cabotaje que entre a los mismos, el derecho de puerto de cabotaje conforme a la cuota de \$1.77, por unidad de arqueo bruto o fracción.
 
 Las embarcaciones dedicadas exclusivamente a actividades turísticas pagarán el 75% de la cuota del derecho de puerto de cabotaje, por cada puerto o terminal de uso público fuera de puerto habilitado en que entren.
 
@@ -7775,13 +7428,13 @@ Los derechos a que se refieren los artículos 200, 200-A y 201 de esta ley se pa
 
 Por las embarcaciones que atraquen en muelles propiedad de la Federación, por cada hora o fracción mayor de 15 minutos y por cada metro de eslora o fracción, se pagará el derecho de atraque conforme a las siguientes cuotas:
 
-I. Por embarcación comercial \$0.49
+I. Por embarcación comercial \$0.55
 
-II. Por yate \$0.31
+II. Por yate \$0.35
 
-III. Por embarcación arrejerada \$0.21
+III. Por embarcación arrejerada \$0.24
 
-IV. Por embarcación local comercial \$0.33
+IV. Por embarcación local comercial \$0.37
 
 Para los efectos de este artículo, se entiende por embarcación comercial cualquiera que se destine a la realización de actos de comercio; por yate, toda embarcación que esté destinada exclusivamente al placer personal de sus propietarios o poseedores, sin perseguir fines de lucro; por embarcación arrejerada, aquella que únicamente utiliza el muelle para ser amarrada, por lo que no atraca en el mismo, o bien sólo hace contacto con él con su proa o su popa por hallarse en posición perpendicular al muelle; y por embarcación local comercial, la que opera únicamente en un puerto y está registrada en el mismo.
 
@@ -7837,11 +7490,11 @@ Los derechos a que se refiere este capítulo no se causarán cuando el uso o apr
 
 Los propietarios, remitentes o destinatarios de las mercancías que utilicen los muelles propiedad de la Federación, por sí o por conducto de los agentes aduanales, pagarán el derecho de muelle por cada tonelada o fracción de carga, conforme a las siguientes cuotas:
 
-I. Mercancías de exportación \$4.71
+I. Mercancías de exportación \$5.28
 
-II. Mercancías de importación \$10.16
+II. Mercancías de importación \$11.39
 
-III. Mercancías de tráfico de cabotaje \$2.43
+III. Mercancías de tráfico de cabotaje \$2.72
 
 El derecho a que se refiere la fracción I de este artículo se pagará dentro de los cinco días siguientes a aquél en que se presente a las autoridades aduaneras el pedimento de exportación; el derecho a que se refiere la fracción II del mismo artículo se pagará dentro de los cinco días siguientes a aquél en que se realice la descarga de las mercancías correspondientes a cada conocimiento de embarque; y el derecho a que se refiere la fracción III del propio numeral se pagará dentro de los cinco días siguientes a aquél en que se realice la carga o la descarga de las mercancías amparadas por cada conocimiento de embarque.
 
@@ -7849,9 +7502,9 @@ El derecho a que se refiere la fracción I de este artículo se pagará dentro d
 
 El pasajero que embarque o desembarque en muelles propiedad de la Federación, pagará el derecho de embarque o desembarque conforme a las siguientes cuotas:
 
-I. En instalaciones no dedicadas exclusivamente al servicio de pasajeros \$23.69
+I. En instalaciones no dedicadas exclusivamente al servicio de pasajeros \$26.56
 
-II. En instalaciones exclusivas para pasajeros \$35.68
+II. En instalaciones exclusivas para pasajeros \$40.00
 
 Los derechos a que se refiere este artículo se pagarán, por una sola vez en cada puerto, al momento en que se realice el embarque o desembarque de pasajeros.
 
@@ -7927,13 +7580,13 @@ Las autoridades portuarias, antes de expedir el despacho de salida de una embarc
 
 ##### Artículo 211-A.
 
-Están obligados a pagar el derecho de explotación de sal, las personas físicas o morales, titulares de permisos, autorizaciones o concesiones mineras que al amparo de las mismas exploten las sales o subproductos que se obtengan de salinas formadas de aguas provenientes de mares actuales, en forma natural o artificial. El derecho se calculará aplicando la cantidad de \$1.5592 por cada tonelada enajenada de sal o sus subproductos.
+Están obligados a pagar el derecho de explotación de sal, las personas físicas o morales, titulares de permisos, autorizaciones o concesiones mineras que al amparo de las mismas exploten las sales o subproductos que se obtengan de salinas formadas de aguas provenientes de mares actuales, en forma natural o artificial. El derecho se calculará aplicando la cantidad de \$1.7480 por cada tonelada enajenada de sal o sus subproductos.
 
 El derecho se pagará semestralmente mediante declaración que se presentará ante las oficinas autorizadas por el Servicio de Administración Tributaria, dentro de los 5 días posteriores al último día del semestre al que corresponda el pago.
 
 ##### Artículo 211-B.
 
-Las personas físicas o morales a que se refiere el artículo anterior, que para realizar las actividades descritas en este Capítulo usen o aprovechen la zona federal marítimo terrestre, adicionalmente al derecho previsto en el artículo 211-A de esta Ley, pagarán anualmente el derecho de uso de la zona federal marítimo terrestre para la explotación de salinas, por cada metro cuadrado, la cantidad de \$0.0965
+Las personas físicas o morales a que se refiere el artículo anterior, que para realizar las actividades descritas en este Capítulo usen o aprovechen la zona federal marítimo terrestre, adicionalmente al derecho previsto en el artículo 211-A de esta Ley, pagarán anualmente el derecho de uso de la zona federal marítimo terrestre para la explotación de salinas, por cada metro cuadrado, la cantidad de \$0.1082
 
 El derecho se determinará tomando como base únicamente la faja de 20 metros que corresponda a la zona federal marítimo terrestre utilizada.
 
@@ -7955,7 +7608,7 @@ Caminos y Puentes Federales de Ingresos y Servicios Conexos está obligado al pa
 
 ##### Artículo 213.
 
-Caminos y Puentes Federales de Ingresos y Servicios Conexos determinará el derecho por cada ejercicio fiscal, aplicando la tasa del 5% sobre los ingresos por la venta de bienes y servicios que obtenga por el uso de las carreteras y puentes federales, conforme a sus estados financieros dictaminados y que presente ante la Secretaría de Contraloría y Desarrollo Administrativo.
+Caminos y Puentes Federales de Ingresos y Servicios Conexos determinará el derecho por cada ejercicio fiscal, aplicando la tasa del 5% sobre los ingresos por la venta de bienes y servicios que obtenga por el uso de las carreteras y puentes federales, conforme a sus estados financieros dictaminados y que presente ante la Secretaría de la Función Pública.
 
 Para la determinación de la base del derecho a que se refiere el párrafo anterior, no se considerarán los ingresos provenientes de los bienes que se encuentren fideicomitidos.
 
@@ -8025,23 +7678,23 @@ Por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere 
 
 A.- Por las aguas provenientes de fuentes superficiales o extraídas del subsuelo, a excepción de las del mar, por cada metro cúbico:
 
-I.- Zona de disponibilidad 1 \$18.2894
+I.- Zona de disponibilidad 1 \$20.5042
 
-II.- Zona de disponibilidad 2 \$14.6310
+II.- Zona de disponibilidad 2 \$16.4028
 
-III.- Zona de disponibilidad 3 \$12.1924
+III.- Zona de disponibilidad 3 \$13.6689
 
-IV.- Zona de disponibilidad 4 \$10.0589
+IV.- Zona de disponibilidad 4 \$11.2770
 
-V.- Zona de disponibilidad 5 \$7.9248
+V.- Zona de disponibilidad 5 \$8.8845
 
-VI.- Zona de disponibilidad 6 \$7.1623
+VI.- Zona de disponibilidad 6 \$8.0297
 
-VII.- Zona de disponibilidad 7 \$5.3909
+VII.- Zona de disponibilidad 7 \$6.0437
 
-VIII.- Zona de disponibilidad 8 \$1.9153
+VIII.- Zona de disponibilidad 8 \$2.1472
 
-IX.- Zona de disponibilidad 9 \$1.4354
+IX.- Zona de disponibilidad 9 \$1.6092
 
 Las empresas públicas y privadas que tengan asignación o concesión para explotar, usar o aprovechar aguas nacionales y suministren volúmenes de agua para consumo doméstico a centros o núcleos de población, cubrirán el derecho respecto de los volúmenes de agua suministrada, con las cuotas establecidas en el Apartado B, fracción I, de este artículo; para tales efectos, deberán contar con medidor que contabilice exclusivamente el volumen de agua que proporcionen para el citado uso.
 
@@ -8059,13 +7712,13 @@ c). Concesionada a colonias constituidas como personas morales que por concesió
 
 Para los efectos del uso de agua potable, se considerará:
 
-Zona de disponibilidad 1 a 6 \$362.32
+Zona de disponibilidad 1 a 6 \$406.20
 
-Zona de disponibilidad 7 \$168.72
+Zona de disponibilidad 7 \$189.15
 
-Zona de disponibilidad 8 \$84.26
+Zona de disponibilidad 8 \$94.46
 
-Zona de disponibilidad 9 \$41.94
+Zona de disponibilidad 9 \$47.02
 
 Los ingresos que se obtengan por la recaudación de los derechos por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere esta fracción, que paguen los municipios, se destinarán a la Comisión Nacional del Agua para obras de infraestructura hidráulica.
 
@@ -8073,51 +7726,51 @@ Las tarifas a que se refiere esta fracción, serán aplicables a los sujetos que
 
 En aquellos casos en que el consumo no exceda de los volúmenes a que se refiere el párrafo anterior, se aplicarán las siguientes tarifas:
 
-Zona de disponibilidad 1 a 6 \$362.32
+Zona de disponibilidad 1 a 6 \$406.20
 
-Zona de disponibilidad 7 \$168.72
+Zona de disponibilidad 7 \$189.15
 
-Zona de disponibilidad 8 \$84.26
+Zona de disponibilidad 8 \$94.46
 
-Zona de disponibilidad 9 \$41.94
+Zona de disponibilidad 9 \$47.02
 
 En aquellos casos en que el consumo sea superior a los volúmenes que se mencionan en el párrafo anterior, se aplicarán las siguientes tarifas sobre el volumen de consumo excedente:
 
-Zona de disponibilidad 1 a 6 \$724.63
+Zona de disponibilidad 1 a 6 \$812.38
 
-Zona de disponibilidad 7 \$337.44
+Zona de disponibilidad 7 \$378.30
 
-Zona de disponibilidad 8 \$168.52
+Zona de disponibilidad 8 \$188.93
 
-Zona de disponibilidad 9 \$83.91
+Zona de disponibilidad 9 \$94.07
 
-II.- Generación Hidroeléctrica \$3.8446
+II.- Generación Hidroeléctrica \$4.3102
 
 III.- Acuacultura:
 
-Zona de disponibilidad 1 a 6 \$2.9863
+Zona de disponibilidad 1 a 6 \$3.3479
 
-Zona de disponibilidad 7 \$1.4706
+Zona de disponibilidad 7 \$1.6487
 
-Zona de disponibilidad 8 \$0.6915
+Zona de disponibilidad 8 \$0.7752
 
-Zona de disponibilidad 9 \$0.3284
+Zona de disponibilidad 9 \$0.3682
 
 IV.- Balnearios y centros recreativos:
 
-Zona de disponibilidad 1 a 6 \$10.4031
+Zona de disponibilidad 1 a 6 \$11.6629
 
-Zona de disponibilidad 7 \$5.1252
+Zona de disponibilidad 7 \$5.7459
 
-Zona de disponibilidad 8 \$2.4128
+Zona de disponibilidad 8 \$2.7050
 
-Zona de disponibilidad 9 \$1.1473
+Zona de disponibilidad 9 \$1.2862
 
 Lo dispuesto en esta fracción no es aplicable a hoteles, centros recreativos de acceso exclusivo o privado y campos de golf.
 
 C.- Por las aguas provenientes de fuentes superficiales o extraídas del subsuelo, a excepción de las del mar, destinadas a uso agropecuario, se pagará el derecho sobre agua por cada metro cúbico que exceda el volumen concesionado a cada distrito de riego o por cada metro cúbico que exceda el volumen concesionado a los usuarios agropecuarios restantes, conforme a las siguientes cuotas:
 
-Zona de disponibilidad 1 a 9 \$0.1295
+Zona de disponibilidad 1 a 9 \$0.1452
 
 (Se deroga penúltimo párrafo).
 
@@ -8133,7 +7786,7 @@ II.- Por el uso o aprovechamiento de aguas residuales, cuando se deje de usar o 
 
 III.- Por las aguas que broten o aparezcan en el laboreo de las minas o que provengan del desagüe de éstas, salvo las que se utilicen en la explotación, beneficio o aprovechamiento de las mismas, para uso industrial o de servicios.
 
-IV. Por usos agropecuarios, incluyendo a los distritos y unidades de riego, así como a las juntas de agua, con excepción de las usadas en la agroindustria, hasta por la dotación autorizada a los distritos de riego por la Comisión Nacional del Agua o, en su caso, hasta por el volumen concesionado. Tampoco se pagará el derecho establecido en este Capítulo, por el uso o aprovechamiento que en sus instalaciones realicen las instituciones educativas, diferentes a la conservación y mantenimiento de zonas de ornato o deportivas. Estas instituciones deberán contar con reconocimiento de validez oficial de estudios en los términos de las leyes de la materia.
+IV. Por los usos agrícola y pecuario definidos como tales en la Ley de Aguas Nacionales y siempre que sus procesos se efectúen de forma indivisa, incluyendo a los distritos y unidades de riego, así como a las juntas de agua, con excepción de las usadas en la agroindustria, hasta por la dotación autorizada a los distritos de riego por la Comisión Nacional del Agua o, en su caso, hasta por el volumen concesionado. Tampoco se pagará el derecho establecido en este Capítulo, por el uso o aprovechamiento que en sus instalaciones realicen las instituciones educativas con reconocimiento de validez oficial de estudios en los términos de las leyes de la materia, diferentes a la conservación y mantenimiento de zonas de ornato o deportivas.
 
 V.- Por las aguas que regresen a su fuente original o que sean vertidas en cualquier otro sitio previamente autorizado por la Comisión Nacional del Agua en los términos de la Ley de Aguas Nacionales, siempre que tengan el certificado de calidad del agua expedido por esta última en los términos del Reglamento de la citada Ley, de que cumple los lineamientos de calidad del agua señalados en la tabla contenida en esta fracción, de acuerdo con el grado de calidad correspondiente al destino inmediato posterior y se acompañe una copia de dicho certificado a la declaración del ejercicio. Estos contribuyentes deberán tener instalado medidor tanto a la entrada como a la salida de las aguas.
 
@@ -8333,33 +7986,51 @@ VIII.- Por el uso o aprovechamiento de aguas nacionales efectuada por entidades 
 
 Las personas físicas o morales que estén exentas en los términos del presente artículo y que realicen usos o aprovechamientos diferentes a éstos, deberán medir los volúmenes y pagar los derechos respectivos en los términos del presente Capítulo. Cuando no se midan los volúmenes exentos respecto de los que sí causan derechos, estarán obligados al pago de los mismos por la totalidad de los volúmenes de agua que usen o aprovechen, quedando sin efecto las citadas exenciones.
 
-El cumplimiento de calidad del agua a que se refieren las fracciones V y VI del presente artículo, se realizará con base en determinaciones analíticas efectuadas por un laboratorio acreditado ante el Sistema Nacional de Acreditamiento de Laboratorios de Prueba (SINALP) de la Secretaría de Comercio y Fomento Industrial y aprobado por la Comisión Nacional del Agua.
+El cumplimiento de calidad del agua a que se refieren las fracciones V y VI del presente artículo, se realizará con base en determinaciones analíticas efectuadas por un laboratorio acreditado ante el Sistema Nacional de Acreditamiento de Laboratorios de Prueba (SINALP) de la Secretaría de Economía y aprobado por la Comisión Nacional del Agua.
 
 ##### Artículo 224-A.
 
-Los contribuyentes de los derechos a que se refiere la presente Sección al momento de presentar sus declaraciones, podrán disminuir del pago del derecho respectivo, las cantidades siguientes:
+Los contribuyentes de los derechos a que se refiere el presente Capítulo, al momento de presentar sus declaraciones, podrán disminuir del pago del derecho respectivo las cantidades siguientes:
 
 I.- El costo comprobado de los aparatos de medición y los gastos de su instalación que se efectúen a partir de 1998, sin incluir las cantidades que además se carguen o cobren al adquirente por otras contribuciones, para calcular el volumen de agua explotada, usada o aprovechada, en los términos de la presente Ley.
 
 A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra del aparato de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
-II.- \$2.1306 por cada metro cúbico de agua potable que se proporcione al Distrito Federal o a los municipios del Valle de México, a través de su conexión transitoria a la respectiva red de agua potable, tratándose de pozos que no sean propiedad de dichas instancias de gobierno, pero que por necesidad pública las mismas requieran de su uso o aprovechamiento.
-
-El monto a disminuir, deberá señalarse en la declaración provisional trimestral o bien en la declaración del ejercicio fiscal que corresponda. Cuando el monto a disminuir sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones provisionales trimestrales o anuales.
-
-##### Artículo 225.
-
-Los contribuyentes del derecho a que se refiere este Capítulo, deberán contar con aparatos de medición de las aguas que usen o aprovechen, mismos que deberán tener sellos oficiales de la Comisión Nacional del Agua e instalarlos en lugares visibles, así como permitir el acceso al personal de la Comisión para verificar su lectura. Asimismo, estarán obligados a informar a dicha Comisión las descomposturas de su medidor dentro del término de diez días hábiles contados a partir de que tuvieren conocimiento de las mismas.
-
-Las personas físicas y morales que usen, exploten, gocen o aprovechen aguas nacionales, estarán obligadas a llevar un registro de las lecturas de su medidor en el formato que para tal efecto autorice el Servicio de Administración Tributaria. Dicho registro deberá conservarse en términos de lo dispuesto en el artículo 30 del Código Fiscal de la Federación.
-
-##### Artículo 226.
-
-El contribuyente calculará el derecho sobre agua por trimestre y efectuará su pago a más tardar el día 17 de los meses de enero, abril, julio y octubre, mediante declaración trimestral definitiva que presentará en las oficinas autorizadas por el Servicio de Administración Tributaria. El pago se hará por el derecho que corresponda al agua que se haya usado, explotado o aprovechado durante los tres meses inmediatos anteriores, para lo cual el citado contribuyente efectuará la lectura del aparato de medición durante el último día hábil del trimestre de que se trate, y del resultado obtenido disminuirá la lectura efectuada el último día del trimestre anterior.
+II.- \$2.3886 por cada metro cúbico de agua potable que se proporcione al Distrito Federal o a los municipios del Valle de México, a través de su conexión transitoria a la respectiva red de agua potable, tratándose de pozos que no sean propiedad de dichas instancias de gobierno, pero que por necesidad pública las mismas requieran de su uso o aprovechamiento.
 
 (Se deroga segundo párrafo).
 
-Para los efectos de este artículo el contribuyente deberá presentar una declaración por todos los aprovechamientos con que cuente en sus instalaciones, sean de aguas superficiales o provenientes del subsuelo, en anexo libre declarará y reportará a la Comisión Nacional del Agua sus aprovechamientos, debiendo incluir: nombre o razón social, Registro Federal de Contribuyentes, número de Títulos de Concesión; incluyendo por cada aprovechamiento zona de disponibilidad, volumen declarado, tarifa aplicada y monto pagado.
+El monto a disminuir deberá señalarse en la declaración trimestral definitiva. Cuando el monto a disminuir sea mayor al derecho a cargo el excedente se descontará en las siguientes declaraciones trimestrales definitivas.
+
+##### Artículo 225.
+
+Los contribuyentes del derecho a que se refiere este Capítulo, deberán contar con aparatos de medición de las aguas que usen, exploten o aprovechen que al efecto instale la Comisión Nacional del Agua y deberán permitir el acceso y brindar las facilidades y apoyos necesarios al personal de dicha Comisión para que los instale y realice la toma de las lecturas correspondientes.
+
+El contribuyente deberá utilizar las lecturas de los medidores a que se refiere el párrafo anterior para calcular y pagar el derecho conforme a la cuota que corresponda en los plazos establecidos para tal efecto, en términos de los artículos 223 y 226 de esta Ley.
+
+Hasta que la Comisión Nacional del Agua instale el aparato de medición a que se refiere el presente artículo el contribuyente estará obligado a:
+
+I. Adquirir e instalar directamente un aparato de medición que cumpla con las reglas de carácter general que emita la Comisión Nacional del Agua o, en su caso, conservar el que tenga instalado.
+
+II. Calcular y pagar el derecho conforme a los artículos 223 y 226 de esta Ley, utilizando para tales efectos las lecturas del aparato de medición con el que cuenten.
+
+III. Determinar el volumen usado, explotado o aprovechado a través de métodos indirectos cuando se trate de contribuyentes con uso agrícola y pecuario.
+
+IV. Informar a la Comisión Nacional del Agua las descomposturas de su medidor dentro del término de treinta días hábiles contados a partir de que tuvieren conocimiento de las mismas.
+
+Para los efectos del primer párrafo de este artículo, sin perjuicio de la consulta directa de los medidores instalados por la Comisión Nacional del Agua, los contribuyentes podrán consultar vía Internet, en el transcurso del trimestre que corresponda, el estado que guardan sus consumos, de conformidad con el procedimiento que al efecto señale el Servicio de Administración Tributaria mediante reglas de carácter general.
+
+Las personas físicas y morales que usen, exploten o aprovechen aguas nacionales, estarán obligadas a llevar un registro de las lecturas de su medidor en el formato que para tal efecto autorice el Servicio de Administración Tributaria. Dicho registro deberá conservarse en términos de lo dispuesto en el artículo 30 del Código Fiscal de la Federación.
+
+##### Artículo 226.
+
+El contribuyente calculará el derecho sobre agua trimestralmente y efectuará su pago a más tardar el último día hábil de los meses de enero, abril, julio y octubre, mediante declaración trimestral definitiva que presentará en las oficinas autorizadas por el Servicio de Administración Tributaria. El pago se hará por el derecho que corresponda al agua que se haya usado, explotado o aprovechado durante los tres meses inmediatos anteriores, para lo cual efectuará la lectura del aparato de medición durante el último día hábil del trimestre de que se trate y de la lectura realizada disminuirá la lectura efectuada el último día del trimestre anterior y el volumen resultante será sobre el cual calculará el derecho.
+
+Los contribuyentes señalados en el tercer párrafo del artículo 225 de esta Ley efectuarán directamente las lecturas del aparato de medición con el que cuenten y aplicarán el procedimiento descrito en el párrafo anterior a fin de calcular el derecho sobre el volumen de agua utilizado, explotado o aprovechado en el trimestre de que se trate.
+
+Para los efectos de este artículo el contribuyente deberá presentar una declaración por todos los aprovechamientos con que cuente en sus instalaciones, sean de aguas superficiales o provenientes del subsuelo, en anexo libre declarará y reportará a la Comisión Nacional del Agua sus aprovechamientos, debiendo incluir: nombre o razón social, registro federal de contribuyentes, número de títulos de concesión o asignaciones, incluyendo por cada aprovechamiento la zona de disponibilidad, el volumen declarado, la tarifa aplicada y el monto pagado.
+
+Los contribuyentes deberán contar con la documentación original comprobatoria del pago de los derechos en su domicilio fiscal y con copia de dicho pago en el lugar donde se usen, exploten o aprovechen las aguas nacionales, cuando se trate de un lugar distinto a su domicilio fiscal.
 
 ##### Artículo 227.
 
@@ -8773,7 +8444,7 @@ Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmueb
 
 I.- El 7.5% anual del valor del inmueble concesionado o permisionado incluyendo terreno, áreas de agua ocupadas, obras e instalaciones, en su caso.
 
-Cuando se trate de bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, distintos de los señalados en las fracciones IV y V de este artículo, pagarán anualmente por metro cuadrado de superficie, la siguiente cuota \$2.2650
+Cuando se trate de bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, distintos de los señalados en las fracciones IV y V de este artículo, pagarán anualmente por metro cuadrado de superficie, la siguiente cuota \$2.5393
 
 II.- El 3.5% anual del valor del inmueble concesionado o permisionado, cuando se destine para protección y ornato, no se realicen construcciones y el concesionario o permisionario sea propietario, poseedor o arrendatario del predio colindante a éste.
 
@@ -8783,35 +8454,35 @@ Para los efectos de las fracciones I, II y III que anteceden, el valor del inmue
 
 Cada cinco años como máximo deberá realizarse un nuevo avalúo, si el término de la concesión o permiso excede del periodo mencionado. Dicho avalúo únicamente deberá considerar el inmueble como originalmente se concesionó o permisionó, sin incluir las mejoras y adiciones que se hubieren efectuado durante la concesión o el permiso.
 
-IV.- De \$0.0357 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades agrícolas o pecuarias, en el caso de los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
+IV.- De \$0.0400 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades agrícolas o pecuarias, en el caso de los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
 
-V.- De \$2.2971 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de protección y ornato, no se realicen construcciones y el concesionario o permisionario sea propietario, poseedor o arrendatario del predio colindante a éste, respecto de aquellos bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
+V.- De \$2.5753 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de protección y ornato, no se realicen construcciones y el concesionario o permisionario sea propietario, poseedor o arrendatario del predio colindante a éste, respecto de aquellos bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales.
 
-VI.- De \$2.3027 anual por metro cuadrado cuando el uso o goce consista en la realización de actividades pesqueras.
+VI.- De \$2.5816 anual por metro cuadrado cuando el uso o goce consista en la realización de actividades pesqueras.
 
-VII.- De \$0.0907 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de acuacultura.
+VII.- De \$0.1017 anual por metro cuadrado, cuando el uso o goce consista en la realización de actividades de acuacultura.
 
 VIII.- Por instalaciones de telecomunicación:
 
 a).- En espacios cerrados, por cada metro cuadrado o fracción,
 
-mensualmente \$526.69
+mensualmente \$590.47
 
 b).- En espacios abiertos, mensualmente:
 
-1.- Por cada antena instalada \$253.38
+1.- Por cada antena instalada \$284.06
 
-2.- Por cada torre instalada \$526.69
+2.- Por cada torre instalada \$590.47
 
-c).- Por el uso del derecho de vía de las carreteras, vías férreas y puentes de jurisdicción federal con las instalaciones de ductos o cableados de redes públicas de telecomunicaciones, anualmente, por cada kilómetro o fracción \$381.76
+c).- Por el uso del derecho de vía de las carreteras, vías férreas y puentes de jurisdicción federal con las instalaciones de ductos o cableados de redes públicas de telecomunicaciones, anualmente, por cada kilómetro o fracción \$427.99
 
-IX.- Por los espacios dentro de inmuebles de propiedad federal que no rebasen 30 m2, en donde se instalen módulos o máquinas expendedoras de bienes o servicios, se pagará por metro cuadrado o fracción, por cada mes \$212.70
+IX.- Por los espacios dentro de inmuebles de propiedad federal que no rebasen 30 m2, en donde se instalen módulos o máquinas expendedoras de bienes o servicios, se pagará por metro cuadrado o fracción, por cada mes \$238.46
 
 El derecho a que se refiere esta fracción, se efectuará anticipadamente mediante pagos provisionales semestrales a más tardar el día 17 de los meses de enero y julio del ejercicio de que se trate.
 
 El derecho del ejercicio, deducidos los pagos provisionales semestrales, se pagará mediante declaración que se presentará en las oficinas autorizadas dentro de los dos meses siguientes al cierre del mismo ejercicio.
 
-X.- Por el depósito de restos humanos áridos o cremados en un nicho construido en templos de propiedad federal o sus anexidades, por cada depósito \$616.93
+X.- Por el depósito de restos humanos áridos o cremados en un nicho construido en templos de propiedad federal o sus anexidades, por cada depósito \$691.64
 
 Las cuotas señaladas en las fracciones III y IV que anteceden, sólo se aplicarán cuando la actividad señalada en cada caso constituya la principal del concesionario o permisionario. En todo caso los contribuyentes podrán optar por pagar conforme a lo establecido en la fracción I de este artículo.
 
@@ -8831,11 +8502,11 @@ XI. Por el uso o goce de postes, torres o ductos, o bienes similares, propiedad 
 
 a). Por cada poste, torre o bienes similares que se use, por cada cable
 
-instalado: \$55.20
+instalado: \$61.88
 
-b). Por cada ducto, por cada kilómetro o fracción de kilómetro que se use, por cada cable instalado: \$607.20
+b). Por cada ducto, por cada kilómetro o fracción de kilómetro que se use, por cada cable instalado: \$680.73
 
-c). Por cada registro que se use, por cada cable instalado: \$38.64
+c). Por cada registro que se use, por cada cable instalado: \$43.32
 
 Para los efectos de esta fracción, se entiende por cable instalado a la unidad compuesta por cable de suspensión de acero, cable coaxial y/o fibra óptica y sus accesorios.
 
@@ -8867,18 +8538,18 @@ Están obligadas a pagar el derecho por el uso, goce o aprovechamiento de inmueb
 |---|---|---|---|---|---|---|
 | Zonas | Usos |  |  |  |  |  |
 |  | Protección u Ornato<br>(\$/m2) | Agricultura, ganadería, pesca, acuacultura y la extracción artesanal de piedra bola (\$/m2) | General<br>(\$/m2) |  |  |  |
-| ZONA I | \$0.26 | \$0.105 | \$0.96 |  |  |  |
-| ZONA II | \$0.62 | \$0.105 | \$2.03 |  |  |  |
-| ZONA III | \$1.36 | \$0.105 | \$4.16 |  |  |  |
-| ZONA IV | \$2.10 | \$0.105 | \$6.27 |  |  |  |
-| ZONA V | \$2.82 | \$0.105 | \$8.42 |  |  |  |
-| ZONA VI | \$4.39 | \$0.105 | \$12.66 |  |  |  |
-| ZONA VII | \$5.85 | \$0.105 | \$16.90 |  |  |  |
-| ZONA VIII | \$11.05 | \$0.105 | \$31.82 |  |  |  |
-| ZONA IX | \$14.77 | \$0.105 | \$42.45 |  |  |  |
-| ZONA X | \$29.64 | \$0.105 | \$84.99 |  |  |  |
-| ZONA XI | Subzona A | \$13.38 | Subzona A | \$0.095 | Subzona A | \$48.06 |
-|  | Subzona B | \$26.85 | Subzona B | \$0.095 | Subzona B | \$96.22 |
+| ZONA I | \$0.29 | \$0.118 | \$1.08 |  |  |  |
+| ZONA II | \$0.70 | \$0.118 | \$2.28 |  |  |  |
+| ZONA III | \$1.52 | \$0.118 | \$4.66 |  |  |  |
+| ZONA IV | \$2.35 | \$0.118 | \$7.03 |  |  |  |
+| ZONA V | \$3.16 | \$0.118 | \$9.44 |  |  |  |
+| ZONA VI | \$4.92 | \$0.118 | \$14.19 |  |  |  |
+| ZONA VII | \$6.56 | \$0.118 | \$18.95 |  |  |  |
+| ZONA VIII | \$12.39 | \$0.118 | \$35.67 |  |  |  |
+| ZONA IX | \$16.56 | \$0.118 | \$47.59 |  |  |  |
+| ZONA X | \$33.23 | \$0.118 | \$95.28 |  |  |  |
+| ZONA XI | Subzona A | \$15.00 | Subzona A | \$0.107 | Subzona A | \$53.88 |
+|  | Subzona B | \$30.10 | Subzona B | \$0.107 | Subzona B | \$107.87 |
 
 Se considerará como uso de protección, el que se dé a aquellas superficies ocupadas que mantengan el estado natural de la superficie concesionada, no realizando construcción alguna y donde no se realicen actividades de lucro. Se exceptúan las obras de protección contra fenómenos naturales.
 
@@ -8926,17 +8597,17 @@ Están obligadas a pagar el derecho por extracción de materiales pétreos, las 
 |---|---|
 | Material | \$/M3 |
 
-Grava \$11.26
+Grava \$12.62
 
-Arena \$11.26
+Arena \$12.62
 
-Arcillas y limos \$8.16
+Arcillas y limos \$9.15
 
-Materiales en greña \$8.80
+Materiales en greña \$9.87
 
-Piedra bola \$9.72
+Piedra bola \$10.90
 
-Otros \$3.37
+Otros \$3.78
 
 El derecho se pagará por ejercicios fiscales mediante declaración que se presentará en las oficinas autorizadas por el Servicio de Administración Tributaria, dentro de los tres meses siguientes a la fecha en que termine el ejercicio fiscal.
 
@@ -8952,11 +8623,7 @@ No se pagará el derecho a que se refiere este artículo por obras de dragado y 
 
 ##### Artículo 232-D-2.
 
-Las personas físicas o morales que usen, gocen o aprovechen las playas, la zona federal marítimo terrestre, los terrenos ganados al mar o cualquier otro depósito de aguas marítimas, para pernoctar dentro de los mismos en vehículos automotores, remolques o semirremolques tipo vivienda, pagarán por día, por cada vehículo, remolque o semirremolque, una cuota de: \$194.45
-
-No se pagará el derecho a que se refiere esta fracción, por aquellos remolques y semirremolques tipo vivienda que hagan uso de sitios concesionados para tal fin.
-
-Los ingresos recaudados por este derecho se destinarán a la Secretaría de Medio Ambiente y Recursos Naturales, para los programas de censo, delimitación, mesas de regularización y rezago histórico en el otorgamiento de concesiones de la zona federal marítimo terrestre.
+(Se deroga).
 
 ##### Artículo 232-E.
 
@@ -8980,7 +8647,7 @@ Se entenderá por aprovechamiento especial el que se obtenga por usar, gozar o a
 
 III.- No se pagará el derecho a que se refiere este artículo cuando el inmueble sea destinado a labores de investigación científica.
 
-IV.- No pagarán las asociaciones y sociedades civiles sin fines de lucro, que tengan concesión o permiso para el uso de las playas, la zona federal marítima terrestre o a cualquier otro depósito de aguas marítimas, así como la zona federal administrada por la Comisión Nacional del Agua y que realicen acciones encaminadas a conservar y restaurar el medio ambiente a través de la reforestación con especies nativas o la cobertura vegetal como manglares, vegetación de marismas, bosques de coníferas, selvas, arbustos y matorrales xerófilos inundables, pantanos salobres, reparios, mesófilos y vegetación hidrófila.
+IV. No pagarán las asociaciones y sociedades civiles sin fines de lucro que tengan concesión o permiso para el uso de las playas, la zona federal marítima terrestre o a cualquier otro depósito de aguas marítimas, así como la zona federal administrada por la Comisión Nacional del Agua y que realicen acciones destinadas a la conservación o restauración del medio ambiente en la superficie concesionada, entendiendo por conservación lo establecido en la fracción IX del artículo 3o. de la Ley General de Vida Silvestre y por restauración lo establecido en la fracción XXXIV del artículo 3o. de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
 
 V.- No se pagará el derecho a que se refiere el artículo 232-C de esta Ley, cuando la zona federal marítimo terrestre y los terrenos ganados al mar o a cualquier otro depósito de aguas marítimas estén ocupados por monumentos arqueológicos, históricos o museos, bajo la administración del Instituto Nacional de Antropología e Historia.
 
@@ -9028,33 +8695,33 @@ I. Zona 1
 
 Estados de Baja California, Guanajuato, Sinaloa, Sonora, Tabasco, Veracruz y Zacatecas:
 
-Grava \$17.45
+Grava \$19.56
 
-Arena \$17.45
+Arena \$19.56
 
-Arcillas y limos \$13.71
+Arcillas y limos \$15.37
 
-Materiales en greña \$13.71
+Materiales en greña \$15.37
 
-Piedra \$14.96
+Piedra \$16.77
 
-Otros \$6.24
+Otros \$7.00
 
 II. Zona 2
 
 Los Estados no comprendidos en la fracción anterior y el Distrito Federal:
 
-Grava \$11.22
+Grava \$12.58
 
-Arena \$11.22
+Arena \$12.58
 
-Arcillas y limos \$8.73
+Arcillas y limos \$9.79
 
-Materiales en greña \$8.73
+Materiales en greña \$9.79
 
-Piedra \$9.97
+Piedra \$11.18
 
-Otros \$3.74
+Otros \$4.19
 
 El derecho por extracción de materiales se pagará previamente, mediante declaración que se presente en las oficinas que autorice el Servicio de Administración Tributaria.
 
@@ -9098,7 +8765,7 @@ VI.- El volumen o cualquier información proporcionada por el contribuyente a la
 
 ##### Artículo 236-B.
 
-Tratándose del derecho a que se refieren las fracciones IV y V del artículo 232 de esta Ley, la Comisión Nacional del Agua está facultada para ejercer las atribuciones establecidas en el artículo 192-E de esta Ley.
+Tratándose del derecho a que se refieren los artículos 232, fracciones I, segundo párrafo, IV y V y 236 de esta Ley, la Comisión Nacional del Agua está facultada para ejercer las atribuciones establecidas en el artículo 192-E de esta Ley.
 
 ##### Artículo 237.
 
@@ -9106,21 +8773,17 @@ Por el permiso para la instalación de anuncios publicitarios fuera del derecho 
 
 I.- Anuncios publicitarios que tienen una superficie total hasta de 50 metros
 
-cuadrados \$4,192.44
+cuadrados \$4,700.14
 
-II.- Anuncios publicitarios que tienen una superficie total de más de 50 metros cuadrados y de hasta 75 metros cuadrados \$6,288.78
+II.- Anuncios publicitarios que tienen una superficie total de más de 50 metros cuadrados y de hasta 75 metros cuadrados \$7,050.35
 
-III.- Señales informativas \$6,288.02
+III.- Señales informativas \$7,049.50
 
 El derecho a que se refiere este artículo se pagará por anualidades adelantadas mediante declaración que se presentará en las oficinas autorizadas por la Secretaría de Hacienda y Crédito Público.
 
 ##### Artículo 237-A.
 
-Las personas físicas y las morales que recolecten dentro de los parques nacionales el brazuelo o leña muerta, pagarán el derecho de recolección de leña conforme a la cuota de \$52.29 por metro cúbico de rollo fustal.
-
-No pagarán el derecho a que se refiere este artículo las personas que destinen el brazuelo o leña muerta a usos domésticos o recreativos.
-
-El pago de este derecho se realizará previamente a la recolección, en las oficinas que al efecto autorice la Secretaría de Hacienda y Crédito Público.
+(Se deroga).
 
 ##### Artículo 237-B.
 
@@ -9140,27 +8803,27 @@ No pagarán el derecho que se establece en el artículo 232-A, las entidades fed
 
 Por el aprovechamiento extractivo de ejemplares de fauna silvestre, en predios federales y zonas federales, se pagará el derecho de aprovechamiento extractivo por ejemplar o, en su caso, por lote determinado en las tasas de aprovechamiento autorizadas por la Secretaría de Medio Ambiente y Recursos Naturales, conforme a las siguientes cuotas:
 
-I.- Borrego Cimarrón \$368,837.77
+I.- Borrego Cimarrón \$413,504.02
 
-II. Venado Bura en Sonora o Cola Blanca texano \$35,478.14
+II. Venado Bura en Sonora o Cola Blanca texano \$39,774.54
 
-III.- Puma \$13,660.64
+III.- Puma \$15,314.94
 
-IV.- Venado Bura Cola Blanca en el resto del país y Temazate \$10,928.51
+IV.- Venado Bura Cola Blanca en el resto del país y Temazate \$12,251.95
 
-V.- Faisán de Collar \$6,830.32
+V.- Faisán de Collar \$7,657.47
 
-VI. Patos, palomas, codornices, cercetas, gansos, perdiz, tinamú, branta negra del pacífico y otras aves, por lote \$20,104.28
+VI. Patos, palomas, codornices, cercetas, gansos, perdiz, tinamú, branta negra del pacífico y otras aves, por lote \$22,538.91
 
-VII.- Guajolote Silvestre y Pavo Ocelado \$4,098.18
+VII.- Guajolote Silvestre y Pavo Ocelado \$4,594.47
 
-VIII.- Zorra gris y otros pequeños mamíferos \$4,098.18
+VIII.- Zorra gris y otros pequeños mamíferos \$4,594.47
 
-IX.- Gato Montés \$2,732.12
+IX.- Gato Montés \$3,062.98
 
-X.- Jabalí (de collar, labios blancos, europeo) \$2,732.12
+X.- Jabalí (de collar, labios blancos, europeo) \$3,062.98
 
-XI.- Borrego Audat o Berberisco \$683.02
+XI.- Borrego Audat o Berberisco \$765.73
 
 XII. (Se deroga).
 
@@ -9176,21 +8839,7 @@ No se estará obligado al pago del derecho a que se refiere este artículo, cuan
 
 ##### Artículo 238-A.
 
-Cuando el aprovechamiento de una especie esté vedada por las disposiciones en vigor, se pagará el derecho de aprovechamiento conforme a las cuotas que a continuación se señalan según el riesgo de extinción de la especie, independientemente de las sanciones que procedan.
-
-I. Águila arpía, real o dorada; mamíferos marinos; berrendo; cochito; cóndor de california; halcón pradera y peregrino; guacamaya roja o verde; lobo mexicano; manatí; oso gris; oso negro; pavón o gran cornudo, tapir y jaguar, por cada uno \$146,536.22
-
-II.- Aguila solitaria; caimán; carpintero real o imperial; cocodrilo de río y de pantano; loro cabeza amarilla, cabeza azul o tehuano; mono aullador o zarahuato y araña; nutria marina y de río; ocelote; perro de las praderas; quetzal; teporingo o zacatuche; tortuga lora, verde o golfina; tucán pico de canoa y de collar y zopilote rey, por cada uno \$97,690.70
-
-III.- Aguila calva o cabeza blanca; halcón aplomado; flamenco; guacamaya enana; monstruo de gila o escorpión; tigrillo; tortuga de mapimí o del desierto y tucán verde, por cada
-
-uno \$48,845.17
-
-IV.- Oso hormiguero, pelícano café y oca salvaje por cada uno \$24,422.45
-
-No se estará obligado al pago del derecho a que se refiere este artículo, cuando el aprovechamiento de dichas especies se haga con la autorización de la autoridad competente para programas de recuperación, repoblamiento, reintroducción y protección.
-
-Los ingresos recaudados por el derecho a que se refiere este artículo, se destinarán a la Secretaría de Medio Ambiente y Recursos Naturales, para la inspección y vigilancia de las actividades que amenazan a dichas especies.
+(Se deroga).
 
 #### Sección Segunda · Aprovechamiento no Extractivo
 
@@ -9202,9 +8851,9 @@ Los ingresos recaudados por el derecho a que se refiere este artículo, se desti
 
 Por el aprovechamiento no extractivo de tortugas terrestres, dulceacuícolas y marinas y de la vida silvestre en general, originado por el desarrollo de las actividades de observación en centros para la protección y conservación de las tortugas propiedad de la Nación y en los centros para la conservación e investigación de la vida silvestre, se pagará el derecho de aprovechamiento no extractivo por persona, conforme a lo siguiente:
 
-I. Por persona, por día: \$25.00
+I. Por persona, por día: \$26.99
 
-II. Se podrá optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todos los centros para la protección y conservación de las tortugas propiedad de la Nación y en los centros para la conservación e investigación de la vida silvestre: \$260.00
+II. Se podrá optar por pagar el derecho a que se refiere este artículo, por persona, por año, para todos los centros para la protección y conservación de las tortugas propiedad de la Nación y en los centros para la conservación e investigación de la vida silvestre: \$280.64
 
 Estarán exentos del pago del derecho a que se refiere la fracción I de este artículo, las personas menores de 6 años, así como personas con discapacidad.
 
@@ -9238,37 +8887,37 @@ El derecho por el uso del espectro radioeléctrico, por los sistemas de radiocom
 
 I. Para redes que cuenten con estaciones base o repetidoras:
 
-a) Por cada estación base \$6,904.05
+a) Por cada estación base \$7,740.13
 
-b) Por cada estación repetidora \$10,356.14
+b) Por cada estación repetidora \$11,610.27
 
 II. Para quienes únicamente cuenten con equipos móviles o portátiles en la red, se pagará por todos los equipos móviles, portátiles o terminales de radiocomunicación privada de
 
-usuario \$4,542.15
+usuario \$5,092.20
 
 III. (Se deroga).
 
-IV. Por cada frecuencia asignada a nivel nacional, no importando la cantidad de estaciones bases, móviles o fijas \$925,537.96
+IV. Por cada frecuencia asignada a nivel nacional, no importando la cantidad de estaciones bases, móviles o fijas \$1,037,620.61
 
-a). Por frecuencia asignada a nivel regional, se pagará por Entidad Federativa, sin importar la cantidad de estaciones bases, móviles o fijas \$44,783.76
+a). Por frecuencia asignada a nivel regional, se pagará por Entidad Federativa, sin importar la cantidad de estaciones bases, móviles o fijas \$50,207.07
 
-V.- Por los sistemas de alta frecuencia H.F., la cuota del derecho se pagará por hora frecuencia, tomando como mínimo dos horas diarias, por equipo terminal base o móvil. \$971.55
+V.- Por los sistemas de alta frecuencia H.F., la cuota del derecho se pagará por hora frecuencia, tomando como mínimo dos horas diarias, por equipo terminal base o móvil. \$1,089.20
 
 (Se deroga último párrafo).
 
-VI.- Por la autorización provisional que no exceda de seis meses, se pagará diariamente por cada frecuencia \$74.22
+VI.- Por la autorización provisional que no exceda de seis meses, se pagará diariamente por cada frecuencia \$83.21
 
 VII. (Se deroga).
 
 VIII. Para sistemas que utilicen el espectro radioeléctrico con fines de pruebas, con autorizaciones temporales con vigencia máxima de 2 años, se pagarán los derechos por el uso del espectro radioeléctrico en los términos siguientes:
 
-a). En sistemas que operen en periodos de hasta seis meses \$2,219.12
+a). En sistemas que operen en periodos de hasta seis meses \$2,487.86
 
-b). En sistemas que operen en periodos superiores a seis meses \$4,438.30
+b). En sistemas que operen en periodos superiores a seis meses \$4,975.78
 
 IX.- Para el servicio privado móvil de radiocomunicación especializada de flotillas (trunking) se pagará por cada frecuencia sin importar el número de bases, móviles y
 
-repetidores \$9,088.16
+repetidores \$10,188.74
 
 X. (Se deroga).
 
@@ -9278,9 +8927,9 @@ X. (Se deroga).
 
 Los concesionarios de derechos de emisión y recepción de señales y bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en Territorio Nacional, que proporcionen el servicio de provisión de capacidad satelital pagarán por el uso, goce o aprovechamiento del espectro radioeléctrico en el tramo comprendido dentro del Territorio Nacional, por cada día de uso, conforme a las siguientes cuotas:
 
-I.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda C: \$73.45
+I.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda C: \$82.34
 
-II.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda Ku: \$112.37
+II.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda Ku: \$125.98
 
 Cuando el concesionario utilice bandas de frecuencia del espectro radioeléctrico por fracciones de día, pagará la parte proporcional de las cuotas establecidas en la fracciones I y II anteriores, según corresponda.
 
@@ -9302,9 +8951,9 @@ Asimismo, el monto anual que se haya pagado ante las autoridades del país de or
 
 Los concesionarios que ocupen y exploten posiciones orbitales geoestacionarias y orbitales satelitales asignadas al país, con sus respectivas bandas de frecuencias de derechos de emisión y recepción de señales, que proporcionen el servicio de provisión de capacidad satelital pagarán por el uso, goce o aprovechamiento del espectro radioeléctrico en el tramo comprendido dentro del Territorio Nacional, por cada día de uso, conforme a las siguientes cuotas:
 
-I.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda C: \$73.45
+I.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda C: \$82.34
 
-II.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda Ku: \$112.37
+II.- Por cada megahertz utilizado en territorio nacional para prestar servicios de telecomunicaciones en la banda Ku: \$125.98
 
 Cuando el concesionario utilice bandas de frecuencia del espectro radioeléctrico por fracciones de día, pagará la parte proporcional de las cuotas establecidas en las fracciones I y II anteriores, según corresponda.
 
@@ -9330,15 +8979,15 @@ Asimismo, el monto anual que se haya pagado ante las autoridades, por concepto d
 
 El derecho por el uso del espectro radioeléctrico, por los enlaces redioeléctricos entre estudio-planta y de estaciones móviles remotas, correspondiente a los equipos transmisores, receptores y repetidores, se pagará anualmente conforme a las siguientes cuotas:
 
-I.- Por cada frecuencia que utilice una estación transmisora, receptora y repetidora de enlace estudio-planta y de estaciones móviles remotas de estaciones de radiodifusión en A.M. y F.M. \$5,295.32
+I.- Por cada frecuencia que utilice una estación transmisora, receptora y repetidora de enlace estudio-planta y de estaciones móviles remotas de estaciones de radiodifusión en A.M. y F.M. \$5,936.58
 
 II.- Por cada frecuencia que utilice una estación transmisora, receptora y repetidora de enlace estudio-planta y de estaciones móviles remotas de estaciones de radiodifusión de
 
-televisión \$10,591.00
+televisión \$11,873.57
 
-III. Por cada frecuencia que se utilice para enlaces de redes públicas de radiocomunicación fija para prestar servicios públicos de radio restringido con señal digitalizada o de sistemas de música continua \$5,452.84
+III. Por cada frecuencia que se utilice para enlaces de redes públicas de radiocomunicación fija para prestar servicios públicos de radio restringido con señal digitalizada o de sistemas de música continua \$6,113.18
 
-IV. Por cada frecuencia que se utilice para enlaces de redes públicas de radiocomunicación fija para prestar servicios públicos de televisión restringida, sistemas de televisión por cable o televisión de alta definición \$10,905.78
+IV. Por cada frecuencia que se utilice para enlaces de redes públicas de radiocomunicación fija para prestar servicios públicos de televisión restringida, sistemas de televisión por cable o televisión de alta definición \$12,226.47
 
 Cuando se reutilicen las frecuencias a que se refieren las fracciones anteriores, se pagará el derecho conforme a la cuota que corresponda según la fracción.
 
@@ -9353,38 +9002,38 @@ Por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, p
 |   |   |
 |---|---|
 | Entidad Federativa | Cuota por cada megahertz concesionado o permisionado |
-| Aguascalientes | \$1,825.32 |
-| Baja California | \$7,829.78 |
-| Baja California Sur | \$1,055.34 |
-| Campeche | \$1,006.69 |
-| Coahuila | \$3,760.11 |
-| Colima | \$969.42 |
-| Chiapas | \$2,564.41 |
-| Chihuahua | \$7,412.93 |
-| Distrito Federal | \$27,342.18 |
-| Durango | \$2,097.00 |
-| Guanajuato | \$6,015.80 |
-| Guerrero | \$2,009.80 |
-| Hidalgo | \$1,599.08 |
-| Jalisco | \$11,934.27 |
-| Estado de México | \$23,321.66 |
-| Michoacán | \$4,139.96 |
-| Morelos | \$2,144.30 |
-| Nayarit | \$1,183.78 |
-| Nuevo León | \$11,073.15 |
-| Oaxaca | \$1,902.09 |
-| Puebla | \$5,396.57 |
-| Querétaro | \$1,722.98 |
-| Quintana Roo | \$2,186.14 |
-| Sinaloa | \$5,546.81 |
-| San Luis Potosí | \$2,577.30 |
-| Sonora | \$6,256.94 |
-| Tabasco | \$1,852.76 |
-| Tamaulipas | \$5,399.59 |
-| Tlaxcala | \$1,023.29 |
-| Veracruz | \$10,699.56 |
-| Yucatán | \$1,524.79 |
-| Zacatecas | \$1,291.40 |
+| Aguascalientes | \$2,046.37 |
+| Baja California | \$8,777.97 |
+| Baja California Sur | \$1,183.14 |
+| Campeche | \$1,128.60 |
+| Coahuila | \$4,215.46 |
+| Colima | \$1,086.82 |
+| Chiapas | \$2,874.96 |
+| Chihuahua | \$8,310.64 |
+| Distrito Federal | \$30,653.32 |
+| Durango | \$2,350.95 |
+| Guanajuato | \$6,744.31 |
+| Guerrero | \$2,253.19 |
+| Hidalgo | \$1,792.73 |
+| Jalisco | \$13,379.51 |
+| Estado de México | \$26,145.91 |
+| Michoacán | \$4,641.31 |
+| Morelos | \$2,403.97 |
+| Nayarit | \$1,327.14 |
+| Nuevo León | \$12,414.11 |
+| Oaxaca | \$2,132.43 |
+| Puebla | \$6,050.09 |
+| Querétaro | \$1,931.63 |
+| Quintana Roo | \$2,450.88 |
+| Sinaloa | \$6,218.53 |
+| San Luis Potosí | \$2,889.41 |
+| Sonora | \$7,014.66 |
+| Tabasco | \$2,077.13 |
+| Tamaulipas | \$6,053.48 |
+| Tlaxcala | \$1,147.21 |
+| Veracruz | \$11,995.28 |
+| Yucatán | \$1,709.44 |
+| Zacatecas | \$1,447.79 |
 
 En los casos en que el área de cobertura no abarque la totalidad del territorio de una entidad federativa, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla anterior corresponda a la entidad federativa en la que la concesión autorice prestar los servicios, por la proporción que represente la población total del área en la que la concesión autorice prestar los servicios entre la población total de la entidad federativa. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población derivados de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -9414,19 +9063,19 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 El derecho por el uso del espectro radioeléctrico, por los sistemas y redes públicas de comunicación, multicanales o monocanales entre estaciones móviles, portátiles o fijas, a través de una o más estaciones base, con o sin repetidor, se pagará anualmente conforme a las siguientes cuotas:
 
-I. Para el servicio de radiotelefonía celular, por cada frecuencia asignada, concesionada o permisionada y por cada región \$4,627.50
+I. Para el servicio de radiotelefonía celular, por cada frecuencia asignada, concesionada o permisionada y por cada región \$5,187.89
 
-II. Para el servicio de radiotelefonía móvil convencional, por cada frecuencia asignada, concesionada o permisionada y por sistema \$4,627.50
+II. Para el servicio de radiotelefonía móvil convencional, por cada frecuencia asignada, concesionada o permisionada y por sistema \$5,187.89
 
-III. Por los servicios de radiolocalización móvil de personas, radiolocalización de vehículos, radiolocalización móvil marítima y radiodeterminación, se pagarán derechos por frecuencia asignada, concesionada o permisionada, y por sistema \$4,627.50
+III. Por los servicios de radiolocalización móvil de personas, radiolocalización de vehículos, radiolocalización móvil marítima y radiodeterminación, se pagarán derechos por frecuencia asignada, concesionada o permisionada, y por sistema \$5,187.89
 
 Para los casos considerados en esta fracción se entenderá por sistema al área de cobertura del servicio concesionado, salvo para los casos de concesiones con cobertura nacional o regional en donde el sistema corresponde a cada entidad federativa involucrada dentro del área de concesión del servicio.
 
-IV. En servicio móvil especializado de flotillas y de portadora común, se pagará el derecho por frecuencia asignada, concesionada o permisionada, y por sistema \$501.04
+IV. En servicio móvil especializado de flotillas y de portadora común, se pagará el derecho por frecuencia asignada, concesionada o permisionada, y por sistema \$561.72
 
 Para fines de aplicación del derecho establecido en esta fracción se entenderá por sistema al área de cobertura servida por cada repetidor, sitio o base. Asimismo, en los sistemas en los que se reutilicen las frecuencias asignadas se aplicará en forma adicional, el derecho por cada frecuencia reutilizada y por sistema.
 
-V. Por el servicio de radiocomunicación móvil aeronáutica, por cada frecuencia asignada, concesionada o permisionada, y por estación base \$566.76
+V. Por el servicio de radiocomunicación móvil aeronáutica, por cada frecuencia asignada, concesionada o permisionada, y por estación base \$635.39
 
 ##### Artículo 244-B.
 
@@ -9447,15 +9096,15 @@ Tabla B
 |   |   |
 |---|---|
 | Cobertura | Cuota por cada kilohertz concesionado permisionado<br>1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$2,807.13 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$416.13 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,767.46 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$8,791.07 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$3,414.25 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$1,424.45 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$243.34 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$164.48 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$12,786.32 |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$3,147.07 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$466.52 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,981.50 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$9,855.67 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$3,827.72 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$1,596.95 |
+| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$272.81 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$184.40 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$14,334.74 |
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -9483,15 +9132,15 @@ Tabla B
 |   |   |
 |---|---|
 | Cobertura | Cuota por cada kilohertz concesionado permisionado<br>1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$14,285.79 |
-| Todos los municipios de Sinaloa y todos los de Sonora excepto el municipio de San Luis Río Colorado. | \$12,093.54 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$3,231.15 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$5,709.49 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$8,419.71 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$4,065.29 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$6,914.03 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$3,381.72 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$11,694.53 |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$16,015.80 |
+| Todos los municipios de Sinaloa y todos los de Sonora excepto el municipio de San Luis Río Colorado. | \$13,558.07 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$3,622.44 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$6,400.91 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$9,439.34 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$4,557.60 |
+| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$7,751.32 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$3,791.25 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$13,110.74 |
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla mencionada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla B. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -9522,15 +9171,15 @@ Tabla B
 |   |   |
 |---|---|
 | Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>1 MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,903.61 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$282.19 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,198.57 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$5,961.51 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$2,315.31 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$965.96 |
-| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$165.01 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$111.55 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$8,670.80 |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$2,134.14 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$316.36 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,343.72 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$6,683.45 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$2,595.69 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$1,082.94 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$184.99 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$125.06 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$9,720.83 |
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la Tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística, Geografía e Informática, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -9555,15 +9204,15 @@ Tabla B
 |   |   |
 |---|---|
 | Cobertura | Cuota por cada kilohertz concesionado permisionado 1MHz=1000 KHz |
-| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$2,807.13 |
-| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$416.13 |
-| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,767.46 |
-| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$8,791.07 |
-| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$3,414.25 |
-| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$1,424.45 |
-| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$243.34 |
-| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$164.48 |
-| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$12,786.32 |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$3,030.02 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$449.17 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,907.80 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, Torreón, San Pedro y Viesca. | \$9,489.08 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$3,685.34 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Angeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$1,537.55 |
+| Todos los municipios de los Estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$262.66 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$177.54 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$13,801.55 |
 
 Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
 
@@ -9575,13 +9224,13 @@ El pago del derecho a que se refiere este artículo, se realizará sin perjuicio
 
 El derecho por el uso del espectro radioeléctrico, por los enlaces multicanales de microondas entre dos estaciones terminales para servicios públicos o privados de señales de telecomunicaciones, se pagará anualmente por cada enlace, conforme a las siguientes cuotas:
 
-I. Por cada estación terminal de cada enlace multicanal o por cada punto extremo del mismo o antena y por cada repetidor \$4,628.66
+I. Por cada estación terminal de cada enlace multicanal o por cada punto extremo del mismo o antena y por cada repetidor \$5,189.19
 
-II.- En cada canal de radiofrecuencia por cada grupo de 120 canales telefónicos o fracción y hasta 960 canales telefónicos o de capacidad equivalente para cualquier otro tipo de señales de telecomunicaciones \$4,628.66
+II.- En cada canal de radiofrecuencia por cada grupo de 120 canales telefónicos o fracción y hasta 960 canales telefónicos o de capacidad equivalente para cualquier otro tipo de señales de telecomunicaciones \$5,189.19
 
 III.- En cada canal de radiofrecuencia para capacidades adicionales a 960 canales telefónicos o de capacidad equivalente para cualquier otro tipo de señales de
 
-telecomunicaciones \$4,628.66
+telecomunicaciones \$5,189.19
 
 La cuota total por cada enlace será el resultado de aplicar en forma acumulada las cuotas correspondientes a las fracciones I, II y III.
 
@@ -9595,29 +9244,29 @@ El derecho por el uso del espectro radioeléctrico, para sistemas de punto a pun
 
 I.- Por telefonía rural comunal:
 
-a).- Por cada estación base o repetidor \$944.69
+a).- Por cada estación base o repetidor \$1,059.09
 
-b).- Por estación terminal \$354.13
+b).- Por estación terminal \$397.02
 
 Tratándose de los servicios de telefonía rural proporcionados por los gobiernos estatales permisionados por la Secretaría de Comunicaciones y Transportes, no se pagará el derecho a que se refiere este artículo.
 
 II. Para servicios de voz o datos en sistemas punto a punto o punto a multipunto:
 
-a). Por nodo, se pagará por cada frecuencia \$4,847.11
+a). Por nodo, se pagará por cada frecuencia \$5,434.10
 
-b). Por cada estación fija, se pagará por cada frecuencia \$2,423.20
+b). Por cada estación fija, se pagará por cada frecuencia \$2,716.65
 
-c). Por frecuencia asignada a nivel regional se pagará por entidad federativa, sin importar la cantidad de estaciones o nodos \$44,783.88
+c). Por frecuencia asignada a nivel regional se pagará por entidad federativa, sin importar la cantidad de estaciones o nodos \$50,207.21
 
-d). Por cada estación fija remota …… \$2,423.20
+d). Por cada estación fija remota …… \$2,716.65
 
 ##### Artículo 245-C.
 
 El derecho por el uso del espectro radioeléctrico, por los sistemas de enlaces transfronterizos fijos multicanales entre dos estaciones terminales, con o sin repetidor, se pagará anualmente conforme a las siguientes cuotas:
 
-I.- Por cada estación terminal \$4,849.11
+I.- Por cada estación terminal \$5,436.34
 
-II.- Por cada canal telefónico \$9,698.57
+II.- Por cada canal telefónico \$10,873.07
 
 ##### Artículo 246.
 
@@ -10155,9 +9804,13 @@ I. Las declaraciones de los derechos a que se refiere el presente Capítulo, se 
 
 II. A cuenta de los pagos provisionales mensuales a que se refiere el artículo 254 de esta Ley, PEMEX Exploración y Producción efectuará pagos diarios, incluyendo los días inhábiles, así como pagos semanales, los cuales se efectuarán el primer día hábil de cada semana. Los montos y la forma de los pagos diarios y semanales a que se refiere esta fracción, serán los que se determinen anualmente en la Ley de Ingresos de la Federación del ejercicio fiscal de que se trate y se enterarán ante la Tesorería de la Federación. Contra los pagos provisionales mensuales que resulten a cargo de PEMEX Exploración y Producción, éste podrá acreditar los anticipos efectuados por el mes de que se trate en los términos de esta fracción.
 
+III. PEMEX Exploración y Producción así como PEMEX Refinación, entregarán mensualmente, dentro de los primeros cinco días hábiles de cada mes a los Gobiernos de los Estados y del Distrito Federal, un reporte respecto de las sumas y pagos realizados a la Tesorería de la Federación, efectuados en el mes de calendario inmediato anterior, en concepto de anticipos correspondientes al derecho ordinario sobre hidrocarburos, al derecho especial sobre hidrocarburos y al derecho adicional sobre hidrocarburos a que se refieren los artículos 254, 257 Quáter y 257 Séptimus. Dicha información será avalada por el titular de cada una de las entidades.
+
 ##### Artículo 261.
 
 Para los efectos del artículo 2 de la Ley de Coordinación Fiscal, a la recaudación obtenida por el derecho ordinario sobre hidrocarburos, por el derecho especial sobre hidrocarburos y por el derecho adicional sobre hidrocarburos a que se refieren los artículos 254, 257 Quáter y 257 Séptimus de esta Ley, respectivamente, se le aplicará la tasa de 85.31%; el monto que resulte de esta operación se considerará como recaudación federal participable.
+
+A cuenta de los pagos de las participaciones referidas en el párrafo anterior, la Secretaría de Hacienda y Crédito Público efectuará anticipos mensuales a más tardar el día 17 de cada mes. Los anticipos a que se refiere este párrafo serán los que se determinen anualmente en la Ley de Ingresos de la Federación del ejercicio fiscal de que se trate y cumplirán con lo establecido para los anticipos de participaciones que se determinen en los términos de los Convenios de Colaboración Administrativa establecidos entre la Secretaría de Hacienda y Crédito Público y las Entidades Federativas.
 
 El 3.17% de la recaudación obtenida por el derecho ordinario sobre hidrocarburos, por el derecho especial sobre hidrocarburos y por el derecho adicional sobre hidrocarburos a que se refieren los artículos 254, 257 Quáter y 257 Séptimus de esta Ley, respectivamente, se multiplicará por el factor de 0.0148; el monto que resulte de esta operación se destinará a los municipios colindantes con la frontera o litorales por los que se realice materialmente la salida del país de los hidrocarburos.
 
@@ -10169,7 +9822,7 @@ El Ejecutivo Federal a través de la Secretaría de Hacienda y Crédito Público
 
 ##### Artículo 262.
 
-Están obligadas a pagar los derechos sobre minería que establece este Capítulo las personas que desarrollen trabajos relacionados con la exploración o explotación de sustancias o minerales sujetos a la aplicación de la Ley Minera.
+Están obligadas a pagar los derechos sobre minería que establece este Capítulo todas las personas físicas o morales titulares de una concesión o que desarrollen trabajos relacionados con la exploración o explotación de sustancias o minerales sujetos a la aplicación de la Ley Minera.
 
 ##### Artículo 263.
 
@@ -10179,12 +9832,12 @@ Los titulares de concesiones y asignaciones mineras pagarán semestralmente por 
 |---|---|---|
 | Concesiones y asignaciones mineras | Cuota por hectárea |  |
 |  |  |  |
-| I. | Durante el primer y segundo año de vigencia. | \$5.08 |
-| II. | Durante el tercero y cuarto año de vigencia. | \$7.60 |
-| III. | Durante el quinto y sexto año de vigencia. | \$15.72 |
-| IV. | Durante el séptimo y octavo año de vigencia. | \$31.62 |
-| V. | Durante el noveno y décimo año de vigencia. | \$63.22 |
-| VI. | A partir del décimo primer año de vigencia. | \$111.27 |
+| I. | Durante el primer y segundo año de vigencia. | \$5.70 |
+| II. | Durante el tercero y cuarto año de vigencia. | \$8.52 |
+| III. | Durante el quinto y sexto año de vigencia. | \$17.62 |
+| IV. | Durante el séptimo y octavo año de vigencia. | \$35.45 |
+| V. | Durante el noveno y décimo año de vigencia. | \$70.88 |
+| VI. | A partir del décimo primer año de vigencia. | \$124.74 |
 
 La determinación del pago del derecho cuando la concesión o asignación cubra periodos inferiores a un semestre, se hará considerando la parte proporcional que le corresponda con base en las mismas.
 
@@ -10615,8 +10268,8 @@ TABLA II
 | Cuota en pesos por kilogramo de contaminante al trimestre |  |  |  |
 | Tipo de contaminante | Cuerpo Receptor |  |  |
 |  | Tipo “A” | Tipo “B” | Tipo “C” |
-| Demanda Química de Oxígeno | \$0.3137 | \$0.3508 | \$0.3691 |
-| Sólidos Suspendidos<br>Totales | \$0.5388 | \$0.6022 | \$0.6340 |
+| Demanda Química de Oxígeno | \$0.3517 | \$0.3933 | \$0.4138 |
+| Sólidos Suspendidos<br>Totales | \$0.6040 | \$0.6751 | \$0.7108 |
 
 El monto del derecho a pagar será enterado por el contribuyente en los términos del artículo 283 de esta Ley.
 
@@ -10652,7 +10305,7 @@ Los contribuyentes del derecho a que se refiere el presente Capítulo, al moment
 
 A fin de hacer efectiva dicha disminución, los contribuyentes deberán presentar ante las oficinas de la Comisión Nacional del Agua, para su verificación y sellado, el original de la factura de compra de los aparatos de medición y de su instalación, que deberán cumplir con los requisitos fiscales a que se refiere el artículo 29-A del Código Fiscal de la Federación.
 
-El monto a acreditar, deberá asentarse en la declaración provisional trimestral o bien en la declaración del ejercicio fiscal que corresponda, debiendo precisar en la declaración respectiva la fecha de adquisición y el costo total de los aparatos de medición y de su instalación debidamente comprobado. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones provisionales trimestrales o anuales.
+El monto a acreditar deberá asentarse en la declaración trimestral definitiva, debiendo precisar en la declaración respectiva la fecha de adquisición y el costo total de los aparatos de medición y de su instalación debidamente comprobado. Cuando el monto a acreditar sea mayor al derecho a cargo, el excedente se descontará en las siguientes declaraciones trimestrales definitivas.
 
 ##### Artículo 282.
 
@@ -10709,15 +10362,17 @@ Este porcentaje de descuento se aplicará al monto del derecho a que se refiere 
 
 ##### Artículo 283.
 
-El usuario calculará el derecho federal a que se refiere el presente Capítulo por ejercicios fiscales y efectuará pagos provisionales trimestrales, a más tardar el día 15 de los meses de enero, abril, julio y octubre, mediante declaración que presentará en las oficinas autorizadas por la Secretaría de Hacienda y Crédito Público.
+El usuario calculará el derecho federal a que se refiere el presente Capítulo trimestralmente y efectuará su pago el último día hábil de los meses de enero, abril, julio y octubre, mediante declaración trimestral definitiva que presentará en las oficinas autorizadas por el Servicio de Administración Tributaria.
 
-El derecho del ejercicio, deducidos los pagos provisionales, se pagará mediante declaración que se presentará en las oficinas antes citadas, dentro de los tres meses siguientes del cierre del mismo ejercicio.
+(Se deroga segundo párrafo).
 
 Los contribuyentes que efectúen descargas permanentes o intermitentes estarán obligados a presentar la declaración a que se refiere el párrafo anterior.
 
 Las personas que efectúen descargas fortuitas de aguas residuales, deberán presentar la declaración aun cuando no resulte pago a su cargo, dentro del mes siguiente a aquél en que se realizó la descarga, misma que se considerará definitiva.
 
 El contribuyente estará obligado a presentar en términos de lo dispuesto en este artículo, una declaración por cada uno de los sitios donde lleve a cabo la descarga al cuerpo receptor.
+
+Los contribuyentes deberán contar con la documentación original comprobatoria del pago de los derechos en su domicilio fiscal y con copia de dicho pago en el lugar donde se realice la descarga de las aguas residuales, cuando se trate de un lugar distinto a su domicilio fiscal.
 
 ##### Artículo 284.
 
@@ -10807,19 +10462,19 @@ Para efectos del presente Capítulo, la Comisión Nacional del Agua está facult
 
 Están obligados al pago del derecho por el acceso a los museos, monumentos y zonas arqueológicas propiedad de la Federación, las personas que tengan acceso a las mismas, conforme a las siguientes cuotas:
 
-Áreas tipo AAA: \$50.99
+Áreas tipo AAA: \$57.16
 
 y después del horario normal de
 
-operación \$169.97
+operación \$190.55
 
-Áreas tipo AA: \$48.87
+Áreas tipo AA: \$54.79
 
-Áreas tipo A: \$41.43
+Áreas tipo A: \$46.45
 
-Áreas tipo B: \$37.18
+Áreas tipo B: \$41.68
 
-Áreas tipo C: \$30.81
+Áreas tipo C: \$34.54
 
 Para efectos de este artículo se consideran:
 
@@ -10855,15 +10510,15 @@ Lo dispuesto en el párrafo anterior no será aplicable para las áreas tipo AAA
 
 Están obligadas a pagar el derecho por el uso o aprovechamiento de inmuebles, las personas físicas y morales que usen o aprovechen bienes sujetos al régimen del dominio público de la Federación en los museos, monumentos históricos y zonas arqueológicas administrados por el Instituto Nacional de Antropología e Historia, conforme a lo que a continuación se señala:
 
-I. \$35.48 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
+I. \$39.78 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
 
 El pago del derecho a que se refiere esta fracción, se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
-II. \$21.29 por cada metro cuadrado o fracción que se use, goce o aproveche para cada evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones, realizado en espacios exteriores de cualquier tipo.
+II. \$23.87 por cada metro cuadrado o fracción que se use, goce o aproveche para cada evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones, realizado en espacios exteriores de cualquier tipo.
 
 El pago del derecho a que se refiere esta fracción, se efectuará previamente a la realización del evento.
 
-III. \$5,913.02 por evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos y salas.
+III. \$6,629.09 por evento cultural de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como auditorios, vestíbulos y salas.
 
 El pago del derecho a que se refiere esta fracción, se efectuará previamente a la realización del evento.
 
@@ -10879,17 +10534,17 @@ b). Las instituciones públicas que realicen conjuntamente con el Instituto Naci
 
 Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Instituto Nacional de Bellas Artes y Literatura, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
 
-Recinto tipo 1: \$38.64
+Recinto tipo 1: \$43.32
 
-Recinto tipo 2: \$33.12
+Recinto tipo 2: \$37.13
 
-Recinto tipo 3: \$27.60
+Recinto tipo 3: \$30.94
 
-Recinto tipo 4: \$22.08
+Recinto tipo 4: \$24.75
 
-Recinto tipo 5: \$16.56
+Recinto tipo 5: \$18.57
 
-Recinto tipo 6: \$11.04
+Recinto tipo 6: \$12.38
 
 Para los efectos de este artículo se consideran:
 
@@ -10925,9 +10580,9 @@ No pagarán el derecho a que se refiere este artículo, las personas mayores de 
 
 Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Consejo Nacional para la Cultura y las Artes, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
 
-I. Museo Nacional de Culturas Populares \$10.62
+I. Museo Nacional de Culturas Populares \$11.91
 
-II. Museo Nacional de los Ferrocarriles Mexicanos \$10.62
+II. Museo Nacional de los Ferrocarriles Mexicanos \$11.91
 
 El pago del derecho a que se refiere este precepto deberá hacerse previo al ingreso a los recintos correspondientes.
 
@@ -10937,21 +10592,21 @@ De las 9:00 horas a las 17:00 horas, no pagarán el derecho a que se refiere est
 
 Están obligadas a pagar el derecho por el uso o aprovechamiento de inmuebles, las personas físicas y morales que usen o aprovechen bienes sujetos al régimen del dominio público de la Federación en los museos, bibliotecas, recintos culturales y artísticos y demás inmuebles administrados por el Consejo Nacional para la Cultura y las Artes, conforme a lo que a continuación se señala:
 
-I. \$34.14 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
+I. \$38.27 mensuales por cada metro cuadrado o fracción, cuando el uso o goce consista en la realización de actividades comerciales y el espacio no exceda de 30 metros cuadrados.
 
 El pago del derecho a que se refiere esta fracción se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
-II. \$33.99 por cada metro cuadrado o fracción que se use, goce o aproveche para actividades de promoción, difusión y comercialización cultural y educativa por parte de entidades de la administración pública paraestatal, previa celebración de un convenio.
+II. \$38.11 por cada metro cuadrado o fracción que se use, goce o aproveche para actividades de promoción, difusión y comercialización cultural y educativa por parte de entidades de la administración pública paraestatal, previa celebración de un convenio.
 
 El pago del derecho a que se refiere esta fracción se efectuará mensualmente mediante declaración que se presentará en las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
-III. \$20.48 por cada metro cuadrado o fracción que se use o aproveche para actividades o eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones realizado en espacios exteriores de cualquier tipo.
+III. \$22.96 por cada metro cuadrado o fracción que se use o aproveche para actividades o eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de instalaciones realizado en espacios exteriores de cualquier tipo.
 
-IV. \$5,689.68 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como salas y aulas.
+IV. \$6,378.70 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados, tales como salas y aulas.
 
-Tratándose de eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en auditorios, vestíbulos, teatros experimentales y foros al aire libre, por cada uno \$15,000.00
+Tratándose de eventos de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en auditorios, vestíbulos, teatros experimentales y foros al aire libre, por cada uno \$16,816.50
 
-V. \$26,557.50 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados en bibliotecas y teatros.
+V. \$29,773.61 por evento de hasta cuatro horas de duración, incluido el tiempo de montaje y desmontaje de equipos y accesorios, realizado en espacios cerrados en bibliotecas y teatros.
 
 El pago de los derechos a que se refieren las fracciones III, IV y V de este artículo se efectuará previamente a la realización del evento.
 
@@ -10965,9 +10620,9 @@ Por el uso, goce o aprovechamiento, para la reproducción de monumentos artísti
 
 I. Por la reproducción fotográfica, dibujo o ilustración, a cualquier escala, por
 
-pieza \$1,342.62
+pieza \$1,505.21
 
-II. Por toma de molde, por pieza \$3,580.65
+II. Por toma de molde, por pieza \$4,014.27
 
 ##### Artículo 288-C.
 
@@ -10975,9 +10630,9 @@ Por el uso, goce o aprovechamiento, para la reproducción de monumentos arqueol�
 
 I. Reproducción fiel del monumento independientemente de la escala y
 
-materiales \$1,477.07
+materiales \$1,655.94
 
-II. Reproducción basada en una versión libre del monumento \$2,954.50
+II. Reproducción basada en una versión libre del monumento \$3,312.29
 
 Se exceptúa del pago de los derechos establecidos en este artículo a la producción artesanal, cuando el artesano cuente con el reconocimiento y registro otorgados por la autoridad competente.
 
@@ -10989,17 +10644,17 @@ Por el uso, goce o aprovechamiento, con fines comerciales para filmación, video
 
 A. Filmaciones o videograbaciones:
 
-I. Por día \$7,685.67
+I. Por día \$8,616.40
 
 II. Por cada 30 minutos o fracción de tiempo de filmación o videograbación, únicamente cuando se filmen o videograben imágenes fotográficas ya impresas, independientemente de los derechos por el uso o reproducción señalados en el artículo 288-E de esta
 
-Ley \$480.24
+Ley \$538.40
 
 III. Las instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, pagarán el 40% del monto de los derechos citados en las fracciones I y II de este apartado.
 
 B. Tomas fotográficas:
 
-I. Por día en zona arqueológica, museo, o monumento del patrimonio nacional bajo custodia de los institutos competentes \$3,842.79
+I. Por día en zona arqueológica, museo, o monumento del patrimonio nacional bajo custodia de los institutos competentes \$4,308.15
 
 II. Las instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, pagarán el 60% del monto de los derechos citados en la fracción I de este apartado.
 
@@ -11011,13 +10666,13 @@ Por el uso, goce o aprovechamiento, con fines comerciales para filmación, video
 
 A. Filmaciones o videograbaciones:
 
-I. Por día \$7,395.37
+I. Por día \$8,290.95
 
-II. Por día, cuando se trata de locaciones \$47,803.50
+II. Por día, cuando se trata de locaciones \$53,592.50
 
 El cobro de este derecho es independiente a los que se causen por el uso o aprovechamiento de los inmuebles.
 
-B. Tratándose de tomas fotográficas \$3,697.64 por día.
+B. Tratándose de tomas fotográficas \$4,145.42 por día.
 
 No pagarán los derechos establecidos en este artículo las instituciones públicas que realicen conjuntamente con el Consejo Nacional para la Cultura y las Artes, eventos culturales, educativos, cívicos o de asistencia social, así como las que realicen actividades de promoción, difusión y comercialización culturales, educativas, cívicas o de asistencia social, previa celebración de un convenio.
 
@@ -11025,11 +10680,11 @@ No pagarán los derechos establecidos en este artículo las instituciones públi
 
 Por el uso, goce o aprovechamiento, para uso o reproducción por fotografía impresa o en soporte digital, de fotografías a cargo del Instituto Nacional de Antropología e Historia y del Consejo Nacional para la Cultura y las Artes, para fines sancionados por las autoridades competentes del mismo Instituto así como del citado Consejo, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, por fotografía \$236.13
+I. Instituciones públicas dedicadas a la promoción, enseñanza o investigación de la cultura, la ciencia o el arte, por fotografía \$264.73
 
 II. Para instituciones o personas distintas de las señaladas en la fracción anterior, por
 
-fotografía \$354.31
+fotografía \$397.22
 
 No pagarán los derechos establecidos en este artículo, las autoridades e instituciones públicas competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos, en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
 
@@ -11037,9 +10692,9 @@ No pagarán los derechos establecidos en este artículo, las autoridades e insti
 
 Por el aprovechamiento de la imagen para la publicación, reproducción o comunicación pública de fotografías, independientemente de los derechos señalados en los artículos 288-B, 288-D y 288-E de esta Ley, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Impreso de 1 a 1000 ejemplares \$147.47
+I. Impreso de 1 a 1000 ejemplares \$165.33
 
-II. Impreso de 1001 ejemplares en adelante o publicado en soporte filmado, videograbado o digital \$442.84
+II. Impreso de 1001 ejemplares en adelante o publicado en soporte filmado, videograbado o digital \$496.47
 
 No pagarán los derechos establecidos en este artículo las autoridades competentes en la investigación, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos en términos de la Ley Federal de Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
 
@@ -11061,10 +10716,10 @@ I. Por el uso, goce o aprovechamiento del espacio aéreo mexicano que por el des
 |---|---|
 | Cuotas por kilómetro volado |  |
 | Aeronaves según envergadura | Cuota |
-| Grandes | \$6.22 |
-| Medianas | \$4.15 |
-| Pequeñas Tipo B | \$1.44 |
-| Pequeñas Tipo A | \$0.18 |
+| Grandes | \$6.97 |
+| Medianas | \$4.65 |
+| Pequeñas Tipo B | \$1.61 |
+| Pequeñas Tipo A | \$0.20 |
 
 El cálculo de los kilómetros volados se realizará de acuerdo a la distancia ortodrómica, conforme a lo siguiente:
 
@@ -11089,18 +10744,18 @@ II. Los contribuyentes podrán optar por pagar el derecho previsto en la fracci�
 |   |   |
 |---|---|
 | Tipo de aeronaves | Cuota |
-| Con envergadura de hasta 10.0 metros y helicópteros | \$82.78 |
-| Con envergadura de más de 10.0 metros y hasta 11.1 metros | \$118.26 |
-| Con envergadura de más de 11.1 metros y hasta 16.7 metros | \$177.39 |
+| Con envergadura de hasta 10.0 metros y helicópteros | \$92.80 |
+| Con envergadura de más de 10.0 metros y hasta 11.1 metros | \$132.58 |
+| Con envergadura de más de 11.1 metros y hasta 16.7 metros | \$198.87 |
 
 III. Tratándose de las siguientes aeronaves se podrá optar por pagar el derecho a que se refiere este artículo mediante una cuota única por cada vez que les sea suministrado combustible a la aeronave de que se trate, exceptuándose los sobrevuelos, conforme a la siguiente tabla:
 
 |   |   |
 |---|---|
 | Aeronaves según envergadura | Cuota |
-| Grandes | \$14,294.14 |
-| Medianas | \$9,537.71 |
-| Pequeñas Tipo B | \$3,287.65 |
+| Grandes | \$16,025.16 |
+| Medianas | \$10,692.73 |
+| Pequeñas Tipo B | \$3,685.78 |
 
 Lo dispuesto en este artículo, es independiente del pago por los servicios de extensión de horario a que se refiere el artículo 150-C de esta Ley.
 
@@ -15582,3 +15237,167 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2011
 Atentamente.
 
 México, D. F., a 21 de diciembre de 2010.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en los artículos 2, apartado B, fracción V y 8, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, publicado en el Diario Oficial de la Federación el 22 de octubre de 2007, en vigor a partir del 23 de diciembre del mismo año, reformado mediante Decreto publicado en el mismo órgano informativo el 29 de abril de 2010, firma el Administrador General Jurídico, Jesús Rojas Ibáñez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de diciembre de 2011*
+
+**ARTÍCULO ÚNICO.** Se REFORMAN los artículos 3o., cuarto párrafo; 8o.; 9o.; 10; 11; 13; 16; 18-A, primero y segundo párrafos; 19-C, fracción I, en su encabezado e incisos a) y b); 29-E, primer párrafo; 29-G, segundo párrafo; 29-I, segundo párrafo; 30, fracciones III y IV; 64, fracciones II, III y IV; 66, fracciones I, II y III; 86-A, segundo y tercer párrafos; 86-D, primer párrafo y fracción I; 148, apartado D, fracción I; 157, segundo párrafo; 161, segundo párrafo; 162; 184, fracción XXI; 187, primer párrafo y apartados C y F, fracción III; 194-F-1, fracción I, segundo párrafo; 194-N-2, fracción II; 224, fracción IV; 224-A, primer párrafo; 225; 226; 233, fracción IV; 236-B; 262; 281-A, tercer párrafo, y 283, primer párrafo; se ADICIONAN los artículos 3o., con los párrafos quinto, sexto y séptimo, pasando los actuales quinto, séptimo, octavo y décimo a ser octavo, noveno, décimo y décimo primer párrafos, respectivamente; 29-E, con una fracción VII; 29-G, con un cuarto párrafo; 31, con las fracciones III y IV; 32; 64, con una fracción V; 65; 148, apartado A, fracción I, inciso a), con un segundo párrafo; 149, fracción V, con un segundo párrafo; 184, con una fracción XXVII; 187, apartado D, con una fracción IV y un segundo párrafo al artículo; 192-E con una fracción XI; 194-Y; 195-C, fracción II, con un segundo párrafo, pasando el actual segundo párrafo a ser tercer párrafo; 224-A, con un segundo párrafo; 260 con una fracción III; 261, con un segundo párrafo, pasando los actuales segundo, tercero y cuarto a ser tercero, cuarto y quinto párrafos; 283, con un quinto párrafo, y se DEROGAN los artículos 3o., los actuales sexto y noveno párrafos; 14; 17; 19-C, fracciones II y III; 73-E; 78, fracción IV; 86-D, fracción V y segundo párrafo del artículo; 148, apartados C, inciso b) y D, fracciones VI y VII; 151; 153; 158, fracciones I, inciso c) y IV, y segundo párrafo del artículo; 163; 164; 165, fracciones II, inciso f), VIII, IX y XI; 165-A; 168-A; 168-B, fracción IV; 169, fracción II; 170-F; 180; 184, fracciones XIII, XXII y XXIII; 186, fracciones XVI, XIX, XX y XXVII; 187, apartados A, D, fracción II, segundo párrafo, E y F, fracciones I, II y IV, segundo párrafo; 194-F-1, fracción II, segundo párrafo; 194-N-5; 194-P; 194-Q; 194-R; 232-D-2; 237-A; 238-A; 224-A, fracción II, segundo párrafo, y 283, segundo párrafo, pasando los actuales tercer a quinto párrafos a ser segundo a cuarto párrafos, respectivamente, de la Ley Federal de Derechos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2012, salvo las reformas efectuadas a los artículos 8o.; 9o.; 10; 11; 13; 16 y 18-A, primer y segundo párrafos, así como la derogación de los artículos 14 y 17 de la Ley Federal de Derechos, las cuales entrarán en vigor una vez que inicie la vigencia del Reglamento de la Ley de Migración.
+
+A partir de la publicación del presente Decreto y hasta en tanto entre en vigor la reforma al artículo 8o. de la Ley Federal de Derechos, el pago de los derechos previstos en las actuales fracciones I, III y VIII de dicho artículo, deberá efectuarse a la salida del territorio nacional tratándose de extranjeros que arriben al país vía aérea.
+
+**Segundo.** Durante el año 2012 en materia de derechos se aplicarán las siguientes disposiciones:
+
+I. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se extraigan y utilicen en los municipios de Coatzacoalcos y Minatitlán del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 7 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+II. Por la explotación, uso o aprovechamiento de aguas nacionales superficiales que se utilicen en los municipios de Lázaro Cárdenas del Estado de Michoacán y Hueyapan de Ocampo del Estado de Veracruz, se cobrará la cuota que corresponda a la zona de disponibilidad 9 a que se refiere el artículo 223 de la Ley Federal de Derechos.
+
+III. Para los efectos de lo dispuesto en el artículo 232, fracción IV de la Ley Federal de Derechos, las personas físicas y morales que usen, gocen o aprovechen los bienes nacionales comprendidos en los artículos 113 y 114 de la Ley de Aguas Nacionales, que realicen actividades agrícolas o pecuarias pagarán el 30% de la cuota establecida en dicha fracción.
+
+IV. No pagarán el derecho a que se refiere el artículo 8o., fracción I de la Ley Federal de Derechos, los turistas que visiten el país por vía terrestre, cuya estancia no exceda de siete días en el territorio nacional. Para el caso que se exceda dicho periodo el derecho se pagará al momento de la salida del territorio nacional.
+
+V. En relación al registro de título de técnico o profesional técnico, técnico superior universitario o profesional asociado, se aplicarán en materia de derechos las siguientes disposiciones:
+
+a) Por el registro de título de técnico o profesional técnico expedidos por Instituciones del Sistema Educativo Nacional que impartan educación del tipo medio superior, así como la expedición de la respectiva cédula profesional, se pagará el 30% del monto que corresponda en términos de las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+b) Por el registro de título de técnico superior universitario o profesional asociado expedidos por Instituciones del Sistema Educativo Nacional que impartan educación de tipo superior, así como por la expedición de la respectiva cédula, se pagará el 50% del monto a que se refieren las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+VI. Para los efectos de los derechos por los servicios que presta la Dirección General de Educación Tecnológica Agropecuaria, de conformidad con las fracciones XII y XIV del artículo 186 de la Ley Federal de Derechos, se pagará el 50% del monto establecido en dichas fracciones.
+
+VII. No se pagará el derecho por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado B de la Ley Federal de Derechos cuando el concesionario entregue agua para uso público urbano a municipios o a organismos operadores municipales de agua potable, alcantarillado y saneamiento. En este caso, el concesionario podrá descontar del pago del derecho que le corresponda por la explotación, uso o aprovechamiento de aguas nacionales a que se refiere el artículo 223, apartado A de la referida Ley, el costo comprobado de instalación y operación de la infraestructura utilizada para la entrega de agua de uso público urbano que el contribuyente hubiera hecho en el ejercicio fiscal de 2012, sin que en ningún caso exceda del monto del derecho a pagar. Lo anterior, previa aprobación del programa que al efecto deberá ser presentado a la Comisión Nacional del Agua.
+
+VIII. Las entidades financieras sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores a que se refieren las fracciones III, IV, V y XI del artículo 29-D de la Ley Federal de Derechos vigentes para el ejercicio fiscal de 2012, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refieren dichas fracciones conforme a lo dispuesto en las mismas, podrán optar por pagar la cuota que de conformidad con las disposiciones vigentes en el ejercicio fiscal de 2011 hubieren optado por pagar para dicho ejercicio fiscal, más el 5% de dicha cuota. En ningún caso los derechos a pagar para el ejercicio fiscal de 2012 por concepto de inspección y vigilancia podrán ser inferiores a la cuota mínima establecida para cada sector para el ejercicio fiscal de 2012, conforme a lo previsto en las fracciones III, IV, V y XI del artículo 29-D de la Ley Federal de Derechos.
+
+Tratándose de las entidades financieras a que se refieren las fracciones III, IV, V y XI del artículo 29-D de la Ley Federal de Derechos, que se hayan constituido en el ejercicio fiscal de 2011, podrán optar por pagar los derechos de inspección y vigilancia que les hubiere correspondido enterar en dicho ejercicio fiscal más el 5% de dicha cuota, en lugar de la cuota mínima correspondiente para el ejercicio fiscal de 2012 conforme a las fracciones III, IV, V y XI del artículo 29-D de la citada Ley, según sea el caso.
+
+Cuando los contribuyentes ejerzan la opción de pagar los derechos en los términos previstos en esta fracción y realicen el pago anual durante el primer trimestre del ejercicio fiscal de 2012, no les será aplicable el descuento del 5% establecido en la fracción I del artículo 29-K de la Ley Federal de Derechos.
+
+IX. Las entidades financieras sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores a que se refiere la fracción IV del artículo 29-D de la Ley Federal de Derechos, que se constituyan durante el ejercicio fiscal de 2012 y tengan por objeto realizar las operaciones a que se refiere el artículo 2, fracción III, inciso b) de las “Disposiciones de carácter general aplicables a las instituciones de crédito” expedidas por la Comisión Nacional Bancaria y de Valores publicadas en el Diario Oficial de la Federación el 2 de diciembre de 2005 y sus respectivas modificaciones, pagarán la cuota de \$2’000,000.00 por concepto de inspección y vigilancia, ajustándose en todo caso a lo previsto por el artículo 29-G de la Ley Federal de Derechos.
+
+**Tercero.** Para los efectos de lo dispuesto en el artículo 231 de la Ley Federal de Derechos, durante el ejercicio fiscal de 2012, el pago del derecho por el uso, explotación o aprovechamiento de aguas nacionales utilizadas en los municipios del territorio mexicano que a continuación se señalan, se efectuará de conformidad con las zonas de disponibilidad de agua conforme a lo siguiente:
+
+ZONA 6.
+
+Estado de Oaxaca: Excepto los municipios comprendidos en las zonas 4, 5, 7, 8 y 9.
+
+ZONA 7.
+
+Estado de Oaxaca: Abejones, Concepción Pápalo, Guelatao de Juárez, Natividad, Nuevo Zoquiapam, San Francisco Telixtlahuaca, San Juan Atepec, San Jerónimo Sosola, San Juan Bautista Atatlahuca, San Juan Bautista Jayacatlán, San Juan del Estado, San Juan Evangelista Analco, San Juan Chicomezúchil, San Juan Quiotepec, San Juan Tepeuxila, San Miguel Aloápam, San Miguel Amatlán, San Miguel Chicahua, San Miguel del Río, San Miguel Huautla, San Pablo Macuiltianguis, San Pedro Jaltepetongo, San Pedro Jocotipac, Santa Ana Yareni, Santa Catarina Ixtepeji, Santa Catarina Lachatao, Santa María Apazco, Santa María Ixcatlán, Santa María Jaltianguis, Santa María Pápalo, Santa María Texcatitlán, Santa María Yavesía, Santiago Apoala, Santiago Huauclilla, Santiago Nacaltepec, Santiago Tenango, Santiago Xiacuí, Santos Reyes Pápalo, Teococuilco de Marcos Pérez, Teotitlán del Valle y Valerio Trujano.
+
+ZONA 8.
+
+Estado de Oaxaca: Loma Bonita.
+
+Estado de Puebla: Chalchicomula de Sesma y Esperanza.
+
+Estado de Tabasco: Jalpa de Méndez, Nacajuca y Paraíso.
+
+ZONA 9.
+
+Todos los municipios del Estado de Chiapas.
+
+Estado de Oaxaca: Acatlán de Pérez Figueroa, Asunción Cacalotepec, Ayotzintepec, Capulálpam de Méndez, Chiquihuitlán de Benito Juárez, Cosolopa, Cuyamecalco Villa de Zaragoza, Eloxochitlán de Flores Magón, Huautepec, Huautla de Jiménez, Ixtlán de Juárez, Mazatlán Villa de Flores, Mixistlán de la Reforma, San Andrés Solaga, San Andrés Teotilalpam, San Andrés Yaá, San Baltazar Yatzachi el Bajo, San Bartolomé Ayautla, San Bartolomé Zoogocho, San Cristóbal Lachirioag, San Felipe Jalapa de Díaz, San Felipe Usila, San Francisco Cajonos, San Francisco Chapulapa, San Francisco Huehuetlán, San Ildefonso Villa Alta, San Jerónimo Tecóatl, San José Chiltepec, San José Independencia, San José Tenango, San Juan Bautista Tlacoatzintepec, San Juan Bautista Tuxtepec, San Juan Bautista Valle Nacional, San Juan Coatzospam, San Juan Comaltepec, San Juan Cotzocón, San Juan Juquila Vijanos, San Juan Lalana, San Juan Petlapa, San Juan Tabaá, San Juan Yae, San Juan Yatzona, San Lorenzo Cuaunecuiltitla, San Lucas Camotlán, San Lucas Ojitlán, San Lucas Zoquiápam, San Mateo Cajonos, San Mateo Yoloxochitlán, San Melchor Betaza, San Miguel Quetzaltepec, San Miguel Santa Flor, San Miguel Soyaltepec, San Miguel Yotao, San Pablo Yaganiza, San Pedro Cajonos, San Pedro Ixcatlán, San Pedro Ocopetatillo, San Pedro Ocotepec, San Pedro Sochiapam, San Pedro Teutila, San Pedro y San Pablo Ayutla, San Pedro Yaneri, San Pedro Yólox, Santa Ana Ateixtlahuaca, Santa Ana Cuauhtémoc, Santa Cruz Acatepec, Santa María Alotepec, Santa María Chilchotla, Santa María Jacatepec, Santa María la Asunción, Santa María Temaxcalapa, Santa María Teopoxco, Santa María Tlahuitoltepec, Santa María Tlalixtac, Santa María Yalina, Santiago Atitlán, Santiago Camotlán, Santiago Choapam, Santiago Comaltepec, Santiago Jocotepec, Santiago Lalopa, Santiago Laxopa, Santiago Texcalcingo, Santiago Yaveo, Santiago Zacatepec, Santiago Zoochila, Santo Domingo Albarradas, Santo Domingo Roayaga, Santo Domingo Xagacía, Tamazulapam del Espíritu Santo, Tanetze de Zaragoza, Totontepec Villa de Morelos, Villa Díaz Ordaz, Villa Hidalgo y Villa Talea de Castro.
+
+Estado de Puebla: Coyomeapan, Eloxochitlán, San Sebastián Tlacotepec, Zoquitlán.
+
+Estado de Tabasco: Balancán, Cárdenas, Centla, Centro, Comalcalco, Cunduacán, Emiliano Zapata, Huimanguillo, Jalapa, Jonuta, Macuspana, Tacotalpa, Teapa y Tenosique.
+
+Estado de Veracruz: Alvarado, Ángel R. Cabada, Catemaco, Ignacio de la Llave, Ixmatlahuacan, José Azueta, Lerdo de Tejada, Omealca, Saltabarranca, Tatahuicapan de Juárez, Tierra Blanca y Tlalixcoyan y los municipios que no estén comprendidos en las zonas 6, 7 y 8.
+
+**Cuarto.** Para los efectos de lo dispuesto en el artículo 231 de la Ley Federal de Derechos, a partir del año de 2012, el pago del derecho por el uso, explotación o aprovechamiento de aguas nacionales utilizadas en los municipios del territorio nacional que a continuación se señalan, se efectuará de conformidad con las zonas de disponibilidad de agua conforme a lo siguiente:
+
+ZONA 3.
+
+Estado de México: Tonanitla.
+
+ZONA 4.
+
+Estado de México: San José del Rincón.
+
+Estado de Zacatecas: Trancoso.
+
+ZONA 6.
+
+Estado de Chihuahua: Santa Isabel.
+
+Estado de Jalisco: San Ignacio Cerro Gordo.
+
+ZONA 7.
+
+Estado de México: Luvianos.
+
+Estado de Quinta Roo: Tulum.
+
+Estado de Zacatecas: Santa María de la Paz.
+
+ZONA 8.
+
+Estado de Quintana Roo: Bacalar.
+
+**Quinto.** Para los efectos de la determinación del derecho especial sobre hidrocarburos a que se refiere el artículo 257 Quáter de la Ley Federal de Derechos, cuando la producción acumulada del campo de que se trate sea mayor a 240 millones de barriles de petróleo crudo equivalente, al excedente de dicha producción se aplicará la tasa del 36% sobre la diferencia que resulte entre el valor anual del petróleo crudo y gas natural extraídos en el campo de que se trate, incluyendo el consumo que de estos productos efectúe PEMEX Exploración y Producción, así como las mermas por derramas o quema de dichos productos y las deducciones permitidas en el citado artículo.
+
+Lo dispuesto en el párrafo anterior se podrá aplicar para la determinación del derecho especial sobre hidrocarburos correspondiente a los ejercicios fiscales de 2010 y 2011.
+
+**Sexto.** Para los efectos de conocer el comportamiento de los ingresos de Caminos y Puentes Federales, la Secretaría de Hacienda y Crédito Público deberá enviar a más tardar el último día del mes de febrero de cada año, un informe detallado al Congreso de la Unión para su análisis.
+
+México, D.F., a 27 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Inversión Extranjera, de la Ley General de Sociedades Mercantiles, de la Ley Orgánica de la Administración Pública Federal, de la Ley Federal de Derechos, de la Ley Federal de Procedimiento Administrativo y de la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 2011*
+
+**ARTÍCULO CUARTO.-** Se derogan las fracciones I, II y VII y se reforma la fracción VI del artículo 25 de la Ley Federal de Derechos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el primer día del mes de enero de 2012 por lo que se refiere a la Ley General de Sociedades Mercantiles, la Ley Orgánica de la Administración Pública Federal, la Ley Federal de Derechos y la Ley Federal para el Fomento de la Microindustria y la Actividad Artesanal.
+
+**SEGUNDO.-** Las reformas a la Ley de Inversión Extranjera y a la Ley Federal de Procedimiento Administrativo, entrarán en vigor en un plazo de seis meses contados a partir de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### ANEXO 19 de la Resolución Miscelánea Fiscal para 2012, publicada el 28 de diciembre de 2011.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2011*
+
+Anexo 19 de la Resolución Miscelánea Fiscal para 2012
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2012
+
+……….
+
+Atentamente
+
+México, D.F., a 19 de diciembre de 2011.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TRIGÉSIMO OCTAVO.** Se reforman los artículos 190-C, primer párrafo; 213, primer párrafo; y 224, tercer párrafo, de la Ley Federal de Derechos, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
