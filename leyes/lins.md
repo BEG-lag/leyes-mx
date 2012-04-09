@@ -3,12 +3,12 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2008-07-14
+last_reform_dof: 2012-04-09
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-archived: https://web.archive.org/web/20110815145507/http://www.diputados.gob.mx:80/LeyesBiblio/doc/51.doc
-source_sha256: 665a8bc2d1c8f86bf34e488f620bc54543786e76bd9f71d36308650ec83bd468
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511142754/http://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
+source_sha256: 2b0108b2f520361bc177a88cd25c6de0468864583496d144ea4a36443eec9846
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-07-2008
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -219,7 +219,9 @@ La organización, funcionamiento y desarrollo del sistema a que se refiere el p�
 
 #### ARTÍCULO 13.
 
-La Coordinadora de Sector y las secretarías de Hacienda y Crédito Público y de Contraloría y Desarrollo Administrativo deberán racionalizar los requerimientos de información que demanden de los Institutos Nacionales de Salud.
+La Coordinadora de Sector y las Secretarías de Hacienda y Crédito Público y de la Función Pública deberán racionalizar los requerimientos de información que demanden de los Institutos Nacionales de Salud.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Capítulo III · Órganos de administración
 
@@ -401,11 +403,15 @@ Los investigadores eméritos recibirán el estímulo económico y las prestacion
 
 #### ARTÍCULO 32.
 
-Cada uno de los Institutos Nacionales de Salud contará con un órgano de vigilancia integrado por un comisario público propietario y un suplente designados por la Secretaría de Contraloría y Desarrollo Administrativo, y tendrán las atribuciones que les otorga la Ley Federal de las Entidades Paraestatales.
+Cada uno de los Institutos Nacionales de Salud contará con un órgano de vigilancia integrado por un comisario público propietario y un suplente designados por la Secretaría de la Función Pública, y tendrán las atribuciones que les otorga la Ley Federal de las Entidades Paraestatales.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTÍCULO 33.
 
-Cada uno de los Institutos Nacionales de Salud contará con un órgano interno de control, denominado Contraloría Interna, cuyo titular y los de las áreas de auditoría, quejas y responsabilidades que auxiliarán a éste, dependerán de la Secretaría de Contraloría y Desarrollo Administrativo.
+Cada uno de los Institutos Nacionales de Salud contará con un órgano interno de control, denominado Contraloría Interna, cuyo titular y los de las áreas de auditoría, quejas y responsabilidades que auxiliarán a éste, dependerán de la Secretaría de la Función Pública.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTÍCULO 34.
 
@@ -631,7 +637,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se adiciona una fracción V bis al artículo 5, y un artículo 7 bis al Capítulo I del Título Segundo, de la Ley de los Institutos Nacionales de Salud.
 
-*Publicado en el Diario Oficial de la federación el 20 de julio de 2004*
+*Publicado en el Diario Oficial de la Federación el 20 de julio de 2004*
 
 **ARTÍCULO ÚNICO.-** Se adiciona una fracción V bis al artículo 5, y un artículo 7 bis al Capítulo I del Título Segundo, de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
 
@@ -651,7 +657,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se reforma la Ley de los Institutos Nacionales de Salud.
 
-*Publicado en el Diario Oficial de la federación el 5 de noviembre de 2004*
+*Publicado en el Diario Oficial de la Federación el 5 de noviembre de 2004*
 
 **ARTÍCULO ÚNICO.** Se reforma la Fracción VII del Artículo 5 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
 
@@ -667,7 +673,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se adiciona una fracción VIII Bis al artículo 5 de la Ley de los Institutos Nacionales de Salud.
 
-*Publicado en el Diario Oficial de la federación el 22 de junio de 2005*
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2005*
 
 **ARTÍCULO ÚNICO.** Se adiciona una fracción VIII Bis al artículo 5 de la Ley de los Institutos Nacionales de Salud para quedar como sigue:
 
@@ -689,7 +695,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se reforma la fracción IV del Artículo 5 de la Ley de los Institutos Nacionales de Salud.
 
-*Publicado en el Diario Oficial de la federación el 22 de junio de 2006*
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2006*
 
 **ÚNICO.** Se reforma la fracción IV del Artículo 5 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
 
@@ -705,7 +711,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se reforman las fracciones II y III y se adiciona una fracción V al artículo 18 de la Ley de los Institutos Nacionales de Salud.
 
-*Publicado en el Diario Oficial de la federación el 14 de julio de 2008*
+*Publicado en el Diario Oficial de la Federación el 14 de julio de 2008*
 
 **Artículo Único.-** Se reforman las fracciones II y III y se adiciona una fracción V al artículo 18 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
 
@@ -718,3 +724,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2008.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Santiago Gustavo Pedro Cortes, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de julio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO QUINTO.** Se reforman los artículos 13, 32 y 33 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
