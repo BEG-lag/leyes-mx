@@ -3,12 +3,12 @@ title: Ley Sobre el Contrato de Seguro
 abbreviation: LCS
 slug: lcs
 published_dof: 1935-08-31
-last_reform_dof: 2009-05-06
+last_reform_dof: 2012-04-09
 articles: 198
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
-archived: https://web.archive.org/web/20110815140550/http://www.diputados.gob.mx:80/LeyesBiblio/doc/211.doc
-source_sha256: 6bedd77d8284a1c8f206b81449fee1dfedfd352d5e4d991aa0ec3041e193ce13
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511162926/http://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
+source_sha256: 15997dc55dcd087116ada4281d9d06aac8192c4a7e2d68479a323ee8c1f4a053
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de agosto de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-05-2009
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -63,7 +63,9 @@ Las ofertas de celebración, prórroga, modificación o restablecimiento de un c
 
 #### Artículo 6º.
 
-Se considerarán aceptadas las ofertas de prórroga, modificación o restablecimiento de un contrato suspendido, hechas en carta certificada con acuse de recibo, si la empresa aseguradora no contesta dentro del plazo de quince días, contados desde el siguiente al de la recepción de la oferta, pero sujetas a la condición suspensiva de la aprobación de la Secretaría de Hacienda.
+Se considerarán aceptadas las ofertas de prórroga, modificación o restablecimiento de un contrato suspendido, hechas en carta certificada con acuse de recibo, si la empresa aseguradora no contesta dentro del plazo de quince días, contados desde el siguiente al de la recepción de la oferta, pero sujetas a la condición suspensiva de la aprobación de la Secretaría de Hacienda y Crédito Público.
+
+*Párrafo reformado DOF 09-04-2012*
 
 La disposición contenida en este artículo no es aplicable a las ofertas de aumentar la suma asegurada y en ningún caso al seguro de personas.
 
@@ -1335,3 +1337,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEPTUAGÉSIMO SÉPTIMO.** Se reforma el artículo 6o., primer párrafo, de la Ley sobre el Contrato de Seguro, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
