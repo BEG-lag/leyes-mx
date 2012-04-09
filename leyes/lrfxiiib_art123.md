@@ -3,23 +3,23 @@ title: Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 
 abbreviation: LRFXIIIB ART123
 slug: lrfxiiib_art123
 published_dof: 1983-12-30
-last_reform_dof: 1984-05-11
+last_reform_dof: 2012-04-09
 articles: 24
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc
-archived: https://web.archive.org/web/20110815145409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/203.doc
-source_sha256: d2cd8a1bfaa83528b977eb4489b686e865fe81cb8dbc57d56db39e21b782b108
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626020357/http://www.diputados.gob.mx/LeyesBiblio/doc/203.doc
+source_sha256: 7f6bbed22eb7614495e3bbf73e578e009b20ea1604a2e85f9099682ad22fa9d9
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfxiiib_art123.htm
 history_since: 1984-05-11
 ---
 
 # LEY REGLAMENTARIA DE LA FRACCIÓN XIII BIS DEL APARTADO B, DEL ARTÍCULO 123 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 1983
 
-Fe de erratas DOF 11-05-1984
+TEXTO VIGENTE
+
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -179,7 +179,9 @@ En las prestaciones que otorguen las instituciones, en sustitución del Institut
 
 Las condiciones generales de trabajo establecerán los beneficios y prestaciones de carácter económico, social y cultural de que disfruten los trabajadores al servicio de las instituciones, señalando los requisitos y características de los mismos.
 
-Las instituciones, tomando en cuenta la opinión del sindicato correspondiente, presentarán a la consideración de la Secretaría de Hacienda y Crédito Público las condiciones generales de trabajo, las que serán sometidas a la aprobación de la Secretaría de Programación y Presupuesto.
+Las instituciones, tomando en cuenta la opinión del sindicato correspondiente, presentarán a la consideración de la Secretaría de Hacienda y Crédito Público las condiciones generales de trabajo, para su aprobación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ## CAPITULO CUARTO · Suspensión, Cese y Terminación de los Efectos de los Nombramientos
 
@@ -330,3 +332,21 @@ VI.- Pago de cuotas sindicales previstas en
 Debe decir:
 
 VI.- Pago de las cuotas sindicales previstas en
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEPTUAGÉSIMO CUARTO.** Se reforma el artículo 18, segundo párrafo, de la Ley Reglamentaria de la fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
