@@ -3,12 +3,12 @@ title: Ley de Vías Generales de Comunicación
 abbreviation: LVGC
 slug: lvgc
 published_dof: 1940-02-19
-last_reform_dof: 2005-10-25
+last_reform_dof: 2012-04-09
 articles: 593
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/73.doc
-archived: https://web.archive.org/web/20110815150617/http://www.diputados.gob.mx:80/LeyesBiblio/doc/73.doc
-source_sha256: 4d6aa7279abf59bbaba74c2d4428179d8e014f1fc51372ab66e992446acb6bdf
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626054258/http://www.diputados.gob.mx/LeyesBiblio/doc/73.doc
+source_sha256: 55fd0c563eef2a16ae2106b4420871092e5c965b5e2a6602f665615433e58273
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de febrero de 1
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-10-2005
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,7 +89,9 @@ Son partes integrantes de las vías generales de comunicación:
 
 I.- Los servicios auxiliares, obras, construcciones y demás dependencias y accesorios de las mismas, y
 
-II.- Los terrenos y aguas que sean necesarias para el derecho de vía y para el establecimiento de los servicios y obras a que se refiere la fracción anterior. La extensión de los terrenos y aguas y el volumen de éstas se fijará por la Secretaría de Comunicaciones.
+II. Los terrenos y aguas que sean necesarias para el derecho de vía y para el establecimiento de los servicios y obras a que se refiere la fracción anterior. La extensión de los terrenos y aguas y el volumen de éstas se fijará por la Secretaría de Comunicaciones y Transportes.
+
+*Fracción reformada DOF 09-04-2012*
 
 #### CAPITULO II · Jurisdicción
 
@@ -159,25 +161,23 @@ Corresponderá a los Tribunales Federales conocer de todas las controversias del
 
 ###### Artículo 7o.
 
-Las vías generales de comunicación, los servicios públicos que en ellas se establezcan, los capitales y empréstitos empleados en ellos, las acciones, bonos y obligaciones emitidos por las empresas, no podrán se objeto de contribuciones de los Estados, Departamentos del Distrito Federal o municipios.
+Las vías generales de comunicación, los servicios públicos que en ellas se establezcan, los capitales y empréstitos empleados en ellos, las acciones, bonos y obligaciones emitidos por las empresas, no podrán ser objeto de contribuciones de los Estados, Distrito Federal o Municipios.
 
-*Artículo reformado DOF 23-12-1974*
+*Artículo reformado DOF 23-12-1974, 09-04-2012*
 
 #### CAPITULO III · Concesiones, permisos y contratos
 
-###### Artículo 8.
+###### Artículo 8o.
 
-Para construir, establecer y explotar vías generales de comunicación, o cualquiera clase de servicios conexos a éstas, será necesario el tener concesión o permiso del Ejecutivo Federal, por conducto de la Secretaría de Comunicaciones y con sujeción a los preceptos de esta Ley y sus Reglamentos.
+Para construir, establecer y explotar vías generales de comunicación, o cualquiera clase de servicios conexos a éstas, será necesario el tener concesión o permiso del Ejecutivo Federal, por conducto de la Secretaría de Comunicaciones y Transportes y con sujeción a los preceptos de esta Ley y sus Reglamentos.
 
-*Párrafo reformado DOF 20-08-1941*
-
-(Se derogan párrafos segundo, tercero y cuarto).
-
-*Párrafos derogados DOF 22-12-1993*
+*Artículo reformado DOF 20-08-1941, 22-12-1993, 09-04-2012*
 
 ###### Artículo 9o.
 
-No necesitarán concesión, sino permiso de la Secretaría de Comunicaciones:
+No necesitarán concesión, sino permiso de la Secretaría de Comunicaciones y Transportes:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- (Se deroga).
 
@@ -193,7 +193,9 @@ IV.- (Se deroga).
 
 *Fracción derogada DOF 07-06-1995*
 
-V.- Las embarcaciones que presten servicio público de cabotaje o de navegación interior. Cuando por su importancia sea conveniente el otorgamiento de concesiones, a juicio de la Secretaría de Comunicaciones, se dará preferencia a los permisionarios que desempeñen el servicio;
+V. Las embarcaciones que presten servicio público de cabotaje o de navegación interior. Cuando por su importancia sea conveniente el otorgamiento de concesiones, a juicio de la Secretaría de Comunicaciones y Transportes, se dará preferencia los permisionarios que desempeñen el servicio;
+
+*Fracción reformada DOF 09-04-2012*
 
 VI.- (Se deroga).
 
@@ -235,11 +237,15 @@ Las concesiones para la construcción, establecimiento o explotación de vías g
 
 Los individuos o empresas a quienes se otorgue concesión o permiso para construir o explotar vías generales de comunicación, llevarán a cabo por sí mismos esa construcción o explotación y no podrán, en ningún caso, organizar sociedades a quienes cedan los derechos adquiridos en la concesión o permiso.
 
-Sin embargo, la Secretaría de Comunicaciones podrá autorizar la cesión de los derechos y obligaciones estipulados en la concesión o permiso, cuando a su juicio fuere conveniente, siempre que hubieren estado vigentes por un término no menor de cinco años y que el beneficiario haya cumplido con todas sus obligaciones.
+Sin embargo, la Secretaría de Comunicaciones y Transportes podrá autorizar la cesión de los derechos y obligaciones estipulados en la concesión o permiso, cuando a su juicio fuere conveniente, siempre que hubieren estado vigentes por un término no menor de cinco años y que el beneficiario haya cumplido con todas sus obligaciones.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ###### Artículo 14.
 
-Los interesados en obtener concesión o permiso para construir, establecer o explotar vías generales de comunicación, elevarán solicitud a la Secretaría de Comunicaciones, de conformidad con los preceptos de esta ley y sus reglamentos, acompañándola de los estudios a que se refiere el artículo 8º.
+Los interesados en obtener concesión o permiso para construir, establecer o explotar vías generales de comunicación, elevarán solicitud a la Secretaría de Comunicaciones y Transportes, de conformidad con los preceptos de esta Ley y sus reglamentos, acompañándola de los estudios a que se refiere el artículo 8o.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 15.
 
@@ -257,7 +263,9 @@ Para el otorgamiento de permisos se seguirán los trámites que señalen los reg
 
 ###### Artículo 17.
 
-Los concesionarios, como garantía del cumplimiento de sus obligaciones, constituirán el depósito u otorgarán la garantía que fije la Secretaría de Comunicaciones.
+Los concesionarios, como garantía del cumplimiento de sus obligaciones, constituirán el depósito u otorgarán la garantía que fije la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 18.
 
@@ -335,9 +343,13 @@ I.- Porque no se presenten los planos de reconocimiento y localización de las v
 
 II.- Por no construir o no establecer dentro de los plazos señalados en las concesiones, la parte o la totalidad de la vía u obras convenidas;
 
-III.- Porque se interrumpa el servicio público prestado en todo o en parte importante, sin causa justificada a juicio de la Secretaría de Comunicaciones, o sin previa autorización de la misma;
+III. Porque se interrumpa el servicio público prestado en todo o en parte importante, sin causa justificada a juicio de la Secretaría de Comunicaciones y Transportes, o sin previa autorización de la misma;
 
-IV.- Porque se enajene la concesión o alguno de los derechos en ella contenidos, o los bienes afectos al servicio de que se trate, sin la previa aprobación de la Secretaría de Comunicaciones;
+*Fracción reformada DOF 09-04-2012*
+
+IV. Porque se enajene la concesión o alguno de los derechos en ella contenidos, o los bienes afectos al servicio de que se trate, sin la previa aprobación de la Secretaría de Comunicaciones y Transportes;
+
+*Fracción reformada DOF 09-04-2012*
 
 V.- Porque se ceda, hipoteque, enajene, o de cualquier manera se grave la concesión, o algunos de los derechos en ella establecidos, o los bienes efectos al servicio público de que se trate, a algún gobierno o Estados extranjeros, o porque se les admita como socios en la empresa concesionaria;
 
@@ -345,7 +357,9 @@ VI.- Porque se proporcionen al enemigo, en caso de guerra internacional, cualqui
 
 VII.- Porque el concesionario cambie su nacionalidad mexicana;
 
-VIII.- Porque se modifiquen o alteren substancialmente la naturaleza o condiciones en que opere el servicio, el trazo o la ruta de la vía, o los circuitos de las instalaciones, o su ubicación, sin la previa aprobación de la Secretaría de Comunicaciones;
+VIII. Porque se modifiquen o alteren substancialmente la naturaleza o condiciones en que opere el servicio, el trazo o la ruta de la vía, o los circuitos de las instalaciones, o su ubicación, sin la previa aprobación de la Secretaría de Comunicaciones y Transportes;
+
+*Fracción reformada DOF 09-04-2012*
 
 IX.- Porque los concesionarios no paguen la participación que corresponda al Gobierno Federal, en los casos en que así se haya estipulado en las concesiones, o porque se defraude dolosamente al Erario, en la participación, sin perjuicio de la responsabilidad penal a que haya lugar;
 
@@ -363,7 +377,9 @@ XIV.- Por incumplir lo dispuesto en el artículo 127 de esta Ley.
 
 ###### Artículo 30.
 
-El concesionario perderá, a favor de la Nación, en los casos de caducidad por las causas mencionadas en las fracciones I, II, III, IV, VIII, IX, X, XI y XIII del artículo anterior, el importe de la garantía otorgada conforme al artículo 17. Perderá, además, en los casos de las fracciones II, III, IV, VIII, IX, XII y XIII del mismo artículo, una parte de los bienes reversibles, cuyo monto fijará la Secretaría de Comunicaciones y Obras Públicas, de acuerdo con la relación que exista entre el porcentaje de tiempo que haya estado vigente la concesión y el plazo para la reversión final en favor de la Nación, fijado en la concesión respectiva.
+El concesionario perderá, a favor de la Nación, en los casos de caducidad por las causas mencionadas en las fracciones I, II, III, IV, VIII, IX, X, XI y XIII del artículo anterior, el importe de la garantía otorgada conforme al artículo 17. Perderá, además en los casos de las fracciones II, III, IV, VIII, IX, XII y XIII del mismo artículo, una parte de los bienes reversibles, cuyo monto fijará la Secretaría de Comunicaciones y Transportes, de acuerdo con la relación que exista entre el porcentaje de tiempo que haya estado vigente la concesión y el plazo para la reversión final en favor de la Nación, fijado en la concesión respectiva.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 31.
 
@@ -379,11 +395,15 @@ En los casos de caducidad por las causas expresadas en las fracciones V, VI y VI
 
 En los casos de caducidad por las causas expresadas en las fracciones V, VI, y VII del artículo 29, si el Gobierno no considera conveniente hacer por su cuenta la explotación de la vía, procederá, en subasta pública, a la venta de ésta con todos sus bienes muebles e inmuebles, conforme a las bases siguientes:
 
-I.- La Secretaría de Comunicaciones designará peritos que hagan el avalúo de la vía de comunicación con todos sus bienes, el cual servirá de base para el remate;
+I. La Secretaría de Comunicaciones y Transportes designará peritos que hagan el avalúo de la vía de comunicación con todos sus bienes, el cual servirá de base para el remate;
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- Se publicarán edictos convocando para el remate, en el "Diario Oficial" de la Federación y en uno de los periódicos de mayor circulación en el país, tres veces, de diez en diez días;
 
-III.- Las posturas deberán ser aprobadas por la Secretaría de Comunicaciones;
+III. Las posturas deberán ser aprobadas por la Secretaría de Comunicaciones y Transportes;
+
+*Fracción reformada DOF 09-04-2012*
 
 IV.- Para garantizar su postura, los concursantes constituirán antes de la almoneda, en el Banco de México, un depósito en efectivo del diez por ciento del valor de los bienes, conforme al avalúo pericial;
 
@@ -399,7 +419,9 @@ IX.- En todo lo no previsto por este artículo sobre venta en pública subasta, 
 
 ###### Artículo 34.
 
-La caducidad será declarada administrativamente por la Secretaría de Comunicaciones, conforme al procedimiento siguiente:
+La caducidad será declarada administrativamente por la Secretaría de Comunicaciones y Transportes, conforme al procedimiento siguiente:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- La Secretaría hará saber al concesionario los motivos de caducidad que concurran, y le concederá un plazo de quince días para que presente sus pruebas y defensas;
 
@@ -433,21 +455,29 @@ Los permisos serán revocables en la forma y términos que establezcan esta ley 
 
 ###### Artículo 40.
 
-Las vías generales de comunicación se construirán y establecerán con sujeción a lo dispuesto en el artículo 8º de esta ley y a las prevenciones de los reglamentos sobre la materia. La Secretaría de Comunicaciones fijará en cada caso, las condiciones técnicas relacionadas con la seguridad, utilidad especial y eficiencia del servicio que deben satisfacer dichas vías.
+Las vías generales de comunicación se construirán y establecerán con sujeción a lo dispuesto en el artículo 8o. de esta Ley y a las prevenciones de los reglamentos sobre la materia. La Secretaría de Comunicaciones y Transportes fijará en cada caso, las condiciones técnicas relacionadas con la seguridad, utilidad especial y eficiencia del servicio que deben satisfacer dichas vías.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 41.
 
-No podrán ejecutarse trabajos de construcción en las vías generales de comunicación, en sus servicios auxiliares y demás dependencias y accesorios, sin la aprobación previa de la Secretaría de Comunicaciones a los planos, memoria descriptiva y demás documentos relacionados con las obras que tratan de realizarse. Las modificaciones que posteriormente se hagan se someterán igualmente a la aprobación previa de la Secretaría de Comunicaciones.
+No podrán ejecutarse trabajos de construcción en las vías generales de comunicación, en sus servicios auxiliares y demás dependencias y accesorios, sin la aprobación previa de la Secretaría de Comunicaciones y Transportes a los planos, memoria descriptiva y demás documentos relacionados con las obras que tratan de realizarse. Las modificaciones que posteriormente se hagan se someterán igualmente a la aprobación previa de la Secretaría de Comunicaciones y Transportes.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Se exceptuarán de lo dispuesto en el párrafo anterior, los trabajos de urgencia, respecto de los cuales deberá rendirse un informe inmediato posterior, y los de pequeña importancia necesarios para la realización del servicio.
 
-En los casos de este artículo, la Secretaría de la Defensa Nacional asesorará, desde el punto de vista militar, a la Secretaria de Comunicaciones. Igual intervención tendrá la propia Secretaría en lo que se refiere a los caminos que, no siendo vías generales de comunicación, se encuentren dentro de la zona fronteriza de cien kilómetros o en la faja de cincuenta kilómetros a lo largo de las costas.
+En los casos de este artículo, la Secretaría de la Defensa Nacional asesorará, desde el punto de vista militar, a la Secretaría de Comunicaciones y Transportes, igual intervención tendrá la propia Secretaría en lo que se refiere a los caminos que, no siendo vías generales de comunicación, se encuentren dentro de la zona fronteriza de cien kilómetros o en la faja de cincuenta kilómetros a lo largo de las costas.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ###### Artículo 42.
 
-Los cruzamientos de vías generales de comunicación, por otras vías o por otras obras, sólo podrán hacerse por pasos superiores o inferiores, previa aprobación de la Secretaría de Comunicaciones. La misma Secretaría podrá autorizar cruzamientos a nivel cuando las necesidades del servicio así como lo exijan.
+Los cruzamientos de vías generales de comunicación, por otras vías o por otras obras, sólo podrán hacerse por pasos superiores o inferiores, previa aprobación de la Secretaría de Comunicaciones y Transportes. La misma Secretaría podrá autorizar cruzamientos a nivel cuando las necesidades del servicio así lo exijan.
 
-Las obras de construcción, conservación y vigilancia de los cruzamientos, se harán siempre por cuenta del dueño de la vía u obra que cruce a la ya establecida, debiéndose cumplir con los requisitos que, en cada caso, fije la Secretaría de Comunicaciones.
+Las obras de construcción, conservación y vigilancia de los cruzamientos, se harán siempre por cuenta del dueño de la vía u obra que cruce a la ya establecida, debiéndose cumplir con los requisitos que, en cada caso, fije la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 43.
 
@@ -459,25 +489,33 @@ En ningún caso se permitirá la construcción de edificios, líneas de trasmisi
 
 ###### Artículo 45.
 
-Para llevar a cabo corte de árboles, desmontes, rozas, quemas, en las fajas colindantes con los caminos, vías férreas, líneas telegráficas, telefónicas, aeródromos, ríos y canales navegables y flotables, en una extensión de un kilómetro a cada lado del límite del derecho de vía o de las márgenes de los ríos y canales, las empresas de vías generales de comunicación necesitarán, además de llenar los requisitos que establezcan las leyes y reglamentos forestales respectivos, la autorización expresa de la Secretaría de Comunicaciones.
+Para llevar a cabo corte de árboles, desmontes, rozas, quemas, en las fajas colindantes con los caminos, vías férreas, líneas telegráficas, telefónicas, aeródromos, ríos y canales navegables y flotables, en una extensión de un kilómetro a cada lado del límite del derecho de vía o de los márgenes de los ríos y canales, las empresas de vías generales de comunicación necesitarán, además de llenar los requisitos que establezcan las leyes y reglamentos forestales respectivos, la autorización expresa de la Secretaría de Comunicaciones y Transportes.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las empresas que exploten comunicaciones eléctricas, tendrán derecho para desramar los árboles indispensables para evitar que se perjudiquen sus líneas sin necesidad de llenar requisito alguno.
 
 ###### Artículo 46.
 
-Se requerirá autorización previa de la Secretaría de Comunicaciones, en la forma y términos que establezca el reglamento respectivo, para construir obras dentro del derecho de vía de las vías generales de comunicación, o fuera del mismo derecho, cuando se afecte el uso de aquéllas, así como para instalar anuncios a hacer construcciones destinadas a servicios conexos o auxiliares con el transporte.
+Se requerirá autorización previa de la Secretaría de Comunicaciones y Transportes, en la forma y términos que establezca el reglamento respectivo, para construir obras dentro del derecho de vía de las vías generales de comunicación, o fuera del mismo derecho, cuando se afecte el uso de aquéllas, así como para instalar anuncios a hacer construcciones destinadas a servicios conexos o auxiliares con el transporte.
 
-En los terrenos adyacentes a las vías generales de comunicación, hasta en una distancia de cien metros del límite del derecho de vía, no podrán establecerse trabajos de explotación de canteras o cualesquiera obras que requieran el empleo de explosivos o de gases nocivos. También quedan prohibidos, alrededor de los cruceros, en un perímetro de cien metros, toda clase de construcciones, e instalaciones de anuncios. La Secretaría de Comunicaciones, en casos excepcionales, podrá conceder autorizaciones para realizar trabajos de esta índole, exigiendo las garantías y seguridades que estime convenientes.
+En los terrenos adyacentes a las vías generales de comunicación, hasta en una distancia de cien metros del límite del derecho de vía, no podrán establecerse trabajos de explotación de canteras o cualesquiera obras que requieran el empleo de explosivos o de gases nocivos. También quedan prohibidos, alrededor de los cruceros, en un perímetro de cien metros, toda clase de construcciones, e instalaciones de anuncios. La Secretaría de Comunicaciones y Transportes, en casos excepcionales, podrá conceder autorizaciones para realizar trabajos de esta índole, exigiendo las garantías y seguridades que estime convenientes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 47.
 
-Cuando la Secretaría de Comunicaciones, en los casos del artículo 52, ordene la ejecución de obras en las vías generales de comunicación, hará la notificación por oficio certificado, en el que señalará el plazo para efectuarlas. Si éstas no se hicieren dentro del término señalado, la Secretaría formulará el presupuesto respectivo, que servirá de título para cobrar, previamente, el valor de las obras, siguiendo el procedimiento administrativo de ejecución establecido por el Código Fiscal de la Federación, y procederá por sí o por medio de tercera persona a la ejecución de las obras.
+Cuando la Secretaría de Comunicaciones y Transportes, en los casos del artículo 52, ordene la ejecución de obras en las vías generales de comunicación, hará la notificación por oficio certificado, en el que señalará el plazo para efectuarlas. Si éstas no se hicieren dentro del término señalado, la Secretaría formulará el presupuesto respectivo, que servirá de título para cobrar, previamente, el valor de las obras, siguiendo el procedimiento administrativo de ejecución establecido por el Código Fiscal de la Federación y procederá por sí o por medio de tercera persona a la ejecución de las obras.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### CAPITULO VII · Explotación de vías generales de comunicación
 
 ###### Artículo 48.
 
-No deberá explotarse una vía general de comunicación, objeto de concesión o permiso, ni sus servicios conexos, sin que previamente autorice su funcionamiento la Secretaría de Comunicaciones, de acuerdo con las prevenciones reglamentarias.
+No deberá explotarse una vía general de comunicación, objeto de concesión o permiso, ni sus servicios conexos, sin que previamente autorice su funcionamiento la Secretaría de Comunicaciones y Transportes, de acuerdo con las prevenciones reglamentarias.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Llenados los requisitos exigidos para la explotación, se otorgará desde luego la autorización para su funcionamiento.
 
@@ -495,11 +533,15 @@ Al concluir este plazo, si no se han fijado las nuevas tarifas se reanudará la 
 
 ###### Artículo 50.
 
-La explotación de vías generales de comunicación, objeto de concesión o permiso, será hecha conforme a horarios, tarifas y reglas autorizados previamente por la Secretaría de Comunicaciones.
+La explotación de vías generales de comunicación, objeto de Concesión o permiso, será hecha conforme a horarios, tarifas y reglas autorizados previamente por la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 51.
 
-La Secretaría de Comunicaciones está facultada para introducir a las condiciones conforme a las cuales se haga el servicio público en las vías generales de comunicación y medios de transporte ya establecidos o que en lo sucesivo se establezcan, en su calidad de servicios públicos, todas las modalidades que dicta el interés del mismo. En consecuencia, la misma Secretaría de Comunicaciones está autorizada:
+La Secretaría de Comunicaciones y Transportes está facultada para introducir a las condiciones conforme a las cuales se haga el servicio público en las vías generales de comunicación y medios de transporte ya establecidos o que en lo sucesivo se establezcan, en su calidad de servicios públicos, todas las modalidades que dicta el interés del mismo. En consecuencia, la Secretaría de Comunicaciones y Transportes está autorizada:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Para ordenar, de acuerdo con las posibilidades económicas de las empresas, que se lleven a cabo en las vías de comunicación y medios de transporte, sus servicios auxiliares, sus dependencias y accesorios, las obras de construcción, de reparación y de conservación que sean necesarias para la mayor seguridad del público.
 
@@ -513,7 +555,9 @@ V.- Para obligar a las empresas de transportes a que reformen y mejoren los sist
 
 ###### Artículo 52.
 
-Los concesionarios o permisionarios que exploten vías generales de comunicación y medios de transporte podrán, con la previa aprobación de la Secretaría de Comunicaciones y sujetos a las restricciones que establece esta ley:
+Los concesionarios o permisionarios que exploten vías generales de comunicación y medios de transporte podrán, con la previa aprobación de la Secretaría de Comunicaciones y Transportes y sujetos a las restricciones que establece esta Ley:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Celebrar todos los contratos directamente relacionados con los objetos de la concesión o permiso, los que no surtirán efectos mientras no se llene el requisito de aprobación.
 
@@ -521,21 +565,29 @@ Tratándose del servicio normal que las empresas de vías deben prestar al públ
 
 II.- Explotar sus líneas en combinación con otra u otras empresas nacionales u extranjeras. Se entiende que existe combinación, cuando de común acuerdo establecen horarios, itinerarios, tarifas unidas o combinadas, expidan documentos directos, intercambien sus equipos, o ejecuten otros actos análogos con ese fin, y
 
-III.- Establecer en beneficio de los usuarios, con las condiciones y limitaciones que la Secretaría de Comunicaciones determine, todos aquellos servicios y facilidades que, sin ser indispensables para la comunicación o el transporte, sean incidentales o conexos con el mismo. Para estos servicios los concesionarios o permisionarios no disfrutarán de las franquicias que concede la presente ley, con excepción de la de carros-dormitorios.
+III. Establecer en beneficio de los usuarios, con las condiciones y limitaciones que la Secretaría de Comunicaciones y Transportes determine, todos aquellos servicios y facilidades que, sin ser indispensables para la comunicación o el transporte, sean incidentales o conexos con el mismo. Para estos servicios los concesionarios o permisionarios no disfrutarán de las franquicias que concede la presente Ley, con excepción de la de carros-dormitorios.
+
+*Fracción reformada DOF 09-04-2012*
 
 ###### Artículo 53.
 
-Los concesionarios y permisionarios de vías generales de comunicación y medios de transporte tienen la obligación de enlazar sus vías, líneas o instalaciones con las de otras empresas y con las del Gobierno Federal, así como de combinar sus servicios con los de aquéllas y con los de éste, cuando el interés público lo exija y siempre que a juicio de la Secretaría de Comunicaciones se reúnan los requisitos técnicos necesarios para que el servicio sea eficiente. La Secretaría de Comunicaciones fijará en cada caso las bases conforme a las cuales deberán enlazarse las vías, líneas o instalaciones y hacerse el servicio combinado, oyendo previamente a los afectados.
+Los concesionarios y permisionarios de vías generales de comunicación y medios de transporte tienen la obligación de enlazar sus vías, líneas o instalaciones con las de otras empresas y con las del Gobierno Federal, así como de combinar sus servicios con los de aquéllas y con los de éste, cuando el interés público lo exija y siempre que a juicio de la Secretaría de Comunicaciones y Transportes se reúnan los requisitos técnicos necesarios para que el servicio sea eficiente. La Secretaría de Comunicaciones y Transportes fijará en cada caso las bases conforme a las cuales deberán enlazarse las vías, líneas o instalaciones y hacerse el servicio combinado, oyendo previamente a los afectados.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 54.
 
-Las empresas de vías generales de comunicación podrán explotar sus servicios o parte de ellos, conjuntamente con otra u otras empresas nacionales o extranjeras, no comprendidas en las disposiciones de esta ley, celebrando al efecto los arreglos o convenios necesarios que se someterán a la previa aprobación de la Secretaría de Comunicaciones.
+Las empresas de vías generales de comunicación podrán explotar sus servicios o parte de ellos, conjuntamente con otra u otras empresas nacionales o extranjeras, no comprendidas en las disposiciones de esta Ley, celebrando al efecto los arreglos o convenios necesarios que se someterán a la previa aprobación de la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 55.
 
 Las tarifas para el cobro de los servicios de las empresas porteadoras, comprenderán las cuotas y las condiciones conforme a las cuales deberán aplicarse, y estarán sujetas a las reglas siguientes:
 
-I.- Las tarifas y los elementos de su aplicación, como tablas de distancias, clasificaciones de efectos, tablas de mermas, etc., serán formuladas por las empresas y sometidas a la Secretaría de Comunicaciones, quien las aprobará, siempre que se encuentren de acuerdo con los preceptos de esta Ley, de su reglamento y de las concesiones respectivas.
+I. Las tarifas y los elementos de su aplicación, como tablas de distancias, clasificaciones de efectos, tablas de mermas, etc., serán formuladas por las empresas y sometidas a la Secretaría de Comunicaciones y Transportes, quien las aprobará, siempre que se encuentren de acuerdo con los preceptos de esta Ley, de su reglamento y de las concesiones respectivas.
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- Las tarifas se formularán y aplicarán observando perfecta igualdad de tratamiento, excepto en los casos en que esta ley autorice lo contrario.
 
@@ -545,11 +597,15 @@ III.- Las tarifas y sus modificaciones entrarán en vigor una vez aprobadas o re
 
 Cuando se trate de tarifas unidas con líneas extranjeras, la Secretaría, de acuerdo con las empresas, modificarán los plazos señalados en el párrafo anterior.
 
-IV.- Las tarifas de competencia se formularán siempre que no sean a base de pérdida directa por la explotación en el tramo de la competencia. La Secretaría de Comunicaciones determinará, en cada caso, cuáles son los puntos o zonas de competencia.
+IV. Las tarifas de competencia se formularán siempre que no sean a base de pérdida directa por la explotación en el tramo de la competencia. La Secretaría de Comunicaciones y Transportes determinará, en cada caso, cuáles son los puntos o zonas de competencia.
 
-V.- Las tarifas estarán en vigor durante el período que las mismas indiquen. Si no lo expresan, regirán hasta la fecha que fije el documento por el cual se les cancele o modifique.
+*Fracción reformada DOF 09-04-2012*
 
-Todas las tarifas, ya sea que señalen o no el término de su vigencia, estarán sujetas a ser revisadas, modificadas o canceladas, en los términos que ordene la Secretaría de Comunicaciones de conformidad con esta ley y su reglamento.
+V. Las tarifas estarán en vigor durante el período que las mismas indiquen. Si no lo expresan, regirán hasta la fecha que fije el documento por el cual se les cancele o modifique.
+
+Todas las tarifas, ya sea que señalen o no el término de su vigencia, estarán sujetas a ser revisadas, modificadas o canceladas, en los términos que ordene la Secretaría de Comunicaciones y Transportes de conformidad con esta Ley y su reglamento.
+
+*Fracción reformada DOF 09-04-2012*
 
 VI.- Las clasificación de efectos será uniforme para cada sistema de transportes en las zonas que fije la Secretaría y se formulará de acuerdo con lo que se determine en el Reglamento.
 
@@ -597,17 +653,19 @@ III.- Las tarifas transitorias de pasajeros en viajes de recreo;
 
 IV.- Las tarifas reducidas cuando se trate de una extensión kilométrica que el pasajero podrá recorrer en cualquier dirección, en determinado período de tiempo o con el carácter de abonos.
 
-V.- El transporte o cuotas reducidas, de efectos de primera necesidad a los lugares donde sean indispensables por causa de calamidad pública, por carestía proveniente de maniobras de especulación comercial y de otros motivos de interés general que lo ameriten, a juicio de la Secretaría de la Economía Nacional.
+V. El transporte o cuotas reducidas, de efectos de primera necesidad a los lugares donde sean indispensables por causa de calamidad pública, por carestía proveniente de maniobras de especulación comercial y de otros motivos de interés general que lo ameriten, a juicio de la Secretaría de Economía;
+
+*Fracción reformada DOF 09-04-2012*
 
 VI.- El transporte de mercancías y personas hacia regiones pobres o poca pobladas, pero susceptibles de convertirse en centros de producción y de trabajo, a juicio del Ejecutivo Federal;
 
 VII.- Las tarifas para servicios especiales, tales como carga o descarga, transbordo, almacenaje, limpia, demoras, arrastres, alquileres de carros, trenes y coches especiales, coches salones, dormitorios y comedores, exceso de equipaje, transporte de artículos inflamables y explosivos y para aquéllos efectos y objetos que no pudiendo sujetarse a peso o medida, debido a su naturaleza, tengan que pagar fletes distintos a los de la tarifa general, como transporte de cadáveres y otros, y
 
-VIII.- Tarifas reducidas a base de por cientos de la general para el transporte de mercancías destinadas a la exportación, consumo fronterizo, cabotaje de entrada y salida o de competencia de mercados, exclusivamente en los casos excepcionales que autorice la Secretaría de Comunicaciones y Obras Públicas, de acuerdo con el estudio y opinión respectivos de la Secretaría de la Economía Nacional.
+VIII. Tarifas reducidas a base de por cientos de la general para el transporte de mercancías destinadas a la exportación, consumo fronterizo, cabotaje de entrada y salida o de competencia de mercados, exclusivamente en los casos excepcionales que autorice la Secretaría de Comunicaciones y Transportes, de acuerdo con el estudio y opinión respectivos de la Secretaría de Economía.
 
-Las tarifas especiales a que se refiere este artículo, sólo podrán ser canceladas por disposición de la Secretaría de Comunicaciones o mediante la autorización de esta, cuando así lo juzgue conveniente.
+Las tarifas especiales a que se refiere este artículo, solo podrán ser canceladas por disposición de la Secretaría de Comunicaciones y Transportes o mediante la autorización de esta, cuando así lo juzgue conveniente.
 
-*Fracción reformada DOF 20-08-1941*
+*Fracción reformada DOF 20-08-1941, 09-04-2012*
 
 ###### Artículo 59.
 
@@ -621,19 +679,27 @@ Las tarifas a que se refiere el artículo anterior, expresarán siempre el térm
 
 El precio de un servicio determinado, en las mismas condiciones, no podrá ser igual ni menor para una distancia más larga que para una más corta, excepto en los casos siguientes:
 
-I.- Los expresamente señalados en esta ley y sus reglamentos, en los términos y condiciones que los mismos determinen y, en su defecto, de acuerdo con lo que disponga la Secretaría de Comunicaciones, y
+I. Los expresamente señalados en esta Ley y sus reglamentos, en los términos y condiciones que los mismos determinen y, en su defecto, determine la Secretaría de Comunicaciones y Transportes, y
 
-II.- El de transporte y otros servicios a distancias menores de la mínima que autoricen las concesiones o la que, en su defecto, determine la Secretaría de Comunicaciones.
+*Fracción reformada DOF 09-04-2012*
 
-Para ello se tomarán como fijas las cuotas que correspondan a dichas distancias mínimas o bien el cobro mínimo que autorice la Secretaría de Comunicaciones.
+II. El de transporte y otros servicios a distancias menores de la mínima que autoricen las concesiones o la que, en su defecto, determine la Secretaría de Comunicaciones y Transportes.
+
+Para ello se tomarán como fijas las cuotas que correspondan a dichas distancias mínimas o bien el cobro mínimo que autorice la Secretaría de Comunicaciones y Transportes.
+
+*Fracción reformada DOF 09-04-2012*
 
 ###### Artículo 62.
 
-Desde el momento en que una empresa de vías generales de comunicación o medios de transporte haya sido autorizada para poner sus líneas, instalaciones o vehículos en explotación y hayan sido aprobados sus horarios y tarifas, no podrán rehusarse a prestar el servicio correspondiente, cuando se satisfagan las condiciones de esta ley y sus reglamentos, salvo cuando la Secretaría de Comunicaciones disponga lo contrario en cumplimiento de alguna otra disposición legal, o a petición fundada de las mismas empresas.
+Desde el momento en que una empresa de vías generales de comunicación o medios de transporte haya sido autorizada para poner sus líneas, instalaciones o vehículos en explotación y hayan sido aprobados sus horarios y tarifas, no podrán rehusarse a prestar el servicio correspondiente, cuando se satisfagan las condiciones de esta Ley y sus reglamentos, salvo cuando la Secretaría de Comunicaciones y Transportes disponga lo contrario en cumplimiento de alguna otra disposición legal, o a petición fundada de las mismas empresas.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 63.
 
-Los servicios públicos que presten las empresas de vías generales de comunicación, se proporcionarán por el orden en que sean solicitados y sólo podrá alterarse ese orden en los casos en que lo autorice esta ley o sus reglamentos o cuando por razones de interés público sea necesario que así se haga, a juicio de la Secretaría de Comunicaciones.
+Los servicios públicos que presten las empresas de vías generales de comunicación se proporcionarán por el orden en que sean solicitados y solo podrá alterarse ese orden en los casos en que lo autorice esta Ley o sus reglamentos o cuando por razones de interés público sea necesario que así se haga, a juicio de la Secretaría de Comunicaciones y Transportes.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Para los efectos de este artículo, las empresas de transporte llevarán un registro de los pedimentos, con objeto de suministrar los vehículos vacíos por el orden en que se reciban las solicitudes respectivas.
 
@@ -643,7 +709,9 @@ Las empresas de transportes están obligadas a suministrar oportuna y preferente
 
 ###### Artículo 65.
 
-Ninguna autoridad administrativa podrá impedir o dificultar el cumplimiento de las obligaciones relativas a la ejecución de los servicios públicos que esta ley y sus reglamentos imponen a las empresas de vías generales de comunicación, ni limitar la jurisdicción de la Secretaría de Comunicaciones en esta materia, excepto en los casos a que se refiere el Código Sanitario vigente, cuando se trate de la acción extraordinaria que en materia de salubridad debe ejercer el propio Departamento.
+Ninguna autoridad administrativa podrá impedir o dificultar el cumplimiento de las obligaciones relativas a la ejecución de los servicios públicos que esta Ley y sus reglamentos imponen a las empresas de vías generales de comunicación, ni limitar la jurisdicción de la Secretaría de Comunicaciones y Transportes en esta materia, excepto en los casos a que se refiere el Código Sanitario vigente, cuando se trate de la acción extraordinaria que en materia de salubridad debe ejercer el propio Departamento.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 66.
 
@@ -657,7 +725,9 @@ Si el solicitante de un servicio de transporte o comunicación, no expresara la 
 
 ###### Artículo 68.
 
-Las empresas que conforme a los artículos 52, 53 y 54 exploten sus líneas en combinación con otras nacionales o extranjeras, expedirán tarifas unidas, cuyas cuotas para las empresas nacionales no serán mayores que la suma de las que cada una de las empresas cobraría si hiciera el servicio independientemente. Se exceptúan las empresas que de acuerdo con el artículo 54 presten servicio urbano o suburbano de comunicación. En este caso la tarifa será la que apruebe la Secretaría de Comunicaciones.
+Las empresas que conforme a los artículos 52, 53 y 54 exploten sus líneas en combinación con otras nacionales o extranjeras, expedirán tarifas unidas, cuyas cuotas para las empresas nacionales no serán mayores que la suma de las que cada una de las empresas cobraría si hiciera el servicio independientemente. Se exceptúan las empresas que de acuerdo con el artículo 54 presten servicio urbano o suburbano de comunicación. En este caso la tarifa será la que apruebe la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 69.
 
@@ -671,7 +741,9 @@ En cualquiera de los casos a que se contraen las fracciones anteriores, es condi
 
 ###### Artículo 70.
 
-En las estaciones y oficinas de las vías generales de comunicación, deberá haber siempre, a disposición del público, para su consulta gratuita y para su venta, al precio que con aprobación de la Secretaría de Comunicaciones fijen las empresas, ejemplares de las tarifas y elementos de su aplicación.
+En las estaciones y oficinas de las vías generales de comunicación, deberá haber siempre, a disposición del público, para su consulta gratuita y para su venta, al precio que con aprobación de la Secretaría de Comunicaciones y Transportes fijen las empresas, ejemplares de las tarifas y elementos de su aplicación.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 71.
 
@@ -719,7 +791,9 @@ II.- Cuando el remitente declare una mercancía diferente y de valor superior a 
 
 ###### Artículo 73.
 
-La Secretaría de Comunicaciones, en los términos del reglamento respectivo y oyendo a las empresas, fijará la responsabilidad de las mismas por la pérdida o avería de los bultos de equipaje con valor no declarado.
+La Secretaría de Comunicaciones y Transportes, en los términos del reglamento respectivo y oyendo a las empresas, fijará la responsabilidad de las mismas por la pérdida o avería de los bultos de equipaje con valor no declarado.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las empresas no tienen obligación de transportar como equipaje libre de porte el que se les entregue con valor declarado.
 
@@ -759,7 +833,9 @@ Lo dispuesto en este artículo no priva al remitente y al tenedor de la carta de
 
 ###### Artículo 79.
 
-La Secretaría de Comunicaciones determinará las formalidades que deban observarse en las vías generales de comunicación para la carga, descarga y transporte de las mercancías en tránsito por el territorio de la República. Cuando la aplicación de las leyes fiscales de la Federación o el control de los impuestos federales así lo requiera, la Secretaría de Hacienda y Crédito Público, de acuerdo con la de Comunicaciones, podrá asimismo, establecer requisitos y formalidades especiales para la carga, descarga y transporte de mercancías, y fijar las sanciones aplicables a las empresas.
+La Secretaría de Comunicaciones y Transportes determinará las formalidades que deban observarse en las vías generales de comunicación para la carga, descarga y transporte de las mercancías en tránsito por el territorio de la República. Cuando la aplicación de las leyes fiscales de la Federación o el control de los impuestos federales así lo requiera, la Secretaría de Hacienda y Crédito Público, de acuerdo con la de Comunicaciones y Transportes, podrá asimismo, establecer requisitos y formalidades especiales para la carga, descarga y transporte de mercancías, y fijar las sanciones aplicables a las empresas.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 80.
 
@@ -795,7 +871,9 @@ En el reglamento se fijarán los términos de duración de los transportes, pasa
 
 ###### Artículo 86.
 
-Las bases constitutivas de las sociedades que exploten vías generales de comunicación, los estatutos y reglamentos de sus relaciones con el público, se someterán a la aprobación de la Secretaría de Comunicaciones. Sin este requisito, no podrán surtir efecto alguno, por lo que se refiere a la explotación de la vía de que se trata.
+Las bases constitutivas de las sociedades que exploten vías generales de comunicación, los estatutos y reglamentos de sus relaciones con el público, se someterán a la aprobación de la Secretaría de Comunicaciones y Transportes. Sin este requisito, no podrán surtir efecto alguno, por lo que se refiere a la explotación de la vía de que se trata.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 87.
 
@@ -859,7 +937,9 @@ Los acreedores hipotecarios no tienen derecho para impedir o estorbar la explota
 
 ###### Artículo 96.
 
-La empresa estará obligada a poner en conocimiento de la Secretaría de Comunicaciones todos los actos y contratos que pretenda ejecutar en ejercicio de los derechos que le confieren los dos artículos anteriores.
+La empresa estará obligada a poner en conocimiento de la Secretaría de Comunicaciones y Transportes todos los actos y contratos que pretenda ejecutar en ejercicio de los derechos que le confieren los dos artículos anteriores.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 97.
 
@@ -875,7 +955,9 @@ La empresa estará obligada a poner en conocimiento de la Secretaría de Comunic
 
 ###### Artículo 99.
 
-Toda persona o empresa que explote vías generales de comunicación o medios de transporte, tiene la obligación de hacer saber a la Secretaría de Comunicaciones sus cambios de domicilio.
+Toda persona o empresa que explote vías generales de comunicación o medios de transporte, tiene la obligación de hacer saber a la Secretaría de Comunicaciones y Transportes sus cambios de domicilio.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las notificaciones que hayan de hacerse a empresas que no tengan apoderado o del cual se desconozca el domicilio, se tendrán por legalmente hechas, publicándolas una sola vez en el "Diario Oficial", sin perjuicio de las sanciones que correspondan conforme a esta ley.
 
@@ -929,7 +1011,9 @@ El Gobierno Federal podrá establecer, dentro del derecho de vía de las vías g
 
 ###### Artículo 108.
 
-Las empresas de ferrocarriles estarán obligadas a permitir que transiten gratuitamente sobre sus vías los vehículos ligeros que fueren necesarios para los servicios de vigilancia, inspección y conservación, de la Secretaría de Comunicaciones, o para transportes urgentes de la misma dependencia, los cuales serán manejados por personal de la propia Secretaría, el que deberá acatar, en todo caso, las disposiciones de los reglamentos respectivos.
+Las empresas de ferrocarriles estarán obligadas a permitir que transiten gratuitamente sobre sus vías los vehículos ligeros que fueren necesarios para los servicios de vigilancia, inspección y conservación, de la Secretaría de Comunicaciones y Transportes, o para transportes urgentes de la misma dependencia, los cuales serán manejados por personal de la propia Secretaría, el que deberá acatar, en todo caso, las disposiciones de los reglamentos respectivos.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 109.
 
@@ -991,9 +1075,11 @@ Compete al Gobierno Federal, a través de la Secretaría de Comunicaciones y Tra
 
 La franquicia para viajar gratuitamente en los vehículos de las empresas de vías generales de comunicación y medios de transporte, se sujetará a las reglas siguientes:
 
-I.- Todos los concesionarios están obligados a transportar en sus vehículos a los inspectores de vías generales de comunicación de la Secretaría de Comunicaciones que acrediten ese carácter por medio de la credencial respectiva, aun cuando el viaje se haga en vías distintas de aquella en la cual ejerzan sus funciones. De la misma franquicia gozarán los visitadores e inspectores del servicio de Correos y Telégrafos, los trabajadores de ese ramo que viajen en comisión del servicio, así como los directores de construcciones de líneas férreas, telefónicas, telegráficas y de obras marítimas que se lleven a cabo por el Gobierno Federal. Las credenciales citadas deberán autorizarse, en todo caso, por la Secretaría de Comunicaciones y Obras Públicas o por el funcionario que ella autorice expresamente para hacerlo.
+I.- Todos los concesionarios están obligados a transportar en sus vehículos a los inspectores de vías generales de comunicación de la Secretaría de Comunicaciones y Transportes que acrediten ese carácter por medio de la credencial respectiva, aún cuando el viaje se haga en vías distintas de aquella en la cual ejerzan sus funciones. De la misma franquicia gozarán los visitadores o inspectores del servicio de Correos y Telégrafos, los trabajadores de ese ramo que viajen en comisión del servicio, así como los directores de construcciones de líneas férreas, telefónicas, telegráficas y de obras marítimas que se lleven a cabo por el Gobierno Federal. Las credenciales citadas deberán autorizarse, en todo caso, por la Secretaría de Comunicaciones y Transportes o por el funcionario que ella autorice expresamente para hacerlo.
 
-Las franquicias a que se refiere este artículo, no comprenderán las de viajar en los carros dormitorios de las empresas ferrocarrileras. Tratándose de compañías de navegación aérea, la obligación se limitará al transporte libre de pasaje, de cinco inspectores como máximo, al mes, en cada empresas y previo aviso dado por la Secretaría de Comunicaciones. Los inspectores de ferrocarriles a que se refiere el artículo 131 tendrán derecho a ocupar camas y asiento en los carros dormitorios de las líneas ferrocarrileras, y
+Las franquicias a que se refiere este artículo, no comprenderán las de viajar en los carros dormitorios de las empresas ferrocarrileras. Tratándose de compañías de navegación aérea, la obligación se limitará al transporte libre de pasaje, de cinco inspectores como máximo, al mes, en cada empresa y previo aviso dado por la Secretaría de Comunicaciones y Transportes. Los inspectores de ferrocarriles a que se refiere el artículo 131 tendrán derecho a ocupar camas y asiento en los carros dormitorios de las líneas ferrocarrileras, y
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- Las empresas que exploten tranvías o autotransportes de concesión federal, están obligadas a admitir, libres de pasaje, a los mensajeros, carteros y a los miembros de la policía federal y del Distrito Federal que viajen en el desempeño de sus servicios, de acuerdo con las disposiciones reglamentarias. Las empresas que exploten servicios de comunicaciones eléctricas, incluyendo a la red nacional, estarán obligados a conceder franquicias a los inspectores de vías generales de comunicación para asuntos del servicio, con derecho a usar clave, y con las limitaciones que fije el reglamento.
 
@@ -1007,31 +1093,41 @@ Las empresas que exploten vías generales de comunicación presentarán a la Sec
 
 ###### Artículo 121.
 
-Las empresas de vías generales de comunicación están obligadas igualmente a proporcionar a los inspectores de la Secretaría de Comunicaciones y Obras Públicas debidamente acreditados, todos los informes o datos que sean necesarios para llenar su cometido; a mostrarles planos, expedientes, estudios, guías, libros de actas, de contabilidad, auxiliares y todos los documentos concernientes a la situación material, económica y financiera de esas empresas, sin limitación ni restricción alguna, así como a darles acceso a sus oficinas, almacenes, bodegas, talleres y demás dependencias. Todos los datos que los inspectores obtengan serán estrictamente confidenciales y sólo los darán a conocer a la propia Secretaría de Comunicaciones.
+Las empresas de vías generales de comunicación están obligadas igualmente a proporcionar a los inspectores de la Secretaría de Comunicaciones y Transportes debidamente acreditados, todos los informes o datos que sean necesarios para llenar su cometido; a mostrarles planos, expedientes, estudios, guías, libros de actas, de contabilidad, auxiliares y todos los documentos concernientes a la situación material, económica y financiera de esas empresas, sin limitación ni restricción alguna, así como a darles acceso a sus oficinas, almacenes, bodegas, talleres y demás dependencias. Todos los datos que los inspectores obtengan serán estrictamente confidenciales y sólo los darán a conocer a la propia Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 122.
 
-Se prohibe estrictamente a las empresas de vías generales de comunicaciones y medios de transporte, así como a las Oficinas de Correos y Telégrafos, proporcionar a persona alguna o a autoridades distintas de la Secretarías de Comunicaciones, de Hacienda y Crédito Público, de la Economía Nacional y de las Judiciales o del Trabajo competentes, datos relativos a la explotación de dichas empresas, a las mercancías que transporten y sus destinos, y a las correspondencias, postal y telegráfica cuando se trate de los servicios de las oficinas de Correos y Telégrafos, a menos de que la Secretaría de Comunicaciones las autorice expresamente.
+Se prohíbe estrictamente a las empresas de vías generales de comunicaciones y medios de transporte, así como a las Oficinas de Correos y Telégrafos, proporcionar a persona alguna o a autoridades distintas de las Secretarías de Comunicaciones y Transportes, de Hacienda y Crédito Público, de Economía y de las Judiciales o del Trabajo y Previsión Social competentes, datos relativos a la explotación de dichas empresas, a las mercancías que transporten y sus destinos, y a las correspondencias, postal y telegráfica cuando se trate de los servicios de las oficinas de Correos y Telégrafos, a menos de que la Secretaría de Comunicaciones y Transportes las autorice expresamente.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 123.
 
-Los concesionarios de Vías Generales de Comunicación, contribuirán para los gastos de servicio de Inspección, con la cantidad que se determine en las concesiones respectivas y cuando en estas no se haya determinado, será fijada por la Secretaría de Comunicaciones.
+Los concesionarios de Vías Generales de Comunicación, contribuirán para los gastos de servicio de Inspección, con la cantidad que se determine en las concesiones respectivas y cuando en estas no se haya determinado, será fijada por la Secretaría de Comunicaciones y Transportes.
 
-*Artículo reformado DOF 17-06-1940*
+*Artículo reformado DOF 17-06-1940, 09-04-2012*
 
 #### CAPITULO XI · Reglas generales
 
 ###### Artículo 124.
 
-Las maniobras de carga, descarga, estiba, desestiba, alijo, acarreo, almacenaje y transbordo que se ejecuten en las zonas federales, se considerarán como actividades conexas con las vías generales de comunicación. En consecuencia, para realizarlas se requerirá permiso de la Secretaría de Comunicaciones y Obras Públicas.
+Las maniobras de carga, descarga, estiba, desestiba, alijo, acarreo, almacenaje y transbordo que se ejecuten en las zonas federales, se considerarán como actividades conexas con las vías generales de comunicación. En consecuencia, para realizarlas se requerirá permiso de la Secretaría de Comunicaciones y Transportes.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Los titulares de los permisos para la ejecución de maniobras de servicio público quedarán sujetos a la jurisdicción de la propia Secretaría en lo que se refiere a la clasificación de efectos, responsabilidades por demora, pérdidas, mermas y averías y, en general, para todo lo relativo a sus relaciones con el público. Quedarán sujetos, asimismo, a las disposiciones sobre tarifas y demás aplicables del libro primero de esta ley.
 
-La Secretaría de Comunicaciones y Obras Públicas expedirá los permisos a que se refiere el párrafo anterior, preferentemente a empresas individuales o colectivas constituídas por agentes aduanales, comisionistas, agentes consignatarios, armadores, agentes navieros o grupos de trabajadores, cualquiera que sea el tipo de organización legal que adopten.
+La Secretaría de Comunicaciones y Transportes expedirá los permisos a que se refiere el párrafo anterior, preferentemente a empresas individuales o colectivas constituidas por agentes aduanales, comisionistas, agentes consignatarios, armadores, agentes navieros o grupos de trabajadores, cualquiera que sea el tipo de organización legal que adopten.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las relaciones entre los permisionarios del servicio público de maniobras con sus trabajadores se regirán, en su caso, por las disposiciones de la Ley Federal del Trabajo.
 
-Los permisos para la ejecución de maniobras de servicio particular se otorgarán a quienes pretendan mover sus propias mercancías o efectos. Las relaciones de estos permisionarios en las agrupaciones o con los trabajadores que ejecuten las labores a que se refiere este artículo, se regirán por la Ley Federal de Trabajo. La Secretaría de Comunicaciones y Obras Públicas antes de expedir estos permisos deberá oír a las agrupaciones o trabajadores que pudiera resultar afectados.
+Los permisos para la ejecución de maniobras de servicio particular se otorgarán a quienes pretendan mover sus propias mercancías o efectos. Las relaciones de estos permisionarios en las agrupaciones o con los trabajadores que ejecuten las labores a que se refiere este artículo, se regirán por la Ley Federal del Trabajo. La Secretaría de Comunicaciones y Transportes antes de expedir estos permisos deberá oír a las agrupaciones o trabajadores que pudieran resultar afectados.
+
+*Párrafo reformado DOF 09-04-2012*
 
 *Artículo reformado DOF 14-03-1946, 05-01-1951*
 
@@ -2703,7 +2799,9 @@ Artículo derogado DOF19-07-1993, 04-01-1994
 
 ###### Artículo 371.
 
-La Secretaría de Comunicaciones llevará un registro que se denominará Registro Aeronáutico Mexicano en el cual se inscribirán:
+La Secretaría de Comunicaciones y Transportes llevará un registro que se denominará Registro Aeronáutico Mexicano en el cual se inscribirán:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Los títulos por los cuales se adquiera, transmita, modifique, grave o extinga el dominio, los demás derechos reales o la posesión, así como los arrendamientos o alquileres sobre:
 
@@ -2817,21 +2915,29 @@ IV.- A las comunicaciones que señalen los reglamentos especiales.
 
 ###### Artículo 385.
 
-Toda instalación eléctrica, aun cuando no esté destinada a la Comunicación, se sujetará a las disposiciones que dicte la Secretaría de Comunicaciones para evitar perturbaciones a la comunicación por radio.
+Toda instalación eléctrica, aún cuando no esté destinada a la Comunicación, se sujetará a las disposiciones que dicte la Secretaría de Comunicaciones y Transportes para evitar perturbaciones a la comunicación por radio.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### CAPITULO II · De la Red Nacional
 
 ###### Artículo 386.
 
-La Red Nacional está integrada por las instalaciones de comunicación eléctrica pertenecientes a la Federación y destinadas al servicio público. Son servicios de dicha red la expedición de telegramas, giros, la transmisión de conferencias, cotizaciones mercantiles, comunicaciones telegráficas y demás servicios especiales que señalen los reglamentos. Las cuotas por servicios de la Red Nacional, cuando éstos no sean los que el artículo 11 de esta Ley reserva exclusivamente al Gobierno Federal, no podrán ser inferiores a las cuotas aprobadas por la Secretaría de Comunicaciones para Servicios semejantes prestados por empresas privadas.
+La Red Nacional está integrada por las instalaciones de comunicación eléctrica pertenecientes a la Federación y destinadas al servicio público. Son servicios de dicha red la expedición de telegramas, giros, la transmisión de conferencias, cotizaciones mercantiles, comunicaciones telegráficas y demás servicios especiales que señalen los reglamentos. Las cuotas por servicios de la Red Nacional, cuando éstos no sean los que el artículo 11 de esta Ley reserva exclusivamente al Gobierno Federal, no podrán ser inferiores a las cuotas aprobadas por la Secretaría de Comunicaciones y Transportes para servicios semejantes prestados por empresas privadas.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 387.
 
-La Secretaría de Comunicaciones, para los servicios de la Red Nacional, tendrá facultad de ocupar con sus líneas los terrenos, edificios y construcciones de propiedad federal, así como los de los Estados y Municipios, previo acuerdo con los mismos. Tratándose de propiedades particulares y en caso de no llegarse a un arreglo, se procederá de acuerdo con lo que previene el Capítulo IV del Libro Primero de esta Ley. La Secretaría tendrá asimismo derecho para mandar desramar o derribar los árboles que juzgue indispensables, a fin de evitar que perjudiquen a las comunicaciones eléctricas de propiedad federal. Las autoridades de la República están obligadas, en la esfera de sus atribuciones, a prestar las facilidades necesarias al personal dependiente de la Dirección General de Correos y Telégrafos para la conservación y reparación de las líneas de la Red Nacional.
+La Secretaría de Comunicaciones y Transportes, para los servicios de la Red Nacional, tendrá facultad de ocupar con sus líneas los terrenos, edificios y construcciones de propiedad federal, así como los de los Estados y Municipios, previo acuerdo con los mismos. Tratándose de propiedades particulares y en caso de no llegarse a un arreglo, se procederá de acuerdo con lo que previene el Capítulo IV del Libro Primero de esta Ley. La Secretaría tendrá asimismo derecho para mandar desramar o derribar los árboles que juzgue indispensables, a fin de evitar que perjudiquen a las comunicaciones eléctricas de propiedad federal. Las autoridades de la República están obligadas, en la esfera de sus atribuciones, a prestar las facilidades necesarias al personal dependiente de la Dirección General de Correos y Telégrafos para la conservación y reparación de las líneas de la Red Nacional.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 388.
 
-La Secretaría de Comunicaciones podrá ordenar que sean modificadas en su altura o cambiadas de trazo o de lugar en los trayectos indispensables, las líneas de señales o ministradores que obstruccionen la buena comunicación de la Red Nacional y el normal funcionamiento de las demás instalaciones eléctricas, así como señalar a las empresas y propietarios de aquéllas un plazo prudente para la ejecución de los trabajos; en la inteligencia de que la misma Secretaría podrá mandar efectuar dichos cambios por cuenta de las empresas o propietarios, en caso de no ser ejecutados dentro de los plazos señalados, conforme a lo dispuesto en el artículo 47.
+La Secretaría de Comunicaciones y Transportes podrá ordenar que sean modificadas en su altura o cambiadas de trazo o de lugar en los trayectos indispensables, las líneas de señales o ministradores que obstruccionen la buena comunicación de la Red Nacional y el normal funcionamiento de las demás instalaciones eléctricas, así como señalar a las empresas y propietarios de aquéllas un plazo prudente para la ejecución de los trabajos; en la inteligencia de que la misma Secretaría podrá mandar efectuar dichos cambios por cuenta de las empresas o propietarios, en caso de no ser ejecutados dentro de los plazos señalados, conforme a lo dispuesto en el artículo 47.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 389.
 
@@ -3009,13 +3115,17 @@ Toda embarcación de más de quinientas toneladas de registro bruto y las de cua
 
 ###### Artículo 417.
 
-No se permitirá la salida de embarcaciones o aeronaves que conforme al artículo anterior deban estar provistas de instalaciones de radiocomunicación, si carecen de ella o si el funcionamiento de las mismas fuera deficiente, a juicio de los inspectores de la Secretaría de Comunicaciones, o si no conducen a bordo los operadores necesarios.
+No se permitirá la salida de embarcaciones o aeronaves que conforme al artículo anterior deben estar provistas de instalaciones de radiocomunicación, si carecen de ella o si el funcionamiento de las mismas fuera deficiente, a juicio de los inspectores de la Secretaría de Comunicaciones y Transportes, o si no conducen a bordo los operadores necesarios.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 418.
 
 El servicio de correspondencia sujeto a tarifas que procedan de las estaciones de a bordo o que se destine a ellas, se regirá por las disposiciones de las Convenciones Internacionales respectivas en las que haya tomado parte el Gobierno Mexicano.
 
-Los propietarios de barcos y aeronaves constituirán el depósito que fije la Secretaría de Comunicaciones para garantizar el pago del servicio de correspondencia sujeto a tarifa.
+Los propietarios de barcos y aeronaves constituirán el depósito que fije la Secretaría de Comunicaciones y Transportes para garantizar el pago del servicio de correspondencia sujeto a tarifa.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ###### Artículo 419.
 
@@ -3789,17 +3899,23 @@ Ojetos (sic) prohibidos
 
 ###### Artículo 523.
 
-El que sin concesión o permiso de la Secretaría de Comunicaciones y Obras Públicas construya o explote vías federales de comunicación, perderá en beneficio de la Nación, las obras ejecutadas, las instalaciones establecidas y todos los bienes muebles e inmuebles dedicados a la explotación y pagará una multa de cincuenta a cinco mil pesos, a juicio de la misma Secretaría. Igual sanción tendrá el que ocupe la zona federal y la playa de las vías flotables o navegables sin la autorización de la Secretaría de Comunicaciones.
+El que sin concesión o permiso de la Secretaría de Comunicaciones y Transportes construya o explote vías federales de comunicación, perderá en beneficio de la Nación, las obras ejecutadas, las instalaciones establecidas y todos los bienes muebles e inmuebles dedicados a la explotación y pagará una multa de cincuenta a cinco mil pesos, a juicio de la misma Secretaría. Igual sanción tendrá el que ocupe la zona federal y la playa de las vías flotables o navegables sin la autorización de la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 524.
 
 Para la aplicación de las sanciones a que se refiere el artículo anterior, se observará el procedimiento siguiente:
 
-Tan luego como la Secretaría de Comunicaciones tenga conocimiento de la infracción, procederá al aseguramiento de las obras ejecutadas, las instalaciones establecidas y todos los bienes muebles e inmuebles dedicados a la explotación de la vía de comunicación, ocupación de la zona federal o playas, de las vías flotables o navegables, poniéndolos bajo la guarda de un interventor especial, previo inventario que se formule. Posteriormente al aseguramiento se concederá un plazo de diez días al presunto infractor para que presente las pruebas y defensas que estime pertinentes en su caso; y pasado dicho término la Secretaría de Comunicaciones dictará la resolución que corresponda.
+Tan luego como la Secretaría de Comunicaciones y Transportes tenga conocimiento de la infracción, procederá al aseguramiento de las obras ejecutadas, las instalaciones establecidas y todos los bienes muebles e inmuebles dedicados a la explotación de la vía de comunicación, ocupación de la zona federal o playas, de las vías flotables o navegables, poniéndolos bajo la guarda de un interventor especial, previo inventario que se formule. Posteriormente al aseguramiento se concederá un plazo de diez días al presunto infractor para que presente las pruebas y defensas que estime pertinentes en su caso; y pasado dicho término la Secretaría de Comunicaciones y Transportes dictará la resolución que corresponda.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ###### Artículo 525.
 
-El que indebidamente ejecute obras que invadan o perjudiquen una vía federal de comunicación, pagará una multa de cincuenta a dos mil pesos a juicio de la Secretaría de Comunicaciones, más los daños y perjuicios que se hubieren ocasionado.
+El que indebidamente ejecute obras que invadan o perjudiquen una vía federal de comunicación, pagará una multa de cincuenta a dos mil pesos a juicio de la Secretaría de Comunicaciones y Transportes, más los daños y perjuicios que se hubieren ocasionado.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 526.
 
@@ -3807,7 +3923,9 @@ La infracción del artículo 48 de esta ley se sancionará con multa de doscient
 
 ###### Artículo 527.
 
-La expedición o aplicación de horarios, tarifas y demás documentos relacionados con el público que no hayan sido previamente aprobados por la Secretaría de Comunicaciones, se castigará con multa de cien a mil pesos, por cada infracción.
+La expedición o aplicación de horarios, tarifas y demás documentos relacionados con el público que no hayan sido previamente aprobados por la Secretaría de Comunicaciones y Transportes, se castigará con una multa de cien a mil pesos, por cada infracción.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 528.
 
@@ -3823,7 +3941,9 @@ II.- A las empresas que se nieguen a establecer tarifas unidas y en virtud de es
 
 ###### Artículo 530.
 
-Los errores en la aplicación de las tarifas no están comprendidos en las disposiciones penales de esta ley; pero las empresas estarán obligadas a devolver lo que hayan cobrado indebidamente y si se rehusaren a hacerlo, se les impondrá multa de cincuenta a dos mil pesos, a juicio de la Secretaría de Comunicaciones.
+Los errores en la aplicación de las tarifas no están comprendidos en las disposiciones penales de esta Ley; pero las empresas estarán obligadas a devolver lo que hayan cobrado indebidamente y si se rehusaren a hacerlo, se les impondrá multa de cincuenta a dos mil pesos, a juicio de la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 531.
 
@@ -3901,7 +4021,9 @@ Si se ocasionaren los accidentes mencionados, se aplicarán las reglas de acumul
 
 ###### Artículo 541.
 
-La infracción a los artículos 64 y 132 se sancionará con multa hasta por la cantidad de cinco mil pesos a juicio de la Secretaría de Comunicaciones.
+La infracción a los artículos 64 y 132 se sancionará con multa hasta por la cantidad de cinco mil pesos a juicio de la Secretaría de Comunicaciones y Transportes.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 542.
 
@@ -4057,9 +4179,9 @@ III.- Al piloto o comandante, en los casos de las fracciones XI y XIV, con suspe
 
 ###### Artículo 566.
 
-Se impondrá multa de cincuenta a cinco mil pesos y prisión hasta por seis meses, al comandante o piloto de una aeronave, cuando realice vuelos después de que la aeronave haya sufrido reparaciones o modificaciones en su planeador, motores o hélices, sin haber pasado la inspección y obtenido la aprobación de la Secretaría de Comunicaciones, en los términos que establezca el reglamento.
+Se impondrá multa de cincuenta a cinco mil pesos y prisión hasta por seis meses, al comandante o piloto de una aeronave, cuando realice vuelos después de que la aeronave haya sufrido reparaciones o modificaciones en su planeador, motores o hélices, sin haber pasado la inspección y obtenido la aprobación de la Secretaría de Comunicaciones y Transportes, en los términos que establezca el reglamento.
 
-*Artículo reformado DOF 23-01-1950*
+*Artículo reformado DOF 23-01-1950, 09-04-2012*
 
 ###### Artículo 567.
 
@@ -4183,9 +4305,9 @@ Las órdenes de prisión dictadas contra empleados del Correo y del Telégrafo q
 
 ###### Artículo 590.
 
-Cualquiera otra infracción a esta Ley o a sus reglamentos que no esté expresamente prevista en este capítulo, será sancionada por la Secretaría de Comunicaciones, con multa hasta de cincuenta mil pesos.
+Cualquiera otra infracción a esta Ley o a sus reglamentos que no esté expresamente previstas en este capítulo, será sancionada por la Secretaría de Comunicaciones y Transportes, con multa hasta de cincuenta mil pesos.
 
-*Artículo reformado DOF 23-01-1950*
+*Artículo reformado DOF 23-01-1950, 09-04-2012*
 
 ###### Artículo 590 Bis.
 
@@ -4195,7 +4317,9 @@ Los ingresos derivados por concepto de multas impuestas por infringir disposicio
 
 ###### Artículo 591.
 
-Toda persona o empresa tiene derecho para poner en conocimiento de la Secretaría de Comunicaciones, cualquiera violación de esta Ley. Si de las averiguaciones practicadas por ésta, apareciere que el hecho denunciado como falta constituye delito, se hará la consignación a la autoridad competente.
+Toda persona o empresa tiene derecho para poner en conocimiento de la Secretaría de Comunicaciones y Transportes, cualquiera violación de esta Ley. Si de las averiguaciones practicadas por ésta, apareciere que el hecho denunciado como falta constituye delito, se hará la consignación a la autoridad competente.
+
+*Artículo reformado DOF 09-04-2012*
 
 ###### Artículo 592.
 
@@ -5147,3 +5271,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 8 de septiembre de 2005.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Micaela Aguilar González, Secretario.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veinte días del mes de octubre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO QUINTO.** Se reforman los artículos 2o, fracción II; 7o; 8o; 9o, primer párrafo y fracción V; 13, segundo párrafo; 14; 17; 29, fracciones tercera, cuarta y octava; 30; 33, fracciones I y III; 34; primer párrafo; 40; 41, primer y tercer párrafos; 42, primer y segundo párrafos; 45, primer párrafo; 46, primer y segundo párrafos; 47; 48, primer párrafo; 50; 51, primer párrafo; 52, primer párrafo y fracción III; 53; 54; 55, fracciones I, IV y V; 58, fracciones V y VIII; 61, fracciones I y II; 62; 63, primer párrafo; 65; 68; 70; 73, primer párrafo; 79; 86; 96; 99, primer párrafo; 108; 118, fracción I; 121; 122; 123; 124, primer, tercero y quinto párrafo; 371, primer párrafo; 385; 386; 387; 388; 417; 418, segundo párrafo; 523; 524, segundo párrafo; 525; 527; 530; 541; 566; 590 y 591 de la Ley de Vías Generales de Comunicación, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
