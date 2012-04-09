@@ -3,21 +3,23 @@ title: Ley Federal de Variedades Vegetales
 abbreviation: LFVV
 slug: lfvv
 published_dof: 1996-10-25
-last_reform_dof: null
+last_reform_dof: 2012-04-09
 articles: 48
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/120.doc
-archived: https://web.archive.org/web/20110815150416/http://www.diputados.gob.mx:80/LeyesBiblio/doc/120.doc
-source_sha256: 071a2473d98a4a77e3e402d6efe665467e594378ad4764a5fbd7298afd3b42de
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20210422201333/http://www.diputados.gob.mx/LeyesBiblio/doc/120.doc
+source_sha256: 0c5378ba25b72887f57a11c3c7971ef5b6c5042b06d5f825b8f8743a2c4ce3b3
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfvv.htm
 history_since: 1996-10-25
 ---
 
 # LEY FEDERAL DE VARIEDADES VEGETALES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 25 de octubre de 1996
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 25 de octubre de 1996
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,7 +39,9 @@ LEY FEDERAL DE VARIEDADES VEGETALES
 
 #### Artículo 1o.
 
-La presente ley tiene por objeto fijar las bases y procedimientos para la protección de los derechos de los obtentores de variedades vegetales. Su aplicación e interpretación, para efectos administrativos, corresponderá al Ejecutivo Federal a través de la Secretaría de Agricultura, Ganadería y Desarrollo Rural.
+La presente Ley tiene por objeto fijar las bases y procedimientos para la protección de los derechos de los obtentores de variedades vegetales. Su aplicación e interpretación, para efectos administrativos, corresponderá al Ejecutivo Federal a través de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### Artículo 2o.
 
@@ -55,7 +59,9 @@ V.- Proceso de mejoramiento: Técnica o conjunto de técnicas y procedimientos q
 
 VI.- Registro: El Registro Nacional de Variedades Vegetales a que se refiere el artículo 33 de esta ley;
 
-VII.- Secretaría: La Secretaría de Agricultura, Ganadería y Desarrollo Rural;
+VII.- Secretaría; La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Fracción reformada DOF 09-04-2012*
 
 VIII.- Título de obtentor: Documento expedido por la Secretaría en el que se reconoce y ampara el derecho del obtentor de una variedad vegetal, nueva, distinta, estable y homogénea, y
 
@@ -285,7 +291,9 @@ I.- El Presidente, el Secretario Técnico y tres representantes más, designados
 
 II.- Un representante del Instituto Mexicano de la Propiedad Industrial;
 
-III.- Un representante de la Secretaría de Medio Ambiente, Recursos Naturales y Pesca, y
+III.- Un representante de la Secretaría de Medio Ambiente y Recursos Naturales y;
+
+*Fracción reformada DOF 09-04-2012*
 
 IV.- Un representante de las instituciones públicas nacionales de investigación agrícola.
 
@@ -492,3 +500,23 @@ Respecto de las solicitudes de patentes para proteger variedades vegetales que s
 México, D.F., a 3 de octubre de 1996.- Dip. Carlos Humberto Aceves del Olmo, Presidente.- Sen. Melchor de los Santos Ordóñez, Presidente.- Dip. Sabino González Alba, Secretario.- Sen. Eduardo Andrade Sánchez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiún días del mes de octubre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUADRÁGESIMO SÉPTIMO.** Se reforman los artículos 1o.; 2o., fracción VII; y 29, fracción III, de la Ley Federal de Variedades Vegetales, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
