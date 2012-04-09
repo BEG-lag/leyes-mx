@@ -3,12 +3,12 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 abbreviation: LOPSRM
 slug: lopsrm
 published_dof: 2000-01-04
-last_reform_dof: 2009-05-28
-articles: 110
+last_reform_dof: 2012-04-09
+articles: 113
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-archived: https://web.archive.org/web/20110911085652/http://www.diputados.gob.mx:80/LeyesBiblio/doc/56.doc
-source_sha256: d01bc2963dc1663ee039663c9413288a0b9e5d56bfecbf29ff8574059ec9e7b0
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626050042/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
+source_sha256: 5bbdca3fc24befb2f5d4aba5f507c1fdf474a92805b657d917e4fead1bbc19f2
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
 history_since: 2005-07-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-05-2009
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -323,9 +323,19 @@ Las dependencias y entidades, cuando sea el caso, previamente a la realización 
 
 *Párrafo reformado DOF 28-05-2009*
 
+#### Artículo 19 Bis.
+
+Sin perjuicio de lo previsto en el segundo párrafo del artículo anterior, la dependencia o entidad podrá establecer en la convocatoria que los licitantes tendrán a su cargo gestionar la adquisición de los bienes inmuebles o constitución de derechos reales que correspondan, que sean necesarios para ejecutar las obras públicas.
+
+En todo caso, la convocatoria siempre deberá considerar los montos necesarios para cubrir la adquisición de los inmuebles, bienes y derechos necesarios, cuidando que no se generen ventajas indebidas a los licitantes que puedan ser previamente propietarios de los inmuebles o derechos reales destinados a la ejecución del proyecto.
+
+*Artículo adicionado DOF 16-01-2012*
+
 #### Artículo 20.
 
-Las dependencias y entidades estarán obligadas a considerar los efectos sobre el medio ambiente que pueda causar la ejecución de las obras públicas con sustento en la evaluación de impacto ambiental prevista por la Ley General del Equilibrio Ecológico y la Protección al Ambiente. Los proyectos deberán incluir las obras necesarias para que se preserven o restituyan en forma equivalente las condiciones ambientales cuando éstas pudieren deteriorarse y se dará la intervención que corresponda a la Secretaría de Medio Ambiente, Recursos Naturales y Pesca, y a las dependencias y entidades que tengan atribuciones en la materia.
+Las dependencias y entidades estarán obligadas a considerar los efectos sobre el medio ambiente que pueda causar la ejecución de las obras públicas con sustento en la evaluación de impacto ambiental prevista por la Ley General del Equilibrio Ecológico y la Protección al Ambiente. Los proyectos deberán incluir las obras necesarias para que se preserven o restituyan en forma equivalente las condiciones ambientales cuando éstas pudieren deteriorarse y se dará la intervención que corresponda a la Secretaría de Medio Ambiente y Recursos Naturales, y a las dependencias y entidades que tengan atribuciones en la materia.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### Artículo 21.
 
@@ -781,6 +791,28 @@ Salvo en las cancelaciones por caso fortuito y fuerza mayor, la dependencia o en
 
 *Artículo reformado DOF 07-07-2005, 28-05-2009*
 
+#### Artículo 40 Bis.
+
+Las dependencias podrán emitir convocatorias mixtas para la realización de proyectos, con base en los ordenamientos del ámbito de su competencia y en esta Ley, con el fin de licitar en un mismo concurso:
+
+I. El otorgamiento de una concesión para construir, explotar, conservar o mantener proyectos de infraestructura; y
+
+II. La adjudicación de un contrato de obra pública asociada a proyectos de infraestructura, únicamente para el caso que la concesión a que se refiere la fracción anterior no se otorgue por no haber una postura solvente.
+
+Para efectos de lo dispuesto en este artículo, las dependencias emitirán una sola convocatoria que incluirá las bases, procedimientos, condiciones y demás características conforme a las cuales se desarrollará el procedimiento, debiendo observar, para cada etapa del mismo, lo dispuesto en el ordenamiento que resulte aplicable.
+
+En los casos en que el otorgamiento de la concesión a que se refiere la fracción I de este artículo se decida a favor del participante ganador, no se procederá a la apertura de las propuestas técnicas y económicas para la adjudicación del contrato a que se refiere la fracción II, por lo que la dependencia deberá destruirlas. En este supuesto, no será procedente el reembolso de los gastos no recuperables a que se refiere el artículo 40 de esta Ley, circunstancia que deberá señalarse de manera expresa en la convocatoria.
+
+En los casos en que la concesión a que se refiere la fracción I de este artículo no se otorgue por no existir postura solvente que cumpla con la convocatoria respectiva, se procederá en el mismo acto a la apertura de las propuestas técnicas y económicas para la adjudicación del contrato a que se refiere la fracción II, conforme a lo dispuesto en la propia convocatoria. En este supuesto, no se entenderá que el concurso para el otorgamiento de la concesión fue declarado desierto para efectos de lo dispuesto en el artículo 7, fracción VII, de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+La dependencia podrá establecer en la convocatoria que las juntas de aclaraciones respecto de ambas etapas del procedimiento se lleven a cabo de manera separada o conjunta. Asimismo, podrá determinar que los participantes que presenten propuestas para ambas etapas del procedimiento otorguen, en su caso, garantías de seriedad conjuntas.
+
+El desarrollo, en particular, de cada una de las etapas de las convocatorias a que se refiere este artículo, se regirá por la ley que le resulte aplicable.
+
+El Reglamento de esta Ley establecerá, en su caso, los demás aspectos necesarios respecto de las convocatorias a que se refiere este artículo.
+
+*Artículo adicionado DOF 16-01-2012*
+
 ### CAPÍTULO TERCERO · DE LAS EXCEPCIONES A LA LICITACIÓN PÚBLICA
 
 #### Artículo 41.
@@ -859,9 +891,9 @@ Para los supuestos previstos en esta fracción, la información no podrá ser re
 
 *Fracción adicionada DOF 28-05-2009*
 
-Tratándose de las fracciones II, IV, V, VI y VII de este artículo, no será necesario contar con el dictamen previo de excepción a la licitación pública del Comité de Obras Públicas, por lo que en estos casos, el área responsable de la contratación en la dependencia o entidad respectiva deberá informar al propio Comité, una vez que se concluya el procedimiento de contratación correspondiente; lo anterior, sin perjuicio de que el área responsable de las contrataciones pueda someter previamente a dictamen del Comité los citados casos de excepción a la licitación pública.
+Tratándose de las fracciones II, IV, V, VI, VII y XIV de este artículo, no será necesario contar con el dictamen previo de excepción a la licitación pública del Comité de Obras Públicas, por lo que en estos casos, el área responsable de la contratación en la dependencia o entidad respectiva deberá informar al propio Comité, una vez que se concluya el procedimiento de contratación correspondiente; lo anterior, sin perjuicio de que el área responsable de las contrataciones pueda someter previamente a dictamen del Comité los citados casos de excepción a la licitación pública.
 
-*Párrafo adicionado DOF 28-05-2009*
+*Párrafo adicionado DOF 28-05-2009. Reformado DOF 16-01-2012*
 
 #### Artículo 43.
 
@@ -891,6 +923,10 @@ III. Para llevar a cabo la adjudicación correspondiente, se deberá contar con 
 
 *Fracción reformada DOF 28-05-2009*
 
+En caso de que no se presenten el mínimo de proposiciones señalado en el párrafo anterior, se podrá optar por declarar desierta la invitación, o bien, continuar con el procedimiento y evaluar las proposiciones presentadas. En caso de que sólo se haya presentado una propuesta, la convocante podrá adjudicarle el contrato si considera que reúne las condiciones requeridas, o bien proceder a la adjudicación directa conforme al último párrafo de este artículo;
+
+*Párrafo adicionado DOF 16-01-2012*
+
 IV. En la invitación se indicarán, según las características, complejidad y magnitud de los trabajos, aquellos aspectos contenidos en el artículo 31 de esta Ley que fueren aplicables;
 
 *Fracción reformada DOF 28-05-2009*
@@ -907,9 +943,9 @@ VII. A las demás disposiciones de esta Ley que resulten aplicables a la licitac
 
 *Fracción reformada DOF 28-05-2009*
 
-En el supuesto de que dos procedimientos de invitación a cuando menos tres personas hayan sido declarados desiertos, o bien uno sólo cuando éste derive de una licitación pública declarada desierta, el titular del área responsable de la contratación en la dependencia o entidad podrá adjudicar directamente el contrato, siempre que se mantengan los requisitos establecidos como causas de desechamiento en el procedimiento anterior.
+En el supuesto de que un procedimiento de invitación a cuando menos tres personas haya sido declarado desierto, el titular del área responsable de la contratación en la dependencia o entidad podrá adjudicar directamente el contrato siempre que no se modifiquen los requisitos establecidos en dichas invitaciones.
 
-*Párrafo adicionado DOF 28-05-2009*
+*Párrafo adicionado DOF 28-05-2009. Reformado DOF 16-01-2012*
 
 *Artículo reformado DOF 07-07-2005*
 
@@ -1154,6 +1190,14 @@ La ejecución de los trabajos deberá iniciarse en la fecha señalada en el cont
 El programa de ejecución convenido en el contrato y sus modificaciones, será la base conforme al cual se medirá el avance en la ejecución de los trabajos.
 
 *Párrafo adicionado DOF 28-05-2009*
+
+#### Artículo 52 Bis.
+
+En el caso previsto en el artículo 19 bis, el contratista deberá realizar las gestiones conducentes para adquirir los bienes inmuebles o constituir los derechos reales que sean necesarios para ejecutar la obra pública, según los términos y condiciones establecidos en el contrato.
+
+Una vez formalizada la adquisición de los bienes inmuebles o la constitución de derechos reales, el contratista deberá transmitir la propiedad o la titularidad de los derechos a la dependencia o entidad contratante.
+
+*Artículo adicionado DOF 16-01-2012*
 
 #### Artículo 53.
 
@@ -1891,9 +1935,9 @@ El procedimiento arbitral culminará con el laudo arbitral, y podrá considerars
 
 #### Artículo 102.
 
-Las partes podrán convenir otros mecanismos de solución de controversias para resolver sus discrepancias sobre la interpretación o ejecución de los contratos siempre que su procedimiento esté reconocido en las disposiciones generales que al efecto emita la Secretaría de la Función Pública.
+Las partes podrán convenir otros mecanismos de solución de controversias para resolver sus discrepancias sobre la interpretación o ejecución de los contratos.
 
-*Artículo adicionado DOF 28-05-2009*
+*Artículo adicionado DOF 28-05-2009. Reformado DOF 16-01-2012*
 
 #### Artículo 103.
 
@@ -2060,3 +2104,49 @@ La Comisión de Presupuesto y Cuenta Pública de la Cámara de Diputados tomará
 México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Gabino Cue Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de mayo de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Asociaciones Público Privadas, y se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público; la Ley de Expropiación; la Ley General de Bienes Nacionales y el Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2012*
+
+**Artículo Segundo.** Se reforman los artículos 42, último párrafo; 44, último párrafo, y 102, y se adicionan los artículos 19 bis; 40 bis; 52 bis, así como un párrafo segundo a la fracción III del artículo 44, todos de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo por lo dispuesto en el transitorio QUINTO siguiente.
+
+**SEGUNDO.** Los proyectos equiparables a los de asociación público-privada, que se hayan iniciado con anterioridad y se encuentren en procedimiento de contratación, ejecución o desarrollo a la entrada en vigor del presente decreto, continuarán rigiéndose conforme a las disposiciones vigentes con anterioridad a la entrada en vigor del mismo.
+
+En caso de proyectos de asociación público-privada que se encuentren en la etapa de preparación a la entrada en vigor del presente decreto, las dependencias y entidades se sujetarán a las disposiciones de la Ley de Asociaciones Público Privadas, con absoluto respeto de los derechos adquiridos por terceros interesados en la contratación.
+
+**TERCERO.** El Ejecutivo federal, para la expedición del reglamento correspondiente, contará con un plazo de doce meses a partir de la entrada en vigor del presente Decreto. La preparación e inicio de los proyectos a que se refiere la presente ley, quedará sujeta a la expedición de los lineamientos correspondientes por parte de la Secretaría de Hacienda y Crédito Público.
+
+**CUARTO.** Las Secretarías de Estado podrán aplicar las medidas a que se refiere este decreto dentro de los procedimientos de expropiación en curso a la entrada en vigor del presente decreto.
+
+**QUINTO.** La reforma al artículo 50 de la Ley General de Bienes Nacionales entrará en vigor cuando el mecanismo de consulta electrónica del Inventario del Patrimonio Inmobiliario Federal y Paraestatal esté en funcionamiento, lo cual tendrá verificativo en un plazo no mayor a 180 días contados a partir del día siguiente a la publicación del Decreto en el Diario Oficial de la Federación. Para tal efecto, la Secretaría de la Función Pública publicará en el Diario Oficial de la Federación el aviso respectivo.
+
+**SEXTO.** Se deroga el Capítulo IV del Título Primero del Libro Tercero del Código Federal de Procedimientos Civiles que incluye los artículos 521 al 529 de dicho ordenamiento.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO SÉPTIMO.** Se reforma el artículo 20 de la Ley de Obras Públicas y Servicios relacionados con las Mismas, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
