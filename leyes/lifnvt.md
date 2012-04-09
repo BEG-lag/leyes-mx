@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2005-06-01
+last_reform_dof: 2012-04-09
 articles: 84
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
-archived: https://web.archive.org/web/20110815150622/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86.doc
-source_sha256: 14949fcf8d0333d1ad2cf41327b74586f2389edef5477e251eda6c377f4beae7
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626011719/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
+source_sha256: bbf1753326541f822e7d2d19ae824004df43ef8ff1ccb848cb060c3ca2c86e51
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2005
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -929,9 +929,17 @@ Los beneficios otorgados por el presente Artículo a los programas habitacionale
 
 En los términos de la fracción XII del apartado "A" del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, la administración de los recursos del Fondo Nacional de la Vivienda para los Trabajadores estará a cargo del Instituto.
 
-Las aportaciones, así como los descuentos para cubrir los créditos que otorgue el Instituto que reciban las entidades receptoras autorizadas conforme a esta Ley, deberán ser transferidas a la cuenta que el Banco de México le lleve al Instituto, en los términos y conforme a los procedimientos que se establezcan en el Reglamento de la Ley de los Sistemas de Ahorro para el Retiro. Dichos recursos deberán invertirse, en tanto se aplican a los fines señalados en el artículo anterior, en valores a cargo del Gobierno Federal e instrumentos de la Banca de Desarrollo.
+Las aportaciones, así como los descuentos para cubrir los créditos que otorgue el Instituto que reciban las entidades receptoras autorizadas conforme a esta Ley, deberán ser transferidas a la cuenta que el Banco de México le lleve al Instituto, en los términos y conforme a los procedimientos que se establezcan en el Reglamento de la Ley de los Sistemas de Ahorro para el Retiro.
 
-Sin perjuicio de lo anterior, el Instituto con cargo a dicha cuenta, podrá mantener en efectivo o en depósitos bancarios a la vista las cantidades estrictamente necesarias para la realización de sus operaciones diarias.
+*Párrafo reformado DOF 12-01-2012*
+
+Los recursos excedentes deberán invertirse, en tanto se aplican a los fines señalados en el artículo anterior, en los valores que determine el Consejo de Administración, con base en los previstos para la inversión de los recursos del Sistema de Ahorro para el Retiro, garantizando en todo momento que el Instituto cuente con los recursos requeridos para atender las necesidades de vivienda de los trabajadores.
+
+*Párrafo adicionado DOF 12-01-2012*
+
+Sin perjuicio de lo anterior, el Instituto con cargo a la cuenta que el Banco de México le lleve, podrá mantener en efectivo o en depósitos bancarios a la vista las cantidades estrictamente necesarias para la realización de sus operaciones diarias.
+
+*Párrafo reformado DOF 12-01-2012*
 
 Por los servicios de recepción de pagos que las entidades receptoras le brinden al Instituto, éste podrá, por acuerdo de su Consejo de Administración, establecer el mecanismo de remuneración correspondiente, de conformidad con las disposiciones de carácter general que emita la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
@@ -962,6 +970,10 @@ El saldo de los créditos otorgados a los trabajadores a que se refiere la fracc
 *Párrafo reformado DOF 06-01-1997*
 
 Asimismo, los créditos citados devengarán intereses sobre el saldo ajustado de los mismos, a la tasa que determine el Consejo de Administración. Dicha tasa no será menor del cuatro por ciento anual sobre saldos insolutos.
+
+El Instituto también otorgará, a solicitud del trabajador créditos, en pesos o veces en salarios mínimos, conforme a las reglas que al efecto determine su Consejo de Administración, las cuales deberán propiciar que las condiciones financieras para los trabajadores no sean más altas que las previstas en los párrafos anteriores y previendo en todo momento las medidas para que se preserve la estabilidad financiera del Instituto y se cubran los riesgos de su cartera de créditos.
+
+*Párrafo adicionado DOF 12-01-2012*
 
 Los créditos se otorgarán a un plazo no mayor de 30 años.
 
@@ -997,7 +1009,13 @@ Asimismo, el Consejo de Administración expedirá reglas que permitan tomar en c
 
 *Párrafo reformado DOF 25-05-2001*
 
-Los trabajadores podrán recibir crédito del Instituto por una sola vez.
+El trabajador tiene derecho a recibir un crédito del Instituto, y una vez que lo haya liquidado podrá acceder a un nuevo financiamiento por parte del Instituto en coparticipación con entidades financieras.
+
+*Párrafo reformado DOF 12-01-2012*
+
+Para este segundo crédito el trabajador podrá disponer de los recursos acumulados en la subcuenta de vivienda y su capacidad crediticia estará determinada por la proyección de aportaciones subsecuentes.
+
+*Párrafo adicionado DOF 12-01-2012*
 
 *Artículo reformado DOF 24-02-1992*
 
@@ -1071,7 +1089,9 @@ V.- El plazo en que el Instituto autorizará a las personas inscritas a particip
 
 VI.- El lugar, fecha y hora en que se celebrará el acto de la apertura de los sobres que contengan las posturas.
 
-En el ejercicio de sus respectivas atribuciones, las Secretarías de la Contraloría General de la Federación y de Hacienda y Crédito Público, podrán intervenir en todo el proceso de adjudicación del financiamiento.
+En el ejercicio de sus respectivas atribuciones, las Secretarías de la Función Pública y de Hacienda y Crédito Público, podrán intervenir en todo el proceso de adjudicación del financiamiento.
+
+*Párrafo reformado DOF 09-04-2012*
 
 *Artículo adicionado DOF 24-02-1992*
 
@@ -1639,7 +1659,17 @@ En tanto se expidan las disposiciones reglamentarias correspondientes, continuar
 
 A partir del año 2000, el presupuesto de gastos citado, deberá ajustarse a lo dispuesto en la fracción VII del artículo 16 mencionado.
 
-**OCTAVO.-** Los trabajadores que se beneficien bajo el régimen de la Ley del Seguro Social vigente hasta el 30 de junio de 1997, además de disfrutar de la pensión que en los términos de dicha ley les corresponda, deberán recibir en una sola exhibición los fondos acumulados en la subcuenta de vivienda correspondientes a las aportaciones acumuladas hasta el tercer bimestre de 1997 y los rendimientos que se hubieran generado. Las subsecuentes aportaciones se abonarán para cubrir dichas pensiones.
+**OCTAVO.** Los trabajadores que se beneficien bajo el régimen de la Ley del Seguro Social vigente hasta el 30 de junio de 1997, además de disfrutar de la pensión que en los términos de dicha ley les corresponda, deberán recibir en una sola exhibición los fondos acumulados en la subcuenta de vivienda correspondientes a las aportaciones acumuladas hasta el tercer bimestre de 1997 y los rendimientos que se hubieran generado.
+
+Los fondos acumulados en la subcuenta de vivienda a partir del cuarto bimestre de 1997 y sus rendimientos serán entregados en una sola exhibición en los mismos términos y condiciones a los establecidos en el párrafo anterior.
+
+En el caso de los trabajadores que con anterioridad a la entrada en vigor del presente artículo, hubieren demandado la entrega de las aportaciones a que se refiere el párrafo anterior y que hubieren obtenido resolución firme a su favor que aún no hubiere sido ejecutoriada o cuyo juicio aún se encuentre en trámite y se desistan del mismo, dichas aportaciones y sus rendimientos, generados hasta el momento de su traspaso al Gobierno Federal, les deberán ser entregadas en una sola exhibición.
+
+En el caso de los trabajadores que se hayan beneficiado del régimen de la Ley del Seguro Social vigente hasta el 30 de junio de 1997 durante el periodo que va del primero de julio de 1997 a la fecha en la que entre en vigor el presente artículo, incluyendo aquellos que hayan demandado la entrega de los recursos y hayan recibido resolución en su contra, deberán ser identificados y recibir los fondos acumulados en la subcuenta de vivienda a partir del cuarto bimestre de 1997 y sus rendimientos, en un máximo de dieciocho meses a partir de la entrada en vigor del presente artículo transitorio, conforme a los procedimientos que determine la Secretaría de Hacienda y Crédito Público mediante disposiciones de carácter general, que deberá expedir en un plazo máximo de ciento ochenta días naturales contados a partir de la entrada en vigor del presente artículo.
+
+La entrega a los trabajadores de los fondos a que se refiere este artículo deberá realizarse a través del Instituto del Fondo Nacional de la Vivienda para los Trabajadores; para efectos del párrafo tercero y cuarto de este artículo transitorio, la Secretaría de Hacienda y Crédito Público entregará al Instituto los recursos correspondientes.
+
+*Artículo reformado DOF 12-01-2012*
 
 **NOVENO.-** Las instituciones de crédito que estuvieran operando subcuentas de vivienda de las cuentas individuales de los Sistemas de Ahorro para el Retiro, con anterioridad a la vigencia de la presente Ley, deberán de abstenerse de seguir captando nuevas subcuentas, a partir de la entrada en vigor de este Decreto.
 
@@ -1738,3 +1768,41 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de abril de 2005.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Yolanda E. González Hernández, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de mayo de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 43, 44 y 47 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y el octavo transitorio del Decreto por el que se reforman y adicionan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, publicado el 6 de enero de 1997.
+
+*Publicado en el Diario Oficial de la Federación el 12 de enero de 2012*
+
+**ARTÍCULO PRIMERO.** Se reforman los artículos 43, párrafos segundo y actual tercero, y 47, párrafo cuarto; y se adicionan los artículos 43 con un párrafo tercero, pasando los actuales párrafos tercero y cuarto a ser cuarto y quinto, respectivamente; 44, con un párrafo tercero, pasando el actual párrafo tercero a ser el cuarto, y 47 con un párrafo quinto, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.** Se reforma el Artículo Octavo Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, publicado en el Diario Oficial de la Federación el 6 de enero de 1997”, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 13 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO SÉPTIMO.** Se reforma el artículo 51 Bis 1, último párrafo de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
