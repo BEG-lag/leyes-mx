@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2011-06-01
-articles: 132
+last_reform_dof: 2012-04-09
+articles: 133
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-archived: https://web.archive.org/web/20110815150601/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60.doc
-source_sha256: a411330dcd1e081ef60c8d3236e1123548da46682f99820566cc87f49bc6f33b
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626030315/http://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
+source_sha256: 328e7885898922f3bf06bb68234c8e61ec3c00a5cd074cd1c9ede045fedbe687
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -91,6 +91,10 @@ V.- de Deportes;
 
 *Fracción derogada DOF 23-05-2002. Adicionada DOF 07-03-2003*
 
+V Bis. De Mérito Deportivo;
+
+*Fracción adicionada DOF 14-12-2011*
+
 VI.- de Mérito Cívico;
 
 VII.- de Trabajo;
@@ -133,9 +137,9 @@ XVII. Premio Nacional de la Cerámica.
 
 *Fracción adicionada DOF 30-06-2006*
 
-La misma persona puede recibir dos o más premios distintos; pero sólo una vez el premio correspondiente a uno de los campos de los conceptos instituidos, o a un solo concepto si éste no se divide en campos, a excepción del Premio Nacional de la Cerámica y del Premio Nacional de Deportes, el cual podrá otorgarse a una misma persona las veces que lo amerite, considerando su desempeño, virtud, actuación y trayectoria.
+La misma persona puede recibir dos o más premios distintos, pero sólo una vez el premio correspondiente a uno de los campos de los conceptos instituidos, o a un solo concepto si éste no se divide en campos, a excepción del Premio Nacional de la Cerámica, el cual podrá otorgarse a una misma persona las veces que lo amerite, considerando su desempeño, virtud, actuación y trayectoria.
 
-*Párrafo reformado DOF 11-10-2004, 30-06-2006*
+*Párrafo reformado DOF 11-10-2004, 30-06-2006, 14-12-2011*
 
 ### Artículo 7.
 
@@ -439,7 +443,9 @@ III.- Historia, Ciencias Sociales y Filosofía;
 
 IV.- Ciencias Físico-Matemáticas y Naturales;
 
-V.- Tecnología y Diseño.
+V. Tecnología, Innovación y Diseño;
+
+*Fracción reformada DOF 10-01-2012*
 
 VI.- Artes y Tradiciones Populares.
 
@@ -447,7 +453,9 @@ VI.- Artes y Tradiciones Populares.
 
 ### Artículo 45.
 
-Merecerán estos premios quienes por sus producciones o trabajos docentes, de investigación o de divulgación, hayan contribuido a enriquecer el acervo cultural del país o el progreso de la ciencia, del arte o de la filosofía.
+Merecerán estos premios quienes, por sus producciones o trabajos docentes de investigación o de divulgación, hayan contribuido a enriquecer el acervo cultural del país o el progreso de la ciencia, de la tecnología, de la innovación, del arte o de la filosofía.
+
+*Artículo reformado DOF 10-01-2012*
 
 ### Artículo 46.
 
@@ -491,9 +499,9 @@ El Premio Nacional de Demografía, se otorgará como reconocimiento a profesiona
 
 ### Artículo 53.
 
-El premio se conferirá anualmente y se tramitará ante la Secretaría de Gobernación, por conducto del correspondiente Consejo de Premiación, que será integrado por el Titular de la citada Secretaría como Presidente y por sendos representantes de las Secretarías de Relaciones Exteriores, de Hacienda y Crédito Público, de Programación y Presupuesto, de Desarrollo Urbano y Ecología, de Educación Pública, de Salud, del Trabajo y Previsión Social, y de la Reforma Agraria.
+El premio se conferirá anualmente y se tramitará ante la Secretaría de Gobernación, por conducto del correspondiente Consejo de Premiación, que será integrado por el Titular de la citada Secretaría como Presidente y por sendos representantes de las Secretarías de Relaciones Exteriores, de Hacienda y Crédito Público, de Medio Ambiente y Recursos Naturales, de Educación Pública, de Salud, del Trabajo y Previsión Social, y de la Reforma Agraria.
 
-*Artículo adicionado DOF 18-11-1986. Reformado DOF 07-03-2003 (renumerado, antes Artículo 51-B)*
+*Artículo adicionado DOF 18-11-1986. Reformado DOF 07-03-2003 (renumerado, antes Artículo 51-B), 09-04-2012*
 
 ### Artículo 54.
 
@@ -513,79 +521,101 @@ Este premio será entregado en ceremonia pública y solemne por el Presidente de
 
 ### Artículo 56.
 
-El Premio Nacional de Deportes se concederá en dos campos:
-
-I.- La actuación y trayectoria destacada en alguna modalidad deportiva dividida en dos categorías:
-
-1.- Deportista, y
-
-2.- Entrenador.
-
-*Fracción reformada DOF 11-10-2004*
-
-II.- El fomento, la protección o el impulso de la práctica de los deportes.
-
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 52)*
-
-### Artículo 57.
-
-El Premio Nacional de Deportes se otorgará en los campos a los que se refiere el artículo anterior, de acuerdo a lo siguiente:
-
-I.- En el campo a que se refiere la fracción I del artículo anterior:
-
-1.- Tratándose de Deportistas se podrán otorgar hasta cuatro premios, en las siguientes modalidades:
+El Premio Nacional de Deportes se concederá a quienes por su actuación y desempeño hayan resaltado o sobresalido en el año que se califica dentro del ámbito deportivo, en cualquiera de las siguientes modalidades:
 
 a) En el deporte no profesional;
 
-b) En el deporte profesional, y
+b) En el deporte profesional;
 
-c) En el deporte paralímpico.
+c) En el deporte paralímpico;
 
-2.- Tratándose de Entrenadores, se otorgará un premio por trayectoria destacada en alguna modalidad deportiva.
+d) Al entrenador; y
 
-II.- En el campo al que se refiere la fracción II del artículo anterior, se otorgará el Premio Nacional de Deportes a un solo aspirante de entre las asociaciones y sociedades deportivas, así como entes de promoción deportiva a que se refiere la Ley General de Cultura Física y Deporte.
+e) Al juez-árbitro.
 
-El Premio Nacional de Deportes en la categoría relativa a la actuación y trayectoria destacada en el deporte profesional y en el caso del campo a que se refiere la fracción II de este artículo, así como aquel que se otorgue por segunda o más ocasiones, no se acompañará de numerario.
+Las modalidades previstas en los incisos a), c), d) y e) podrán hacerse acompañar de numerario cuyo monto será determinado por la Comisión Nacional de Cultura Física y Deporte. Para la modalidad prevista en el inciso b) no se acompañará numerario alguno.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 53), 11-10-2004*
+El otorgamiento del Premio Nacional de Deportes obtenido en grupo no será impedimento para ser premiado de manera individual, pero cuando se otorgue por segunda o más ocasiones a la misma persona, no se acompañará de numerario.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 52), 11-10-2004, 14-12-2011*
+
+## CAPÍTULO IX BIS · Premio Nacional de Mérito Deportivo
+
+*Capítulo adicionado DOF 14-12-2011*
+
+### Artículo 57.
+
+El Premio Nacional de Mérito Deportivo se concederá en las siguientes categorías:
+
+I. Por actuación y trayectoria destacada en el deporte mexicano, y
+
+II. Por el fomento, la protección o el impulso de la práctica de los deportes.
+
+La categoría prevista en la fracción I podrá hacerse acompañar de numerario cuyo monto será determinado por la Comisión Nacional de Cultura Física y Deporte. Para la categoría prevista en la fracción II no se acompañará numerario alguno.
+
+Cuando el premio se otorgue por segunda o más ocasiones a la misma persona, no se acompañará de numerario.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 53), 11-10-2004, 14-12-2011*
 
 ### Artículo 58.
 
-El premio se tramitará ante la Secretaría de Educación Pública, cuyo titular presidirá el Consejo de Premiación. Éste se integrará, además, por los titulares de los siguientes organismos: Confederación Deportiva Mexicana, A.C., Comité Olímpico Mexicano, A.C., Comisión Nacional de Cultura Física y Deporte así como un representante de la Cámara de Diputados y un representante de la Cámara de Senadores.
+El Premio Nacional de Mérito Deportivo, a que se refiere la fracción II del artículo anterior, se otorgará a un solo aspirante de entre las asociaciones y sociedades deportivas, así como entes de promoción deportiva a que se refiere la Ley General de Cultura Física y Deporte.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 54), 11-10-2004*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 54), 11-10-2004, 14-12-2011*
+
+## CAPÍTULO IX TER · Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo
+
+*Capítulo adicionado DOF 14-12-2011*
 
 ### Artículo 59.
 
-Los premios consistirán en medalla de primera clase. Si el premio se otorga a un grupo o equipo de deportistas el conjunto recibirá un diploma y cada uno de los individuos medalla. Si son varias las personas premiadas, las preseas consistirán en insignias.
+El mismo Consejo de Premiación designado para el Premio Nacional de Deportes funcionará para el Premio Nacional de Mérito Deportivo.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 55)*
+Este se integrará por el Secretario de Educación Pública, quien lo presidirá, y por los titulares de las Comisiones de Juventud y Deporte de las Cámaras de Diputados y de Senadores, de la Comisión Nacional de Cultura Física y Deporte, de la Confederación Deportiva Mexicana, A.C., del Comité Olímpico Mexicano, A.C., y del Comité Paralímpico Mexicano, A.C.
+
+Cualquier controversia será resuelta por el Consejo.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 55), 14-12-2011*
 
 ### Artículo 60.
 
-Por cada año habrá una asignación de premios, que podrán ser hasta cinco en el primer campo: cuatro en la categoría de deportista y uno en la categoría de entrenador, pero sólo uno en el segundo campo. Si ocurrieren vacantes de premio, así lo declarará el Consejo de Premiación.
+Los premios consistirán en medalla de primera clase y se tramitarán ante la Secretaría de Educación Pública a través de la Comisión Nacional de Cultura Física y Deporte.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 56), 11-10-2004*
+Si el premio se otorga a un grupo o equipo de deportistas, el conjunto recibirá un diploma y cada uno de los individuos medalla.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 56), 11-10-2004, 14-12-2011*
 
 ### Artículo 61.
 
-Estos premios se concederán exclusivamente a candidatos propuestos por asociaciones deportivas nacionales y asociaciones deportivas registradas ante la Comisión Nacional de Cultura Física y Deporte y reconocidas ante la Confederación Deportiva Mexicana, A.C., o por los responsables de la información deportiva difundida por prensa escrita, radio o televisión, quienes lo podrán proponer a través de las asociaciones deportivas nacionales o asociaciones deportivas registradas.
+Por cada año habrá una asignación de premios determinados atendiendo a lo establecido en la ley y con base en las definiciones del jurado y del Consejo de Premiación, si ocurrieren vacantes de los premios en alguno de los campos, modalidades o categorías, así lo declarará el consejo de premiación, fundando y motivando tal determinación.
 
-Las candidaturas se propondrán al Consejo de Premiación durante el mes de septiembre y a más tardar el 15 de octubre de cada año. El Consejo integrará los expedientes que procedan dentro de los 10 días siguientes y a continuación los pondrá en manos del Jurado, que a más tardar el 10 de noviembre deberá haber entregado su dictamen al Consejo.
-
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 57), 11-10-2004*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 57), 11-10-2004, 14-12-2011*
 
 ### Artículo 62.
 
-Habrá un solo Jurado para los dos campos de premios, que de preferencia se integrará con personas que hayan sido premiadas con anterioridad y con representantes de los facultados para proponer candidaturas.
+Estos premios se concederán exclusivamente a candidatos propuestos por asociaciones deportivas nacionales y asociaciones deportivas registradas ante la Comisión Nacional de Cultura Física y Deporte y reconocidas ante la Confederación Deportiva Mexicana, A.C., o por los responsables de la información deportiva difundida por prensa escrita, radio o televisión, quienes lo podrán proponer a través de las asociaciones deportivas nacionales o asociaciones deportivas registradas.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 58)*
+Las candidaturas se propondrán al consejo de premiación dentro del periodo comprendido del primero de octubre al cinco de noviembre de cada año. El Consejo integrará los expedientes que procedan dentro de los diez días naturales siguientes y a continuación los pondrá en manos del Jurado, quien entregará su dictamen debidamente fundado, motivado y por escrito al consejo, a más tardar el 28 de noviembre.
+
+Una vez que el Consejo conozca los nombres de quienes serán premiados, se los hará de su conocimiento inmediatamente.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 58), 14-12-2011*
 
 ### Artículo 63.
 
-Los premios se entregarán el 20 de noviembre de cada año, en el marco de los festejos conmemorativos del aniversario de la Revolución Mexicana.
+Habrá un solo jurado para los dos premios, que se integrará por: un representante de la Comisión Nacional de Cultura Física y Deporte, uno de la Confederación Deportiva Mexicana, A.C., uno del Comité Olímpico Mexicano, A.C., y uno del Comité Paralímpico Mexicano, A.C., quienes serán designados por los titulares de dichos organismos, respectivamente. Asimismo, por un ex galardonado del Premio Nacional de Deportes, un ex galardonado del Premio Nacional de Mérito Deportivo, un medallista olímpico, un medallista paralímpico, un representante de la prensa escrita, un representante de la televisión y un representante de la radio.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 59), 11-10-2004*
+Los miembros del jurado deberán conducirse con imparcialidad, legalidad y equidad, y su actuación en los asuntos que conozcan en el ejercicio de sus funciones estará sujeta a la secrecía, a la ética y a la confidencialidad. Su incumplimiento será motivo de expulsión a consideración del consejo quien, en su caso, ordenará la reposición de las actuaciones afectadas por la falta de los miembros.
+
+Además de las disposiciones previstas en esta ley, el jurado podrá proponer la entrega de premios adicionales en una misma modalidad y categoría.
+
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 59), 11-10-2004, 14-12-2011*
+
+### Artículo 63 Bis.
+
+Los premios se entregarán el primer domingo del mes de diciembre de cada año.
+
+*Artículo adicionado DOF 14-12-2011*
 
 > Nota: Los artículos 60 al 68 del Capítulo IX “Premio Nacional de Periodismo y de Información”, formaban parte de la versión original de esta Ley, publicada el 31 de diciembre de 1975, y fueron derogados por decreto publicado en el Diario Oficial de la Federación el 23 de mayo de 2002.
 
@@ -721,9 +751,9 @@ Son acreedores a este premio quienes desinteresadamente y por propia voluntad, c
 
 ### Artículo 78.
 
-Este premio se tramitará en la Secretaría de Salubridad y Asistencia, cuyo titular presidirá el correspondiente Consejo de Premiación. Éste se integrará, además, con representantes de las Secretarías de Educación Pública, de la Reforma Agraria, de la Defensa Nacional, de Marina, y del Instituto Mexicano del Seguro Social.
+Este premio se tramitará en la Secretaría de Salud, cuyo titular presidirá el correspondiente Consejo de Premiación. Éste se integrará, además con representantes de las Secretarías de Educación Pública, de la Reforma Agraria, de la Defensa Nacional, de Marina, y del Instituto Mexicano del Seguro Social.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 83)*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 83), 09-04-2012*
 
 ### Artículo 79.
 
@@ -1428,3 +1458,59 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 23 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 14 de diciembre de 2011*
+
+**Artículo Único.-** Se reforman los artículos 6, último párrafo; 56, 57, 58, 59, 60, 61, 62 y 63, y se adicionan los artículos 6, con una fracción V Bis; un artículo 63 Bis, un Capítulo IX Bis, “Premio Nacional de Mérito Deportivo”, que comprende los artículos 57 y 58, y un Capítulo IX Ter, “Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo”, que comprende los artículos 59 a 63 Bis; de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Si a la fecha en que la presente reforma inicie su vigencia se han iniciado los trámites para la entrega del Premio Nacional de Deportes instituido por la ley vigente, correspondiente al año que se curse, las disposiciones de esta reforma se aplicarán a partir del año siguiente.
+
+**Tercero.** Durante el primer año de vigencia de la presente reforma, la conformación del jurado previsto en el artículo 63, referente a los ex galardonados, se integrará por única vez por dos ex galardonados del Premio Nacional de Deportes.
+
+**Cuarto.** Cuando el primer domingo del mes de diciembre al que se refiere el artículo 63 Bis coincida con el día del cambio del titular del Poder Ejecutivo, la entrega de los premios se recorrerá al siguiente domingo.
+
+México, D. F., a 10 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 44 y 45 de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2012*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 44, fracción V, y 45 de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de noviembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO.** Se reforman los artículos 53 y 78 de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
