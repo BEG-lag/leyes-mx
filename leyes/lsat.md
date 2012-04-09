@@ -3,12 +3,12 @@ title: Ley del Servicio de Administración Tributaria
 abbreviation: LSAT
 slug: lsat
 published_dof: 1995-12-15
-last_reform_dof: 2009-05-06
+last_reform_dof: 2012-04-09
 articles: 41
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/93.doc
-archived: https://web.archive.org/web/20101122030252/http://www.diputados.gob.mx:80/LeyesBiblio/doc/93.doc
-source_sha256: 8480cfeec6623420ef22e82c244c56b1da00715994393799d4856cd980a1f5b0
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20130626060616/http://www.diputados.gob.mx/LeyesBiblio/doc/93.doc
+source_sha256: ddf53a87dd3d29ff10f31ff975d02110a8fe1ae0c06698b8b6fbf50e2240975e
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm
 history_since: 2003-06-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-05-2009
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -579,9 +579,9 @@ La Secretaría de Hacienda y Crédito Público y el Servicio de Administración 
 
 #### Artículo 28.
 
-En las tareas de recaudación y de fiscalización del Gobierno Federal, el Servicio de Administración Tributaria estará obligado a proporcionar a la Secretaría de Contraloría y Desarrollo Administrativo y a la Entidad de Fiscalización Superior de la Federación, en el ámbito de sus respectivas competencias y en los términos de las disposiciones que apliquen, la información estadística en materia de recaudación y fiscalización que éstas requieran, así como los elementos para la revisión selectiva que sean necesarios para verificar dicha información con el único propósito de corroborarla y, en su caso, fincar las responsabilidades que correspondan a los servidores públicos que la hayan elaborado. En todo caso, la Secretaría de Contraloría y Desarrollo Administrativo, así como la Entidad de Fiscalización Superior de la Federación estarán obligadas a guardar absoluta reserva de los datos en los términos del artículo 69 del Código Fiscal de la Federación.
+En las tareas de recaudación y de fiscalización del Gobierno Federal, el Servicio de Administración Tributaria estará obligado a proporcionar a la Secretaría de la Función Pública y a la Entidad de Fiscalización Superior de la Federación, en el ámbitos de sus respectivas competencias y en los términos de las disposiciones que apliquen, la información estadística en materia de recaudación y fiscalización que éstas requieran, así como los elementos para la revisión selectiva que sean necesarios para verificar dicha información con el único propósito de corroborarla y, en su caso, fincar las responsabilidades que correspondan a los servidores públicos que la hayan elaborado. En todo caso, la Secretaría de la Función Pública, así como la Entidad de Fiscalización Superior de la Federación estarán obligadas a guardar absoluta reserva de los datos en los términos del artículo 69 del Código Fiscal de la Federación.
 
-*Artículo adicionado DOF 12-06-2003*
+*Artículo adicionado DOF 12-06-2003. Reformado DOF 09-04-2012*
 
 #### Artículo 29.
 
@@ -780,3 +780,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 31 de marzo de 2009.- Sen. Gustavo E. Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Gabino Cue Monteagudo, Secretario.- Dip. Rosa Elia Romero Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de abril de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TRIGÉSIMO PRIMERO.** Se reforma el artículo 28 de la Ley del Servicio de Administración Tributaria, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
