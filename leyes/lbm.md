@@ -3,12 +3,12 @@ title: Ley del Banco de México
 abbreviation: LBM
 slug: lbm
 published_dof: 1993-12-23
-last_reform_dof: 2010-05-25
+last_reform_dof: 2012-04-09
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/74.doc
-archived: https://web.archive.org/web/20101122030127/http://www.diputados.gob.mx:80/LeyesBiblio/doc/74.doc
-source_sha256: bc8e7cc23ff280dc525643bc9d3476cc65f782badbe760b9ede519f6c1600b45
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20130515143139/http://www.diputados.gob.mx/LeyesBiblio/doc/74.doc
+source_sha256: 3678ca06ae181b0d6110adb82cbad95a0a7c2064acb343146dd38c640d29386d
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lbm.htm
 history_since: 2000-12-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2010
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -501,7 +501,9 @@ El comité sesionará por lo menos una vez al año, y tomará sus resoluciones p
 
 ### ARTICULO 50.
 
-El Secretario de Hacienda y Crédito Público solicitará a un colegio o instituto de contadores ampliamente representativo de la profesión, le proponga una terna de firmas de reconocido prestigio, entre las cuales designará al auditor externo del Banco con la aprobación de la Comisión de Vigilancia de la Contaduría Mayor de Hacienda, y contratará sus servicios por cuenta del Banco. La contratación del auditor externo no podrá hacerse por periodos mayores de cinco años.
+El Secretario de Hacienda y Crédito Público solicitará a un colegio o instituto de contadores ampliamente representativo de la profesión, le proponga una terna de firmas de reconocido prestigio, entre las cuales designará al auditor externo del Banco con la aprobación de la Comisión de Vigilancia de la Auditoría Superior de la Federación, y contratará sus servicios por cuenta del Banco. La contratación del auditor externo no podrá hacerse por periodos mayores de cinco años.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El auditor tendrá las más amplias facultades para examinar y dictaminar los estados financieros del Banco, así como para revisar la contabilidad y demás documentación relacionada con ésta, debiendo enviar al Ejecutivo Federal y al Congreso de la Unión copia de los dictámenes que presente a la Junta de Gobierno, y un informe sobre el ejercicio del presupuesto de gasto corriente e inversión física.
 
@@ -882,3 +884,21 @@ Las sociedades de información crediticia deberán obtener la autorización de l
 México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO SEXTO.** Se reforma el artículo 50, primer párrafo, de la Ley del Banco de México, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
