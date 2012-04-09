@@ -3,12 +3,11 @@ title: Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganader
 abbreviation: LFGFAGA
 slug: lfgfaga
 published_dof: 1954-12-31
-last_reform_dof: 2005-05-12
+last_reform_dof: 2012-04-09
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/192.doc
-archived: https://web.archive.org/web/20110911083456/http://www.diputados.gob.mx:80/LeyesBiblio/doc/192.doc
-source_sha256: a34ddbd73e7d1f931b19e53275c36b58ac7cebc6f3527a1718c3c12fbeac9308
-retrieved: 2011-09-11
+source_sha256: e31e701309e1d07f658ed3278bb4725e2a195cf177d783c3951004573c9d045b
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga.htm
 history_since: 2005-05-12
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-05-2005
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -123,7 +122,9 @@ El Fiduciario se subrogará en los derechos de la institución de banca múltipl
 
 ## Artículo 8o.
 
-Se crea un Comité Técnico integrado por nueve miembros nombrados respectivamente por la Secretaría de Hacienda y Crédito Público, la Secretaría de Agricultura y Ganadería, el Banco de México, S. A., el Banco Nacional de Comercio Exterior, la Asociación de Banqueros de México, el Consorcio del Seguro Agrícola y un representante de los ejidatarios, otro de los pequeños agricultores y uno de los ganaderos que serán designados por el Ejecutivo. El Comité tendrá las siguientes facultades:
+Se crea un Comité Técnico integrado por nueve miembros nombrados respectivamente por la Secretaría de Hacienda y Crédito Público, la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, el Banco de México, S.A., el Banco Nacional de Comercio Exterior, la Asociación de Banqueros de México, el Consorcio del Seguro Agrícola y un representante de los ejidatarios, otro de los pequeños agricultores y uno de los ganaderos que serán designados por el Ejecutivo. El Comité tendrá las siguientes facultades:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Aprobar las operaciones que se realicen con cargo al Fondo, en los términos de esta ley, de las reglas de operación y del contrato de fideicomiso respectivos.
 
@@ -260,3 +261,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 10 de marzo de 2005.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de abril de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEPTUAGÉSIMO TERCERO.** Se reforma el artículo 8o, primer párrafo de la Ley que crea el Fondo de Garantía y Fomento a la Agricultura, Ganadería y Avicultura, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
