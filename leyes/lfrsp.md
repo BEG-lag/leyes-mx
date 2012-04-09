@@ -3,12 +3,12 @@ title: Ley Federal de Responsabilidades de los Servidores Públicos
 abbreviation: LFRSP
 slug: lfrsp
 published_dof: 1982-12-31
-last_reform_dof: 2003-06-13
+last_reform_dof: 2012-04-09
 articles: 94
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
-archived: https://web.archive.org/web/20100922153724/http://www.diputados.gob.mx:80/LeyesBiblio/doc/115.doc
-source_sha256: 2005830c8e729c16fab434b7194834c9fa319967914ae5805cdb9d2c324290e2
-retrieved: 2010-09-22
+archived: https://web.archive.org/web/20130626010830/http://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
+source_sha256: e59c81f4df1a69681c02513dcee72f87fa2b439db6a582c9f10474c2bc68a658
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-06-2003
+Última reforma publicada DOF 09-04-2012
 
 > Nota: el artículo segundo transitorio de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, publicada en el Diario Oficial de la Federación el 13 de marzo de 2002, establece que:
 >
@@ -482,7 +482,9 @@ XVIII.- Presentar con oportunidad y veracidad, las declaraciones de situación p
 
 *Fracción reformada DOF 21-07-1992*
 
-XIX.- Atender con diligencia las instrucciones, requerimientos y resoluciones que reciba de la Secretaría de la Contraloría, conforme a la competencia de ésta;
+XIX.- Atender con diligencia las instrucciones, requerimientos y resoluciones que reciba de la Secretaría de la Función Pública, conforme a la competencia de ésta;
+
+*Fracción reformada DOF 09-04-2012*
 
 XX.- Supervisar que los servidores públicos sujetos a su dirección, cumplan con las disposiciones de este artículo; y denunciar por escrito, ante el superior jerárquico o la contraloría interna, los actos u omisiones que en ejercicio de sus funciones llegare a advertir respecto de cualquier servidor público que pueda ser causa de responsabilidad administrativa en los términos de esta ley, y de las normas que al efecto se expidan;
 
@@ -504,13 +506,15 @@ XXIV.- La demás que le impongan las leyes y reglamentos.
 
 *Fracción reformada DOF 11-01-1991 (se recorre), 21-07-1992 (se recorre)*
 
-Cuando el planteamiento que formule el servidor público a su superior jerárquico deba ser comunicado a la Secretaría de la Contraloría General, el superior procederá a hacerlo sin demora, bajo su estricta responsabilidad, poniendo el trámite en conocimiento del subalterno interesado. Si el superior jerárquico omite la comunicación a la Secretaría de la Contraloría General, el subalterno podrá practicarla directamente informando a su superior acerca de este acto.
+Cuando el planteamiento que formule el servidor público a su superior jerárquico deba ser comunicado a la Secretaría de la Función Pública, el superior procederá a hacerlo sin demora, bajo su estricta responsabilidad, poniendo el trámite en conocimiento del subalterno interesado. Si el superior jerárquico omite la comunicación a la Secretaría de la Función Pública, el subalterno podrá practicarla directamente informando a su superior acerca de este acto.
+
+*Párrafo reformado DOF 09-04-2012*
 
 #### ARTÍCULO 48.
 
-Para los efectos de esta ley se entenderá por Secretaría a la Secretaría de Contraloría y Desarrollo Administrativo.
+Para los efectos de esta Ley se entenderá por Secretaría a la Secretaría de la Función Pública.
 
-*Párrafo reformado DOF 24-12-1996, 04-12-1997*
+*Párrafo reformado DOF 24-12-1996, 04-12-1997, 09-04-2012*
 
 Para los mismos efectos, se entenderá por superior jerárquico al titular de la dependencia y, en el caso de las entidades, al coordinador del sector correspondiente, el cual aplicará las sanciones cuya imposición se le atribuya a través de la contraloría interna de su dependencia.
 
@@ -780,11 +784,11 @@ II.- Auxilio de la fuerza pública.
 
 Si existe resistencia al mandamiento legítimo de autoridad, se estará a lo que prevenga la legislación penal.
 
-#### ARTÍCULO 77-BIS.
+#### ARTÍCULO 77 Bis.
 
-Cuando en el procedimiento administrativo disciplinario se haya determinado la responsabilidad del servidor público y que la falta administrativa haya causado daños y perjuicios a particulares, éstos podrán acudir a las dependencias, entidades o a la Secretaría de Contraloría y Desarrollo Administrativo, para que ellas directamente reconozcan la responsabilidad de indemnizar la reparación del daño en cantidad líquida y, en consecuencia, ordenar el pago correspondiente, sin necesidad de que los particulares acudan a la instancia judicial o cualquier otra.
+Cuando en el procedimiento administrativo disciplinario se haya determinado la responsabilidad del servidor público y que la falta administrativa haya causado daños y perjuicios a particulares, éstos podrán acudir a las dependencias, entidades o a la Secretaría de la Función Pública, para que ellas directamente reconozcan la responsabilidad de indemnizar la reparación del daño en cantidad líquida y, en consecuencia, ordenar el pago correspondiente, sin necesidad de que los particulares acudan a la instancia judicial o cualquier otra.
 
-*Párrafo reformado DOF 04-12-1997*
+*Párrafo reformado DOF 04-12-1997, 09-04-2012*
 
 El Estado podrá repetir de los servidores públicos el pago de la indemnización hecha a los particulares.
 
@@ -868,15 +872,17 @@ VIII. En el Tribunal Federal de Justicia Fiscal y Administrativa, en los tribuna
 
 *Fracción reformada DOF 21-07-1992, 04-12-1997, 31-12-2000*
 
-IX.- En la Secretaría de la Contraloría General: Todos los servidores públicos de confianza.
+IX. En la Secretaría de la Función Pública: Todos los servidores públicos de confianza.
+
+*Fracción reformada DOF 09-04-2012*
 
 El servidor público que en su declaración de situación patrimonial faltare a la verdad en relación con lo que es obligatorio manifestar en términos de esta Ley, será suspendido, y cuando por su importancia lo amerite, destituido e inhabilitado de tres meses a tres años.
 
 *Párrafo adicionado DOF 21-07-1992*
 
-Asimismo, deberán presentar las declaraciones a que se refiere este artículo, los demás servidores públicos de las dependencias y entidades de la Administración Pública Federal y de los órganos jurisdiccionales a que se refieren las fracciones VII a IX del artículo 3o., que determine el Secretario de la Contraloría General de la Federación, mediante disposiciones generales debidamente motivadas y fundadas.
+Asimismo, deberán presentar las declaraciones a que se refiere este artículo, los demás servidores públicos de las dependencias y entidades de la Administración Pública Federal y de los órganos jurisdiccionales a que se refieren las fracciones VII a IX del artículo 3o., que determine el Secretario de la Función Pública, mediante disposiciones generales debidamente motivadas y fundadas.
 
-*Párrafo reformado DOF 21-07-1992*
+*Párrafo reformado DOF 21-07-1992, 09-04-2012*
 
 #### ARTÍCULO 81.
 
@@ -944,9 +950,9 @@ Cuando los servidores públicos reciban obsequios, donativos o beneficios en gen
 
 #### ARTÍCULO 90.
 
-La Secretaría de Contraloría y Desarrollo Administrativo hará al Ministerio Público, en su caso, declaratoria de que el funcionario sujeto a la investigación respectiva, en los términos de la presente ley, no justificó la procedencia lícita del incremento sustancial de su patrimonio de los bienes adquiridos o de aquéllos sobre los que se conduzca como dueño, durante el tiempo de su encargo o por motivos del mismo.
+La Secretaría de la Función Pública hará al Ministerio Público, en su caso, declaratoria de que el funcionario sujeto a la investigación respectiva, en los términos de la presente Ley, no justificó la procedencia lícita del incremento sustancial de su patrimonio de los bienes adquiridos o de aquéllos sobre los que se conduzca como dueño, durante el tiempo de su encargo o por motivos del mismo.
 
-*Artículo reformado DOF 04-12-1997*
+*Artículo reformado DOF 04-12-1997, 09-04-2012*
 
 ## TÍTULO QUINTO · DE LAS DISPOSICIONES APLICABLES A LOS SERVIDORES PÚBLICOS DEL ÓRGANO EJECUTIVO DEL DISTRITO FEDERAL
 
@@ -1381,3 +1387,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 24 de abril de 2003.- Dip. Armando Salinas Torre, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. María de las Nieves García Fernández, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de junio de dos mil tres.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUADRAGÉSIMO QUINTO.** Se reforman los artículos 47, fracción XIX y último párrafo; 48, párrafo primero; 77 Bis, primer párrafo; 80, fracción IX, primer y último párrafo; y 90, todos ellos de la Ley Federal de Responsabilidades de los Servidores Públicos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
