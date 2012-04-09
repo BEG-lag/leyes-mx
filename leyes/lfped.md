@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2007-11-27
+last_reform_dof: 2012-04-09
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-archived: https://web.archive.org/web/20110815140617/http://www.diputados.gob.mx:80/LeyesBiblio/doc/262.doc
-source_sha256: 3c3c789b850156fef0b6a15f5fbf707c58ce1a51e4d04985634ac98d6f32741e
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20120511164000/http://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
+source_sha256: 7d7db1d56aa2454cbe61b1979f5c586446afe1d516e0d5ec833f5dc6b4e91d01
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-11-2007
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -497,9 +497,13 @@ El Consejo proveerá a la Asamblea Consultiva de los recursos necesarios para el
 
 El Consejo contará con una contraloría, órgano de control interno, al frente de la cual estará la persona designada en los términos de la Ley Orgánica de la Administración Pública Federal.
 
-Corresponderá a la Secretaría de Contraloría y Desarrollo Administrativo por sí o a través del órgano interno de control del Consejo, el ejercicio de las atribuciones que en materia de control, inspección, vigilancia y evaluación le confieren la Ley Orgánica de la Administración Pública Federal, sin perjuicio de las facultades que corresponden a la Auditoría Superior de la Federación.
+Corresponderá a la Secretaría de la Función Pública por sí o a través del órgano interno de control del Consejo, el ejercicio de las atribuciones que en materia de control, inspección, vigilancia y evaluación le confieren la Ley Orgánica de la Administración Pública Federal, sin perjuicio de las facultades que corresponden a la Auditoría Superior de la Federación.
 
-El órgano de vigilancia del Consejo estará integrado por un Comisario Público propietario y un suplente, designados por la Secretaría de Contraloría y Desarrollo Administrativo, quienes ejercerán sus funciones de acuerdo con las disposiciones legales aplicables.
+*Párrafo reformado DOF 09-04-2012*
+
+El órgano de vigilancia del Consejo estará integrado por un Comisario Público propietario y suplente, designados por la Secretaría de la Función Pública, quienes ejercerán sus funciones de acuerdo con las disposiciones legales aplicables.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El Comisario acudirá con voz pero sin voto, a las sesiones de la Junta de Gobierno.
 
@@ -515,7 +519,9 @@ III. Vigilar que el Consejo proporcione con la oportunidad y periodicidad que se
 
 IV. Solicitar a la Junta de Gobierno o al Presidente del Consejo, la información que requiera para el desarrollo de sus funciones, y
 
-V. Las demás inherentes a su función y las que le señale expresamente la Secretaría de Contraloría y Desarrollo Administrativo, en el ámbito de su competencia.
+V. Las demás inherentes a su función y las que le señale expresamente la Secretaría de la Función Pública, en el ámbito de su competencia.
+
+*Fracción reformada DOF 09-04-2012*
 
 ### Sección Sexta · Prevenciones Generales.
 
@@ -804,3 +810,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 2 de octubre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de noviembre de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO SEGUNDO.** Se reforman los artículos 38, párrafos segundo y tercero; y 39, fracción V de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
