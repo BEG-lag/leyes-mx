@@ -1,0 +1,40 @@
+{
+  "slug": "lcaaa",
+  "title": "Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas",
+  "abbreviation": "LCAAA",
+  "published_dof": "1932-08-27",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa.htm",
+  "original": {
+    "dof_date": "1932-08-27",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_orig_27ago32_ima.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "1932-09-01",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "LEY de Asociaciones Ganaderas.",
+      "dof_date": "1936-05-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_ref01_12may36_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Asociaciones Agrícolas.",
+      "dof_date": "2010-11-30",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_ref02_30nov10.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_ref02_30nov10.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_ref03_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa/LCAAA_ref03_09abr12.doc"
+    }
+  ]
+}
