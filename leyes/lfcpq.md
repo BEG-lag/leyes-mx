@@ -3,21 +3,23 @@ title: Ley Federal para el Control de Precursores Químicos, Productos Químicos
 abbreviation: LFCPQ
 slug: lfcpq
 published_dof: 1997-12-26
-last_reform_dof: null
+last_reform_dof: 2012-04-09
 articles: 23
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/126.doc
-archived: https://web.archive.org/web/20110815143611/http://www.diputados.gob.mx:80/LeyesBiblio/doc/126.doc
-source_sha256: 6723a6998cffe9b25978c4279a9c5a72cd959bbf7e8415e6b5e758a1089cd3f2
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626030131/http://www.diputados.gob.mx/LeyesBiblio/doc/126.doc
+source_sha256: 1a716850dcd1e5f36f24b40b11080a93cf17bf80d19d07ec749f60cc22621693
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm
 history_since: 1997-12-26
 ---
 
 # LEY FEDERAL PARA EL CONTROL DE PRECURSORES QUÍMICOS, PRODUCTOS QUÍMICOS ESENCIALES Y MÁQUINAS PARA ELABORAR CÁPSULAS, TABLETAS Y/O COMPRIMIDOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de 1997
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de 1997
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +75,9 @@ II. La Secretaría de Relaciones Exteriores;
 
 III. La Secretaría de Hacienda y Crédito Público;
 
-IV. La Secretaría de Comercio y Fomento Industrial;
+IV. La Secretaría de Economía;
+
+*Fracción reformada DOF 09-04-2012*
 
 V. La Secretaría de Comunicaciones y Transportes, y
 
@@ -255,13 +259,17 @@ La importación o exportación de precursores químicos únicamente podrá reali
 
 #### Artículo 17.
 
-Los sujetos que produzcan, enajenen, adquieran, importen, exporten o almacenen máquinas, informarán anualmente a la Secretaría de Comercio y Fomento Industrial lo siguiente:
+Los sujetos que produzcan, enajenen, adquieran, importen, exporten o almacenen máquinas, informarán anualmente a la Secretaría de Economía lo siguiente:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I. Nombre, registro federal de contribuyentes y domicilio de los sujetos con los que hubieren realizado cada operación a que se refiere este artículo, y
 
 II. Datos de identificación y cantidad de máquinas.
 
-El informe a que se refiere este artículo se presentará dentro de los sesenta días siguientes a aquel en el que concluya el año de que se trate, en los formatos que determine la Secretaría de Comercio y Fomento Industrial, mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación.
+El informe a que se refiere este artículo se presentará dentro de los sesenta días siguientes a aquel en el que concluya el año de que se trate, en los formatos que determine la Secretaría de Economía, mediante acuerdo que deberá publicarse en el Diario Oficial de la Federación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ## CAPÍTULO CUARTO · De las facultades de las Dependencias
 
@@ -275,7 +283,9 @@ I. La Secretaría de Salud respecto de las obligaciones previstas en los artícu
 
 II. La Secretaría de Comunicaciones y Transportes respecto de las obligaciones previstas en los artículos 8, 9, 11, 12 y 13, en relación al transporte de precursores químicos o productos químicos esenciales, y
 
-III. La Secretaría de Comercio y Fomento Industrial respecto de las obligaciones a que se refiere el artículo 17.
+III. La Secretaría de Economía respecto de las obligaciones a que se refiere el artículo 17.
+
+*Fracción reformada DOF 09-04-2012*
 
 #### Artículo 19.
 
@@ -326,3 +336,23 @@ Las sanciones previstas en este artículo se aplicarán sin perjuicio de la resp
 México, D.F., a 10 de diciembre de 1997.- Dip. Rafael Oceguera Ramos, Presidente.- Sen. Heladio Ramírez López, Presidente.- Dip. Jaime Castro López, Secretario.- Sen. José Antonio Valdivia, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veinticuatro días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUADRAGÉSIMO NOVENO.** Se reforman los artículos 3, fracción IV; 17, primer y último párrafos; y 18, fracción III; de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas Para Elaborar Cápsulas, Tabletas y/o comprimidos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
