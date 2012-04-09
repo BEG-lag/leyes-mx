@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2008-11-28
+last_reform_dof: 2012-04-09
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/110.doc
-archived: https://web.archive.org/web/20110911065919/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110.doc
-source_sha256: 083bd4a813eb1f023c3c30df7262f40cad4212e5069c057d4e722c35520926ce
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626050010/http://www.diputados.gob.mx/LeyesBiblio/doc/110.doc
+source_sha256: 5ded0ae9e25b433d4ee09980b889f476612a288bde8bda262622854925a4d12a
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-11-2008
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -85,7 +85,9 @@ Las entidades paraestatales correspondientes al Distrito Federal quedarán sujet
 
 #### ARTICULO 8o.
 
-Corresponderá a los titulares de las Secretarías de Estado o Departamentos Administrativos encargados de la coordinación de los sectores, establecer políticas de desarrollo para las entidades del sector correspondiente, coordinar la programación y presupuestación de conformidad, en su caso, con las asignaciones sectoriales de gasto y financiamiento previamente establecidas y autorizadas, conocer la operación y evaluar los resultados de las entidades paraestatales y las demás atribuciones que les conceda la Ley.
+Corresponderá a los titulares de las Secretarías de Estado encargados de la coordinación de los sectores, establecer políticas de desarrollo para las entidades del sector correspondiente, coordinar la programación y presupuestación de conformidad, en su caso, con las asignaciones sectoriales de gasto y financiamiento previamente establecidas y autorizadas, conocer la operación y evaluar los resultados de las entidades paraestatales y las demás atribuciones que les conceda la Ley.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTICULO 9o.
 
@@ -99,11 +101,11 @@ Las entidades paraestatales deberán enviar con una antelación no menor de cinc
 
 #### ARTICULO 10.
 
-Las entidades paraestatales deberán proporcionar a las demás entidades del sector donde se encuentren agrupadas, la información y datos que les soliciten así como los que les requieran las Secretarías de Estado y Departamentos Administrativos.
+Las entidades paraestatales deberán proporcionar a las demás entidades del sector donde se encuentren agrupadas, la información y datos que les soliciten así como los que les requieran las Secretarías de Estado.
 
-Para el cumplimiento de lo anteriormente establecido, la coordinadora de sector conjuntamente con las Secretarías de Hacienda y Crédito Público y de la Contraloría General de la Federación, harán compatibles los requerimientos de información que se demanden a las dependencias y entidades paraestatales racionalizando los flujos de información.
+Para el cumplimiento de lo anteriormente establecido, la coordinadora de sector conjuntamente con las Secretarías de Hacienda y Crédito Público y de la Secretaría de la Función Pública, harán compatibles los requerimientos de información que se demanden a las dependencias y entidades paraestatales racionalizando los flujos de información.
 
-*Párrafo reformado DOF 24-07-1992*
+*Artículo reformado DOF 24-07-1992, 09-04-2012*
 
 #### ARTICULO 11.
 
@@ -419,7 +421,9 @@ En la formulación de sus presupuestos, la entidad paraestatal se sujetará a lo
 
 La entidad paraestatal manejará y erogará sus recursos propios por medio de sus órganos.
 
-Por lo que toca a la percepción de subsidios y transferencias, los recibirá de la Tesorería de la Federación en los términos que se fijen en los presupuestos de egresos anuales de la Federación y del Departamento del Distrito Federal, debiendo manejarlos y administrarlos por sus propios órganos y sujetarse a los controles e informes respectivos de conformidad con la legislación aplicable.
+Por lo que toca a la percepción de subsidios y transferencias, los recibirá de la Tesorería de la Federación en los términos que se fijen en los presupuestos de egresos anuales de la Federación y del Distrito Federal, debiendo manejarlos y administrarlos por sus propios órganos y sujetarse a los controles e informes respectivos de conformidad con la legislación aplicable.
+
+*Párrafo reformado DOF 09-04-2012*
 
 #### ARTICULO 53.
 
@@ -451,7 +455,9 @@ Los órganos de gobierno de las entidades paraestatales, tendrán las siguientes
 
 I. Establecer en congruencia con los programas sectoriales, las políticas generales y definir las prioridades a las que deberá sujetarse la entidad paraestatal relativas a producción, productividad, comercialización, finanzas, investigación, desarrollo tecnológico y administración general;
 
-II. Aprobar los programas y presupuestos de la entidad paraestatal, así como sus modificaciones, en los términos de la legislación aplicable. En lo tocante a los presupuestos y a los programas financieros, con excepción de aquellos incluidos en el Presupuesto de Egresos Anual de la Federación o del Departamento del Distrito Federal, bastará con la aprobación del Organo de Gobierno respectivo;
+II. Aprobar los programas y presupuestos de la entidad paraestatal, así como sus modificaciones, en los términos de la legislación aplicable. En lo tocante a los presupuestos y a los programas financieros, con excepción de aquellos incluidos en el Presupuesto de Egresos Anual de la Federación o del Distrito Federal, bastará con la aprobación del Órgano de Gobierno respectivo;
+
+*Fracción reformada DOF 09-04-2012*
 
 III. Fijar y ajustar los precios de bienes y servicios que produzca o preste la entidad paraestatal con excepción de los de aquéllos que se determinen por acuerdo del Ejecutivo Federal;
 
@@ -525,9 +531,11 @@ XIV. Las que señalen las otras Leyes, Reglamentos, Decretos, Acuerdos y demás 
 
 #### ARTICULO 60.
 
-El Organo de Vigilancia de los organismos descentralizados estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Contraloría General de la Federación.
+El órgano de Vigilancia de los organismos descentralizados estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Función Pública.
 
-Los Comisarios Públicos evaluarán el desempeño general y por funciones del organismo, realizarán estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que la Secretaría de la Contraloría General de la Federación les asigne específicamente conforme a la Ley. Para el cumplimiento de las funcions citadas el Organo de Gobierno y el Director General deberán proporcionar la información que soliciten los Comisarios Públicos.
+Los Comisarios Públicos evaluarán el desempeño general y por funciones del organismo, realizarán estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que la Secretaría de la Función Pública les asigne específicamente conforme a la Ley. Para el cumplimiento de las funciones citadas el Órgano de Gobierno y el Director General deberán proporcionar la información que soliciten los Comisarios Públicos.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTICULO 61.
 
@@ -541,13 +549,15 @@ III. Los demás servidores públicos del organismo responderán dentro del ámbi
 
 #### ARTICULO 62.
 
-Los órganos de control interno serán parte integrante de la estructura de las entidades paraestatales. Sus acciones tendrán por objeto apoyar la función directiva y promover el mejoramiento de gestión de la entidad; desarrollarán sus funciones conforme a los lineamientos que emita la Secretaría de Contraloría y Desarrollo Administrativo, de la cual dependerán los titulares de dichos órganos y de sus áreas de auditoría, quejas y responsabilidades, de acuerdo a las bases siguientes:
+Los órganos de control interno serán parte integrante de la estructura de las entidades paraestatales. Sus acciones tendrán por objeto apoyar la función directiva y promover el mejoramiento de gestión de la entidad; desarrollarán sus funciones conforme a los lineamientos que emita la Secretaría de la Función Pública, de la cual dependerán los titulares de dichos órganos y de sus áreas de auditoría, quejas y responsabilidades, de acuerdo a las bases siguientes:
 
-*Párrafo reformado DOF 24-12-1996*
+*Párrafo reformado DOF 24-12-1996, 09-04-2012*
 
 I.- Recibirán quejas, investigarán y, en su caso, por conducto del titular del órgano de control interno o del área de responsabilidades, determinarán la responsabilidad administrativa de los servidores públicos de la entidad e impondrán las sanciones aplicables en los términos previstos en la ley de la materia, así como dictarán las resoluciones en los recursos de revocación que interpongan los servidores públicos de la entidad respecto de la imposición de sanciones administrativas.
 
-Dichos órganos realizarán la defensa jurídica de las resoluciones que emitan ante los diversos Tribunales Federales, representando al Titular de la Secretaría de Contraloría y Desarrollo Administrativo;
+Dichos órganos realizarán la defensa jurídica de las resoluciones que emitan ante los diversos Tribunales Federales, representando al titular de la Secretaría de la Función Pública;
+
+*Párrafo reformado DOF 09-04-2012*
 
 *Fracción reformada DOF 24-12-1996*
 
@@ -557,7 +567,9 @@ III. Examinarán y evaluarán los sistemas, mecanismos y procedimientos de contr
 
 #### ARTICULO 63.
 
-Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contarán con los Comisarios Públicos que designe la Secretaría de la Contraloría General de la Federación en los términos de los precedentes artículos de esta Ley.
+Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contarán con los Comisarios Públicos que designa la Secretaría de la Función Pública en los términos de los precedentes artículos de esta Ley.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Los fideicomisos públicos a que se refiere el artículo 40 de esta Ley, se ajustarán en lo que les sea compatible a las disposiciones anteriores.
 
@@ -567,7 +579,9 @@ La Coordinadora de Sector, a través de su titular o representante, mediante su 
 
 #### ARTICULO 65.
 
-La Secretaría de la Contraloría General de la Federación podrá realizar visitas y auditorías a las entidades paraestatales, cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control; el cumplimiento de las responsabilidades a cargo de cada uno de los niveles de la administración mencionados en el artículo 61, y en su caso promover lo necesario para corregir las deficiencias u omisiones en que se hubiera incurrido.
+La Secretaría de la Función Pública podrá realizar visitas y auditorías a las entidades paraestatales, cualquiera que sea su naturaleza, a fin de supervisar el adecuado funcionamiento del sistema de control; el cumplimiento de las responsabilidades a cargo de cada uno de los niveles de la administración mencionados en el artículo 61, y en su caso promover lo necesario para corregir las deficiencias u omisiones en que se hubiera incurrido.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTICULO 66.
 
@@ -575,7 +589,9 @@ En aquellos casos en los que el Organo de Gobierno, Consejo de Administración o
 
 #### ARTICULO 67.
 
-En aquellas empresas en las que participe la Administración Pública Federal con la suscripción del 25% al 50% del capital, diversas a las señaladas en el artículo 29 de esta Ley, se vigilarán las inversiones de la Federación o en su caso del Departamento del Distrito Federal, a través del Comisario que se designe por la Secretaría de la Contraloría General de la Federación y el ejercicio de los derechos respectivos se hará por conducto de la dependencia correspondiente en los términos del artículo 33 de esta Ley.
+En aquellas empresas en las que participa la Administración Pública Federal con la suscripción del 25% al 50% del capital, diversas a las señaladas en el artículo 29 de esta Ley, se vigilarán las inversiones de la Federación o en su caso del Distrito Federal, a través del Comisario que se designe por la Secretaría de la Función Pública y el ejercicio de los derechos respectivos se hará por conducto de la dependencia correspondiente en los términos del artículo 33 de esta Ley.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTICULO 68.
 
@@ -583,7 +599,9 @@ La enajenación de títulos representativos del capital social, propiedad del Go
 
 *Párrafo reformado DOF 24-07-1992*
 
-La Secretaría de la Contraloría General de la Federación vigilará el debido cumplimiento de lo dispuesto en el párrafo anterior.
+La Secretaría de la Función Pública vigilará el debido cumplimiento de lo dispuesto en el párrafo anterior.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ## TRANSITORIOS
 
@@ -772,3 +790,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 28 de octubre de 2008.- Sen. Gustavo Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Margarita Arenas Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de noviembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUADRAGÉSIMO.** Se reforman los artículos 8o.; 10; 52, segundo párrafo; 58, fracción II; 60; 62, primer y segundo párrafo de la fracción I; 63, primer párrafo; 65; 67 y 68, último párrafo, de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
