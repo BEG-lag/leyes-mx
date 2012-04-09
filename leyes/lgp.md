@@ -3,12 +3,12 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 2011-05-25
+last_reform_dof: 2012-04-09
 articles: 159
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-archived: https://web.archive.org/web/20110911065956/http://www.diputados.gob.mx:80/LeyesBiblio/doc/140.doc
-source_sha256: b6492e538d3e5a65913c88face2964d008198d3ff1b886ad0e166602ce7c85aa
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626042038/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
+source_sha256: 02503cbf7c7b684e269a8d4bec39a8e3809961741972a3964cca8b330dc5de51
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2011
-
-> Nota de vigencia: Las derogaciones de las fracciones VII y VIII del artículo 3o. y de los artículos 7 al 75 de esta Ley, publicadas en el Diario Oficial de la Federación el 25 de mayo de 2011, entrarán en vigor “hasta que se encuentre vigente el Reglamento de la Ley de Migración”.
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -111,7 +109,9 @@ El Consejo podrá contar con el auxilio de consultorías técnicas e integrar la
 
 ### Artículo 10.
 
-(Se deroga)
+Es facultad exclusiva de la Secretaría de Gobernación fijar los lugares destinados al tránsito de personas y regular el mismo, por puertos marítimos, aéreos y fronteras, previa opinión de las Secretarías de Hacienda y Crédito Público, Comunicaciones y Transportes, Salud, Relaciones Exteriores, Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación y en su caso la de Marina; asimismo consultará a las demás dependencias y organismos que juzgue conveniente.
+
+> Nota: El artículo 10 de esta Ley fue derogado por Decreto publicado en el Diario Oficial de la Federación el 25-05-2011. Sin embargo, el Decreto posterior del DOF 09-04-2012 lo “reformó” (en realidad lo adicionó) para quedar tal como aquí aparece.
 
 ### Artículo 11.
 
@@ -964,3 +964,21 @@ Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de I
 México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO NOVENO.** Se reforma el artículo 10, primer párrafo de la Ley General de Población, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
