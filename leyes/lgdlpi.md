@@ -3,12 +3,12 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2010-06-18
+last_reform_dof: 2012-04-09
 articles: 25
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
-archived: https://web.archive.org/web/20110815145451/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257.doc
-source_sha256: 5c96d21e2b47cae55779abf9d61651608c445002b88392d914438ede90211759
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626041135/http://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
+source_sha256: 8daefe803a82871c0da970f606a326fe69a5b6f9cdc8d3b5055736ca7676bffe
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 18-06-2010
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -211,7 +211,9 @@ Para el cumplimiento de sus atribuciones el Director General tendrá las faculta
 
 ### ARTÍCULO 19.
 
-El órgano de vigilancia administrativa del Instituto Nacional de Lenguas Indígenas estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Contraloría y Desarrollo Administrativo.
+El órgano de vigilancia administrativa del Instituto Nacional de Lenguas Indígenas estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Función Pública.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTÍCULO 20.
 
@@ -318,3 +320,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 6 de abril de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Terán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de junio de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO SÉPTIMO.** Se reforma el artículo 19 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
