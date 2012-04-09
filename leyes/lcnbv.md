@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional Bancaria y de Valores
 abbreviation: LCNBV
 slug: lcnbv
 published_dof: 1995-04-28
-last_reform_dof: 2009-08-13
+last_reform_dof: 2012-04-09
 articles: 21
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/46.doc
-archived: https://web.archive.org/web/20110815140643/http://www.diputados.gob.mx:80/LeyesBiblio/doc/46.doc
-source_sha256: 60b31c5d401113ac75ee50ee80e2608c0c631b01ffeea8dba048a18707ccd7f6
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130515133813/http://www.diputados.gob.mx/LeyesBiblio/doc/46.doc
+source_sha256: 81db0d673b4b9e581b13d7bc6991995a6cb3990d6eaf6d7116c7fabbe29c6846
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcnbv.htm
 history_since: 2005-06-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de abril de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-08-2009
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -147,7 +147,9 @@ XXV.- Proporcionar la asistencia que le soliciten las instituciones supervisoras
 
 XXVI.- Intervenir en la emisión, sorteos y cancelación de títulos o valores de las entidades, en los términos de ley, cuidando que la circulación de los mismos no exceda de los límites legales;
 
-XXVII.- Aplicar a los servidores públicos de las instituciones de banca múltiple en las que el Gobierno Federal tenga el control por su participación accionaria y de las instituciones de banca de desarrollo las disposiciones, así como las sanciones previstas en la Ley Federal de Responsabilidades de los Servidores Públicos que correspondan a las contralorías internas, sin perjuicio de las que en términos de la propia Ley, compete aplicar a la Secretaría de Contraloría y Desarrollo Administrativo;
+XXVII. Aplicar a los servidores públicos de las instituciones de banca múltiple en las que el Gobierno Federal tenga el control por su participación accionaria y de las instituciones de banca de desarrollo las disposiciones, así como las sanciones previstas en la Ley Federal de Responsabilidades de los Servidores Públicos que correspondan a las contralorías internas, sin perjuicio de las que en términos de la propia Ley, compete aplicar a la Secretaría de la Función Pública;
+
+*Fracción reformada DOF 09-04-2012*
 
 XXVIII.- Llevar el Registro Nacional de Valores e Intermediarios y certificar inscripciones que consten en el mismo;
 
@@ -634,3 +636,21 @@ TRANSITORIOS DEL DECRETO
 México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Margarita Arenas Guzman, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO PRIMERO.** Se reforma el artículo 4, fracción XXVII de la Ley de la Comisión Nacional Bancaria y de Valores, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
