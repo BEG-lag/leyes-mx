@@ -3,12 +3,12 @@ title: Ley de los Sistemas de Ahorro para el Retiro
 abbreviation: LSAR
 slug: lsar
 published_dof: 1996-05-23
-last_reform_dof: 2009-01-21
+last_reform_dof: 2012-04-09
 articles: 146
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-archived: https://web.archive.org/web/20110815140657/http://www.diputados.gob.mx:80/LeyesBiblio/doc/52.doc
-source_sha256: 95edb654e7d2f11ae4fd7aa834509c8e270b4d5dfedcc6d4fdb330c30ffb3083
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130515102842/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
+source_sha256: 4144bfe8bf678ab237e7774ab417851f36d1b7d0066a5f662b787e950f41189e
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm
 history_since: 2005-01-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 1996
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-01-2009
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1727,7 +1727,9 @@ La información y documentos que obtenga la Comisión en el ejercicio de sus fac
 
 La inspección que practique la Comisión se efectuará a través de visitas, verificación de operaciones y auditorías de registros y sistemas, en las instalaciones o equipos automatizados de los participantes en los sistemas de ahorro para el retiro.
 
-Cuando en virtud de la inspección se presuma falta de cumplimiento por parte de los obligados a cubrir las cuotas y aportaciones a los sistemas de ahorro para el retiro, la Comisión comunicará tal situación, según corresponda, a la Secretaría de Hacienda y Crédito Público, al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y a la Secretaría de Contraloría y Desarrollo Administrativo.
+Cuando en virtud de la inspección se presuma falta de cumplimiento por parte de los obligados a cubrir las cuotas y aportaciones a los sistemas de ahorro para el retiro, la Comisión comunicará tal situación, según corresponda, a la Secretaría de Hacienda y Crédito Público, al Instituto Mexicano del Seguro Social, al Instituto del Fondo Nacional de la Vivienda para los Trabajadores y a la Secretaría de la Función Pública.
+
+*Párrafo reformado DOF 09-04-2012*
 
 #### Artículo 93.
 
@@ -2652,3 +2654,21 @@ Las administradoras podrán renunciar en cualquier momento a las cuentas individ
 México, D.F., a 11 de diciembre de 2008.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renan C. Zoreda Novelo, Secretario.- Dip. Rosa Elia Romero Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO SEXTO.** Se reforma el artículo 92, segundo párrafo, de la Ley de los Sistemas de Ahorro para el Retiro, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
