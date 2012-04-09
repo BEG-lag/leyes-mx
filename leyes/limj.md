@@ -3,12 +3,12 @@ title: Ley del Instituto Mexicano de la Juventud
 abbreviation: LIMJ
 slug: limj
 published_dof: 1999-01-06
-last_reform_dof: 2011-08-05
+last_reform_dof: 2012-04-09
 articles: 20
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-archived: https://web.archive.org/web/20111018000105/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-source_sha256: 505d9aff5c47852fd1f26076207ea00f4f433b9d339f2f5db6f68d5b836738be
-retrieved: 2011-10-18
+archived: https://web.archive.org/web/20120511161954/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
+source_sha256: 9952c17229684932e7f9d1d82fad68a8522e0c4c0627bdb6480aadb701005b2c
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-08-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -225,7 +225,9 @@ b) El Secretario de Hacienda y Crédito Público;
 
 c) El Secretario de Gobernación;
 
-d) El Secretario de Agricultura, Ganadería y Desarrollo Rural;
+d) El Secretario de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+
+*Inciso reformado DOF 09-04-2012*
 
 e) El Secretario del Trabajo y Previsión Social;
 
@@ -359,6 +361,8 @@ IX. Las que le confieran las demás disposiciones jurídicas aplicables.
 
 El Instituto contará con un Órgano Interno de Control que formará parte de su estructura. El titular de dicho órgano, así como los responsables de las áreas de auditoría, quejas y responsabilidades dependerán y serán nombrados y removidos por la Secretaría de la Función Pública.
 
+*Párrafo reformado DOF 09-04-2012*
+
 Los servidores públicos a que se refiere el párrafo anterior ejercerán, en el ámbito de sus respectivas competencias, las facultades previstas en las disposiciones legales aplicables.
 
 El Instituto proporcionará al titular del Órgano Interno de Control los recursos humanos y materiales que requieran para la atención de los asuntos a su cargo. Asimismo, los servidores públicos del Instituto estarán obligados a proporcionar el auxilio que requiera el titular de dicho órgano para el desempeño de sus facultades.
@@ -367,9 +371,9 @@ El Instituto proporcionará al titular del Órgano Interno de Control los recurs
 
 ### Artículo 14.
 
-El Órgano de Vigilancia del Instituto estará integrado por un Comisario Público propietario y un suplente, quienes serán designados por la Secretaría de la Función Pública, y ejercerán las facultades que les confiere el artículo 60 de la Ley Federal de Entidades Paraestatales.
+El Órgano de Vigilancia del Instituto estará integrado por un Comisario Público propietario y un suplente, quienes serán designados por la Secretaría de la Función Pública, quienes ejercerán las facultades que les confiere el Capítulo VI de la Ley Federal de las Entidades Paraestatales.
 
-*Artículo reformado DOF 05-08-2011*
+*Artículo reformado DOF 05-08-2011, 09-04-2012*
 
 ## Capítulo III · Del Consejo de Seguimiento de Proyectos y Programas
 
@@ -476,3 +480,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO OCTAVO.** Se reforman los artículos 8, fracción I, inciso d); 13, primer párrafo; y 14 de la Ley del Instituto Mexicano de la Juventud, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
