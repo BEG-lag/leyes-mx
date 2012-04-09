@@ -3,21 +3,22 @@ title: Ley de Organizaciones Ganaderas
 abbreviation: LOG
 slug: log
 published_dof: 1999-01-06
-last_reform_dof: null
+last_reform_dof: 2012-04-09
 articles: 26
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/57.doc
-archived: https://web.archive.org/web/20110815144031/http://www.diputados.gob.mx:80/LeyesBiblio/doc/57.doc
-source_sha256: 8c6d3b045c79e3864494511138ce2704062119d2267f99f4e25f71d692c26f0b
-retrieved: 2011-08-15
+source_sha256: a40883a228144f1490c25e1335ca71991d1ad9456ccb1ab62b2b7ad031c4af76
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/log.htm
 history_since: 1999-01-06
 ---
 
 # LEY DE ORGANIZACIONES GANADERAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,7 +38,9 @@ LEY DE ORGANIZACIONES GANADERAS
 
 La presente Ley es de interés público y de observancia general en todo el país. Tiene por objeto establecer las bases y procedimientos para la constitución, organización y funcionamiento de las organizaciones ganaderas en el país, que se integren para la protección de los intereses de sus miembros; así como los criterios que sustenten el desarrollo y mejoramiento de los procesos productivos y de comercialización de los productos ganaderos.
 
-La aplicación e interpretación administrativa de las disposiciones contenidas en este ordenamiento corresponde al Ejecutivo Federal por conducto de la Secretaría de Agricultura, Ganadería y Desarrollo Rural.
+La aplicación e interpretación administrativa de las disposiciones contenidas en este ordenamiento corresponde al Ejecutivo Federal por conducto de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 #### ARTÍCULO 2o.
 
@@ -45,7 +48,9 @@ En lo no previsto por esta Ley, se aplicará supletoriamente la Ley Federal de P
 
 #### ARTÍCULO 3o.
 
-El Ejecutivo Federal, a través de la Secretaría de Agricultura, Ganadería y Desarrollo Rural, coordinará sus acciones con las demás dependencias y entidades de la Administración Pública Federal, así como con los gobiernos de las entidades federativas y municipios, en el ámbito de sus correspondientes atribuciones, para la debida aplicación de esta Ley.
+El Ejecutivo Federal, a través de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, coordinará sus acciones con las demás dependencias y entidades de la Administración Pública Federal, así como con los gobiernos de las entidades federativas y municipios, en el ámbito de sus correspondientes atribuciones para la debida aplicación de esta Ley.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las organizaciones ganaderas a las que se refiere esta Ley, serán consideradas de interés público, por lo que tanto el Gobierno Federal como los gobiernos de las entidades federativas y municipios, les darán todo su apoyo para la realización del objeto señalado en el artículo 5o. de este ordenamiento.
 
@@ -75,7 +80,9 @@ X. Padrón de productores: la lista de los miembros de una organización ganader
 
 XI. Región ganadera: zona que por sus características geográficas y económicas determine la Secretaría en términos del reglamento de esta Ley;
 
-XII. Secretaría: la Secretaría de Agricultura, Ganadería y Desarrollo Rural;
+XII. Secretaría: la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Fracción reformada DOF 09-04-2012*
 
 XIII. Unidad de producción individual: la que es explotada por una persona física en forma individual;
 
@@ -280,3 +287,23 @@ Dichas organizaciones determinarán, al momento de las adecuaciones estatutarias
 México, D.F., a 14 de diciembre de 1998.- Dip. Salvador Sánchez Vázquez, Presidente.- Sen. José Ramírez Gamero, Presidente.- Dip. Clarisa Torres Méndez, Secretario.- Sen. Gabriel Covarrubias Ibarra, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de diciembre de mil novecientos noventa y ocho.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Francisco Labastida Ochoa.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO OCTAVO.** Se reforman los artículos 1o, segundo párrafo; 3o, primer párrafo; y 4o, fracción XII, de la Ley de Organizaciones Ganaderas, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
