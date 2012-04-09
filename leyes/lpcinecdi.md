@@ -3,21 +3,22 @@ title: Ley de Protección al Comercio y la Inversión de Normas Extranjeras que 
 abbreviation: LPCINECDI
 slug: lpcinecdi
 published_dof: 1996-10-23
-last_reform_dof: null
+last_reform_dof: 2012-04-09
 articles: 9
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/63.doc
-archived: https://web.archive.org/web/20110815150605/http://www.diputados.gob.mx:80/LeyesBiblio/doc/63.doc
-source_sha256: f1efca139b6dc98621189677e54d2376c87bdb9952f5076c9f5462f4eb48334f
-retrieved: 2011-08-15
+source_sha256: 75349687aaa58e7a26137f612d3fa5feb6908aeebe5a000c8a09d2d42ec25c65
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpcinecdi.htm
 history_since: 1996-10-23
 ---
 
 # LEY DE PROTECCIÓN AL COMERCIO Y LA INVERSIÓN DE NORMAS EXTRANJERAS QUE CONTRAVENGAN EL DERECHO INTERNACIONAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 23 de octubre de 1996
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 23 de octubre de 1996
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,7 +50,9 @@ Queda prohibido a las personas mencionadas en el artículo 1o. de esta ley propo
 
 ## ARTICULO 3o.
 
-Las personas afectadas deberán informar a la Secretaría de Relaciones Exteriores y a la Secretaría de Comercio y Fomento Industrial, de aquellos casos en que:
+Las personas afectadas deberán informar a la Secretaría de Relaciones Exteriores y a la Secretaría de Economía, de aquellos casos en que:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I Pudieren verse perjudicadas en sus actividades o inversión, por los efectos de las leyes extranjeras a que se refiere el artículo 1o., y
 
@@ -73,11 +76,15 @@ Los tribunales nacionales de conformidad con la legislación aplicable, podrán 
 
 ## ARTICULO 7o.
 
-La Secretaría de Relaciones Exteriores y la Secretaría de Comercio y Fomento Industrial asesorarán a las personas que se vean afectadas por la aplicación de las leyes a que se refiere el artículo 1o.
+La Secretaría de Relaciones Exteriores y la Secretaría de Economía asesorarán a las personas que se vean afectadas por la aplicación de las leyes a que se refiere el artículo 1o.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## ARTICULO 8o.
 
-La Secretaría de Relaciones Exteriores y la Secretaría de Comercio y Fomento Industrial, en sus respectivas competencias, quedan facultadas para emitir criterios generales de interpretación de esta ley.
+La Secretaría de Relaciones Exteriores y la Secretaría de Economía, en sus respectivas competencias, quedan facultadas para emitir criterios generales de interpretación de esta ley.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## ARTICULO 9o.
 
@@ -91,7 +98,9 @@ III Por violación al artículo 3o., con amonestación. Si se trata de la segund
 
 En caso de reincidencia, se aplicará multa hasta por el doble del límite máximo de la sanción que corresponda.
 
-La Secretaría de Relaciones Exteriores fijará el monto de la sanción, considerando las circunstancias pertinentes del infractor y el grado en que resulten afectados el comercio o la inversión, según la Secretaría de Comercio y Fomento Industrial.
+La Secretaría de Relaciones Exteriores fijará el monto de la sanción, considerando las circunstancias pertinentes del infractor y el grado en que resulten afectados el comercio o la inversión, según la Secretaría de Economía.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El procedimiento de imposición de las sanciones administrativas se regirá por la Ley Federal del Procedimiento Administrativo.
 
@@ -102,3 +111,23 @@ El procedimiento de imposición de las sanciones administrativas se regirá por 
 México, D.F., a 1o. de octubre de 1996.- Sen. Melchor de los Santos Ordóñez, Presidente.- Dip. Carlos Humberto Aceves del Olmo, Presidente.- Sen. Rosendo A. Villarreal Dávila, Secretario.- Dip. Sabino González Alba, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiún días del mes de octubre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO SEGUNDO.** Se reforman los artículos 3o, primer párrafo; 7o; 8o y 9o, cuarto párrafo de la Ley de Protección al Comercio y la Inversión de Normas Extranjeras que Contravengan el Derecho Internacional, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
