@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2011-11-16
-articles: 612
+last_reform_dof: 2012-04-09
+articles: 629
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20111125090852/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142.doc
-source_sha256: 9e8ca92015ff283dba5599dfef3ad6030522b441f02b8aa69d0213e0f9c4ad49
-retrieved: 2011-11-25
+archived: https://web.archive.org/web/20120511151440/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: cf0708e20d8293e5206ab11f8e6b24bb1f69b945e681c0b96ba2573bec21a114
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-11-2011
+Última reforma publicada DOF 09-04-2012
+
+> Nota de vigencia: La adición de un artículo 28 Bis, publicada en el Diario Oficial de la Federación el 5 de marzo de 2012, entrará en vigor el 5 de marzo de 2013.
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -145,7 +147,7 @@ II. El Consejo de Salubridad General;
 
 III. La Secretaría de Salud, y
 
-IV. Los gobiernos de las entidades federativas, incluyendo el del Departamento del Distrito Federal.
+IV. Los gobiernos de las entidades federativas, incluyendo el Gobierno del Distrito Federal.
 
 ## TITULO SEGUNDO · Sistema Nacional de Salud
 
@@ -487,13 +489,31 @@ VII. La prevención y el control de las enfermedades bucodentales;
 
 VIII. La disponibilidad de medicamentos y otros insumos esenciales para la salud;
 
-IX. La promoción del mejoramiento de la nutrición, y
+IX. La promoción del mejoramiento de la nutrición;
 
-X. La asistencia social a los grupos más vulnerables y, de éstos, de manera especial, a los pertenecientes a las comunidades indígenas.
+X. La asistencia social a los grupos más vulnerables y, de éstos, de manera especial, a los pertenecientes a las comunidades indígenas, y
+
+XI. La atención médica a los adultos mayores en áreas de salud geriátrica.
 
 #### Artículo 28.
 
 Para los efectos del artículo anterior, habrá un Cuadro Básico de Insumos para el primer nivel de atención médica y un Catálogo de Insumos para el segundo y tercer nivel, elaborados por el Consejo de Salubridad General a los cuales se ajustarán las instituciones públicas del Sistema Nacional de Salud, y en los que se agruparán, caracterizarán y codificarán los insumos para la salud. Para esos efectos, participarán en su elaboración: La Secretaría de Salud, las instituciones públicas de seguridad social y las demás que señale el Ejecutivo Federal.
+
+#### Artículo 28 Bis.
+
+Los profesionales que podrán prescribir medicamentos son:
+
+1\. Médicos;
+
+2\. Homeópatas;
+
+3\. Cirujanos Dentistas;
+
+4\. Médicos Veterinarios en el área de su competencia, y
+
+5\. Licenciados en Enfermería, quienes únicamente podrán prescribir cuando no se cuente con los servicios de un médico, aquellos medicamentos del cuadro básico que determine la Secretaría de Salud.
+
+Los profesionales a que se refiere el presente artículo deberán contar con cédula profesional expedida por las autoridades educativas competentes. Los pasantes en servicio social, de cualquiera de las carreras antes mencionadas y los enfermeros podrán prescribir ajustándose a las especificaciones que determine la Secretaría.
 
 #### Artículo 29.
 
@@ -505,9 +525,9 @@ La Secretaría de Salud apoyará a las dependencias competentes en la vigilancia
 
 #### Artículo 31.
 
-La Secretaría de Comercio y Fomento Industrial, oyendo la opinión de la Secretaría de Salud, asegurará la adecuada distribución y comercialización y fijará los precios máximos de venta al público de los medicamentos e insumos. La Secretaría de Hacienda y Crédito Público tendrá la intervención que le corresponda en la determinación de precios, cuando tales bienes sean producidos por el sector público.
+La Secretaría de Economía, oyendo la opinión de la Secretaría de Salud, asegurará la adecuada distribución y comercialización y fijará los precios máximos de venta al público de los medicamentos e insumos. La Secretaría de Hacienda y Crédito Público tendrá la intervención que le corresponda en la determinación de precios, cuando tales bienes sean producidos por el sector público.
 
-La Secretaría de Salud proporcionará los elementos técnicos a la Secretaría de Comercio y Fomento Industrial, acerca de la importación de insumos para la salud.
+La Secretaría de Salud proporcionará los elementos técnicos a la Secretaría de Economía, acerca de la importación de insumos para la salud.
 
 ### CAPITULO II · Atención Médica
 
@@ -585,13 +605,23 @@ Las modalidades de acceso a los servicios de salud privados y sociales se regir�
 
 Los servicios de salud que presten las entidades públicas o empresas privadas a sus empleados y a los beneficiarios de los mismos, con recursos propios o mediante la contratación de seguros individuales o colectivos, se regirán por las convenciones entre prestadores y usuarios, sin perjuicio de lo que establezcan las disposiciones de esta Ley y demás normas aplicables a las instituciones de salud respectivas.
 
+#### Artículo 41 Bis.
+
+Los establecimientos para la atención médica del sector público, social o privado del sistema nacional de salud, además de los señalados en los artículos 98 y 316 de la presente Ley, y de acuerdo con su grado de complejidad y nivel de resolución, contarán con los siguientes comités:
+
+I. Un Comité Hospitalario de Bioética para la resolución de los problemas derivados de la atención médica a que se refiere el artículo 33 de esta Ley; así como para el análisis, discusión y apoyo en la toma de decisiones respecto a los problemas bioéticos que se presenten en la práctica clínica o en la docencia que se imparte en el área de salud, así como promover la elaboración de lineamientos y guías éticas institucionales para la atención y la docencia médica. Asimismo, promoverá la educación bioética permanentemente de sus miembros y del personal del establecimiento, y
+
+II. En los casos de establecimientos de atención médica que lleven a cabo actividades de investigación en seres humanos, un Comité de Ética en Investigación que será responsable de evaluar y dictaminar los protocolos de investigación en seres humanos, formulando las recomendaciones de carácter ético que correspondan, así como de elaborar lineamientos y guías éticas institucionales para la investigación en salud, debiendo dar seguimiento a sus recomendaciones.
+
+Los Comités Hospitalarios de Bioética y de Ética en la Investigación se sujetarán a la legislación vigente y a los criterios que establezca la Comisión Nacional de Bioética. Serán interdisciplinarios y deberán estar integrados por personal médico de distintas especialidades y por personas de las profesiones de psicología, enfermería, trabajo social, sociología, antropología, filosofía o derecho que cuenten con capacitación en bioética, siendo imprescindible contar con representantes del núcleo afectado o de personas usuarias de los servicios de salud, hasta el número convenido de sus miembros, guardando equilibrio de género, quienes podrán estar adscritos o no a la unidad de salud o establecimiento.
+
 #### Artículo 42.
 
 La Secretaría de Salud proporcionará a la Secretaría de Hacienda y Crédito Público las normas oficiales mexicanas de salud para los seguros personales de gastos médicos y hospitalización.
 
 #### Artículo 43.
 
-Los servicios de salud de carácter social y privado, con excepción del servicio personal independiente, estarán sujetos a las tarifas que establezca la Secretaría de Comercio y Fomento Industrial, oyendo la opinión de la Secretaría de Salud.
+Los servicios de salud de carácter social y privado, con excepción del servicio personal independiente, estarán sujetos a las tarifas que establezca la Secretaría de Economía, oyendo la opinión de la Secretaría de Salud.
 
 #### Artículo 44.
 
@@ -636,6 +666,8 @@ Los usuarios tendrán el derecho de elegir, de manera libre y voluntaria, al mé
 #### Artículo 51 Bis 1.
 
 Los usuarios tendrán derecho a recibir información suficiente, clara, oportuna, y veraz, así como la orientación que sea necesaria respecto de su salud y sobre los riesgos y alternativas de los procedimientos, diagnósticos terapéuticos y quirúrgicos que se le indiquen o apliquen.
+
+Cuando se trate de la atención a los usuarios originarios de pueblos y comunidades indígenas, estos tendrán derecho a obtener información necesaria en su lengua.
 
 #### Artículo 51 Bis 2.
 
@@ -1447,7 +1479,15 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámb
 
 #### Artículo 98.
 
-En las instituciones de salud, bajo la responsabilidad de los directores o titulares respectivos y de conformidad con las disposiciones aplicables, se constituirán: una comisión de investigación; una comisión de ética, en el caso de que se realicen investigaciones en seres humanos, y una comisión de bioseguridad, encargada de regular el uso de radiaciones ionizantes o de técnicas de ingeniería genética. El Consejo de Salubridad General emitirá las disposiciones complementarias sobre áreas o modalidades de la investigación en las que considere que es necesario.
+En las instituciones de salud, bajo la responsabilidad de los directores o titulares respectivos y de conformidad con las disposiciones aplicables, se constituirán:
+
+I. Un Comité de Investigación;
+
+II. En el caso de que se realicen investigaciones en seres humanos, un Comité de Ética en Investigación, que cumpla con lo establecido en el artículo 41 Bis de la presente Ley, y
+
+III. Un Comité de Bioseguridad, encargado de determinar y normar al interior del establecimiento el uso de radiaciones ionizantes o de técnicas de ingeniería genética, con base en las disposiciones jurídicas aplicables.
+
+El Consejo de Salubridad General emitirá las disposiciones complementarias sobre áreas o modalidades de la investigación en las que considere que es necesario.
 
 #### Artículo 99.
 
@@ -1463,15 +1503,17 @@ II. Podrá realizarse sólo cuando el conocimiento que se pretenda producir no p
 
 III. Podrá efectuarse sólo cuando exista una razonable seguridad de que no expone a riesgos ni daños innecesarios al sujeto en experimentación;
 
-IV. Se deberá contar con el consentimiento por escrito del sujeto en quien se realizará la investigación, o de su representante legal en caso de incapacidad legal de aquél, una vez enterado de los objetivos de la experimentación y de las posibles consecuencias positivas o negativas para su salud;
+IV. Se deberá contar con el consentimiento informado por escrito del sujeto en quien se realizará la investigación, o de su representante legal en caso de incapacidad legal de aquél, una vez enterado de los objetivos de la experimentación y de las posibles consecuencias positivas o negativas para su salud;
 
 V. Sólo podrá realizarse por profesionales de la salud en instituciones médicas que actúen bajo la vigilancia de las autoridades sanitarias competentes.
 
 La realización de estudios genómicos poblacionales deberá formar parte de un proyecto de investigación;
 
-VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, invalidez o muerte del sujeto en quien se realice la investigación, y
+VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, invalidez o muerte del sujeto en quien se realice la investigación;
 
-VII. Las demás que establezca la correspondiente reglamentación.
+VII. Es responsabilidad de la institución de atención a la salud proporcionar atención médica al sujeto que sufra algún daño, si estuviere relacionado directamente con la investigación, sin perjuicio de la indemnización que legalmente corresponda, y
+
+VIII. Las demás que establezca la correspondiente reglamentación.
 
 #### Artículo 101.
 
@@ -1491,9 +1533,17 @@ IV. Protocolo de investigación, y
 
 V. Carta de aceptación de la institución donde se efectúe la investigación y del responsable de la misma.
 
+Los interesados podrán presentar con su solicitud, dictamen emitido por tercero autorizado para tal efecto por la Secretaría de Salud, el cual deberá contener el informe técnico correspondiente, relativo a la seguridad y validez científica del protocolo de investigación de que se trate, de conformidad con las disposiciones aplicables, en cuyo caso, la Secretaría de Salud deberá resolver lo conducente, en un plazo máximo de treinta días hábiles, contados a partir del día siguiente al de la presentación de la solicitud y del dictamen emitido por el tercero autorizado.
+
+Para los efectos del párrafo anterior, el Ejecutivo a través de la Secretaría, mediante disposiciones de carácter general, establecerá los requisitos, pruebas y demás requerimientos que deberán cumplir aquellas personas interesadas en ser reconocidos como terceros autorizados.
+
+#### Artículo 102 Bis.
+
+La Secretaría de Salud podrá habilitar como terceros autorizados para lo dispuesto en este Capítulo, a instituciones destinadas a la investigación para la salud, que cumplan con los requisitos establecidos en el artículo 391 Bis de esta Ley y las demás disposiciones que establezcan las disposiciones reglamentarias.
+
 #### Artículo 103.
 
-En el tratamiento de una persona enferma, el médico, podrá utilizar nuevos recursos terapéuticos o de diagnóstico, cuando exista posibilidad fundada de salvar la vida, restablecer la salud o disminuir el sufrimiento del pariente, siempre que cuente con el consentimiento por escrito de éste, de su representante legal, en su caso, o del familiar más cercano en vínculo, y sin perjuicio de cumplir con los demás requisitos que determine esta Ley y otras disposiciones aplicables.
+En el tratamiento de una persona enferma, el médico podrá utilizar recursos terapéuticos o de diagnóstico bajo investigación cuando exista posibilidad fundada de salvar la vida, restablecer la salud o disminuir el sufrimiento del paciente, siempre que cuente con el consentimiento informado por escrito de éste, de su representante legal, en su caso, o del familiar más cercano en vínculo, y sin perjuicio de cumplir con los demás requisitos que determine esta ley y otras disposiciones aplicables.
 
 ## TÍTULO QUINTO BIS · El Genoma Humano
 
@@ -1539,7 +1589,7 @@ Quien infrinja los preceptos de este Capítulo, se hará acreedor a las sancione
 
 #### Artículo 104.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, y de conformidad con la Ley de Información Estadística y Geográfica y con los criterios de carácter general que emita la Secretaría de Programación y Presupuesto, captarán, producirán y procesarán la información necesaria para el proceso de planeación, programación, presupuestación y control del Sistema Nacional de Salud, así como sobre el estado y evolución de la salud pública.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, y de conformidad con la Ley del Sistema Nacional de Información Estadística y Geográfica, captarán, producirán y procesarán la información necesaria para el proceso de planeación, programación, presupuestación y control del Sistema Nacional de Salud, así como sobre el estado y evolución de la salud pública.
 
 La información se referirá, fundamentalmente, a los siguientes aspectos:
 
@@ -1551,7 +1601,7 @@ III. Recursos físicos, humanos y financieros disponibles para la protección de
 
 #### Artículo 105.
 
-En coordinación con la Secretaría de Programación y Presupuesto y de conformidad con las bases, normas y principios que ésta fije, la Secretaría de Salud integrará la información a que se refiere el Artículo anterior, para elaborar las estadísticas nacionales en salud que contribuyan a la consolidación de un sistema nacional de información en salud.
+En coordinación con la Secretaría de Hacienda y Crédito Público y de conformidad con las bases, normas y principios que ésta fije, la Secretaría de Salud integrará la información a que se refiere el artículo anterior, para elaborar las estadísticas nacionales en salud que contribuyan a la consolidación de un sistema nacional de información en salud.
 
 #### Artículo 106.
 
@@ -1563,11 +1613,15 @@ Los establecimientos que presten servicios de salud, los profesionales, técnico
 
 #### Artículo 108.
 
-La Secretaría de Salud orientará la captación, producción, procesamiento, sistematización y divulgación de la información para la salud, con sujeción a los criterios generales que establezca la Secretaría de Programación y Presupuesto, a los cuales deberán ajustarse las dependencias y entidades del sector público y las personas físicas y morales de los sectores social y privado.
+La Secretaría de Salud orientará la capacitación, producción, procesamiento, sistematización y divulgación de la información para la salud, con sujeción a los criterios generales que establezca la Secretaría de Hacienda y Crédito Público, a los cuales deberán ajustarse las dependencias y entidades del sector público y las personas físicas y morales de los sectores social y privado.
 
 #### Artículo 109.
 
-La Secretaría de Salud proporcionará a la Secretaría de Programación y Presupuesto los datos que integren las estadísticas nacionales para la salud que elabore, para su incorporación al Sistema Nacional Estadístico, y formará parte de las instancias de participación y consulta que para esos fines se instituyan.
+La Secretaría de Salud proporcionará a la Secretaría de Hacienda y Crédito Público los datos que integren las estadísticas nacionales para la salud que elabore, para su incorporación al Sistema Nacional Estadístico, y formará parte de las instancias de participación y consulta que para esos fines se instituyan.
+
+#### Artículo 109 Bis.
+
+Corresponde a la Secretaría de Salud emitir la normatividad a que deberán sujetarse los sistemas de información de registro electrónico que utilicen las instituciones del Sistema Nacional de Salud, a fin de garantizar la interoperabilidad, procesamiento, interpretación y seguridad de la información contenida en los expedientes clínicos electrónicos.
 
 ## TITULO SEPTIMO · Promoción de la Salud
 
@@ -1635,7 +1689,7 @@ VI. Recomendar las dietas y los procedimientos que conduzcan al consumo efectivo
 
 VII. Establecer las necesidades nutritivas que deban satisfacer los cuadros básicos de alimentos. Tratándose de las harinas industrializadas de trigo y de maíz, se exigirá la fortificación obligatoria de éstas, indicándose los nutrientes y las cantidades que deberán incluirse.
 
-VIII. Proporcionar a la Secretaría de Comercio y Fomento Industrial los elementos técnicos en materia nutricional, para los efectos de la expedición de las normas oficiales mexicanas.
+VIII. Proporcionar a la Secretaría de Economía los elementos técnicos en materia nutricional, para los efectos de la expedición de las normas oficiales mexicanas.
 
 ### CAPITULO IV · Efectos del Ambiente en la Salud
 
@@ -1645,7 +1699,7 @@ Las autoridades sanitarias establecerán las normas, tomarán las medidas y real
 
 #### Artículo 117.
 
-La formulación y conducción de la política de saneamiento ambiental corresponde a la Secretaría de Desarrollo Urbano y Ecología, en coordinación con la Secretaría de Salud, en lo referente a la salud humana.
+La formulación y conducción de la política de saneamiento ambiental corresponde a la Secretaría de Medio Ambiente y Recursos Naturales en coordinación con la Secretaría de Salud, en lo referente a la salud humana.
 
 #### Artículo 118.
 
@@ -1691,7 +1745,7 @@ Queda prohibida la descarga de aguas residuales sin el tratamiento para satisfac
 
 #### Artículo 123.
 
-La Secretaría de Salud proporcionará a la secretaría de Comercio y Fomento Industrial y, en general, a las demás autoridades competentes, los requisitos técnicos sanitarios para que el almacenamiento, distribución, uso y manejo del gas natural, del gas licuado de petróleo y otros productos industriales gaseosos que sean de alta peligrosidad, no afecten la salud de las personas, los que serán de observancia obligatoria, y en su caso, deberán incorporarse a las normas oficiales mexicanas.
+La Secretaría de Salud proporcionará a la Secretaría de Economía y, en general, a las demás autoridades competentes, los requisitos técnicos sanitarios para que el almacenamiento, distribución, uso y manejo del gas natural, del gas licuado de petróleo y otros productos industriales gaseosos que sean de alta peligrosidad, no afecten la salud de las personas, los que serán de observancia obligatoria, y en su caso, deberán incorporarse a las normas oficiales mexicanas.
 
 #### Artículo 124.
 
@@ -2293,7 +2347,7 @@ En caso de epidemia de carácter grave, peligro de invasión de enfermedades tra
 
 #### Artículo 182.
 
-En caso de emergencia causada por deterioro súbito del ambiente que ponga en peligro inminente a la población, la Secretaría de Salud adoptará las medidas de prevención y control indispensables para la protección de la salud; sin perjuicio de la intervención que corresponda al Consejo de Salubridad General y a la Secretaría de Desarrollo Urbano y Ecología.
+En caso de emergencia causada por deterioro súbito del ambiente que ponga en peligro inminente a la población, la Secretaría de Salud adoptará las medidas de prevención y control indispensable para la protección de la salud; sin perjuicio de la intervención que corresponda al Consejo de Salubridad General y a la Secretaría de Medio Ambiente y Recursos Naturales.
 
 #### Artículo 183.
 
@@ -2760,6 +2814,14 @@ I. Alopáticos: Toda substancia o mezcla de substancias de origen natural o sint
 II. Homeopáticos: Toda sustancia o mezcla de sustancias de origen natural o sintético que tenga efecto terapéutico, preventivo o rehabilitatorio y que sea elaborado de acuerdo con los procedimientos de fabricación descritos en la Farmacopea Homeopática de los Estados Unidos Mexicanos, en las de otros países u otras fuentes de información científica nacional e internacional, y
 
 III. Herbolarios: Los productos elaborados con material vegetal o algún derivado de éste, cuyo ingrediente principal es la parte aérea o subterránea de una planta o extractos y tinturas, así como jugos, resinas, aceites grasos y esenciales, presentados en forma farmacéutica, cuya eficacia terapéutica y seguridad ha sido confirmada científicamente en la literatura nacional o internacional.
+
+#### Artículo 224 Bis.
+
+Medicamentos huérfanos: A los medicamentos que estén destinados a la prevención, diagnóstico o tratamiento de enfermedades raras, las cuales tienen una prevalencia de no más de 5 personas por cada 10, 000 habitantes.
+
+#### Artículo 224 Bis 1.
+
+La Secretaría de Salud implementará las medidas y acciones necesarias a efecto de impulsar y fomentar la disponibilidad de los medicamentos huérfanos, haciéndolos asequibles para la población. Asimismo, la Secretaría de Salud podrá emitir recomendaciones a los Institutos Nacionales de Salud para la investigación y el desarrollo de medicamentos con potencial en su efectividad.
 
 #### Artículo 225.
 
@@ -3924,7 +3986,7 @@ En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, producto
 
 La importación de los productos y materias primas comprendidos en este Título que no requieran de autorización sanitaria previa de importación, se sujetará a las siguientes bases:
 
-I. Podrán importarse los productos, siempre que el importador exhiba la documentación establecida en las disposiciones reglamentarias de esta Ley, incluido el certificado sanitario expedido por la autoridad sanitaria del país de origen, de acuerdo con los convenios y tratados internacionales que se celebren o de laboratorios nacionales o extranjeros acreditados por las Secretarías de Salud o de Comercio y Fomento Industrial, conforme a los acuerdos de coordinación que celebren estas dependencias. Asimismo, deberá dar aviso a la Secretaría del arribo y destino de los productos;
+I. Podrán importarse los productos, siempre que el importador exhiba la documentación establecida en las disposiciones reglamentarias de esta Ley, incluido el certificado sanitario expedido por la autoridad sanitaria del país de origen, de acuerdo con los convenios y tratados internacionales que se celebren o de laboratorios nacionales o extranjeros acreditados por las Secretarías de Salud o de Economía, conforme a los acuerdos de coordinación que celebren estas dependencias. Asimismo, deberá dar aviso a la Secretaría del arribo y destino de los productos;
 
 II. La Secretaría podrá aleatoriamente muestrear y analizar los productos importados, aún cuando cuenten con certificación sanitaria a fin de verificar el cumplimiento de las normas oficiales mexicanas o disposiciones aplicables. Cuando se encuentre que el producto muestreado no cumple con las normas o disposiciones citadas, la Secretaría podrá solicitar su acondicionamiento, y si esto no es posible, procederá en los términos de esta Ley. Además, en estos casos se revocará la autorización del laboratorio que expidió el certificado, y
 
@@ -4010,7 +4072,7 @@ Cuando se autorice la importación de las substancias mencionadas en el Artícul
 
 #### Artículo 300.
 
-Con el fin de proteger la salud pública, es competencia de la Secretaría de Salud la autorización de la publicidad que se refiera a la salud, al tratamiento de las enfermedades, a la rehabilitación de los inválidos, al ejercicio de las disciplinas para la salud y a los productos y servicios a que se refiere esta Ley. Esta facultad se ejercerá sin perjuicio de las atribuciones que en esta materia confieran las leyes a las Secretarías de Gobernación, Educación Pública, Comercio y Fomento Industrial, Comunicaciones y Transportes y otras dependencias del Ejecutivo Federal.
+Con el fin de proteger la salud pública, es competencia de la Secretaría de Salud la autorización de la publicidad que se refiera a la salud, al tratamiento de las enfermedades, a la rehabilitación de los inválidos, al ejercicio de las disciplinas para la salud y a los productos y servicios a que se refiere esta Ley. Esta facultad se ejercerá sin perjuicio de las atribuciones que en esta materia confieran las leyes a las Secretarías de Gobernación, Educación Pública, Economía, Comunicaciones y Trasportes y otras dependencias del Ejecutivo Federal.
 
 #### Artículo 301.
 
@@ -4130,11 +4192,15 @@ La Secretaría de Salud determinará en qué casos la publicidad de productos y 
 
 Compete a la Secretaría de Salud:
 
-I. El control sanitario de la disposición y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios;
+I. El control y la vigilancia sanitarios de la disposición y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios;
 
-II. La regulación sobre cadáveres, en los términos de esta Ley, y
+II. La regulación sobre cadáveres, en los términos de esta Ley;
 
-III. Establecer y dirigir las políticas en salud en materia de donación y trasplantes de órganos, tejidos y células, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea.
+III. Establecer y dirigir las políticas en salud en materia de donación, procuración y trasplantes de órganos, tejidos y células, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea;
+
+IV. Emitir las disposiciones de carácter general que permitan la homologación de los criterios de atención médica integral en la materia, y
+
+V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación y los trasplantes.
 
 #### Artículo 314.
 
@@ -4158,7 +4224,7 @@ VIII. Embrión, al producto de la concepción a partir de ésta, y hasta el tér
 
 IX. Feto, al producto de la concepción a partir de la decimotercera semana de edad gestacional, hasta la expulsión del seno materno;
 
-X. Órgano, a la entidad morfológica compuesta por la agrupación de tejidos diferentes que concurren al desempeño de los mismos trabajos fisiológicos;
+X. Órgano, a la entidad morfológica compuesta por la agrupación de tejidos diferentes, que mantiene de modo autónomo su estructura, vascularización y capacidad de desarrollar funciones fisiológicas;
 
 XI. Producto, a todo tejido o sustancia extruida, excretada o expelida por el cuerpo humano como resultante de procesos fisiológicos normales. Serán considerados productos, para efectos de este Título, la placenta y los anexos de la piel;
 
@@ -4170,9 +4236,43 @@ XIV. Trasplante, a la transferencia de un órgano, tejido o células de una part
 
 XV. Banco de tejidos con fines de trasplante, establecimiento autorizado que tenga como finalidad primordial mantener el depósito temporal de tejidos para su preservación y suministro terapéutico;
 
-XVI. Disponente secundario, alguna de las siguientes personas; él o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme a la prelación señalada, y
+XVI. Disponente secundario, alguna de las siguientes personas; él o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme a la prelación señalada;
 
-XVII. Disposición, el conjunto de actividades relativas a la obtención, recolección, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, componentes de tejidos, células, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación.
+XVII. Disposición, el conjunto de actividades relativas a la obtención, extracción, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, componentes de tejidos, células, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación;
+
+XVIII. Asignación, el proceso mediante el cual el Comité Interno de Trasplantes selecciona los receptores de órganos y tejidos, obtenidos de un donador que haya perdido la vida;
+
+XIX. Autotrasplante, trasplante que consiste en obtener un órgano o tejido del propio paciente y volverlo a implantar en él;
+
+XX. Coordinador hospitalario de donación de órganos y tejidos para trasplantes, el médico especialista o general, debidamente capacitado por la Secretaría de Salud que realiza las funciones de procuración de órganos a que se refiere esta Ley;
+
+XXI. Coordinación Institucional, la representación nombrada por cada institución de salud en el país ante la Secretaría de Salud con el fin de atender en el ámbito de su competencia, las políticas en salud en materia de donación y trasplantes de órganos, tejidos y células;
+
+XXII. Distribución, al proceso a través del cual se determina el establecimiento de salud donde serán trasplantados los órganos y tejidos, obtenidos de un donador que haya perdido la vida;
+
+XXIII. Implante, al procedimiento terapéutico consistente en la sustitución de una parte del cuerpo por material biológico nativo o procesado, o bien sintético, que podrá quedar o no integrado al organismo y sin que desempeñe alguna función que requiera la persistencia viva de lo sustituido;
+
+XXIV. Institución de salud, a la agrupación de establecimientos de salud bajo una misma estructura de mando y normativa;
+
+XXV. Preservación, a la utilización de agentes químicos y/o modificación de las condiciones del medioambiente durante la extracción, envase, traslado o trasplante de órganos, tejidos o células, con el propósito de impedir o retrasar su deterioro;
+
+XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante, y
+
+XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos y tejidos en cualquier momento desde la donación, y en su caso hasta el trasplante.
+
+#### Artículo 314 Bis.
+
+Los gobiernos de las entidades federativas deberán establecer centros de trasplantes, los cuales coadyuvarán con el Centro Nacional de Trasplantes presentando sus programas de trasplantes e integrando y actualizando la información del Registro Nacional de Trasplantes, de conformidad con lo que señalen esta Ley y las demás disposiciones aplicables.
+
+#### Artículo 314 Bis 1.
+
+El Subsistema Nacional de Donación y Trasplantes está constituido por las dependencias y entidades de la Administración Pública, tanto federal como de las entidades federativas, el Centro Nacional de Trasplantes, los Centros Estatales de Trasplantes y el del Distrito Federal y las personas físicas o morales de los sectores público, social y privado que presten servicios de salud o se dediquen a actividades relacionadas con los trasplantes o la donación de órganos, tejidos y células, así como por los programas y los mecanismos de vinculación, coordinación y colaboración de acciones que se establezcan entre éstas.
+
+La política en materia de donación y trasplantes deberá guiarse por la transparencia, la equidad y la eficiencia, debiendo protegerse los datos personales en términos de las disposiciones aplicables.
+
+#### Artículo 314 Bis 2.
+
+El Centro Nacional de Trasplantes tendrá a su cargo la coordinación del Subsistema Nacional de Donación y Trasplantes cuyas funciones se establecerán en la reglamentación respectiva.
 
 #### Artículo 315.
 
@@ -4192,13 +4292,45 @@ La Secretaría otorgará la autorización a que se refiere el presente artículo
 
 Los establecimientos a que se refiere el artículo anterior contarán con un responsable sanitario, de quien deberán dar aviso ante la Secretaría de Salud.
 
-Los establecimientos en los que se extraigan órganos, tejidos y células, deberán de contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos o células, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
+Los establecimientos en los que se extraigan órganos, tejidos y células, deberán de contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por el Director General o su inmediato inferior que sea médico con un alto nivel de conocimientos académicos y profesionales en la materia. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos o células, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
 
 A su vez, los establecimientos que realicen actos de trasplantes, deberán contar con un Comité Interno de Trasplantes que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales, y será responsable de hacer la selección de disponentes y receptores para trasplante, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables. Los establecimientos en los que se extraigan órganos y tejidos y se realicen trasplantes, únicamente deberán contar con un Comité Interno de Trasplantes.
 
 El Comité Interno de Trasplantes deberá coordinarse con el comité de bioética de la institución en los asuntos de su competencia.
 
 Los establecimientos que realicen actos de disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas, deberán contar con un Comité de Medicina Transfusional, el cual se sujetará a las disposiciones que para tal efecto emita la Secretaría de Salud.
+
+#### Artículo 316 Bis.
+
+Los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley deberán contar con un coordinador hospitalario de donación de órganos y tejidos para trasplantes que esté disponible de manera permanente.
+
+El coordinador hospitalario de la donación de órganos y tejidos para trasplantes de los establecimientos a los que se refieren las fracciones I y II del artículo 315 deberá ser un médico especialista o general, que cuente con experiencia en la materia y esté capacitado por la Secretaría de Salud para desempeñar esa función, quien podrá auxiliarse en su caso de otros profesionales de la salud debidamente capacitados en la materia.
+
+Corresponderá a los coordinadores a los que se refiere este artículo:
+
+I. Detectar, evaluar y seleccionar a los donantes potenciales;
+
+II. Solicitar el consentimiento del familiar a que se refiere esta Ley;
+
+III. Establecer y mantener coordinación con el Comité Interno de Trasplantes durante el proceso de procuración de órganos y tejidos;
+
+IV. Facilitar la coordinación entre los profesionales de la salud encargados de la extracción del o de los órganos y el de los médicos que realizarán el o los trasplantes;
+
+V. Coordinar la logística dentro del establecimiento de la donación y el trasplante;
+
+VI. Resguardar y mantener actualizados los archivos relacionados con su actividad;
+
+VII. Participar con voz en el Comité Interno de Trasplantes;
+
+VIII. Fomentar al interior del establecimiento la cultura de la donación y el trasplante;
+
+IX. Representar al responsable sanitario del establecimiento en ausencia de éste, y
+
+X. Lo que le atribuya esta Ley y las demás disposiciones aplicables.
+
+#### Artículo 316 Bis 1.
+
+Los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley deberán contar con el apoyo, a través de un convenio, de bancos de sangre externos, cuando el establecimiento no tuviere uno propio, para garantizar la disponibilidad oportuna de dicho tejido en aquellos casos en que éste se llegara a requerir.
 
 #### Artículo 317.
 
@@ -4242,7 +4374,7 @@ La donación en materia de órganos, tejidos, células y cadáveres, consiste en
 
 #### Artículo 322.
 
-La donación expresa constará por escrito y podrá ser amplia cuando se refiera a la disposición total del cuerpo o limitada cuando sólo se otorgue respecto de determinados componentes.
+La donación expresa podrá constar por escrito y ser amplia cuando se refiera a la disposición total del cuerpo o limitada cuando sólo se otorgue respecto de determinados componentes.
 
 En la donación expresa podrá señalarse que ésta se hace a favor de determinadas personas o instituciones. También podrá expresar el donante las circunstancias de modo, lugar y tiempo y cualquier otra que condicione la donación.
 
@@ -4254,15 +4386,15 @@ En todos los casos se deberá cuidar que la donación se rija por los principios
 
 #### Artículo 323.
 
-Se requerirá el consentimiento expreso:
+Se requerirá que el consentimiento expreso conste por escrito:
 
 I. Para la donación de órganos y tejidos en vida, y
 
-II. Para la donación de sangre, componentes sanguíneos y células progenitoras hematopoyéticas.
+II. Para la donación de sangre, componentes sanguíneos y células progenitoras hematopoyéticas en vida.
 
 #### Artículo 324.
 
-Habrá consentimiento tácito del donante cuando no haya manifestado su negativa a que su cuerpo o componentes sean utilizados para trasplantes, siempre y cuando se obtenga también el consentimiento de alguna de las siguientes personas: el o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme a la prelación señalada.
+Habrá consentimiento tácito del donante cuando no haya manifestado su negativa a que su cuerpo o componentes sean utilizados para trasplantes, siempre y cuando se obtenga también el consentimiento de cualquiera de las siguientes personas que se encuentren presentes: el o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante. Si se encontrara presente más de una de las personas mencionadas, se aplicará la prelación señalada en este artículo.
 
 El escrito por el que la persona exprese no ser donador, podrá ser privado o público, y deberá estar firmado por éste, o bien, la negativa expresa podrá constar en alguno de los documentos públicos que para este propósito determine la Secretaría de Salud en coordinación con otras autoridades competentes.
 
@@ -4288,13 +4420,21 @@ Está prohibido el comercio de órganos, tejidos y células. La donación de és
 
 #### Artículo 328.
 
-Sólo en caso de que la pérdida de la vida del donante esté relacionada con la averiguación de un delito, se dará intervención al Ministerio Público y a la autoridad judicial, para la extracción de órganos y tejidos.
+Sólo en caso de que la pérdida de la vida del donante esté relacionada con la averiguación de un delito, o se desconozca su identidad o forma de localizar a sus parientes, se dará intervención al Ministerio Público y a la autoridad judicial, para la extracción de órganos y tejidos.
 
 #### Artículo 329.
 
-El Centro Nacional de Trasplantes hará constar el mérito y altruismo del donador y de su familia.
+El Centro Nacional de Trasplantes y los centros estatales de trasplantes, en el ámbito de sus respectivas competencias, harán constar el mérito y altruismo del donador y de su familia.
 
-De igual forma el Centro Nacional de Trasplantes se encargará de expedir el documento oficial mediante el cual se manifieste el consentimiento expreso de todas aquellas personas cuya voluntad sea donar sus órganos, después de su muerte para que éstos sean utilizados en trasplantes.
+De igual forma el Centro Nacional de Trasplantes se encargará de definir el formato del documento oficial mediante el cual se manifieste el consentimiento expreso de todas aquellas personas cuya voluntad sea donar sus órganos, después de su muerte para que éstos sean utilizados en trasplantes.
+
+Con base en el formato señalado en el párrafo anterior, el Centro Nacional de Trasplantes y los centros estatales de trasplantes, en el ámbito de sus respectivas competencias, expedirán el documento oficial a las personas que lo soliciten.
+
+#### Artículo 329 Bis.
+
+El Centro Nacional de Trasplantes fomentará la cultura de la donación, en coordinación con el Consejo Nacional de Trasplantes y los centros estatales de trasplantes.
+
+Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias determinar los mecanismos para impulsar el fomento a la cultura de la donación al momento de la realización de trámites públicos o la obtención de documentos oficiales.
 
 ### CAPITULO III · Trasplante
 
@@ -4310,7 +4450,7 @@ II. El uso, para cualquier finalidad, de tejidos embrionarios o fetales producto
 
 #### Artículo 331.
 
-La obtención de órganos o tejidos para trasplantes se hará preferentemente de sujetos en los que se haya comprobado la pérdida de la vida.
+La procuración y extracción de órganos o tejidos para trasplantes se hará preferentemente de sujetos en los que se haya comprobado la pérdida de la vida.
 
 #### Artículo 332.
 
@@ -4334,7 +4474,7 @@ III. Tener compatibilidad aceptable con el receptor;
 
 IV. Recibir información completa sobre los riesgos de la operación y las consecuencias de la extracción del órgano o tejido, por un médico distinto de los que intervendrán en el trasplante;
 
-V. Haber otorgado su consentimiento en forma expresa, en términos del artículo 322 de esta Ley, y
+V. Haber otorgado su consentimiento en forma expresa, en términos de los artículos 322 y 323 de esta Ley, y
 
 VI.- Los trasplantes se realizarán, de preferencia, entre personas que tengan parentesco por consanguinidad, civil o de afinidad. Sin embargo, cuando no exista un donador relacionado por algún tipo de parentesco, será posible realizar una donación, siempre y cuando se cumpla con los siguientes requisitos:
 
@@ -4344,19 +4484,43 @@ b) El interesado en donar deberá otorgar su consentimiento expreso ante Notario
 
 c) Haber cumplido todos los requisitos legales y procedimientos establecidos por la Secretaría, para comprobar que no se está lucrando con esta práctica.
 
+Asimismo, para realizar trasplantes entre vivos, cuando el receptor y/o el donador sean extranjeros, deberá además de cumplir lo previsto en el presente artículo y demás disposiciones aplicables, acreditar su legal estancia en el país con la calidad migratoria específica que corresponda, y el establecimiento en el que se vaya a realizar el trasplante, deberá inscribir al paciente al Registro Nacional de Trasplantes con una antelación de al menos quince días hábiles si se trata de un trasplante entre familiares por consanguinidad, civil o de afinidad hasta el cuarto grado.
+
+Cuando no exista el parentesco a que se refiere el párrafo anterior, el receptor del órgano deberá tener un historial clínico en el país de al menos seis meses.
+
+Los establecimientos de salud en los que se realicen trasplantes a los que se refieren los dos párrafos anteriores deberán constatar que no existan circunstancias que hagan presumir una simulación jurídica o comercio de órganos y tejidos.
+
 #### Artículo 334.
 
 Para realizar trasplantes de donantes que hayan perdido la vida, deberá cumplirse lo siguiente:
 
-I. Comprobar, previamente a la extracción de los órganos y tejidos y por un médico distinto a los que intervendrán en el trasplante o en la obtención de los órganos o tejidos, la pérdida de la vida del donante, en los términos que se precisan en este Título;
+I. Comprobar, previamente a la extracción de los órganos y tejidos y por un médico distinto a los que intervendrán en el trasplante o en la extracción de los órganos o tejidos, la pérdida de la vida del donante, en los términos que se precisan en este título;
 
-II. Existir consentimiento expreso del disponente o no constar su revocación del tácito para la donación de sus órganos y tejidos, y
+II. Existir consentimiento expreso del disponente, que conste por escrito o no constar la revocación del tácito para la donación de sus órganos y tejidos;
+
+II Bis. Proporcionar información completa, amplia, veraz y oportuna al o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante de la persona fallecida, conforme a la prelación señalada, de los procedimientos que se llevarán a cabo, y
 
 III. Asegurarse que no exista riesgo sanitario.
 
 #### Artículo 335.
 
 Los profesionales de las disciplinas para la salud que intervengan en la extracción de órganos y tejidos o en trasplantes deberán contar con el entrenamiento especializado respectivo, conforme lo determinen las disposiciones reglamentarias aplicables, y estar inscritos en el Registro Nacional de Trasplantes.
+
+#### Artículo 335 Bis.
+
+Los coordinadores hospitalarios de la donación de órganos y tejidos para trasplantes en turno notificarán al Ministerio Público, de manera inmediata la identificación de un donante fallecido, en los casos en que la causa de la pérdida de la vida se presuma vinculada con la comisión de un delito.
+
+Todas las autoridades involucradas, así como el personal sanitario deberán actuar con la debida diligencia y oportunidad que amerita el caso.
+
+#### Artículo 335 Bis 1.
+
+Los coordinadores hospitalarios de donación de órganos y tejidos para trasplantes ante la identificación de un donante fallecido deberán:
+
+I. Brindar información completa, amplia, veraz y oportuna a los familiares sobre el proceso de extracción de órganos, de conformidad con lo que señale esta Ley y demás disposiciones aplicables;
+
+II. Recabar y entregar los documentos y constancias necesarias que para tal fin determine esta Ley, su reglamento o la Secretaría de Salud, y
+
+III. Las demás que establezcan las disposiciones reglamentarias.
 
 #### Artículo 336.
 
@@ -4376,27 +4540,33 @@ El traslado de órganos, tejidos y células adecuadamente etiquetados e identifi
 
 El Centro Nacional de Trasplantes tendrá a su cargo el Registro Nacional de Trasplantes, el cual integrará y mantendrá actualizada la siguiente información:
 
-I. Los datos de los receptores, de los donadores y fecha del trasplante;
+I. El registro de establecimientos autorizados conforme al artículo 315 de esta Ley;
 
-II. Los establecimientos autorizados conforme al artículo 315 de esta Ley;
+II. Los cirujanos de trasplantes responsables de la extracción y trasplantes, y los coordinadores hospitalarios de la donación;
 
-III. Los profesionales de las disciplinas para la salud que intervengan en trasplantes;
+III. Los datos de las donaciones de las personas fallecidas;
 
-IV. Los pacientes en espera de algún órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
+IV. Los datos de los trasplantes con excepción de los autotrasplantes;
 
-V. Los casos de muerte encefálica.
+V. Los datos de los receptores considerados candidatos a recibir el trasplante de un órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
 
-En los términos que precisen las disposiciones reglamentarias, los establecimientos a que se refiere el artículo 315 de esta Ley y los profesionales de las disciplinas para la salud que intervengan en trasplantes deberán proporcionar la información relativa a las fracciones I, III, IV y V de este artículo.
+VI. Los casos de muerte encefálica en los que se haya concretado la donación, así como los órganos y tejidos que fueron trasplantados en su caso.
+
+En los términos que precisen las disposiciones reglamentarias, los establecimientos de salud referidos en el artículo 315 de esta Ley, a través del responsable sanitario en coordinación con los Comités internos señalados en el artículo 316 del mismo ordenamiento legal citado, deberán proporcionar la información relativa a las fracciones II, III, IV y V de este artículo.
 
 #### Artículo 339.
 
-La distribución y asignación de órganos, tejidos y células en el país, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios y procedimientos emitidos por el Centro Nacional de Trasplantes.
+La distribución y asignación de órganos, tejidos y células en el territorio nacional, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios previstos en la presente Ley y los emitidos por la Secretaría de Salud, mediante disposiciones de carácter general que deberán publicarse en el Diario Oficial de la Federación.
 
-El Centro Nacional de Trasplantes supervisará y dará seguimiento dentro del ámbito de su competencia a los procedimientos señalados en el párrafo anterior, mismos que deberán ser atendidos por los Centros Estatales de Trasplantes que establezcan los gobiernos de las entidades federativas y por los comités internos correspondientes en cada establecimiento de salud.
+La asignación y la distribución de órganos, tejidos y células en el territorio nacional, se realizará por los Comités Internos de Trasplantes y por los Comités Internos de Coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
+
+La coordinación para la asignación y distribución de órganos y tejidos de donador con pérdida de la vida para trasplante estará a cargo del Centro Nacional de Trasplantes, por conducto del Registro Nacional de Trasplantes, el cual se podrá apoyar en los Centros Estatales de Trasplantes, conforme a lo previsto en la presente Ley y en las disposiciones reglamentarias que al efecto se emitan.
+
+El Centro Nacional de Trasplantes deberá establecer procedimientos para la asignación y distribución de órganos y tejidos de donante fallecido en los términos previstos para tal efecto en las disposiciones reglamentarias. El Centro Nacional de Trasplantes supervisará y dará seguimiento dentro del ámbito de su competencia a los procedimientos señalados en el párrafo anterior, mismos que deberán ser atendidos por los Centros Estatales de Trasplantes que establezcan los gobiernos de las entidades federativas y por los comités internos correspondientes en cada establecimiento de salud.
 
 El Centro Nacional de Trasplantes dará aviso a la Comisión Federal para la Protección contra Riesgos Sanitarios, en caso de detectar irregularidades en el desarrollo de las atribuciones en el ámbito de su competencia.
 
-Asimismo, el Centro Nacional de Trasplantes fomentará la cultura de la donación, en coordinación con el Consejo Nacional de Trasplantes y los centros estatales de trasplantes.
+El Centro Nacional de Trasplantes impulsará, junto con las Organizaciones de la Sociedad Civil, las acciones que permitan la trazabilidad de los órganos y tejidos donados para trasplante, misma que estará a cargo de cada establecimiento de salud en el desarrollo de sus actividades de disposición y de trasplante de órganos y tejidos, conforme a las disposiciones de carácter general que establezca la Secretaría de Salud.
 
 #### Artículo 340.
 
@@ -4415,6 +4585,26 @@ La Secretaría de Salud, emitirá las disposiciones que regulen tanto la infraes
 #### Artículo 342.
 
 Cualquier órgano o tejido que haya sido extraído, desprendido o seccionado por intervención quirúrgica, accidente o hecho ilícito y que sanitariamente constituya un deshecho, deberá ser manejado en condiciones higiénicas y su destino final se hará conforme a las disposiciones generales aplicables, salvo que se requiera para fines terapéuticos, de docencia o de investigación, en cuyo caso los establecimientos de salud podrán disponer de ellos o remitirlos a instituciones docentes autorizadas por la Secretaría de Salud, en los términos de esta Ley y demás disposiciones generales aplicables.
+
+#### Artículo 342 Bis.
+
+Los tejidos músculo-esquelético, cutáneo y vascular, obtenidos de donadores con pérdida de la vida y la membrana amniótica, podrán destinarse a procedimientos que permitan obtener insumos para la salud, para efectos de implantes.
+
+Estos tejidos únicamente se podrán obtener en los establecimientos autorizados por la Secretaría de Salud, en los términos del artículo 315 de esta Ley.
+
+Los establecimientos para la atención de la salud en los cuales se obtenga la donación de los tejidos antes referidos, se sujetarán a las disposiciones que dicte la Secretaría de Salud.
+
+Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los mecanismos de aprovechamiento, procesamiento o utilización, bajo condiciones que garanticen calidad, seguridad y eficacia.
+
+#### Artículo 342 Bis 1.
+
+El plasma residual podrá destinarse a procedimientos de fraccionamiento para obtener hemoderivados. Tanto los establecimientos de salud que suministren el plasma residual, como los establecimientos que lo reciban para elaborar hemoderivados, deberán estar autorizados conforme a los artículos 198 fracción I y 315 de esta Ley. Asimismo, se sujetarán a las disposiciones que dicte la Secretaría de Salud.
+
+Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los mecanismos de aprovechamiento, procesamiento o utilización bajo condiciones que garanticen calidad, seguridad y eficacia.
+
+#### Artículo 342 Bis 2.
+
+La Secretaría de Salud establecerá las disposiciones aplicables para regular la disposición y procesamiento de los tejidos y el plasma residual referidos en los artículos 342 Bis y 342 Bis 1 de esta Ley, a fin de garantizar la trazabilidad en cuanto a origen y destino de los mismos. Asimismo, establecerá los mecanismos para promover la accesibilidad a los hemoderivados del plasma residual y de los insumos para la salud a que se refiere el artículo 342 Bis, en condiciones de equidad y seguridad en beneficio para la salud pública.
 
 ### CAPITULO IV · Pérdida de la Vida
 
@@ -4514,9 +4704,9 @@ Sólo podrá darse destino final a un feto previa expedición del certificado de
 
 En el caso de que el cadáver del feto no sea reclamado dentro del término que señala el artículo 348 de esta ley, deberá dársele destino final. Salvo aquellos que sean destinados para el apoyo de la docencia e investigación por la autoridad de Salud conforme a esta ley y a las demás disposiciones aplicables, quien procederá directamente o por medio de las instituciones autorizadas que lo soliciten mismas que deberán cumplir con los requisitos que señalen las disposiciones legales aplicables.
 
-#### Artículo 350 bis 7.
+#### Artículo 350 Bis 7.
 
-Los establecimientos en los que se realicen actos relacionados con cadáveres de seres humanos deberán presentar el aviso correspondiente a la Secretaría de Salud en los términos de esta Ley y demás disposiciones generales aplicables, y contarán con un responsable sanitario que también deberá presentar aviso.
+Los establecimientos en los que se realicen actos relacionados con cadáveres de seres humanos deberán presentar el aviso correspondiente a la autoridad sanitaria de la entidad federativa competente en los términos de esta Ley y demás disposiciones generales aplicables, y contarán con un responsable sanitario que también deberá presentar aviso.
 
 ## TITULO DECIMO QUINTO · Sanidad Internacional
 
@@ -5354,19 +5544,27 @@ Si el responsable es un profesional, técnico o auxiliar de las disciplinas para
 
 Se impondrán de seis a diecisiete años de prisión y multa por el equivalente de ocho mil a diecisiete mil días de salario mínimo general vigente en la zona económica de que se trate:
 
-I.- Al que ilícitamente obtenga, conserve, utilice, prepare o suministre órganos, tejidos y sus componentes, cadáveres o fetos de seres humanos, y
+I. Al que ilícitamente obtenga, conserve, utilice, prepare o suministre órganos, tejidos y sus componentes, cadáveres o fetos de seres humanos;
 
-II. Al que comercie o realice actos de simulación jurídica que tengan por objeto la intermediación onerosa de órganos, tejidos incluyendo la sangre, cadáveres, fetos o restos de seres humanos, y
+II. Al que comercie o realice actos de simulación jurídica que tengan por objeto la intermediación onerosa de órganos, tejidos, incluyendo la sangre, cadáveres, fetos o restos de seres humanos;
 
-III. Al que trasplante un órgano o tejido sin atender las preferencias y el orden establecido en las listas de espera a que se refiere el artículo 336 de esta Ley.
+III. Al que trasplante un órgano o tejido, sin atender las preferencias y el orden establecido en las bases de datos hospitalarias, institucionales, estatales y nacional a que se refiere el artículo 336 de esta Ley;
 
-En el caso de la fracción III, se aplicarán al responsable, además de otras penas, de cinco a diez años de prisión. Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además suspensión de cinco a ocho años en el ejercicio profesional, técnico o auxiliar y hasta seis años más, en caso de reincidencia.
+IV. A los que promuevan, favorezcan, faciliten o publiciten la obtención o la procuración ilegal de órganos, tejidos y células o el trasplante de los mismos;
+
+V. Al receptor del órgano que consienta la realización del trasplante conociendo su origen ilícito, y
+
+VI. Al que trasplante un órgano o tejido cuando el receptor y/o donador sean extranjeros, sin seguir el procedimiento establecido para tal efecto.
+
+En el caso de las fracciones III, IV, V y VI se aplicarán al responsable, además de otras penas, de cinco a diez años de prisión. Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además suspensión de cinco a ocho años en el ejercicio profesional, técnico o auxiliar y hasta seis años más, en caso de reincidencia.
 
 #### Artículo 462 Bis.
 
-Al responsable o empleado de un establecimiento donde ocurra un deceso o de locales destinados al depósito de cadáveres, que permita alguno de los actos a que se refieren las fracciones I, II y III del artículo anterior o no procure impedirlos por los medios lícitos que tenga a su alcance, se le impondrá de cuatro a nueve años de prisión y multa por el equivalente de cinco mil a doce mil días de salario mínimo general vigente en la zona económica de que se trate.
+Al responsable o empleado de un establecimiento donde ocurra un deceso o de locales destinados al depósito de cadáveres, que permita alguno de los actos a que se refieren las fracciones I, II, III, IV y V del artículo anterior o no procure impedirlos por los medios lícitos que tenga a su alcance, se le impondrá de cuatro a nueve años de prisión y multa por el equivalente de diez mil a quince mil días de salario mínimo general vigente en la zona económica de que se trate.
 
 Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además, suspensión de dos a cuatro años en el ejercicio profesional, técnico o auxiliar y hasta cinco años más en caso de reincidencia.
+
+Se impondrá la sanción a que se refiere el presente artículo, al responsable del establecimiento de la salud que no inscriba en el Registro Nacional de Trasplantes al receptor y/o donador extranjero al que se refiere la parte final del artículo 333 de esta Ley.
 
 #### Artículo 463.
 
@@ -6590,6 +6788,48 @@ México, D. F., a 23 de marzo de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.-
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de abril de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
 
+### SENTENCIA dictada por el Tribunal Pleno de este Alto Tribunal en la Acción de Inconstitucionalidad 31/2006, promovida por el Procurador General de la República.
+
+*Publicado en el Diario Oficial de la Federación el 16 de julio de 2010*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCION DE INCONSTITUCIONALIDAD 31/2006
+
+PROMOVENTE: PROCURADOR GENERAL DE LA REPUBLICA
+
+PONENTE: MINISTRA MARGARITA BEATRIZ LUNA RAMOS
+
+SECRETARIOS: FERNANDO SILVA GARCIA.
+
+ALFREDO VILLEDA AYALA.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día diecinueve de febrero de dos mil ocho.
+
+VISTOS; y RESULTANDO:
+
+PRIMERO A QUINTO. ……….
+
+CONSIDERANDO:
+
+PRIMERO A SEXTO. ……….
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la invalidez del artículo 464 Ter, fracciones I, II y III, de la Ley General de Salud, adicionado mediante decreto publicado en el Diario Oficial de la Federación el veinticinco de mayo de dos mil seis, en la parte que establece en cada una de esas tres fracciones multas penales, en los términos y para los efectos precisados en la parte final del último considerando.
+
+Notifíquese por medio de oficio a las partes interesadas y publíquese en el Semanario Judicial de la Federación y su Gaceta, así como en el Diario Oficial de la Federación.
+
+Así, lo resolvió el Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en sesión de diecinueve de febrero de dos mil ocho, se aprobó por mayoría de ocho votos de los señores Ministros Aguirre Anguiano, Cossío Díaz, Franco González Salas, Góngora Pimentel, Gudiño Pelayo, Azuela Güitrón, Valls Hernández y Presidente Ortiz Mayagoitia; las señoras Ministras Luna Ramos y Sánchez Cordero de García Villegas y el señor Ministro Silva Meza votaron en contra y por el reconocimiento de validez del artículo 464 Ter, fracciones I, II y III, en las partes que establecen multas penales; y manifestaron que las consideraciones del proyecto original constituirán su voto de minoría.
+
+Firman los señores Ministros Presidente y Ponente, con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Ministro Presidente: Guillermo I. Ortiz Mayagoitia.- Rúbrica.- La Ministra Ponente: Margarita Beatriz Luna Ramos.- Rúbrica.- El Secretario General de Acuerdos: José Javier Aguilar Domínguez.- Rúbrica.
+
+México, Distrito Federal, a siete de julio de dos mil diez, el suscrito licenciado Marco Antonio Cepeda Anaya, Secretario de la Sección de Trámite de Controversias Constitucionales y de Acciones de Inconstitucionalidad de la Subsecretaría General de Acuerdos de la Suprema Corte de Justicia de la Nación, certifica que las anteriores son copia fiel de la sentencia dictada el diecinueve de febrero de dos mil ocho, por el Tribunal Pleno de este Alto Tribunal en la acción de inconstitucionalidad 31/2006, promovida por el Procurador General de la República, se expiden en dieciséis fojas útiles, para remitirse al Director del Diario Oficial de la Federación.- Conste.- Rúbrica.
+
 ### DECRETO por el que se reforman y adicionan diversos artículos de la Ley General de Salud, en materia de cosméticos.
 
 *Publicado en el Diario Oficial de la Federación el 7 de junio de 2011*
@@ -6681,3 +6921,193 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de octubre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 12 de diciembre de 2011*
+
+**ARTÍCULO ÚNICO.-** Se reforman las fracciones I, II y III del artículo 313; las fracciones X, XVI y XVII del artículo 314; el segundo párrafo del artículo 316; el primer párrafo del artículo 322; el primer párrafo y la fracción II del artículo 323; el primer párrafo del artículo 324; el artículo 328; el artículo 329; el artículo 331; la fracción V del artículo 333; la fracción I y II del artículo 334; los artículos 338 y 339; el artículo 350 Bis 7; el artículo 462, y el primer párrafo del artículo 462 Bis; y se adicionan las fracciones IV y V del artículo 313; las fracciones XVIII, XIX, XX, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 314; los artículos 314 Bis, 314 Bis 1, 314 Bis 2, 316 Bis, 316 Bis 1, 329 Bis; los párrafos segundo, tercero y cuarto del artículo 333; la fracción II Bis del artículo 334; los artículos 335 Bis y 335 Bis 1; los artículos 342 Bis, 342 Bis 1 y 342 Bis 2, y un tercer párrafo al artículo 462 Bis, todos de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor a los noventa días contados a partir de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Ejecutivo Federal expedirá el Reglamento de la Ley General de Salud en Materia de Trasplantes en un plazo que no excederá los ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto.
+
+**TERCERO.** La Secretaría de Salud deberá emitir las disposiciones de carácter general que permitan la homologación de los criterios de atención médica integral en la materia en un plazo no mayor a ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto.
+
+**CUARTO.** Los establecimientos a los que se refieren las fracciones I y II del artículo 315 de la Ley General de Salud contarán con un plazo de 90 días a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones correspondientes para su cumplimiento.
+
+Asimismo, tendrán un plazo de hasta veinticuatro meses a partir de la entrada en vigor del presente Decreto, para contar con un Coordinador Hospitalario de Donación de Órganos y Tejidos para Trasplantes. Dicho plazo se determinará de conformidad con las disposiciones reglamentarias que para tal efecto se emitan y con el Programa de Capacitación que expida el Centro Nacional de Trasplantes.
+
+El personal de salud que a la fecha de entrada en vigor del presente Decreto cuente con un documento que acredite que ha tomado el Diplomado impartido por el Centro Nacional de Trasplantes para formar coordinadores hospitalarios de donación de órganos y tejidos para trasplantes, podrá continuar desarrollando su función como coordinador hospitalario de donación de órganos y tejidos para trasplantes, pero deberá obtener la revalidación que al efecto establezcan las disposiciones reglamentarias aplicables.
+
+**QUINTO.** Las acciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal, para dar cumplimiento a lo dispuesto por el presente Decreto, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+México, D.F., a 25 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Arturo Herviz Reyes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 41 Bis y se reforma el artículo 98 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de diciembre de 2011*
+
+**ARTÍCULO ÚNICO.-** Se adiciona el Artículo 41 Bis; y se reforma el Artículo 98 de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**TRANSITORIOS**
+
+**ARTÍCULO PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**ARTÍCULO SEGUNDO.** En un lapso que no excederá de noventa días naturales, la Secretaría de Salud, a través de la Comisión Nacional de Bioética, expedirá las disposiciones necesarias para la integración y funcionamiento de los Comités Hospitalarios de Bioética y las características de los centros hospitalarios que deben tenerlos.
+
+**ARTÍCULO TERCERO.** Por lo que se refiere a los establecimientos del sector público, la creación y funcionamiento de los comités a que se refiere el presente Decreto se sujetarán a los recursos humanos, materiales y financieros de dichos establecimientos, así como a la disponibilidad presupuestaria aprobada para tales efectos en el ejercicio fiscal correspondiente.
+
+México, D.F., a 3 de noviembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Arturo Herviz Reyes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VII, recorriéndose la actual para ser VIII, al artículo 100 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de diciembre de 2011*
+
+**Artículo Único.-** Se adiciona una fracción VII, recorriéndose la actual para ser VIII, al artículo 100 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 10 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 109 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona un artículo 109 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor un día después de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 224 Bis y 224 Bis 1 a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de enero de 2012*
+
+**Artículo Único.** Se adicionan los artículos 224 Bis y 224 Bis 1, a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Las acciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal, para dar cumplimiento a lo dispuesto por el presente Decreto, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciocho de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XI al artículo 27 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona una fracción XI al artículo 27 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las acciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal, para dar cumplimiento a lo dispuesto por el presente Decreto, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 18 de enero de 2012.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 100, fracción IV y 103; y se adicionan un segundo y tercer párrafos al artículo 102 y un artículo 102 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 30 de enero de 2012*
+
+**Artículo Único.** Se reforman los artículos 100, fracción IV y 103; y se adicionan un segundo y tercer párrafos al artículo 102, y un artículo 102 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** La Secretaría de Salud contará con 180 días naturales, posteriores a la publicación del Decreto, para emitir las disposiciones reglamentarias necesarias para su aplicación.
+
+**TERCERO.-** La Secretaría de Salud, en términos de lo que establece la Ley Federal sobre Metrología y Normalización, deberá adecuar las normas oficiales mexicanas relacionadas a lo establecido por este Decreto.
+
+**CUARTO.-** Se exhorta a la Secretaría de Hacienda y Crédito Público para que dentro de su ámbito de atribuciones otorgue las facilidades administrativas que estime convenientes para la importación de insumos para la salud vinculados a protocolos de investigación debidamente autorizados por la Secretaría de Salud.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 18 de enero de 2012.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 28 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 5 de marzo de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona un artículo 28 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al año siguiente de su publicación en el Diario Oficial de la Federación, plazo durante el cual el Ejecutivo Federal, a través de la Secretaría de Salud y de conformidad con el texto propuesto en el último párrafo del artículo 28 Bis de la Ley General de Salud, deberá establecer los lineamientos y procedimientos de operación, así como los criterios para la prescripción de medicamentos por el personal de enfermería en la atención primaria a la salud.
+
+México, D.F., a 7 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 51 Bis 1 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 5 de marzo de 2012*
+
+**ARTÍCULO ÚNICO.-** Se adiciona un segundo párrafo al artículo 51 Bis 1, de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Los gobiernos Federal, de las entidades federativas y de los municipios deberán desarrollar, de manera coordinada, las políticas públicas previstas en el presente Decreto a partir de los recursos presupuestarios disponibles, para lograr, de manera progresiva, el cumplimiento del mismo.
+
+México, D.F., a 7 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEXAGÉSIMO.** Se reforman los artículos 4o., fracción IV; 31; 43; 104; 105; 108; 109; 115, fracción VIII; 117; 123; 182; 286 Bis, fracción I; y 300 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
