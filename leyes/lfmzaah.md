@@ -3,12 +3,12 @@ title: Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Histó
 abbreviation: LFMZAAH
 slug: lfmzaah
 published_dof: 1972-05-06
-last_reform_dof: 1986-01-13
+last_reform_dof: 2012-04-09
 articles: 57
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/131.doc
-archived: https://web.archive.org/web/20110303174114/http://www.diputados.gob.mx:80/LeyesBiblio/doc/131.doc
-source_sha256: f4b8bb0418cf7f46bf27d4d67b750207a8ee4da472316153bd2e9da976d11f2e
-retrieved: 2011-03-03
+archived: https://web.archive.org/web/20130626005217/http://www.diputados.gob.mx/LeyesBiblio/doc/131.doc
+source_sha256: 78695491b815a2fe329fe86a4e6222ebad15f2313f39e85223ffb623e9a5223f
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm
 history_since: 1986-01-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 1972
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-01-1986
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,7 +127,9 @@ Los propietarios de bienes muebles declarados monumentos históricos o artístic
 
 ### ARTICULO 14.
 
-El destino o cambio de destino de inmuebles de propiedad federal declarados monumentos arqueológicos, históricos o artísticos, deberá hacerse por decreto que expedirá el Ejecutivo Federal, por conducto de la Secretaría del Patrimonio Nacional, la que atenderá el dictamen de la Secretaría de Educación Pública.
+El destino o cambio de destino de inmuebles de propiedad federal declarados monumentos arqueológicos, históricos o artísticos, deberá hacerse por decreto que expedirá el Ejecutivo Federal, por conducto de la Secretaría de Educación Pública.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 15.
 
@@ -151,7 +153,9 @@ Para la reproducción de monumentos arqueológicos, históricos o artísticos, c
 
 *Párrafo derogado DOF 31-12-1981*
 
-El Gobierno Federal, los Organismos Descentralizados y el Departamento del Distrito Federal, cuando realicen obras, estarán obligados, con cargo a las mismas, a utilizar los servicios de antropólogos titulados, que asesoren y dirijan los rescates de arqueología bajo la dirección del Instituto Nacional de Antropología e Historia y asimismo entreguen las piezas y estudios correspondientes, a este Instituto.
+El Gobierno Federal, los Organismos Descentralizados y el Gobierno del Distrito Federal, cuando realicen obras, estarán obligados, con cargo a las mismas, a utilizar los servicios de antropólogos titulados, que asesoren y dirijan los rescates de arqueología bajo la dirección del Instituto Nacional de Antropología e Historia y asimismo entreguen las piezas y estudios correspondientes a este Instituto.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Los productos que se recauden por los conceptos anteriores y otros análogos, formarán parte de los fondos propios de los institutos respectivos. La Secretaría de Hacienda y Crédito Público cuidará que dichos Institutos tengan oportunamente las asignaciones presupuestales suficientes para el debido cumplimiento de sus funciones y responsabilidades.
 
@@ -167,7 +171,9 @@ II.- Los códigos civil y penal vigentes para el Distrito Federal en materia com
 
 ### ARTICULO 20.
 
-Para vigilar el cumplimiento de esta Ley, la Secretaría de Educación Pública, la Secretaría del Patrimonio Nacional y los Institutos competentes, podrán efectuar visitas de inspección, en los términos del Reglamento respectivo.
+Para vigilar el cumplimiento de esta Ley, la Secretaría de Educación Pública y los Institutos competentes, podrán efectuar visitas de inspección, en los términos del Reglamento respectivo.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## CAPITULO II · Del Registro
 
@@ -261,7 +267,9 @@ La Comisión se integrará por:
 
 a) El Director General del Instituto Nacional de Bellas Artes y Literatura, quien la presidirá.
 
-b) Un representante de la Secretaría de Desarrollo Urbano y Ecología.
+b) Un representante de la Secretaría de Medio Ambiente y Recursos Naturales;
+
+*Inciso reformado DOF 09-04-2012*
 
 c) Un representante de la Universidad Nacional Autónoma de México.
 
@@ -480,3 +488,21 @@ ARTICULO TRANSITORIO.- El presente Decreto entrará en vigor al día siguiente d
 México, D. F., a 19 de diciembre de 1985.- Fernando Ortiz Arana, Dip. Presidente.- Socorro Díaz Palacios, Sen. Presidenta.- Juan Moisés Calleja, Dip. Secretario.- Guillermo Mercado Romero, Sen. Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de diciembre de mil novecientos ochenta y cinco.- Miguel de la Madrid H.- Rúbrica.- El Secretario de Gobernación, Manuel Bartlett D.- Rúbrica.- El Secretario de Educación Pública, Miguel González Avelar.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO CUARTO.** Se reforman los artículos 14; 18, segundo párrafo; 20 y 34, inciso b) de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
