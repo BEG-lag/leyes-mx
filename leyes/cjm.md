@@ -3,12 +3,12 @@ title: Código de Justicia Militar
 abbreviation: CJM
 slug: cjm
 published_dof: 1933-08-31
-last_reform_dof: 2005-06-29
-articles: 927
+last_reform_dof: 2012-04-09
+articles: 929
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/4.doc
-archived: https://web.archive.org/web/20110408234440/http://www.diputados.gob.mx:80/LeyesBiblio/doc/4.doc
-source_sha256: e807acb388476960e9b50274cef95e235704511f1061f6b1dafad01d828893dd
-retrieved: 2011-04-08
+archived: https://web.archive.org/web/20130626022704/http://www.diputados.gob.mx/LeyesBiblio/doc/4.doc
+source_sha256: d3c7f8a3427d05e67af406bc5d6cbdc32b23a46d8323a6b1535832ef3d3f9b72
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm
 history_since: 2005-06-29
 ---
@@ -19,7 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 31 de agosto d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-06-2005
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -95,7 +95,9 @@ Para ser secretario de acuerdos o secretario auxiliar, se requiere: ser mayor de
 
 ##### Artículo 7o.
 
-La Secretaría de Guerra y Marina nombrará al presidente y magistrados del Supremo Tribunal Militar, por acuerdo del Presidente de la República; los secretarios y personal subalterno del mismo, serán nombrados por la propia Secretaría. La protesta se otorgará por el presidente y los magistrados, ante la referida Secretaría de Guerra y Marina y por los secretarios y personal subalterno, ante el citado Supremo Tribunal.
+La Secretaría de la Defensa Nacional nombrará al presidente y magistrados del Supremo Tribunal Militar, por acuerdo del Presidente de la República; los secretarios y personal subalterno del mismo, serán nombrados por la propia Secretaría. La protesta se otorgará por el presidente y los magistrados, ante la referida Secretaría de la Defensa Nacional y por los secretarios y personal subalterno, ante el citado Supremo Tribunal.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 8o.
 
@@ -119,17 +121,23 @@ Los consejos de guerra ordinarios residirán en las plazas en donde existan juzg
 
 ##### Artículo 12.
 
-Los consejos de guerra ordinarios funcionarán por semestres, sin que puedan actuar dos períodos consecutivos en la misma jurisdicción, sin perjuicio de que la Secretaría de Guerra y Marina prolongue el período referido.
+Los consejos de guerra ordinarios funcionarán por semestres sin que puedan actuar dos períodos consecutivos en la misma jurisdicción, sin perjuicio de que la Secretaría de la Defensa Nacional prolongue el período referido.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Se nombrarán dos para la capital de la República, y uno para cada una de las demás plazas donde radiquen juzgados permanentes.
 
 ##### Artículo 13.
 
-Tanto el presidente como los vocales propietarios y suplentes de los consejos de guerra ordinarios, serán nombrados por la Secretaría de Guerra y Marina, y mientras tuvieren ese encargo, no podrán desempeñar comisiones del servicio de plaza.
+Tanto el presidente como los vocales propietarios y suplentes de los consejos de guerra ordinarios, serán nombrados por la Secretaría de la Defensa Nacional, y mientras tuvieren ese encargo, no podrán desempeñar comisiones del servicio de plaza.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 14.
 
-Cuando un acusado fuere de superior categoría militar a la de uno o varios de los miembros de un consejo de guerra o en el caso de impedimento o falta accidental de cualquiera de ellos, se integrará el tribunal, conforme a las reglas mandadas observar en el libro tercero, con los suplentes que fueren necesarios, para que todos sus miembros resulten de igual o superior categoría a la del acusado, y si ese medio no fuere suficiente para ello, la Secretaría de Guerra y Marina designará los que deban integrar el consejo. Esta designación se hará por sorteo, de entre una lista de los generales hábiles para desempeñar ese servicio, formada a razón de tres por cada uno de los que deban ser sorteados y residan en el lugar en que haya de celebrarse el juicio o en el más cercano; y si ni así se lograre la integración, la propia Secretaría de Guerra y Marina, habilitará con el grado correspondiente a los militares que, estando en aptitud de desempeñar el cargo, tengan grado inmediato inferior al acusado.
+Cuando un acusado fuere de superior categoría militar a la de uno o varios de los miembros de un consejo de guerra o en el caso de impedimento o falta accidental de cualquiera de ellos, se integrará el tribunal, conforme a las reglas mandadas observar en el libro tercero, con los suplentes que fueren necesarios, para que todos sus miembros resulten de igual o superior categoría a la del acusado, y si ese medio no fuere suficiente para ello, la Secretaría de la Defensa Nacional designará los que deban integrar el consejo. Esta designación se hará por sorteo, de entre una lista de los generales hábiles para desempeñar ese servicio, formada a razón de tres por cada uno de los que deban ser sorteados y residan en el lugar en que haya de celebrarse el juicio o en el más cercano; y si ni así se lograre la integración, la propia Secretaría de la Defensa Nacional, habilitará con el grado correspondiente a los militares que, estando en aptitud de desempeñar el cargo, tengan grado inmediato inferior al acusado.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 15.
 
@@ -165,7 +173,9 @@ El jefe militar que convoque un consejo de guerra extraordinario en lugar en don
 
 ##### Artículo 22.
 
-Los jefes militares que ejerzan las facultades a que se contrae el artículo anterior, deberán dar cuenta de sus actos, tan luego como les sea posible, a la Secretaría de Guerra y Marina.
+Los jefes militares que ejerzan las facultades a que se contrae el artículo anterior, deberán dar cuenta de sus actos, tan luego como les sea posible, a la Secretaría de la Defensa Nacional.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 23.
 
@@ -187,11 +197,15 @@ Para ser secretario de juzgado se requiere, ser mayor de edad, y además, satisf
 
 ##### Artículo 27.
 
-Los jueces, el secretario y el personal subalterno de los juzgados, serán designados por la Secretaría de Guerra y Marina. Los jueces residentes en la capital de la República, otorgarán la protesta de ley, ante el Supremo Tribunal Militar, los jueces foráneos, ante el mismo Supremo Tribunal o ante el comandante de la guarnición de la plaza en que deban radicar; el secretario y demás empleados, ante el juez respectivo.
+Los jueces, el secretario y el personal subalterno de los juzgados, serán designados por la Secretaría de la Defensa Nacional. Los jueces residentes en la capital de la República, otorgarán la protesta de ley, ante el Supremo Tribunal Militar, los jueces foráneos, ante el mismo Supremo Tribunal o ante el comandante de la guarnición de la plaza en que deban radicar; el secretario y demás empleados, ante el juez respectivo.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 28.
 
-Habrá el número de jueces que sean necesarios para el servicio de justicia, con la jurisdicción que determine la Secretaría de Guerra y Marina.
+Habrá el número de jueces que sean necesarios para el servicio de justicia, con la jurisdicción que determine la Secretaría de la Defensa Nacional.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 29.
 
@@ -237,7 +251,9 @@ IV.- por los médicos del personal técnico del Gabinete Antropométrico y los d
 
 ##### Artículo 34.
 
-El archivo judicial constituye parte integrante de la Dirección de Archivo Militar, a cuyo reglamento se sujetará en el orden técnico, sin perjuicio de que para su funcionamiento especial se rija por las instrucciones particulares que dé la Secretaría de Guerra y Marina por conducto del presidente del Supremo Tribunal Militar, cuerpo al que el mencionado archivo quedará adscrito.
+El archivo judicial constituye parte integrante de la Dirección de Archivo Militar, a cuyo reglamento se sujetará en el orden técnico, sin perjuicio de que para su funcionamiento especial se rija por las instrucciones particulares que dé la Secretaría de la Defensa Nacional por conducto del presidente del Supremo Tribunal Militar, cuerpo al que el mencionado archivo quedará adscrito.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 35.
 
@@ -267,7 +283,9 @@ Todas las personas que deban suministrar datos para la averiguación de los deli
 
 El Ministerio Público se compondrá:
 
-I.- De un Procurador General de Justicia Militar, general de brigada de servicio o auxiliar, jefe de la institución y consultor jurídico de la Secretaría de Guerra y Marina, siendo, por lo tanto, el conducto ordinario del Ejecutivo y la propia Secretaría, en lo tocante al personal a sus órdenes;
+I. De un Procurador General de Justicia Militar, general de brigada de servicio o auxiliar, jefe de la institución y consultor jurídico de la Secretaría de la Defensa Nacional, siendo, por lo tanto, el conducto ordinario del Ejecutivo y la propia Secretaría, en lo tocante al personal a sus órdenes;
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- de agentes adscritos a la Procuraduría, generales brigadieres de servicio o auxiliares, en el número que las necesidades requieran;
 
@@ -289,15 +307,21 @@ Para ser Procurador General de Justicia Militar, se requieren las mismas condici
 
 ##### Artículo 42.
 
-Para ser agente adscrito, deben llenarse los mismos requisitos que para ser juez; su nombramiento será hecho por la Secretaría de Guerra y Marina y otorgarán la protesta de ley ante el Procurador General de Justicia Militar, los que residan en la capital de la República; los que deban residir fuera de ella, protestarán ante el comandante de la guarnición de la plaza en donde radique el juzgado a que sean adscritos, o ante el mismo procurador.
+Para ser agente adscrito, deben llenarse los mismos requisitos que para ser juez; su nombramiento será hecho por la Secretaría de la Defensa Nacional y otorgarán la protesta de ley ante el Procurador General de Justicia Militar, los que residan en la capital de la República; los que deban residir fuera de ella, protestarán ante el comandante de la guarnición de la plaza en donde radique el juzgado a que sean adscritos, o ante el mismo procurador.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 43.
 
-Los agentes auxiliares serán nombrados por la Secretaría de Guerra y Marina, y dependerán del Procurador General como los demás agentes. Rendirán su protesta ante el comandante de la guarnición del lugar en que hayan de residir.
+Los agentes auxiliares serán nombrados por la Secretaría de la Defensa Nacional, y dependerán del Procurador General como los demás agentes. Rendirán su protesta ante el comandante de la guarnición del lugar en que hayan de residir.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 44.
 
-El resto del personal de las oficinas del Ministerio Público será nombrado por la Secretaría de Guerra y Marina, y de sus miembros, los que residan en la capital de la República rendirán la protesta ante el procurador y los demás, ante el agente del lugar de su destino.
+El resto del personal de las oficinas del Ministerio Público será nombrado por la Secretaría de la Defensa Nacional, y de sus miembros, los que residan en la capital de la República rendirán la protesta ante el procurador y los demás, ante el agente del lugar de su destino.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 45.
 
@@ -331,7 +355,9 @@ III.- de los militares que en virtud de su cargo o comisión, desempeñen accide
 
 ##### Artículo 48.
 
-La policía judicial permanente, se compondrá del personal que designe la Secretaría de Guerra y Marina, y dependerá directa e inmediatamente del Procurador General de Justicia Militar.
+La policía judicial permanente se compondrá del personal que designe la Secretaría de la Defensa Nacional, y dependerá directa e inmediatamente del Procurador General de Justicia Militar.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 49.
 
@@ -383,7 +409,9 @@ Para ser jefe del cuerpo de defensores de oficio, deben llenarse los mismos requ
 
 ##### Artículo 55.
 
-El jefe del cuerpo y defensores, serán nombrados por la Secretaría de Guerra y Marina, ante la que otorgará su protesta el primero; los segundos que residan en la capital de la República, protestarán ante el citado jefe, y los que deban radicar fuera de ella, ante el propio jefe o ante el comandante de la guarnición del lugar de su destino. El resto del personal, protestará ante el mencionado jefe del cuerpo.
+El jefe del cuerpo y defensores, serán nombrados por la Secretaría de la Defensa Nacional, ante la que otorgará su protesta el primero; los segundos que residan en la capital de la República, protestarán ante el citado jefe, y los que deban radicar fuera de ella, ante el propio jefe o ante el comandante de la guarnición del lugar de su destino. El resto del personal, protestará ante el mencionado jefe del cuerpo.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 56.
 
@@ -439,7 +467,9 @@ Si el ejército estuviere en territorio de una potencia amiga o neutral, se obse
 
 Es tribunal competente para conocer de un proceso, el del lugar donde se cometa el delito.
 
-La Secretaría de Guerra y Marina, sin embargo, puede designar distinta jurisdicción a la del lugar a donde se cometió el delito, cuando las necesidades del servicio de justicia lo requieran.
+La Secretaría de la Defensa Nacional, sin embargo, puede designar distinta jurisdicción a la del lugar a donde se cometió el delito, cuando las necesidades del servicio de justicia lo requieran.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ##### Artículo 63.
 
@@ -493,17 +523,25 @@ XI.- de lo demás que determinen las leyes y reglamentos.
 
 Son atribuciones del Supremo Tribunal Militar:
 
-I.- Conceder licencias a los magistrados, jueces, secretarios y demás empleados subalternos del tribunal, hasta por ocho días, dando aviso a la Secretaría de Guerra y Marina;
+I. Conceder licencias a los magistrados, jueces, secretarios y demás empleados subalternos del tribunal, hasta por ocho días, dando aviso a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- resolver las reclamaciones de los jueces contra excitativas de justicia y demás providencias y acuerdos del presidente del Supremo Tribunal, en ejercicio de sus atribuciones;
 
-III.- iniciar ante la Secretaría de Guerra y Marina las reformas que estime conveniente se introduzcan en la legislación militar;
+III. iniciar ante la Secretaría de la Defensa Nacional las reformas que estime conveniente se introduzcan en la legislación militar;
+
+*Fracción reformada DOF 09-04-2012*
 
 IV.- expedir circulares, dando instrucciones a los funcionarios de la administración de justicia militar, encaminadas a obtener el mejor desempeño de su cargo;
 
-V.- formular el reglamento del mismo Supremo Tribunal y someterlo a la aprobación de la Secretaría de Guerra y Marina;
+V. formular el reglamento del mismo Supremo Tribunal y someterlo a la aprobación de la Secretaría de la Defensa Nacional;
 
-VI.- proponer a la Secretaría de Guerra y Marina los cambios de residencia y jurisdicción de funcionarios y empleados de justicia militar, según lo exijan las necesidades del servicio;
+*Fracción reformada DOF 09-04-2012*
+
+VI. proponer a la Secretaría de la Defensa Nacional los cambios de residencia y jurisdicción de funcionarios y empleados de justicia militar, según lo exijan las necesidades del servicio;
+
+*Fracción reformada DOF 09-04-2012*
 
 VII.- suministrar al Procurador General de Justicia Militar, los datos necesarios para la formación de la estadística criminal militar;
 
@@ -517,7 +555,9 @@ I.- Dirigir los debates;
 
 II.- recibir quejas e informes sobre demoras, excesos o faltas en el despacho de los negocios. Si las faltas fueren leves, dictará las providencias oportunas para su corrección; pero si fueren graves, dará cuenta al Supremo Tribunal para que resuelva;
 
-III.- comunicar a la Secretaría de Guerra y Marina, las faltas absolutas o temporales de los magistrados, jueces, secretarios y demás subalternos de la administración de justicia militar;
+III. comunicar a la Secretaría de la Defensa Nacional, las faltas absolutas o temporales de los magistrados, jueces, secretarios y demás subalternos de la administración de justicia militar;
+
+*Fracción reformada DOF 09-04-2012*
 
 IV.- conceder licencias económicas hasta por tres días al personal a que se refiere la fracción anterior;
 
@@ -527,7 +567,9 @@ VI.- despachar excitativas de justicia, a petición de parte, contra los jueces 
 
 VII.- glosar y llevar las cuentas de los gastos de oficio;
 
-VIII.- llevar con toda escrupulosidad, por duplicado, las hojas de actuación de todos los funcionarios y empleados que dependan del Supremo Tribunal Militar, haciendo en ellas las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se remitirá a la Secretaría de Guerra y Marina;
+VIII. llevar con toda escrupulosidad, por duplicado, las hojas de actuación de todos los funcionarios y empleados que dependen del Supremo Tribunal Militar, haciendo en ellas las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se remitirá a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 IX.- dictar las medidas que estime convenientes, en lo tocante al archivo judicial y biblioteca, de acuerdo con lo expresado en el artículo 34;
 
@@ -609,13 +651,17 @@ I.- Instruir los procesos de la competencia de los consejos de guerra, así como
 
 II.- juzgar de los delitos penados con prisión que no exceda de un año, como término medio, con suspensión o con destitución. Cuando concurran diversas penas, la competencia se determinará por la corporal;
 
-III.- solicitar a la Secretaría de Guerra y Marina, por conducto del Supremo Tribunal Militar, las remociones que para el buen servicio se hagan necesarias;
+III. solicitar a la Secretaría de la Defensa Nacional, por conducto del Supremo Tribunal Militar, y a este mismo, los estados mensuales y las actas de las visitas de cárcel y hospital, así como rendir a los mismos los informes que soliciten;
+
+*Fracción reformada DOF 09-04-2012*
 
 IV.- comunicar al Supremo Tribunal Militar las irregularidades que adviertan en la administración de justicia;
 
 V.- practicar mensualmente visitas de cárceles y hospitales;
 
-VI.- remitir a la Secretaría de Guerra y Marina, por conducto del Supremo Tribunal Militar, y a este mismo, los estados mensuales y las actas de las visitas de cárcel y hospital, así como rendir a los mismos los informes que soliciten;
+VI. remitir a la Secretaría de la Defensa Nacional, por conducto del Supremo Tribunal Militar, las remociones que para el buen servicio se hagan necesarias;
+
+*Fracción reformada DOF 09-04-2012*
 
 VII.- conceder licencias hasta por cinco días al personal de su juzgado, dando aviso al Supremo Tribunal Militar;
 
@@ -675,15 +721,21 @@ Cuando proceda la libertad caucional del inculpado, el Ministerio Público cumpl
 
 El Procurador General de Justicia Militar, tendrá las siguientes atribuciones y deberes:
 
-I.- Dictaminar personalmente sobre todas las dudas o conflictos de orden jurídico que se presenten en asuntos de la competencia de la Secretaría de Guerra y Marina;
+I. Dictaminar personalmente sobre todas las dudas o conflictos de orden jurídico que se presenten en asuntos de la competencia de la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 II.- ordenar a los agentes la formación de averiguaciones previas, sobre hechos que estime pudieran dar como resultado el esclarecimiento de que se ha cometido un delito de la competencia de los tribunales del fuero de guerra;
 
 III.- perseguir por sí mismo o por medio de sus agentes, ante los tribunales del fuero de guerra, los delitos contra la disciplina militar, solicitando las órdenes de aprehensión en contra de los reos, buscando y presentando las pruebas que acrediten la responsabilidad de éstos, cuidando de que los juicios se sigan con regularidad, pidiendo la aplicación de las penas que corresponda y vigilando que éstas sean debidamente cumplidas;
 
-IV.- pedir instrucciones a la Secretaría de Guerra y Marina, en los casos en que su importancia lo requiera, emitiendo su parecer. Cuando estimare que las instrucciones que reciba no están ajustadas a derecho, hará por escrito a la propia Secretaría las observaciones que juzgue procedentes, y si ésta insiste en su parecer, las cumplimentará desde luego;
+IV. pedir instrucciones a la Secretaría de la Defensa Nacional, en los casos en que su importancia lo requiera, emitiendo su parecer. Cuando estimaré que las instrucciones que reciba no están ajustadas a derecho, hará por escrito a la propia Secretaría las observaciones que juzgue procedentes, y si ésta insiste en su parecer, las complementará desde luego;
 
-V.- rendir los informes que la Secretaría de Guerra y Marina o el Supremo Tribunal Militar le soliciten;
+*Fracción reformada DOF 09-04-2012*
+
+V. rendir los informes que la Secretaría de la Defensa Nacional o el Supremo Tribunal Militar le soliciten;
+
+*Fracción reformada DOF 09-04-2012*
 
 VI.- dar a los agentes las instrucciones que estime necesarias para el mejor cumplimiento de su encargo, expedirles circulares y dictar todas las medidas económicas y disciplinarias convenientes, para lograr la unidad de acción del Ministerio Público;
 
@@ -693,25 +745,37 @@ VIII.- hacerse representar por sus agentes en diligencias a que deba concurrir, 
 
 IX.- calificar las excusas que presenten los agentes para intervenir en determinado negocio;
 
-X.- solicitar de la Secretaría de Guerra y Marina las remociones que para el buen servicio estime necesarias;
+X. solicitar de la Secretaría de la Defensa Nacional las remociones que para el buen servicio estime necesarias;
+
+*Fracción reformada DOF 09-04-2012*
 
 XI.- pedir que se hagan efectivas las responsabilidades en que incurran los funcionarios judiciales;
 
-XII.- otorgar licencias que no excedan de ocho días a los agentes y subalternos del Ministerio Público, dando aviso a la Secretaría de Guerra y Marina;
+XII. otorgar licencias que no excedan de ocho días a los agentes y subalternos del Ministerio Público, dando aviso a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 XIII.- recabar de las oficinas públicas, toda clase de informes o documentación que necesitare en el ejercicio de sus funciones;
 
 XIV.- formar la estadística criminal militar;
 
-XV.- iniciar ante la Secretaría de Guerra y Marina las leyes y reglamentos que estime necesarios para la mejor administración de justicia;
+XV. iniciar ante la Secretaría de la Defensa Nacional las leyes y reglamentos que estime necesarios para la mejor administración de justicia;
 
-XVI.- formular el reglamento del Ministerio Público Militar, sometiéndolo a la aprobación de la Secretaría de Guerra y Marina;
+*Fracción reformada DOF 09-04-2012*
+
+XVI. formular el reglamento del Ministerio Público Militar, sometiéndolo a la aprobación de la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 XVII.- investigar, con especial diligencia, las detenciones arbitrarias que se cometan, promover el castigo de los responsables y adoptar las medidas legales para hacer que cesen aquéllas;
 
-XVIII.- celebrar acuerdo con las autoridades superiores de la Secretaría de Guerra y Marina, dándoles cuenta de los principales asuntos técnicos de la institución;
+XVIII. celebrar acuerdo con las autoridades superiores de la Secretaría de la Defensa Nacional, dándoles cuenta de los principales asuntos técnicos de la institución;
 
-XIX.- llevar con toda escrupulosidad y por duplicado, las hojas de actuación de todos los funcionarios y empleados que dependan de la Procuraduría General de Justicia Militar, haciendo las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado será enviado a la Secretaría de Guerra y Marina;
+*Fracción reformada DOF 09-04-2012*
+
+XIX. llevar con toda escrupulosidad y por duplicado, las hojas de actuación de todos los funcionarios y empleados que dependen de la Procuraduría General de Justicia Militar, haciendo las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de ellas y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado será enviado a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 XX.- usar de las vías de apremio, en los casos en que fueren desatendidas las citas a que se refiere el artículo 38.
 
@@ -783,37 +847,49 @@ I. Defender por sí mismo o por medio de los defensores de oficio, al personal m
 
 *Fracción reformada DOF 22-07-1994*
 
-II.- rendir los informes que la Secretaría de Guerra y Marina y el Supremo Tribunal Militar soliciten;
+II. rendir los informes que la Secretaría de la Defensa Nacional y el Supremo Tribunal Militar soliciten;
+
+*Fracción reformada DOF 09-04-2012*
 
 III.- dar a los defensores las instrucciones que estimen necesarias para que desempeñen debidamente sus funciones; expedirles circulares y dictar todas las medidas económicas y disciplinarias para dar unidad, eficacia y rapidez a la acción de la defensa;
 
 IV.- calificar las excusas que tuvieren los defensores para intervenir en determinado negocio;
 
-V.- solicitar de la Secretaría de Guerra y Marina las remociones que se hagan necesarias para el mejor servicio;
+V. solicitar de la Secretaría de la Defensa Nacional las remociones que se hagan necesarias para el mejor servicio;
+
+*Fracción reformada DOF 09-04-2012*
 
 VI. Resolver las quejas que el personal a que se refiere la fracción I, formulen en contra de los Defensores, acordando lo que proceda;
 
 *Fracción reformada DOF 22-07-1994*
 
-VII.- conceder a los defensores y empleados subalternos del Cuerpo, licencias hasta por cinco días, con aviso a la Secretaría de Guerra y Marina;
+VII. conceder a los defensores y empleados subalternos del Cuerpo, licencias hasta por cinco días, con aviso a la Secretaría de la Defensa Nacional;
 
-*Fe de erratas a la fracción DOF 27-09-1933*
+*Fe de erratas a la fracción DOF 27-09-1933. Reformada DOF 09-04-2012*
 
 VIII.- recabar de las oficinas públicas toda clase de informes o documentos, que necesitare en el ejercicio de sus funciones;
 
 IX.- dirigir la formación de la estadística correspondiente a la institución;
 
-X.- iniciar ante la Secretaría de Guerra y Marina, las leyes, reglamentos y medidas que estime necesarios para la mejor administración de justicia;
+X. iniciar ante la Secretaría de la Defensa Nacional, las leyes, reglamentos y medidas que estime necesarios para la mejor administración de justicia;
+
+*Fracción reformada DOF 09-04-2012*
 
 XI.- practicar cada mes visita de cárcel, en el lugar de su residencia;
 
 XII.- encomendar a cualquiera de los defensores el despacho de determinado negocio, independientemente de sus labores permanentes;
 
-XIII.- formular el Reglamento del Cuerpo de Defensores, sometiéndolo a la aprobación de la Secretaría de Guerra y Marina;
+XIII. formular el Reglamento del Cuerpo de Defensores, sometiéndolo a la aprobación de la Secretaría de la Defensa Nacional;
 
-XIV.- celebrar acuerdo con las autoridades superiores de la Secretaría de Guerra y Marina, dándoles cuenta de los principales asuntos técnicos de la institución;
+*Fracción reformada DOF 09-04-2012*
 
-XV.- llevar por duplicado, con toda escrupulosidad, las hojas de actuación de todos los defensores y empleados que dependan del Cuerpo, haciendo en ellas las anotaciones que procedan, especialmente las que se refieran a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de las mismas; y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se enviará a la Secretaría de Guerra y Marina;
+XIV. celebrar acuerdo con las autoridades superiores de la Secretaría de la Defensa Nacional, dándoles cuenta de los principales asuntos técnicos de la institución;
+
+*Fracción reformada DOF 09-04-2012*
+
+XV. llevar por duplicado, con toda escrupulosidad, las hojas de actuación de todos los defensores y empleados que dependan del Cuerpo, haciendo en ellas las anotaciones que procedan, especialmente las que se refieren a quejas que se hayan declarado fundadas y correcciones disciplinarias impuestas, con expresión del motivo de las mismas; y agregando copia certificada del título de abogado de la persona de que se trate, cuando por la ley sea necesario para el desempeño de algún cargo. El duplicado se enviará a la Secretaría de la Defensa Nacional;
+
+*Fracción reformada DOF 09-04-2012*
 
 XVI.- las demás que determinen las leyes y reglamentos.
 
@@ -879,7 +955,9 @@ El presidente del Consejo de Guerra tendrá facultades para designar, de entre l
 
 ##### Artículo 92.
 
-Los funcionarios del Servicio de Justicia Militar tendrán facultades para imponer amonestación y arresto en los términos de la Ley de Disciplina del Ejército y Armada Nacionales, como correcciones disciplinarias, a sus subalternos, por las faltas que cometan en el desempeño de sus cargos. El Supremo Tribunal de Justicia Militar, el Procurador General y el Jefe del Cuerpo de Defensores Militares podrán proponer, además, a la Secretaría de Guerra y Marina, con el mismo carácter y por igual motivo, el cambio de adscripción de los jueces, agentes y defensores; y si tal cambio no fuese aprobado, podrán cambiar la corrección.
+Los funcionarios del Servicio de Justicia Militar tendrán facultades para imponer amonestación y arresto en los términos de la Ley de Disciplina del Ejército y Armada Nacionales, como correcciones disciplinarias, a sus subalternos, por las faltas que cometan en el desempeño de sus cargos. El Supremo Tribunal de Justicia Militar, el Procurador General y el Jefe del Cuerpo de Defensores Militares podrán proponer, además, a la Secretaría de la Defensa Nacional, con el mismo carácter y por igual motivo, el cambio de adscripción de los jueces, agentes y defensores; y si tal cambio no fuese aprobado, podrán cambiar la corrección.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 93.
 
@@ -1263,7 +1341,9 @@ El tribunal que imponga la destitución como pena o como consecuencia de la pena
 
 ##### Artículo 141.
 
-El Ejecutivo podrá conceder por una sola vez la rehabilitación siempre que el sentenciado justifique ante la Secretaría de Guerra y Marina haber transcurrido la mitad del tiempo por el que hubiese sido impuesta la inhabilitación y observado buena conducta.
+El Ejecutivo podrá conceder por una sola vez la rehabilitación siempre que el sentenciado justifique ante la Secretaría de la Defensa Nacional haber transcurrido la mitad del tiempo por el que hubiese sido impuesta la inhabilitación y observado buena conducta.
+
+*Párrafo reformado DOF 09-04-2012*
 
 La rehabilitación devuelve al condenado la capacidad legal para volver a servir en el ejército.
 
@@ -1537,7 +1617,9 @@ En los casos de la fracción II del artículo anterior, no se ejecutará la sent
 
 ##### Artículo 179.
 
-Corresponde al Ejecutivo de la Unión, por conducto de la Secretaría de Guerra y Marina, la ejecución de las sentencias.
+Corresponde al Ejecutivo de la Unión, por conducto de la Secretaría de la Defensa Nacional, la ejecución de las sentencias.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 180.
 
@@ -2007,7 +2089,9 @@ Será castigado con la pena de tres años de prisión:
 
 I.- El que en las listas de Revista o cualquier otro documento militar haga aparecer una cantidad de hombres, animales, haberes, jornales o forrajes mayor de la que justamente deba figurar, o algún individuo que realmente no exista o que existiendo no prestase servicio;
 
-II.- el que, en ejercicio de sus funciones o con miras interesadas, favorezca a un contratista o proveedor en la contrata respectiva, presente cuentas o relaciones inexactas sobre gastos del servicio, naturaleza, cantidad o calidad de los trabajos, mano de obra o provisiones destinadas al uso militar; efectúe compras de estas últimas a precio mayor que el de plaza, o celebre otros contratos onerosos; no dé cuenta oportunamente a la Secretaría de Guerra y Marina de los fondos que tuviere en su poder por economías de forrajes o gasto común; firme o autorice orden, libramiento o cualquier otro documento de pago o de crédito extendido por los que se hallen a sus órdenes y que difiera en cantidad de lo que arroje la liquidación o ajuste correspondiente; ordene o haga consumos innecesarios de víveres, municiones, pertrechos, combustibles u otros efectos destinados al servicio; cambie sin autorización, las monedas o valores que hubiere recibido, por otros distintos o que de cualquiera otra manera no especificada en este o en alguno de los demás preceptos contenidos en el presente capítulo, alcance un lucro indebido, con perjuicio de los intereses del ejército o de los individuos pertenecientes a él, valiéndose para ello del engaño o aprovechándose del error de otra persona.
+II. el que, en ejercicio de sus funciones o con miras interesadas, favorezca a un contratista o proveedor en la contrata respectiva, presente cuentas o relaciones inexactas sobre gastos del servicio, naturaleza, cantidad o calidad de los trabajos, mano de obra o provisiones destinadas al uso militar; efectúe compras de estas últimas a precio mayor que el de plaza, o celebre otros contratos onerosos; no dé cuenta oportunamente a la Secretaría de la Defensa Nacional de los fondos que tuviere en su poder por economías de forrajes o gasto común; firme o autorice orden, libramiento o cualquier otro documento de pago o de crédito extendido por los que se hallen a sus órdenes y que difiera en cantidad de lo que arroje la liquidación o ajuste correspondiente; ordene o haga consumos innecesarios de víveres, municiones, pertrechos, combustibles u otros efectos destinados al servicio; cambie sin autorización, las monedas o valores que hubiere recibido, por otros distintos o que de cualquiera otra manera no especificada en este o en alguno de los demás preceptos contenidos en el presente capítulo, alcance un lucro indebido, con perjuicio de los intereses del ejército o de los individuos pertenecientes a él, valiéndose para ello del engaño o aprovechándose del error de otra persona.
+
+*Fracción reformada DOF 09-04-2012*
 
 ##### Artículo 240.
 
@@ -2328,6 +2412,50 @@ Comete el delito de insumisión el conscripto que por virtud del sorteo le corre
 A los infractores se les impondrá la pena de un mes de prisión. La pena corporal no releva de la obligación de prestar el servicio.
 
 *Artículo reformado DOF 17-10-1944*
+
+#### CAPITULO IV BIS · Traición a las Fuerzas Armadas Mexicanas
+
+*Capítulo adicionado DOF 16-11-2011*
+
+##### Artículo 275 Bis.
+
+Al militar que se incorpore a la delincuencia organizada se le aplicará pena de prisión de treinta a sesenta años y baja de la Fuerza Armada.
+
+*Artículo adicionado DOF 16-11-2011*
+
+##### Artículo 275 Ter.
+
+Se sancionará con pena de prisión de quince a sesenta años y baja de la Fuerza Armada que corresponda, al militar que:
+
+I. Utilice la fuerza, embarcación, aeronave, o cualquier otro bien o recurso humano que tenga bajo su cargo o mando a favor de cualquier miembro de la delincuencia organizada o asociación delictuosa;
+
+II. Proporcione a cualquier miembro de la delincuencia organizada o asociación delictuosa, protección o facilidades en la plaza o puesto confiado a su cargo; así como adiestramiento, capacitación o conocimientos militares;
+
+III. Induzca al personal que tenga bajo su mando o a las tropas de las que forme parte, para que presten algún servicio a cualquier miembro de la delincuencia organizada o asociación delictuosa, o reclute personal militar para el mismo fin;
+
+IV. Proporcione a cualquier miembro de la delincuencia organizada o asociación delictuosa, información a la que tenga acceso con motivo del ejercicio de su cargo o comisión;
+
+V. Incumpla con sus obligaciones, respecto de las tropas a su cargo, para actuar contra cualquier miembro de la delincuencia organizada o asociación delictuosa;
+
+VI. Obstaculice las acciones de las fuerzas armadas o autoridad competente, en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa;
+
+VII. No ejecute una orden del servicio o la modifique de propia autoridad, en ambos casos, para favorecer a cualquier miembro de la delincuencia organizada o asociación delictuosa;
+
+VIII. Falsifique o altere un documento o instrumento que contenga información relativa a las operaciones de las Fuerzas Armadas o autoridad competente en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa, o a sabiendas de que se trata de documentos o instrumentos falsificados o alterados, haga uso de ellos;
+
+IX. Proporcione a sus superiores información diferente a la que conozca acerca de las actividades que esté desarrollando en las Fuerzas Armadas en contra de cualquier miembro de la delincuencia organizada o asociación delictuosa, u omita proporcionar los datos que tenga sobre dichas actividades, así como de los proyectos o movimientos de éstos;
+
+X. Conduzca o guíe las actividades de cualquier miembro de la delincuencia organizada o asociación delictuosa, y
+
+XI. Ponga en libertad a cualquier miembro de la delincuencia organizada o asociación delictuosa, o proteja o facilite su fuga.
+
+Las penas previstas en este capítulo se impondrán además de las que correspondan a los delitos que resulten cometidos por las actividades del individuo u organización delictiva de que se trate.
+
+Para los efectos de este capítulo, se entenderá por Fuerzas Armadas Mexicanas, a las instituciones armadas de la Unión, a saber: Ejército, Armada y Fuerza Aérea.
+
+Para los efectos de este capítulo se entenderá por delincuencia organizada la prevista en el artículo 2o. de la Ley Federal contra la Delincuencia Organizada y por asociación delictuosa, la prevista en el artículo 164 del Código Penal Federal.
+
+*Artículo adicionado DOF 16-11-2011*
 
 #### CAPITULO V · Inutilización voluntaria para el servicio
 
@@ -3367,7 +3495,9 @@ II.- viole la palabra de honor empeñada;
 
 III.- venda o dé en prenda condecoraciones, despachos, diplomas o documentos de identificación, y
 
-IV.- promueva colectas, haga suscripciones o lleve a cabo otras exacciones, sin autorización de la Secretaría de Guerra y Marina.
+IV. promueva colectas, haga suscripciones o lleve a cabo otras exacciones sin autorización de la Secretaría de la Defensa Nacional.
+
+*Fracción reformada DOF 09-04-2012*
 
 En caso de reincidencia, se impondrá la pena de destitución, fijándose en dos años el término de inhabilitación para volver al servicio.
 
@@ -3601,7 +3731,9 @@ X.- por estar los militares en campaña:
 
 5o.- cuando se hayan embarcado con plaza o sin ella en escuadra, división, grupo o buque suelto, sea de guerra o corsario, apresado o fletado por el gobierno y destinado a operaciones de guerra, contra enemigos exteriores o rebeldes.
 
-En los casos que hubiere duda acerca de si la fuerza a que pertenecía el procesado, estaba o no en campaña al cometer el delito por el cual se le juzgue, se consultará sobre el particular a la Secretaría de Guerra y Marina; y
+En los casos que hubiere duda acerca de si la fuerza a que pertenecía el procesado, estaba o no en campaña al cometer el delito por el cual se le juzgue, se consultará sobre el particular a la Secretaría de la Defensa Nacional; y
+
+*Párrafo reformado DOF 09-04-2012*
 
 XI.- por estar frente al enemigo o durante la retirada, tenerlo a la vista o hallarse a una distancia igual o menor que la de treinta kilómetros respecto de los puntos avanzados de aquél, o encontrarse en las mismas aguas territoriales tratándose de fuerzas marítimas, o en cualquier caso, bajo la acción del fuego enemigo.
 
@@ -3709,15 +3841,21 @@ El Ministerio Público, previa la práctica de las diligencias que tiendan a inv
 
 ##### Artículo 447.
 
-Cuando un comandante de la guarnición estime que por necesidades del servicio, procede suspender el procedimiento iniciado por el Ministerio Público, dentro de las veinticuatro horas siguientes a la consignación hecha por éste, se dirigirá por la vía más rápida a la Secretaría de Guerra y Marina, solicitando se aplace el procedimiento y exponiendo al efecto las razones que hubiere para ello.
+Cuando un comandante de la guarnición estime que por necesidades del servicio, procede suspender el procedimiento iniciado por el Ministerio Público, dentro de las veinticuatro horas siguientes a la consignación hecha por éste, se dirigirá por la vía más rápida a la Secretaría de la Defensa Nacional, solicitando se aplace el procedimiento y exponiendo al efecto las razones que hubiere para ello.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 448.
 
-La Secretaría de Guerra y Marina, apreciando las razones aducidas por el comandante de la guarnición, resolverá si procede aplazar el procedimiento iniciado, dando instrucciones en caso afirmativo al Ministerio Público a fin de que suspenda su acción, por un término que no exceda de tres meses en tiempo de paz, o indefinido en caso de guerra, o de preparación para ésta.
+La Secretaría de la Defensa Nacional, apreciando las razones aducidas por el comandante de la guarnición, resolverá si procede aplazar el procedimiento iniciado, dando instrucciones en caso afirmativo al Ministerio Público a fin de que suspenda su acción, por un término que no exceda de tres meses en tiempo de paz, o indefinido en caso de guerra, o de preparación para ésta.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 449.
 
-Si la Secretaría de Guerra y Marina estima improcedente la suspensión, ordenará al comandante de la guarnición continúe el procedimiento de acuerdo con lo pedido por el Ministerio Público, consignando a dicho comandante, cuando hubiere responsabilidades que exigirle.
+Si la Secretaría de la Defensa Nacional estima improcedente la suspensión, ordenará al comandante de la guarnición continúe el procedimiento de acuerdo con lo pedido por el Ministerio Público, consignando a dicho comandante, cuando hubiere responsabilidades que exigirle.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 450.
 
@@ -4485,7 +4623,9 @@ Si el testigo se hallare fuera de la población, pero dentro de la misma jurisdi
 
 ##### Artículo 572.
 
-Fuera del caso de enfermedad o de imposibilidad física, todas las personas están obligadas a presentarse en los tribunales cuando sean citadas, cualesquiera que sean su categoría y las funciones que ejerzan. Sin embargo, cuando hayan de ser examinados como testigos, se recibirán las declaraciones por medio de informe escrito que se les pedirá en oficio que contenga todas las preguntas necesarias, a quienes funjan como: Presidente de la República, secretarios, subsecretarios, oficiales mayores de las Secretarías de Estado, jefes de departamentos, gobernadores de territorios federales, miembros que integren un tribunal superior, comandantes de guarnición, generales de división y miembros del cuerpo diplomático, dirigiendo a estos últimos el oficio mencionado por conducto de la Secretaría de Guerra y Marina, que lo enviará a la de Relaciones Exteriores.
+Fuera del caso de enfermedad o de imposibilidad física, todas las personas están obligadas a presentarse en los tribunales cuando sean citadas, cuales quiera que sean su categoría y las funciones que ejerzan. Sin embargo, cuando hayan de ser examinados como testigos, se recibirán las declaraciones por medio de informe escrito que se les pedirá en oficio que contengan todas las preguntas necesarias, a quienes funjan como: Presidente de la República, secretarios, subsecretarios, oficiales mayores de las Secretarías de Estado, jefes de departamentos, gobernadores de territorios federales, miembros que integren un tribunal superior, comandantes de guarnición, generales de división y miembros del cuerpo diplomático, dirigiendo a estos últimos el oficio mencionado por conducto de la Secretaría de la Defensa Nacional, que lo enviará a la de Relaciones Exteriores.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Cuando sea necesario una ratificación de dichos funcionarios, ocurrirá el juez con su secretario a la casa u oficina de ellos.
 
@@ -5257,7 +5397,9 @@ En la notificación y la ejecución de la sentencia, se observarán por la autor
 
 ##### Artículo 715.
 
-Del acta levantada de lo ocurrido en la audiencia, inclusive el fallo, se enviarán copias autorizadas al archivo del detall de la corporación a que pertenezca el procesado y a la Secretaría de Guerra y Marina.
+Del acta levantada de lo ocurrido en la audiencia, inclusive el fallo, se enviarán copias autorizadas al archivo del detalle de la corporación a que pertenezca el procesado y a la Secretaría de la Defensa Nacional.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 716.
 
@@ -5579,7 +5721,9 @@ Integrado éste, se procederá a calificar la excusa en la misma sesión en que 
 
 ##### Artículo 779.
 
-La excusa del Procurador General Militar se propondrá ante la Secretaría de Guerra y Marina, quien calificará el impedimento y resolverá dentro de setenta y dos horas. La de cualquiera de sus agentes se propondrá ante el Procurador, quien la calificará y resolverá dentro de veinticuatro horas, designando al sustituto, en su caso.
+La excusa del Procurador General Militar se propondrá ante la Secretaría de la Defensa Nacional, quien calificará el impedimento y resolverá dentro de setenta y dos horas. La de cualquiera de sus agentes se propondrá ante el Procurador, quien la calificará y resolverá dentro de veinticuatro horas, designando al sustituto, en su caso.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 780.
 
@@ -6143,7 +6287,9 @@ IV.- en los demás casos especialmente señalados en este Código.
 
 ##### Artículo 853.
 
-Los jueces remitirán copia de la sentencia ejecutoria tanto al jefe de la prisión en donde estuviere el sentenciado, como al de aquella en que hubiere de extinguir su condena, en su caso; asimismo, enviará testimonio de ella a la Secretaría de Guerra y Marina y a la comandancia de la guarnición.
+Los jueces remitirán copia de la sentencia ejecutoria tanto al jefe de la prisión en donde estuviere el sentenciado, como al de aquella en que hubiere de extinguir su condena, en su caso; asimismo, enviará testimonio de ella a la Secretaría de la Defensa Nacional y a la comandancia de la guarnición.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### CAPITULO II · De la libertad preparatoria y retención
 
@@ -6153,11 +6299,15 @@ El reo que tenga derecho a la libertad preparatoria de acuerdo con este Código,
 
 ##### Artículo 855.
 
-El Supremo Tribunal Militar con audiencia del Ministerio Público, otorgará la gracia de la libertad preparatoria, si resulta acreditada la enmienda del reo. De la resolución dictada se dará aviso a la Secretaría de Guerra y Marina, si es favorable.
+El Supremo Tribunal Militar con audiencia del Ministerio Público, otorgará la gracia de la libertad preparatoria, si resulta acreditada la enmienda del reo. De la resolución dictada se dará aviso a la Secretaría de la Defensa Nacional, si es favorable.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 856.
 
-Los sentenciados que salgan a disfrutar de la libertad preparatoria, quedarán sometidos a la vigilancia de la autoridad militar, en el lugar que la Secretaría de Guerra y Marina les designe para residencia, salvo el caso de que vayan a prestar sus servicios en el Ejército.
+Los sentenciados que salgan a disfrutar de la libertad preparatoria, quedarán sometidos a la vigilancia de la autoridad militar, en el lugar que la Secretaría de la Defensa Nacional les designe para residencia, salvo el caso de que vayan a prestar sus servicios en el Ejército.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 857.
 
@@ -6177,7 +6327,9 @@ El citado jefe dará igualmente parte, cuando el agraciado no se presente el dí
 
 ##### Artículo 859.
 
-Si los datos fueren fehacientes, el tribunal revocará la libertad preparatoria, dando aviso a la Secretaría de Guerra y Marina, pero si no lo fueren, mandará que se haga la averiguación correspondiente, a fin de resolver, oyendo sumariamente, en ambos casos, al Ministerio Público y al defensor.
+Si los datos fueren fehacientes, el tribunal revocará la libertad preparatoria, dando aviso a la Secretaría de la Defensa Nacional, pero si no lo fueren, mandará que se haga la averiguación correspondiente, a fin de resolver, oyendo sumariamente, en ambos casos, al Ministerio Público y al defensor.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 860.
 
@@ -6189,7 +6341,9 @@ La revocación de la libertad preparatoria traerá como consecuencia que se redu
 
 ##### Artículo 862.
 
-Cuando el término de la libertad preparatoria expire sin que haya habido motivo para revocarla, el jefe militar de quien dependa el agraciado, informará al Supremo Tribunal Militar, a fin de que éste declare que el reo queda en libertad absoluta. Esta determinación será comunicada a la Secretaría de Guerra y Marina.
+Cuando el término de la libertad preparatoria expire sin que haya habido motivo para revocarla, el jefe militar de quien dependa el agraciado, informará al Supremo Tribunal Militar, a fin de que éste declare que el reo queda en libertad absoluta. Esta determinación será comunicada a la Secretaría de la Defensa Nacional.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 863.
 
@@ -6235,7 +6389,9 @@ Cumplido el término de la condena, si el director del establecimiento penal, no
 
 La reducción de pena se solicitará cuando se haya pronunciado sentencia que cause ejecutoria por medio de escrito que se presentará al tribunal que la hubiere pronunciado.
 
-El tribunal, después de oír al Ministerio Público, elevará la instancia con el informe respectivo y testimonio del fallo, a la Secretaría de Guerra y Marina para que se tome en consideración por el Presidente de la República.
+El tribunal, después de oír al Ministerio Público, elevará la instancia con el informe respectivo y testimonio del fallo, a la Secretaría de la Defensa Nacional para que se tome en consideración por el Presidente de la República.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ##### Artículo 872.
 
@@ -6313,7 +6469,9 @@ Todas las resoluciones en que se conceda indulto o reconocimiento de inocencia, 
 
 Las denuncias por delitos oficiales deberán dirigirse al Procurador General Militar.
 
-Cuando el funcionario acusado dependa directamente de la Secretaría de Guerra y Marina la consignación deberá hacerse por conducto de ella.
+Cuando el funcionario acusado dependa directamente de la Secretaría de la Defensa Nacional la consignación deberá hacerse por conducto de ella.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ##### Artículo 883.
 
@@ -6333,7 +6491,9 @@ El magistrado en funciones de juez, dará cuenta al Supremo Tribunal Militar de 
 
 ##### Artículo 887.
 
-La suspensión del inculpado se comunicará a la Secretaría de Guerra y Marina para los efectos legales.
+La suspensión del inculpado se comunicará a la Secretaría de la Defensa Nacional para los efectos legales.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 888.
 
@@ -6409,9 +6569,13 @@ Si a pesar de no haberse hecho la notificación en la forma prevenida, la person
 
 En cuanto a los exhortos que deban dirigirse al extranjero, se observarán las siguientes reglas:
 
-I.- Si el exhorto fuere expedido por un juez, su firma será legalizada por el Presidente del Supremo Tribunal Militar; la de éste, por el Oficial Mayor de la Secretaría de Guerra y Marina y la de este funcionario, por la Secretaría de Relaciones Exteriores;
+I. Si el exhorto fuere expedido por un juez, su firma será legalizada por el Presidente del Supremo Tribunal Militar; la de éste, por el Oficial Mayor de la Secretaría de la Defensa Nacional y la de este funcionario, por la Secretaría de Relaciones Exteriores;
 
-II.- si el exhorto fuere expedido por el Supremo Tribunal Militar, la firma del Presidente de dicho Cuerpo será legalizado por el Oficial Mayor de la Secretaría de Guerra y Marina y la de éste, por la Secretaría de Relaciones Exteriores; y,
+*Fracción reformada DOF 09-04-2012*
+
+II. si el exhorto fuere expedido por el Supremo Tribunal Militar, la firma del Presidente de dicho Cuerpo será legalizado por el Oficial Mayor de la Secretaría de la Defensa Nacional y la de éste, por la Secretaría de Relaciones Exteriores; y,
+
+*Fracción reformada DOF 09-04-2012*
 
 III.- una vez efectuada la legalización de las firmas, los exhortos serán remitidos a su destino, por conducto de la última de las expresadas Secretarías, conforme a lo que dispongan las leyes de la materia.
 
@@ -6435,7 +6599,9 @@ Si se perdiere algún proceso o expediente, se repondrá a costa del responsable
 
 ##### Artículo 909.
 
-Todos los términos que señala este Código son improrrogables y se contarán desde el día siguiente al en que se hubiere hecho la notificación respectiva. En ningún término se contarán los días que la ley señale como festivos, ni aquellos en que la Secretaría de Guerra y Marina ordene la suspensión de labores; a excepción de los señalados para tomar al inculpado su declaración indagatoria y para pronunciar el auto de prisión preventiva o de sujeción a proceso.
+Todos los términos que señala este Código son improrrogables y se contarán desde el día siguiente al en que se hubiere hecho la notificación respectiva. En ningún término se contarán los días que la ley señale como festivos, ni aquellos en que la Secretaría de la Defensa Nacional ordene la suspensión de labores; a excepción de los señalados para tomar al inculpado su declaración indagatoria y para pronunciar el auto de prisión preventiva o de sujeción a proceso.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### Artículo 910.
 
@@ -6663,7 +6829,7 @@ México, D.F., a 29 de abril de 1999.- Sen. Héctor Ximénez González, Presiden
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los trece días del mes de mayo de mil novecientos noventa y nueve.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Francisco Labastida Ochoa.- Rúbrica.
 
-### DECRETO por el que se reforman y derogan diversas disposiciones del Código de Justicia Militar
+### DECRETO por el que se reforman y derogan diversas disposiciones del Código de Justicia Militar.
 
 *Publicado en el Diario Oficial de la Federación el 29 de junio de 2005*
 
@@ -6682,3 +6848,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de abril de 2005.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Sara I. Castellanos Cortés, Secretaria.- Dip. Antonio Morales de la Peña, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta y un días del mes de mayo de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se adiciona el Capítulo IV Bis, al Título Octavo del Libro Segundo del Código de Justicia Militar, adicionando los artículos 275 Bis y 275 Ter.
+
+*Publicado en el Diario Oficial de la Federación el 16 de noviembre de 2011*
+
+**Artículo Único.-** Se adiciona el Capítulo IV Bis denominado “Traición a las Fuerzas Armadas Mexicanas”, al Título Octavo del Libro Segundo del Código de Justicia Militar, adicionando los artículos 275 Bis y 275 Ter, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 6 de octubre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TERCERO.** Se reforman los artículos 7o; 12, primer párrafo; 13; 14; 22; 27; 28; 34; 39, fracción I; 42; 43; 44; 48; 55; 62, segundo párrafo; 68, fracciones I, III, V y VI; 69, fracciones III y VIII; 76, fracciones III y VI; 81, fracciones I, IV, V, X, XII, XV, XVI, XVIII y XIX; 85, fracciones II, V, VII, X, XIII, XIV y XV; 92; 141, primer párrafo; 179; 239, fracción II; 408, fracción IV; 434, fracción X, numeral 5o., segundo párrafo; 447; 448; 449; 572, primer párrafo; 715; 779; 853; 855; 856; 859; 862; 871, segundo párrafo; 882, segundo párrafo; 887; 904, fracciones I y II y 909 del Código de Justicia Militar, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
