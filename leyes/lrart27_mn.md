@@ -3,12 +3,11 @@ title: Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear
 abbreviation: LRART27 MN
 slug: lrart27_mn
 published_dof: 1985-02-04
-last_reform_dof: 1998-01-23
+last_reform_dof: 2012-04-09
 articles: 52
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/207.doc
-archived: https://web.archive.org/web/20110815144000/http://www.diputados.gob.mx:80/LeyesBiblio/doc/207.doc
-source_sha256: a977a0bcffb1a26328d07a2c6a5dc7a8ee00d9970d6929bb57d6c85b8bdaa824
-retrieved: 2011-08-15
+source_sha256: 392486a44383dc68e3b8eae8c8d644cd71081cacfa29aca81fe97fa665554a81
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart27_mn.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-1998
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -69,7 +68,9 @@ c) El torio;
 
 d) Cualquiera de los elementos citados en forma de metal, aleación, compuesto químico, o concentrado;
 
-e) Cualquier otro material que contenga uno o más de los elementos citados en la concentración que determine la Secretaría de Energía, Minas e Industria Paraestatal, y
+e) Cualquier otro material que contenga uno o más de los elementos citados en la concentración que determine la Secretaría de Energía y;
+
+*Inciso reformado DOF 09-04-2012*
 
 f) Los demás materiales que la Secretaría mencionada determine en su oportunidad.
 
@@ -85,13 +86,17 @@ c) El uranio enriquecido en los isótopos 235 o 233;
 
 d) Cualquier material que contenga uno o varios de los elementos mencionados, y
 
-e) Los demás materiales fisionables que determine la Secretaría de Energía, Minas e Industria Paraestatal.
+Los demás materiales fisionables que determine la Secretaría de Energía;
+
+*Párrafo reformado DOF 09-04-2012*
 
 VII.- Material radiactivo: cualquier material que contiene uno o varios núclidos que emiten espontáneamente partículas o radiación electromagnética, o que se fisionan espontáneamente;
 
 VIII.- Fuente de radiación: cualquier dispositivo o sustancia que emita radiación ionizante en forma cuantificable;
 
-IX.- Mineral radiactivo: el que contenga uranio, torio o combinaciones de ambos en una concentración igual o superior a 300 partes por millón, y los demás minerales susceptibles de ser utilizados para la fabricación de combustibles nucleares que determine expresamente la Secretaría de Energía, Minas e Industria Paraestatal.
+IX.- Mineral radioactivo: el que contenga uranio, torio o combinaciones de ambos en una concentración igual o superior a 300 partes por millón, y los demás minerales susceptibles de ser utilizados para la fabricación de combustibles nucleares que determine expresamente la Secretaría de Energía.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Asimismo, será considerado mineral radiactivo el que contenga menos de 300 partes, cuando así lo determine la Secretaría mencionada; y
 
@@ -101,7 +106,9 @@ Las determinaciones a que hace mención este Artículo, se recogerán en declara
 
 ### Artículo 4o.
 
-La Secretaría de Energía, Minas e Industria Paraestatal aplicará la presente Ley en el ámbito de su competencia.
+La Secretaría de Energía aplicará la presente Ley en el ámbito de su competencia.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## CAPITULO II · La Exploración, Explotación y Beneficio de Minerales Radiactivos
 
@@ -109,15 +116,21 @@ La Secretaría de Energía, Minas e Industria Paraestatal aplicará la presente 
 
 Los minerales radiactivos, en los términos del Artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, son propiedad de la Nación; y su exploración, explotación y beneficio no podrá ser materia de concesión o contrato.
 
-Para la exploración, explotación y beneficio de los minerales radiactivos definidos en la fracción IX del artículo 3o. de esta Ley, la Secretaría de Energía, Minas e Industria Paraestatal otorgará las asignaciones correspondientes a los órganos públicos previstos en los artículos 9o. y 10 de la presente Ley. Estas asignaciones incluirán también los minerales no radiactivos asociados.
+Para la exploración, explotación y beneficio de los minerales radioactivos definidos en la fracción IX del artículo 3o. de esta ley, la Secretaría de Energía otorgará las asignaciones correspondientes a los órganos públicos previstos en los artículos 9o. y 10 de la presente ley. Estas asignaciones incluirán también los minerales no radioactivos asociados.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### Artículo 6o.
 
-Toda persona que tenga conocimiento sobre la existencia de yacimientos de minerales radiactivos, deberá dar aviso de inmediato a la Secretaría de Energía, Minas e Industria Paraestatal.
+Toda persona que tenga conocimiento sobre la existencia de yacimientos de minerales radioactivos, deberá dar aviso de inmediato a la Secretaría de Energía.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 7o.
 
-Los titulares de concesiones y asignaciones mineras que descubran minerales radiactivos en los lotes respectivos, deberán dar aviso por escrito a la Secretaría de Energía, Minas e Industria Paraestatal, dentro de los diez días siguientes al descubrimiento para que esta dependencia:
+Los titulares de concesiones y asignaciones mineras que descubran minerales radiactivos en los lotes respectivos, deberán dar aviso por escrito a la Secretaría de Energía, dentro de los diez días siguientes al descubrimiento para que esta dependencia:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Designe, de inmediato, un interventor para que resguarde la propiedad de la Nación sobre los minerales radiactivos;
 
@@ -125,7 +138,9 @@ II.- Lleve a cabo los trabajos necesarios para determinar si la explotación de 
 
 III.- Si la determinación a que se refiere la fracción anterior es positiva, se procederá a modificar la concesión o asignación para que a los organismos públicos competentes se les otorgue la asignación de los minerales radiactivos explotables. En este caso, el concesionario o asignatario podrá continuar fuera del ámbito afectado, con la explotación de los demás minerales.
 
-Si por la alta concentración de mineral radiactivo la Secretaría de Energía, Minas e Industria Paraestatal determina que procede la cancelación de la concesión o asignación, ésta se hará en los términos de la Ley Reglamentaria del Artículo 27 Constitucional en Materia Minera, y
+Si por la alta concentración de mineral radioactivo la Secretaría de Energía determina que procede la cancelación de la concesión o asignación, ésta se hará en los términos de la Ley Reglamentaria del Artículo 27 Constitucional en Materia Minera, y
+
+*Párrafo reformado DOF 09-04-2012*
 
 IV.- Si la determinación es negativa por no ser técnica y económicamente aprovechable la explotación del mineral radiactivo descubierto, propiedad de la Nación, el concesionario o asignatario quedará como depositario de los jales que lo contengan.
 
@@ -135,11 +150,15 @@ Los titulares de las concesiones o asignaciones de exploración, explotación y 
 
 ### Artículo 9o.
 
-La exploración de minerales radiactivos estará a cargo exclusivo y directo del organismo público federal descentralizado denominado Consejo de Recursos Minerales, tanto en terrenos libres como no libres. Esta actividad se ajustará al programa y condiciones técnicas que determine la Secretaría de Energía, Minas e Industria Paraestatal, la cual asignará al Organismo mencionado los lotes que se requieran, para la prospección y exploración de dichos minerales.
+La exploración de minerales radioactivos estará a cargo exclusivo y directo del organismo público federal descentralizado denominado Consejo de Recursos Minerales, tanto en terrenos libres como no libres. Esta actividad se ajustará al programa y condiciones técnicas que determine la Secretaría de Energía la cual asignará al Organismo mencionado los lotes que se requieran, para la prospección y exploración de dichos minerales.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 10.
 
-La Secretaría de Energía, Minas e Industria Paraestatal podrá otorgar asignaciones únicamente al organismo público federal descentralizado denominado Comisión de Fomento Minero para la explotación de minerales radiactivos, de conformidad con las políticas que para el logro de los objetivos o prioridades de la planeación nacional y sectorial del desarrollo se establezcan. Igualmente, se podrá otorgar, sólo al Organismo mencionado autorizaciones para la instalación y funcionamiento de plantas de beneficio que aprovechen las sustancias minerales a que alude este prcepto.
+La Secretaría de Energía podrá otorgar asignaciones únicamente al organismo público federal descentralizado denominado Comisión de Fomento Minero para la explotación de minerales radioactivos, de conformidad con las políticas que para el logro de los objetivos o prioridades de la planeación nacional y sectorial del desarrollo se establezcan. Igualmente, se podrá otorgar, sólo al Organismo mencionado autorizaciones para la instalación y funcionamiento de plantas de beneficio que aprovechen las sustancias minerales a que alude este precepto.
+
+*Párrafo reformado DOF 09-04-2012*
 
 La Comisión de Fomento Minero llevará a cabo las actividades mencionadas en forma directa y exclusiva.
 
@@ -171,13 +190,17 @@ La industria nuclear es de utilidad pública.
 
 ### Artículo 12.
 
-Las actividades a que se refiere el Artículo anterior con excepción de la fracción IX, se llevarán a cabo en los términos de los lineamientos y programas que apruebe el Ejecutivo Federal por conducto de la Secretaría de Energía, Minas e Industria Paraestatal, en congruencia con las políticas que para el logro de los objetivos y prioridades de la planeación nacional del desarrollo se establezcan.
+Las actividades a que se refiere el artículo anterior con excepción de la fracción IX, se llevarán a cabo en los términos de los lineamientos y programas que apruebe el Ejecutivo Federal por conducto de la Secretaría de Energía en congruencia con las políticas que para el logro de los objetivos y prioridades de la planeación nacional del desarrollo se establezcan.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 13.
 
 Las actividades nacionales de investigación y desarrollo tecnológico en materia nuclear se orientarán a lograr la autodeterminación científica y técnica, así como el óptimo aprovechamiento de las aplicaciones de los materiales y combustibles nucleares y de los materiales radiactivos, con objeto de fortalecer el avance económico y social de la Nación.
 
-El empleo de reactores nucleares se sujetará a las normas que para tal efecto expida la Secretaría de Energía, Minas e Industria Paraestatal y a la vigilancia de la misma.
+El empleo de reactores nucleares se sujetará a las normas que para tal efecto expida la Secretaría de Energía y a la vigilancia de la misma.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### Artículo 14.
 
@@ -207,9 +230,13 @@ La utilización de reactores nucleares con fines no energéticos, sólo se lleva
 
 La producción, el uso y la aplicación de radioisótopos, así como la fabricación de los componentes del sistema nuclear de suministro de vapor, con excepción del combustible nuclear, son actividades prioritarias para el desarrollo económico nacional en los términos del párrafo quinto del Artículo 25 Constitucional.
 
-Las actividades mencionadas podrán llevarse a cabo por el sector público, por sí o con los sectores social y privado, previa autorización de la Secretaría de Energía, Minas e Industria Paraestatal. Tratándose de la producción de radioisótopos, mediante la utilización de reactores nucleares, sólo se llevará a cabo por el Sector Público, las Universidades, los Institutos y los Centros de Investigación autorizados conforme a esta Ley.
+Las actividades mencionadas podrán llevarse a cabo por el sector público, por sí o con sectores social y privado, previa autorización de la Secretaría de Energía. Tratándose de la producción de radioisótopos, mediante la utilización de reactores nucleares, sólo se llevará a cabo por el sector público, las universidades, los institutos y los centros de investigación autorizados conforme a esta Ley.
 
-Las autorizaciones para la producción de radioisótopos, a partir del uso de combustible nuclear, se expedirán por el titular de la Secretaría de Energía, Minas e Industria Paraestatal conforme a lo previsto en las disposiciones reglamentarias, y se publicarán en el Diario Oficial de la Federación.
+*Párrafo reformado DOF 09-04-2012*
+
+Las autorizaciones para la producción de radioisótopos, a partir del uso de combustible nuclear, se expedirán por el titular de la Secretaría de Energía conforme a lo previsto en las disposiciones reglamentarias, y se publicarán en el Diario Oficial de la Federación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las autorizaciones anteriores se expedirán previa opinión del Instituto Nacional de Investigaciones Nucleares y de las autoridades competentes, según se haga la utilización de los radioisótopos en las áreas de salud, industria o agricultura.
 
@@ -219,7 +246,9 @@ El combustible nuclear es propiedad de la Nación; el Ejecutivo Federal sólo po
 
 ### Artículo 18.
 
-El Ejecutivo Federal, por conducto de la Secretaría de Energía, Minas e Industria Paraestatal:
+El Ejecutivo Federal, por conducto de la Secretaría de Energía:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Fijará los lineamientos relativos al aprovechamiento y desarrollo de la energía y tecnología nucleares, de acuerdo con la política nacional de energía;
 
@@ -263,7 +292,9 @@ Las instalaciones nucleares y radiactivas deberán contar con sistemas de seguri
 
 ### Artículo 23.
 
-Cualquier persona que tenga conocimiento de un incidente que involucre materiales o combustibles nucleares, materiales radiactivos o equipo que los contenga, o de condiciones que a su juicio puedan ocasionarlo, deberá dar aviso de inmediato a la Comisión Nacional de Seguridad Nuclear y Salvaguardias de la Secretaría de Energía, Minas e Industria Paraestatal. Las personas físicas o morales autorizadas para realizar alguna de las actividades reguladas por la presente Ley, deberán efectuar la comunicación inmediata por cualquier medio, tan pronto como sean de su conocimiento los hechos a que se refiere este Artículo, debiendo formalizarla mediante escrito que presentarán a la citada Comisión a más tardar dentro de las 24 horas siguientes. En estos casos, la Comisión referida podrá ordenar o efectuar el retiro de los equipos, utensilios o materiales que impliquen algún riesgo, para su depósito en lugares que reúnan las condiciones de seguridad.
+Cualquier persona que tenga conocimiento de un incidente que involucre materiales o combustibles nucleares, materiales radioactivos o equipo que los contenga, o de condiciones que a su juicio puedan ocasionarlo, deberá dar aviso de inmediato a la Comisión Nacional de Seguridad Nuclear y Salvaguardias de la Secretaría de Energía. Las persona físicas o morales autorizadas para realizar alguna de las actividades reguladas por la presente Ley, deberán efectuar la comunicación inmediata por cualquier medio, tan pronto como sean de su conocimiento los hechos a que se refiere este artículo, debiendo formalizarla mediante escrito que presentarán a la citada Comisión a más tardar dentro de las 24 horas siguientes. En estos casos, la Comisión referida podrá ordenar o efectuar al retiro de los equipos, utensilios o materiales que impliquen algún riesgo, para su depósito en lugares que reúnan las condiciones de seguridad.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 24.
 
@@ -279,7 +310,9 @@ Los requisitos a que se hace mención se determinarán atendiendo al riesgo rela
 
 ### Artículo 26.
 
-El emplazamiento, diseño, construcción, operación, modificación, cese de operaciones, cierre definitivo y desmantelamiento de las instalaciones nucleares y radiactivas, requiere de la autorización de la Secretaría de Energía, Minas e Industria Paraestatal.
+El emplazamiento, diseño, construcción, operación, modificación, cese de operaciones, cierre definitivo y desmantelamiento de las instalaciones nucleares y radioactivas, requiere de la autorización de la Secretaría de Energía.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las autorizaciones para la construcción y operación de las instalaciones de referencia tendrán una vigencia determinada y su renovación, modificación, suspensión y cancelación estará regulada por las disposiciones que se contengan en los reglamentos respectivos.
 
@@ -299,7 +332,9 @@ Asimismo, la solicitud contendrá la información necesaria sobre el impacto que
 
 ### Artículo 29.
 
-La adquisición, importación, exportación, posesión, uso, transferencia, transporte, almacenamiento y destino o disposición final de material radiactivo y dispositivos generadores de radiación ionizante, sólo podrán llevarse a cabo con autorización que expedirá la Secretaría de Energía, Minas e Industria Paraestatal, por conducto de la Comisión Nacional de Seguridad Nuclear y Salvaguardias, con independencia de otras autorizaciones. Los materiales radiactivo y dispositivos aludidos utilizados con fines médicos requerirán la autorización previa de la Secretaría de Salubridad y Asistencia.
+La adquisición, importación, exportación, posesión, uso, transferencia, transporte, almacenamiento y destino o disposición final de material radioactivo y dispositivos generadores de radiación ionizante, sólo podrán llevarse a cabo con autorización que expedirá la Secretaría de Energía por conducto de la Comisión Nacional de Seguridad Nuclear y Salvaguardias, con independencia de otras autorizaciones. Los materiales radioactivos y dispositivos aludidos utilizados con fines médicos requerirán la autorización previa de la Secretaría de Salud.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 30.
 
@@ -323,7 +358,9 @@ En los casos de peligro o riesgo inminente para el personal de una instalación 
 
 También podrá ordenar y ejecutar, como medida preventiva, la clausura temporal, parcial o total, de las instalaciones nucleares y radiactivas, así como de los bienes inmuebles contaminados, fijando los plazos para corregir las deficiencias o anomalías. En el caso de que no se subsanen las deficiencias o anomalías dentro del plazo que se conceda, la Comisión referida con apoyo en el dictamen técnico correspondiente procederá a la clausura definitiva.
 
-El titular de la Secretaría de Energía, Minas e Industria Paraestatal igualmente podrá ordenar a la Comisión Nacional de Seguridad Nuclear y Salvaguardias la ocupación temporal de instalaciones nucleares o radiactivas, la que deberá observar en todo tiempo las disposiciones que el Ejecutivo Federal expida al respecto.
+El titular de la Secretaría de Energía igualmente podrá ordenar a la Comisión Nacional de Seguridad Nuclear y Salvaguardias la ocupación temporal de instalaciones nucleares o radioactivas, la que deberá observar en todo tiempo las disposiciones que el Ejecutivo Federal expida al respecto.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las medidas anteriores que se adopten no excluyen la responsabilidad civil, penal o laboral que, en su caso, resulten a cargo del titular de la autorización por los daños a las personas o a sus bienes.
 
@@ -333,7 +370,9 @@ La suspensión o cancelación de las autorizaciones otorgadas implicará la adop
 
 ### Artículo 36.
 
-Las suspensiones y cancelaciones de autorizaciones otorgadas, así como las multas y las medidas de seguridad serán impuestas por la Secretaría de Energía, Minas e Industria Paraestatal, a través de la Comisión Nacional de Seguridad Nuclear y Salvaguardias con base en el resultado de las inspecciones, auditorías, verificaciones o reconocimientos que se efectúen y tomando en cuenta las pruebas y alegatos de los interesados. En todo caso las resoluciones que se emitan en esta materia deberán estar motivadas y fundadas en las disposiciones de esta Ley y sus reglamentos, y demás ordenamientos aplicables.
+Las suspensiones y cancelaciones de autorizaciones otorgadas, así como las multas y las medidas de seguridad serán impuestas por la Secretaría de Energía a través de la Comisión Nacional de Seguridad Nuclear y Salvaguardias con base en el resultado de las inspecciones, auditorias, verificaciones o reconocimientos que se efectúen y tomando en cuenta las pruebas y alegatos de los interesados. En todo caso las resoluciones que se emitan en esta materia deberán estar motivadas y fundadas en las disposiciones de esta Ley y sus reglamentos, y demás ordenamientos aplicables.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### Artículo 37.
 
@@ -351,7 +390,9 @@ Se entiende por reincidencia para los efectos de esta Ley sus reglamentos, cada 
 
 ### Artículo 40.
 
-Las resoluciones que se dicten con fundamento en esta Ley o en las demás disposiciones derivadas de la misma, podrán ser recurridas dentro del término de 15 días hábiles siguientes a la fecha de su notificación. El recurso será dirigido y presentado por escrito al Titular de la Secretaría de Energía, Minas e Industria Paraestatal, en el cual deberán ofrecerse las pruebas que se relacionen con el acto administrativo impugnado. Desahogadas las pruebas y agotadas las diligencias ordenadas, dentro de los siguientes 30 días hábiles, se dictará la resolución que corresponda.
+Las resoluciones que se dicten con fundamento en esta Ley o en las demás disposiciones derivadas de la misma, podrán ser recurridas dentro del término de 15 días hábiles siguientes a la fecha de su notificación. El recurso será dirigido y presentado por escrito al titular de la Secretaría de Energía en el cual deberán ofrecerse las pruebas que se relacionen con el acto administrativo impugnado. Desahogadas las pruebas y agotadas las diligencias ordenadas, dentro de los siguientes 30 días hábiles, se dictará la resolución que corresponda.
+
+*Párrafo reformado DOF 09-04-2012*
 
 La interposición del recurso sólo suspenderá la ejecución de la resolución recurrida, cuando ésta implique pago por multas y el afectado lo garantice conforme al Código Fiscal de la Federación.
 
@@ -383,11 +424,15 @@ V.- Impulsar las actividades específicas que sobre investigación y desarrollo 
 
 VI.- Realizar programas de capacitación y actualización sobre usos y aplicación de técnicas nucleares que el desarrollo del país requiera; así como convenir con las instituciones nacionales de educación superior la impartición de cursos especializados en ciencias y tecnología nucleares;
 
-VII.- Proponer y convenir con instituciones afines del país y del extranjero o con organismos internacionales, proyectos de investigación conjunta e intercambio de información, previa autorización de la Secretaría de Energía, Minas e Industria Paraestatal;
+VII.- Proponer y convenir con instituciones afines del país y del extranjero o con organismos internacionales, proyectos de investigación conjunta e intercambio de información, previa autorización de la Secretaría de Energía;
+
+*Fracción reformada DOF 09-04-2012*
 
 VIII.- Mantener un centro de documentación, cuyos objetivos sean captar, analizar y difundir la información y desarrollo en la materia nuclear;
 
-IX.- Emitir opinión en los convenios que sobre investigación y desarrollo tecnológico en la materia celebre la Secretaría de Energía, Minas e Industria Paraestatal, y en general, asesorar al Gobierno Federal, en todas las consultas referidas a su objeto, y
+IX.- Emitir opinión en los convenios que sobre investigación y desarrollo tecnológico en la materia celebre la Secretaría de Energía y en general, asesorar al gobierno federal, en todas las consultas referidas a su objeto, y
+
+*Fracción reformada DOF 09-04-2012*
 
 X.- Realizar las demás actividades conexas con las anteriores; las que se determinen en las leyes o en disposiciones aplicables, sus reglamentos internos y las que resuelva, conforme a su objeto, su Consejo Directivo.
 
@@ -403,7 +448,9 @@ III.- Comité de Vigilancia.
 
 ### Artículo 45.
 
-El Consejo Directivo será presidido por el Subsecretario que designe el Secretario de Energía, Minas e Industria Paraestatal y se integrará con los Directores Generales de la Comisión Federal de Electricidad, del Consejo Nacional de Ciencia y Tecnología y del Instituto Politécnico Nacional, y los Rectores de la Universidad Nacional Autónoma de México y de la Universidad Autónoma Metropolitana, así como por dos personas nombradas por el Secretario mencionado. Por cada Consejero se designará un Suplente.
+El Consejo Directivo será presidido por el Subsecretario que designe el Secretario de Energía y se integrará con los Directores Generales de la Comisión Federal de Electricidad, del Consejo Nacional de Ciencia y Tecnología y del Instituto Politécnico Nacional, y los rectores de la Universidad Nacional Autónoma de México y de la Universidad Autónoma Metropolitana, así como por dos personas nombradas por el Secretario mencionado. Por cada consejero se designará un suplente.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El Consejo Directivo deberá reunirse ordinariamente, por lo menos, una vez cada tres meses; las reuniones extraordinarias se realizarán en cuantas ocasiones sea necesario.
 
@@ -433,7 +480,9 @@ X.- Delegar en el Director General las atribuciones que considere convenientes p
 
 ### Artículo 47.
 
-El Director General del Organismo será designado por el Secretario de Energía, Minas e Industria Paraestatal y tendrá las siguientes funciones:
+El Director General del Organismo será designado por el Secretario de Energía y tendrá las siguientes funciones:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Representar legalmente a la entidad ante toda clase de autoridades, organismos públicos y privados y demás personas en general, sin ninguna limitación, con la suma de facultades generales y las especiales que requieran cláusulas expresa conforme la Ley, inclusive para sustituir o delegar dicha representación así como otorgar poderes generales o especiales para realizar actos de administración en materia laboral, delegar sus facultades de representación legal para que en nombre del organismo se comparezca a las audiencias de conciliación, de demanda y excepciones y demás diligencias en procedimientos y juicios laborales;
 
@@ -455,7 +504,9 @@ VIII.- Las demás que se deriven de las disposiciones aplicables a las entidades
 
 El Comité de Vigilancia tendrá a su cargo vigilar el cumplimiento de los programas y presupuestos aprobados, así como de las medidas que se adopten para la eficiente gestión administrativa y correcto manejo de los recursos. Al efecto podrá practicar las inspecciones y auditorías que considere necesarias. Este Comité rendirá cada año un informe al Consejo Directivo, previamente a la autorización de los programas correspondientes al ejercicio siguiente, y en cualquier momento informará a dicho Organo de las irregularidades que encontrare, con el propósito de que éste disponga lo conducente.
 
-El Comité estará integrado por un representante del Instituto, uno por la Secretaría de Energía, Minas e Industria Paraestatal y uno por la Secretaría de la Contraloría General de la Federación; éste último tendrá a su cargo la coordinación del Comité y será el conducto para informar al Consejo Directivo sobre los resultados de las labores que realicen.
+El comité estará integrado por un representante del instituto, uno por la Secretaría de Energía y uno por la Secretaría de la Función Pública; éste último tendrá a su cargo la coordinación del Comité y será el conducto para informar al Consejo Directivo sobre los resultados de las labores que realicen.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### Artículo 49.
 
@@ -465,7 +516,9 @@ El patrimonio del Instituto Nacional de Investigaciones Nucleares se integra con
 
 ### Artículo 50.
 
-La Comisión Nacional de Seguridad Nuclear y Salvaguardias es un órgano desconcentrado dependiente de la Secretaría de Energía, Minas e Industria Paraestatal, con las siguientes atribuciones:
+La Comisión Nacional de Seguridad Nuclear y Salvaguardias es un órgano desconcentrado dependiente de la Secretaría de Energía con las siguientes atribuciones:
+
+*Párrafo reformado DOF 09-04-2012*
 
 I.- Vigilar la aplicación de las normas de seguridad nuclear radiológica, física y las salvaguardias para que el funcionamiento de las instalaciones nucleares y radiactivas se lleven a cabo con la máxima seguridad para los habitantes del país;
 
@@ -473,7 +526,9 @@ II.- Vigilar que en el territorio de los Estados Unidos Mexicanos se cumpla con 
 
 III.- Revisar, evaluar y autorizar las bases para el emplazamiento, diseño, construcción, operación, modificación, cese de operaciones, cierre definitivo y desmantelamiento de instalaciones nucleares y radiactivas; así como todo lo relativo a la fabricación, uso manejo, almacenamiento, reprocesamiento y transporte de materiales y combustibles nucleares, materiales radiactivos y equipos que los contengan; procesamiento, acondicionamiento, vertimiento y almacenamiento de desechos radiactivos, y cualquier disposición que de ellos se haga;
 
-IV.- Emitir opinión, previamente a la autorización que otorgue el Secretario de Energía, Minas e Industria Paraestatal, sobre el emplazamiento, diseño, construcción, operación, modificación, cese de operaciones, cierre definitivo y desmantelamiento de instalaciones nucleares.
+IV.- Emitir opinión, previamente a la autorización que otorgue el Secretario de Energía sobre el emplazamiento, diseño, construcción, operación, modificación, cese de operaciones, cierre definitivo y desmantelamiento de instalaciones nucleares.
+
+*Fracción reformada DOF 09-04-2012*
 
 V.- Expedir, revalidar, reponer, modificar, suspender y revocar, los permisos y licencias requeridos para las instalaciones radiactivas de acuerdo a las disposiciones legales, así como recoger y retirar en su caso los utensilios, equipos, materiales existentes y, en general, cualquier bien mueble contaminado, en dichas instalaciones;
 
@@ -493,7 +548,9 @@ XII.- Ordenar y practicar auditorías, inspecciones, verificaciones y reconocimi
 
 XIII.- Requerir y verificar la información y documentación que estime pertinente para el ejercicio de las atribuciones que esta Ley le confiere, en los términos de las disposiciones aplicables;
 
-XIV.- Intervenir en la celebración de los convenios o acuerdos de cooperación que se realicen por la Secretaría de Energía, Minas e Industria Paraestatal, con otras entidades nacionales en materia de seguridad nuclear, radiológica y física, y de salvaguardias;
+XIV.- Intervenir en la celebración de los convenios o acuerdos de cooperación que se realicen por la Secretaría de Energía con otras entidades nacionales en materia de seguridad nuclear, radiológica y física, y de salvaguardias;
+
+*Fracción reformada DOF 09-04-2012*
 
 XV.- Establecer los requisitos que deberán satisfacer los programas de capacitación técnica sobre aspectos relacionados con la seguridad nuclear, radiológica y física, y las salvaguardias, y asesorar en los mismos;
 
@@ -503,7 +560,9 @@ XVII.- Pedir el auxilio de la fuerza pública cuando fuere necesario para hacer 
 
 XVIII.- Las demás que se le confieran en esta Ley y en las disposiciones legales en vigor.
 
-El Ejecutivo Federal, por conducto del titular de la Secretaría de Energía, Minas e Industria Paraestatal, podrá ejercer también las atribuciones contenidas en las fracciones anteriores.
+El Ejecutivo Federal, por conducto del titular de la Secretaría de Energía podrá ejercer también las atribuciones contenidas en las fracciones anteriores.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### Artículo 51.
 
@@ -515,9 +574,13 @@ La Comisión Nacional de Seguridad Nuclear y Salvaguardias estará a cargo de un
 
 El Consejo Consultivo tiene por objeto asesorar a la Comisión Nacional de Seguridad Nuclear y Salvaguardias y para ese fin le proporcionará la cooperación técnica que le solicite y realizará los estudios que requiera el desahogo de las consultas que le someta su Presidente.
 
-El Consejo Consultivo será presidido por el Titular de la Secretaría de Energía, Minas e Industria Paraestatal o por el servidor público que para ese efecto designe, y se integrará con un representante de las Secretarías de Gobernación, Relaciones Exteriores, Defensa Nacional, Marina, Agricultura y Recursos Hidráulicos, Comunicaciones y Transportes, Desarrollo Urbano y Ecología, Salubridad y Asistencia y Trabajo y Previsión Social.
+El Consejo Consultivo será presidido por el Titular de la Secretaría de Energía o por el servidor público que para ese efecto designe, y se integrará con un representante de las Secretarías de Gobernación, Relaciones Exteriores, Defensa Nacional, Marina, Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, Comunicaciones y Transportes, Medio Ambiente y Recursos Naturales, Salud, y Trabajo y Previsión Social.
 
-También podrán formar parte del Consejo Consultivo, previo acuerdo del Titular de la Secretaría de Energía, Minas e Industria Paraestatal, representantes de otras Dependencias y Entidades de la Administración Pública Federal, de las Entidades Federativas y de los Municipios, así como profesionistas de reconocida capacidad y experiencia en materia nuclear.
+*Párrafo reformado DOF 09-04-2012*
+
+También podrán formar parte del Consejo Consultivo, previo acuerdo del Titular de la Secretaría de Energía representantes de otras dependencias y entidades de la administración pública federal, de las entidades federativas y de los municipios, así como profesionistas de reconocida capacidad y experiencia en materia nuclear.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ## TRANSITORIOS
 
@@ -560,3 +623,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 12 de diciembre de 1997.- Sen. Heladio Ramírez López, Presidente.- Dip. Luis Meneses Murillo, Presidente.- Sen. José Antonio Valdivia, Secretario.- Dip. Jaime Castro López, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEPTUAGÉSIMO QUINTO.** Se reforman los artículos 3o., fracciones V, inciso e); VI, inciso e) y IX; 4o.; 5o., segundo párrafo; 6o.; 7o., fracción III, párrafo segundo; 9o.; 10, primer párrafo; 12; 13, segundo párrafo; 16, segundo y tercer párrafos; 18, primer párrafo; 23; 26, primer párrafo; 29; 34, tercer párrafo; 36; 40, primer párrafo; 43, fracciones VII y IX; 45; 47, primer párrafo; 48, segundo párrafo; 50, primer párrafo, las fracciones IV y XVI y el último párrafo; y 52, segundo y tercer párrafos, de la Ley Reglamentaria del Artículo 27 Constitucional en Materia Nuclear, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
