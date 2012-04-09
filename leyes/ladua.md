@@ -3,12 +3,12 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2011-08-03
+last_reform_dof: 2012-04-09
 articles: 238
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/12.doc
-archived: https://web.archive.org/web/20110911082113/http://www.diputados.gob.mx:80/LeyesBiblio/doc/12.doc
-source_sha256: a6144ee12bb99cd008bb7c1a4e92f83a526b9dc8ddfb8e33edd513ad58f48fcd
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626005456/http://www.diputados.gob.mx/LeyesBiblio/doc/12.doc
+source_sha256: e7192b91af5f5feafd77a42ccf92645eca40dc86be45eb7e513072486aa38012
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-02-2006
-
-Cantidades y multas actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 03-08-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -335,11 +333,11 @@ La Secretaría podrá autorizar a los particulares para prestar los servicios de
 
 I. Tener cinco años de experiencia, prestando los servicios que se vayan a autorizar.
 
-II. Tener un capital social pagado de por lo menos \$1,373,988.00.
+II. Tener un capital social pagado de por lo menos \$1,965,630.00.
 
 Cantidad de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 III. Cumplir con los requisitos de procedimiento que la Secretaría establezca en la convocatoria que para estos efectos publique en el Diario Oficial de la Federación.
 
@@ -359,7 +357,9 @@ Para obtener la autorización prevista en el primer párrafo de este artículo, 
 
 Las autorizaciones se podrán otorgar hasta por un plazo de veinte años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo con los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$125.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será aportado a un fideicomiso público para el programa de mejoramiento de los medios de informática y de control de las autoridades aduaneras.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$190.00 por cada pedimento que prevaliden y que posteriormente sea presentado ante la autoridad aduanera para su despacho. Dicho aprovechamiento será aportado a un fideicomiso público para el programa de mejoramiento de los medios de informática y de control de las autoridades aduaneras.
+
+Cantidad del párrafo actualizada DOF 27-12-2011
 
 *Artículo adicionado DOF 01-01-2002*
 
@@ -377,9 +377,9 @@ II. Contar con los medios de cómputo y de transmisión de datos enlazado con el
 
 Las autorizaciones previstas en este artículo, se podrán otorgar hasta por un plazo de diez años, mismo que podrá ser prorrogado por un plazo igual, previa solicitud del interesado presentada ante el Servicio de Administración Tributaria un año antes de su vencimiento, siempre que se sigan cumpliendo los requisitos previstos para su otorgamiento y las obligaciones derivadas de la misma.
 
-Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$100.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será aportado a un fideicomiso público para el programa de mejoramiento de los medios de informática y de control de las autoridades aduaneras.
+Las personas que obtengan la autorización en los términos de este artículo, estarán obligadas a pagar en las oficinas autorizadas, mensualmente, en los primeros doce días del mes siguiente a aquél al que corresponda el pago, un aprovechamiento de \$150.00 por la prevalidación del pedimento para la importación temporal de cada remolque, semiremolque y portacontenedor, misma que amparará su legal estancia por el plazo que establece el artículo 106, fracción I de esta Ley. El aprovechamiento será aportado a un fideicomiso público para el programa de mejoramiento de los medios de informática y de control de las autoridades aduaneras.
 
-*Párrafo reformado DOF 30-12-2002*
+*Párrafo reformado DOF 30-12-2002. Cantidad actualizada DOF 27-12-2011*
 
 *Artículo adicionado DOF 01-01-2002*
 
@@ -673,7 +673,9 @@ Tratándose del cumplimiento de regulaciones y restricciones no arancelarias en 
 
 Quienes exporten mercancías podrán presentar ante la aduana, por conducto de agente o apoderado aduanal, un sólo pedimento que ampare diversas operaciones de un solo exportador, al que se denominará pedimento consolidado.
 
-Tratándose de las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, también podrán optar por promover el despacho aduanero de las mercancías mediante pedimento consolidado para su importación.
+Tratándose de las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Economía, también podrán optar por promover el despacho aduanero de las mercancías mediante pedimento consolidado para su importación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Quienes ejerzan las opciones a que se refiere este artículo, deberán cumplir con los requisitos que para tal efecto establezca el Reglamento.
 
@@ -1105,7 +1107,9 @@ XII. Los artículos de uso personal de extranjeros fallecidos en el país y de m
 
 XIII. Las obras de arte destinadas a formar parte de las colecciones permanentes de los museos abiertos al público, siempre que obtengan autorización de la Secretaría.
 
-XIV. Las destinadas a instituciones de salud pública, a excepción de los vehículos, siempre que únicamente se puedan usar para este fin, así como las destinadas a personas morales no contribuyentes autorizadas para recibir donativos deducibles en el impuesto sobre la renta. En estos casos deberán formar parte de su patrimonio y cumplir con las demás obligaciones en materia de regulaciones y restricciones no arancelarias. La Secretaría, previa opinión de la Secretaría de Comercio y Fomento Industrial, señalará las fracciones arancelarias que reúnan los requisitos a que se refiere esta fracción.
+XIV. Las destinadas a instituciones de salud pública, a excepción de los vehículos, siempre que únicamente se puedan usar para este fin, así como las destinadas a personas morales no contribuyentes autorizadas para recibir donativos deducibles en el impuesto sobre la renta. En estos casos deberán formar parte de su patrimonio y cumplir con las demás obligaciones en materia de regulaciones y restricciones no arancelarias. La Secretaría, previa opinión de la Secretaría de Economía, señalará las fracciones arancelarias que reúnan los requisitos a que refiere esta fracción.
+
+*Fracción reformada DOF 09-04-2012*
 
 XV. Los vehículos especiales o adaptados y las demás mercancías que importen las personas con discapacidad que sean para su uso personal, así como aquellas que importen las personas morales no contribuyentes autorizadas para recibir donativos deducibles en el impuesto sobre la renta que tengan como actividad la atención de dichas personas, siempre que se trate de mercancías que por sus características suplan o disminuyan su discapacidad; permitan a dichas personas su desarrollo físico, educativo, profesional o social; se utilicen exclusiva y permanentemente por las mismas para esos fines, y cuenten con la autorización de la Secretaría.
 
@@ -1113,9 +1117,9 @@ Para los efectos de lo dispuesto en esta fracción, se considerará como persona
 
 Tratándose de vehículos especiales o adaptados, las personas con discapacidad podrán importar sólo un vehículo para su uso personal cada cuatro años. Las personas morales a que se refiere el primer párrafo de esta fracción podrán importar hasta tres vehículos cada cuatro años. En ambos casos, el importador no podrá enajenar dichos vehículos sino después de cuatro años de haberlos importado.
 
-XVI.- La maquinaria y equipo obsoleto que tenga una antigüedad mínima de tres años contados a partir de la fecha en que se realizó la importación temporal, así como los desperdicios, siempre que sean donados por las empresas maquiladoras o con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial a organismos públicos o a personas morales no contribuyentes autorizadas para recibir donativos deducibles para efectos del impuesto sobre la renta. Además, las donatarias deberán contar con autorización de la Secretaría y, en su caso, cumplir con las regulaciones y restricciones no arancelarias.
+XVI. La maquinaria y equipo obsoleto que tenga una antigüedad mínima de tres años contados a partir de la fecha en que se realizó la importación temporal, así como los desperdicios, siempre que sean donados por las empresas maquiladoras o con programas de exportación autorizados por la Secretaría de Economía a organismos públicos o a personas morales no contribuyentes autorizadas para recibir donativos deducibles para efectos del impuesto sobre la renta. Además, las donatarias deberán contar con autorización de la Secretaría y, en su caso, cumplir con las regulaciones y restricciones no arancelarias.
 
-*Fracción adicionada DOF 30-12-1996*
+*Fracción adicionada DOF 30-12-1996. Reformada DOF 09-04-2012*
 
 XVII. Las donadas al Fisco Federal con el propósito de que sean destinadas al Distrito Federal, estados, municipios, o personas morales con fines no lucrativos autorizadas para recibir donativos deducibles en los términos de la Ley del Impuesto sobre la Renta, que en su caso expresamente señale el donante, para la atención de requerimientos básicos de subsistencia en materia de alimentación, vestido, vivienda, educación, y protección civil o de salud de las personas, sectores o regiones de escasos recursos.
 
@@ -1611,7 +1615,9 @@ VII. El número de candados oficiales utilizados en los vehículos o medios de t
 
 Se podrá presentar hasta en dos ocasiones, la rectificación de los datos contenidos en el pedimento para declarar o rectificar los números de serie de maquinaria, dentro de los noventa días siguientes a que se realice el despacho y dentro de quince días en otras mercancías, excepto cuando se trate de vehículos.
 
-Tratándose de importaciones temporales efectuadas por las empresas maquiladoras o con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, se podrán rectificar dentro de los diez días siguientes a aquel en que se realice el despacho, los datos contenidos en el pedimento para aumentar el número de piezas, volumen y otros datos que permitan cuantificar las mercancías amparadas por dichos programas.
+Tratándose de importaciones temporales efectuadas por las empresas maquiladoras o con programas de exportación autorizados por la Secretaría de Economía, se podrán rectificar dentro de los diez días siguientes a aquel en que se realice el despacho, los datos contenidos en el pedimento para aumentar el número de piezas, volumen y otros datos que permitan cuantificar las mercancías amparadas por dichos programas.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Cuando se exporten mercancías para ser enajenadas en el extranjero, se podrán rectificar los datos contenidos en el pedimento el número de veces que sean necesarias, con el objeto de disminuir el número, volumen o peso de las mercancías por mermas o desperdicios, o bien, para modificar el valor de las mismas cuando éste se conozca posteriormente con motivo de su enajenación o cuando la rectificación se establezca como una obligación por disposición de la Ley.
 
@@ -1829,7 +1835,9 @@ La inscripción en el registro del despacho de mercancías de las empresas deber
 
 *Párrafo reformado DOF 31-12-1998, 30-12-2002*
 
-Las maquiladoras o las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, podrán solicitar su inscripción en el registro del despacho de mercancías de las empresas, sin que sea necesario cumplir con los requisitos anteriores.
+Las maquiladoras o las empresas con programas de exportación autorizados por la Secretaría de Economía, podrán solicitar su inscripción en el registro del despacho de mercancías de las empresas, sin que sea necesario cumplir con los requisitos anteriores.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las autoridades aduaneras podrán suspender hasta por seis meses la inscripción en el registro a que se refiere este artículo, cuando con motivo del ejercicio de sus facultades de comprobación, detecten cualquier maniobra tendiente a eludir el cumplimiento de las obligaciones fiscales.
 
@@ -1953,7 +1961,9 @@ II. Se cumplirán las demás obligaciones en materia de regulaciones y restricci
 
 ##### ARTICULO 105.
 
-La propiedad o el uso de las mercancías destinadas al régimen de importación temporal no podrá ser objeto de transferencia o enajenación, excepto entre maquiladoras, empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial y empresas de comercio exterior que cuenten con registro de esta misma dependencia, cuando cumplan con las condiciones que establezca el Reglamento.
+La propiedad o el uso de las mercancías destinadas al régimen de importación temporal no podrá ser objeto de transferencia o enajenación, excepto entre maquiladoras, empresas con programas de exportación autorizados por la Secretaría de Economía y empresas de comercio exterior que cuenten con registro de esta misma dependencia, cuando cumplan con las condiciones que establezca el Reglamento.
+
+*Artículo reformado DOF 09-04-2012*
 
 ll
 
@@ -2067,13 +2077,17 @@ Para elaboración, transformación o reparación en programas de maquila o de ex
 
 ##### ARTICULO 108.
 
-Las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, podrán efectuar la importación temporal de mercancías para retornar al extranjero después de haberse destinado a un proceso de elaboración, transformación o reparación, así como las mercancías para retornar en el mismo estado, en los términos del programa autorizado, siempre que tributen de acuerdo con lo dispuesto en el Título II de la Ley del Impuesto sobre la Renta y cumplan con los requisitos de control que establezca la Secretaría mediante reglas.
+Las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Economía, podrán efectuar la importación temporal de mercancías para retornar al extranjero después de haberse destinado a un proceso de elaboración, transformación o reparación, así como las mercancías para retornar en el mismo estado, en los términos del programa autorizado, siempre que tributen de acuerdo con lo dispuesto en el Título II de la Ley del Impuesto sobre la Renta y cumplan con los requisitos de control que establezca la Secretaría mediante reglas.
+
+*Párrafo reformado DOF 09-04-2012*
 
 La importación temporal de las mercancías a que se refiere la fracción I, incisos a), b) y c) de este artículo, se sujetará al pago del impuesto general de importación en los casos previstos en el artículo 63-A de esta Ley y, en su caso, de las cuotas compensatorias aplicables.
 
 *Párrafo adicionado DOF 31-12-2000*
 
-Las mercancías importadas temporalmente por las maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, al amparo de sus respectivos programas, podrán permanecer en el territorio nacional por los siguientes plazos:
+Las mercancías importadas temporalmente por las maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, al amparo de sus respectivos programas, podrán permanecer en el territorio nacional por los siguientes plazos.
+
+*Párrafo reformado DOF 09-04-2012*
 
 I. Hasta por dieciocho meses, en los siguientes casos:
 
@@ -2097,7 +2111,9 @@ b) Equipos y aparatos para el control de la contaminación; para la investigaci�
 
 c) Equipo para el desarrollo administrativo.
 
-En los casos en que residentes en el país les enajenen productos a las maquiladoras y empresas que tengan programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, así como a las empresas de comercio exterior que cuenten con registro de la Secretaría de Comercio y Fomento Industrial, se considerarán efectuadas en importación temporal y perfeccionada la exportación definitiva de las mercancías del enajenante, siempre que se cuente con constancia de exportación.
+En los casos en que residentes en el país les enajenen productos a las maquiladoras y empresas que tengan programas de exportación autorizados por la Secretaría de Economía, así como a las empresas de comercio exterior que cuenten con registro de la Secretaría de Economía, se considerarán efectuadas en importación temporal y perfeccionada la exportación definitiva de las mercancías del enajenante, siempre que se cuente con constancia de exportación.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Las mercancías que hubieran sido importadas temporalmente de conformidad con este artículo deberán retornar al extranjero o destinarse a otro régimen aduanero en los plazos previstos. En caso contrario, se entenderá que las mismas se encuentran ilegalmente en el país, por haber concluido el régimen de importación temporal al que fueron destinadas.
 
@@ -2105,7 +2121,9 @@ Las mercancías que hubieran sido importadas temporalmente de conformidad con es
 
 ##### ARTICULO 109.
 
-Las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, deberán presentar ante las autoridades aduaneras, declaración en la que proporcionen información sobre las mercancías que retornen, la proporción que representan de las importadas temporalmente, las mermas y los desperdicios que no se retornen, así como aquellas que son destinadas al mercado nacional, conforme a lo que establezca el Reglamento.
+Las maquiladoras y las empresas con programas de exportación autorizados por la Secretaría de Economía deberán presentar ante las autoridades aduaneras, declaración en la que proporcionen información sobre las mercancías que retornen, la proporción que representan de las importadas temporalmente, las mermas y los desperdicios que no se retornen, así como aquellas que son destinadas al mercado nacional, conforme a lo que establezca el Reglamento.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Los contribuyentes a que se refiere este artículo, podrán convertir la importación temporal en definitiva, siempre que paguen las cuotas compensatorias vigentes al momento del cambio de régimen, el impuesto general de importación actualizado en los términos del artículo 17-A del Código Fiscal de la Federación, a partir del mes en que las mercancías se importaron temporalmente y hasta que se efectúe el cambio de régimen.
 
@@ -2131,17 +2149,19 @@ Los productos resultantes de los procesos de transformación, elaboración o rep
 
 Para calcular el impuesto general de exportación se determinará el porcentaje que del peso y valor del producto terminado corresponda a las citadas materias primas o mercancías que se le hubieren incorporado.
 
-Cuando no se lleve a cabo la transformación, elaboración o reparación proyectada de las mercancías importadas temporalmente, se permitirá el retorno de las mismas sin el pago del impuesto general de importación, siempre y cuando las maquiladoras, así como las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial comprueben los motivos que han dado lugar al retorno de las mercancías en los casos en que la autoridad así lo requiera.
+Cuando no se lleve a cabo la transformación, elaboración o reparación proyectada de las mercancías importadas temporalmente, se permitirá el retorno de las mismas sin el pago del impuesto general de importación, siempre y cuando las maquiladoras, así como las empresas con programas de exportación autorizados por la Secretaría de Economía comprueben los motivos que han dado lugar al retorno de las mercancías en los casos en que la autoridad así lo requiera.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ##### ARTICULO 112.
 
-Las maquiladoras o las empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, podrán transferir las mercancías que hubieran importado temporalmente, a otras maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, que vayan a llevar a cabo los procesos de transformación, elaboración o reparación, o realizar el retorno de dichas mercancías, siempre que tramiten un pedimento de exportación a nombre de la persona que realice la transferencia, en el que se efectúe la determinación y pago del impuesto general de importación correspondiente a las mercancías de procedencia extranjera conforme a su clasificación arancelaria, en los términos del artículo 56 de esta Ley, considerando el valor de las mercancías, al tipo de cambio vigente en la fecha en que se efectúe el pago, y conjuntamente se tramite un pedimento de importación temporal a nombre de la empresa que recibe las mercancías, cumpliendo con los requisitos que señale la Secretaría mediante reglas.
+Las maquiladoras o las empresas con programas de exportación autorizados por la Secretaría de Economía, podrán transferir las mercancías que hubieran importado temporalmente, a otras maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, que vayan a llevar a cabo los procesos de transformación, elaboración o reparación, o realizar el retorno de dichas mercancías, siempre que tramiten un pedimento de exportación a nombre de la persona que realice la transferencia, en el que se efectúe la determinación y pago del impuesto general de importación correspondiente a las mercancías de procedencia extranjera conforme a su clasificación arancelaria, en los términos del artículo 56 de esta Ley, considerando el valor de las mercancías, al tipo de cambio vigente en la fecha en que se efectúe el pago, y conjuntamente se tramite un pedimento de importación temporal a nombre de la empresa que recibe las mercancías, cumpliendo con los requisitos que señale la Secretaría mediante reglas.
 
-*Párrafo reformado DOF 31-12-2000*
+*Párrafo reformado DOF 31-12-2000, 09-04-2012*
 
-Cuando la empresa que recibe las mercancías presente conjuntamente con el pedimento de importación a que se refiere el párrafo anterior, un escrito en el que asuma la responsabilidad solidaria por el pago del impuesto general de importación correspondiente a las mercancías de procedencia extranjera importadas temporalmente por la persona que efectúa la transferencia y sus proveedores, el pago del impuesto general de importación causado por la mercancía transferida se diferirá en los términos del artículo 63-A de esta Ley. Cuando la persona que reciba las mercancías, a su vez las transfiera a otra maquiladora o empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, pagará el impuesto respecto del que se haya hecho responsable solidario, salvo que la persona a la que le transfirió las mercancías a su vez asuma la responsabilidad solidaria por el que le transfiera y sus proveedores.
+Cuando la empresa que recibe las mercancías presente conjuntamente con el pedimento de importación a que se refiere el párrafo anterior, un escrito en el que asuma la responsabilidad solidaria por el pago del impuesto general de importación correspondiente a las mercancías de procedencia extranjera importadas temporalmente por la persona que efectúa la transferencia y sus proveedores, el pago del impuesto general de importación causado por la mercancía transferida se diferirá en los términos del artículo 63-A de esta Ley. Cuando la persona que reciba las mercancías, a su vez las transfiera a otra maquiladora o empresas con programas de exportación autorizados por la Secretaría de Economía, pagará el impuesto respecto del que se haya hecho responsable solidario, salvo que la persona a la que le transfirió las mercancías a su vez asuma la responsabilidad solidaria por el que le transfiera y sus proveedores.
 
-*Párrafo adicionado DOF 31-12-2000*
+*Párrafo adicionado DOF 31-12-2000. Reformado DOF 09-04-2012*
 
 Los procesos de transformación, elaboración o reparación de las mercancías podrán llevarse a cabo por persona distinta de las señaladas en el primer párrafo de este artículo, cuando cumplan con las condiciones de control que establezca el Reglamento.
 
@@ -2193,17 +2213,17 @@ d) Las de enseres, utilería, y demás equipo necesario para la filmación, siem
 
 III. Hasta por un año, las que se destinen a exposiciones, convenciones, congresos internacionales o eventos culturales o deportivos.
 
-IV. Por el periodo que mediante reglas determine la Secretaría y por las mercancías que en las mismas se señalen, cuando las circunstancias económicas así lo ameriten, previa opinión de la Secretaría de Comercio y Fomento Industrial. En estos casos la Secretaría podrá autorizar que la obligación de retorno se cumpla con la introducción al país de mercancías que no fueron las que se exportaron temporalmente, siempre que se trate de mercancías fungibles, que no sean susceptibles de identificarse individualmente y se cumpla con las condiciones de control que establezca dicha dependencia.
+IV. Por el periodo que mediante reglas determine la Secretaría y por las mercancías que en las mismas se señalen, cuando las circunstancias económicas así lo ameriten, previa opinión de la Secretaría de Economía. En estos casos la Secretaría podrá autorizar que la obligación de retorno se cumpla con la introducción al país de mercancías que no fueron las que se exportaron temporalmente, siempre que se trate de mercancías fungibles, que no sean susceptibles de identificarse individualmente y se cumpla con las condiciones de control que establezca dicha dependencia.
 
-*Fracción reformada DOF 31-12-1998*
+*Fracción reformada DOF 31-12-1998, 09-04-2012*
 
 (Se deroga el segundo párrafo).
 
 *Párrafo derogado DOF 31-12-1998*
 
-Los plazos a que se refieren las fracciones I a IV de este artículo, podrán prorrogarse hasta por un lapso igual al previsto en la fracción de que se trate, mediante rectificación al pedimento de exportación temporal, antes del vencimiento del plazo respectivo. En caso de que se requiera un plazo adicional, se deberá solicitar autorización de conformidad con los requisitos que señale la Secretaría mediante reglas. Tratándose de lo señalado en la fracción IV podrá prorrogarse el período establecido, previa opinión de la Secretaría de Comercio y Fomento Industrial.
+Los plazos a que se refieren las fracciones I a IV de este artículo, podrán prorrogarse hasta por un lapso igual al previsto en la fracción de que se trate, mediante rectificación al pedimento de exportación temporal, antes del vencimiento del plazo respectivo. En caso de que se requiera un plazo adicional, se deberá solicitar autorización de conformidad con los requisitos que señale la Secretaría mediante reglas. Tratándose de lo señalado en la fracción IV podrá prorrogarse el período establecido, previa opinión de la Secretaría de Economía.
 
-*Párrafo reformado DOF 31-12-1998*
+*Párrafo reformado DOF 31-12-1998, 09-04-2012*
 
 Tratándose de las fracciones II, III y IV de este artículo en el pedimento se señalará la finalidad a que se destinarán las mercancías y, en su caso, el lugar donde cumplirán la citada finalidad y mantendrán las propias mercancías.
 
@@ -2273,7 +2293,9 @@ II. Exportarse definitivamente, si son de procedencia nacional.
 
 III. Retornarse al extranjero las de esa procedencia o reincorporarse al mercado las de origen nacional, cuando los beneficiarios se desistan de este régimen.
 
-IV. Importarse temporalmente por maquiladoras o por empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial.
+IV. Importarse temporalmente por maquiladoras o por empresas con programas de exportación autorizados por la Secretaría de Economía.
+
+*Fracción reformada DOF 09-04-2012*
 
 Las mercancías podrán retirarse total o parcialmente para su importación o exportación pagando previamente los impuestos al comercio exterior y el derecho de trámite aduanero, para lo cual deberán optar al momento del ingreso de la mercancía al depósito fiscal, si la determinación del importe a pagar se actualizará en los términos del artículo 17-A del Código Fiscal de la Federación o conforme a la variación cambiaria que hubiere tenido el peso frente al dólar de los Estados Unidos de América, durante el período comprendido entre la entrada de las mercancías al territorio nacional de conformidad con lo establecido en el artículo 56 de esta Ley, o al almacén en el caso de exportaciones, y su retiro del mismo; así como pagar previamente las demás contribuciones y cuotas compensatorias que, en su caso, correspondan.
 
@@ -2599,9 +2621,9 @@ Por región fronteriza se entenderá al territorio que determine el Ejecutivo Fe
 
 ##### ARTICULO 137.
 
-Con independencia de lo dispuesto en los artículos siguientes, la Secretaría de Comercio Industrial, previa opinión de la Secretaría determinará, por medio de disposiciones de carácter general, las mercancías que estarán total o parcialmente desgravadas de los impuestos al comercio exterior en la franja o región fronteriza. La propia Secretaría de Comercio y Fomento Industrial con base en la Ley de Comercio Exterior, determinará las mercancías cuya importación o exportación a dicha franja o región quedarán sujetas a regulaciones y restricciones no arancelarias.
+Con independencia de lo dispuesto en los artículos siguientes, la Secretaría de Economía, previa opinión de la Secretaría determinará, por medio de disposiciones de carácter general, las mercancías que estarán total o parcialmente desgravadas de los impuestos al comercio exterior en la franja o región fronteriza. La propia Secretaría de Economía con base en la Ley de Comercio Exterior, determinará las mercancías cuya importación o exportación a dicha franja o región quedarán sujetas a regulaciones y restricciones no arancelarias.
 
-*Párrafo reformado DOF 25-06-2002*
+*Párrafo reformado DOF 25-06-2002, 09-04-2012*
 
 Las bebidas alcohólicas, la cerveza, el tabaco labrado en cigarrillos o puros y los caballos de carrera que se importen a la franja o región fronteriza, causarán el impuesto general de importación sin reducción alguna.
 
@@ -2639,7 +2661,9 @@ La importación a que se refiere el artículo anterior podrá efectuarse pagando
 
 Las fracciones arancelarias aplicables según la tarifa de la Ley del Impuesto General de Importación, serán las que correspondan al valor de la compra-venta en dólares de los Estados Unidos de América, de los vehículos automotores usados.
 
-Asimismo, se exime del requisito de permiso previo, por parte de la Secretaría de Comercio y Fomento Industrial, la importación de vehículos automotores usados a que se refieren los artículos anteriores.
+Asimismo, se exime del requisito de permiso previo, por parte de la Secretaría de Economía, la importación de vehículos automotores usados a que se refieren los artículos anteriores.
+
+*Párrafo reformado DOF 09-04-2012*
 
 *Artículo adicionado DOF 25-06-2002*
 
@@ -2819,7 +2843,9 @@ XXI. Otorgar, suspender y cancelar las patentes de los agentes aduanales, así c
 
 XXII. Dictar las reglas correspondientes para el despacho conjunto a que se refiere la fracción lIl del artículo 143 de esta Ley.
 
-XXIII. Expedir, previa opinión de la Secretaría de Comercio y Fomento Industrial, reglas para la aplicación de las disposiciones en materia aduanera de los tratados o acuerdos internacionales de los que México sea parte.
+XXIII. Expedir, previa opinión de la Secretaría de Economía, reglas para la aplicación de las disposiciones en materia aduanera de los tratados o acuerdos internacionales de los que México sea parte.
+
+*Fracción reformada DOF 09-04-2012*
 
 XXIV. Cancelar las garantías a que se refiere el artículo 36, fracción I, inciso e) y las demás que se constituyan en los términos de esta Ley.
 
@@ -2929,9 +2955,9 @@ El Servicio de Administración Tributaria podrá asignar las mercancías a que s
 
 *Párrafo reformado DOF 30-12-2002*
 
-Tratándose de mercancías que hayan pasado a propiedad del Fisco Federal como consecuencia de excedentes detectados a maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, la Secretaría podrá enajenar de inmediato estas mercancías a la propia empresa objeto del embargo, siempre que se encuentren comprendidas dentro de su programa autorizado. En este caso tampoco se requerirá la opinión previa del Consejo.
+Tratándose de mercancías que hayan pasado a propiedad del Fisco Federal como consecuencia de excedentes detectados a maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, la Secretaría podrá enajenar de inmediato estas mercancías a la propia empresa objeto del embargo, siempre que se encuentren comprendidas dentro de su programa autorizado. En este caso tampoco se requerirá la opinión previa del Consejo.
 
-*Párrafo adicionado DOF 30-12-1996*
+*Párrafo adicionado DOF 30-12-1996. Reformado DOF 09-04-2012*
 
 ##### ARTICULO 146.
 
@@ -2957,7 +2983,9 @@ I. Las de exportación prohibida o restringida que sean conducidas hacia los lit
 
 II. Las confundibles con las extranjeras que sean transportadas hacia el interior del país, con las marcas registradas en México que ostenten o con las facturas o notas de remisión expedidas por empresarios inscritos en el Registro Federal de Contribuyentes, si reúnen los requisitos señalados por las disposiciones fiscales.
 
-El origen de los artículos agropecuarios producidos en las zonas a que se refiere este precepto podrá acreditarse con las constancias del comisariado ejidal, del representante de los colonos o comuneros, de la asociación agrícola o ganadera a que pertenezca el pequeño propietario o de la Secretaría de Agricultura, Ganadería y Desarrollo Rural, en cualquiera de los casos anteriores, cuando las autoridades aduaneras lo requieran, sin que la documentación tenga que acompañar a las mercancías.
+El origen de los artículos agropecuarios producidos en las zonas a que se refiere este precepto podrá acreditarse con las constancias del comisariado ejidal, del representante de los colonos o comuneros, de la asociación agrícola o ganadera a que pertenezca el pequeño propietario o de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación en cualquiera de los casos anteriores, cuando las autoridades aduaneras lo requieran, sin que la documentación tenga que acompañar a las mercancías.
+
+*Artículo reformado DOF 09-04-2012*
 
 ##### ARTICULO 148.
 
@@ -3057,9 +3085,9 @@ En los casos a que se refieren las fracciones I, II, III, IV, VI y VII el medio 
 
 *Párrafo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998*
 
-Por lo que se refiere a las fracciones III y IV, el resto del embarque quedará como garantía del interés fiscal, salvo que se trate de maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Comercio y Fomento Industrial, en este caso, sólo se procederá al embargo de la totalidad del excedente, permitiéndose inmediatamente la salida del medio de transporte y del resto de la mercancía correctamente declarada.
+Por lo que se refiere a las fracciones III y IV, el resto del embarque quedará como garantía del interés fiscal, salvo que se trate de maquiladoras o empresas con programas de exportación autorizados por la Secretaría de Economía, en este caso, sólo se procederá al embargo de la totalidad del excedente, permitiéndose inmediatamente la salida del medio de transporte y del resto de la mercancía correctamente declarada.
 
-*Párrafo adicionado DOF 30-12-1996*
+*Párrafo adicionado DOF 30-12-1996. Reformado DOF 09-04-2012*
 
 (Se deroga el último párrafo).
 
@@ -3069,11 +3097,27 @@ Por lo que se refiere a las fracciones III y IV, el resto del embarque quedará 
 
 En los casos en que con motivo del reconocimiento aduanero, del segundo reconocimiento, de la verificación de mercancías en transporte, de la revisión de los documentos presentados durante el despacho o del ejercicio de las facultades de comprobación, en que proceda la determinación de contribuciones omitidas, cuotas compensatorias y, en su caso, la imposición de sanciones y no sea aplicable el Artículo 151 de esta Ley, las autoridades aduaneras procederán a su determinación, sin necesidad de sustanciar el procedimiento establecido en el Artículo 150 de esta Ley.
 
-En este caso la autoridad aduanera dará a conocer mediante escrito o acta circunstanciada los hechos u omisiones que impliquen la omisión de contribuciones, cuotas compensatorias y, en su caso, la imposición de sanciones, y deberá señalarse que el interesado cuenta con un plazo de diez días hábiles, contados a partir del día siguiente a aquel en que surta efectos la notificación del escrito o acta, a fin de ofrecer las pruebas y formular los alegatos que a su derecho convenga.
+Tratándose de mercancías de difícil identificación, que requiera la toma de muestras a fin de identificar su composición cualitativa o cuantitativa, uso, proceso de obtención o características físicas, se realizará dicha toma de acuerdo con el procedimiento que al efecto prevé el reglamento, para su análisis y dictamen conducentes.
+
+*Párrafo adicionado DOF 27-01-2012*
+
+Una vez obtenido el dictamen correspondiente, resultado del análisis practicado a las muestras de mercancías de difícil identificación, se notificarán al interesado mediante escrito o acta circunstanciada, los hechos u omisiones advertidos, dentro del plazo de seis meses contados a partir del acta de toma de muestras correspondientes, y se continuará el procedimiento conforme a lo establecido en el presente artículo.
+
+*Párrafo adicionado DOF 27-01-2012*
+
+Cuando no se requiera la toma de muestras para su identificación, la autoridad aduanera dará a conocer mediante escrito o acta circunstanciada, los hechos u omisiones que impliquen la omisión de contribuciones, cuotas compensatorias y, en su caso, la imposición de sanciones.
+
+*Párrafo reformado DOF 27-01-2012*
+
+Dentro del escrito o acta circunstanciada levantada en los términos de los párrafos tercero y cuarto de este artículo, deberá señalarse que el interesado cuenta con un plazo de diez días hábiles, contados a partir del día siguiente a aquel en que surta efectos la notificación del escrito o acta, a fin de ofrecer las pruebas y formular los alegatos que a su derecho convenga.
+
+*Párrafo adicionado DOF 27-01-2012*
 
 El ofrecimiento, desahogo y valoración de las pruebas se hará de conformidad con lo dispuesto en los Artículos 123 y 130 del Código Fiscal de la Federación.
 
-Las autoridades aduaneras emitirán resolución en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente.
+Las autoridades aduaneras emitirán resolución en un plazo que no excederá de cuatro meses, contados a partir del día siguiente a aquél en que se encuentre debidamente integrado el expediente. En caso de no emitirla, deberá poner de inmediato a disposición del interesado la mercancía de su propiedad.
+
+*Párrafo reformado DOF 27-01-2012*
 
 Se entiende que el expediente se encuentra debidamente integrado cuando hayan vencido los plazos para la presentación de todos los escritos de pruebas y alegatos o, en caso de resultar procedente, la autoridad encargada de emitir la resolución haya llevado a cabo las diligencias necesarias para el desahogo de las pruebas ofrecidas por los promoventes.
 
@@ -3233,11 +3277,11 @@ Cuando los agentes aduanales tengan autorización para despachar en aduanas dist
 
 La propia Secretaría podrá cambiar la obligación a que se refiere el primer párrafo de esta fracción, autorizando, a petición de los agentes aduanales de un determinado lugar, que el servicio se proporcione en forma rotatoria o permanente para el total de las operaciones a que se refiere esta fracción por uno o varios agentes.
 
-En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$183.00 por cada operación.
+En los casos a que se refiere esta fracción, el agente aduanal tendrá derecho a una contraprestación de \$260.00 por cada operación.
 
 Cantidad del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 X. Utilizar los candados oficiales en los vehículos y contenedores que transporten las mercancías cuyo despacho promueva, de conformidad con lo que establezca la Secretaría mediante reglas, así como evitar que los candados fiscales que adquiera de los importadores o fabricantes autorizados, se utilicen en contenedores o vehículos que transporten mercancías cuyo despacho no hubiere promovido.
 
@@ -3267,7 +3311,9 @@ Son obligaciones del agente aduanal:
 
 I. En los trámites o gestiones aduanales, actuar siempre con su carácter de agente aduanal.
 
-II. Realizar el descargo total o parcial en el medio magnético, en los casos de las mercancías sujetas a regulaciones y restricciones no arancelarias cuyo cumplimiento se realice mediante dicho medio, en los términos que establezca la Secretaría de Comercio y Fomento Industrial, y anotar en el pedimento respectivo la firma electrónica que demuestre dicho descargo.
+II. Realizar el descargo total o parcial en el medio magnético, en los casos de las mercancías sujetas a regulaciones y restricciones no arancelarias cuyo cumplimiento se realice mediante dicho medio, en los términos que establezca la Secretaría de Economía, y anotar en el pedimento respectivo la firma electrónica que demuestre dicho descargo.
+
+*Fracción reformada DOF 09-04-2012*
 
 III. Rendir el dictamen técnico cuando se lo solicite la autoridad competente.
 
@@ -3375,11 +3421,11 @@ No procederá la suspensión a que se refiere esta fracción, cuando la omisión
 
 *Párrafo reformado DOF 30-12-1996*
 
-VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud alguno de los datos a que se refiere el primer párrafo de la fracción II, del artículo 165 de esta Ley, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$99,342.00.
+VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud alguno de los datos a que se refiere el primer párrafo de la fracción II, del artículo 165 de esta Ley, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, la omisión no exceda de \$142,120.00.
 
 *Fracción reformada DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 VIII. Carecer por primera y segunda ocasión de bienes suficientes para cubrir créditos fiscales que hayan quedado firmes, y que para su cobro se haya seguido el procedimiento administrativo de ejecución. En este caso, la suspensión será por el tiempo que subsista la causa que la motivó.
 
@@ -3395,11 +3441,11 @@ II. Declarar con inexactitud algún dato en el pedimento, o en la factura tratá
 
 *Párrafo reformado DOF 31-12-1998*
 
-a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$141,917.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
+a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$203,030.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
 *Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requiera, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3423,11 +3469,11 @@ VI. Permitir que un tercero, cualquiera que sea su carácter, actúe al amparo d
 
 VII. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito de mercancías, declarar con inexactitud alguno de los datos a que se refiere el primer párrafo de la fracción Il de este artículo, siempre que con los datos aportados, excluida la liquidación provisional a que se refieren los artículos 127, fracción II y 131, fracción II de esta Ley, de haberse destinado la mercancía de que se trate al régimen de importación definitiva, se dé alguno de los siguientes supuestos:
 
-a) La omisión exceda de \$141,917.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
+a) La omisión exceda de \$203,030.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
 
 *Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3551,9 +3597,9 @@ II. Los organismos públicos descentralizados y sus organismos subsidiarios de c
 
 III. Las empresas de servicios que tengan subsidiarias, cuando la primera sea accionista con derecho a voto en todas las empresas subsidiarias y tengan una administración común.
 
-IV. Las maquiladoras y empresas con programa de exportación autorizado por la Secretaría de Comercio y Fomento Industrial pertenecientes a una misma corporación y con un mismo representante legal.
+IV. Las maquiladoras y empresas con programa de exportación autorizado por la Secretaría de Economía pertenecientes a una misma corporación y con un mismo representante legal.
 
-*Fracción reformada DOF 31-12-1998*
+*Fracción reformada DOF 31-12-1998, 09-04-2012*
 
 Las personas a que se refiere este artículo deberán acreditar ante la Secretaría que el apoderado aduanal tiene relación laboral con alguna de las mismas y que se encuentra facultado mediante poder notarial para actuar como apoderado aduanal en nombre y representación de cada una de ellas.
 
@@ -3581,11 +3627,11 @@ I. Declarar con inexactitud algún dato en el pedimento, o en la factura tratán
 
 *Párrafo reformado DOF 31-12-1998*
 
-a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$99,342.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
+a) La omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, en su caso, exceda de \$142,120.00 y dicha omisión represente más del 10% del total de los que debieron pagarse.
 
 *Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 b) Efectuar los trámites del despacho aduanero sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3605,11 +3651,11 @@ IV. Permitir que un tercero, cualquiera que sea su carácter, actúe al amparo d
 
 V. Tratándose de los regímenes aduaneros temporales, de depósito fiscal y de tránsito interno de mercancías, declarar con inexactitud alguno de los datos a que se refiere el primer párrafo de la fracción I de este artículo, siempre que con los datos aportados, excluida la liquidación provisional a que se refiere el artículo 127, fracción II de esta Ley, de haberse destinado las mercancías de que se trate al régimen de importación definitiva, se dé alguno de los siguientes supuestos:
 
-a) La omisión exceda de \$99,342.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
+a) La omisión exceda de \$142,120.00 y del 10% de los impuestos al comercio exterior, derechos y, en su caso, cuotas compensatorias causadas.
 
 *Inciso reformado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 b) Efectuar los trámites del despacho sin el permiso o sin contar con la asignación del cupo de las autoridades competentes, cuando se requieran, o sin realizar el descargo total o parcial sobre el permiso o cupo antes de activar el mecanismo de selección automatizado.
 
@@ -3619,11 +3665,11 @@ c) Se trate de mercancías de importación o exportación prohibida.
 
 VI. Cuando cometa alguna de las infracciones previstas en el artículo 176 de esta Ley.
 
-No será cancelada la autorización de apoderado aduanal siempre que la omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, no represente más de un 10% del total de los que debieron pagarse y dicha omisión no exceda de \$99,342.00.
+No será cancelada la autorización de apoderado aduanal siempre que la omisión en el pago de impuestos al comercio exterior, derechos y cuotas compensatorias, no represente más de un 10% del total de los que debieron pagarse y dicha omisión no exceda de \$142,120.00.
 
 *Párrafo adicionado DOF 31-12-1998. Cantidad actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 Los apoderados aduanales de las personas morales a que se refiere el artículo 172 de esta Ley, serán suspendidos en el ejercicio de sus funciones hasta por noventa días, en los casos en que se ubiquen en alguno de los supuestos a que se refieren las fracciones III, VI y VII del artículo 164 de esta Ley, o por el plazo que resulte cuando se ubiquen en alguno de los supuestos a que se refieren las fracciones I, IV y V del citado artículo.
 
@@ -3675,9 +3721,9 @@ II. Sin permiso de las autoridades competentes o sin la firma electrónica en el
 
 *Fracción reformada DOF 01-01-2002*
 
-III. Cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Comercio y Fomento Industrial realicen importaciones temporales de conformidad con el artículo 108 de esta Ley, de mercancías que no se encuentren amparadas por su programa.
+III. Cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen importaciones temporales de conformidad con el artículo 108 de esta Ley, de mercancías que no se encuentren amparadas por su programa.
 
-*Fracción reformada DOF 31-12-1998*
+*Fracción reformada DOF 31-12-1998, 09-04-2012*
 
 IV. Cuando se ejecuten actos idóneos inequívocamente dirigidos a realizar las operaciones a que se refieren las fracciones anteriores, si éstos no se consuman por causas ajenas a la voluntad del agente.
 
@@ -3749,11 +3795,11 @@ Cuando la infracción a que se refiere esta fracción sea cometida por pasajeros
 
 *Párrafo reformado DOF 31-12-1998*
 
-II. Multa de \$2,838.00 a \$7,096.00 cuando no se haya obtenido el permiso de autoridad competente, tratándose de vehículos.
+II. Multa de \$4,060.00 a \$10,150.00 cuando no se haya obtenido el permiso de autoridad competente, tratándose de vehículos.
 
 *Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 III. Multa del 70% al 100% del valor comercial de las mercancías, cuando su importación o exportación esté prohibida o cuando las maquiladoras y empresas con programa autorizado por la Secretaría de Economía realicen las importaciones temporales a que se refiere la fracción III.
 
@@ -3869,11 +3915,11 @@ Multa equivalente del 30% al 50% del impuesto general de importación que habrí
 
 *Párrafo reformado DOF 31-12-1998*
 
-II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$1,145.00 a \$1,717.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
+II. Si la infracción consistió en exceder los plazos concedidos para el retorno de las mercancías de importación o internación, según el caso, multa de \$1,640.00 a \$2,460.00 si el retorno se verifica en forma espontánea, por cada periodo de quince días o fracción que transcurra desde la fecha de vencimiento del plazo hasta que se efectúe el retorno. El monto de la multa no excederá del valor de las mercancías.
 
 Multa del párrafo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 No se aplicará la multa a que se refiere el párrafo anterior, a las personas que retornen en forma espontánea los vehículos importados o internados temporalmente.
 
@@ -3889,11 +3935,11 @@ IV. Multa equivalente del 30% al 50% del valor comercial de las mercancías corr
 
 *Fracción reformada DOF 31-12-1998*
 
-V. Multa de \$42,575.00 a \$56,767.00 en el supuesto a que se refiere la fracción IV.
+V. Multa de \$60,910.00 a \$81,210.00 en el supuesto a que se refiere la fracción IV.
 
 *Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 VI. Multa equivalente del 70% al 100% del valor en aduana de las mercancías en los supuestos a que se refieren las fracciones V, VI y VII.
 
@@ -3999,89 +4045,89 @@ Se aplicarán las siguientes multas a quienes cometan las infracciones relaciona
 
 *Párrafo reformado DOF 30-12-2002*
 
-I. Multa de \$2,049.00 a \$3,073.00, en caso de omisión a las mencionadas en las fracciones I, II y XVIII. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+I. Multa de \$2,930.00 a \$4,400.00, en caso de omisión a las mencionadas en las fracciones I, II y XVIII. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
 
 Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
 
-10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-II. Multa de \$993.00 a \$1,419.00 a la señalada en la fracción III, por cada documento.
+II. Multa de \$1,420.00 a \$2,030.00 a la señalada en la fracción III, por cada documento.
 
 *Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 No se aplicará la multa a que se refiere esta fracción, cuando el agente o apoderado aduanal presente la rectificación correspondiente dentro de los diez días siguientes contados a partir del día siguiente a aquél en el que le fuera notificado el escrito o acta correspondiente en el que se haga constar la irregularidad detectada en el reconocimiento o segundo reconocimiento, así como de la revisión de documentos siempre que presente copia del pedimento correspondiente ante la aduana que emitió el escrito o el acta, dentro del plazo de diez días otorgado para el ofrecimiento de pruebas y alegatos. No obstante lo anterior, la aduana procederá a aplicar las multas que correspondan cuando no se rectifiquen todos los datos a que se refiera el escrito o acta.
 
 *Párrafo adicionado DOF 01-01-2002*
 
-III. Multa de \$1,716.00 a \$2,861.00 tratándose de la fracción IV.
+III. Multa de \$2,450.00 a \$4,090.00 tratándose de la fracción IV.
 
 *Fracción reformada DOF 31-12-1998, 31-12-2000. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006,*
 
-09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-IV. Multa de \$2,290.00 a \$3,435.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
+IV. Multa de \$3,280.00 a \$4,910.00 a la señalada en la fracción V, por cada medio magnético que contenga información inexacta, incompleta o falsa.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-V. Multa de \$2,129.00 a \$3,548.00 a la señalada en la fracción VI.
-
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
-
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
-
-VI. Multa de \$2,129.00 a \$3,548.00, en el caso señalado en la fracción VII, por cada pedimento.
+V. Multa de \$3,050.00 a \$5,080.00 a la señalada en la fracción VI.
 
 *Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
+
+VI. Multa de \$3,050.00 a \$5,080.00, en el caso señalado en la fracción VII, por cada pedimento.
+
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en la moneda o monedas de que se trate a diez mil dólares de los Estados Unidos de América, a las infracciones establecidas en las fracciones VIII, XV y XVI.
 
 *Fracción reformada DOF 01-01-2002*
 
-VIII. Multa de \$40,972.00 a \$61,457.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta.
+VIII. Multa de \$58,610.00 a \$87,920.00, en el caso de la transmisión electrónica señalada en la fracción IX, por la omisión de cada pasajero, tripulante o medio de transporte que arribe a territorio nacional, a que se refiere el inciso a) y por la omisión relativa a la mercancía por cada medio de transporte a que se refiere el inciso b). La multa se reducirá en un 50%, en el caso de que la transmisión electrónica sea extemporánea, incompleta o contenga información incorrecta.
 
 Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
 
-10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-IX. Multa de \$114,499.00 a \$171,748.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
+IX. Multa de \$163,800.00 a \$245,700.00, en los casos señalados en la fracción X, por cada aeronave que arribe al territorio nacional.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-X. Multa de \$1,419.00 a \$2,129.00, en el caso señalado en la fracción XI, por cada pedimento.
-
-*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
-
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
-
-XI. Multa de \$4,258.00 a \$5,677.00 en caso de omisión y de \$2,129.00 a \$3,548.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
+X. Multa de \$2,030.00 a \$3,050.00, en el caso señalado en la fracción XI, por cada pedimento.
 
 *Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-XII. Multa de \$710.00 a \$1,419.00, en el caso señalado en la fracción XIII, por cada documento.
+XI. Multa de \$6,090.00 a \$8,120.00 en caso de omisión y de \$3,050.00 a \$5,080.00 por la presentación extemporánea, en el caso señalado en la fracción XII.
 
 *Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
+
+XII. Multa de \$1,020.00 a \$2,030.00, en el caso señalado en la fracción XIII, por cada documento.
+
+*Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
+
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a la señalada en la fracción XIV.
 
 *Fracción adicionada DOF 31-12-1998*
 
-XIV. Multa de \$10,243.00 a \$15,364.00, a la señalada en la fracción XVII por cada periodo de 15 días o fracción que transcurra desde la fecha en que debió presentar el aviso y hasta que el mismo se presente.
+XIV. Multa de \$14,650.00 a \$21,980.00, a la señalada en la fracción XVII por cada periodo de 15 días o fracción que transcurra desde la fecha en que debió presentar el aviso y hasta que el mismo se presente.
 
 *Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008,*
 
-12-05-2009, 01-07-2010, 03-08-2011
+12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 ##### ARTICULO 185-A.
 
@@ -4091,11 +4137,11 @@ Comete la infracción relacionada con la obligación de llevar los sistemas de c
 
 ##### ARTICULO 185-B.
 
-Se aplicará una multa de \$10,243.00 a \$20,486.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
+Se aplicará una multa de \$14,650.00 a \$29,310.00 a quienes cometan la infracción relacionada con la obligación de llevar los sistemas de control de inventarios prevista en el artículo 185-A de esta Ley.
 
 *Artículo adicionado DOF 31-12-2000. Multa actualizada DOF 01-03-2002. Reformado DOF 30-12-2002. Multa actualizada DOF 28-04-2003,*
 
-04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 ##### ARTICULO 186.
 
@@ -4173,83 +4219,83 @@ XXIII. Las personas que hubieran obtenido la autorización a que se refiere el a
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con el control, seguridad y manejo de las mercancías previstas en el artículo 186 de esta Ley:
 
-I. Multa de \$4,097.00 a \$5,634.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
+I. Multa de \$5,860.00 a \$8,060.00, a las señaladas en las fracciones I, II, IV, V, Xl, XXI y XXII.
 
 Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
 
-10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-II. Multa de \$1,145.00 a \$1,717.00, a la señalada en la fracción III.
+II. Multa de \$1,640.00 a \$2,460.00, a la señalada en la fracción III.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensatorias omitidas, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VI.
 
 *Fracción reformada DOF 31-12-1998*
 
-IV. Multa de \$11,450.00 a \$17,175.00 a las señaladas en las fracciones IX y X.
+IV. Multa de \$16,380.00 a \$24,570.00 a las señaladas en las fracciones IX y X.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-V. Multa de \$6,870.00 a \$9,160.00 a las señaladas en las fracciones Xll y Xlll.
+V. Multa de \$9,830.00 a \$13,100.00 a las señaladas en las fracciones Xll y Xlll.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-VI. Multa de \$40,972.00 a \$61,457.00, a la señalada en la fracción VIII.
+VI. Multa de \$58,610.00 a \$87,920.00, a la señalada en la fracción VIII.
 
-*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011*
+*Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011*
 
 VII. Clausura del establecimiento por una semana en la primera ocasión, por dos semanas en la segunda ocasión, por tres semanas en la tercera y siguientes ocasiones dentro de cada año de calendario, a la señalada en la fracción XV del artículo 186 de esta Ley.
 
-VIII. Multa de \$22,900.00 a \$45,800.00 a la señalada en la fracción XVl.
+VIII. Multa de \$32,760.00 a \$65,520.00 a la señalada en la fracción XVl.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 IX. Multa del 3% al 5% del importe total que no se hubiera transferido, a la señalada en la fracción XVIII.
 
 *Fracción adicionada DOF 31-12-1998*
 
-X. Multa de \$56,767.00 a \$78,054.00, a la señalada en la fracción XIX.
+X. Multa de \$81,210.00 a \$111,660.00, a la señalada en la fracción XIX.
 
 *Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-XI. Multa de \$710.00 a \$1,419.00, a la señalada en la fracción XVII.
+XI. Multa de \$1,020.00 a \$2,030.00, a la señalada en la fracción XVII.
 
 *Fracción adicionada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-XII. Multa de \$256,072.00 a \$409,716.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
+XII. Multa de \$366,340.00 a \$586,140.00, a la señalada en la fracción XX, por cada periodo de 20 días o fracción que transcurra desde la fecha en que se debió dar cumplimiento a la obligación y hasta que la misma se cumpla.
 
 *Fracción adicionada DOF 01-01-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006,*
 
-09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011
+09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 XIII. Multa equivalente del 80% al 100% de las contribuciones y cuotas compensatorias que se hubieran omitido, cuando no se haya cubierto lo que correspondía pagar o del 30% al 50% del valor comercial de las mercancías si están exentas o se trata de retorno al extranjero, a la señalada en la fracción VII. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
 *Fracción adicionada DOF 30-12-2002*
 
-XIV. Multa de \$40,972.00 a \$61,457.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
+XIV. Multa de \$58,610.00 a \$87,920.00, a la señalada en la fracción XIV. En el caso de reincidencia, la sanción consistirá en la suspensión provisional del recinto fiscalizado por un plazo de dos a treinta días.
 
 *Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008,*
 
-12-05-2009, 01-07-2010, 03-08-2011
+12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
-XV. Multa de \$512,145.00 a \$1,024,289.00 a la señalada en la fracción XXIII.
+XV. Multa de \$732,670.00 a \$1,465,350.00 a la señalada en la fracción XXIII.
 
 *Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008,*
 
-12-05-2009, 01-07-2010, 03-08-2011
+12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011
 
 Tratándose de los plazos de suspensión provisional a que se refieren las fracciones XIII y XIV de este artículo, el titular del recinto fiscalizado únicamente podrá concluir las operaciones que tuviera iniciadas a la fecha en que le sea notificada la orden de suspensión, sin que durante dicho plazo pueda iniciar nuevas operaciones.
 
@@ -4267,17 +4313,17 @@ II. Utilice una clave confidencial que haya sido revocada o cancelada.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones a que se refiere el artículo 188 de esta Ley:
 
-I. Multa de \$22,900.00 a \$34,350.00, a quien cometa la infracción señalada en la fracción I.
+I. Multa de \$32,760.00 a \$49,140.00, a quien cometa la infracción señalada en la fracción I.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-II. Multa de \$45,800.00 a \$68,699.00, a quien cometa la infracción señalada en la fracción II.
+II. Multa de \$65,520.00 a \$98,280.00, a quien cometa la infracción señalada en la fracción II.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
 ##### ARTICULO 190.
 
@@ -4297,29 +4343,29 @@ V. Falsifique o altere el contenido de algún gafete de identificación.
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones establecidas en el artículo 190 de esta Ley:
 
-I. Multa de \$11,450.00 a \$17,175.00, tratándose de las señaladas en las fracciones l y Il.
+I. Multa de \$16,380.00 a \$24,570.00, tratándose de las señaladas en las fracciones l y Il.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-II. Multa de \$22,900.00 a \$34,350.00, tratándose de la señalada en la fracción III.
-
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
-
-01-07-2010, 03-08-2011
-
-III. Multa de \$2,290.00 a \$3,435.00, tratándose de la señalada en la fracción IV.
+II. Multa de \$32,760.00 a \$49,140.00, tratándose de la señalada en la fracción III.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-IV. Multa de \$45,800.00 a \$68,699.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
+III. Multa de \$3,280.00 a \$4,910.00, tratándose de la señalada en la fracción IV.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
+
+IV. Multa de \$64,820.00 a \$98,280.00, tratándose de la señalada en la fracción V, independientemente de las sanciones a que haya lugar por la comisión de delitos.
+
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
+
+01-07-2010, 03-08-2011, 27-12-2011
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4337,23 +4383,23 @@ III. Introduzca al recinto fiscal vehículos que transporten mercancías cuyo pe
 
 Se aplicarán las siguientes sanciones a quien cometa las infracciones relacionadas con la seguridad o integridad de las instalaciones aduaneras previstas en el artículo 192 de esta Ley:
 
-I. Multa de \$6,870.00 a \$9,160.00, a la señalada en la fracción I.
+I. Multa de \$9,830.00 a \$13,100.00, a la señalada en la fracción I.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
 
-II. Multa de \$9,160.00 a \$11,450.00 a la señalada en la fracción II, así como reparación del daño causado.
-
-Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
-
-01-07-2010, 03-08-2011
-
-III. Multa de \$9,160.00 a \$11,450.00, si se trata de la señalada en la fracción III.
+II. Multa de \$13,100.00 a \$16,380.00, a la señalada en la fracción II, así como reparación del daño causado.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011
+01-07-2010, 03-08-2011, 27-12-2011
+
+III. Multa de \$13,100.00 a \$16,380.00, si se trata de la señalada en la fracción III.
+
+Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
+
+01-07-2010, 03-08-2011, 27-12-2011
 
 A los infractores que aporten a los fondos a que se refiere el artículo 202 de esta Ley, una cantidad equivalente a la multa que se les imponga en los términos de este artículo, se les tendrá por liberados de la obligación de pagar dicha multa.
 
@@ -4415,11 +4461,11 @@ Lo dispuesto en este artículo no será aplicable cuando se den los supuestos de
 
 ##### ARTICULO 200.
 
-Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$34,350.00 a \$45,800.00.
+Cuando el monto de las multas que establece esta Ley esté relacionado con el de los impuestos al comercio exterior omitidos, con el valor en aduana de las mercancías y éstos no pueden determinarse, se aplicará a los infractores una multa de \$49,140.00 a \$65,520.00.
 
 Multa del artículo actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010,
 
-03-08-2011
+03-08-2011, 27-12-2011
 
 ##### ARTICULO 201.
 
@@ -4953,7 +4999,7 @@ Atentamente,
 
 México, D.F., a 24 de junio de 2010.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
 
-### ANEXOS Glosario, 2, 4, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 21, 23, 24, 25, 26, 28 y 29 de las Reglas de Carácter General en Materia de Comercio Exterior para 2011, publicadas el 29 de julio de 2011..
+### ANEXOS Glosario, 2, 4, 7, 8, 9, 10, 11, 12, 14, 15, 16, 17, 19, 21, 23, 24, 25, 26, 28 y 29 de las Reglas de Carácter General en Materia de Comercio Exterior para 2011, publicadas el 29 de julio de 2011.
 
 *Publicados en el Diario Oficial de la Federación el 3 de agosto de 2011*
 
@@ -4966,3 +5012,61 @@ Multas y cantidades actualizadas que establece la Ley Aduanera, vigentes a parti
 Atentamente
 
 México, D.F., a 25 de julio de 2011.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### QUINTA Resolución de Modificaciones a las Reglas de Carácter General en Materia de Comercio Exterior para 2011 y sus anexos 1 y 2.
+
+*Publicada en el Diario Oficial de la Federación el 27 de diciembre de 2011*
+
+**Artículo transitorio**
+
+**Unico.** La presente Resolución entrará en vigor el 1 de enero de 2012.
+
+Atentamente,
+
+México, D.F., a 20 de diciembre de 2011.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+ANEXO 2 DE LAS REGLAS DE CARACTER GENERAL EN MATERIA DE COMERCIO EXTERIOR PARA 2011
+
+Multas y cantidades actualizadas que establece la Ley Aduanera y su Reglamento, vigentes a partir del 1 de enero de 2012
+
+> Nota: Se actualizan las multas y cantidades que establecen los artículos 16, fracción II; 16-A último párrafo; 16-B último párrafo; 160, fracción IX cuarto párrafo; 164, fracción VII; 165, fracciones II inciso a) y VII inciso a); 173, fracciones I inciso a), V inciso a) y VI segundo párrafo; 178, fracción II; 183, fracciones II primer párrafo y V; 185, fracciones I, II primer párrafo, III, IV, V, VI, VIII, IX, X, XI, XII y XIV; 185-B; 187, fracciones I, II, IV, V, VI, VIII, X, XI, XII, XIV y XV; 189, fracciones I y II; 191, fracciones I, II, III y IV; 193, fracciones I, II y III; y 200, vigentes a partir del 1 de enero de 2012.
+
+Atentamente,
+
+México, D.F., a 20 de diciembre de 2011.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 152 de la Ley Aduanera.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2012*
+
+**Artículo Único.** Se reforman el actual segundo párrafo, para quedar como cuarto párrafo y el actual cuarto párrafo, para quedar como séptimo; se adicionan los párrafos segundo, tercero y quinto, pasando los actuales tercero, quinto, sexto y séptimo párrafos a ser sexto, octavo, noveno y décimo al artículo 152 de la Ley Aduanera, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los despachos, las operaciones y los procedimientos en trámite serán concluidos conforme a las disposiciones vigentes al momento de su iniciación.
+
+México, D.F., a 15 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciocho de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEXTO.** Se reforman los artículos 37, segundo párrafo; 61, fracciones XIV y XVI; 89, quinto párrafo; 100, fracción III, tercer párrafo; 105; 108, primer, tercer y quinto párrafos; 109, primer párrafo; 111, tercer párrafo; 112, primer y segundo párrafos; 116, fracción IV y tercer párrafo; 120, fracción IV; 137, primer párrafo; 137 bis 3, último párrafo; 144, fracción XXIII; 145, último párrafo; 147, último párrafo; 151, penúltimo párrafo; 162, fracción II; 171, fracción IV; y 176, fracción III, de la Ley Aduanera, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
