@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2008-12-31
+last_reform_dof: 2012-04-09
 articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
-archived: https://web.archive.org/web/20110303220341/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH.doc
-source_sha256: d2b14c8e94056f292820ef636fc08a975be41f89451458c917364424484a7631
-retrieved: 2011-03-03
+archived: https://web.archive.org/web/20130626050746/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH.doc
+source_sha256: f54b4b3fb55671379a4c320fb2643ecf8a71bfa20c1eb76a64e45c1f6060287b
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 31-12-2008
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -59,6 +59,10 @@ II. Adecuaciones presupuestarias: las modificaciones a las estructuras funcional
 
 III. Ahorro presupuestario: los remanentes de recursos del presupuesto modificado una vez que se hayan cumplido las metas establecidas;
 
+III Bis. Anexos Transversales: anexos del Presupuesto donde concurren Programas Presupuestarios, componentes de éstos y/o Unidades Responsables, cuyos recursos son destinados a obras, acciones y servicios vinculados con el desarrollo de los siguientes sectores: Igualdad entre Mujeres y Hombres; Desarrollo Integral de los Pueblos y Comunidades Indígenas; Desarrollo de los Jóvenes; Programa Especial Concurrente para el Desarrollo Rural Sustentable; Programa de Ciencia, Tecnología e Innovación; Estrategia Nacional para la Transición Energética y el Aprovechamiento Sustentable de la Energía; Atención a Grupos Vulnerables; y los Recursos para la Mitigación de los efectos del Cambio Climático;
+
+*Fracción adicionada DOF 19-01-2012*
+
 IV. Auditoría: la Auditoría Superior de la Federación;
 
 V. Clasificador por objeto del gasto: el instrumento que permite registrar de manera ordenada, sistemática y homogénea las compras, los pagos y las erogaciones autorizados en capítulos, conceptos y partidas con base en la clasificación económica del gasto. Este clasificador permite formular y aprobar el proyecto de Presupuesto de Egresos desde la perspectiva económica y dar seguimiento a su ejercicio;
@@ -67,7 +71,9 @@ VI. Cuenta Pública: la Cuenta de la Hacienda Pública Federal;
 
 VII. Déficit presupuestario: el financiamiento que cubre la diferencia entre los montos previstos en la Ley de Ingresos y el Presupuesto de Egresos y aquélla entre los ingresos y los gastos en los presupuestos de las entidades;
 
-VIII. Dependencias: las Secretarías de Estado y los Departamentos Administrativos, incluyendo a sus respectivos órganos administrativos desconcentrados, así como la Consejería Jurídica del Ejecutivo Federal, conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Federal. Asimismo, aquellos ejecutores de gasto a quienes se les otorga un tratamiento equivalente en los términos del artículo 4 de esta Ley;
+VIII. Dependencias: las Secretarías de Estado, incluyendo a sus respectivos órganos administrativos desconcentrados, así como la Consejería Jurídica del Ejecutivo Federal, conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Federal. Asimismo, aquellos ejecutores de gasto a quienes se les otorga un tratamiento equivalente en los términos del artículo 4 de esta Ley;
+
+*Fracción reformada DOF 09-04-2012*
 
 IX. Dependencias coordinadoras de sector: las dependencias que designe el Ejecutivo Federal en los términos de la Ley Orgánica de la Administración Pública Federal, para orientar y coordinar la planeación, programación, presupuestación, ejercicio y evaluación del gasto de las entidades que queden ubicadas en el sector bajo su coordinación;
 
@@ -519,6 +525,10 @@ Los calendarios de presupuesto deberán comunicarse por la Secretaría a las dep
 
 Los calendarios a que se refiere el párrafo anterior deberán ser en términos mensuales.
 
+La Secretaría deberá elaborar los calendarios de presupuesto, en términos mensuales, de los Anexos Transversales a que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t) y u) de esta Ley y deberá publicarlos en el Diario Oficial de la Federación a más tardar 15 días hábiles posteriores a la publicación del Presupuesto en el propio Diario Oficial de la Federación.
+
+*Párrafo adicionado DOF 19-01-2012*
+
 También se publicará en el Diario Oficial de la Federación el calendario mensual de ingresos derivado de la Ley de Ingresos de la Federación, 15 días hábiles después de la publicación de dicha Ley.
 
 La Secretaría cumplirá estrictamente los calendarios de presupuesto autorizados a las dependencias en los términos de las disposiciones aplicables e informará al respecto en los informes trimestrales, por dependencia o entidad, por unidad responsable y por programa.
@@ -585,9 +595,17 @@ La Secretaría determinará el cálculo del aprovechamiento con base en las disp
 
 Los anteproyectos deberán sujetarse a la estructura programática aprobada por la Secretaría, la cual contendrá como mínimo:
 
-I. Las categorías, que comprenderán la función, la subfunción, el programa, la actividad institucional, el proyecto y la entidad federativa, y
+I. Las categorías, que comprenderán la función, la subfunción, el programa, la actividad institucional, el proyecto y la entidad federativa;
 
-II. Los elementos, que comprenderán la misión, los objetivos, las metas con base en indicadores de desempeño y la unidad responsable, en congruencia con el Plan Nacional de Desarrollo y con los programas sectoriales.
+*Fracción reformada DOF 19-01-2012*
+
+II. Los elementos, que comprenderán la misión, los objetivos, las metas con base en indicadores de desempeño y la unidad responsable, en congruencia con el Plan Nacional de Desarrollo y con los programas sectoriales, y
+
+*Fracción reformada DOF 19-01-2012*
+
+III. Las acciones que promuevan la igualdad entre mujeres y hombres, la erradicación de la violencia de género y cualquier forma de discriminación de género.
+
+*Fracción adicionada DOF 19-01-2012*
 
 La estructura programática facilitará la vinculación de la programación de los ejecutores con el Plan Nacional de Desarrollo y los programas, y deberá incluir indicadores de desempeño con sus correspondientes metas anuales. Deberán diferenciarse los indicadores y metas de la dependencia o entidad de los indicadores y metas de sus unidades responsables. Dichos indicadores de desempeño corresponderán a un índice, medida, cociente o fórmula que permita establecer un parámetro de medición de lo que se pretende lograr en un año expresado en términos de cobertura, eficiencia, impacto económico y social, calidad y equidad. Estos indicadores serán la base para el funcionamiento del Sistema de Evaluación del Desempeño.
 
@@ -605,9 +623,17 @@ II. La funcional y programática, la cual agrupa a las previsiones de gasto con 
 
 Asimismo se incluirá en el proyecto de Presupuesto de Egresos una clasificación que presente los distintos programas con su respectiva asignación, que conformará el gasto programático, así como el gasto que se considerará gasto no programático, los cuales sumarán el gasto neto total;
 
-III. La económica, la cual agrupa a las previsiones de gasto en función de su naturaleza económica y objeto, en erogaciones corrientes, inversión física, inversión financiera, otras erogaciones de capital, subsidios, transferencias, ayudas, participaciones y aportaciones federales, y
+III. La económica, la cual agrupa a las previsiones de gasto en función de su naturaleza económica y objeto, en erogaciones corrientes, inversión física, inversión financiera, otras erogaciones de capital, subsidios, transferencias, ayudas, participaciones y aportaciones federales;
 
-IV. La geográfica, que agrupa a las previsiones de gasto con base en su destino geográfico, en términos de entidades federativas y en su caso municipios y regiones.
+*Fracción reformada DOF 19-01-2012*
+
+IV. La geográfica, que agrupa a las previsiones de gasto con base en su destino geográfico, en términos de entidades federativas y en su caso municipios y regiones, y
+
+*Fracción reformada DOF 19-01-2012*
+
+V. La de género, la cual agrupa las previsiones de gasto con base en su destino por género, diferenciando entre mujeres y hombres.
+
+*Fracción adicionada DOF 19-01-2012*
 
 #### Artículo 29.
 
@@ -847,19 +873,61 @@ l) Un apartado que contenga las principales variaciones que se proponen con resp
 
 m) La información que permita distinguir el gasto regular de operación; el gasto adicional que se propone, y las propuestas de ajustes al gasto;
 
-n) El destino que corresponda a los ingresos provenientes del aprovechamiento por rendimientos excedentes de Petróleos Mexicanos y organismos subsidiarios o de la contribución que por el concepto equivalente, en su caso, se prevea en la legislación fiscal, el cual corresponderá a las entidades federativas para gasto en programas y proyectos de inversión en infraestructura y equipamiento, conforme a la estructura porcentual que se derive de la distribución del Fondo General de Participaciones reportado en la Cuenta Pública más reciente, y
+n) El destino que corresponda a los ingresos provenientes del aprovechamiento por rendimientos excedentes de Petróleos Mexicanos y organismos subsidiarios o de la contribución que por el concepto equivalente, en su caso, se prevea en la legislación fiscal, el cual corresponderá a las entidades federativas para gasto en programas y proyectos de inversión en infraestructura y equipamiento, conforme a la estructura porcentual que se derive de la distribución del Fondo General de Participaciones reportado en la Cuenta Pública más reciente;
 
-ñ) Un capítulo específico que incorpore las erogaciones plurianuales para proyectos de inversión en infraestructura, aprobadas en términos del artículo 74, fracción IV, de la Constitución Política de los Estados Unidos Mexicanos, y
+*Inciso reformado DOF 19-01-2012*
 
-*Inciso derogado DOF 27-12-2006. Adicionado DOF 01-10-2007*
+ñ) Un capítulo específico que incorpore las erogaciones plurianuales para proyectos de inversión en infraestructura, aprobadas en términos del artículo 74, fracción IV, de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Inciso derogado DOF 27-12-2006. Adicionado DOF 01-10-2007. Reformado DOF 19-01-2012*
+
+o) Las previsiones de gasto que correspondan a las erogaciones para la Igualdad entre Mujeres y Hombres;
+
+*Inciso adicionado DOF 19-01-2012*
+
+p) Las previsiones de gasto que correspondan a las erogaciones para el Desarrollo de los Jóvenes;
+
+*Inciso adicionado DOF 19-01-2012*
+
+q) Las previsiones de gasto que correspondan al Programa Especial Concurrente para el Desarrollo Rural Sustentable, conforme a lo previsto en los artículos 16 y 69 de la Ley de Desarrollo Rural Sustentable;
+
+*Inciso adicionado DOF 19-01-2012*
+
+r) Las previsiones de gasto que correspondan al Programa de Ciencia, Tecnología e Innovación, conforme a lo previsto en el artículo 22 de la Ley de Ciencia y Tecnología;
+
+*Inciso adicionado DOF 19-01-2012*
+
+s) Las previsiones de gasto que correspondan a la Estrategia Nacional para la Transición Energética y el Aprovechamiento Sustentable de la Energía, a que se refiere el artículo 25 de la Ley para el Aprovechamiento de Energías Renovables y el Financiamiento de la Transición Energética;
+
+*Inciso adicionado DOF 19-01-2012*
+
+t) Las previsiones de gasto que correspondan para la Atención a Grupos Vulnerables, y
+
+*Inciso adicionado DOF 19-01-2012*
+
+u) Las previsiones de gasto que correspondan a la Mitigación de los efectos del Cambio Climático.
+
+*Inciso adicionado DOF 19-01-2012*
 
 III. Los anexos informativos, los cuales contendrán:
 
 a) La metodología empleada para determinar la estacionalidad y el volumen de la recaudación por tipo de ingreso, así como la utilizada para calendarizar el gasto según su clasificación económica;
 
-b) La distribución del presupuesto de las dependencias y entidades por unidad responsable y al nivel de desagregación de capítulo y concepto de gasto, y
+b) La distribución del presupuesto de las dependencias y entidades por unidad responsable y al nivel de desagregación de capítulo y concepto de gasto;
 
-c) La demás información que contribuya a la comprensión de los proyectos a que se refiere este artículo así como la que solicite la Cámara de Diputados a través de la Comisión de Presupuesto y Cuenta Pública y, en su caso, el Centro de Estudios de las Finanzas Públicas.
+*Inciso reformado DOF 19-01-2012*
+
+c) La metodología, factores, variables y fórmulas utilizadas para la elaboración de los Anexos Transversales a los que se refieren los incisos j), o), p), q), r), s), t) y u) de la fracción anterior, estableciendo con claridad los porcentajes o cuotas que del presupuesto de los Programas Presupuestarios y/o de las Unidades Responsables son considerados para la integración de dichos Anexos. En caso de que existan modificaciones en la metodología con respecto a la utilizada en el ejercicio fiscal anterior, se deberá incluir un apartado donde se explique y justifique plenamente el motivo de dichas modificaciones, y
+
+*Inciso adicionado DOF 19-01-2012*
+
+d) La demás información que contribuya a la comprensión de los proyectos a que se refiere este artículo así como la que solicite la Cámara de Diputados a través de la Comisión de Presupuesto y Cuenta Pública y, en su caso, el Centro de Estudios de las Finanzas Públicas.
+
+*Inciso recorrido DOF 19-01-2012*
+
+Las previsiones de gasto a las que se refieren los incisos j), o), r) y t) de la fracción II del presente artículo, en congruencia con los ingresos previstos en la iniciativa de Ley de Ingresos deberán contar, al menos, con la misma proporción del gasto programable con las que fueron aprobadas en el ejercicio fiscal inmediato anterior, siempre y cuando se hubiere cumplido con los objetivos y metas que para tal efecto se hayan definido en el Sistema de Evaluación del Desempeño para el Presupuesto de dicho ejercicio fiscal.
+
+*Párrafo adicionado DOF 19-01-2012*
 
 ### CAPÍTULO III · De la Aprobación y los mecanismos de comunicación y coordinación entre Poderes
 
@@ -1152,6 +1220,10 @@ El Reglamento establecerá las adecuaciones presupuestarias externas de las depe
 Las adecuaciones presupuestarias internas serán autorizadas por las propias dependencias y entidades informando al respecto a la Secretaría, en los términos de lo dispuesto en el Reglamento.
 
 Cuando las adecuaciones presupuestarias representen en su conjunto o por una sola vez una variación mayor al 5 por ciento del presupuesto total del ramo de que se trate o del presupuesto de una entidad, la Secretaría deberá reportarlo en los informes trimestrales. Con base en esta información, la Comisión de Presupuesto y Cuenta Pública podrá emitir opinión sobre dichas adecuaciones.
+
+No se podrán realizar reducciones a los programas presupuestarios ni a las inversiones dirigidas a la atención de la Igualdad entre Mujeres y Hombres, al Programa de Ciencia, Tecnología e Innovación; las erogaciones correspondientes al Desarrollo Integral de los Pueblos Indígenas y Comunidades Indígenas y la Atención a Grupos Vulnerables, salvo en los supuestos establecidos en la presente Ley y con la opinión de la Cámara de Diputados.
+
+*Párrafo adicionado DOF 19-01-2012*
 
 #### Artículo 59.
 
@@ -1519,6 +1591,10 @@ I. Los recursos federales que ejerzan las entidades federativas, los municipios,
 
 II. Las entidades federativas enviarán al Ejecutivo Federal, de conformidad con los lineamientos y mediante el sistema de información establecido para tal fin por la Secretaría, informes sobre el ejercicio, destino y los resultados obtenidos, respecto de los recursos federales que les sean transferidos.
 
+Los informes a los que se refiere esta fracción deberán incluir información sobre la incidencia del ejercicio de los recursos de los Fondos de Aportaciones Federales a que se refiere el Capítulo V de la Ley de Coordinación Fiscal, de manera diferenciada entre mujeres y hombres.
+
+*Párrafo adicionado DOF 19-01-2012*
+
 Para los efectos de esta fracción, las entidades federativas y, por conducto de éstas, los municipios y las demarcaciones territoriales del Distrito Federal, remitirán al Ejecutivo Federal la información consolidada a más tardar a los 20 días naturales posteriores a la terminación de cada trimestre del ejercicio fiscal.
 
 La Secretaría incluirá los reportes señalados en esta fracción, por entidad federativa, en los informes trimestrales; asimismo, pondrá dicha información a disposición para consulta en su página electrónica de Internet, la cual deberá actualizar a más tardar en la fecha en que el Ejecutivo Federal entregue los citados informes.
@@ -1699,6 +1775,10 @@ Asimismo, deberán reportarse los juicios ganados y perdidos por el Servicio de 
 
 iii) La evolución del gasto público, incluyendo el gasto programable y no programable; su ejecución conforme a las clasificaciones a que se refiere el artículo 28 de esta Ley, los principales resultados de los programas y proyectos, y las disponibilidades de recursos en fondos y fideicomisos;
 
+iv) La evolución del gasto público previsto en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t) y u) de esta Ley.
+
+*Subinciso adicionado DOF 19-01-2012*
+
 c) Un informe que contenga la evolución detallada de la deuda pública en el trimestre, incluyendo los montos de endeudamiento interno neto, el canje o refinanciamiento de obligaciones del Erario Federal, en los términos de la Ley General de Deuda Pública, y el costo total de las emisiones de deuda pública interna y externa.
 
 La información sobre el costo total de las emisiones de deuda interna y externa deberá identificar por separado el pago de las comisiones y gastos inherentes a la emisión, de los del pago a efectuar por intereses. Estos deberán diferenciarse de la tasa de interés que se pagará por los empréstitos y bonos colocados. Asimismo, deberá informar sobre la tasa de interés o rendimiento que pagará cada emisión, de las comisiones, el plazo, y el monto de la emisión, presentando un perfil de vencimientos para la deuda pública interna y externa, así como la evolución de las garantías otorgadas por el Gobierno Federal.
@@ -1732,6 +1812,10 @@ Asimismo la Secretaría informará a la Cámara de Diputados, por conducto de la
 La Secretaría presentará al Congreso de la Unión los datos estadísticos y la información que tenga disponibles, incluyendo los rubros de información a que se refiere la fracción anterior, que puedan contribuir a una mejor comprensión de la evolución de la recaudación, el endeudamiento, y del gasto público, que los legisladores soliciten por conducto de las Comisiones competentes, así como la que le solicite el Centro de Estudios de las Finanzas Públicas. La Secretaría proporcionará dicha información en un plazo no mayor de 20 días naturales, a partir de la solicitud.
 
 La información que la Secretaría proporcione al Congreso de la Unión deberá ser completa y oportuna. En caso de incumplimiento procederán las responsabilidades que correspondan.
+
+La Cuenta Pública deberá contener los resultados del ejercicio del Presupuesto establecido en los Anexos Transversales a los que se refiere el artículo 41, fracción II, incisos j), o), p), q), r), s), t) y u) de esta Ley, en los mismos términos y el mismo grado de desagregación en los que se presente la evolución del gasto público al que hace referencia el sub inciso iv), inciso b), fracción I del presente artículo.
+
+*Párrafo adicionado DOF 19-01-2012*
 
 #### Artículo 108.
 
@@ -1785,7 +1869,9 @@ III. Las evaluaciones podrán efectuarse respecto de las políticas públicas, l
 
 IV. Establecerán programas anuales de evaluaciones;
 
-V. Las evaluaciones, en la medida de lo posible, deberán incluir información desagregada por sexo relacionada con las beneficiarias y beneficiarios de los programas. Asimismo, en los casos que sea posible, las dependencias y entidades deberán presentar resultados con base en indicadores, desagregados por sexo, a fin de que se pueda medir el impacto y la incidencia de los programas de manera diferenciada entre mujeres y hombres, y
+V. Las evaluaciones deberán incluir información desagregada por sexo relacionada con las beneficiarias y beneficiarios de los programas. Asimismo, las dependencias y entidades deberán presentar resultados con base en indicadores, desagregados por sexo, a fin de que se pueda medir el impacto y la incidencia de los programas de manera diferenciada entre mujeres y hombres, y
+
+*Fracción reformada DOF 19-01-2012*
 
 VI. Deberán dar seguimiento a la atención de las recomendaciones que se emitan derivado de las evaluaciones correspondientes.
 
@@ -1798,6 +1884,10 @@ La Secretaría y la Función Pública, en el ámbito de sus respectivas competen
 Dicho sistema de evaluación del desempeño a que se refiere el párrafo anterior del presente artículo será obligatorio para los ejecutores de gasto. Dicho sistema incorporará indicadores para evaluar los resultados presentados en los informes bimestrales, desglosados por mes, enfatizando en la calidad de los bienes y servicios públicos, la satisfacción del ciudadano y el cumplimiento de los criterios establecidos en el párrafo segundo del artículo 1 de esta Ley. La Secretaría y la Función Pública emitirán las disposiciones para la aplicación y evaluación de los referidos indicadores en las dependencias y entidades; los Poderes Legislativo y Judicial y los entes autónomos emitirán sus respectivas disposiciones por conducto de sus unidades de administración.
 
 Los indicadores del sistema de evaluación del desempeño deberán formar parte del Presupuesto de Egresos e incorporar sus resultados en la Cuenta Pública, explicando en forma detallada las causas de las variaciones y su correspondiente efecto económico.
+
+El sistema de evaluación del desempeño deberá incorporar indicadores específicos que permitan evaluar la incidencia de los programas presupuestarios en la igualdad entre mujeres y hombres, la erradicación de la violencia de género y de cualquier forma de discriminación de género.
+
+*Párrafo adicionado DOF 19-01-2012*
 
 Los resultados a los que se refiere este artículo deberán ser considerados para efectos de la programación, presupuestación y ejercicio de los recursos.
 
@@ -2046,3 +2136,41 @@ SEGUNDO A DÉCIMO PRIMERO.- ……….
 México, D.F., a 11 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Manuel Portilla Dieguez, Secretario.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de diciembre de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a los artículos 2, 23, 27, 28, 41, 58, 85, 107 y 111; y se reforma el artículo 110, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2012*
+
+**Artículo Único.-** Se adicionan una fracción III Bis al artículo 2; un párrafo sexto al artículo 23, recorriéndose en su orden los actuales párrafos sexto a noveno, pasando a ser séptimo a décimo respectivamente; una fracción III al artículo 27; una fracción V al artículo 28; los incisos o), p), q), r), s), t) y u) a la fracción II; un inciso c) a la fracción III, recorriéndose en su orden el actual inciso c), pasando a ser el inciso d); un último párrafo al artículo 41; un quinto párrafo al artículo 58; un segundo párrafo a la fracción II, recorriéndose en su orden los actuales párrafos segundo, tercero y cuarto, pasando a ser tercero a quinto, del artículo 85; un sub inciso iv) al inciso b) de la fracción I; un quinto párrafo al artículo 107, recorriéndose en su orden el actual párrafo quinto, pasando a ser el sexto; un cuarto párrafo al artículo 111, recorriéndose en su orden el actual párrafo cuarto pasando a ser el quinto, y se reforma la fracción V del artículo 110, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente a aquél en el que se publique en el Diario Oficial de la Federación.
+
+**Segundo.-** La Secretaría, dentro de los tres meses siguientes a la entrada en vigor del presente Decreto, enviará a la Cámara de Diputados la metodología, factores, variables y fórmulas utilizados para la elaboración de cada uno de los Anexos Transversales, informando sobre los porcentajes o cuotas que del presupuesto de los Programas Presupuestarios y/o de las Unidades Responsables son considerados para la integración de dichos Anexos.
+
+La Comisión de Presupuesto y Cuenta Pública, en coordinación con las comisiones ordinarias correspondientes, contará con 30 días hábiles siguientes a la entrega de la información a la que se refiere el párrafo anterior, para remitir a la Secretaria las opiniones y comentarios para que sean considerados en la integración del Proyecto de Presupuesto para el ejercicio fiscal siguiente.
+
+México, D. F., a 6 de diciembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUADRÁGESIMO PRIMERO.** Se reforma el artículo 2, fracción VIII, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
