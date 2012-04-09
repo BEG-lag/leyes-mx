@@ -3,12 +3,12 @@ title: Ley de Planeación
 abbreviation: LPlan
 slug: lplan
 published_dof: 1983-01-05
-last_reform_dof: 2011-06-20
+last_reform_dof: 2012-04-09
 articles: 45
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc
-archived: https://web.archive.org/web/20110911072047/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59.doc
-source_sha256: bfc6cca059c3d8b11b85f613d41a94fdf1575e7b2946c2d2630646b747033049
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626060317/http://www.diputados.gob.mx/LeyesBiblio/doc/59.doc
+source_sha256: 55571abb99d1cc49eac35a06c47136e48e0b87db233d22beb3d8fc3f43956ea5
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1983
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-06-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,19 +65,25 @@ III.- La igualdad de derechos entre mujeres y hombres, la atención de las neces
 
 *Fracción reformada DOF 23-05-2002, 20-06-2011*
 
-IV.- El respeto irrestricto de las garantías individuales, y de las libertades y derechos sociales y políticos;
+IV.- El respeto irrestricto de las garantías individuales, y de las libertades y derechos sociales, políticos y culturales;
+
+*Fracción reformada DOF 27-01-2012*
 
 V.- El fortalecimiento del pacto federal y del Municipio libre, para lograr un desarrollo equilibrado del país, promoviendo la descentralización de la vida nacional;
 
 *Fracción reformada DOF 20-06-2011*
 
-VI.- El equilibrio de los factores de la producción, que proteja y promueva el empleo; en un marco de estabilidad económica y social, y
+VI.- El equilibrio de los factores de la producción, que proteja y promueva el empleo; en un marco de estabilidad económica y social;
 
-*Fracción reformada DOF 20-06-2011*
+*Fracción reformada DOF 20-06-2011, 27-01-2012*
 
-VII.- La perspectiva de género, para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo.
+VII.- La perspectiva de género, para garantizar la igualdad de oportunidades entre mujeres y hombres, y promover el adelanto de las mujeres mediante el acceso equitativo a los bienes, recursos y beneficios del desarrollo, y
 
-*Fracción adicionada DOF 20-06-2011*
+*Fracción adicionada DOF 20-06-2011. Reformada DOF 27-01-2012*
+
+VIII.- La factibilidad cultural de las políticas públicas nacionales.
+
+*Fracción adicionada DOF 27-01-2012*
 
 ### Artículo 3o.
 
@@ -85,7 +91,9 @@ Para los efectos de esta Ley se entiende por planeación nacional de desarrollo 
 
 *Párrafo reformado DOF 23-05-2002*
 
-Mediante la planeación se fijarán objetivos, metas, estrategias y prioridades; se asignarán recursos, responsabilidades y tiempos de ejecución, se coordinarán acciones y se evaluarán resultados.
+Mediante la planeación se fijarán objetivos, metas, estrategias y prioridades, así como criterios basados en estudios de factibilidad cultural; se asignarán recursos, responsabilidades y tiempos de ejecución, se coordinarán acciones y se evaluarán resultados.
+
+*Párrafo reformado DOF 27-01-2012*
 
 ### Artículo 4o.
 
@@ -105,7 +113,9 @@ En el mes de marzo de cada año, el Ejecutivo remitirá a la Comisión Permanent
 
 *Párrafo reformado DOF 13-06-2003*
 
-El contenido de las Cuentas anuales de la Hacienda Pública Federal y del Departamento del Distrito Federal deberá relacionarse, en lo conducente, con la información a que aluden los dos párrafos que anteceden, a fin de permitir a la Cámara de Diputados el análisis de las cuentas, con relación a los objetivos y prioridades de la Planeación Nacional referentes a las materias objeto de dichos documentos.
+El contenido de las Cuentas Anuales de la Hacienda Pública Federal y del Gobierno Distrito Federal deberá relacionarse, en lo conducente, con la información a que aluden los dos párrafos que anteceden, a fin de permitir a la Cámara de Diputados el análisis de las cuentas, con relación a los objetivos y prioridades de la Planeación Nacional referentes a las materias objeto de dichos documentos.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### Artículo 7o.
 
@@ -113,13 +123,13 @@ El Presidente de la República, al enviar a la Cámara de Diputados las iniciati
 
 ### Artículo 8o.
 
-Los Secretarios de Estado y los Jefes de los Departamentos Administrativos, al dar cuenta anualmente al Congreso de la Unión del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en la planeación nacional que, por razón de su competencia, les correspondan y de los resultados de las acciones previstas.
+Los Secretarios de Estado al dar cuenta anualmente al Congreso de la Unión del estado que guardan sus respectivos ramos, informarán del avance y grado de cumplimiento de los objetivos y prioridades fijados en la planeación nacional que, por razón de su competencia, les correspondan y de los resultados de las acciones previstas.
 
-*Párrafo reformado DOF 23-05-2002*
+*Párrafo reformado DOF 23-05-2002, 09-04-2012*
 
-Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social y ambiental, en función de dichos objetivos y prioridades, precisando el impacto específico y diferencial que generen en mujeres y hombres.
+Informarán también sobre el desarrollo y los resultados de la aplicación de los instrumentos de política económica, social, ambiental y cultural en función de dichos objetivos y prioridades, precisando el impacto específico y diferencial que generen en mujeres y hombres.
 
-*Párrafo adicionado DOF 23-05-2002. Reformado DOF 20-06-2011*
+*Párrafo adicionado DOF 23-05-2002. Reformado DOF 20-06-2011, 27-01-2012*
 
 En su caso, explicarán las desviaciones ocurridas y las medidas que se adopten para corregirlas.
 
@@ -131,7 +141,9 @@ Las dependencias de la administración pública centralizada deberán planear y 
 
 *Párrafo reformado DOF 23-05-2002, 20-06-2011*
 
-Lo dispuesto en el párrafo anterior será aplicable a las entidades de la administración pública paraestatal. A este efecto, los titulares de las Secretarías de Estado y Departamentos Administrativos, proveerán lo conducente en el ejercicio de las atribuciones que como coordinadores de sector les confiere la ley.
+Lo dispuesto en el párrafo anterior será aplicable a las entidades de la administración pública paraestatal. A este efecto, los titulares de las Secretarías de Estado proveerán lo conducente en el ejercicio de las atribuciones que como coordinadores de sector les confiere la ley.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El Ejecutivo Federal establecerá un Sistema de Evaluación y Compensación por el Desempeño para medir los avances de las dependencias de la Administración Pública Federal centralizada en el logro de los objetivos y metas del Plan y de los programas sectoriales que se hayan comprometido a alcanzar anualmente y para compensar y estimular el buen desempeño de las unidades administrativas y de los servidores públicos.
 
@@ -143,7 +155,9 @@ Los proyectos de iniciativas de leyes y los reglamentos, decretos y acuerdos que
 
 ### Artículo 11.
 
-En caso de duda sobre la interpretación de las disposiciones de esta Ley, se estará a lo que resuelva, para efectos administrativos, el Ejecutivo Federal, por conducto de la Secretaría de Programación y Presupuesto.
+En caso de duda sobre la interpretación de las disposiciones de esta Ley, se estará a lo que resuelva para afectos administrativos, el Ejecutivo Federal, por conducto de la Secretaría de Hacienda y Crédito Público.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## CAPITULO SEGUNDO · Sistema Nacional de Planeación Democrática
 
@@ -257,7 +271,9 @@ La Secretaría de la Contraloría de la Federación deberá aportar elementos de
 
 ### Artículo 19.
 
-El Presidente de la República podrá establecer comisiones intersecretariales para la atención de actividades de la planeación nacional que deban desarrollar conjuntamente varias Secretarías de Estado o Departamentos Administrativos.
+El Presidente de la República podrá establecer comisiones intersecretariales para la atención de actividades de la planeación nacional que deban desarrollar conjuntamente varias Secretarías de Estado.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Estas comisiones podrán, a su vez, contar con subcomisiones para la elaboración de programas especiales que el mismo Presidente determine.
 
@@ -291,9 +307,9 @@ En los asuntos relacionados con el ámbito indígena, el Ejecutivo Federal consu
 
 El Plan Nacional de Desarrollo deberá elaborarse, aprobarse y publicarse dentro de un plazo de seis meses contados a partir de la fecha en que toma posesión el Presidente de la República, y su vigencia no excederá del período constitucional que le corresponda, aunque podrá contener consideraciones y proyecciones de más largo plazo.
 
-El Plan Nacional de Desarrollo precisará los objetivos nacionales, estrategia y prioridades del desarrollo integral y sustentable del país contendrá previsiones sobre los recursos que serán asignados a tales fines; determinará los instrumentos y responsables de su ejecución, establecerá los lineamientos de política de carácter global, sectorial y regional; sus previsiones se referirán al conjunto de la actividad económica y social, tomando siempre en cuenta las variables ambientales que se relacionen a éstas y regirá el contenido de los programas que se generen en el sistema nacional de planeación democrática.
+El Plan Nacional de Desarrollo precisará los objetivos nacionales, estrategia y prioridades del desarrollo integral y sustentable del país, contendrá previsiones sobre los recursos que serán asignados a tales fines; determinará los instrumentos y responsables de su ejecución, establecerá los lineamientos de política de carácter global, sectorial y regional; sus previsiones se referirán al conjunto de la actividad económica, social y cultural, tomando siempre en cuenta las variables ambientales que se relacionen a éstas y regirá el contenido de los programas que se generen en el sistema nacional de planeación democrática.
 
-*Párrafo reformado DOF 23-05-2002*
+*Párrafo reformado DOF 23-05-2002, 27-01-2012*
 
 La categoría de Plan queda reservada al Plan Nacional de Desarrollo.
 
@@ -321,9 +337,9 @@ Los programas especiales se referirán a las prioridades del desarrollo integral
 
 ### Artículo 27.
 
-Para la ejecución del plan y los programas sectoriales, institucionales, regionales y especiales, las dependencias y entidades elaborarán programas anuales, que incluirán los aspectos administrativos y de política económica, social y ambiental correspondientes. Estos programas anuales, que deberán ser congruentes entre sí, regirán, durante el año de que se trate, las actividades de la administración pública federal en su conjunto y servirán de base para la integración de los anteproyectos de presupuesto anuales que las propias dependencias y entidades deberán elaborar conforme a la legislación aplicable.
+Para la ejecución del plan y los programas sectoriales, institucionales, regionales y especiales, las dependencias y entidades elaborarán programas anuales, que incluirán los aspectos administrativos y de política económica, social, ambiental y cultural correspondientes. Estos programas anuales, que deberán ser congruentes entre sí, regirán, durante el año de que se trate, las actividades de la administración pública federal en su conjunto y servirán de base para la integración de los anteproyectos de presupuesto anuales que las propias dependencias y entidades deberán elaborar conforme a la legislación aplicable.
 
-*Artículo reformado DOF 23-05-2002*
+*Artículo reformado DOF 23-05-2002, 27-01-2012*
 
 ### Artículo 28.
 
@@ -335,7 +351,9 @@ El Plan y los programas regionales especiales, deberán ser sometidos por la Sec
 
 *Párrafo reformado DOF 13-06-2003*
 
-Los programas sectoriales deberán ser sometidos a la consideración y aprobación del Presidente de la República por la dependencia coordinadora del sector correspondiente, previo dictamen de la Secretaría de Programación y Presupuesto.
+Los programas sectoriales deberán ser sometidos a la consideración y aprobación del Presidente de la República por la dependencia coordinadora del sector correspondiente, previo dictamen de la Secretaría de Hacienda y Crédito Público.
+
+*Párrafo reformado DOF 09-04-2012*
 
 Los programas institucionales deberán ser sometidos por el órgano de gobierno y administración de la entidad paraestatal de que se trate, a la aprobación del titular de la dependencia coordinadora del sector.
 
@@ -417,9 +435,9 @@ Las controversias que se susciten con motivo de la interpretación y cumplimient
 
 ### Artículo 40.
 
-Los proyectos de Presupuesto de Egresos de la Federación y del Departamento del Distrito Federal; los programas y presupuestos de las entidades paraestatales no integrados en los proyectos mencionados; las iniciativas de las leyes de ingresos, los actos que las dependencias de la administración pública federal realicen para inducir acciones de los sectores de la sociedad, y la aplicación de los instrumentos de política económica, social y ambiental, deberán ser congruentes con los objetivos y prioridades del plan y los programas a que se refiere esta Ley.
+Los proyectos de Presupuesto de Egresos de la Federación y del Distrito Federal; los programas y presupuestos de las entidades paraestatales no integrados en los proyectos mencionados; las iniciativas de las leyes de ingresos, los actos que las dependencias de la administración pública federal realicen para inducir acciones de los sectores de la sociedad, y la aplicación de los instrumentos de política económica, social y ambiental, deberán ser congruentes con los objetivos y prioridades del plan y los programas a que se refiere esta Ley.
 
-*Párrafo reformado DOF 23-05-2002*
+*Párrafo reformado DOF 23-05-2002, 27-01-2012, 09-04-2012*
 
 El propio Ejecutivo federal y las entidades paraestatales observarán dichos objetivos y prioridades en la concertación de acciones previstas en el Plan y los programas, con las representaciones de los grupos sociales o con los particulares interesados.
 
@@ -534,3 +552,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona la Ley de Planeación.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2012*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 2, fracciones IV, VI y VII; 3, segundo párrafo; 8, segundo párrafo; 21, segundo párrafo; 27, y 40, primer párrafo; y se adiciona una fracción VIII al artículo 2, todos de la Ley de Planeación, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Los Estados deberán adecuar sus leyes de la materia conforme a lo dispuesto en este Decreto.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Balfre Vargas Cortez, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 18 de enero de 2012.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO NOVENO.** Se reforman los artículos 6o, tercer párrafo; 8o, primer párrafo; 9o, segundo párrafo; 11; 18; 19, primer párrafo; 29, segundo párrafo; y 40, primer párrafo, de la Ley de Planeación, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
