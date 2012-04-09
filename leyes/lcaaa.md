@@ -3,12 +3,11 @@ title: Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociac
 abbreviation: LCAAA
 slug: lcaaa
 published_dof: 1932-08-27
-last_reform_dof: 2010-11-30
+last_reform_dof: 2012-04-09
 articles: 19
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/23.doc
-archived: https://web.archive.org/web/20110815145425/http://www.diputados.gob.mx:80/LeyesBiblio/doc/23.doc
-source_sha256: 02afc9c89b19361bf58d2322bf3fa29610d435a7e7a4e923f01dff0128bda331
-retrieved: 2011-08-15
+source_sha256: 8fc76fee1ebd96f46f7a4cf6888c11d6754690f674226ce2d3be4c8216cf088d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcaaa.htm
 history_since: 1936-05-12
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de agosto de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2010
+Última reforma publicada DOF 09-04-2012
 
 > Nota: El Artículo Segundo Transitorio de la Ley de Asociaciones Ganaderas, publicada en el Diario Oficial de la Federación el 12 de mayo de 1936, derogó la presente Ley sobre Cámaras Agrícolas, que en lo sucesivo se denominarán Asociaciones Agrícolas “únicamente por lo que se refiere a la constitución, organización y funcionamiento general, de las asociaciones e instituciones filiales a ellas, que dediquen sus actividades a la Industria Animal”.
 
@@ -103,9 +102,9 @@ Podrán funcionar Asociaciones Agrícolas Locales en todos aquellos lugares en d
 
 ### ARTICULO 11.
 
-Se entiende por región agrícola la que, por la similaridad de actividades rurales y por las vías de comunicación con que cuente, pueda constituir una unidad dentro de la economía nacional. Para regularizar el funcionamiento de las Uniones Agrícolas Regionales, la Secretaría de Agricultura, por conducto de la Dirección de Agricultura, señalará las regiones económicas en que se considere más adecuado dividir al país.
+Se entiende por región agrícola la que, por la similaridad de actividades rurales y por las vías de comunicación con que cuente, pueda constituir una unidad dentro de la economía nacional. Para regularizar el funcionamiento de las Uniones Agrícolas Regionales, la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, por conducto de la Dirección de Agricultura, señalará las regiones económicas en que se considere más adecuado dividir al país.
 
-*Fe de erratas al artículo DOF 01-09-1932*
+*Fe de erratas al artículo DOF 01-09-1932. Reformado DOF 09-04-2012*
 
 ### ARTICULO 12.
 
@@ -123,15 +122,21 @@ La Confederación será el órgano por medio del cual todas las Asociaciones Agr
 
 ### ARTICULO 14.
 
-La Secretaría de Agricultura y Fomento autorizará la constitución, organización y funcionamiento de las Asociaciones Agrícolas creadas de acuerdo con lo dispuesto por la presente Ley; con esa autorización las mismas asociaciones gozarán de la personalidad legal en los términos de las leyes relativas.
+La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, autorizará la constitución, organización y funcionamiento de las Asociaciones Agrícolas creadas de acuerdo con lo dispuesto por la presente Ley; con esa autorización las mismas asociaciones gozarán de la personalidad legal en los términos de las leyes relativas.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 15.
 
-La Secretaría de Agricultura y Fomento abrirá un Registro de las Asociaciones Agrícolas que se constituyan de acuerdo con está Ley, en el cual se asentarán el acta constitutiva y los estatutos de las mismas, así como sus modificaciones y actas de disolución y liquidación, en su caso.
+La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación abrirá un Registro de las Asociaciones Agrícolas que se constituyan de acuerdo con esta Ley, en el cual se asentarán el acta constitutiva y los estatutos de las mismas, así como sus modificaciones y actas de disolución y liquidación, en su caso.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 16.
 
-El Estado considerará las Asociaciones Agrícolas como organismo de cooperación y en consecuencia, éstas estarán obligadas a proporcionar todos los informes que les solicite la Secretaría de Agricultura y Fomento, relativos a los servicios agrícolas.
+El Estado considerará las Asociaciones Agrícolas como organismo de cooperación y en consecuencia, éstas estarán obligadas a proporcionar todos los informes que les solicite la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, relativos a los servicios agrícolas.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 17.
 
@@ -139,13 +144,15 @@ Atendiendo a que el funcionamiento de las Asociaciones a que se refiere está Le
 
 ### ARTICULO 18.
 
-El uso ilegal por parte de alguna Asociación del nombre de los organismos establecidos por está Ley, dará motivo a que la Secretaría de Agricultura y Fomento imponga una multa de \$ 500.00 que se hará efectiva sobre los bienes de la asociación o grupo, si los tuviere, o sobre los de los individuos que aparecieren a su frente. Si se insiste en el uso ilegal de alguna de las denominaciones a que antes se hace referencia, se duplicará la multa, la que, para ese efecto, podrá llegar a ser hasta de tres mil pesos.
+El uso ilegal por parte de alguna Asociación del nombre de los organismos establecidos por esta Ley, dará motivo a que la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación imponga una multa de \$ 500.00 que se hará efectiva sobre los bienes de la asociación o grupo, si los tuviere, o sobre los de los individuos que aparecieren a su frente. Si se insiste en el uso ilegal de alguna de las denominaciones a que antes se hace referencia, se duplicará la multa, la que, para ese efecto, podrá llegar a ser hasta de tres mil pesos.
 
-*Fe de erratas al artículo DOF 01-09-1932*
+*Fe de erratas al artículo DOF 01-09-1932. Reformado DOF 09-04-2012*
 
-### ARTICULO 19o.
+### ARTICULO 19.
 
-La Secretaria de Agricultura y Fomento queda autorizada para proporcionar los servicios de su personal técnico para el fomento y desarrollo de las Asociaciones Agrícolas; facultándosele igualmente para que formule el reglamento de la presente Ley y dé a los términos de ésta, interpretación adecuada.
+La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación queda autorizada para proporcionar los servicios de su personal técnico para el fomento y desarrollo de las Asociaciones Agrícolas; facultándosele igualmente para que formule el reglamento de la presente Ley y dé a los términos de ésta, interpretación adecuada.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## TRANSITORIOS
 
@@ -226,3 +233,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 5 de octubre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de noviembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO OCTAVO.** Se reforman los artículos 11, 14, 15, 16, 18 y 19 de la Ley de Asociaciones Agrícolas, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
