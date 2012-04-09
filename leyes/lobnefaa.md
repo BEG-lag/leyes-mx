@@ -3,12 +3,12 @@ title: Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada
 abbreviation: LOBNEFAA
 slug: lobnefaa
 published_dof: 1986-01-13
-last_reform_dof: 2002-07-08
+last_reform_dof: 2012-04-09
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/167.doc
-archived: https://web.archive.org/web/20110815145344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/167.doc
-source_sha256: e40ecd542a20993e0b5d79a67ec2c5cce357005155160a73cc2b8ada6f02f870
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626031639/http://www.diputados.gob.mx/LeyesBiblio/doc/167.doc
+source_sha256: e48eb108e721dc259dd898688e9c1fa0b529cfa819e026de5b7f297da496fcca
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnefaa.htm
 history_since: 2002-07-08
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-06-2002
-
-Fe de erratas DOF 08-07-2002
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -481,7 +479,9 @@ Fijado el monto del remanente y separada la cantidad que corresponda pagar por e
 
 #### ARTICULO 54.
 
-El Gobierno Federal aportará al Banco Nacional del Ejército, Fuerza Aérea y Armada, Sociedad Nacional de Crédito, institución de banca de desarrollo, las cantidades necesarias para cubrir las obligaciones que impone esta Ley a la Sociedad, respecto al fondo de ahorro y fondo de trabajo, a cuyo efecto, la Secretaría de Programación y Presupuesto vigilará que en el Presupuesto de Egresos de la Federación correspondiente, se incluyan las partidas respectivas.
+El gobierno federal aportará al Banco Nacional del Ejército, Fuerza Aérea y Armada, Sociedad Nacional de Crédito, institución de banca de desarrollo, las cantidades necesarias para cubrir las obligaciones que impone esta Ley a la Sociedad, respecto al fondo de ahorro y fondo de trabajo, a cuyo efecto, la Secretaría de Hacienda y Crédito Público vigilará que en el Presupuesto de Egresos de la Federación correspondiente, se incluyan las partidas respectivas.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### ARTICULO 55.
 
@@ -499,7 +499,9 @@ Dos representantes de la Secretaría de Hacienda y Crédito Público; el Subsecr
 
 Una persona que por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos;
 
-Un representante de la Secretaría de Contraloría y Desarrollo Administrativo que será el Subsecretario de Desarrollo y Simplificación Administrativa;
+Un representante de la Secretaría de la Función Pública que será el Subsecretario de Desarrollo y Simplificación Administrativa;
+
+*Párrafo reformado DOF 09-04-2012*
 
 Un miembro del Consejo Directivo que tenga el carácter de independiente;
 
@@ -584,3 +586,21 @@ Debe decir:
 **ARTICULO QUINTO.-** Se reforman los artículos 8o; 39 primer párrafo; 42 fracción I; 44 fracción III; 46 fracción I y 52; se adicionan al artículo 39 tres párrafos a la fracción I, una fracción III y dos últimos párrafos; 40 con un tercer párrafo; 42 con una fracción V incisos a), b), c) y d) y un último párrafo; 44 con las fracciones, IV y V; 46 bis y un artículo 57; y se deroga el segundo párrafo de la fracción I y los párrafos segundo, cuarto y quinto de la fracción II del artículo 39 y el artículo 49 de la Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada, para quedar como sigue:
 
 .........
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEPTUAGÉSIMO.** Se reforman los artículos 54; y 57, cuarto párrafo de la Ley Orgánica del Banco Nacional del Ejército, Fuerza Aérea y Armada, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
