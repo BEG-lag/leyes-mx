@@ -3,12 +3,12 @@ title: Ley del Servicio Exterior Mexicano
 abbreviation: LSEM
 slug: lsem
 published_dof: 1994-01-04
-last_reform_dof: 2002-01-25
+last_reform_dof: 2012-04-09
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc
-archived: https://web.archive.org/web/20110303220135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/96.doc
-source_sha256: bf4179f1564da491ee055d2ce7b638bfbb8e5ed071a364b6caf64c22a38a62d1
-retrieved: 2011-03-03
+archived: https://web.archive.org/web/20130626024611/http://www.diputados.gob.mx/LeyesBiblio/doc/96.doc
+source_sha256: f00b0d0f0a047024542eec4c4ea6c0fa4ddd6ecb1093608407ba778fe1ffa249
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsem.htm
 history_since: 2002-01-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 1994
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-01-2002
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -129,7 +129,9 @@ X. Coadyuvar a la mejor inserción económica de México en el mundo;
 
 XI. Destinar los ingresos recibidos por los servicios establecidos en los artículos 20, 22 y 23 de la Ley Federal de Derechos, prestados por cualquier representación consular en el extranjero para integrar un fondo cuyo objeto sea cubrir, previa autorización de la Secretaría de Relaciones Exteriores, los gastos relativos a las actividades y programas que a continuación se mencionan, en términos del Reglamento de la Ley del Servicio Exterior Mexicano: Programa de repatriación de personas vulnerables; atención y asesoría jurídica y de protección consulares; visitas a cárceles y centros de detención; atención telefónica; campaña de seguridad al migrante; servicios de consulados móviles; prestación de servicios consulares en general, y atención al público.
 
-Los gastos a sufragar de conformidad al párrafo anterior, se realizarán de acuerdo a las reglas generales de operación que al efecto establezca la Secretaría de Relaciones Exteriores, contando con la aprobación de la Secretaría de la Contraloría y Desarrollo Administrativo, y
+Los gastos a sufragar de conformidad al párrafo anterior, se realizarán de acuerdo a las reglas generales de operación que al efecto establezca la Secretaría de Relaciones Exteriores, contando con la aprobación de la Secretaría de la Función Pública, y
+
+*Párrafo reformado DOF 09-04-2012*
 
 *Fracción adicionada DOF 25-01-2002*
 
@@ -999,7 +1001,9 @@ II. El Director General que tenga bajo su cargo los asuntos concernientes al per
 
 III. El Director General de Asuntos Jurídicos de la Secretaría, y
 
-IV. Un representante de la Secretaría de la Contraloría y Desarrollo Administrativo con nivel de Director General, que podrá ser quien ejerza las funciones de Contralor Interno en la Secretaría.
+IV. Un representante de la Secretaría de la Función Pública con nivel de Director General, que podrá ser quien ejerza las funciones de Contralor Interno en la Secretaría.
+
+*Fracción reformada DOF 09-04-2012*
 
 Será necesaria la presencia de todos los integrantes de la Subcomisión para que ésta pueda sesionar en forma válida y sus resoluciones se adoptarán por mayoría de votos.
 
@@ -1158,3 +1162,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de diciembre de 2001.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Adrián Rivera Pérez, Secretario.- Sen. María Lucero Saldaña Pérez, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintidós días del mes de enero de dos mil dos.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TRIGÉSIMO CUARTO.** Se reforman los artículos 2o., fracción XI, segundo párrafo; y 59, fracción IV de la Ley del Servicio Exterior Mexicano, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
