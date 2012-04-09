@@ -3,12 +3,12 @@ title: Ley de Protección y Defensa al Usuario de Servicios Financieros
 abbreviation: LPDUSF
 slug: lpdusf
 published_dof: 1999-01-18
-last_reform_dof: 2011-08-30
+last_reform_dof: 2012-04-09
 articles: 118
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-archived: https://web.archive.org/web/20120417135211/http://www.diputados.gob.mx:80/LeyesBiblio/doc/64.doc
-source_sha256: 1ac139a89e55dab3fa7750960735b741c4a1091269ab9d1dd2b9f67856191da4
-retrieved: 2012-04-17
+archived: https://web.archive.org/web/20130515120656/http://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
+source_sha256: 0b415f33aa9aadd519100ffde327604179e638776364e327a4bbcc792f9792b5
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-08-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -581,7 +581,9 @@ Las demás disposiciones relativas a la organización y funcionamiento de los Co
 
 #### Artículo 39.
 
-Para la vigilancia y control de la Comisión Nacional, la Secretaría de Contraloría y Desarrollo Administrativo designará un Comisario Público Propietario y uno Suplente, quienes actuarán ante la Junta, independientemente del órgano de control interno a que se refiere este Capítulo.
+Para la vigilancia y control de la Comisión Nacional, la Secretaría de la Función Pública designará un Comisario Público Propietario y uno Suplente, quienes actuarán ante la Junta, independientemente del órgano de control interno a que se refiere este Capítulo.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### Artículo 40.
 
@@ -593,9 +595,9 @@ La Comisión Nacional contará con un órgano de control interno que será parte
 
 #### Artículo 42.
 
-El órgano de control interno de la Comisión Nacional tendrá las facultades que señalen las disposiciones legales aplicables, el Estatuto Orgánico y demás ordenamientos. Desarrollará sus atribuciones conforme a los lineamientos que emita la Secretaría de Contraloría y Desarrollo Administrativo, de la cual dependerá su Titular, así como sus áreas de auditoría, quejas y responsabilidades.
+El órgano de control interno de la Comisión Nacional tendrá las facultades que señalen las disposiciones legales aplicables, el Estatuto Orgánico y demás ordenamientos. Desarrollará sus atribuciones conforme a los lineamientos que emita la Secretaría de la Función Pública, de la cual dependerá su Titular, así como sus áreas de auditoría, quejas y responsabilidades.
 
-*Artículo reformado DOF 05-01-2000*
+*Artículo reformado DOF 05-01-2000, 09-04-2012*
 
 #### Artículo 43.
 
@@ -1628,3 +1630,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 28 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de agosto de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO TERCERO.** Se reforman los artículos 39 y 42 de la Ley de Protección y Defensa al Usuario de Servicios Financieros, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
