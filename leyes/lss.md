@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2011-05-27
+last_reform_dof: 2012-04-09
 articles: 371
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20110911072111/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92.doc
-source_sha256: 6c7d1154f2eda67c741e03b3f2bc60a2b294402549aefd57b13002fc6a0fddd0
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20120511162237/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
+source_sha256: 85b3ac4bef4eeee70b0f71e6ca0b70ed03b32bfe0f36cbf523f728a12fc5c187
+retrieved: 2012-05-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-05-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -361,7 +361,9 @@ I. Se trate de juicios y procedimientos en que el Instituto fuere parte;
 
 II. Se hubieran celebrado convenios de colaboración con la Federación, entidades federativas o municipios o sus respectivas administraciones públicas, para el intercambio de información relacionada con el cumplimiento de sus objetivos, con las restricciones pactadas en los convenios en los cuales se incluirá invariablemente una cláusula de confidencialidad y no difusión de la información intercambiada;
 
-III. Lo soliciten la Secretaría de Contraloría y Desarrollo Administrativo, la Contraloría Interna en el Instituto, las autoridades fiscales federales, las instituciones de seguridad social y el Ministerio Público Federal, en ejercicio de sus atribuciones, y
+III. Lo soliciten la Secretaría de la Función Pública, la Contraloría Interna en el Instituto, las autoridades fiscales federales, las instituciones de seguridad social y el Ministerio Público Federal, en ejercicio de sus atribuciones, y
+
+*Fracción reformada DOF 09-04-2012*
 
 IV. En los casos previstos en ley.
 
@@ -2913,9 +2915,9 @@ XIX. (Se deroga).
 
 ##### Artículo 265.
 
-La Asamblea General designará a la Comisión de Vigilancia que estará compuesta por seis miembros. Para formar esta Comisión cada uno de los sectores representativos que constituyen la Asamblea, propondrá dos miembros propietarios y dos suplentes, quienes durarán en sus cargos seis años, y podrán ser reelectos. La elección puede recaer en personas que no formen parte de dichos sectores. Al menos uno de los miembros designados por el Ejecutivo Federal deberá estar adscrito a la Secretaría de Contraloría y Desarrollo Administrativo. El Ejecutivo Federal cuando lo estime conveniente podrá disminuir a la mitad la representación estatal. La designación será revocable, siempre que la pidan los miembros del sector que hubiese propuesto al representante de que se trate o porque medien causas justificadas para ello. En todo caso, el acuerdo definitivo corresponde a la Asamblea General, la que resolverá lo conducente mediante procedimiento en que oiga en defensa al miembro cuya remoción se solicite, en términos de lo señalado en el Reglamento Interior.
+La Asamblea General designará a la Comisión de Vigilancia que estará compuesta por seis miembros. Para formar esta Comisión cada uno de los sectores representativos que constituyen la Asamblea, propondrá dos miembros propietarios y dos suplentes, quienes durarán en sus cargos seis años, y podrán ser reelectos. La elección puede recaer en personas que no formen parte de dichos sectores. Al menos uno de los miembros designados por el Ejecutivo Federal deberá estar adscrito a la Secretaría de la Función Pública. El Ejecutivo Federal cuando lo estime conveniente podrá disminuir a la mitad la representación estatal. La designación será revocable, siempre que la pidan los miembros del sector que hubiese propuesto al representante de que se trate o porque medien causas justificadas para ello. En todo caso, el acuerdo definitivo corresponde a la Asamblea General, la que resolverá lo conducente mediante procedimiento en que oiga en defensa al miembro cuya remoción se solicite, en términos de lo señalado en el Reglamento Interior.
 
-*Artículo reformado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 09-04-2012*
 
 ##### Artículo 266.
 
@@ -4402,3 +4404,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TRIGÉSIMO.** Se reforman los artículos 22, fracción III; y 265 de la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
