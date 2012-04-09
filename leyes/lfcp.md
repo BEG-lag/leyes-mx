@@ -3,12 +3,11 @@ title: Ley Federal de Correduría Pública
 abbreviation: LFCP
 slug: lfcp
 published_dof: 1992-12-29
-last_reform_dof: 2011-06-08
+last_reform_dof: 2012-04-09
 articles: 23
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/105.doc
-archived: https://web.archive.org/web/20110815150411/http://www.diputados.gob.mx:80/LeyesBiblio/doc/105.doc
-source_sha256: 1bb51315ac0d2885681a51728ee72d848261d22b461cd7e46be7e7aba8b2ed04
-retrieved: 2011-08-15
+source_sha256: 27c5105ff8a95f2d442caaa455e39a1bde1e2bd293743300ab3861eb4ad24cf7
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcp.htm
 history_since: 2006-05-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-06-2011
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,11 +38,11 @@ La presente ley es de orden público y de observancia en toda la República. Su 
 
 ## ARTICULO 2o.
 
-La aplicación de la presente ley corresponde al Ejecutivo Federal, a través de la Secretaría de Economía, con la participación que corresponda a las autoridades estatales.
+La aplicación de la presente Ley corresponde al Ejecutivo Federal, a través de la Secretaría de Economía, con la participación que corresponda a las autoridades estatales.
 
-Cuando esta ley haga referencia a la Secretaría, se entenderá la Secretaría de Economía.
+Cuando esta Ley haga referencia a la Secretaría, se entenderá la Secretaría de Economía.
 
-*Artículo reformado DOF 08-06-2011*
+*Artículo reformado DOF 08-06-2011, 09-04-2012*
 
 ## ARTICULO 3o.
 
@@ -145,11 +144,13 @@ c) Presentar la solicitud correspondiente, observándose en lo conducente lo que
 
 El examen definitivo será sustentado ante un jurado que se integrará como sigue:
 
-I.- Un representante de la Secretaría, el cual deberá tener por lo menos nivel de director general o contar con designación específica del Secretario de Economía, y sin cuya presencia no podrá celebrarse el examen;
+I. Un representante de la Secretaría, el cual deberá tener por lo menos nivel de director general o contar con designación específica del Secretario de Economía, y sin cuya presencia no podrá celebrarse el examen;
 
-*Fracción reformada DOF 08-06-2011*
+*Fracción reformada DOF 08-06-2011, 09-04-2012*
 
-II.- Un representante del Gobernador del Estado o del Jefe del Departamento del Distrito Federal, según corresponda; y
+II. Un representante del Gobernador del Estado o de Jefe de Gobierno del Distrito Federal, según corresponda; y
+
+*Fracción reformada DOF 09-04-2012*
 
 III.- Un corredor público designado por el colegio de corredores local o, en su defecto, por la Secretaría.
 
@@ -434,3 +435,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 1 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO TRIGÉSIMO SÉPTIMO.** Se reforman los artículos 2o. y 10, fracciones I y II de la Ley Federal de Correduría Pública para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
