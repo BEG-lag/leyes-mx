@@ -3,12 +3,12 @@ title: Ley Federal para la Administración y Enajenación de Bienes del Sector P
 abbreviation: LFAEBSP
 slug: lfaebsp
 published_dof: 2002-12-19
-last_reform_dof: 2005-02-23
+last_reform_dof: 2012-04-09
 articles: 97
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/251.doc
-archived: https://web.archive.org/web/20110815145446/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251.doc
-source_sha256: 2eafddeef2b69ec75e7b7bddc3d4123f3e1eba90ecf586d3aa70c40a718747cd
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20190711023430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251.doc
+source_sha256: 4207ce7092b8e729411c60e13bff0ab99df99700b46742fceadbb33eb0c62d0c
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm
 history_since: 2005-02-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-02-2005
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -91,7 +91,9 @@ II.- Bienes: Los bienes mencionados en el artículo 1 de esta Ley;
 
 III.- Bienes incosteables: Aquellos cuyo valor sea menor al importe de seis meses de salario mínimo general vigente para el Distrito Federal, así como aquellos que, de conformidad con lo que al respecto disponga el Reglamento, tengan un valor comercial inferior a sus costos de administración;
 
-IV.- Contraloría: La Secretaría de Contraloría y Desarrollo Administrativo;
+IV.- Contraloría: La Secretaría de la Función Pública;
+
+*Fracción reformada DOF 09-04-2012*
 
 V.- Entidades Transferentes: Las Autoridades Aduaneras; la Tesorería de la Federación; la Procuraduría; las Autoridades Judiciales Federales; las entidades paraestatales, incluidas las instituciones de banca de desarrollo y las organizaciones auxiliares nacionales de crédito; los fideicomisos públicos, tengan o no el carácter de entidad paraestatal, las dependencias de la Administración Pública Federal, la oficina de la Presidencia de la República, la Consejería Jurídica del Ejecutivo Federal, el Banco de México, el Instituto Federal Electoral, los gobiernos de las Entidades Federativas y de los Municipios, así como los demás organismos públicos autónomos, que en términos de las disposiciones aplicables transfieran para su administración, enajenación o destrucción los bienes a que se refiere el artículo 1o. de esta Ley al SAE.
 
@@ -1170,3 +1172,21 @@ El producto de las enajenaciones, deducidos los gastos y demás conceptos previs
 México, D.F., a 9 de diciembre de 2004.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiún días del mes de febrero de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO PRIMERO.** Se reforman el artículo 2o., fracción IV de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
