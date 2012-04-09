@@ -1,0 +1,40 @@
+{
+  "slug": "lfgfaga",
+  "title": "Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura",
+  "abbreviation": "LFGFAGA",
+  "published_dof": "1954-12-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga.htm",
+  "original": {
+    "dof_date": "1954-12-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_orig_31dic54_ima.pdf"
+  },
+  "errata": [
+    {
+      "dof_date": "1955-03-04",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "LEY del Banco de México.",
+      "dof_date": "1993-12-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_ref01_23dic93_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley que Crea el Fondo de Garantía y Fomento para la Agricultura, Ganadería y Avicultura.",
+      "dof_date": "2005-05-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_ref02_12may05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_ref02_12may05.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_ref03_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lfgfaga/LFGFAGA_ref03_09abr12.doc"
+    }
+  ]
+}
