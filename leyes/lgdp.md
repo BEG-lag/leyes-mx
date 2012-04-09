@@ -3,12 +3,12 @@ title: Ley Federal de Deuda Pública
 abbreviation: LGDP
 slug: lgdp
 published_dof: 1976-12-31
-last_reform_dof: 1995-12-21
+last_reform_dof: 2012-04-09
 articles: 32
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/136.doc
-archived: https://web.archive.org/web/20110815143919/http://www.diputados.gob.mx:80/LeyesBiblio/doc/136.doc
-source_sha256: f4835c3f13ef137ea3e552ae806ca3f1a2237e550eeea99f2c7f4263d25a6a0a
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626010649/http://www.diputados.gob.mx/LeyesBiblio/doc/136.doc
+source_sha256: b10ec970e16e57e629e0d4dcccfd27e38cf2a0a7e31e7ba1736343a5c39a86a3
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdp.htm
 history_since: 1995-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-12-1995
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,7 +41,9 @@ Para los fines de esta ley, la deuda pública está constituida por las obligaci
 
 I.- El Ejecutivo Federal y sus dependencias.
 
-II.- El Departamento del Distrito Federal.
+II.- El Gobierno del Distrito Federal;
+
+*Fracción reformada DOF 09-04-2012*
 
 III.- Los organismos descentralizados.
 
@@ -127,7 +129,9 @@ Para la contratación de financiamientos internos, en cuanto a las entidades a q
 
 ### ARTICULO 7o.
 
-El manejo que hagan las entidades de recursos provenientes de financiamientos contratados en los términos de esta ley, será supervisado por la Secretaría de Hacienda y Crédito Público la que podrá coordinarse con la Secretaría de Estado o el Departamento Administrativo al que corresponda el sector respectivo.
+El manejo que hagan las entidades de recursos provenientes de financiamientos contratados en los términos de esta Ley, será supervisado por la Secretaría de Hacienda y Crédito Público la que podrá coordinarse con la Secretaría de Estado al que corresponda el sector respectivo.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 8o.
 
@@ -137,19 +141,23 @@ Los financiamientos que la Secretaría de Hacienda y Crédito Público contrate 
 
 ### ARTICULO 9o.
 
-El Congreso de la Unión autorizará los montos del endeudamiento directo neto interno y externo que sea necesario para el financiamiento del Gobierno Federal y de las entidades del sector público federal incluidas en la Ley de Ingresos y en el Presupuesto de Egresos de la Federación, así como del Departamento del Distrito Federal. El Ejecutivo Federal informará al Congreso de la Unión del estado de la deuda, al rendir la cuenta pública anual y al remitir el proyecto de ingresos, asimismo informará trimestralmente de los movimientos de la misma, dentro de los cuarenta y cinco días siguientes al vencimiento del trimestre respectivo. No se computarán dentro de dichos montos los movimientos referentes a propósitos de regulación monetaria.
+El Congreso de la Unión autorizará los montos del endeudamiento directo neto interno y externo que sea necesario para el financiamiento del Gobierno Federal y de las entidades del sector público federal incluida en la ley de Ingresos y en el Presupuesto de Egresos de la Federación, así como del Distrito Federal. El Ejecutivo Federal informará al Congreso de la Unión del estado de la deuda, al rendir la cuenta pública anual y al remitir el proyecto de ingresos, asimismo informará trimestralmente de los movimientos de la misma, dentro de los cuarenta y cinco días siguientes al vencimiento del trimestre respectivo. No se computarán dentro de dichos montos los movimientos referentes a propósitos de regulación monetaria.
 
-*Artículo reformado DOF 28-12-1983*
+*Artículo reformado DOF 28-12-1983, 09-04-2012*
 
 ### ARTICULO 10.
 
 El Ejecutivo Federal, al someter al Congreso de la Unión las iniciativas correspondientes a la Ley de Ingresos y al Presupuesto de Egresos de la Federación, deberá proponer los montos del endeudamiento neto necesario, tanto interno como externo, para el financiamiento del Presupuesto Federal del ejercicio fiscal correspondiente, proporcionando los elementos de juicio suficientes para fundamentar su propuesta. El Congreso de la Unión al aprobar la Ley de Ingresos, podrá autorizar al Ejecutivo Federal a ejercer o autorizar montos adicionales de financiamiento cuando, a juicio del propio Ejecutivo, se presenten circunstancias económicas extraordinarias que así lo exijan. Cuando el Ejecutivo Federal haga uso de esta autorización informará de inmediato al Congreso.
 
-El Ejecutivo Federal hará las proposiciones que correspondan en las iniciativas de Ley de Ingresos y del Presupuesto de Egresos del Departamento del Distrito Federal quedando sujetos los financiamientos relativos a las disposiciones de esta ley, en lo conducente.
+El Ejecutivo Federal hará las proposiciones que correspondan en las iniciativas de Ley de Ingresos y del Presupuesto de Egresos del Distrito Federal quedando sujetos los financiamientos relativos a las disposiciones de esta Ley, en lo conducente.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ### ARTICULO 11.
 
-Para determinar las necesidades financieras a que se refiere el artículo anterior, la Secretaría de Hacienda y Crédito Público deberá conocer por conducto de las Secretarías de Estado o Departamentos Administrativos encargados de la coordinación del sector que corresponda, los proyectos y programas de actividades debidamente aprobados por la Secretaría de Programación y Presupuesto, que requieran de financiamientos para su realización.
+Para determinar las necesidades financieras a que se refiere el artículo anterior, la Secretaría de Hacienda y Crédito Público deberá conocer por conducto de las Secretarías de Estado, encargadas de la coordinación del sector que corresponda, los proyectos y programas de actividades debidamente aprobados por dicha Secretaría, que requieran de financiamientos para su realización.
+
+*Artículo reformado DOF 09-04-2012*
 
 ### ARTICULO 12.
 
@@ -267,7 +275,9 @@ Las entidades del sector público prestarán todo género de facilidades al pers
 
 ### ARTICULO 26.
 
-Sin perjuicio de lo señalado por los artículos del presente capítulo las Secretarías de Estado y los Departamentos Administrativos encargados de la coordinación de los sectores correspondientes, en el desempeño de sus funciones, vigilarán la utilización de los recursos provenientes de financiamientos autorizados a las entidades de su sector.
+Sin perjuicio de lo señalado por los artículos del presente capítulo las Secretarías de Estado encargadas de la coordinación de los sectores correspondientes, en el desempeño de sus funciones, vigilarán la utilización de los recursos provenientes de financiamientos autorizados a las entidades de su sector.
+
+*Artículo reformado DOF 09-04-2012*
 
 ## CAPITULO VII · Del Registro de Obligaciones Financieras
 
@@ -388,3 +398,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de diciembre de 1995.- Dip. Oscar Cantón Zetina, Presidente.- Sen. Gustavo Carvajal Moreno, Presidente.- Dip. Israel Reyes Ledezma Magaña, Secretario.- Sen. Jorge G. López Tijerina, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de diciembre de mil novecientos noventa y cinco.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO QUINCUAGÉSIMO OCTAVO.** Se reforman los artículos 1o., fracción II; 7o.; 9o.; 10, segundo párrafo; 11 y 26 de la Ley General de Deuda Pública, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
