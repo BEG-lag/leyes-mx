@@ -3,12 +3,12 @@ title: Ley Orgánica del Banco Nacional de Obras y Servicios Públicos
 abbreviation: LOBNOSP
 slug: lobnosp
 published_dof: 1986-01-20
-last_reform_dof: 2008-02-01
+last_reform_dof: 2012-04-09
 articles: 35
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc
-archived: https://web.archive.org/web/20110815145339/http://www.diputados.gob.mx:80/LeyesBiblio/doc/166.doc
-source_sha256: 45607b9db38906d039c229c9956c1075a7198fec1492035e727f8580eaf2b435
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626015612/http://www.diputados.gob.mx/LeyesBiblio/doc/166.doc
+source_sha256: 48f9ca620445c2706e10dbe348a52502d797d555d9fa4ae1d1c9aa813c6aab65
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnosp.htm
 history_since: 2005-08-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 198
 
 TEXTO VIGENTE.
 
-Última reforma publicada DOF 01-02-2008
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -413,7 +413,9 @@ Dos representantes de la Secretaría de Hacienda y Crédito Público; el Subsecr
 
 Una persona que por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos;
 
-Un representante de la Secretaría de Contraloría y Desarrollo Administrativo que será el Subsecretario de Desarrollo y Simplificación Administrativa;
+Un representante de la Secretaría de la Función Pública que será el Subsecretario de Desarrollo y Simplificación Administrativa;
+
+*Párrafo reformado DOF 09-04-2012*
 
 El consejero independiente;
 
@@ -652,3 +654,21 @@ Sin perjuicio de lo anterior, hasta en tanto se realice la publicación prevista
 México, D.F., a 11 de diciembre de 2007.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Santiago Creel Miranda, Presidente.- Dip. Esmeralda Cardenas Sanchez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de enero de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO SEXAGÉSIMO NOVENO.** Se reforma el artículo 32, cuarto párrafo de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
