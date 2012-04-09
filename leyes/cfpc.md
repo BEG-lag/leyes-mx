@@ -3,12 +3,12 @@ title: Código Federal de Procedimientos Civiles
 abbreviation: CFPC
 slug: cfpc
 published_dof: 1943-02-24
-last_reform_dof: 2011-08-30
+last_reform_dof: 2012-04-09
 articles: 630
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-archived: https://web.archive.org/web/20111018000916/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
-source_sha256: da4357fd980c00b4a9045f1ce8f1e9cb8b2b67d0cdc07cdc13b6d67e8f1791dc
-retrieved: 2011-10-18
+archived: https://web.archive.org/web/20190212181028/http://www.diputados.gob.mx/LeyesBiblio/doc/6.doc
+source_sha256: dfff1fc655fd279483270a91a609145198e63150ddbaf728a55c4678bb2dd3a3
+retrieved: 2019-02-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cfpc.htm
 history_since: 2003-06-13
 ---
@@ -19,9 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 24 de febrero 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-08-2011
-
-> Nota de vigencia: La reforma a la fracción IV del artículo 24; la adición de un tercer párrafo al artículo 1o.; así como la adición de un nuevo Libro Quinto, denominado “De las acciones colectivas” integrado por los artículos 578 al 626, publicados en el Diario Oficial de la Federación el 30 de agosto de 2011, entrarán en vigor el 29 de febrero de 2012.
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -3397,7 +3395,9 @@ Si los bienes secuestrados administrativamente estuvieren afectos a responsabili
 
 ###### ARTICULO 509.
 
-Si los bienes concursados no excedieren del importe de los créditos preferentes al de la Hacienda Pública Federal, el Ministerio Público provocará la declaración judicial, en ese sentido, y la remitirá a la Secretaría de Hacienda, para justificar los asientos que deban hacerse en los libros de la contabilidad fiscal.
+Si los bienes concursados no excedieren del importe de los créditos preferentes al de la Hacienda Pública Federal, el Ministerio Público provocará la declaración judicial, en ese sentido, y la remitirá a la Secretaría de Hacienda y Crédito Público, para justificar los asientos que deban hacerse en los libros de la contabilidad fiscal.
+
+*Artículo reformado DOF 09-04-2012*
 
 #### CAPITULO II · Del juicio de sucesión
 
@@ -3481,49 +3481,63 @@ Los gastos generales del apeo se harán por el que lo promueva. Los que importen
 
 #### CAPITULO IV · Procedimiento de avalúo en los casos de expropiación
 
-*Fe de erratas a la denominación del Capítulo DOF 13-03-1943*
+(Se deroga)
+
+*Fe de erratas a la denominación del Capítulo DOF 13-03-1943. Derogado DOF 16-01-2012*
 
 ###### ARTICULO 521.
 
-Declarada administrativamente la expropiación, la parte del precio de la misma que haya de fijarse judicialmente, lo será en los términos de los artículos siguientes.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 522.
 
-El Ministerio Público Federal ocurrirá al tribunal competente, aportando los datos indispensables para el exacto conocimiento de los bienes o derechos que han de valuarse, y, en el mismo escrito, nombrará perito de su parte, y propondrá tercero para el caso de discordia.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 523.
 
-De la promoción, se correrá traslado al expropiado, con las copias de ley, señalándole el término de cinco días para que nombre perito de su parte, y manifieste si está conforme con la proposición del tercero, hecha por el Ministerio Público.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 524.
 
-Si el expropiado hiciere el nombramiento de su perito, y estuviere conforme con el nombramiento del tercero propuesto por el Ministerio Público, previa aceptación y protesta de los peritos, les fijará el tribunal, el término que estimare suficiente para rendir su dictamen, según la naturaleza de los bienes que hayan de valuarse y la situación de los mismos.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 525.
 
-Rendidos los dictámenes, si éstos no discreparen en más de un diez por ciento, promediará el juzgador sus resultados, y fijará el valor en el que resulte de este promedio. Si discreparen en más de un diez por ciento, recurrirá a la intervención del perito tercero, el que, dentro del plazo que se le señale, y con vista de los correspondientes dictámenes, fijará el valor que estime justo, exponiendo, con la amplitud y precisión necesaria para la ilustración del tribunal, las razones en que apoye su parecer.
+(Se deroga)
 
-*Fe de erratas al artículo DOF 13-03-1943*
+*Fe de erratas al artículo DOF 13-03-1943. Derogado DOF 16-01-2012*
 
 ###### ARTICULO 526.
 
-Con vista del dictamen del perito tercero, pronunciará el tribunal su resolución.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 527.
 
-Si la parte expropiada no estuviere conforme con la proposición del perito tercero hecha por el Ministerio Público, el nombramiento lo hará el tribunal.
+(Se deroga)
+
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 528.
 
-Fijado judicialmente el importe de la expropiación, se procederá al otorgamiento de los títulos que correspondan conforme a la ley, poniéndose la cosa a disposición de la autoridad, si no ha tomado ya administrativamente posesión de ella, y, el precio, a la disposición de la parte expropiada.
+(Se deroga)
 
-Si ésta se negare a recibirlo, se depositará su importe en una Institución de Crédito capacitada para ello y, si se negare a firmar los títulos traslativos del dominio, lo hará el tribunal, en su rebeldía.
+*Artículo derogado DOF 16-01-2012*
 
 ###### ARTICULO 529.
 
-Si la parte expropiada no nombra perito dentro del término de cinco días a que se refiere el artículo 523, lo hará el tribunal, en su rebeldía, y, si se opusiere al procedimiento de valuación, se dará éste por terminado, y el Ministerio Público formulará demanda en contra de dicha parte, en los términos dispuestos por el libro segundo; conforme a los cuales se seguirá el juicio, hasta su conclusión.
+(Se deroga)
 
-*Fe de erratas al artículo DOF 13-03-1943*
+*Fe de erratas al artículo DOF 13-03-1943. Derogado DOF 16-01-2012*
 
 ### TITULO SEGUNDO · Jurisdicción voluntaria
 
@@ -4714,3 +4728,47 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 28 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de agosto de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Asociaciones Público Privadas, y se reforman, adicionan y derogan diversas disposiciones de la Ley de Obras Públicas y Servicios Relacionados con las Mismas; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público; la Ley de Expropiación; la Ley General de Bienes Nacionales y el Código Federal de Procedimientos Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2012*
+
+**Artículo Sexto.** Se deroga el Capítulo IV del Título Primero del Libro Tercero del Código Federal de Procedimientos Civiles que incluye los artículos 521 al 529 de dicho ordenamiento.
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo por lo dispuesto en el transitorio QUINTO siguiente.
+
+**SEGUNDO.** Los proyectos equiparables a los de asociación público-privada, que se hayan iniciado con anterioridad y se encuentren en procedimiento de contratación, ejecución o desarrollo a la entrada en vigor del presente decreto, continuarán rigiéndose conforme a las disposiciones vigentes con anterioridad a la entrada en vigor del mismo.
+
+En caso de proyectos de asociación público-privada que se encuentren en la etapa de preparación a la entrada en vigor del presente decreto, las dependencias y entidades se sujetarán a las disposiciones de la Ley de Asociaciones Público Privadas, con absoluto respeto de los derechos adquiridos por terceros interesados en la contratación.
+
+**TERCERO.** El Ejecutivo federal, para la expedición del reglamento correspondiente, contará con un plazo de doce meses a partir de la entrada en vigor del presente Decreto. La preparación e inicio de los proyectos a que se refiere la presente ley, quedará sujeta a la expedición de los lineamientos correspondientes por parte de la Secretaría de Hacienda y Crédito Público.
+
+**CUARTO.** Las Secretarías de Estado podrán aplicar las medidas a que se refiere este decreto dentro de los procedimientos de expropiación en curso a la entrada en vigor del presente decreto.
+
+**QUINTO.** La reforma al artículo 50 de la Ley General de Bienes Nacionales entrará en vigor cuando el mecanismo de consulta electrónica del Inventario del Patrimonio Inmobiliario Federal y Paraestatal esté en funcionamiento, lo cual tendrá verificativo en un plazo no mayor a 180 días contados a partir del día siguiente a la publicación del Decreto en el Diario Oficial de la Federación. Para tal efecto, la Secretaría de la Función Pública publicará en el Diario Oficial de la Federación el aviso respectivo.
+
+**SEXTO.** Se deroga el Capítulo IV del Título Primero del Libro Tercero del Código Federal de Procedimientos Civiles que incluye los artículos 521 al 529 de dicho ordenamiento.
+
+México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO CUARTO.** Se reforma el artículo 509 del Código Federal de Procedimientos Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
