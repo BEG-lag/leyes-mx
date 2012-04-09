@@ -3,12 +3,12 @@ title: Ley de Protección al Ahorro Bancario
 abbreviation: LPAB
 slug: lpab
 published_dof: 1999-01-19
-last_reform_dof: 2006-07-06
+last_reform_dof: 2012-04-09
 articles: 93
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/62.doc
-archived: https://web.archive.org/web/20110815140700/http://www.diputados.gob.mx:80/LeyesBiblio/doc/62.doc
-source_sha256: 25e2324aceb71fcc71998317f291d71c16afe782b616f73d9a7e73b053b5a524
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130515134827/http://www.diputados.gob.mx/LeyesBiblio/doc/62.doc
+source_sha256: ede4ac668048b102f3fc23bb00612e760695a0960075341a8a84f763fa65c0c1
+retrieved: 2013-05-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpab.htm
 history_since: 2006-07-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-07-2006
+Última reforma publicada DOF 09-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -433,9 +433,9 @@ En los términos de la fracción XXI, artículo 38 de la Ley Orgánica de la Adm
 
 #### Artículo 65.
 
-Una vez hechas las enajenaciones, el otorgamiento del uso a título gratuito o las donaciones a que se refieren los artículos anteriores, el Instituto deberá remitir un informe detallado a las Secretarías de Hacienda y Crédito Público y de Contraloría y Desarrollo Administrativo, así como a la Cámara de Diputados a través de su Comisión de Cultura, en un plazo máximo de treinta días hábiles posteriores a su formalización.
+Una vez hechas las enajenaciones, el otorgamiento del uso a título gratuito o las donaciones a que se refieren los artículos anteriores, el Instituto deberá remitir un informe detallado a las Secretarías de Hacienda y Crédito Público y de la Función Pública, así como a la Cámara de Diputados a través de su Comisión de Cultura, en un plazo máximo de treinta días hábiles posteriores a su formalización.
 
-*Párrafo reformado DOF 01-06-2001*
+*Párrafo reformado DOF 01-06-2001, 09-04-2012*
 
 Asimismo, el órgano de control interno del Instituto hará un seguimiento puntual de dichas operaciones, y las áreas operativas formularán la memoria circunstanciada de cada una de ellas.
 
@@ -697,7 +697,9 @@ Cualquiera de las Cámaras, podrán citar a comparecer al Secretario Ejecutivo c
 
 El Ejecutivo Federal, a través de la dependencia competente, designará un comisario y un auditor externo del Instituto. Ambos tendrán las más amplias facultades para opinar, examinar y dictaminar los estados financieros del Instituto, así como para revisar la contabilidad y demás documentación relacionada con ésta. El comisario deberá asistir a las sesiones de la Junta de Gobierno.
 
-Lo anterior, sin perjuicio de la vigilancia de la Contaduría Mayor de Hacienda de la Cámara de Diputados y del Contralor Interno.
+Lo anterior, sin perjuicio de la vigilancia de la Auditoría Superior de la Federación y del Contralor Interno.
+
+*Párrafo reformado DOF 09-04-2012*
 
 ## TÍTULO QUINTO · DE LAS SANCIONES
 
@@ -970,3 +972,21 @@ El incumplimiento a lo previsto en el presente artículo será sancionado por la
 México, D.F., a 27 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO VIGÉSIMO PRIMERO.** Se reforman los artículos 65, primer párrafo y 89 de la Ley de Protección al Ahorro Bancario, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
