@@ -1,0 +1,35 @@
+{
+  "slug": "lnac",
+  "title": "Ley de Nacionalidad",
+  "abbreviation": "LNAC",
+  "published_dof": "1998-01-23",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac.htm",
+  "original": {
+    "dof_date": "1998-01-23",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_orig_23ene98_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el artículo cuarto transitorio de la Ley de Nacionalidad.",
+      "dof_date": "2004-12-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref01_02dic04.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref01_02dic04.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se adiciona la Ley de Nacionalidad.",
+      "dof_date": "2005-01-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref02_12ene05.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref02_12ene05.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se adiciona un segundo párrafo al inciso a) de la fracción I del artículo 20 de la Ley de Nacionalidad.",
+      "dof_date": "2012-04-23",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref03_23abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lnac/LNac_ref03_23abr12.doc"
+    }
+  ]
+}
