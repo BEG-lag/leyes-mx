@@ -3,12 +3,11 @@ title: Ley de Nacionalidad
 abbreviation: LNAC
 slug: lnac
 published_dof: 1998-01-23
-last_reform_dof: 2005-01-12
+last_reform_dof: 2012-04-23
 articles: 37
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/53.doc
-archived: https://web.archive.org/web/20110815145513/http://www.diputados.gob.mx:80/LeyesBiblio/doc/53.doc
-source_sha256: c16460bc705cfc7378070df86b34283882f8ad9d728f345fee20e9460dd043a1
-retrieved: 2011-08-15
+source_sha256: 9bf563cb396852bdb3ca3d426c74f7150d7a09a5e7e23f5cc0a3ba6fe1bdf9d4
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnac.htm
 history_since: 2005-01-12
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-01-2005
+Última reforma publicada DOF 23-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -186,6 +185,10 @@ El extranjero que pretenda naturalizarse mexicano deberá acreditar que ha resid
 I. Bastará una residencia de dos años inmediatamente anteriores a la fecha de la solicitud cuando el interesado:
 
 a) Sea descendiente en línea recta de un mexicano por nacimiento;
+
+Quedarán exentos de comprobar la residencia que establece la fracción I, aquellos descendientes en línea recta en segundo grado de un mexicano por nacimiento, siempre que no cuente con otra nacionalidad al momento de la solicitud; o bien no le sean reconocidos los derechos adquiridos a partir de su nacimiento;
+
+*Párrafo adicionado DOF 23-04-2012*
 
 b) Tenga hijos mexicanos por nacimiento;
 
@@ -360,3 +363,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 7 de diciembre de 2004.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diez días del mes de enero de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al inciso a) de la fracción I del artículo 20 de la Ley de Nacionalidad.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2012*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al inciso a) de la fracción I del artículo 20 de la Ley de Nacionalidad, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal, contará con un plazo de 45 días para realizar las adecuaciones al Reglamento de la Ley, con el objetivo de garantizar la viabilidad y aplicación del presente Decreto.
+
+México, D.F., a 8 de marzo de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Arturo Herviz Reyes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de abril de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
