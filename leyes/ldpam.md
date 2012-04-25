@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2009-06-24
+last_reform_dof: 2012-04-25
 articles: 50
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
-archived: https://web.archive.org/web/20110911071957/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245.doc
-source_sha256: 4a29c2d4b6157277fb028d6fb89355f84a7fb10b3461c3f41004c7fa009240ae
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626020824/http://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
+source_sha256: 0917c19af2a36e88db165f58ad34b0c1654c78f2e86380f635c799a54e023c63
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-06-2009
+Última reforma publicada DOF 25-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -613,6 +613,10 @@ h. Instituto Mexicano del Seguro Social.
 
 i. Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
 
+j. Secretaría de Comunicaciones y Transportes.
+
+*Inciso adicionado DOF 25-04-2012*
+
 Los representantes propietarios designarán a sus suplentes, quienes deberán tener un nivel mínimo de Director General.
 
 #### Artículo 31.
@@ -703,9 +707,13 @@ VI. Los demás bienes, recursos y derechos que adquiera por cualquier título, d
 
 El Instituto Nacional de las Personas Adultas Mayores contará con una Contraloría Interna, órgano interno de control, al frente del cual su titular designado en los términos del artículo 37, fracción XII, de la Ley Orgánica de la Administración Pública Federal, en el ejercicio de sus facultades, se auxiliará por los titulares de las áreas de responsabilidades, auditoría y quejas, designados en los mismos términos.
 
-Los servidores públicos a que se refiere el párrafo anterior, en el ámbito de sus respectivas competencias, ejercen las facultades previstas en la Ley Orgánica de la Administración Pública Federal, la Ley Federal de Entidades Paraestatales, la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos y en los demás ordenamientos legales y administrativos aplicables, conforme a lo previsto por el Reglamento Interior de la Secretaría de Contraloría y Desarrollo Administrativo.
+Los servidores públicos a que se refiere el párrafo anterior, en el ámbito de sus respectivas competencias, ejercen las facultades previstas en la Ley Orgánica de la Administración Pública Federal, la Ley Federal de Entidades Paraestatales, la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos y en los demás ordenamientos legales y administrativos aplicables, conforme a lo previsto por el Reglamento Interior de la Secretaría de la Función Pública.
 
-Las ausencias del Contralor Interno, así como las de los titulares de las áreas de responsabilidades, auditoría y quejas, serán suplidas conforme a lo previsto por el Reglamento Interior de la Secretaría de Contraloría y Desarrollo Administrativo.
+*Párrafo reformado DOF 09-04-2012*
+
+Las ausencias del Contralor Interno, así como las de los titulares de las áreas de responsabilidades, auditoría y quejas, serán suplidas conforme a lo previsto por el Reglamento Interior de la Secretaría de la Función Pública.
+
+*Párrafo reformado DOF 09-04-2012*
 
 El Instituto proporcionará al titular del órgano interno de control, los recursos humanos y materiales que requieran para la atención de los asuntos a su cargo. Asimismo, los servidores públicos del Instituto estarán obligados a proporcionar el auxilio que requiera el titular de dicho órgano para el desempeño de sus funciones.
 
@@ -836,3 +844,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 23 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. María del Carmen Pinete Vargas, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
+
+*Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
+
+**ARTÍCULO DÉCIMO CUARTO.** Se reforma el artículo 40, segundo y tercer párrafo, de la Ley de los Derechos de Personas Adultas Mayores, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la fecha en que entre en vigor este Decreto, se dejan sin efecto las disposiciones que contravengan o se opongan al mismo.
+
+México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona un inciso j al artículo 30 de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 25 de abril de 2012*
+
+**Artículo Único.-** Se adiciona un inciso j al artículo 30 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación
+
+México, D.F., a 20 de marzo de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de abril de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
