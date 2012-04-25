@@ -3,12 +3,12 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: 2011-08-05
+last_reform_dof: 2012-04-25
 articles: 32
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-archived: https://web.archive.org/web/20111017213811/http://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-source_sha256: 12863c0b8fd665a4841659f83ba4037cde31d900fc546140bf645509722b0036
-retrieved: 2011-10-17
+archived: https://web.archive.org/web/20130626020621/http://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
+source_sha256: e7c4b64d0235aeb85625b917f9f64997e4994ecde75d91596ff8ef480ce0a6c0
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-08-2011
+Última reforma publicada DOF 25-04-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -109,7 +109,9 @@ VII. Aportación de servicios para la atención a grupos sociales con discapacid
 
 *Fracción reformada DOF 16-06-2011*
 
-VIII. Cooperación para el desarrollo comunitario;
+VIII. Cooperación para el desarrollo comunitario en el entorno urbano o rural;
+
+*Fracción reformada DOF 25-04-2012*
 
 IX. Apoyo en la defensa y promoción de los derechos humanos;
 
@@ -129,13 +131,17 @@ XVI. Prestación de servicios de apoyo a la creación y fortalecimiento de organ
 
 *Fracción reformada DOF 28-01-2011*
 
-XVII. Promoción y defensa de los derechos de los consumidores, y
+XVII. Promoción y defensa de los derechos de los consumidores;
 
-*Fracción adicionada DOF 28-01-2011*
+*Fracción adicionada DOF 28-01-2011. Reformada DOF 25-04-2012*
 
-XVIII. Las que determinen otras leyes.
+XVIII. Acciones que promuevan el fortalecimiento del tejido social y la seguridad ciudadana, y
 
-*Fracción recorrida DOF 28-01-2011*
+*Fracción adicionada DOF 25-04-2012*
+
+XIX. Las que determinen otras leyes.
+
+*Fracción recorrida DOF 28-01-2011, 25-04-2012*
 
 ### Artículo 6.
 
@@ -548,3 +554,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 5 de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 25 de abril de 2012*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción VIII y se adiciona una fracción XVIII, pasando la actual a ser XIX al artículo 5 de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de marzo de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de abril de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
