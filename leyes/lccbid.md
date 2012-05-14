@@ -3,12 +3,12 @@ title: Ley que Establece Bases para la Ejecución en México, por el Poder Ejecu
 abbreviation: LCCBID
 slug: lccbid
 published_dof: 1959-12-19
-last_reform_dof: 1996-05-10
+last_reform_dof: 2012-05-14
 articles: 12
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/200.doc
-archived: https://web.archive.org/web/20110815143950/http://www.diputados.gob.mx:80/LeyesBiblio/doc/200.doc
-source_sha256: 982edd8e86ca7c4ba3a2e18b4eb562f446ef73df4be07c92afb586e5a5bf1390
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626045644/http://www.diputados.gob.mx/LeyesBiblio/doc/200.doc
+source_sha256: d86ad655ec021504a99db48e4e10c92a68419ad9699e26417f6e22d7b121ab8a
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lccbid.htm
 history_since: 1996-05-10
 ---
@@ -19,7 +19,7 @@ Nueva Ley Publicada en el Diario Oficial de la Federación el 19 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-05-1996
+Última reforma publicada DOF 14-05-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -39,11 +39,11 @@ Se aprueba el Convenio Constitutivo del Banco Interamericano de Desarrollo, para
 
 ## Artículo 2o.
 
-Se autoriza al Gobierno Federal para que, por conducto del Banco de México, efectúe la suscripción adicional de 202,245 acciones del Banco Interamericano de Desarrollo, hasta por el equivalente a 2,022’450,000 (dos mil veintidós millones cuatrocientos cincuenta mil) dólares de los Estados Unidos de América del peso y ley en vigor al 1o. de enero de 1959.
+Se autoriza al Gobierno Federal, para que, por conducto del Banco de México, efectúe la suscripción adicional de 401,052 acciones del Banco Interamericano de Desarrollo, hasta por el equivalente a 4,838,063,683 (cuatro mil ochocientos treinta y ocho millones sesenta y tres mil seiscientos ochenta y tres) dólares de los Estados Unidos de América.
 
-## Artículo 3o.
+## Articulo 3o.
 
-Se autoriza al Gobierno Federal para que, por conducto del Banco de México, efectúe aportaciones adicionales hasta por el equivalente de 9’374,212 (nueve millones trescientos setenta y cuatro mil doscientos doce) dólares de los Estados Unidos de América, para cubrir la cuota de la contribución de México al Fondo para Operaciones Especiales a que se refiere el artículo IV del Convenio Constitutivo de dicho Organismo.
+Se autoriza al Gobierno Federal, para que, por conducto del Banco de México, efectúe aportaciones adicionales hasta por el equivalente de 17,434,076 (diecisiete millones cuatrocientos treinta y cuatro mil setenta y seis) dólares de los Estados Unidos de América, para cubrir la cuota de la contribución de los Estados Unidos Mexicanos al Fondo para Operaciones Especiales a que se refiere el Artículo IV del Convenio Constitutivo de dicho Organismo.
 
 ## Artículo 4o.
 
@@ -108,3 +108,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de abril de 1996.- Sen. Miguel Alemán Velasco, Presidente.- Dip. Ma. Claudia Esqueda Llanes, Presidente.- Sen. Humberto Mayans Canabal, Secretario.- Dip. Héctor Miguel Bautista López, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los siete días del mes de mayo del año de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman los Artículos 2o. y 3o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo.
+
+*Publicado en el Diario Oficial de la Federación el 14 de mayo de 2012*
+
+**ARTÍCULO PRIMERO.-** Se reforman los Artículos 2o. y 3o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo del Banco Interamericano de Desarrollo, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.-** Se faculta al Ejecutivo Federal para aceptar las enmiendas al Convenio Constitutivo del Banco Interamericano de Desarrollo, que sean consecuencia de las reformas y adiciones a que se refiere el artículo primero de este Decreto.
+
+En su caso, el Ejecutivo Federal informará al Congreso de la Unión sobre las enmiendas que acepte conforme al párrafo anterior, en un plazo que no exceda de 10 días hábiles posteriores a su suscripción.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 12 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Martin García Avilés, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
