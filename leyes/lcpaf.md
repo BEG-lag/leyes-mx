@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2010-11-04
+last_reform_dof: 2012-05-18
 articles: 84
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-archived: https://web.archive.org/web/20110815140629/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27.doc
-source_sha256: 9f252b46f9645c8550023d7204ceaee7c8b553d83adc0366db3e5bab84428f6f
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20121115132059/http://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
+source_sha256: 7b21f2c73157892b769ffce223dd71a7f03ca09d54f13dde13a1d1df994c18dd
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-11-2010
+Última reforma publicada DOF 18-05-2012
+
+> Nota de vigencia: La adición de un segundo párrafo a la fracción VIII del artículo 5o., publicada en el Diario Oficial de la Federación el 18 de mayo de 2012, entrará en vigor el 14 de noviembre de 2012.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -133,7 +135,11 @@ VII. Derogada
 
 *Fracción derogada DOF 04-01-1999*
 
-VIII. Establecer las bases generales de regulación tarifaria; y
+VIII. Establecer las bases generales de regulación tarifaria.
+
+Las motocicletas deberán pagar el 50 por ciento del peaje que paguen los automóviles, y
+
+*Fracción reformada DOF 18-05-2012*
 
 IX. Las demás que señalen otras disposiciones legales aplicables.
 
@@ -950,3 +956,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 14 de octubre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de noviembre de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo a la fracción VIII del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2012*
+
+**Artículo Único.-** Se adiciona un segundo párrafo a la fracción VIII del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor a los 180 días naturales siguientes a su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 28 de marzo de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
