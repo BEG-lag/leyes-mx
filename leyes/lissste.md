@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2011-05-27
-articles: 254
+last_reform_dof: 2012-05-28
+articles: 255
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20110911072219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: 024bcdbec55c3d8936c5dfd0a60a6d2018249216014c6a836a6bafd629fed800
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626005049/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: 826622dbf359fc67f25165a5c0a5a1b9ce7ca13378233edd875d81062b96e67b
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-05-2011
+Última reforma publicada DOF 28-05-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1068,6 +1068,22 @@ III. El Gobierno Federal cubrirá mensualmente una Cuota Social diaria por cada 
 Para efecto de las Cuotas y Aportaciones de los Pensionados por riesgos del trabajo o invalidez, las cotizaciones antes mencionadas se realizarán con base en el monto de la Pensión que reciban.
 
 Los recursos a que se refiere este artículo se depositarán en las Subcuentas de retiro, cesantía en edad avanzada y vejez.
+
+#### Sección VII Bis · De los Créditos otorgados por entidades financieras con cargo a las pensiones
+
+*Sección adicionada DOF 28-05-2012*
+
+##### Artículo 102 Bis.
+
+Los pensionados por invalidez y vida o por riesgos de trabajo, así como aquellos que gocen de una pensión por retiro, cesantía en edad avanzada o vejez, podrán optar por que, con cargo a su pensión, se cubran los créditos, cuyo plazo para el pago no exceda de sesenta meses, que les hayan sido otorgados por las Entidades Financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, que tengan celebrado para los efectos de este artículo un convenio con la aseguradora que le pague la pensión o con el PENSIONISSSTE o la administradora de fondos para el retiro en el caso de que la pensión se cubra mediante retiros programados.
+
+Los descuentos a la pensión que se realicen en los términos de este artículo, considerando otros descuentos que en términos de las disposiciones jurídicas resulten procedentes, no podrán exceder del treinta por ciento de la pensión ni implicar que la cuantía de la pensión se reduzca a una cantidad inferior a la pensión garantizada establecida en esta Ley. En la aplicación de los referidos descuentos se aplicará la prelación que corresponda en términos de las disposiciones jurídicas aplicables.
+
+La Comisión Nacional de los Sistemas de Ahorro para el Retiro y la Comisión Nacional de Seguros y Fianzas, en el ámbito de sus respectivas competencias, podrán emitir las reglas de carácter general que se requieran para la aplicación de lo dispuesto en este artículo. Dichas reglas deberán prever la forma y términos en que las Entidades Financieras señaladas en el primer párrafo de este artículo deberán comunicar al PENSIONISSSTE y a las aseguradoras y administradoras de fondos para el retiro con las que celebren los convenios a que se refiere este precepto, las condiciones generales del crédito, incluyendo el Costo Anual Total aplicable a los préstamos mencionados, con objeto de que éstos, de forma clara, precisa y transparente los hagan del conocimiento de los pensionados, para fines de comparación en la elección de la Entidad Financiera a la que solicitarán el préstamo.
+
+Los gastos que se generen con motivo del control, descuentos y entrega o transferencia de los importes relativos a los préstamos otorgados por las Entidades Financieras serán cubiertos por éstas al PENSIONISSSTE o la aseguradora o administradora de fondos para el retiro de que se trate, en los términos que se estipule en los convenios respectivos.
+
+*Artículo adicionado DOF 28-05-2012*
 
 #### Sección VIII · Del PENSIONISSSTE
 
@@ -3069,6 +3085,26 @@ Quedan exceptuados de cualquier condonación por la regularización de adeudos e
 
 **CUADRAGÉSIMO PRIMERO.** Los Trabajadores y Pensionados que a la fecha de entrada en vigor de esta Ley, tengan derecho a la prestación de préstamos personales, continuarán gozando de dicho beneficio de acuerdo con el programa anual que autorice la Junta Directiva y de conformidad con las reglas que establezca la misma.
 
+Los pensionados que opten por el régimen establecido en el Artículo Décimo Transitorio de este ordenamiento, podrán optar por solicitar préstamos a las Entidades Financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, dando su consentimiento expreso para que el Instituto les descuente de su pensión los importes relativos al pago del préstamo y los entregue a la institución financiera que lo otorgó, conforme al convenio que para tal efecto deberán tener celebrado ésta y el Instituto.
+
+*Párrafo adicionado DOF 28-05-2012*
+
+El Instituto únicamente podrá celebrar los convenios a que se refiere el párrafo anterior, cuando en los mismos se estipule que el descuento mensual derivado de una o más transacciones, considerando otros descuentos que en términos de las disposiciones jurídicas resulten procedentes, en ningún caso excederá del treinta por ciento del monto de la pensión mensual, ni implique que la cuantía de la pensión se reduzca a una cantidad inferior a la pensión garantizada establecida en esta Ley, y que el plazo para el pago del préstamo no exceda de sesenta meses. En la aplicación de los referidos descuentos se aplicará la prelación que corresponda en términos de las disposiciones jurídicas aplicables.
+
+*Párrafo adicionado DOF 28-05-2012*
+
+Las Entidades Financieras deberán comunicar al Instituto el Costo Anual Total aplicable a los préstamos mencionados, a fin de que éste los haga del conocimiento de los pensionados, para fines informativos y de comparación en la elección de la Entidad Financiera a la que solicitarán el préstamo.
+
+*Párrafo adicionado DOF 28-05-2012*
+
+Los gastos que se generen con motivo del control, descuentos y entrega o transferencia de los importes relativos a los préstamos otorgados por las Entidades Financieras serán cubiertos por éstas al Instituto, en los términos que se estipule en los convenios respectivos.
+
+*Párrafo adicionado DOF 28-05-2012*
+
+La Junta Directiva del Instituto podrá emitir las disposiciones de carácter administrativo necesarias para la debida observancia de lo dispuesto en este artículo.
+
+*Párrafo adicionado DOF 28-05-2012*
+
 **CUADRAGÉSIMO SEGUNDO.** El reglamento para el otorgamiento de préstamos deberá ser expedido en un plazo máximo de un año contado a partir de la entrada en vigor de esta Ley.
 
 **CUADRAGÉSIMO TERCERO.** A las personas que presten sus servicios a las Dependencias o Entidades mediante contrato personal sujeto a la legislación común, que perciban sus emolumentos exclusivamente con cargo a la partida de honorarios por contrato, o que estén incluidos en las listas de raya, siempre y cuando hayan laborado una jornada completa de acuerdo con las condiciones generales de trabajo y hayan laborado por un periodo mínimo de un año, se les incorporará integralmente al régimen de seguridad social con la entrada en vigor de esta Ley.
@@ -3104,3 +3140,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 23 de mayo de 2011.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 28 de mayo de 2012*
+
+**Artículo Segundo.-** Se adicionan la Sección VII Bis “De los créditos otorgados por entidades financieras con cargo a las pensiones” al Capítulo VI del Título Segundo, que comprende el artículo 102 Bis, y los párrafos segundo a sexto del artículo Cuadragésimo Primero Transitorio, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
