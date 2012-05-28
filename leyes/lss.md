@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2012-04-09
+last_reform_dof: 2012-05-28
 articles: 371
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20120511162237/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-source_sha256: 85b3ac4bef4eeee70b0f71e6ca0b70ed03b32bfe0f36cbf523f728a12fc5c187
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626044149/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
+source_sha256: afbfc662507dc2666976fa2da2db1a83ddb37faef8f3e22ddbdaf57c2f71b4f0
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 28-05-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1392,9 +1392,11 @@ Esta disposición será aplicable a los seguros de riesgos de trabajo, invalidez
 
 ##### Artículo 118.
 
-El Instituto podrá excepcionalmente otorgar préstamos cuando la situación económica del pensionado lo amerite y bajo la condición de que, considerados los descuentos, la cuantía de la pensión no se reduzca a una cantidad inferior a los mínimos establecidos por la Ley. El plazo de pago no excederá de un año.
+Los asegurados que obtengan una pensión definitiva por invalidez y vida o por riesgos de trabajo, así como aquellos que gocen de una pensión por retiro, cesantía en edad avanzada o vejez, podrán optar por que, con cargo a su pensión, se cubran los créditos que les hayan sido otorgados por las Entidades Financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros.
 
-Igualmente esta disposición es aplicable tratándose de pensiones por riesgos de trabajo.
+La Comisión Nacional de los Sistemas de Ahorro para el Retiro y la Comisión Nacional de Seguros y Fianzas, en el ámbito de sus respectivas competencias, podrán emitir reglas de carácter general que se requieran para la aplicación de lo dispuesto en este artículo. Dichas reglas deberán prever la forma y términos en que las Entidades Financieras señaladas en el primer párrafo de este artículo deberán comunicar al Consejo Técnico del Instituto y a las aseguradoras y administradoras de fondos para el retiro con las que celebren los convenios a que se refiere este precepto, las condiciones generales del crédito, incluyendo el Costo Anual Total aplicable a los préstamos mencionados, con objeto de que éstos, de forma clara, precisa y transparente los hagan del conocimiento de los pensionados, para fines de comparación en la elección de la Entidad Financiera a la que solicitarán el préstamo.
+
+*Artículo reformado DOF 28-05-2012*
 
 #### SECCION SEGUNDA · DEL RAMO DE INVALIDEZ
 
@@ -3975,6 +3977,18 @@ La canalización de los fondos deberá ajustarse a la inversión en valores cuyo
 
 Las Administradoras de Fondos para el Retiro, de conformidad con las disposiciones legales aplicables, deberán contar con un procedimiento sencillo y expedito para la contratación de la renta vitalicia y el seguro de sobrevivencia, para lo anterior, se deberá divulgar dicho procedimiento en forma amplia y uniforme.
 
+**VIGESIMO NOVENO.** Los pensionados que para el disfrute de cualquiera de las pensiones previstas en la Ley que se deroga, opten por acogerse al beneficio de dicha Ley en términos del Artículo Tercero Transitorio, sin perjuicio de lo dispuesto en la misma con respecto al otorgamiento de préstamos a cuenta de su pensión, podrán optar por solicitar préstamos con cualquiera de las Entidades Financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, que tengan celebrado, para los efectos de este artículo, un convenio con el Instituto, debiendo el pensionado otorgar su consentimiento expreso para que dicho Instituto le descuente de su pensión los importes relativos al pago del préstamo y los entregue a la Entidad Financiera que lo otorgó.
+
+El Instituto únicamente podrá celebrar los convenios a que se refiere el párrafo anterior, cuando en los mismos se estipule que el descuento mensual derivado de una o más transacciones, considerando otros descuentos que en términos de las disposiciones jurídicas resulten procedentes, en ningún caso excederá del treinta por ciento del monto de la pensión mensual, ni implique que la cuantía de la pensión se reduzca a una cantidad inferior a la pensión garantizada establecida en esta Ley, y que el plazo para el pago del préstamo no exceda de sesenta meses. En la aplicación de los referidos descuentos se aplicará la prelación que corresponda en términos de las disposiciones jurídicas aplicables.
+
+Las Entidades Financieras deberán comunicar al Instituto las condiciones generales del préstamo, incluyendo el Costo Anual Total aplicable a los mismos, con objeto de que éste los haga del conocimiento de los pensionados, para fines de comparación en la elección de la Entidad Financiera a la que solicitarán el préstamo.
+
+Los gastos que se generen con motivo del control, descuentos y entrega o transferencia de los importes relativos a los préstamos otorgados por las Entidades Financieras, serán cubiertos por éstas al Instituto en los términos que se estipule en los convenios respectivos.
+
+El Consejo Técnico del Instituto podrá emitir las disposiciones de carácter administrativo necesarias para la debida observancia de lo dispuesto en este artículo.
+
+*Artículo adicionado DOF 28-05-2012*
+
 México, D.F., a 12 de diciembre de 1995.- Dip. Oscar Cantón Zetina, Presidente.- Sen. Gustavo Carvajal Moreno, Presidente.- Dip. Emilio Solórzano Solís, Secretario.- Sen. Jorge G. López Tijerina, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de diciembre de mil novecientos noventa y cinco.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
@@ -4422,3 +4436,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 28 de mayo de 2012*
+
+**Artículo Primero.-** Se reforma el artículo 118 y se adiciona un artículo Vigésimo Noveno Transitorio a la Ley del Seguro Social, publicada el 12 de diciembre de 1995, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
