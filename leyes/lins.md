@@ -3,12 +3,12 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2012-04-09
-articles: 58
+last_reform_dof: 2012-05-30
+articles: 59
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-archived: https://web.archive.org/web/20120511142754/http://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-source_sha256: 2b0108b2f520361bc177a88cd25c6de0468864583496d144ea4a36443eec9846
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626044750/http://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
+source_sha256: 96d7a25d707ad4078f63176c040aa4d655e03747a41e3f59689731e66ad33530
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 30-05-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -92,6 +92,10 @@ III. Instituto Nacional de Ciencias Médicas y Nutrición Salvador Zubirán, par
 IV. Instituto Nacional de Enfermedades Respiratorias Ismael Cosío Villegas, para los padecimientos del aparato respiratorio;
 
 *Fracción reformada DOF 22-06-2006*
+
+IV Bis. Instituto Nacional de Geriatría, para la formación de recursos humanos y la investigación del envejecimiento, de las enfermedades y cuidados del adulto mayor;
+
+*Fracción adicionada DOF 30-05-2012*
 
 V. Instituto Nacional de Neurología y Neurocirugía Manuel Velasco Suárez, para las afecciones del sistema nervioso;
 
@@ -180,6 +184,18 @@ V. Fomentar la realización de proyectos de desarrollo de tecnología especializ
 VI. Ser el Centro Nacional de Referencia para asuntos relacionados con estudios sobre el genoma humano y sus aplicaciones.
 
 *Artículo adicionado DOF 20-07-2004*
+
+#### ARTÍCULO 7 Ter.
+
+El Instituto Nacional de Geriatría tendrá, además de las funciones señaladas en el artículo 6 de esta ley, las siguientes:
+
+I. Apoyar a la Secretaría, en su carácter de dependencia coordinadora de sector, para la elaboración y ejecución de los programas anuales, sectoriales, especiales y regionales de salud en el ámbito de sus funciones, así como promover la concertación de acciones con los sectores social y privado en su ámbito de competencia;
+
+II. Fomentar la realización de proyectos de desarrollo de tecnología especializada, obteniendo con ello protocolos de innovación tecnológica en cuanto a la elaboración de medios de diagnóstico y tratamiento; y
+
+III. Ser el centro nacional de referencia para asuntos relacionados con estudios sobre el envejecimiento poblacional y sus aplicaciones.
+
+*Artículo adicionado DOF 30-05-2012*
 
 #### ARTÍCULO 8.
 
@@ -742,3 +758,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción IV Bis al artículo 5 y el artículo 7 Ter a la Ley de los Institutos Nacionales de Salud, en materia de Geriatría.
+
+*Publicado en el Diario Oficial de la Federación 30 de mayo de 2012*
+
+**Artículo Único.-** Se adiciona una fracción IV Bis al artículo 5 y el artículo 7 Ter a la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La creación del organismo público descentralizado de la Administración Pública Federal, Instituto Nacional de Geriatría, deberá sujetarse a los recursos humanos, financieros y materiales con los que cuenta actualmente el órgano desconcentrado Instituto de Geriatría.
+
+**Tercero.** Las relaciones entre el Instituto Nacional de Geriatría y sus trabajadores se sujetarán a lo dispuesto en el apartado B) del artículo 123 Constitucional.
+
+**Cuarto.** Dentro de los 90 días naturales posteriores a la publicación del presente Decreto, deberá celebrarse la sesión de instalación de la junta de gobierno, en la cual se deberá expedir su estatuto orgánico, y se podrá designar un Director General.
+
+**Quinto.** En tanto se haga la designación del Director General, la representación del Instituto Nacional de Geriatría recaerá en el servidor público que a la fecha de entrada en vigor del presente Decreto ocupa el cargo de Director General del órgano desconcentrado creado por el Decreto por el que se crea el Instituto de Geriatría, publicado en el Diario Oficial de la Federación del 29 de julio de 2008.
+
+**Sexto.** Por única vez, dos de los cuatro vocales de la Honorable Junta de Gobierno del Instituto durarán en su encargo 2 años.
+
+**Séptimo.** Se abroga el Decreto por el que se crea el Instituto de Geriatría, publicado en el Diario Oficial de la Federación del 29 de julio de 2008.
+
+México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Mariano Quihuis Fragoso, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
