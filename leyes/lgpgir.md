@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2007-06-19
+last_reform_dof: 2012-05-30
 articles: 125
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20101230193226/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-source_sha256: 7f765858cfc8311188e6d525f160eacbc3f492cfe31ea09d5da504b61114e0fe
-retrieved: 2010-12-30
+archived: https://web.archive.org/web/20121115131554/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
+source_sha256: e49eae05ee86377fe5e94b3c387c1e1157df62ae2491c416850a0fc4050d2354
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-06-2007
+Última reforma publicada DOF 30-05-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1071,9 +1071,17 @@ IX. Desarrollar guías y lineamientos para la segregación, recolección, acopio
 
 X. Organizar y promover actividades de comunicación, educación, capacitación, investigación y desarrollo tecnológico para prevenir la generación, valorizar y lograr el manejo integral de los residuos;
 
-XI. Promover la integración, operación y funcionamiento de organismos consultivos en los que participen representantes de los sectores industrial, comercial y de servicios, académico, de investigación y desarrollo tecnológico, asociaciones profesionales y de consumidores, y redes intersectoriales relacionadas con el tema, para que tomen parte en los procesos destinados a clasificar los residuos, evaluar las tecnologías para su prevención, valorización y tratamiento, planificar el desarrollo de la infraestructura para su manejo y desarrollar las propuestas técnicas de instrumentos normativos y de otra índole que ayuden a lograr los objetivos en la materia, y
+XI. Promover la integración, operación y funcionamiento de organismos consultivos en los que participen representantes de los sectores industrial, comercial y de servicios, académico, de investigación y desarrollo tecnológico, asociaciones profesionales y de consumidores, y redes intersectoriales relacionadas con el tema, para que tomen parte en los procesos destinados a clasificar los residuos, evaluar las tecnologías para su prevención, valorización y tratamiento, planificar el desarrollo de la infraestructura para su manejo y desarrollar las propuestas técnicas de instrumentos normativos y de otra índole que ayuden a lograr los objetivos en la materia;
 
-XII. Realizar las acciones necesarias para prevenir y controlar la contaminación por residuos susceptibles de provocar procesos de salinización de suelos e incrementos excesivos de carga orgánica en suelos y cuerpos de agua.
+*Fracción reformada DOF 30-05-2012*
+
+XII. Realizar las acciones necesarias para prevenir y controlar la contaminación por residuos susceptibles de provocar procesos de salinización de suelos e incrementos excesivos de carga orgánica en suelos y cuerpos de agua, y
+
+*Fracción reformada DOF 30-05-2012*
+
+XIII. Identificar los requerimientos y promover la inversión para el desarrollo de infraestructura y equipamiento, a fin de garantizar el manejo integral de los residuos.
+
+*Fracción adicionada DOF 30-05-2012*
 
 #### Artículo 97.
 
@@ -1462,3 +1470,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2007.- Dip. Jorge Zermeño Infante, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XIII al artículo 96 de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 30 de mayo de 2012*
+
+**Artículo Único.-** Se adiciona una fracción XIII al artículo 96 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 17 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
