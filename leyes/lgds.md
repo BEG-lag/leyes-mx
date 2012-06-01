@@ -3,21 +3,23 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: null
+last_reform_dof: 2012-06-01
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-archived: https://web.archive.org/web/20110815150555/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264.doc
-source_sha256: ca8a93e26e48b7f53e3d79b715a00c7dbdcc384d33b77f3a75de79ddc1b2c8d2
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20121115142754/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
+source_sha256: 1b45540f102bcf699fa0ca89229257b6c47b8e77abff0dbb6c8381f195426d71
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
 
 # LEY GENERAL DE DESARROLLO SOCIAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 2004
+Última reforma publicada DOF 01-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,9 +83,17 @@ VI. Sustentabilidad: Preservación del equilibrio ecológico, protección del am
 
 VII. Respeto a la diversidad: Reconocimiento en términos de origen étnico, género, edad, capacidades diferentes, condición social, condiciones de salud, religión, las opiniones, preferencias, estado civil o cualquier otra, para superar toda condición de discriminación y promover un desarrollo con equidad y respeto a las diferencias;
 
-VIII. Libre determinación y autonomía de los pueblos indígenas y sus comunidades: Reconocimiento en el marco constitucional a las formas internas de convivencia y de organización; ámbito de aplicación de sus propios sistemas normativos; elección de sus autoridades o representantes; medios para preservar y enriquecer sus lenguas y cultura; medios para conservar y mejorar su hábitat; acceso preferente a sus recursos naturales; elección de representantes ante los ayuntamientos y acceso pleno a la jurisdicción del Estado, y
+VIII. Libre determinación y autonomía de los pueblos indígenas y sus comunidades: Reconocimiento en el marco constitucional a las formas internas de convivencia y de organización; ámbito de aplicación de sus propios sistemas normativos; elección de sus autoridades o representantes; medios para preservar y enriquecer sus lenguas y cultura; medios para conservar y mejorar su hábitat; acceso preferente a sus recursos naturales; elección de representantes ante los ayuntamientos y acceso pleno a la jurisdicción del Estado;
 
-IX. Transparencia: La información relativa al desarrollo social es pública en los términos de las leyes en la materia. Las autoridades del país garantizarán que la información gubernamental sea objetiva, oportuna, sistemática y veraz.
+*Fracción reformada DOF 01-06-2012*
+
+IX. Transparencia: La información relativa al desarrollo social es pública en los términos de las leyes en la materia. Las autoridades del país garantizarán que la información gubernamental sea objetiva, oportuna, sistemática y veraz, y
+
+*Fracción reformada DOF 01-06-2012*
+
+X. Perspectiva de género: una visión científica, analítica y política sobre las mujeres y los hombres que se propone eliminar las causas de la opresión de género, como la desigualdad, la injusticia y la jerarquización de las personas basada en el género; que se plantea la equidad de género en el diseño y ejecución de las políticas públicas de desarrollo social.
+
+*Fracción adicionada DOF 01-06-2012*
 
 #### Artículo 4.
 
@@ -742,3 +752,21 @@ La administración del Consejo estará a cargo de un Comité Directivo, que pres
 México, D.F., a 9 de diciembre de 2003.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Amalín Yabur Elías, Secretario.- Sen. Lydia Madero García, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de enero de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona una fracción X al artículo 3 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2012*
+
+**ARTÍCULO ÚNICO.** Se adiciona una fracción X al artículo 3 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 19 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
