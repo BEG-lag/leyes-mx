@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2012-04-03
-articles: 229
+last_reform_dof: 2012-06-05
+articles: 230
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-archived: https://web.archive.org/web/20120511144239/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-source_sha256: 46a370712955a27d8fb9d86a0bb6be4d4f8a2069c91fc5cf0a06c933cf244685
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20121115140614/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
+source_sha256: fc1ca19e2be4af4b9037845b66ed6a8a9b2569ff8a61094e3051bc2cc158208c
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-04-2012
+Última reforma publicada DOF 05-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -339,13 +339,25 @@ XXII. Servicio médico integral;
 
 *Fracción reformada DOF 20-11-2008*
 
-XXIII. Farmacias económicas, y
+XXIII. Farmacias económicas;
 
-*Fracción reformada DOF 20-11-2008*
+*Fracción reformada DOF 20-11-2008, 05-06-2012*
 
-XXIV. Vivienda.
+XXIV. Vivienda;
 
-*Fracción adicionada DOF 20-11-2008*
+*Fracción adicionada DOF 20-11-2008. Reformada DOF 05-06-2012*
+
+XXV. Beca de manutención;
+
+*Fracción adicionada DOF 05-06-2012*
+
+XXVI. Beca escolar, y
+
+*Fracción adicionada DOF 05-06-2012*
+
+XXVII. Beca especial.
+
+*Fracción adicionada DOF 05-06-2012*
 
 #### Artículo 19.
 
@@ -1592,6 +1604,24 @@ El Instituto estudiará y propondrá al Ejecutivo Federal la forma de resolució
 Para el efecto señalado en el párrafo anterior, el Instituto estará facultado para otorgar becas y créditos de capacitación científica y tecnológica para hijos de los militares, de acuerdo con sus recursos y el plan de becas y créditos, aprobado anualmente por el Ejecutivo Federal.
 
 El Instituto, en coordinación con las autoridades de la Secretaría de Educación Pública, establecerá las bases obligatorias, para resolver íntegramente el problema de los hijos de los militares en relación con el cambio de Plantel Educativo, cuando el militar sea trasladado de una localidad a otra, por razones de servicio.
+
+#### Artículo 138 Bis.
+
+El Instituto estará facultado para otorgar a los hijos de los militares en el activo becas educativas, conforme a lo siguiente:
+
+I. Beca de manutención. Tiene por objeto la asignación de una cuota mensual para los hijos de los militares en el activo que se encuentren cursando estudios a nivel medio superior y superior, en escuelas del país con registro en la Secretaría de Educación Pública.
+
+II. Beca escolar. Tiene por objeto cubrir los gastos inherentes de la educación para los hijos de los militares en el activo que se encuentren cursando estudios a nivel medio superior y superior, en escuelas del país con registro en la Secretaría de Educación Pública.
+
+III. Beca especial. Destinada para los hijos que padezcan un grado de discapacidad física o mental, transitoria o permanente del personal militar en el activo. Tiene por objeto cubrir el 100% del costo de la inscripción, colegiatura y demás gastos obligatorios inherentes de una institución de educación inclusiva, o de preferencia en algún plantel del sistema educativo nacional, en todos sus niveles.
+
+Estas becas también serán otorgadas a los hijos de los militares que hayan fallecido, desaparecido o se hayan incapacitado en 1/a. ó 2/a. categorías, con motivo de actos del servicio o a consecuencia de los mismos.
+
+Los recursos necesarios para el otorgamiento de las becas serán proporcionados con cargo a los presupuestos que anualmente se aprueben en el Presupuesto de Egresos de la Federación a las Secretarías de la Defensa Nacional y de Marina.
+
+El procedimiento y los requisitos para el otorgamiento de las becas a que se refiere este artículo, serán fijados en el reglamento respectivo.
+
+*Artículo adicionado DOF 05-06-2012*
 
 #### Artículo 139.
 
@@ -2986,3 +3016,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 16 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Ludivina Menchaca Castellanos, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adicionan las fracciones XXV, XXVI y XXVII al artículo 18 y un artículo 138 Bis a la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 5 de junio de 2012*
+
+**Artículo Único.** Se adicionan las fracciones XXV, XXVI y XXVII al artículo 18 y un artículo 138 Bis a la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
