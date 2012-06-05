@@ -3,21 +3,23 @@ title: Ley del Registro Público Vehicular
 abbreviation: LRPV
 slug: lrpv
 published_dof: 2004-09-01
-last_reform_dof: null
+last_reform_dof: 2012-06-05
 articles: 27
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc
-archived: https://web.archive.org/web/20101121141946/http://www.diputados.gob.mx:80/LeyesBiblio/doc/269.doc
-source_sha256: 7ca4fc9045daef5878a16039cc8a776a66c694304500b5c5ac540c1c701ed02d
-retrieved: 2010-11-21
+archived: https://web.archive.org/web/20130626001724/http://www.diputados.gob.mx/LeyesBiblio/doc/269.doc
+source_sha256: 689afb21ee2ce0780ec1baa71d3f0f65f5a7d53e6debcbb29c6c6f33f558ce17
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpv.htm
 history_since: 2004-09-01
 ---
 
 # LEY DEL REGISTRO PÚBLICO VEHICULAR
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 1º de septiembre de 2004
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1º de septiembre de 2004
+Última reforma publicada DOF 05-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -155,7 +157,9 @@ La inscripción de un vehículo en el Registro presume la existencia del mismo, 
 
 #### Artículo 13.
 
-Quienes fabriquen o ensamblen vehículos en el territorio nacional deberán asignar a éstos un número de identificación vehicular, que será un elemento de identificación en el Registro, el cual estará integrado de conformidad con la norma oficial mexicana respectiva.
+Quienes fabriquen, ensamblen o blinden vehículos en el territorio nacional deberán asignar a éstos un número de identificación vehicular, que será un elemento de identificación en el Registro, el cual estará integrado de conformidad con la norma oficial mexicana respectiva.
+
+*Párrafo reformado DOF 05-06-2012*
 
 Los vehículos importados deberán ser identificados conforme a lo dispuesto en el párrafo anterior o, en su caso, con el número de identificación asignado por la ensambladora o el carrocero de origen.
 
@@ -300,3 +304,23 @@ Asimismo, las ensambladoras, carroceros, distribuidoras, comercializadoras o imp
 México, D.F., a 30 de julio de 2004.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Yolanda E. González H., Secretaria.- Dip. Marcos Morales Torres, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintisiete días del mes de agosto de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma el artículo 13 de la Ley del Registro Público Vehicular.
+
+*Publicado en el Diario Oficial de la Federación el 5 de junio de 2012*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 13 de la Ley del Registro Público Vehicular, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las acciones que en su caso deba realizar el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública para dar cumplimiento al presente Decreto, se sujetarán a los recursos humanos, financieros y materiales con los que actualmente cuenta.
+
+México, D.F., a 24 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Herón Escobar García, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
