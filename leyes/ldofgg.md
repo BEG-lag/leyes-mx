@@ -3,21 +3,23 @@ title: Ley del Diario Oficial de la Federación y Gacetas Gubernamentales
 abbreviation: LDOFGG
 slug: ldofgg
 published_dof: 1986-12-24
-last_reform_dof: null
-articles: 18
+last_reform_dof: 2012-06-05
+articles: 20
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc
-archived: https://web.archive.org/web/20110815140718/http://www.diputados.gob.mx:80/LeyesBiblio/doc/75.doc
-source_sha256: 3ad683d6bd11d11bb6aec5c267a4baaf5ef4802bd83c1d584b129d6cb39e9861
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20181105065039/http://www.diputados.gob.mx:80/LeyesBiblio/doc/75.doc
+source_sha256: 7c8419083a1336f5ec1db800e85486c3b3303fc7e594c6505c418ed69acc9953
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldofgg.htm
 history_since: 1986-12-24
 ---
 
 # LEY DEL DIARIO OFICIAL DE LA FEDERACIÓN Y GACETAS GUBERNAMENTALES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de 1986
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de 1986
+Última reforma publicada DOF 05-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,51 +57,99 @@ IV.- Los Tratados celebrados por el Gobierno de los Estados Unidos Mexicanos;
 
 V.- Los acuerdos de interés general emitidos por el Pleno de la Suprema Corte de Justicia de la Nación;
 
-VI.- Los actos y resoluciones que la Constitución y las leyes ordenen que se publiquen en el periódico oficial; y
+VI.- Los actos y resoluciones que la Constitución y las leyes ordenen que se publiquen en el Periódico Oficial;
 
-VII.- Aquellos actos o resoluciones que por propia importancia así lo determine el Presidente de la República.
+*Fracción reformada DOF 05-06-2012*
+
+VII.- Aquellos actos o resoluciones que por propia importancia así lo determine el Presidente de la República, y
+
+*Fracción reformada DOF 05-06-2012*
+
+VIII.- Las fe de erratas que la autoridad estime necesarias.
+
+*Fracción adicionada DOF 05-06-2012*
 
 ### ARTICULO 4o.
 
-Es obligación del Ejecutivo Federal publicar en el Diario Oficial de la Federación, los ordenamientos y disposiciones a que se refiere el artículo anterior.
+Es obligación del Ejecutivo Federal publicar en el Diario Oficial de la Federación, los ordenamientos y disposiciones a que se refiere el artículo anterior, así como asegurar su adecuada distribución y divulgación, en condiciones de accesibilidad y simplificación en su consulta.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 5o.
 
-El Diario Oficial de la Federación se editará en la Ciudad de México, Distrito Federal, y será distribuido en todos los Estados de la República Mexicana.
+El Diario Oficial de la Federación se editará en forma impresa y electrónica, en la Ciudad de México, Distrito Federal, y será distribuido en todo el territorio nacional. Ambas ediciones tendrán carácter oficial e idénticas características y contenido.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 6o.
 
-El Diario Oficial de la Federación deberá contener impresos por lo menos los siguientes datos:
+El Diario Oficial de la Federación deberá contener por lo menos los siguientes datos:
 
-a) Llevar el nombre Diario Oficial de la Federación, y la leyenda "Organo del Gobierno Constitucional de los Estados Unidos Mexicanos";
+I. El nombre Diario Oficial de la Federación, y la leyenda “Órgano del Gobierno Constitucional de los Estados Unidos Mexicanos”;
 
-b) Fecha y número de publicación; y
+II. Fecha y número de publicación; y
 
-c) Indice de Contenido.
+III. Índice de Contenido.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 7o.
 
-El Diario Oficial de la Federación podrá ser publicado todos los días del año.
+El Diario Oficial de la Federación podrá ser publicado todos los días del año y, en caso de así requerirse, la autoridad podrá ordenar más de una edición por día.
+
+*Artículo reformado DOF 05-06-2012*
+
+### ARTICULO 7o. Bis.
+
+Corresponde a la autoridad competente:
+
+I. Difundir el Diario Oficial de la Federación, en forma electrónica a través de su dirección electrónica, el mismo día que se publique su edición impresa, salvo que ello resulte imposible por causas de fuerza mayor;
+
+II. Garantizar la autenticidad, integridad e inalterabilidad del Diario Oficial de la Federación que se publique en su dirección electrónica, a través de la firma electrónica avanzada;
+
+III. Custodiar y conservar la edición electrónica del Diario Oficial de la Federación;
+
+IV. Velar por la accesibilidad de la edición electrónica, en los términos que determine la autoridad; y
+
+V. Incorporar el desarrollo y la innovación tecnológica a los procesos de producción y distribución.
+
+*Artículo adicionado DOF 05-06-2012*
 
 ### ARTICULO 8o.
 
-El Diario Oficial de la Federación será distribuido gratuitamente a los tres Poderes de la Unión. Los Gobernadores de los Estados recibirán una cantidad suficiente de ejemplares del Diario Oficial de la Federación, de tal manera que en forma oportuna lo hagan llegar a los demás Poderes Locales y a los Ayuntamientos, para estar en posibilidad de cumplir y hacer cumplir las leyes federales.
+El Diario Oficial de la Federación será distribuido gratuitamente en sus formatos impreso o electrónico a los tres Poderes de la Unión. Los Gobernadores de los Estados y el Jefe de Gobierno del Distrito Federal, los demás Poderes Estatales, Órganos Político-Administrativos del Distrito Federal y Ayuntamientos contarán con acceso universal y gratuito al Diario Oficial de la Federación para estar en posibilidad de cumplir y hacer cumplir las leyes federales.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 9o.
 
-La autoridad competente establecerá un sistema adecuado y eficaz para la distribución oportuna del Diario Oficial de la Federación en las legaciones y embajadas de nuestro país en el extranjero.
+La autoridad competente establecerá un sistema adecuado y eficaz para la consulta y distribución oportuna del Diario Oficial de la Federación en las legaciones y embajadas de los Estados Unidos Mexicanos en el extranjero.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 10.
 
 El Diario Oficial de la Federación será editado y distribuido en cantidad suficiente que garantice la satisfacción de la demanda en todo el territorio nacional.
 
+### ARTICULO 10. Bis.
+
+La dirección electrónica del Diario Oficial de la Federación estará disponible a través de las redes de telecomunicación.
+
+La autoridad competente determinará las condiciones de acceso a la edición electrónica del Diario Oficial de la Federación.
+
+*Artículo adicionado DOF 05-06-2012*
+
 ### ARTICULO 11.
 
-Para los efectos de lo dispuesto en el artículo anterior, la autoridad competente fijará el precio de venta por ejemplar para distribuidores y para la venta al público. Asimismo establecerá las modalidades para el suministro a los distribuidores.
+La autoridad competente podrá fijar el precio de venta por ejemplar en sus formatos impreso y electrónico, para distribuidores y para la venta al público. Asimismo, establecerá las modalidades para el suministro a los distribuidores.
+
+*Artículo reformado DOF 05-06-2012*
 
 ### ARTICULO 12.
 
-El Diario Oficial de la Federación, dentro de los primeros quince días de cada mes, publicará un índice general del contenido de las publicaciones del mes inmediato anterior; igualmente, deberá publicar dentro del primer trimestre de cada año, un índice por materias de las publicaciones del año inmediato anterior.
+Se deroga.
+
+*Artículo derogado DOF 05-06-2012*
 
 ## CAPITULO SEGUNDO · De las Gacetas Gubernamentales
 
@@ -136,3 +186,25 @@ Por las inserciones que se realicen en las gacetas se cobrarán los derechos con
 México, D. F., a 9 de diciembre de 1986.- Sen. Gonzalo Martínez Corbalá, Presidente.- Dip. Reyes Rodolfo Flores Zaragoza, Presidente.- Sen. Ma. del Carmen Márquez de R., Secretario.- Dip. Antonio Melgar Aranda, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los nueve días del mes de diciembre de mil novecientos ochenta y seis.- Miguel de la Madrid H.- Rúbrica.- El Secretario de Gobernación, Manuel Bartlett D.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales.
+
+*Publicado en el Diario Oficial de la Federación el 5 de junio de 2012*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 4o.; 5o., 6o., 7o., 8o., 9o. y 11; se adicionan los artículos 3o., con una fracción VIII; 7o. Bis y 10. Bis; y se deroga el artículo 12 de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor a los treinta días siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas aquellas disposiciones que se opongan a las contenidas en el presente decreto.
+
+**Tercero.** La Secretaría de Gobernación realizará las acciones necesarias para que la implementación del presente Decreto se realice con los recursos aprobados a dicha dependencia, mediante movimientos compensados para el ejercicio fiscal que corresponda, por lo que no requerirán recursos adicionales para tales efectos y no incrementarán su presupuesto regularizable.
+
+México, D.F., a 24 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
