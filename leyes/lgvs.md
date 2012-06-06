@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2011-11-16
-articles: 137
+last_reform_dof: 2012-06-06
+articles: 142
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20120511154716/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-source_sha256: 1eb3091ef8a162962f222f29eeb4419673fc3efe5284188ed0fa679eeef025a7
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20121115134245/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
+source_sha256: 94c3f9ae5902e06ca75e1085d8c61815caafa58624da2982c99ae90c0ccc9b1d
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-11-2011
+Última reforma publicada DOF 06-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -35,7 +35,7 @@ LEY GENERAL DE VIDA SILVESTRE
 
 ## TÍTULO I · DISPOSICIONES PRELIMINARES
 
-#### Artículo 1o.
+##### Artículo 1o.
 
 La presente Ley es de orden público y de interés social, reglamentaria del párrafo tercero del artículo 27 y de la fracción XXIX, inciso G del artículo 73 constitucionales. Su objeto es establecer la concurrencia del Gobierno Federal, de los gobiernos de los Estados y de los Municipios, en el ámbito de sus respectivas competencias, relativa a la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat en el territorio de la República Mexicana y en las zonas en donde la Nación ejerce su jurisdicción.
 
@@ -43,11 +43,11 @@ El aprovechamiento sustentable de los recursos forestales maderables y no madera
 
 *Párrafo reformado DOF 10-01-2002*
 
-#### Artículo 2o.
+##### Artículo 2o.
 
 En todo lo no previsto por la presente Ley, se aplicarán las disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y de otras leyes relacionadas con las materias que regula este ordenamiento.
 
-#### Artículo 3o.
+##### Artículo 3o.
 
 Para los efectos de esta Ley se entenderá por:
 
@@ -205,7 +205,7 @@ XLVI. Vida Silvestre: Los organismos que subsisten sujetos a los procesos de evo
 
 *Fracción recorrida DOF 06-04-2010*
 
-#### Artículo 4o.
+##### Artículo 4o.
 
 Es deber de todos los habitantes del país conservar la vida silvestre; queda prohibido cualquier acto que implique su destrucción, daño o perturbación, en perjuicio de los intereses de la Nación.
 
@@ -215,7 +215,7 @@ Los derechos sobre los recursos genéticos estarán sujetos a los tratados inter
 
 ## TÍTULO II · POLÍTICA NACIONAL EN MATERIA DE VIDA SILVESTRE Y SU HÁBITAT
 
-#### Artículo 5o.
+##### Artículo 5o.
 
 El objetivo de la política nacional en materia de vida silvestre y su hábitat, es su conservación mediante la protección y la exigencia de niveles óptimos de aprovechamiento sustentable, de modo que simultáneamente se logre mantener y promover la restauración de su diversidad e integridad, así como incrementar el bienestar de los habitantes del país.
 
@@ -239,13 +239,13 @@ VIII. El mejoramiento de la calidad de vida de los ejemplares de fauna silvestre
 
 IX. Los criterios para que las sanciones no sólo cumplan una función represiva, sino que se traduzcan en acciones que contribuyan y estimulen el tránsito hacia el desarrollo sustentable; así como para la priorización de los esfuerzos de inspección a los sitios en donde se presten servicios de captura, comercialización, transformación, tratamiento y preparación de ejemplares, partes y derivados de vida silvestre, así como a aquellos en que se realicen actividades de transporte, importación y exportación.
 
-#### Artículo 6o.
+##### Artículo 6o.
 
 El diseño y la aplicación de la política nacional en materia de vida silvestre y su hábitat corresponderá, en sus respectivos ámbitos de competencia, a los Municipios, a los gobiernos de los Estados y del Distrito Federal, así como al Gobierno Federal.
 
 ## TÍTULO III · DE LAS AUTORIDADES
 
-#### Artículo 7o.
+##### Artículo 7o.
 
 La concurrencia de los Municipios, de los gobiernos de los Estados y del Distrito Federal y del Gobierno Federal, en materia de vida silvestre, se establece para:
 
@@ -259,11 +259,11 @@ IV. Especificar aquellas atribuciones que corresponde ejercer de manera exclusiv
 
 V. Establecer los mecanismos de coordinación necesarios para establecer la adecuada colaboración entre los distintos órdenes de gobierno, en las materias que regula la presente ley, cuidando en todo caso el no afectar la continuidad e integralidad de los procesos ecosistémicos asociados a la vida silvestre.
 
-#### Artículo 8o.
+##### Artículo 8o.
 
 Los Municipios, los gobiernos de los Estados y del Distrito Federal, así como el Gobierno Federal ejercerán sus atribuciones en materia de conservación y aprovechamiento sustentable de la vida silvestre, de conformidad con lo previsto en los siguientes artículos.
 
-#### Artículo 9o.
+##### Artículo 9o.
 
 Corresponde a la Federación:
 
@@ -315,7 +315,7 @@ Para los procedimientos administrativos previstos en esta Ley, se estará a lo d
 
 Las atribuciones establecidas en las fracciones VIII, XI, XII, XIV, XVI, XIX, XX y XXI serán transferibles a los Estados y al Distrito Federal, en los términos y a través del procedimiento establecido en la presente Ley.
 
-#### Artículo 10.
+##### Artículo 10.
 
 Corresponde a los Estados y al Distrito Federal, de conformidad con lo dispuesto en esta Ley y en las demás disposiciones aplicables, ejercer las siguientes facultades:
 
@@ -341,7 +341,7 @@ X. La coordinación de la participación social en las actividades que incumben 
 
 XI. La emisión de recomendaciones a las autoridades competentes en materia de vida silvestre, con el propósito de promover el cumplimiento de la legislación en materia de conservación y aprovechamiento sustentable.
 
-#### Artículo 11.
+##### Artículo 11.
 
 La Federación, por conducto de la Secretaría, podrá suscribir convenios o acuerdos de coordinación, con el objeto de que los gobiernos del Distrito Federal o de los Estados, con la participación, en su caso, de sus Municipios, asuman las siguientes facultades, en el ámbito de su jurisdicción territorial:
 
@@ -371,17 +371,17 @@ En contra de los actos que emitan los gobiernos del Distrito Federal o de los Es
 
 *Artículo reformado DOF 10-01-2002*
 
-#### Artículo 12.
+##### Artículo 12.
 
 La celebración de los convenios o acuerdos de coordinación a que se refiere el artículo anterior, se sujetará a las bases previstas en el artículo 12 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
 
 *Artículo reformado DOF 10-01-2002*
 
-#### Artículo 13.
+##### Artículo 13.
 
 Los Municipios, además de las atribuciones vinculadas a esta materia que les confiere el artículo 115 constitucional, ejercerán las que les otorguen las leyes estatales en el ámbito de sus competencias, así como aquellas que les sean transferidas por las Entidades Federativas, mediante acuerdos o convenios.
 
-#### Artículo 14.
+##### Artículo 14.
 
 Cuando por razón de la materia y de conformidad con la Ley Orgánica de la Administración Pública Federal u otras disposiciones aplicables, se requiera de la intervención de otras dependencias, la Secretaría ejercerá sus atribuciones en coordinación con las mismas.
 
@@ -389,11 +389,11 @@ Las dependencias y entidades de la Administración Pública Federal que ejerzan 
 
 ## TÍTULO IV · CONCERTACIÓN Y PARTICIPACIÓN SOCIAL
 
-#### Artículo 15.
+##### Artículo 15.
 
 La Secretaría promoverá la participación de todas las personas y sectores involucrados en la formulación y aplicación de las medidas para la conservación y aprovechamiento sustentable de la vida silvestre que estén dentro del ámbito de su competencia.
 
-#### Artículo 16.
+##### Artículo 16.
 
 La Secretaría contará con un Consejo Técnico Consultivo Nacional para la Conservación y Aprovechamiento Sustentable de la Vida Silvestre, cuyas funciones consistirán en emitir opiniones o recomendaciones en relación con la identificación de las especies en riesgo y la determinación de especies y poblaciones prioritarias para la conservación, el desarrollo de proyectos de recuperación, la declaración de existencia de hábitats críticos, así como con el otorgamiento de los reconocimientos y premios a los que se refiere el artículo 45 de la presente Ley.
 
@@ -405,7 +405,7 @@ La organización y funcionamiento de los órganos técnicos consultivos se sujet
 
 La Secretaría deberá considerar, en el ejercicio de sus facultades sobre la materia, las opiniones y recomendaciones que, en su caso, hayan sido formuladas por los órganos técnicos consultivos.
 
-#### Artículo 17.
+##### Artículo 17.
 
 Para la consecución de los objetivos de la política nacional sobre vida silvestre, la Secretaría podrá celebrar convenios de concertación con las personas físicas y morales interesadas en su conservación y aprovechamiento sustentable.
 
@@ -413,17 +413,17 @@ Para la consecución de los objetivos de la política nacional sobre vida silves
 
 ### CAPÍTULO I · DISPOSICIONES PRELIMINARES
 
-#### Artículo 18.
+##### Artículo 18.
 
 Los propietarios y legítimos poseedores de predios en donde se distribuye la vida silvestre, tendrán el derecho a realizar su aprovechamiento sustentable y la obligación de contribuir a conservar el hábitat conforme a lo establecido en la presente Ley; asimismo podrán transferir esta prerrogativa a terceros, conservando el derecho a participar de los beneficios que se deriven de dicho aprovechamiento.
 
 Los propietarios y legítimos poseedores de dichos predios, así como los terceros que realicen el aprovechamiento, serán responsables solidarios de los efectos negativos que éste pudiera tener para la conservación de la vida silvestre y su hábitat.
 
-#### Artículo 19.
+##### Artículo 19.
 
 Las autoridades que, en el ejercicio de sus atribuciones, deban intervenir en las actividades relacionadas con la utilización del suelo, agua y demás recursos naturales con fines agrícolas, ganaderos, piscícolas, forestales y otros, observarán las disposiciones de esta Ley y las que de ella se deriven, y adoptarán las medidas que sean necesarias para que dichas actividades se lleven a cabo de modo que se eviten, prevengan, reparen, compensen o minimicen los efectos negativos de las mismas sobre la vida silvestre y su hábitat.
 
-#### Artículo 20.
+##### Artículo 20.
 
 La Secretaría diseñará y promoverá en las disposiciones que se deriven de la presente Ley, el desarrollo de criterios, metodologías y procedimientos que permitan identificar los valores de la biodiversidad y de los servicios ambientales que provee, a efecto de armonizar la conservación de la vida silvestre y su hábitat, con la utilización sustentable de bienes y servicios, así como de incorporar éstos al análisis y planeación económicos, de conformidad con la Ley General del Equilibrio Ecológico y la Protección al Ambiente y otras disposiciones aplicables, mediante:
 
@@ -439,7 +439,7 @@ e) La utilización de mecanismos de compensación y otros instrumentos internaci
 
 ### CAPÍTULO II · CAPACITACIÓN, FORMACIÓN, INVESTIGACIÓN Y DIVULGACIÓN
 
-#### Artículo 21.
+##### Artículo 21.
 
 La Secretaría promoverá, en coordinación con la de Educación Pública y las demás autoridades competentes, que las instituciones de educación básica, media, superior y de investigación, así como las organizaciones no gubernamentales, desarrollen programas de educación ambiental, capacitación, formación profesional e investigación científica y tecnológica para apoyar las actividades de conservación y aprovechamiento sustentable de la vida silvestre y su hábitat. En su caso, la Secretaría participará en dichos programas en los términos que se convengan.
 
@@ -451,37 +451,37 @@ La Secretaría promoverá ante las instancias correspondientes y participará en
 
 La Secretaría otorgará reconocimientos a las instituciones de educación e investigación, organizaciones no gubernamentales y autoridades, que se destaquen por su participación en el desarrollo de los programas, proyectos y acciones mencionados en este artículo.
 
-#### Artículo 22.
+##### Artículo 22.
 
 La Secretaría, en coordinación con el Consejo Nacional de Ciencia y Tecnología y otras Dependencias o Entidades de los distintos órdenes de gobierno, promoverá el apoyo de proyectos y el otorgamiento de reconocimientos y estímulos, que contribuyan al desarrollo de conocimientos e instrumentos para la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat.
 
-#### Artículo 23.
+##### Artículo 23.
 
 La Secretaría promoverá y participará en el desarrollo de programas de divulgación para que la sociedad valore la importancia ambiental y socioeconómica de la conservación y conozca las técnicas para el aprovechamiento sustentable de la vida silvestre y su hábitat.
 
 ### CAPÍTULO III · CONOCIMIENTOS, INNOVACIONES Y PRÁCTICAS DE LAS COMUNIDADES RURALES
 
-#### Artículo 24.
+##### Artículo 24.
 
 En las actividades de conservación y aprovechamiento sustentable de la vida silvestre se respetará, conservará y mantendrá los conocimientos, innovaciones y prácticas de las comunidades rurales que entrañen estilos tradicionales de vida pertinentes para la conservación y aprovechamiento sustentable de la vida silvestre y su hábitat y se promoverá su aplicación más amplia con la aprobación y la participación de quienes posean esos conocimientos, innovaciones y prácticas. Asimismo, se fomentará que los beneficios derivados de la utilización de esos conocimientos, innovaciones y prácticas se compartan equitativamente.
 
 ### CAPÍTULO IV · SANIDAD DE LA VIDA SILVESTRE
 
-#### Artículo 25.
+##### Artículo 25.
 
 El control sanitario de los ejemplares de especies de la vida silvestre se hará con arreglo a las disposiciones de la Ley Federal de Sanidad Vegetal, la Ley Federal de Sanidad Animal y las disposiciones que de ellas se deriven. En los casos en que sea necesario, la Secretaría establecerá las medidas complementarias para la conservación y recuperación de la vida silvestre.
 
-#### Artículo 26.
+##### Artículo 26.
 
 La Secretaría determinará, a través de las normas oficiales mexicanas correspondientes, las medidas que deberán aplicarse para evitar que los ejemplares de las especies silvestres en confinamiento, sean sometidos a condiciones adversas a su salud y su vida durante la aplicación de medidas sanitarias.
 
 ### CAPÍTULO V · EJEMPLARES Y POBLACIONES EXÓTICOS
 
-#### Artículo 27.
+##### Artículo 27.
 
 El manejo de ejemplares y poblaciones exóticos sólo se podrá llevar a cabo en condiciones de confinamiento, de acuerdo con un plan de manejo que deberá ser previamente aprobado por la Secretaría y en el que se establecerán las condiciones de seguridad y de contingencia, para evitar los efectos negativos que los ejemplares y poblaciones exóticos pudieran tener para la conservación de los ejemplares y poblaciones nativos de la vida silvestre y su hábitat.
 
-#### Artículo 27 Bis.
+##### Artículo 27 Bis.
 
 No se permitirá la liberación o introducción a los hábitats y ecosistemas naturales de especies exóticas invasoras.
 
@@ -491,57 +491,57 @@ Asimismo, expedirá las normas oficiales mexicanas y/o acuerdos secretariales re
 
 *Artículo adicionado DOF 06-04-2010*
 
-#### Artículo 27 Bis 1.
+##### Artículo 27 Bis 1.
 
 No se autorizará la importación de especies exóticas invasoras o especies silvestres que sean portadoras de dichas especies invasoras que representen una amenaza para la biodiversidad, la economía o salud pública.
 
 *Artículo adicionado DOF 06-04-2010*
 
-#### Artículo 28.
+##### Artículo 28.
 
 El establecimiento de confinamientos sólo se podrá realizar de conformidad con lo establecido en las disposiciones aplicables, con la finalidad de prevenir y minimizar los efectos negativos sobre los procesos biológicos y ecológicos, así como la sustitución o desplazamiento de poblaciones de especies nativas que se distribuyan de manera natural en el sitio.
 
 ### CAPÍTULO VI · TRATO DIGNO Y RESPETUOSO A LA FAUNA SILVESTRE
 
-#### Artículo 29.
+##### Artículo 29.
 
 Los Municipios, las Entidades Federativas y la Federación, adoptarán las medidas de trato digno y respetuoso para evitar o disminuir la tensión, sufrimiento, traumatismo y dolor que se pudiera ocasionar a los ejemplares de fauna silvestre durante su aprovechamiento, traslado, exhibición, cuarentena, entrenamiento, comercialización y sacrificio.
 
-#### Artículo 30.
+##### Artículo 30.
 
 El aprovechamiento de la fauna silvestre se llevará a cabo de manera que se eviten o disminuyan los daños a la fauna silvestre mencionados en el artículo anterior. Queda estrictamente prohibido todo acto de crueldad en contra de la fauna silvestre, en los términos de esta Ley y las normas que de ella deriven.
 
-#### Artículo 31.
+##### Artículo 31.
 
 Cuando se realice traslado de ejemplares vivos de fauna silvestre, éste se deberá efectuar bajo condiciones que eviten o disminuyan la tensión, sufrimiento, traumatismo y dolor, teniendo en cuenta sus características.
 
-#### Artículo 32.
+##### Artículo 32.
 
 La exhibición de ejemplares vivos de fauna silvestre deberá realizarse de forma que se eviten o disminuyan la tensión, sufrimiento, traumatismo y dolor que pudiera ocasionárseles.
 
-#### Artículo 33.
+##### Artículo 33.
 
 Cuando de conformidad con las disposiciones en la materia deba someterse a cuarentena a cualquier ejemplar de la fauna silvestre, se adoptarán las medidas para mantenerlos en condiciones adecuadas de acuerdo a sus necesidades.
 
-#### Artículo 34.
+##### Artículo 34.
 
 Durante el entrenamiento de ejemplares de la fauna silvestre se deberá evitar o disminuir la tensión, sufrimiento, traumatismo y dolor de los mismos, a través de métodos e instrumentos de entrenamiento que sean adecuados para ese efecto.
 
-#### Artículo 35.
+##### Artículo 35.
 
 Durante los procesos de comercialización de ejemplares de la fauna silvestre se deberá evitar o disminuir la tensión, sufrimiento, traumatismo y dolor de los mismos, mediante el uso de métodos e instrumentos de manejo apropiados.
 
-#### Artículo 36.
+##### Artículo 36.
 
 La tensión, sufrimiento, traumatismo y dolor de los ejemplares de fauna silvestre deberá evitarse o disminuirse en los casos de sacrificio de éstos, mediante la utilización de los métodos físicos o químicos adecuados.
 
-#### Artículo 37.
+##### Artículo 37.
 
 El reglamento y las normas oficiales mexicanas sobre la materia establecerán las medidas necesarias para efecto de lo establecido en el presente capítulo.
 
 ### CAPÍTULO VII · CENTROS PARA LA CONSERVACIÓN E INVESTIGACIÓN
 
-#### Artículo 38.
+##### Artículo 38.
 
 La Secretaría establecerá y operará de conformidad con lo establecido en el reglamento, Centros para la Conservación e Investigación de la Vida silvestre, en los que se llevarán a cabo actividades de:
 
@@ -555,13 +555,17 @@ En dichos centros se llevará un registro de las personas físicas y morales con
 
 ### CAPÍTULO VIII · SISTEMA DE UNIDADES DE MANEJO PARA LA CONSERVACIÓN DE LA VIDA SILVESTRE
 
-#### Artículo 39.
+#### SECCIÓN I · DE LAS UNIDADES DE MANEJO PARA LA CONSERVACIÓN DE VIDA SILVESTRE
+
+*Sección adicionada DOF 06-06-2012*
+
+##### Artículo 39.
 
 Los propietarios o legítimos poseedores de los predios o instalaciones en los que se realicen actividades de conservación de Vida Silvestre deberán dar aviso a la Secretaría, la cual procederá a su incorporación al Sistema de Unidades de Manejo para la Conservación de la Vida Silvestre. Asimismo, cuando además se realicen actividades de aprovechamiento, deberán solicitar el registro de dichos predios o instalaciones como Unidades de Manejo para la Conservación de Vida Silvestre.
 
 Las unidades de manejo para la conservación de vida silvestre, serán el elemento básico para integrar el Sistema Nacional de Unidades de Manejo para la Conservación de la Vida Silvestre, y tendrán como objetivo general la conservación de hábitat natural, poblaciones y ejemplares de especies silvestres. Podrán tener objetivos específicos de restauración, protección, mantenimiento, recuperación, reproducción, repoblación, reintroducción, investigación, rescate, resguardo, rehabilitación, exhibición, recreación, educación ambiental y aprovechamiento sustentable
 
-#### Artículo 40.
+##### Artículo 40.
 
 Para registrar los predios como unidades de manejo para la conservación de vida silvestre, la Secretaría integrará, de conformidad con lo establecido en el reglamento, un expediente con los datos generales, los títulos que acrediten la propiedad o legítima posesión del promovente sobre los predios; la ubicación geográfica, superficie y colindancias de los mismos; y un plan de manejo.
 
@@ -589,7 +593,7 @@ El plan de manejo deberá ser elaborado por el responsable técnico, quien será
 
 *Artículo reformado DOF 07-06-2011*
 
-#### Artículo 41.
+##### Artículo 41.
 
 Una vez analizada la solicitud, la Secretaría expedirá, en un plazo no mayor de sesenta días, una resolución en la que podrá:
 
@@ -597,9 +601,21 @@ Registrar estas unidades y aprobar sus planes de manejo en los términos present
 
 Condicionar el desarrollo de las actividades a la modificación del plan de manejo, en cuyo caso, se señalarán los criterios técnicos para efectuar dicha modificación.
 
-Negar el desarrollo de las actividades cuando de la ejecución del plan de manejo resulte que se contravendrán las disposiciones de esta Ley, de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, o de las que de ellas se deriven.
+La Secretaría sólo podrá negar el registro de Unidades de Manejo para la Conservación de Vida Silvestre, cuando:
 
-#### Artículo 42.
+I. Se contravenga lo establecido en la Ley, el Reglamento, las normas oficiales mexicanas y demás disposiciones jurídicas aplicables;
+
+II. Se comprometa la biodiversidad o la capacidad productiva en el predio, donde se pretende establecer la Unidad de Manejo para la Conservación de Vida Silvestre;
+
+III. El responsable técnico o los poseedores del predio hayan sido sancionados por cualquier tipo de aprovechamiento ilícito de vida silvestre;
+
+IV. Se presenten conflictos de límites o sobreposición de predios, y
+
+V. El programa de manejo no sea congruente y consistente con el estudio de población presentado.
+
+*Párrafo reformado DOF 06-06-2012*
+
+##### Artículo 42.
 
 Las actividades de conservación y aprovechamiento sustentable se realizarán de conformidad con las disposiciones establecidas en esta Ley, las disposiciones que de ella deriven y con base en el plan de manejo respectivo.
 
@@ -607,11 +623,11 @@ Los titulares de las unidades de manejo para la conservación de vida silvestre 
 
 El otorgamiento de autorizaciones relacionadas con las actividades que se desarrollen en las unidades de manejo para la conservación de vida silvestre, estará sujeto a la presentación de los informes a los que se refiere este artículo.
 
-#### Artículo 43.
+##### Artículo 43.
 
 El personal debidamente acreditado de la Secretaría realizará, contando con mandamiento escrito expedido fundada y motivadamente por ésta, visitas de supervisión técnica a las unidades de manejo para la conservación de vida silvestre de forma aleatoria, o cuando se detecte alguna inconsistencia en el plan de manejo, estudios de poblaciones, muestreos, inventarios o informes presentados. La supervisión técnica no implicará actividades de inspección y tendrá por objeto constatar que la infraestructura y las actividades que se desarrollan corresponden con las descritas en el plan de manejo y de conformidad con las autorizaciones respectivas, para estar en posibilidades de asistir técnicamente a los responsables en la adecuada operación de dichas unidades.
 
-#### Artículo 44.
+##### Artículo 44.
 
 La Secretaría otorgará el reconocimiento al que se refiere el segundo párrafo del artículo 59 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de conformidad con lo establecido en el reglamento, a las unidades de manejo para la conservación de la vida silvestre que se hayan distinguido por:
 
@@ -623,11 +639,11 @@ c) Su contribución al mantenimiento y mejoramiento de los servicios ambientales
 
 La Secretaría otorgará, de conformidad con lo establecido en el reglamento, un premio anual a personas físicas o morales que se destaquen por sus labores de conservación de la vida silvestre y su hábitat natural.
 
-#### Artículo 45.
+##### Artículo 45.
 
 Para efectos de lo establecido en el artículo anterior, se pondrá a disposición del Consejo, la información relevante sobre las unidades de manejo para la conservación de vida silvestre propuestas por la Secretaría o por cualquier interesado, sin los datos que identifiquen a sus titulares, con la finalidad de que éste emita sus opiniones, mismas que deberán asentarse en los reconocimientos y premios que se otorguen.
 
-#### Artículo 46.
+##### Artículo 46.
 
 La Secretaría coordinará el Sistema Nacional de Unidades de Manejo para la Conservación de la Vida Silvestre, el cual se conformará por el conjunto de dichas unidades y tendrá por objeto:
 
@@ -645,19 +661,105 @@ f) El apoyo para la realización de actividades de conservación y aprovechamien
 
 La Secretaría brindará asesoría y, en coordinación con las demás autoridades competentes, diseñará, desarrollará y aplicará instrumentos económicos previstos en los artículos 21, 22 y 22 BIS de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, como incentivo para la incorporación de predios al Sistema Nacional de Unidades de Manejo para la Conservación de la Vida Silvestre y como estímulo a la labor de los titulares de unidades de manejo para la conservación de vida silvestre reconocidas conforme a lo previsto en el artículo 45 de la presente Ley.
 
-#### Artículo 47.
+##### Artículo 47.
 
 La Secretaría promoverá el desarrollo del Sistema Nacional de Unidades de Manejo para la Conservación de la Vida Silvestre en las zonas de influencia de las áreas naturales protegidas, con el propósito de reforzar sus zonas de amortiguamiento y dar continuidad a sus ecosistemas.
 
 Asimismo, la Secretaría promoverá que dentro de las áreas naturales protegidas, que cuenten con programa de manejo, el Sistema Nacional de Unidades de Manejo para la Conservación de la Vida Silvestre, involucre a los habitantes locales en la ejecución del programa mencionado anteriormente dentro de sus predios, dando prioridad al aprovechamiento no extractivo, cuando se trate de especies o poblaciones amenazadas o en peligro de extinción.
 
+#### SECCIÓN II · DE LAS UNIDADES DE MANEJO PARA LA CONSERVACIÓN DE FAUNA SILVESTRE
+
+*Sección adicionada DOF 06-06-2012*
+
+##### Artículo 47 Bis.
+
+Las Unidades de Manejo para la Conservación de Vida Silvestre de fauna silvestre se sujetarán a las previsiones establecidas en la presente Ley.
+
+Sin perjuicio de lo anterior, la Secretaría elaborará los términos de referencia y criterios que sirvan de base para la realización de los estudios de población. Dichos estudios serán un requisito para el registro de predios o instalaciones.
+
+Tratándose de especies en peligro de extinción y amenazadas, el plan de manejo y los estudios de población se realizarán de conformidad a lo dispuesto en el último párrafo del artículo 87 de la presente Ley.
+
+La Secretaría estará facultada para corroborar la información técnica contenida en el plan de manejo y el estudio de poblaciones de la Unidad de Manejo para la Conservación de Vida Silvestre de fauna silvestre, mediante visitas técnicas que al efecto realice, previa notificación al titular de la unidad registrada.
+
+Las técnicas y métodos que se empleen para la elaboración de los estudios de población, deberán atender al tipo de ecosistema y a las características biológicas de la especie de interés. En caso de utilizar un método de transectos para la cuantificación de ejemplares, se deberá presentar un método adicional que confirme el resultado.
+
+*Artículo adicionado DOF 06-06-2012*
+
+##### Artículo 47 Bis 1.
+
+Los planes de manejo de las Unidades de Manejo para la Conservación de Vida Silvestre que tengan por objeto, además de la conservación, el aprovechamiento sustentable de especies de fauna silvestre se elaborarán por un responsable técnico que deberá registrarse ante la Secretaría.
+
+Los responsables técnicos deberán acreditar experiencia, conocimientos, capacitación, perfil técnico o formación profesional en materia de conservación y aprovechamiento sustentable de especies de vida silvestre y su hábitat.
+
+Se podrá acreditar la capacidad técnica u operativa mediante título o cédula profesional en materias directamente relacionadas con la fauna silvestre; constancias expedidas por institución u organismo nacional o internacional o documentación que acredite una experiencia mínima de dos años.
+
+Para la conservación de la fauna silvestre, la Secretaría promoverá la certificación y capacitación de los responsables técnicos.
+
+*Artículo adicionado DOF 06-06-2012*
+
+##### Artículo 47 Bis 2.
+
+Serán motivo de revocación del registro del responsable técnico de vida silvestre:
+
+I. Cuando por causas imputables a éste, se suspenda o revoque el aprovechamiento de fauna silvestre en la unidad;
+
+II. El responsable haya presentado información falsa a las autoridades, en relación con el aprovechamiento, sus tasas de aprovechamiento o duplique los estudios poblacionales;
+
+III. Incurra en actos u omisiones que contravengan la Ley, el Reglamento, o el plan de manejo de la unidad registrada, y
+
+IV. Duplique información que corresponda a otra UMA solo porque se trate de la misma especie de fauna silvestre.
+
+*Artículo adicionado DOF 06-06-2012*
+
+##### Artículo 47 Bis 3.
+
+La Secretaría negará la autorización de aprovechamiento, o registro de la Unidad de Manejo para la Conservación de Vida Silvestre, cuando:
+
+I. Se solicite la creación de Unidades de Manejo que involucre el aprovechamiento extractivo de especies en peligro de extinción o amenazadas dentro del polígono de áreas naturales protegidas, excepto en aquellos casos en que el plan de manejo del área natural protegida así lo permita;
+
+II. Se obstaculice por cualquier medio, el libre tránsito o movimiento de ejemplares de vida silvestre en corredores biológicos o áreas naturales protegidas;
+
+III. El responsable técnico no acredite la capacidad técnica y operativa para ejercer el cargo;
+
+IV. Exista duplicidad, inconsistencias o falsedad en los datos proporcionados sobre la especie o los estudios poblacionales;
+
+V. Se solicite autorización para traslocación de especies o subespecies a zonas que no forman parte de su distribución original, y
+
+VI. Se contravengan en la solicitud o plan de manejo las disposiciones de esta Ley, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y demás disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 06-06-2012*
+
+##### Artículo 47 Bis 4.
+
+Son causas de revocación de la autorización de aprovechamiento en las Unidades de Manejo para la Conservación de Vida Silvestre, de fauna silvestre:
+
+I. No se cumpla con la tasa de aprovechamiento y su temporalidad;
+
+II. Se ponga en riesgo la continuidad de las especies o poblaciones comprendidas en la tasa de aprovechamiento;
+
+III. Se detecten inconsistencias en el plan de manejo, en los estudios de población, muestreos o inventarios que presente el responsable de la unidad registrada;
+
+IV. Se detecte duplicidad en los estudios de población y en las tasas de aprovechamiento en más de una Unidad de Manejo para la Conservación de Vida Silvestre;
+
+V. Durante la visita de supervisión establecida en el artículo 43 de la Ley, se detecten acciones u omisiones violatorias a la presente Ley, su Reglamento y demás disposiciones jurídicas aplicables;
+
+VI. El Informe anual de actividades no sea presentado durante dos años consecutivos, y
+
+VII. Se omita la presentación del informe de contingencias o emergencias que ponga en riesgo a la vida silvestre, su hábitat natural o la salud de la población humana, en los términos señalados por la Ley y su Reglamento.
+
+La revocación de la autorización de aprovechamiento no implica la eliminación del registro en el Sistema.
+
+El procedimiento de revocación se sujetará al procedimiento previsto por la Ley Federal de Procedimiento Administrativo.
+
+*Artículo adicionado DOF 06-06-2012*
+
 ### CAPÍTULO IX · SUBSISTEMA NACIONAL DE INFORMACIÓN
 
-#### Artículo 48.
+##### Artículo 48.
 
 Dentro del Sistema Nacional de Información Ambiental y de Recursos Naturales a que se refiere el artículo 159 BIS de la Ley General del Equilibrio Ecológico y la Protección al Ambiente habrá un Subsistema Nacional de Información sobre la Vida Silvestre, que se coordinará con el Sistema Nacional de Información sobre Biodiversidad y que estará a disposición de los interesados en los términos prescritos por esa misma Ley.
 
-#### Artículo 49.
+##### Artículo 49.
 
 El Subsistema Nacional de Información sobre la Vida Silvestre tendrá por objeto registrar, organizar, actualizar y difundir la información relacionada con la conservación y el aprovechamiento sustentable de la vida silvestre nacional y su hábitat, incluida la información relativa a:
 
@@ -687,11 +789,11 @@ La Secretaría no pondrá a disposición del público información susceptible d
 
 ### CAPÍTULO X · LEGAL PROCEDENCIA
 
-#### Artículo 50.
+##### Artículo 50.
 
 Para otorgar registros y autorizaciones relacionados con ejemplares, partes y derivados de especies silvestres fuera de su hábitat natural, las autoridades deberán verificar su legal procedencia.
 
-#### Artículo 51.
+##### Artículo 51.
 
 La legal procedencia de ejemplares de la vida silvestre que se encuentran fuera de su hábitat natural, así como de sus partes y derivados, se demostrará, de conformidad con lo establecido en el reglamento, con la marca que muestre que han sido objeto de un aprovechamiento sustentable y la tasa de aprovechamiento autorizada, o la nota de remisión o factura correspondiente.
 
@@ -699,7 +801,7 @@ En este último caso, la nota de remisión o factura foliadas señalarán el nú
 
 De conformidad con lo establecido en el reglamento, las marcas elaboradas de acuerdo con la Ley Federal sobre Metrología y Normalización, podrán bastar para demostrar la legal procedencia.
 
-#### Artículo 52.
+##### Artículo 52.
 
 Las personas que trasladen ejemplares vivos de especies silvestres, deberán contar con la autorización correspondiente otorgada por la Secretaría de conformidad con lo establecido en el reglamento. Asimismo deberán dar cumplimiento a las normas oficiales mexicanas correspondientes.
 
@@ -713,7 +815,7 @@ c) Material biológico de vida silvestre de colecciones científicas y museográ
 
 d) Ejemplares procedentes del o destinados al extranjero, que cuenten con autorización de exportación o con certificado al que se refiere la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, expedido por la Secretaría.
 
-#### Artículo 53.
+##### Artículo 53.
 
 La exportación de ejemplares, partes y derivados de especies silvestres, requerirá de autorización expedida por la Secretaría, de conformidad con lo establecido en el reglamento.
 
@@ -725,7 +827,7 @@ b) Material biológico de vida silvestre de colecciones científicas o museográ
 
 c) Los artículos de uso personal, siempre y cuando no excedan de dos piezas del mismo producto.
 
-#### Artículo 54.
+##### Artículo 54.
 
 La importación de ejemplares, partes y derivados de especies silvestres, requerirá de autorización expedida por la Secretaría, de conformidad con lo establecido en el reglamento.
 
@@ -735,11 +837,11 @@ a) Material biológico de vida silvestre de colecciones científicas o museográ
 
 b) Los artículos de uso personal, siempre y cuando no excedan de dos piezas del mismo producto.
 
-#### Artículo 55.
+##### Artículo 55.
 
 La importación, exportación y reexportación de ejemplares, partes y derivados de especies silvestres incluidas en la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, se llevarán a cabo de acuerdo con esa Convención, lo dispuesto en la presente Ley y las disposiciones que de ellas se deriven.
 
-#### Artículo 55 bis.
+##### Artículo 55 bis.
 
 Queda prohibida la importación, exportación y reexportación de ejemplares de cualquier especie de mamífero marino y primate, así como de sus partes y derivados, con excepción de aquéllos destinados a la investigación científica, y las muestras de líquidos, tejidos o células reproductivas de aquellos ejemplares que se encuentren en cautiverio, previa autorización de la Secretaría.
 
@@ -749,17 +851,17 @@ Queda prohibida la importación, exportación y reexportación de ejemplares de 
 
 ### CAPÍTULO I · ESPECIES Y POBLACIONES EN RIESGO Y PRIORITARIAS PARA LA CONSERVACIÓN
 
-#### Artículo 56.
+##### Artículo 56.
 
 La Secretaría identificará a través de listas, las especies o poblaciones en riesgo, de conformidad con lo establecido en la norma oficial mexicana correspondiente, señalando el nombre científico y, en su caso, el nombre común más utilizado de las especies; la información relativa a las poblaciones, tendencias y factores de riesgo; la justificación técnica-científica de la propuesta; y la metodología empleada para obtener la información, para lo cual se tomará en consideración, en su caso, la información presentada por el Consejo.
 
 Las listas respectivas serán revisadas y, de ser necesario, actualizadas cada 3 años o antes si se presenta información suficiente para la inclusión, exclusión o cambio de categoría de alguna especie o población. Las listas y sus actualizaciones indicarán el género, la especie y, en su caso, la subespecie y serán publicadas en el Diario Oficial de la Federación y en la Gaceta Ecológica.
 
-#### Artículo 57.
+##### Artículo 57.
 
 Cualquier persona, de conformidad con lo establecido en el reglamento y en las normas oficiales mexicanas, podrá presentar a la Secretaría propuestas de inclusión, exclusión o cambio de categoría de riesgo para especies silvestres o poblaciones, a las cuales deberá anexar la información mencionada en el primer párrafo del artículo anterior.
 
-#### Artículo 58.
+##### Artículo 58.
 
 Entre las especies y poblaciones en riesgo estarán comprendidas las que se identifiquen como:
 
@@ -769,11 +871,11 @@ b) Amenazadas, aquellas que podrían llegar a encontrarse en peligro de desapare
 
 c) Sujetas a protección especial, aquellas que podrían llegar a encontrarse amenazadas por factores que inciden negativamente en su viabilidad, por lo que se determina la necesidad de propiciar su recuperación y conservación o la recuperación y conservación de poblaciones de especies asociadas.
 
-#### Artículo 59.
+##### Artículo 59.
 
 Los ejemplares confinados de las especies probablemente extintas en el medio silvestre serán destinados exclusivamente al desarrollo de proyectos de conservación, restauración, actividades de repoblación y reintroducción, así como de investigación y educación ambiental autorizados por la Secretaría.
 
-#### Artículo 60.
+##### Artículo 60.
 
 La Secretaría promoverá e impulsará la conservación y protección de las especies y poblaciones en riesgo, por medio del desarrollo de proyectos de conservación y recuperación, el establecimiento de medidas especiales de manejo y conservación de hábitat críticos y de áreas de refugio para proteger especies acuáticas, la coordinación de programas de muestreo y seguimiento permanente, así como de certificación del aprovechamiento sustentable, con la participación en su caso de las personas que manejen dichas especies o poblaciones y demás involucrados.
 
@@ -781,7 +883,7 @@ El programa de certificación deberá seguir los lineamientos establecidos en el
 
 La Secretaría suscribirá convenios y acuerdos de concertación y coordinación con el fin de promover la recuperación y conservación de especies y poblaciones en riesgo.
 
-#### Artículo 60 Bis.
+##### Artículo 60 Bis.
 
 Ningún ejemplar de mamífero marino, cualquiera que sea la especie podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, con excepción de la captura que tenga por objeto la investigación científica y la educación superior de instituciones acreditadas.
 
@@ -797,13 +899,13 @@ Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de
 
 *Artículo adicionado DOF 10-01-2002*
 
-#### Artículo 60 Bis 1.
+##### Artículo 60 Bis 1.
 
 Ningún ejemplar de tortuga marina, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, incluyendo sus partes y derivados.
 
 *Artículo adicionado DOF 26-06-2006*
 
-#### Artículo 60 Bis 2.
+##### Artículo 60 Bis 2.
 
 Ningún ejemplar de ave correspondiente a la familia Psittacidae o psitácido, cuya distribución natural sea dentro del territorio nacional, podrá ser sujeto de aprovechamiento extractivo con fines de subsistencia o comerciales.
 
@@ -815,7 +917,7 @@ Las especies de psitácidos no comprendidas en el presente artículo quedan suje
 
 *Artículo adicionado DOF 14-10-2008*
 
-#### Artículo 60 TER.
+##### Artículo 60 TER.
 
 Queda prohibida la remoción, relleno, transplante, poda, o cualquier obra o actividad que afecte la integralidad del flujo hidrológico del manglar; del ecosistema y su zona de influencia; de su productividad natural; de la capacidad de carga natural del ecosistema para los proyectos turísticos; de las zonas de anidación, reproducción, refugio, alimentación y alevinaje; o bien de las interacciones entre el manglar, los ríos, la duna, la zona marítima adyacente y los corales, o que provoque cambios en las características y servicios ecológicos.
 
@@ -823,7 +925,7 @@ Se exceptuarán de la prohibición a que se refiere el párrafo anterior las obr
 
 *Artículo adicionado DOF 01-02-2007*
 
-#### Artículo 61.
+##### Artículo 61.
 
 La Secretaría, previa opinión del Consejo, elaborará las listas de especies y poblaciones prioritarias para la conservación y las publicará en el Diario Oficial de la Federación.
 
@@ -839,7 +941,7 @@ d) El alto grado de interés social, cultural, científico o económico.
 
 Las listas a que se refiere este artículo serán actualizadas por lo menos cada 3 años, debiendo publicarse la actualización en el Diario Oficial de la Federación.
 
-#### Artículo 62.
+##### Artículo 62.
 
 La Secretaría promoverá el desarrollo de proyectos para la conservación, recuperación de especies y poblaciones prioritarias para la conservación, con la participación en su caso de las personas que manejen dichas especies o poblaciones y demás involucrados.
 
@@ -847,7 +949,7 @@ La información relativa a los proyectos de conservación y recuperación de esp
 
 ### CAPÍTULO II · HÁBITAT CRÍTICO PARA LA CONSERVACIÓN DE LA VIDA SILVESTRE
 
-#### Artículo 63.
+##### Artículo 63.
 
 La conservación del hábitat natural de la vida silvestre es de interés público.
 
@@ -865,7 +967,7 @@ d) Áreas específicas en las que se desarrollen procesos biológicos esenciales
 
 *Artículo reformado DOF 02-09-2010*
 
-#### Artículo 64.
+##### Artículo 64.
 
 La Secretaría acordará con los propietarios o legítimos poseedores de predios en los que existan hábitats críticos, medidas especiales de manejo, mitigación de impactos y conservación.
 
@@ -877,15 +979,15 @@ En todo momento el Ejecutivo Federal podrá imponer limitaciones de los derechos
 
 ### CAPÍTULO III · ÁREAS DE REFUGIO PARA PROTEGER ESPECIES ACUÁTICAS
 
-#### Artículo 65.
+##### Artículo 65.
 
 La Secretaría podrá establecer, mediante acuerdo Secretarial, áreas de refugio para proteger especies nativas de vida silvestre que se desarrollan en el medio acuático, en aguas de jurisdicción federal, zona federal marítimo terrestre y terrenos inundables, con el objeto de conservar y contribuir, a través de medidas de manejo y conservación, al desarrollo de dichas especies, así como para conservar y proteger sus hábitats, para lo cual elaborará los programas de protección correspondientes.
 
-#### Artículo 66.
+##### Artículo 66.
 
 Las áreas de refugio para proteger especies acuáticas podrán ser establecidas en sitios claramente definidos en cuanto a su ubicación y deslinde por el instrumento que las crea.
 
-#### Artículo 67.
+##### Artículo 67.
 
 Las áreas de refugio para proteger especies acuáticas podrán ser establecidas para la protección de:
 
@@ -901,25 +1003,25 @@ Previo a la expedición del acuerdo, la Secretaría elaborará los estudios just
 
 *Artículo reformado DOF 02-07-2010*
 
-#### Artículo 68.
+##### Artículo 68.
 
 Cuando la superficie de alguna de las áreas de refugio para proteger especies acuáticas, coincida con el polígono de algún área natural protegida, el programa de protección respectivo, deberá compatibilizarse con los objetivos generales establecidos en la declaratoria correspondiente y en el programa de manejo del área natural protegida en cuestión.
 
 En los casos a que se refiere el párrafo anterior, corresponderá al director del área natural protegida de que se trate, llevar a cabo la coordinación de las medidas de manejo y conservación establecidas en el programa de protección.
 
-#### Artículo 69.
+##### Artículo 69.
 
 La realización de cualquier obra pública o privada, así como de aquellas actividades que puedan afectar la protección, recuperación y restablecimiento de los elementos naturales en áreas de refugio para proteger especies acuáticas, deberá quedar sujeta a las condiciones que se establezcan como medidas de manejo y conservación en los programas de protección de que se trate, así como del informe preventivo correspondiente, de conformidad con lo establecido en el reglamento.
 
 ### CAPÍTULO IV · RESTAURACIÓN
 
-#### Artículo 70.
+##### Artículo 70.
 
 Cuando se presenten problemas de destrucción, contaminación, degradación, desertificación o desequilibrio del hábitat de la vida silvestre, la Secretaría formulará y ejecutará a la brevedad posible, programas de prevención, de atención de emergencias y de restauración para la recuperación y restablecimiento de las condiciones que propician la evolución y continuidad de los procesos naturales de la vida silvestre, tomando en cuenta lo dispuesto en los artículos 78, 78 BIS y 78 BIS 1 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, y de conformidad con lo establecido en el reglamento y las demás disposiciones aplicables.
 
 ### CAPÍTULO V · VEDAS
 
-#### Artículo 71.
+##### Artículo 71.
 
 La Secretaría podrá establecer limitaciones al aprovechamiento de poblaciones de la vida silvestre, incluyendo las vedas y su modificación o levantamiento, de acuerdo con lo previsto en el artículo 81 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, cuando a través de otras medidas no se pueda lograr la conservación o recuperación de las poblaciones.
 
@@ -929,7 +1031,7 @@ Las vedas podrán establecerse, modificarse o levantarse a solicitud de las pers
 
 ### CAPÍTULO VI · EJEMPLARES Y POBLACIONES QUE SE TORNEN PERJUDICIALES
 
-#### Artículo 72.
+##### Artículo 72.
 
 La Secretaría podrá dictar y autorizar, conforme a las disposiciones aplicables, medidas de control que se adopten dentro de unidades de manejo de vida silvestre para lo cual los interesados deberán proporcionar la información correspondiente, conforme a lo que establezca el reglamento respectivo.
 
@@ -939,33 +1041,33 @@ Se evaluará primero la posibilidad de aplicar medidas de control como captura o
 
 ### CAPÍTULO VII · MOVILIDAD Y DISPERSIÓN DE POBLACIONES DE ESPECIES SILVESTRES NATIVAS
 
-#### Artículo 73.
+##### Artículo 73.
 
 Queda prohibido el uso de cercos u otros métodos, de conformidad con lo establecido en el reglamento, para retener o atraer ejemplares de la fauna silvestre nativa que de otro modo se desarrollarían en varios predios. La Secretaría aprobará el establecimiento de cercos no permeables y otros métodos como medida de manejo para ejemplares y poblaciones de especies nativas, cuando así se requiera para proyectos de recuperación y actividades de reproducción, repoblación, reintroducción, traslocación o preliberación.
 
-#### Artículo 74.
+##### Artículo 74.
 
 En el caso de que los cercos u otros métodos hubiesen sido establecidos con anterioridad a la entrada en vigor de la presente Ley, la Secretaría promoverá su remoción o adecuación, así como el manejo conjunto por parte de los propietarios o legítimos poseedores de predios colindantes que compartan poblaciones de especies silvestres nativas, en concordancia con otras actividades productivas, con el objeto de facilitar su movimiento y dispersión y evitar la fragmentación de sus hábitats.
 
-#### Artículo 75.
+##### Artículo 75.
 
 En los casos en que, para el desarrollo natural de poblaciones de especies silvestres nativas, sea necesario establecer una estrategia que abarque el conjunto de unidades de manejo para la conservación de vida silvestre colindantes, la Secretaría tomará en cuenta la opinión de los involucrados para establecer dicha estrategia y determinará los términos en que ésta deberá desarrollarse, en lo posible, con la participación de todos los titulares.
 
 ### CAPÍTULO VIII · CONSERVACIÓN DE LAS ESPECIES MIGRATORIAS
 
-#### Artículo 76.
+##### Artículo 76.
 
 La conservación de las especies migratorias se llevará a cabo mediante la protección y mantenimiento de sus hábitats, el muestreo y seguimiento de sus poblaciones, así como el fortalecimiento y desarrollo de la cooperación internacional; de acuerdo con las disposiciones de esta Ley, de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y de las que de ellas se deriven, sin perjuicio de lo establecido en los tratados y otros acuerdos internacionales en los que México sea Parte Contratante.
 
 ### CAPÍTULO IX · CONSERVACIÓN DE LA VIDA SILVESTRE FUERA DE SU HÁBITAT NATURAL
 
-#### Artículo 77.
+##### Artículo 77.
 
 La conservación de la vida silvestre fuera de su hábitat natural se llevará a cabo de acuerdo con las disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de esta Ley y de las que de ella se deriven, así como con arreglo a los planes de manejo aprobados y de otras disposiciones aplicables.
 
 La Secretaría dará prioridad a la reproducción de vida silvestre fuera de su hábitat natural para el desarrollo de actividades de repoblación y reintroducción, especialmente de especies en riesgo.
 
-#### Artículo 78.
+##### Artículo 78.
 
 Las colecciones científicas y museográficas, públicas o privadas, de especímenes de especies silvestres, deberán registrarse y actualizar sus datos ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
 
@@ -975,13 +1077,13 @@ Todos aquellos espectáculos públicos que manejen vida silvestre fuera de su h�
 
 ### CAPÍTULO X · LIBERACIÓN DE EJEMPLARES AL HÁBITAT NATURAL
 
-#### Artículo 79.
+##### Artículo 79.
 
 La liberación de ejemplares a su hábitat natural, se realizará de conformidad con lo establecido en el reglamento. La Secretaría procurará que la liberación se lleve a cabo a la brevedad posible, a menos que se requiera rehabilitación.
 
 Si no fuera conveniente la liberación de ejemplares a su hábitat natural, la Secretaría determinará un destino que contribuya a la conservación, investigación, educación, capacitación, difusión, reproducción, manejo o cuidado de la vida silvestre en lugares adecuados para ese fin.
 
-#### Artículo 80.
+##### Artículo 80.
 
 La Secretaría podrá autorizar la liberación de ejemplares de la vida silvestre al hábitat natural con fines de repoblación o de reintroducción, en el marco de proyectos que prevean:
 
@@ -991,7 +1093,7 @@ b) Un plan de manejo que incluya acciones de seguimiento con los indicadores par
 
 c) En su caso, un control sanitario de los ejemplares a liberar.
 
-#### Artículo 81.
+##### Artículo 81.
 
 Cuando no sea posible realizar acciones de repoblación ni de reintroducción, la Secretaría podrá autorizar la liberación de ejemplares de la vida silvestre al hábitat natural en el marco de proyectos de traslocación que incluyan los mismos componentes señalados en los dos artículos anteriores. Los ejemplares que se liberen deberán, en lo posible, pertenecer a la subespecie más cercana, genética y fisonómicamente, a la subespecie desaparecida.
 
@@ -999,17 +1101,17 @@ Cuando no sea posible realizar acciones de repoblación ni de reintroducción, l
 
 ### CAPÍTULO I · APROVECHAMIENTO EXTRACTIVO
 
-#### Artículo 82.
+##### Artículo 82.
 
 Solamente se podrá realizar aprovechamiento extractivo de la vida silvestre, en las condiciones de sustentabilidad prescritas en los siguientes artículos.
 
-#### Artículo 83.
+##### Artículo 83.
 
 El aprovechamiento extractivo de ejemplares, partes y derivados de la vida silvestre requiere de una autorización previa de la Secretaría, en la que se establecerá la tasa de aprovechamiento y su temporalidad.
 
 Los aprovechamientos a que se refiere el párrafo anterior, podrán autorizarse para actividades de colecta, captura o caza con fines de reproducción, restauración, recuperación, repoblación, reintroducción, traslocación, económicos o educación ambiental.
 
-#### Artículo 84.
+##### Artículo 84.
 
 Al solicitar la autorización para llevar a cabo el aprovechamiento extractivo sobre especies silvestres que se distribuyen de manera natural en el territorio nacional, los interesados deberán demostrar:
 
@@ -1023,19 +1125,21 @@ d) Que éste no tendrá efectos negativos sobre las poblaciones, ni existirá ma
 
 La autorización para el aprovechamiento de ejemplares, incluirá el aprovechamiento de sus partes y derivados, de conformidad con lo establecido en el reglamento y las normas oficiales mexicanas que para tal efecto se expidan.
 
-#### Artículo 85.
+##### Artículo 85.
 
-Solamente se podrá autorizar el aprovechamiento de ejemplares de especies en riesgo cuando se dé prioridad a la colecta y captura para actividades de restauración, repoblamiento y reintroducción. Cualquier otro aprovechamiento, en el caso de poblaciones en peligro de extinción, estará sujeto a que se demuestre que se ha cumplido satisfactoriamente cualesquiera de las tres actividades mencionadas anteriormente y que:
+Solamente se podrá autorizar el aprovechamiento de ejemplares de especies en riesgo cuando se dé prioridad a la colecta y captura para actividades de restauración, repoblamiento, reintroducción e investigación científica. Cualquier otro aprovechamiento, en el caso de poblaciones en peligro de extinción y amenazadas, estará sujeto a que se demuestre que se ha cumplido satisfactoriamente cualesquiera de las cuatro actividades mencionadas anteriormente y que:
 
 a) Los ejemplares sean producto de la reproducción controlada, que a su vez contribuya con el desarrollo de poblaciones en programas, proyectos o acciones avalados por la Secretaría cuando éstos existan, en el caso de ejemplares en confinamiento.
 
 b) Contribuya con el desarrollo de poblaciones mediante reproducción controlada, en el caso de ejemplares de especies silvestres en vida libre.
 
-#### Artículo 86.
+*Artículo reformado DOF 04-06-2012*
+
+##### Artículo 86.
 
 El aprovechamiento de ejemplares, partes y derivados de especies silvestres que no se distribuyen de manera natural en el territorio nacional y que se encuentren en confinamiento, estará sujeto a la presentación de un aviso a la Secretaría por parte de los interesados, de conformidad con lo establecido en el reglamento.
 
-#### Artículo 87.
+##### Artículo 87.
 
 La autorización para llevar a cabo el aprovechamiento se podrá autorizar a los propietarios o legítimos poseedores de los predios donde se distribuya la vida silvestre con base en el plan de manejo aprobado, en función de los resultados de los estudios de poblaciones o muestreos, en el caso de ejemplares en vida libre o de los inventarios presentados cuando se trate de ejemplares en confinamiento, tomando en consideración además otras informaciones de que disponga la Secretaría, incluida la relativa a los ciclos biológicos.
 
@@ -1049,11 +1153,11 @@ c) Un estudio de la población que contenga estimaciones rigurosas de las tasas 
 
 En el caso de poblaciones en peligro de extinción o amenazadas, tanto el estudio como el plan de manejo, deberán estar avalados por una persona física o moral especializada y reconocida, de conformidad con lo establecido en el reglamento. Tratándose de poblaciones en peligro de extinción, el plan de manejo y el estudio deberán realizarse además, de conformidad con los términos de referencia desarrollados por el Consejo.
 
-#### Artículo 88.
+##### Artículo 88.
 
 No se otorgarán autorizaciones si el aprovechamiento extractivo pudiera tener consecuencias negativas sobre las respectivas poblaciones, el desarrollo de los eventos biológicos, las demás especies que ahí se distribuyan y los hábitats y se dejarán sin efectos las que se hubieren otorgado, cuando se generaran tales consecuencias.
 
-#### Artículo 89.
+##### Artículo 89.
 
 Los derechos derivados de estas autorizaciones serán transferibles a terceros para lo cual su titular deberá, de conformidad con lo establecido en el reglamento, dar aviso a la Secretaría con al menos quince días de anticipación y enviarle dentro de los treinta días siguientes copia del contrato en el que haya sido asentada dicha transferencia. Quien realice el aprovechamiento deberá cumplir con los requisitos y condiciones que establezca la autorización.
 
@@ -1065,7 +1169,7 @@ Al otorgar las autorizaciones para llevar a cabo el aprovechamiento en predios d
 
 Los ingresos que obtengan los municipios, las entidades federativas y la Federación del aprovechamiento extractivo de vida silvestre en predios de su propiedad, o en aquellos en los que cuenten con el consentimiento del propietario o poseedor legítimo, los destinarán, de acuerdo a las disposiciones aplicables, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
 
-#### Artículo 90.
+##### Artículo 90.
 
 Las autorizaciones para llevar a cabo el aprovechamiento, se otorgarán por periodos determinados y se revocarán en los siguientes casos:
 
@@ -1079,7 +1183,7 @@ d) Cuando el dueño o legítimo poseedor del predio o quien cuente con su consen
 
 e) Cuando no se cumpla con la tasa de aprovechamiento y su temporalidad.
 
-#### Artículo 91.
+##### Artículo 91.
 
 Los medios y formas para ejercer el aprovechamiento deberán minimizar los efectos negativos sobre las poblaciones y el hábitat.
 
@@ -1087,13 +1191,13 @@ La autorización de aprovechamiento generará para su titular la obligación de 
 
 ### CAPÍTULO II · APROVECHAMIENTO PARA FINES DE SUBSISTENCIA
 
-#### Artículo 92.
+##### Artículo 92.
 
 Las personas de la localidad que realizan aprovechamiento de ejemplares, partes y derivados de vida silvestre para su consumo directo, o para su venta en cantidades que sean proporcionales a la satisfacción de las necesidades básicas de éstas y de sus dependientes económicos, recibirán el apoyo, asesoría técnica y capacitación por parte de las autoridades competentes para el cumplimiento de las disposiciones de la presente Ley y de su reglamento, así como para la consecución de sus fines.
 
 Las autoridades competentes promoverán la constitución de asociaciones para estos efectos.
 
-#### Artículo 93.
+##### Artículo 93.
 
 La Secretaría, en coordinación con el Instituto Nacional Indigenista y las Entidades Federativas, integrará y hará públicas, mediante una lista, las prácticas y los volúmenes de aprovechamiento de ejemplares, partes o derivados de vida silvestre para ceremonias y ritos tradicionales por parte de integrantes de comunidades rurales, el cual se podrá realizar dentro de sus predios o con el consentimiento de sus propietarios o legítimos poseedores, siempre que no se afecte la viabilidad de las poblaciones y las técnicas y medios de aprovechamiento sean las utilizadas tradicionalmente, a menos que éstos se modifiquen para mejorar las condiciones de sustentabilidad en el aprovechamiento. En todo caso promoverá que se incorporen acciones de manejo y conservación de hábitat a través de programas de capacitación a dichas comunidades rurales.
 
@@ -1101,7 +1205,7 @@ La Secretaría podrá establecer limitaciones o negar el aprovechamiento, en los
 
 ### CAPÍTULO III · APROVECHAMIENTO MEDIANTE LA CAZA DEPORTIVA
 
-#### Artículo 94.
+##### Artículo 94.
 
 La caza deportiva se regulará por las disposiciones aplicables a los demás aprovechamientos extractivos.
 
@@ -1111,7 +1215,7 @@ a) Determinar los medios y métodos para realizar la caza deportiva y su tempora
 
 b) Establecer vedas específicas a este tipo de aprovechamiento, cuando así se requiera para la conservación de poblaciones de especies silvestres y su hábitat.
 
-#### Artículo 95.
+##### Artículo 95.
 
 Queda prohibido el ejercicio de la caza deportiva:
 
@@ -1121,7 +1225,7 @@ b) Desde media hora antes de la puesta de sol, hasta media hora después del ama
 
 c) Cuando se trate de crías o hembras visiblemente preñadas.
 
-#### Artículo 96.
+##### Artículo 96.
 
 Los residentes en el extranjero que deseen realizar este tipo de aprovechamiento de vida silvestre, deberán contratar a un prestador de servicios de aprovechamiento registrado, quien fungirá para estos efectos como responsable para la conservación de la vida silvestre y su hábitat. Para estos efectos, los titulares de las unidades de manejo para la conservación de vida silvestre se considerarán prestadores de servicios registrados.
 
@@ -1131,19 +1235,19 @@ Los prestadores de servicios de aprovechamiento deberán contar con una licencia
 
 ### CAPÍTULO IV · COLECTA CIENTÍFICA Y CON PROPÓSITOS DE ENSEÑANZA
 
-#### Artículo 97.
+##### Artículo 97.
 
 La colecta de ejemplares, partes y derivados de vida silvestre con fines de investigación científica y con propósitos de enseñanza requiere de autorización de la Secretaría y se llevará a cabo con el consentimiento previo, expreso e informado del propietario o poseedor legítimo del predio en donde ésta se realice. Esta autorización no amparará el aprovechamiento para fines comerciales ni de utilización en biotecnología, que se regirá por las disposiciones especiales que resulten aplicables. La autorización será otorgada sólo cuando no se afecte con ella la viabilidad de las poblaciones, especies, hábitats y ecosistemas.
 
 Las autorizaciones para realizar colecta científica se otorgarán, de conformidad con lo establecido en el reglamento, por línea de investigación o por proyecto. Las autorizaciones por línea de investigación se otorgarán para el desarrollo de estas actividades por parte de investigadores y colectores científicos vinculados a las instituciones de investigación y colecciones científicas nacionales, así como a aquellos con trayectoria en la aportación de información para el conocimiento de la biodiversidad nacional, y para su equipo de trabajo. Las autorizaciones por proyecto se otorgarán a las personas que no tengan estas características o a las personas que vayan a realizar colecta científica sobre especies o poblaciones en riesgo, o sobre hábitat crítico.
 
-#### Artículo 98.
+##### Artículo 98.
 
 Las personas autorizadas para realizar una colecta científica deberán, en los términos que establezca el reglamento, presentar informes de actividades y destinar al menos un duplicado del material biológico colectado a instituciones o colecciones científicas mexicanas, salvo que la Secretaría determine lo contrario por existir representaciones suficientes y en buen estado de dicho material en las mencionadas instituciones o colecciones.
 
 ### CAPÍTULO V · APROVECHAMIENTO NO EXTRACTIVO
 
-#### Artículo 99.
+##### Artículo 99.
 
 El aprovechamiento no extractivo de vida silvestre requiere una autorización previa de la Secretaría, que se otorgará de conformidad con las disposiciones establecidas en el presente capítulo, para garantizar el bienestar de los ejemplares de especies silvestres, la continuidad de sus poblaciones y la conservación de sus hábitats.
 
@@ -1151,7 +1255,7 @@ Las obras y actividades de aprovechamiento no extractivo que se lleven a cabo en
 
 *Párrafo adicionado DOF 01-02-2007*
 
-#### Artículo 100.
+##### Artículo 100.
 
 La autorización será concedida, de conformidad con lo establecido en el reglamento, a los propietarios o legítimos poseedores de los predios donde se distribuyen dichos ejemplares.
 
@@ -1165,15 +1269,15 @@ Cuando los predios se encuentren en zonas de propiedad Municipal, Estatal o Fede
 
 Los ingresos que obtengan los municipios, las entidades federativas y la Federación del aprovechamiento no extractivo de vida silvestre en predios de su propiedad, o en aquellos en los que cuenten con el consentimiento del propietario o poseedor legítimo, los destinarán, de acuerdo a las disposiciones aplicables, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
 
-#### Artículo 101.
+##### Artículo 101.
 
 Los aprovechamientos no extractivos en actividades económicas deberán realizarse de conformidad con la zonificación y la capacidad de uso determinadas por la Secretaría, de acuerdo con las normas oficiales mexicanas, o en su defecto de acuerdo con el plan de manejo que apruebe la Secretaría.
 
-#### Artículo 102.
+##### Artículo 102.
 
 No se otorgará dicha autorización si el aprovechamiento pudiera tener consecuencias negativas sobre las respectivas poblaciones, el desarrollo de los eventos biológicos, las demás especies que ahí se distribuyan y los hábitats y se dejará sin efecto la que se hubiere otorgado cuando se generen tales consecuencias.
 
-#### Artículo 103.
+##### Artículo 103.
 
 Los titulares de autorizaciones para el aprovechamiento no extractivo deberán presentar, de conformidad con lo establecido en el reglamento, informes periódicos a la Secretaría que permitan la evaluación de las consecuencias que ha generado dicho aprovechamiento.
 
@@ -1181,23 +1285,23 @@ Los titulares de autorizaciones para el aprovechamiento no extractivo deberán p
 
 ### CAPÍTULO I · DISPOSICIONES GENERALES
 
-#### Artículo 104.
+##### Artículo 104.
 
 La Secretaría realizará los actos de inspección y vigilancia necesarios para la conservación y aprovechamiento sustentable de la vida silvestre, con arreglo a lo previsto en esta Ley, en la Ley General del Equilibrio Ecológico y la Protección al Ambiente y en las disposiciones que de ellas se deriven, asimismo deberá llevar un padrón de los infractores a las mismas. Las personas que se encuentren incluidas en dicho padrón, respecto a las faltas a las que se refiere el artículo 127, fracción II de la presente ley, en los términos que establezca el reglamento, no se les otorgarán autorizaciones de aprovechamiento, ni serán sujetos de transmisión de derechos de aprovechamiento.
 
-#### Artículo 105.
+##### Artículo 105.
 
 Se crearán, de conformidad con lo establecido en el reglamento, Comités Mixtos de Vigilancia con la participación de las autoridades municipales, de las entidades federativas y las federales con el objeto de supervisar la aplicación de las medidas de control y de seguridad previstas en este título, de conformidad a lo que prevean los acuerdos o convenios de coordinación a los que hace alusión los artículos 11, 12 y 13 de la presente Ley.
 
 ### CAPÍTULO II · DAÑOS
 
-#### Artículo 106.
+##### Artículo 106.
 
 Sin perjuicio de las demás disposiciones aplicables, toda persona que cause daños a la vida silvestre o su hábitat, en contravención de lo establecido en la presente Ley o en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, estará obligada a repararlos en los términos del Código Civil para el Distrito Federal en materia del Fuero Común y para toda la República en materia del Fuero Federal, así como en lo particularmente previsto por la presente Ley y el reglamento.
 
 Los propietarios y legítimos poseedores de los predios, así como los terceros que realicen el aprovechamiento, serán responsables solidarios de los efectos negativos que éste pudiera tener para la conservación de la vida silvestre y su hábitat.
 
-#### Artículo 107.
+##### Artículo 107.
 
 Cualquier persona física o moral podrá denunciar ante la Procuraduría Federal de Protección al Ambiente daños a la vida silvestre y su hábitat sin necesidad de demostrar que sufre una afectación personal y directa en razón de dichos daños.
 
@@ -1207,21 +1311,21 @@ En el caso de que el demandado sea algún órgano de la administración pública
 
 Esta acción podrá ser ejercitada sin perjuicio de la acción indemnizatoria promovida por los directamente afectados y prescribirá a los cinco años contados a partir del momento en que se conozca el daño.
 
-#### Artículo 108.
+##### Artículo 108.
 
 La reparación del daño para el caso de la acción de responsabilidad por daño a la vida silvestre y su hábitat, consistirá en el restablecimiento de las condiciones anteriores a la comisión de dicho daño y, en el caso de que el restablecimiento sea imposible, en el pago de una indemnización la cual se destinará, de conformidad con lo establecido en el reglamento, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
 
-#### Artículo 109.
+##### Artículo 109.
 
 Serán competentes para conocer de la acción de responsabilidad por daño a la vida silvestre y su hábitat los Juzgados de Distrito en materia civil, conforme a la competencia territorial que establezcan las disposiciones respectivas, regulándose el procedimiento conforme al Código Federal de Procedimientos Civiles.
 
 ### CAPÍTULO III · VISITAS DE INSPECCIÓN
 
-#### Artículo 110.
+##### Artículo 110.
 
 Las personas que realicen actividades de captura, transformación, tratamiento, preparación, comercialización, exhibición, traslado, importación, exportación y las demás relacionadas con la conservación y aprovechamiento de la vida silvestre, deberán otorgar al personal debidamente acreditado de la Secretaría, las facilidades indispensables para el desarrollo de los actos de inspección antes señalados. Asimismo, deberán aportar la documentación que ésta les requiera para verificar el cumplimiento de las disposiciones de esta Ley y las que de ella se deriven.
 
-#### Artículo 111.
+##### Artículo 111.
 
 En la práctica de actos de inspección a embarcaciones o vehículos, será suficiente que en la orden de inspección se establezca:
 
@@ -1233,19 +1337,19 @@ c) El lugar, zona o región en donde se practique la inspección.
 
 d) El objeto y alcance de la diligencia.
 
-#### Artículo 112.
+##### Artículo 112.
 
 En los casos en que, durante la realización de actos de inspección no fuera posible encontrar en el lugar persona alguna a fin de que ésta pudiera ser designada como testigo, el inspector deberá asentar esta circunstancia en el acta administrativa que al efecto se levante, si media el consentimiento del inspeccionado se podrá llevar a cabo la diligencia en ausencia de testigos, sin que ello afecte la validez del acto de inspección.
 
-#### Artículo 113.
+##### Artículo 113.
 
 En aquellos casos en que los presuntos infractores sean sorprendidos en ejecución de hechos contrarios a esta Ley o a las disposiciones que deriven de la misma, o cuando después de realizarlos, sean perseguidos materialmente, o cuando alguna persona los señale como responsables de la comisión de aquellos hechos, siempre que se encuentre en posesión de los objetos relacionados con la conducta infractora, el personal debidamente identificado como inspector deberá levantar el acta correspondiente y asentar en ella, en forma detallada, esta circunstancia, observando en todo caso, las formalidades previstas para la realización de actos de inspección.
 
-#### Artículo 114.
+##### Artículo 114.
 
 Cuando durante la realización de actos de inspección del cumplimiento de las disposiciones de esta Ley y de las que de ella se deriven, la Secretaría encuentre ejemplares de vida silvestre cuya legal procedencia no se demuestre, una vez recibida el acta de inspección, la propia Secretaría procederá a su aseguramiento, conforme a las normas previstas para el efecto. En caso de ser técnica y legalmente procedente, podrá acordar la liberación de dichos ejemplares a sus hábitats naturales, en atención al bienestar de los ejemplares a la conservación de las poblaciones y del hábitat, de conformidad con el artículo 79 de esta Ley, o llevar a cabo las acciones necesarias para tales fines. En la diligencia de liberación se deberá levantar acta circunstanciada en la que se señalen por lo menos los siguientes datos: lugar y fecha de la liberación, identificación del o los ejemplares liberados, los nombres de las personas que funjan como testigos y, en su caso, del sistema de marca o de rastreo electrónico o mecánico de los mismos, que se hubieren utilizado.
 
-#### Artículo 115.
+##### Artículo 115.
 
 La Secretaría, una vez recibida el acta de inspección, dictará resolución administrativa dentro de los diez días siguientes a la fecha de su recepción cuando:
 
@@ -1255,13 +1359,13 @@ II. Se trate de ejemplares o bienes que se hubieran encontrado abandonados.
 
 III. El infractor demuestre que ha cumplido con las obligaciones materia de la infracción.
 
-#### Artículo 116.
+##### Artículo 116.
 
 En los casos en que no se pudiera identificar a los presuntos infractores de esta Ley y de las disposiciones que de ella deriven, la Secretaría pondrá término al procedimiento mediante la adopción de las medidas que correspondan para la conservación de la vida silvestre y de su hábitat y, en su caso, ordenará el destino que debe darse a los ejemplares, partes o derivados de la vida silvestre que hayan sido abandonados.
 
 ### CAPÍTULO IV · MEDIDAS DE SEGURIDAD
 
-#### Artículo 117.
+##### Artículo 117.
 
 Cuando exista riesgo inminente de daño o deterioro grave a la vida silvestre o a su hábitat, la Secretaría, fundada y motivadamente, ordenará la aplicación de una o más de las siguientes medidas de seguridad:
 
@@ -1273,7 +1377,7 @@ III. La suspensión temporal, parcial o total de la actividad que motive la impo
 
 IV. La realización de las acciones necesarias para evitar que se continúen presentando los supuestos que motiven la imposición de la medida de seguridad.
 
-#### Artículo 118.
+##### Artículo 118.
 
 Al asegurar ejemplares, partes y derivados de especies silvestres conforme a esta Ley o las normas oficiales mexicanas, la Secretaría sólo podrá designar al infractor como depositario de los bienes asegurados cuando:
 
@@ -1289,7 +1393,7 @@ d) Los bienes asegurados no estén destinados al comercio nacional o internacion
 
 Lo dispuesto en el presente artículo, no excluye la posibilidad de aplicar la sanción respectiva.
 
-#### Artículo 119.
+##### Artículo 119.
 
 El aseguramiento precautorio procederá cuando:
 
@@ -1307,7 +1411,7 @@ VI. Existan signos evidentes de alteración de documentos o de la información c
 
 VII. Existan faltas respecto al trato digno y respetuoso, conforme a lo estipulado en la presente Ley.
 
-#### Artículo 120.
+##### Artículo 120.
 
 La Secretaría, cuando realice aseguramientos precautorios de conformidad con esta Ley, canalizará los ejemplares asegurados al Centro para la Conservación e Investigación de la Vida Silvestre o consultará a éstos la canalización hacia Unidades de Manejo para la Conservación de la Vida Silvestre, instituciones o personas que reúnan las mejores condiciones de seguridad y cuidado para la estancia, y en su caso, la reproducción de los ejemplares o bienes asegurados.
 
@@ -1317,7 +1421,7 @@ Las personas sujetas a inspección que sean designadas como depositarias de los 
 
 En caso de que el depositario incumpla con sus obligaciones legales, la Secretaría procederá a hacer efectivas las garantías exhibidas, independientemente de cualquier otra responsabilidad civil, penal o administrativa que proceda y sin perjuicio de las sanciones que en su caso, se haya hecho acreedor el inspeccionado, por las infracciones que conforme a esta Ley y las disposiciones jurídicas que de ella emanen, hubiere cometido.
 
-#### Artículo 121.
+##### Artículo 121.
 
 La Secretaría podrá ordenar la venta al precio de mercado de bienes perecederos asegurados precautoriamente, si el presunto infractor no acredita la legal procedencia de los mismos dentro de los quince días siguientes a su aseguramiento, siempre y cuando se trate de un bien permitido en el comercio, la cual se realizará conforme a lo establecido en la Ley General del Equilibrio Ecológico y la Protección al Ambiente. En este caso, la Secretaría deberá invertir las cantidades correspondientes en Certificados de la Tesorería de la Federación, a fin de que al dictarse la resolución respectiva, se disponga la aplicación del producto y de los rendimientos según proceda de acuerdo con lo previsto en el presente ordenamiento.
 
@@ -1325,7 +1429,7 @@ En caso de que en la resolución que concluya el procedimiento de inspección re
 
 ### CAPÍTULO V · INFRACCIONES Y SANCIONES ADMINISTRATIVAS
 
-#### Artículo 122.
+##### Artículo 122.
 
 Son infracciones a lo establecido en esta Ley:
 
@@ -1377,7 +1481,7 @@ XXIII. Realizar actos que contravengan las disposiciones de trato digno y respet
 
 Se considerarán infractores no sólo las personas que hayan participando en su comisión, sino también quienes hayan participado en su preparación o en su encubrimiento.
 
-#### Artículo 123.
+##### Artículo 123.
 
 Las violaciones a los preceptos de esta Ley, su reglamento, las normas oficiales mexicanas y demás disposiciones legales que de ella se deriven, serán sancionadas administrativamente por la Secretaría, con una o más de las siguientes sanciones:
 
@@ -1399,11 +1503,11 @@ VIII. Pago de gastos al depositario de ejemplares o bienes que con motivo de un 
 
 La amonestación escrita, la multa y el arresto administrativo podrán ser conmutados por trabajo comunitario en actividades de conservación de la vida silvestre y su hábitat natural.
 
-#### Artículo 124.
+##### Artículo 124.
 
 Las sanciones que imponga la Secretaría se determinarán considerando los aspectos establecidos en el artículo 173 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, en lo que sea conducente.
 
-#### Artículo 125.
+##### Artículo 125.
 
 La Secretaría notificará los actos administrativos que se generen durante el procedimiento de inspección, a los presuntos infractores mediante listas o estrados, cuando:
 
@@ -1413,11 +1517,11 @@ II. El domicilio proporcionado por el inspeccionado resulte ser falso o inexacto
 
 III. No se señale domicilio en el lugar en el que se encuentra la autoridad encargada de sustanciar el procedimiento administrativo de inspección.
 
-#### Artículo 126.
+##### Artículo 126.
 
 La Secretaría podrá solicitar a instituciones de educación superior, centros de investigación y de expertos reconocidos en la materia la elaboración de dictámenes que, en su caso, serán considerados en la emisión de las resoluciones que pongan fin a los procedimientos administrativos a que se refiere este Título, así como en otros actos que realice la propia Secretaría.
 
-#### Artículo 127.
+##### Artículo 127.
 
 La imposición de las multas a que se refiere el artículo 123 de la presente Ley, se determinará conforme a los siguientes criterios:
 
@@ -1435,11 +1539,11 @@ En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces 
 
 La autoridad correspondiente podrá otorgar al infractor la opción a que se refiere el párrafo final del artículo 173 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, si éste se obliga a reparar el daño cometido mediante el restablecimiento de las condiciones anteriores a su comisión o a realizar una inversión equivalente en los términos que se establezcan, en cuyo caso se observará lo previsto en esa disposición.
 
-#### Artículo 128.
+##### Artículo 128.
 
 En el caso de que se imponga el decomiso como sanción, el infractor estará obligado a cubrir los gastos que se hubieren realizado para la protección, conservación, liberación o el cuidado, según corresponda, de los ejemplares de vida silvestre que hubiesen sido asegurados. Las cantidades respectivas tendrán el carácter de crédito fiscal y serán determinadas por la Secretaría en las resoluciones que concluyan los procedimientos de inspección correspondientes.
 
-#### Artículo 129.
+##### Artículo 129.
 
 Además de los destinos previstos en el artículo 174 BIS de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Secretaría dará a los bienes decomisados cualquiera de los siguientes destinos:
 
@@ -1453,7 +1557,7 @@ IV. Donación a organismos públicos, instituciones científicas públicas o pri
 
 Mientras se define el destino de los ejemplares, la Secretaría velará por la preservación de la vida y salud del ejemplar o ejemplares de que se trate, de acuerdo a las características propias de cada especie, procurando que esto se lleve a cabo en los centros para la conservación e investigación de la vida silvestre, a que se refiere el artículo 38 de la presente Ley, o en otros similares para este propósito.
 
-#### Artículo 130.
+##### Artículo 130.
 
 Los ingresos que se obtengan de las multas por infracciones a lo dispuesto en esta Ley, el reglamento y demás disposiciones que de ella se deriven, así como los que se obtengan del remate en subasta pública o la venta directa de productos o subproductos decomisados se destinarán a la integración de fondos para desarrollar programas, proyectos y actividades vinculados con la conservación de especies, así como con la inspección y la vigilancia en las materias a que se refiere esta Ley.
 
@@ -1717,3 +1821,59 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 18 de octubre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Arturo Herviz Reyes, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 85 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2012*
+
+**Artículo Único.** Se reforma el artículo 85 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+..........
+
+**Transitorios**
+
+**Primero.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, en un plazo no mayor a 120 días naturales, realizará las modificaciones correspondientes al Reglamento de la Ley General de Vida Silvestre.
+
+México, D.F., a 24 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 6 de junio de 2012*
+
+**Artículo Único.** Se adiciona una Sección I, “De las Unidades de Manejo para la Conservación de Vida Silvestre”, que comprende los artículos 39 al 47, reformando el párrafo cuarto del artículo 41; se adiciona una Sección II “De las Unidades de Manejo para la Conservación de Fauna Silvestre”, que comprende los artículos 47 Bis, 47 Bis 1, 47 Bis 2, 47 Bis 3 y 47 Bis 4, ambas secciones del Capítulo VIII del Título V, a la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación.
+
+**SEGUNDO.** El Ejecutivo Federal realizará las modificaciones correspondientes al Reglamento de esta Ley, dentro de los 180 días posteriores a la publicación del presente Decreto.
+
+**TERCERO.** Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+**CUARTO.** En tanto la Secretaría expide los términos de referencia a que se refiere el artículo 47 Bis del presente Decreto, los estudios de población contendrán, enunciativa y no limitativamente:
+
+I. Especie de interés;
+
+II. Tipo de manejo que se le pretende dar;
+
+III. Tratándose de especies de manejo en vida libre:
+
+a) Estimación de las tasas de natalidad y mortalidad y un muestreo;
+
+b) Resultados del muestreo más reciente realizado sobre la abundancia relativa y estructura en el marco del estudio de poblaciones, con estimaciones estadísticas de natalidad y mortalidad, y
+
+c) El sistema, metodología o técnica de identificación, monitoreo y cuantificación empleado para determinar el número de individuos, especificando la época del año en la cual se llevó a cabo la cuantificación y el período de tiempo durante el cual se realizó.
+
+IV. El control de movimientos de inventario de ejemplares (ingresos, liberaciones, canalizaciones, nacimientos y defunciones) en el que se deberá indicar la cantidad, género y especie, así como señalar el sistema de marca utilizado y los datos de identificación individual, en el caso de especies de manejo intensivo.
+
+**QUINTO.** El contenido y alcances de la capacitación de responsables técnicos será determinada por la Secretaría en colaboración de la Comisión Nacional de Áreas Naturales Protegidas, el Instituto Nacional de Ecología y la Comisión Nacional para el Conocimiento y Uso de la Biodiversidad.
+
+México, D.F., a 25 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Mariano Quihuis Fragoso, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
