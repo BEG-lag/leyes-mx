@@ -3,21 +3,23 @@ title: Ley Federal de Sanidad Animal
 abbreviation: LFSA
 slug: lfsa
 published_dof: 2007-07-25
-last_reform_dof: null
-articles: 175
+last_reform_dof: 2012-06-07
+articles: 176
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
-archived: https://web.archive.org/web/20110911085829/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSA.doc
-source_sha256: 8837ed53c1bbd4fc54af0c583f9e5bbb2fb2b1f6c41baa4a2eaf7476024137af
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626005129/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
+source_sha256: aee03257bb2fb8f08b77e13cb025672d47f96fb386057be0fa672cf13cf66dfc
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsa.htm
 history_since: 2007-07-25
 ---
 
 # LEY FEDERAL DE SANIDAD ANIMAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 25 de julio de 2007
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 25 de julio de 2007
+Última reforma publicada DOF 07-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,23 +43,39 @@ LEY FEDERAL DE SANIDAD ANIMAL
 
 #### Artículo 1.
 
-La presente Ley es de observancia general en todo el territorio nacional y tiene por objeto fijar las bases para: el diagnóstico, prevención, control y erradicación de las enfermedades y plagas que afectan a los animales; procurar el bienestar animal; regular las buenas prácticas pecuarias aplicables en la producción primaria y establecimientos Tipo Inspección Federal dedicados al sacrificio de animales y procesamiento de bienes de origen animal para consumo humano, esto último coordinadamente con la Secretaría de Salud de acuerdo al ámbito de competencia de cada Secretaría; regular los establecimientos, productos y el desarrollo de actividades de sanidad animal y prestación de servicios veterinarios; regular los productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales o consumo por éstos. Sus disposiciones son de orden público e interés social.
+La presente Ley es de observancia general en todo el territorio nacional y tiene por objeto fijar las bases para: el diagnóstico, prevención, control y erradicación de las enfermedades y plagas que afectan a los animales; procurar el bienestar animal; regular las buenas prácticas pecuarias aplicables en la producción primaria, en los establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano, tales como rastros y unidades de sacrificio y en los establecimientos Tipo Inspección Federal; fomentar la certificación en establecimientos dedicados al sacrificio de animales y procesamiento de bienes de origen animal para consumo humano, coordinadamente con la Secretaría de Salud de acuerdo al ámbito de competencia de cada secretaría; regular los establecimientos, productos y el desarrollo de actividades de sanidad animal y prestación de servicios veterinarios; regular los productos químicos, farmacéuticos, biológicos y alimenticios para uso en animales o consumo por éstos. Sus disposiciones son de orden público e interés social.
+
+*Artículo reformado DOF 07-06-2012*
 
 #### Artículo 2.
 
-Las actividades de sanidad animal tienen como finalidad: diagnosticar y prevenir la introducción, permanencia y diseminación de enfermedades y plagas que afecten la salud o la vida de los animales; procurar el bienestar animal; así como establecer las buenas prácticas pecuarias en la producción primaria y en los establecimientos Tipo Inspección Federal dedicados al sacrificio de animales y procesamiento de los bienes de origen animal para consumo humano.
+Las actividades de sanidad animal tienen como finalidad: diagnosticar y prevenir la introducción, permanencia y diseminación de enfermedades y plagas que afecten la salud o la vida de los animales; procurar el bienestar animal; así como establecer las buenas prácticas pecuarias en la producción primaria y en los establecimientos Tipo Inspección Federal dedicados al sacrificio de animales y procesamiento de los bienes de origen animal para consumo humano; así como en los rastros, en las unidades de sacrificio y en los demás establecimientos dedicados al procesamiento de origen animal para consumo humano.
+
+*Párrafo reformado DOF 07-06-2012*
 
 La regulación, verificación, inspección y certificación del procesamiento de bienes de origen animal para consumo humano en establecimientos Tipo Inspección Federal se deberán llevar a cabo respecto a la atención de riesgos sanitarios por parte de la Secretaría, de conformidad con lo que establezca la Secretaría de Salud.
 
+La inspección, verificación y supervisión del debido cumplimiento de las disposiciones aplicables en establecimientos, dedicados al sacrificio de animales y procesamiento de bienes de origen animal de competencia municipal, estatal o del Distrito Federal, se realizará a través de la Secretaría o la Secretaría de Salud, de acuerdo a su ámbito de competencia.
+
+*Párrafo adicionado DOF 07-06-2012*
+
+La certificación de establecimientos, dedicados al sacrificio de animales y procesamiento de bienes de origen animal de competencia municipal, estatal o del Distrito Federal, se realizará a través de la Secretaría, a petición de los ayuntamientos, de los gobiernos del los estados y del gobierno del Distrito Federal, de conformidad con lo dispuesto en el artículo 108 de la presente ley.
+
+*Párrafo adicionado DOF 07-06-2012*
+
 #### Artículo 3.
 
-La Secretaría es la autoridad responsable de tutelar la sanidad y el bienestar animal, así como de las buenas prácticas pecuarias en la producción primaria; y establecimientos Tipo Inspección Federal dedicados al sacrificio de animales y procesamiento de bienes de origen animal.
+La Secretaría es la autoridad responsable de tutelar la sanidad y el bienestar animal, así como de las buenas prácticas pecuarias en la producción primaria; y establecimientos Tipo Inspección Federal, y en los demás establecimientos dedicados al sacrificio de animales y procesamiento de bienes de origen animal.
+
+*Artículo reformado DOF 07-06-2012*
 
 ### Capítulo II · Definiciones
 
 #### Artículo 4.
 
-Para los efectos de la Ley se entiende por:
+Para los efectos de la ley se entiende por:
+
+*Párrafo reformado DOF 07-06-2012*
 
 Acreditación: El acto por el cual una entidad de acreditación reconoce la competencia técnica y confiabilidad de los organismos de certificación, de los laboratorios de prueba, de los laboratorios de calibración y de las unidades de verificación para la evaluación de la conformidad;
 
@@ -71,7 +89,9 @@ Agentes involucrados: Las dependencias del sector oficial o las personas física
 
 Análisis de riesgo: La evaluación de la probabilidad de entrada, establecimiento y difusión de enfermedades o plagas de los animales en el territorio nacional o en una zona del país, de conformidad con las medidas zoosanitarias que pudieran aplicarse, así como las posibles consecuencias biológicas, económicas y ambientales. Incluye la evaluación de los posibles efectos perjudiciales para la sanidad animal provenientes de aditivos, productos para uso o consumo animal, contaminantes físicos, químicos y biológicos, toxinas u organismos patógenos en bienes de origen animal, bebidas y forrajes, el manejo o gestión y su comunicación a los agentes involucrados directa e indirectamente;
 
-Análisis de Peligros y Control de Puntos Críticos: Sistema de reducción de riesgos de contaminación que se aplica en la producción primaria y en los establecimientos Tipo Inspección Federal dedicados al sacrificio de animales y procesamiento de bienes de origen animal, que permite identificar y prevenir peligros y riesgos de contaminación de tipo biológico, químico o físico; que pueden afectar la integridad de los bienes de origen animal;
+Análisis de peligros y control de puntos críticos: Sistema de reducción de riesgos de contaminación que se aplica en la producción primaria, en los establecimientos tipo inspección federal dedicados al sacrifico de animales y procesamiento de bienes de origen animal y demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano que permite identificar y prevenir peligros y riesgos de contaminación de tipo biológico, químico o físico; que pueden afectar la integridad de los bienes de origen animal y/o a la salud humana;
+
+*Párrafo reformado DOF 07-06-2012*
 
 Animales vivos: Todas las especies de animales vivos con excepción de las provenientes del medio acuático ya sea marítimo, fluvial, lacustre o de cualquier cuerpo de agua natural o artificial;
 
@@ -87,7 +107,9 @@ Bioequivalencia: Productos en los que no existen diferencias significativas en l
 
 Brote: Presencia de uno o más focos de la misma enfermedad, en un área geográfica determinada en el mismo periodo de tiempo y que guardan una relación epidemiológica entre sí;
 
-Buenas prácticas de Manufactura: Conjunto de procedimientos, actividades, condiciones, controles de tipo general que se aplican en los establecimientos que elaboran productos químicos, farmacéuticos, biológicos, aditivos o alimenticios para uso en animales o consumo por éstos; así como en los establecimientos Tipo Inspección Federal dedicados al sacrificio de animales, y procesamiento de bienes de origen animal para consumo humano, con el objeto de disminuir los riesgos de contaminación física, química o biológica; sin perjuicio de otras disposiciones legales aplicables en materia de Salud Pública;
+Buenas prácticas de manufactura: Conjunto de procedimientos, actividades, condiciones, controles de tipo general que se aplican en los establecimientos que elaboran productos químicos, farmacéuticos, biológicos, aditivos o alimenticios para uso en animales o consumo por éstos; así como en los establecimientos Tipo Inspección Federal, en los rastros y en los demás establecimientos dedicados al sacrificio de animales, y procesamiento de bienes de origen animal para consumo humano, con el objeto de disminuir los riesgos de contaminación física, química o biológica; sin perjuicio de otras disposiciones legales aplicables en materia de salud pública;
+
+*Párrafo reformado DOF 07-06-2012*
 
 Buenas Prácticas Pecuarias: Conjunto de procedimientos actividades, condiciones y controles que se aplican en las unidades de producción de animales y en los establecimientos Tipo Inspección Federal, con el objeto de disminuir los peligros asociados a agentes físicos, químicos o biológicos, así como los riesgos zoosanitarios en los bienes de origen animal para consumo animal; sin perjuicio de otras disposiciones legales aplicables en materia de Salud Pública;
 
@@ -131,7 +153,9 @@ Enfermedad o plaga exótica de los animales: Aquella de la que no existen casos,
 
 Erradicación: Eliminación total de un agente etiológico de una enfermedad o plaga en la población animal susceptible doméstica y silvestre en cautiverio y dentro de una área geográfica determinada;
 
-Establecimientos: Las instalaciones ubicadas en territorio nacional en donde se desarrollan actividades de sanidad animal o se prestan servicios veterinarios, sujetos a regulación zoosanitaria o de buenas prácticas pecuarias en términos de esta Ley y su Reglamento;
+Establecimientos: Las instalaciones ubicadas en territorio nacional en donde se desarrollan actividades de sanidad animal; que prestan servicios veterinarios; así como aquellas instalaciones en las que se sacrifican animales o procesan bienes de origen animal, incluidos aquellos donde se procesan, manejan, acopian, envasan, empacan, refrigeran o industrializan bienes de origen animal, sujetos a regulación zoosanitaria o de buenas prácticas pecuarias en términos de esta ley y su reglamento;
+
+*Párrafo reformado DOF 07-06-2012*
 
 Establecimientos Tipo Inspección Federal (TIF): Las instalaciones en donde se sacrifican animales o procesan, envasan, empacan, refrigeran o industrializan bienes de origen animal y están sujetas a regulación de la Secretaría en coordinación con la Secretaría de Salud de acuerdo al ámbito de competencia de cada Secretaría y cuya certificación es a petición de parte;
 
@@ -253,7 +277,9 @@ Sanidad animal: La que tiene por objeto preservar la salud, así como prevenir, 
 
 Secretaría: La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
 
-Sistemas de reducción de riesgos de contaminación: Medidas y procedimientos establecidos por la Secretaría para garantizar que los bienes de origen animal se obtienen durante su producción primaria y procesamiento en establecimientos Tipo Inspección Federal en óptimas condiciones zoosanitarias, y de reducción de peligros de contaminación, física, química y microbiológica a través de la aplicación de Buenas Prácticas de Producción y Buenas Prácticas de Manufactura;
+Sistemas de reducción de riesgos de contaminación: Medidas y procedimientos establecidos por la secretaría para garantizar que los bienes de origen animal se obtienen durante su producción primaria y procesamiento en establecimientos Tipo Inspección Federal y sacrificio en rastros y en los demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano en óptimas condiciones zoosanitarias, y de reducción de peligros de contaminación, física, química y microbiológica a través de la aplicación de Buenas Prácticas de Producción y Buenas Prácticas de Manufactura;
+
+*Párrafo reformado DOF 07-06-2012*
 
 Tercero especialista autorizado: Persona moral o médico veterinario autorizado por la Secretaría para auxiliar a la misma o a las personas aprobadas por ésta, como coadyuvantes en la verificación y certificación de las disposiciones contenidas en esta Ley y de las que de ella deriven mediante un dictamen. Tratándose de buenas prácticas pecuarias aplicadas a la producción primaria y procesamiento de los bienes de origen animal, los terceros especialistas, también podrán ser profesionistas de carreras afines a la medicina veterinaria;
 
@@ -403,13 +429,19 @@ LIV. Establecer y difundir los procedimientos para evaluar el cumplimiento de lo
 
 LV. Determinar el perfil de los profesionales que pretendan llevar a cabo actividades en materia zoosanitaria o de buenas prácticas pecuarias de los establecimientos, servicios y bienes de origen animal regulados por esta Ley, como coadyuvantes de la Secretaría;
 
-LVI. Regular y certificar la aplicación de buenas prácticas pecuarias en unidades de producción primaria; y establecimientos TIF dedicados al sacrificio y procesamiento de bienes de origen animal;
+LVI. Regular y certificar la aplicación de buenas prácticas pecuarias en unidades de producción primaria; en establecimientos TIF dedicados al sacrificio y procesamiento de bienes de origen animal; en rastros y en los demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano;
+
+*Fracción reformada DOF 07-06-2012*
 
 LVII. Ejercer el control zoosanitario en la movilización, importación, exportación, tránsito internacional y comercialización de bienes de origen animal;
 
-LVIII. Expedir disposiciones en materia de buenas prácticas pecuarias en unidades de producción primaria y establecimientos TIF dedicados al sacrificio y procesamiento de bienes de origen animal;
+LVIII. Expedir disposiciones en materia de buenas prácticas pecuarias en unidades de producción primaria en establecimientos TIF dedicados al sacrificio y procesamiento de bienes de origen animal; en rastros y en los demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano;
 
-LIX. Certificar, verificar e inspeccionar la aplicación de las buenas prácticas pecuarias en establecimientos TIF, así como de las actividades de sanidad animal relacionadas directa o indirectamente con la producción y procesamiento de bienes de origen animal; sin perjuicio de otras disposiciones legales aplicables en materia de Salud Pública;
+*Fracción reformada DOF 07-06-2012*
+
+LIX. Certificar, verificar e inspeccionar la aplicación de las buenas prácticas pecuarias en establecimientos TIF; en rastros y en los demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano, así como de las actividades de sanidad animal relacionadas directa o indirectamente con la producción y procesamiento de bienes de origen animal; sin perjuicio de otras disposiciones legales aplicables en materia de Salud Pública;
+
+*Fracción reformada DOF 07-06-2012*
 
 LX. Proponer y evaluar los programas operativos zoosanitarios y de buenas prácticas pecuarias de los bienes de origen animal, en coordinación con los Gobiernos Estatales y organismos auxiliares de sanidad animal, así como emitir dictámenes sobre su ejecución y, en su caso, recomendar las medidas que procedan;
 
@@ -419,7 +451,9 @@ LXII. Autorizar a profesionales como terceros especialistas que coadyuven con la
 
 LXIII. Ordenar la retención, cuarentena, disposición o destrucción de bienes de origen animal en los que se detecte o sospeche violación a los términos y supuestos indicados en esta Ley, su Reglamento y las disposiciones de sanidad animal respectivas;
 
-LXIV. Certificar establecimientos Tipo Inspección Federal; de acuerdo a su ámbito de competencia, sin perjuicio de las atribuciones que en la materia tenga la Secretaría de Salud;
+LXIV. Certificar establecimientos Tipo Inspección Federal; rastros y demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano de acuerdo a su ámbito de competencia, sin perjuicio de las atribuciones que en la materia tenga la Secretaría de Salud;
+
+*Fracción reformada DOF 07-06-2012*
 
 LXV. Otorgar certificados de buenas prácticas de manufactura a establecimientos de bienes de origen animal y a establecimientos que fabriquen productos para uso o consumo animal;
 
@@ -529,7 +563,9 @@ XXI. Los demás que regule esta Ley, así como los que, conforme a la tecnologí
 
 #### Artículo 17.
 
-La Secretaría, sin perjuicio de las atribuciones que correspondan a otras dependencias de la Administración Pública Federal, determinará las medidas en materia de buenas prácticas pecuarias que habrán de aplicarse en la producción primaria y procesamiento de bienes de origen animal en establecimientos TIF, para reducir los contaminantes o riesgos zoosanitarios que puedan estar presentes en éstos.
+La Secretaría, sin perjuicio de las atribuciones que correspondan a otras dependencias de la administración pública federal, determinará las medidas en materia de buenas prácticas pecuarias mediante la emisión de disposiciones, que habrán de aplicarse en la producción primaria en el procesamiento de bienes de origen animal en establecimientos TIF; en los rastros y en los demás establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano, para reducir los contaminantes o riesgos zoosanitarios que puedan estar presentes en éstos.
+
+*Párrafo reformado DOF 07-06-2012*
 
 Las medidas en materia de buenas prácticas pecuarias estarán basadas en principios científicos o en recomendaciones internacionales y, en su caso, en análisis de riesgo según corresponda.
 
@@ -1189,7 +1225,9 @@ I. Aquellos en donde se concentren animales, con motivo de ferias, exposiciones 
 
 II. Unidades de producción;
 
-III. Los Tipos de Inspección Federal;
+III. Los Tipos de Inspección Federal, rastros y los demás dedicados al sacrificio de animales para consumo humano;
+
+*Fracción reformada DOF 07-06-2012*
 
 IV. Los que procesen bienes de origen animal y que impliquen un riesgo zoosanitario;
 
@@ -1222,6 +1260,14 @@ Las disposiciones de sanidad animal y las relativas a las buenas prácticas pecu
 Los propietarios, el administrador único, los responsables de la administración o poseedores de los establecimientos a los que hace referencia el artículo anterior, y los médicos veterinarios responsables autorizados en su caso, serán responsables del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias que por el tipo de establecimiento les sean aplicables. Asimismo dichas personas estarán obligadas a proporcionar las facilidades necesarias a la Secretaría cuando ejerza sus atribuciones de inspección del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias de los bienes de origen animal.
 
 Dichas personas estarán obligadas a establecer las medidas de control necesarias e informar inmediata y expresamente a la Secretaría, en el supuesto de que detecten o tengan la sospecha de una enfermedad o plaga de notificación obligatoria, enfermedad o plaga exótica o una posible fuente de contaminación de los bienes de origen animal.
+
+#### Artículo 106 Bis.
+
+La Secretaría determinará, en disposiciones de salud animal y de inocuidad de bienes de origen animal, aquellas buenas prácticas pecuarias, buenas prácticas de manufactura y actividades de sanidad y bienestar animal, que deberán observar los establecimientos de sacrificios de animales y de procesamiento de bienes de origen animal.
+
+Tanto los establecimientos TIF como los establecimientos dedicados al procesamiento de bienes de origen animal para consumo humano, deberán tener a su servicio durante las horas laborales, cuando menos un médico veterinario responsable autorizado para fines de control de bienestar animal, de vigilancia epidemiológica, otras medidas zoosanitarias; de buenas prácticas pecuarias y de sustancias tóxicas y/o peligrosas en términos de lo dispuesto el artículo 278 de la Ley General de Salud.
+
+*Artículo adicionado DOF 07-06-2012*
 
 #### Artículo 107.
 
@@ -1576,6 +1622,10 @@ El procedimiento para la selección de los acreedores al premio señalado en el 
 #### Artículo 154.
 
 La Secretaría promoverá o en su caso hará obligatorio que los establecimientos de procesamiento de bienes de origen animal, obtengan el carácter de Tipo Inspección Federal y la contraseña correspondiente de conformidad con lo señalado en el artículo 2 de esta Ley una vez que hayan cumplido con lo dispuesto en el Reglamento de esta Ley y con el procedimiento de evaluación de la conformidad por parte de la Secretaría o por un organismo de certificación aprobado sin menoscabo de las atribuciones de la Secretaría de Salud. Las instalaciones o productos provenientes de ellas podrán ostentar la contraseña Tipo Inspección Federal.
+
+Las autoridades locales de los estados, municipios y el Distrito Federal promoverán que los establecimientos en donde se sacrifican animales o procesan, envasan, empacan, refrigeran o industrializan bienes de origen animal, obtengan la certificación y en su caso, la contraseña correspondiente una vez que hayan cumplido con lo dispuesto en el reglamento de esta ley, sin menoscabo de las atribuciones de la Secretaría y la Secretaría de Salud.
+
+*Párrafo adicionado DOF 07-06-2012*
 
 #### Artículo 155.
 
@@ -1936,3 +1986,31 @@ A quien extorsione o agreda, verbal, moral o físicamente a una autoridad oficia
 México, D.F., a 26 de abril de 2007.- Dip. Maria Elena Alvarez Bernal, Vicepresidenta.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintidós días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Sanidad Animal y de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2012*
+
+**Artículo Primero.** Se reforman los artículos 1; 2, primer párrafo; 3; 4, en sus párrafos 8, 16, 38 y 99; 6, fracciones LVI, LVIII, LIX y LXIV; 17, primer párrafo y 105, fracción III; se adicionan un tercer y cuarto párrafos al artículo 2, un artículo 106 Bis y un segundo párrafo al artículo 154 de la Ley Federal de Sanidad Animal, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**PRIMERO.-** El presente decreto entrará en vigor el día siguiente al de la publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** La Secretaría expedirá las disposiciones que deberán contener los lineamientos y requisitos para la certificación de los establecimientos donde se sacrifican animales, o procesan, envasan, empacan, refrigeran o industrializan bienes de origen animal, en seis meses a partir de la entrada en vigor del presente decreto.
+
+**TERCERO.-** La Secretaría difundirá en los medios impresos y electrónicos, la participación de los municipios y gobiernos de los estados y del Distrito Federal, en los programas de certificación.
+
+**CUARTO.-** Las legislaturas de los estados deberán adecuar en su legislación correspondiente las reformas contenidas en el presente decreto, para fomentar la certificación por parte de la secretaría de los establecimientos dedicados al sacrificio de animales o que procesan, envasan, empacan, refrigeran o industrializan bienes de origen animal de competencia municipal.
+
+**QUINTO.-** Las acciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal para dar cumplimiento al presente Decreto, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación, y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+**SEXTO.-** Para la debida instauración del presente Decreto, el Ejecutivo Federal instruirá a las Secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, y de Salud, a efecto de que en un plazo no mayor a 90 días, suscriban las bases de coordinación que determinarán el ejercicio de las atribuciones que, en materia de inspección y vigilancia de la calidad, sanidad e inocuidad de los productos procesados en rastros y en establecimientos dedicados al procesamiento de los productos derivados del sacrificio, les confieren la Ley Federal de Sanidad Animal, la Ley General de Salud y las demás disposiciones aplicables.
+
+México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
