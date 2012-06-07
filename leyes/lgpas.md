@@ -3,21 +3,23 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: null
-articles: 150
+last_reform_dof: 2012-06-07
+articles: 165
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-archived: https://web.archive.org/web/20110815141057/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS.doc
-source_sha256: 4d6ce540e6903027d11f0dab2d582b2e85c562e906b01cb5c2272d3ed7173acf
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626052451/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
+source_sha256: 0c188a603b7d2ac6b512e0976f4d95889acaf08d1e3f5fbb41b8bd3c02e66346
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
 
 # LEY GENERAL DE PESCA Y ACUACULTURA SUSTENTABLES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 2007
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 2007
+Última reforma publicada DOF 07-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,11 +41,11 @@ LEY GENERAL DE PESCA Y ACUACULTURA SUSTENTABLES.
 
 ### CAPÍTULO I · DEL OBJETO
 
-#### ARTÍCULO 1o.
+##### ARTÍCULO 1o.
 
 La presente Ley es de orden público e interés social, reglamentaria del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y tiene por objeto regular, fomentar y administrar el aprovechamiento de los recursos pesqueros y acuícolas en el territorio nacional y las zonas sobre las que la nación ejerce su soberanía y jurisdicción; del 73 fracción XXIX-L para establecer las bases para el ejercicio de las atribuciones que en la materia corresponden a la federación, las entidades federativas y los municipios, bajo el principio de concurrencia y con la participación de los productores pesqueros, así como de las demás disposiciones previstas en la propia Constitución que tienen como fin propiciar el desarrollo integral y sustentable de la pesca y la acuacultura.
 
-#### ARTÍCULO 2o.
+##### ARTÍCULO 2o.
 
 Son objetivos de esta Ley:
 
@@ -77,7 +79,7 @@ XIV. Establecer las infracciones y sanciones correspondientes por incumplimiento
 
 XV. Proponer mecanismos para garantizar que la pesca y la acuacultura se orienten a la producción de alimentos.
 
-#### ARTÍCULO 3o.
+##### ARTÍCULO 3o.
 
 La presente Ley, para los efectos de las actividades pesqueras y acuícolas, tendrá aplicación en:
 
@@ -87,7 +89,7 @@ II. Todo el territorio nacional y en las zonas en donde la Nación ejerce derech
 
 III. Las embarcaciones de bandera mexicana o extranjera que realicen actividades pesqueras en todo el territorio nacional y en las áreas en las que el Estado mexicano goza de derechos de acuerdo con las disposiciones del derecho internacional que resulten aplicables.
 
-#### ARTÍCULO 4o.
+##### ARTÍCULO 4o.
 
 Para los efectos de esta Ley, se entiende por:
 
@@ -131,7 +133,9 @@ XIX. Esfuerzo pesquero: El número de individuos, embarcaciones o artes de pesca
 
 XX. Guía de pesca: Es el documento que ampara el transporte por vía terrestre, marítima o aérea de productos pesqueros vivos, frescos, enhielados o congelados, provenientes de la acuacultura o de la pesca;
 
-XXI. INAPESCA: Instituto Nacional de Pesca, órgano desconcentrado de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+XXI. INAPESCA: Instituto Nacional de Pesca, órgano público descentralizado sectorizado con la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Fracción reformada DOF 07-06-2012*
 
 XXII. Inocuidad: Es la garantía de que el consumo de los recursos pesqueros y acuícolas no cause daño en la salud de los consumidores;
 
@@ -189,7 +193,7 @@ L. Zona de escasa prevalencia: Área geográfica determinada en donde se present
 
 LI. Zona de Refugio: Las áreas delimitadas en las aguas de jurisdicción federal, con la finalidad primordial de conservar y contribuir, natural o artificialmente, al desarrollo de los recursos pesqueros con motivo de su reproducción, crecimiento o reclutamiento, así como preservar y proteger el ambiente que lo rodea.
 
-#### ARTÍCULO 5o.
+##### ARTÍCULO 5o.
 
 En todo lo no previsto en la presente Ley, se aplicarán las disposiciones contenidas en otras leyes relacionadas con las materias que regula este ordenamiento.
 
@@ -197,17 +201,17 @@ En todo lo no previsto en la presente Ley, se aplicarán las disposiciones conte
 
 ### CAPÍTULO I · DE LA DISTRIBUCIÓN DE COMPETENCIAS
 
-#### ARTÍCULO 6o.
+##### ARTÍCULO 6o.
 
 La Federación, las Entidades Federativas, el Distrito Federal y los Municipios ejercerán sus atribuciones en materia de pesca y acuacultura sustentables de conformidad con la distribución de competencias prevista en esta Ley y en otros ordenamientos legales.
 
-#### ARTÍCULO 7o.
+##### ARTÍCULO 7o.
 
 Las atribuciones que esta Ley otorga a la Federación, serán ejercidas por el Poder Ejecutivo Federal a través de la Secretaría, salvo las que directamente correspondan al Presidente de la República por disposición expresa de la ley.
 
 Cuando, por razón de la materia y de conformidad con la Ley Orgánica de la Administración Pública Federal u otras disposiciones legales aplicables, se requiera de la intervención de otras dependencias, la Secretaría ejercerá sus atribuciones en coordinación con las mismas.
 
-#### ARTÍCULO 8o.
+##### ARTÍCULO 8o.
 
 Corresponde a la Secretaría el ejercicio de las siguientes facultades:
 
@@ -267,7 +271,9 @@ XXVII. Promover la organización y capacitación para el trabajo pesquero y acu�
 
 XXVIII. Promover y apoyar la investigación, la innovación y el desarrollo tecnológico de la pesca y la acuacultura, así como el fortalecimiento de las capacidades tecnológicas de la planta productiva nacional;
 
-XXIX. Establecer las bases de organización y funcionamiento del INAPESCA, como organismo coordinador de la investigación científica y tecnológica del sector pesquero y de acuacultura nacional;
+XXIX. La coordinación con INAPESCA, como organismo público descentralizado responsable de la investigación científica y tecnológica del sector pesquero y de acuacultura nacional;
+
+*Fracción reformada DOF 07-06-2012*
 
 XXX. Establecer y operar el Sistema Nacional de Información Pesquera y Acuícola y el Registro Nacional de Pesca y Acuacultura, así como mantenerlos actualizados en forma permanente, de conformidad con las disposiciones legales aplicables;
 
@@ -291,7 +297,7 @@ XXXIX. Determinar las infracciones e imponer las sanciones administrativas que c
 
 XL. Las demás que expresamente le atribuya esta Ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
 
-#### ARTÍCULO 9o.
+##### ARTÍCULO 9o.
 
 De acuerdo con lo previsto en la Ley Orgánica de la Administración Pública Federal, la SEMARNAT se coordinará con la Secretaría para el cumplimiento de los objetivos previstos en la presente Ley, en materia de preservación, restauración del equilibrio ecológico y la protección del ambiente, particularmente, en los siguientes aspectos:
 
@@ -305,7 +311,7 @@ IV. Participar en la formulación del proyecto de Carta Nacional Pesquera, en lo
 
 V. Dictar las medidas tendientes a la protección de los quelonios, mamíferos marinos y especies acuáticas sujetas a un estado especial de protección y determinarlas con la participación de la Secretaría y otras dependencias competentes. Asimismo, establecerá las vedas, totales o parciales, referentes a estas especies.
 
-#### ARTÍCULO 10.
+##### ARTÍCULO 10.
 
 De acuerdo con lo previsto en la Ley Orgánica de la Administración Pública Federal, la Secretaría de Marina, para el cumplimiento de los objetivos previstos en la presente Ley, en coordinación con la Secretaría, llevará a cabo:
 
@@ -319,7 +325,7 @@ IV. Las demás que establezcan otras disposiciones y que se relacionen directame
 
 ### CAPÍTULO II · DE LA COORDINACIÓN
 
-#### ARTÍCULO 11.
+##### ARTÍCULO 11.
 
 Para la consecución de los objetivos de la presente Ley, la Secretaría podrá celebrar convenios o acuerdos de coordinación con los gobiernos de las entidades federativas, con el objeto de que éstas, con la participación, en su caso, de sus municipios, asuman las siguientes funciones:
 
@@ -335,7 +341,7 @@ V. La realización de acciones operativas tendientes a cumplir con los fines pre
 
 VI. La inspección y vigilancia del cumplimiento de esta Ley y demás disposiciones que de ella deriven.
 
-#### ARTÍCULO 12.
+##### ARTÍCULO 12.
 
 Los convenios y acuerdos de coordinación que suscriba la Federación, por conducto de la Secretaría, con los gobiernos de las entidades federativas, con la participación, en su caso, de sus municipios y el Distrito Federal deberán sujetarse a lo siguiente:
 
@@ -353,7 +359,7 @@ Los convenios y acuerdos de coordinación, así como sus modificaciones, deberá
 
 ### CAPÍTULO III · DE LA CONCURRENCIA
 
-#### ARTÍCULO 13.
+##### ARTÍCULO 13.
 
 Corresponden a los gobiernos de las Entidades Federativas, en el ámbito de su competencia de conformidad con lo dispuesto en esta Ley y lo que establezcan las leyes locales en la materia, las siguientes facultades:
 
@@ -405,7 +411,7 @@ XVI. El ejercicio de las funciones que les transfiera la Federación, conforme a
 
 XVII. Las demás que no estén otorgadas expresamente a la Federación.
 
-#### ARTÍCULO 14.
+##### ARTÍCULO 14.
 
 Corresponden a los Municipios en el ámbito de su competencia y de conformidad con lo dispuesto en esta Ley y lo que establezcan las leyes locales en la materia, las siguientes facultades:
 
@@ -425,13 +431,13 @@ VII. Promover y fomentar la actividad acuícola, en armonía con la preservació
 
 VIII. Participar, de conformidad con los acuerdos y convenios que se celebren con las autoridades competentes, en la inspección y vigilancia en su jurisdicción.
 
-#### ARTÍCULO 15.
+##### ARTÍCULO 15.
 
 Los Congresos de los Estados, con arreglo a sus respectivas Constituciones y la Asamblea Legislativa del Distrito Federal, expedirán las disposiciones legales que sean necesarias para regular las materias de su competencia previstas en esta Ley. Los ayuntamientos, por su parte, dictarán los bandos de policía y buen gobierno, los reglamentos, circulares y disposiciones administrativas que correspondan, para que en sus respectivas circunscripciones, se cumplan las previsiones del presente ordenamiento.
 
 En el ejercicio de sus atribuciones, los Estados, el Distrito Federal y los Municipios, observarán las disposiciones de esta Ley y las que de ella se deriven.
 
-#### ARTÍCULO 16.
+##### ARTÍCULO 16.
 
 Las contribuciones que por el aprovechamiento de los recursos pesqueros y acuícolas se generen, así como los que se obtengan por el otorgamiento de concesiones o permisos y por cualquier otro concepto relacionado con esta actividad y cuya administración se efectúe por los gobiernos locales, ingresarán a sus haciendas públicas, con base en lo señalado en la Ley de Coordinación Fiscal, y deberán aplicarse en los programas relacionados con el sector pesquero y acuícola.
 
@@ -441,7 +447,7 @@ Los convenios y acuerdos de coordinación deberán publicarse en el Diario Ofici
 
 ### CAPÍTULO I · PRINCIPIOS GENERALES
 
-#### ARTÍCULO 17.
+##### ARTÍCULO 17.
 
 Para la formulación y conducción de la Política Nacional de Pesca y Acuacultura Sustentables, en la aplicación de los programas y los instrumentos que se deriven de ésta Ley, se deberán observar los siguientes principios:
 
@@ -465,11 +471,11 @@ IX. La transparencia en los procedimientos administrativos relativos al otorgami
 
 X. La participación, consenso y compromiso de los productores y sus comunidades en la corresponsabilidad de aprovechar de forma integral y sustentable los recursos pesqueros y acuícolas.
 
-#### ARTÍCULO 18.
+##### ARTÍCULO 18.
 
 Las entidades federativas y los municipios en el ámbito de sus competencias, observarán y aplicarán los principios a que se refiere el artículo anterior.
 
-#### ARTÍCULO 19.
+##### ARTÍCULO 19.
 
 En la planeación nacional del desarrollo se deberá incorporar la política nacional de pesca y acuacultura que se establezca de conformidad con esta Ley y las demás disposiciones en la materia.
 
@@ -477,7 +483,7 @@ En la planeación y realización de las acciones a cargo de las dependencias y e
 
 Las medidas, programas e instrumentos económicos relativos al desarrollo de la actividad pesquera y acuícola, deberán sujetarse a las disposiciones de las Leyes de Ingresos, Federal de Presupuesto y Responsabilidad Hacendaria y del Presupuesto de Egresos de la Federación para el ejercicio fiscal que corresponda y deberán asegurar su eficacia, selectividad y transparencia. En todo caso los programas e instrumentos económicos deberán prever la canalización efectiva y suficiente de apoyos para fomentar las actividades pesquera y acuícola.
 
-#### ARTÍCULO 20.
+##### ARTÍCULO 20.
 
 El Programa Nacional de Pesca y Acuacultura, se sujetará a las previsiones del Plan Nacional de Desarrollo y contemplará, entre otros aspectos:
 
@@ -509,7 +515,7 @@ XIII. Programas que promuevan la acuacultura rural e industrial, así como la re
 
 XIV. El Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal.
 
-#### ARTÍCULO 21.
+##### ARTÍCULO 21.
 
 Para las acciones de inspección y vigilancia, la Secretaría, con la participación que corresponda a la Secretaría de Marina, tendrá como función primordial la salvaguarda de los recursos pesqueros y acuícolas, así como la prevención de infracciones administrativas.
 
@@ -519,13 +525,13 @@ La Secretaría dispondrá de los recursos humanos, técnicos, financieros y mate
 
 ### CAPÍTULO II · DEL CONSEJO NACIONAL DE PESCA Y ACUACULTURA
 
-#### ARTÍCULO 22.
+##### ARTÍCULO 22.
 
 A efecto de proponer programas de carácter regional, estatal y municipal para el manejo adecuado de cultivos y pesquerías que impulsen el desarrollo de la pesca y acuacultura, fortalecer las acciones de inspección y vigilancia, así como para la descentralización de programas, recursos y funciones, el Consejo Nacional de Pesca y Acuacultura se convertirá en un foro intersectorial de apoyo, coordinación, consulta, concertación y asesoría, que será convocado cuando menos una vez al año y será presidido por el titular de la Secretaría con la colaboración de CONAPESCA, que tendrá como objeto proponer las políticas, programas, proyectos e instrumentos tendientes al apoyo, fomento, productividad, regulación y control de las actividades pesqueras y acuícolas, así como a incrementar la competitividad de los sectores productivos.
 
 El Consejo estará conformado por representantes de las dependencias y entidades de la Administración Pública Federal relacionadas con las atribuciones de la Secretaría, representantes de las organizaciones sociales y de productores de los sectores pesquero y acuícola, así como por los titulares de las dependencias competentes en estas materias de los gobiernos de las entidades federativas del país, y participará en el Comité Mixto del Fondo Mexicano para el Desarrollo Pesquero y Acuícola.
 
-#### ARTÍCULO 23.
+##### ARTÍCULO 23.
 
 La Secretaría promoverá la integración de Consejos Estatales de Pesca y Acuacultura en las entidades federativas del país. La Secretaría podrá solicitar al Consejo Estatal de que se trate, opiniones y observaciones técnicas respecto de las solicitudes de aprovechamiento de recursos pesqueros y acuícolas, previamente a que sean resueltas. El Consejo correspondiente contará con quince días hábiles para emitir su opinión.
 
@@ -533,7 +539,7 @@ La Secretaría promoverá la integración de Consejos Estatales de Pesca y Acuac
 
 ### CAPÍTULO I · DEL FOMENTO
 
-#### ARTÍCULO 24.
+##### ARTÍCULO 24.
 
 La Secretaría, en coordinación con las dependencias y entidades de la Administración Pública Federal competentes, y en lo que corresponda, con los gobiernos de las entidades federativas, realizará las acciones necesarias para fomentar y promover el desarrollo de la pesca y la acuacultura, en todas sus modalidades y niveles de inversión, y para tal efecto:
 
@@ -571,7 +577,7 @@ IV. La Secretaría podrá vender los productos obtenidos de la reproducción de 
 
 V. Promoverá el ordenamiento de la pesca y acuacultura y diseñará estructuras y mecanismos para el otorgamiento de créditos a sus beneficiarios y su capacitación, así como para instrumentar servicios de comercialización de productos, investigación y adaptación al cambio tecnológico.
 
-#### ARTÍCULO 25.
+##### ARTÍCULO 25.
 
 En materia de pesca deportivo-recreativa, la Secretaría fomentará la práctica y el desarrollo de esta actividad, para lo cual, en coordinación con las dependencias y entidades competentes y con los sectores interesados:
 
@@ -589,7 +595,7 @@ VI. Promoverá la celebración de convenios con organizaciones, prestadores de s
 
 ### CAPÍTULO II · DEL FONDO MEXICANO PARA EL DESARROLLO PESQUERO Y ACUÍCOLA PROMAR
 
-#### ARTÍCULO 26.
+##### ARTÍCULO 26.
 
 El Fondo Mexicano para el Desarrollo Pesquero y Acuícola, PROMAR, será el instrumento para promover la creación y operación de esquemas de financiamiento para la conservación, incremento y aprovechamiento sustentable de los recursos pesqueros y acuícolas, la investigación, el desarrollo y transferencia de tecnología, facilitando el acceso a los servicios financieros en el mercado, impulsando proyectos que contribuyan a la integración y competitividad de la cadena productiva y desarrollando los mecanismos adecuados, así como para garantizar a las instituciones financieras de banca de desarrollo, Financiera Rural o a los Intermediarios Financieros Rurales que operen con el Fondo, la recuperación de los créditos que se otorguen a las organizaciones de productores pesqueros y acuícolas.
 
@@ -597,7 +603,7 @@ El Fondo Mexicano para el Desarrollo Pesquero y Acuícola, operará a través de
 
 La existencia del fondo no limita la creación de diversos fondos privados o sociales que tengan una relación directa con el desarrollo pesquero y acuícola.
 
-#### ARTÍCULO 27.
+##### ARTÍCULO 27.
 
 El Fondo Mexicano para el Desarrollo Pesquero y Acuícola se podrá integrar con:
 
@@ -617,7 +623,7 @@ VI. Los demás recursos que obtenga por cualquier otro concepto.
 
 ### CAPÍTULO I · DE LA INVESTIGACIÓN Y CAPACITACIÓN
 
-#### ARTÍCULO 28.
+##### ARTÍCULO 28.
 
 La investigación científica y tecnológica en pesca y acuacultura, así como la capacitación en estas materias, tendrán como propósitos esenciales:
 
@@ -635,9 +641,11 @@ VI. Desarrollar investigación en materia de sanidad e inocuidad acuícola y pes
 
 VII. Brindar elementos para el establecimiento de medidas encaminadas a protección de especies pesqueras sobreexplotadas.
 
-#### ARTÍCULO 29.
+##### ARTÍCULO 29.
 
-El INAPESCA será el órgano administrativo del gobierno federal encargado de coordinar y orientar la investigación científica y tecnológica en materia de pesca y acuacultura, así como el desarrollo, innovación y transferencia tecnológica que requiera el sector pesquero y acuícola.
+El INAPESCA será el órgano administrativo con personalidad jurídica y patrimonio propio, encargado de dirigir, coordinar y orientar la investigación científica y tecnológica en materia de pesca y acuacultura, así como el desarrollo, innovación y transferencia tecnológica que requiera el sector pesquero y acuícola.
+
+*Párrafo reformado DOF 07-06-2012*
 
 Para el cumplimiento de su objetivo el INAPESCA contará, entre otras, con las siguientes atribuciones:
 
@@ -679,11 +687,11 @@ XVIII. Las demás que expresamente le atribuya ésta Ley, sus disposiciones regl
 
 El INAPESCA contará con centros regionales y estatales de investigación acuícola y pesquera.
 
-#### ARTÍCULO 30.
+##### ARTÍCULO 30.
 
 El INAPESCA contará con un Comité Asesor Técnico y Científico, que se integrará por el Titular del Instituto, quien lo presidirá, un Coordinador General y por representantes de la Red Nacional de Información e Investigación en Pesca y Acuacultura. El Comité asesor técnico científico se integrará, organizará y funcionará en los términos que señale el reglamento que para tal efecto se dicte.
 
-#### ARTÍCULO 31.
+##### ARTÍCULO 31.
 
 El INAPESCA promoverá y coordinará la integración de la Red Nacional de Información e Investigación en Pesca y Acuacultura, con el objeto de vincular y fortalecer la investigación científica y el desarrollo tecnológico, así como desarrollo, innovación y transferencia tecnológica para el manejo y administración de los recursos pesqueros y el desarrollo ordenado de la acuacultura.
 
@@ -693,13 +701,13 @@ El INAPESCA evaluará los resultados de las investigaciones realizadas por las i
 
 ### CAPÍTULO II · DE LA CARTA NACIONAL PESQUERA
 
-#### ARTÍCULO 32.
+##### ARTÍCULO 32.
 
 La Carta Nacional Pesquera es la presentación cartográfica y escrita que contiene el resumen de la información necesaria del diagnóstico y evaluación integral de la actividad pesquera y acuícola, así como de los indicadores sobre la disponibilidad y conservación de los recursos pesqueros y acuícolas, en aguas de jurisdicción federal. Su contenido tendrá carácter informativo para los sectores productivos y será vinculante en la toma de decisiones de la autoridad pesquera en la adopción e implementación de instrumentos y medidas para el control del esfuerzo pesquero, en la resolución de solicitudes de concesiones y permisos para la realización de actividades pesqueras y acuícolas, y en la implementación y ejecución de acciones y medidas relacionadas con dichos actos administrativos.
 
 La elaboración y actualización de la Carta Nacional Pesquera estará a cargo de la INAPESCA, con la participación que le corresponda a las demás unidades administrativas de la Secretaría y las contribuciones del sector académico y productivo, que deberán hacerse del conocimiento del Comité Asesor Técnico Científico del INAPESCA y deberá publicarse en el Diario Oficial de la Federación anualmente y podrán publicarse actualizaciones de las fichas individuales, sin que el total de la Carta pierda su validez.
 
-#### ARTÍCULO 33.
+##### ARTÍCULO 33.
 
 La Carta Nacional Pesquera, contendrá:
 
@@ -713,13 +721,13 @@ IV. Las normas aplicables en materia de preservación, protección, aprovechamie
 
 V. La demás información que se determine en el Reglamento de la presente Ley.
 
-#### ARTÍCULO 34.
+##### ARTÍCULO 34.
 
 La SEMARNAT participará en la revisión del proyecto de Carta Nacional Pesquera y sus actualizaciones. Para tales efectos, contará con un plazo de cuarenta y cinco días contados a partir de que reciba el proyecto, enviado por el INAPESCA, pudiendo solicitar información adicional si así lo requiere y emitir, en su caso, las observaciones y recomendaciones que considere pertinentes, debidamente motivadas y fundamentadas, las cuales serán tomadas en cuenta por el INAPESCA en la formulación del documento definitivo.
 
 Si en el plazo señalado la SEMARNAT no realiza observaciones o recomendaciones al proyecto de Carta Nacional Pesquera o a sus actualizaciones, se entenderá que no existe objeción de su parte al contenido de dicho proyecto y el INAPESCA lo turnará a la Secretaría para su expedición.
 
-#### ARTÍCULO 35.
+##### ARTÍCULO 35.
 
 Bajo el marco de coordinación y durante la elaboración del proyecto y previo a la publicación de la Carta Nacional Pesquera y sus actualizaciones, la Secretaría deberá solicitar la opinión de las dependencias de la Administración Pública Federal que deban intervenir, de conformidad con sus atribuciones, para que en un plazo no mayor de treinta días la emitan.
 
@@ -727,7 +735,7 @@ Bajo el marco de coordinación y durante la elaboración del proyecto y previo a
 
 ### CAPÍTULO I · DE LOS INSTRUMENTOS
 
-#### ARTÍCULO 36.
+##### ARTÍCULO 36.
 
 Para los fines y objetivos de la presente Ley, se reconocen como instrumentos de la política pesquera a los siguientes:
 
@@ -741,7 +749,7 @@ Los instrumentos contenidos en esta Ley, se aplicarán en congruencia con los pr
 
 ### CAPÍTULO II · PROGRAMAS DE ORDENAMIENTO PESQUERO
 
-#### ARTÍCULO 37.
+##### ARTÍCULO 37.
 
 Los programas de ordenamiento pesquero deberán contener, al menos:
 
@@ -753,13 +761,13 @@ III. Recursos pesqueros sujetos a aprovechamiento; y
 
 IV. Los planes de manejo pesquero sancionados y publicados.
 
-#### ARTÍCULO 38.
+##### ARTÍCULO 38.
 
 Las autoridades apoyarán la creación de mecanismos de control de los propios productores, apoyados en el conocimiento tradicional de sistemas de manejo, donde existan, y promoverá la formación de grupos comunitarios que coadyuven a la administración y protección de dichos recursos sobre la base de los principios rectores de la presente Ley.
 
 ### CAPÍTULO III · PLANES DE MANEJO
 
-#### ARTÍCULO 39.
+##### ARTÍCULO 39.
 
 Para los fines y objetivos de la presente Ley, los planes de manejo pesquero deberán incluir:
 
@@ -779,7 +787,7 @@ VII. Artes y métodos de pesca autorizados.
 
 ### CAPÍTULO IV · DE LAS CONCESIONES Y PERMISOS
 
-#### ARTÍCULO 40.
+##### ARTÍCULO 40.
 
 Requieren concesión las siguientes actividades:
 
@@ -787,7 +795,7 @@ I. La pesca comercial; y
 
 II. La acuacultura comercial.
 
-#### ARTÍCULO 41.
+##### ARTÍCULO 41.
 
 Requieren permiso las siguientes actividades:
 
@@ -821,7 +829,7 @@ XIV. La descarga en puertos extranjeros o el trasbordo de especies capturadas po
 
 XV. El desembarque de productos pesqueros comerciales en cualquier presentación en puertos mexicanos, por embarcaciones pesqueras extranjeras.
 
-#### ARTÍCULO 42.
+##### ARTÍCULO 42.
 
 La Secretaría podrá otorgar concesiones o permisos para la pesca comercial a personas físicas o morales de nacionalidad mexicana, previo cumplimiento de los requisitos que se establezcan en esta Ley y en las disposiciones reglamentarias.
 
@@ -831,7 +839,7 @@ Las concesiones se otorgarán en función de la evaluación de los resultados qu
 
 Los permisos se otorgarán cuando por la cuantía de la inversión no se requiera de estudios técnicos y económicos.
 
-#### ARTÍCULO 43.
+##### ARTÍCULO 43.
 
 El otorgamiento de concesiones y permisos, quedará sujeto a las modalidades que dicte el interés público, condicionado siempre a la disponibilidad y preservación del recurso de que se trate. La Secretaría basará sus decisiones en criterios de equidad social y en la información científica disponible del recurso pesquero. Asimismo, se otorgarán preferentemente a los habitantes de las comunidades locales, siempre y cuando utilicen artes de pesca autorizadas.
 
@@ -841,11 +849,11 @@ Con el fin de apoyar las actividades productivas de las comunidades indígenas, 
 
 La Secretaría establecerá los procedimientos y mecanismos necesarios, para que los títulos o documentos en los que consten las concesiones y permisos, sean traducidos a las lenguas de los concesionarios o permisionarios pertenecientes a los pueblos indígenas, o bien, para asegurar que les sea interpretado su contenido.
 
-#### ARTÍCULO 44.
+##### ARTÍCULO 44.
 
 Para el otorgamiento de concesiones o permisos de recursos que se encuentren bajo el estatus de recuperación o sobreexplotación se procederá además de los requisitos señalados en la presente Ley y su Reglamento, conforme a lo que disponga la Carta Nacional Pesquera.
 
-#### ARTÍCULO 45.
+##### ARTÍCULO 45.
 
 La Secretaría resolverá las solicitudes de concesión o permiso dentro de un plazo que no excederá de sesenta días hábiles desde su fecha de presentación y estando debidamente integrado el expediente. Excepcionalmente, en el caso de concesiones, dicho plazo podrá ampliarse por otros sesenta días hábiles, cuando así se requiera por las características del proyecto, en los supuestos y términos que establezca el Reglamento.
 
@@ -855,7 +863,7 @@ En caso de que la autoridad omita dar a conocer al promovente la resolución rec
 
 La falta de resolución a la solicitud podrá implicar responsabilidades a los servidores públicos a quienes competa tal resolución, conforme a lo dispuesto en las leyes aplicables.
 
-#### ARTÍCULO 46.
+##### ARTÍCULO 46.
 
 Las concesiones o permisos que expida la Secretaría se otorgarán por embarcación o unidad de esfuerzo pesquero, según se defina para cada especie, grupo de especies o áreas, en el Reglamento de la presente Ley y en las normas oficiales que deriven de la misma.
 
@@ -865,7 +873,7 @@ Las embarcaciones pesqueras que establezca el reglamento de la presente Ley debe
 
 Las demás obligaciones y derechos de los concesionarios y permisionarios, se fijarán en las disposiciones reglamentarias que deriven de esta Ley, así como en el título de concesión o permiso correspondiente.
 
-#### ARTÍCULO 47.
+##### ARTÍCULO 47.
 
 Para el otorgamiento de una concesión de un recurso pesquero por área, especie o grupo de especies para la pesca comercial, la Secretaría procederá conforme a lo siguiente:
 
@@ -879,7 +887,7 @@ IV. Informará de la solicitud al Consejo Estatal de Pesca y Acuacultura, quien 
 
 V. Una vez dictada la resolución, la Secretaría, en su caso, publicará la concesión en el Diario Oficial de la Federación, a costa del solicitante.
 
-#### ARTÍCULO 48.
+##### ARTÍCULO 48.
 
 Los solicitantes de concesiones deberán acreditar la legal disposición de los bienes y equipos necesarios para cumplir con el objeto de la solicitud. La solicitud de concesión deberá contener la información siguiente:
 
@@ -897,7 +905,7 @@ VI. Descripción de las características tecnológicas de la embarcación, equip
 
 VII. Los demás lineamientos que se establezcan en el Reglamento de la presente Ley y demás ordenamientos aplicables.
 
-#### ARTÍCULO 49.
+##### ARTÍCULO 49.
 
 Las concesiones a que se refiere esta Ley podrán tener una duración de cinco hasta veinte años para la pesca comercial, y de cincuenta para la acuacultura comercial. Con base en los planes de manejo pesqueros y de acuacultura sancionados y publicados, las concesiones podrán ser prorrogadas hasta por los plazos equivalentes a los concedidos originalmente.
 
@@ -905,11 +913,11 @@ Para la pesca comercial el concesionario deberá entregar un informe al INAPESCA
 
 Para la acuacultura comercial el concesionario deberá entregar un informe al INAPESCA cada cinco años, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
 
-#### ARTÍCULO 50.
+##### ARTÍCULO 50.
 
 Los titulares de las concesiones podrán ser sustituidos previa autorización expresa que otorgue la Secretaría, siempre que se cumplan con los requisitos y condiciones que establezca el reglamento de la presente Ley. En el caso del fallecimiento del titular de la concesión, la Secretaría dará preferencia para la sustitución, a los designados por el derecho sucesorio aplicable al caso, de conformidad con las disposiciones legales aplicables.
 
-#### ARTÍCULO 51.
+##### ARTÍCULO 51.
 
 Los permisos de pesca comercial tendrán una duración de dos hasta cinco años, de acuerdo a la pesquería de que se trate y lo que determine el reglamento de la presente Ley.
 
@@ -919,7 +927,7 @@ Podrán ser prorrogados si la evaluación realizada por el INAPESCA resulta posi
 
 En caso de fallecimiento del permisionario, la Secretaría dará preferencia para la sustitución, a los designados por el derecho sucesorio aplicable al caso, de conformidad con las disposiciones legales aplicables.
 
-#### ARTÍCULO 52.
+##### ARTÍCULO 52.
 
 Los solicitantes de permisos deberán acreditar la legal disposición de los bienes y equipos necesarios para cumplir con el objeto de la solicitud. La solicitud de permiso deberá contener la información siguiente:
 
@@ -935,11 +943,11 @@ V. Descripción de las características tecnológicas de la embarcación, equipo
 
 VI. Los demás lineamientos que se establezcan en el Reglamento de la presente Ley y demás ordenamientos aplicables.
 
-#### ARTÍCULO 53.
+##### ARTÍCULO 53.
 
 Son causas de extinción de las concesiones y permisos: la caducidad, la revocación, la nulidad, la terminación del plazo y la declaratoria de rescate por causa de interés público.
 
-#### ARTÍCULO 54.
+##### ARTÍCULO 54.
 
 Son causas de caducidad:
 
@@ -953,7 +961,7 @@ IV. No concluir las obras e instalaciones en las fechas señaladas.
 
 En los supuestos anteriores para que no constituyan causa de caducidad, se requiere que el interesado someta a consideración de la Secretaría los motivos que lo justifiquen para que ésta los califique y resuelva lo conducente.
 
-#### ARTÍCULO 55.
+##### ARTÍCULO 55.
 
 La Secretaría, procederá a la revocación de la concesión o permiso, cuando sus titulares:
 
@@ -975,19 +983,19 @@ VIII. Que al amparo del permiso o concesión se comercialice producto de origen 
 
 IX. La comercialización, bajo cualquier título jurídico, de las capturas de la pesca deportivo-recreativa.
 
-#### ARTÍCULO 56.
+##### ARTÍCULO 56.
 
 Serán causas de nulidad de las concesiones y permisos, la omisión o irregularidad de los elementos exigidos en la presente Ley y su Reglamento de conformidad con lo establecido en la Ley Federal de Procedimiento Administrativo.
 
-#### ARTÍCULO 57.
+##### ARTÍCULO 57.
 
 Las concesiones o permisos a que se refiere esta Ley, se extinguen por terminación del plazo para el que se hayan otorgado, sin necesidad de declaración expresa de la Secretaría al respecto.
 
-#### ARTÍCULO 58.
+##### ARTÍCULO 58.
 
 Los titulares de concesiones o permisos, que incurran en causas de caducidad o revocación, no podrán ser titulares de concesiones o permisos, sino transcurridos cuatro años, contados a partir de la declaración firme de la caducidad o revocación. Igual tratamiento se dará en los casos de anulación imputables a sus titulares.
 
-#### ARTÍCULO 59.
+##### ARTÍCULO 59.
 
 Las concesiones para la pesca y acuacultura comerciales, podrán rescatarse por causa de interés público. Son causas de rescate por interés público, cuando:
 
@@ -1001,15 +1009,15 @@ Los titulares de los permisos o concesiones que hubiesen sido rescatados tendrá
 
 ### CAPÍTULO I · DISPOSICIONES GENERALES
 
-#### ARTÍCULO 60.
+##### ARTÍCULO 60.
 
 La pesca se puede realizar mediante concesión o permiso. Requieren permiso la pesca comercial, de fomento, deportivo-recreativa, didáctica y las demás actividades que expresamente se señalen en esta Ley. Se prohíbe la operación de barcos-fábrica y de plantas flotantes.
 
-#### ARTÍCULO 61.
+##### ARTÍCULO 61.
 
 El establecimiento y operación de artes de pesca fijas o cimentadas en aguas de jurisdicción federal, así como su cambio de localización o dimensiones, sólo podrá realizarse si se cuenta previamente con permiso de la Secretaría, sujetándose a las disposiciones en materia de impacto ambiental contenidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente y aquellas que sean de la competencia de otras autoridades. Su temporalidad no podrá exceder a la señalada en el permiso correspondiente y el interesado deberá cumplir con los requisitos que establezcan el reglamento de esta Ley y las normas oficiales.
 
-#### ARTÍCULO 62.
+##### ARTÍCULO 62.
 
 La Secretaría, de conformidad con el interés nacional y de acuerdo con los Tratados y Acuerdos Internacionales de los que México sea parte, determinará y en su caso, declarará si existen excedentes por especie; en tal circunstancia permitirá, con carácter de excepción, que embarcaciones extranjeras participen de dichos excedentes, en la zona económica exclusiva y mediante el cumplimiento de los requisitos y condiciones que para cada caso establezca la propia dependencia. En todo caso, se estará siempre a la más rigurosa reciprocidad.
 
@@ -1019,7 +1027,7 @@ Los permisos se expedirán por embarcación, por temporada de pesca o por el tie
 
 Tendrán prelación en la captura de dichos excedentes en la zona económica exclusiva, las embarcaciones de bandera extranjera que acrediten que su quilla se fabricó en astilleros mexicanos.
 
-#### ARTÍCULO 63.
+##### ARTÍCULO 63.
 
 Los interesados en obtener permiso para pescar en altamar o en aguas de jurisdicción extranjera, así como los interesados en descargar en puertos extranjeros, con embarcaciones de matrícula y bandera mexicanas, deberán cumplir para ello los requisitos que establezcan el reglamento de esta Ley y los Tratados o Acuerdos Internacionales de los que México sea parte, así como con los requisitos y permisos que para este efecto los países les requieran. Los permisos respectivos los expedirá la Secretaría únicamente a personas de nacionalidad mexicana.
 
@@ -1029,49 +1037,49 @@ En caso de que los propios gobiernos permitan a los particulares adquirir direct
 
 Los titulares de los permisos para pescar en altamar o en aguas de jurisdicción extranjera, con embarcaciones de matrícula y bandera mexicanas, están obligados a presentar el aviso de arribo, en los términos que establezca el Reglamento de esta Ley.
 
-#### ARTÍCULO 64.
+##### ARTÍCULO 64.
 
 La Secretaría podrá otorgar permisos para realizar pesca de fomento a las personas que acrediten capacidad técnica y científica para tal fin, en los términos de la presente Ley, de su reglamento y de las normas oficiales que al efecto se expidan.
 
 La Secretaría podrá permitir la pesca de fomento, en el caso de científicos, técnicos e instituciones de investigación extranjeros, para lo cual hará del conocimiento de las Secretarías de Relaciones Exteriores y de Marina, las peticiones que reciba de extranjeros o de organismos internacionales, sin perjuicio de los demás requisitos que deban cumplirse en términos de la legislación aplicable.
 
-#### ARTÍCULO 65.
+##### ARTÍCULO 65.
 
 La Secretaría podrá otorgar permisos para realizar pesca didáctica a las instituciones de enseñanza que desarrollen programas educativos de pesca las cuales deberán informar a la Secretaría, acerca del volumen y especies obtenidas, dentro del plazo que se determine en el permiso.
 
 La captura producto de las actividades realizadas al amparo de estos permisos podrá comercializarse, siempre que el producto de su venta se aplique exclusivamente al desarrollo de las labores propias de la institución, en los términos que establezca el reglamento.
 
-#### ARTÍCULO 66.
+##### ARTÍCULO 66.
 
 La captura incidental estará limitada y no podrá exceder del volumen que determine la Secretaría, para cada pesquería, según las zonas, épocas y artes de pesca, de conformidad con lo que establece la presente Ley y demás disposiciones que de ella se deriven. Los excedentes de los volúmenes de captura incidental que determine dicha autoridad en tales disposiciones, serán considerados como pesca realizada sin concesión o permiso.
 
 El aprovechamiento de los productos pesqueros obtenidos en la captura incidental se sujetará a las normas oficiales que al efecto se expidan, salvo lo previsto en esta Ley para la pesca deportivo-recreativa.
 
-#### ARTÍCULO 67.
+##### ARTÍCULO 67.
 
 Los permisos para la pesca deportivo-recreativa se expedirán a personas físicas nacionales o extranjeras y serán individuales, improrrogables e intransferibles. Requerirán permiso para efectuar este tipo de pesca la persona que la realice por sí y los prestadores de servicios a terceros para llevar a cabo dicha actividad, de conformidad con los programas correspondientes.
 
 Lo anterior es aplicable, sin perjuicio del pago de derechos que deba efectuarse por la utilización de embarcaciones en las que se realicen actividades de pesca deportivo-recreativa, de conformidad con lo dispuesto en la ley de la materia.
 
-#### ARTÍCULO 68.
+##### ARTÍCULO 68.
 
 Las especies denominadas marlin, pez vela, pez espada, sábalo o chiro, pez gallo y dorado, en todas sus variedades biológicas, quedan destinadas de manera exclusiva para la pesca deportivo-recreativa, dentro de una franja de cincuenta millas náuticas, contadas a partir de la línea de base desde la cual se mide el mar territorial.
 
 No podrán realizarse actividades de pesca distintas a las de investigación, sobre las especies destinadas a la pesca deportivo-recreativa en las áreas de reproducción que establezca la Secretaría mediante disposiciones reglamentarias.
 
-#### ARTÍCULO 69.
+##### ARTÍCULO 69.
 
 Las personas que practiquen la pesca deportivo-recreativa desde tierra no requerirán permiso, y estarán obligados a utilizar las artes de pesca y respetar las tallas mínimas y límites de captura que autorice la Secretaría conforme a las disposiciones que para tal efecto se emitan.
 
-#### ARTÍCULO 70.
+##### ARTÍCULO 70.
 
 La Secretaría, con base en el dictamen emitido por el INAPESCA y acorde a los planes de manejo pesquero sancionados, establecerá las épocas, zonas y tallas mínimas de pesca, el número máximo de ejemplares susceptibles de captura por pescador deportivo y por día, así como las características particulares de las artes y métodos de pesca permitidos, en las disposiciones reglamentarias que deriven de esta Ley. Lo anterior considerando, entre otros aspectos, las condiciones del recurso de que se trate y las características del lugar donde se pretenda desarrollar dicha actividad.
 
-#### ARTÍCULO 71.
+##### ARTÍCULO 71.
 
 Los prestadores de servicios o los titulares de los permisos de la pesca deportivo-recreativa, deberán entregar a la Secretaría la bitácora de pesca correspondiente, en los términos del reglamento de la presente Ley.
 
-#### ARTÍCULO 72.
+##### ARTÍCULO 72.
 
 La pesca de consumo doméstico que efectúen los residentes en las riberas y en las costas, no requiere concesión o permiso.
 
@@ -1085,13 +1093,13 @@ Las cantidades permitidas por pesquería o especie se especificarán en el regla
 
 ### CAPÍTULO II · DE LOS PERMISOS PARA DESCARGAR EN PUERTOS EXTRANJEROS Y TRANSBORDAR ESPECIES CAPTURADAS POR EMBARCACIONES PESQUERAS DE BANDERA MEXICANA
 
-#### ARTÍCULO 73.
+##### ARTÍCULO 73.
 
 El permiso para descargar en puertos extranjeros o transbordar especies capturadas por embarcaciones pesqueras de bandera mexicana, será otorgado por la Secretaría, siempre y cuando los interesados proporcionen, adjunta a la solicitud del permiso, la información que se determine en el reglamento de esta Ley.
 
 En los casos de emergencia, contingencias climáticas y averías en las embarcaciones se estará a lo dispuesto en el Reglamento de la presente Ley.
 
-#### ARTÍCULO 74.
+##### ARTÍCULO 74.
 
 Se requiere permiso para la descarga en puertos mexicanos, que realicen embarcaciones pesqueras de bandera extranjera, de productos pesqueros vivos, frescos, enhielados o congelados provenientes de la pesca comercial. Para ello los interesados deberán adjuntar a su solicitud el título correspondiente al amparo del cual se realizó la actividad pesquera, expedido por la autoridad competente del país de origen, y cumplir con los demás requisitos que se establezcan en el reglamento de esta Ley.
 
@@ -1101,17 +1109,17 @@ En los casos de emergencia, contingencias climáticas y averías en las embarcac
 
 ### CAPÍTULO ÚNICO
 
-#### ARTÍCULO 75.
+##### ARTÍCULO 75.
 
 La legal procedencia de los productos pesqueros y acuícolas, se acreditará con los avisos de arribo, de cosecha, de producción, de recolección, permiso de importación y con la guía de pesca, según corresponda, en los términos y con los requisitos que establezca esta Ley y su reglamento. Para las especies obtenidas al amparo de permisos de pesca deportivo-recreativa, la legal procedencia se comprobará con el permiso respectivo.
 
 Para la comercialización de los productos de la pesca y de la acuacultura, los comprobantes fiscales que emitan deberán incluir el número de permiso o concesión respectiva.
 
-#### ARTÍCULO 76.
+##### ARTÍCULO 76.
 
 El traslado por vía terrestre, marítima o aérea de productos pesqueros vivos, frescos, enhielados o congelados provenientes de la pesca o acuacultura deberá realizarse al amparo de la guía de pesca, de conformidad con el formato que expida la Secretaría. Se exceptúan de esta obligación las personas que hayan obtenido especies al amparo de permisos de pesca deportivo-recreativa, cuyo traslado se amparará con el propio permiso y el que traslade productos cuyo destino sea el consumo doméstico directo del que lo transporta.
 
-#### ARTÍCULO 77.
+##### ARTÍCULO 77.
 
 El trámite, los requisitos y la vigencia de los documentos para acreditar la legal procedencia de los productos pesqueros y acuícolas, se establecerán en el reglamento de esta Ley.
 
@@ -1121,7 +1129,7 @@ En el ejercicio de sus funciones, el SENASICA coadyuvará en la inspección y vi
 
 ### CAPÍTULO I · DE LA PLANEACIÓN PARA EL DESARROLLO Y DEL ORDENAMIENTO ACUÍCOLA
 
-#### ARTÍCULO 78.
+##### ARTÍCULO 78.
 
 En materia de acuacultura, son objetivos de esta Ley:
 
@@ -1137,15 +1145,15 @@ V. Aprovechar de manera responsable, integral y sustentable recursos acuícolas,
 
 VI. Fomentar y promover la calidad y la diversidad de los recursos acuícolas.
 
-#### ARTÍCULO 79.
+##### ARTÍCULO 79.
 
 La Secretaría, regulará el crecimiento ordenado de la acuacultura, atendiendo principalmente a las áreas o zonas con potencial para desarrollar esta actividad, mediante la expedición de concesiones o permisos por especie o grupos de especies.
 
-#### ARTÍCULO 80.
+##### ARTÍCULO 80.
 
 El Programa Nacional de Acuacultura, como parte del Programa Nacional de Pesca y Acuacultura se sujetará a las previsiones del Plan Nacional de Desarrollo y contemplará la concurrencia que en materia de acuacultura lleven a cabo la Federación, las Entidades Federativas, el Distrito Federal y los Municipios, de acuerdo a la distribución de competencias establecidas en esta Ley.
 
-#### ARTÍCULO 81.
+##### ARTÍCULO 81.
 
 La planeación y regulación del ordenamiento acuícola, se llevará a cabo a través de:
 
@@ -1159,19 +1167,19 @@ IV. Los programas de desarrollo de la acuacultura derivados de los señalados en
 
 La Federación y las Entidades Federativas, en los términos de la presente Ley, podrán convenir acciones que propicien el ordenamiento territorial de los desarrollos acuícolas ubicados en aguas continentales.
 
-#### ARTÍCULO 82.
+##### ARTÍCULO 82.
 
 Para regular e inducir las actividades de acuacultura llevadas a cabo en una región del país, con el propósito de garantizar la productividad, la funcionalidad y sustentabilidad del medio natural, las entidades federativas podrán establecer planes regionales de acuacultura, como instrumentos de planeación, conforme a las disposiciones de la presente Ley.
 
 ### CAPÍTULO II · DE LA CARTA NACIONAL ACUÍCOLA
 
-#### ARTÍCULO 83.
+##### ARTÍCULO 83.
 
 La Carta Nacional Acuícola, es la presentación cartográfica y escrita de los indicadores de la actividad, de las especies destinadas a la acuacultura, del desarrollo de la biotecnología y de las zonas por su vocación de cultivo. Su contenido tendrá carácter informativo para los sectores productivos y será consultivo y orientador para las autoridades competentes en la resolución de solicitudes de concesiones y permisos para la realización de las actividades acuícolas.
 
 La Secretaría aprobará y expedirá la Carta Nacional Acuícola y sus actualizaciones, y las publicará en el Diario Oficial de la Federación.
 
-#### ARTÍCULO 84.
+##### ARTÍCULO 84.
 
 La Carta Nacional Acuícola deberá contener, al menos, la siguiente información:
 
@@ -1193,11 +1201,11 @@ VIII. La información que se determine en el Reglamento de la presente Ley.
 
 ### CAPÍTULO III · DE LOS INSTRUMENTOS DE MANEJO PARA LA ACUACULTURA
 
-#### ARTÍCULO 85.
+##### ARTÍCULO 85.
 
 Para el desarrollo integral, ordenado y sustentable de la acuacultura, se fomentará la creación de Unidades de Manejo Acuícola que estarán basadas en la evaluación de los recursos naturales disponibles para la acuacultura.
 
-#### ARTÍCULO 86.
+##### ARTÍCULO 86.
 
 Cada unidad de manejo acuícola, deberá contar con un plan de manejo que contendrá:
 
@@ -1221,11 +1229,11 @@ IX. Acciones de crecimiento y tecnificación, y
 
 X. El programa de prevención y control de contingencias, de monitoreo y las demás que por las características propias de la unidad de manejo acuícola se requieran.
 
-#### ARTÍCULO 87.
+##### ARTÍCULO 87.
 
 Las auditorías técnicas preventivas tendrán la finalidad de determinar el grado de cumplimiento de la normatividad y de los planes de manejo respectivos por parte de los acuacultores. La Secretaría, emitirá un dictamen que haga constar el adecuado cumplimiento de la legislación en la materia y de los planes de manejo y, en su caso, hará las recomendaciones sobre las medidas preventivas y correctivas necesarias, para garantizar una actividad sustentable.
 
-#### ARTÍCULO 88.
+##### ARTÍCULO 88.
 
 La Federación y las Entidades Federativas en el ámbito de sus respectivas competencias, diseñarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política acuícola.
 
@@ -1233,7 +1241,7 @@ La Federación y las Entidades Federativas en el ámbito de sus respectivas comp
 
 ### CAPÍTULO ÚNICO · DE LAS CONCESIONES Y PERMISOS DE ACUACULTURA
 
-#### ARTÍCULO 89.
+##### ARTÍCULO 89.
 
 La acuacultura se puede realizar mediante concesión para la acuacultura comercial y mediante permiso, para:
 
@@ -1247,7 +1255,7 @@ IV. La recolección del medio natural de reproductores, y
 
 V. La introducción y la repoblación de especies vivas en cuerpos de agua de jurisdicción federal.
 
-#### ARTÍCULO 90.
+##### ARTÍCULO 90.
 
 La Secretaría podrá otorgar permisos para la acuacultura a personas físicas o morales de nacionalidad mexicana, previo cumplimiento de los requisitos que se establezcan en esta Ley y en las disposiciones reglamentarias, mismos que deberán ser congruentes con los planes de ordenamiento acuícola.
 
@@ -1263,15 +1271,15 @@ III. La duración por la que pretenda sea otorgada, y
 
 IV. Acreditar su inscripción en el Registro Nacional de Pesca y Acuacultura o copia de la solicitud, si se encuentra en trámite.
 
-#### ARTÍCULO 91.
+##### ARTÍCULO 91.
 
 La Secretaría podrá otorgar concesión para la acuacultura comercial en aguas de jurisdicción federal a personas físicas o morales, a solicitud del interesado y previo cumplimiento de los requisitos que se establezcan en el reglamento de esta Ley. Lo anterior sin perjuicio de lo establecido en otras disposiciones jurídicas aplicables.
 
-#### ARTÍCULO 92.
+##### ARTÍCULO 92.
 
 Las personas que realicen actividades de acuacultura, deberían presentar a la Secretaría los avisos de cosecha, producción y recolección, en la forma y términos que determine el reglamento de esta Ley.
 
-#### ARTÍCULO 93.
+##### ARTÍCULO 93.
 
 Con el propósito de estimular la diversificación y tecnificación de cultivos, la Secretaría promoverá la acuacultura de fomento y podrá permitirla a instituciones de investigación científica y docencia, así como a personas físicas dedicadas a actividades científicas y técnicas.
 
@@ -1281,21 +1289,21 @@ El permiso podrá comprender la comercialización de las cosechas que se obtenga
 
 En caso de que los resultados obtenidos sean favorables y se haya dado cumplimiento a las condicionantes establecidas para la acuacultura de fomento, la Secretaría podrá otorgar las concesiones o permisos correspondientes.
 
-#### ARTÍCULO 94.
+##### ARTÍCULO 94.
 
 Las personas físicas o morales que desarrollen programas de enseñanza en materia acuícola al amparo de un permiso, podrán comercializar la producción obtenida del programa de cultivo, siempre que el producto de su venta se aplique al desarrollo de actividades académicas.
 
-#### ARTÍCULO 95.
+##### ARTÍCULO 95.
 
 Para la importación de semillas, ovas, alevines, larvas, postlarvas, cepas algales, reproductores o cualquier otro estadio de especies silvestres, cultivadas o de laboratorio, se deberá adjuntar a la solicitud el certificado de sanidad acuícola otorgado por el SENASICA. En el caso de organismos genéticamente modificados se sujetará a lo dispuesto en la Ley de Bioseguridad de Organismos Genéticamente Modificados.
 
-#### ARTÍCULO 96.
+##### ARTÍCULO 96.
 
 Respecto de la introducción de especies vivas que no existan de forma natural en el cuerpo de agua de jurisdicción federal receptor, la Secretaría, considerando la opinión del INAPESCA, y de acuerdo a los resultados del periodo de cuarentena previo, resolverá sobre la procedencia de la misma, observando lo que dispongan las disposiciones reglamentarias que deriven de esta Ley.
 
 Será requisito para obtener el permiso de introducción de especies vivas en cuerpos de agua de jurisdicción federal, que el solicitante cuente con el certificado de sanidad acuícola que otorgue el SENASICA, en los términos de esta Ley. El interesado podrá iniciar el trámite para obtener dicho permiso ante la Secretaría, pero no le será otorgado hasta que acredite en el expediente respectivo haber obtenido el certificado del SENASICA.
 
-#### ARTÍCULO 97.
+##### ARTÍCULO 97.
 
 La Secretaría otorgará permisos para recolectar del medio natural reproductores para destinarlos al abasto de las actividades acuícolas exclusivamente a:
 
@@ -1303,7 +1311,7 @@ I. Propietarios de laboratorios de producción acuícola, únicamente para satis
 
 II. Concesionarios de la pesca comercial de la especie de que se trate, que cumplan con los requisitos y condiciones que se establezcan en el reglamento de esta Ley y demás disposiciones aplicables.
 
-#### ARTÍCULO 98.
+##### ARTÍCULO 98.
 
 Aquellas personas que recolecten organismos del medio natural y los acuacultores que se abastezcan de ellos, quedan obligados a realizar acciones de repoblación en los términos y condiciones que en cada caso determine la Secretaría en normas oficiales y en los propios permisos.
 
@@ -1311,11 +1319,11 @@ Para otorgar los permisos para la recolección de especies en cualquier estadio,
 
 Los permisionarios deberán presentar a la Secretaría el aviso de recolección correspondiente, con la información y requisitos que se establezcan en el reglamento.
 
-#### ARTÍCULO 99.
+##### ARTÍCULO 99.
 
 Las personas que colecten en cualquiera de las fases de desarrollo organismos acuáticos vivos provenientes de poblaciones naturales con fines de acuacultura, deberán observar los lineamientos que en materia de recolección, aclimatación, manejo, transporte y siembra de los mismos se establezcan en normas oficiales.
 
-#### ARTÍCULO 100.
+##### ARTÍCULO 100.
 
 Los permisos de acuacultura tendrán una vigencia de hasta cinco años de acuerdo a las características y naturaleza de la actividad, y los demás requisitos que determinen en las disposiciones reglamentarias que deriven de esta Ley, y en su caso se sujetarán a los planes de manejo.
 
@@ -1323,7 +1331,7 @@ Podrán ser prorrogados en los casos y condiciones que se determinen en el propi
 
 Para la acuacultura comercial el titular deberá entregar un informe al INAPESCA a la mitad del plazo estipulado en el permiso, y con base en el dictamen emitido por el Instituto se podrá prorrogar la concesión.
 
-#### ARTÍCULO 101.
+##### ARTÍCULO 101.
 
 La explotación, uso o aprovechamiento de las aguas nacionales en la acuacultura, se podrá realizar por personas físicas o morales previa la concesión respectiva otorgada por la Autoridad del Agua, en los términos de la Ley de Aguas Nacionales, la presente Ley y sus reglamentos.
 
@@ -1331,7 +1339,7 @@ La Comisión Nacional del Agua, en coordinación con la Secretaría, otorgará f
 
 Las actividades de acuacultura efectuadas en sistemas suspendidos en aguas nacionales no requerirán de concesión de agua, en tanto no se desvíen los cauces y siempre que no se afecten la calidad de agua, la navegación, otros usos permitidos y los derechos de terceros, en los términos de la presente Ley, la Ley de Aguas Nacionales, y sus reglamentos.
 
-#### ARTÍCULO 102.
+##### ARTÍCULO 102.
 
 Las concesiones sobre aguas de jurisdicción federal, para construir, operar y explotar unidades de producción acuícola se otorgan preferentemente a los propietarios de los terrenos que colindan con dichos cuerpos de agua conforme al procedimiento que establezca el reglamento de esta Ley.
 
@@ -1339,7 +1347,7 @@ Las concesiones sobre aguas de jurisdicción federal, para construir, operar y e
 
 ### CAPÍTULO I · DE LA SANIDAD DE ESPECIES ACUÍCOLAS
 
-#### ARTÍCULO 103.
+##### ARTÍCULO 103.
 
 La Secretaría, ejercerá sus atribuciones y facultades en materia de sanidad de especies acuícolas a través del SENASICA, de conformidad con esta Ley, sus disposiciones reglamentarias, las normas oficiales que de ella deriven y los demás ordenamientos que resulten aplicables.
 
@@ -1347,11 +1355,11 @@ Cuando, por razón de la materia y de conformidad con la Ley Orgánica de la Adm
 
 La Secretaría y los gobiernos de las entidades federativas, en los términos de los acuerdos y convenios que se celebren, ejercerán sus funciones en forma coordinada.
 
-#### ARTÍCULO 104.
+##### ARTÍCULO 104.
 
 La Secretaría expedirá las Normas Oficiales Mexicanas y establecerá las medidas de diagnóstico, detección, erradicación, prevención, y control para evitar la introducción y dispersión de enfermedades, determinar y clasificar las patologías de alto riesgo; así como para evaluar los daños, restaurar las áreas afectadas y establecer procesos de seguimiento.
 
-#### ARTÍCULO 105.
+##### ARTÍCULO 105.
 
 Requerirán de certificado de sanidad acuícola, de manera previa a su realización, las siguientes actividades:
 
@@ -1367,7 +1375,7 @@ V. La introducción de especies acuícolas vivas a un cuerpo de agua de jurisdic
 
 Respecto de la importación de especies acuáticas a que se refiere la fracción I de este artículo, será requisito para obtener el certificado de sanidad que el solicitante cuente con la autorización correspondiente expedida por la autoridad competente del país de origen y acredite dicha situación en el expediente respectivo.
 
-#### ARTÍCULO 106.
+##### ARTÍCULO 106.
 
 También requerirán certificado de sanidad acuícola:
 
@@ -1379,7 +1387,7 @@ III. Las unidades de cuarentena.
 
 Para los efectos de este artículo, la Secretaría tomará en cuenta la opinión del SENASICA para establecer en normas oficiales los lineamientos sanitarios para el funcionamiento y operación de unidades de producción acuícola y de unidades de cuarentena, así como las especificaciones sanitarias para el cultivo, siembra y cosecha de organismos acuáticos.
 
-#### ARTÍCULO 107.
+##### ARTÍCULO 107.
 
 Los certificados de sanidad acuícola podrán ser expedidos directamente por el SENASICA o a través de los organismos de certificación, acreditados y aprobados en términos de la Ley Federal sobre Metrología y Normalización y del reglamento de esta Ley.
 
@@ -1389,7 +1397,7 @@ Los demás requisitos y previsiones para obtener el certificado de sanidad corre
 
 En las concesiones y los permisos para acuacultura comercial se establecerán las condiciones sanitarias que requiera la introducción de organismos a instalaciones dedicadas a la producción de las primeras fases de desarrollo de cualquier organismo acuático.
 
-#### ARTÍCULO 108.
+##### ARTÍCULO 108.
 
 Las Entidades Federativas, se coordinarán con la Secretaría, con el objeto de:
 
@@ -1403,7 +1411,7 @@ IV. Realizar acciones de saneamiento acuícola.
 
 ### CAPÍTULO II · DE LAS MEDIDAS SANITARIAS
 
-#### ARTÍCULO 109.
+##### ARTÍCULO 109.
 
 Las medidas sanitarias tienen por objeto prevenir, controlar, combatir y erradicar enfermedades y plagas de las especies acuáticas vivas, con la finalidad de proteger su salud y la del hombre. Las medidas sanitarias serán establecidas por el SENASICA.
 
@@ -1419,7 +1427,7 @@ IV. La retención y disposición de especies acuáticas vivas, sus productos, su
 
 V. Las demás que se establezcan en las propias normas oficiales, así como aquellas que, conforme a los avances y adelantos científicos y tecnológicos, sean eficaces para la atención de cada caso de enfermedad o plaga.
 
-#### ARTÍCULO 110.
+##### ARTÍCULO 110.
 
 Para la aplicación de medidas sanitarias, la Secretaría declarará mediante acuerdo que se publicará en el Diario Oficial de la Federación, el estatus sanitario de las entidades federativas, como zona libre, zona en vigilancia, zona de escasa prevalencia y zona infectada de enfermedades o plagas de especies acuáticas vivas, considerando entre otros factores:
 
@@ -1431,17 +1439,17 @@ III. La eficacia de las medidas sanitarias que se hayan aplicado, en su caso.
 
 El SENASICA considerará dicha zonificación para la aplicación de las medidas sanitarias procedentes.
 
-#### ARTÍCULO 111.
+##### ARTÍCULO 111.
 
 La aplicación, inspección y vigilancia de los lineamientos, acuerdos, normas y demás disposiciones en materia sanitaria a que se refiere este capítulo, corresponderá exclusivamente al SENASICA en los términos de esta Ley.
 
 El cumplimiento de dichas disposiciones podrá ser evaluado por organismos auxiliares, organismos de certificación, unidades de verificación y laboratorios de pruebas, aprobados por el propio SENASICA de conformidad con lo dispuesto en la Ley Federal sobre Metrología y Normalización y el reglamento de esta Ley.
 
-#### ARTÍCULO 112.
+##### ARTÍCULO 112.
 
 Por razones sanitarias y de protección de la salud pública, el SENASICA podrá proponer a la Secretaría la prohibición de la importación de especies acuáticas. Para estos efectos, dicha autoridad deberá fundar y motivar su resolución basándose, entre otras cosas, en elementos e información científica y técnica, y considerando los compromisos establecidos en Tratados y Acuerdos Internacionales sanitarios y comerciales de los que México sea parte.
 
-#### ARTÍCULO 113.
+##### ARTÍCULO 113.
 
 La Secretaría, mediante Acuerdos, determinará los requisitos y medidas sanitarias que deberán cumplirse para movilizar a zonas libres o en vigilancia, organismos acuícolas vivos, productos y subproductos, alimentos y productos para uso o consumo por éstos, cuarentenados, así como los vehículos, maquinaria, materiales o equipo y otros artículos reglamentados que hayan estado en contacto con ellos.
 
@@ -1449,7 +1457,7 @@ Las mercancías que se pretendan ingresar al territorio nacional, en importació
 
 Los servicios veterinarios de inspección, verificación y certificación para las mercancías destinadas al comercio exterior las realizará exclusivamente el SENASICA, quien podrá solicitar el apoyo de los organismos de coadyuvancia para que realicen determinados actos en los términos del Reglamento de esta Ley.
 
-#### ARTÍCULO 114.
+##### ARTÍCULO 114.
 
 Quedan prohibidas la importación o exportación, temporal o definitiva y el tránsito internacional de organismos acuícolas, derivados, alimentos, deshechos y despojos, cuando sean originarios o procedan de zonas o países que no han sido reconocidos como libres de enfermedades emergentes o endémicas. El reconocimiento de zonas o países como libres de enfermedades, lo realizará la Secretaría en términos del Reglamento de esta Ley, mediante acuerdos que publicará en el Diario Oficial de la Federación.
 
@@ -1457,7 +1465,7 @@ En todo caso, la Secretaría, previo análisis de riesgo y en los términos que 
 
 Cuando el riesgo sanitario o la situación concreta a prevenirse, no esté contemplada en una norma oficial específica, los interesados deberán cumplir los requisitos mínimos establecidos en las normas oficiales aplicables en situaciones generales u observar el procedimiento que se regula en el Reglamento de esta Ley.
 
-#### ARTÍCULO 115.
+##### ARTÍCULO 115.
 
 Para fines de exportación la Secretaría, a petición y con cargo a los interesados, podrá llevar el control sanitario en las unidades de producción en las que se críen, alojen o manejen especies acuícolas vivas, así como en los establecimientos en los que se almacenen, transformen y/o procesen derivados, alimentos y productos para uso o consumo de éstos, a fin de certificar el cumplimiento de los requisitos sanitarios establecidos por la autoridad competente del país al que se destinarán las mercancías.
 
@@ -1465,7 +1473,7 @@ En el caso de la exportación de productos para uso o consumo acuícola, la Secr
 
 Cuando se opte por la destrucción o el tratamiento, el interesado solicitará a la Secretaría, la evaluación del riesgo sanitario, en cuyo caso el ingreso de las mercancías se hará bajo el procedimiento de cuarentena postentrada, y el interesado deberá solicitar a la autoridad aduanera la suspensión del despacho aduanero, y en su caso, el cambio de régimen aduanero.
 
-#### ARTÍCULO 116.
+##### ARTÍCULO 116.
 
 Cuando se detecte o se tenga evidencia científica sobre la presencia o entrada inminente de enfermedades emergentes o de notificación obligatoria, erradicadas, desconocidas o inexistentes en el país, que pongan en situación de emergencia sanitaria a una o varias especies acuícolas en todo o en parte del territorio nacional, la Secretaría instrumentará el Dispositivo Nacional de Emergencia de Sanidad Acuícola, que implicará la publicación inmediata del Acuerdo en el que se establezca la instrumentación urgente y coordinada de las medidas sanitarias que deberán aplicarse, cuando la evidencia científica confirme la presencia de alguna enfermedad emergente o de notificación obligatoria, erradicada, desconocida o inexistente, o la epidemia de una enfermedad endémica.
 
@@ -1473,13 +1481,13 @@ También se justificará la activación del dispositivo de emergencia y la aplic
 
 La Secretaría podrá determinar en los acuerdos por los que se instrumente el Dispositivo, los productos para uso o consumo de los organismos acuáticos cuya aplicación es la adecuada para el control de la enfermedad a controlar o erradicar, así como las medidas de inocuidad aplicables para reducir los riesgos de contaminación alimentaria.
 
-#### ARTÍCULO 117.
+##### ARTÍCULO 117.
 
 La Secretaría podrá acordar y convenir con los gobiernos de las entidades federativas, los municipios, órganos de coadyuvancia y particulares interesados, la creación de uno o varios fondos de contingencia para afrontar inmediatamente las emergencias sanitarias que surjan por la presencia de enfermedades emergentes o de notificación obligatoria, erradicadas, desconocidas o inexistentes que pongan en peligro la producción acuícola en el territorio nacional, así como, las emergencias de contaminación en los alimentos cuando se detecte un incremento en los niveles de contaminantes o la presencia de residuos tóxicos que vulneren su inocuidad.
 
 ### CAPÍTULO III · DE LA INOCUIDAD Y CALIDAD DE LOS PRODUCTOS PESQUEROS Y ACUÍCOLAS
 
-#### ARTÍCULO 118.
+##### ARTÍCULO 118.
 
 La inocuidad y la calidad de los productos acuícolas y pesqueros a que se refiere este capítulo comprende los productos de la pesca y la acuacultura, desde su captura o cosecha y hasta su procesamiento primario.
 
@@ -1487,17 +1495,169 @@ El SENASICA podrá proponer a la Secretaría la inclusión en las normas oficial
 
 La inocuidad de los productos a que se refiere este artículo se acreditará a través del certificado que expida el SENASICA, de conformidad con lo que se establezca en las normas de la materia.
 
-#### ARTÍCULO 119.
+##### ARTÍCULO 119.
 
 Los estándares de calidad de los productos pesqueros y acuícolas desde su captura o cosecha y hasta su procesamiento primario, serán determinados por el SENASICA a efecto de crear las condiciones necesarias para inducir el ordenamiento de los mercados tanto nacional como de exportación pesqueros y acuícolas.
 
 La calidad de los productos a que se refiere este artículo se acreditará a través del certificado que expida el SENASICA, conforme lo que se establezca en las normas oficiales mexicanas. Los certificados tendrán las características, vigencia, requisitos y formalidades que establezcan las disposiciones reglamentarias, y los Acuerdos y Tratados Internacionales en la materia de los que México sea parte.
 
+### CAPÍTULO IV · ESTABLECIMIENTOS TIPO INSPECCIÓN FEDERAL DE RECURSOS PESQUEROS Y RECURSOS ACUÍCOLAS
+
+*Capítulo adicionado DOF 30-05-2012*
+
+#### SECCIÓN I · Disposiciones Generales
+
+*Sección adicionada DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis.
+
+Para los efectos de este capítulo, se entiende por:
+
+I. Buenas prácticas pesqueras y acuícolas: Conjunto de procedimientos, actividades, condiciones y controles que se establezcan en normas oficiales mexicanas y demás disposiciones jurídicas que formule y expida la Secretaría, aplicables desde el procesamiento primario hasta la puesta a disposición del consumidor, de recursos pesqueros y recursos acuícolas para consumo humano, en las unidades dedicadas a la pesca o a la acuacultura y en los establecimientos Tipo Inspección Federal dedicados al procesamiento primario de dichos recursos, con el objeto de disminuir los riesgos asociados a agentes físicos, químicos o biológicos que los contaminen durante en su captura, procesamiento primario o recolección.
+
+II. Buenas prácticas de manufactura: Conjunto de procedimientos, actividades, condiciones y controles de tipo general que se establezcan en normas oficiales mexicanas y demás disposiciones jurídicas que formule y expida la Secretaría, aplicables en los establecimientos Tipo Inspección Federal dedicados al procesamiento primario de recursos pesqueros y recursos acuícolas para consumo humano, incluyendo actividades de cortado, cocido, envasado, enlatado, refrigerado y congelado con el objeto de disminuir los riesgos de contaminación física, química o biológica.
+
+III. Cadena de valor: El conjunto de elementos y agentes involucrados en los procesos productivos de los recursos, partes y derivados de origen pesquero y acuícola para consumo humano, incluidos el abastecimiento de equipo técnico, insumos productivos, el procesamiento primario, acopio, transformación, distribución y comercialización.
+
+IV. Certificación de buenas prácticas: Procedimiento que inicia a petición de parte y que concluye, de ser procedente, con un certificado, mediante el cual el SENASICA o terceros acreditados en los términos de las disposiciones federales sobre normalización, hace constar que un establecimiento Tipo Inspección Federal dedicado al procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola para consumo humano, cumple con las buenas prácticas pesqueras, acuícolas y de manufactura que le sean aplicables.
+
+V. Establecimientos Tipo Inspección Federal: Las instalaciones que comprenden las embarcaciones de captura; los barcos-fábrica; las zonas de producción de maricultura, las granjas acuícolas y los demás establecimientos en donde se capturan, extraen, recolectan, siembran, producen, crían, engordan, acondicionan, procesan, cortan, cuecen, envasan, empacan, refrigeran, congelan o industrializan recursos, partes y derivados de origen pesquero y acuícola para consumo humano, con fines de transporte y venta en el país o para exportación, y que están sujetas a regulación de la Secretaría en coordinación con la Secretaría de Salud, conforme a sus respectivos ámbitos de competencia y cuya certificación es a petición de parte.
+
+VI. Procesamiento primario: Las actividades de captura, extracción, recolección, producción, siembra, crianza, estabulación, depuración, cortado, envasado, empacado, refrigerado, congelado, transporte y/o industrialización, de recursos, partes y derivados de origen pesquero o acuícola, para consumo humano.
+
+VII. Trazabilidad: Conjunto de actividades técnicas y administrativas sistematizadas determinadas por la Secretaría que permiten registrar los procesos relacionados con la captura, extracción, cultivo, recolección, crianza, engorda, reproducción, cortado, cocido, envasado, enlatado, empacado, refrigerado, congelado, transportado, industrializado, distribuido o importado de recursos, partes y derivados de origen pesquero o acuícola; así como aquellas tendientes a registrar la aplicación de los productos químicos, farmacéuticos, biológicos y alimenticios para uso en especies acuáticas o para consumo de éstas, desde su origen hasta su destino, a través de una o varias etapas especificadas de su producción, transformación y distribución, identificando en cada etapa su ubicación espacial y en su caso los factores de riesgo de sanidad acuícola y de contaminación que pueden estar presentes en cada una de las actividades.
+
+VIII. TIF: Abreviatura referente a establecimientos Tipo Inspección Federal y al símbolo que acredita la certificación correspondiente a este tipo de instalaciones, misma que podrá utilizarse, previo cumplimiento de las disposiciones de esta Ley, en dichos establecimientos y recursos, partes y derivados de origen pesquero y acuícola para consumo humano, para garantizar su inocuidad.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 1.
+
+Para los efectos de este capítulo, son atribuciones de la Secretaría:
+
+I. Determinar y establecer las medidas y criterios aplicables en materia de buenas prácticas que habrán de aplicarse en la producción primaria y el procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola para consumo humano en establecimientos TIF, para reducir los contaminantes o riesgos que puedan estar presentes en éstos; así como aquellas medidas y criterios que conforme al principio de reciprocidad sean necesarios para reconocer las buenas prácticas equivalentes que apliquen otros países para el caso de recursos pesqueros y recursos acuícolas para consumo humano que se destinen al comercio exterior;
+
+II. Regular y certificar por sí o mediante terceros, la aplicación de buenas prácticas pesqueras, acuícolas y de manufactura en unidades dedicadas a la pesca o a la acuacultura y en establecimientos TIF dedicados al procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola para consumo humano; así como revocar los certificados emitidos, por las causas que se establecen en esta Ley;
+
+III. Expedir normas oficiales mexicanas y otras disposiciones en materia de sanidad e inocuidad pesquera y acuícola, y de buenas prácticas pesqueras, acuícolas y de manufactura, aplicables a unidades dedicadas a la pesca o a la acuacultura y a establecimientos TIF dedicados al procesamiento de recursos, partes y derivados de origen pesquero y acuícola para consumo humano;
+
+IV. Verificar e inspeccionar la aplicación de buenas prácticas en establecimientos TIF dedicados al procesamiento de recursos, partes y derivados de origen pesquero y acuícola para consumo humano, así como de las actividades de sanidad e inocuidad pesquera y acuícola relacionadas directa o indirectamente con la producción y procesamiento primario de dichos recursos, partes y derivados, y
+
+V. Fomentar y establecer los programas destinados a la prevención y control de contaminantes, a través de esquemas de buenas prácticas pesqueras y acuícolas y buenas prácticas de manufactura en las unidades dedicadas a la pesca y la acuacultura y en los establecimientos TIF dedicados al procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola destinados a integrarse a la cadena alimenticia para consumo humano.
+
+Las atribuciones y facultades previstas en este artículo serán realizadas y ejercidas por la Secretaría a través del SENASICA. Lo anterior, sin perjuicio de las atribuciones y facultades que le corresponden a la Secretaría de Salud en materia de control sanitario de productos y servicios, cuyo ejercicio se realizará por dicha Secretaría conforme a las disposiciones de salubridad general.
+
+*Artículo adicionado DOF 30-05-2012*
+
+#### SECCIÓN II · De los Establecimientos TIF
+
+*Sección adicionada DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 2.
+
+El SENASICA certificará a petición de parte, previo cumplimiento de las disposiciones de esta Ley y demás que de ella emanen, la instalación y funcionamiento de establecimientos Tipo Inspección Federal dedicados al procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola para consumo humano.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 3.
+
+Los establecimientos referidos en el artículo anterior utilizarán la denominación Tipo Inspección Federal o su abreviatura TIF de acuerdo a lo dispuesto por normas oficiales mexicanas y demás disposiciones jurídicas que se emitan conforme a este capítulo, como símbolo de calidad higiénico-sanitaria de los recursos pesqueros y recursos acuícolas, cuando sus instalaciones, equipo y proceso productivo se ajusten a las disposiciones de sanidad e inocuidad pesquera y acuícola, y de buenas prácticas pesqueras, acuícolas y de manufactura, y esta condición esté certificada por el SENASICA o por organismos de certificación acreditados en los términos de las disposiciones federales aplicables en materia de normalización.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 4.
+
+Los establecimientos TIF deberán contar con responsables autorizados por el SENASICA que realicen la inspección o verificación en tal número que garantice su eficiencia. Los establecimientos autorizados para exportar recursos, partes y derivados de origen pesquero y acuícola para consumo humano, deberán contar con dichos responsables si el SENASICA lo determina o el país importador lo requiere.
+
+Asimismo dichos establecimientos deberán tener a su servicio durante las horas laborables, cuando menos un responsable autorizado por el SENASICA para fines de control de vigilancia epidemiológica, y otras medidas sanitarias, de inocuidad y de buenas prácticas pesqueras, acuícolas y de manufactura.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 5.
+
+La certificación TIF tendrá validez y surtirá sus efectos en toda la República. Los establecimientos que cuenten con dicha certificación y denominación no serán objeto de inspección y resello por autoridad diversa, en la materia que regula el presente capítulo.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 6.
+
+El SENASICA promoverá que los establecimientos de procesamiento primario de recursos, partes y derivados de origen pesquero y acuícola obtengan la denominación TIF, previo cumplimiento de las disposiciones de esta Ley, de las normas oficiales mexicanas que de ella deriven y demás disposiciones que emita el propio SENASICA en materia de sanidad e inocuidad pesquera y acuícola y buenas prácticas aplicables a dichos recursos.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 7.
+
+Los propietarios o poseedores de los establecimientos TIF, estarán obligados a proporcionar las facilidades necesarias para que el SENASICA o terceros acreditados, según corresponda, lleven a cabo su inspección, verificación o certificación.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 8.
+
+La certificación, verificación, dictámenes de prueba o evaluación de la conformidad de las normas oficiales mexicanas y demás disposiciones jurídicas en materia TIF las realizará el SENASICA a iniciativa propia o a petición del interesado, pudiendo hacerlo directamente o a través de organismos de certificación, unidades de verificación o laboratorios de pruebas acreditados en los términos de las disposiciones aplicables.
+
+*Artículo adicionado DOF 30-05-2012*
+
+#### SECCIÓN III · De la Trazabilidad
+
+*Sección adicionada DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 9.
+
+La Secretaría establecerá las bases para la implementación de sistemas de trazabilidad de recursos, partes y derivados de origen pesquero o acuícola, para consumo humano, desde su origen hasta su destino. Los sistemas serán coordinados, supervisados y vigilados por la propia Secretaría, a través del SENASICA.
+
+La Secretaría, mediante normas oficiales mexicanas y demás disposiciones jurídicas, definirá los sistemas de trazabilidad aplicables a los recursos a que se refiere este capítulo.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 10.
+
+Los agentes involucrados en cada eslabón de la cadena de valor, deberán implementar y mantener un sistema de trazabilidad documentado en las etapas que le correspondan, en términos de lo establecido en las normas oficiales mexicanas y demás disposiciones jurídicas que emita la Secretaría para tal efecto.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 11.
+
+Los sistemas de trazabilidad de recursos, partes y derivados de origen pesquero o acuícola para consumo humano, sean nacionales o importados, garantizarán el rastreo en toda la cadena de su procesamiento primario y se deberá contar con la relación de proveedores y distribuidores o clientes.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 12.
+
+Los agentes involucrados deberán notificar a la Secretaría cuando sospechen que alguno de los recursos, partes y derivados de origen pesquero o acuícola, para consumo humano, que han capturado, extraído, recolectado, producido, criado, cortado, cocido, envasado, empacado, refrigerado, congelado, transportado, industrializado, distribuido o importado no cumplen con las disposiciones de buenas prácticas pesqueras o acuícolas o de manufactura. De ser procedente, la Secretaría ordenará de inmediato su retiro del mercado y, en su caso, dispondrá las medidas sanitarias que correspondan.
+
+Cuando las mercancías sean retiradas del mercado, se informará a los consumidores de las razones de este retiro.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 13.
+
+Será parte del sistema de trazabilidad de los recursos, partes y derivados de origen pesquero o acuícola, para consumo humano, nacionales, de importación o exportación regulados por este capítulo y de acuerdo a lo establecido en normas oficiales mexicanas y demás disposiciones jurídicas que expida la Secretaría, la información que defina respecto de dichos recursos, partes y derivados, entre otros aspectos:
+
+I. El origen;
+
+II. La procedencia;
+
+III. El destino;
+
+IV. El lote;
+
+V. La fecha de producción, la fecha de empaque, proceso o elaboración, caducidad o fecha de consumo preferente, y
+
+VI. La identificación individual o en grupo de acuerdo al producto en específico.
+
+*Artículo adicionado DOF 30-05-2012*
+
+##### ARTÍCULO 119 Bis 14.
+
+Para efectos de trazabilidad, las normas oficiales mexicanas y demás disposiciones jurídicas relativas a buenas prácticas pesqueras, acuícolas y de manufactura que expida la Secretaría, establecerán los requisitos que deberán contener las etiquetas de los recursos, partes y derivados de origen pesquero o acuícola, para consumo humano.
+
+*Artículo adicionado DOF 30-05-2012*
+
 ## TÍTULO DÉCIMO SEGUNDO · DE LA INFORMACIÓN SOBRE PESCA Y ACUACULTURA
 
 ### CAPÍTULO I · DEL SISTEMA NACIONAL DE INFORMACIÓN DE PESCA Y ACUACULTURA
 
-#### ARTÍCULO 120.
+##### ARTÍCULO 120.
 
 La Secretaría integrará el Sistema Nacional de Información de Pesca y Acuacultura que tendrá por objeto organizar, actualizar y difundir la información sobre actividades pesqueras y acuícolas, particularmente las que se desarrollan en el país. El sistema se integrará con la información siguiente:
 
@@ -1517,13 +1677,13 @@ VII. El anuario estadístico de pesca y acuacultura.
 
 De conformidad con lo establecido en la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental, la información mencionada en el presente artículo deberá ser publicada en la página electrónica de la Secretaría y por los medios impresos a su alcance.
 
-#### ARTÍCULO 121.
+##### ARTÍCULO 121.
 
 Todos los titulares de concesiones o permisos deberán, en los términos de la presente Ley, presentar los informes acerca de los datos estadísticos requeridos por las autoridades para el cumplimiento de sus fines y objetivos.
 
 ### CAPÍTULO II · DEL REGISTRO NACIONAL DE PESCA Y ACUACULTURA
 
-#### ARTÍCULO 122.
+##### ARTÍCULO 122.
 
 El Registro Nacional de Pesca y Acuacultura estará a cargo de la Secretaría, tendrá carácter público y tiene por objeto la inscripción y actualización obligatorias de la siguiente información relativa a las actividades pesqueras y acuícolas:
 
@@ -1543,7 +1703,7 @@ La Secretaría expedirá el certificado de registro correspondiente.
 
 La organización y funcionamiento del Registro se determinarán en las disposiciones reglamentarias que deriven de esta Ley. El INAPESCA, el SENASICA y los gobiernos de las entidades federativas contribuirán a la integración, actualización y funcionamiento del Registro, en la forma y términos que establezcan las disposiciones aplicables.
 
-#### ARTÍCULO 123.
+##### ARTÍCULO 123.
 
 La Secretaría y los gobiernos de las entidades federativas integrarán una Red de Información Acuícola, que concentrará la información de los diversos organismos y entidades respecto a esta actividad e incluirá, entre otros, la identificación de las especies y ubicación de áreas apropiadas para la acuacultura, los planes de ordenamiento, los resultados de los proyectos de investigación, así como las estadísticas de producción e información de precios, oferta y demanda de los productos acuícolas.
 
@@ -1551,11 +1711,11 @@ La Secretaría y los gobiernos de las entidades federativas integrarán una Red 
 
 ### CAPÍTULO ÚNICO
 
-#### ARTÍCULO 124.
+##### ARTÍCULO 124.
 
 Para verificar y comprobar el cumplimiento de esta Ley, sus disposiciones reglamentarias, las normas oficiales que de ella deriven, la Secretaría realizará los actos de inspección y vigilancia, por conducto de personal debidamente autorizado y con la participación de la Secretaría de Marina en los casos en que corresponda.
 
-#### ARTÍCULO 125.
+##### ARTÍCULO 125.
 
 En las labores de inspección y vigilancia del cumplimiento de esta Ley y de las disposiciones que de ella deriven, se podrán utilizar todos aquellos instrumentos que aporten los descubrimientos y avances científicos y tecnológicos, siempre que su utilización no se encuentre restringida o prohibida por la ley.
 
@@ -1563,11 +1723,11 @@ En la inspección y vigilancia de actividades pesqueras que se realicen en siste
 
 Los elementos que arrojen los instrumentos a que se refiere este Artículo se considerarán como medios de prueba, y tendrán el valor probatorio que se determine en las disposiciones jurídicas aplicables.
 
-#### ARTÍCULO 126.
+##### ARTÍCULO 126.
 
 El personal de la Secretaría debidamente autorizado para la realización de los actos a que se refiere el presente capítulo, podrá llevar a cabo visitas de inspección para lo cual deberá contar con el documento oficial que los acredite o autorice a practicar la inspección o verificación, así como la orden escrita debidamente fundada y motivada, expedida por la autoridad competente de la Secretaría, en la que se precisará el lugar o la zona que habrá de inspeccionarse, el objeto de la diligencia y el alcance de la misma.
 
-#### ARTÍCULO 127.
+##### ARTÍCULO 127.
 
 En toda visita de inspección se levantará acta, en la que se harán constar en forma circunstanciada los hechos u omisiones que se hubiesen presentado durante la diligencia, así como lo previsto en la Ley Federal de Procedimiento Administrativo.
 
@@ -1575,15 +1735,15 @@ Concluida la inspección, se dará oportunidad a la persona con la que se entend
 
 A continuación se procederá a firmar el acta por la persona con quien se entendió la diligencia, por los testigos y por el personal autorizado, quien entregará copia del acta al interesado. Si la persona con quien se entendió la diligencia o los testigos, se negaren a firmar el acta, o el interesado se negare a aceptar copia de la misma, dichas circunstancias se asentarán en ella, sin que esto afecte su validez y valor probatorio.
 
-#### ARTÍCULO 128.
+##### ARTÍCULO 128.
 
 La persona con quien se entienda la diligencia estará obligada a permitir al personal autorizado el acceso al lugar o lugares sujetos a inspección en los términos previstos en la orden escrita a que se hace referencia el artículo 124, así como a proporcionar toda clase de información que conduzca a la verificación del cumplimiento de esta Ley y demás disposiciones que de ella deriven. La información deberá mantenerse por la autoridad en absoluta reserva, si así lo solicita el interesado, salvo en caso de requerimiento judicial.
 
-#### ARTÍCULO 129.
+##### ARTÍCULO 129.
 
 La autoridad competente podrá solicitar el auxilio de la fuerza pública para efectuar la visita de inspección, cuando alguna persona obstaculice o se oponga a la práctica de la diligencia, con independencia de las sanciones a que haya lugar.
 
-#### ARTÍCULO 130.
+##### ARTÍCULO 130.
 
 Recibida el acta de inspección por la autoridad ordenadora, requerirá al interesado, mediante notificación personal o por correo certificado con acuse de recibo, para que adopte de inmediato las medidas necesarias para cumplir con las disposiciones jurídicas aplicables, así como con las concesiones y permisos respectivos, fundando y motivando el requerimiento, señalando el plazo que corresponda, y para que dentro del término de quince días exponga lo que a su derecho convenga, y en su caso, aporte las pruebas que considere procedentes, en relación con la actuación de la autoridad.
 
@@ -1593,7 +1753,7 @@ Una vez recibidos los alegatos o transcurrido el término para presentarlos, la 
 
 En los casos en que proceda, la Secretaría hará del conocimiento del Ministerio Público Federal la realización de actos u omisiones constatados en el ejercicio de sus facultades que pudieran configurar uno o más delitos.
 
-#### ARTÍCULO 131.
+##### ARTÍCULO 131.
 
 En materia de notificación de actos de inspección y vigilancia a que se refiere este Título, además de las formas comprendidas en la Ley Federal de Procedimiento Administrativo, la Secretaría podrá realizar notificaciones por estrados, las cuales se harán fijando durante quince días consecutivos el documento que se pretenda notificar en un sitio abierto al público de las oficinas de la autoridad competente que efectúe la notificación y publicando el documento citado, durante el mismo plazo, en la página electrónica que al efecto establezca la propia Secretaría.
 
@@ -1607,7 +1767,7 @@ Respecto de los actos de verificación que realice el SENASICA para la comprobac
 
 ### CAPÍTULO I · DE LAS INFRACCIONES
 
-#### ARTÍCULO 132.
+##### ARTÍCULO 132.
 
 Son infracciones a lo establecido en la presente Ley, el Reglamento y las normas oficiales que de ella deriven:
 
@@ -1675,7 +1835,7 @@ XXXI. Cualquier otra contravención a lo dispuesto en la presente Ley.
 
 ### CAPÍTULO II · DE LAS SANCIONES ADMINISTRATIVAS
 
-#### ARTÍCULO 133.
+##### ARTÍCULO 133.
 
 Las infracciones a los preceptos de esta Ley, sus reglamentos y las normas oficiales mexicanas que de ella deriven, señaladas en el artículo anterior, serán sancionadas administrativamente por la Secretaría con una o más de las siguientes sanciones:
 
@@ -1693,11 +1853,13 @@ VI. El decomiso de embarcaciones, vehículos, artes de pesca y/o productos obten
 
 VII. Suspensión o revocación de los permisos, concesiones y autorizaciones correspondientes.
 
-#### ARTÍCULO 134.
+##### ARTÍCULO 134.
 
-En materia de sanidad de especies acuícolas y de inocuidad y calidad de productos acuícolas y pesqueros, el SENASICA, además de aplicar cualquiera de las sanciones a que se refieren las fracciones I, II y V del artículo anterior, podrá suspender o revocar los certificados correspondientes.
+En materia de sanidad de especies acuícolas y de inocuidad y calidad de recursos pesqueros y recursos acuícolas, incluyendo los establecimientos TIF a que se refiere la presente Ley, el SENASICA, además de aplicar cualquiera de las sanciones a que se refieren las fracciones I, II y V del artículo anterior, podrá suspender o revocar los certificados correspondientes, previo el cumplimiento a la garantía de audiencia de acuerdo a lo establecido en las disposiciones relativas y aplicables de la Ley Federal de Procedimiento Administrativo y demás disposiciones vigentes en materia de normalización.
 
-#### ARTÍCULO 135.
+*Artículo reformado DOF 30-05-2012*
+
+##### ARTÍCULO 135.
 
 Para la imposición de las sanciones por infracciones a esta Ley, la Secretaría tomará en cuenta:
 
@@ -1711,11 +1873,11 @@ IV. El carácter intencional o negligente de la conducta infractora, y
 
 V. El beneficio directamente obtenido por el infractor por los actos u omisiones que motiven la sanción.
 
-#### ARTÍCULO 136.
+##### ARTÍCULO 136.
 
 Para los efectos de esta Ley, se considerará reincidente al infractor que incurra más de una vez en conductas que impliquen infracciones a un mismo precepto en un periodo de cinco años, contados a partir de la fecha en que se levante el acta en que se hizo constar la primera infracción, siempre que ésta no hubiese sido desvirtuada.
 
-#### ARTÍCULO 137.
+##### ARTÍCULO 137.
 
 La amonestación sólo será aplicable a los infractores por primera vez, a criterio de la Secretaría, a quienes:
 
@@ -1725,7 +1887,7 @@ II. Realicen actividades de acuacultura y pesca didáctica, sin contar con la co
 
 La amonestación servirá de apoyo para determinar la multa a los reincidentes.
 
-#### ARTÍCULO 138.
+##### ARTÍCULO 138.
 
 La imposición de las multas a que se refiere el artículo 133 se determinará en la forma siguiente:
 
@@ -1741,29 +1903,35 @@ Para la imposición de las multas servirá de base el salario mínimo vigente pa
 
 En caso de reincidencia se duplicará el monto establecido para cada una de las fracciones anteriores.
 
-#### ARTÍCULO 139.
+##### ARTÍCULO 139.
 
 La imposición de las sanciones de clausura temporal o definitiva, parcial o total de la instalación o instalaciones en las que se hayan cometido las infracciones, se aplicará cuando:
 
-I. Se cause daño a las especies acuícolas y pesqueras o a los ecosistemas en que dichas especies se encuentran, y
+I. Se cause daño a las especies acuícolas y pesqueras o a los ecosistemas en que dichas especies se encuentran;
 
-II. El infractor no hubiere cumplido en los plazos y condiciones impuestas por la Secretaría, con las medidas de seguridad o de urgente aplicación establecidas en la presente Ley, su reglamento o normas oficiales.
+II. El infractor no hubiere cumplido en los plazos y condiciones impuestas por la Secretaría, con las medidas de seguridad o de urgente aplicación establecidas en la presente Ley, su reglamento o normas oficiales, y
+
+III. Se generen riesgos de contaminación de recursos, partes y derivados de origen pesquero y acuícola para consumo humano, o se contaminen, por acción o por omisión, y puedan poner en riesgo o afectar la salud de las personas, siempre y cuando dichos incidentes sean comprobados mediante las pruebas de laboratorio y demás procedimientos previstos en las normas aplicables.
 
 En los casos en que se imponga como sanción la clausura temporal, la Secretaría deberá indicar al infractor las medidas correctivas y acciones que debe llevar a cabo para subsanar las irregularidades que motivaron dicha sanción, así como los plazos para su realización.
 
-#### ARTÍCULO 140.
+La clausura que imponga la Secretaría será definitiva y total, en caso de que los riesgos o afectaciones a que se refiere la fracción III del presente artículo se causen por o se generen en establecimientos TIF regulados por esta Ley.
+
+*Artículo reformado DOF 30-05-2012*
+
+##### ARTÍCULO 140.
 
 El decomiso de las embarcaciones se realizará cuando se actualice el supuesto de las fracciones I, III, X, XIII, XVI y XIX del artículo 132 de la presente Ley, así como cuando se incurra en reincidencia de la infracción establecida en los numerales XVII y XVIII del mismo artículo, independientemente de la multa correspondiente.
 
-#### ARTÍCULO 141.
+##### ARTÍCULO 141.
 
 El decomiso de los vehículos se realizará cuando se actualice el supuesto de las fracciones XIX y XXVII del artículo 132 de la Ley, independientemente de la multa correspondiente.
 
-#### ARTÍCULO 142.
+##### ARTÍCULO 142.
 
 El decomiso de artes de pesca y productos obtenidos de la pesca, se realizará cuando se actualice el supuesto de las fracciones I, V, VII, X, XIII, XVII, XIX, XX, XXI, XXIII, XXVII y XXX del artículo 132, independientemente de la multa correspondiente.
 
-#### ARTÍCULO 143.
+##### ARTÍCULO 143.
 
 A los productos o bienes decomisados, se les dará el destino que disponga la Secretaría, conforme a las siguientes alternativas:
 
@@ -1779,21 +1947,21 @@ Para los efectos señalados en el párrafo anterior, la Secretaría se coordinar
 
 En caso de que los productos o bienes decomisados sean de los denominados como perecederos, éstos deberán de ser donados, vendidos o rematados, antes de que se consideren no aptos para su consumo humano.
 
-#### ARTÍCULO 144.
+##### ARTÍCULO 144.
 
 Los ingresos que se obtengan de las multas por infracciones a lo dispuesto en esta Ley, sus reglamentos y demás disposiciones que de ella se deriven, así como los que se obtengan del remate en subasta pública o la venta directa de los bienes decomisados se destinarán a la integración de fondos para desarrollar programas vinculados con la inspección y la vigilancia, de conformidad con las disposiciones legales aplicables.
 
-#### ARTÍCULO 145.
+##### ARTÍCULO 145.
 
 En el caso de embarcaciones extranjeras detenidas por pescar ilegalmente en aguas de jurisdicción federal, deberán observarse las obligaciones internacionales contraídas por nuestro país, con base en la más estricta reciprocidad.
 
-#### ARTÍCULO 146.
+##### ARTÍCULO 146.
 
 Son aplicables supletoriamente a este capítulo en cuanto a las sanciones administrativas, las disposiciones del Capítulo Único del Título Cuarto de la Ley Federal de Procedimiento Administrativo, con excepción del artículo 70-A de dicho ordenamiento.
 
 ### CAPÍTULO III · DE LAS RESPONSABILIDADES
 
-#### ARTÍCULO 147.
+##### ARTÍCULO 147.
 
 Las sanciones administrativas a que se refiere el artículo anterior se aplicarán sin perjuicio, en su caso, de las penas que correspondan cuando los actos u omisiones constitutivos de infracciones sean también constitutivos de delito, en los términos de las disposiciones penales aplicables y sin perjuicio de la responsabilidad ambiental que pudiera resultar, para lo cual será aplicable lo dispuesto por el artículo 203 de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
 
@@ -1801,7 +1969,7 @@ Son responsables solidarios de las sanciones a que haya lugar, aquellas personas
 
 El capitán o patrón de embarcaciones pesqueras con que se hubiesen cometido las infracciones contenidas en el artículo 132 de la presente Ley, sufrirá la pena accesoria de cancelación de su matrícula o título otorgado para realizar la actividad pesquera. En todo caso la autoridad de navegación no expedirá los despachos vía la pesca a las embarcaciones pesqueras en las cuales éstos formen parte de su tripulación.
 
-#### ARTÍCULO 148.
+##### ARTÍCULO 148.
 
 El incumplimiento por parte de los Servidores Públicos Federales, Estatales y Municipales de las disposiciones contenidas en la presente Ley, su reglamento y normas oficiales que de ella deriven, dará lugar a la responsabilidad en términos de lo establecido en el Título IV de la Constitución Política de los Estados Unidos Mexicanos, la Ley Federal de Responsabilidades de los Servidores Públicos, la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, la Ley Federal de Procedimiento Administrativo, y las Leyes Estatales de Responsabilidades de los Servidores Públicos.
 
@@ -1809,13 +1977,13 @@ Las responsabilidades a que se refiere este artículo se aplicarán sin perjuici
 
 ### CAPÍTULO IV · DEL RECURSO DE REVISIÓN
 
-#### ARTÍCULO 149.
+##### ARTÍCULO 149.
 
 Las resoluciones definitivas dictadas en los procedimientos administrativos instaurados con motivo de la aplicación de esta Ley, sus disposiciones reglamentarias y las normas oficiales que de ella deriven, podrán ser impugnadas por los afectados mediante el recurso de revisión, dentro de los quince días siguientes a la fecha de su notificación o ante las instancias jurisdiccionales competentes.
 
 El recurso de revisión se interpondrá directamente ante la unidad administrativa que emitió la resolución impugnada, la que resolverá sobre su admisión y el otorgamiento o denegación de la suspensión del acto recurrido y turnará posteriormente el recurso a su superior jerárquico para su resolución definitiva.
 
-#### ARTÍCULO 150.
+##### ARTÍCULO 150.
 
 Por lo que se refiere a los demás trámites relativos a la tramitación, sustanciación y resolución del recurso de revisión a que se refiere el artículo anterior, se estará a lo dispuesto en el Título Sexto de la Ley Federal de Procedimiento Administrativo.
 
@@ -1844,3 +2012,51 @@ Por lo que se refiere a los demás trámites relativos a la tramitación, sustan
 México, D.F., a 26 de abril de 2007.- Dip. Maria Elena Alvarez Bernal, Vicepresidenta.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jose Gildardo Guerrero Torres, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los cinco días del mes de julio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 30 de mayo de 2012*
+
+**Artículo Primero.-** Se adiciona un nuevo Capítulo IV, denominado “Establecimientos Tipo Inspección Federal de Recursos Pesqueros y Recursos Acuícolas”, con los artículos 119 BIS a 119 BIS 14, al Título Décimo Primero “De la Sanidad, Inocuidad y Calidad”, de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**ARTÍCULO SEGUNDO.-** Se reforma el Artículo 134, y se adiciona una nueva fracción III y un último párrafo al Artículo 139, ambos de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Para la debida instrumentación del presente Decreto, el Ejecutivo Federal instruirá a las Secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación y de Salud a efecto de que, en un plazo no mayor a 90 días, suscriban las bases de coordinación que determinarán el ejercicio de las atribuciones que, en materia de inspección y vigilancia de la calidad, sanidad e inocuidad de los recursos, partes y derivados de origen pesquero y acuícola, les confieren la Ley General de Pesca y Acuacultura Sustentables; la Ley General de Salud y las demás disposiciones aplicables.
+
+México, D.F., a 17 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Mariano Quihuis Fragoso, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 4, 8 y 29 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2012*
+
+**Artículo Único.** Se reforman los artículos 4o., fracción XXI; 8o., fracción XXIX, y 29, primer párrafo, de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las menciones contenidas en otras leyes, reglamentos y, en general, en cualquier disposición respecto al Instituto Nacional de Pesca, cuyas funciones se reforman por virtud de este decreto, se entenderán referidas a la entidad administrativa que asuma tales funciones.
+
+**Tercero.** La constitución del INAPESCA como organismo público descentralizado se realizará conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Federal y en la Ley Federal de Entidades Paraestatales.
+
+**Cuarto.** Las acciones que deriven de la aplicación de las modificaciones al presente decreto se realizarán con cargo al presupuesto aprobado al Instituto de Pesca.
+
+**Quinto.** Se derogan las disposiciones aplicables que se opongan al presente decreto.
+
+México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Martin García Avilés, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
