@@ -3,12 +3,12 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2011-06-01
+last_reform_dof: 2012-06-08
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-archived: https://web.archive.org/web/20110911083534/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270.doc
-source_sha256: fb188662f522ed2723828e89d270b2bbdfdac875ccdaa8e8e6e82a9d9ab1ddf0
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20121115124557/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
+source_sha256: 6c6c496e3810f05e6dac535e9f6e7a64d2b048a2560c57aaa4911313c141c3c7
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2011
+Última reforma publicada DOF 08-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -171,7 +171,9 @@ XV. Las demás que le otorga la Ley General de Salud.
 
 Los sujetos de atención de la asistencia social tendrán derecho a:
 
-I. Recibir servicios de calidad y con calidez, por parte de personal profesional y calificado;
+I. Recibir servicios de calidad, con oportunidad y con calidez, por parte de personal profesional y calificado.
+
+*Fracción reformada DOF 08-06-2012*
 
 II. La confidencialidad respecto a sus condiciones personales y de los servicios que reciban, y
 
@@ -762,3 +764,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I del artículo 10 de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 8 de junio de 2012*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción I del Artículo 10 de la Ley de Asistencia Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
