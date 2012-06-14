@@ -3,23 +3,23 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2011-01-28
-articles: 60
+last_reform_dof: 2012-06-14
+articles: 61
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-archived: https://web.archive.org/web/20110409013618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV.doc
-source_sha256: bbf695c11066cf10efd2bff77620bf33bd3ccd65c194a83b546e959b33324af1
-retrieved: 2011-04-09
+archived: https://web.archive.org/web/20121115132833/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
+source_sha256: b333422a0fe7f2c9fc446048751da2acf43b1eb5fa8d8ab77a334005b8649cf0
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
 
 # LEY GENERAL DE ACCESO DE LAS MUJERES A UNA VIDA LIBRE DE VIOLENCIA
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 1º de febrero de 2007
+Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 2007
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-01-2011
+Última reforma publicada DOF 14-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -245,6 +245,10 @@ Para cumplir con su obligación de garantizar el derecho de las mujeres a una vi
 
 Violencia Feminicida: Es la forma extrema de violencia de género contra las mujeres, producto de la violación de sus derechos humanos, en los ámbitos público y privado, conformada por el conjunto de conductas misóginas que pueden conllevar impunidad social y del Estado y puede culminar en homicidio y otras formas de muerte violenta de mujeres.
 
+En los casos de feminicidio se aplicarán las sanciones previstas en el artículo 325 del Código Penal Federal.
+
+*Párrafo adicionado DOF 14-06-2012*
+
 ##### ARTÍCULO 22.
 
 Alerta de violencia de género: Es el conjunto de acciones gubernamentales de emergencia para enfrentar y erradicar la violencia feminicida en un territorio determinado, ya sea ejercida por individuos o por la propia comunidad.
@@ -385,9 +389,7 @@ Las personas mayores de 12 años de edad podrán solicitar a las autoridades com
 
 ##### ARTÍCULO 35.
 
-La Federación, las entidades federativas, el Distrito Federal y los municipios,
-
-se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.
+La Federación, las entidades federativas, el Distrito Federal y los municipios, se coordinarán para la integración y funcionamiento del Sistema, el cual tiene por objeto la conjunción de esfuerzos, instrumentos, políticas, servicios y acciones interinstitucionales para la prevención, atención, sanción y erradicación de la violencia contra las mujeres.
 
 *Párrafo reformado DOF 20-01-2009*
 
@@ -409,13 +411,25 @@ V. La Secretaría de Educación Pública;
 
 VI. La Secretaría de Salud;
 
-VII. El Instituto Nacional de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema;
+VII. La Secretaría del Trabajo y Previsión Social;
 
-VIII. El Consejo Nacional para Prevenir la Discriminación;
+*Fracción adicionada DOF 18-05-2012*
 
-IX. El Sistema Nacional para el Desarrollo Integral de la Familia, y
+VIII. El Instituto Nacional de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema;
 
-X. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+*Fracción recorrida DOF 18-05-2012*
+
+IX. El Consejo Nacional para Prevenir la Discriminación;
+
+*Fracción recorrida DOF 18-05-2012*
+
+X. El Sistema Nacional para el Desarrollo Integral de la Familia, y
+
+*Fracción recorrida DOF 18-05-2012*
+
+XI. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+
+*Fracción recorrida DOF 18-05-2012*
 
 ##### ARTÍCULO 37.
 
@@ -601,9 +615,17 @@ VIII. Diseñar, con una visión transversal, la política integral con perspecti
 
 IX. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa;
 
-X. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
+X. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
-XI. Las demás previstas para el cumplimiento de la presente ley.
+*Fracción reformada DOF 14-06-2012*
+
+XI. Realizar una página de Internet específica en la cual se encuentren los datos generales de las mujeres y niñas que sean reportadas como desaparecidas. La información deberá ser pública y permitir que la población en general pueda aportar información sobre el paradero de las mujeres y niñas desaparecidas. Esta página deberá actualizarse de forma permanente, y
+
+*Fracción adicionada DOF 14-06-2012*
+
+XII. Las demás previstas para el cumplimiento de la presente ley.
+
+*Fracción recorrida DOF 14-06-2012*
 
 #### Sección Quinta · De la Secretaría de Educación Pública
 
@@ -691,13 +713,47 @@ XIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 XIV. Las demás previstas para el cumplimiento de la presente ley.
 
+##### Artículo 46 Bis.
+
+Corresponde a la Secretaría del Trabajo y Previsión Social:
+
+I. Impulsar acciones que propicien la igualdad de oportunidades y la no discriminación de mujeres y de hombres en materia de trabajo y previsión social;
+
+II. Diseñar, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia laboral contra las mujeres;
+
+III. Promover la cultura de respeto a los derechos humanos de las mujeres en el ámbito laboral;
+
+IV. Diseñar y difundir materiales que promuevan la prevención, atención y erradicación de la violencia contra las mujeres en los centros de trabajo;
+
+V. Orientar a las víctimas de violencia laboral sobre las instituciones que prestan atención y protección a las mujeres;
+
+VI. Tomar medidas y realizar las acciones necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos previstos en la presente ley;
+
+VII. Celebrar convenios de cooperación, coordinación y concertación en la materia;
+
+VIII. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa, y
+
+IX. Las demás previstas para el cumplimiento de la presente ley.
+
+*Artículo adicionado DOF 18-05-2012*
+
 #### Sección Séptima · De la Procuraduría General de la República
 
 ##### ARTÍCULO 47.
 
 Corresponde a la Procuraduría General de la República:
 
-I. Promover la formación y especialización de Agentes de la Policía Federal Investigadora, Agentes del Ministerio Público y de todo el personal encargado de la procuración de justicia en materia de derechos humanos de las mujeres;
+I. Especializar a las y los agentes del Ministerio Público, peritos, personal que atiende a víctimas a través de programas y cursos permanentes en:
+
+a) Derechos humanos y género;
+
+b) Perspectiva de género para la debida diligencia en la conducción de averiguaciones previas y procesos judiciales relacionados con discriminación, violencia y feminicidio;
+
+c) Incorporación de la perspectiva de género en los servicios periciales;
+
+d) Eliminación de estereotipos sobre el rol social de las mujeres, entre otros.
+
+*Fracción reformada DOF 14-06-2012*
 
 II. Proporcionar a las víctimas orientación y asesoría para su eficaz atención y protección, de conformidad con la Ley Orgánica de la Procuraduría General de la República, su Reglamento y demás ordenamientos aplicables;
 
@@ -711,9 +767,27 @@ VI. Proporcionar a las víctimas información objetiva que les permita reconocer
 
 VII. Promover la cultura de respeto a los derechos humanos de las mujeres y garantizar la seguridad de quienes denuncian;
 
-VIII. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
+VIII. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
-IX. Las demás previstas para el cumplimiento de la presente ley.
+*Fracción reformada DOF 14-06-2012*
+
+IX. Crear un registro público sistemático de los delitos cometidos en contra de mujeres, que incluya la clasificación de los hechos de los que tenga conocimiento, lugar de ocurrencia y lugar de hallazgo de los cuerpos, características sociodemográficas de las víctimas y del sujeto activo, especificando su tipología, relación entre el sujeto activo y pasivo, móviles, diligencias básicas a realizar, así como las dificultades para la práctica de diligencias y determinaciones; los índices de incidencia y reincidencia, consignación, sanción y reparación del daño. Este registro se integrará a la estadística criminal y victimal para definir políticas en materia de prevención del delito, procuración y administración de justicia;
+
+*Fracción reformada DOF 14-06-2012*
+
+X. Elaborar y aplicar protocolos especializados con perspectiva de género en la búsqueda inmediata de mujeres y niñas desaparecidas, para la investigación de los delitos de discriminación, feminicidio, trata de personas y contra la libertad y el normal desarrollo psicosexual;
+
+*Fracción adicionada DOF 14-06-2012*
+
+XI. Crear una base nacional de información genética que contenga la información personal disponible de mujeres y niñas desaparecidas a nivel nacional; la información genética y muestras celulares de los familiares de las personas desaparecidas que lo consientan; la información genética y muestras celulares provenientes de los cuerpos de cualquier mujer o niña no identificada.
+
+La información integrada en esta base deberá ser resguardada y únicamente podrá ser utilizada para la confrontación de información genética entre cuerpos no identificados y personas desaparecidas, y
+
+*Fracción adicionada DOF 14-06-2012*
+
+XII. Las demás previstas para el cumplimiento de la presente ley.
+
+*Fracción adicionada DOF 14-06-2012*
 
 #### Sección Octava · Del Instituto Nacional de las Mujeres
 
@@ -793,9 +867,31 @@ XIX. Proporcionar a las instancias encargadas de realizar estadísticas, la info
 
 XX. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de los objetivos de la presente ley, así como para establecer como agravantes los delitos contra la vida y la integridad cuando estos sean cometidos contra mujeres, por su condición de género;
 
-XXI. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
+XXI. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
-XXII. Las demás aplicables a la materia, que les conceda la ley u otros ordenamientos legales.
+*Fracción reformada DOF 14-06-2012*
+
+XXII. Especializar a las y los agentes del Ministerio Público, peritos, personal que atiende a víctimas a través de programas y cursos permanentes en:
+
+a) Derechos humanos y género;
+
+b) Perspectiva de género para la debida diligencia en la conducción de averiguaciones previas y procesos judiciales relacionados con discriminación, violencia y feminicidio;
+
+c) Incorporación de la perspectiva de género en los servicios periciales; eliminación de estereotipos sobre el rol social de las mujeres, entre otros.
+
+*Fracción reformada DOF 14-06-2012*
+
+XXIII. Crear un registro público sistemático de los delitos cometidos en contra de mujeres, que incluya la clasificación de los hechos de los que tenga conocimiento, lugar de ocurrencia y lugar de hallazgo de los cuerpos, características socio demográficas de las víctimas y del sujeto activo, especificando su tipología, relación entre el sujeto activo y pasivo, móviles, diligencias básicas a realizar, así como las dificultades para la práctica de diligencias y determinaciones; los índices de incidencia y reincidencia, consignación, sanción y reparación del daño. Este registro se integrará a la estadística criminal y victimal para definir políticas en materia de prevención del delito, procuración y administración de justicia;
+
+*Fracción adicionada DOF 14-06-2012*
+
+XXIV. Elaborar y aplicar protocolos especializados con perspectiva de género en la búsqueda inmediata de mujeres y niñas desaparecidas, para la investigación de los delitos de discriminación, feminicidio, trata de personas y contra la libertad y el normal desarrollo psicosexual, y
+
+*Fracción adicionada DOF 14-06-2012*
+
+XXV. Las demás aplicables a la materia, que les conceda la ley u otros ordenamientos legales.
+
+*Fracción adicionada DOF 14-06-2012*
 
 Las autoridades federales, harán las gestiones necesarias para propiciar que las autoridades locales reformen su legislación, para considerar como agravantes los delitos contra la vida y la integridad corporal cometidos contra mujeres.
 
@@ -1006,3 +1102,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de diciembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Balfre Vargas Cortez, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VII al artículo 36, recorriéndose las demás en su orden y un artículo 46 Bis, todos de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2012*
+
+**Artículo Único.-** Se adicionan una fracción VII al artículo 36, recorriéndose las demás en su orden y un artículo 46 Bis, todos de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El titular del Ejecutivo Federal, dentro de los 30 días siguientes a la entrada en vigor del presente Decreto, deberá llevar a cabo las reformas que sean necesarias al reglamento de la ley.
+
+México, D.F., a 28 de marzo de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Código Penal Federal, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley Orgánica de la Administración Pública Federal y de la Ley Orgánica de la Procuraduría General de la República.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2012*
+
+**Artículo Segundo.** Se reforman la fracción X del artículo 44, las fracciones I, VIII y IX del artículo 47 y las fracciones XXI y XXII del artículo 49; se adicionan el párrafo segundo al artículo 21, la fracción XI al artículo 44, pasando la actual XI a ser la XII del artículo 44, y las fracciones X, XI y XII al artículo 47, así como las fracciones XXIII a XXV al artículo 49 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las acciones que en su caso deba efectuar la Procuraduría General de la República se realizarán de conformidad a lo establecido por el artículo sexto transitorio de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y por el artículo 14 de la Ley Orgánica de la Procuraduría General de la República.
+
+México, D.F., a 30 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Herón Escobar García, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
