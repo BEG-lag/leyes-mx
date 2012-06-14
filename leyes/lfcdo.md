@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2011-11-15
+last_reform_dof: 2012-06-14
 articles: 46
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-archived: https://web.archive.org/web/20120511162717/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
-source_sha256: 8b6d058e6d6a842272038129ab19e758479d0e8d60aeba20e7a78a4118cf098a
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626041217/http://www.diputados.gob.mx/LeyesBiblio/doc/101.doc
+source_sha256: cd6999507572b6adbcc80b0fcc4a1c58b42e5f3f338ba62c3b4ea3ef444e9545
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-11-2011
+Última reforma publicada DOF 14-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,9 +65,9 @@ V. Corrupción de personas menores de dieciocho años de edad o de personas que 
 
 *Fracción reformada DOF 27-03-2007, 27-11-2007, 23-01-2009, 30-11-2010*
 
-VI. Trata de personas, previsto y sancionado en los artículos 5 y 6 de la Ley para Prevenir y Sancionar la Trata de Personas, y
+VI. Delitos en materia de trata de personas, previstos y sancionados en el Título Segundo de la Ley General para Combatir y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, excepto en el caso de los artículos 32, 33 y 34 y sus respectivas tentativas punibles.
 
-*Fracción adicionada DOF 27-11-2007. Fracción reformada DOF 30-11-2010*
+*Fracción adicionada DOF 27-11-2007. Fracción reformada DOF 30-11-2010, 14-06-2012*
 
 VII. Las conductas previstas en los artículos 9, 10, 11, 17 y 18 de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos.
 
@@ -602,3 +602,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de septiembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos; y abroga la Ley para Prevenir y Sancionar la Trata de Personas; y reforma diversas disposiciones de la Ley Federal contra la Delincuencia Organizada; del Código Federal de Procedimientos Penales; del Código Penal Federal; de la Ley Orgánica del Poder Judicial de la Federación; de la Ley de la Policía Federal y de la Ley General del Sistema Nacional de Seguridad Pública.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2012*
+
+**Artículo Segundo.** Se reforma el artículo 2o., fracción VI de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 27 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
