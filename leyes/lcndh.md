@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2011-12-14
-articles: 76
+last_reform_dof: 2012-06-15
+articles: 77
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-archived: https://web.archive.org/web/20120511150654/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-source_sha256: 1c3284fe7780e5b2b079691c2f859cfe0889e4df8211cac96580f9c8e6a6e9c8
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20121115142748/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
+source_sha256: 7e941dcef03937d61a7288522f97c1fa114f12adcb06410f05b1911d6fd3026b
+retrieved: 2012-11-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-12-2011
+Última reforma publicada DOF 15-06-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,7 +65,9 @@ Asimismo, corresponderá conocer a la Comisión Nacional de los Derechos Humanos
 
 #### Artículo 4o.
 
-Los procedimientos que se sigan ante la Comisión deberán ser breves y sencillos, y estarán sujetos sólo a las formalidades esenciales que requiera la documentación de los expedientes respectivos. Se seguirán además, de acuerdo con los principios de inmediatez, concentración y rapidez, y se procurará, en la medida de lo posible, el contacto directo con quejosos, denunciantes y autoridades, para evitar la dilación de las comunicaciones escritas.
+Para la defensa y promoción de los derechos humanos se observarán los principios de universalidad, interdependencia, indivisibilidad y progresividad. Los procedimientos de la Comisión deberán ser breves y sencillos, y estarán sujetos sólo a formalidades esenciales que requiera la documentación de los expedientes respectivos; seguirán además los principios de inmediatez, concentración y rapidez. Se procurará, en la medida de lo posible, el contacto directo con quejosos, denunciantes y autoridades, para evitar la dilación de las comunicaciones escritas.
+
+*Párrafo reformado DOF 15-06-2012*
 
 El personal de la Comisión Nacional deberá manejar de manera confidencial la información o documentación relativa a los asuntos de su competencia.
 
@@ -75,7 +77,9 @@ El personal de la Comisión Nacional deberá manejar de manera confidencial la i
 
 #### Artículo 5o.
 
-La Comisión Nacional se integrará con un Presidente, una Secretaría Ejecutiva, hasta 5 Visitadores Generales, así como el número de visitadores adjuntos y personal profesional, técnico y administrativo necesario para la realización de sus funciones.
+La Comisión Nacional se integrará con un Presidente, una Secretaría Ejecutiva, Visitadores Generales así como el número de visitadores adjuntos y personal profesional, técnico y administrativo necesario para la realización de sus funciones.
+
+*Párrafo reformado DOF 15-06-2012*
 
 La Comisión Nacional para el mejor desempeño de sus responsabilidades contará con un Consejo.
 
@@ -123,7 +127,13 @@ XIV Bis.- La observancia del seguimiento, evaluación y monitoreo, en materia de
 
 *Fracción adicionada DOF 26-01-2006*
 
-XV.- Las demás que le otorguen la presente ley y otros ordenamientos legales.
+XV. Investigar hechos que constituyan violaciones graves de derechos humanos, cuando así lo juzgue conveniente o lo pidiere el Ejecutivo Federal, alguna de las Cámaras del Congreso de la Unión, el Gobernador de un Estado, el Jefe de Gobierno del Distrito Federal o las legislaturas de las entidades federativas, y
+
+*Fracción adicionada DOF 15-06-2012*
+
+XVI. Las demás que le otorgue la presente Ley y otros ordenamientos legales.
+
+*Fracción reformada y recorrida DOF 15-06-2012*
 
 #### Artículo 7o.
 
@@ -133,7 +143,9 @@ I.- Actos y resoluciones de organismos y autoridades electorales;
 
 II.- Resoluciones de carácter jurisdiccional;
 
-III.- Conflictos de carácter laboral; y
+III.- Se deroga.
+
+*Fracción derogada DOF 15-06-2012*
 
 IV.- Consultas formuladas por autoridades, particulares u otras entidades, sobre la interpretación de las disposiciones constitucionales y legales.
 
@@ -223,9 +235,21 @@ VII. Aprobar y emitir las recomendaciones públicas y acuerdos que resulten de l
 
 VIII.- Formular las propuestas generales conducentes a una mejor protección de los derechos humanos en el país;
 
-IX.- Elaborar el anteproyecto de presupuesto de egresos de la Comisión y el respectivo informe sobre su ejercicio para presentarse al Consejo de la misma; y
+IX. Elaborar el anteproyecto de presupuesto de egresos de la Comisión y el respectivo informe sobre su ejercicio para presentarse al Consejo de la misma;
 
-X.- Las demás que le señalen la presente ley y otros ordenamientos.
+*Fracción reformada DOF 15-06-2012*
+
+X. Solicitar, en los términos del artículo 46 de esta Ley, a la Cámara de Senadores o en sus recesos, a la Comisión Permanente, o a las legislaturas de las entidades federativas, según corresponda se llame a comparecer a las autoridades o servidores públicos responsables, para explicar el motivo de su negativa a aceptar o cumplir las recomendaciones emitidas por la Comisión Nacional de los Derechos Humanos;
+
+*Fracción adicionada DOF 15-06-2012*
+
+XI. Promover las acciones de inconstitucionalidad, en contra de leyes de carácter federal, estatal y del Distrito Federal, así como de tratados internacionales celebrados por el Ejecutivo Federal y aprobados por el Senado de la República, que vulneren los derechos humanos reconocidos en la Constitución y en los tratados internacionales de los que México sea parte, y
+
+*Fracción adicionada DOF 15-06-2012*
+
+XII. Las demás que le señalen la presente Ley y otros ordenamientos.
+
+*Fracción reformada y recorrida DOF 15-06-2012*
 
 #### Artículo 16.
 
@@ -467,6 +491,26 @@ La recomendación será pública y no tendrá carácter imperativo para la autor
 
 En todo caso, una vez recibida, la autoridad o servidor público de que se trate informará, dentro de los quince días hábiles siguientes a su notificación, si acepta dicha Recomendación. Entregará, en su caso, en otros quince días adicionales, las pruebas correspondientes de que ha cumplido con la Recomendación. Dicho plazo podrá ser ampliado cuando la naturaleza de la Recomendación así lo amerite.
 
+Cuando las recomendaciones emitidas no sean aceptadas o cumplidas, se procederá conforme a lo siguiente:
+
+*Párrafo adicionado DOF 15-06-2012*
+
+a) La autoridad o servidor público de que se trate deberá fundar, motivar y hacer pública su negativa, y atender los llamados de la Cámara de Senadores o en sus recesos la Comisión Permanente, a comparecer ante dichos órganos legislativos, a efecto de que expliquen el motivo de su negativa.
+
+*Inciso adicionado DOF 15-06-2012*
+
+b) La Comisión Nacional determinará, previa consulta con los órganos legislativos referidos en el inciso anterior, en su caso, si la fundamentación y motivación presentadas por la autoridad o servidor público que se hubiese negado a aceptar o cumplir las recomendaciones emitidas, son suficientes, y hará saber dicha circunstancia por escrito a la propia autoridad o servidor público y, en su caso, a sus superiores jerárquicos, para los efectos del siguiente inciso.
+
+*Inciso adicionado DOF 15-06-2012*
+
+c) Las autoridades o servidores públicos, a quienes se les hubiese notificado la insuficiencia de la fundamentación y motivación de la negativa, informarán dentro de los quince días hábiles siguientes a la notificación del escrito referido en el inciso que antecede, si persisten o no en la posición de no aceptar o no cumplir la recomendación.
+
+*Inciso adicionado DOF 15-06-2012*
+
+d) Si persiste la negativa, la Comisión Nacional podrá denunciar ante el Ministerio Público o la autoridad administrativa que corresponda a los servidores públicos señalados en la recomendación como responsables.
+
+*Inciso adicionado DOF 15-06-2012*
+
 #### Artículo 47.
 
 En contra de las Recomendaciones, acuerdos o resoluciones definitivas de la Comisión Nacional, no procederá ningún recurso.
@@ -624,6 +668,12 @@ La Comisión Nacional podrá dar seguimiento a las actuaciones y diligencias que
 En caso de que algún servidor público en respuesta a un requerimiento de información formulado por la Comisión Nacional rindiera informes falsos o parcialmente verdaderos, se le sancionará en los términos que señala el artículo 214, fracción V, del Código Penal Federal.
 
 *Párrafo adicionado DOF 30-06-2006*
+
+#### Artículo 73 bis.
+
+La Comisión Nacional podrá denunciar ante el Ministerio Público o la autoridad administrativa que corresponda la reiteración de las conductas cometidas por una misma autoridad o servidor público, que hayan sido materia de una recomendación previa que no hubiese sido aceptada o cumplida.
+
+*Artículo adicionado DOF 15-06-2012*
 
 ## TITULO V · DEL REGIMEN LABORAL
 
@@ -792,3 +842,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 8 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de la Comisión Nacional de los Derechos Humanos y se adiciona el artículo 8 de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2012*
+
+**ARTÍCULO PRIMERO.-** Se reforman el párrafo primero del artículo 4o, y el párrafo primero del artículo 5o; se adiciona la fracción XV del artículo 6o; y se deroga la fracción III del artículo 7o; se adicionan las fracciones X y XI recorriéndose la siguiente fracción del artículo 15; y se adiciona un tercer párrafo con cuatro incisos al artículo 46, y un artículo 73 bis a la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 27 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
