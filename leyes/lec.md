@@ -3,21 +3,22 @@ title: Ley de Energía para el Campo
 abbreviation: LEC
 slug: lec
 published_dof: 2002-12-30
-last_reform_dof: null
+last_reform_dof: 2012-12-28
 articles: 14
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/246.doc
-archived: https://web.archive.org/web/20110815145440/http://www.diputados.gob.mx:80/LeyesBiblio/doc/246.doc
-source_sha256: 63308c097b205120aec501af058e3a6af4a1f945aa3d4a1d53982fa4220c9ea4
-retrieved: 2011-08-15
+source_sha256: 172b099a09d400d1b309dfffcf2c7ee441cea8bf015a047adf00ea0c79d31c0c
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lec.htm
 history_since: 2002-12-30
 ---
 
 # LEY DE ENERGÍA PARA EL CAMPO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 2002
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de 2002
+Última reforma publicada DOF 28-12-2012
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -109,6 +110,10 @@ Las cuotas energéticas serán establecidas por la Secretaría de Agricultura, G
 
 El Reglamento de la presente Ley, deberá establecer los mecanismos de supervisión y verificación de la cuota energética en cuanto su aplicación y asignación.
 
+La asignación de la cuota energética será pública, para lo cual al inicio de cada ciclo productivo se publicará en Internet el listado de los beneficiarios de la misma, así como el de las solicitudes desechadas y estará a disposición de los usuarios en las delegaciones y subdelegaciones de la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+
+*Párrafo adicionado DOF 28-12-2012*
+
 ## CAPÍTULO TERCERO · DE LOS REQUISITOS Y OBLIGACIONES DE LOS BENEFICIARIOS
 
 ### Artículo 10.
@@ -150,3 +155,21 @@ En caso de reincidencia, la sanción consistirá en la pérdida definitiva de la
 México, D.F., a 12 de diciembre de 2002.- Dip. Beatriz Elena Paredes Rangel, Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Adrián Rivera Pérez, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiséis días del mes de diciembre de dos mil dos.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 9o. de la Ley de Energía para el Campo.
+
+*Publicada en el Diario Oficial de la Federación el 28 de diciembre de 2012*
+
+**Artículo Único.** Se adiciona un segundo párrafo al artículo 9o. de la Ley de Energía para el Campo, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 06 de diciembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Vicepresidente en funciones de Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de diciembre de dos mil doce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
