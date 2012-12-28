@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2012-06-14
+last_reform_dof: 2012-12-28
 articles: 713
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-archived: https://web.archive.org/web/20121115143134/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-source_sha256: 97f08c006dca669f48cc8622dbb945274723d86b28fefd08e47ed06e3a14f52a
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626051800/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
+source_sha256: a3354d1bd387ba5e4c09f1d17a2e9acda66a86ab36e6a4be2fdf03afd4af8934
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -21,13 +21,9 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 09-04-2012
 
-Aclaración a cantidades por Resolución Miscelánea Fiscal DOF 14-06-2012
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 28-12-2012
 
-> Notas:
-> De vigencia:
-> La adición del artículo 244-E, publicada mediante decreto en el Diario Oficial de la Federación el 27 de noviembre de 2009, entrará en vigor el 1 de enero de 2012 y el 1 de enero de 2013, conforme a lo dispuesto por el artículo primero transitorio del citado decreto.
-> Las reformas a los artículos 8o., 9o., 10, 11, 13, 16 y 18-A primer y segundo párrafos, así como la derogación de los artículos 14 y 17, publicadas en el Diario Oficial de la Federación el 12 de diciembre de 2011, entrarán en vigor “una vez que inicie la vigencia del Reglamento de la Ley de Migración”.
-> Sobre las cantidades: Todas las cantidades de esta Ley, correspondientes al año 2012, han sido actualizadas con base en la “cuota sin ajuste” del Anexo 19 de la Resolución Miscelánea Fiscal para 2012, publicado en el Diario Oficial de la Federación el 29 de diciembre de 2011.
+> Nota sobre las Cantidades de la Ley: Todas las cantidades de esta Ley, correspondientes al año 2013, han sido actualizadas con base en la “cuota sin ajuste” del “Anexo 19 de la Resolución Miscelánea Fiscal para 2013”, publicado en el Diario Oficial de la Federación el 28 de diciembre de 2012.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -4408,7 +4404,7 @@ i) De más de 500 y hasta 1,000 toneladas \$7,872.07
 
 j) De más de 1,000 y hasta 2,000 toneladas \$9,303.39
 
-k) De más de 2,000 toneladas brutas de arqueo, por las primeras 2,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$2.32
+k) De más de 2,000 toneladas brutas de arqueo, por las primeras 2,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$2.3243
 
 Si se efectúa a la embarcación un segundo o subsecuente reconocimiento, se pagará lo que resulte de aplicar el factor de 0.15 a la cuota correspondiente.
 
@@ -5884,17 +5880,17 @@ II.- Por la verificación en campo de levantamiento topográfico presentado por 
 | límites |  |  |  |
 | inferior | Superior | Cuota fija | Cuota adicional por m2 excedente del límite inferior |
 | 0.01 | 500.00 | \$1,356.98 | \$0.0000 |
-| 500.01 | 1,000.00 | \$1,356.98 | \$3.3895 |
-| 1,000.01 | 2,500.00 | \$3,257.49 | \$2.5310 |
-| 2,500.01 | 5,000.00 | \$7,515.18 | \$1.3702 |
-| 5,000.01 | 10,000.00 | \$11,358.27 | \$0.8729 |
-| 10,000.01 | 15,000.00 | \$16,256.04 | \$0.6711 |
-| 15,000.01 | 20,000.00 | \$20,024.35 | \$0.5852 |
-| 20,000.01 | 25,000.00 | \$23,308.86 | \$0.5062 |
-| 25,000.01 | 50,000.00 | \$26,151.33 | \$0.4202 |
-| 50,000.01 | 100,000.00 | \$37,960.36 | \$0.2323 |
-| 100,000.01 | 150,000.00 | \$51,047.45 | \$0.1758 |
-| 150,000.01 | En adelante | \$60,946.82 | \$0.1175 |
+| 500.01 | 1,000.00 | \$1,356.98 | \$3.8000 |
+| 1,000.01 | 2,500.00 | \$3,257.49 | \$2.8375 |
+| 2,500.01 | 5,000.00 | \$7,515.18 | \$1.5361 |
+| 5,000.01 | 10,000.00 | \$11,358.27 | \$0.9786 |
+| 10,000.01 | 15,000.00 | \$16,256.04 | \$0.7524 |
+| 15,000.01 | 20,000.00 | \$20,024.35 | \$0.6561 |
+| 20,000.01 | 25,000.00 | \$23,308.86 | \$0.5675 |
+| 25,000.01 | 50,000.00 | \$26,151.33 | \$0.4711 |
+| 50,000.01 | 100,000.00 | \$37,960.36 | \$0.2604 |
+| 100,000.01 | 150,000.00 | \$51,047.45 | \$0.1971 |
+| 150,000.01 | En adelante | \$60,946.82 | \$0.1317 |
 
 A partir del límite inferior, a los m2 adicionales se les aplicará el factor correspondiente hasta llegar al límite inferior del siguiente rango.
 
@@ -15419,3 +15415,19 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2012
 Atentamente
 
 México, D.F., a 15 de mayo de 2012.- El Jefe del Servicio de Administración Tributaria, Alfredo Gutiérrez Ortiz Mena.- Rúbrica.
+
+### ANEXO 19 de la Resolución Miscelánea Fiscal para 2013.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2012*
+
+ANEXO 19 de la Resolución Miscelánea Fiscal para 2013
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2013
+
+……….
+
+Atentamente.
+
+México, D. F., a 17 de diciembre de 2012.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria y del Administrador General de Grandes Contribuyentes, con fundamento en los artículos 2, apartado B, fracción V y 8, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, publicado en el Diario Oficial de la Federación el 22 de octubre de 2007, en vigor a partir del 23 de diciembre del mismo año, reformado mediante Decretos publicados en el mismo órgano informativo el 29 de abril de 2010 y 13 de julio de 2012, firma el Administrador General Jurídico, Jesús Rojas Ibáñez.- Rúbrica.
