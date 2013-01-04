@@ -3,23 +3,23 @@ title: Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro
 abbreviation: LRASCAP
 slug: lrascap
 published_dof: 2009-08-13
-last_reform_dof: 2009-08-21
+last_reform_dof: 2013-01-04
 articles: 132
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc
-archived: https://web.archive.org/web/20110815150720/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRASCAP.doc
-source_sha256: d73469cf065d28dc5576dd5f0fc603abedc25aebe5d6c43709932d0b126eb557
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130626033550/http://www.diputados.gob.mx/LeyesBiblio/doc/LRASCAP.doc
+source_sha256: 163a70676c36fe9eb44e88681764e5fc6db2bf507d72f3761f7598fc2d21d65f
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrascap.htm
 history_since: 2009-08-21
 ---
 
 # LEY PARA REGULAR LAS ACTIVIDADES DE LAS SOCIEDADES COOPERATIVAS DE AHORRO Y PRÉSTAMO
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 13 de agosto de 2009
 
-Fe de erratas DOF 21-08-2009
+TEXTO VIGENTE
+
+Última reforma publicada DOF 04-01-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -185,7 +185,9 @@ La Comisión resolverá las solicitudes de autorización que se acompañen del d
 
 El Comité de Supervisión Auxiliar, contará con un plazo de 90 días naturales para elaborar su dictamen y la Comisión contará con un plazo de 120 días naturales para emitir resolución respecto de las solicitudes de autorización que le hayan sido presentadas. Dichos plazos comenzarán a contar, respectivamente, a partir de la fecha en que sean presentadas las solicitudes al Comité de Supervisión Auxiliar, y recibidas estas por la Comisión con toda la información y documentación a que se refiere el Artículo 11 de la presente Ley.
 
-En caso de que la Sociedad reciba un dictamen desfavorable del Comité de Supervisión Auxiliar, por no cumplir con los requisitos señalados en la presente Ley, podrá solicitar la revisión del dictamen en un plazo de 90 días naturales a partir de la fecha en que dicho dictamen haya sido notificado ante el propio Comité de Supervisión Auxiliar, quien podrá ratificarlo o modificarlo. De ratificarse el dictamen desfavorable, la Sociedad podrá solicitar la revisión de su solicitud ante la Comisión quien deberá resolver sobre la misma dentro de los siguientes 120 días naturales. Las sociedades contarán con un plazo de 15 días hábiles a partir de la fecha en que se les notifique la ratificación del dictamen desfavorable, para presentar directamente a la Comisión dicha solicitud de revisión. En el caso de que la Comisión resuelva en sentido negativo la solicitud de revisión presentada directamente por una Sociedad que hubiera obtenido un dictamen desfavorable, la Comisión deberá comunicar su resolución a la Sociedad, dentro del periodo mencionado, ante la autoridad judicial competente.
+En caso de que la Sociedad reciba un dictamen desfavorable del Comité de Supervisión Auxiliar, por no cumplir con los requisitos señalados en la presente Ley, podrá solicitar la revisión del dictamen en un plazo de 90 días naturales a partir de la fecha en que dicho dictamen haya sido notificado ante el propio Comité de Supervisión Auxiliar, quien podrá ratificarlo o modificarlo dentro de los siguientes 60 días naturales. De ratificarse el dictamen desfavorable, la Sociedad podrá solicitar la revisión de su solicitud ante la Comisión quien deberá resolver sobre la misma dentro de los siguientes 120 días naturales. Las sociedades contarán con un plazo de 15 días hábiles a partir de la fecha en que se les notifique la ratificación del dictamen desfavorable, para presentar directamente a la Comisión dicha solicitud de revisión. En el caso de que la Comisión resuelva en sentido negativo la solicitud de revisión presentada directamente por una Sociedad que hubiera obtenido un dictamen desfavorable, la Comisión deberá comunicar su resolución a la Sociedad, dentro del periodo mencionado.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Se entenderá que la Comisión resuelve en sentido negativo la solicitud de autorización, si no comunica lo contrario a la Sociedad, así como al Comité de Supervisión Auxiliar, dentro de los periodos mencionados en los dos párrafos anteriores. A petición del interesado, se deberá expedir constancia de tal circunstancia, dentro de los 2 días hábiles siguientes a la presentación de la solicitud de la expedición constancia respectiva ante la autoridad competente que deba resolver, conforme al Reglamento Interior de la propia Comisión. De no expedirse la constancia mencionada dentro del plazo citado, se fincará en su caso, la responsabilidad que resulte aplicable.
 
@@ -1973,7 +1975,9 @@ IV. Se hubiere efectuado por correo ordinario, telegrama, fax, medio electrónic
 
 TRANSITORIOS DEL ARTÍCULO PRIMERO
 
-PRIMERO.- Las Sociedades Cooperativas de cualquier tipo que a la fecha de entrada en vigor de este Decreto realicen operaciones que impliquen la captación de recursos de sus Socios para su colocación entre estos, deberán registrarse ante el Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo en un plazo de 180 días naturales contado a partir de la entrada en vigor del presente Decreto.
+PRIMERO.- Las Sociedades Cooperativas de cualquier tipo que a la fecha de entrada en vigor de este Decreto realicen operaciones que impliquen la captación de recursos de sus Socios para su colocación entre éstos, deberán registrarse ante el Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo a más tardar el 31 de enero de 2014.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Tratándose de las Sociedades Cooperativas de Ahorro y Préstamo que hubieren sido autorizadas para organizarse y funcionar como tales por la Comisión Nacional Bancaria y de Valores en términos de la Ley de Ahorro y Crédito Popular, la propia Comisión deberán efectuar ante el Comité de Supervisión Auxiliar a que se refiere la propia Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, el registro señalado en el párrafo anterior, sin que para ello se requiera de la solicitud de la Sociedad Cooperativa de ahorro.
 
@@ -1981,15 +1985,21 @@ SEGUNDO.- Las Sociedades Cooperativas de Ahorro y Préstamo que hubieren sido au
 
 Dichas Sociedades Cooperativas de Ahorro y Préstamo deberán modificar sus bases constitutivas conforme a lo previsto por el presente Decreto, en Asamblea General extraordinaria de Socios que se lleve a cabo dentro de los trescientos sesenta días naturales siguientes a la fecha de publicación de este Decreto.
 
-TERCERO.- Las Sociedades Cooperativas de cualquier tipo, distintas a la señaladas por el Artículo Segundo Transitorio anterior, cuyo monto total de activos rebase el equivalente en moneda nacional a 2’500,000 UDIS que a la fecha de entrada en vigor de este Decreto realicen operaciones que impliquen la captación de recursos de sus Socios para su colocación entre éstos y no hubiesen presentado una solicitud de autorización ante la Comisión Nacional Bancaria y de Valores, tendrán hasta el 31 de diciembre de 2012 para constituirse como Sociedades Cooperativas de Ahorro y Préstamo conforme a la Ley General de Sociedades Cooperativas y solicitar la autorización de la Comisión Nacional Bancaria y de Valores para continuar realizando operaciones de ahorro y préstamo, siempre y cuando se ajusten a lo siguiente:
+TERCERO.- Las Sociedades Cooperativas de cualquier tipo, distintas a las señaladas por el Artículo Segundo Transitorio anterior, cuyo monto total de activos rebase el equivalente en moneda nacional a 2'500,000 UDIS que a la fecha de entrada en vigor de este Decreto realicen operaciones que impliquen la captación de recursos de sus Socios para su colocación entre éstos y no hubiesen presentado una solicitud de autorización ante la Comisión Nacional Bancaria y de Valores, tendrán hasta el 31 de marzo de 2014 para constituirse como Sociedades Cooperativas de Ahorro y Préstamo conforme a la Ley General de Sociedades Cooperativas y solicitar la autorización de la Comisión Nacional Bancaria y de Valores para continuar realizando operaciones de ahorro y préstamo, siempre y cuando se ajusten a lo siguiente:
 
-I. La Asamblea General de Socios de la Sociedad de que se trate, en un plazo de 180 días naturales contado a partir de la entrada en vigor del presente Decreto, acuerde llevar a cabo los actos necesarios para constituirse como Sociedad Cooperativa de Ahorro y Préstamo conforme a la Ley General de Sociedades Cooperativas y obtener la autorización de la Comisión Nacional Bancaria y de Valores para continuar realizando operaciones de ahorro y préstamo y sujetarse a los términos y condiciones previstos en este Artículo. Dicho acuerdo de la asamblea deberá incluir su consentimiento para que la Sociedad sea evaluada y clasificada, manifestando además que conoce y está de acuerdo con el contenido de la metodología y criterios que se utilicen para efectos de dicha evaluación y clasificación, así como la conformidad de la asamblea respectiva para que la Sociedad asuma las obligaciones que se originen de los programas, en términos de lo dispuesto por las fracciones II y III del presente Artículo.
+*Párrafo reformado DOF 04-01-2013*
+
+I. La Asamblea General de Socios de la Sociedad de que se trate, a más tardar el 31 de enero de 2014, acuerde llevar a cabo los actos necesarios para constituirse como Sociedad Cooperativa de Ahorro y Préstamo conforme a la Ley General de Sociedades Cooperativas y obtener la autorización de la Comisión Nacional Bancaria y de Valores para continuar realizando operaciones de ahorro y préstamo y sujetarse a los términos y condiciones previstos en este Artículo. Dicho acuerdo de la asamblea deberá incluir su consentimiento para que la Sociedad sea evaluada y clasificada, manifestando además que conoce y está de acuerdo con el contenido de la metodología y criterios que se utilicen para efectos de dicha evaluación y clasificación, así como la conformidad de la asamblea respectiva para que la Sociedad asuma las obligaciones que se originen de los programas, en términos de lo dispuesto por las fracciones II y III del presente Artículo.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Los órganos de administración de las sociedades deberán adoptar los acuerdos mencionados en el párrafo anterior.
 
 Las Sociedades Cooperativas que acrediten al Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo haber dado cumplimiento a lo dispuesto por los Artículos Cuarto Transitorio del "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular" publicado en el Diario Oficial de la Federación el 27 de mayo de 2005 y Segundo a Séptimo Transitorios del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Ahorro y Crédito Popular y de la Ley que Crea el Fideicomiso que Administrará el Fondo para el Fortalecimiento de Sociedades y Cooperativas de Ahorro y Préstamo y de Apoyo a sus Ahorradores" publicado en el Diario Oficial de la Federación el 31 de agosto de 2007, en la Asamblea General de Socios inmediata siguiente a la fecha de publicación de este Decreto, deberán acordar lo señalado por el primer párrafo de la presente fracción.
 
-II. Se sometan a una evaluación por parte del Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo en un plazo de 270 días naturales contado a partir de la entrada en vigor del presente Decreto, con base en la metodología y criterios establecidos por el Comité Técnico a que se refiere la propia Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, a fin de que este efectúe un diagnóstico puntual de la situación financiera, mecanismos de control interno y sistemas de información de las Sociedades Cooperativas, así como para que clasifique a dichas Sociedades Cooperativas en función al cumplimiento de los requisitos mínimos para solicitar la autorización de la Comisión Nacional Bancaria y de Valores para realizar operaciones de ahorro y préstamo en términos de Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo.
+II. Se sometan a una evaluación por parte del Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, a más tardar el 31 de enero de 2014, con base en la metodología y criterios establecidos por el Comité Técnico a que se refiere la propia Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, a fin de que éste efectúe un diagnóstico puntual de la situación financiera, mecanismos de control interno y sistemas de información de las Sociedades Cooperativas, así como para que clasifique a dichas Sociedades Cooperativas en función al cumplimiento de los requisitos mínimos para solicitar la autorización de la Comisión Nacional Bancaria y de Valores para realizar operaciones de ahorro y préstamo en términos de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Las evaluaciones, diagnósticos y clasificaciones a que se refiere el párrafo anterior, las deberá realizar el Comité de Supervisión Auxiliar con la opinión de un consultor, auditor externo, o bien, del área de asistencia técnica de una Federación constituida al amparo de la Ley General de Sociedades Cooperativas, que reúnan los requisitos que al efecto establezca el Comité Técnico a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo. La Comisión Nacional Bancaria y de Valores podrá ordenar modificaciones a la metodología y criterios establecidos por el citado Comité Técnico, así como objetar la contratación de las personas señaladas cuando incurran en algún conflicto de interés o no se apeguen a la metodología y criterios establecidos.
 
@@ -2007,11 +2017,15 @@ El Comité Técnico a que se refiere la Ley para Regular las Actividades de las 
 
 Las Sociedades Cooperativas que, a la entrada en vigor del presente Decreto ya hubiesen sido evaluadas en términos de lo dispuesto por los Artículos Cuarto Transitorio del “Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular” publicado en el Diario Oficial de la Federación el 27 de mayo de 2005 y Tercero Transitorio del “Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Ahorro y Crédito Popular y de la Ley que Crea el Fideicomiso que Administrará el Fondo para el Fortalecimiento de Sociedades y Cooperativas de Ahorro y Préstamo y de Apoyo a sus Ahorradores” publicado en el Diario Oficial de la Federación el 31 de agosto de 2007, conservarán dicha clasificación, por lo que quedarán exceptuadas del cumplimiento de lo dispuesto por la presente fracción. No obstante lo anterior, las Sociedades Cooperativas que en términos de lo previsto en los Artículos Cuarto y Tercero Transitorios de los Decretos anteriormente señalados, fueron clasificadas en la categoría D, podrán sujetarse al régimen previsto en este Decreto, siempre y cuando acrediten que efectivamente hubiesen suspendido las operaciones que implican captación de recursos y aquellas que contravengan las Leyes aplicables, así como que cumplen con los requisitos de solvencia y viabilidad financiera conforme a la metodología y criterios a que se refiere la presente fracción.
 
-III. Sujetarse a programas de trabajo con el Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo. Dichos programas deberán desarrollarse por el referido Comité de Supervisión Auxiliar con la opinión de un consultor, auditor externo, o bien, del área de asistencia técnica de una Federación constituida al amparo de la Ley General de Sociedades Cooperativas, que reúnan los requisitos que al efecto establezca el Comité Técnico a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, y deberán considerar el resultado de las evaluaciones a que se refiere la fracción I.
+III. Sujetarse a programas de trabajo con el Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo. Dichos programas deberán desarrollarse por el referido Comité de Supervisión Auxiliar con la opinión de un consultor, auditor externo, o bien, del área de asistencia técnica de una Federación constituida al amparo de la Ley General de Sociedades Cooperativas, que reúnan los requisitos que al efecto establezca el Comité Técnico a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, y deberán considerar el resultado de las evaluaciones a que se refiere la fracción II.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Las Sociedades Cooperativas que se hubiesen sujetado a un programa de asesoría, capacitación y seguimiento en términos de lo dispuesto por los Artículos Cuarto Transitorio del "Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Ahorro y Crédito Popular" publicado en el Diario Oficial de la Federación el 27 de mayo de 2005 y Tercero Transitorio del "Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Ahorro y Crédito Popular y de la Ley que Crea el Fideicomiso que Administrará el Fondo para el Fortalecimiento de Sociedades y Cooperativas de Ahorro y Préstamo y de Apoyo a sus Ahorradores" publicado en el Diario Oficial de la Federación el 31 de agosto de 2007, continuarán dando cumplimiento al referido programa, por lo que quedarán exceptuadas de celebrar un nuevo programa con el Comité de Supervisión Auxiliar a que se refiere la propia Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo.
 
-El Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo con la opinión de los consultores, auditores o del área de asistencia técnica de que se trate, deberá evaluar de manera semestral el cumplimiento de los programas señalados en los 2 párrafos anteriores, pudiendo emitir recomendaciones o efectuar modificaciones a aquellos que contribuyan a que las Sociedades Cooperativas evaluadas obtengan su autorización en los tiempos previstos en la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, así como modificar la clasificación originalmente asignada, como consecuencia de la evaluación periódica antes citada.
+El Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo con la opinión de los consultores, auditores o del área de asistencia técnica de que se trate, deberá evaluar de manera periódica el cumplimiento de los programas señalados en los 2 párrafos anteriores, pudiendo emitir recomendaciones o efectuar modificaciones a aquellos que contribuyan a que las Sociedades Cooperativas evaluadas obtengan su autorización en los tiempos previstos en la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, así como modificar la clasificación originalmente asignada, como consecuencia de la evaluación periódica antes citada.
+
+*Párrafo reformado DOF 04-01-2013*
 
 En el evento de que el señalado Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo detecte algún posible incumplimiento a las obligaciones consignadas en los programas mencionados en el párrafo anterior, deberá notificar este hecho a la Sociedad de que se trate, a fin de que esta en un plazo de 60 días hábiles contados a partir de la fecha en que surta efectos la notificación, subsane las observaciones respectivas a satisfacción del citado Comité de Supervisión Auxiliar con la opinión de los consultores, auditores o del área de asistencia técnica de que se trate. En caso de que la Sociedad Cooperativa correspondiente no subsane las observaciones formuladas, el propio comité de supervisión auxiliar, considerando la gravedad de los incumplimientos detectados, podrá modificar la clasificación asignada en las categorías C o D señaladas en la fracción II anterior.
 
@@ -2027,13 +2041,17 @@ d) Recibir créditos de entidades financieras nacionales o extranjeras, organism
 
 e) Efectuar la distribución y pago de productos, servicios y programas gubernamentales.
 
-Adicionalmente, las Sociedades Cooperativas a que se refiere el presente Artículo transitorio, no podrán abrir nuevas sucursales ni incrementar sus activos crediticios en un porcentaje superior al 20 por ciento anual.
+Adicionalmente, las Sociedades Cooperativas a que se refiere la presente fracción, no podrán abrir nuevas sucursales ni incrementar sus activos crediticios en un porcentaje superior al 20 por ciento anual.
+
+*Párrafo reformado DOF 04-01-2013*
 
 El Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, con anterioridad a que notifique a alguna Sociedad la clasificación D señalada en el inciso d) de la fracción II anterior, con motivo de los procesos de clasificación previstos en las fracciones II y III anteriores, deberá dar a aviso a las Sociedades Cooperativas respecto de cualquier situación que las pudiera ubicar en la clasificación a que se refiere la citada categoría D, a fin de que la Sociedad de que se trate, en un plazo de 60 días hábiles contados a partir de la fecha en que surta efectos la notificación del citado aviso, subsane las observaciones respectivas a satisfacción del propio comité de supervisión auxiliar.
 
 Una vez transcurrido el plazo de 60 días hábiles antes señalado, y notificada la clasificación D señalada en el inciso d) de la fracción II anterior por el Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, las sociedades que en términos de lo previsto en este Artículo hubiesen sido clasificadas en la categoría D referida en el inciso d) de la fracción II anterior, deberán abstenerse de realizar operaciones que impliquen captación de recursos.
 
-El Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo publicará semestralmente, durante los meses de enero y julio, en el Diario Oficial de la Federación y en su página electrónica en la red mundial “Internet”, un listado en el que se mencionen las sociedades que cumplan con los requisitos señalados en este precepto y, a partir de marzo de 2010, el resultado de las evaluaciones periódicas a que se refiere la fracción III anterior.
+El Comité de Supervisión Auxiliar a que se refiere la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo publicará dentro de cada semestre en el Diario Oficial de la Federación y en su página electrónica en la red mundial "Internet", un listado en el que se mencionen las sociedades que cumplan con los requisitos señalados en este precepto y, a partir de marzo de 2010, el resultado de las evaluaciones periódicas a que se refiere la fracción III anterior.
+
+*Párrafo reformado DOF 04-01-2013*
 
 Asimismo, el citado Comité de Supervisión Auxiliar podrá revelar a través de los medios que considere convenientes, la información financiera de las Sociedades Cooperativas a que se refiere el presente Artículo transitorio.
 
@@ -2176,3 +2194,23 @@ En la Tercera Sección, página 40, artículo 101, segundo renglón, dice:
 Debe decir:
 
 … corresponda al infractor en los supuestos señalados en las fracciones I y II del Artículo 95 de esta Ley, o bien, …
+
+### DECRETO por el que se reforma la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, y se reforman los artículos PRIMERO; y TERCERO de los artículos TRANSITORIOS DEL ARTICULO PRIMERO, del "Decreto por el que se expide la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Sociedades Cooperativas, de la Ley de Ahorro y Crédito Popular, de la Ley de la Comisión Nacional Bancaria y de Valores y de la Ley de Instituciones de Crédito", publicado en el Diario Oficial de la Federación, el 13 de agosto de 2009.
+
+*Publicado en el Diario Oficial de la Federación el 4 de enero de 2013*
+
+**ARTÍCULO PRIMERO.-** Se reforma el quinto párrafo del Artículo 10 de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEGUNDO.-** Se reforman los Artículos PRIMERO primer párrafo; y TERCERO primer párrafo; fracciones I primer párrafo; II primer párrafo; III, primer y tercer párrafos y IV segundo y quinto párrafos, de los artículos TRANSITORIOS DEL ARTÍCULO PRIMERO del "Decreto por el que se expide la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo y se reforman, adicionan y derogan diversas disposiciones de la Ley General de Sociedades Cooperativas, de la Ley de Ahorro y Crédito Popular, de la Ley de la Comisión Nacional Bancaria y de Valores y de la Ley de Instituciones de Crédito", publicado en el Diario Oficial de la Federación el 13 de agosto de 2009, para quedar como sigue:
+
+………..
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de diciembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de diciembre de dos mil doce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
