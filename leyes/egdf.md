@@ -3,12 +3,12 @@ title: Estatuto de Gobierno del Distrito Federal
 abbreviation: EGDF
 slug: egdf
 published_dof: 1994-07-26
-last_reform_dof: 2011-01-28
+last_reform_dof: 2013-01-07
 articles: 145
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
-archived: https://web.archive.org/web/20110911065839/http://www.diputados.gob.mx:80/LeyesBiblio/doc/10.doc
-source_sha256: f977d105556af8e4d95342c7b3086d6141b175cfef97cc182de5c50e8dcddcac
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626045806/http://www.diputados.gob.mx/LeyesBiblio/doc/10.doc
+source_sha256: 0bd785a46422ccf48b809dd28237aabd8db31b58b01101cb4751eb52f45a0224
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm
 history_since: 1999-10-14
 ---
@@ -19,7 +19,7 @@ Nuevo Estatuto publicado en el Diario Oficial de la Federación el 26 de julio d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-01-2011
+Última reforma publicada DOF 07-01-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -721,9 +721,9 @@ I. A los diputados de la Asamblea Legislativa del Distrito Federal;
 
 *Fracción reformada DOF 04-12-1997*
 
-II. Derogada;
+II. Al Tribunal Superior de Justicia del Distrito Federal, en todo lo relacionado con la organización y funcionamiento de la administración de justicia;
 
-*Fracción derogada DOF 04-12-1997*
+*Fracción derogada DOF 04-12-1997. Adicionada DOF 07-01-2013*
 
 III. Al Jefe de Gobierno del Distrito Federal.
 
@@ -2290,3 +2290,21 @@ El Presidente, Ministro Guillermo I. Ortiz Mayagoitia.- Rúbrica.- El Ponente, M
 México, D.F., a 14 de diciembre de 2010.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 46 del Estatuto de Gobierno del Distrito Federal.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2013*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 46 del Estatuto de Gobierno del Distrito Federal, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Posterior a la aprobación de la presente reforma y a la entrada en vigor del Decreto, la Asamblea Legislativa del Distrito Federal deberá promover las reformas conducentes a la Ley Orgánica y al Reglamento para el Gobierno Interior de la Asamblea Legislativa del Distrito Federal, dentro de los 90 días posteriores, a efecto de realizar las modificaciones correspondientes.
+
+México, D. F., a 28 de noviembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jesús Murillo Karam, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ángel Cedillo Hernández, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
