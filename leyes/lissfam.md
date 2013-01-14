@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2012-06-05
+last_reform_dof: 2013-01-14
 articles: 230
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-archived: https://web.archive.org/web/20121115140614/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-source_sha256: fc1ca19e2be4af4b9037845b66ed6a8a9b2569ff8a61094e3051bc2cc158208c
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626040159/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
+source_sha256: 3db3924dab27c11854014ab2aae642f77ccd042a06f4109cfd746caed3b90c2e
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-06-2012
+Última reforma publicada DOF 14-01-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1131,7 +1131,9 @@ III. Por haber permanecido prófugos de la justicia militar, o bien por efectos 
 
 La suma asegurada se calculará conforme a las reglas siguientes:
 
-Su cuantía será equivalente a lo que resulte de multiplicar el haber y sobrehaber mensual mínimo vigente para las Fuerzas Armadas a que tengan derecho los militares conforme a la última jerarquía en que hayan aportado la prima por el factor que corresponda, según los años de servicios efectivos prestados al momento de producirse la baja del activo y alta en situación de retiro, de acuerdo con la tabla siguiente:
+Su cuantía será equivalente a lo que resulte de la suma del haber y sobrehaber mensual mínimo vigente para las Fuerzas Armadas a que tengan derecho los militares conforme a la última jerarquía en que hayan aportado la prima, multiplicado por el factor que corresponda, según los años de servicios efectivos prestados al momento de producirse la baja del activo y alta en situación de retiro, de acuerdo con la tabla siguiente:
+
+*Párrafo reformado DOF 14-01-2013*
 
 Años de Servicios Factor (meses)
 
@@ -3032,3 +3034,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 24 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 89 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 14 de enero de 2013*
+
+**ÚNICO.-** SE REFORMA EL PRIMER PÁRRAFO DEL ARTÍCULO 89 DE LA LEY DEL INSTITUTO DE SEGURIDAD SOCIAL PARA LAS FUERZAS ARMADAS MEXICANAS, PARA QUEDAR COMO SIGUE:
+
+……….
+
+**TRANSITORIOS**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gomez Pozos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
