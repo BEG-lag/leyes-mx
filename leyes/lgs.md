@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2012-06-07
-articles: 631
+last_reform_dof: 2013-01-25
+articles: 632
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20121115132733/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: c4679d1e9a6fbcd48cd2598b6952cea9f9458e8b8f410924d3bc50f9231777e3
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130303040638/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: dec27d1a6527ce9b1c8e7f7ea337d4b3c1b7a89d054073c2afeb13461cc1a98c
+retrieved: 2013-03-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 07-06-2012
+Última reforma publicada DOF 25-01-2013
 
 > Nota de vigencia: La adición de un artículo 28 Bis, publicada en el Diario Oficial de la Federación el 5 de marzo de 2012, entrará en vigor el 5 de marzo de 2013.
 
@@ -47,7 +47,7 @@ La presente ley reglamenta el derecho a la protección de la salud que tiene tod
 
 El derecho a la protección de la salud, tiene las siguientes finalidades:
 
-I. El bienestar físico y mental del hombre, para contribuir al ejercicio pleno de sus capacidades;
+I. El bienestar físico y mental de la persona, para contribuir al ejercicio pleno de sus capacidades;
 
 II. La prolongación y mejoramiento de la calidad de la vida humana;
 
@@ -177,9 +177,11 @@ VI. Impulsar un sistema racional de administración y desarrollo de los recursos
 
 VI Bis. Promover el conocimiento y desarrollo de la medicina tradicional indígena y su práctica en condiciones adecuadas;
 
-VII. Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección, y
+VII.- Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección;
 
-VIII. Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud.
+VIII.- Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud, y
+
+IX.- Promover el desarrollo de los servicios de salud con base en la integración de las Tecnologías de la Información y las Comunicaciones para ampliar la cobertura y mejorar la calidad de atención a la salud.
 
 #### Artículo 7o.
 
@@ -200,6 +202,8 @@ VI. Coordinar el proceso de programación de las actividades del sector salud, c
 VII. Formular recomendaciones a las dependencias competentes sobre la asignación de los recursos que requieran los programas de salud;
 
 VIII. Impulsar las actividades científicas y tecnológicas en el campo de la salud;
+
+VIII bis.- Promover la incorporación, uso y aprovechamiento de las Tecnologías de la Información y de las Comunicaciones en los servicios de Salud;
 
 IX. Coadyuvar con las dependencias competentes a la regulación y control de la transferencia de tecnología en el área de salud;
 
@@ -743,13 +747,13 @@ La atención materno-infantil tiene carácter prioritario y comprende, entre otr
 
 I. La atención integral de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;
 
-II. La atención del niño y la vigilancia de su crecimiento y desarrollo, incluyendo la promoción de la vacunación oportuna y su salud visual;
+II. La atención del niño y la vigilancia de su crecimiento, desarrollo integral, incluyendo la promoción de la vacunación oportuna, atención prenatal, así como la prevención y detección de las condiciones y enfermedades hereditarias y congénitas, y en su caso atención, que incluya la aplicación de la prueba del tamiz ampliado, y su salud visual;
 
-III. La promoción de la integración y del bienestar familiar.
+III. La revisión de retina y tamiz auditivo al prematuro;
 
-IV. La detección temprana de la sordera y su tratamiento, en todos sus grados, desde los primeros días del nacimiento, y
+IV. La aplicación del tamiz oftalmológico neonatal, a la cuarta semana del nacimiento, para la detección temprana de malformaciones que puedan causar ceguera, y su tratamiento, en todos sus grados, y
 
-V. Acciones para diagnosticar y ayudar a resolver el problema de salud visual y auditiva de los niños en las escuelas públicas y privadas.
+V. La atención del niño y su vigilancia durante el crecimiento y desarrollo, y promoción de la integración y del bienestar familiar.
 
 #### Artículo 61 Bis.
 
@@ -843,21 +847,31 @@ La Secretaría de Salud prestará, a través del Consejo Nacional de Población,
 
 #### Artículo 72.
 
-La prevención de los trastornos mentales y del comportamiento es de carácter prioritario. Se basará en el conocimiento de los factores que afectan la salud mental, las causas de las alteraciones de la conducta, los métodos de prevención y control multidisciplinario de dichos trastornos, así como otros aspectos relacionados con la salud mental.
+La prevención y atención de los trastornos mentales y del comportamiento es de carácter prioritario. Se basará en el conocimiento de los factores que afectan la salud mental, las causas de las alteraciones de la conducta, los métodos de prevención y control multidisciplinario de dichos trastornos, así como otros aspectos relacionados con el diagnóstico, conservación y mejoramiento de la salud mental.
+
+Para los efectos de esta Ley, se entiende por salud mental el estado de bienestar que una persona experimenta como resultado de su buen funcionamiento en los aspectos cognoscitivos, afectivos y conductuales, y, en última instancia el despliegue óptimo de sus potencialidades individuales para la convivencia, el trabajo y la recreación.
+
+La atención de los trastornos mentales y del comportamiento deberá brindarse con un enfoque comunitario, de reinserción psicosocial y con estricto respeto a los derechos humanos de los usuarios de estos servicios.
 
 #### Artículo 73.
 
-Para la promoción de la salud mental y la prevención de los trastornos mentales y del comportamiento, la Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
+Para la promoción de la salud mental y la atención de las personas con trastornos mentales y del comportamiento, la Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
 
-I. El desarrollo de actividades educativas, socioculturales y recreativas que contribuyan a la salud mental, preferentemente de la infancia y de la juventud;
+I. El desarrollo de actividades educativas, socioculturales y recreativas que contribuyan a la salud mental, preferentemente a grupos en situación de vulnerabilidad.
 
 II. La difusión de las orientaciones para la promoción de la salud mental, así como el conocimiento y prevención de los trastornos mentales y del comportamiento;
 
 III. La realización de programas para la prevención y control del uso de substancias psicotrópicas, estupefacientes, inhalantes y otras substancias que puedan causar alteraciones mentales o dependencia;
 
-IV.- Las acciones y campañas de promoción de los derechos de las personas con trastornos mentales y del comportamiento, y
+IV. Las acciones y campañas de promoción de los derechos de las personas con trastornos mentales y del comportamiento, así como de sensibilización para reducir el estigma y la discriminación, a fin de favorecer el acceso oportuno de la atención;
 
-V. Las demás acciones que directa o indirectamente contribuyan al fomento de la salud mental de la población.
+V. La implementación estratégica y gradual de servicios de salud mental en establecimientos de la red del Sistema Nacional de Salud, que permita abatir la brecha de atención;
+
+VI. La investigación multidisciplinaria en materia de salud mental;
+
+VII. La participación de observadores externos para vigilar el pleno respeto de los derechos humanos de las personas con trastornos mentales y del comportamiento, que son atendidas en los establecimientos de la red del Sistema Nacional de Salud, y
+
+VIII. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención y fomento de la salud mental de la población.
 
 #### Artículo 74.
 
@@ -865,15 +879,15 @@ La atención de los trastornos mentales y del comportamiento comprende:
 
 I. La atención de personas con trastornos mentales y del comportamiento, la evaluación diagnóstica integral y tratamientos integrales, y la rehabilitación psiquiátrica de enfermos mentales crónicos, deficientes mentales, alcohólicos y personas que usen habitualmente estupefacientes o substancias psicotrópicas;
 
-II. La organización, operación y supervisión de instituciones dedicadas al estudio, tratamiento y rehabilitación de personas con trastornos mentales y del comportamiento, y
+II. La organización, operación y supervisión de establecimientos dedicados al estudio, tratamiento y rehabilitación de personas con trastornos mentales y del comportamiento, y
 
-III. La reintegración de la persona con trastornos mentales y del comportamiento a su comunidad, mediante la creación de programas extrahospitalarios y comunitarios para la atención de estos trastornos.
+III. La reintegración de la persona con trastornos mentales y del comportamiento a su familia y comunidad, mediante la creación de programas sociales y asistenciales como residencias y talleres protegidos, en coordinación con otros sectores, para la debida atención de estos pacientes.
 
 #### Artículo 74 Bis.
 
 La persona con trastornos mentales y del comportamiento tendrá los siguientes derechos:
 
-I. Derecho a la mejor atención disponible en materia de salud mental y acorde con sus antecedentes culturales, lo que incluye el trato sin discriminación y con respeto a la dignidad de la persona;
+I. Derecho a la mejor atención disponible en materia de salud mental y acorde con sus antecedentes culturales, lo que incluye el trato sin discriminación y con respeto a la dignidad de la persona, en establecimientos de la red del Sistema Nacional de Salud;
 
 II. Derecho a contar con un representante que cuide en todo momento sus intereses. Para esto, la autoridad judicial deberá cuidar que no exista conflicto de intereses por parte del representante;
 
@@ -891,7 +905,7 @@ VIII. Derecho a la confidencialidad de la información psiquiátrica sobre su pe
 
 #### Artículo 75.
 
-El internamiento de personas con trastornos mentales y del comportamiento en establecimientos destinados a tal efecto, se ajustará a principios éticos y sociales, además de los requisitos científicos y legales que determine la Secretaría de Salud y establezcan las disposiciones jurídicas aplicables.
+El internamiento de personas con trastornos mentales y del comportamiento, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos y a los requisitos que determine la Secretaría de Salud y demás disposiciones jurídicas aplicables.
 
 Será involuntario el internamiento, cuando por encontrarse la persona impedida para solicitarlo por sí misma, por incapacidad transitoria o permanente, sea solicitado por un familiar, tutor, representante legal o, a falta de los anteriores, otra persona interesada, que en caso de urgencia solicite el servicio y siempre que exista la intervención de un médico calificado, que determine la existencia de un trastorno mental y del comportamiento y que debido a dicho trastorno existe un peligro grave o inmediato para sí mismo o para terceros.
 
@@ -903,15 +917,15 @@ Las autoridades sanitarias deberán coordinarse con los organismos públicos de 
 
 #### Artículo 76.
 
-La Secretaría de Salud establecerá las normas oficiales mexicanas para que se preste atención a las personas con trastornos mentales y del comportamiento que se encuentran en reclusorios o en otras instituciones no especializadas en salud mental.
+La Secretaría de Salud establecerá las normas oficiales mexicanas para los establecimientos que prestan atención a las personas con trastornos mentales y del comportamiento, de la red del Sistema Nacional de Salud.
 
 A estos efectos, se establecerá la coordinación necesaria entre las autoridades sanitarias, judiciales, administrativas y otras, según corresponda.
 
 #### Artículo 77.
 
-Los padres, tutores o quienes ejerzan la patria potestad de menores, los responsables de su guarda o custodia, las autoridades educativas y cualquier persona que esté en contacto con los mismos, procurarán la atención inmediata de los menores que presenten alteraciones de conducta que permitan suponer la existencia de un trastorno mental y del comportamiento.
+Los padres, tutores, quienes ejercen la patria potestad o quienes ostenten la representación legal de personas con trastornos mentales y del comportamiento, serán responsables de la guardia o custodia. Las autoridades educativas y cualquier persona que esté en contacto con las personas con trastornos mentales y del comportamiento, procurarán la oportuna y debida atención de los mismos.
 
-A tal efecto, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de personas con trastornos mentales y del comportamiento.
+A estos efectos, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de las personas con trastornos mentales y del comportamiento.
 
 En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
 
@@ -2587,7 +2601,7 @@ La Secretaría ejercerá las facultades relacionadas con el conjunto de activida
 
 #### Artículo 198.
 
-Únicamente requieren autorización sanitaria los establecimientos dedicados a:
+Requieren autorización sanitaria los establecimientos dedicados a:
 
 I. El proceso de los medicamentos que contengan estupefacientes y psicotrópicos; vacunas; toxoides; sueros y antitoxinas de origen animal, y hemoderivados;
 
@@ -4222,6 +4236,8 @@ Para efectos de este título se entiende por:
 
 I. Células germinales, a las células reproductoras masculinas y femeninas capaces de dar origen a un embrión;
 
+I Bis. Células progenitoras o troncales, aquellas capaces de autoreplicarse y diferenciarse hacia diversos linajes celulares especializados;
+
 II. Cadáver, el cuerpo humano en el que se haya comprobado la pérdida de la vida;
 
 III. Componentes, a los órganos, los tejidos, las células y sustancias que forman el cuerpo humano, con excepción de los productos;
@@ -4272,7 +4288,7 @@ XXV. Preservación, a la utilización de agentes químicos y/o modificación de 
 
 XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante, y
 
-XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos y tejidos en cualquier momento desde la donación, y en su caso hasta el trasplante.
+XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos y sus componentes, y células, en cualquier momento desde la donación, y en su caso, hasta el trasplante o la transfusión.
 
 #### Artículo 314 Bis.
 
@@ -4296,9 +4312,11 @@ I. La extracción, análisis, conservación, preparación y suministro de órgan
 
 II. Los trasplantes de órganos y tejidos;
 
-III. Los bancos de órganos, tejidos y células, y
+III. Los bancos de órganos, tejidos y células;
 
-IV. Los bancos de sangre y servicios de transfusión.
+IV. Los bancos de sangre y servicios de transfusión, y
+
+V. La disposición de células progenitoras o troncales.
 
 La Secretaría otorgará la autorización a que se refiere el presente artículo a los establecimientos que cuenten con el personal, infraestructura, equipo, instrumental e insumos necesarios para la realización de los actos relativos, conforme a lo que establezcan las disposiciones de esta Ley y demás aplicables.
 
@@ -4313,6 +4331,14 @@ A su vez, los establecimientos que realicen actos de trasplantes, deberán conta
 El Comité Interno de Trasplantes deberá coordinarse con el comité de bioética de la institución en los asuntos de su competencia.
 
 Los establecimientos que realicen actos de disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas, deberán contar con un Comité de Medicina Transfusional, el cual se sujetará a las disposiciones que para tal efecto emita la Secretaría de Salud.
+
+Los establecimientos de atención médica que transfundan sangre y sus componentes deberán contar con un Comité de Medicina Transfusional.
+
+Los establecimientos de atención médica que utilicen células progenitoras o troncales para regeneración de tejidos deberán contar con el Comité Interno de Trasplantes a que se refiere el artículo 316 de esta Ley.
+
+En caso de que el establecimiento cuente con la autorización sanitaria para hacer trasplante de órganos y tejidos a que se refiere el artículo 315, fracción I de esta Ley, se deberá conformar un subcomité que deberá presentar los casos al Comité Interno de Trasplantes.
+
+Los comités y subcomités a que se refiere este artículo se integrarán y sujetarán a las disposiciones que para tal efecto emita la Secretaría.
 
 #### Artículo 316 Bis.
 
@@ -4348,9 +4374,9 @@ Los establecimientos a los que se refieren las fracciones I y II del artículo 3
 
 #### Artículo 317.
 
-Los órganos, tejidos y células no podrán ser sacados del territorio nacional.
+Los órganos no podrán ser sacados del territorio nacional.
 
-Los permisos para que los tejidos puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades de ellos en el país, salvo casos de urgencia.
+Los permisos para que los tejidos y sus componentes, así como las células puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades de ellos en el país, salvo casos de urgencia.
 
 #### Artículo 317 Bis.
 
@@ -4385,6 +4411,10 @@ Toda persona es disponente de su cuerpo y podrá donarlo, total o parcialmente, 
 #### Artículo 321.
 
 La donación en materia de órganos, tejidos, células y cadáveres, consiste en el consentimiento tácito o expreso de la persona para que, en vida o después de su muerte, su cuerpo o cualquiera de sus componentes se utilicen para trasplantes.
+
+#### Artículo 321 Bis.
+
+La Secretaría de Salud promoverá que en todo establecimiento de atención obstétrica, se solicite sistemáticamente a toda mujer embarazada su consentimiento para donar de manera voluntaria y altruista la sangre placentaria para obtener de ella células troncales o progenitoras para usos terapéuticos o de investigación, por medio de una carta de consentimiento informado, garantizándole en todo momento su plena voluntad, libertad y confidencialidad, de conformidad con las demás disposiciones jurídicas aplicables.
 
 #### Artículo 322.
 
@@ -4431,6 +4461,8 @@ II. El expreso otorgado por una mujer embarazada sólo será admisible si el rec
 #### Artículo 327.
 
 Está prohibido el comercio de órganos, tejidos y células. La donación de éstos con fines de trasplantes, se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
+
+No se considerarán actos de comercio la recuperación de los costos derivados de la obtención o extracción, análisis, conservación, preparación, distribución, transportación y suministro de órganos, tejidos, incluyendo la sangre y sus componentes, y células progenitoras o troncales.
 
 #### Artículo 328.
 
@@ -4560,7 +4592,7 @@ II. Los cirujanos de trasplantes responsables de la extracción y trasplantes, y
 
 III. Los datos de las donaciones de las personas fallecidas;
 
-IV. Los datos de los trasplantes con excepción de los autotrasplantes;
+IV. Los datos de los trasplantes con excepción de los autotrasplantes y los relativos a células progenitoras o troncales;
 
 V. Los datos de los receptores considerados candidatos a recibir el trasplante de un órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
 
@@ -4568,11 +4600,13 @@ VI. Los casos de muerte encefálica en los que se haya concretado la donación, 
 
 En los términos que precisen las disposiciones reglamentarias, los establecimientos de salud referidos en el artículo 315 de esta Ley, a través del responsable sanitario en coordinación con los Comités internos señalados en el artículo 316 del mismo ordenamiento legal citado, deberán proporcionar la información relativa a las fracciones II, III, IV y V de este artículo.
 
+El registro de los trasplantes de células progenitoras o troncales estará a cargo del Centro Nacional de la Transfusión Sanguínea.
+
 #### Artículo 339.
 
-La distribución y asignación de órganos, tejidos y células en el territorio nacional, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios previstos en la presente Ley y los emitidos por la Secretaría de Salud, mediante disposiciones de carácter general que deberán publicarse en el Diario Oficial de la Federación.
+La distribución y asignación en el territorio nacional de órganos, tejidos y células, con excepción de las progenitoras o troncales, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios previstos en la presente Ley y los emitidos por la Secretaría de Salud, mediante disposiciones de carácter general que deberán publicarse en el Diario Oficial de la Federación.
 
-La asignación y la distribución de órganos, tejidos y células en el territorio nacional, se realizará por los Comités Internos de Trasplantes y por los Comités Internos de Coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
+La asignación y la distribución en el territorio nacional de órganos, tejidos y células, con excepción de las progenitoras o troncales, se realizará por los comités internos de trasplantes y por los comités internos de coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
 
 La coordinación para la asignación y distribución de órganos y tejidos de donador con pérdida de la vida para trasplante estará a cargo del Centro Nacional de Trasplantes, por conducto del Registro Nacional de Trasplantes, el cual se podrá apoyar en los Centros Estatales de Trasplantes, conforme a lo previsto en la presente Ley y en las disposiciones reglamentarias que al efecto se emitan.
 
@@ -5586,7 +5620,17 @@ Al que introduzca al territorio nacional, transporte o comercie con animales viv
 
 #### Artículo 464.
 
-A quien, adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de alimentos, bebidas no alcohólicas, bebidas alcohólicas o cualquier otra sustancia o producto de uso o consumo humano, con peligro para la salud, se le aplicará de uno a nueve años de prisión y multa equivalente de cien a mil días de salario mínimo general vigente en la zona económica de que se trate.
+A quien, adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de alimentos, bebidas no alcohólicas o cualquier otra sustancia o producto de uso o consumo humano, con peligro para la salud, se le aplicará de uno a nueve años de prisión y multa equivalente de cien a mil días de salario mínimo general vigente en la zona económica de que se trate.
+
+A quien adultere, altere, contamine o permita la adulteración, alteración o contaminación de bebidas alcohólicas, se le aplicará:
+
+I. Cuando se trate de bebidas alcohólicas adulteradas o falsificadas, en términos de los artículos 206 y 208 Bis de la Ley General de Salud, de seis meses a tres años de prisión y de cincuenta a doscientos cincuenta días multa;
+
+II. Cuando se trate de bebidas alcohólicas alteradas, acorde con la fracción II del artículo 208 de la Ley General de Salud, de tres a siete años de prisión y de doscientos cincuenta a quinientos días multa, y
+
+III. Cuando se trate de bebidas alcohólicas contaminadas, conforme a lo dispuesto por el artículo 207 de la Ley General de Salud, de cinco a nueve años de prisión y de quinientos a mil días multa.
+
+Las mismas penas se aplicarán a quien, a sabiendas, por sí o a través de otro, expenda, venda o de cualquier forma distribuya bebidas alcohólicas adulteradas, contaminadas o alteradas.
 
 #### Artículo 464-Bis.
 
@@ -7185,3 +7229,101 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Mariano Quihuis Fragoso, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona la Ley General de Salud y se reforma el Código Federal de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 14 de enero de 2013*
+
+**Artículo Primero.-** Se reforma el primer párrafo y se adicionan los párrafos segundo, con las fracciones I, II y III, y tercero al artículo 464 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de diciembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Tanya Rellstab Carreto, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I del artículo 2o. de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de enero de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforma la fracción I del artículo 2°., de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Tanya Rellstab Carreto, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan una fracción IX al artículo 6o., y una fracción VIII bis al artículo 7o., de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2013*
+
+**ARTÍCULO ÚNICO.** Se adicionan una fracción IX al artículo 6o, y una fracción VIII bis al artículo 7o, de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 19 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de salud mental.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 72; 73, fracciones I, IV y actual V, que pasa a ser VIII; 74, fracciones II y III; 74 Bis, fracción I; 75, primer párrafo; 76, primer párrafo; 77, primer y segundo párrafos; y se adicionan las fracciones V, VI y VII al artículo 73 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Ejecutivo Federal, a través de la Secretaría de Salud, contará con un plazo de 180 días naturales, a partir de la entrada en vigor del presente Decreto, para emitir las disposiciones administrativas necesarias para su aplicación.
+
+México, D.F., a 19 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Tanya Rellstab Carreto, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 198, 314, 317, 338, 339; se adicionan los artículos 314, 315, 316, 321 Bis, 327 y 338 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 198, primer párrafo; 314, fracción XXVII; 317; 338, fracción IV; 339, párrafos primero y segundo; y se adicionan los artículos 314, con una fracción I Bis; 315, con una fracción V; 316, con los párrafos sexto, séptimo, octavo y noveno; 321 Bis; 327, con un párrafo segundo y 338, con un párrafo tercero a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gomez Pozos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 61 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 25 de enero de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforman las fracciones II, III, IV y V del artículo 61 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gómez Pozos, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
