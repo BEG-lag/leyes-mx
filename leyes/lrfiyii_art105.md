@@ -3,12 +3,12 @@ title: Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Consti
 abbreviation: LRFIYII ART105
 slug: lrfiyii_art105
 published_dof: 1995-05-11
-last_reform_dof: 1996-11-22
-articles: 73
+last_reform_dof: 2013-04-02
+articles: 74
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/205.doc
-archived: https://web.archive.org/web/20101122024812/http://www.diputados.gob.mx:80/LeyesBiblio/doc/205.doc
-source_sha256: 1b8ff29b0ea0ae33e53223d903e6336ba5f85ca204f176d3c3d3f6faa3ee7a11
-retrieved: 2010-11-22
+archived: https://web.archive.org/web/20130626010528/http://www.diputados.gob.mx/LeyesBiblio/doc/205.doc
+source_sha256: 889e9b7eddbd70114236e668694f01ff2e3676b6456ee11919d99a1764c7855f
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfiyii_art105.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-11-1996
+Última reforma publicada DOF 02-04-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -82,6 +82,26 @@ Cuando las partes radiquen fuera del lugar de residencia de la Suprema Corte de 
 ##### ARTICULO 9o.
 
 Las multas previstas en esta ley se impondrán a razón de días de salario, sirviendo como base para calcularlas el mínimo general vigente en el Distrito Federal al momento de realizarse la conducta sancionada.
+
+##### ARTICULO 9o Bis.
+
+De manera excepcional, y sólo cuando exista urgencia atendiendo al interés social o al orden público, las Cámaras del Congreso de la Unión, a través de sus presidentes, o el Ejecutivo Federal, por conducto de su Consejero Jurídico, podrán solicitar al Presidente de la Suprema Corte de Justicia de la Nación que las controversias constitucionales o acciones de inconstitucionalidad sean substanciadas y resueltas de manera prioritaria, sin modificar de ningún modo los plazos previstos en la ley.
+
+La urgencia en los términos de este artículo se justificará cuando:
+
+I. Se trate de controversias constitucionales o acciones de inconstitucionalidad promovidas para la defensa de grupos vulnerables en los términos de la ley.
+
+II. Se trate de controversias constitucionales o acciones de inconstitucionalidad en materia de competencia económica, monopolios y libre concurrencia.
+
+III. Se trate de prevenir daños irreversibles al equilibrio ecológico en dichas controversias constitucionales o acciones de inconstitucionalidad.
+
+IV. En aquéllos casos que el Pleno de la Suprema Corte de Justicia de la Nación estime procedentes.
+
+Recibida la solicitud, el Presidente de la Suprema Corte de Justicia de la Nación, la someterá a consideración del Pleno, que resolverá de forma definitiva por mayoría simple. La resolución incluirá las providencias que resulten necesarias.
+
+Para la admisión, trámite y resolución de las solicitudes, así como las previsiones a que hace referencia este artículo, deberán observarse los acuerdos generales que al efecto emita la Suprema Corte de Justicia de la Nación.
+
+*Artículo adicionado DOF 02-04-2013*
 
 ## Título II · De las Controversias Constitucionales
 
@@ -331,7 +351,9 @@ En todos los demás casos las resoluciones tendrán efectos únicamente respecto
 
 ##### ARTICULO 43.
 
-Las razones contenidas en los considerandos que funden los resolutivos de las sentencias aprobadas por cuando menos ocho votos, serán obligatorias para las Salas, tribunales unitarios y colegiados de circuito, juzgados de distrito, tribunales militares, agrarios y judiciales del orden común de los Estados y del Distrito Federal, y administrativos y del trabajo, sean éstos federales o locales.
+Las razones contenidas en los considerandos que funden los resolutivos de las sentencias aprobadas por cuando menos ocho votos, serán obligatorias para las Salas, Plenos de Circuito, tribunales unitarios y colegiados de circuito, juzgados de distrito, tribunales militares, agrarios y judiciales del orden común de los Estados y del Distrito Federal, y administrativos y del trabajo, sean éstos federales o locales.
+
+*Artículo reformado DOF 02-04-2013*
 
 ##### ARTICULO 44.
 
@@ -358,6 +380,10 @@ Una vez transcurrido el plazo fijado en la sentencia para el cumplimiento de alg
 Cuando cualquiera autoridad aplique una norma general o acto declarado inválido, cualquiera de las partes podrá denunciar el hecho ante el Presidente de la Suprema Corte de Justicia de la Nación, quien dará vista a la autoridad señalada como responsable, para que en el plazo de quince días deje sin efectos el acto que se le reclame, o para que alegue lo que conforme a derecho corresponda.
 
 Si en los casos previstos anteriormente, las autoridades no dejan sin efectos los actos de que se trate, el Presidente de la Suprema Corte de Justicia de la Nación turnará el asunto al Ministro Ponente para que a la vista de los alegatos, si los hubiere, someta al Tribunal Pleno la resolución respectiva a esta cuestión. Si el Pleno declara que efectivamente hay una repetición o aplicación indebida de una norma general o acto declarado inválido, mandará que se cumpla con lo dispuesto por el último párrafo del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+La persona que sin ser parte en la controversia constitucional respectiva, y que con posterioridad a que surtan los efectos de la declaración de invalidez de una norma general, se vea afectada con su aplicación, podrá denunciar dicho acto de conformidad con el procedimiento previsto para tal efecto en la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo adicionado DOF 02-04-2013*
 
 ##### ARTICULO 48.
 
@@ -557,6 +583,10 @@ Las sentencias que dicte la Suprema Corte de Justicia de la Nación sobre la no 
 
 Las resoluciones de la Suprema Corte de Justicia sólo podrán declarar la invalidez de las normas impugnadas, si fueren aprobadas por cuando menos ocho votos. Si no se aprobaran por la mayoría indicada, el Tribunal Pleno desestimará la acción ejercitada y ordenará el archivo del asunto.
 
+Si con posterioridad a la entrada en vigor de la declaratoria se aplicara la norma general declarada inválida, el afectado podrá denunciar dicho acto de conformidad con el procedimiento previsto para tal efecto en la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo adicionado DOF 02-04-2013*
+
 ##### ARTICULO 73.
 
 Las sentencias se regirán por lo dispuesto en los artículos 41, 43, 44 y 45 de esta ley.
@@ -626,3 +656,19 @@ Para que los criterios de jurisprudencia a que se refiere el párrafo anterior r
 México, D.F., a 19 de noviembre de 1996.- Dip. Heriberto M. Galindo Quiñones, Presidente.- Sen. Angel Sergio Guerrero Mier, Presidente.- Dip. Josué Valdés Mondragón, Secretario.- Sen. Jorge Gpe. López Tijerina, Secretario.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de noviembre de mil novecientos noventa y seis.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos; se reforman y adicionan diversas disposiciones de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, de la Ley Orgánica de la Administración Pública Federal, de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos y de la Ley Orgánica de la Procuraduría General de la República.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2013*
+
+**ARTÍCULO TERCERO.** Se reforma el artículo 43 y se adicionan los artículos 9o Bis; 47, con un tercer párrafo; y 72, con un segundo párrafo a la Ley Reglamentaria de las fracciones I y II del artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
