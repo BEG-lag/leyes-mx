@@ -1,0 +1,68 @@
+{
+  "slug": "lcs",
+  "title": "Ley Sobre el Contrato de Seguro",
+  "abbreviation": "LCS",
+  "published_dof": "1935-08-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm",
+  "original": {
+    "dof_date": "1935-08-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_orig_31ago35_ima.zip"
+  },
+  "errata": [
+    {
+      "dof_date": "1935-09-13",
+      "url": null
+    }
+  ],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que reforma y adiciona varios artículos de la Ley sobre el Contrato de Seguro.",
+      "dof_date": "1946-04-15",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_fe02_02ago46_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "REFORMAS a la Ley sobre el Contrato de Seguro.",
+      "dof_date": "1966-01-05",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref02_05ene66_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro.",
+      "dof_date": "2002-01-02",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref03_02ene02.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref03_02ene02.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, de la Ley Federal de Instituciones de Fianzas y de la Ley sobre el Contrato de Seguro.",
+      "dof_date": "2006-04-24",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref04_24abr06.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref04_24abr06.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro y de la Ley de Protección y Defensa al Usuario de Servicios Financieros.",
+      "dof_date": "2009-05-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref05_06may09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref05_06may09.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref06_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref06_09abr12.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se expide la Ley de Instituciones de Seguros y de Fianzas y se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro.",
+      "dof_date": "2013-04-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref07_04abr13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lcs/LCS_ref07_04abr13.doc"
+    }
+  ]
+}
