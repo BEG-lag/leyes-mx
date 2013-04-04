@@ -3,12 +3,11 @@ title: Ley Sobre el Contrato de Seguro
 abbreviation: LCS
 slug: lcs
 published_dof: 1935-08-31
-last_reform_dof: 2012-04-09
-articles: 198
+last_reform_dof: 2013-04-04
+articles: 210
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
-archived: https://web.archive.org/web/20120511162926/http://www.diputados.gob.mx/LeyesBiblio/doc/211.doc
-source_sha256: 15997dc55dcd087116ada4281d9d06aac8192c4a7e2d68479a323ee8c1f4a053
-retrieved: 2012-05-11
+source_sha256: 379f3573981a7cae7733dae37c36b6c19272a8f3f015bdab95abcfaad0fe5e5f
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcs.htm
 history_since: 2006-04-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de agosto de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 04-04-2013
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -73,7 +72,9 @@ La disposición contenida en este artículo no es aplicable a las ofertas de aum
 
 #### Artículo 7°.
 
-Las condiciones generales del seguro deberán figurar en el mismo formulario de oferta suministrado por la Empresa aseguradora, o bien remitirse al proponente para que éste las incluya en la oferta del contrato que ha de firmar y entregar a la empresa. El proponente no estará obligado por su oferta si la empresa no cumple con esta disposición. En todo caso, las declaraciones firmadas por el asegurado serán la base para el contrato si la empresa le comunica su aceptación dentro de los plazos que fija el artículo 6o. de la presente ley.
+Las condiciones generales del seguro deberán figurar en el mismo formulario de ofertas suministrado por la empresa aseguradora, o bien remitirse al proponente para que éste las incluya en la oferta del contrato que ha de firmar y entregar a la empresa. El proponente no estará obligado por su oferta si la empresa no cumple con esta disposición. Las declaraciones firmadas por el asegurado serán la base para el contrato.
+
+*Artículo reformado DOF 04-04-2013*
 
 #### Artículo 8°.
 
@@ -149,7 +150,19 @@ V.- El monto de la garantía;
 
 VI.- La cuota o prima del seguro;
 
-VII.- Las demás cláusulas que deban figurar en la póliza de acuerdo con las disposiciones legales, así como las convenidas lícitamente por los contratantes.
+VII.- En su caso, la mención específica de que se trata de un seguro obligatorio a los que hace referencia el artículo 150 Bis de esta Ley, y
+
+*Fracción adicionada DOF 04-04-2013*
+
+VIII.- Las demás cláusulas que deban figurar en la póliza, de acuerdo con las disposiciones legales, así como las convenidas lícitamente por los contratantes.
+
+*Fracción reformada y recorrida DOF 04-04-2013*
+
+#### Artículo 20 Bis.
+
+Tratándose de los contratos de seguro de adhesión a los que se refiere el artículo 56 de la Ley de Protección y Defensa al Usuario de Servicios Financieros, cuando exista duda sobre la interpretación de una cláusula, el juez, tomando en cuenta el dictamen que al efecto solicite a la Comisión Nacional para Protección y Defensa de los Usuarios de Servicios Financieros, resolverá el sentido en que debe interpretarse dicha cláusula para efectos de la litis. En los casos en que la interpretación de una cláusula involucre aspectos de carácter técnico-actuarial, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros podrá solicitar opinión a la Comisión Nacional de Seguros y Fianzas.
+
+*Artículo adicionado DOF 04-04-2013*
 
 #### Artículo 21.
 
@@ -171,7 +184,9 @@ La empresa aseguradora tendrá derecho a exigir, de acuerdo con la tarifa respec
 
 #### Artículo 23.
 
-La empresa aseguradora tendrá la obligación de expedir, a solicitud y costa del asegurado, copia o duplicado de la póliza así como de las declaraciones hechas en la oferta.
+La empresa aseguradora tendrá la obligación de expedir, a solicitud y costa del asegurado o beneficiario, copia o duplicado de la póliza, así como de las declaraciones hechas en la oferta. Tratándose de los beneficiarios, sólo se expedirá la copia o duplicado a que se refiere este artículo, cuando se haya presentado el evento del cual derive su derecho previsto en el contrato de seguro.
+
+*Artículo reformado DOF 04-04-2013*
 
 #### Artículo 24.
 
@@ -247,19 +262,21 @@ En los seguros de vida, en los de accidentes y enfermedades, así como en los de
 
 #### Artículo 38.
 
-En caso de que se convenga el pago de la prima en forma fraccionada, cada uno de los períodos de igual duración a que se refiere el artículo anterior no podrán ser inferiores a un mes.
+En caso de que se convenga el pago de la prima en forma fraccionada, cada uno de los períodos deberá ser de igual duración.
 
-*Artículo reformado DOF 05-01-1966*
+*Artículo reformado DOF 05-01-1966, 04-04-2013*
 
 #### Artículo 39.
 
-En los seguros por un solo viaje, tratándose de transporte marítimo, terrestre o aéreo y de accidentes personales, así como en los seguros de riesgos profesionales, no se podrá convenir el pago fraccionado de la prima.
+En los seguros por un solo viaje, tratándose de transporte marítimo, terrestre o aéreo y de accidentes personales, así como en los seguros de riesgos profesionales y en los seguros obligatorios a que hace referencia el artículo 150 Bis de esta Ley, no se podrá convenir el pago fraccionado de la prima.
 
-*Fe de erratas al artículo DOF 13-09-1935. Reformado DOF 05-01-1966*
+*Fe de erratas al artículo DOF 13-09-1935. Reformado DOF 05-01-1966, 04-04-2013*
 
 #### Artículo 40.
 
-Si no hubiese sido pagada la prima o la primera fracción de ella, en los casos de pago en parcialidades, dentro del término convenido, el cual no podrá ser inferior a tres días ni mayor a treinta días naturales siguientes a la fecha de su vencimiento, los efectos del contrato cesarán automáticamente a las doce horas del último día de ese plazo. En caso de que no se haya convenido el término, se aplicará el mayor previsto en este artículo.
+Si no hubiese sido pagada la prima o la fracción correspondiente, en los casos de pago en parcialidades, dentro del término convenido, los efectos del contrato cesarán automáticamente a las doce horas del último día de ese plazo. En caso de que no se haya convenido el término, se aplicará un plazo de treinta días naturales siguientes a la fecha de su vencimiento.
+
+*Párrafo reformado DOF 04-04-2013*
 
 Salvo pacto en contrario, el término previsto en el párrafo anterior no será aplicable a los seguros obligatorios a que hace referencia el artículo 150 Bis de esta Ley.
 
@@ -505,7 +522,9 @@ Es nulo el pacto que abrevie o extienda el plazo de prescripción fijado en los 
 
 #### Artículo 84.
 
-Además de las causas ordinarias de interrupción de la prescripción, ésta se interrumpirá por el nombramiento de peritos con motivo de la realización del siniestro, y tratándose de la acción en pago de la prima, por el requerimiento de que trata el artículo 37 de la presente ley.
+Además de las causas ordinarias de interrupción de la prescripción, ésta se interrumpirá por el nombramiento de peritos con motivo de la realización del siniestro, y tratándose de la acción en pago de la prima, por el requerimiento de pago.
+
+*Artículo reformado DOF 04-04-2013*
 
 ## TITULO II · Contrato de seguro contra los daños
 
@@ -553,7 +572,9 @@ Salvo convenio en contrario, si la suma asegurada es inferior al interés asegur
 
 #### Artículo 93.
 
-Las partes podrán fijar en el contrato el valor estimativo de la cosa asegurada para los efectos del resarcimiento del daño.
+Como excepción a lo previsto en el artículo 86 de esta Ley, considerando la dificultad de valuar la cosa asegurada, las partes podrán fijar expresamente en el contrato un valor convenido para los efectos de resarcimiento de su pérdida o robo totales.
+
+*Artículo reformado DOF 04-04-2013*
 
 #### Artículo 94.
 
@@ -603,9 +624,17 @@ Si el asegurado omite intencionalmente el aviso de que trata el artículo anteri
 
 Los contratos de seguros de que trata el artículo 100, celebrados de buena fe, en la misma o en diferentes fechas, por una suma total superior al valor del interés asegurado, serán válidos y obligarán a cada una de las empresas aseguradoras hasta el valor íntegro del daño sufrido, dentro de los límites de la suma que hubieren asegurado.
 
+También operará la concurrencia de seguros en el caso de los seguros contra la responsabilidad en los que el valor del interés asegurado sea indeterminado.
+
+*Párrafo adicionado DOF 04-04-2013*
+
 #### Artículo 103.
 
 La empresa que pague en el caso del artículo anterior, podrá repetir contra todas las demás en proporción de las sumas respectivamente aseguradas.
+
+Tratándose de la concurrencia de seguros contra la responsabilidad, las empresas de seguros participarán en cantidades iguales en el pago del siniestro. Si se agota el límite o suma asegurada de cualquiera de las pólizas, el monto excedente será indemnizado en cantidades iguales por las empresas con límites o sumas aseguradas mayores, hasta el límite máximo de responsabilidad de cada una de ellas.
+
+*Párrafo adicionado DOF 04-04-2013*
 
 #### Artículo 104.
 
@@ -647,9 +676,13 @@ Si los gravámenes aparecen indicados en la póliza o se han puesto por escrito 
 
 La empresa aseguradora que pague la indemnización se subrogará hasta la cantidad pagada, en todos los derechos y acciones contra terceros que por causa del daño sufrido correspondan al asegurado.
 
+En el seguro de caución, la aseguradora se subrogará, hasta el límite de la indemnización pagada, en los derechos y acciones que por razón del siniestro tenga el asegurado frente al contratante del seguro y, en su caso, ante otros responsables del mismo.
+
+*Párrafo adicionado DOF 04-04-2013*
+
 La empresa podrá liberarse en todo o en parte de sus obligaciones, si la subrogación es impedida por hechos u omisiones que provengan del asegurado.
 
-Si el daño fué indemnizado sólo en parte, el asegurado y la empresa aseguradora concurrirán a hacer valer sus derechos en la proporción correspondiente.
+Si el daño fue indemnizado sólo en parte, el asegurado y la empresa aseguradora concurrirán a hacer valer sus derechos en la proporción correspondiente.
 
 El derecho a la subrogación no procederá en el caso de que el asegurado tenga relación conyugal o de parentesco por consanguinidad o afinidad hasta el segundo grado o civil, con la persona que le haya causado el daño, o bien si es civilmente responsable de la misma.
 
@@ -879,13 +912,121 @@ Cuando la empresa pague por cuenta del asegurado la indemnización que éste deb
 
 *Artículo adicionado DOF 02-01-2002*
 
-## TITULO III · Disposiciones especiales del contrato de seguro sobre las personas
+### CAPITULO VI · SEGURO DE CAUCION
+
+*Capítulo adicionado DOF 04-04-2013*
 
 #### Artículo 151.
 
-El contrato de seguro sobre las personas comprende todos los riesgos que puedan afectar a la persona del asegurado en su existencia, integridad personal, salud o vigor vital.
+Por el contrato de seguro de caución la empresa de seguros se obliga a indemnizar al asegurado a título de resarcimiento o penalidad de los daños patrimoniales sufridos, dentro de los límites previstos en dicho contrato, al producirse las circunstancias acordadas en el mismo en relación con el incumplimiento por el contratante del seguro de sus obligaciones legales o contractuales, excluyendo las obligaciones relacionadas con contratos de naturaleza financiera.
+
+Todo pago hecho por la aseguradora deberá serle reembolsado por el contratante del seguro.
+
+*Artículo adicionado DOF 04-04-2013*
 
 #### Artículo 152.
+
+La póliza de seguro de caución se expedirá por duplicado, conservando un ejemplar el contratante y el otro la aseguradora. Además de los requisitos del artículo 20 de esta Ley, la póliza deberá contener la firma del contratante del seguro y una cláusula en la que se señale que la empresa de seguros asumirá el riesgo ante el asegurado mediante la expedición de un certificado de seguro de caución, al que el contratante del seguro reconoce la misma fuerza y validez que a la póliza.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 153.
+
+En el certificado de seguro de caución se consignarán:
+
+I. El nombre y domicilio de la empresa de seguros, del contratante del seguro y del asegurado;
+
+II. Las obligaciones legales o contractuales del contratante del seguro materia del riesgo asegurado;
+
+III. La suma asegurada o, en su caso, el monto convenido de la indemnización;
+
+IV. Los comprobantes que el asegurado deberá entregar a la aseguradora para acreditarle que se produjeron las circunstancias acordadas para hacer exigible el monto de la indemnización. Para el caso de seguros a favor del Gobierno Federal, del Distrito Federal, de los Estados y de los Municipios, se deberá observar lo previsto en las disposiciones legales, reglamentarias y administrativas aplicables;
+
+V. El momento de inicio del seguro y su duración;
+
+VI. La transcripción de los artículos 154, 155 y 156 de esta Ley;
+
+VII. Las demás cláusulas que deban regir el contrato de acuerdo con las disposiciones legales aplicables;
+
+VIII. El número y la fecha de la póliza bajo la cual se expide el certificado, y
+
+IX. La firma de la empresa aseguradora.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 154.
+
+La falta de pago total o parcial de la prima no producirá la cesación ni la suspensión de los efectos del seguro de caución. Tampoco será causa de rescisión del contrato.
+
+La empresa de seguros no podrá compensar las primas que se le adeuden con la prestación debida al asegurado, ni reclamarle a éste el pago de la prima.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 155.
+
+No serán oponibles al asegurado las excepciones y defensas que tenga la empresa de seguros por actos u omisiones imputables al contratante del seguro de caución. Tampoco resultará aplicable al asegurado lo previsto en los artículos 52 a 57 y 60 a 64 de esta Ley.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 156.
+
+La vigencia del contrato de seguro de caución será determinada en la póliza, la cual no podrá fijar un plazo superior a diez años. Sin embargo, podrá establecerse que se prorrogue una o más veces por un período no superior a un año cada vez.
+
+Será necesario el acuerdo expreso del asegurado para dar por terminado el contrato de seguro de caución por causas distintas al sólo transcurso del plazo establecido para la vigencia de su cobertura.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 157.
+
+El certificado de seguro de caución tendrá aparejada ejecución para cobrar la indemnización y accesorios correspondientes, cuando se cumplan los siguientes requisitos:
+
+I. Se acompañe de los comprobantes establecidos en el propio certificado a efecto de acreditar a la aseguradora que se produjeron las circunstancias acordadas para hacer exigible el monto líquido de las indemnizaciones previstas en el certificado y sus accesorios, y
+
+II. El transcurso de un término previsto en el certificado, el cual no podrá ser mayor de treinta días naturales, contado desde el día siguiente a la fecha en que la empresa aseguradora haya recibido la reclamación del asegurado con esos comprobantes.
+
+A los mandamientos de embargo que se dicten conforme a lo señalado en este artículo no les será oponible la inembargabilidad de los bienes en que se efectúen las inversiones que respalden la cobertura de las reservas técnicas, prevista en la parte final del segundo párrafo del artículo 122 de la Ley de Instituciones de Seguros y de Fianzas. En este caso, será depositaria la empresa de seguros.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 158.
+
+La póliza de seguro de caución tendrá aparejada ejecución, a efecto de que la aseguradora obtenga del contratante del seguro o sus obligados solidarios, el anticipo del monto líquido de la indemnización que el asegurado haya requerido a la empresa de seguros o el reembolso de su pago al asegurado, cuando se cumplan los siguientes requisitos:
+
+I. La suma por la que se demande la ejecución no deberá exceder el monto convenido de la indemnización previsto en la póliza, sus accesorios y las primas adeudadas;
+
+II. A la póliza se acompañarán, según corresponda, el requerimiento o el recibo de pago de la indemnización suscrito por el asegurado o por su representante legal, o la certificación respecto del pago de la indemnización cubierta al asegurado que realice la empresa aseguradora en términos de la Ley de Instituciones de Seguros y de Fianzas, y
+
+III. El transcurso de diez o más días naturales desde el día siguiente a aquél en que la aseguradora requiera el anticipo o el reembolso al contratante del seguro.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 159.
+
+Cuando el certificado de seguro de caución no tenga aparejada ejecución, la reclamación de la indemnización se presumirá procedente, salvo prueba en contrario, si la aseguradora no la objeta debidamente justificada y fundada dentro de los treinta días naturales posteriores a la fecha en que la reciba junto con los comprobantes acordados para hacer exigible la indemnización.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 160.
+
+Los seguros de caución contratados para garantizar obligaciones ante el Gobierno Federal, el Distrito Federal, los Estados y los Municipios, se harán efectivos conforme a lo establecido en la Ley de Instituciones de Seguros y de Fianzas.
+
+*Artículo adicionado DOF 04-04-2013*
+
+#### Artículo 161.
+
+Una vez que el contratante del seguro haya reembolsado a la aseguradora el monto de la indemnización, por su propia cuenta podrá reclamar al asegurado la restitución de las cantidades que considere indebidamente pagadas.
+
+*Artículo adicionado DOF 04-04-2013*
+
+## TITULO III · Disposiciones especiales del contrato de seguro sobre las personas
+
+#### Artículo 162.
+
+El contrato de seguro sobre las personas comprende todos los riesgos que puedan afectar a la persona del asegurado en su existencia, integridad personal, salud o vigor vital.
+
+*Artículo recorrido (antes artículo 151) DOF 04-04-2013*
+
+#### Artículo 163.
 
 El seguro de personas puede cubrir un interés económico de cualquier especie, que resulte de los riesgos de que trata este Título, o bien dar derecho a prestaciones independientes en absoluto de toda pérdida patrimonial derivada del siniestro.
 
@@ -897,7 +1038,9 @@ El derecho a la subrogación no procederá en caso de que el asegurado o el bene
 
 *Párrafo adicionado DOF 02-01-2002*
 
-#### Artículo 153.
+*Artículo recorrido (antes artículo 152) DOF 04-04-2013*
+
+#### Artículo 164.
 
 La póliza del seguro sobre las personas, además de los requisitos del artículo 20 de la presente ley, deberá contener los siguientes:
 
@@ -905,25 +1048,27 @@ I.- El nombre completo y fecha de nacimiento de la persona o personas sobre quie
 
 II.- El nombre completo del beneficiario si hay alguno determinado;
 
-III.- El acontecimiento o el término del cual dependa la exigibilidad de las sumas aseguradas; y
+III.- El acontecimiento o el término del cual dependa la exigibilidad de las sumas aseguradas, y
 
 IV.- En su caso, los valores garantizados.
 
-#### Artículo 154.
+*Artículo recorrido (antes artículo 153) DOF 04-04-2013*
+
+#### Artículo 165.
 
 La póliza del Contrato de Seguro de personas no podrá ser al portador. La nominativa se trasmitirá mediante declaración de ambas partes, notificada a la empresa aseguradora. La póliza a la orden se trasmitirá por medio de endoso que contenga, invariablemente, la fecha, el nombre y el domicilio del endosatario y la firma del endosante. No se admitirá prueba alguna de otra especie en esta forma de trasmisión.
 
 En caso de designación irrevocable de beneficiario, éste puede ceder su derecho mediante declaración que, como lo previene el artículo 19, deberá constar por escrito y, además, ser notificada al asegurador.
 
-*Artículo reformado DOF 15-04-1946*
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 154) DOF 04-04-2013*
 
-#### Artículo 155.
+#### Artículo 166.
 
 En el seguro de persona, si el contrato confiere al asegurado la facultad de cambiar el plan del seguro, la obligación que tenga que satisfacer el asegurado por la conversión no será inferior a la diferencia entre la reserva matemática existente y la que deba constituirse para el nuevo plan en el momento de operar el cambio.
 
-*Artículo reformado DOF 15-04-1946*
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 155) DOF 04-04-2013*
 
-#### Artículo 156.
+#### Artículo 167.
 
 El seguro para el caso de muerte de un tercero será nulo si el tercero no diere su consentimiento, que deberá constar por escrito antes de la celebración del contrato, con indicación de la suma asegurada.
 
@@ -933,113 +1078,153 @@ El consentimiento del tercero asegurado deberá también constar por escrito par
 
 *Fe de erratas al artículo DOF 13-09-1935. Reformado DOF 15-04-1946*
 
-#### Artículo 157.
+*Artículo recorrido (antes artículo 156) DOF 04-04-2013*
+
+#### Artículo 168.
 
 El contrato de seguro para el caso de muerte, sobre la persona de un menor de edad que no haya cumplido los doce años, o sobre la de una sujeta a interdicción, es nulo. La empresa aseguradora estará obligada a restituir las primas, pero tendrá derecho a los gastos si procedió de buena fe.
 
 *Párrafo reformado DOF 15-04-1946*
 
-En los seguros de supervivencia sobre las personas a que se refiere este artículo, podrá pactarse la devolución de las primas para el caso de muerte
+En los seguros de supervivencia sobre las personas a que se refiere este artículo, podrá pactarse la devolución de las primas para el caso de muerte.
 
-#### Artículo 158.
+*Artículo recorrido (antes artículo 157) DOF 04-04-2013*
+
+#### Artículo 169.
 
 Cuando el menor de edad tenga doce años o más, será necesario su consentimiento personal y el de su representante legal; de otra suerte, el contrato será nulo.
 
-#### Artículo 159.
+*Artículo recorrido (antes artículo 158) DOF 04-04-2013*
 
-El seguro recíproco podrá celebrarse en un solo acto. El seguro sobre la vida del cónyuge o del hijo mayor de edad será válido sin el consentimiento a que se refiere el artículo 156.
+#### Artículo 170.
 
-*Artículo reformado DOF 15-04-1946*
+El seguro recíproco podrá celebrarse en un solo acto. El seguro sobre la vida del cónyuge o del hijo mayor de edad será válido sin el consentimiento a que se refiere el artículo 167.
 
-#### Artículo 160.
+*Artículo reformado DOF 15-04-1946. Reformado y recorrido (antes artículo 159) DOF 04-04-2013*
+
+#### Artículo 171.
 
 Cuando se compruebe que hubo inexactitud en la indicación de la edad del asegurado, la empresa no podrá rescindir el contrato, a no ser que la edad real al tiempo de su celebración, esté fuera de los límites de admisión fijados por la empresa, pero en este caso se devolverá al asegurado la reserva matemática del contrato en la fecha de su rescisión.
 
-#### Artículo 161.
+*Artículo recorrido (antes artículo 160) DOF 04-04-2013*
+
+#### Artículo 172.
 
 Si la edad del asegurado estuviere comprendida dentro de los límites de admisión fijados por la empresa aseguradora, se aplicarán las siguientes reglas:
 
 *Fe de erratas al párrafo DOF 13-09-1935*
 
-I.- Cuando a consecuencia de la indicación inexacta de la edad, se pagare una prima menor de la que correspondería por la edad real, la obligación de la empresa aseguradora se reducirá en la proporción que exista entre la prima estipulada y la prima de tarifa para la edad real en la fecha de celebración del contrato;
+I. Cuando a consecuencia de la indicación inexacta de la edad, se pagare una prima menor de la que correspondería por la edad real, la obligación de la empresa aseguradora se reducirá en la proporción que exista entre la prima estipulada y la prima de tarifa para la edad real en la fecha de celebración del contrato;
 
-II.- Si la empresa aseguradora hubiere satisfecho ya el importe del seguro al descubrirse la inexactitud de la indicación sobre la edad del asegurado, tendrá derecho a repetir lo que hubiera pagado de más conforme al cálculo de la fracción anterior, incluyendo los intereses respectivos;
+II. Si la empresa aseguradora hubiere satisfecho ya el importe del seguro al descubrirse la inexactitud de la indicación sobre la edad del asegurado, tendrá derecho a repetir lo que hubiera pagado de más conforme al cálculo de la fracción anterior, incluyendo los intereses respectivos;
 
-III.- Si a consecuencia de la inexacta indicación de la edad, se estuviere pagando una prima más elevada que la correspondiente a la edad real, la empresa estará obligada a reembolsar la diferencia entre la reserva existente y la que habría sido necesaria para la edad real del asegurado en el momento de la celebración del contrato. Las primas ulteriores deberán reducirse de acuerdo con esta edad.
+III. Si a consecuencia de la inexacta indicación de la edad, se estuviere pagando una prima más elevada que la correspondiente a la edad real, la empresa estará obligada a reembolsar la diferencia entre la reserva existente y la que habría sido necesaria para la edad real del asegurado en el momento de la celebración del contrato. Las primas ulteriores deberán reducirse de acuerdo con esta edad, y
 
-IV.- Si con posterioridad a la muerte del asegurado se descubriera que fue incorrecta la edad manifestada en la solicitud, y ésta se encuentra dentro de los límites de admisión autorizados, la empresa aseguradora estará obligada a pagar la suma asegurada que las primas cubiertas hubieren podido pagar de acuerdo con la edad real.
+*Fracción reformada DOF 04-04-2013*
+
+IV. Si con posterioridad a la muerte del asegurado se descubriera que fue incorrecta la edad manifestada en la solicitud, y ésta se encuentra dentro de los límites de admisión autorizados, la empresa aseguradora estará obligada a pagar la suma asegurada que las primas cubiertas hubieren podido pagar de acuerdo con la edad real.
 
 *Fracción adicionada DOF 15-04-1946*
 
 Para los cálculos que exige el presente artículo se aplicarán las tarifas que hayan estado en vigor al tiempo de la celebración del contrato.
 
-#### Artículo 162.
+*Artículo recorrido (antes artículo 161) DOF 04-04-2013*
+
+#### Artículo 173.
 
 Si en el momento de celebrar el contrato de seguro, o con posterioridad, el asegurado presenta a la empresa pruebas fehacientes de su edad, la institución anotará la póliza o le extenderá otro comprobante y no podrá exigir nuevas pruebas cuando haya de pagar el siniestro por muerte del asegurado.
 
-*Artículo reformado DOF 15-04-1946*
+Cuando por la pérdida de las actas de Registro Civil, el asegurado o los beneficiarios en su caso, no puedan comprobar su edad con dichas constancias ni con otros documentos fehacientes, podrán rendir información testimonial ante juez competente, con citación de la empresa aseguradora, para comprobar ese hecho. El mismo procedimiento deberán seguir los beneficiarios de la póliza si no les es dable comprobar su parentesco por los medios normales que establece la legislación civil correspondiente.
 
-#### Artículo 163.
+*Párrafo adicionado DOF 04-04-2013*
+
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 162) DOF 04-04-2013*
+
+#### Artículo 174.
 
 El asegurado tendrá derecho a designar un tercero como beneficiario sin necesidad del consentimiento de la empresa aseguradora. La cláusula beneficiaria podrá comprender la totalidad o parte de los derechos derivados del seguro.
 
-#### Artículo 164.
+*Artículo recorrido (antes artículo 163) DOF 04-04-2013*
+
+#### Artículo 175.
 
 El asegurado, aun en el caso de que haya designado en la póliza a un tercero como beneficiario del seguro, podrá disponer libremente del derecho derivado de éste, por acto entre vivos o por causa de muerte.
+
+En todo caso, la aseguradora quedará liberada de sus obligaciones si paga con base en la designación de beneficiarios más reciente, realizada conforme a lo previsto en el contrato de seguro respectivo.
+
+*Párrafo adicionado DOF 04-04-2013*
 
 Si sólo se hubiere designado un beneficiario y éste muriere antes o al mismo tiempo que el asegurado y no existiere designación de nuevo beneficiario, el importe del seguro se pagará a la sucesión del asegurado, salvo pacto en contrario o que hubiere renuncia del derecho de revocar la designación hecha en los términos del artículo siguiente.
 
 *Párrafo adicionado DOF 15-04-1946*
 
-#### Artículo 165.
+*Artículo recorrido (antes artículo 164) DOF 04-04-2013*
+
+#### Artículo 176.
 
 El derecho de revocar la designación del beneficiario cesará solamente cuando el asegurado haga renuncia de él y, además, la comunique al beneficiario y a la empresa aseguradora. La renuncia se hará constar forzosamente en la póliza y esta constancia será el único medio de prueba admisible.
 
-*Artículo reformado DOF 15-04-1946. Fe de erratas DOF 02-08-1946*
+*Artículo reformado DOF 15-04-1946. Fe de erratas DOF 02-08-1946. Recorrido (antes artículo 165) DOF 04-04-2013*
 
-#### Artículo 166.
+#### Artículo 177.
 
-Salvo lo dispuesto en el artículo 164 de la presente ley, la cláusula beneficiaria establece en provecho del beneficiario un derecho propio sobre el crédito que esta cláusula le atribuye, el cual podrá exigir directamente de la empresa aseguradora.
+Salvo lo dispuesto en el artículo 175 de la presente ley, la cláusula beneficiaria establece en provecho del beneficiario un derecho propio sobre el crédito que esta cláusula le atribuye, el cual podrá exigir directamente de la empresa aseguradora.
 
-#### Artículo 167.
+*Artículo reformado y recorrido (antes artículo 166) DOF 04-04-2013*
+
+#### Artículo 178.
 
 Los efectos legales de la designación del beneficiario quedarán en suspenso cuando se declare en estado de concurso o quiebra al asegurado o se embarguen sus derechos sobre el seguro; pero se restablecerán de pleno derecho si el concurso, quiebra o secuestro quedaren sin efecto.
 
-#### Artículo 168.
+*Artículo recorrido (antes artículo 167) DOF 04-04-2013*
+
+#### Artículo 179.
 
 Cuando el asegurado renuncie en la póliza la facultad de revocar la designación del beneficiario, el derecho al seguro que se derive de esta designación no podrá ser embargado ni quedará sujeto a ejecución en provecho de los acreedores del asegurado, en caso de concurso o quiebra de éste.
 
-*Fe de erratas al artículo DOF 13-09-1935*
+*Fe de erratas al artículo DOF 13-09-1935. Recorrido (antes artículo 168) DOF 04-04-2013*
 
-#### Artículo 169.
+#### Artículo 180.
 
 Si el asegurado designa como beneficiario a su cónyuge o a sus descendientes, el derecho derivado de la designación de beneficiario y el del asegurado no serán susceptibles de embargo, ni de ejecución por concurso o quiebra del asegurado.
 
-#### Artículo 170.
+*Artículo recorrido (antes artículo 169) DOF 04-04-2013*
 
-Declarado el estado de quiebra o abierto el concurso de un asegurado, su cónyuge o descendiente beneficiarios de un seguro sobre la vida, substituirán al asegurado en el contrato, a no ser que rehusen expresamente esta substitución.
+#### Artículo 181.
+
+Declarado el estado de quiebra o abierto el concurso de un asegurado, su cónyuge o descendiente beneficiarios de un seguro sobre la vida, substituirán al asegurado en el contrato, a no ser que rehúsen expresamente esta substitución.
 
 Los beneficiarios notificarán a la empresa aseguradora la transmisión del seguro debiendo presentarle prueba auténtica sobre la existencia del estado de quiebra o concurso del asegurado.
 
-Si hay varios beneficiarios, designarán un representante común que reciba las comunicaciones de la empresa. Esta podrá enviarlas a cualesquiera de ellos, mientras no se le de a conocer el nombre y domicilio del representante.
+Si hay varios beneficiarios, designarán un representante común que reciba las comunicaciones de la empresa. Esta podrá enviarlas a cualesquiera de ellos, mientras no se le dé a conocer el nombre y domicilio del representante.
 
-#### Artículo 171.
+*Artículo recorrido (antes artículo 170) DOF 04-04-2013*
+
+#### Artículo 182.
 
 Cuando los hijos de una persona determinada figuren como beneficiarios sin mención expresa de sus nombres, se entenderán designados los descendientes que debieran sucederle en caso de herencia legítima.
 
-#### Artículo 172.
+*Artículo recorrido (antes artículo 171) DOF 04-04-2013*
+
+#### Artículo 183.
 
 Por el cónyuge designado como beneficiario, se entenderá al que sobreviva.
 
-#### Artículo 173.
+*Artículo recorrido (antes artículo 172) DOF 04-04-2013*
+
+#### Artículo 184.
 
 Por herederos o causahabientes designados como beneficiarios, deberá entenderse, primero, los descendientes que deban suceder al asegurado en caso de herencia legítima y el cónyuge que sobreviva y después, si no hay descendientes ni cónyuge, las demás personas con derecho a la sucesión.
 
-#### Artículo 174.
+*Artículo recorrido (antes artículo 173) DOF 04-04-2013*
+
+#### Artículo 185.
 
 Si el derecho del seguro se atribuye conjuntamente como beneficiarios, a los descendientes que sucedan al asegurado y al cónyuge que sobreviva, se atribuirá una mitad a éste y la otra a los primeros según su derecho de sucesión.
 
-#### Artículo 175.
+*Artículo recorrido (antes artículo 174) DOF 04-04-2013*
+
+#### Artículo 186.
 
 Cuando herederos diversos a los que alude el artículo anterior, fueren designados como beneficiarios, tendrán derecho al seguro según su derecho de sucesión.
 
@@ -1047,107 +1232,139 @@ Esta disposición y la del artículo anterior se aplicarán siempre que el asegu
 
 *Párrafo adicionado DOF 15-04-1946*
 
-#### Artículo 176.
+*Artículo recorrido (antes artículo 175) DOF 04-04-2013*
+
+#### Artículo 187.
 
 Si el asegurado omitiere expresar el grado de parentesco o designare como beneficiarios de su póliza a personas que no deben suceder como herederos y faltare indicación precisa de la porción que corresponda a cada una, el seguro se distribuirá entre todas ellas por partes iguales.
 
-*Artículo reformado DOF 15-04-1946*
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 176) DOF 04-04-2013*
 
-#### Artículo 177.
+#### Artículo 188.
 
 Al desaparecer alguno de los beneficiarios, su porción acrecerá por partes iguales la de los demás.
 
-*Fe de erratas al artículo DOF 13-09-1935*
+*Fe de erratas al artículo DOF 13-09-1935. Recorrido (antes artículo 177) DOF 04-04-2013*
 
-#### Artículo 178.
+#### Artículo 189.
 
 Aun cuando renuncien a la herencia los descendientes, cónyuge supérstite, padres, abuelos o hermanos del asegurado, que sean beneficiarios, adquirirán los derechos del seguro.
 
-#### Artículo 179.
+*Artículo recorrido (antes artículo 178) DOF 04-04-2013*
+
+#### Artículo 190.
 
 Si el derecho que dimana de un seguro sobre la vida contratado por el deudor como asegurado y beneficiario, debiera rematarse a consecuencia de un embargo, concurso o quiebra, su cónyuge o descendientes podrán exigir con el consentimiento del deudor que el seguro les sea cedido mediante el pago del valor de rescate.
 
-#### Artículo 180.
+*Artículo recorrido (antes artículo 179) DOF 04-04-2013*
+
+#### Artículo 191.
 
 La empresa aseguradora no tendrá acción para exigir el pago de las primas, salvo el derecho a una indemnización por la falta de pago de la prima correspondiente al primer año, que no excederá del 15% del importe de la prima anual estipulada en el contrato.
 
 No se producirá la cesación automática de los efectos del contrato, cuando en la póliza se hubiere convenido el beneficio del préstamo automático de primas.
 
-*Artículo reformado DOF 05-01-1966*
-
-#### Artículo 181.
-
-Si después de cubrir tres anualidades consecutivas, se dejan de pagar las primas, el seguro quedará reducido de pleno derecho, de acuerdo con las normas técnicas establecidas para el caso, las cuales deberán figurar en la póliza.
-
-*Fe de erratas al artículo DOF 13-09-1935*
-
-#### Artículo 182.
-
-El asegurado que haya cubierto tres anualidades consecutivas, tendrá derecho al reembolso inmediato de una parte de la reserva matemática, de acuerdo también con las normas técnicas establecidas para el caso, las cuales deberán figurar en la póliza.
-
-#### Artículo 183.
-
-Las pólizas reducidas conferirán asimismo los derechos al rescate de que trata el artículo anterior.
-
-#### Artículo 184.
-
-El seguro temporal cuya duración sea inferior a diez años, no obligará a la empresa a conceder valores garantizados, para el caso de muerte.
-
-#### Artículo 185.
-
-El beneficiario perderá todos sus derechos si atenta injustamente contra la persona del asegurado. Si la muerte de la persona asegurada es causada injustamente por quien celebró el contrato, el seguro será ineficaz, pero los herederos del asegurado tendrán derecho a la reserva matemática.
-
-#### Artículo 186.
-
-La empresa aseguradora estará obligada, aun en caso de suicidio del asegurado, cualquiera que sea el estado mental del suicida o el móvil del suicidio, si se verifica después de dos años de la celebración del contrato. Si el suicidio ocurre antes de los dos años, la empresa reembolsará únicamente la reserva matemática.
-
-*Artículo reformado DOF 15-04-1946*
-
-#### Artículo 187.
-
-Podrá constituirse el seguro a favor de una tercera persona, expresando en la póliza el nombre, apellido y condiciones de la persona asegurada, o determinándola de algún otro modo indudable.
-
-#### Artículo 188.
-
-El seguro colectivo contra los accidentes dará al beneficiario un derecho propio contra la empresa aseguradora, desde que el accidente ocurra.
-
-#### Artículo 189.
-
-En el seguro contra los accidentes y salvo el caso en que se haya estipulado expresamente que la prestación convenida se cubra en forma de renta, deberá pagarse en forma de capital, siempre que el accidente cause al asegurado una disminución en su capacidad para el trabajo que deba estimarse como permanente.
-
-#### Artículo 190.
-
-En el seguro popular la empresa se obliga por la muerte o la duración de la vida del asegurado, mediante el pago de primas periódicas, sin necesidad de examen médico obligatorio. El capital asegurado no excederá de \$5,000.00 en capital o del equivalente en renta.
-
-*Artículo reformado DOF 15-04-1946*
-
-#### Artículo 191.
-
-En el seguro de grupo o empresa, el asegurador se obliga por la muerte o la duración de la vida de una persona determinada, en razón simplemente de pertenecer al mismo grupo o empresa, mediante el pago de primas periódicas, sin necesidad de examen médico obligatorio.
-
-*Artículo reformado DOF 15-04-1946*
+*Artículo reformado DOF 05-01-1966. Recorrido (antes artículo 180) DOF 04-04-2013*
 
 #### Artículo 192.
 
-En los casos a que se refieren los dos artículos anteriores, el asegurado tendrá la obligación de pagar las primas correspondientes al primer año; y se podrá pactar la suspensión de los efectos del seguro o la rescisión de pleno derecho para el caso en que no se haga oportunamente el pago de las primas.
+Si después de cubrir tres anualidades consecutivas, se dejan de pagar las primas, el seguro quedará reducido de pleno derecho, de acuerdo con las normas técnicas establecidas para el caso, las cuales deberán figurar en la póliza.
 
-## TITULO V · Disposiciones finales
+*Fe de erratas al artículo DOF 13-09-1935. Recorrido (antes artículo 181) DOF 04-04-2013*
 
 #### Artículo 193.
 
-Todas las disposiciones de la presente ley tendrán el carácter de imperativas, a no ser que admitan expresamente el pacto en contrario.
+El asegurado que haya cubierto tres anualidades consecutivas, tendrá derecho al reembolso inmediato de una parte de la reserva matemática, de acuerdo también con las normas técnicas establecidas para el caso, las cuales deberán figurar en la póliza.
+
+*Artículo recorrido (antes artículo 182) DOF 04-04-2013*
 
 #### Artículo 194.
 
-Esta ley entrará en vigor en la fecha de su publicación.
+Las pólizas reducidas conferirán asimismo los derechos al rescate de que trata el artículo anterior.
+
+*Artículo recorrido (antes artículo 183) DOF 04-04-2013*
 
 #### Artículo 195.
 
-Serán aplicables a los contratos celebrados con anterioridad, los artículos 14 a 18, 23, 27, 32, 37 a 42, 55, 65, 72 a 76, 94, 106 a 108, 112, 163 a 165, 169 a 174, 176, 177, 179, 181 a 183 y 188, así como las demás disposiciones cuya aplicación no resulte retroactiva.
+El seguro temporal cuya duración sea inferior a diez años, no obligará a la empresa a conceder valores garantizados, para el caso de muerte.
+
+*Artículo recorrido (antes artículo 184) DOF 04-04-2013*
 
 #### Artículo 196.
 
+El beneficiario perderá todos sus derechos si atenta injustamente contra la persona del asegurado. Si la muerte de la persona asegurada es causada injustamente por quien celebró el contrato, el seguro será ineficaz, pero los herederos del asegurado tendrán derecho a la reserva matemática.
+
+*Artículo recorrido (antes artículo 185) DOF 04-04-2013*
+
+#### Artículo 197.
+
+La empresa aseguradora estará obligada, aun en caso de suicidio del asegurado, cualquiera que sea el estado mental del suicida o el móvil del suicidio, si se verifica después de dos años de la celebración del contrato. Si el suicidio ocurre antes de los dos años, la empresa reembolsará únicamente la reserva matemática.
+
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 186) DOF 04-04-2013*
+
+#### Artículo 198.
+
+Podrá constituirse el seguro a favor de una tercera persona, expresando en la póliza el nombre, apellido y condiciones de la persona asegurada, o determinándola de algún otro modo indudable.
+
+*Artículo recorrido (antes artículo 187) DOF 04-04-2013*
+
+#### Artículo 199.
+
+El seguro colectivo contra los accidentes dará al beneficiario un derecho propio contra la empresa aseguradora, desde que el accidente ocurra.
+
+*Artículo recorrido (antes artículo 188) DOF 04-04-2013*
+
+#### Artículo 200.
+
+En el seguro contra los accidentes y salvo el caso en que se haya estipulado expresamente que la prestación convenida se cubra en forma de renta, deberá pagarse en forma de capital, siempre que el accidente cause al asegurado una disminución en su capacidad para el trabajo que deba estimarse como permanente.
+
+*Artículo recorrido (antes artículo 189) DOF 04-04-2013*
+
+#### Artículo 201.
+
+En el seguro popular la empresa se obliga por la muerte o la duración de la vida del asegurado, mediante el pago de primas periódicas, sin necesidad de examen médico obligatorio. El capital asegurado no excederá de \$5,000.00 en capital o del equivalente en renta.
+
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 190) DOF 04-04-2013*
+
+#### Artículo 202.
+
+En el seguro de grupo o empresa, el asegurador se obliga por la muerte o la duración de la vida de una persona determinada, en razón simplemente de pertenecer al mismo grupo o empresa, mediante el pago de primas periódicas, sin necesidad de examen médico obligatorio.
+
+*Artículo reformado DOF 15-04-1946. Recorrido (antes artículo 191) DOF 04-04-2013*
+
+#### Artículo 203.
+
+En los casos a que se refieren los dos artículos anteriores, el asegurado tendrá la obligación de pagar las primas correspondientes al primer año; y se podrá pactar la suspensión de los efectos del seguro o la rescisión de pleno derecho para el caso en que no se haga oportunamente el pago de las primas.
+
+*Artículo recorrido (antes artículo 192) DOF 04-04-2013*
+
+## TITULO V · (sic DOF 31-08-1935)
+
+Disposiciones finales
+
+#### Artículo 204.
+
+Todas las disposiciones de la presente ley tendrán el carácter de imperativas, a no ser que admitan expresamente el pacto en contrario.
+
+*Artículo recorrido (antes artículo 193) DOF 04-04-2013*
+
+#### Artículo 205.
+
+Esta ley entrará en vigor en la fecha de su publicación.
+
+*Artículo recorrido (antes artículo 194) DOF 04-04-2013*
+
+#### Artículo 206.
+
+Serán aplicables a los contratos celebrados con anterioridad, los artículos 14 a 18, 23, 27, 32, 37 a 42, 55, 65, 72 a 76, 94, 106 a 108, 112, 174 a 176, 180 a 185, 187, 188, 190, 192 a 194 y 199, así como las demás disposiciones cuya aplicación no resulte retroactiva.
+
+*Artículo reformado y recorrido (antes artículo 195) DOF 04-04-2013*
+
+#### Artículo 207.
+
 Se deroga el título VII, Libro II del Código de Comercio de 15 de septiembre de 1889 y todas las disposiciones legales que se opongan a la presente ley.
+
+*Artículo recorrido (antes artículo 196) DOF 04-04-2013*
 
 En cumplimiento de lo dispuesto en la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, promulgo el presente decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, a los veintiséis días del mes de agosto de mil novecientos treinta y cinco.- Lázaro Cárdenas.- Rúbrica.- El Secretario de Estado del Despacho de Hacienda y Crédito Público, Eduardo Suárez.- Rúbrica.- El Secretario de Estado y del Despacho de la Economía Nacional, Rafael Sánchez Tapia.- Rúbrica.- Al C. Secretario de Gobernación.- Presente."
 
@@ -1355,3 +1572,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Instituciones de Seguros y de Fianzas y se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro.
+
+*Publicado en el Diario Oficial de la Federación el 4 de abril de 2013*
+
+**ARTÍCULO SEGUNDO.-** Se REFORMAN los artículos 7o., 23, 38, 39, 40 primer párrafo, 84 y 93, y se ADICIONAN los artículos 20 con una fracción VII, recorriéndose la existente en su orden; 20 Bis; 102 con un segundo párrafo; 103 con un segundo párrafo; 111 con un segundo párrafo, recorriéndose los existentes en su orden; 151 a 161, mismos que conforman el Capítulo VI del Título II, en consecuencia, a los artículos siguientes se les asigna un nuevo número en su orden del 162 a 196; al que pasa a ser el 173 un segundo párrafo, y al que pasa a ser 175 un segundo párrafo, recorriéndose los párrafos existentes en su orden, todos de la Ley sobre el Contrato de Seguro, para quedar como sigue:
+
+……….
+
+**ARTÍCULOS TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Las reformas y adiciones a la Ley Sobre el Contrato de Seguro, contenidas en el presente Decreto, entrarán en vigor al día hábil siguiente de su publicación en el Diario Oficial de la Federación, con excepción de lo previsto en el siguiente artículo.
+
+**TERCERO.-** La reforma al segundo párrafo del artículo 111 y la adición de los artículos 151 a 161, de la Ley Sobre el Contrato de Seguro, contenidas en el presente Decreto, entrarán en vigor a los setecientos treinta días naturales siguientes de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 28 de febrero de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de marzo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
