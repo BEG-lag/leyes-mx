@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2011-05-25
+last_reform_dof: 2013-04-08
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20110815150710/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT.doc
-source_sha256: 7f63fe9bd57577f913e30e5f58d22c912458a8f625d1bdbb516b1ee72d40e042
-retrieved: 2011-08-15
+archived: https://web.archive.org/web/20130514203434/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT.doc
+source_sha256: 562c2afcdbe23e3619cba99900a7bfab71b10c89157ff11d1fcb7ec9270b6c8a
+retrieved: 2013-05-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2011
-
-> Nota de vigencia: La reforma al artículo 43, fracción IV de esta Ley, publicada en el Diario Oficial de la Federación el 25 de mayo de 2011, entrará en vigor “hasta que se encuentre vigente el Reglamento de la Ley de Migración”.
+Última reforma publicada DOF 08-04-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -569,6 +567,10 @@ El Consejo de Promoción, previo acuerdo con la Secretaría, podrá tener repres
 
 El Consejo de Promoción tendrá el patrimonio, atribuciones, estructura orgánica, órganos de dirección e integrantes de los mismos que se establezcan en su Estatuto Orgánico y se regirá por esta Ley, así como por la Ley Federal de Entidades Paraestatales.
 
+Al patrimonio del Consejo de Promoción se integrará el porcentaje referido al derecho por la autorización de la condición de estancia a visitantes sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos, establecido en la Ley Federal de Derechos. Este porcentaje se destinará para la promoción turística del país.
+
+*Párrafo adicionado DOF 08-04-2013*
+
 El Consejo estará sectorizado, en el ámbito de la Secretaría. El titular del Consejo de Promoción será nombrado por el Presidente de la República.
 
 ### CAPÍTULO II · Del Fomento a la Actividad Turística
@@ -948,3 +950,19 @@ Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de I
 México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 41 de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2013*
+
+**Artículo Único.-** Se adiciona un segundo párrafo, pasando el actual segundo a ser tercero al artículo 41 de la Ley General de Turismo, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de febrero de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
