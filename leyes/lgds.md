@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2012-06-01
+last_reform_dof: 2013-04-08
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-archived: https://web.archive.org/web/20121115142754/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-source_sha256: 1b45540f102bcf699fa0ca89229257b6c47b8e77abff0dbb6c8381f195426d71
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626054833/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
+source_sha256: 8aae23eea4d1358e6abfc8172bda4254d235d952856783628498e32a07acecef
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2012
+Última reforma publicada DOF 08-04-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -297,7 +297,9 @@ Se consideran zonas de atención prioritaria las áreas o regiones, sean de car�
 
 #### Artículo 30.
 
-El Ejecutivo Federal revisará anualmente las zonas de atención prioritaria, teniendo como referente las evaluaciones de resultados de los estudios de medición de la pobreza, que emita el Consejo Nacional de Evaluación de la Política de Desarrollo Social e informará a la Cámara de Diputados sobre su modificación para los efectos de asignaciones del Presupuesto de Egresos de la Federación. La Cámara de Diputados, al aprobar el Presupuesto, hará la Declaratoria de Zonas de Atención Prioritaria, la cual deberá publicarse en el Diario Oficial de la Federación, junto con el Decreto del Presupuesto de Egresos de la Federación.
+El Ejecutivo Federal revisará anualmente las zonas de atención prioritaria, teniendo como referente las evaluaciones de resultados de los estudios de medición de la pobreza, que emita el Consejo Nacional de Evaluación de la Política de Desarrollo Social e informará a la Cámara de Diputados sobre su modificación, desagregado a nivel de localidades en las zonas rurales y a nivel de manzanas en las zonas urbanas, para los efectos de asignaciones del Presupuesto de Egresos de la Federación. La Cámara de Diputados, al aprobar el presupuesto, hará la declaratoria de zonas de atención prioritaria, la cual deberá publicarse en el Diario Oficial de la Federación, junto con el decreto del Presupuesto de Egresos de la Federación.
+
+*Artículo reformado DOF 08-04-2013*
 
 #### Artículo 31.
 
@@ -770,3 +772,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 30 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 30 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 7 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Fernando Bribiesca Sahagun, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
