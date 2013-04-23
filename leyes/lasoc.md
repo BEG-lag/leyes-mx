@@ -3,12 +3,12 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2012-06-08
+last_reform_dof: 2013-04-23
 articles: 68
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-archived: https://web.archive.org/web/20121115124557/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-source_sha256: 6c6c496e3810f05e6dac535e9f6e7a64d2b048a2560c57aaa4911313c141c3c7
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626030209/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
+source_sha256: 984b134dc580f733aa851dc5f418f437941717f6aa9f5aa16a5b3c63ac986bdb
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-06-2012
+Última reforma publicada DOF 23-04-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +103,9 @@ V. Adultos mayores en desamparo, incapacidad, marginación o sujetos a maltrato;
 
 VI. Personas con algún tipo de discapacidad o necesidades especiales;
 
-VII. Dependientes de personas privadas de su libertad, de enfermos terminales, de alcohólicos o de fármaco dependientes;
+VII. Dependientes de personas privadas de su libertad, de desaparecidos, de enfermos terminales, de alcohólicos o de fármaco dependientes;
+
+*Fracción reformada DOF 23-04-2013*
 
 VIII. Víctimas de la comisión de delitos;
 
@@ -780,3 +782,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VII del artículo 4 de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2013*
+
+**Artículo Único.-** Se reforma la fracción VII del artículo 4 de la Ley de Asistencia Social, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 19 de marzo de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciocho de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
