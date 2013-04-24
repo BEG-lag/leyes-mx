@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2013-01-25
-articles: 632
+last_reform_dof: 2013-04-24
+articles: 634
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20130303040638/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: dec27d1a6527ce9b1c8e7f7ea337d4b3c1b7a89d054073c2afeb13461cc1a98c
-retrieved: 2013-03-03
+archived: https://web.archive.org/web/20130626014558/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: a8676de7845820ed3fdaeaa114ee94a9f13f3937b29c6042f5bff5be692636eb
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-01-2013
-
-> Nota de vigencia: La adición de un artículo 28 Bis, publicada en el Diario Oficial de la Federación el 5 de marzo de 2012, entrará en vigor el 5 de marzo de 2013.
+Última reforma publicada DOF 24-04-2013
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -109,7 +107,7 @@ XV Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e 
 
 XVI. La prevención y el control de enfermedades no transmisibles y accidentes;
 
-XVII. La prevención de la invalidez y la rehabilitación de los inválidos;
+XVII. La prevención de la discapacidad y la rehabilitación de las personas con discapacidad;
 
 XVIII. La asistencia social;
 
@@ -165,7 +163,7 @@ I. Proporcionar servicios de salud a toda la población y mejorar la calidad de 
 
 II. Contribuir al desarrollo demográfico armónico del país;
 
-III. Colaborar al bienestar social de la población mediante servicios de asistencia social, principalmente a menores en estado de abandono, ancianos desamparados y minusválidos, para fomentar su bienestar y propiciar su incorporación a una vida equilibrada en lo económico y social;
+III. Colaborar al bienestar social de la población mediante servicios de asistencia social, principalmente a menores en estado de abandono, ancianos desamparados y personas con discapacidad, para fomentar su bienestar y propiciar su incorporación a una vida equilibrada en lo económico y social;
 
 IV. Dar impulso al desarrollo de la familia y de la comunidad, así como a la integración social y al crecimiento físico y mental de la niñez;
 
@@ -547,7 +545,7 @@ I. Preventivas, que incluyen las de promoción general y las de protección espe
 
 II. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno;
 
-III. De rehabilitación, que incluyen acciones tendientes a corregir las invalideces físicas o mentales, y
+III. De rehabilitación, que incluyen acciones tendientes a optimizar las capacidades y funciones de las personas con discapacidad, y
 
 IV. Paliativas, que incluyen el cuidado integral para preservar la calidad de vida del paciente, a través de la prevención, tratamiento y control del dolor, y otros síntomas físicos y emocionales por parte de un equipo profesional multidisciplinario.
 
@@ -729,7 +727,7 @@ VII. Otras actividades que coadyuven a la protección de la salud.
 
 #### Artículo 59.
 
-Las dependencias y entidades del sector salud y los gobiernos de las entidades federativas, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de invalidez y de rehabilitación de inválidos, así como en los cuidados paliativos.
+Las dependencias y entidades del sector salud y los gobiernos de las entidades federativas, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de la discapacidad y de rehabilitación de personas con discapacidad, así como en los cuidados paliativos.
 
 #### Artículo 60.
 
@@ -1535,7 +1533,7 @@ V. Sólo podrá realizarse por profesionales de la salud en instituciones médic
 
 La realización de estudios genómicos poblacionales deberá formar parte de un proyecto de investigación;
 
-VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, invalidez o muerte del sujeto en quien se realice la investigación;
+VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, discapacidad, muerte del sujeto en quien se realice la investigación;
 
 VII. Es responsabilidad de la institución de atención a la salud proporcionar atención médica al sujeto que sufra algún daño, si estuviere relacionado directamente con la investigación, sin perjuicio de la indemnización que legalmente corresponda, y
 
@@ -1619,7 +1617,7 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámb
 
 La información se referirá, fundamentalmente, a los siguientes aspectos:
 
-I. Estadísticas de natalidad, mortalidad, morbilidad e invalidez;
+I. Estadísticas de natalidad, mortalidad, morbilidad y discapacidad;
 
 II. Factores demográficos, económicos, sociales y ambientales vinculados a la salud, y
 
@@ -1665,7 +1663,7 @@ I. Educación para la salud;
 
 II. Nutrición;
 
-III. Control de los efectos nocivos del ambiente en la salud;
+III. Control de los efectos nocivos del ambiente en la salud, adoptando medidas y promoviendo estrategias de mitigación y de adaptación a los efectos del cambio climático;
 
 IV. Salud ocupacional, y
 
@@ -1681,7 +1679,7 @@ I. Fomentar en la población el desarrollo de actitudes y conductas que le permi
 
 II. Proporcionar a la población los conocimientos sobre las causas de las enfermedades y de los daños provocados por los efectos nocivos del ambiente en la salud, y
 
-III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de fármacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, prevención y rehabilitación de la invalidez y detección oportuna de enfermedades.
+III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de farmacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, prevención de la discapacidad y rehabilitación de las personas con discapacidad y detección oportuna de enfermedades.
 
 #### Artículo 113.
 
@@ -1737,6 +1735,8 @@ II. Emitir las normas técnicas a que deberá sujetarse el tratamiento del agua 
 
 III. Establecer criterios sanitarios para la fijación de las condiciones particulares de descarga, el tratamiento y uso de aguas residuales o en su caso, para la elaboración de normas oficiales mexicanas ecológicas en la materia;
 
+III Bis. Determinar y evaluar los riesgos sanitarios a los que se encuentra expuesta la población en caso de eventos provocados por fenómenos naturales originados por cambio climático;
+
 IV. Promover y apoyar el saneamiento básico;
 
 V. Asesorar en criterios de ingeniería sanitaria de obras públicas y privadas para cualquier uso;
@@ -1750,6 +1750,8 @@ VII. En general, ejercer actividades similares a las anteriores ante situaciones
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia:
 
 I. Desarrollar investigación permanente y sistemática de los riesgos y daños que para la salud de la población origine la contaminación del ambiente;
+
+I Bis. Formular programas para la atención y control de los efectos nocivos del ambiente en la salud que consideren, entre otros, aspectos del cambio climático;
 
 II. Vigilar y certificar la calidad del agua para uso y consumo humano, y
 
@@ -2055,7 +2057,7 @@ IV. El fomento, dentro de los programas de educación para la salud, de la orien
 
 V. La atención de los padecimientos que se produzcan como consecuencia de ellos, y
 
-VI. La promoción de la participación de la comunidad en la prevención de accidentes.
+VI. La promoción de la participación y capacitación de la comunidad en la prevención y primeros auxilios de accidentes.
 
 Para la mayor eficacia de las acciones a las que se refiere este Artículo, se creará el Consejo Nacional para la Prevención de Accidentes del que formarán parte representantes de los sectores público, social y privado.
 
@@ -2267,7 +2269,7 @@ El personal médico que, por decisión propia, deje de proporcionar cualquier tr
 
 Queda prohibida, la práctica de la eutanasia, entendida como homicidio por piedad así como el suicidio asistido conforme lo señala el Código Penal Federal, bajo el amparo de esta ley. En tal caso se estará a lo que señalan las disposiciones penales aplicables.
 
-## TITULO NOVENO · Asistencia Social, Prevención de Invalidez y Rehabilitación de Inválidos
+## TITULO NOVENO · Asistencia Social, Prevención de la Discapacidad y Rehabilitación de las Personas con Discapacidad
 
 ### CAPITULO UNICO
 
@@ -2279,15 +2281,15 @@ Para los efectos de esta Ley, se entiende por Asistencia Social el conjunto de a
 
 Son actividades básicas de Asistencia Social:
 
-I. La atención a personas que, por sus carencias socio-económicas o por problemas de invalidez, se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
+I. La atención a personas que, por sus carencias socio-económicas o por su condición de discapacidad se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
 
-II. La atención en establecimientos especializados a menores y ancianos en estado de abandono o desamparo e inválidos sin recursos;
+II. La atención en establecimientos especializados a menores y ancianos en estado de abandono o desamparo y personas con discapacidad sin recursos;
 
 III. La promoción del bienestar del senescente y el desarrollo de acciones de preparación para la senectud;
 
 IV. El ejercicio de la tutela de los menores, en los términos de las disposiciones legales aplicables;
 
-V. La prestación de servicios de asistencia jurídica y de orientación social, especialmente a menores, ancianos e inválidos sin recursos;
+V. La prestación de servicios de asistencia jurídica y de orientación social, especialmente a menores, ancianos y personas con discapacidad sin recursos;
 
 VI. La realización de investigaciones sobre las causas y efectos de los problemas prioritarios de asistencia social;
 
@@ -2319,29 +2321,29 @@ El Gobierno Federal contará con un organismo que tendrá entre sus objetivos la
 
 #### Artículo 173.
 
-Para los efectos de esta Ley, se entiende por invalidez la limitación en la capacidad de una persona para realizar por sí misma actividades necesarias para su desempeño físico, mental, social, ocupacional y económico como consecuencia de una insuficiencia somática, psicológica o social.
+Para los efectos de esta Ley, se entiende por discapacidad a la o las deficiencias de carácter físico, mental, intelectual o sensorial, ya sea permanente o temporal que por razón congénita o adquirida, presenta una persona, que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva, en igualdad de condiciones con los demás.
 
 #### Artículo 174.
 
-La atención en materia de prevención de invalidez y rehabilitación de inválidos comprende:
+La atención en materia de prevención de la discapacidad y rehabilitación de las personas con discapacidad comprende:
 
-I. La investigación de las causas de la invalidez y de los factores que la condicionan;
+I. La investigación de las causas de la discapacidad y de los factores que la condicionan;
 
-II. La promoción de la participación de la comunidad en la prevención y control de las causas y factores condicionantes de la invalidez;
+II. La promoción de la participación de la comunidad en la prevención y control de las causas y factores condicionantes de la discapacidad;
 
-III. La identificación temprana y la atención oportuna de procesos físicos, mentales y sociales que puedan causar invalidez;
+III. La identificación temprana y la atención oportuna de procesos físicos, mentales y sociales que puedan causar discapacidad;
 
-IV. La orientación educativa en materia de rehabilitación a la colectividad en general, y en particular a las familias que cuenten con algún inválido, promoviendo al efecto la solidaridad social;
+IV. La orientación educativa en materia de rehabilitación a la colectividad en general, y en particular a las familias que cuenten con alguna persona con discapacidad, promoviendo al efecto la solidaridad social;
 
-V. La atención integral de los inválidos, incluyendo la adaptación de las prótesis, órtesis y ayudas funcionales que requieran;
+V. La atención integral de las personas con discapacidad, incluyendo la adaptación de las prótesis, órtesis y ayudas funcionales que requieran;
 
-VI. La promoción para adecuar facilidades urbanísticas y arquitectónicas a las necesidades de los inválidos, y
+VI. La promoción para adecuar facilidades urbanísticas y arquitectónicas a las necesidades de las personas con discapacidad, y
 
 VII. La promoción de la educación y la capacitación para el trabajo, así como la promoción del empleo de las personas en proceso de rehabilitación.
 
 #### Artículo 175.
 
-La Secretaría de Salud establecerá las normas oficiales mexicanas de carácter nacional en materia de prevención de invalidez y rehabilitación de inválidos, y coordinará, supervisará y evaluará su cumplimiento por parte de las instituciones públicas, sociales privadas que persigan estos fines.
+La Secretaría de Salud establecerá las normas oficiales mexicanas de carácter nacional en materia de prevención de la discapacidad y rehabilitación de las personas con discapacidad, y coordinará, supervisará y evaluará su cumplimiento por parte de las instituciones públicas, sociales privadas que persigan estos fines.
 
 #### Artículo 176.
 
@@ -2349,19 +2351,19 @@ Los servicios de rehabilitación que proporcionen los establecimientos del secto
 
 #### Artículo 177.
 
-La Secretaría de Salud a través del organismo a que alude el Artículo 172 de esta Ley, y los gobiernos de las entidades federativas, coordinadamente y en sus respectivos ámbitos de competencia, promoverán el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional para las personas que sufran cualquier tipo de invalidez, así como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y ayudas funcionales.
+La Secretaría de Salud a través del organismo a que alude el Artículo 172 de esta Ley, y los gobiernos de las entidades federativas, coordinadamente y en sus respectivos ámbitos de competencia, promoverán el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional para las personas que cuenten con cualquier tipo de discapacidad, así como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y ayudas funcionales.
 
 #### Artículo 178.
 
-El Organismo del Gobierno Federal previsto en el Artículo 172, tendrá entre sus objetivos operar establecimientos de rehabilitación, realizar estudios e investigaciones en materia de invalidez y participar en programas de rehabilitación y educación especial.
+El Organismo del Gobierno Federal previsto en el Artículo 172, tendrá entre sus objetivos operar establecimientos de rehabilitación, realizar estudios e investigaciones en materia de discapacidad y participar en programas de rehabilitación y educación especial.
 
 #### Artículo 179.
 
 Las autoridades sanitarias y las educativas, en el ámbito de sus respectivas competencias, colaborarán para proporcionar atención rehabilitatoria, cuando así se requiera.
 
-#### Artículo 180.
+#### Articulo 180.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en coordinación con otras instituciones públicas, promoverán que en los lugares en que se presten servicios públicos, se dispongan facilidades para las personas inválidas.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en coordinación con otras instituciones públicas, promoverán que en los lugares en que se presten servicios públicos, se dispongan facilidades para las personas con discapacidad.
 
 ## TITULO DECIMO · Acción Extraordinaria en Materia de Salubridad General
 
@@ -4098,9 +4100,9 @@ Cuando se autorice la importación de las substancias mencionadas en el Artícul
 
 ### CAPITULO UNICO
 
-#### Artículo 300.
+#### Articulo 300.
 
-Con el fin de proteger la salud pública, es competencia de la Secretaría de Salud la autorización de la publicidad que se refiera a la salud, al tratamiento de las enfermedades, a la rehabilitación de los inválidos, al ejercicio de las disciplinas para la salud y a los productos y servicios a que se refiere esta Ley. Esta facultad se ejercerá sin perjuicio de las atribuciones que en esta materia confieran las leyes a las Secretarías de Gobernación, Educación Pública, Economía, Comunicaciones y Trasportes y otras dependencias del Ejecutivo Federal.
+Con el fin de proteger la salud pública, es competencia de la Secretaría de Salud la autorización de la publicidad que se refiera a la salud, al tratamiento de las enfermedades, a la rehabilitación de las personas con discapacidad, al ejercicio de las disciplinas para la salud y a los productos y servicios a que se refiere esta Ley. Esta facultad se ejercerá sin perjuicio de las atribuciones que en esta materia confieran las leyes a las Secretarías de Gobernación, Educación Pública, Economía, Comunicaciones y Transportes y otras dependencias del Ejecutivo Federal.
 
 #### Artículo 301.
 
@@ -5010,6 +5012,8 @@ Para fines sanitarios se extenderán los siguientes certificados:
 
 I. Prenupciales;
 
+I Bis. De nacimiento;
+
 II. De defunción;
 
 III. De muerte fetal, y
@@ -5017,6 +5021,16 @@ III. De muerte fetal, y
 IV. De exportación a que se refieren los artículos 287 y 288 de esta ley, y
 
 V. Los demás que se determinen en esta ley y sus reglamentos.
+
+#### Artículo 389 Bis.
+
+El certificado de nacimiento se expedirá para cada nacido vivo una vez comprobado el hecho. Para tales efectos, se entenderá por nacido vivo, al producto de la concepción expulsado o extraído de forma completa del cuerpo de su madre, independientemente de la duración del embarazo, que después de dicha separación respire o dé cualquier otra señal de vida como frecuencia cardiaca, pulsaciones de cordón umbilical o movimientos efectivos de los músculos de contracción voluntaria, tanto si se ha cortado o no el cordón umbilical y esté o no desprendida la placenta.
+
+El certificado de nacimiento será expedido por profesionales de la medicina o personas autorizadas para ello por la autoridad sanitaria competente.
+
+#### Artículo 389 Bis 1.
+
+El certificado de nacimiento será requerido por las autoridades del Registro Civil a quienes pretendan declarar el nacimiento de una persona, con las excepciones que establezcan las disposiciones generales aplicables.
 
 #### Artículo 390.
 
@@ -5045,6 +5059,10 @@ V. La Secretaría de Salud podrá reconocer centros de investigación y organiza
 Los certificados a que se refiere este título, se extenderán en los modelos aprobados por la Secretaría de Salud y de conformidad con las normas oficiales mexicanas que la misma emita. Dichos modelos serán publicados en el Diario Oficial de la Federación.
 
 Las autoridades judiciales o administrativas sólo admitirán como válidos los certificados que se ajusten a lo dispuesto en el párrafo anterior.
+
+La Secretaría de Salud, los gobiernos de las entidades federativas y los Servicios Estatales de Salud, en el ámbito de sus respectivas competencias y de conformidad con la normatividad que se expida para tal efecto, llevarán a cabo acciones necesarias para la implementación de los certificados a que se refiere este Título, incluyendo las relacionadas con la captura, generación e intercambio de la información relacionada con la expedición de dichos certificados y de acuerdo a lo dispuesto por el Título Sexto.
+
+La distribución primaria de los certificados de nacimiento, defunción y muerte fetal a que hace mención el artículo 389 de esta Ley estará a cargo de la Secretaría de Salud.
 
 ## TITULO DECIMO SEPTIMO · Vigilancia Sanitaria
 
@@ -7327,3 +7345,75 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gómez Pozos, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 163 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforma la fracción VI del Artículo 163 de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 5 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Merilyn Gómez Pozos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción III del artículo 111; y se adicionan una fracción III Bis al artículo 118 y una fracción I Bis al artículo 119 de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el siguiente día al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** En un plazo no mayor a un año, posterior a la publicación del presente Decreto, la Secretaría de Salud deberá actualizar el marco normativo y programático a que haya lugar en materia de riesgo sanitario.
+
+México, D.F., a 7 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Xavier Azuara Zúñiga, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 8 de abril de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción XVII del artículo 3, la fracción III del artículo 6, la fracción III del artículo 33, el artículo 59, la fracción VI del artículo 100, la fracción I del artículo 104, la fracción III del artículo 112, la denominación del Título Noveno “Asistencia Social, Prevención de la Discapacidad y Rehabilitación de las Personas con Discapacidad”, las fracciones I, II y V del artículo 168, el artículo 173, el párrafo primero y las fracciones I, II, III, IV , V y VI del artículo 174 y los artículos 175, 177, 178, 180 y 300 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 7 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2013*
+
+**ARTÍCULO ÚNICO.-** Se adicionan una fracción I Bis al artículo 389 y los artículos 389 Bis y 389 Bis 1, y dos últimos párrafos al artículo 392 a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente a su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** La Secretaría de Salud expedirá el modelo de certificado de nacimiento, mediante su publicación en el Diario Oficial de la Federación, para su conocimiento general y observancia en todo el territorio de los Estados Unidos Mexicanos.
+
+**TERCERO.** La Secretaría de Salud, en coordinación con la Secretaría de Gobernación y las autoridades sanitarias y del Registro Civil de las entidades federativas, promoverá la utilización del certificado de nacimiento.
+
+**CUARTO.** El Ejecutivo Federal contará con un plazo de 90 días hábiles, a partir de la publicación del presente decreto, para establecer el reglamento correspondiente a la expedición de los certificados de nacimiento.
+
+México, D.F., a 12 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Tanya Rellstab Carreto, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
