@@ -3,21 +3,23 @@ title: Ley General de Víctimas
 abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
-last_reform_dof: null
+last_reform_dof: 2013-05-03
 articles: 189
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-archived: https://web.archive.org/web/20130303060537/http://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
-source_sha256: 826242e4c35b6ffcaf272ae8b1f621ebd69ff01ba6950eb61acb8be23ccbcbcf
-retrieved: 2013-03-03
+archived: https://web.archive.org/web/20130626051306/http://www.diputados.gob.mx/LeyesBiblio/doc/LGV.doc
+source_sha256: 5f6f795071e3eae8a178c417713420c1d83807770505bd30cc06cd2b8a8b94a3
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
 history_since: 2013-01-09
 ---
 
 # LEY GENERAL DE VÍCTIMAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
+Última reforma publicada DOF 03-05-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -35,19 +37,27 @@ LEY GENERAL DE VÍCTIMAS
 
 #### Artículo 1.
 
-La presente Ley general es de orden público de interés social y observancia en todo el territorio nacional, en términos de lo dispuesto por el artículo 1o, párrafo tercero, artículo 17, y el artículo 20 apartado C, de la Constitución Política de los Estados Unidos Mexicanos, Tratados Internacionales celebrados y ratificados por el Estado Mexicano, y otras leyes en materia de víctimas.
+La presente Ley general es de orden público, de interés social y observancia en todo el territorio nacional, en términos de lo dispuesto por los artículos 1o., párrafo tercero, 17, y 20 de la Constitución Política de los Estados Unidos Mexicanos, Tratados Internacionales celebrados y ratificados por el Estado Mexicano, y otras leyes en materia de víctimas.
+
+*Párrafo reformado DOF 03-05-2013*
 
 En las normas que protejan a víctimas en las leyes expedidas por el Congreso, se aplicará siempre la que más favorezca a la persona.
 
-La presente Ley obliga a las autoridades de los tres ámbitos de gobierno, y de los tres Poderes Constitucionales, así como a cualquier oficina, dependencia, organismo o institución pública o privada que vele por la protección de las víctimas, a proporcionar ayuda, asistencia o reparación integral.
+La presente Ley obliga, en sus respectivas competencias, a las autoridades de todos los ámbitos de gobierno, y de sus poderes constitucionales, así como a cualquiera de sus oficinas, dependencias, organismos o instituciones públicas o privadas que velen por la protección de las víctimas, a proporcionar ayuda, asistencia o reparación integral.
 
-La reparación integral comprende las medidas de restitución, rehabilitación, compensación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica. Cada una de estas medidas será implementada a favor de la víctima teniendo en cuenta la gravedad y magnitud del hecho punible cometido o la gravedad y magnitud de la violación de sus derechos, así como las circunstancias y características del hecho victimizante.
+*Párrafo reformado DOF 03-05-2013*
+
+La reparación integral comprende las medidas de restitución, rehabilitación, compensación, satisfacción y garantías de no repetición, en sus dimensiones individual, colectiva, material, moral y simbólica. Cada una de estas medidas será implementada a favor de la víctima teniendo en cuenta la gravedad y magnitud del hecho victimizante cometido o la gravedad y magnitud de la violación de sus derechos, así como las circunstancias y características del hecho victimizante.
+
+*Párrafo reformado DOF 03-05-2013*
 
 #### Artículo 2.
 
 El objeto de esta Ley es:
 
-I. Reconocer y garantizar los derechos de las víctimas del delito y de violaciones a derechos humanos, en especial el derecho a la asistencia, protección, atención, verdad, justicia, reparación integral, restitución de sus derechos violados, debida diligencia, no repetición y todos los demás derechos consagrados en ella, en la Constitución, en los Tratados Internacionales de derechos humanos de los que el Estado mexicano es parte y demás instrumentos de derechos humanos;
+I. Reconocer y garantizar los derechos de las víctimas del delito y de violaciones a derechos humanos, en especial el derecho a la asistencia, protección, atención, verdad, justicia, reparación integral, debida diligencia y todos los demás derechos consagrados en ella, en la Constitución, en los Tratados Internacionales de derechos humanos de los que el Estado Mexicano es Parte y demás instrumentos de derechos humanos;
+
+*Fracción reformada DOF 03-05-2013*
 
 II. Establecer y coordinar las acciones y medidas necesarias para promover, respetar, proteger, garantizar y permitir el ejercicio efectivo de los derechos de las víctimas; así como implementar los mecanismos para que todas las autoridades en el ámbito de sus respectivas competencias cumplan con sus obligaciones de prevenir, investigar, sancionar y lograr la reparación integral;
 
@@ -59,17 +69,25 @@ V. Establecer las sanciones respecto al incumplimiento por acción o por omisió
 
 #### Artículo 3.
 
-Esta Ley se interpretará de conformidad con la Constitución y con los Tratados Internacionales sobre derechos humanos favoreciendo en todo tiempo la protección más amplia de los derechos de las personas.
+Esta Ley se interpretará de conformidad con la Constitución y con los Tratados Internacionales favoreciendo en todo tiempo la protección más amplia de los derechos de las personas.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO II · CONCEPTO, PRINCIPIOS Y DEFINICIONES
 
 #### Artículo 4.
 
-Se denominarán víctimas directas aquellas personas que directamente hayan sufrido algún daño o menoscabo económico, físico, mental, emocional, o en general cualquiera puesta en peligro o lesión a sus bienes jurídicos o derechos como consecuencia de la comisión de un delito o violaciones a sus derechos humanos reconocidos en la Constitución y en los Tratados Internacionales de los que el Estado mexicano sea parte.
+Se denominarán víctimas directas aquellas personas físicas que hayan sufrido algún daño o menoscabo económico, físico, mental, emocional, o en general cualquiera puesta en peligro o lesión a sus bienes jurídicos o derechos como consecuencia de la comisión de un delito o violaciones a sus derechos humanos reconocidos en la Constitución y en los Tratados Internacionales de los que el Estado Mexicano sea Parte.
 
-Los familiares o personas a cargo que tengan relación inmediata con la víctima directa y toda persona que de alguna forma sufra daño o peligre en su esfera de derechos por auxiliar a una víctima son víctimas indirectas.
+Son víctimas indirectas los familiares o aquellas personas físicas a cargo de la víctima directa que tengan una relación inmediata con ella.
 
-La calidad de víctimas se adquiere con la acreditación del daño o menoscabo de los derechos en los términos establecidos en la presente Ley, e independientemente de que se identifique, aprehenda, o condene al responsable del daño, o de su participación en algún procedimiento judicial o administrativo.
+Son víctimas potenciales las personas físicas cuya integridad física o derechos peligren por prestar asistencia a la víctima ya sea por impedir o detener la violación de derechos o la comisión de un delito.
+
+La calidad de víctimas se adquiere con la acreditación del daño o menoscabo de los derechos en los términos establecidos en la presente Ley, con independencia de que se identifique, aprehenda, o condene al responsable del daño o de que la víctima participe en algún procedimiento judicial o administrativo.
+
+Son víctimas los grupos, comunidades u organizaciones sociales que hubieran sido afectadas en sus derechos, intereses o bienes jurídicos colectivos como resultado de la comisión de un delito o la violación de derechos.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 5.
 
@@ -79,25 +97,39 @@ Dignidad.- La dignidad humana es un valor, principio y derecho fundamental base 
 
 En virtud de la dignidad humana de la víctima, todas las autoridades del Estado están obligadas en todo momento a respetar su autonomía, a considerarla y tratarla como fin de su actuación. Igualmente, todas las autoridades del Estado están obligadas a garantizar que no se vea disminuido el mínimo existencial al que la víctima tiene derecho, ni sea afectado el núcleo esencial de sus derechos.
 
-En cualquier caso, toda norma, institución o acto que se desprenda de la presente Ley serán interpretados de conformidad con los derechos humanos reconocidos por la Constitución y los Tratados Internacionales de los que el Estado mexicano es Parte, aplicando siempre la norma más benéfica para la persona.
+En cualquier caso, toda norma, institución o acto que se desprenda de la presente Ley serán interpretados de conformidad con los derechos humanos reconocidos por la Constitución y los Tratados Internacionales de los que el Estado Mexicano sea Parte, aplicando siempre la norma más benéfica para la persona.
 
-Buena fe.- Las autoridades presumirán la buena fe de las víctimas. Los servidores públicos que intervengan con motivo del ejercicio de derechos de las víctimas, no deben criminalizarla o responsabilizarla por su situación de víctima y deben brindarle los servicios de ayuda, atención y asistencia desde el momento en que lo requiera, así como respetar y permitir el ejercicio efectivo de sus derechos.
+*Párrafo reformado DOF 03-05-2013*
 
-Complementariedad.- Los mecanismos, medidas y procedimientos contemplados en esta Ley, en especial, los relacionados con la de asistencia, ayuda, protección, atención y reparación integral a las víctimas deberán realizarse de manera armónica, eficaz y eficiente, entendiéndose siempre como complementarias y no excluyentes.
+Buena fe.- Las autoridades presumirán la buena fe de las víctimas. Los servidores públicos que intervengan con motivo del ejercicio de derechos de las víctimas no deberán criminalizarla o responsabilizarla por su situación de víctima y deberán brindarle los servicios de ayuda, atención y asistencia desde el momento en que lo requiera, así como respetar y permitir el ejercicio efectivo de sus derechos.
+
+*Párrafo reformado DOF 03-05-2013*
+
+Complementariedad.- Los mecanismos, medidas y procedimientos contemplados en esta Ley, en especial los relacionados con la de asistencia, ayuda, protección, atención y reparación integral a las víctimas, deberán realizarse de manera armónica, eficaz y eficiente entendiéndose siempre como complementarias y no excluyentes.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Tanto las reparaciones individuales, administrativas o judiciales, como las reparaciones colectivas deben ser complementarias para alcanzar la integralidad que busca la reparación.
 
-Debida diligencia.- El Estado deberá realizar todas las actuaciones necesarias dentro de un tiempo razonable, para lograr el objeto de esta Ley, en especial la prevención, ayuda, atención, asistencia, derecho a la verdad, justicia y reparación integral a fin de que la víctima sea tratada y considerada como sujeto titular de derecho.
+Debida diligencia.- El Estado deberá realizar todas las actuaciones necesarias dentro de un tiempo razonable para lograr el objeto de esta Ley, en especial la prevención, ayuda, atención, asistencia, derecho a la verdad, justicia y reparación integral a fin de que la víctima sea tratada y considerada como sujeto titular de derecho.
+
+*Párrafo reformado DOF 03-05-2013*
 
 El Estado deberá remover los obstáculos que impidan el acceso real y efectivo de las víctimas a las medidas reguladas por la presente Ley, realizar prioritariamente acciones encaminadas al fortalecimiento de sus derechos, contribuir a su recuperación como sujetos en ejercicio pleno de sus derechos y deberes, así como evaluar permanentemente el impacto de las acciones que se implementen a favor de las víctimas.
 
-Enfoque diferencial y especializado.- Se reconoce la existencia de grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su edad, género, preferencia u orientación sexual, etnia, condición de discapacidad y otros.
+Enfoque diferencial y especializado.- Esta Ley reconoce la existencia de grupos de población con características particulares o con mayor situación de vulnerabilidad en razón de su edad, género, preferencia u orientación sexual, etnia, condición de discapacidad y otros, en consecuencia, se reconoce que ciertos daños requieren de una atención especializada que responda a las particularidades y grado de vulnerabilidad de las víctimas.
 
-Las distintas autoridades comprometidas en la aplicación de esta Ley ofrecerán, en el ámbito de sus respectivas competencias, garantías especiales y medidas de protección a los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas y niños, jóvenes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, miembros de pueblos indígenas, defensoras y defensores de derechos humanos y personas en situación de desplazamiento interno. En todo momento se reconocerá el interés superior del menor. Todas las normas, instituciones y actos que se desprendan de la presente Ley deberán integrar un enfoque transversal de género y de protección de personas y grupos en situación de especial vulnerabilidad.
+*Párrafo reformado DOF 03-05-2013*
+
+Las autoridades que deban aplicar esta Ley ofrecerán, en el ámbito de sus respectivas competencias, garantías especiales y medidas de protección a los grupos expuestos a un mayor riesgo de violación de sus derechos, como niñas y niños, jóvenes, mujeres, adultos mayores, personas en situación de discapacidad, migrantes, miembros de pueblos indígenas, personas defensoras de derechos humanos, periodistas y personas en situación de desplazamiento interno. En todo momento se reconocerá el interés superior del menor.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Este principio incluye la adopción de medidas que respondan a la atención de dichas particularidades y grado de vulnerabilidad, reconociendo igualmente que ciertos daños sufridos por su gravedad requieren de un tratamiento especializado para dar respuesta a su rehabilitación y reintegración a la sociedad.
 
-Enfoque transformador.- Las distintas autoridades comprometidas en la aplicación de la presente Ley realizarán, en el ámbito de sus respectivas competencias, los esfuerzos necesarios encaminados a que las medidas de ayuda, protección, atención, asistencia y reparación integral a las que tienen derecho las víctimas contribuyan a la eliminación de los esquemas de discriminación y marginación que pudieron ser la causa de los hechos victimizantes.
+Enfoque transformador.- Las autoridades que deban aplicar la presente Ley realizarán, en el ámbito de sus respectivas competencias, los esfuerzos necesarios encaminados a que las medidas de ayuda, protección, atención, asistencia y reparación integral a las que tienen derecho las víctimas contribuyan a la eliminación de los esquemas de discriminación y marginación que pudieron ser la causa de los hechos victimizantes.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Gratuidad.- Todas las acciones, mecanismos, procedimientos y cualquier otro trámite que implique el derecho de acceso a la justicia y demás derechos reconocidos en esta Ley, serán gratuitos para la víctima.
 
@@ -107,31 +139,57 @@ Integralidad, indivisibilidad e interdependencia.- Todos los derechos contemplad
 
 Para garantizar la integralidad, la asistencia, atención, ayuda y reparación integral a las víctimas se realizará de forma multidisciplinaria y especializada.
 
-Máxima protección.- Entendido como la obligación de cualquier autoridad de los tres órdenes de gobierno de velar por la aplicación más amplia de medidas de protección a la dignidad, libertad, seguridad y demás derechos de las víctimas del delito y de violaciones a los derechos humanos.
+Máxima protección.- Toda autoridad de los órdenes de gobierno debe velar por la aplicación más amplia de medidas de protección a la dignidad, libertad, seguridad y demás derechos de las víctimas del delito y de violaciones a los derechos humanos.
 
-Las autoridades adoptarán en todo momento, medidas para garantizar su seguridad, protección, bienestar físico y psicológico e intimidad.
+*Párrafo reformado DOF 03-05-2013*
 
-No criminalización.- Las autoridades no deberán agravar el sufrimiento de la víctima, ni tratarla en ningún caso como sospechosa o responsable de la comisión de los hechos que denuncie.
+Las autoridades adoptarán en todo momento, medidas para garantizar la seguridad, protección, bienestar físico y psicológico e intimidad de las víctimas.
+
+*Párrafo reformado DOF 03-05-2013*
+
+Mínimo existencial.- Constituye una garantía fundada en la dignidad humana como presupuesto del Estado democrático y consiste en la obligación del Estado de proporcionar a la víctima y a su núcleo familiar un lugar en el que se les preste la atención adecuada para que superen su condición y se asegure su subsistencia con la debida dignidad que debe ser reconocida a las personas en cada momento de su existencia.
+
+*Párrafo adicionado DOF 03-05-2013*
+
+No criminalización.- Las autoridades no deberán agravar el sufrimiento de la víctima ni tratarla en ningún caso como sospechosa o responsable de la comisión de los hechos que denuncie.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Ninguna autoridad o particular podrá especular públicamente sobre la pertenencia de las víctimas al crimen organizado o su vinculación con alguna actividad delictiva. La estigmatización, el prejuicio y las consideraciones de tipo subjetivo deberán evitarse.
 
-Victimización secundaria.- Las características y condiciones particulares de la víctima no podrán ser motivo para negarle su calidad. El Estado tampoco podrá exigir mecanismos o procedimientos que agraven su condición, ni establecer requisitos que obstaculicen e impidan el ejercicio de sus derechos ni la expongan a sufrir un nuevo daño por la conducta de los servidores públicos.
+Victimización secundaria.- Las características y condiciones particulares de la víctima no podrán ser motivo para negarle su calidad. El Estado tampoco podrá exigir mecanismos o procedimientos que agraven su condición ni establecer requisitos que obstaculicen e impidan el ejercicio de sus derechos ni la expongan a sufrir un nuevo daño por la conducta de los servidores públicos.
 
-Participación conjunta.- Para superar la vulnerabilidad de las víctimas es necesario trabajar de manera conjunta. En ese sentido el Estado deberá implementar medidas de ayuda, atención, asistencia y reparación integral; la sociedad civil y el sector privado, incluidos los grupos o colectivos de víctimas, podrán ejecutar planes o medidas que aporten a la consecución de dichos objetivos.
+*Párrafo reformado DOF 03-05-2013*
 
-Garantizados sus derechos, la víctima deberá colaborar con las investigaciones y las medidas para lograr superar su condición de vulnerabilidad, dentro de sus posibilidades, atendiendo al contexto, siempre y cuando las medidas no impliquen un detrimento a sus derechos.
+Participación conjunta.- Para superar la vulnerabilidad de las víctimas, el Estado deberá implementar medidas de ayuda, atención, asistencia y reparación integral con el apoyo y colaboración de la sociedad civil y el sector privado, incluidos los grupos o colectivos de víctimas.
 
-Progresividad y no regresividad.- Las autoridades comprometidas en la aplicación de esta Ley adquieren la obligación de realizar todas las acciones necesarias para garantizar los derechos reconocidos en la misma y no podrán retroceder o supeditar aquellos derechos, estándares o niveles de cumplimiento alcanzados.
+*Párrafo reformado DOF 03-05-2013*
+
+La víctima tiene derecho a colaborar con las investigaciones y las medidas para lograr superar su condición de vulnerabilidad, atendiendo al contexto, siempre y cuando las medidas no impliquen un detrimento a sus derechos.
+
+*Párrafo reformado DOF 03-05-2013*
+
+Progresividad y no regresividad.- Las autoridades que deben aplicar la presente Ley tendrán la obligación de realizar todas las acciones necesarias para garantizar los derechos reconocidos en la misma y no podrán retroceder o supeditar los derechos, estándares o niveles de cumplimiento alcanzados.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Publicidad.- Todas las acciones, mecanismos y procedimientos deberán ser públicos, siempre que esto no vulnere los derechos humanos de las víctimas o las garantías para su protección.
 
-El Estado deberá implementar mecanismos de difusión eficaces a fin de brindar información y orientación a las víctimas acerca de los derechos, garantías, y recursos, así como acciones, mecanismos y procedimientos con los que cuenta, los cuales deberán ser dirigidos a las víctimas y publicitarse de forma clara y accesible.
+El Estado deberá implementar mecanismos de difusión eficaces a fin de brindar información y orientación a las víctimas acerca de los derechos, garantías y recursos, así como acciones, mecanismos y procedimientos con los que cuenta, los cuales deberán ser dirigidos a las víctimas y publicitarse de forma clara y accesible.
 
-Rendición de cuentas.- Las autoridades y funcionarios encargados de la implementación de la Ley, así como los planes y programas que esta ley regula, estarán sujetos a mecanismos efectivos de rendición de cuentas y de evaluación en donde debe contemplarse la participación pública, incluidas las víctimas y los colectivos de víctimas.
+*Párrafo reformado DOF 03-05-2013*
 
-Transparencia.- Todas las acciones, mecanismos y procedimientos que lleve adelante el Estado en ejercicio de sus obligaciones para con las víctimas, deberán instrumentarse de manera que garanticen el acceso a la información, así como el seguimiento y control correspondientes.
+Rendición de cuentas.- Las autoridades y funcionarios encargados de la implementación de la Ley, así como de los planes y programas que esta Ley regula, estarán sujetos a mecanismos efectivos de rendición de cuentas y de evaluación que contemplen la participación de la sociedad civil, particularmente de víctimas y colectivos de víctimas.
 
-Las autoridades deberán tener mecanismos efectivos de rendición de cuentas y de evaluación de las políticas, planes y programas que se instrumenten para garantizar los derechos de las víctimas.
+*Párrafo reformado DOF 03-05-2013*
+
+Transparencia.- Todas las acciones, mecanismos y procedimientos que lleve a cabo el Estado en ejercicio de sus obligaciones para con las víctimas, deberán instrumentarse de manera que garanticen el acceso a la información, así como el seguimiento y control correspondientes.
+
+*Párrafo reformado DOF 03-05-2013*
+
+Las autoridades deberán contar con mecanismos efectivos de rendición de cuentas y de evaluación de las políticas, planes y programas que se instrumenten para garantizar los derechos de las víctimas.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Trato preferente.- Todas las autoridades en el ámbito de sus competencias tienen la obligación de garantizar el trato digno y preferente a las víctimas.
 
@@ -139,131 +197,181 @@ Trato preferente.- Todas las autoridades en el ámbito de sus competencias tiene
 
 Para los efectos de esta Ley, se entenderá por:
 
-I. Asesor Jurídico: Asesor Jurídico Federal de Atención a Víctimas;
+I. Asesor Jurídico: Asesor Jurídico Federal de Atención a Víctimas y sus equivalentes en las entidades federativas;
 
-II. Asesoría Jurídica: Asesoría Jurídica Federal de Atención a Víctimas;
+*Fracción reformada DOF 03-05-2013*
+
+II. Asesoría Jurídica: Asesoría Jurídica Federal de Atención a Víctimas y sus equivalentes en las entidades federativas;
+
+*Fracción reformada DOF 03-05-2013*
 
 III. Comisiones de víctimas: Comisión Estatal y del Distrito Federal de Atención Integral a Víctimas;
 
 IV. Comisión Ejecutiva: Comisión Ejecutiva de Atención a Víctimas;
 
-V. Compensación: Reparación económica a que la víctima tenga derecho;
+V. Compensación: Erogación económica a que la víctima tenga derecho en los términos de esta Ley;
+
+*Fracción reformada DOF 03-05-2013*
 
 VI. Daño: Muerte o lesiones corporales, daños o perjuicios morales y materiales, salvo a los bienes de propiedad de la persona responsable de los daños; pérdidas de ingresos directamente derivadas de un interés económico; pérdidas de ingresos directamente derivadas del uso del medio ambiente incurridas como resultado de un deterioro significativo del medio ambiente, teniendo en cuenta los ahorros y los costos; costo de las medidas de restablecimiento, limitado al costo de las medidas efectivamente adoptadas o que vayan a adoptarse; y costo de las medidas preventivas, incluidas cualesquiera pérdidas o daños causados por esas medidas, en la medida en que los daños deriven o resulten;
 
-VII. Delito: Conducta típica, antijurídica y culpable que sancionan las leyes penales y sus equivalentes referidos por los Tratados Internacionales de los que México sea Parte;
+VII. Delito: Acto u omisión que sancionan las leyes penales;
+
+*Fracción reformada DOF 03-05-2013*
 
 VIII. Fondo: Fondo de Ayuda, Asistencia y Reparación Integral;
 
-IX. Grupo: Conjunto de personas ligadas por constantes espacios temporales, el cual, articulado en su mutua representación interna, se propone en forma implícita y explícita una tarea que conforma su finalidad, interactuando a través de mecanismos de asunción y adjudicación de roles;
+IX. Hecho victimizante: Actos u omisiones que dañan, menoscaban o ponen en peligro los bienes jurídicos o derechos de una persona convirtiéndola en víctima. Éstos pueden estar tipificados como delito o constituir una violación a los derechos humanos reconocidos por la Constitución y los Tratados Internacionales de los que México forme parte;
 
-X. Interés difuso o colectivo: Corresponde al interés de una pluralidad de personas pertenecientes a un grupo social no organizado y no individualizado o a una comunidad o pueblo indígena;
+*Fracción reformada DOF 03-05-2013*
 
-XI. Ley: Ley General de Víctimas;
+X. Ley: Ley General de Víctimas;
 
-XII. Migración: Cualquier movimiento de personas hacia el territorio de otro Estado o dentro del mismo sin importar su tamaño, su composición o causa. La migración incluye el desplazamiento que se da por parte de los refugiados, las personas desplazadas, las personas desarraigadas y los migrantes económicos;
+*Fracción reformada DOF 03-05-2013*
 
-XIII. Migrante: Aquella persona que voluntariamente y por razones personales se moviliza de su lugar de origen a un destino particular con la intención de establecerse en él;
+XI. Plan: Plan Anual Integral de Atención a Víctimas;
 
-XIV. Migrante irregular: Aquella persona que, después de haber ingresado irregularmente o tras el vencimiento de su visado, tiene un estatus ilegal en el país receptor o de tránsito. El término se aplica a los migrantes que infringen normas de admisión de un país receptor o a cualquier otra persona no autorizada a permanecer en el mismo;
+*Fracción reformada DOF 03-05-2013*
 
-XV. Mínimo existencial: Constituye una garantía fundada en la dignidad humana como presupuesto del Estado democrático, y consiste en la obligación del Estado de proporcionar a la víctima y a su núcleo familiar un lugar en el que se les preste la atención adecuada para que superen su condición y se asegure su subsistencia con la debida dignidad que debe ser reconocida a los seres humanos en cada momento de su existencia;
+XII. Programa: Programa de Atención Integral a Víctimas;
 
-XVI. Núcleo esencial: Aquella parte del derecho que otorga derechos fundamentales de aplicación directa e inmediata y que tiende a la satisfacción de las necesidades básicas de su titular o titulares;
+*Fracción reformada DOF 03-05-2013*
 
-XVII. Procedimiento: Actuación por trámites judiciales o administrativos;
+XIII. Procedimiento: Procedimientos seguidos ante autoridades judiciales o administrativas;
 
-XVIII. Registro: Registro Nacional de Víctimas;
+*Fracción reformada DOF 03-05-2013*
 
-XIX. Reglamento: Reglamento Interior de la Comisión Ejecutiva de Atención a Víctimas;
+XIV. Registro: Registro Nacional de Víctimas, que incluye el registro federal y los registros de las entidades federativas;
 
-XX. Sistema: Sistema Nacional de Atención a Víctimas;
+*Fracción reformada DOF 03-05-2013*
 
-XXI. Víctima: Persona que directa o indirectamente han sufrido el menoscabo de sus derechos producto de una violación de derechos humanos o de la comisión de un delito;
+XV. Reglamento: Reglamento de la Ley General de Víctimas;
 
-XXII. Violación de derechos humanos: Todo acto u omisión que afecte los derechos humanos reconocidos en la Constitución o en los Tratados Internacionales, cuando el agente sea servidor público en el ejercicio de sus funciones o atribuciones o un particular que ejerza funciones públicas. También se considera violación de derechos humanos cuando la acción u omisión referida sea realizada por un particular instigado o autorizado, explícita o implícitamente por un servidor público, o cuando actúe con aquiescencia o colaboración de un servidor público.
+*Fracción reformada DOF 03-05-2013*
+
+XVI. Sistema: Sistema Nacional de Atención a Víctimas;
+
+*Fracción reformada DOF 03-05-2013*
+
+XVII. Víctima: Persona física que directa o indirectamente ha sufrido daño o el menoscabo de sus derechos producto de una violación de derechos humanos o de la comisión de un delito;
+
+*Fracción reformada DOF 03-05-2013*
+
+XVIII. Víctima potencial: Las personas físicas cuya integridad física o derechos peligren por prestar asistencia a la víctima ya sea por impedir o detener la violación de derechos o la comisión de un delito;
+
+*Fracción reformada DOF 03-05-2013*
+
+XIX. Violación de derechos humanos: Todo acto u omisión que afecte los derechos humanos reconocidos en la Constitución o en los Tratados Internacionales, cuando el agente sea servidor público en el ejercicio de sus funciones o atribuciones o un particular que ejerza funciones públicas. También se considera violación de derechos humanos cuando la acción u omisión referida sea realizada por un particular instigado o autorizado, explícita o implícitamente por un servidor público, o cuando actúe con aquiescencia o colaboración de un servidor público.
+
+*Fracción reformada DOF 03-05-2013*
+
+XX. Se deroga.
+
+*Fracción derogada DOF 03-05-2013*
+
+XXI. Se deroga.
+
+*Fracción derogada DOF 03-05-2013*
+
+XXII. Se deroga.
+
+*Fracción derogada DOF 03-05-2013*
 
 ## TÍTULO SEGUNDO · DE LOS DERECHOS DE LAS VÍCTIMAS
 
-### CAPÍTULO I · DE LOS DERECHOS GENERALES DE LAS VÍCTIMAS
+### CAPÍTULO I · DE LOS DERECHOS EN LO GENERAL DE LAS VÍCTIMAS
+
+*Denominación del Capítulo reformada DOF 03-05-2013*
 
 #### Artículo 7.
 
-Los derechos de las víctimas que prevé la presente Ley son de carácter enunciativo, y deberán ser interpretados de conformidad con lo dispuesto en la Constitución, los tratados y las leyes aplicables en materia de atención a víctimas, favoreciendo en todo tiempo la protección más amplia de sus derechos.
+Los derechos de las víctimas que prevé la presente Ley son de carácter enunciativo y deberán ser interpretados de conformidad con lo dispuesto en la Constitución, los tratados y las leyes aplicables en materia de atención a víctimas, favoreciendo en todo tiempo la protección más amplia de sus derechos.
 
 Las víctimas tendrán, entre otros, los siguientes derechos:
 
-I. Derecho a ser tratadas con humanidad y respeto de su dignidad y sus derechos humanos por parte de los servidores públicos y, en general, del personal de las instituciones públicas responsables del cumplimiento de esta Ley, así como por parte de los particulares que cuenten con convenios para brindar servicios a las víctimas;
+I. A una investigación pronta y eficaz que lleve, en su caso, a la identificación y enjuiciamiento de los responsables de violaciones al Derecho Internacional de los derechos humanos, y a su reparación integral;
 
-II. Derecho a solicitar y a recibir ayuda, asistencia y atención en forma oportuna, rápida, equitativa, gratuita y efectiva por personal especializado en atención al daño sufrido desde la comisión del hecho victimizante, con independencia del lugar en donde ella se encuentre; así como a que esa ayuda, asistencia y atención no dé lugar, en ningún caso, a un nuevo trauma;
+II. A ser reparadas por el Estado de manera integral, adecuada, diferenciada, transformadora y efectiva por el daño o menoscabo que han sufrido en sus derechos como consecuencia de violaciones a derechos humanos y por los daños que esas violaciones les causaron;
 
-III. Derecho a la verdad, a la justicia y a la reparación integral a través de recursos y procedimientos accesibles, apropiados, suficientes, rápidos y eficaces;
+III. A conocer la verdad de lo ocurrido acerca de los hechos en que le fueron violados sus derechos humanos para lo cual la autoridad deberá informar los resultados de las investigaciones;
 
-IV. Las víctimas, con independencia de que se encuentren dentro un procedimiento penal o de cualquier otra índole, tienen derecho a la protección del Estado, incluido su bienestar físico y psicológico y la seguridad de su entorno, con respeto a su dignidad y privacidad.
+IV. A que se le brinde protección y se salvaguarde su vida y su integridad corporal, en los casos previstos en el artículo 34 de la Ley Federal contra la Delincuencia Organizada;
 
-Lo anterior incluye el derecho a la protección de su intimidad contra injerencias ilegítimas, así como derecho a contar ella y sus familiares con medidas de protección eficaces cuando su vida o integridad personal o libertad personal sean amenazadas o se hallen en riesgo en razón de su condición de víctima y/o del ejercicio de sus derechos;
+V. A ser tratadas con humanidad y respeto de su dignidad y sus derechos humanos por parte de los servidores públicos y, en general, por el personal de las instituciones públicas responsables del cumplimiento de esta Ley, así como por parte de los particulares que cuenten con convenios para brindar servicios a las víctimas;
 
-V. Derecho a solicitar y a recibir información clara, precisa y accesible sobre las rutas y los medios de acceso a los procedimientos, mecanismos y medidas que se establecen en la presente Ley;
+VI. A solicitar y a recibir ayuda, asistencia y atención en forma oportuna, rápida, equitativa, gratuita y efectiva por personal especializado en atención al daño sufrido desde la comisión del hecho victimizante, con independencia del lugar en donde ella se encuentre, así como a que esa ayuda, asistencia y atención no dé lugar, en ningún caso, a una nueva afectación;
 
-VI. Derecho a solicitar, acceder y recibir, en forma clara y precisa, toda la información oficial necesaria para lograr el pleno ejercicio de cada uno de sus derechos;
+VII. A la verdad, a la justicia y a la reparación integral a través de recursos y procedimientos accesibles, apropiados, suficientes, rápidos y eficaces;
 
-VII. Derecho a obtener en forma oportuna, rápida y efectiva todos los documentos que requiera para el ejercicio de sus derechos, entre éstos, los documentos de identificación y las visas;
+VIII. A la protección del Estado, incluido el bienestar físico y psicológico y la seguridad del entorno con respeto a la dignidad y privacidad de la víctima, con independencia de que se encuentren dentro un procedimiento penal o de cualquier otra índole. Lo anterior incluye el derecho a la protección de su intimidad contra injerencias ilegítimas, así como derecho a contar con medidas de protección eficaces cuando su vida o integridad personal o libertad personal sean amenazadas o se hallen en riesgo en razón de su condición de víctima y/o del ejercicio de sus derechos;
 
-VIII. Derecho a conocer el estado de los procesos judiciales y administrativos en los que tenga un interés como interviniente;
+IX. A solicitar y a recibir información clara, precisa y accesible sobre las rutas y los medios de acceso a los procedimientos, mecanismos y medidas que se establecen en la presente Ley;
 
-IX. Derecho a ser efectivamente escuchada por la autoridad respectiva, cuando se encuentre presente en la audiencia, diligencia o en cualquier otra actuación y antes de que la autoridad se pronuncie;
+X. A solicitar, acceder y recibir, en forma clara y precisa, toda la información oficial necesaria para lograr el pleno ejercicio de cada uno de sus derechos;
 
-X. Derecho a la notificación de las resoluciones que se dicten en el Sistema relativas a las solicitudes de ingreso y de medidas de ayuda, de asistencia y reparación integral;
+XI. A obtener en forma oportuna, rápida y efectiva todos los documentos que requiera para el ejercicio de sus derechos, entre éstos, los documentos de identificación y las visas;
 
-XI. Derecho a que su consulado sea inmediatamente notificado conforme a las normas internacionales que protegen el derecho a la asistencia consular, cuando se trate de víctimas extranjeras;
+XII. A conocer el estado de los procesos judiciales y administrativos en los que tenga un interés como interviniente;
 
-XII. Derecho a la reunificación familiar cuando por razón de su tipo de victimización su núcleo familiar se haya dividido;
+XIII. A ser efectivamente escuchada por la autoridad respectiva cuando se encuentre presente en la audiencia, diligencia o en cualquier otra actuación y antes de que la autoridad se pronuncie;
 
-XIII. Derecho a retornar a su lugar de origen o a reubicarse en condiciones de voluntariedad, seguridad y dignidad;
+XIV. A ser notificada de las resoluciones relativas a las solicitudes de ingreso al Registro y de medidas de ayuda, de asistencia y reparación integral que se dicten;
 
-XIV. Derecho a acudir y a participar en escenarios de diálogo institucional;
+XV. A que el consulado de su país de origen sea inmediatamente notificado conforme a las normas internacionales que protegen el derecho a la asistencia consular, cuando se trate de víctimas extranjeras;
 
-XV. Derecho a ser beneficiaria de las acciones afirmativas y programas sociales adelantados por el Estado para proteger y garantizar su derecho a la vida en condiciones de dignidad;
+XVI. A la reunificación familiar cuando por razón del tipo de victimización su núcleo familiar se haya dividido;
 
-XVI. Derecho a participar en la formulación, implementación y seguimiento de la política pública de prevención, ayuda, atención, asistencia y reparación integral;
+XVII. A retornar a su lugar de origen o a reubicarse en condiciones de voluntariedad, seguridad y dignidad;
 
-XVII. Derecho a que las políticas públicas que son implementadas con base en la presente Ley tengan un enfoque transversal de género y diferencial, particularmente en atención a la infancia, los adultos mayores y población indígena;
+XVIII. A acudir y a participar en escenarios de diálogo institucional;
 
-XVIII. Derecho a no ser discriminadas ni limitadas en sus derechos, salvo en los casos expresamente señalados en esta Ley;
+XIX. A ser beneficiaria de las acciones afirmativas y programas sociales públicos para proteger y garantizar sus derechos;
 
-XIX. Derecho a recibir tratamiento especializado que le permita su rehabilitación física y psicológica con la finalidad de lograr su reintegración a la sociedad;
+XX. A participar en la formulación, implementación y seguimiento de la política pública de prevención, ayuda, atención, asistencia y reparación integral;
 
-XX. Derecho a acceder a los mecanismos de justicia disponibles para determinar la responsabilidad en la comisión del delito o de la violación de los derechos humanos;
+XXI. A que las políticas públicas que son implementadas con base en la presente Ley tengan un enfoque transversal de género y diferencial, particularmente en atención a la infancia, los adultos mayores y población indígena;
 
-XXI. Derecho a tomar decisiones informadas sobre las vías de acceso a la justicia o mecanismos alternativos;
+XXII. A no ser discriminadas ni limitadas en sus derechos;
 
-XXII. Derecho a una investigación pronta y efectiva que lleve a la identificación, captura, procesamiento y sanción de manera adecuada de todos los responsables del daño, al esclarecimiento de los hechos y a la reparación del daño;
+XXIII. A recibir tratamiento especializado que le permita su rehabilitación física y psicológica con la finalidad de lograr su reintegración a la sociedad;
 
-XXIII. Derecho a participar activamente en la búsqueda de la verdad de los hechos y en los mecanismos de acceso a la justicia que estén a su disposición, conforme a los procedimientos establecidos en la ley de la materia;
+XXIV. A acceder a los mecanismos de justicia disponibles para determinar la responsabilidad en la comisión del delito o de la violación de los derechos humanos;
 
-XXIV. Derecho a expresar libremente sus opiniones y preocupaciones ante las autoridades e instancias correspondientes, y a que éstas, en su caso, sean consideradas en las decisiones que afecten sus intereses;
+XXV. A tomar decisiones informadas sobre las vías de acceso a la justicia o mecanismos alternativos;
 
-XXV. Derecho a ejercer los recursos legales en contra de las decisiones que afecten sus intereses y el ejercicio de sus derechos;
+XXVI. A una investigación pronta y efectiva que lleve a la identificación, captura, procesamiento y sanción de manera adecuada de todos los responsables del daño, al esclarecimiento de los hechos y a la reparación del daño;
 
-XXVI. Derecho a que se les otorgue, en los casos que procedan, la ayuda provisional/humanitaria;
+XXVII. A participar activamente en la búsqueda de la verdad de los hechos y en los mecanismos de acceso a la justicia que estén a su disposición, conforme a los procedimientos establecidos en la ley de la materia;
 
-XXVII. Derecho a recibir gratuitamente la asistencia de un intérprete o traductor de su lengua, en caso de que no hablen el idioma español o tengan discapacidad auditiva, verbal o visual;
+XXVIII. A expresar libremente sus opiniones e intereses ante las autoridades e instancias correspondientes y a que éstas, en su caso, sean consideradas en las decisiones que afecten sus intereses;
 
-XXVIII. Derecho a trabajar de forma colectiva con otras víctimas para la defensa de sus derechos, incluida su reincorporación a la sociedad;
+XXIX. Derecho a ejercer los recursos legales en contra de las decisiones que afecten sus intereses y el ejercicio de sus derechos;
 
-XXIX. Derecho a contar con espacios colectivos donde se trabaje el apoyo individual o colectivo y que le permitan relacionarse con otras víctimas, y
+XXX. A que se les otorgue, en los casos que proceda, la ayuda provisional;
 
-XXX. Los demás señalados por la Constitución, los Tratados Internacionales, esta Ley y cualquier otra disposición aplicable en la materia o legislación especial.
+XXXI. A recibir gratuitamente la asistencia de un intérprete o traductor de su lengua, en caso de que no comprendan el idioma español o tenga discapacidad auditiva, verbal o visual;
+
+XXXII. A trabajar de forma colectiva con otras víctimas para la defensa de sus derechos, incluida su reincorporación a la sociedad;
+
+XXXIII. A participar en espacios colectivos donde se proporcione apoyo individual o colectivo que le permita relacionarse con otras víctimas, y
+
+XXXIV. Los demás señalados por la Constitución, los Tratados Internacionales, esta Ley y cualquier otra disposición aplicable en la materia o legislación especial.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO II · DE LOS DERECHOS DE AYUDA, ASISTENCIA Y ATENCIÓN
 
 #### Artículo 8.
 
-Las víctimas recibirán ayuda oportuna y rápida de acuerdo a las necesidades inmediatas que tengan relación directa con el hecho victimizante, con el objetivo de atender y garantizar la satisfacción de sus necesidades de alimentación, aseo personal, manejo de abastecimientos, utensilios de cocina, atención médica y psicológica de emergencia, transporte de emergencia y alojamiento transitorio en condiciones dignas y seguras, en el momento de la comisión del delito o de la violación de los derechos o en el momento en el que las autoridades tengan conocimiento del delito o de la violación de derechos. Las medidas de ayuda se brindarán garantizando siempre un enfoque transversal de género y diferencial.
+Las víctimas recibirán ayuda provisional, oportuna y rápida de acuerdo a las necesidades inmediatas que tengan relación directa con el hecho victimizante para atender y garantizar la satisfacción de sus necesidades de alimentación, aseo personal, manejo de abastecimientos, atención médica y psicológica de emergencia, transporte de emergencia y alojamiento transitorio en condiciones dignas y seguras, a partir del momento de la comisión del delito o de la violación de los derechos o en el momento en el que las autoridades tengan conocimiento del delito o de la violación de derechos. Las medidas de ayuda provisional se brindarán garantizando siempre un enfoque transversal de género y diferencial, y durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de necesidad inmediata.
 
 Las víctimas de delitos o de violaciones de derechos contra la libertad y la integridad, recibirán ayuda médica y psicológica especializada de emergencia en los términos de la presente Ley.
 
 Los servidores públicos deberán brindar información clara, precisa y accesible a las víctimas y sus familiares, sobre cada una de las garantías, mecanismos y procedimientos que permiten el acceso oportuno, rápido y efectivo a las medidas de ayuda contempladas en la presente Ley.
+
+Las medidas de ayuda, asistencia, atención y demás establecidas en los Títulos Segundo, Tercero, Cuarto y Quinto de esta Ley, se brindarán exclusivamente por las instituciones públicas de los gobiernos Federal, de las entidades federativas y municipios, a través de los programas, mecanismos y servicios con que cuenten, salvo en los casos urgentes o de extrema necesidad en los que se podrá recurrir a instituciones privadas.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 9.
 
@@ -271,7 +379,9 @@ Las víctimas tendrán derecho a la asistencia y a la atención, los cuales se g
 
 Se entiende por asistencia el conjunto integrado de mecanismos, procedimientos, programas, medidas y recursos de orden político, económico, social, cultural, entre otros, a cargo del Estado, orientado a restablecer la vigencia efectiva de los derechos de las víctimas, brindarles condiciones para llevar una vida digna y garantizar su incorporación a la vida social, económica y política. Entre estas medidas, las víctimas contarán con asistencia médica especializada incluyendo la psiquiátrica, psicológica, traumatológica y tanatológica.
 
-Se entiende por atención, la acción de dar información, orientación y acompañamiento jurídico y psicosocial a las víctimas, con miras a facilitar su acceso a los derechos a la verdad, a la justicia y a la reparación integral, cualificando el ejercicio de los mismos.
+Se entiende por atención, la acción de dar información, orientación y acompañamiento jurídico y psicosocial a las víctimas, con el objeto de facilitar su acceso a los derechos a la verdad, a la justicia y a la reparación integral, cualificando el ejercicio de los mismos.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Las medidas de asistencia y atención no sustituyen ni reemplazan a las medidas de reparación integral, por lo tanto, el costo o las erogaciones en que incurra el Estado en la prestación de los servicios de atención y asistencia, en ningún caso serán descontados de la compensación a que tuvieran derecho las víctimas.
 
@@ -279,7 +389,9 @@ Las medidas de asistencia y atención no sustituyen ni reemplazan a las medidas 
 
 #### Artículo 10.
 
-Las víctimas tienen derecho a un recurso judicial adecuado y efectivo, a cargo de autoridades independientes, imparciales y competentes, que les garantice el ejercicio de su derecho a conocer la verdad, a que se realice con la debida diligencia una investigación inmediata y exhaustiva del delito o de las violaciones de derechos humanos sufridas por ellas; a que los autores de los delitos y de las violaciones de derechos, con el respeto al debido proceso, sean enjuiciados y sancionados; y a obtener una reparación integral por los daños sufridos.
+Las víctimas tienen derecho a un recurso judicial adecuado y efectivo, ante las autoridades independientes, imparciales y competentes, que les garantice el ejercicio de su derecho a conocer la verdad, a que se realice con la debida diligencia una investigación inmediata y exhaustiva del delito o de las violaciones de derechos humanos sufridas por ellas; a que los autores de los delitos y de las violaciones de derechos, con el respeto al debido proceso, sean enjuiciados y sancionados; y a obtener una reparación integral por los daños sufridos.
+
+*Párrafo reformado DOF 03-05-2013*
 
 Las víctimas tendrán acceso a los mecanismos de justicia de los cuales disponga el Estado, incluidos los procedimientos judiciales y administrativos. La legislación en la materia que regule su intervención en los diferentes procedimientos deberá facilitar su participación.
 
@@ -291,133 +403,117 @@ Para garantizar los derechos establecidos en el artículo 10 de la presente Ley,
 
 #### Artículo 12.
 
-Del mismo modo las víctimas gozarán de los siguientes derechos:
+Las víctimas gozarán de los siguientes derechos:
 
 I. A ser informadas de manera clara, precisa y accesible de sus derechos por el Ministerio Público o la primera autoridad con la que tenga contacto o que conozca del hecho delictivo, tan pronto éste ocurra. El Ministerio Público deberá comunicar a la víctima los derechos que reconocen la Constitución Política de los Estados Unidos Mexicanos, los Tratados Internacionales y esta Ley a su favor, dejando constancia en la carpeta de investigación de este hecho, con total independencia de que exista o no un probable responsable de los hechos;
 
-II. A que les sea compensando en forma expedita y justa. En los casos en que la autoridad judicial dicte una sentencia condenatoria no podrá absolver al responsable de las reparaciones, incluido el pago de la compensación. Si la víctima o su Asesor Jurídico no solicitaran la compensación, el Ministerio Público está obligado a hacerlo;
+II. A que se les repare el daño en forma expedita, proporcional y justa en los términos a que se refiere el artículo 64 de esta Ley y de la legislación aplicable. En los casos en que la autoridad judicial dicte una sentencia condenatoria no podrá absolver al responsable de dicha reparación. Si la víctima o su Asesor Jurídico no solicitaran la reparación del daño, el Ministerio Público está obligado a hacerlo;
 
-III. A Coadyuvar con el Ministerio Público; a que se les reciban todos los datos o elementos de prueba con los que cuenten, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio como partes plenas ejerciendo durante el mismo sus derechos los cuales en ningún caso podrán ser menores a los del imputado. Así mismo, tendrán derecho a que se les otorguen todas las facilidades para la presentación de denuncias o querellas;
+III. A coadyuvar con el Ministerio Público; a que se les reciban todos los datos o elementos de prueba con los que cuenten, tanto en la investigación como en el proceso, a que se desahoguen las diligencias correspondientes, y a intervenir en el juicio como partes plenas ejerciendo durante el mismo sus derechos los cuales en ningún caso podrán ser menores a los del imputado. Asimismo, tendrán derecho a que se les otorguen todas las facilidades para la presentación de denuncias o querellas;
 
-IV. A ser asesoradas y representadas dentro de la investigación y el proceso por un Asesor Jurídico. En los casos en que no quieran o no puedan contratar un abogado, les será proporcionado por el Estado, de acuerdo al procedimiento de la ley en la materia; esto incluye su derecho a elegir libremente a su representante legal;
+IV. A ser asesoradas y representadas dentro de la investigación y el proceso por un Asesor Jurídico. En los casos en que no quieran o no puedan contratar un abogado, les será proporcionado por el Estado, de acuerdo al procedimiento que determine esta Ley y su Reglamento; esto incluirá su derecho a elegir libremente a su representante legal;
 
-V. A tener derecho a la segunda instancia y a otros recursos ordinarios y extraordinarios en los mismos casos y condiciones que el procesado y en los demás que designen las leyes;
+V. A impugnar ante la autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de reserva, no ejercicio, desistimiento de la acción penal o suspensión del procedimiento, con independencia de que se haya reparado o no el daño;
 
-VI. A impugnar ante la autoridad judicial las omisiones del Ministerio Público en la investigación de los delitos, así como las resoluciones de reserva, no ejercicio, desistimiento de la acción penal o suspensión del procedimiento, con independencia de que se haya reparado o no el daño;
+VI. A comparecer en la fase de la investigación o al juicio y a que sean adoptadas medidas para minimizar las molestias causadas, proteger su intimidad, identidad y otros datos personales;
 
-VII. A comparecer a la investigación o al juicio y a que sean adoptadas medidas para minimizar las molestias causadas, proteger su intimidad, identidad y otros datos personales, en caso necesario;
+VII. A que se garantice su seguridad, así como la de sus familiares y la de los testigos en su favor contra todo acto de amenaza, intimidación o represalia;
 
-VIII. A que se garantice su seguridad, así como la de sus familiares y la de los testigos en su favor, contra todo acto de amenaza, intimidación y represalia;
+VIII. A rendir o ampliar sus declaraciones sin ser identificados dentro de la audiencia, teniendo la obligación el juez de resguardar sus datos personales y, si lo solicitan, hacerlo por medios electrónicos;
 
-IX. A expresar libremente sus opiniones y preocupaciones ante las autoridades e instancias correspondientes de procuración y administración de justicia, y a que éstas, en su caso, sean consideradas en las decisiones que afecten sus intereses;
+IX. A obtener copia simple gratuita y de inmediato de las diligencias en las que intervengan;
 
-X. A rendir o ampliar sus declaraciones sin ser identificados dentro de la audiencia, teniendo la obligación el juez de resguardar sus datos personales y, si lo solicitan, hacerlo por medios electrónicos;
+X. A solicitar medidas precautorias o cautelares para la seguridad y protección de las víctimas, ofendidos y testigos de cargo, para la investigación y persecución de los probables responsables del delito y para el aseguramiento de bienes para la reparación del daño;
 
-XI. A obtener copia simple gratuita y de inmediato, de las diligencias en la que intervengan;
+XI. A que se les informe sobre la realización de las audiencias donde se vaya a resolver sobre sus derechos y a estar presentes en las mismas;
 
-XII. A solicitar medidas precautorias o cautelares para la seguridad y protección de las víctimas, ofendidos y testigos de cargo, para la investigación y persecución de los probables responsables del delito y para el aseguramiento de bienes para la reparación del daño;
+XII. A que se les notifique toda resolución que pueda afectar sus derechos y a impugnar dicha resolución, y
 
-XIII. A ofrecer o solicitar la revalorización de la prueba a través de peritajes independientes, acreditados ante organismo nacional o internacional de protección a derechos humanos;
+XIII. En los casos que impliquen graves violaciones a los derechos humanos, a solicitar la intervención de expertos independientes, a fin de que colaboren con las autoridades competentes en la investigación de los hechos y la realización de peritajes. Las organizaciones de la sociedad civil o grupos de víctimas podrán solicitar que grupos de esos expertos revisen, informen y emitan recomendaciones para lograr el acceso a la justicia y a la verdad para las víctimas.
 
-XIV. A que se les informe sobre la realización de las audiencias donde se vaya a discutir sobre sus derechos y a estar presente en la misma;
-
-XV. A que se les notifique toda resolución que pueda afectar sus derechos y a impugnar dicha resolución;
-
-XVI. En los casos que impliquen graves violaciones a los derechos humanos, a solicitar la intervención de expertos independientes, a fin de que asesore a las autoridades competentes sobre la investigación de los hechos y la realización de peritajes. Las organizaciones de la sociedad civil o grupos de víctimas podrán solicitar también que grupos de esos expertos revisen, informen y lleven a cabo recomendaciones para lograr el acceso a la justicia y a la verdad para las víctimas.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 13.
 
-Adicionalmente a lo señalado en las leyes aplicables, la reparación integral comprende:
+Cuando el imputado se sustraiga de la acción de la justicia, deje de presentarse ante la autoridad jurisdiccional competente que conozca de su caso los días que se hubieran señalado para tal efecto u omita comunicar a la autoridad jurisdiccional competente los cambios de domicilio que tuviere o se ausentase del lugar del juicio de autorización de la autoridad jurisdiccional competente, esta última ordenará, sin demora alguna, que entregue la suma que garantiza la reparación del daño a la víctima, dejando constancia en el expediente del pago definitivo de la cantidad depositada, lo que no implica que se haya efectuado la reparación integral del daño correspondiente.
 
-I. El restablecimiento de las cosas en el estado en que se encontraban antes de cometerse el delito o la violación a alguno o algunos de los derechos humanos;
+En los casos en que la garantía fuese hecha por hipoteca o prenda, la autoridad jurisdiccional competente remitirá dichos bienes a la autoridad fiscal correspondiente para su cobro, el cual deberá entregarse sin dilación a la víctima. En los mismos términos los fiadores están obligados a pagar en forma inmediata la reparación del daño, aplicándose para su cobro, en todo caso, el procedimiento económico coactivo que las leyes fiscales señalen.
 
-II. La restitución de todos los bienes o valores de su propiedad que hayan sido incautados o recuperados por las autoridades incluyendo sus frutos y accesorios, si no fuese posible, el pago de su valor actualizado. Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial;
-
-III. La reparación del daño moral sufrido por la víctima o las personas con derecho a la reparación integral. Se entiende por daño moral, aquellos efectos nocivos de los hechos del caso que no tienen carácter económico o patrimonial y no pueden ser tasados, por ende, en términos monetarios. El daño moral comprende tanto los sufrimientos y las aflicciones causados a las víctimas directas y a sus allegados, como el menoscabo de valores muy significativos para las personas y toda perturbación que no sea susceptible de medición pecuniaria. En los casos en los que el delito constituye una violación grave a los derechos humanos, se presumirá el daño moral de la víctima;
-
-IV. El resarcimiento de los perjuicios ocasionados;
-
-V. El pago de salarios o percepciones correspondientes, cuando por lesiones se cause incapacidad para trabajar en oficio, arte o profesión;
-
-VI. En casos de delitos o violaciones graves a derechos humanos al pago de los gastos y costas judiciales del asesor jurídico cuando éste sea privado;
-
-VII. El pago de los tratamientos médicos que, como consecuencia del delito o de la violación a los derechos humanos, sean necesarios para la recuperación de la salud psíquica y física de la víctima, así como los gastos de transporte, alojamiento o alimentación que le ocasione trasladarse al lugar del juicio si la víctima reside en municipio o delegación distinto al del enjuiciamiento.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 14.
 
-Cuando el imputado se sustraiga de la acción de la justicia, deje de presentarse ante la autoridad jurisdiccional competente que conozca de su caso los días fijos que se estime conveniente señalarle y cuantas veces sea citado o requerido para ello, u omita comunicar a la autoridad jurisdiccional competente los cambios de domicilio que tuviere o se ausentase del lugar del juicio de autorización de la autoridad jurisdiccional competente, esta última ordenará, sin demora alguna, que entregue la suma que garantiza la reparación del daño a la víctima, dejando constancia en el expediente del pago definitivo de la cantidad depositada, lo que no implica que se haya efectuado la reparación integral del daño correspondiente.
+Las víctimas tienen derecho a intervenir en el proceso penal y deberán ser reconocidas como sujetos procesales en el mismo, en los términos de la Constitución y de los Tratados Internacionales de derechos humanos, pero si no se apersonaran en el mismo, serán representadas por un Asesor Jurídico o en su caso por el Ministerio Público, y serán notificadas personalmente de todos los actos y resoluciones que pongan fin al proceso, de los recursos interpuestos ya sean ordinarios o extraordinarios, así como de las modificaciones en las medidas cautelares que se hayan adoptado por la existencia de un riesgo para su seguridad, vida o integridad física o modificaciones a la sentencia.
 
-En los casos en que la garantía fuese hecha por hipoteca o prenda, la autoridad jurisdiccional competente emitirá a la autoridad fiscal correspondiente dichos bienes para su cobro, el cual deberá entregarse sin dilación a la víctima. En los mismos términos los fiadores están obligados a pagar en forma inmediata la reparación del daño, aplicándose para su cobro, en todo caso, el procedimiento económico coactivo que las leyes fiscales señalen.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 15.
 
-Las víctimas tendrán derecho a que se consideren su discapacidad temporal o permanente, físicas, o mentales, así como su condición de niñas, niños y adolescentes o adultos mayores. Así mismo, a que se respete un enfoque transversal de género y las diferencias culturales, religiosas, de credo, étnicas, entre otras igualmente relevantes. Cuando sea necesario, el Estado proporcionará intérpretes y traductores. Las víctimas no podrán ser discriminadas por ninguna causa de conformidad a la Constitución, en los Tratados Internacionales de derechos humanos, la presente Ley y las demás aplicables en la materia.
+Las víctimas tienen derecho a que se les explique el alcance y trascendencia de los exámenes periciales a los que podrán someterse dependiendo de la naturaleza del caso, y en caso de aceptar su realización a ser acompañadas en todo momento por su Asesor Jurídico o la persona que consideren.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 16.
 
-La víctima podrá acceder de manera subsidiaria, al Fondo de Ayuda, Asistencia y Reparación Integral previo acuerdo de la Comisión Ejecutiva, en los términos del Título Octavo de esta Ley. Todo ello, sin perjuicio de las responsabilidades y sanciones, administrativas, penales y civiles que resulten.
+Toda comparecencia ante el órgano investigador, el juez o tribunal, o ante cualquiera otra autoridad o perito que requiera la presencia de la víctima, se considerará justificada para los efectos laborales y escolares, teniendo ella derecho a gozar del total de los emolumentos a que se refiere la Ley Federal del Trabajo.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 17.
 
-Las víctimas tienen derecho a intervenir en el proceso penal y deberán ser reconocidas como sujetos procesales en el mismo, en los términos de la Constitución y de los Tratados Internacionales de derechos humanos, pero si no fuese su deseo apersonarse en el mismo, serán representadas por un asesor jurídico o en su caso por el Ministerio Público, y serán notificadas personalmente de todos los actos y resoluciones que pongan fin al proceso, de los recursos interpuestos ya sean ordinarios o extraordinarios, así como de las modificaciones en las medidas cautelares que se hayan adoptado por la existencia de un riesgo para su seguridad, vida o integridad física o modificaciones a la sentencia.
+Las víctimas tendrán derecho a optar por la solución de conflictos conforme a las reglas de la justicia alternativa, a través de instituciones como la conciliación y la mediación, a fin de facilitar la reparación del daño y la reconciliación de las partes y las medidas de no repetición.
 
-#### Artículo 18.
+No podrá llevarse la conciliación ni la mediación a menos de que quede acreditado a través de los medios idóneos, que la víctima está en condiciones de tomar esa decisión. El Ministerio Público y las procuradurías de las entidades federativas llevarán un registro y una auditoría sobre los casos en que la víctima haya optado por alguna de las vías de solución alterna de conflictos, notificando en todo caso a las instancias de protección a la mujer a fin de que se cercioren que la víctima tuvo la asesoría requerida para la toma de dicha decisión. Se sancionará a los servidores públicos que conduzcan a las víctimas a tomar estas decisiones sin que éstas estén conscientes de las consecuencias que conlleva.
 
-Las víctimas tienen derecho a que se les explique el alcance y trascendencia de los exámenes periciales a los que podrán someterse dependiendo de la naturaleza del caso, y en caso de aceptar su realización a ser acompañadas en todo momento por el Defensor de las Víctimas o la persona que consideren.
-
-#### Artículo 19.
-
-Toda comparecencia ante el órgano investigador, el juez o tribunal, o ante cualquiera otra autoridad o perito que requiera la presencia de la víctima, se considerará justificada para los efectos laborales y escolares, teniendo ella derecho a gozar del total de los emolumentos a que se refiere la Ley Federal del Trabajo.
-
-#### Artículo 20.
-
-Las víctimas tendrán derecho a optar por la solución de conflictos conforme a las reglas de la justicia alternativa, a través de instituciones como la conciliación y la mediación, a fin de facilitar la reparación del daño y la reconciliación de las partes y la garantía de no repetición.
-
-No podrá llevarse la conciliación ni la mediación a menos de que quede acreditado a través de los medios idóneos, que la víctima está en condiciones de tomar esa decisión y las procuradurías llevarán un registro y una auditoría puntual sobre los casos en donde sí sea decisión de la víctima utilizar estas vías de solución alterna de conflictos, notificando en todo caso a las instancias de protección a la mujer a fin de que se cercioren que la víctima tuvo el acompañamiento que requirió para la toma de dicha decisión. Se sancionará a los servidores públicos que orillen a las víctimas a tomar estas decisiones sin que éstas estén conscientes de las consecuencias que conlleva.
-
-#### Artículo 21.
-
-En los casos de violaciones de derechos humanos o de delitos derivados de éstas, además de todas las garantías consagradas en los artículos anteriores, las víctimas tendrán los siguientes derechos:
-
-I. A una investigación pronta y eficaz que lleve a la identificación, captura, enjuiciamiento y condena de los responsables de violaciones al Derecho Internacional de los derechos humanos, al esclarecimiento de los hechos y a su reparación integral;
-
-II. A ser reparadas por el Estado de manera integral, adecuada, diferenciada, transformadora y efectiva por el menoscabo que han sufrido en sus derechos como consecuencia de violaciones a derechos humanos y por los daños que esas violaciones les causaron;
-
-III. A conocer la verdad de lo ocurrido acerca de los hechos en que le fueron violados sus derechos humanos para lo cual la autoridad deberá informar los resultados de las investigaciones, y
-
-IV. A que se le brinde protección y se salvaguarde su vida y su integridad corporal, en los términos del artículo 34 de la Ley Federal contra la Delincuencia Organizada.
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO V · DEL DERECHO A LA VERDAD
 
-#### Artículo 22.
+*Capítulo reubicado DOF 03-05-2013*
 
-Las víctimas, sus familiares y la sociedad en general tienen el derecho de conocer los hechos constitutivos del delito y de las violaciones a derechos humanos de que fueron objeto, la identidad de los responsables, las circunstancias que hayan propiciado su comisión, así como tener acceso a la justicia en condiciones de igualdad.
+#### Artículo 18.
 
-#### Artículo 23.
+Las víctimas y la sociedad en general tienen el derecho de conocer los hechos constitutivos del delito y de las violaciones a derechos humanos de que fueron objeto, la identidad de los responsables, las circunstancias que hayan propiciado su comisión, así como tener acceso a la justicia en condiciones de igualdad.
 
-Las víctimas y sus familiares tienen el derecho imprescriptible a conocer la verdad y a recibir información específica sobre las violaciones de derechos o los delitos que las afectaron directamente, incluidas las circunstancias en que ocurrieron y, en los casos de personas fallecidas, desaparecidas, ausentes, no localizadas o extraviadas, a conocer su destino o paradero o el de sus restos.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 24.
+#### Artículo 19.
 
-Las víctimas, sus familiares y la sociedad tienen derecho a conocer la verdad histórica de los hechos.
+Las víctimas tienen el derecho imprescriptible a conocer la verdad y a recibir información específica sobre las violaciones de derechos o los delitos que las afectaron directamente, incluidas las circunstancias en que ocurrieron los hechos y, en los casos de personas desaparecidas, ausentes, no localizadas, extraviadas o fallecidas, a conocer su destino o paradero o el de sus restos.
 
-Las víctimas y sus familiares tienen derecho a participar activamente en la búsqueda de la verdad de los hechos y en los diferentes mecanismos previstos en los ordenamientos legales en los cuales se les permitirá expresar sus opiniones y preocupaciones cuando sus intereses sean afectados. Las víctimas deberán decidir libremente su participación y tener la información suficiente sobre las implicaciones de cada uno de estos mecanismos.
+Toda víctima que haya sido reportada como desaparecida tiene derecho a que las autoridades competentes inicien de manera eficaz y urgente las acciones para lograr su localización y, en su caso, su oportuno rescate.
 
-#### Artículo 25.
+*Artículo reformado DOF 03-05-2013*
 
-El Estado, a través de las autoridades respectivas, tiene la obligación de iniciar, de inmediato y tan pronto como se haga de su conocimiento, todas las diligencias a su alcance para determinar el paradero de las personas desaparecidas. Esto incluye la instrumentación de mecanismos de búsqueda conforme la legislación aplicable y los Tratados Internacionales de los que México sea Parte.
+#### Artículo 20.
 
-Parte de esta obligación, incluye la realización de las exhumaciones de cementerios, fosas clandestinas o de otros sitios en los que se encuentren o se tengan razones fundadas para creer que se encuentran cuerpos u osamentas de las víctimas. Las exhumaciones deberán realizarse con la debida diligencia y competencia y conforme a las normas y protocolos internacionales sobre la materia, buscando garantizar siempre la correcta ubicación, recuperación y posterior identificación de los cuerpos u osamentas bajo estándares científicos reconocidos internacionalmente.
+Las víctimas y la sociedad tienen derecho a conocer la verdad histórica de los hechos.
+
+Las víctimas tienen derecho a participar activamente en la búsqueda de la verdad de los hechos y en los diferentes mecanismos previstos en los ordenamientos legales en los cuales se les permitirá expresar sus opiniones y preocupaciones cuando sus intereses sean afectados. Las víctimas deberán decidir libremente su participación y tener la información suficiente sobre las implicaciones de cada uno de estos mecanismos.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 21.
+
+El Estado, a través de las autoridades respectivas, tiene la obligación de iniciar, de inmediato y tan pronto como se haga de su conocimiento, todas las diligencias a su alcance para determinar el paradero de las personas desaparecidas. Toda víctima de desaparición tiene derecho a que las autoridades desplieguen las acciones pertinentes para su protección con el objetivo de preservar, al máximo posible, su vida y su integridad física y psicológica.
+
+Esto incluye la instrumentación de protocolos de búsqueda conforme a la legislación aplicable y los Tratados Internacionales de los que México sea Parte.
+
+Esta obligación, incluye la realización de las exhumaciones de cementerios, fosas clandestinas o de otros sitios en los que se encuentren o se tengan razones fundadas para creer que se encuentran cuerpos u osamentas de las víctimas. Las exhumaciones deberán realizarse con la debida diligencia y competencia y conforme a las normas y protocolos internacionales sobre la materia, buscando garantizar siempre la correcta ubicación, recuperación y posterior identificación de los cuerpos u osamentas bajo estándares científicos reconocidos internacionalmente.
 
 Los familiares de las víctimas tienen el derecho a estar presentes en las exhumaciones, por sí y/o a través de sus asesores jurídicos; a ser informadas sobre los protocolos y procedimientos que serán aplicados; y a designar peritos independientes, acreditados ante organismo nacional o internacional de protección a los derechos humanos, que contribuyan al mejor desarrollo de las mismas.
 
-Una vez plenamente identificados y realizadas las pruebas técnicas y científicas a las que está obligado el Estado y que han sido referidas en esta Ley y en los Códigos de Procedimientos Penales, la entrega de los cuerpos u osamentas de las víctimas a sus familiares, deberá hacerse respetando plenamente su dignidad y sus tradiciones religiosas y culturales.
+Una vez plenamente identificados y realizadas las pruebas técnicas y científicas a las que está obligado el Estado y que han sido referidas en esta Ley y en los códigos de procedimientos penales, la entrega de los cuerpos u osamentas de las víctimas a sus familiares, deberá hacerse respetando plenamente su dignidad y sus tradiciones religiosas y culturales. Las autoridades competentes, a solicitud de los familiares, generarán los mecanismos necesarios para repatriar los restos de las víctimas ya identificados, de conformidad con lo que establezca el Reglamento de esta Ley.
 
-En caso necesario, a efecto de garantizar las investigaciones, la autoridad deberá informar formalmente a los familiares la obligación de no cremar los restos, hasta en tanto haya una sentencia ejecutoriada.
+En caso necesario, a efecto de garantizar las investigaciones, la autoridad deberá notificar a los familiares la obligación de no cremar los restos, hasta en tanto haya una sentencia ejecutoriada. Las autoridades ministeriales tampoco podrán autorizar ni procesar ninguna solicitud de gobierno extranjero para la cremación de cadáveres, identificados o sin identificar, hasta en tanto no haya sentencia ejecutoriada.
 
-#### Artículo 26.
+Con independencia de los derechos previstos en esta Ley, el reconocimiento de la personalidad jurídica de las víctimas de desaparición de personas y el procedimiento para conocer y resolver de las acciones judiciales de declaración especial de ausencia por desaparición se sujetarán a lo que dispongan las leyes aplicables, a fin de que las víctimas indirectas ejerzan de manera expedita los derechos patrimoniales y familiares del ausente para salvaguardar los intereses esenciales del núcleo familiar.
 
-Para garantizar el ejercicio pleno de este derecho de las víctimas, sus familiares y la sociedad, el Estado podrá generar mecanismos para la investigación, independiente, imparcial y competente, que cumpla, entre otros, con los siguientes objetivos:
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 22.
+
+Para garantizar el ejercicio pleno de este derecho de las víctimas, sus familiares y la sociedad, el Estado podrá generar mecanismos para la investigación independiente, imparcial y competente, que cumpla, entre otros, con los siguientes objetivos:
 
 I. El esclarecimiento histórico preciso de las violaciones de derechos humanos, la dignificación de las víctimas y la recuperación de la memoria histórica;
 
@@ -425,51 +521,63 @@ II. La determinación de la responsabilidad individual o institucional de los he
 
 III. El debate sobre la historia oficial donde las víctimas de esas violaciones puedan ser reconocidas y escuchadas;
 
-IV. La contribución a la superación de la impunidad mediante la recomendación de formulación de políticas de investigación;
+IV. La contribución a la superación de la impunidad mediante la recomendación de formulación de políticas de investigación, y
 
 V. La recomendación de las reparaciones, reformas institucionales y otras políticas necesarias para superar las condiciones que facilitaron o permitieron las violaciones de derechos.
 
 Para el cumplimiento de estos objetivos, deberán realizarse consultas que incluyan la participación y la opinión de las víctimas, grupos de víctimas y de sus familiares.
 
-La investigación deberá garantizar los derechos de las víctimas y de los testigos, asegurándose su presencia y declaración voluntarias. Se deberá garantizar la confidencialidad de las víctimas y los testigos cuando ésta sea una medida necesaria para proteger su dignidad e integridad y adoptará las medidas necesarias para garantizar su seguridad. Así mismo, en los casos de las personas que se vean afectadas por una acusación, deberá proporcionarles la oportunidad de ser escuchadas y de confrontar o refutar las pruebas ofrecidas en su contra, ya sea de manera personal, por escrito o por medio de representantes designados.
+La investigación deberá garantizar los derechos de las víctimas y de los testigos, asegurándose su presencia y declaración voluntarias. Se deberá garantizar la confidencialidad de las víctimas y los testigos cuando ésta sea una medida necesaria para proteger su dignidad e integridad y adoptará las medidas necesarias para garantizar su seguridad. Asimismo, en los casos de las personas que se vean afectadas por una acusación, deberá proporcionarles la oportunidad de ser escuchadas y de confrontar o refutar las pruebas ofrecidas en su contra, ya sea de manera personal, por escrito o por medio de representantes designados.
 
 La investigación deberá seguir protocolos de actuación con el objetivo de garantizar que las declaraciones, conclusiones y pruebas recolectadas puedan ser utilizadas en procedimientos penales como pruebas con las debidas formalidades de ley.
 
-#### Artículo 27.
+*Artículo reformado DOF 03-05-2013*
 
-Las organizaciones de la sociedad civil, tales como asociaciones profesionales, organizaciones no gubernamentales e instituciones académicas, podrán proporcionar, a autoridad competente, sus investigaciones de violaciones de los derechos humanos, con el fin de contribuir con la búsqueda y conocimiento de la verdad. Las autoridades deberán dar las garantías necesarias para que esta actividad se pueda realizar de forma libre e independiente.
+#### Artículo 23.
 
-#### Artículo 28.
+Las organizaciones de la sociedad civil, tales como asociaciones profesionales, organizaciones no gubernamentales e instituciones académicas, podrán proporcionar a la autoridad competente, los resultados que arrojen sus investigaciones de violaciones a los derechos humanos, con el fin de contribuir con la búsqueda y conocimiento de la verdad. Las autoridades deberán dar las garantías necesarias para que esta actividad se pueda realizar de forma libre e independiente.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 24.
 
 Las autoridades están obligadas a la preservación de los archivos relativos a las violaciones de los derechos humanos así como a respetar y garantizar el derecho de acceder a los mismos.
 
-El Estado tiene el deber de garantizar la preservación de dichos archivos y de impedir su sustracción, destrucción, disimulación o falsificación; así como de permitir su consulta pública, pero particularmente en interés de las víctimas y sus familiares con el fin de garantizar el pleno ejercicio de sus derechos.
+El Estado tiene el deber de garantizar la preservación de dichos archivos y de impedir su sustracción, destrucción, disimulación o falsificación, así como de permitir su consulta pública, particularmente en interés de las víctimas y sus familiares con el fin de garantizar el pleno ejercicio de sus derechos.
 
 Cuando la consulta de los archivos persiga favorecer la investigación histórica, las formalidades de autorización tendrán por única finalidad salvaguardar la integridad y la seguridad de las víctimas y de otras personas y, en ningún caso, podrán aplicarse las formalidades de autorización con fines de censura.
 
-Los tribunales nacionales e internacionales, los organismos nacionales e internacionales de derechos humanos y, así como los investigadores que trabajen esta responsabilidad, podrán consultar libremente los archivos relativos a las violaciones de los derechos humanos. Este acceso será garantizado cumpliendo los requisitos pertinentes para proteger la vida privada, incluidos en particular las seguridades de confidencialidad proporcionadas a las víctimas y a otros testigos como condición previa de su testimonio.
+Los tribunales nacionales e internacionales, los organismos nacionales e internacionales de derechos humanos, así como los investigadores que trabajen esta responsabilidad, podrán consultar libremente los archivos relativos a las violaciones de los derechos humanos. Este acceso será garantizado cumpliendo los requisitos pertinentes para proteger la vida privada, incluidos en particular las seguridades de confidencialidad proporcionadas a las víctimas y a otros testigos como condición previa de su testimonio.
 
-En estos casos, no se podrá denegar la consulta de los archivos por razones de seguridad nacional excepto que, en circunstancias excepcionales, la restricción se encuentre previamente establecida en la Ley, la autoridad haya demostrado que la restricción es necesaria en una sociedad democrática para proteger un interés de seguridad nacional legítimo y que la denegación sea objeto de revisión por la autoridad competente, a la vez que puede ser sujeta a examen judicial independiente.
+En estos casos, no se podrá denegar la consulta de los archivos por razones de seguridad nacional excepto que, en circunstancias excepcionales, la restricción se encuentre previamente establecida en la ley, la autoridad haya demostrado que la restricción es necesaria en una sociedad democrática para proteger un interés de seguridad nacional legítimo y que la denegación sea objeto de revisión por la autoridad competente, a la vez que puede ser sujeta a examen judicial independiente.
 
-#### Artículo 29.
+*Artículo reformado DOF 03-05-2013*
 
-Toda persona tendrá derecho a saber si figura en los archivos estatales y, en ese caso, después de ejercer su derecho de consulta, a impugnar la legitimidad de las informaciones y contenidos que le conciernan ejerciendo el derecho que corresponda. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a las informaciones y contenidos del documento cuya validez se impugna y ambos se entregarán juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por sus familiares.
+#### Artículo 25.
+
+Toda persona tendrá derecho a saber si sus datos personales se encuentran en los archivos estatales y, en ese caso, después de ejercer su derecho de consulta, a impugnar la legitimidad de las informaciones y contenidos que le conciernan ejerciendo el derecho que corresponda. La autoridad garantizará que el documento modificado después de la impugnación incluya una referencia clara a las informaciones y contenidos del documento cuya validez se impugna y ambos se entregarán juntos cuando se solicite el primero. Para casos de personas fallecidas, este derecho podrá ser ejercido por sus familiares considerando las relaciones de parentesco que establece el Código Civil Federal.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO VI · DEL DERECHO A LA REPARACIÓN INTEGRAL
 
-#### Artículo 30.
+*Capítulo reubicado DOF 03-05-2013*
 
-Las víctimas tienen derecho a ser reparadas de manera oportuna, plena, diferenciada, transformadora, integral y efectiva por el daño que han sufrido como consecuencia del hecho punible que las ha afectado o de las violaciones de derechos humanos que han sufrido, comprendiendo medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición.
+#### Artículo 26.
 
-#### Artículo 31.
+Las víctimas tienen derecho a ser reparadas de manera oportuna, plena, diferenciada, transformadora, integral y efectiva por el daño que han sufrido como consecuencia del delito o hecho victimizante que las ha afectado o de las violaciones de derechos humanos que han sufrido, comprendiendo medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición.
 
-Para los efectos de la presente Ley se entenderá que:
+*Artículo reformado DOF 03-05-2013*
 
-I. La restitución busca devolver a la víctima a la situación anterior a la comisión del hecho punible o a la violación de sus derechos humanos;
+#### Artículo 27.
+
+Para los efectos de la presente Ley, la reparación integral comprenderá:
+
+I. La restitución busca devolver a la víctima a la situación anterior a la comisión del delito o a la violación de sus derechos humanos;
 
 II. La rehabilitación busca facilitar a la víctima hacer frente a los efectos sufridos por causa del hecho punible o de las violaciones de derechos humanos;
 
-III. La compensación ha de otorgarse a la víctima de forma apropiada y proporcional a la gravedad del hecho punible cometido o de la violación de derechos humanos sufrida y teniendo en cuenta las circunstancias de cada caso. Ésta se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia del hecho punible o de la violación de derechos humanos;
+III. La compensación ha de otorgarse a la víctima de forma apropiada y proporcional a la gravedad del hecho punible cometido o de la violación de derechos humanos sufrida y teniendo en cuenta las circunstancias de cada caso. Ésta se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia del delito o de la violación de derechos humanos;
 
 IV. La satisfacción busca reconocer y restablecer la dignidad de las víctimas;
 
@@ -479,29 +587,37 @@ VI. Para los efectos de la presente Ley, la reparación colectiva se entenderá 
 
 Las medidas colectivas que deberán implementarse tenderán al reconocimiento y dignificación de los sujetos colectivos victimizados; la reconstrucción del proyecto de vida colectivo, y el tejido social y cultural; la recuperación psicosocial de las poblaciones y grupos afectados y la promoción de la reconciliación y la cultura de la protección y promoción de los derechos humanos en las comunidades y colectivos afectados.
 
-Las medidas de restitución, rehabilitación, compensación, satisfacción y medidas de no repetición contempladas en esta Ley proceden, según sea el caso, tanto para las víctimas que individualmente han sufrido la lesión de sus bienes jurídicos o de sus derechos humanos como para las víctimas que han sufrido colectivamente esas lesiones.
+*Artículo reformado DOF 03-05-2013*
 
-## TÍTULO TERCERO · MEDIDAS DE AYUDA, INMEDIATAS Y HUMANITARIAS
+## TÍTULO TERCERO
 
-### CAPÍTULO I · MEDIDAS EN MATERIA DE SALUD
+*Título reubicado y denominación del Título suprimida DOF 03-05-2013*
 
-#### Artículo 32.
+### CAPÍTULO I · MEDIDAS DE AYUDA INMEDIATA
+
+*Capítulo reubicado y denominación del Capítulo reformada DOF 03-05-2013*
+
+#### Artículo 28.
 
 La gravedad del daño sufrido por las víctimas será el eje que determinará prioridad en su asistencia, en la prestación de servicios y en la implementación de acciones dentro de las instituciones encargadas de brindarles atención y tratamiento.
 
 Los servicios a que se refiere la presente Ley tomarán en cuenta si la víctima pertenece a un grupo en condiciones de vulnerabilidad, sus características y necesidades especiales, particularmente tratándose de mujeres, menores de edad, adultos mayores y población indígena.
 
-#### Artículo 33.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 29.
 
 Las instituciones hospitalarias públicas del Gobierno Federal, de los estados, del Distrito Federal y de los municipios tienen la obligación de dar atención de emergencia de manera inmediata a las víctimas que lo requieran, con independencia de su capacidad socioeconómica o nacionalidad y sin exigir condición previa para su admisión.
 
-#### Artículo 34.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 30.
 
 Los servicios de emergencia médica, odontológica, quirúrgica y hospitalaria consistirán en:
 
 I. Hospitalización;
 
-II. Material médico quirúrgico, incluidas prótesis y demás instrumentos que la persona requiera para su movilidad, conforme al dictamen dado por el médico especialista en la materia;
+II. Material médico quirúrgico, incluidas prótesis y demás instrumentos, que la persona requiera para su movilidad, conforme al dictamen dado por el médico especialista en la materia;
 
 III. Medicamentos;
 
@@ -511,187 +627,257 @@ V. Servicios de análisis médicos, laboratorios e imágenes diagnósticas;
 
 VI. Transporte y ambulancia;
 
-VII. Servicios de atención mental en los casos en que, como consecuencia de la comisión del hecho punible o de la violación a sus derechos humanos, la persona quede gravemente afectada psicológica y/o psiquiátricamente;
+VII. Servicios de atención mental en los casos en que, como consecuencia de la comisión del delito o de la violación a sus derechos humanos, la persona quede gravemente afectada psicológica y/o psiquiátricamente;
 
-VIII. Servicios odontológicos reconstructivos por los daños causados como consecuencia del hecho punible o la violación a los derechos humanos;
+VIII. Servicios odontológicos reconstructivos por los daños causados como consecuencia del delito o la violación a los derechos humanos;
 
-IX. Servicios de interrupción voluntaria del embarazo en los casos permitidos por ley, con absoluto respeto de la voluntad de la víctima;
+IX. Servicios de interrupción voluntaria del embarazo en los casos permitidos por ley, con absoluto respeto de la voluntad de la víctima, y
 
-X. La atención para los derechos sexuales y reproductivos de las mujeres víctimas;
+X. La atención para los derechos sexuales y reproductivos de las mujeres víctimas.
 
-XI. En caso de que la institución médica a la que acude o es enviada la víctima no cuente con lo señalado en las fracciones II y III y sus costos hayan sido cubiertos por la víctima, los estados y municipios se los reembolsarán de manera completa e inmediata.
+En caso de que la institución médica a la que acude o es enviada la víctima no cuente con lo señalado en las fracciones II y III y sus gastos hayan sido cubiertos por la víctima o en el caso de la fracción IV, la Federación, los estados, el Distrito Federal o los municipios, según corresponda, los reembolsarán de manera completa e inmediata, de conformidad con lo que establezcan las normas reglamentarias aplicables.
 
-#### Artículo 35.
+*Artículo reformado DOF 03-05-2013*
 
-Los estados, el Gobierno del Distrito Federal y municipios donde se haya cometido el hecho victimizante, pagarán a las víctimas, con cargo a sus presupuestos y sin intermediarios, los gastos funerarios en los que ellas deban incurrir cuando sus familiares o seres queridos fueron asesinados. En el caso de delitos del ámbito federal, serán por cuenta del erario federal. Estos gastos incluirán los de transporte, cuando el fallecimiento se haya producido en un lugar distinto al de su lugar de origen o cuando sus familiares decidan inhumar su cuerpo en otro lugar. Por ningún motivo se prohibirá a las víctimas ver los restos de sus familiares, si es su deseo hacerlo. Si los familiares de las víctimas deben transportarse a otro lugar para los trámites de reconocimiento, se deberán cubrir también sus gastos.
+#### Artículo 31.
 
-#### Artículo 36.
+La Federación, los estados, el Gobierno del Distrito Federal o municipios donde se haya cometido el hecho victimizante apoyarán a las víctimas indirectas con los gastos funerarios que deban cubrirse por el fallecimiento de la víctima directa cuando la causa de la muerte sea homicidio. Estos gastos incluirán los de transporte, cuando el fallecimiento se haya producido en un lugar distinto al de su lugar de origen o cuando sus familiares decidan inhumar su cuerpo en otro lugar. Por ningún motivo se prohibirá a las víctimas ver los restos de sus familiares, si es su deseo hacerlo. Si los familiares de las víctimas deben desplazarse del lugar en el que se encuentran hacia otro lugar para los trámites de reconocimiento, se deberán cubrir también sus gastos. El pago de los apoyos económicos aquí mencionados, se gestionará conforme lo establezcan las normas reglamentarias aplicables.
 
-La Comisión Ejecutiva definirá y garantizará la creación de un Modelo de Atención Integral en Salud con enfoque Psicosocial, Educación y Asistencia Social, el cual deberá contemplar los mecanismos de articulación y coordinación entre las diferentes Entidades obligadas e Instituciones de Asistencia Pública que conforme al Reglamento de esta Ley presten los servicios subrogados a los que ella hace referencia. Este modelo deberá contemplar el servicio a aquellas personas que no sean beneficiarias de un sistema de prestación social o será complementario cuando los servicios especializados necesarios no puedan ser brindados por el sistema al cual pertenece.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 37.
+#### Artículo 32.
 
-Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de Salud Pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias serán las entidades obligadas a otorgar el carnet que identifique a las víctimas ante el sistema de salud, conforme al Registro Nacional de Víctimas, con el fin de garantizar la asistencia y atención prioritarias para efectos reparadores.
+La Comisión Ejecutiva definirá y garantizará la creación de un Modelo de Atención Integral en Salud con enfoque psicosocial, de educación y asistencia social, el cual deberá contemplar los mecanismos de articulación y coordinación entre las diferentes autoridades obligadas e instituciones de asistencia pública que conforme al Reglamento de esta Ley presten los servicios subrogados a los que ella hace referencia. Este modelo deberá contemplar el servicio a aquellas personas que no sean beneficiarias de un sistema de prestación social o será complementario cuando los servicios especializados necesarios no puedan ser brindados por el sistema al cual pertenece.
 
-El proceso de credencialización se realizará de manera gradual y progresiva dando prioridad a las víctimas de daños graves a la salud e integridad personal. No obstante, aquellas víctimas que no cuenten con dicho carnet y requieran atención inmediata deberán ser atendidas de manera prioritaria, mientras se registran.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 38.
+#### Artículo 33.
+
+Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de salud pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias serán las entidades obligadas a otorgar el carnet que identifique a las víctimas ante el sistema de salud, con el fin de garantizar la asistencia y atención urgentes para efectos reparadores.
+
+El proceso de credencialización se realizará de manera gradual y progresiva dando prioridad a las víctimas de daños graves a la salud e integridad personal. No obstante, aquellas víctimas que no cuenten con dicho carnet y requieran atención inmediata deberán ser atendidas de manera prioritaria.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 34.
 
 En materia de asistencia y atención médica, psicológica, psiquiátrica y odontológica, la víctima tendrá todos los derechos establecidos por la Ley General de Salud para los Usuarios de los Servicios de Salud, y tendrá los siguientes derechos adicionales:
 
-I. A que se proporcione gratuitamente atención médica y psicológica permanente de calidad en cualquiera de los hospitales públicos federales, estatales y municipales, de acuerdo a su competencia, cuando se trate de lesiones, enfermedades y traumas emocionales provenientes del delito o de la violación a los derechos humanos sufridos por ella. Estos servicios se brindarán de manera permanente, cuando así se requiera, y no serán negados, aunque la víctima haya recibido las medidas de ayuda que se establecen en la presente Ley, las cuales, si así lo determina el médico, se continuarán brindando hasta el final del tratamiento;
+I. A que se proporcione gratuitamente atención médica y psicológica permanente de calidad en cualquiera de los hospitales públicos federales, estatales, del Distrito Federal y municipales, de acuerdo a su competencia, cuando se trate de lesiones, enfermedades y traumas emocionales provenientes del delito o de la violación a los derechos humanos sufridos por ella. Estos servicios se brindarán de manera permanente, cuando así se requiera, y no serán negados, aunque la víctima haya recibido las medidas de ayuda que se establecen en la presente Ley, las cuales, si así lo determina el médico, se continuarán brindando hasta el final del tratamiento;
 
-II. Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de Salud Pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán otorgar citas médicas, en un periodo no mayor a ocho días, a las víctimas que así lo soliciten, salvo que sean casos de atención de emergencia en salud, en cuyo caso la atención será inmediata;
+II. Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de salud pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias deberán otorgar citas médicas en un periodo no mayor a ocho días, a las víctimas que así lo soliciten, salvo que sean casos de atención de emergencia en salud, en cuyo caso la atención será inmediata;
 
 III. Una vez realizada la valoración médica general o especializada, según sea el caso, y la correspondiente entrega de la formula médica, se hará la entrega inmediata de los medicamentos a los cuales la víctima tenga derecho y se le canalizará a los especialistas necesarios para el tratamiento integral, si así hubiese lugar;
 
-IV. Se le proporcionará material médico quirúrgico, incluida prótesis y demás instrumentos o aparatos que requiera para su movilidad conforme al dictamen dado por el médico especialista en la materia, así como los servicios de análisis médicos, laboratorios e imágenes diagnósticas y los servicios odontológicos reconstructivos que requiera por los daños causados como consecuencia del hecho punible o la violación a sus derechos humanos;
+IV. Se le proporcionará material médico quirúrgico, incluida prótesis y demás instrumentos o aparatos que requiera para su movilidad conforme al dictamen dado por el médico especialista en la materia así como los servicios de análisis médicos, laboratorios e imágenes diagnósticas y los servicios odontológicos reconstructivos que requiera por los daños causados como consecuencia del hecho punible o la violación a sus derechos humanos;
 
-V. Se le proporcionará atención permanente en salud mental en los casos en que, como consecuencia del hecho victimizante, quede gravemente afectada psicológica y/o psiquiátricamente;
+V. Se le proporcionará atención permanente en salud mental en los casos en que, como consecuencia del hecho victimizante, quede gravemente afectada psicológica y/o psiquiátricamente, y
 
 VI. La atención materno-infantil permanente cuando sea el caso incluyendo programas de nutrición.
 
-#### Artículo 39.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 35.
 
 A toda víctima de violación sexual, o cualquier otra conducta que afecte su integridad física o psicológica, se le garantizará el acceso a los servicios de anticoncepción de emergencia y de interrupción voluntaria del embarazo en los casos permitidos por la ley, con absoluto respeto a la voluntad de la víctima; asimismo, se le realizará práctica periódica de exámenes y tratamiento especializado, durante el tiempo necesario para su total recuperación y conforme al diagnóstico y tratamiento médico recomendado; en particular, se considerará prioritario para su tratamiento el seguimiento de eventuales contagios de enfermedades de transmisión sexual y del Virus de Inmunodeficiencia Humana.
 
 En cada una de las entidades públicas que brinden servicios, asistencia y atención a las víctimas, se dispondrá de personal capacitado en el tratamiento de la violencia sexual con un enfoque transversal de género.
 
-#### Artículo 40.
+*Artículo reformado DOF 03-05-2013*
 
-Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de Salud Pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, definirán los procedimientos para garantizar de manera gratuita los servicios de asistencia médica preoperatoria, postoperatoria, quirúrgica, hospitalaria y odontológica a que hubiese lugar de acuerdo al concepto médico y valoración, que permita atender lesiones transitorias y permanentes y las demás afectaciones de la salud física y psicológica que tengan relación causal directa con las conductas.
+#### Artículo 36.
 
-#### Artículo 41.
+Los Gobiernos federal, estatales y del Distrito Federal, a través de sus organismos, dependencias y entidades de salud pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, definirán los procedimientos para garantizar de manera gratuita los servicios de asistencia médica preoperatoria, postoperatoria, quirúrgica, hospitalaria y odontológica a que hubiese lugar de acuerdo al concepto médico y valoración, que permita atender lesiones transitorias y permanentes y las demás afectaciones de la salud física y psicológica que tengan relación causal directa con las conductas.
 
-En caso de que la institución médica a la que acude o es enviada la víctima no cumpla con lo señalado en los artículos anteriores y sus costos hayan sido cubiertos por la víctima, el Fondo de Ayuda, Asistencia y Reparación Integral creado en esta Ley se los reembolsará de manera completa y rápida, teniendo el fondo derecho de repetir contra los responsables.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 42.
+#### Artículo 37.
 
-Los Gobiernos Federal, Estatales y del Distrito Federal, a través de sus secretarías, dependencias, organismos y entidades de Salud Pública, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios definirán los procedimientos para garantizar de manera gratuita los servicios de asistencia médica preoperatoria, postoperatoria, quirúrgica, hospitalaria y odontológica a que hubiese lugar de acuerdo al concepto médico y valoración, que permita atender lesiones transitorias y permanentes y las demás afectaciones de la salud física y psicológica que tengan relación causal directa con las conductas.
+En caso de que la institución médica a la que acude o es enviada la víctima no cumpla con lo señalado en los artículos anteriores y sus gastos hayan sido cubiertos por la víctima, la autoridad competente del orden de gobierno que corresponda, se los reembolsará de manera completa y expedita, teniendo dichas autoridades, el derecho de repetir contra los responsables. Las normas reglamentarias aplicables establecerán el procedimiento necesario para solicitar el reembolso a que se refiere este artículo.
 
-#### Artículo 43.
-
-En caso que la institución médica a la que acude o es enviada la víctima no cumpla con lo señalado en los artículos anteriores y sus costos hayan sido cubiertos por la víctima el Fondo de Ayuda, Asistencia y Reparación Integral creado en esta Ley se los reembolsará de manera completa y rápida.
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO II · MEDIDAS EN MATERIA DE ALOJAMIENTO Y ALIMENTACIÓN
 
-#### Artículo 44.
+*Capítulo reubicado DOF 03-05-2013*
 
-El Sistema Nacional para el Desarrollo Integral de la Familia (DIF) o su análogo, similar o correlativo, las dependencias de las que dependen las casas de refugio y acogida que existan y brinden estos servicios en el ámbito Federal, Estatal o Municipal, contratarán servicios o brindarán directamente alojamiento y alimentación en condiciones de seguridad y dignidad a las víctimas que se encuentren en especial condición de vulnerabilidad o que se encuentren amenazadas o desplazadas de su lugar de residencia por causa del hecho punible cometido contra ellas o de la violación de sus derechos humanos. El alojamiento y la alimentación se brindarán durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de emergencia y pueda retornar libremente en condiciones seguras y dignas a su hogar.
+#### Artículo 38.
+
+El Sistema Nacional para el Desarrollo Integral de la Familia (DIF) o su análogo, similar o correlativo en las entidades federativas y los municipios, y las instituciones de las que dependen las casas de refugio y acogida que existan y brinden estos servicios en el ámbito federal, estatal, del Distrito Federal o municipal, contratarán servicios o brindarán directamente alojamiento y alimentación en condiciones de seguridad y dignidad a las víctimas que se encuentren en especial condición de vulnerabilidad o que se encuentren amenazadas o desplazadas de su lugar de residencia por causa del delito cometido contra ellas o de la violación de sus derechos humanos. El alojamiento y la alimentación se brindarán durante el tiempo que sea necesario para garantizar que la víctima supere las condiciones de emergencia y pueda retornar libremente en condiciones seguras y dignas a su hogar.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO III · MEDIDAS EN MATERIA DE TRANSPORTE
 
-#### Artículo 45.
+*Capítulo reubicado DOF 03-05-2013*
 
-Cuando la víctima se encuentre en un lugar distinto al de su lugar de residencia y desee regresar al mismo las entidades federativas pagarán los gastos correspondientes, garantizando, en todos los casos, que el medio de transporte usado por la víctima para su regreso es el más seguro y el que le cause menos trauma de acuerdo con sus condiciones.
+#### Artículo 39.
+
+Cuando la víctima se encuentre en un lugar distinto al de su lugar de residencia y desee regresar al mismo, las autoridades competentes de los diversos órdenes de gobierno, pagarán los gastos correspondientes, garantizando, en todos los casos, que el medio de transporte usado por la víctima para su regreso es el más seguro y el que le cause menos trauma de acuerdo con sus condiciones.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO IV · MEDIDAS EN MATERIA DE PROTECCIÓN
 
-#### Artículo 46.
+*Capítulo reubicado DOF 03-05-2013*
 
-Cuando la víctima se encuentre amenazada en su integridad personal o en su vida o existan razones fundadas para pensar que estos derechos están en riesgo, en razón del delito o de la violación de derechos humanos sufrida, las autoridades del orden nacional o de los órdenes estatales, del Distrito Federal o municipales de acuerdo con sus competencias y capacidades adoptarán, con carácter inmediato, las medidas que sean necesarias para evitar que la víctima sufra alguna lesión o daño.
+#### Artículo 40.
 
-Las medidas de protección a las víctimas se deben implementar con base en los siguientes principios:
+Cuando la víctima se encuentre amenazada en su integridad personal o en su vida o existan razones fundadas para pensar que estos derechos están en riesgo, en razón del delito o de la violación de derechos humanos sufrida, las autoridades del orden federal, estatal, del Distrito Federal o municipales de acuerdo con sus competencias y capacidades, adoptarán con carácter inmediato, las medidas que sean necesarias para evitar que la víctima sufra alguna lesión o daño.
+
+Las medidas de protección a las víctimas se deberán implementar con base en los siguientes principios:
 
 I. Principio de protección: Considera primordial la protección de la vida, la integridad física, la libertad y la seguridad de las personas;
 
 II. Principio de necesidad y proporcionalidad: Las medidas de protección deben responder al nivel de riesgo o peligro en que se encuentre la persona destinataria, y deben ser aplicadas en cuanto sean necesarias para garantizar su seguridad o reducir los riesgos existentes;
 
-III. Principio de confidencialidad: Toda la información y actividad administrativa o jurisdiccional relacionada con el ámbito de protección de las personas, debe ser reservada para los fines de la investigación o del proceso respectivo;
+III. Principio de confidencialidad: Toda la información y actividad administrativa o jurisdiccional relacionada con el ámbito de protección de las personas, debe ser reservada para los fines de la investigación o del proceso respectivo, y
 
 IV. Principio de oportunidad y eficacia: Las medidas deben ser oportunas, específicas, adecuadas y eficientes para la protección de la víctima y deben ser otorgadas e implementadas a partir del momento y durante el tiempo que garanticen su objetivo.
 
-Serán sancionadas administrativa, civil o penalmente, de conformidad con las leyes aplicables, las autoridades federales, estatales o municipales que contribuyan a poner en riesgo la seguridad de las víctimas, ya sea a través de intimidación, represalias, amenazas directas o cuando existan datos suficientes que demuestren que las víctimas podrían ser nuevamente afectadas por la colusión de dichas autoridades con los responsables de la comisión del delito o con un tercero implicado que amenace o dañe la integridad física o moral de una víctima.
+Serán sancionadas administrativa, civil o penalmente, de conformidad con las leyes aplicables, los servidores públicos federales, estatales, del Distrito Federal o municipales que contribuyan a poner en riesgo la seguridad de las víctimas, ya sea a través de intimidación, represalias, amenazas directas, negligencia o cuando existan datos suficientes que demuestren que las víctimas podrían ser nuevamente afectadas por la colusión de dichas autoridades con los responsables de la comisión del delito o con un tercero implicado que amenace o dañe la integridad física o moral de una víctima.
 
-#### Artículo 47.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 41.
 
 Las medidas adoptadas deberán ser acordes con la amenaza que tratan de conjurar y deberán tener en cuenta la condición de especial vulnerabilidad de las víctimas, así como respetar, en todos los casos, su dignidad.
 
+*Artículo reformado DOF 03-05-2013*
+
 ### CAPÍTULO V · MEDIDAS EN MATERIA DE ASESORÍA JURÍDICA
 
-#### Artículo 48.
+*Capítulo reubicado DOF 03-05-2013*
 
-Las autoridades del orden nacional, las de los estados, las del Distrito Federal y municipios brindarán, de manera inmediata, a las víctimas información y asesoría completa y clara sobre los recursos y procedimientos judiciales, administrativos o de otro tipo a los cuales ellas tienen derecho para la mejor defensa de sus intereses y satisfacción de sus necesidades, así como sobre el conjunto de derechos de los que son titulares en su condición de víctima. La Comisión Ejecutiva garantizará lo dispuesto en el presente artículo a través de la Asesoría Jurídica Federal de Atención a Víctimas en los términos del título correspondiente.
+#### Artículo 42.
 
-#### Artículo 49.
+Las autoridades del orden federal, estatal, las del Distrito Federal y municipios brindarán de inmediato a las víctimas información y asesoría completa y clara sobre los recursos y procedimientos judiciales, administrativos o de otro tipo a los cuales ellas tienen derecho para la mejor defensa de sus intereses y satisfacción de sus necesidades, así como sobre el conjunto de derechos de los que son titulares en su condición de víctima. La Comisión Ejecutiva garantizará lo dispuesto en el presente artículo a través de la Asesoría Jurídica federal o de las entidades federativas, en los términos del título correspondiente.
 
-La información y asesoría deberá brindarse en forma gratuita y por profesionales conocedores de los derechos de las víctimas, garantizándoles a ellas siempre un trato respetuoso de su dignidad y el acceso efectivo al ejercicio pleno y tranquilo de todos sus derechos.
+*Artículo reformado DOF 03-05-2013*
 
-## TÍTULO CUARTO · MEDIDAS DE ASISTENCIA Y ATENCIÓN TENDENTES A RESTABLECER A LA VÍCTIMA EN EL EJERCICIO PLENO DE SUS DERECHOS, Y A PROMOVER LA SUPERACIÓN DE SU CONDICIÓN
+#### Artículo 43.
+
+La información y asesoría deberán brindarse en forma gratuita y por profesionales conocedores de los derechos de las víctimas, garantizándoles a ellas siempre un trato respetuoso de su dignidad y el acceso efectivo al ejercicio pleno y tranquilo de todos sus derechos.
+
+*Artículo reformado DOF 03-05-2013*
+
+## TÍTULO CUARTO · MEDIDAS DE ASISTENCIA Y ATENCIÓN
+
+Título reubicado y reestructurado (se suprime su anterior Capítulo II para quedar con dos capítulos), con denominación reformada
+
+DOF 03-05-2013
 
 ### CAPÍTULO I · DISPOSICIONES GENERALES
 
-#### Artículo 50.
+*Capítulo reubicado DOF 03-05-2013*
 
-La Comisión Ejecutiva de Atención a Víctimas como responsable de la creación y gestión del Registro Nacional de Víctimas a que hace referencia el Título Séptimo, de esta Ley, garantizará que el acceso de las víctimas al Registro se haga de manera efectiva, rápida y diferencial con el fin de permitirles disfrutar de las medidas de asistencia y atención establecidos en la presente Ley.
+#### Artículo 44.
 
-#### Artículo 51.
+La Comisión Ejecutiva como responsable de la creación y gestión del Registro Nacional de Víctimas a que hace referencia el Título Séptimo de esta Ley garantizará que el acceso de las víctimas al Registro se haga de manera efectiva, rápida y diferencial con el fin de permitirles disfrutar de las medidas de asistencia y atención establecidos en la presente Ley.
 
-Conforme a los lineamientos desarrollados por la Comisión Ejecutiva; la Secretarías, dependencias, organismos y entidades del Gobierno Federal del sector Salud, Educación, Desarrollo Social y las demás obligadas y las Secretarías, dependencias, organismos y entidades estatales y del Distrito Federal, en los mismos ámbitos, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para las mujeres; niños, niñas y adolescentes; personas con discapacidad y adultos mayores y población indígena.
+El sistema nacional de seguridad pública recabará y concentrará información estadística sobre víctimas asistidas por las comisiones ejecutivas de las entidades federativas, por modalidades de asistencia, ayuda o reparación y por tipo de delito o violación de derechos que la motivare. La información tendrá carácter público y en ningún caso incluirá datos personales.
 
-#### Artículo 52.
+*Artículo reformado DOF 03-05-2013*
 
-Todas las medidas de asistencia, atención, protección o servicios otorgados por las instituciones públicas federales, de los estados, del Distrito Federal y de los Municipios, a las víctimas por cualquier hecho, serán gratuitos y éstas recibirán un trato digno con independencia de su capacidad socio-económica y sin exigir condición previa para su admisión a éstos, más que las establecidas en la presente Ley.
+#### Artículo 45.
 
-### CAPÍTULO II · MEDIDAS DE EDUCACIÓN
+Conforme a los lineamientos desarrollados por la Comisión Ejecutiva, las secretarías, dependencias, organismos y entidades del orden federal y de las entidades federativas del sector salud, educación, desarrollo social y las demás obligadas, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias y fundamentos legales de actuación, deberán tener en cuenta las principales afectaciones y consecuencias del hecho victimizante, respetando siempre los principios generales establecidos en la presente Ley y en particular el enfoque diferencial para las mujeres; niños, niñas y adolescentes; personas con discapacidad; adultos mayores y población indígena.
 
-#### Artículo 53.
+*Artículo reformado DOF 03-05-2013*
 
-Las políticas y acciones establecidas en este Capítulo tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo, si como consecuencia del delito o de la violación a derechos humanos se interrumpen los estudios, se tomarán medidas para superar esta condición provocada por el hecho victimizante, por lo que la educación deberá contar con enfoque de transversal género y diferencial, desde una mirada de inclusión social y con perspectiva de derechos. Igualmente, se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria y media superior.
+#### Artículo 46.
 
-#### Artículo 54.
+Todas las medidas de asistencia, atención, protección o servicios otorgados por las instituciones públicas federales, de los estados, del Distrito Federal y de los municipios a las víctimas por cualquier hecho, serán gratuitos y éstas recibirán un trato digno con independencia de su capacidad socio- económica y sin exigir condición previa para su admisión a éstos que las establecidas en la presente Ley.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 47.
+
+Las políticas y acciones establecidas en este Capítulo tienen por objeto asegurar el acceso de las víctimas a la educación y promover su permanencia en el sistema educativo si como consecuencia del delito o de la violación a derechos humanos se interrumpen los estudios, para lo cual se tomarán medidas para superar esta condición provocada por el hecho victimizante. La educación deberá contar con enfoque transversal de género y diferencial, de inclusión social y con perspectiva de derechos. Se buscará garantizar la exención para las víctimas de todo tipo de costos académicos en las instituciones públicas de educación preescolar, primaria, secundaria y media superior.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 48.
 
 Las instituciones del sistema educativo nacional impartirán educación de manera que permita a la víctima incorporarse con prontitud a la sociedad y, en su oportunidad, desarrollar una actividad productiva.
 
-#### Artículo 55.
+*Artículo reformado DOF 03-05-2013*
 
-Todas las autoridades educativas en el ámbito de sus competencias prestarán especial cuidado a las escuelas que, por la particular condición de la asistencia y atención a víctimas, enfrenten mayor posibilidad de atrasos o deserciones, debiendo promover las acciones necesarias para compensar los problemas educativos derivados de dicha condición.
+#### Artículo 49.
 
-#### Artículo 56.
+Todas las autoridades educativas en el ámbito de sus competencias otorgarán apoyos especiales a las escuelas que, por la particular condición de la asistencia y atención a víctimas, enfrenten mayor posibilidad de atrasos o deserciones, debiendo promover las acciones necesarias para compensar los problemas educativos derivados de dicha condición.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 50.
 
 El Estado a través de sus organismos descentralizados y de los particulares con autorización o con reconocimiento de validez oficial de estudios, está obligado a prestar servicios educativos para que gratuitamente, cualquier víctima o sus hijos menores de edad, en igualdad efectiva de condiciones de acceso y permanencia en los servicios educativos que el resto de la población, pueda cursar la educación preescolar, la primaria y la secundaria. Estos servicios se prestarán en el marco del federalismo y la concurrencia previstos en la Constitución Política de los Estados Unidos Mexicanos y conforme a la distribución de la función social educativa establecida en la Ley de Educación aplicable.
 
-#### Artículo 57.
+*Artículo reformado DOF 03-05-2013*
 
-La víctima o sus familiares de conformidad con la presente Ley, tendrán el derecho de recibir becas completas de estudio como mínimo hasta la educación media superior para sí o los dependientes que lo requieran.
+#### Artículo 51.
 
-#### Artículo 58.
+La víctima o sus familiares tendrán el derecho de recibir becas completas de estudio en instituciones públicas, como mínimo hasta la educación media superior para sí o los dependientes que lo requieran.
 
-Los Gobiernos Federal, estatales y del Distrito Federal, a través de sus secretarías, dependencias, entidades y organismos de Educación, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias deberán entregar a los niños, niñas y adolescentes víctimas los respectivos paquetes escolares y uniformes, para garantizar las condiciones dignas y su permanencia en el sistema educativo.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 59.
+#### Artículo 52.
+
+Los Gobiernos federal, estatales y del Distrito Federal, a través de sus secretarías, dependencias, entidades y organismos de educación, así como aquellos municipios que cuenten con la infraestructura y la capacidad de prestación de servicios, en el marco de sus competencias deberán entregar a los niños, niñas y adolescentes víctimas los respectivos paquetes escolares y uniformes para garantizar las condiciones dignas y su permanencia en el sistema educativo.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 53.
 
 La víctima o sus hijos menores de edad, deberán tener acceso a los libros de texto gratuitos y demás materiales educativos complementarios que la Secretaría de Educación Pública proporcione.
 
-#### Artículo 60.
+*Artículo reformado DOF 03-05-2013*
 
-Los Gobiernos Federal, estatales y del Distrito Federal, a través de sus secretarías, dependencias, entidades y organismos de Educación y las Instituciones de Educación Superior, en el marco de su autonomía, establecerán, los procesos de selección, admisión y matrícula que permitan a las víctimas que así lo requieran acceder a los programas académicos ofrecidos por estas instituciones, para lo cual incluirán medidas de exención del pago de formulario de inscripción y de derechos de grado, y deberán implementar medidas para el acceso preferencial de las víctimas.
+#### Artículo 54.
 
-### CAPÍTULO III · MEDIDAS ECONÓMICAS Y DE DESARROLLO
+Los Gobiernos federal, estatales y del Distrito Federal, a través de sus secretarías, dependencias, entidades y organismos de educación y las instituciones de educación superior, en el marco de su autonomía, establecerán los apoyos para que las víctimas participen en los procesos de selección, admisión y matrícula que les permitan acceder a los programas académicos ofrecidos por estas instituciones, para lo cual incluirán medidas de exención del pago de formulario de inscripción y de derechos de grado.
 
-#### Artículo 61.
+*Artículo reformado DOF 03-05-2013*
 
-Dentro de la Política de Desarrollo Social el Estado en sus tres niveles, tendrá la obligación de garantizar que toda víctima reciba los beneficios del desarrollo social conforme a sus necesidades, particularmente para atender a las víctimas que hayan sufrido daños graves como consecuencia del hecho victimizante.
+### CAPÍTULO II · MEDIDAS ECONÓMICAS Y DE DESARROLLO
 
-#### Artículo 62.
+*Capítulo reubicado y recorrido (antes capítulo III) DOF 03-05-2013*
+
+#### Artículo 55.
+
+Dentro de la política de desarrollo social el Estado en sus distintos órdenes, tendrá la obligación de garantizar que toda víctima reciba los beneficios del desarrollo social conforme a sus necesidades, particularmente para atender a las víctimas que hayan sufrido daños graves como consecuencia del hecho victimizante.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 56.
 
 Son derechos para el desarrollo social, la educación, la salud, la alimentación, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos y de los Tratados Internacionales de derechos humanos.
 
-#### Artículo 63.
+*Artículo reformado DOF 03-05-2013*
 
-Los municipios, los gobiernos de las entidades federativas y el Poder Ejecutivo Federal, en sus respectivos ámbitos, formularán y aplicarán políticas y programas de asistencia, que incluyan oportunidades de desarrollo productivo e ingreso en beneficio de las víctimas destinando los recursos presupuestales necesarios y estableciendo metas cuantificables para ello.
+#### Artículo 57.
 
-#### Artículo 64.
+La Federación, los estados, el Gobierno del Distrito Federal y los municipios en sus respectivos ámbitos, formularán y aplicarán políticas y programas de asistencia, que incluyan oportunidades de desarrollo productivo e ingreso en beneficio de las víctimas destinando los recursos presupuestales necesarios y estableciendo metas cuantificables para ello.
 
-El Estado en sus tres niveles está obligado a proporcionar la información necesaria de dichos programas, sus reglas de acceso, operación, recursos y cobertura, sin que pueda por ningún motivo excluir de dichos programas a las víctimas.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 65.
+#### Artículo 58.
+
+Las autoridades competentes de los diversos órganos de gobierno están obligadas a proporcionar la información necesaria de dichos programas, sus reglas de acceso, operación, recursos y cobertura, sin que pueda por ningún motivo excluir de dichos programas a las víctimas.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 59.
 
 Las víctimas estarán sujetas a lo que determinen las leyes fiscales respectivas.
 
-### CAPÍTULO IV · MEDIDAS DE ATENCIÓN Y ASISTENCIA EN MATERIA DE PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 66.
+### CAPÍTULO III · MEDIDAS DE ATENCIÓN Y ASISTENCIA EN MATERIA DE PROCURACIÓN Y ADMINISTRACIÓN DE JUSTICIA
+
+*Capítulo reubicado y recorrido (antes capítulo IV) DOF 03-05-2013*
+
+#### Artículo 60.
 
 Las medidas de atención y asistencia en materia de procuración y administración de justicia serán permanentes y comprenden, como mínimo:
 
@@ -705,13 +891,19 @@ IV. La asistencia a la víctima durante la etapa posterior al juicio.
 
 Estas medidas se brindarán a la víctima con independencia de la representación legal y asesoría que dé a la víctima el Asesor Jurídico.
 
+*Artículo reformado DOF 03-05-2013*
+
 ## TÍTULO QUINTO · MEDIDAS DE REPARACIÓN INTEGRAL
+
+*Título reubicado DOF 03-05-2013*
 
 ### CAPÍTULO I · MEDIDAS DE RESTITUCIÓN
 
-#### Artículo 67.
+*Capítulo reubicado DOF 03-05-2013*
 
-Las víctimas tendrán derecho a la restitución, de ser posible, en sus derechos conculcados, así como en sus bienes y propiedades, si hubieren sido despojadas, en cualquier forma, de ellos.
+#### Artículo 61.
+
+Las víctimas tendrán derecho a la restitución en sus derechos conculcados, así como en sus bienes y propiedades si hubieren sido despojadas de ellos.
 
 Las medidas de restitución comprenden, según corresponda:
 
@@ -729,57 +921,151 @@ VI. Regreso digno y seguro al lugar de residencia;
 
 VII. Reintegración en el empleo, y
 
-VIII. Devolución de los bienes garantizando su efectivo y pleno uso y disfrute.
+VIII. Devolución de todos los bienes o valores de su propiedad que hayan sido incautados o recuperados por las autoridades incluyendo sus frutos y accesorios, y si no fuese posible, el pago de su valor actualizado. Si se trata de bienes fungibles, el juez podrá condenar a la entrega de un objeto igual al que fuese materia de delito sin necesidad de recurrir a prueba pericial.
 
-En los casos en donde la víctima ha sufrido una condena ilegítima, la restitución comprende, además de la libertad en los términos que lo establezcan las autoridades competentes, la eliminación en los registros de los respectivos antecedentes penales.
+En los casos en que una autoridad judicial competente revoque una sentencia condenatoria, se eliminarán los registros de los respectivos antecedentes penales.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO II · MEDIDAS DE REHABILITACIÓN
 
-#### Artículo 68.
+*Capítulo reubicado DOF 03-05-2013*
+
+#### Artículo 62.
 
 Las medidas de rehabilitación incluyen, entre otras y según proceda, las siguientes:
 
 I. Atención médica, psicológica y psiquiátrica especializadas;
 
-II. Servicios y asesoría jurídicos tendientes a cualificar el ejercicio de los derechos de las víctimas y a garantizar su disfrute pleno y tranquilo;
+II. Servicios y asesoría jurídicos tendientes a facilitar el ejercicio de los derechos de las víctimas y a garantizar su disfrute pleno y tranquilo;
 
 III. Servicios sociales orientados a garantizar el pleno restablecimiento de los derechos de la víctima en su condición de persona y ciudadana;
 
-IV. Programas de educación orientados a la capacitación y formación de las víctimas con el fin de garantizar su pleno reintegro a la sociedad y la realización de su proyecto de vida;
+IV. Programas de educación orientados a la capacitación y formación de las víctimas con el fin de garantizar su plena reintegración a la sociedad y la realización de su proyecto de vida;
 
-V. Programas de capacitación laboral orientados a lograr el pleno reintegro de la víctima a la sociedad y la realización de su proyecto de vida, y
+V. Programas de capacitación laboral orientados a lograr la plena reintegración de la víctima a la sociedad y la realización de su proyecto de vida, y
 
 VI. Todas aquellas medidas tendientes a reintegrar a la víctima a la sociedad, incluido su grupo, o comunidad.
 
-#### Artículo 69.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 63.
 
 Cuando se otorguen medidas de rehabilitación se dará un trato especial a los niños y niñas víctimas y a los hijos de las víctimas y a adultos mayores dependientes de éstas.
 
+*Artículo reformado DOF 03-05-2013*
+
 ### CAPÍTULO III · MEDIDAS DE COMPENSACIÓN
+
+*Capítulo reubicado DOF 03-05-2013*
+
+#### Artículo 64.
+
+La compensación se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia de la comisión de los delitos a los que se refiere el artículo 68 de este ordenamiento o de la violación de derechos humanos, incluyendo el error judicial, de conformidad con lo que establece esta Ley y su Reglamento. Estos perjuicios, sufrimientos y pérdidas incluirán, entre otros y como mínimo:
+
+I. La reparación del daño sufrido en la integridad física de la víctima;
+
+II. La reparación del daño moral sufrido por la víctima o las personas con derecho a la reparación integral, entendiendo por éste, aquellos efectos nocivos de los hechos del caso que no tienen carácter económico o patrimonial y no pueden ser tasados en términos monetarios. El daño moral comprende tanto los sufrimientos y las aflicciones causados a las víctimas directas e indirectas, como el menoscabo de valores muy significativos para las personas y toda perturbación que no sea susceptible de medición pecuniaria;
+
+III. El resarcimiento de los perjuicios ocasionados o lucro cesante, incluyendo el pago de los salarios o percepciones correspondientes, cuando por lesiones se cause incapacidad para trabajar en oficio, arte o profesión;
+
+IV. La pérdida de oportunidades, en particular las de educación y prestaciones sociales;
+
+V. Los daños patrimoniales generados como consecuencia de delitos o violaciones a derechos humanos;
+
+VI. El pago de los gastos y costas judiciales del Asesor Jurídico cuando éste sea privado;
+
+VII. El pago de los tratamientos médicos o terapéuticos que, como consecuencia del delito o de la violación a los derechos humanos, sean necesarios para la recuperación de la salud psíquica y física de la víctima, y
+
+VIII. Los gastos comprobables de transporte, alojamiento, comunicación o alimentación que le ocasione trasladarse al lugar del juicio o para asistir a su tratamiento, si la víctima reside en municipio o delegación distintos al del enjuiciamiento o donde recibe la atención.
+
+Las normas reglamentarias aplicables establecerán el procedimiento y el monto de gasto comprobable mínimo que no deberá ser mayor al veinticinco por ciento del monto total.
+
+La compensación subsidiaria a las víctimas de los delitos señaladas en el artículo 68 de esta Ley, consistirá en apoyo económico cuya cuantía tomará en cuenta la proporcionalidad del daño y los montos señalados en el artículo 67 de este ordenamiento.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 65.
+
+Todas las víctimas de violaciones a los derechos humanos serán compensadas, en los términos y montos que determine la resolución que emita en su caso:
+
+a) Un órgano jurisdiccional nacional;
+
+b) Un órgano jurisdiccional internacional o reconocido por los Tratados Internacionales ratificados por México;
+
+c) Un organismo público de protección de los derechos humanos;
+
+d) Un organismo internacional de protección de los derechos humanos reconocido por los Tratados Internacionales ratificados por México, cuando su resolución no sea susceptible de ser sometida a la consideración de un órgano jurisdiccional internacional previsto en el mismo tratado en el que se encuentre contemplado el organismo en cuestión.
+
+Lo anterior sin perjuicio de las responsabilidades civiles, penales y administrativas que los mismos hechos pudieran implicar y conforme lo dispuesto por la presente Ley.
+
+En los casos de víctimas de delitos se estará a lo dispuesto en los montos máximos previstos en el artículo 67.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 66.
+
+Cuando se trate de resoluciones judiciales que determinen la compensación a la víctima a cargo del sentenciado, la autoridad judicial ordenará la reparación con cargo al patrimonio de éste, o en su defecto, con cargo a los recursos que, en su caso, se obtengan de la liquidación de los bienes decomisados al sentenciado.
+
+Sólo en caso de que no se actualicen los supuestos anteriores, se estará a lo dispuesto en el artículo 67 de esta Ley.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 67.
+
+El Pleno de la Comisión Ejecutiva correspondiente determinará el monto del pago de una compensación en forma subsidiaria a cargo del fondo respectivo en términos de la presente Ley o la legislación local aplicable, así como de las normas reglamentarias correspondientes, tomando en cuenta:
+
+a) La determinación del Ministerio Público cuando el responsable se haya sustraído de la justicia, haya muerto o desaparecido o se haga valer un criterio de oportunidad;
+
+b) La resolución firme emitida por la autoridad judicial;
+
+La determinación de la Comisión Ejecutiva correspondiente deberá dictarse dentro del plazo de noventa días contados a partir de emitida la resolución correspondiente.
+
+El monto de la compensación subsidiaria a la que se podrá obligar al Estado, en sus ámbitos federal o local, será hasta de quinientas veces el salario mínimo mensual en el Distrito Federal, ha de ser proporcional a la gravedad del daño sufrido y no podrá implicar el enriquecimiento para la víctima.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 68.
+
+La Federación y las entidades federativas compensarán de forma subsidiaria el daño causado a la víctima de los delitos considerados como graves en el ámbito de su competencia en aquellos casos en que la víctima haya sufrido daño o menoscabo a su libertad, o si la víctima directa hubiera fallecido o sufrido un deterioro incapacitante en su integridad física y/o mental como consecuencia del delito.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 69.
+
+La Comisión Ejecutiva correspondiente ordenará la compensación subsidiaria cuando la víctima, que no haya sido reparada, exhiba ante ella todos los elementos a su alcance que lo demuestren y presente ante la Comisión sus alegatos. La víctima podrá presentar entre otros:
+
+I. Las constancias del agente del ministerio público que competa de la que se desprenda que las circunstancias de hecho hacen imposible la consignación del presunto delincuente ante la autoridad jurisdiccional y por lo tanto hacen imposible el ejercicio de la acción penal;
+
+II. La sentencia firme de la autoridad judicial competente, en la que se señalen los conceptos a reparar, y la reparación obtenida de donde se desprendan los conceptos que el sentenciado no tuvo la capacidad de reparar;
+
+III. La resolución emitida por autoridad competente u organismo público de protección de los derechos humanos de donde se desprenda que no ha obtenido la reparación del daño, de la persona directamente responsable de satisfacer dicha reparación.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 70.
 
-La compensación se otorgará por todos los perjuicios, sufrimientos y pérdidas económicamente evaluables que sean consecuencia del delito o de la violación de derechos humanos, incluyendo el error judicial.
+La compensación subsidiaria a favor de las víctimas de delitos, se cubrirá con cargo al Fondo en términos de esta Ley y su Reglamento.
 
-Estos perjuicios, sufrimientos y pérdidas incluirán, entre otros y como mínimo:
-
-I. El daño físico o mental;
-
-II. La pérdida de oportunidades, en particular las de empleo, educación y prestaciones sociales;
-
-III. Los daños materiales, incluidos los daños permanentes y la pérdida de ingresos; así como el lucro cesante;
-
-IV. Los perjuicios morales y los daños causados a la dignidad de la víctima, y
-
-V. Los gastos de asistencia jurídica o de expertos, medicamentos y servicios médicos y servicios psicológicos y sociales.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 71.
 
-La Comisión Ejecutiva, mediante la determinación del monto señalado por la autoridad jurisdiccional en la sentencia firme, por dictamen del Ministerio Público cuando el responsable se haya sustraído de la justicia, haya muerto o desaparecido y por lo tanto haga imposible el ejercicio de la acción penal, o cuando exista una determinación de violación a los derechos humanos emitida por autoridad competente, o bien cuando algún organismo público de los derechos humanos, sea nacional, local o conforme a tratados internacionales, haya determinado que existe la obligación de reparar, procederá, mediante acuerdo del pleno de la Comisión Ejecutiva, a cubrir de manera subsidiaria el monto de la compensación por estos conceptos en los términos de la presente Ley y su Reglamento. El monto de la subsidiaridad a la que se podrá obligar al Estado, será hasta de quinientas veces el salario mínimo mensual en el Distrito Federal. La Comisión Ejecutiva tendrá un plazo de noventa días para emitir una determinación.
+La Federación tendrá derecho a exigir que el sentenciado restituya al Fondo los recursos erogados por concepto de la compensación subsidiaria otorgada a la víctima por el delito que aquél cometió.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 72.
+
+La obtención de la compensación subsidiaria no extingue el derecho de la víctima a exigir reparación de cualquier otra naturaleza.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO IV · MEDIDAS DE SATISFACCIÓN
 
-#### Artículo 72.
+*Capítulo reubicado DOF 03-05-2013*
+
+#### Artículo 73.
 
 Las medidas de satisfacción comprenden, entre otras y según corresponda:
 
@@ -791,21 +1077,25 @@ III. Una declaración oficial o decisión judicial que restablezca la dignidad, 
 
 IV. Una disculpa pública de parte del Estado, los autores y otras personas involucradas en el hecho punible o en la violación de los derechos, que incluya el reconocimiento de los hechos y la aceptación de responsabilidades;
 
-V. La aplicación de sanciones judiciales o administrativas a los responsables de las violaciones de derechos humanos;
+V. La aplicación de sanciones judiciales o administrativas a los responsables de las violaciones de derechos humanos, y
 
-VI. La realización de actos que conmemoren el honor, la dignidad, el sufrimiento y la humanidad de las víctimas, tanto vivas como muertas.
+VI. La realización de actos que conmemoren el honor, la dignidad y la humanidad de las víctimas, tanto vivas como muertas.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO V · MEDIDAS DE NO REPETICIÓN
 
-#### Artículo 73.
+*Capítulo reubicado DOF 03-05-2013*
 
-Las medidas de no repetición son aquéllas que se adoptan para que las víctimas no vuelvan a ser objeto de violaciones a sus derechos y que contribuyen a prevenir o evitar la repetición de actos de la misma naturaleza. Estas consistirán en las siguientes:
+#### Artículo 74.
+
+Las medidas de no repetición son aquéllas que se adoptan con el fin de evitar que las víctimas vuelvan a ser objeto de violaciones a sus derechos y para contribuir a prevenir o evitar la repetición de actos de la misma naturaleza. Estas consistirán en las siguientes:
 
 I. El ejercicio de un control efectivo por las autoridades civiles de las fuerzas armadas y de seguridad;
 
 II. La garantía de que todos los procedimientos penales y administrativos se ajusten a las normas nacionales e internacionales relativas a la competencia, independencia e imparcialidad de las autoridades judiciales y a las garantías del debido proceso;
 
-III. El fortalecimiento de la independencia del poder judicial;
+III. El fortalecimiento de la independencia del Poder Judicial;
 
 IV. La limitación en la participación en el gobierno y en las instituciones políticas de los dirigentes políticos que hayan planeado, instigado, ordenado o cometido graves violaciones de los derechos humanos;
 
@@ -823,299 +1113,343 @@ X. La promoción de mecanismos destinados a prevenir, vigilar y resolver por med
 
 XI. La revisión y reforma de las leyes, normas u ordenamientos legales que contribuyan a las violaciones manifiestas de las normas internacionales de derechos humanos o las permitan.
 
-#### Artículo 74.
+*Artículo reformado DOF 03-05-2013*
 
-Se entienden agregadas como penas públicas en todos los delitos, que buscan garantizar la no repetición, y que deberán ser impuestas en los delitos en los que proceda la reparación del daño, las siguientes:
+#### Artículo 75.
+
+Se entienden como medidas que buscan garantizar la no repetición de los delitos ni de las violaciones a derechos humanos, las siguientes:
 
 I. Supervisión de la autoridad;
 
-II. Prohibición de ir a un lugar determinado u obligación de residir en él;
+II. Prohibición de ir a un lugar determinado u obligación de residir en él, en caso de existir peligro inminente para la víctima;
 
 III. Caución de no ofender;
 
 IV. La asistencia a cursos de capacitación sobre derechos humanos, y
 
-V. La asistencia a tratamiento de deshabituación o desintoxicación.
+V. La asistencia a tratamiento de deshabituación o desintoxicación dictada por un juez y sólo en caso de que la adicción hubiera sido la causa de la comisión del delito o hecho victimizante.
 
-#### Artículo 75.
-
-Se entiende por supervisión de la autoridad, la consistente en la observación y orientación de los sentenciados, ejercidas por personal especializado, con la finalidad de coadyuvar a la protección de la víctima y la comunidad.
-
-Esta medida se establecerá cuando la privación de la libertad sea sustituida por otra sanción, reducida la pena privativa de libertad o se conceda la suspensión condicional de la pena.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 76.
 
-Considerando las características del delincuente y de la víctima, el juez podrá prohibir que el sentenciado vaya a un lugar determinado o que resida en él, garantizando así la seguridad de la víctima.
+Se entiende por supervisión de la autoridad, la consistente en la observación y orientación de los sentenciados, ejercidas por personal especializado, con la finalidad de coadyuvar a la protección de la víctima y la comunidad.
+
+Esta medida se establecerá cuando la privación de la libertad sea sustituida por otra sanción, sea reducida la pena privativa de libertad o se conceda la suspensión condicional de la pena.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 77.
 
-El Juez en la sentencia, exigirá una garantía de no ofender, que se hará efectiva si el acusado violase las disposiciones del artículo anterior, o de alguna forma reincidiera en los actos de molestia a la víctima. Esta garantía no deberá ser inferior a la de la multa aplicable y podrá ser otorgada en cualquiera de las formas autorizadas por las leyes.
+El juez en la sentencia exigirá una garantía de no ofender que se hará efectiva si el acusado violase las disposiciones del artículo anterior, o de alguna forma reincidiera en los actos de molestia a la víctima. Esta garantía no deberá ser inferior a la de la multa aplicable y podrá ser otorgada en cualquiera de las formas autorizadas por las leyes.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 78.
 
-Cuando el sujeto haya sido sentenciado por delitos relacionados con la violación a los derechos humanos, o al abuso de sustancias alcohólicas, estupefacientes, psicotrópicos o similares, independientemente de la pena que corresponda, aplicarán cursos y tratamientos para evitar su reincidencia y fomentar su deshabituación o desintoxicación.
+Cuando el sujeto haya sido sentenciado por delitos o violación a los derechos humanos cometidos bajo el influjo o debido al abuso de sustancias alcohólicas, estupefacientes, psicotrópicos o similares, independientemente de la pena que corresponda, sólo si el juez así lo ordena, se aplicarán cursos y tratamientos para evitar su reincidencia y fomentar su deshabituación o desintoxicación.
+
+*Artículo reformado DOF 03-05-2013*
 
 ## TÍTULO SEXTO · SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
+
+Título reestructurado (se suprime su anterior Capítulo IV para quedar con cinco capítulos) DOF 03-05-2013
 
 ### CAPÍTULO I · CREACIÓN Y OBJETO
 
 #### Artículo 79.
 
-Se crea el Sistema Nacional de Atención a Víctimas, máxima institución en la materia en los Estados Unidos Mexicanos, el cual tiene como objeto establecer, regular y supervisar las directrices, planes, programas, proyectos, acciones, y demás políticas públicas que se implementan para la protección, ayuda, asistencia, atención, acceso a la justicia, a la verdad y a la reparación integral a las víctimas en los ámbitos local, federal y municipal.
+El Sistema Nacional de Atención a Víctimas será la instancia superior de coordinación y formulación de políticas públicas y tendrá por objeto proponer, establecer y supervisar las directrices, servicios, planes, programas, proyectos, acciones institucionales e interinstitucionales, y demás políticas públicas que se implementen para la protección, ayuda, asistencia, atención, acceso a la justicia, a la verdad y a la reparación integral a las víctimas en los ámbitos local, federal y municipal.
 
-El Sistema Nacional de Atención a Víctimas está constituido por todas las instituciones y entidades públicas federales, locales y municipales, organismos autónomos, y demás organizaciones públicas o privadas, encargadas de la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral a las víctimas, detalladas en el Capítulo II del presente Título.
+El Sistema Nacional de Atención a Víctimas está constituido por todas las instituciones y entidades públicas federales, estatales, del Gobierno del Distrito Federal y municipales, organismos autónomos, y demás organizaciones públicas o privadas, encargadas de la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral de las víctimas, a que se refiere el Capítulo II del presente Título.
 
-El Sistema agrupa, ordena y sistematiza las instituciones y organismos ya existentes, y los coordina con los organismos e instituciones aquí creadas.
+El Sistema tiene por objeto la coordinación de instrumentos, políticas, servicios y acciones entre las instituciones y organismos ya existentes y los creados por esta Ley para la protección de los derechos de las víctimas.
 
-El Sistema tendrá la estructura operativa que se detalla en el Capítulo III del presente Título. En ella estarán representadas las víctimas y los grupos de víctimas, las organizaciones gubernamentales que trabajen con víctimas, así como las diversas instituciones estatales responsables en materia de protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral.
+Para la operación del Sistema y el cumplimiento de sus atribuciones, el Sistema contará con una Comisión Ejecutiva Federal de Atención a Víctimas y Comisiones Ejecutivas de atención a víctimas estatales y del Distrito Federal, quienes conocerán y resolverán los asuntos de su competencia, de conformidad con las disposiciones aplicables.
+
+Las Comisiones Ejecutivas de atención a víctimas estatales y del Distrito Federal tienen la obligación de atender a las víctimas de delitos del fuero común o de violaciones a derechos cometidos por servidores públicos del orden estatal o municipal. Las víctimas podrán acudir directamente a la Comisión Ejecutiva Federal de Atención a Víctimas cuando no hubieren recibido respuesta dentro de los treinta días naturales siguientes, cuando la atención se hubiere prestado de forma deficiente o cuando se hubiere negado.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 80.
 
-El Gobierno Federal, los estados, el Gobierno del Distrito Federal, los Municipios y los sectores social y privado, cada uno en el ámbito de sus competencias deberán establecer mecanismos de organización, supervisión, evaluación y control de los servicios en materia de protección, ayuda, asistencia y atención, acceso a la justicia, a la verdad y reparación integral a víctimas, relacionados con esta Ley.
+El Gobierno Federal, los estados, el Gobierno del Distrito Federal y los municipios, en el ámbito de sus respectivas competencias, así como los sectores social y privado, deberán coordinarse para establecer los mecanismos de organización, supervisión, evaluación y control de los servicios en materia de protección, ayuda, asistencia y atención, acceso a la justicia, a la verdad y reparación integral a víctimas, previstos en esta Ley.
 
-### CAPÍTULO II · INTEGRACIÓN DEL SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 81.
 
-El Sistema Nacional de Atención a Víctimas estará integrado por las instituciones encargadas de instrumentar, desarrollar, establecer, regular y supervisar las directrices, planes, programas, proyectos, acciones, y demás políticas públicas que se implementan para la protección, ayuda, asistencia, atención, protección de los derechos humanos, acceso a la justicia, verdad y reparación integral a las víctimas en los ámbitos local, federal y municipal.
+Para el cumplimiento de su objeto, el Sistema tendrá las siguientes atribuciones:
 
-Lo conformarán las instituciones, entidades, organismos y demás participantes federales, aquí enumerados, incluyendo en su caso las instituciones homólogas en los ámbitos estatal y municipal:
+I. Promover la coordinación y colaboración entre las instituciones, entidades públicas federales, estatales, del Gobierno del Distrito Federal y municipales, organismos autónomos encargados de la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral de las víctimas;
 
-I. Poder Ejecutivo:
+II. Formular propuestas para la elaboración del Programa de Atención Integral a Víctimas y demás instrumentos programáticos relacionados con la protección, ayuda, asistencia, atención, defensa de los derechos humanos, acceso a la justicia, a la verdad y a la reparación integral de las víctimas;
 
-a. Titular del Ejecutivo Federal, quien lo presidirá,
+III. Analizar y evaluar los resultados que arrojen las evaluaciones que se realicen a la Comisión Ejecutiva de Atención a Víctimas y a su equivalente en las entidades federativas y el Distrito Federal;
 
-b. Los titulares de los ejecutivos estatales y municipales,
+IV. Elaborar propuestas de reformas en materia de atención a víctimas;
 
-c. Procuraduría General de la República y Procuradurías Generales de Justicia,
+V. Integrar los comités que sean necesarios para el desempeño de sus funciones;
 
-d. Secretarías de Salud,
+VI. Fijar criterios uniformes para la regulación de la selección, ingreso, formación, permanencia, capacitación, profesionalización, evaluación, reconocimiento, certificación y registro del personal de las instituciones de atención a víctimas, de conformidad con lo dispuesto en esta Ley y demás disposiciones aplicables;
 
-e. Secretaría de Hacienda y Crédito Público,
+VII. Promover una estrategia de supervisión y acompañamiento que busca el desarrollo profesional y la especialización conjunta de los miembros de las instituciones de atención a víctimas;
 
-f. Secretarías de Desarrollo Social,
+VIII. Promover que las legislaciones aplicables prevean un procedimiento ágil, eficaz y uniforme para la imposición de sanciones administrativas al personal de las instituciones de atención a víctimas, por incumplimiento de los deberes previstos en esta Ley y demás que se establezcan en los ordenamientos correspondientes;
 
-g. Secretaría de Relaciones Exteriores,
+IX. Impulsar la participación de la comunidad en las actividades de atención a víctimas;
 
-h. Secretarías de Educación Pública,
+X. Fijar criterios de cooperación y coordinación para la atención médica, psicológica y jurídica de víctimas del delito, así como de gestoría de trabajo social respecto de las mismas;
 
-i. Secretarías de Seguridad Pública,
+XI. Fomentar la cultura de respeto a las víctimas y a sus derechos;
 
-j. Policía Federal,
+XII. Formular estrategias de coordinación en materia de combate a la corrupción y de atención a víctimas;
 
-k. Sistema Nacional para el Desarrollo Integral de la Familia,
+XIII. Proponer programas de cooperación internacional en materia de atención a víctimas;
 
-l. Sistema Nacional de Seguridad Pública,
+XIV. Establecer lineamientos para el desahogo de procedimientos de atención a víctimas;
 
-m. Instituto Nacional de Estadística y Geografía,
+XV. Expedir sus reglas de organización y funcionamiento;
 
-n. Instituto Nacional de Migración,
+XVI. Promover la uniformidad de criterios jurídicos, y
 
-o. Instituto Nacional de las Mujeres,
+XVII. Las demás que le otorga esta Ley y otras disposiciones aplicables.
 
-p. Defensoría Pública Federal,
+*Artículo reformado DOF 03-05-2013*
 
-q. Oficinas del Registro Público de la Propiedad y del Comercio,
+### CAPÍTULO II · INTEGRACIÓN DEL SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
 
-r. Oficinas del Registro Civil, y
-
-s. Las demás del Ejecutivo que se requieran dependiendo de la problemática concreta que se aborde.
-
-II. Poder Legislativo:
-
-a. Integrantes de la Cámara de Diputados,
-
-b. Integrantes de la Cámara de Senadores, y
-
-c. Integrantes del poder legislativo de las entidades federativas.
-
-III. Poder Judicial:
-
-a. Integrantes del Poder Judicial de la Federación, y
-
-b. Consejo de la Judicatura Federal.
-
-IV. Organismos Públicos:
-
-a. Comisión Nacional de los Derechos Humanos,
-
-b. Organismos públicos de protección de los derechos humanos de las entidades federativas,
-
-c. Universidad Nacional Autónoma de México, y
-
-d. Universidades autónomas de las entidades federativas.
-
-V. Representantes de organizaciones de la sociedad civil especializadas en la defensa de víctimas del delito y de violaciones de derechos humanos.
-
-VI. Representantes de grupos de Víctimas.
-
-VII. Académicos.
-
-VIII. Representante de la Oficina del Alto Comisionado de Naciones Unidas para los Derechos Humanos.
-
-IX. Invitados de organizaciones no gubernamentales y organismos nacionales e internacionales de representaciones consulares, relatores e integrantes de grupos de trabajo de los sistemas de Naciones Unidas o Interamericano, y otros expertos y especialistas nacionales e internacionales, en atención a víctimas.
-
-X. Las demás instituciones, organizaciones públicas y privadas, nacionales o extranjeras que se requiera, de acuerdo con el tipo de problemática que se aborde en relación con las víctimas.
-
-### CAPÍTULO III · ESTRUCTURA OPERATIVA DEL SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
+*Capítulo reubicado DOF 03-05-2013*
 
 #### Artículo 82.
 
-El Sistema Nacional de Atención a Víctimas será operado por la Comisión Ejecutiva de Atención a Víctimas.
+El Sistema Nacional de Atención a Víctimas estará integrado por las instituciones, entidades, organismos y demás participantes, aquí enumerados, incluyendo en su caso las instituciones homólogas en los ámbitos estatal y municipal:
 
-De la Comisión Ejecutiva derivan el Fondo del Ayuda, Asistencia y Reparación Integral y el Registro Nacional de Víctimas.
+I. Poder Ejecutivo:
 
-A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno Federal y las entidades federativas contarán en el marco de su competencia con un Fondo y un Registro de Víctimas, los cuales operarán a través de los comités que creen en sus ámbitos respectivos.
+a) El Presidente de la República, quien lo presidirá;
 
-### CAPÍTULO IV · COMISIÓN EJECUTIVA DE ATENCIÓN A VÍCTIMAS
+b) El Presidente de la Comisión de Justicia de la Conferencia Nacional de Gobernadores, y
+
+c) El Secretario de Gobernación.
+
+II. Poder Legislativo:
+
+a) El Presidente de la Comisión de Justicia de la Cámara de Diputados;
+
+b) El Presidente de la Comisión de Justicia de la Cámara de Senadores, y
+
+c) Un integrante del poder legislativo de los estados y de la Asamblea Legislativa del Distrito Federal.
+
+III. Poder Judicial:
+
+a) El Presidente del Consejo de la Judicatura Federal.
+
+IV. Organismos Públicos:
+
+a) El Presidente de la Comisión Nacional de los Derechos Humanos, y
+
+b) Un representante de organismos públicos de protección de los derechos humanos de los estados y del Distrito Federal.
+
+V. La Comisión Ejecutiva de Atención a Víctimas y un representante de las comisiones ejecutivas locales.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 83.
 
-La Comisión Ejecutiva es el órgano ejecutivo por el que opera el Sistema que permite la representación y participación directa de las víctimas y organizaciones de la sociedad civil en todas las instituciones del Sistema Nacional de Atención a Víctimas, propiciando su intervención en la gestión y la construcción de políticas públicas, así como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema con el objetivo de garantizar un ejercicio transparente de sus atribuciones. Es un órgano descentralizado de la Administración Pública Federal, con personalidad jurídica y patrimonio propios; y goza de autonomía técnica, de gestión y presupuestal.
+Los integrantes del Sistema se reunirán en Pleno o en comisiones las cuales se deberán crear de conformidad con lo establecido en el Reglamento de esta Ley.
+
+El Pleno se reunirá por lo menos una vez cada seis meses a convocatoria de su Presidente, quien integrará la agenda de los asuntos a tratar y en forma extraordinaria, cada que una situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones.
+
+El quórum para las reuniones del Sistema se conformará con la mitad más uno de sus integrantes. Los acuerdos se tomarán por la mayoría de los integrantes presentes con derecho a voto.
+
+Corresponderá al Presidente del Sistema la facultad de promover en todo tiempo la efectiva coordinación y funcionamiento del Sistema. Los integrantes del mismo podrán formular propuestas de acuerdos que permitan el mejor funcionamiento del Sistema.
+
+El Presidente del Sistema será suplido en sus ausencias por el Secretario de Gobernación. Los integrantes del Sistema deberán asistir personalmente.
+
+Tendrán el carácter de invitados a las sesiones del Sistema o de las comisiones previstas en esta Ley, las instituciones u organizaciones privadas o sociales, los colectivos o grupos de víctimas o las demás instituciones nacionales o extranjeras, que por acuerdo del Pleno de la Comisión Ejecutiva deban participar en la sesión que corresponda.
+
+El Reglamento establecerá el mecanismo de invitación correspondiente. Los invitados acudirán a las reuniones con derecho a voz pero sin voto.
+
+*Artículo reformado DOF 03-05-2013*
+
+### CAPÍTULO III · DE LA ESTRUCTURA OPERATIVA DEL SISTEMA NACIONAL DE ATENCIÓN A VÍCTIMAS
+
+*Capítulo reubicado y denominación reformada DOF 03-05-2013*
 
 #### Artículo 84.
 
-La Comisión Ejecutiva estará integrada por nueve comisionados. El Ejecutivo Federal enviará al Senado, previa convocatoria, tres propuestas por cada comisionado a elegir. El Senado elegirá por el voto de la mayoría absoluta de los presentes.
+La Comisión Ejecutiva de Atención a Víctimas es el órgano operativo del Sistema Nacional de Atención a Víctimas, contará con personalidad jurídica, patrimonio propio y gozará de autonomía técnica y de gestión. El Titular del Ejecutivo Federal expedirá el Reglamento de esta Ley, el cual establecerá las atribuciones y funciones de la Comisión Ejecutiva.
 
-Para garantizar que en la Comisión Ejecutiva estén representados grupos de víctimas, especialistas y expertos que trabajen en la atención a víctimas, ésta se conformará en los siguientes términos de las propuestas presentadas al Ejecutivo Federal:
+En la ejecución de las funciones, acciones, planes y programas previstos en esta Ley, la Comisión Ejecutiva garantizará la representación y participación directa de las víctimas y organizaciones de la sociedad civil, propiciando su intervención en la construcción de políticas públicas, así como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema con el objetivo de garantizar un ejercicio transparente de sus atribuciones.
 
-I. Cinco comisionados especialistas en derecho, psicología, derechos humanos, sociología o especialidades equivalentes, propuestos por universidades públicas;
+De la Comisión Ejecutiva depende el Fondo, la Asesoría Jurídica Federal y el Registro Nacional de Víctimas.
 
-II. Cuatro comisionados representando a grupos de víctimas, propuestos por organizaciones no gubernamentales, registradas ante la Secretaría de Relaciones Exteriores, con actividad acreditada en atención a víctimas de al menos cinco años, o por los organismos públicos de derechos humanos.
+A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno Federal contará con un Fondo, una asesoría jurídica y un registro de víctimas, los cuales operarán a través de las instancias correspondientes, para la atención a víctimas en los términos dispuestos por esta Ley.
 
-Para la elección de los comisionados, el Senado conformará una Comisión Plural integrada por los presidentes de las Comisiones de Justicia, Gobernación, Grupos Vulnerables y Equidad de Género, que se constituirá en la Comisión responsable de encabezar el proceso de selección y que recibirá las propuestas de comisionados.
+Las entidades federativas y el Distrito Federal contarán con una asesoría jurídica y un registro de víctimas en los términos de esta Ley y de lo que disponga la legislación aplicable.
 
-En su conformación, el Ejecutivo y el Senado procuraran la integración de las diversas regiones geográficas del país y de diferentes tipos de hechos victimizantes.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 85.
 
-Para ser comisionado se requiere:
+La Comisión Ejecutiva estará integrada por siete comisionados. El Ejecutivo Federal enviará al Senado, previa convocatoria pública, tres propuestas por cada comisionado a elegir. El Senado elegirá por el voto de las dos terceras partes de los presentes.
 
-I. Nacionalidad mexicana;
+Una vez cerrada la convocatoria, deberá publicarse la lista de las propuestas recibidas.
 
-II. Mayoría de edad, y
+Para garantizar que en la Comisión Ejecutiva estén representados colectivos de víctimas, especialistas y expertos que trabajen en la atención a víctimas, ésta se conformará en los siguientes términos de las propuestas presentadas al Ejecutivo Federal:
 
-III. No haber ocupado cargo público, dentro de los dos años previos a su designación.
+I. Cuatro comisionados especialistas en derecho, psicología, derechos humanos, sociología o especialidades equivalentes con experiencia en la materia de esta Ley, propuestos por universidades públicas;
 
-En la elección de los comisionados, deberá garantizarse el respeto a los principios que dan marco a esta Ley, especialmente los de enfoque transversal de género y diferencial.
+II. Tres comisionados representando a colectivos de víctimas, propuestos por organizaciones no gubernamentales, registradas ante la Secretaría de Relaciones Exteriores, con actividad acreditada en atención a víctimas de al menos cinco años, o por los organismos públicos de derechos humanos.
 
-Los comisionados se desempeñarán en su cargo por cinco años y se renovarán de forma escalonada cada dos años hasta que concluyan su mandato, eligiendo de entre ellos, a través de un proceso democrático en los términos de su propio Reglamento, a un Comisionado Presidente que durará en funciones un año con capacidad de reelegirse hasta por otro año.
+Para la elección de los comisionados, el Senado conformará una Comisión Plural integrada por los presidentes de las Comisiones de Justicia y Gobernación, que se constituirá en la Comisión responsable de encabezar el proceso de selección y que recibirá las propuestas de comisionados.
+
+En su conformación, el Ejecutivo y el Senado garantizarán la representación de las diversas regiones geográficas del país, así como de las diversas especializaciones sobre hechos victimizantes.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 86.
 
-La Comisión Ejecutiva tendrá las siguientes funciones y facultades:
+Para ser comisionado se requiere:
 
-I. Garantizar el ejercicio pleno de los derechos de las víctimas;
+I. Ser ciudadano mexicano;
 
-II. Instrumentar los mecanismos para asegurar la atención de las víctimas, la definición de los representantes de víctimas, de organismos públicos autónomos de derechos humanos y de organizaciones no gubernamentales en las diversas instituciones del Sistema;
+II. No haber sido condenado por la comisión de un delito doloso o inhabilitado como servidor público;
 
-III. Elaborar anualmente las tabulaciones de montos compensatorios en los términos de esta Ley y su Reglamento;
+III. Haberse desempeñado destacadamente en actividades profesionales, de servicio público, en sociedad civil o académicas relacionadas con la materia de esta Ley, y
 
-IV. Participar en las acciones y definiciones de la política nacional integral y políticas públicas necesarias para el cumplimiento del objeto de esta Ley;
+IV. No haber ocupado cargo público ni haber desempeñado cargo de dirección nacional o estatal en algún partido político, dentro de los dos años previos a su designación.
 
-V. Evaluar la eficacia de las acciones del Programa, con base en resultados medibles;
+En la elección de los comisionados, deberá garantizarse el respeto a los principios que dan marco a esta Ley, especialmente los de enfoque transversal de género y diferencial.
 
-VI. Proponer medidas, acciones, mecanismos, mejoras y demás políticas relativas al objeto de esta Ley;
+Los comisionados se desempeñarán en su cargo por cinco años y se renovarán de forma escalonada cada dos años hasta que concluyan su mandato, sin posibilidad de reelección. Durante el mismo no podrán tener ningún otro empleo, cargo o comisión, salvo en instituciones docentes, científicas o de beneficencia.
 
-VII. Crear un mecanismo de seguimiento y evaluación de la Ley y de las políticas públicas que se deriven de ellas, estableciendo los indicadores que le permitan un seguimiento preciso;
-
-VIII. Garantizar el pleno cumplimiento de esta Ley y de los instrumentos internacionales aplicables;
-
-IX. En su caso, solicitar al órgano competente se apliquen las medidas disciplinarias y sanciones correspondientes; supervisar que las políticas públicas se adecuen a los principios establecidos por la Ley;
-
-X. Hacer recomendaciones a los integrantes del sistema que deberán ser atendidas por los mismos;
-
-XI. Nombrar a los titulares del Fondo y del Registro;
-
-XII. Elaborar, de conformidad con la presente Ley su Reglamento;
-
-XIII. Formular propuestas de política integral nacional de prevención de violaciones a derechos humanos, atención, asistencia, protección, acceso a la justicia, a la verdad y reparación integral a las víctimas de acuerdo con los principios establecidos en esta Ley;
-
-XIV. Establecer medidas, lineamientos o directrices de carácter obligatorio que faciliten condiciones dignas, integrales y efectivas para la atención y asistencia de las víctimas, que permitan su recuperación y restablecimiento para lograr el pleno ejercicio de su derecho a la justicia, a la verdad y a la reparación integral;
-
-XV. Garantizar la coordinación interinstitucional del Sistema Nacional de Atención a Víctimas y los comités de las entidades federativas y del Distrito Federal, cuidando la debida representación de todos sus integrantes y especialmente de las áreas, instituciones, grupos de víctimas u organizaciones que se requieran para el tratamiento de una problemática específica, de acuerdo con los principios establecidos en esta Ley y los de coordinación, concurrencia, subsidiariedad, complementariedad y delegación;
-
-XVI. Establecer las directrices, lineamientos, planes y programas que permitan una protección inmediata, urgente y eficaz de las víctimas cuando su vida o su integridad se encuentre en riesgo;
-
-XVII. Establecer medidas que contribuyan a garantizar la reparación integral, efectiva y eficaz de las víctimas que hayan sufrido un daño como consecuencia de la comisión de un delito o de la violación de sus derechos humanos;
-
-XVIII. Emitir directrices o lineamientos que faciliten el acceso efectivo de las víctimas a la verdad y a la justicia;
-
-XIX. Establecer directrices, lineamientos y políticas mínimas que se deberán implementar en el ámbito para la capacitación, formación, actualización y especialización de funcionarios públicos o dependientes de las instituciones encargadas de instrumentar, desarrollar, establecer, regular y supervisar las directrices, planes, programas, proyectos, acciones, y demás políticas públicas que se implementan para la protección, ayuda, asistencia, atención, acceso a la justicia, a la verdad y reparación integral a las víctimas en los ámbitos local, federal y municipal;
-
-XX. Establecer directrices para integrar los esfuerzos públicos y privados que permitan un efectivo goce de los derechos humanos de las víctimas;
-
-XXI. Emitir los lineamientos para la canalización oportuna y eficaz de los recursos humanos, técnicos, administrativos y económicos que sean necesarios para el cumplimiento de las acciones, planes, proyectos y programas de atención, asistencia, acceso a la justicia, a la verdad y reparación integral de las víctimas en los ámbitos federal, estatal y municipal;
-
-XXII. Establecer los lineamientos, supervisar y coordinar la operatividad del Registro Nacional de Víctimas y de la Asesoría Jurídica Federal de Atención a Víctimas;
-
-XXIII. Emitir los lineamientos para la transmisión de la información por parte de las instituciones, organismos, organizaciones de la sociedad civil y demás personas para que forme parte del Registro Nacional de Víctimas.
-
-XXIV. Crear una plataforma que permita integrar, desarrollar y consolidar la información sobre las víctimas a nivel nacional a fin de orientar políticas, programas, planes y demás acciones a favor de las víctimas para la prevención del delito y de violaciones a los derechos humanos, atención, asistencia, acceso a la verdad, justicia y reparación integral con el fin de llevar a cabo el monitoreo, seguimiento y evaluación del cumplimiento de las políticas, acciones y responsabilidades establecidas en esta Ley. La Comisión Ejecutiva del Sistema Nacional de Atención a Víctimas dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, cuidando la confidencialidad de la información pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
-
-XXV. Adoptar las acciones necesarias para garantizar el ingreso de las víctimas al Registro Nacional de Víctimas y el ejercicio integral de sus derechos. La Comisión Ejecutiva será el órgano receptor de las víctimas cuyos derechos, incluyendo el de acceso al sistema, hayan sido violados en los ámbitos federal, local o municipal y a través del mismo se buscará que se respeten sus derechos;
-
-XXVI. Elaborar los protocolos generales de actuación para la prevención, atención e investigación de delitos o violaciones a los derechos humanos. Las entidades federativas y los municipios deberán adecuar sus manuales, lineamientos, programas y demás acciones, a lo establecido en estos protocolos, debiendo adaptarlos a la situación local siempre y cuando contengan el mínimo de procedimientos y garantías que los protocolos generales establezcan para las víctimas;
-
-XXVII. En casos de graves violaciones a derechos humanos o delitos graves cometidos contra un grupo de víctimas, establecer programas integrales emergentes de ayuda, atención, asistencia, protección, acceso a justicia, a la verdad y reparación integral;
-
-XXVIII. Crear y coordinar Comités Especiales de Atención a Víctimas que requieran una prevención, atención e investigación con una perspectiva nacional, tales como en los casos de desaparición, extravío, ausencia o no localización de personas, trata de personas, tráfico de personas y secuestro, a fin de que más allá de las acciones, propuestas, planes o programas que se deriven para un grupo de víctimas específicas, se guarde una integralidad respecto al tratamiento de las víctimas y reparación integral;
-
-XXIX. Coordinar e implementar el cumplimiento de las sentencias internacionales en materia de derechos humanos, dictadas en contra del Estado Mexicano de conformidad con el contenido de las mismas y en estrecha coordinación, consulta y colaboración con las víctimas y sus representantes;
-
-XXX. Realizar diagnósticos nacionales que permitan evaluar las problemáticas concretas que enfrentan las víctimas en términos de prevención del delito o de violaciones a los derechos humanos, atención, asistencia, acceso a la justicia, derecho a la verdad y reparación integral del daño;
-
-XXXI. Generar diagnósticos específicos sobre las necesidades de las entidades federativas y municipios en materia de capacitación, recursos humanos y materiales que se requieran para garantizar un estándar mínimo de atención digna a las víctimas cuando requieran acciones de ayuda, apoyo, asistencia o acceso a la justicia, a la verdad y a la reparación integral de tal manera que sea disponible y efectiva. Estos diagnósticos servirán de base para la canalización o distribución de recursos y servicios que corresponda a los integrantes del Sistema Nacional de Atención a Víctimas;
-
-XXXII. Rendir un informe anual sobre los avances del Programa, ante el H. Congreso de la Unión;
-
-XXXIII. Apoyar a las Organizaciones de la Sociedad Civil, que se dedican a la ayuda, atención, asistencia, acceso a la verdad y justicia a favor de las víctimas, priorizando la labor de aquellas que se encuentran en lugares donde las condiciones de acceso a la ayuda, asistencia, atención y justicia, verdad y reparación integral se torna difícil debido a las condiciones precarias de desarrollo y marginación;
-
-XXXIV. Evaluar los lineamientos, criterios, programas y acciones de los Comités Estatales de Víctimas que considere pertinentes y que sean puestos a su consideración para evaluación por cualquiera de los integrantes de la Comisión Ejecutiva o los Estatales de Víctimas o del Distrito Federal;
-
-XXXV. Implementar los mecanismos de control, con la participación de la sociedad civil, que permitan supervisar y evaluar las acciones, programas, planes y políticas públicas en materia de víctimas. La supervisión deberá ser permanente y los comités u órganos específicos que se instauren al respecto, deberán emitir recomendaciones que serán obligatorias para las instituciones correspondientes, y
-
-XXXVI. Recibir y evaluar los informes rendidos por el Titular del Fondo Federal de Ayuda, Asistencia y Reparación Integral de Víctimas y emitir las recomendaciones pertinentes a fin de garantizar un óptimo y eficaz funcionamiento, siguiendo los principios de publicidad y transparencia.
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 87.
 
-La Comisión Ejecutiva tiene el deber de coordinarse con las entidades e instituciones federales del Sistema Nacional de Atención a Víctimas y con las entidades e instituciones homólogas estatales y del Distrito Federal, incluidos los organismos autónomos de protección de los derechos humanos. Deberá contar con el personal administrativo de apoyo necesario para cumplir sus funciones.
+La Comisión Ejecutiva será presidida por un Comisionado quien durará en funciones dos años, renovable por una ocasión y será elegido por los comisionados.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 88.
 
-La Comisión Ejecutiva elaborará anualmente un Programa de Atención Integral a Víctimas con el objeto de crear, reorientar, dirigir, planear, coordinar, ejecutar y supervisar las políticas públicas del Sistema Nacional de Atención a Víctimas, para garantizar el cumplimiento de esta Ley empleando al Fondo y los avances en el Registro.
+La Comisión Ejecutiva tendrá las siguientes funciones y facultades:
+
+I. Ejecutar y dar seguimiento a los acuerdos y resoluciones adoptadas por el Sistema;
+
+II. Garantizar el acceso a los servicios multidisciplinarios y especializados que el Estado proporcionará a las víctimas de delitos o por violación a sus derechos humanos, para lograr su reincorporación a la vida social;
+
+III. Elaborar anualmente el proyecto de Programa de Atención Integral a Víctimas con el objeto de crear, reorientar, dirigir, planear, coordinar, ejecutar y supervisar las políticas públicas en materia de atención a víctimas, y proponerlo para su aprobación al Sistema;
+
+IV. Proponer al Sistema una política nacional integral y políticas públicas de prevención de delitos y violaciones a derechos humanos, así como de atención, asistencia, protección, acceso a la justicia, a la verdad y reparación integral a las víctimas u ofendidos de acuerdo con los principios establecidos en esta Ley;
+
+V. Instrumentar los mecanismos, medidas, acciones, mejoras y demás políticas acordadas por el Sistema;
+
+VI. Proponer al Sistema un mecanismo de seguimiento y evaluación de las obligaciones previstas en esta Ley;
+
+VII. Proponer al Sistema las medidas previstas en esta Ley para la protección inmediata de las víctimas cuando su vida o su integridad se encuentre en riesgo;
+
+VIII. Coordinar a las instituciones competentes para la atención de una problemática específica, de acuerdo con los principios establecidos en esta Ley, así como los de coordinación, concurrencia y subsidiariedad;
+
+IX. Asegurar la participación de las víctimas tanto en las acciones tendientes a garantizar el cumplimiento de las obligaciones derivadas de sentencias internacionales en materia de derechos humanos dictadas en contra del Estado Mexicano, como en aquellas acciones que permitan garantizar el cumplimiento de recomendaciones de organismos internacionales de derechos humanos no jurisdiccionales;
+
+X. Establecer mecanismos para la capacitación, formación, actualización y especialización de funcionarios públicos o dependientes de las instituciones, de conformidad con lo dispuesto en esta Ley;
+
+XI. Realizar las acciones necesarias para la adecuada operación del Registro Nacional de Víctimas, que incluye el registro federal, y de la Asesoría Jurídica Federal de Atención a Víctimas;
+
+XII. Establecer las directrices para alimentar de información el Registro Nacional de Víctimas. La Comisión Ejecutiva dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, incluidas las autoridades federales, cuidando la confidencialidad de la información pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
+
+XIII. Rendir un informe anual ante el Sistema, sobre los avances del Programa y demás obligaciones previstas en esta Ley;
+
+XIV. Administrar y vigilar el adecuado ejercicio del Fondo y emitir las recomendaciones pertinentes a fin de garantizar su óptimo y eficaz funcionamiento, con base en los principios de publicidad, transparencia y rendición de cuentas;
+
+XV. Solicitar al órgano competente se apliquen las medidas disciplinarias y sanciones correspondientes;
+
+XVI. Elaborar anualmente las tabulaciones de montos compensatorios en los términos de esta Ley y su Reglamento;
+
+XVII. Hacer recomendaciones al Sistema, mismo que deberá dar respuesta oportuna a aquéllas;
+
+XVIII. Nombrar a los titulares del Fondo, Asesoría Jurídica Federal y del Registro;
+
+XIX. Emitir opinión sobre el proyecto de Reglamento de la presente Ley y sus reformas y adiciones;
+
+XX. Formular propuestas de política integral nacional de prevención de violaciones a derechos humanos, atención, asistencia, protección, acceso a la justicia, a la verdad y reparación integral a las víctimas de acuerdo con los principios establecidos en esta Ley;
+
+XXI. Proponer medidas, lineamientos o directrices de carácter obligatorio que faciliten condiciones dignas, integrales y efectivas para la atención y asistencia de las víctimas, que permitan su recuperación y restablecimiento para lograr el pleno ejercicio de su derecho a la justicia, a la verdad y a la reparación integral;
+
+XXII. Promover la coordinación interinstitucional de las dependencias, instituciones y órganos que integran el Sistema así como los comités de las entidades federativas y del Distrito Federal, cuidando la debida representación de todos sus integrantes y especialmente de las áreas, instituciones, grupos de víctimas u organizaciones que se requieran para el tratamiento de una problemática específica, de acuerdo con los principios establecidos en esta Ley y los de coordinación, concurrencia, subsidiariedad, complementariedad y delegación;
+
+XXIII. Establecer medidas que contribuyan a garantizar la reparación integral, efectiva y eficaz de las víctimas que hayan sufrido un daño como consecuencia de la comisión de un delito o de la violación de sus derechos humanos;
+
+XXIV. Proponer al Sistema las directrices o lineamientos que faciliten el acceso efectivo de las víctimas a la verdad y a la justicia;
+
+XXV. Emitir los lineamientos para la canalización oportuna y eficaz de los recursos humanos, técnicos, administrativos y económicos que sean necesarios para el cumplimiento de las acciones, planes, proyectos y programas de atención, asistencia, acceso a la justicia, a la verdad y reparación integral de las víctimas en los ámbitos federal, estatal, del Distrito Federal y municipal;
+
+XXVI. Crear una plataforma que permita integrar, desarrollar y consolidar la información sobre las víctimas a nivel nacional a fin de orientar políticas, programas, planes y demás acciones a favor de las víctimas para la prevención del delito y de violaciones a los derechos humanos, atención, asistencia, acceso a la verdad, justicia y reparación integral con el fin de llevar a cabo el monitoreo, seguimiento y evaluación del cumplimiento de las políticas, acciones y responsabilidades establecidas en esta Ley. La Comisión Ejecutiva dictará los lineamientos para la transmisión de información de las instituciones que forman parte del Sistema, cuidando la confidencialidad de la información pero permitiendo que pueda haber un seguimiento y revisión de los casos que lo lleguen a requerir;
+
+XXVII. Adoptar las acciones necesarias para garantizar el ingreso de las víctimas al Registro;
+
+XXVIII. Coadyuvar en la elaboración de los protocolos generales de actuación para la prevención, atención e investigación de delitos o violaciones a los derechos humanos.
+
+Las autoridades de los distintos órdenes de gobierno deberán adecuar sus manuales, lineamientos, programas y demás acciones, a lo establecido en estos protocolos, debiendo adaptarlos a la situación local siempre y cuando contengan el mínimo de procedimientos y garantías que los protocolos generales establezcan para las víctimas;
+
+XXIX. En casos de graves violaciones a derechos humanos o delitos graves cometidos contra un grupo de víctimas, proponer al Sistema los programas integrales emergentes de ayuda, atención, asistencia, protección, acceso a justicia, a la verdad y reparación integral;
+
+XXX. Crear y coordinar los comités especiales de atención a víctimas de delitos o violaciones de derechos humanos que requieran prevención, atención e investigación con una perspectiva integral tales como en los casos de desaparición de personas, extravío, ausencia o no localización de personas, trata de personas, tráfico de personas y secuestro, a fin de que además de las acciones, propuestas, planes o programas que se deriven para un grupo de víctimas específicas, se guarde una integralidad respecto al tratamiento de las víctimas y reparación integral, con cargo a su presupuesto autorizado;
+
+XXXI. Realizar diagnósticos nacionales que permitan evaluar las problemáticas concretas que enfrentan las víctimas en términos de prevención del delito o de violaciones a los derechos humanos, atención, asistencia, acceso a la justicia, derecho a la verdad y reparación integral del daño;
+
+XXXII. Generar diagnósticos específicos sobre las necesidades de las entidades federativas y municipios en materia de capacitación, recursos humanos y materiales que se requieran para garantizar un estándar mínimo de atención digna a las víctimas cuando requieran acciones de ayuda, apoyo, asistencia o acceso a la justicia, a la verdad y a la reparación integral de tal manera que sea disponible y efectiva. Estos diagnósticos servirán de base para la canalización o distribución de recursos y servicios que corresponda al Sistema Nacional de Atención a Víctimas;
+
+XXXIII. Brindar apoyo a las organizaciones de la sociedad civil que se dedican a la ayuda, atención y asistencia a favor de las víctimas, priorizando aquéllas que se encuentran en lugares donde las condiciones de acceso a la ayuda, asistencia, atención y reparación integral es difícil debido a las condiciones precarias de desarrollo y marginación;
+
+XXXIV. Implementar los mecanismos de control, con la participación de la sociedad civil, que permitan supervisar y evaluar las acciones, programas, planes y políticas públicas en materia de víctimas. La supervisión deberá ser permanente y los comités u órganos específicos que se instauren al respecto, deberán emitir recomendaciones que deberán ser respondidas por las instituciones correspondientes;
+
+XXXV. Recibir y evaluar los informes rendidos por el titular del Fondo, de la Asesoría Jurídica Federal, así como el Programa y emitir las recomendaciones pertinentes a fin de garantizar un óptimo y eficaz funcionamiento, siguiendo los principios de publicidad y transparencia, y
+
+XXXVI. Las demás que se deriven de la presente Ley.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 89.
 
-La política integral nacional de violaciones a derechos humanos, atención, asistencia, protección, acceso a la justicia, acceso a la verdad y reparación integral a las víctimas, así como el Plan Anual Integral de Atención a Víctimas serán representativas de las propuestas generadas a nivel Municipal, Estatal, Federal y del Distrito Federal.
+La Comisión Ejecutiva podrá celebrar convenios de coordinación, colaboración y concertación con las entidades e instituciones federales así como con las entidades e instituciones homólogas estatales y del Distrito Federal, incluidos los organismos autónomos de protección de los derechos humanos que sean necesarios para el cumplimiento de los fines del Sistema.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 90.
 
-En los casos de graves violaciones a los derechos humanos o delitos cometidos contra un grupo de víctimas, la solicitud del establecimiento de programas emergentes de ayuda atención, asistencia, protección, acceso a la justicia, acceso a la verdad y reparación integral, podrá venir de las víctimas, las organizaciones no gubernamentales o cualquier otra institución pública o privada que tenga entre sus fines la defensa de los derechos humanos.
+En los casos de graves violaciones a los derechos humanos o delitos cometidos contra un grupo de víctimas, las organizaciones no gubernamentales, los poderes ejecutivos y legislativos de las entidades federativas, el Congreso de la Unión, los municipios, o cualquier otra institución pública o privada que tenga entre sus fines la defensa de los derechos humanos podrán proponer el establecimiento de programas emergentes de ayuda, atención, asistencia, protección, acceso a la justicia, acceso a la verdad y reparación integral de las víctimas.
 
-Las organizaciones no gubernamentales, los municipios, los estados o cualquiera de los tres Poderes de la Unión pueden presentar la propuesta cuya información se validará con las instituciones que tienen la información directa y quienes tienen la obligación de presentar todos los datos para el establecimiento del programa. Estos programas también los podrá establecer la propia Comisión Ejecutiva a propuesta de alguno de sus integrantes cuando del análisis de la información que se desprenda del Registro Nacional de Víctimas se determine que se requiere la atención de determinada situación o grupos de víctimas.
+Estos programas también podrán ser creados por la Comisión Ejecutiva a propuesta de alguno de sus integrantes cuando del análisis de la información con que se cuente se determine que se requiere la atención especial de determinada situación o grupos de víctimas.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 91.
 
-Los diagnósticos nacionales de la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños, indígenas, migrantes, mujeres, discapacitados, en delitos tales como violencia familiar, sexual, secuestro, homicidios o en determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, detención arbitraria, entre otros.
+Los diagnósticos nacionales que elabore la Comisión Ejecutiva deberán ser situacionales y focalizados a situaciones específicas que se enfrenten en determinado territorio o que enfrentan ciertos grupos de víctimas tales como niños y niñas, indígenas, migrantes, mujeres, personas con discapacidad, de delitos tales como violencia familiar, sexual, secuestro, homicidios o de determinadas violaciones a derechos humanos tales como desaparición forzada, ejecución arbitraria, tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, entre otros.
 
-Dichos diagnósticos servirán de base para crear programas especiales, reorganizar o redireccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema Nacional de Atención a Víctimas, así como para canalizar o distribuir los recursos necesarios.
+Los diagnósticos servirán de base para crear programas especiales, reorganizar o redireccionar acciones, políticas públicas o leyes que de acuerdo a su naturaleza y competencia llevan a cabo los integrantes del Sistema, así como para canalizar o distribuir los recursos necesarios.
 
-La Comisión Ejecutiva podrá también contar con consultorías de grupos de expertos por temáticas, solicitar el apoyo a organismos nacionales o internacionales públicos de derechos humanos, instituciones u organizaciones públicas o privadas nacionales o extranjeras con amplia experiencia en cierta problemática relacionada con la atención, asistencia, justicia, verdad y reparación integral a las víctimas. Los recursos destinados para tal efecto deberán ser públicos, monitoreables y de fácil acceso para la sociedad civil y los órganos de control interno desde donde se destinen dichos fondos.
+La Comisión Ejecutiva podrá también contar con la asesoría de grupos de expertos en temas específicos, solicitar opiniones de organismos nacionales o internacionales públicos de derechos humanos, instituciones u organizaciones públicas o privadas nacionales o extranjeros con amplia experiencia en cierta problemática relacionada con la atención, asistencia, justicia; verdad y reparación integral a las víctimas. Los recursos destinados para tal efecto deberán ser públicos, monitoreables y de fácil acceso para la sociedad civil.
 
 Se deberá procurar en todo momento, además de la especialización técnica y científica, el aporte de los grupos de víctimas y organizaciones de base que trabajen directamente con víctimas.
 
+*Artículo reformado DOF 03-05-2013*
+
 #### Artículo 92.
 
-La Comisión Ejecutiva tendrá el carácter de permanente y sesionará al menos una vez a la semana y en sesión extraordinaria, cada que la situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones, si un comisionado se ausentara en tres ocasiones, consecutivas o no, durante un año, de las sesiones ordinarias injustificadamente se le removerá de su cargo. Las determinaciones se tomarán por la mayoría de los presentes.
+La Comisión Ejecutiva sesionará al menos una vez a la semana y en sesión extraordinaria, cada que la situación urgente así lo requiera. Los integrantes tienen obligación de comparecer a las sesiones. Si un comisionado no asistiera a las sesiones ordinarias en más de tres ocasiones consecutivas durante un año en forma injustificada será removido de su cargo.
+
+Las determinaciones de la Comisión Ejecutiva se tomarán por la mayoría de los presentes.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 93.
 
-A petición de los integrantes la Comisión Ejecutiva o a propuesta del Comisionado Presidente, de los grupos de víctimas, de algún organismo público autónomo de protección de los derechos humanos o de las organizaciones de la sociedad civil especializadas en víctimas, se podrá citar a los servidores públicos del ámbito federal, estatal o municipal que se requiera para el cumplimiento de sus funciones. Dicho servidor público tiene obligación de comparecer y coordinar las acciones que sean necesarias para un efectivo cumplimiento de esta Ley.
-
-#### Artículo 94.
-
-A fin de lograr una especialización, atención integral y coordinada en temas que requieran ser tratados en todo el país, la Comisión Ejecutiva contará con los siguientes comités, cuyas atribuciones serán desarrolladas en su Reglamento Interno:
+A fin de lograr una especialización, atención integral y coordinada en temas que requieran ser tratados en todo el país, la Comisión Ejecutiva contará, con los siguientes comités, cuyas atribuciones serán determinadas en el Reglamento de esta Ley:
 
 I. Comité de violencia familiar;
 
@@ -1123,11 +1457,11 @@ II. Comité de violencia sexual;
 
 III. Comité de trata y tráfico de personas;
 
-IV. Comité de personas desaparecidas, no localizadas, ausentes o extraviadas;
+IV.--Comité de personas desaparecidas, no localizadas, ausentes o extraviadas;
 
 V. Comité de personas víctimas de homicidio;
 
-VI. Comité de tortura;
+VI. Comité de tortura, tratos crueles, inhumanos o degradantes;
 
 VII. Comité de detención arbitraria;
 
@@ -1135,113 +1469,139 @@ VIII. Comité interdisciplinario evaluador, y
 
 IX. Comité de derechos económicos, sociales, culturales y ambientales.
 
-#### Artículo 95.
+Se podrán establecer también comités por grupo de víctimas tales como niños y niñas, adultos mayores, mujeres, indígenas, migrantes, personas con discapacidad, entre otros.
 
-Se podrán establecer también comités por grupo de víctimas tales como niños, adultos mayores, mujeres, indígenas, migrantes, personas con discapacidad, entre otros.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 96.
+#### Artículo 94.
 
-Las comisiones de atención a víctima de cada entidad federativa también contarán con sus comités especiales que les permitan focalizar las necesidades y políticas públicas integrales que respondan a la realidad local.
+Las comisiones ejecutivas de atención a víctimas de cada entidad federativa también contarán con sus comités especiales que les permitan focalizar las necesidades y políticas públicas integrales que respondan a la realidad local.
 
-Estos comités generarán diagnósticos situacionales precisos que les permita evaluar cuáles son las leyes, políticas públicas o acciones estatales que impiden un acceso efectivo de las víctimas a la atención, asistencia, protección, justicia, verdad ó reparación integral. Evaluarán también las políticas de prevención sobre la situación concreta que se evalúa desde una visión de seguridad ciudadana y humana.
+Estos comités generarán diagnósticos situacionales precisos que les permita evaluar las leyes, políticas públicas o acciones estatales que impiden un acceso efectivo de las víctimas a la atención, asistencia, protección, justicia, verdad o reparación integral. Evaluarán también las políticas de prevención sobre la situación concreta que se evalúa desde una visión de seguridad ciudadana y humana.
 
 Las autoridades están obligadas a entregar toda la información que requieran estos comités para la evaluación y elaboración de los diagnósticos, cuidando la información de carácter privado de las víctimas.
 
-#### Artículo 97.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 95.
 
 El Comisionado Presidente tendrá las siguientes facultades:
 
-I. Convocar, dirigir, coordinar y dar seguimiento a las sesiones que celebre la Comisión Ejecutiva;
+I. Administrar, representar legalmente y dirigir el cumplimiento de las atribuciones de la Comisión Ejecutiva;
 
-II. Crear los lineamientos, mecanismos, instrumentos e indicadores para el seguimiento y vigilancia de las funciones de la Comisión Ejecutiva;
+II. Convocar, dirigir, coordinar y dar seguimiento a las sesiones que celebre la Comisión Ejecutiva;
 
-III. Notificar a los integrantes del Sistema Nacional de Atención a Víctimas sus compromisos asumidos y dar seguimiento a los mismos a través de las sesiones que se celebren;
+III. Crear los lineamientos, mecanismos, instrumentos e indicadores para el seguimiento y vigilancia de las funciones de la Comisión Ejecutiva;
 
-IV. Coordinar las funciones del Registro Nacional de Víctimas mediante la creación de lineamientos, mecanismos, instrumentos e indicadores para implementar y vigilar el debido funcionamiento de dicho registro;
+IV. Notificar a los integrantes del Sistema los acuerdos asumidos y dar seguimiento a los mismos a través de las sesiones que se celebren;
 
-V. Rendir cuentas a la Cámara de Diputados cuando sea requerido, sobre las funciones encomendadas a dicho Comité y al Registro Nacional de Víctimas y del Fondo;
+V. Coordinar las funciones del Registro Nacional de Víctimas, incluido el registro federal, mediante la creación de lineamientos, mecanismos, instrumentos e indicadores para implementar y vigilar el debido funcionamiento de dicho registro;
 
-VI. Designar, con la votación del Pleno de la Comisión Ejecutiva, a los titulares de los comités referidos en el artículo 94, así como los titulares del Fondo, del Registro Nacional de Víctimas y de la Asesoría Jurídica Federal de Atención a Víctimas con la aprobación de la mayoría del pleno de comisionados;
+VI. Rendir cuentas a la Cámara de Diputados cuando sea requerido, sobre las funciones encomendadas a la Comisión Ejecutiva, al Registro Nacional de Víctimas y al Fondo;
 
-VII. Coordinar las direcciones para el cumplimiento de las funciones de la Comisión Ejecutiva;
+VII. Coordinar las acciones para el cumplimiento de las funciones de la Comisión Ejecutiva;
 
-VIII. Garantizar el registro de las víctimas que acudan directamente ante la Comisión Ejecutiva a solicitar su inscripción en el Registro Nacional de Víctimas, así como los servicios de ayuda, asistencia, atención, acceso a la justicia, acceso a la verdad y reparación integral que le soliciten, lo cual lo hará a través de las instancias competentes, dando seguimiento hasta la etapa final para garantizar el cumplimiento eficaz de las funciones de las instituciones y notificando a la Cámara de Diputados, cuando se le requiera, sobre los resultados de sus gestiones;
+VIII. Garantizar el registro de las víctimas que acudan directamente ante la Comisión Ejecutiva a solicitar su inscripción en el Registro Nacional de Víctimas, así como los servicios de ayuda, asistencia, atención, acceso a la justicia, acceso a la verdad y reparación integral que soliciten a través de las instancias competentes, dando seguimiento hasta la etapa final para garantizar el cumplimiento eficaz de las funciones de las instituciones;
 
-IX. Proponer al Pleno de Comisionados los convenios de colaboración o la contratación de expertos que se requiera para el cumplimiento de sus funciones;
+IX. Proponer al Pleno de la Comisión Ejecutiva los convenios de colaboración o la contratación de expertos que se requiera para el cumplimiento de sus funciones;
 
-X. Realizar los programas operativos anuales y los requerimientos presupuestales anuales que correspondan a la Comisión Ejecutiva, y presentarlos al Presidente de la República Mexicana, a efecto de que por su conducto sean presentados para su aprobación presupuestaria a la Cámara de Diputados, y
+X.-Realizar los programas operativos anuales y los requerimientos presupuestales anuales que corresponda a la Comisión Ejecutiva;
 
-XI. Las demás que se requiera para el eficaz cumplimiento de las funciones de la Comisión Ejecutiva.
+XI. Aplicar las medidas que sean necesarias para garantizar que las funciones de la Comisión Ejecutiva se realicen de manera adecuada, eficiente, oportuna, expedita y articulada;
 
-### CAPÍTULO V · REGISTRO NACIONAL DE VÍCTIMAS
+XII. Recabar información que pueda mejorar la gestión y desempeño de la Comisión Ejecutiva, y
 
-#### Artículo 98.
+XIII. Las demás que se requiera para el eficaz cumplimiento de las funciones de la Comisión Ejecutiva.
+
+*Artículo reformado DOF 03-05-2013*
+
+### CAPÍTULO IV · REGISTRO NACIONAL DE VÍCTIMAS
+
+*Capítulo reubicado y recorrido (antes capítulo V) DOF 03-05-2013*
+
+#### Artículo 96.
 
 El Registro Nacional de Víctimas, es el mecanismo administrativo y técnico que soporta todo el proceso de ingreso y registro de las víctimas del delito y de violaciones de derechos humanos al Sistema, creado en esta Ley.
 
-El Registro Nacional de Víctimas, constituye un soporte fundamental para garantizar que las víctimas tengan un acceso oportuno y efectivo a las medidas de ayuda, asistencia, atención, acceso a la justicia y reparación integral previstas en esta Ley.
+El Registro Nacional de Víctimas constituye un soporte fundamental para garantizar que las víctimas tengan un acceso oportuno y efectivo a las medidas de ayuda, asistencia, atención, acceso a la justicia y reparación integral previstas en esta Ley.
 
-Estará adscrito a la Comisión Ejecutiva de Atención a Víctimas del Sistema y contará con un titular el cual será designado por el Comisionado Presidente.
+EI Registro Nacional de Víctimas será una unidad administrativa de la Comisión Ejecutiva y contará con un titular designado por el Pleno de la Comisión Ejecutiva.
 
-El Gobierno Federal, los estados y el Distrito Federal, contarán con sus propios registros, los cuales nutrirán de información al Registro Nacional.
+El Registro es la unidad administrativa encargada de llevar y salvaguardar el padrón de víctimas, a nivel nacional, e inscribir los datos de las víctimas del delito y de violaciones a derechos humanos del orden federal.
+
+Los estados y el Distrito Federal contarán con sus propios registros. La Federación, los estados y el Distrito Federal estarán obligados a intercambiar, sistematizar, analizar y actualizar la información que diariamente se genere en materia de víctimas del delito y de violaciones a derechos humanos para la debida integración del Registro. La integración del registro federal estará a cargo de la Comisión Ejecutiva.
+
+El Presidente de la Comisión Ejecutiva dictará las medidas necesarias para la integración y preservación de la información administrada y sistematizada en el Registro Nacional de Víctimas, incluida aquella contenida en el registro federal.
+
+Los integrantes del Sistema estarán obligados a compartir la información en materia de víctimas que obren en sus bases de datos con el Registro Nacional de Víctimas.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 97.
+
+El Registro Nacional de Víctimas será integrado por las siguientes fuentes:
+
+I. Las solicitudes de ingreso hechas directamente por las víctimas del delito y de violaciones de derechos humanos, a través de su representante legal o de algún familiar o persona de confianza ante la Comisión Ejecutiva o ante sus equivalentes en las entidades federativas, según corresponda;
+
+II. Las solicitudes de ingreso que presenten cualquiera de las autoridades y particulares señalados en el artículo 99 de esta Ley, como responsables de ingresar el nombre de las víctimas del delito o de violación de derechos humanos al Sistema, y
+
+III. Los registros de víctimas existentes al momento de la entrada en vigor de la presente Ley que se encuentren en cualquier institución o entidad del ámbito federal, estatal, del Distrito Federal o municipal, así como de las comisiones públicas de derechos humanos en aquellos casos en donde se hayan dictado recomendaciones, medidas precautorias o bien se hayan celebrado acuerdos de conciliación.
+
+Las entidades e instituciones generadoras y usuarias de la información sobre las víctimas y que posean actualmente registros de víctimas, pondrán a disposición del Registro Nacional de Víctimas la información que generan y administran, de conformidad con lo establecido en las leyes que regulan el manejo de datos personales, para lo cual se suscribirán los respectivos acuerdos de confidencialidad para el uso de la información.
+
+En los casos en que existiere soporte documental de los registros que reconocen la calidad de víctima, deberá entregarse copia digital al Registro Nacional de Víctimas. En caso que estos soportes no existan, las entidades a que se refiere este artículo certificarán dicha circunstancia.
+
+Dichas entidades serán responsables por el contenido de la información que transmiten al Registro Nacional de Víctimas.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 98.
+
+Las solicitudes de ingreso se realizarán en forma totalmente gratuita, ante la Comisión Ejecutiva y sus correlativos estatales o del Distrito Federal, según corresponda de acuerdo a la competencia. Las solicitudes derivadas de delitos federales o de violaciones donde participen autoridades federales, serán presentadas a la Comisión Ejecutiva quien llevará el registro federal.
+
+Los mexicanos domiciliados en el exterior, podrán presentar la incorporación de datos al Registro Nacional de Víctimas ante la Embajada o Consulado del país donde se encuentren. En los países en que no exista representación del Estado mexicano, podrán acudir al país más cercano que cuente con sede diplomática.
+
+La información que acompaña la incorporación de datos al registro se consignará en el formato único de declaración diseñado por la Comisión Ejecutiva y su utilización será obligatoria por parte de las autoridades responsables de garantizar el ingreso al mismo, de conformidad con lo dispuesto en la Ley. El formato único de incorporación al registro deberá ser accesible a toda persona y de uso simplificado y buscará recoger la información necesaria para que la víctima pueda acceder plenamente a todos sus derechos, incluidos los que se le reconocen en la presente Ley.
+
+La solicitud de inscripción de la víctima no implica de oficio su ingreso al Registro. Para acceder a las medidas de atención, asistencia y reparación integral previstos en esta Ley, deberá realizarse el ingreso, y valoración por parte de la autoridad correspondiente en cumplimiento de las disposiciones del Capítulo III del presente Título.
+
+El ingreso al Registro podrá solicitarse y tramitarse de manera personal y directa por la víctima, o a través de representante que, además de cumplir con las disposiciones aplicables, esté debidamente inscrito en el padrón de representantes que al efecto establezca la Comisión Ejecutiva o las correspondientes a las entidades federativas, conforme a lo que se determine en las disposiciones reglamentarias correspondientes.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 99.
 
-El Registro Nacional de Víctimas será alimentado por las siguientes fuentes:
+Para que las autoridades competentes de la Federación, las entidades federativas u otras que se faculten por la presente Ley, procedan a la inscripción de datos de la víctima en el Registro se deberá, como mínimo, tener la siguiente información:
 
-I. Las solicitudes de ingreso hechas directamente por las víctimas del delito y de violaciones de derechos humanos, a través de su representante legal o de algún familiar o persona de confianza ante el Registro federal, estatal, o del Distrito Federal, según corresponda;
+I. Los datos de identificación de cada una de las víctimas que solicitan su ingreso o en cuyo nombre se solicita el ingreso. En caso que la víctima por cuestiones de seguridad solicite que sus datos personales no sean públicos, se deberá asegurar la confidencialidad de sus datos. En caso de que se cuente con ella, se deberá mostrar una identificación oficial;
 
-II. Las solicitudes de ingreso que ante el Registro federal, estatal, o del Distrito Federal presenten cualquiera de las autoridades y particulares señalados en el artículo 101 de esta Ley, como responsables de ingresar el nombre de las víctimas del delito o de violación de derechos humanos al Sistema, y
+II. En su caso, el nombre completo, cargo y firma del servidor público de la entidad que recibió la solicitud de inscripción de datos al Registro y el sello de la dependencia;
 
-III. Los registros de víctimas existentes al momento de la entrada en vigor de la presente Ley que se encuentren en cualquier institución o entidad del ámbito federal, estatal o municipal, así como de las comisiones públicas de derechos humanos en aquellos casos en donde se hayan dictado recomendaciones, medidas precautorias o bien se hayan celebrado acuerdos de conciliación.
+III. La firma y huella dactilar de la persona que solicita el registro; en los casos que la persona manifieste no poder o no saber firmar, se tomará como válida la huella dactilar;
 
-Las entidades productoras y usuarias de la información sobre las víctimas y que posean actualmente registros de víctimas, pondrán a disposición del Registro Nacional de Víctimas la información que producen y administran, de conformidad con lo establecido en las leyes que regulan el manejo de datos personales, para lo cual se suscribirán los respectivos acuerdos de confidencialidad para el uso de la información.
+IV. Las circunstancias de modo, tiempo y lugar previas, durante y posteriores a la ocurrencia de los hechos victimizantes;
 
-En los casos en que existiere soporte documental de los registros que reconocen la calidad de víctima, deberá entregarse copia digital al Registro Nacional de Víctimas. En caso que estos soportes no existan, las entidades a que se refiere este artículo certificarán dicha circunstancia. Dichas entidades serán responsables por el contenido de la información que transmiten al Registro Nacional de Víctimas.
+V. El funcionario que recabe la declaración la asentará en forma textual, completa y detallada en los términos que sea emitida;
+
+VI. Los datos de contacto de la persona que solicita el registro, y
+
+VII. La información del parentesco o relación afectiva con la víctima de la persona que solicita el registro, cuando no es la víctima quien lo hace. En caso que el ingreso lo solicite un servidor público deberá detallarse nombre, cargo y dependencia o institución a la que pertenece.
+
+En el caso de faltar información, la Comisión Ejecutiva pedirá a la entidad que tramitó inicialmente la inscripción de datos, que complemente dicha información en el plazo máximo de diez días hábiles. Lo anterior no afecta, en ningún sentido, la garantía de los derechos de las víctimas que solicitaron en forma directa al Registro Nacional o en cuyo nombre el ingreso fue solicitado.
+
+*Artículo reformado DOF 03-05-2013*
 
 #### Artículo 100.
 
-Las solicitudes de ingreso se realizarán en forma totalmente gratuita, ante la Comisión Ejecutiva de Atención a Víctimas, y sus correlativos estatales o del Distrito Federal, según corresponda de acuerdo a la competencia.
-
-Los mexicanos domiciliados en el exterior, podrán presentar la Incorporación de Datos al Registro Nacional de Víctimas ante la Embajada o Consulado del país donde se encuentren. En los países en que no exista representación del Estado mexicano, podrán acudir al país más cercano que cuente con sede Diplomática.
-
-La información que acompaña la Incorporación de Datos al Registro se consignará en el formato único de declaración diseñado por la Comisión Ejecutiva y su utilización será obligatoria por parte de las autoridades responsables de acuerdo con esta Ley de garantizar ese ingreso. El formato único de declaración será sencillo de diligenciar y buscará recoger la información necesaria para que la víctima pueda acceder plenamente a todos sus derechos, incluidos los que se le reconocen en la presente Ley.
-
-El registro de la víctima no implica de oficio su ingreso Sistema. Para acceder a las medidas de ayuda, asistencia, apoyo y reparación integral del Sistema deberá realizarse el ingreso, y valoración respectiva en cumplimiento de las disposiciones del Capítulo IV del presente Título.
-
-#### Artículo 101.
-
-Para ser tramitada, la Incorporación de Datos al Registro Nacional de Víctimas deberá, como mínimo, contener la siguiente información:
-
-I. Los datos de identificación de cada una de las víctimas que solicitan su ingreso o en cuyo nombre se solicita el ingreso. En caso que la víctima por cuestiones de seguridad solicite que sus datos personales no sean públicos, se deberá asegurar la confidencialidad de sus datos. En caso de que se cuente, se deberá proporcionar la información de alguna identificación oficial;
-
-II. El nombre completo, cargo y firma del funcionario de la entidad que recibió la Incorporación de Datos al Registro y sello de la dependencia;
-
-III. La huella dactilar de la persona que solicita el registro;
-
-IV. La firma de la persona que solicita el registro. En los casos que la persona manifieste no poder o no saber firmar se tomará como válida la huella dactilar;
-
-V. Las circunstancias de modo, tiempo y lugar previas, durante y posteriores a la ocurrencia de los hechos victimizantes;
-
-VI. El funcionario que recabe la declaración la asentará en forma textual, completa y detallada en los términos que sea emitida;
-
-VII. Los datos de contacto de la persona que solicita el registro, y
-
-VIII. La información del parentesco o relación afectiva con la víctima de la persona que solicita el registro, cuando no es la víctima quien lo hace. En caso que el ingreso lo solicite un servidor público deberá detallarse nombre, cargo y dependencia o institución a la que pertenece.
-
-En el caso de faltar alguna de la información aquí señalada, la Comisión Ejecutiva pedirá a la entidad que tramitó inicialmente la incorporación de datos que complemente la información en el plazo máximo de 10 días. Lo anterior no afecta, en ningún sentido, la garantía de los derechos de las víctimas que solicitaron el ingreso al Registro o en cuyo nombre el ingreso fue solicitado.
-
-#### Artículo 102.
-
-Será responsabilidad de las entidades que reciban solicitudes de ingreso al Registro Nacional de Víctimas:
+Será responsabilidad de las entidades e instituciones que reciban solicitudes de ingreso al Registro Nacional de Víctimas:
 
 I. Garantizar que las personas que solicitan el ingreso en el Registro Nacional de Víctimas sean atendidas de manera preferencial y orientadas de forma digna y respetuosa;
 
-II. Para las solicitudes de ingreso en el Registro tomadas en persona, diligenciar correctamente, en su totalidad y de manera legible, el formato único de declaración diseñado por la Comisión Ejecutiva;
+II. Para las solicitudes de ingreso en el Registro tomadas en forma directa, diligenciar correctamente, en su totalidad y de manera legible, el formato único de declaración diseñado por la Comisión Ejecutiva;
 
-III. Disponer de los medios tecnológicos y administrativos necesarios para la toma de la declaración, de acuerdo con los parámetros que la Comisión Ejecutiva del Sistema Nacional de Atención a Víctimas defina;
+III. Disponer de los medios tecnológicos y administrativos necesarios para la toma de la declaración, de acuerdo con los parámetros que la Comisión Ejecutiva determine;
 
-IV. Remitir el original de las declaraciones tomadas en persona, el siguiente día hábil a la toma de la declaración al lugar que la Comisión Ejecutiva, estatales o del Distrito Federal según la competencia;
+IV. Remitir el original de las declaraciones tomadas en forma directa, el siguiente día hábil a la toma de la declaración al lugar que la Comisión Ejecutiva, estatales o del Distrito Federal según la competencia;
 
 V. Orientar a la persona que solicite el ingreso sobre el trámite y efectos de la diligencia;
 
@@ -1251,23 +1611,31 @@ VII. Indagar las razones por las cuales no se llevó a cabo con anterioridad la 
 
 VIII. Verificar los requisitos mínimos de legibilidad en los documentos aportados por el declarante y relacionar el número de folios que se adjunten con la declaración;
 
-IX. Bajo ninguna circunstancia negarse a recibir la solicitud de registro a las víctimas a las que se refiere la presente Ley;
+IX. Garantizar la confidencialidad, reserva y seguridad de la información y abstenerse de hacer uso de la información contenida en la solicitud de registro o del proceso de diligenciamiento para obtener provecho para sí o para terceros, o por cualquier uso ajeno a lo previsto en esta Ley, y a las relativas a la Protección de Datos Personales;
 
-X. Garantizar la confidencialidad, reserva y seguridad de la información y abstenerse de hacer uso de la información contenida en la solicitud de registro o del proceso de diligenciamiento para obtener provecho para sí o para terceros, o por cualquier uso ajeno a lo previsto en esta Ley, y a las relativas a la Protección de Datos Personales;
+X. Entregar una copia o recibo o constancia de su solicitud de registro a las víctimas o a quienes hayan realizado la solicitud, y
 
-XI. Entregar una copia o recibo o constancia de su solicitud de registro a las víctimas o a quienes hayan realizado la solicitud, y
+XI. Cumplir con las demás obligaciones que determine la Comisión Ejecutiva.
 
-XII. Cumplir con las demás obligaciones que determine la Comisión Ejecutiva.
+Bajo ninguna circunstancia la autoridad podrá negarse a recibir la solicitud de registro a las víctimas a que se refiere la presente Ley.
 
-#### Artículo 103.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 101.
 
 Presentada la solicitud, deberá ingresarse la misma al Registro, y se procederá a la valoración de la información recogida en el formato único junto con la documentación remitida que acompañe dicho formato.
 
-Para adelantar esa valoración, la Comisión Ejecutiva, las comisiones estatales y del Distrito Federal, podrá solicitar la información que considere necesaria a cualquiera de las entidades del Estado, del orden federal, local y municipal, las que estarán en el deber de suministrarla en un plazo que no supere los diez días. Una vez realizada esta valoración.
+Para mejor proveer, la Comisión Ejecutiva y las comisiones de víctimas, podrán solicitar la información que consideren necesaria a cualquiera de las autoridades del orden federal, local y municipal, las que estarán en el deber de suministrarla en un plazo que no supere los diez días hábiles.
 
-Si hubiera una duda razonable sobre la ocurrencia de los hechos se escuchará a la víctima o a quien haya solicitado, quien podrá asistir ante el Comité de Víctimas respectivo. En caso de hechos probados o de naturaleza pública deberá aplicarse el principio de buena fe a que hace referencia esta Ley.
+*Párrafo reformado DOF 03-05-2013*
 
-La realización del proceso de valoración al que se hace referencia en los párrafos anteriores, no suspende, en ningún caso, las medidas de ayuda de emergencia a las que tiene derecho la víctima.
+Si hubiera una duda razonable sobre la ocurrencia de los hechos se escuchará a la víctima o a quien haya solicitado la inscripción, quienes podrán asistir ante la comisión respectiva. En caso de hechos probados o de naturaleza pública deberá aplicarse el principio de buena fe a que hace referencia esta Ley.
+
+*Párrafo reformado DOF 03-05-2013*
+
+La realización del proceso de valoración al que se hace referencia en los párrafos anteriores, no suspende, en ningún caso, las medidas de ayuda de emergencia a las que tiene derecho la víctima, conforme lo establece el Título Tercero de esta Ley.
+
+*Párrafo reformado DOF 03-05-2013*
 
 No se requerirá la valoración de los hechos de la declaración cuando:
 
@@ -1275,27 +1643,33 @@ I. Exista sentencia condenatoria o resolución por parte de la autoridad jurisdi
 
 II. Exista una determinación de la Comisión Nacional de los Derechos Humanos o de las comisiones estatales en esta materia que dé cuenta de esos hechos, incluidas recomendaciones, conciliaciones o medidas precautorias;
 
-III. La víctima haya sido reconocida como tal por el Ministerio Público, por una autoridad judicial, o por un visitador de los organismos públicos de derechos humanos, aún cuando no se haya dictado sentencia o resolución;
+III. La víctima haya sido reconocida como tal por el Ministerio Público, por una autoridad judicial, o por un organismo público de derechos humanos, aun cuando no se haya dictado sentencia o resolución;
+
+*Fracción reformada DOF 03-05-2013*
 
 IV. Cuando la víctima cuente con informe que le reconozca tal carácter emitido por algún mecanismo internacional de protección de derechos humanos al que México le reconozca competencia, y
 
 V. Cuando la autoridad responsable de la violación a los derechos humanos le reconozca tal carácter.
 
-#### Artículo 104.
+*Artículo reformado y reubicado (antes Artículo 103) DOF 03-05-2013*
+
+#### Artículo 102.
 
 La víctima tendrá derecho, además, a conocer todas las actuaciones que se realicen a lo largo del proceso de registro. Cuando sea un tercero quien solicite el ingreso, deberá notificársele por escrito si fue aceptado o no el mismo.
 
-#### Artículo 105.
+*Artículo reformado DOF 03-05-2013*
 
-Se podrá cancelar la inscripción en el Registro Nacional de Víctimas cuando, después de realizada la valoración contemplada en el artículo 103, incluido haber escuchado a la víctima o a quien haya solicitado la inscripción, cuando la Comisión Ejecutiva o la comisión estatal respectiva encuentre que la solicitud de registro es contraria a la verdad respecto de los hechos victimizantes de tal forma que sea posible colegir que la persona no es víctima. La negación se hará en relación con cada uno de los hechos y no podrá hacerse de manera global o general.
+#### Artículo 103.
 
-La decisión que cancela el ingreso en el Registro deberá ser fundada y motivada. Deberá notificarse personalmente y por escrito a la víctima, a su representante legal, a la persona debidamente autorizada por ella para notificarse, o a quien haya solicitado el ingreso con el fin de que la víctima pueda interponer, si lo desea, recurso de reconsideración de la decisión ante la Comisión Ejecutiva para que ésta sea aclarada, modificada, adicionada o revocada de acuerdo al procedimiento que establezca su Reglamento.
+Se podrá cancelar la inscripción en el Registro Nacional de Víctimas cuando, después de realizada la valoración contemplada en el artículo 101, incluido haber escuchado a la víctima o a quien haya solicitado la inscripción, la Comisión Ejecutiva o sus equivalentes en las entidades federativas encuentren que la solicitud de registro es contraria a la verdad respecto de los hechos victimizantes de tal forma que sea posible colegir que la persona no es víctima. La negación se hará en relación con cada uno de los hechos y no podrá hacerse de manera global o general.
+
+La decisión que cancela el ingreso en el Registro deberá ser fundada y motivada. Deberá notificarse personalmente y por escrito a la víctima, a su representante legal, a la persona debidamente autorizada por ella para notificarse, o a quien haya solicitado la inscripción con el fin de que la víctima pueda interponer, si lo desea, recurso de reconsideración de la decisión ante la Comisión Ejecutiva para que ésta sea aclarada, modificada, adicionada o revocada de acuerdo al procedimiento que establezca el Reglamento de la presente Ley.
 
 La notificación se hará en forma directa. En el caso de no existir otro medio más eficaz para hacer la notificación personal se le enviará a la víctima una citación a la dirección, al número de fax o al correo electrónico que figuren en el formato único de declaración o en los demás sistemas de información a fin de que comparezca a la diligencia de notificación personal. El envío de la citación se hará dentro de los cinco días siguientes a la adopción de la decisión de no inclusión y de la diligencia de notificación se dejará constancia en el expediente.
 
-#### Artículo 106.
+*Artículo reformado DOF 03-05-2013*
 
-Alcance de la información del Registro Nacional de Víctimas.
+#### Artículo 104.
 
 La información sistematizada en el Registro Nacional de Víctimas incluirá:
 
@@ -1317,107 +1691,123 @@ VIII. La identificación y descripción detallada de las medidas de protección 
 
 La información que se asiente en el Registro Nacional de Víctimas deberá garantizar que se respeta el enfoque diferencial.
 
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 105.
+
+La Comisión Ejecutiva elaborará un plan de divulgación, capacitación y actualización sobre el procedimiento para la recepción de la declaración y su trámite hasta la decisión de inclusión o no en el Registro Nacional de Víctimas. Las entidades encargadas de recibir y tramitar la inscripción de datos en el Registro garantizarán la implementación de este plan en los respectivos órdenes federal, estatal y municipal.
+
+*Artículo reformado DOF 03-05-2013*
+
+### CAPÍTULO V · INGRESO DE LA VÍCTIMA AL REGISTRO
+
+*Capítulo reubicado y recorrido (antes capítulo VI) con denominación reformada DOF 03-05-2013*
+
+#### Artículo 106.
+
+El ingreso de la víctima al Registro se hará por la denuncia, la queja, o la noticia de hechos que podrá realizar la propia víctima, la autoridad, el organismo público de protección de derechos humanos o un tercero que tenga conocimiento sobre los hechos.
+
+*Artículo reformado DOF 03-05-2013*
+
 #### Artículo 107.
 
-La Comisión Ejecutiva elaborará un plan de divulgación, capacitación y actualización sobre el procedimiento para la recepción de la declaración y su trámite hasta la decisión de inclusión o no en el Registro Nacional de Víctimas. Las entidades encargadas de recibir y tramitar la Incorporación de Datos en el Registro garantizarán la implementación de este plan en los respectivos órdenes federal, estatal y municipal.
-
-### CAPÍTULO VI · INGRESO DE LA VÍCTIMA AL SISTEMA
-
-#### Artículo 108.
-
-El ingreso al sistema se hará por la denuncia, la queja, o la noticia de hechos que podrá realizar la propia víctima, la autoridad, el organismo público de protección de derechos humanos o un tercero que tenga conocimiento sobre los hechos.
-
-#### Artículo 109.
-
-De la declaración de la víctima. Autoridades que están obligadas a recibir la denuncia, la queja, o la noticia de hechos.
-
-Toda autoridad que tenga contacto con la víctima, estará obligada a recibir su declaración, la cual consistirá en una narración de los hechos con los detalles y elementos de prueba que la misma ofrezca, la cual se hará constar en el formato único de declaración. El Ministerio Público, los Defensores Públicos, los asesores jurídicos de las víctimas y las Comisiones de Derechos Humanos no podrán negarse a recibir dicha declaración.
+Toda autoridad que tenga contacto con la víctima, estará obligada a recibir su declaración, la cual consistirá en una narración de los hechos con los detalles y elementos de prueba que la misma ofrezca, la cual se hará constar en el formato único de declaración. El Ministerio Público, los defensores públicos, los asesores jurídicos de las víctimas y las comisiones de derechos humanos no podrán negarse a recibir dicha declaración.
 
 Cuando las autoridades citadas no se encuentren accesibles, disponibles o se nieguen a recibir la declaración, la víctima podrá acudir a cualquier otra autoridad federal, estatal o municipal para realizar su declaración, las cuales tendrán la obligación de recibirla, entre las cuales en forma enunciativa y no limitativa, se señalan las siguientes:
 
-I. Embajadas y Consulados de México en el extranjero;
+I. Embajadas y consulados de México en el extranjero;
 
-II. Salud;
+II. Instituciones de salud y educación, ya sean públicas o privadas;
 
-III. Educación;
+III. Institutos de Mujeres;
 
-IV. DIF;
+IV. Albergues;
 
-V. Instituto de Mujeres;
+V. Defensoría Pública, y
 
-VI. Albergues;
+VI. Síndico municipal.
 
-VII. Defensoría Pública, y
+*Artículo reformado DOF 03-05-2013*
 
-VIII. Síndico municipal.
-
-#### Artículo 110.
-
-También podrán recibir la denuncia, la queja o noticia de hechos de la víctima, para ingresarla al sistema:
-
-I. Embajadas y Consulados de países extranjeros con representación en la República Mexicana;
-
-II. Instituciones privadas de salud y de educación.
-
-#### Artículo 111.
+#### Artículo 108.
 
 Una vez recibida la denuncia, queja o noticia de hechos, deberán ponerla en conocimiento de la autoridad más inmediata en un término que no excederá de veinticuatro horas.
 
-En el caso de las personas que se encuentren bajo custodia del Estado, estarán obligados de recibir la declaración las autoridades que estén a cargo de los Centros de privación de la libertad.
+En el caso de las personas que se encuentren bajo custodia del Estado, estarán obligados de recibir la declaración las autoridades que estén a cargo de los centros de readaptación social.
 
-Cuando un servidor público, en especial los que tienen la obligación de tomar la denuncia de la víctima sin ser autoridad ministerial o judicial, tenga conocimiento de un hecho de violación a los derechos humanos, como: tortura, detención arbitraria, desaparición forzada, ejecución arbitraria, violencia sexual, deberá denunciarlo de inmediato.
+Cuando un servidor público, en especial los que tienen la obligación de tomar la denuncia de la víctima sin ser autoridad ministerial o judicial, tenga conocimiento de un hecho de violación a los derechos humanos, como: tortura, tratos crueles, inhumanos o degradantes, detención arbitraria, desaparición forzada, ejecución arbitraria, violencia sexual, deberá denunciarlo de inmediato.
 
-#### Artículo 112.
+*Artículo reformado DOF 03-05-2013*
 
-Cualquier autoridad, así como los particulares que tengan conocimiento de un delito o violación a derechos humanos, tendrá la obligación de ingresar el nombre de la víctima al Sistema, aportando con ello los elementos que tenga. La Comisión Ejecutiva tendrá la obligación de hacerse de la información faltante a través del Comité Federal o de las Entidades Federativas o de las autoridades que forman el Sistema Nacional de Atención a Víctimas.
+#### Artículo 109.
 
-Cuando la víctima sea mayor de 12 años podrá solicitar su ingreso al sistema por sí misma o a través de sus representantes.
+Cualquier autoridad, así como los particulares que tengan conocimiento de un delito o violación a derechos humanos, tendrá la obligación de ingresar el nombre de la víctima al Registro, aportando con ello los elementos que tenga.
 
-En los casos de víctimas menores de 12 años, se podrá solicitar su ingreso, a través de su representante legal o a través de las autoridades mencionadas en el artículo 101.
+Cuando la víctima sea mayor de 12 años podrá solicitar su ingreso al registro por sí misma o a través de sus representantes.
 
-#### Artículo 113.
+En los casos de víctimas menores de 12 años, se podrá solicitar su ingreso, a través de su representante legal o a través de las autoridades mencionadas en el artículo 99.
 
-El otorgamiento de la calidad de víctima, para efectos de esta Ley, se realiza por la Comisión Ejecutiva, apoyada por las determinaciones de las siguientes autoridades:
+*Artículo reformado DOF 03-05-2013*
 
-I. El Juez con sentencia ejecutoriada;
+#### Artículo 110.
 
-II. El Juez de la causa que tenga conocimiento del hecho y los elementos para acreditar que el sujeto es la víctima, pueden ser jueces de amparo, civil, familiar;
+El reconocimiento de la calidad de víctima, para efectos de esta Ley, se realiza por las determinaciones de cualquiera de las siguientes autoridades:
 
-III. El Ministerio Público;
+I. El juzgador penal, mediante sentencia ejecutoriada;
 
-IV. Las Comisiones de Derechos Humanos, y
+II. El juzgador penal o de paz que tiene conocimiento de la causa;
 
-V. Los organismos internacionales de protección de derechos humanos a los que México les reconozca competencia.
+III. El juzgador en materia de amparo, civil o familiar que tenga los elementos para acreditar que el sujeto es víctima;
 
-La Comisión Ejecutiva deberá estudiar el caso y, de ser procedente, dar el reconocimiento de la condición de víctima. A dicho efecto deberá tener en cuenta los informes de los jueces de lo familiar o de paz, de los que se desprendan las situaciones para poder determinar que la persona que lo ha solicitado, podrá adquirir la condición de víctima.
+IV. Los órganos jurisdiccionales internacionales de protección de derechos humanos a los que México les reconozca competencia, y
 
-#### Artículo 114.
+V. La Comisión Ejecutiva que podrá tomar en consideración las determinaciones de:
+
+a) El Ministerio Público;
+
+b) La autoridad responsable de la violación a los derechos humanos que le reconozca tal carácter;
+
+c) Los organismos públicos de protección de los derechos humanos, o
+
+d) Los organismos internacionales de protección de derechos humanos a los que México les reconozca competencia.
+
+El reconocimiento de la calidad de víctima tendrá como efecto que la víctima pueda acceder a los recursos del Fondo y a la reparación integral de conformidad con lo previsto en la presente Ley y en el Reglamento.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 111.
 
 El reconocimiento de la calidad de víctima tendrá como efecto:
 
-I. El acceso a todos los derechos, garantías, acciones, mecanismos y procedimientos, en los términos de esta Ley, y
+I. El acceso a los derechos, garantías, acciones, mecanismos y procedimientos, en los términos de esta Ley y las disposiciones reglamentarias, y
 
-II. En el caso de lesiones graves, delitos contra la libertad psicosexual, violencia familiar, trata de personas, secuestro, privación de la libertad y todos aquellos que impidan a la víctima atender adecuadamente la defensa de sus derechos; que el juez de la causa o la autoridad responsable del procedimiento, de inmediato, suspendan todos los juicios y procedimientos administrativos y detengan los plazos de prescripción y caducidad en que ésta se vea involucrada, y todos los efectos que de éstos se deriven, en tanto su condición no sea superada.
+II. En el caso de lesiones graves, delitos contra la libertad psicosexual, violencia familiar, trata de personas, secuestro, tortura, tratos crueles, inhumanos o degradantes, desaparición, privación de la libertad y todos aquellos que impidan a la víctima por la naturaleza del daño atender adecuadamente la defensa de sus derechos; que el juez de la causa o la autoridad responsable del procedimiento, de inmediato, suspendan todos los juicios y procedimientos administrativos y detengan los plazos de prescripción y caducidad, así como todos los efectos que de éstos se deriven, en tanto su condición no sea superada, siempre que se justifique la imposibilidad de la víctima de ejercer adecuadamente sus derechos en dichos juicios y procedimientos.
 
-El procedimiento y los elementos a acreditar, se determinarán en el Reglamento correspondiente.
+Al reconocerse su calidad de víctima, ésta podrá acceder a los recursos del Fondo y a la reparación integral, de conformidad con lo previsto en la presente Ley y en el Reglamento. El procedimiento y los elementos a acreditar, se determinarán en el Reglamento correspondiente.
 
-#### Artículo 115.
+*Artículo reformado DOF 03-05-2013*
 
-Las autoridades competentes adscritas al Sistema Nacional de Atención a Víctimas garantizarán los servicios de ayuda, atención, asistencia, acceso a la justicia, a la verdad y a la reparación integral de los extranjeros que hayan sido víctimas del delito o de violaciones a derechos humanos en México, firmando los convenios de colaboración correspondientes con las autoridades competentes del país donde la víctima retorne y con apoyo de los consulados mexicanos en dicho país.
+#### Artículo 112.
 
-#### Artículo 116.
+El Sistema Nacional de Atención a Víctimas garantizará los servicios de ayuda, atención, asistencia, acceso a la justicia, a la verdad y a la reparación integral de los extranjeros que hayan sido víctimas del delito o de violaciones a derechos humanos en México, firmando los convenios de colaboración correspondientes con las autoridades competentes del país donde la víctima retorne y con apoyo de los consulados mexicanos en dicho país.
 
-Las víctimas tendrán derecho a una compensación, en los términos y montos que una sentencia firme de un órgano jurisdiccional competente determine; en los casos que no hubiera sentencia, previo acuerdo de la Comisión Ejecutiva, y con base en el dictamen del Comité Interdisciplinario Evaluador, la responsabilidad patrimonial del Estado será subsidiaria y compensará a la víctima, lo anterior sin perjuicio de las responsabilidades civiles, penales y administrativas que los mismos hechos pudieran implicar y conforme lo dispuesto por la presente Ley.
+*Artículo reformado DOF 03-05-2013*
 
 ## TÍTULO SÉPTIMO · DE LA DISTRIBUCIÓN DE COMPETENCIAS
 
-#### Artículo 117.
+*Título reubicado y reestructurado (se suprimen sus anteriores Capítulos II al VIII para quedar con once capítulos) DOF 03-05-2013*
 
-Los tres niveles de gobierno, coadyuvarán para el cumplimiento de los objetivos de esta Ley de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
+#### Artículo 113.
 
-### CAPÍTULO I · DEL GOBIERNO FEDERAL
+Los distintos órdenes de gobierno, coadyuvarán para el cumplimiento de los objetivos de esta Ley de conformidad con las competencias previstas en el presente ordenamiento y demás instrumentos legales aplicables.
 
-#### Artículo 118.
+*Artículo reformado DOF 03-05-2013*
+
+### CAPÍTULO I · DE LA FEDERACIÓN
+
+*Capítulo reubicado y denominación reformada DOF 03-05-2013*
+
+#### Artículo 114.
 
 Corresponde al Gobierno Federal:
 
@@ -1425,13 +1815,13 @@ I. Garantizar el ejercicio pleno de los derechos de las víctimas;
 
 II. Formular y conducir la política nacional integral para reconocer y garantizar los derechos de las víctimas;
 
-III. Garantizar el cabal cumplimiento de la presente Ley y de los instrumentos internacionales aplicables;
+III. Garantizar en el ámbito de su competencia, el cabal cumplimiento de la presente Ley y de los instrumentos internacionales aplicables;
 
 IV. Elaborar, coordinar y aplicar el Programa a que se refiere la Ley, auxiliándose de las demás autoridades encargadas de implementar el presente ordenamiento legal;
 
 V. Asegurar la difusión y promoción de los derechos de las víctimas indígenas con base en el reconocimiento de la composición pluricultural de la nación;
 
-VI. Realizar a través de la Comisión Nacional de los Derechos Humanos y de las Comisiones estatales y del Distrito Federal, y con el apoyo de las instancias locales, campañas de información, con énfasis en la doctrina de la protección integral de los derechos humanos de las víctimas, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;
+VI. Realizar a través de la Comisión Nacional de los Derechos Humanos y con el apoyo de las Comisiones estatales y del Distrito Federal, y de las instancias locales, campañas de información, con énfasis en la doctrina de la protección integral de los derechos humanos de las víctimas, en el conocimiento de las leyes y las medidas y los programas que las protegen, así como de los recursos jurídicos que las asisten;
 
 VII. Impulsar la formación y actualización de acuerdos interinstitucionales de coordinación entre las diferentes instancias de gobierno, de manera que sirvan de cauce para lograr la atención integral de las víctimas para facilitar la actuación de la Comisión Ejecutiva;
 
@@ -1447,19 +1837,19 @@ XII. Desarrollar todos los mecanismos necesarios para el cumplimiento de la pres
 
 XIII. Las demás que le confieran esta Ley u otros ordenamientos aplicables.
 
-### CAPÍTULO II · DE LA COORDINACIÓN INTERINSTITUCIONAL
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 119.
+#### Artículo 115.
 
 Corresponde al Gobierno Federal en materia de coordinación interinstitucional:
 
-I. Instrumentar las medidas necesarias para prevenir violaciones de los derechos humanos de las víctimas;
+I. Instrumentar las medidas necesarias para prevenir violaciones de los derechos de las víctimas;
 
 II. Diseñar la política integral con un enfoque transversal de género para promover la cultura de respeto a los derechos humanos de las víctimas;
 
-III. Elaborar el Programa en coordinación con las demás autoridades integrantes del Sistema;
+III. Elaborar el Programa en coordinación con el Sistema;
 
-IV. Coordinar y dar seguimiento a las acciones de los tres órdenes de gobierno en materia de reparación integral, no repetición, ayuda y asistencia de las víctimas;
+IV. Coordinar y dar seguimiento a las acciones de los distintos órdenes de gobierno en materia de reparación integral, no repetición, ayuda y asistencia de las víctimas;
 
 V. Coordinar y dar seguimiento a los trabajos de promoción y defensa de los derechos humanos de las víctimas, que lleven a cabo las dependencias y entidades de la Administración Pública Federal;
 
@@ -1479,169 +1869,57 @@ XII. Celebrar convenios de cooperación, coordinación y concertación en la mat
 
 XIII. Las demás previstas para el cumplimiento de la presente Ley.
 
-### CAPÍTULO III · DEL DESARROLLO SOCIAL
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 120.
+#### Artículo 116.
 
-Corresponde a la Administración Pública Federal en materia de Desarrollo Social:
+Las instancias públicas, competentes en las materias de seguridad pública, desarrollo social, desarrollo integral de la familia, salud, educación y relaciones exteriores, de cada uno de los órdenes de gobierno, dentro de su ámbito de competencia, deberán:
 
-I. Fomentar el desarrollo social desde la visión de protección integral de los derechos humanos de las víctimas;
+I. Organizar, desarrollar, dirigir y adecuar las medidas necesarias, a través de planes, programas, líneas de acción, convenios de cooperación y coordinación, entre otros, para garantizar los derechos de las víctimas de delitos o de violación a sus derechos humanos;
 
-II. Coadyuvar en la promoción de los derechos humanos de las víctimas;
+II. Llevar a cabo las acciones necesarias tendientes a capacitar a su personal para asegurar el acceso a los servicios especializados que éstas proporcionen a las víctimas, y con ello lograr el pleno ejercicio de sus derechos y garantizar su reinserción a la vida cotidiana;
 
-III. Formular la política de desarrollo social del Estado considerando el adelanto de las víctimas y su plena participación en todos los ámbitos de la vida;
+III. Canalizar a las víctimas a las instituciones que les prestan ayuda, atención y protección especializada;
 
-IV. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa;
+IV. Generar, tomar, realizar e implementar las acciones que sean necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos y el respeto irrestricto de los derechos establecidos en la presente Ley;
 
-V. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
+V. Implementar programas de prevención y erradicación de la violencia, especialmente la ejercida contra niñas, niños, jóvenes, mujeres, indígenas, adultos mayores, dentro y fuera del seno familiar;
 
-VI. Las demás previstas para el cumplimiento de la presente Ley.
+VI. Participar, ejecutar y dar seguimiento activamente a las acciones del Programa que les corresponda, con la finalidad de diseñar nuevos modelos de prevención y atención a las víctimas, en colaboración con las demás autoridades encargadas de la aplicación de la presente Ley;
 
-### CAPÍTULO IV · DEL DESARROLLO INTEGRAL DE LA FAMILIA
+VII. Definir y promover al interior de cada institución políticas que promuevan el respeto irrestricto de los derechos humanos, con base en los principios establecidos en la presente Ley, a fin de fomentar la cultura de los derechos humanos y el respeto a la dignidad de las personas;
 
-#### Artículo 121.
+VIII. Denunciar ante la autoridad competente, cuando tenga conocimiento de violaciones a derechos humanos, y en el caso de nacionales que se encuentren en el extranjero, se deberán establecer los mecanismos de información para que conozcan a dónde acudir en caso de encontrarse en calidad de víctimas;
 
-Corresponde a la Administración Pública Federal en materia de Desarrollo Integral de la Familia:
+IX. Apoyar a las autoridades encargadas de efectuar la investigación del delito o de violaciones a derechos humanos, proporcionando la información que sea requerida por la misma, y
 
-I. La atención y protección jurídica de las personas adultas mayores víctimas de cualquier delito o violación de derechos humanos;
+X. Las demás previstas para el cumplimiento de la presente Ley, las normas reglamentarias respectivas y el Programa.
 
-II. La atención y protección jurídica de los menores víctimas de cualquier delito o violación de derechos humanos, y
+En materia educativa, las autoridades competentes establecerán un programa de becas permanente para el caso de las víctimas directas e indirectas que se encuentren cursando los niveles de educación primaria, secundaria, preparatoria o universidad en instituciones públicas, con la finalidad de que puedan continuar con sus estudios. Estos apoyos continuarán hasta el término de su educación superior.
 
-III. La atención y protección jurídica de las personas con discapacidad víctimas de cualquier delito o violación de derechos humanos.
+En los casos en que la víctima esté cursando sus estudios en una institución privada, el apoyo se brindará hasta la conclusión del ciclo escolar en curso.
 
-### CAPÍTULO V · DE LA SEGURIDAD PÚBLICA
+En materia de relaciones exteriores, promover, propiciar y asegurar en el exterior la coordinación de acciones en materia de cooperación internacional de las dependencias y entidades de la Administración Pública Federal, que garanticen la protección de los derechos de las víctimas, así como intervenir en la celebración de tratados, acuerdos y convenciones internacionales que se vinculen con la protección de los derechos humanos de las víctimas en los que el país sea parte.
 
-#### Artículo 122.
+Las instituciones del sector salud, de manera integral e interdisciplinaria brindarán atención médica, psicológica y servicios integrales a las víctimas, asegurando que en la prestación de los servicios se respeten sus derechos humanos.
 
-Corresponde a la Administración Pública Federal en materia de Seguridad Pública:
+Las dependencias e instituciones de seguridad pública deberán salvaguardar la integridad y patrimonio de las víctimas en situación de peligro cuando se vean amenazadas por disturbios y otras situaciones que impliquen violencia o riesgos inminentes o durante la prevención de la comisión de algún delito o violación a sus derechos humanos.
 
-I. Capacitar al personal de las diferentes instancias policiales para atender a las víctimas en un primer contacto;
+*Artículo reformado DOF 03-05-2013*
 
-II. Tomar medidas y realizar las acciones necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos previstos en la presente Ley;
+### CAPÍTULO II · DEL ACCESO A LA JUSTICIA
 
-III. Organizar, dirigir y administrar un servicio para la atención a las víctimas y celebrar acuerdos de colaboración con otras instituciones del sector público y privado para el mejor cumplimiento de esta atribución;
+*Capítulo reubicado y recorrido (antes Capítulo IX) DOF 03-05-2013*
 
-IV. Diseñar la política integral para la prevención de delitos y violaciones a derechos humanos, en los ámbitos público y privado;
+#### Artículo 117.
 
-V. Proponer al Ejecutivo Federal las medidas que garanticen la congruencia de la política criminal en favor de las víctimas, entre las dependencias de la Administración Pública Federal;
-
-VI. Implementar programas de prevención y erradicación de la violencia, especialmente la ejercida contra niñas, niños, jóvenes, mujeres, indígenas, adultos mayores, dentro y fuera del seno familiar;
-
-VII. Ejecutar y dar seguimiento a las acciones del Programa, que le correspondan;
-
-VIII. Formular acciones y programas orientados a fomentar la cultura del respeto a los derechos humanos de las víctimas;
-
-IX. Elaborar y difundir estudios multidisciplinarios y estadísticas sobre el fenómeno victimológico;
-
-X. Efectuar, en coordinación con la Procuraduría General de la República, estudios sobre los actos delictivos no denunciados e incorporar esta variable en el diseño de las políticas en materia de prevención y protección de los derechos humanos de las víctimas;
-
-XI. Diseñar, con una visión transversal, la política integral con un enfoque transversal de género orientada a la prevención, atención, sanción y erradicación de los delitos violentos y de las violaciones a derechos humanos;
-
-XII. Colaborar, en la protección de la integridad física de las víctimas y en la preservación de sus bienes, en situaciones de peligro cuando se vean amenazadas por disturbios u otras situaciones que impliquen violencia o riesgo inminente;
-
-XIII. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa;
-
-XIV. Salvaguardar la integridad y el patrimonio de las víctimas, durante la prevención de la comisión de los delitos del orden federal;
-
-XV. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
-
-XVI. Las demás previstas para el cumplimiento de la presente Ley, su Reglamento y el Programa.
-
-### CAPÍTULO VI · DE LA EDUCACIÓN PÚBLICA
-
-#### Artículo 123.
-
-Corresponde a la Administración Pública Federal en materia de Educación Pública:
-
-I. Definir en las políticas educativas los principios de igualdad, equidad, no discriminación y el respeto irrestricto a los derechos humanos;
-
-II. Desarrollar programas educativos, en todos los niveles de escolaridad, que fomenten la cultura de los derechos humanos y el respeto a la dignidad de las personas;
-
-III. Desarrollar investigación multidisciplinaria encaminada a crear modelos de detección de la violencia contra las mujeres en los centros educativos;
-
-IV. Capacitar al personal docente en materia de derechos humanos;
-
-V. Establecer un programa de becas permanente, para el caso de las víctimas directas e indirectas, que se encuentren cursando los niveles de educación primaria, secundaria, preparatoria o universidad en instituciones públicas, con la finalidad de que puedan continuar con sus estudios. Estos apoyos continuarán hasta el término de su educación superior;
-
-VI. Diseñar y difundir materiales educativos que promuevan el respeto irrestricto de los derechos humanos;
-
-VII. Proporcionar acciones formativas a todo el personal de los centros educativos, en materia de derechos humanos;
-
-VIII. Eliminar de los programas educativos los materiales que hagan apología de la violencia o contribuyan a la promoción de estereotipos que discriminen y fomenten la desigualdad, y
-
-IX. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa.
-
-### CAPÍTULO VII · DE LAS RELACIONES EXTERIORES
-
-#### Artículo 124.
-
-Corresponde a la Administración Pública Federal en materia de Relaciones Exteriores:
-
-I. Promover, propiciar y asegurar en el exterior la coordinación de acciones en materia de cooperación internacional de las dependencias y entidades de la Administración Pública Federal, que garanticen la protección de los derechos de las víctimas;
-
-II. Intervenir en la celebración de tratados, acuerdos y convenciones internacionales, que se vinculen con la protección de los derechos humanos de las víctimas, en los que el país sea parte;
-
-III. Difundir entre los miembros del Servicio Exterior Mexicano la materia de la Ley y su Reglamento, para el adecuado y eficaz cumplimiento de sus obligaciones;
-
-IV. Denunciar ante la autoridad competente, cuando tenga conocimiento de violaciones a derechos humanos;
-
-V. Mantener comunicación con las dependencias del sector público, para propiciar prácticas efectivas para la prevención y la protección de los derechos de las víctimas;
-
-VI. Instrumentar en el exterior, en coordinación con instituciones, asociaciones y cámaras correspondientes, los mecanismos necesarios para brindar protección inmediata a las víctimas, a través de orientación y canalización a las instituciones competentes;
-
-VII. Establecer los mecanismos de información para que los nacionales cuando se encuentren en el extranjero, conozcan a dónde acudir en caso de encontrarse en la calidad de víctimas, y
-
-VIII. Las demás que le atribuyan expresamente las leyes y reglamentos.
-
-### CAPÍTULO VIII · DE LA SALUD
-
-#### Artículo 125.
-
-Corresponde a la Administración Pública Federal en materia de Salud:
-
-I. Brindar por medio de las instituciones del sector salud de manera integral e interdisciplinaria la atención médica y psicológica a las víctimas;
-
-II. Crear programas de capacitación para el personal del sector salud, respecto de la atención a las víctimas y la aplicación de los protocolos internacionales así como de las normas oficiales mexicanas vigentes en la materia;
-
-III. Establecer programas y servicios profesionales y eficaces, con horario de veinticuatro horas en las dependencias públicas relacionadas con la atención de las víctimas;
-
-IV. Brindar servicios integrales a las víctimas, a fin de que logren estar en condiciones de participar plenamente en la vida pública, social y privada;
-
-V. Difundir en las instituciones del sector salud, material referente a la atención de las víctimas;
-
-VI. Canalizar a las víctimas a las instituciones que les prestan atención y protección especializada;
-
-VII. Participar activamente, en la ejecución del Programa, en el diseño de nuevos modelos de prevención y atención a las víctimas, en colaboración con las demás autoridades encargadas de la aplicación de la presente Ley;
-
-VIII. Asegurar que en la prestación de los servicios del sector salud sean respetados los derechos humanos de las víctimas;
-
-IX. Capacitar al personal del sector salud, con la finalidad de que detecten a las víctimas;
-
-X. Apoyar a las autoridades encargadas de efectuar la investigación del delito o de violaciones a derechos humanos, proporcionando, al menos la información siguiente:
-
-a) La relativa al número de víctimas que se atiendan en los centros y servicios hospitalarios;
-
-b) El tipo de violación que sufrió la víctima;
-
-c) Los efectos causados en la víctima, y
-
-d) Los recursos erogados en la atención de las víctimas;
-
-XI. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
-
-XII. Las demás previstas para el cumplimiento de la presente Ley.
-
-### CAPÍTULO IX · DEL ACCESO A LA JUSTICIA
-
-#### Artículo 126.
-
-Corresponde a la Administración Pública Federal en materia de acceso a la justicia:
+En materia de acceso a la justicia, corresponde al Gobierno Federal, a los estados y al Distrito Federal, en el ámbito de sus respectivas competencias:
 
 I. Promover la formación y especialización de agentes de la Policía Federal Investigadora, agentes del Ministerio Público, Peritos y de todo el personal encargado de la procuración de justicia en materia de derechos humanos;
 
 II. Proporcionar a las víctimas orientación y asesoría para su eficaz atención y protección, de conformidad con la Ley Orgánica de la Procuraduría General de la República, su Reglamento y demás ordenamientos aplicables;
 
-III. Dictar las medidas necesarias para que la víctima reciba atención médica de emergencia;
+III. Dictar las medidas necesarias para que la Víctima reciba atención médica de emergencia;
 
 IV. Proporcionar a las instancias encargadas de realizar estadísticas las referencias necesarias sobre el número de víctimas atendidas;
 
@@ -1653,13 +1931,17 @@ VII. Promover la cultura de respeto a los derechos humanos de las víctimas y ga
 
 VIII. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
 
-IX. Las demás previstas para el cumplimiento de la presente Ley, y su Reglamento.
+IX. Las demás previstas para el cumplimiento de la presente Ley, y las normas reglamentarias aplicables.
 
-### CAPÍTULO X · DE LAS ENTIDADES FEDERATIVAS
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 127.
+### CAPÍTULO III · DE LAS ENTIDADES FEDERATIVAS
 
-Corresponde a las entidades federativas y al Distrito Federal, de conformidad con lo dispuesto por esta Ley y los ordenamientos locales aplicables en la materia:
+*Capítulo reubicado y recorrido (antes Capítulo X) DOF 03-05-2013*
+
+#### Artículo 118.
+
+Corresponde a las entidades federativas, de conformidad con lo dispuesto por esta Ley y los ordenamientos locales aplicables en la materia:
 
 I. Instrumentar y articular sus políticas públicas en concordancia con la política nacional integral, para la adecuada atención y protección a las víctimas;
 
@@ -1675,35 +1957,37 @@ VI. Promover, en coordinación con el Gobierno Federal, programas y proyectos de
 
 VII. Impulsar programas locales para el adelanto y desarrollo de las mujeres y mejorar su calidad de vida;
 
-VIII. Proveer de los recursos presupuestarios, humanos y materiales, en coordinación con las autoridades que integran los sistemas locales, a los programas estatales y el Programa;
+VIII. Impulsar la creación de refugios para las víctimas conforme al modelo de atención diseñado por el Sistema;
 
-IX. Impulsar la creación de refugios para las víctimas conforme al modelo de atención diseñado por el Sistema;
+IX. Promover programas de información a la población en la materia;
 
-X. Promover programas de información a la población en la materia;
+X. Impulsar programas reeducativos integrales de los imputados;
 
-XI. Impulsar programas reeducativos integrales de los imputados;
+XI. Difundir por todos los medios de comunicación el contenido de esta Ley;
 
-XII. Difundir por todos los medios de comunicación el contenido de esta Ley;
+XII. Rendir ante el Sistema un informe anual sobre los avances de los programas locales;
 
-XIII. Rendir un informe anual sobre los avances de los programas locales;
+XIII. Revisar y evaluar la eficacia de las acciones, las políticas públicas, los programas estatales, con base en los resultados de las investigaciones que al efecto se realicen;
 
-XIV. Revisar y evaluar la eficacia de las acciones, las políticas públicas, los programas estatales, con base en los resultados de las investigaciones que al efecto se realicen;
+XIV. Impulsar la participación de las organizaciones privadas dedicadas a la promoción y defensa de los derechos humanos, en la ejecución de los programas estatales;
 
-XV. Impulsar la participación de las organizaciones privadas dedicadas a la promoción y defensa de los derechos humanos, en la ejecución de los programas estatales;
+XV. Recibir de las organizaciones privadas, las propuestas y recomendaciones sobre atención y protección de las víctimas, a fin de mejorar los mecanismos en la materia;
 
-XVI. Recibir de las organizaciones privadas, las propuestas y recomendaciones sobre atención y protección de las víctimas, a fin de mejorar los mecanismos en la materia;
+XVI. Proporcionar a las instancias encargadas de realizar estadísticas, la información necesaria para la elaboración de éstas;
 
-XVII. Proporcionar a las instancias encargadas de realizar estadísticas, la información necesaria para la elaboración de éstas;
+XVII. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de los objetivos de la presente Ley, y
 
-XVIII. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de los objetivos de la presente Ley, y
+XVIII. Celebrar convenios de cooperación, coordinación y concertación en la materia, y aplicables a la materia, que les conceda la Ley u otros ordenamientos legales.
 
-XIX. Celebrar convenios de cooperación, coordinación y concertación en la materia, y aplicables a la materia, que les conceda la Ley u otros ordenamientos legales.
+Las autoridades federales harán las gestiones necesarias para propiciar que las autoridades locales reformen su legislación a favor y apoyo a las víctimas.
 
-Las autoridades federales, harán las gestiones necesarias para propiciar que las autoridades locales reformen su legislación a favor y apoyo a las víctimas.
+*Artículo reformado DOF 03-05-2013*
 
-### CAPÍTULO XI · DE LOS MUNICIPIOS
+### CAPÍTULO IV · DE LOS MUNICIPIOS
 
-#### Artículo 128.
+*Capítulo reubicado y recorrido (antes Capítulo XI) DOF 03-05-2013*
+
+#### Artículo 119.
 
 Corresponde a los municipios, de conformidad con esta Ley y las leyes locales en la materia, las atribuciones siguientes:
 
@@ -1725,19 +2009,21 @@ VIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 IX. Las demás aplicables a la materia, que les conceda la Ley u otros ordenamientos legales aplicables.
 
-### CAPÍTULO XII · DE LOS SERVIDORES PÚBLICOS
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 129.
+### CAPÍTULO V · DE LOS SERVIDORES PÚBLICOS
 
-Corresponde a los servidores públicos.
+*Capítulo reubicado y recorrido (antes Capítulo XII) DOF 03-05-2013*
 
-Todos los servidores públicos, en el ejercicio de sus funciones y conforme al ámbito de su competencia, desde el primer momento en que tengan contacto con la víctima, tendrán los siguientes deberes:
+#### Artículo 120.
+
+Todos los servidores públicos, desde el primer momento en que tengan contacto con la víctima, en el ejercicio de sus funciones y conforme al ámbito de su competencia, tendrán los siguientes deberes:
 
 I. Identificarse oficialmente ante la víctima, detallando nombre y cargo que detentan;
 
-II. Desarrollar con la debida diligencia las atribuciones reconocidas en esta Ley, en cumplimiento del los principios establecidos en el artículo 3 de la presente Ley;
+II. Desarrollar con la debida diligencia las atribuciones reconocidas en esta Ley, en cumplimiento de los principios establecidos en el artículo 5 de la presente Ley;
 
-III. Garantizar que se respeten y apliquen las normas e instrumentos Internacionales de Derechos Humanos;
+III.-Garantizar que se respeten y apliquen las normas e instrumentos internacionales de derechos humanos;
 
 IV. Tratar a la víctima con humanidad y respeto a su dignidad y sus derechos humanos;
 
@@ -1763,39 +2049,47 @@ XIV. Garantizar que la víctima tenga un ejercicio libre de todo derecho y garan
 
 XV. Realizar de oficio las acciones tendientes a la búsqueda de personas desaparecidas, extraviadas, ausentes o no localizadas, así como la identificación de personas, cadáveres o restos encontrados;
 
-XVI. Prestar ayuda para restablecer el paradero de las víctimas, recuperarlos, identificarlos y en su caso, inhumarlos según el deseo explicito o presunto de la víctima o las tradiciones o prácticas culturales de su familia y comunidad;
+XVI. Prestar ayuda para restablecer el paradero de las víctimas, recuperarlos, identificarlos y en su caso, inhumarlos según el deseo explícito o presunto de la víctima o las tradiciones o prácticas culturales de su familia y comunidad;
 
 XVII. Adoptar o solicitar a la autoridad competente, de forma inmediata y específica, las medidas necesarias para lograr que cese la violación de derechos humanos denunciada o evidenciada;
 
-XVIII. Permitir el acceso a lugares, documentos, expedientes, conceder entrevistas y demás solicitudes que les requieran los organismos públicos de defensa de los derechos humanos, cuando éstas sean realizadas en el ámbito de su competencia y con el objeto de investigar presuntas violaciones a derechos humanos, y
+XVIII. Permitir el acceso a lugares, documentos, expedientes, conceder entrevistas y demás solicitudes que les requieran los organismos públicos de defensa de los derechos humanos, cuando éstas sean realizadas en el ámbito de su competencia y con el objeto de investigar presuntas violaciones a derechos humanos;
 
-XIX. Abstenerse de solicitar o recibir por parte de las víctimas o sus representantes, gratificaciones monetarias o en especie, dádivas, favores o ventajas de cualquier índole.
+XIX. Abstenerse de solicitar o recibir por parte de las víctimas o sus representantes, gratificaciones monetarias o en especie, dádivas, favores o ventajas de cualquier índole, y
+
+XX. Dar vista a la autoridad ministerial sobre la comisión de cualquier hecho que pudiera constituir la comisión de un delito o violación de derechos, siempre que éste se persiga de oficio. La vista en ningún caso condicionará, limitará o suspenderá la ayuda o servicios a los que la víctima tenga derecho.
 
 El incumplimiento de los deberes aquí señalados en esta Ley para los servidores públicos, será sancionado con la responsabilidad administrativa o penal correspondiente.
 
-#### Artículo 130.
+*Artículo reformado DOF 03-05-2013*
 
-Todo particular que ejerza funciones públicas en virtud de mecanismos de concesión, permiso, contratación o cualquier otro medio idóneo, estará sujeto a los deberes antes detallados, con los alcances y limitaciones del ámbito de su competencia. Las obligaciones regirán desde el primer momento en que tenga contacto con la víctima en cumplimento de medidas de atención, asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia.
+#### Artículo 121.
 
-#### Artículo 131.
+Todo particular que ejerza funciones públicas en virtud de mecanismos de concesión, permiso, contratación o cualquier otro medio idóneo, estará sujeto a los deberes antes detallados, con los alcances y limitaciones del ámbito de su competencia. Las obligaciones regirán desde el primer momento en que tenga contacto con la víctima en cumplimento de las medidas a que se refieren los Títulos Tercero y Cuarto de esta Ley.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 122.
 
 Toda alteración en los registros o informes generará responsabilidad disciplinaria por quien lo refrende o autorice, asimismo generará responsabilidad subsidiaria de su superior jerárquico. Ello sin perjuicio de las responsabilidades administrativas o penales que se generen.
 
-### CAPÍTULO XIII · DEL MINISTERIO PÚBLICO
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 132.
+### CAPÍTULO VI · DEL MINISTERIO PÚBLICO
 
-Corresponde al Ministerio Público.
+*Capítulo reubicado y recorrido (antes Capítulo XIII) DOF 03-05-2013*
 
-Además de los deberes establecidos en el artículo 12, el Ministerio Público, en el ámbito de su competencia, deberá:
+#### Artículo 123.
+
+Corresponde al Ministerio Público, además de los deberes establecidos en el presente ordenamiento, lo siguiente:
 
 I. Informar a la víctima, desde el momento en que se presente o comparezca ante él, los derechos que le otorga la Constitución y los tratados internacionales, el código penal y procesal penal respectivo y las demás disposiciones aplicables, así como el alcance de esos derechos, debiendo dejar constancia escrita de la lectura y explicación realizada;
 
-II. Vigilar el cumplimiento de los deberes aquí consagrados, en especial el deber legal de búsqueda e identificación de víctimas desaparecidas;
+II.-Vigilar el cumplimiento de los deberes consagrados en esta Ley, en especial el deber legal de búsqueda e identificación de víctimas desaparecidas;
 
-III. El solicitar el embargo precautorio de los bienes susceptibles de decomiso o extinción de dominio, a fin de garantizar la reparación integral del daño sufrido por la víctima, así como el ejercicio de otros derechos;
+III. Solicitar el embargo precautorio de los bienes susceptibles de aplicarse a la reparación integral del daño sufrido por la víctima, así como el ejercicio de otros derechos;
 
-IV. Solicitar las medidas cautelares o de protección necesarias para la protección de la víctima, sus familiares y/o sus bienes, cuando sea necesario;
+IV.-Solicitar las medidas cautelares o de protección necesarias para la protección de la víctima, sus familiares y/o sus bienes, cuando sea necesario;
 
 V. Solicitar las pruebas conducentes a fin de acreditar, determinar y cuantificar el daño de la víctima, especificando lo relativo a daño moral y daño material, siguiendo los criterios de esta Ley;
 
@@ -1805,17 +2099,23 @@ VII. Solicitar la reparación del daño de acuerdo con los criterios señalados 
 
 VIII. Informar sobre las medidas alternativas de resolución de conflictos que ofrece la Ley a través de instituciones como la conciliación y la mediación, y a garantizar que la opción y ejercicio de las mismas se realice con pleno conocimiento y absoluta voluntariedad;
 
-IX. Cuando los bienes asegurados sean puestos bajo la custodia de la víctima o le sean devueltos, deberá informar claramente a ésta los alcances de dicha situación, y las consecuencias que acarrea para el proceso, y
+IX. Cuando los bienes asegurados sean puestos bajo la custodia de la víctima o le sean devueltos, deberá informar claramente a ésta los alcances de dicha situación, y las consecuencias que acarrea para el proceso;
 
-X. Cuando se entregue a la víctima el cuerpo o restos humanos del familiar o personas cercanas, y no haya causado ejecutoria, le deberán informar que pesa sobre ella el deber de no someter los mismos a cremación. Dicho deber sólo puede ser impuesto a la víctima en aras de hacer efectivo su derecho a la verdad y a la justicia.
+X. Cuando se entregue a la víctima el cuerpo o restos humanos del familiar o personas cercanas, y no haya causado ejecutoria, le deberán informar que pesa sobre ella el deber de no someter los mismos a cremación. Dicho deber sólo puede ser impuesto a la víctima en aras de hacer efectivo su derecho a la verdad y a la justicia, y
 
-### CAPÍTULO XIV · DE LOS MINISTROS, MAGISTRADOS Y JUECES
+XI. Las demás acciones que establezcan las disposiciones jurídicas aplicables en materia de atención integral a víctimas y reparación integral.
 
-#### Artículo 133.
+*Artículo reformado DOF 03-05-2013*
 
-Corresponde a los ministros, magistrados y jueces, en el ámbito de su competencia:
+### CAPÍTULO VII · DE LOS INTEGRANTES DEL PODER JUDICIAL
 
-I. Garantizar los derechos de las víctimas en estricta aplicación de la Constitución y los Tratados Internacionales;
+*Capítulo reubicado y recorrido (antes Capítulo XIV) con denominación reformada DOF 03-05-2013*
+
+#### Artículo 124.
+
+Corresponde a los integrantes del Poder Judicial en el ámbito de su competencia:
+
+I. Garantizar los derechos de las víctimas en estricta aplicación de la Constitución y los tratados internacionales;
 
 II. Dictar las medidas correctivas necesarias a fin de evitar que continúen las violaciones de derechos humanos o comisión de ciertos ilícitos;
 
@@ -1835,13 +2135,17 @@ IX. Escuchar a la víctima antes de dictar sentencia, así como antes de resolve
 
 X. Cuando los bienes asegurados sean puestos bajo la custodia de la víctima o le sean devueltos, deberá informar claramente a ésta los alcances de dicha situación, y las consecuencias que acarrea para el proceso, y
 
-XI. Cuando se entregue a la víctima el cuerpo o restos humanos del familiar o personas cercanas, y la causa no haya causado ejecutoria, le deberán informar que pesa sobre ella el deber de no someter los mismos a cremación. Dicho deber sólo puede ser impuesto a la víctima en aras de hacer efectivo su derecho a la verdad y a la justicia.
+XI. Las demás acciones que dispongan las disposiciones jurídicas aplicables en materia de atención a víctimas de delito y reparación integral.
 
-### CAPÍTULO XV · DEL ASESOR JURÍDICO FEDERAL DE LAS VÍCTIMAS
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 134.
+### CAPÍTULO VIII · DEL ASESOR JURÍDICO DE LAS VÍCTIMAS
 
-Corresponde al Asesor Jurídico Federal de las Víctimas:
+*Capítulo reubicado y recorrido (antes Capítulo XV) con denominación reformada DOF 03-05-2013*
+
+#### Artículo 125.
+
+Corresponde al Asesor Jurídico de las Víctimas:
 
 I. Procurar hacer efectivos cada uno de los derechos y garantías de la víctima, en especial el derecho a la protección, la verdad, la justicia y a la reparación integral;
 
@@ -1855,13 +2159,15 @@ V. Representar a la víctima en todo procedimiento penal;
 
 VI. Informar y asesorar a la víctima sobre las medidas alternativas de resolución de conflictos, y velar por que las mismas se realicen en estricto respeto de los principios que sustentan la justicia restaurativa, en especial, la voluntariedad, y
 
-VII. Vigilar la efectiva protección y goce de los derechos de las víctimas en las actuaciones del Ministerio Público en todas y cada una de las etapas del procedimiento penal y, cuando lo amerite, suplir las deficiencias de éste ante la autoridad jurisdiccional correspondiente cuando el asesor jurídico federal de las víctimas considere que no se vela efectivamente por la tutela de los derechos de las víctimas por parte del Ministerio Público.
+VII. Vigilar la efectiva protección y goce de los derechos de las víctimas en las actuaciones del Ministerio Público en todas y cada una de las etapas del procedimiento penal y, cuando lo amerite, suplir las deficiencias de éste ante la autoridad jurisdiccional correspondiente cuando el Asesor Jurídico de las Víctimas considere que no se vela efectivamente por la tutela de los derechos de las víctimas por parte del Ministerio Público.
 
-### CAPÍTULO XVI · DE LOS FUNCIONARIOS DE ORGANISMOS PÚBLICOS DE PROTECCIÓN DE DERECHOS HUMANOS
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 135.
+### CAPÍTULO IX · DE LOS FUNCIONARIOS DE ORGANISMOS PÚBLICOS DE PROTECCIÓN DE DERECHOS HUMANOS
 
-Corresponde a los funcionarios de organismos públicos de protección.
+*Capítulo reubicado y recorrido (antes Capítulo XVI) DOF 03-05-2013*
+
+#### Artículo 126.
 
 Además de los deberes establecidos para todo servidor público, los funcionarios de organismos públicos de protección de derechos humanos, en el ámbito de su competencia, deberán:
 
@@ -1871,9 +2177,9 @@ II. Recibir las denuncias por presuntos hechos delictivos y remitir las mismas a
 
 III. Investigar las presuntas violaciones a derechos humanos;
 
-IV. Respetar, en el marco de sus investigaciones, los protocolos internacionales para documentación de casos de presuntas violaciones de derechos humanos;
+IV.-Respetar, en el marco de sus investigaciones, los protocolos internacionales para documentación de casos de presuntas violaciones de derechos humanos;
 
-V. Solicitar, cuando sea conducente, medidas cautelares, necesario para garantizar la seguridad de las víctimas, familiares o bienes jurídicos;
+V. Solicitar, cuando sea conducente, medidas cautelares necesarias para garantizar la seguridad de las víctimas, familiares o bienes jurídicos;
 
 VI. Dar seguimiento a las solicitudes que plantee ante la autoridad ejecutiva o judicial; en caso de advertir omisiones o incumplimientos por la autoridad o particular, denunciar las mismas por las vías pertinentes;
 
@@ -1881,11 +2187,15 @@ VII. Utilizar todos los mecanismos nacionales e internacionales para que de mane
 
 VIII. Recomendar las reparaciones a favor de las víctimas de violaciones a los derechos humanos con base en los estándares y elementos establecidos en la presente Ley.
 
-### CAPÍTULO XVII · DE LAS POLICÍAS
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 136.
+### CAPÍTULO X · DE LAS POLICÍAS
 
-Además de los deberes establecidos para todo servidor público, y las disposiciones específicas contempladas en los ordenamientos respectivos, a los miembros de las policías de los tres órdenes de gobierno, en el ámbito de su competencia, les corresponde:
+*Capítulo reubicado y recorrido (antes Capítulo XVII) DOF 03-05-2013*
+
+#### Artículo 127.
+
+Además de los deberes establecidos para todo servidor público, y las disposiciones específicas contempladas en los ordenamientos respectivos, a los miembros de las policías de los distintos órdenes de gobierno, en el ámbito de su competencia, les corresponde:
 
 I. Informar a la víctima, desde el momento en que se presente o comparezca ante él, los derechos que le otorga la Constitución y los tratados internacionales, el código penal y procesal penal respectivo y las demás disposiciones aplicables, así como el alcance de esos derechos, debiendo dejar constancia escrita de la lectura y explicación realizada;
 
@@ -1895,15 +2205,19 @@ III. Facilitar el acceso de la víctima a la investigación, con el objeto de re
 
 IV. Colaborar con los tribunales de justicia, el ministerio público, las procuradurías, contralorías y demás autoridades en todas las actuaciones policiales requeridas;
 
-V. Remitir los datos de prueba e informes respectivos, con debida diligencia en concordancia con el artículo 4 de la presente Ley;
+V. Remitir los datos de prueba e informes respectivos, con debida diligencia en concordancia con el artículo 5 de la presente Ley;
 
 VI. Respetar las mejores prácticas y los estándares mínimos de derecho internacional de los derechos humanos, y
 
-VII. Mantener actualizados los registros en cumplimiento de esta Ley y de las leyes conforme a su competencia.
+VII. Mantener actualizados los registros en cumplimiento de esta Ley y de las leyes conforme su competencia.
 
-### CAPÍTULO XVIII · DE LA VÍCTIMA
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 137.
+### CAPÍTULO XI · DE LA VÍCTIMA
+
+*Capítulo reubicado y recorrido (antes Capítulo XVIII) DOF 03-05-2013*
+
+#### Artículo 128.
 
 A la víctima corresponde:
 
@@ -1915,135 +2229,189 @@ III. Conservar los bienes objeto de aseguramiento cuando éstos le hayan sido de
 
 IV. Cuando tenga acceso a información reservada, respetar y guardar la confidencialidad de la misma.
 
-#### Artículo 138.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 129.
 
 Todo empleador de una víctima, sea público o privado, deberá permitir y respetar que la misma haga uso de los mecanismos, acciones y procedimientos reconocidos para hacer efectivos sus derechos y garantías, aunque esto implique ausentismo.
 
-## TÍTULO OCTAVO · FONDO DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL (FONDO)
+*Artículo reformado DOF 03-05-2013*
+
+## TÍTULO OCTAVO · FONDO DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL
+
+*Título reubicado y denominación reformada DOF 03-05-2013*
 
 ### CAPÍTULO I · OBJETO E INTEGRACIÓN
 
-#### Artículo 139.
+*Capítulo reubicado DOF 03-05-2013*
+
+#### Artículo 130.
 
 El Fondo tiene por objeto brindar los recursos necesarios para la ayuda, asistencia y reparación integral de las víctimas del delito y las víctimas de violaciones a los derechos humanos.
 
-Podrá destinarse un rubro para la investigación y diagnósticos sobre la situación de las víctimas, siempre que ello optimice el cumplimiento del objeto del Fondo.
+La víctima podrá acceder de manera subsidiaria al Fondo en los términos de esta Ley, sin perjuicio de las responsabilidades y sanciones administrativas, penales y civiles que resulten.
 
-#### Artículo 140.
+*Artículo reformado DOF 03-05-2013*
 
-El Fondo de Ayuda, Asistencia y Reparación Integral se conformará con:
+#### Artículo 131.
 
-I. Recursos previstos expresamente para dicho fin en el Presupuesto de Egresos de la Federación en el rubro correspondiente, sin que pueda disponerse de dichos recursos para un fin diverso. La Cámara de Diputados del Congreso de la Unión deberá proveer los fondos necesarios a fin de que se cuente con los recursos necesarios para las víctimas;
+Para ser beneficiarios del apoyo del Fondo, además de los requisitos que al efecto establezca esta Ley y su Reglamento, las víctimas deberán estar inscritas en el Registro a efecto de que la Comisión Ejecutiva realice una evaluación integral de su entorno familiar y social con el objeto de contar con los elementos suficientes para determinar las medidas de ayuda, asistencia, protección, reparación integral y, en su caso, la compensación.
 
-II. Recursos obtenidos por la enajenación de bienes decomisados en procesos penales;
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 132.
+
+El Fondo se conformará con:
+
+I. Recursos previstos expresamente para dicho fin en el Presupuesto de Egresos de la Federación en el rubro correspondiente, sin que pueda disponerse de dichos recursos para un fin diverso;
+
+El monto que apruebe anualmente la Cámara de Diputados será de 0.014% del Gasto Programable del Presupuesto de Egresos de la Federación.
+
+II. El producto de la enajenación de los bienes que sean decomisados en los procedimientos penales, en la proporción que corresponda, una vez que se haya cubierto la compensación, en los términos establecidos en el Código Federal de Procedimientos Penales o en la legislación respectiva;
 
 III. Recursos provenientes de las fianzas o garantías que se hagan efectivas cuando los procesados incumplan con las obligaciones impuestas por la autoridad;
 
-IV. Recursos provenientes de multas y sanciones pecuniarias impuestas por la autoridad administrativa o judicial cuando se violen deberes reconocidos por esta Ley;
+IV. El monto de las reparaciones del daño no reclamadas;
 
-V. Recursos provenientes de multas y sanciones impuestas al Estado por violaciones a derechos humanos;
+V. Las aportaciones que a este fin hagan en efectivo o en especie las personas físicas o morales de carácter público, privado o social nacionales o extranjeros de manera altruista;
 
-VI. Donaciones o aportaciones hechas a su favor por terceros, sean gobiernos, organizaciones internacionales, particulares o sociedades, siempre que se hayan garantizado los mecanismos de control y transparencia exigidos por la Ley;
+VI. Los rendimientos que generen los recursos que obren en el Fondo;
 
-VII. El monto establecido en la sentencia como consecuencia al apoyo brindado por las empresas que han financiado a grupos organizados al margen de la ley;
+VII. Los montos que se recuperen en virtud del derecho de repetición en los términos de esta Ley, y
 
-VIII. El monto de la reparación integral del daño cuando el beneficiario renuncie a ella o no lo reclame dentro del plazo legal establecido;
+VIII. Los demás recursos que se determinen en las disposiciones aplicables.
 
-IX. Las subastas públicas respecto de objetos o valores que se encuentren a disposición de autoridades investigadoras o judiciales, siempre y cuando no hayan sido reclamados por quien tenga derecho a ello, en términos de ley, y
+La constitución del Fondo será con independencia de la existencia de otros ya establecidos para la atención a víctimas. La aplicación de recursos establecidos en otros mecanismos a favor de la víctima y los de esta Ley se hará de manera complementaria, a fin de evitar su duplicidad. El acceso a los recursos a favor de cada víctima no podrá ser superior a los límites establecidos en esta Ley y las disposiciones correspondientes.
 
-X. Las sumas recuperadas por el Estado en los juicios de carácter civil, repetición obligatoria, que se dirijan en contra de los servidores públicos que hayan sido encontrados como responsables de haber cometido violaciones a los derechos humanos.
+Las compensaciones subsidiarias se cubrirán con los recursos del Fondo correspondiente al ejercicio fiscal vigente al momento de la solicitud. La Comisión Ejecutiva velará por la maximización del uso de los recursos del Fondo, priorizando en todo momento aquellos casos de mayor gravedad.
 
-#### Artículo 141.
+*Artículo reformado DOF 03-05-2013*
 
-El Fondo estará exento de toda imposición de carácter fiscal y parafiscal, así como de los diversos gravámenes que pudieren estar sujetas las operaciones que se realicen con el Estado donde el Fondo tenga su sede.
+#### Artículo 133.
 
-#### Artículo 142.
+El Fondo estará exento de toda imposición de carácter fiscal y parafiscal, así como de los diversos gravámenes a que puedan estar sujetas las operaciones que se realicen por el Fondo.
 
-Deberán crearse las dependencias e instancias necesarias para el mejor funcionamiento del Fondo a nivel federal, estatal y municipal, las cuales se regirán por lo establecido en esta Ley y en el Reglamento correspondiente.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 143.
+#### Artículo 134.
 
-Cuando la situación lo amerite, y por decisión de la Comisión Ejecutiva se podrá crear un fondo de emergencia para apoyos urgentes, el cual tendrá adjudicado parte de los recursos del Fondo por un tiempo determinado.
+La Comisión Ejecutiva deberá emitir las disposiciones necesarias para el funcionamiento del Fondo, las cuales se regirán por lo establecido en esta Ley.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 135.
+
+Cuando la situación lo amerite, y por decisión de la Comisión Ejecutiva, se podrá crear un fondo de emergencia para los apoyos establecidos en el Título Tercero de esta Ley, el cual tendrá adjudicado parte de los recursos del Fondo por un tiempo determinado.
 
 La Comisión Ejecutiva, en un plazo máximo de diez días, determinará los apoyos económicos de emergencia que se requieran.
 
-#### Artículo 144.
-
-Cuando las medidas identificadas en los Títulos Tercero, Cuarto y Quinto de esta Ley no puedan ser cubiertas por los organismos públicos responsables o la institución o sus funcionarios se nieguen a otorgarlos, se destinará una partida especial del Fondo a estos efectos.
-
-La negativa injustificada de las medidas a las que se hace referencia, importará una violación a los deberes contemplados en esta Ley y las consecuentes sanciones.
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO II · DE LA ADMINISTRACIÓN
 
-#### Artículo 145.
+*Capítulo reubicado DOF 03-05-2013*
 
-El Fondo en sus dependencias federal y local será administrado por un Titular designado por el Comisionado Presidente de la Comisión Ejecutiva aprobado por la mayoría del pleno de comisionados, y deberá ser administrado siguiendo criterios de transparencia, oportunidad, eficiencia y racionalidad.
+#### Artículo 136.
 
-#### Artículo 146.
+El Fondo será administrado por la Comisión Ejecutiva siguiendo criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
 
-Los recursos del Fondo serán administrados y operados por medio de un fideicomiso público sin estructura orgánica y no será entidad paraestatal.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 147.
+#### Artículo 137.
 
-El ejercicio de los recursos del Fondo y su fiscalización se regirá por lo dispuesto en las leyes Federal de Presupuesto y Responsabilidad Hacendaria y de Fiscalización y Rendición de Cuentas de la Federación o, en su caso, por la legislación local equivalente en el caso de los fondos de las entidades federativas.
+Los recursos del Fondo serán administrados y operados por medio de un fideicomiso público.
 
-#### Artículo 148.
+*Artículo reformado DOF 03-05-2013*
 
-El Titular del Fondo tendrá las atribuciones y deberes que el Reglamento de esta Ley le confiera. En especial deberá:
+#### Artículo 138.
+
+El titular del Fondo deberá:
 
 I. Administrar cautelosamente los recursos que conforman el Fondo a fin de permitir el cumplimiento efectivo del objeto de ésta Ley;
 
 II. Gestionar lo pertinente para que los recursos asignados al Fondo ingresen oportunamente al mismo;
 
-III. Presentar periódicamente informes y rendición de cuentas ante el Pleno de la Comisión Ejecutiva;
+III. Presentar periódicamente informes y rendición de cuentas ante el Pleno de la Comisión Ejecutiva, y
 
 IV. Realizar las previsiones necesarias a fin de procurar la solvencia del Fondo.
 
-#### Artículo 149.
+*Artículo reformado DOF 03-05-2013*
 
-Los recursos del Fondo se aplicarán para otorgar apoyos de carácter económico a la víctima, las cuales podrán ser de ayuda, asistencia o reparación integral, en los términos de esta Ley y conforme al Reglamento respectivo.
+#### Artículo 139.
 
-El Titular del Fondo determinará el apoyo que corresponda otorgar a la víctima, previa opinión que al respecto emita el Comité interdisciplinario evaluador. El pago de las indemnizaciones se regirá en los términos dispuestos por el artículo 71 de la presente Ley.
+Los recursos del Fondo se aplicarán también para otorgar a la víctima los apoyos a que se refieren los Títulos Tercero y Cuarto, y, en los casos de víctimas de delitos o de violación a derechos humanos, a la medida de compensación, en los términos de esta Ley y conforme al Reglamento respectivo.
 
-#### Artículo 150.
+La Comisión Ejecutiva determinará el apoyo o asistencia que corresponda otorgar a la víctima de los recursos del Fondo incluida la compensación, previa opinión que al respecto emita el Comité interdisciplinario evaluador.
 
-El Titular del Fondo, con el apoyo del consultor financiero, deberá rendir cuentas mensualmente ante la Comisión Ejecutiva, y cuando ésta se lo requiera, la que una vez recibidos los informes y explicaciones correspondientes, deberá pronunciarse al respecto. La Comisión Ejecutiva podrá a su vez realizar las recomendaciones que estime necesarias.
+*Artículo reformado DOF 03-05-2013*
 
-El Fondo será fiscalizado anualmente por la Auditoría Superior de la Federación
+#### Artículo 140.
 
-#### Artículo 151.
+El Fondo será fiscalizado anualmente por la Auditoría Superior de la Federación.
 
-El Reglamento de la Comisión Ejecutiva precisará el funcionamiento, alcance y criterios específicos de asignación de recursos del Fondo.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 141.
+
+La Federación se subrogará en los derechos de las víctimas para cobrar el importe que por concepto de compensación haya erogado en su favor con cargo al Fondo.
+
+Para tal efecto, se aportarán a la Federación los elementos de prueba necesarios para el ejercicio de los derechos derivados de la subrogación.
+
+El Ministerio Público estará obligado a ofrecer los elementos probatorios señalados en el párrafo anterior, en los momentos procesales oportunos, a fin de garantizar que sean valorados por el juzgador al momento de dictar sentencia, misma que deberá prever de manera expresa la subrogación a favor de la Federación en el derecho de la víctima a la reparación del daño y el monto correspondiente a dicha subrogación, en los casos en que así proceda.
+
+En el caso de las compensaciones por error judicial, éstas se cubrirán con cargo al presupuesto del Poder Judicial correspondiente.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 142.
+
+La Federación ejercerá el procedimiento económico coactivo para hacer efectiva la subrogación del monto de la reparación conforme a las disposiciones aplicables, sin perjuicio de que dicho cobro pueda reclamarse por la víctima en la vía civil, para cobrar la reparación del daño del sentenciado o de quien esté obligado a cubrirla, en términos de las disposiciones que resulten aplicables.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 143.
+
+El Reglamento precisará el funcionamiento, alcance y criterios específicos de asignación de recursos del Fondo.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO III · DEL PROCEDIMIENTO
 
-#### Artículo 152.
+*Capítulo reubicado DOF 03-05-2013*
 
-Para acceder a los recursos del Fondo, la víctima deberá presentar su solicitud ante las autoridades, organismos públicos autónomos de protección de los derechos humanos o particulares facultados en esta Ley para el ingreso al Sistema, acompañada de la sentencia, resolución, recomendación, informe o dictamen, en los términos del artículo 71 de la presente Ley, que instruya tal acceso o con acuerdo de la Comisión Ejecutiva de acuerdo a los procedimientos por ella establecidos.
+#### Artículo 144.
 
-Quien reciba la solicitud deberá acercar la misma a la Comisión Ejecutiva o comisión estatal en un plazo que no podrá exceder los dos días.
+Para acceder a los recursos del Fondo, la víctima deberá presentar su solicitud ante la Comisión Ejecutiva de conformidad con lo señalado por esta Ley y su Reglamento.
 
-#### Artículo 153.
+Quien reciba la solicitud la remitirá a la Comisión Ejecutiva o comisiones de víctimas en un plazo que no podrá exceder los dos días hábiles.
 
-En cuanto reciba una solicitud, la Comisión Ejecutiva lo turnará al equipo interdisciplinario de documentación de casos, para la integración del expediente que servirá de base para la propuesta que el Titular del Fondo presente a la Comisión Ejecutiva para determinar el apoyo o ayuda que requiera la víctima.
+Las determinaciones de las comisiones respecto a cualquier tipo de pago, compensación o reparación del daño tendrán el carácter de resoluciones administrativas definitivas. Contra dichas resoluciones procederá el juicio de amparo.
 
-#### Artículo 154.
+*Artículo reformado DOF 03-05-2013*
 
-El Titular del Fondo deberá integrar dicho expediente en un plazo no mayor de cuatro días, el cual deberá contener como mínimo:
+#### Artículo 145.
 
-I. Copia de la denuncia o querella, en su caso de la queja presentada ante los Organismos Públicos de Derechos Humanos, o bien la petición o comunicación presentada a los organismos internacionales de protección de los derechos humanos a los que México reconozca competencia. Si la víctima no ha iniciado estas acciones, su solicitud presentada ante cualquier institución u organismo de los señalados en la presente Ley es suficiente;
+En cuanto reciba una solicitud, la Comisión Ejecutiva lo turnará al comité interdisciplinario evaluador, para la integración del expediente que servirá de base para la propuesta que el comisionado presidente presente al Pleno de la Comisión Ejecutiva para determinar el apoyo o ayuda que requiera la víctima.
 
-II. Especificación del daño o daños que haya sufrido la víctima;
+*Artículo reformado DOF 03-05-2013*
 
-III. Detalle de las necesidades que requiera la víctima para enfrentar las consecuencias del delito o de la violación a sus derechos humanos;
+#### Artículo 146.
 
-IV. Copia de la sentencia, resolución, recomendación, informe o dictamen, en los términos del artículo 71 de la presente Ley, que instruya tal acceso o con acuerdo de la Comisión Ejecutiva de acuerdo a los procedimientos por ella establecidos, y
+El Comité Interdisciplinario evaluador deberá integrar dicho expediente en un plazo no mayor de cuatro días, el cual deberá contener como mínimo:
 
-V. En caso de contar con ello, relación de partes médicos o psicológicos donde detallen las afectaciones que tiene la víctima con motivo de la comisión del delito o de la violación a los derechos humanos.
+I. Los documentos presentados por la víctima;
 
-#### Artículo 155.
+II. Descripción del daño o daños que haya sufrido la víctima;
 
-En el caso de la solicitud de ayuda deberá agregarse además:
+III. Detalle de las necesidades que requiera la víctima para enfrentar las consecuencias del delito o de la violación a sus derechos humanos, y
+
+IV. En caso de contar con ello, relación de partes médicos o psicológicos donde detallen las afectaciones que tiene la víctima con motivo de la comisión del delito o de la violación a los derechos humanos.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 147.
+
+En el caso de la solicitud de ayuda o apoyo deberá agregarse además:
 
 I. Estudio de trabajo social elaborado por el Comité Interdisciplinario evaluador en el que se haga una relación de las condiciones de victimización que enfrenta la víctima y las necesidades que requiere satisfacer para enfrentar las secuelas de la victimización;
 
@@ -2055,19 +2423,23 @@ IV. Propuesta de resolución que se propone adopte la Comisión Ejecutiva donde 
 
 La víctima sólo estará obligada a entregar la información, documentación y pruebas que obren en su poder. Es responsabilidad del Comité lograr la integración de la carpeta respectiva.
 
-#### Artículo 156.
+*Artículo reformado DOF 03-05-2013*
 
-Recibida la solicitud, ésta pasará a evaluación del comité interdisciplinario evaluador para que analice, valore y concrete las medidas que se otorgarán en cada caso.
+#### Artículo 148.
+
+Recibida la solicitud, ésta pasará a evaluación del comité interdisciplinario evaluador para que integre la carpeta con los documentos señalados en el artículo anterior, analice, valore y concrete las medidas que se otorgarán en cada caso.
 
 El Reglamento de esta Ley especificará el procedimiento que se seguirá para el otorgamiento de la ayuda.
 
-En el caso de solicitud de asistencia, la Comisión Ejecutiva no puede tardar más de veinte días hábiles en resolver la procedencia de la solicitud.
+La Comisión Ejecutiva deberá integrar el expediente completo en un plazo no mayor a veinte días hábiles y resolver con base a su dictamen la procedencia de la solicitud.
 
-#### Artículo 157.
+*Artículo reformado DOF 03-05-2013*
 
-Las solicitudes para acceder a los recursos del Fondo a que se refiere el artículo anterior serán procedentes siempre que la víctima:
+#### Artículo 149.
 
-I. Cuente con sentencia ejecutoria en la que se indique que sufrió el daño por dichos ilícitos, así como el monto a pagar y /o otras formas de reparación;
+Las solicitudes para acceder a los recursos del Fondo en materia de reparación serán procedentes siempre que la víctima:
+
+I. Cuente con sentencia ejecutoria en la que se indique que sufrió el daño por dichos ilícitos, así como el monto a pagar y/o otras formas de reparación;
 
 II. No haya alcanzado el pago total de los daños que se le causaron;
 
@@ -2075,131 +2447,183 @@ III. No haya recibido la reparación integral del daño por cualquier otra vía,
 
 IV. Presente solicitud de asistencia, ayuda o reparación integral, siempre y cuando dicha solicitud sea avalada por la Comisión Ejecutiva.
 
-#### Artículo 158.
+*Artículo reformado DOF 03-05-2013*
 
-Las solicitudes que se presenten en términos de este Capítulo se atenderán en el orden en que se reciban y hasta donde alcancen los recursos del Fondo.
+#### Artículo 150.
+
+Las solicitudes que se presenten en términos de este Capítulo se atenderán considerando:
+
+I. La condición socioeconómica de la víctima;
+
+II. La repercusión del daño en la vida familiar;
+
+III. La imposibilidad de trabajar como consecuencia del daño;
+
+IV. El número y la edad de los dependientes económicos, y
+
+V. Los recursos disponibles en el Fondo.
+
+*Artículo reformado DOF 03-05-2013*
 
 ### CAPÍTULO IV · DE LA REPARACIÓN
 
-#### Artículo 159.
+*Capítulo reubicado DOF 03-05-2013*
 
-Si el Estado no pudiese hacer efectiva total o parcialmente la orden de reparación integral, establecida por mandato judicial o por acuerdo de la Comisión Ejecutiva, deberá justificar la razón y tomar las medidas suficientes para cobrar su valor, o gestionar lo pertinente a fin de lograr que se concrete la reparación integral de la víctima.
+#### Artículo 151.
 
-#### Artículo 160.
+Si el Estado no pudiese hacer efectiva total o parcialmente la orden de compensación, establecida por mandato judicial o por acuerdo de la Comisión Ejecutiva, deberá justificar la razón y tomar las medidas suficientes para cobrar su valor, o gestionar lo pertinente a fin de lograr que se concrete la reparación integral de la víctima.
 
-En el caso de reparación integral del daño por delitos, actos administrativos irregulares o violaciones a los derechos humanos la sola resolución dictada por el órgano jurisdiccional competente al tratarse de delitos, o por el organismo público autónomo de protección de los derechos humanos o bien el organismo internacional de protección de derechos humanos al que México le reconozca competencia cuando se trate de violaciones de derechos humanos no tipificadas como delitos, será suficiente para que la autoridad competente, el responsable proceda al pago o reparación del daño en especie que dicho órgano determine. En caso de que sea imposible determinar la identidad del responsable y previo acuerdo de la Comisión Ejecutiva, la víctima podrá acudir a ésta para que a través del mismo se proceda de manera subsidiaria a la reparación integral en los términos de la presente Ley.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 161.
+#### Artículo 152.
 
-En el caso de reparación integral por la comisión de delitos de particulares y cuando se demuestre que la persona no cuenta con medios para reparar el daño, la víctima puede acudir ante la Comisión Ejecutiva para que, dependiendo de la gravedad del delito, se resuelva lo conducente de conformidad con los principios de esta Ley.
+Cuando la determinación y cuantificación del apoyo y reparación no haya sido dada por autoridad judicial u organismo nacional o internacional de protección de los derechos humanos, ésta deberá ser realizada por la Comisión Ejecutiva. Si la misma no fue documentada en el procedimiento penal, esta Comisión procederá a su documentación e integración del expediente conforme lo señalan los artículos 145, 146 y 169.
 
-#### Artículo 162.
+*Artículo reformado DOF 03-05-2013*
 
-Cuando la determinación y cuantificación del apoyo y reparación no haya sido dada por autoridad judicial u organismo nacional o internacional de protección de los derechos humanos, ésta deberá ser realizada por la Comisión Ejecutiva. Si la misma no fue documentada en el procedimiento penal, esta Comisión procederá a su documentación e integración del expediente conforme lo señalan los artículos 153, 154 y 179 de la presente Ley.
-
-#### Artículo 163.
+#### Artículo 153.
 
 Cuando parte del daño sufrido se explique a consecuencia del actuar u omitir de la víctima, dicha conducta podrá ser tenida en cuenta al momento de determinar la indemnización.
 
-#### Artículo 164.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 154.
 
 Cuando el daño haya sido causado por más de un agente y no sea posible identificar la exacta participación de cada uno de ellos, se establecerá una responsabilidad subsidiaria frente a la víctima, y se distribuirá el monto del pago de la indemnización en partes iguales entre todos los cocausantes previo acuerdo de la Comisión Ejecutiva.
 
-#### Artículo 165.
+*Artículo reformado DOF 03-05-2013*
 
-Las medidas de ayuda y asistencia podrán ser de diversa índole, en cumplimiento de las disposiciones de esta Ley y el Reglamento de la Comisión Ejecutiva. La reparación integral deberá cubrirse mediante moneda nacional, con la excepción de que se podrá pagar en especie de acuerdo a la resolución dictada por la Comisión Ejecutiva.
+#### Artículo 155.
 
-#### Artículo 166.
+Las medidas de ayuda y asistencia podrán ser de diversa índole, en cumplimiento de las disposiciones de esta Ley y su Reglamento. La reparación integral deberá cubrirse mediante moneda nacional, con la excepción de que se podrá pagar en especie de acuerdo a la resolución dictada por la Comisión Ejecutiva.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 156.
 
 La Comisión Ejecutiva tendrá facultades para cubrir las necesidades en términos de asistencia, ayuda y reparación integral, a través de los programas gubernamentales federales, estatales o municipales con que se cuente.
 
-#### Artículo 167.
+*Artículo reformado DOF 03-05-2013*
 
-Cuando proceda el pago de la reparación, el Fondo registrará el fallo judicial que lo motivó y el monto de la indemnización, que será de consulta pública.
+#### Artículo 157.
+
+Cuando proceda el pago de la reparación, el fondo registrará el fallo judicial que lo motivó y el monto de la indemnización, que será de consulta pública.
+
+*Artículo reformado DOF 03-05-2013*
 
 ## TÍTULO NOVENO · DE LA CAPACITACIÓN, FORMACIÓN, ACTUALIZACIÓN Y ESPECIALIZACIÓN
 
-#### Artículo 168.
+*Título reubicado DOF 03-05-2013*
 
-Los integrantes del sistema que tengan contacto con la víctima en cumplimento de medidas de atención, asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia, deberán incluir dentro de sus programas contenidos temáticos sobre los principios, derechos, mecanismos, acciones y procedimientos reconocidos por esta Ley; así como las disposiciones especificas de derechos humanos contenidos en la Constitución y Tratados Internacionales, protocolos específicos y demás instrumentos del Derecho Internacional de los Derechos Humanos.
+#### Artículo 158.
+
+Los integrantes del Sistema que tengan contacto con la víctima en cumplimento de medidas de atención, asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia, deberán incluir dentro de sus programas contenidos temáticos sobre los principios, derechos, mecanismos, acciones y procedimientos reconocidos por esta Ley; así como las disposiciones específicas de derechos humanos contenidos en la Constitución y tratados internacionales, protocolos específicos y demás instrumentos del derecho internacional de los derechos humanos.
 
 Dichas entidades deberán diseñar e implementar un sistema de seguimiento que logre medir el impacto de la capacitación en los miembros de sus respectivas dependencias. A dicho efecto deberá tenerse en cuenta, entre otros aspectos, las denuncias y quejas hechas contra dichos servidores, las sanciones impuestas, las entrevistas y sondeos directos practicados a las víctimas.
 
-#### Artículo 169.
+*Artículo reformado DOF 03-05-2013*
 
-Todo procedimiento de ingreso, selección, permanencia, estímulo, promoción y reconocimiento de servidores públicos que, por su competencia, tengan trato directo o brinden su servicio a víctimas en cumplimento de medidas de asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia, deberá incluir dentro de los criterios de valoración, un rubro relativo a Derechos Humanos.
+#### Artículo 159.
 
-#### Artículo 170.
+Todo procedimiento de ingreso, selección, permanencia, estímulo, promoción y reconocimiento de servidores públicos que, por su competencia, tengan trato directo o brinden su servicio a víctimas en cumplimento de medidas de asistencia, ayuda, apoyo, reparación integral o cualquier mecanismo de acceso a la justicia, deberá incluir dentro de los criterios de valoración, un rubro relativo a derechos humanos.
 
-La Conferencia Nacional de Procuración de Justicia y la Conferencia Nacional de Secretarios de Seguridad Pública en cumplimiento con las facultades atribuidas en la Ley General del Sistema Nacional de Seguridad Pública, en especial las determinadas por su artículo 63, deberá disponer lo pertinente para que los contenidos temáticos señalados en la presente Ley sean parte de las estrategias, políticas y modelos de profesionalización, así como los de supervisión de los programas correspondientes en los institutos de Capacitación.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 171.
+#### Artículo 160.
 
-Los Servicios periciales federales y de las entidades federativas deberán capacitar a sus funcionarios y empleados con el objeto que la víctima reciba atención especializada de acuerdo al tipo de victimización sufrido, y tenga expeditos los derechos que le otorga la Constitución Política de los Estados Unidos Mexicanos y los Tratados Internacionales de Derechos Humanos.
+La Conferencia Nacional de Procuración de Justicia y la Conferencia Nacional de Secretarios de Seguridad Pública en cumplimiento con las facultades atribuidas en la Ley General del Sistema Nacional de Seguridad Pública, deberá disponer lo pertinente para que los contenidos temáticos señalados en la presente Ley sean parte de las estrategias, políticas y modelos de profesionalización, así como los de supervisión de los programas correspondientes en los institutos de capacitación.
 
-#### Artículo 172.
+*Artículo reformado DOF 03-05-2013*
 
-Los Institutos y Academias que sean responsables de la capacitación, formación, actualización y especialización de los servidores públicos ministeriales, policiales y periciales federales, estatales y municipales, deberán coordinarse entre sí con el objeto de cumplir cabalmente los Programas Rectores de Profesionalización señalados en la Ley General del Sistema Nacional de Seguridad Pública y los lineamientos mínimos impuestos por el presente Capítulo de esta Ley.
+#### Artículo 161.
 
-Así mismo deberán proponer convenios de colaboración con universidades y otras instituciones educativas, públicas o privadas, nacionales o extranjeras, con el objeto de brindar formación académica integral y de excelencia a los servidores públicos de sus respectivas dependencias.
+Los servicios periciales federales y de las entidades federativas deberán capacitar a sus funcionarios y empleados con el objeto de que la víctima reciba atención especializada de acuerdo al tipo de victimización sufrido, y tenga expeditos los derechos que le otorga la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales de derechos humanos.
 
-Las obligaciones enumeradas en el presente artículo rigen también para las entidades homólogas de capacitación, formación, actualización y especialización de los miembros del Poder Judicial y Secretaría de la Defensa Nacional, en los tres órdenes de gobierno.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 173.
+#### Artículo 162.
 
-La Comisión Nacional de los Derechos Humanos y las instituciones públicas de protección de los derechos humanos en las entidades federativas deberán coordinarse con el objeto de cumplir cabalmente las atribuciones a ellas referidas.
+Los institutos y academias que sean responsables de la capacitación, formación, actualización y especialización de los servidores públicos ministeriales, policiales y periciales, federales, estatales y municipales, deberán coordinarse entre sí con el objeto de cumplir cabalmente los Programas Rectores de Profesionalización señalados en la Ley General del Sistema Nacional de Seguridad Pública y los lineamientos mínimos impuestos por el presente capítulo de esta Ley.
+
+Asimismo, deberán proponer convenios de colaboración con universidades y otras instituciones educativas, públicas o privadas, nacionales o extranjeras, con el objeto de brindar formación académica integral y de excelencia a los servidores públicos de sus respectivas dependencias.
+
+Las obligaciones enunciadas en el presente artículo rigen también para las entidades homólogas de capacitación, formación, actualización y especialización de los miembros del Poder Judicial y la Secretaría de Defensa Nacional, en los distintos órdenes de gobierno.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 163.
+
+La Comisión Nacional de Derechos Humanos y las instituciones públicas de protección de los derechos humanos en las entidades federativas deberán coordinarse con el objeto de cumplir cabalmente las atribuciones a ellas referidas.
 
 Dichas instituciones deberán realizar sus labores prioritariamente enfocadas a que la asistencia, apoyo, asesoramiento y seguimiento sea eficaz y permita un ejercicio real de los derechos de las víctimas.
 
-#### Artículo 174.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 164.
 
 Como parte de la asistencia, atención y reparación integral, se brindará a las víctimas formación, capacitación y orientación ocupacional.
 
 La formación y capacitación se realizará con enfoque diferencial y transformador. Se ofrecerá a la víctima programas en virtud de su interés, condición y contexto, atendiendo a la utilidad de dicha capacitación o formación. El objeto es brindar a la víctima herramientas idóneas que ayuden a hacer efectiva la atención y la reparación integral, así como favorecer el fortalecimiento y resiliencia de la víctima.
 
-Asimismo deberá brindarse a la víctima orientación ocupacional específica que le permita optar sobre los programas, planes y rutas de capacitación y formación más idóneos conforme su interés, condición y contexto.
+Asimismo, deberá brindarse a la víctima orientación ocupacional específica que le permita optar sobre los programas, planes y rutas de capacitación y formación más idóneos conforme su interés, condición y contexto.
 
-Para el cumplimiento de lo descrito se aplicarán lo programas existentes en los tres órdenes de gobierno al momento de la expedición de la presente Ley, garantizando su coherencia con los principios rectores, derechos y garantías detallados en la misma. Cuando en el gobierno federal, entidades federativas y el Distrito Federal no cuenten con el soporte necesario para el cumplimiento de las obligaciones aquí referidas, deberán crear los programas y planes específicos.
+Para el cumplimiento de lo descrito se aplicarán los programas existentes en los distintos órdenes de gobierno al momento de la expedición de la presente Ley, garantizando su coherencia con los principios rectores, derechos y garantías detallados en la misma. Cuando en el Gobierno Federal, entidades federativas o el Gobierno del Distrito Federal no cuenten con el soporte necesario para el cumplimiento de las obligaciones aquí referidas, deberán crear los programas y planes específicos.
 
-## TÍTULO DÉCIMO · DE LA ASESORÍA JURÍDICA FEDERAL DE ATENCIÓN A VÍCTIMAS
+*Artículo reformado DOF 03-05-2013*
+
+## TÍTULO DÉCIMO · DE LA ASESORÍA JURÍDICA FEDERAL Y DE LAS ENTIDADES FEDERATIVAS DE ATENCIÓN A VÍCTIMAS
+
+*Título reubicado y denominación reformada DOF 03-05-2013*
 
 ### CAPÍTULO ÚNICO
 
-#### Artículo 175.
+*Capítulo reubicado DOF 03-05-2013*
+
+#### Artículo 165.
 
 Se crea en la Comisión Ejecutiva, la Asesoría Jurídica Federal de Atención a Víctimas, área especializada en asesoría jurídica para víctimas.
 
-#### Artículo 176.
+Las entidades federativas deberán crear en el ámbito de sus respectivas competencias su propia Asesoría Jurídica de Atención a Víctimas o, en su caso, adaptar las estructuras previamente existentes en los términos de esta Ley.
 
-La Asesoría Jurídica Federal estará integrada por Asesores Jurídicos Federales de Atención a Víctimas, peritos y profesionistas técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
+Las Asesorías Jurídicas de Atención a Víctimas de las entidades federativas serán, del mismo modo, órganos dependientes de la unidad análoga a la Comisión Ejecutiva que exista en la entidad, gozarán de independencia técnica y operativa y tendrán las mismas funciones, en el ámbito de sus competencias.
 
-Contará con una Junta Directiva, un Director General y las unidades administrativas que se requieran para el desempeño de sus funciones, en los términos que señala el Reglamento.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 177.
+#### Artículo 166.
+
+La Asesoría Jurídica estará integrada por asesores jurídicos de atención a víctimas, peritos y profesionistas técnicos de diversas disciplinas que se requieran para la defensa de los derechos de las víctimas.
+
+Contará con una Junta Directiva, un Director General y las unidades administrativas que se requieran para el desempeño de sus funciones, en los términos que señalen las normas reglamentarias aplicables.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 167.
 
 La Asesoría Jurídica Federal tiene a su cargo las siguientes funciones:
 
 I. Coordinar el servicio de Asesoría Jurídica para Víctimas en asuntos del fuero federal, a fin de garantizar los derechos de las víctimas contenidos en esta Ley, en tratados internacionales y demás disposiciones aplicables;
 
-II. Coordinar el servicio de representación y asesoría jurídica de las víctimas en materia penal, civil y de derechos humanos del fuero federal, a fin de garantizar el acceso a la justicia, a la verdad y la reparación integral;
+II. Coordinar el servicio de representación y asesoría jurídica de las víctimas en materia penal, civil, laboral, familiar, administrativa y de derechos humanos del fuero federal, a fin de garantizar el acceso a la justicia, a la verdad y la reparación integral;
 
 III. Seleccionar y capacitar a los servidores públicos adscritos a la Asesoría Jurídica Federal;
 
-IV. Designar por cada Unidad Investigadora del Ministerio Público de la Federación, Tribunal de Circuito y por cada Juzgado Federal que conozca de materia penal, cuando menos a un Asesor Jurídico de las Víctimas y al personal de auxilio necesario;
+IV. Designar por cada Unidad Investigadora del Ministerio Público de la Federación, Tribunal de Circuito, por cada Juzgado Federal que conozca de materia penal y Visitaduría de la Comisión Nacional de los Derechos Humanos, cuando menos a un Asesor Jurídico de las Víctimas y al personal de auxilio necesario;
 
 V. Celebrar convenios de coordinación con todos aquellos que pueden coadyuvar en la defensa de los derechos de las víctimas, y
 
 VI. Las demás que se requiera para la defensa de los derechos de las víctimas.
 
-#### Artículo 178.
+La Asesoría Jurídica de las entidades federativas tendrán las mismas funciones en el ámbito de su competencia.
 
-Prestación del servicio de Asesoría Jurídica de las Víctimas.
+*Artículo reformado DOF 03-05-2013*
 
-La víctima tendrá derecho a nombrar un Asesor jurídico el cual elegirá libremente desde el momento de su ingreso al Sistema. En caso de no contar con abogado particular, la Comisión Ejecutiva del Sistema Nacional de Víctimas deberá nombrarle uno a través de la Asesoría Jurídica Federal.
+#### Artículo 168.
+
+La víctima tendrá derecho a nombrar un Asesor Jurídico el cual elegirá libremente desde el momento de su ingreso al Registro. En caso de no contar con abogado particular, la Comisión Ejecutiva del Sistema Nacional de Víctimas deberá nombrarle uno a través de la Asesoría Jurídica Federal.
 
 La víctima tendrá el derecho de que su abogado comparezca a todos los actos en los que ésta sea requerida.
 
-El servicio de la Asesoría Jurídica Federal será gratuito y se prestará a todas las víctimas que quieran o pueden contratar a un abogado particular y en especial a:
+El servicio de la Asesoría Jurídica será gratuito y se prestará a todas las víctimas que quieran o pueden contratar a un abogado particular y en especial a:
 
 I. Las personas que estén desempleadas y no perciban ingresos;
 
@@ -2211,7 +2635,9 @@ IV. Los indígenas, y
 
 V. Las personas que por cualquier razón social o económica tengan la necesidad de estos servicios.
 
-#### Artículo 179.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 169.
 
 Se crea la figura del Asesor Jurídico Federal de Atención a Víctimas el cual tendrá las funciones siguientes:
 
@@ -2225,17 +2651,25 @@ IV. Informar a la víctima, respecto al sentido y alcance de las medidas de prot
 
 V. Dar el seguimiento a todos los trámites de medidas de protección, ayuda, asistencia y atención, que sean necesarias para garantizar la integridad física y psíquica de las víctimas, así como su plena recuperación;
 
-VI. Informar y asesorar a los familiares de la víctima o a las personas que ésta decida, sobre los servicios con que cuenta el Estado para brindarle ayuda, asistencia, asesoría, representación legal y demás derechos establecidos en esta Ley, en los tratados internacionales y demás leyes aplicables;
+VI. Informar y asesorar a los familiares de la víctima o a las personas que ésta decida, sobre los servicios con que cuenta el Estado para brindarle ayuda, asistencia, asesoría, representación legal y demás derechos establecidos en esta Ley, en los Tratados Internacionales y demás leyes aplicables;
 
-VII. Llevar un registro puntual de las acciones realizadas y formar un expediente del caso;
+VII.-Llevar un registro puntual de las acciones realizadas y formar un expediente del caso;
 
 VIII. Tramitar y entregar copias de su expediente a la víctima, en caso de que ésta las requiera;
 
-IX. Vigilar la efectiva protección y goce de los derechos de las víctimas en las actuaciones del Ministerio Público en todas y cada una de las etapas del procedimiento penal y, cuando lo amerite, suplir las deficiencias de éste ante la autoridad jurisdiccional correspondiente cuando el asesor jurídico federal de las víctimas considere que no se vela efectivamente por la tutela de los derechos de las víctimas por parte del Ministerio Público, y
+IX.- Vigilar la efectiva protección y goce de los derechos de las víctimas en las actuaciones del Ministerio Público en todas y cada una de las etapas del procedimiento penal y, cuando lo amerite, suplir las deficiencias de éste ante la autoridad jurisdiccional correspondiente cuando el Asesor Jurídico Federal de las Víctimas considere que no se vela efectivamente por la tutela de los derechos de las víctimas por parte del Ministerio Público, y
 
 X. Las demás que se requieran para la defensa integral de los derechos de las víctimas.
 
-#### Artículo 180.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 170.
+
+Las entidades federativas contarán con Asesores Jurídicos de Atención a Víctimas adscritos a su respectiva unidad de Asesoría Jurídica de Atención a Víctimas, los cuales tendrán las funciones enunciadas en el artículo anterior, en su ámbito de competencia.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 171.
 
 Para ingresar y permanecer como Asesor Jurídico se requiere:
 
@@ -2247,35 +2681,47 @@ III. Aprobar los exámenes de ingreso y oposición correspondientes, y
 
 IV. No haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año.
 
-#### Artículo 181.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 172.
 
 El Asesor Jurídico será asignado inmediatamente por la Comisión Ejecutiva, sin más requisitos que la solicitud formulada por la víctima o a petición de alguna institución, organismo de derechos humanos u organización de la sociedad civil.
 
-#### Artículo 182.
+*Artículo reformado DOF 03-05-2013*
 
-El servicio civil de carrera para los Asesores Jurídicos, comprende la selección, ingreso, adscripción, permanencia, promoción, capacitación, prestaciones, estímulos y sanciones. Este servicio civil de carrera se regirá por las disposiciones establecidas en el Reglamento de esta Ley.
+#### Artículo 173.
 
-#### Artículo 183.
+El servicio civil de carrera para los Asesores Jurídicos, comprende la selección, ingreso, adscripción, permanencia, promoción, capacitación, prestaciones, estímulos y sanciones. Este servicio civil de carrera se regirá por las disposiciones establecidas en las disposiciones reglamentarias aplicables.
 
-El Director General, los asesores jurídicos y el personal técnico de la Asesoría Jurídica Federal serán considerados servidores públicos de confianza.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 184.
+#### Artículo 174.
+
+El Director General, los Asesores Jurídicos y el personal técnico de la Asesoría Jurídica Federal serán considerados servidores públicos de confianza.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 175.
 
 La Junta Directiva estará integrada por el Director General de la Asesoría Jurídica Federal, quien la presidirá, así como por seis profesionales del Derecho de reconocido prestigio, nombrados por la Comisión Ejecutiva, a propuesta del Director General.
 
 Los miembros de la Junta Directiva realizarán sus funciones de manera personal e indelegable y durarán en su cargo tres años y podrán ser reelectos por otros tres.
 
-#### Artículo 185.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 176.
 
 La Junta Directiva podrá sesionar con un mínimo de cuatro miembros y tomará sus decisiones por mayoría de votos de los miembros presentes. En caso de empate el Director General tendrá voto de calidad.
 
 Las sesiones ordinarias se verificarán cuando menos cada dos meses, sin perjuicio de que puedan convocarse por el Director General o mediante solicitud que a éste formulen por lo menos tres miembros de la Junta Directiva, cuando se estime que hay razones de importancia para ello.
 
-#### Artículo 186.
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 177.
 
 Son las facultades de la Junta Directiva:
 
-I. Fijar la política y las acciones relacionadas con la asesoría jurídica de las víctimas;
+I. Fijar la política y las acciones relacionadas con la Asesoría Jurídica de las Víctimas;
 
 II. Promover que las instituciones, organismos y asociaciones públicas y privadas contribuyan a la elevación del nivel profesional de los asesores jurídicos, e igualmente se proporcione a la Junta asesoramiento técnico en las áreas o asuntos específicos en que ésta lo requiera;
 
@@ -2297,47 +2743,107 @@ X. Examinar y aprobar los informes periódicos que someta a su consideración el
 
 XI. Las demás que le otorgue esta Ley y otras disposiciones jurídicas aplicables.
 
-#### Artículo 187.
+*Artículo reformado DOF 03-05-2013*
 
-El Director General de la Asesoría Jurídica Federal, será nombrado por el Consejero Presidente, con aprobación del Pleno de Comisionados y durará tres años en su cargo, pudiendo ser reelecto hasta por tres años más.
+#### Artículo 178.
 
-#### Artículo 188.
+El Director General de la Asesoría Jurídica Federal, será designado por el voto de la mayoría absoluta de la Comisión Ejecutiva y durará tres años en su cargo, pudiendo ser reelecto hasta por tres años más.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 179.
 
 El Director General de la Asesoría Jurídica Federal deberá reunir para su designación, los requisitos siguientes:
 
 I. Ser ciudadano mexicano y estar en pleno ejercicio de sus derechos;
 
-II. Tener cuando menos treinta años de edad el día de su designación;
+II. Acreditar experiencia de tres años en el ejercicio de la abogacía, relacionada especialmente, con las materias afines a sus funciones; y poseer, al día de la designación, título y cédula profesional de licenciado en derecho, expedido por la autoridad o institución legalmente facultada para ello con antigüedad mínima de cinco años computada al día de su designación, y
 
-III. Acreditar experiencia de tres años en el ejercicio de la abogacía, relacionada especialmente, con las materias afines a sus funciones; y poseer, al día de la designación, título y cédula profesional de licenciado en derecho, expedido por la autoridad o institución legalmente facultada para ello con antigüedad mínima de cinco años computada al día de su designación, y
+III. Gozar de buena reputación, prestigio profesional y no haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año. Empero, si se tratare de ilícitos como el robo, fraude, falsificación, abuso de confianza u otro que lesione seriamente la reputación de la persona en el concepto público, inhabilitará a ésta para ocupar el cargo cualquiera que haya sido la penalidad impuesta.
 
-IV. Gozar de buena reputación, prestigio profesional y no haber sido condenado por delito doloso con sanción privativa de libertad mayor de un año. Empero, si se tratare de ilícitos como el robo, fraude, falsificación, abuso de confianza u otro que lesione seriamente la reputación de la persona en el concepto público, inhabilitará a ésta para ocupar el cargo cualquiera que haya sido la penalidad impuesta.
+La Comisión Ejecutiva procurará preferir, en igualdad de circunstancias, a quien haya desempeñado el cargo de Asesor Jurídico, defensor público o similar.
 
-La Comisión Ejecutiva procurará preferir, en igualdad de circunstancias, a quien haya desempeñado el cargo de defensor público o similar.
+*Artículo reformado DOF 03-05-2013*
 
-#### Artículo 189.
+#### Artículo 180.
 
 El Director General de la Asesoría Jurídica Federal tendrá las atribuciones siguientes:
 
 I. Organizar, dirigir, evaluar y controlar los servicios de Asesoría Jurídica de las Víctimas que se presten, así como sus unidades administrativas;
 
-II. Conocer de las quejas que se presenten contra los asesores jurídicos de atención a víctimas y, en su caso, investigar la probable responsabilidad de los empleados de la Asesoría Jurídica Federal;
+II. Conocer de las quejas que se presenten contra los Asesores Jurídicos de atención a víctimas y, en su caso, investigar la probable responsabilidad de los empleados de la Asesoría Jurídica Federal;
 
-III. Vigilar que se cumplan todas y cada una de las obligaciones impuestas a los asesores jurídicos; determinando, si han incurrido en alguna causal de responsabilidad por parte de éstos o de los empleados de la Asesoría Jurídica Federal;
+III. Vigilar que se cumplan todas y cada una de las obligaciones impuestas a los Asesores Jurídicos; determinando, si han incurrido en alguna causal de responsabilidad por parte de éstos o de los empleados de la Asesoría Jurídica Federal;
 
 IV. Proponer a la Junta Directiva las políticas que estime convenientes para la mayor eficacia de la defensa de los derechos e intereses de las víctimas;
 
-V. Proponer a la Comisión Ejecutiva, las sanciones y correcciones disciplinarias que se deban imponer a los asesores jurídicos;
+V. Proponer a la Comisión Ejecutiva, las sanciones y correcciones disciplinarias que se deban imponer a los Asesores Jurídicos;
 
-VI. Promover y fortalecer las relaciones de la Asesoría Jurídica Federal con las instituciones públicas, sociales y privadas que por la naturaleza de sus funciones puedan colaborar al cumplimiento de sus atribuciones;
+VI. Promover y fortalecer las relaciones de la Asesoría Jurídica Federal con las instituciones públicas, sociales y privadas que por la naturaleza de sus funciones, puedan colaborar al cumplimiento de sus atribuciones y de manera preponderante con las Asesorías Jurídicas de Atención a Víctimas de las entidades federativas;
 
-VII. Proponer a la Junta Directiva el proyecto de Plan Anual de Capacitación y Estímulos de la Asesoría Jurídica Federal; así como un programa de difusión de sus servicios;
+VII. Proponer a la Junta Directiva el proyecto de Plan Anual de Capacitación y Estímulos de la Asesoría Jurídica Federal, así como un programa de difusión de sus servicios;
 
-VIII. Elaborar un informe anual de labores sobre las actividades integrales desarrolladas por todos y cada uno de los asesores jurídicos que pertenezcan a la Asesoría Jurídica Federal, el cual deberá ser publicado;
+VIII. Elaborar un informe anual de labores sobre las actividades integrales desarrolladas por todos y cada uno de los Asesores Jurídicos que pertenezcan a la Asesoría Jurídica Federal, el cual deberá ser publicado;
 
 IX. Elaborar la propuesta de anteproyecto de presupuesto que se someta a la consideración de la Junta Directiva, y
 
 X. Las demás que sean necesarias para cumplir con el objeto de esta Ley.
+
+*Artículo reformado DOF 03-05-2013*
+
+#### Artículo 181.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 182.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 183.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 184.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 185.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 186.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 187.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 188.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
+
+#### Artículo 189.
+
+(Se deroga)
+
+*Artículo derogado DOF 03-05-2013*
 
 ## TRANSITORIOS
 
@@ -2378,3 +2884,25 @@ México, D. F., a 30 de abril de 2012.
 SEN. JOSE GONZALEZ MORFIN, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- SEN. RENAN CLEOMINIO ZOREDA NOVELO, Secretario.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
 
 El presente decreto se publica en atención al oficio No. DGPL.-2P3A.-6469, suscrito por el Senador José González Morfin, Presidente de la Mesa Directiva de la Cámara de Senadores, con el fin de dar cumplimiento a lo dispuesto por el artículo 72, apartado B de la Constitución Política de los Estados Unidos Mexicanos, y para su debida observancia.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman, derogan y adicionan diversas disposiciones de la Ley General de Víctimas; y se reforma el primer párrafo del artículo 182-R del Código Federal de Procedimientos Penales.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2013*
+
+**ARTÍCULO PRIMERO.-** Se reforman los artículos del 1 al 180 y se derogan los artículos del 181 al 189 de la Ley General de Víctimas, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Para efectos de lo dispuesto en el último párrafo del artículo 21 de la Ley General de Víctimas, el Congreso de la Unión, las legislaturas locales y la Asamblea Legislativa del Distrito Federal, contarán con un plazo de un año contado a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones a la legislación que corresponda.
+
+**TERCERO.-** Todas las autoridades, de los distintos órdenes de gobierno, relacionadas con el cumplimiento de esta Ley, deberán adecuar su normatividad interna para efectos del cumplimiento del Artículo Noveno Transitorio de la ley vigente.
+
+México, D.F., a 16 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
