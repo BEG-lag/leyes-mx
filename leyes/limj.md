@@ -3,12 +3,12 @@ title: Ley del Instituto Mexicano de la Juventud
 abbreviation: LIMJ
 slug: limj
 published_dof: 1999-01-06
-last_reform_dof: 2012-04-09
+last_reform_dof: 2013-05-14
 articles: 20
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-archived: https://web.archive.org/web/20120511161954/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-source_sha256: 9952c17229684932e7f9d1d82fad68a8522e0c4c0627bdb6480aadb701005b2c
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626032844/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
+source_sha256: 44b7617a465155e49006c703cea5cf1d2cefb19e3e6fe94e6d53ab6d71254c8b
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 14-05-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -353,9 +353,21 @@ VI. Nombrar al personal del Instituto;
 
 VII. Someter a la Junta Directiva y publicar el informe anual sobre el desempeño de las funciones del Instituto;
 
-VIII. Recabar información y elementos estadísticos sobre las funciones del Instituto, para mejorar su desempeño, y
+VIII. Recabar información y elementos estadísticos sobre las funciones del Instituto, para mejorar su desempeño;
 
-IX. Las que le confieran las demás disposiciones jurídicas aplicables.
+*Fracción reformada DOF 14-05-2013*
+
+IX. Remitir a las Mesas Directivas de ambas Cámaras del H. Congreso de la Unión, al inicio de los periodos ordinarios de sesiones de cada año legislativo, los estudios e investigaciones relativos a la problemática y características juveniles previstos en la fracción VII del artículo 4;
+
+*Fracción adicionada DOF 14-05-2013*
+
+X. Difundir los proyectos de desarrollo de la juventud, el seguimiento a las acciones de los programas y sus correspondientes propuestas previstos en el artículo 15 de la presente Ley, y
+
+*Fracción adicionada DOF 14-05-2013*
+
+XI. Las que le confieran las demás disposiciones jurídicas aplicables.
+
+*Fracción recorrida DOF 14-05-2013*
 
 ### Artículo 13.
 
@@ -498,3 +510,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 12 de la Ley del Instituto Mexicano de la Juventud.
+
+*Publicado en el Diario Oficial de la Federación el 14 de mayo de 2013*
+
+**Artículo Único.-** Se adicionan las fracciones IX y X, recorriéndose la actual IX para ser XI, al artículo 12 de la Ley del Instituto Mexicano de la Juventud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 21 de marzo de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
