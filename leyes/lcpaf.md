@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2012-05-18
-articles: 84
+last_reform_dof: 2013-05-21
+articles: 86
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-archived: https://web.archive.org/web/20121115132059/http://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-source_sha256: 7b21f2c73157892b769ffce223dd71a7f03ca09d54f13dde13a1d1df994c18dd
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626014643/http://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
+source_sha256: 013d7969f8f2070c223ad97155ad0717e4b95c9cfd546bd74281ae6345b664c2
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-05-2012
+Última reforma publicada DOF 21-05-2013
 
-> Nota de vigencia: La adición de un segundo párrafo a la fracción VIII del artículo 5o., publicada en el Diario Oficial de la Federación el 18 de mayo de 2012, entrará en vigor el 14 de noviembre de 2012.
+> Nota de vigencia: La reforma al primer párrafo del artículo 74 Bis; las adiciones de la fracción XV al artículo 2o.; así como de los artículos 63 Bis y 63 Ter; y la adición de la fracción II al artículo 74 Bis, publicadas por Decreto DOF 21-05-2013, entrarán en vigor de conformidad con lo que establece el Artículo Primero Transitorio de dicho decreto.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -87,13 +87,17 @@ XIII. Tránsito: La circulación que se realice en las vías generales de comuni
 
 *Fracción adicionada DOF 25-10-2005*
 
-XIV. Transporte privado: Es el que efectúan las personas físicas o morales respecto de bienes propios o conexos de sus respectivas actividades, así como de personas vinculadas con los mismos fines, sin que por ello se genere un cobro; y
+XIV. Transporte privado: Es el que efectúan las personas físicas o morales respecto de bienes propios o conexos de sus respectivas actividades, así como de personas vinculadas con los mismos fines, sin que por ello se genere un cobro;
 
-*Fracción reformada DOF 25-10-2005 (se recorre)*
+*Fracción recorrida DOF 25-10-2005. Reformada DOF 21-05-2013*
 
-XV. Vías generales de comunicación: Los caminos y puentes tal como se definen en el presente artículo.
+XV. Vehículo: Medio de transporte motorizado, incluidos los medios o remolques que arrastren; y
 
-*Fracción reformada DOF 25-10-2005 (se recorre)*
+*Fracción adicionada DOF 21-05-2013*
+
+XVI. Vías generales de comunicación: Los caminos y puentes tal como se definen en el presente artículo.
+
+*Fracción recorrida DOF 25-10-2005, 21-05-2013*
 
 #### Artículo 3o.
 
@@ -631,6 +635,24 @@ Los concesionarios y permisionarios deberán otorgar esta garantía en los térm
 
 Las personas físicas y morales autorizadas por los gobiernos de los estados y del Distrito Federal para operar autotransporte público de pasajeros, y que utilicen tramos de las vías de jurisdicción federal, garantizarán su responsabilidad, en los términos de este capítulo, por los daños que puedan sufrir los pasajeros que transporten, sin perjuicio de que satisfagan los requisitos y condiciones para operar en carreteras de jurisdicción federal.
 
+#### Artículo 63 Bis.
+
+Todos los vehículos que transiten en vías, caminos y puentes federales deberán contar con un seguro que garantice a terceros los daños que pudieren ocasionarse en sus bienes y personas por la conducción del vehículo. La contratación del seguro será responsabilidad del propietario del vehículo.
+
+La Secretaría de Hacienda y Crédito Público, oyendo la opinión de la Comisión Nacional de Seguros y Fianzas, establecerá las reglas para la operación del seguro a que se refiere el primer párrafo, procurando la accesibilidad económica y la disponibilidad para su contratación. Para tal efecto se establecerá un monto mínimo de cobertura de la póliza de seguro.
+
+Por ningún motivo se podrá obligar a los propietarios de vehículos a que contraten el seguro con alguna institución de seguros en específico.
+
+La contratación de este seguro no exime del cumplimiento de la responsabilidad de concesionarios de caminos y puentes; y de los que cuenten con permiso o autorización para prestar servicios de autotransporte de pasajeros, turismo o de carga que se refieren en esta Ley.
+
+*Artículo adicionado DOF 21-05-2013*
+
+#### Artículo 63 Ter.
+
+Los propietarios de vehículos que cuenten con un seguro del ramo de automóviles con mayores coberturas al seguro a que se refiere el artículo anterior no podrá impedirse su circulación ni se impondrá la multa a que se refiere la fracción II del artículo 74 Bis de esta Ley.
+
+*Artículo adicionado DOF 21-05-2013*
+
 #### Artículo 64.
 
 El derecho a percibir las indemnizaciones establecidas en este capítulo y la fijación del monto se sujetará a las disposiciones del Código Civil para el Distrito Federal en materia común, y para toda la República en Materia Federal. Para la prelación en el pago de las mismas, se estará a lo dispuesto en el artículo 501 de la Ley Federal del Trabajo.
@@ -763,11 +785,21 @@ Los ingresos derivados por concepto de multas que se impongan en términos del p
 
 #### Artículo 74 Bis.
 
-La Secretaría de Seguridad Pública a través de la Policía Federal Preventiva, de conformidad con las disposiciones legales y reglamentarias respectivas, impondrá las siguientes sanciones:
+La Secretaría de Gobernación, a través de la Policía Federal, de conformidad con las disposiciones legales y reglamentarias respectivas, impondrá las siguientes sanciones:
+
+*Párrafo reformado DOF 21-05-2013*
 
 I. Por infracciones a la presente Ley y reglamentos que de ella se deriven en materia de tránsito, multa de hasta doscientos días de salario mínimo, y
 
-II. Cualquier otra infracción a las disposiciones de esta Ley y los ordenamientos que de ella se deriven para la operación de los servicios de autotransporte federal, sus servicios auxiliares y transporte privado cuando circulen en la zona terrestre de las vías generales de comunicación, con multa de hasta quinientos días de salario mínimo.
+II. Por conducir vehículos en caminos y puentes federales que no cuenten con un contrato de un seguro que garantice daños a terceros con multa de veinte a cuarenta días de salario mínimo vigente en el Distrito Federal.
+
+El propietario del vehículo tendrá 45 días naturales para la contratación de la póliza de seguro, misma que al presentarla ante la autoridad recaudatoria durante el término anterior, le será cancelada la infracción;
+
+*Fracción adicionada DOF 21-05-2013*
+
+III. Cualquier otra infracción a las disposiciones de esta Ley y los ordenamientos que de ella se deriven para la operación de los servicios de autotransporte federal, sus servicios auxiliares y transporte privado cuando circulen en la zona terrestre de las vías generales de comunicación, con multa de hasta quinientos días de salario mínimo.
+
+*Fracción recorrida DOF 21-05-2013*
 
 En caso de reincidencia, la Secretaría de Seguridad Pública podrá imponer una multa equivalente hasta el doble de las cuantías señaladas, salvo las excepciones o casos específicos previstos en esta Ley.
 
@@ -972,3 +1004,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 28 de marzo de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Gloria Romero León, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 21 de mayo de 2013*
+
+**Artículo Único.** Se reforma el artículo 74 Bis, primer párrafo; y se adiciona al artículo 2o., la fracción XV, pasando la actual fracción XV a ser XVI; se adicionan un artículo 63 Bis y 63 Ter; se adiciona al artículo 74 Bis, una fracción II, pasando la actual fracción II a ser fracción III de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor, a los ciento ochenta días siguientes, de que la Secretaría de Hacienda y Crédito Público, con opinión de la Comisión Nacional de Seguros y Fianzas, haya publicado en el Diario Oficial de la Federación las disposiciones administrativas que fijen los términos del contrato de seguro que garantice a terceros los daños que pudieren ocasionarse en sus bienes y personas, materia de las presentes reformas.
+
+**Segundo.** El Ejecutivo Federal y la Secretaría de Comunicaciones y Transportes, en el ámbito de sus respectivas competencias, contarán con un plazo de ciento ochenta días, contados a partir de la entrada en vigor del presente Decreto, para expedir y adecuar las disposiciones reglamentarias y administrativas que resulten necesarias para el cumplimiento del mismo.
+
+**Tercero.** El Ejecutivo Federal y la Secretaría de Hacienda y Crédito Público, en el ámbito de sus respectivas competencias, contarán con un plazo de ciento ochenta días, contados a partir de la entrada en vigor del presente Decreto, para expedir y adecuar las disposiciones reglamentarias y administrativas que resulten necesarias para el cumplimiento del mismo.
+
+México, D.F., a 4 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
