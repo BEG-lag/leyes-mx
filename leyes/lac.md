@@ -3,12 +3,12 @@ title: Ley de Aviación Civil
 abbreviation: LAC
 slug: lac
 published_dof: 1995-05-12
-last_reform_dof: 2006-07-05
-articles: 94
+last_reform_dof: 2013-05-21
+articles: 95
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/25.doc
-archived: https://web.archive.org/web/20110911072010/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25.doc
-source_sha256: 0ba3b428ac4ef6b21fa4766573fda12ef125d0b13b16b97d4a1572392e1df641
-retrieved: 2011-09-11
+archived: https://web.archive.org/web/20130626042135/http://www.diputados.gob.mx/LeyesBiblio/doc/25.doc
+source_sha256: 267f62f47dd29bda1dc8d1c71454c878e6af2d8ad862df325bf0eb7100b16d88
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lac.htm
 history_since: 2006-07-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-07-2006
+Última reforma publicada DOF 21-05-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,7 +127,9 @@ III. Expedir las normas oficiales mexicanas y demás disposiciones administrativ
 
 IV. Prestar y controlar los servicios a la navegación aérea y establecer las condiciones de operación a que deben sujetarse;
 
-V. Expedir y aplicar las medidas y normas de seguridad e higiene que deben observarse en los servicios de transporte aéreo, así como verificar su cumplimiento;
+V. Expedir y aplicar, en coordinación con las Secretarías competentes, las medidas y normas de seguridad e higiene, de seguridad en la aviación civil y en materia ambiental, que deben observarse en los servicios de transporte aéreo, así como verificar su cumplimiento;
+
+*Fracción reformada DOF 21-05-2013*
 
 VI. Expedir certificados de matrícula, de aeronavegabilidad y los de explotador de servicios aéreos y, en su caso, decretar la suspensión, cancelación, revalidación o revocación de los mismos, así como llevar el Registro Aeronáutico Mexicano;
 
@@ -349,9 +351,17 @@ X. Infringir las condiciones de seguridad en materia de aeronavegabilidad;
 
 XI. Incumplir con las obligaciones de pago de las indemnizaciones por daños que se originen en la prestación de los servicios;
 
-XII. Ejecutar u omitir actos que impidan la prestación de los servicios concesionados o permisionados entre quienes tengan derecho a ello, y
+XII. Ejecutar u omitir actos que impidan la prestación de los servicios concesionados o permisionados entre quienes tengan derecho a ello;
 
-XIII. En general, incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, en sus reglamentos y en el título de concesión o permiso respectivos, siempre que por el incumplimiento se haya impuesto una sanción y ésta haya quedado firme en términos de ley.
+*Fracción reformada DOF 21-05-2013*
+
+XIII. Infringir las medidas y normas de higiene y de protección al ambiente, y
+
+*Fracción adicionada DOF 21-05-2013*
+
+XIV. En general, incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, en sus reglamentos y en el título de concesión o permiso respectivos, siempre que por el incumplimiento se haya impuesto una sanción y ésta haya quedado firme en términos de ley.
+
+*Fracción recorrida DOF 21-05-2013*
 
 La Secretaría revocará las concesiones o permisos de manera inmediata únicamente en los supuestos de las fracciones I a V y VII anteriores. De igual forma procederá en el caso de la fracción X cuando a su juicio sea grave la infracción para la seguridad de la operación.
 
@@ -893,9 +903,17 @@ Las reclamaciones por daños deberán ser hechas valer ante el concesionario o p
 
 #### Artículo 76.
 
-Las aeronaves que sobrevuelen, aterricen o despeguen en territorio nacional, deberán observar las disposiciones que correspondan en materia de protección al ambiente; particularmente, en relación a homologación de ruido y emisión de contaminantes.
+Las aeronaves que sobrevuelen, aterricen o despeguen en territorio nacional, deberán observar las disposiciones que correspondan en materia de protección al ambiente; particularmente, en relación a homologación de ruido y emisión de contaminantes. Asimismo, deberán reportar a la Secretaría en el periodo y en la forma en que la misma determine, sobre las medidas operativas, técnicas y económicas que hayan adoptado para cumplir con las disposiciones en materia de protección al ambiente.
 
-La Secretaría fijará los plazos para que se realicen adecuaciones en las aeronaves que, para los efectos de este artículo, así lo requieran y, en su caso, establecerá los lineamientos para la sustitución de la flota aérea.
+La Secretaría fijará los plazos para que se realicen adecuaciones en las aeronaves que, para los efectos de este artículo, así lo requieran y, en su caso, establecerá los lineamientos para la sustitución de la flota aérea y para impulsar mejoras tecnológicas de las aeronaves y sus combustibles.
+
+*Artículo reformado DOF 21-05-2013*
+
+#### Artículo 76 Bis.
+
+La Secretaría establecerá convenios o acuerdos de coordinación con la Secretaría de Medio Ambiente y Recursos Naturales, para promover la eficiencia en las operaciones e infraestructura aeroportuaria, con el fin de reducir el ruido y las emisiones contaminantes en los servicios de transporte aéreo.
+
+*Artículo adicionado DOF 21-05-2013*
 
 ## Capítulo XV · Del abandono de aeronaves
 
@@ -1246,3 +1264,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Micaela Aguilar González, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de junio de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 6, 15 y 76 y se adiciona un artículo 76 Bis a la Ley de Aviación Civil.
+
+*Publicado en el Diario Oficial de la Federación el 21 de mayo de 2013*
+
+**Artículo Único.** Se reforman la fracción V del artículo 6 y el primer y segundo párrafo del artículo 76; y se adicionan una nueva fracción XIII, pasando la actual fracción XIII a ser la fracción XIV del artículo 15 y un artículo 76 Bis, de la Ley de Aviación Civil, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal y la Secretaría de Comunicaciones y Transportes, contarán con un plazo de 120 días hábiles, contados a partir de la entrada en vigor del presente Decreto, para realizar en el ámbito de sus respectivas competencias, las adecuaciones y modificaciones a los reglamentos y a las demás disposiciones administrativas que posibiliten la materialización del mismo.
+
+**Tercero.-** La Secretaría de Comunicaciones y Transportes, en coordinación con las secretarías de estado y demás instituciones facultadas para tal efecto, deberán formular las Normas Oficiales Mexicanas relativas al contenido del presente Decreto.
+
+México, D. F., a 4 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
