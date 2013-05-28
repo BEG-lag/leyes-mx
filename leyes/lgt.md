@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2013-04-08
+last_reform_dof: 2013-05-28
 articles: 73
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20130514203434/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT.doc
-source_sha256: 562c2afcdbe23e3619cba99900a7bfab71b10c89157ff11d1fcb7ec9270b6c8a
-retrieved: 2013-05-14
+archived: https://web.archive.org/web/20130626031335/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
+source_sha256: 70c4dd3cf2ed5c7bd66fe34af4a78c98028deddaf9ba15fe6f86f6a9abb368f6
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -20,6 +20,10 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 TEXTO VIGENTE
 
 Última reforma publicada DOF 08-04-2013
+
+Declaratoria de Invalidez de artículos por Sentencia de la SCJN DOF 28-05-2013
+
+> Nota: Los efectos de la declaratoria de invalidez del artículo 39; del artículo 54, en la porción normativa que indica “la Secretaría mediante”; del primer párrafo del artículo cuarto transitorio de esta Ley; y del primer párrafo del artículo 48, en la porción normativa que indica “la Secretaría a través del”, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -555,9 +559,11 @@ La Secretaría en el ejercicio de sus atribuciones en materia de promoción tur�
 
 #### Artículo 39.
 
-El Consejo de Promoción se integrará por representantes de los sectores público y privado, teniendo por objeto diseñar y realizar, las estrategias de promoción turística a nivel nacional e internacional, en coordinación con la Secretaría.
+[El Consejo de Promoción se integrará por representantes de los sectores público y privado, teniendo por objeto diseñar y realizar, las estrategias de promoción turística a nivel nacional e internacional, en coordinación con la Secretaría.
 
-El Consejo de Promoción tendrá una Junta de Gobierno que se integra por veintinueve miembros; quince designados por el gobierno federal, uno de la Secretaría, uno de la Secretaría de Hacienda y Crédito Público, uno del Fondo, ocho rotatorios por cada tres años de las entidades federativas y cuatro rotatorios por tres años de los municipios turísticos. Los catorce restantes provendrán de los representantes de las organizaciones de prestadores de servicios turísticos.
+El Consejo de Promoción tendrá una Junta de Gobierno que se integra por veintinueve miembros; quince designados por el gobierno federal, uno de la Secretaría, uno de la Secretaría de Hacienda y Crédito Público, uno del Fondo, ocho rotatorios por cada tres años de las entidades federativas y cuatro rotatorios por tres años de los municipios turísticos. Los catorce restantes provendrán de los representantes de las organizaciones de prestadores de servicios turísticos.]
+
+*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
 
 #### Artículo 40.
 
@@ -671,7 +677,11 @@ Corresponde a la Secretaría regular y coordinar la operación del Registro Naci
 
 #### Artículo 48.
 
-La inscripción al Registro Nacional de Turismo será obligatoria para los prestadores de servicios turísticos, quienes deberán proveer a las autoridades competentes la información que determine la Secretaría, a través del Reglamento correspondiente.
+La inscripción al Registro Nacional de Turismo será obligatoria para los prestadores de servicios turísticos, quienes deberán proveer a las autoridades competentes la información que determine [la Secretaría, a través del] Reglamento correspondiente.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
+
+(En la porción normativa que indica “la Secretaría, a través del”)
 
 Los prestadores de servicios turísticos, a partir de que inicien operaciones, contarán con un plazo de treinta días naturales para inscribirse al Registro Nacional de Turismo.
 
@@ -699,7 +709,11 @@ Las relaciones entre los prestadores de servicios turísticos y el turista se re
 
 #### Artículo 54.
 
-Para operar, los prestadores de servicios turísticos, deberán cumplir con los elementos y requisitos que determinen la Secretaría mediante las disposiciones reglamentarias correspondientes, y las Normas Oficiales Mexicanas, sin perjuicio de las obligaciones que les sean impuestas por otras autoridades.
+Para operar, los prestadores de servicios turísticos, deberán cumplir con los elementos y requisitos que determinen [la Secretaría mediante] las disposiciones reglamentarias correspondientes, y las Normas Oficiales Mexicanas, sin perjuicio de las obligaciones que les sean impuestas por otras autoridades.
+
+*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
+
+(En la porción normativa que indica “la Secretaría mediante”)
 
 #### Artículo 55.
 
@@ -897,7 +911,9 @@ Segundo. Se abroga la Ley Federal de Turismo publicada en el Diario Oficial de l
 
 Tercero. Las disposiciones emitidas con fundamento en la Ley Federal de Turismo que no se opongan a la presente Ley, mantendrán su vigencia hasta en tanto no se publiquen nuevas disposiciones.
 
-Cuarto. La Secretaría deberá, emitir el Reglamento de la presente Ley, dentro de los ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto, el cual incluirá su reestructuración administrativa en los términos de la presente Ley.
+Cuarto. [La Secretaría deberá, emitir el Reglamento de la presente Ley, dentro de los ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto, el cual incluirá su reestructuración administrativa en los términos de la presente Ley.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
 
 Los Estados y el Distrito Federal deberán adecuar a la presente Ley, su legislación en la materia, dentro de un año contado a partir de entrado en vigor el presente Decreto.
 
@@ -966,3 +982,121 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de febrero de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno en la Controversia Constitucional 71/2009, promovida por el Jefe de Gobierno del Distrito Federal, así como el Voto Particular formulado por el Ministro Sergio A. Valls Hernández.
+
+*Publicada en el Diario Oficial de la Federación el 28 de mayo de 2013*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+CONTROVERSIA CONSTITUCIONAL 71/2009.
+
+ACTOR: JEFE DE GOBIERNO DEL DISTRITO FEDERAL.
+
+PONENTE: MINISTRO JOSÉ FERNANDO FRANCO GONZÁLEZ SALAS.
+
+SECRETARIA: MAURA ANGÉLICA SANABRIA MARTÍNEZ.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al día veinticuatro de enero de dos mil trece.
+
+VISTOS; Y RESULTANDO:
+
+PRIMERO A DÉCIMO SEGUNDO. ……..
+
+CONSIDERANDO:
+
+PRIMERO A SÉPTIMO. ………
+
+**OCTAVO.** Efectos de la declaratoria de invalidez.
+
+La controversia constitucional tiene alcances y efectos jurídicos relevantes en su función de mecanismo de control de la Constitución Mexicana. Basta con observar cuáles son las partes legitimadas que la hacen procedente para identificar su naturaleza procesal.
+
+Las normas que constituyen la esencia de este tipo de conflictos constitucionales, son generales y de interés público en razón de que derivan del ejercicio de la competencia y facultades de distintos órganos que representan y materializan el ejercicio del poder del Estado.
+
+En este medio de control constitucional la declaratoria de invalidez decretada debe tener efectos sólo entre las partes en la controversia, por virtud de lo siguiente:
+
+El artículo 105, fracción I, penúltimo y último párrafos, de la Constitución Federal, señala:
+
+"ARTÍCULO 105.- ...
+
+"Siempre que las controversias versen sobre disposiciones generales de los Estados o de los Municipios impugnadas por la Federación, de los Municipios impugnadas por los Estados, o en los casos a que se refieren los incisos c), h), y k) anteriores, y la resolución de la Suprema Corte de Justicia las declare inválidas, dicha resolución tendrá efectos generales cuando hubiera sido aprobada por una mayoría de por lo menos ocho votos.
+
+En los demás casos, las resoluciones de la Suprema Corte de Justicia tendrán efectos únicamente respecto de las partes en la "controversia.”
+
+Por otra parte, el artículo 42 de la Ley Reglamentaria de las Fracciones I y II del propio Artículo 105, en la parte que interesa, prevé:
+
+"ARTÍCULO 42.- Siempre que las controversias versen sobre disposiciones generales de los Estados o de los Municipios impugnadas por la Federación, de los Municipios impugnadas por los Estados, o en los casos a que se refieren los incisos c), h) y k) de la fracción I del artículo 105 constitucional, y la resolución de la Suprema Corte de Justicia las declare inválidas, dicha resolución tendrá efectos generales cuando hubiera sido aprobada por una mayoría de por lo "menos ocho votos.
+
+[...]
+
+En todos los demás casos las resoluciones "tendrán efectos únicamente respecto de las partes "en la controversia.”
+
+De estos numerales destaca que los efectos de las sentencias dictadas en controversia constitucional, consistirá en declarar la invalidez de la norma con efectos generales cuando se trate de disposiciones generales emitidas por los Estados o los Municipios impugnadas por la Federación, de los Municipios impugnadas por los Estados o bien, entre dos órganos de gobierno del Distrito Federal, así como que en los demás casos sólo tendrán efectos entre las partes.
+
+Sobre este aspecto, el Tribunal Pleno sustentó el criterio jurisprudencial número P./J. 9/99, visible en la página 281, del Tomo IX, Abril de 1999, del Semanario Judicial de la Federación y su Gaceta, Novena Época, que a la letra dice:
+
+"CONTROVERSIAS CONSTITUCIONALES. LOS EFECTOS GENERALES DE LA DECLARACIÓN DE INVALIDEZ DE NORMAS GENERALES, DEPENDEN DE LA CATEGORÍA DE LAS PARTES ACTORA Y DEMANDADA. De conformidad con el artículo 105, fracción I, penúltimo y último párrafos, de la Constitución Política de los Estados Unidos Mexicanos, y 42 de su Ley Reglamentaria, en la invalidez que la Suprema Corte de Justicia de la Nación llegue a declarar, al menos por mayoría de ocho votos, respecto de normas generales impugnadas en una controversia constitucional, el alcance de sus efectos variarán según la relación de categorías que haya entre el actor y el demandado, que es el creador de la norma general impugnada. Así, los efectos serán generales hasta el punto de invalidar de forma total el ordenamiento normativo o la norma correspondiente, si la Federación demanda y obtiene la declaración de "inconstitucionalidad de normas generales "expedidas por un Estado, por el Distrito Federal o por un Municipio; asimismo, si un Estado demanda y obtiene la declaración de inconstitucionalidad de normas generales expedida por un Municipio. De no darse alguno de los presupuestos antes señalados, dichos efectos, aunque generales, se limitarán a la esfera competencial de la parte actora, con obligación de la demandada de respetar esa situación, esto sucede cuando un Municipio obtiene la declaración de invalidez de disposiciones expedidas por la Federación o por un Estado; o cuando un Estado o el Distrito Federal obtienen la "invalidez de una norma federal.”
+
+De acuerdo con el criterio jurisprudencial citado, este Tribunal Pleno ha establecido que los efectos de la declaratoria de invalidez que se llegue a decretar en una controversia constitucional depende de las categorías de la parte actora y demandada.
+
+En la especie no se está en el supuesto de normas generales emitidas por las Entidades Federativas ni por el Distrito Federal, de tal manera que los efectos de la declaratoria de invalidez de los preceptos de la Ley General de Turismo se constriñen únicamente al Distrito Federal.
+
+Ahora bien, cuando se ha constatado la irregularidad constitucional de una norma de observancia general, debe buscarse la operatividad de esa declaratoria en acatamiento a lo previsto en el artículo 41 de la Ley Reglamentaria del Artículo 105 Constitucional que faculta a esta Suprema Corte de Justicia de la Nación, para fijar los alcances y los efectos de las sentencias de controversia constitucional que emita con el propósito de garantizar su eficacia.
+
+Conforme a dicho numeral existe una facultad amplia que permite que esta Suprema Corte determine los efectos en controversias constitucionales.
+
+En esta línea, procede establecer el alcance de la declaratoria de invalidez decretada respecto del artículo 39 de la Ley General de Turismo la cual deriva del hecho de que la forma en que se encuentra prevista su integración, resulta violatoria del principio de igualdad, en razón de que las Entidades Federativas no encontrarán la representación adecuada.
+
+Así, este Alto Tribunal estima que si la razón de inconstitucionalidad deriva de la incertidumbre sobre la representatividad de las Entidades Federativas y del Distrito Federal en el Consejo de Promoción Turística, entonces el efecto de la invalidez debe traducirse en garantizar únicamente para la ahora actora, una representación permanente hasta en tanto se prevea legislativamente otro sistema que respete el marco constitucional que ha sido vulnerado.
+
+Por otra parte, en relación con la invalidez del artículo 54, en la porción normativa que indica “la Secretaría mediante”, de la Ley General de Turismo, publicada el diecisiete de junio de dos mil nueve, en el Diario Oficial de la Federación, así como del primer párrafo del artículo Cuarto transitorio de la misma, el efecto consiste en su expulsión del orden jurídico respecto del propio Distrito Federal.
+
+La presente sentencia producirá sus efectos a partir de su publicación en el Diario Oficial de la Federación, de conformidad con lo dispuesto en los artículos 41 y 45 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Federal.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la presente controversia constitucional.
+
+**SEGUNDO.** Se reconoce la validez de los artículos 1o., 2o., 3o., fracciones I, X, XVIII, XX y XXI, 4o., fracciones III, VII, VIII y XII, 5o., fracción I, penúltimo y último párrafos, 9o., fracción VIII, y último párrafo, 24, primer párrafo y fracción II, 29, fracción I y último párrafo, 37, 40, 41, 47, 51, 53, 54, con la salvedad indicada en el punto resolutivo Cuarto, 56 y 66 de la Ley General de Turismo, publicada el diecisiete de junio de dos mil nueve, en el Diario Oficial de la Federación.
+
+**TERCERO.** Se declara la invalidez del artículo 39 de la Ley General de Turismo, publicada el diecisiete de junio de dos mil nueve, en el Diario Oficial de la Federación.
+
+**CUARTO.** Se declara la invalidez del artículo 54, en la porción normativa que indica “la Secretaría mediante”, de la Ley General de Turismo, publicada el diecisiete de junio de dos mil nueve, en el Diario Oficial de la Federación, así como del primer párrafo del artículo cuarto transitorio de la misma; y en vía de consecuencia la del diverso 48 de la propia ley, en la porción normativa de su párrafo primero que indica “la Secretaría a través del”, en los términos y para los efectos precisados en esta resolución.
+
+**QUINTO.** Publíquese esta sentencia en el Diario Oficial de la Federación, en la Gaceta Oficial del Distrito Federal y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el pronunciamiento de procedencia contenido en el punto resolutivo Primero:
+
+Se aprobó por unanimidad de once votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza.
+
+En relación con el punto resolutivo Segundo.
+
+Por mayoría de siete votos de los señores Ministros Gutiérrez Ortiz Mena, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Pérez Dayán y Presidente Silva Meza, se aprobaron las determinaciones consistentes en reconocer la validez de los artículos 1o., 2o., 3o., fracciones I, X, XVIII, XX y XXI, 4o., fracciones III, VIII y XII, 5o., fracción I, penúltimo y último párrafos, 9o., fracción VIII, y último párrafo, 24, primer párrafo y fracción II, 29, fracción I y último párrafo, 37, 40, 41, 47, 51, 53, 54, con la salvedad indicada en el punto resolutivo Cuarto, 56 y 66 de la Ley General de Turismo, publicada el diecisiete de junio de dos mil nueve, en el Diario Oficial de la Federación. Los señores Ministros Cossío Díaz, Zaldívar Lelo de Larrea, Valls Hernández y Sánchez Cordero de García Villegas votaron en contra.
+
+Por mayoría de seis votos de los señores Ministros Gutiérrez Ortiz Mena, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Pérez Dayán y Presidente Silva Meza, se aprobó la propuesta consistente en reconocer la validez del artículo 4o., fracción VII, de la Ley General de Turismo. Los señores Ministros Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Valls Hernández y Sánchez Cordero de García Villegas votaron en contra.
+
+En relación con el punto resolutivo Tercero:
+
+Por mayoría de ocho de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Franco González Salas, Zaldívar Lelo de Larrea, en contra de las consideraciones; Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas y Presidente Silva Meza, se aprobó la propuesta consistente en declarar la invalidez del artículo 39 de la Ley General de Turismo. Los señores Ministros Luna Ramos, Valls Hernández y Pérez Dayán votaron en contra.
+
+En relación con el punto resolutivo Cuarto:
+
+Se aprobó por mayoría de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza. El señor Ministro Valls Hernández votó en contra.
+
+En relación con el punto resolutivo Quinto:
+
+Se aprobó por mayoría de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza. El señor Ministro Valls Hernández votó en contra.
+
+El señor Ministro Presidente Juan N. Silva Meza declaró que el asunto se resolvió en los términos precisados.
+
+La señora Ministra Margarita Beatriz Luna Ramos no asistió a la sesión celebrada el veintidós de enero de dos mil trece.
+
+Firman los Ministros Presidente y Ponente con el Secretario General de Acuerdos que da fe.
+
+El Ministro Presidente: Juan N. Silva Meza.- Rúbrica.- El Ministro Ponente: José Fernando Franco González Salas.- Rúbrica.- El Secretario General de Acuerdos: Rafael Coello Cetina.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de cincuenta y ocho fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia del veinticuatro de enero de dos mil trece, dictada por el Tribunal Pleno en la controversia constitucional 71/2009, promovida por el Jefe de Gobierno del Distrito Federal. Se certifica para su publicación en el Diario Oficial de la Federación.- México, Distrito Federal, a nueve de mayo de dos mil trece.- Rúbrica.
