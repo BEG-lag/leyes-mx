@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2012-01-16
-articles: 156
+last_reform_dof: 2013-06-07
+articles: 157
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
-archived: https://web.archive.org/web/20121115135746/http://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
-source_sha256: 9fccff975bbd930e3aeed2a7f380e7265fff52c6dd5276aa48f592bd6baa32eb
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626005137/http://www.diputados.gob.mx/LeyesBiblio/doc/267.doc
+source_sha256: 16c8e822492ad44eb5bd40c35b29a247c9527b4769a7e0f06e47a84c0e1571c7
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-01-2012
+Última reforma publicada DOF 07-06-2013
+
+> Nota de vigencia: La adición del artículo 153, publicada en el DOF 07-06-2013, entrará en vigor el 7 de julio de 2013.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1897,6 +1899,12 @@ A los notarios públicos y a los Notarios del Patrimonio Inmobiliario Federal, q
 
 Respecto de los Notarios del Patrimonio Inmobiliario Federal, la Secretaría podrá además revocarles el nombramiento que les hubiere otorgado para actuar con tal carácter.
 
+##### ARTÍCULO 153.
+
+Quienes realicen el uso o aprovechamiento de la zona federal marítimo terrestre y los terrenos ganados al mar, sin contar con concesión permiso o autorización de la autoridad competente, ocasionando directa o indirectamente un daño a los ecosistemas o sus componentes, estarán obligados a la reparación de los daños al ambiente, o bien, a la compensación ambiental que proceda de conformidad con lo dispuesto en la Ley Federal de Responsabilidad Ambiental.
+
+*Artículo adicionado DOF 07-06-2013*
+
 ## TRANSITORIOS
 
 **PRIMERO.-** La presente Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
@@ -2006,3 +2014,23 @@ En caso de proyectos de asociación público-privada que se encuentren en la eta
 México, D.F., a 14 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Responsabilidad Ambiental y se reforman, adicionan y derogan diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre, de la Ley General para la Prevención y Gestión Integral de los Residuos, de la Ley General de Desarrollo Forestal Sustentable, de la Ley de Aguas Nacionales, del Código Penal Federal, de la Ley de Navegación y Comercio Marítimos y de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2013*
+
+**ARTÍCULO NOVENO.-** Se adiciona un artículo 153 a la Ley General de Bienes Nacionales, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Fondo de Responsabilidad Ambiental deberá ser constituido y sus bases y reglas de operación, elaboradas y aprobadas dentro de los ciento ochenta días posteriores a la entrada en vigor del presente Decreto.
+
+**TERCERO.-** Los Juzgados de Distrito especializados en materia ambiental deberán establecerse en un término máximo de dos años contados a partir de la entrada en vigor del presente Decreto. La Jurisdicción especializada en materia ambiental podrá otorgarse a los Juzgados de Distrito en funciones en cada circuito jurisdiccional o de acuerdo a lo que disponga el Consejo de la Judicatura Federal, sin que esto implique la creación de nuevos órganos jurisdiccionales. El personal de cada uno de dichos Juzgados de Distrito recibirá capacitación especializada en materia de normatividad ambiental.
+
+México, D.F., a 25 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
