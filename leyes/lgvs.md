@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2012-06-06
+last_reform_dof: 2013-06-07
 articles: 142
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20121115134245/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-source_sha256: 94c3f9ae5902e06ca75e1085d8c61815caafa58624da2982c99ae90c0ccc9b1d
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626051036/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
+source_sha256: 5921a06bdd5c76287cfac1d21806d7a84d07388b853f6fbc6466019753c3e788
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-06-2012
+Última reforma publicada DOF 07-06-2013
+
+> Nota de vigencia: La reforma a los artículos 106, párrafo primero; 107, párrafo primero; y la derogación del último párrafo del artículo 107, y de los artículos 108 y 109, publicados en el DOF 07-06-2013, entrarán en vigor el 7 de julio de 2013.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1297,27 +1299,37 @@ Se crearán, de conformidad con lo establecido en el reglamento, Comités Mixtos
 
 ##### Artículo 106.
 
-Sin perjuicio de las demás disposiciones aplicables, toda persona que cause daños a la vida silvestre o su hábitat, en contravención de lo establecido en la presente Ley o en la Ley General del Equilibrio Ecológico y la Protección al Ambiente, estará obligada a repararlos en los términos del Código Civil para el Distrito Federal en materia del Fuero Común y para toda la República en materia del Fuero Federal, así como en lo particularmente previsto por la presente Ley y el reglamento.
+Sin perjuicio de las demás disposiciones aplicables, toda persona física o moral que ocasione directa o indirectamente un daño a la vida silvestre o a su hábitat, está obligada a repararlo o compensarlo de conformidad a lo dispuesto por la Ley Federal de Responsabilidad Ambiental.
+
+*Párrafo reformado DOF 07-06-2013*
 
 Los propietarios y legítimos poseedores de los predios, así como los terceros que realicen el aprovechamiento, serán responsables solidarios de los efectos negativos que éste pudiera tener para la conservación de la vida silvestre y su hábitat.
 
 ##### Artículo 107.
 
-Cualquier persona física o moral podrá denunciar ante la Procuraduría Federal de Protección al Ambiente daños a la vida silvestre y su hábitat sin necesidad de demostrar que sufre una afectación personal y directa en razón de dichos daños.
+Cualquier persona podrá denunciar a la Procuraduría Federal de Protección al Ambiente los daños ocasionados a la vida silvestre o a su hábitat de los que tenga conocimiento.
+
+*Párrafo reformado DOF 07-06-2013*
 
 La Procuraduría Federal de Protección al Ambiente evaluará cuidadosamente la información presentada en la denuncia y, en caso de ser procedente, ejercerá de manera exclusiva la acción de responsabilidad por daño a la vida silvestre y su hábitat, la cual será objetiva y solidaria.
 
 En el caso de que el demandado sea algún órgano de la administración pública federal o una empresa de participación estatal mayoritaria, la acción de responsabilidad por daño a la vida silvestre y su hábitat, podrá ser ejercida por cualquier persona directamente ante el tribunal competente.
 
-Esta acción podrá ser ejercitada sin perjuicio de la acción indemnizatoria promovida por los directamente afectados y prescribirá a los cinco años contados a partir del momento en que se conozca el daño.
+(Se deroga el último párrafo)
+
+*Párrafo derogado DOF 07-06-2013*
 
 ##### Artículo 108.
 
-La reparación del daño para el caso de la acción de responsabilidad por daño a la vida silvestre y su hábitat, consistirá en el restablecimiento de las condiciones anteriores a la comisión de dicho daño y, en el caso de que el restablecimiento sea imposible, en el pago de una indemnización la cual se destinará, de conformidad con lo establecido en el reglamento, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
+(Se deroga).
+
+*Artículo derogado DOF 07-06-2013*
 
 ##### Artículo 109.
 
-Serán competentes para conocer de la acción de responsabilidad por daño a la vida silvestre y su hábitat los Juzgados de Distrito en materia civil, conforme a la competencia territorial que establezcan las disposiciones respectivas, regulándose el procedimiento conforme al Código Federal de Procedimientos Civiles.
+(Se deroga).
+
+*Artículo derogado DOF 07-06-2013*
 
 ### CAPÍTULO III · VISITAS DE INSPECCIÓN
 
@@ -1877,3 +1889,23 @@ IV. El control de movimientos de inventario de ejemplares (ingresos, liberacione
 México, D.F., a 25 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Mariano Quihuis Fragoso, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Responsabilidad Ambiental y se reforman, adicionan y derogan diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre, de la Ley General para la Prevención y Gestión Integral de los Residuos, de la Ley General de Desarrollo Forestal Sustentable, de la Ley de Aguas Nacionales, del Código Penal Federal, de la Ley de Navegación y Comercio Marítimos y de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2013*
+
+**ARTÍCULO TERCERO.-** Se reforman los artículos 106, párrafo primero; 107, párrafo primero; se deroga el último párrafo del artículo 107, y se derogan los artículos 108 y 109 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Fondo de Responsabilidad Ambiental deberá ser constituido y sus bases y reglas de operación, elaboradas y aprobadas dentro de los ciento ochenta días posteriores a la entrada en vigor del presente Decreto.
+
+**TERCERO.-** Los Juzgados de Distrito especializados en materia ambiental deberán establecerse en un término máximo de dos años contados a partir de la entrada en vigor del presente Decreto. La Jurisdicción especializada en materia ambiental podrá otorgarse a los Juzgados de Distrito en funciones en cada circuito jurisdiccional o de acuerdo a lo que disponga el Consejo de la Judicatura Federal, sin que esto implique la creación de nuevos órganos jurisdiccionales. El personal de cada uno de dichos Juzgados de Distrito recibirá capacitación especializada en materia de normatividad ambiental.
+
+México, D.F., a 25 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
