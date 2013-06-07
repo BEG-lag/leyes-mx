@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2012-05-30
+last_reform_dof: 2013-06-07
 articles: 125
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20121115131554/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-source_sha256: e49eae05ee86377fe5e94b3c387c1e1157df62ae2491c416850a0fc4050d2354
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626054421/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
+source_sha256: dcf138793194b931b4bf91f21cee74309173f4fd0d2f381ee49f86a9f303f1a8
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-05-2012
+Última reforma publicada DOF 07-06-2013
+
+> Nota de vigencia: La reforma a los artículos 17 y 77; y la adición de un párrafo segundo al artículo 68, publicadas en el DOF 07-06-2013, entrarán en vigor el 7 de julio de 2013.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -235,49 +237,101 @@ IV. Expedir las normas oficiales mexicanas relativas al desempeño ambiental que
 
 V. Expedir las normas oficiales mexicanas que establezcan los criterios para determinar qué residuos estarán sujetos a planes de manejo, que incluyan los listados de éstos, y que especifiquen los procedimientos a seguir en el establecimiento de dichos planes;
 
-VI. La regulación y control de los residuos peligrosos provenientes de pequeños generadores, grandes generadores o de microgeneradores, cuando estos últimos no sean controlados por las entidades federativas;
+VI. Expedir las normas oficiales mexicanas que establezcan, entre otros, los criterios de eficiencia ambiental y tecnológica que deben cumplir los materiales con los que se elaborarán productos, envases, empaques y embalajes de plásticos y poliestireno expandido que al desecharse se convierten en residuos. Dichas normas deberán considerar los principios de reducción, reciclaje y reutilización en el manejo de los mismos.
 
-VII. Regular los aspectos ambientales relativos al transporte de los residuos peligrosos;
+*Fracción adicionada DOF 21-05-2013*
 
-VIII. Verificar el cumplimiento de la normatividad en las materias de su competencia e imponer las medidas correctivas, de seguridad y sanciones que en su caso correspondan;
+VII. La regulación y control de los residuos peligrosos provenientes de pequeños generadores, grandes generadores o de microgeneradores, cuando estos últimos no sean controlados por las entidades federativas;
 
-*Fracción reformada DOF 22-05-2006*
+*Fracción recorrida DOF 21-05-2013*
 
-IX. Celebrar convenios con los gobiernos de las entidades federativas para participar en la autorización y el control de los residuos peligrosos generados por microgeneradores, y brindarles asistencia técnica para ello;
+VIII. Regular los aspectos ambientales relativos al transporte de los residuos peligrosos;
 
-X. Autorizar el manejo integral de residuos peligrosos, así como la prestación de los servicios correspondientes, de conformidad con lo previsto en esta Ley;
+*Fracción recorrida DOF 21-05-2013*
 
-XI. Promover, en coordinación con los gobiernos de las entidades federativas, de los municipios, de otras dependencias y entidades involucradas, la creación de infraestructura para el manejo integral de los residuos con la participación de los inversionistas y representantes de los sectores sociales interesados;
+IX. Verificar el cumplimiento de la normatividad en las materias de su competencia e imponer las medidas correctivas, de seguridad y sanciones que en su caso correspondan;
 
-XII. Autorizar la importación, exportación o tránsito de residuos peligrosos por el territorio nacional, de acuerdo con lo previsto en esta Ley;
+*Fracción reformada DOF 22-05-2006. Recorrida DOF 21-05-2013*
 
-XIII. Establecer y operar, en el marco del Sistema Nacional de Protección Civil, en coordinación con los gobiernos de las entidades federativas y de los municipios, el sistema para la prevención y control de contingencias y emergencias ambientales relacionadas con la gestión de residuos;
+X. Celebrar convenios con los gobiernos de las entidades federativas para participar en la autorización y el control de los residuos peligrosos generados por microgeneradores, y brindarles asistencia técnica para ello;
 
-XIV. Promover la investigación, desarrollo y aplicación de tecnologías, equipos, sistemas y procesos que eliminen, reduzcan o minimicen la liberación al ambiente y la transferencia, de uno a otro de sus elementos, de contaminantes provenientes de la gestión integral de los residuos;
+*Fracción recorrida DOF 21-05-2013*
 
-XV. Promover la participación de cámaras industriales, comerciales y de otras actividades productivas, grupos y organizaciones públicas, académicas, de investigación, privadas y sociales, en el diseño e instrumentación de acciones para prevenir la generación de residuos, y llevar a cabo su gestión integral adecuada, así como la prevención de la contaminación de sitios y su remediación;
+XI. Autorizar el manejo integral de residuos peligrosos, así como la prestación de los servicios correspondientes, de conformidad con lo previsto en esta Ley;
 
-XVI. Promover la educación y capacitación continua de personas, grupos u organizaciones de todos los sectores de la sociedad, con el objeto de modificar los hábitos negativos para el ambiente de la producción y consumo de bienes;
+*Fracción recorrida DOF 21-05-2013*
 
-XVII. Integrar, dentro del Sistema Nacional de Información Ambiental y de Recursos Naturales, que establece la Ley General del Equilibrio Ecológico y la Protección al Ambiente, subsistemas de información nacional sobre la gestión integral de residuos;
+XII. Promover, en coordinación con los gobiernos de las entidades federativas, de los municipios, de otras dependencias y entidades involucradas, la creación de infraestructura para el manejo integral de los residuos con la participación de los inversionistas y representantes de los sectores sociales interesados;
 
-XVIII. Formular, establecer y evaluar los sistemas de manejo ambiental del Gobierno Federal que apliquen las dependencias y entidades de la administración pública federal;
+*Fracción recorrida DOF 21-05-2013*
 
-XIX. Suscribir convenios o acuerdos con las cámaras industriales, comerciales y de otras actividades productivas, los grupos y organizaciones sociales, públicos o privados, para llevar a cabo acciones tendientes a cumplir con los objetivos de esta Ley;
+XIII. Autorizar la importación, exportación o tránsito de residuos peligrosos por el territorio nacional, de acuerdo con lo previsto en esta Ley;
 
-XX. Diseñar y promover mecanismos y acciones voluntarias tendientes a prevenir y minimizar la generación de residuos, así como la contaminación de sitios;
+*Fracción recorrida DOF 21-05-2013*
 
-XXI. Diseñar y promover ante las dependencias competentes el establecimiento y aplicación de incentivos económicos, fiscales, financieros y de mercado, que tengan por objeto prevenir o evitar la generación de residuos; su valorización; su gestión integral y sustentable, así como prevenir la contaminación de sitios por residuos y, en su caso, su remediación;
+XIV. Establecer y operar, en el marco del Sistema Nacional de Protección Civil, en coordinación con los gobiernos de las entidades federativas y de los municipios, el sistema para la prevención y control de contingencias y emergencias ambientales relacionadas con la gestión de residuos;
 
-XXII. Determinar los indicadores que permitan evaluar la aplicación del presente ordenamiento, e integrar los resultados al Sistema de Información Ambiental y de Recursos Naturales;
+*Fracción recorrida DOF 21-05-2013*
 
-XXIII. Coadyuvar con las entidades federativas para la instrumentación de los programas para la prevención y gestión integral de los residuos, otorgando asistencia técnica;
+XV. Promover la investigación, desarrollo y aplicación de tecnologías, equipos, materiales, sistemas y procesos que prevengan, reduzcan, minimicen y/o eliminen la liberación al ambiente y la transferencia, de uno a otro de sus elementos, de contaminantes provenientes de la gestión integral de los residuos;
 
-XXIV. Emitir las normas oficiales mexicanas para prevenir la contaminación por residuos cuya disposición final pueda provocar salinización e incrementos excesivos de carga orgánica en suelos y cuerpos de agua;
+*Fracción reformada y recorrida DOF 21-05-2013*
 
-XXV. Convocar a entidades federativas y municipios, según corresponda, para el desarrollo de estrategias conjuntas en materia de residuos que permitan la solución de problemas que los afecten, y
+XVI. Promover la participación de cámaras industriales, comerciales y de otras actividades productivas, grupos y organizaciones públicas, académicas, de investigación, privadas y sociales, en el diseño e instrumentación de acciones para prevenir la generación de residuos, y llevar a cabo su gestión integral adecuada, así como la prevención de la contaminación de sitios y su remediación;
 
-XXVI. Las demás que se establezcan en este y otros ordenamientos jurídicos que resulten aplicables.
+*Fracción recorrida DOF 21-05-2013*
+
+XVII. Promover la educación y capacitación continuas de personas, grupos u organizaciones de todos los sectores de la sociedad, con el objeto de modificar los hábitos negativos para el ambiente de la producción y consumo de bienes;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XVIII. Integrar, dentro del Sistema Nacional de Información Ambiental y de Recursos Naturales, que establece la Ley General del Equilibrio Ecológico y la Protección al Ambiente, subsistemas de información nacional sobre la gestión integral de residuos;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XIX. Formular, establecer y evaluar los sistemas de manejo ambiental del Gobierno Federal que apliquen las dependencias y entidades de la administración pública federal;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XX. Suscribir convenios o acuerdos con las cámaras industriales, comerciales y de otras actividades productivas, los grupos y organizaciones sociales, públicos o privados, para llevar a cabo acciones tendientes a cumplir con los objetivos de esta Ley;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXI. Diseñar y promover mecanismos y acciones voluntarias tendientes a prevenir y minimizar la generación de residuos, así como la contaminación de sitios;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXII. Diseñar y promover ante las dependencias competentes el establecimiento y aplicación de incentivos económicos, fiscales, financieros y de mercado, que tengan por objeto favorecer la valorización, la gestión integral y sustentable de los residuos, la remediación de sitios contaminados con estos; así como prevenir o evitar la generación de residuos y la contaminación de sitios por estos;
+
+*Fracción reformada y recorrida DOF 21-05-2013*
+
+XXIII. Promover y aplicar en colaboración con las entidades federativas y municipales instrumentos económicos que incentiven el desarrollo, adopción y despliegue de tecnología y materiales que favorezcan la reducción, el reúso, y reciclaje de residuos;
+
+*Fracción adicionada DOF 21-05-2013*
+
+XXIV. Promover, difundir y facilitar el acceso a la información a todos los sectores de la sociedad sobre los riesgos y efectos en el ambiente y la salud humana de los materiales, envases, empaques y embalajes que al desecharse se convierten en residuos, en colaboración y coordinación con los gobiernos de las entidades federativas, de los municipios, de otras dependencias y entidades involucradas;
+
+*Fracción adicionada DOF 21-05-2013*
+
+XXV. Determinar los indicadores que permitan evaluar la aplicación del presente ordenamiento, e integrar los resultados al Sistema de Información Ambiental y de Recursos Naturales;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXVI. Coadyuvar con las entidades federativas para la instrumentación de los programas para la prevención y gestión integral de los residuos, otorgando asistencia técnica;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXVII. Emitir las normas oficiales mexicanas para prevenir la contaminación por residuos cuya disposición final pueda provocar salinización e incrementos excesivos de carga orgánica en suelos y cuerpos de agua;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXVIII. Convocar a entidades federativas y municipios, según corresponda, para el desarrollo de estrategias conjuntas en materia de residuos que permitan la solución de problemas que los afecten, y
+
+*Fracción recorrida DOF 21-05-2013*
+
+XXIX. Las demás que se establezcan en este y otros ordenamientos jurídicos que resulten aplicables.
+
+*Fracción recorrida DOF 21-05-2013*
 
 #### Artículo 8.
 
@@ -309,7 +363,9 @@ VIII. Promover programas municipales de prevención y gestión integral de los r
 
 IX. Participar en el establecimiento y operación, en el marco del Sistema Nacional de Protección Civil y en coordinación con la Federación, de un sistema para la prevención y control de contingencias y emergencias ambientales derivadas de la gestión de residuos de su competencia;
 
-X. Promover la investigación, desarrollo y aplicación de tecnologías, equipos, sistemas y procesos que eliminen, reduzcan o minimicen la liberación al ambiente y la transferencia de uno a otro de sus elementos, de contaminantes provenientes del manejo integral de los residuos de su competencia;
+X. Promover la investigación, desarrollo y aplicación de tecnologías, equipos, materiales, sistemas y procesos que prevengan, reduzcan, minimicen y/o eliminen la liberación al ambiente y la transferencia, de uno a otro de sus elementos, de contaminantes provenientes de la gestión integral de los residuos de su competencia;
+
+*Fracción reformada DOF 21-05-2013*
 
 XI. Promover la participación de los sectores privado y social en el diseño e instrumentación de acciones para prevenir la generación de residuos de manejo especial, y llevar a cabo su gestión integral adecuada, así como para la prevención de la contaminación de sitios con estos residuos y su remediación, conforme a los lineamientos de esta Ley y las normas oficiales mexicanas correspondientes;
 
@@ -357,11 +413,21 @@ VII. Verificar el cumplimiento de las disposiciones de esta Ley, normas oficiale
 
 VIII. Participar en el control de los residuos peligrosos generados o manejados por microgeneradores, así como imponer las sanciones que procedan, de acuerdo con la normatividad aplicable y lo que establezcan los convenios que se suscriban con los gobiernos de las entidades federativas respectivas, de conformidad con lo establecido en esta Ley;
 
-IX. Coadyuvar en la prevención de la contaminación de sitios con materiales y residuos peligrosos y su remediación;
+IX. Participar y aplicar, en colaboración con la federación y el gobierno estatal, instrumentos económicos que incentiven el desarrollo, adopción y despliegue de tecnología y materiales que favorezca el manejo integral de residuos sólidos urbanos;
 
-X. Efectuar el cobro por el pago de los servicios de manejo integral de residuos sólidos urbanos y destinar los ingresos a la operación y el fortalecimiento de los mismos, y
+*Fracción adicionada DOF 21-05-2013*
 
-XI. Las demás que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
+X. Coadyuvar en la prevención de la contaminación de sitios con materiales y residuos peligrosos y su remediación;
+
+*Fracción recorrida DOF 21-05-2013*
+
+XI. Efectuar el cobro por el pago de los servicios de manejo integral de residuos sólidos urbanos y destinar los ingresos a la operación y el fortalecimiento de los mismos, y
+
+*Fracción recorrida DOF 21-05-2013*
+
+XII. Las demás que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
+
+*Fracción recorrida DOF 21-05-2013*
 
 #### Artículo 11.
 
@@ -411,9 +477,9 @@ La clasificación de un residuo como peligroso, se establecerá en las normas of
 
 #### Artículo 17.
 
-Los residuos de la industria minera-metalúrgica provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados, así como los metalúrgicos provenientes de los procesos de fundición, refinación y transformación de metales, que se definirán en forma genérica en el reglamento según lo estipulado en el artículo 7 fracción III de esta ley, son de regulación y competencia federal. Podrán disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral, se determinará conforme a las normas oficiales mexicanas aplicables, y estarán sujetos a los planes de manejo previstos en esta Ley. Se exceptúan de esta clasificación los referidos en el artículo 19 fracción I de este ordenamiento.
+Los residuos de la industria minera-metalúrgica provenientes del minado y tratamiento de minerales tales como jales, residuos de los patios de lixiviación abandonados, así como los metalúrgicos provenientes de los procesos de fundición, refinación y transformación de metales, que se definirán en forma genérica en el reglamento según lo estipulado en el artículo 7 fracción III de esta Ley, son de regulación y competencia federal. Podrán disponerse finalmente en el sitio de su generación; su peligrosidad y manejo integral, se determinará conforme a las normas oficiales mexicanas aplicables, y estarán sujetos a los planes de manejo previstos en esta Ley. Se exceptúan de esta clasificación los referidos en el artículo 19, fracción I de este ordenamiento.
 
-*Artículo reformado DOF 19-06-2007*
+*Artículo reformado DOF 19-06-2007, 07-06-2013*
 
 #### Artículo 18.
 
@@ -487,7 +553,11 @@ En el caso de la generación de residuos peligrosos considerados como infeccioso
 
 La Secretaría deberá formular e instrumentar el Programa Nacional para la Prevención y Gestión Integral de los Residuos, de conformidad con esta Ley, con el Diagnóstico Básico para la Gestión Integral de Residuos y demás disposiciones aplicables.
 
+El Programa Nacional para la Prevención y Gestión Integral de los Residuos se basará en los principios de reducción, reutilización y reciclado de los residuos, en un marco de sistemas de gestión integral, en los que aplique la responsabilidad compartida y diferenciada entre los diferentes sectores sociales y productivos, y entre los tres órdenes de gobierno.
+
 El Diagnóstico Básico para la Gestión Integral de Residuos es el estudio que considera la cantidad y composición de los residuos, así como la infraestructura para manejarlos integralmente.
+
+*Artículo reformado DOF 21-05-2013*
 
 #### Artículo 26.
 
@@ -529,7 +599,9 @@ I. Los productores, importadores, exportadores y distribuidores de los productos
 
 II. Los generadores de los residuos peligrosos a los que se refieren las fracciones XII a XV del artículo 31 y de aquellos que se incluyan en las normas oficiales mexicanas correspondientes, y
 
-III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes.
+III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes; así como los residuos de envases plásticos, incluyendo los de poliestireno expandido.
+
+*Artículo reformado DOF 21-05-2013*
 
 #### Artículo 29.
 
@@ -865,6 +937,10 @@ IX. La incineración de residuos peligrosos que sean o contengan compuestos org�
 
 Quienes resulten responsables de la contaminación de un sitio, así como de daños a la salud como consecuencia de ésta, estarán obligados a reparar el daño causado, conforme a las disposiciones legales correspondientes.
 
+Toda persona física o moral que, directa o indirectamente, contamine un sitio u ocasione un daño o afectación al ambiente como resultado de la generación, manejo o liberación, descarga, infiltración o incorporación de materiales o residuos peligrosos al ambiente, será responsable y estará obligada a su reparación y, en su caso, a la compensación correspondiente, de conformidad a lo previsto por la Ley Federal de Responsabilidad Ambiental.
+
+*Párrafo adicionado DOF 07-06-2013*
+
 #### Artículo 69.
 
 Las personas responsables de actividades relacionadas con la generación y manejo de materiales y residuos peligrosos que hayan ocasionado la contaminación de sitios con éstos, están obligadas a llevar a cabo las acciones de remediación conforme a lo dispuesto en la presente Ley y demás disposiciones aplicables.
@@ -923,7 +999,9 @@ Las autoridades locales deberán inscribir en el Registro Público de la Propied
 
 #### Artículo 77.
 
-Las acciones en materia de remediación de sitios, previstas en este capítulo, se llevarán a cabo mediante programas, de conformidad con lo que señale el Reglamento.
+Las acciones en materia de remediación de sitios, y de reparación y compensación de daños ocasionados al ambiente, previstas en este capítulo, se llevarán a cabo de conformidad con lo que señale el Reglamento, y a lo previsto por la Ley Federal de Responsabilidad Ambiental.
+
+*Artículo reformado DOF 07-06-2013*
 
 #### Artículo 78.
 
@@ -1051,7 +1129,9 @@ La regulación de la generación y manejo integral de los residuos sólidos urba
 
 Las entidades federativas y los municipios, en el ámbito de sus respectivas competencias, con el propósito de promover la reducción de la generación, valorización y gestión integral de los residuos sólidos urbanos y de manejo especial, a fin de proteger la salud y prevenir y controlar la contaminación ambiental producida por su manejo, deberán llevar a cabo las siguientes acciones:
 
-I. El control y vigilancia del manejo integral de residuos en el ámbito de su competencia;
+I. El control y vigilancia del manejo integral de residuos en el ámbito de su competencia. Cada entidad federativa podrá coordinarse con sus municipios para formular e implementar dentro de su circunscripción territorial un sistema de gestión integral de residuos que deberá asegurar el manejo, valorización y disposición final de los residuos a que se refiere este artículo. Asimismo, dichas autoridades podrán convenir entre sí el establecimiento de centros de disposición final local o regional que den servicio a dos o más entidades federativas;
+
+*Fracción reformada DOF 21-05-2013*
 
 II. Diseñar e instrumentar programas para incentivar a los grandes generadores de residuos a reducir su generación y someterlos a un manejo integral;
 
@@ -1486,3 +1566,41 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 17 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 21 de mayo de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforman el artículo 7, actuales fracciones XIV y XXI; 9 fracción X; 25; 28; 96, fracción I; y se adicionan los artículos 7, con las fracciones VI, XXIII y XXIV, recorriéndose en su orden las subsecuentes; 10 con una fracción IX de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Las entidades federativas deberán realizar las reformas a su legislación y reglamentación, en las disposiciones que resulten necesarias para el desarrollo y ejecución del presente Decreto.
+
+México, D.F., a 3 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecisiete de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Responsabilidad Ambiental y se reforman, adicionan y derogan diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente, de la Ley General de Vida Silvestre, de la Ley General para la Prevención y Gestión Integral de los Residuos, de la Ley General de Desarrollo Forestal Sustentable, de la Ley de Aguas Nacionales, del Código Penal Federal, de la Ley de Navegación y Comercio Marítimos y de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2013*
+
+**ARTÍCULO CUARTO.-** Se reforman los artículos 17 y 77, se adiciona un párrafo al artículo 68, de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor a los treinta días siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Fondo de Responsabilidad Ambiental deberá ser constituido y sus bases y reglas de operación, elaboradas y aprobadas dentro de los ciento ochenta días posteriores a la entrada en vigor del presente Decreto.
+
+**TERCERO.-** Los Juzgados de Distrito especializados en materia ambiental deberán establecerse en un término máximo de dos años contados a partir de la entrada en vigor del presente Decreto. La Jurisdicción especializada en materia ambiental podrá otorgarse a los Juzgados de Distrito en funciones en cada circuito jurisdiccional o de acuerdo a lo que disponga el Consejo de la Judicatura Federal, sin que esto implique la creación de nuevos órganos jurisdiccionales. El personal de cada uno de dichos Juzgados de Distrito recibirá capacitación especializada en materia de normatividad ambiental.
+
+México, D.F., a 25 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
