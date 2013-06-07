@@ -3,23 +3,23 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: null
+last_reform_dof: 2013-06-07
 articles: 162
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-archived: https://web.archive.org/web/20111017224709/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-source_sha256: 59966acbbf26fcbf09af4cdce1188d619bb5548974e8c792fc42d5dfa48c17c4
-retrieved: 2011-10-17
+archived: https://web.archive.org/web/20130626031946/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
+source_sha256: bc9a7655cf9d947d54dbe3d2b50f94dd3a72fa8eb14b055a3b639e1265411bb6
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
 
 # LEY DE MIGRACIÓN
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
-> Nota de vigencia: El artículo 10; las fracciones I, II, III y VI del artículo 18; el artículo 21; los Capítulos I y II del Título Cuarto; el último párrafo del artículo 74; los artículos 101 y 102; el artículo 117; el último párrafo del artículo 112; los artículos 126 y 127, y los artículos 149, 157 y 158, de esta Ley, entrarán en vigor hasta que se encuentre vigente el Reglamento de la misma.
+TEXTO VIGENTE
+
+Última reforma publicada DOF 07-06-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -133,13 +133,25 @@ XXV. Remuneración: a las percepciones que reciban las personas en el territorio
 
 XXVI. Secretaría: a la Secretaría de Gobernación;
 
-XXVII. Situación migratoria: a la hipótesis en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
+XXVII. Servicio Profesional de Carrera Migratoria: al mecanismo que garantiza la igualdad de oportunidades para el ingreso, permanencia y desarrollo de los servidores públicos con cargos de confianza del Instituto.
 
-XXVIII. Tarjeta de residencia: al documento que expide el Instituto con el que los extranjeros acreditan su situación migratoria regular de residencia temporal o permanente;
+*Fracción adicionada DOF 07-06-2013*
 
-XXIX. Trámite migratorio: Cualquier solicitud o entrega de información que formulen las personas físicas y morales ante la autoridad migratoria, para cumplir una obligación, obtener un beneficio o servicio de carácter migratorio a fin de que se emita una resolución, así como cualquier otro documento que dichas personas estén obligadas a conservar, no comprendiéndose aquélla documentación o información que solo tenga que presentarse en caso de un requerimiento del Instituto, y
+XXVIII. Situación migratoria: a la hipótesis en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
 
-XXX. Visa: a la autorización que se otorga en una oficina consular que evidencia la acreditación de los requisitos para obtener una condición de estancia en el país y que se expresa mediante un documento que se imprime, adhiere o adjunta a un pasaporte u otro documento. La visa también se puede otorgar a través de medios y registros electrónicos pudiéndose denominar visa electrónica o virtual. La visa autoriza al extranjero para presentarse a un lugar destinado al tránsito internacional de personas y solicitar, según el tipo de visado su estancia, siempre que se reúnan los demás requisitos para el ingreso.
+*Fracción recorrida DOF 07-06-2013*
+
+XXIX. Tarjeta de residencia: al documento que expide el Instituto con el que los extranjeros acreditan su situación migratoria regular de residencia temporal o permanente;
+
+*Fracción recorrida DOF 07-06-2013*
+
+XXX. Trámite migratorio: Cualquier solicitud o entrega de información que formulen las personas físicas y morales ante la autoridad migratoria, para cumplir una obligación, obtener un beneficio o servicio de carácter migratorio a fin de que se emita una resolución, así como cualquier otro documento que dichas personas estén obligadas a conservar, no comprendiéndose aquélla documentación o información que solo tenga que presentarse en caso de un requerimiento del Instituto, y
+
+*Fracción recorrida DOF 07-06-2013*
+
+XXXI. Visa: a la autorización que se otorga en una oficina consular que evidencia la acreditación de los requisitos para obtener una condición de estancia en el país y que se expresa mediante un documento que se imprime, adhiere o adjunta a un pasaporte u otro documento. La visa también se puede otorgar a través de medios y registros electrónicos pudiéndose denominar visa electrónica o virtual. La visa autoriza al extranjero para presentarse a un lugar destinado al tránsito internacional de personas y solicitar, según el tipo de visado su estancia, siempre que se reúnan los demás requisitos para el ingreso.
+
+*Fracción recorrida DOF 07-06-2013*
 
 #### Artículo 4.
 
@@ -335,9 +347,11 @@ VII. Las demás que le señale esta Ley, su Reglamento y otras disposiciones jur
 
 #### Artículo 25.
 
-Los servidores públicos del Instituto para su ingreso y permanencia deberán cursar y aprobar los programas de formación, capacitación y profesionalización, incluyendo normatividad en materia migratoria y derechos humanos, así como contar con la certificación a que hace referencia el artículo 23 de esta Ley.
+Los servidores públicos del Instituto para su ingreso, desarrollo y permanencia deberán cursar y aprobar los programas de formación, capacitación y profesionalización, incluyendo normatividad en materia migratoria y derechos humanos impartidos a través del Servicio Profesional de Carrera Migratoria, posterior a contar con la certificación a que hace referencia el artículo 23 de esta Ley.
 
-Los procedimientos para la selección, ingreso, formación, capacitación, adiestramiento, desarrollo, actualización, permanencia y promoción de los servidores públicos del Instituto serán establecidos en el Reglamento de esta Ley.
+Para la eficiencia y eficacia de la gestión migratoria, los procedimientos para la selección, ingreso, formación, capacitación, adiestramiento, desarrollo, actualización, permanencia y promoción de los servidores públicos del Instituto, así como los relativos a la organización y funcionamiento del Servicio Profesional de Carrera Migratoria, serán establecidos en el Reglamento de esta Ley.
+
+*Artículo reformado DOF 07-06-2013*
 
 ### CAPÍTULO III · DE LAS AUTORIDADES AUXILIARES EN MATERIA MIGRATORIA
 
@@ -1143,11 +1157,15 @@ Transcurrido dicho plazo, el Instituto les otorgará la condición de estancia d
 
 #### Artículo 112.
 
-Cuando alguna niña, niño o adolescente migrante no acompañado, sea puesto a disposición del Instituto quedará bajo su custodia y se deberá garantizar el respeto a sus derechos humanos, sujetándose particularmente a lo siguiente:
+Cuando alguna niña, niño o adolescente migrante no acompañado, sea puesto a disposición del Instituto quedará bajo la responsabilidad y se deberá garantizar el respeto a sus derechos humanos, sujetándose particularmente a lo siguiente:
 
-I. El Instituto procederá a canalizar de manera inmediata a la niña, niño o adolescente migrante no acompañado al Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y del Distrito Federal, con objeto de privilegiar su estancia en lugares donde se les proporcione la atención adecuada, mientras se resuelve su situación migratoria.
+*Párrafo reformado DOF 04-06-2013*
 
-Cuando por alguna circunstancia excepcional las niñas, niños y adolescentes migrantes extranjeros no acompañados lleguen a ser alojados en una estación migratoria, en tanto se les traslada a las instalaciones del Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y del Distrito Federal, deberá asignárseles en dicha estación un espacio específico para su estadía distinto al del alojamiento de los adultos. La autoridad deberá respetar en todo momento los derechos de los niños, niñas y adolescentes migrantes no acompañados previstos en el presente ordenamiento y la legislación aplicable;
+I. El Instituto procederá a canalizar de manera inmediata a la niña, niño o adolescente migrante no acompañado al Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y del Distrito Federal, con objeto de privilegiar su estancia en lugares donde se les proporcione la atención adecuada, mientras se resuelve su situación migratoria y dará aviso al consulado de su país.
+
+Cuando por alguna circunstancia excepcional las niñas, niños y adolescentes migrantes extranjeros no acompañados lleguen a ser alojados en una estación migratoria, en tanto se les traslada a las instalaciones del Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y del Distrito Federal, deberá asignárseles en dicha estación un espacio específico para su estadía distinto al del alojamiento de los adultos. La autoridad deberá respetar en todo momento los derechos de los niños, niñas y adolescentes migrantes no acompañados previstos en el presente ordenamiento y la legislación aplicables, dándose aviso inmediato a la Comisión Nacional de los Derechos Humanos y a las comisiones estatales de derechos humanos, así como al Comité Estatal del Sistema Nacional de Seguimiento y Vigilancia de la Aplicación de los Derechos del Niño en la entidad que corresponda, a efecto de que coadyuven en la garantía y protección de sus derechos.
+
+*Fracción reformada DOF 04-06-2013*
 
 II. Se le informará a la niña, niño y adolescente del motivo de su presentación, de sus derechos dentro del procedimiento migratorio, de los servicios a que tiene acceso y se le pondrá en contacto con el consulado de su país, salvo que a juicio del Instituto o a solicitud del niño, niña o adolescente pudiera acceder al asilo político o al reconocimiento de la condición de refugiado, en cuyo caso no se entablará contacto con la representación consular;
 
@@ -1164,6 +1182,10 @@ En el caso de que el niño, niña o adolescente se ubique en los supuestos estab
 VI. Una vez resuelta la situación migratoria del niño, niña o adolescente y en caso de resolverse la conveniencia de su retorno asistido se notificará de esta situación al consulado correspondiente, con tiempo suficiente para la recepción del niño, niña o adolescente en su país de nacionalidad o residencia.
 
 El retorno asistido de la niña, niño o adolescente migrante a su país de nacionalidad o residencia se realizará atendiendo al interés superior de la niña, niño y adolescente y su situación de vulnerabilidad, con pleno respeto a sus derechos humanos y con la intervención de la autoridad competente del país de nacionalidad o residencia.
+
+Tratándose de niña, niño o adolescente migrante nacional no acompañado, corresponderá al Sistema Nacional para el Desarrollo Integral de la Familia, garantizar el eficaz retorno asistido del menor con sus familiares adultos, atendiéndose en todo momento el interés superior de la niña, niño y adolescente y su situación de vulnerabilidad, en coordinación y coadyuvancia con los Sistemas Estatales DIF y del Distrito Federal que corresponda, considerando las causas de su migración: reunificación familiar, en busca de empleo, violencia intrafamiliar, violencia e inseguridad social, entre otras.
+
+*Párrafo adicionado DOF 04-06-2013*
 
 #### Artículo 113.
 
@@ -1622,3 +1644,39 @@ Las reformas a la Ley de Asociaciones Religiosas y Culto Público, a la Ley de I
 México, D. F., a 29 de abril de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de mayo de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma y adiciona el artículo 112 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforman el primer párrafo; la fracción I y se adiciona un tercer párrafo a la fracción VI del artículo 112 de la Ley de Migración, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Angel Cedillo Hernandez, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta y uno de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3 y 25 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2013*
+
+**Artículo Único.** Se adiciona una fracción XXVII, recorriéndose las subsecuentes en su orden, al artículo 3 y se reforma el artículo 25 de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro de un plazo de noventa días naturales, contados a partir de la vigencia de este Decreto, el Ejecutivo Federal publicará las modificaciones que sean necesarias.
+
+México, D.F., a 29 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Tanya Rellstab Carreto, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
