@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2012-01-17
+last_reform_dof: 2013-06-10
 articles: 62
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-archived: https://web.archive.org/web/20120511140540/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-source_sha256: bd70b4f1c367fbbdeb132876678899fadadfb8f99290a8911e758b8fe964fa04
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626015630/http://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
+source_sha256: 286a805e635582cd7172c84296023fdc2cec01847faaae99b9581c6baaeecea3
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-01-2012
+Última reforma publicada DOF 10-06-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -289,7 +289,9 @@ Fecha adicionada DOF 09-01-1991. Derogada DOF 09-05-1995
 
 6 de noviembre:
 
-Conmemoración de la promulgación del Acta de la Independencia Nacional por el Congreso de Chilpancingo, en 1813.
+Conmemoración de la promulgación del Acta Solemne de la Declaratoria de Independencia de la América Septentrional por el Primer Congreso de Anáhuac sancionada en el Palacio de Chilpancingo, en 1813.
+
+Fecha reformada DOF 10-06-2013
 
 20 de noviembre:
 
@@ -984,3 +986,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 8 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Carlos Samuel Moreno Teran, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 18, inciso a) de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 10 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fecha 6 de noviembre “Conmemoración de la promulgación del Acta de Independencia Nacional por el Congreso de Chilpancingo, en 1813” del artículo 18, inciso a) de la Ley sobre el Escudo, la Bandera y el Himno Nacionales para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
