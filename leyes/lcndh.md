@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2012-06-15
+last_reform_dof: 2013-06-10
 articles: 77
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-archived: https://web.archive.org/web/20121115142748/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-source_sha256: 7e941dcef03937d61a7288522f97c1fa114f12adcb06410f05b1911d6fd3026b
-retrieved: 2012-11-15
+archived: https://web.archive.org/web/20130626041008/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
+source_sha256: 3ae3f44a9937a209013db9608837765da30670ee50fb84a55bd23422f6745eaf
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-06-2012
+Últimas reformas publicadas DOF 10-06-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -117,7 +117,13 @@ X.- Expedir su Reglamento Interno;
 
 XI.- Elaborar y ejecutar programas preventivos en materia de derechos humanos;
 
-XII.- Supervisar el respeto a los derechos humanos en el sistema penitenciario y de readaptación social del país;
+XII. Supervisar el respeto a los derechos humanos en el sistema de reinserción social del país mediante la elaboración de un diagnóstico anual sobre la situación que éstos guarden.
+
+En dicho diagnóstico deberán incluirse, además de las evaluaciones que la Comisión pondere, datos estadísticos sobre el número, las causas y efectos de los homicidios, así como de las riñas, motines, desórdenes, abusos y quejas documentadas que sucedan en las prisiones, centros de detención y retención federales y locales.
+
+El diagnóstico se hará del conocimiento de las dependencias federales y locales competentes en la materia para que éstas elaboren, considerando las opiniones de la Comisión, las políticas públicas tendientes a garantizar el respeto de los derechos humanos de los internos;
+
+*Fracción reformada DOF 10-06-2013*
 
 XIII.- Formular programas y proponer acciones en coordinación con las dependencias competentes que impulsen el cumplimiento dentro del territorio nacional de los tratados, convenciones y acuerdos internacionales signados y ratificados por México en materia de derechos humanos;
 
@@ -291,9 +297,17 @@ IV. Opinar sobre el proyecto de informe anual que el Presidente de la Comisión 
 
 *Fracción reformada DOF 26-11-2001*
 
-V.- Solicitar al Presidente de la Comisión Nacional información adicional sobre los asuntos que se encuentren en trámite o haya resuelto la Comisión Nacional; y
+V. Solicitar al Presidente de la Comisión Nacional información adicional sobre los asuntos que se encuentren en trámite o haya resuelto la Comisión Nacional;
 
-VI.- Conocer el informe del Presidente de la Comisión Nacional respecto al ejercicio presupuestal.
+*Fracción reformada DOF 23-04-2013*
+
+VI. Opinar sobre el proyecto de presupuesto para el ejercicio del año siguiente; y
+
+*Fracción adicionada DOF 23-04-2013*
+
+VII. Conocer el informe del Presidente de la Comisión Nacional respecto al ejercicio presupuestal.
+
+*Fracción recorrida DOF 23-04-2013*
 
 #### Artículo 20.
 
@@ -383,7 +397,9 @@ La queja sólo podrá presentarse dentro del plazo de un año, a partir de que s
 
 #### Artículo 27.
 
-La instancia respectiva deberá presentarse por escrito; en casos urgentes podrá formularse por cualquier medio de comunicación electrónica. No se admitirán comunicaciones anónimas, por lo que toda queja o reclamación deberá ratificarse dentro de los tres días siguientes a su presentación, si el quejoso no se identifica y la suscribe en un primer momento.
+La instancia respectiva deberá presentarse de forma oral, por escrito o por lenguaje de señas mexicanas y podrá formularse por cualquier medio de comunicación eléctrica, electrónica o telefónica y a través de mecanismos accesibles para personas con discapacidad. No se admitirán comunicaciones anónimas, por lo que toda queja o reclamación deberá ratificarse dentro de los tres días siguientes a su presentación, si el quejoso no se identifica y la suscribe en un primer momento.
+
+*Párrafo reformado DOF 10-06-2013*
 
 Cuando los quejosos o denunciantes se encuentren recluidos en un centro de detención o reclusorio, sus escritos deberán ser trasmitidos a la Comisión Nacional sin demora alguna por los encargados de dichos centros o reclusorios o aquéllos podrán entregarse directamente a los Visitadores Generales o adjuntos.
 
@@ -393,7 +409,9 @@ La Comisión Nacional designará personal de guardia para recibir y atender las 
 
 #### Artículo 29.
 
-La Comisión Nacional deberá poner a disposición de los reclamantes formularios que faciliten el trámite, y en todo caso orientará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando los comparecientes no puedan escribir o sean menores de edad. Tratándose de personas que no hablen o entiendan correctamente el idioma español, se les proporcionará gratuitamente un traductor.
+La Comisión Nacional deberá poner a disposición de los reclamantes formularios que faciliten el trámite, y en todos los casos ejercerá la suplencia en la deficiencia de la queja, para lo cual la Comisión orientará y apoyará a los comparecientes sobre el contenido de su queja o reclamación. Las quejas también podrán presentarse oralmente, cuando los comparecientes no puedan escribir o sean menores de edad. Tratándose de personas que no hablen o entiendan correctamente el idioma español, o de aquellas pertenecientes a los pueblos o comunidades indígenas que así lo requieran o personas con discapacidad auditiva, se les proporcionará gratuitamente un traductor o intérprete que tenga conocimiento de su lengua y cultura, o en su caso intérprete de lengua de señas mexicanas.
+
+*Artículo reformado DOF 23-04-2013*
 
 #### Artículo 30.
 
@@ -858,3 +876,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 29 y adiciona una fracción VI, recorriéndose la actual en su orden, al artículo 19 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2013*
+
+**Artículo Único.-** Se reforma el artículo 29 y se adiciona una fracción VI, recorriéndose la actual en su orden, al artículo 19 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 14 de marzo de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciocho de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XII del artículo 6o. de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 10 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción XII del artículo 6o de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+.........
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 27 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 10 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma el primer párrafo del artículo 27 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
