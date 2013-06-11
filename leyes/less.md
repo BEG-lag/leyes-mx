@@ -3,12 +3,12 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2013-01-24
+last_reform_dof: 2013-06-11
 articles: 58
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-archived: https://web.archive.org/web/20130303051159/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-source_sha256: e5fcad88b9b2ef61997fbf8f5044cb2512ac2eeabe634dcc8034a7755fbfac4d
-retrieved: 2013-03-03
+archived: https://web.archive.org/web/20130626023414/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
+source_sha256: 0576127e4acbfe763323eb5c7e2b2cf4abbeac1a8ffdbabe901f736724c92ca1
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-01-2013
+Última reforma publicada DOF 11-06-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,13 +49,19 @@ La presente Ley es de orden público, interés social y de observancia general e
 
 La presente Ley tiene por objeto:
 
-I. Establecer mecanismos para facilitar la organización y la expansión de la Actividad Económica del Sector Social de la Economía y la responsabilidad del fomento e impulso por parte del Estado.
+I. Establecer mecanismos para fomentar el desarrollo, fortalecimiento y visibilidad de la Actividad Económica del Sector Social de la Economía, y
 
-II. Definir las reglas de organización, promoción, fomento y fortalecimiento del Sector Social de la Economía, como un sistema eficaz que contribuya al desarrollo social y económico del país, a la generación de fuentes de trabajo digno, al fortalecimiento de la democracia, a la equitativa distribución del ingreso y a la mayor generación de patrimonio social.
+*Fracción reformada DOF 11-06-2013*
+
+II. Definir las reglas para la promoción, fomento y fortalecimiento del Sector Social de la Economía, como un sistema eficaz que contribuya al desarrollo social y económico del país, a la generación de fuentes de trabajo digno, al fortalecimiento de la democracia, a la equitativa distribución del ingreso y a la mayor generación de patrimonio social.
+
+*Fracción reformada DOF 11-06-2013*
 
 #### Artículo 3o.
 
-El Sector Social de la Economía es el sector de la economía a que hace mención el párrafo séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, el cual se integra por el conjunto de organizaciones sociales en los términos que establece la presente Ley.
+El Sector Social de la Economía es el sector de la economía a que hace mención el párrafo séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, el cual funciona como un sistema socioeconómico creado por organismos de propiedad social, basados en relaciones de solidaridad, cooperación y reciprocidad, privilegiando al trabajo y al ser humano, conformados y administrados en forma asociativa, para satisfacer las necesidades de sus integrantes y comunidades donde se desarrollan, en concordancia con los términos que establece la presente Ley.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 4o.
 
@@ -77,7 +83,9 @@ VI. En general, de todas las formas de organización social para la producción,
 
 Para los efectos de esta Ley, se entiende por:
 
-I. Sector, al Sector Social de la Economía a que hace mención el párrafo séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos;
+I. Sector, el que se refiere en el artículo 3o. de la presente Ley;
+
+*Fracción reformada DOF 11-06-2013*
 
 II. Organismos del Sector, a las organizaciones, empresas y sociedades del Sector Social de la Economía;
 
@@ -85,25 +93,53 @@ III. Secretaría, a la Secretaría de Economía;
 
 IV. Instituto, al Instituto Nacional de la Economía Social;
 
-V. Congreso Nacional, al Congreso Nacional de los Organismos del Sector Social de la Economía;
+V. (Se deroga);
 
-VI. Consejo Nacional, al Consejo Nacional de los Organismos del Sector Social de la Economía;
+*Fracción derogada DOF 11-06-2013*
 
-VII. Asociados, en singular o plural, a las personas que participan en el capital social de los Organismos del Sector;
+VI. (Se deroga);
 
-VIII. Organismos de Integración, en singular o plural, a organismos de representación de segundo o grados superiores del Sector;
+*Fracción derogada DOF 11-06-2013*
+
+VII. Asociados, en singular o plural, a las personas que participan, en su caso, en el capital social de los Organismos del Sector;
+
+*Fracción reformada DOF 11-06-2013*
+
+VIII. (Se deroga);
+
+*Fracción derogada DOF 11-06-2013*
 
 IX. Programa, al Programa de Fomento a la Economía Social;
 
-X. Registro, al Registro Nacional de los Organismos del Sector Social de la Economía;
+X. (Se deroga);
+
+*Fracción derogada DOF 11-06-2013*
 
 XI. Actividad Económica, cualquier proceso mediante el cual se obtienen productos, bienes o servicios socialmente necesarios, en cualquiera de sus fases de producción, distribución o consumo, y en cualquier de los sectores primario, secundario o terciario;
 
-XII. Organismo de segundo grado, en singular o plural a los organismos de integración en los que se integren los organismos del sector;
+XII. (Se deroga);
 
-XIII. Organismo de tercer grado, en singular o plural a los organismos de integración en los que se integren los organismos del sector de segundo grado, y
+*Fracción derogada DOF 11-06-2013*
 
-XIV. Organismo de cuarto grado, en singular o plural a los organismos de integración en los que se integren los organismos del sector de tercer grado.
+XIII. (Se deroga);
+
+*Fracción derogada DOF 11-06-2013*
+
+XIV. (Se deroga);
+
+*Fracción derogada DOF 11-06-2013*
+
+XV. Organismos de integración y representación, en singular o plural, a organismos de representación que constituyan los Organismos del Sector;
+
+*Fracción adicionada DOF 11-06-2013*
+
+XVI. Consejo, al Consejo Consultivo de Fomento a la Economía Social, y
+
+*Fracción adicionada DOF 11-06-2013*
+
+XVII. Acuerdo, al Acuerdo de Organización y Funcionamiento del Instituto.
+
+*Fracción adicionada DOF 11-06-2013*
 
 #### Artículo 6o.
 
@@ -111,7 +147,9 @@ El Estado apoyará e impulsará a los Organismos del Sector bajo criterios de eq
 
 #### Artículo 7o.
 
-Los Organismos del Sector legalmente constituidos podrán acogerse y disfrutar de los apoyos y estímulos que establece esta Ley, en estricta observancia de los valores, principios y prácticas señalados en los artículos 9, 10 y 11 de la misma.
+Los Organismos del Sector podrán acogerse y disfrutar de los apoyos y estímulos que establece esta Ley, aceptando sus fines, valores, principios y prácticas señalados en los artículos 8, 9, 10 y 11 de la misma.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 8o.
 
@@ -127,7 +165,21 @@ IV. Contribuir al ejercicio y perfeccionamiento de la democracia participativa;
 
 V. Participar en el diseño de planes, programas y proyectos de desarrollo económico y social, en términos de la legislación aplicable;
 
-VI. Facilitar a los Asociados de los Organismos del Sector la participación y acceso a la formación, el trabajo, la propiedad, la información, la gestión y distribución equitativa de beneficios sin discriminación alguna.
+VI. Facilitar a los Asociados de los Organismos del Sector la participación y acceso a la formación, el trabajo, la propiedad, la información, la gestión y distribución equitativa de beneficios sin discriminación alguna;
+
+*Fracción reformada DOF 11-06-2013*
+
+VII. Participar en la generación de fuentes de trabajo y de mejores formas de vida para todas las personas;
+
+*Fracción adicionada DOF 11-06-2013*
+
+VIII. Impulsar el pleno potencial creativo e innovador de los trabajadores, ciudadanos y la sociedad, y
+
+*Fracción adicionada DOF 11-06-2013*
+
+IX. Promover la productividad como mecanismo de equidad social.
+
+*Fracción adicionada DOF 11-06-2013*
 
 #### Artículo 9o.
 
@@ -163,9 +215,21 @@ VIII. Responsabilidad compartida;
 
 IX. Solidaridad;
 
-X. Subsidiariedad, y
+X. Subsidiariedad;
 
-XI. Transparencia.
+*Fracción reformada DOF 11-06-2013*
+
+XI. Transparencia;
+
+*Fracción reformada DOF 11-06-2013*
+
+XII. Confianza, y
+
+*Fracción adicionada DOF 11-06-2013*
+
+XIII. Autogestión.
+
+*Fracción adicionada DOF 11-06-2013*
 
 #### Artículo 11.
 
@@ -193,9 +257,17 @@ X. Promoción de la cultura solidaria y de la protección del medio ambiente ent
 
 XI. Información periódica de sus estados financieros y de resultados a todos y cada uno de sus Asociados, a través de los informes a sus órganos de dirección, administración y vigilancia, así como libre acceso a la información respectiva para los mismos;
 
-XII. Integración y colaboración con otros Organismos del Sector, y
+XII. Integración y colaboración con otros Organismos del Sector;
 
-XIII. Compromiso solidario con las comunidades donde desarrollan su actividad.
+*Fracción reformada DOF 11-06-2013*
+
+XIII. Compromiso solidario con las comunidades donde desarrollan su actividad, y
+
+*Fracción reformada DOF 11-06-2013*
+
+XIV. Creatividad e innovación en todos los ámbitos y prácticas de los organismos.
+
+*Fracción adicionada DOF 11-06-2013*
 
 #### Artículo 12.
 
@@ -219,6 +291,10 @@ Se crea el Instituto Nacional de la Economía Social como un órgano administrat
 
 El Instituto tiene como objeto instrumentar políticas públicas de fomento al sector social de la economía, con el fin de fortalecer y consolidar al sector como uno de los pilares de desarrollo económico del país, a través de la participación, capacitación, investigación, difusión y apoyo a proyectos productivos del sector.
 
+La organización y funcionamiento del Instituto, además de lo previsto en la Ley, será determinada en términos del Acuerdo que al respecto emita el Secretario de Economía.
+
+*Párrafo adicionado DOF 11-06-2013*
+
 #### Artículo 14.
 
 El Instituto tendrá como funciones las siguientes:
@@ -235,35 +311,69 @@ V. Participar en la elaboración, consecución y verificación del Plan Nacional
 
 VI. Ser órgano consultivo del Estado en la formulación de políticas relativas al Sector, en términos de lo dispuesto por la Ley de Planeación y demás disposiciones aplicables a las actividades económicas que desarrollen los Organismos del Sector;
 
-VII. Establecer en colaboración con el Consejo Nacional un modelo de supervisión a los Organismos del Sector, salvo aquellos casos en los que las Leyes en sectores específicos dispongan algún tipo de supervisión especial a los Organismos del Sector, tomando en cuenta su propio balance social;
+VII. (Se deroga)
 
-VIII. Llevar a cabo estudios e investigaciones y elaborar estadísticas que permitan el conocimiento de la realidad de los Organismos del Sector y de su entorno, para el mejor cumplimiento de su objeto;
+*Fracción derogada DOF 11-06-2013*
 
-IX. Promover la consolidación empresarial y el desarrollo organizacional de las diversas formas asociativas que integran el Sector, para lo cual establecerá un Sistema Nacional de Capacitación y Asistencia Técnica Especializada, mediante la firma de convenios de coordinación con las dependencias de la Administración Pública Federal, así como con dependencias de las Entidades Federativas y Municipios;
+VIII. Llevar a cabo estudios, investigaciones y la sistematización de información que permitan el conocimiento de la realidad de los Organismos del Sector y de su entorno, para el mejor cumplimiento de su objeto;
 
-X. Promover en el ámbito nacional e internacional los bienes y servicios producidos por los Organismos del Sector, siempre la legislación específica en la materia de cada Organismo del Sector se los permita;
+*Fracción reformada DOF 11-06-2013*
 
-XI. Promover la creación de Organismos de Integración del Sector de conformidad por lo dispuesto en las leyes específicas para cada una de las formas asociativas que los integran;
+IX. Promover la consolidación empresarial y el desarrollo organizacional de las diversas formas asociativas que integran el Sector, para lo cual establecerá un Sistema Nacional de Capacitación y Asistencia Técnica Especializada, mediante el diseño de su propia metodología, la firma de convenios de coordinación y colaboración con las dependencias de la Administración Pública Federal, así como con dependencias de las Entidades Federativas, Municipios y universidades e instituciones de educación superior;
+
+*Fracción reformada DOF 11-06-2013*
+
+X. Promover en el ámbito nacional e internacional los bienes y servicios producidos por los Organismos del Sector, siempre que la legislación específica en la materia de cada Organismo del Sector se los permita;
+
+*Fracción reformada DOF 11-06-2013*
+
+XI. Promover la creación de Organismos de Representación del Sector de conformidad por lo dispuesto en las leyes específicas para cada una de las formas asociativas que los integran;
+
+*Fracción reformada DOF 11-06-2013*
 
 XII. Promover y apoyar la creación de Organismos del Sector que se constituyan y operen conforme a las Leyes que regulan sus materias específicas, para la prestación de servicios financieros al mismo Sector;
 
-XIII. Difundir los valores, principios y fines del Sector, así como sus principales logros empresariales y asociativos;
+XIII. Difundir los valores, principios y fines del Sector, así como sus principales logros empresariales y asociativos, y las demás que se establezcan en el Acuerdo que emita el Secretario de Economía;
+
+*Fracción reformada DOF 11-06-2013*
 
 XIV. Elaborar y mantener actualizado el catálogo de los diferentes tipos de Organismos del Sector, teniendo en cuenta los principios, valores y fines establecidos en la presente Ley;
 
-XV. Establecer y mantener actualizado el Registro Nacional de los Organismos del Sector Social de la Economía;
+XV. (Se deroga)
+
+*Fracción derogada DOF 11-06-2013*
 
 XVI. Establecer un Observatorio del Sector Social de la Economía, que sirva como herramienta para la sistematización de las experiencias nacionales del Sector;
 
 XVII. Definir las distintas regiones geoeconómicas necesarias para el cumplimento de las disposiciones contenidas en la presente Ley, y
 
-XVIII. Las demás que señale su Reglamento Interno.
+XVIII. Publicar anualmente un compendio de información básica vía digital y/o impresa sobre los Organismos del Sector, que incluya a todos aquellos organismos beneficiados;
+
+*Fracción adicionada DOF 11-06-2013*
+
+XIX. Impulsar el diseño de políticas públicas en el ámbito educativo que fomenten el desarrollo de la economía social y solidaria en las instituciones educativas del país;
+
+*Fracción adicionada DOF 11-06-2013*
+
+XX. Favorecer cadenas productivas de valor, locales, regionales, nacionales y globales, que sirvan para el escalamiento progresivo de los Organismos del Sector;
+
+*Fracción adicionada DOF 11-06-2013*
+
+XXI. El Instituto en materia de fomento, determinará las reglas, lineamientos y, en general, todo lo necesario a fin de garantizar el adecuado ejercicio de los recursos públicos, en la prestación de apoyos y estímulos a los organismos del sector, y
+
+*Fracción adicionada DOF 11-06-2013*
+
+XXII. Las demás que señale el Acuerdo que emita el Secretario de Economía.
+
+*Fracción reformada y recorrida DOF 11-06-2013*
 
 #### Artículo 15.
 
 El Instituto contará con los siguientes recursos para el cumplimiento de su objeto:
 
-I. Los recursos que se le asignen a través de la Secretaria en el Presupuesto de Egresos de la Federación, y
+I. Los recursos que se le asignen a través de la Secretaría en el Presupuesto de Egresos de la Federación y atendiendo a las prioridades que se señalen en el Plan Nacional de Desarrollo, y
+
+*Fracción reformada DOF 11-06-2013*
 
 II. Los subsidios, donaciones y legados que reciba a través de la Secretaría de personas físicas o morales, públicas o privadas, nacionales o extranjeras, los cuales de ninguna manera podrán implicar condiciones contrarias a su objeto conforme lo establece la Ley.
 
@@ -271,7 +381,9 @@ II. Los subsidios, donaciones y legados que reciba a través de la Secretaría d
 
 Para la consecución de su objeto y para el ejercicio de sus atribuciones el Instituto se integrará de los órganos siguientes:
 
-I. Un Consejo Consultivo, integrado por el Director General, seis consejeros electos con carácter honorifico por el Congreso Nacional y diez consejeros designados por el Secretario de Economía;
+I. Un Consejo Consultivo;
+
+*Fracción reformada DOF 11-06-2013*
 
 II. Un Director General, designado y removido libremente por el Titular del Ejecutivo Federal a propuesta del Secretario de Economía, y
 
@@ -279,19 +391,9 @@ III. Las instancias, unidades administrativas y servidores públicos necesarios 
 
 #### Artículo 17.
 
-El Consejo Consultivo sesionara por lo menos cada tres meses y tomará sus acuerdos, recomendaciones y resoluciones por voto de mayoría. Podrá sesionar de manera extraordinaria cuando la situación así lo amerite según lo establezca el Reglamento del Instituto. El Consejo Consultivo sesionará válidamente con la asistencia de la mayoría de sus miembros.
+(Se deroga).
 
-Son atribuciones indelegables del Consejo Consultivo:
-
-I. Opinar sobre el programa anual de actividades del Instituto;
-
-II. Opinar y recomendar sobre el Informe de Labores Anual que presente el Director General del Instituto;
-
-III. Opinar el Anteproyecto de Presupuesto que emitirá el Instituto a través de la Secretaría;
-
-IV. Opinar y sugerir sobre los programas y acciones de fomento a la actividad económica del Sector que realizará el Instituto, y
-
-V. Las demás que señale el Reglamento del Instituto.
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 18.
 
@@ -303,173 +405,201 @@ II. Elaborar el programa anual de actividades del Instituto;
 
 III. Elaborar, proponer y someter a consideración del Secretario de Economía, para su aprobación, los programas y acciones de fomento a la actividad económica del Sector;
 
-IV. Presentar un informe anual de actividades, y
+IV. Presentar un informe anual de actividades a la Secretaría, y turnarlo a las Comisiones competentes del Congreso de la Unión, para su conocimiento, y
 
-V. Las demás que señale el Reglamento del Instituto.
+*Fracción reformada DOF 11-06-2013*
+
+V. Las demás que señale el Acuerdo del Instituto.
+
+*Fracción reformada DOF 11-06-2013*
 
 #### Artículo 19.
 
-El Instituto contará con delegaciones regionales en términos del Acuerdo que emita el Secretario de Economía, y en su caso atenderán a los Organismos del Sector de las distintas regiones geoeconómicas.
+El Instituto contará con delegaciones en términos del Acuerdo que emita el Secretario de Economía.
 
-Los titulares de las delegaciones tendrán las atribuciones que determine el Estatuto Orgánico del mismo.
+Los titulares de las delegaciones tendrán las atribuciones que determine el Acuerdo referido en el párrafo anterior.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 20.
 
 Las relaciones laborales entre el Instituto y sus trabajadores, se regirán por la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del Apartado “B” del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
 
-### CAPÍTULO II · DEL CONGRESO Y CONSEJO NACIONAL
+### CAPÍTULO II · DEL CONSEJO CONSULTIVO DE FOMENTO DE LA ECONOMÍA SOCIAL
+
+*Denominación del Capítulo reformada DOF 11-06-2013*
 
 #### Artículo 21.
 
-El Congreso Nacional de los Organismos del Sector Social de la Economía es el máximo órgano de representación del Sector, y estará conformado de acuerdo a los siguientes criterios y su propio reglamento interno:
+El Consejo es el órgano del Instituto de participación ciudadana y conformación plural, que tendrá por objeto analizar y proponer acciones que incidan en el cumplimiento del Programa de Fomento a la Economía Social.
 
-I. Dos congresistas de cada uno de los Organismos del Sector de segundo, tercer y cuarto grado, que estén dentro del Registro nacional.
-
-II. Cien congresistas electos en asambleas regionales, convocadas y desarrolladas por el Instituto, con base a las distintas regiones geoeconómicas que establezca el Instituto con base a sus atribuciones; así como los respectivos Organismos de Integración registrados.
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 22.
 
-Son funciones del Congreso Nacional:
+La regulación del Consejo, se regirá en términos del Acuerdo que emita el Secretario de Economía, así como por sus Normas Internas de Funcionamiento.
 
-I. Fomentar y difundir los principios, valores y fines del Sector;
-
-II. Promover la integración de los componentes del Sector;
-
-III. Emitir de manera conjunta y/o con la anuencia de los Organismos de Integración que, conforme al asunto, deban conocer del tema, posicionamientos con respecto a las problemáticas que afecten al Sector;
-
-IV. Aprobar sus propios estatutos y reglamentos internos;
-
-V. Elegir a través de su pleno y en apego a su reglamento interno, a los representantes propietarios y suplentes, ante el Instituto, así como a los consejeros del Consejo Nacional, y
-
-VI. Las demás que establezca su reglamento interno, que no contravengan las disposiciones de esta Ley.
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 23.
 
-El Congreso Nacional se convocará cada tres años de manera ordinaria, pudiendo realizarse convocatoria extraordinaria cuando exista acuerdo de dos terceras partes de los miembros de la Junta Directiva del Consejo Nacional.
+El Consejo sesionará por lo menos cada seis meses y tomará sus acuerdos, recomendaciones y resoluciones por voto de mayoría. Podrá sesionar de manera extraordinaria cuando la situación así lo amerite según lo establezca su Reglamento Interno.
+
+El Consejo sesionará válidamente con la asistencia de la mayoría de sus miembros.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 24.
 
-El Consejo Nacional de los Organismos del Sector Social de la Economía es un órgano operativo y de coordinación del Congreso Nacional y desarrollará las actividades de apoyo al Sector.
+El Consejo tendrá las funciones siguientes:
+
+I. Emitir opiniones y formular propuestas sobre la aplicación y orientación del Programa de Fomento a la Economía Social;
+
+II. Impulsar la participación ciudadana y de los organismos del sector en el seguimiento, operación y evaluación del Programa de Fomento de la Economía Social;
+
+III. Proponer y propiciar la colaboración de organismos públicos y privados, nacionales y extranjeros, en el fomento y desarrollo para el Sector de la Economía Social;
+
+IV. Proponer la realización de estudios e investigaciones en la materia;
+
+V. Promover la celebración de convenios con dependencias del Ejecutivo Federal, entidades federativas, municipios y organizaciones, para la instrumentación de los programas relacionados con el fomento y desarrollo para el Sector de la Economía Social;
+
+VI. Informar a la opinión pública sobre los aspectos de interés general relativos al Programa;
+
+VII. Integrar las comisiones y grupos de trabajo que sean necesarios para el ejercicio de sus funciones;
+
+VIII. Formular opinión fundada al Director del Instituto de la evaluación a que se refiere el artículo 52 de esta Ley;
+
+IX. Elaborar el balance social de los Organismos del Sector, y
+
+X. Expedir su Reglamento Interno.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 25.
 
-Son funciones y atribuciones del Consejo Nacional:
+El Consejo estará integrado por:
 
-I. Convocar las sesiones del Congreso Nacional;
+I. Un Presidente que será el titular del Instituto;
 
-II. Servir como Organismo de coordinación, discusión y exposición de todos los asuntos de interés para el Sector, debiendo para ello tomar en cuenta la opinión de aquellos Organismos de Integración que, conforme a su actividad, les corresponda conocer de dichos asuntos;
+II. Un Secretario Ejecutivo que designará éste, y
 
-III. Apoyar en la gestoría a favor de los Organismos del Sector en trámites ante cualquier instancia pública o privada;
+III. Los consejeros invitados por el Instituto, que deberán ser personas reconocidas por sus aportaciones al Sector Social de la Economía, pudiendo ser representantes de organismos del sector, del ámbito académico, científico, profesional, empresarial, del poder legislativo y/o de organismos internacionales vinculados con el tema.
 
-IV. Brindar en coordinación con el Instituto y las dependencias correspondientes de la Administración Pública Federal, de los tres órdenes de gobierno, capacitación y asesoría a los Organismos del Sector en actividades agrícolas, ganaderas, silvícola, pecuarias, pesqueras y las demás de explotación y aprovechamiento de recursos naturales, así como para la transformación y comercialización de productos;
+El Presidente del Consejo será suplido en sus ausencias por el Secretario Ejecutivo.
 
-V. Participar en la elaboración, consecución y verificación del Plan Nacional de Desarrollo, en términos de lo dispuesto por la Ley de Planeación y demás disposiciones aplicables a las actividades económicas que desarrollen los Organismos de Sector;
+La participación de los Consejeros será con carácter honorario.
 
-VI. Promover la creación de Organismos de integración, considerando los lineamientos que señalen las leyes respectivas;
+Su temporalidad será definida en el Reglamento Interno del Consejo.
 
-VII. Promover y apoyar la creación de Organismos del Sector que se constituyan y operen conforme a las Leyes que regulan sus materias especificas, para la prestación de servicios financieros al mismo Sector, y
-
-VIII. Las demás que establezca su reglamento interno, que no contravengan las disposiciones de esta Ley.
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 26.
 
-El Consejo Nacional será conformado por 15 Consejeros electos por un periodo de tres años por el pleno del Congreso Nacional, los cuales no podrán ser reelectos para el periodo inmediato y estando impedidos para ser representantes ante el Instituto al mismo tiempo de su encargo en el Consejo Nacional.
+El Consejo podrá recibir la colaboración de otras dependencias y entidades de la Administración Pública Federal, de los gobiernos estatales y municipales, de organizaciones civiles y de particulares.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 27.
 
-El Consejo Nacional tendrá la estructura organizativa más conveniente para el cumplimiento de sus objetivos, pero deberá contar, al menos, con los siguientes órganos:
+El Instituto prestará al Consejo la colaboración necesaria para el ejercicio de sus funciones.
 
-I. Junta Directiva;
-
-II. Órgano de Vigilancia, y
-
-III. Área especializada en educación y capacitación en economía social de acuerdo a lo que establezca su reglamento interno.
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 28.
 
-La Junta Directiva será el órgano responsable de la dirección y coordinación de las actividades del Consejo Nacional, así como de su representante legal.
+(Se deroga).
 
-Se conformará como lo establezca el reglamento interno del Consejo Nacional y entre sus atribuciones estarán:
-
-I. Designar al Secretario Ejecutivo;
-
-II. Nombrar a sus representantes ante el Registro Nacional;
-
-III. Ejecutar sus acuerdos y decisiones;
-
-IV. Elaborar el presupuesto y los programas de trabajo, y
-
-V. Presentar al Congreso Nacional los estados financieros y los informes de su actuación para su aprobación.
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 29.
 
-El Órgano de Vigilancia tendrá las atribuciones de fiscalizar la adecuada administración de los recursos patrimoniales del Consejo.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 30.
 
-El Congreso Nacional y el Consejo Nacional se financiarán con las aportaciones económicas de los Organismos de Integración y de las cuotas por los servicios otorgados a los Organismos del Sector.
+(Se deroga).
 
-Además, estos órganos podrán recibir donaciones, subsidios, herencias, legados y recursos análogos que reciban de personas físicas y morales, públicas o privadas, nacionales o internacionales destinados a incrementar su patrimonio.
+*Artículo derogado DOF 11-06-2013*
 
-### CAPÍTULO III · DE LOS ORGANISMOS DE INTEGRACIÓN
+### CAPÍTULO III · DE LOS ORGANISMOS DE INTEGRACIÓN Y REPRESENTACIÓN
+
+*Denominación del Capítulo reformada DOF 11-06-2013*
 
 #### Artículo 31.
 
-Los Organismos del Sector podrán asociarse entre sí para el mejor cumplimiento de sus fines, en Organismos de Integración de segundo, tercer o cuarto grado.
+Los Organismos del Sector podrán asociarse entre sí para el mejor cumplimiento de sus fines.
 
-Aquellos de índole económico no necesariamente serán especializados en determinado ramo o actividad económica.
+Los Organismos del Sector para su mejor funcionamiento podrán integrarse en figuras que faciliten su desarrollo y crecimiento económico, en concordancia con lo que dispongan las normas que les resulten aplicables.
 
-Los requisitos y procedimientos para constituir Organismos de Integración de cualquier grado serán los establecidos por las leyes específicas que corresponda a cada una de las formas asociativas de los Organismos del Sector y en las leyes de materia civil aplicables.
+Aquellos de índole económica no necesariamente serán especializados en determinado ramo o actividad económica.
+
+Los requisitos y procedimientos para constituir Organismos de Integración y Representación de cualquier grado serán los establecidos por las leyes específicas que corresponda a cada una de las formas asociativas de los Organismos del Sector y en las leyes de materia civil aplicables.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 32.
 
-Los Organismos de Integración de segundo grado podrán agruparse en Organismos de tercer grado y cuarto grado, de índole nacional o sectorial, con el propósito de orientar procesos de desarrollo del movimiento y unificar acciones de defensa y representación nacional o internacional.
+Los Organismos de Representación podrán agruparse de manera amplia con el propósito de orientar procesos de desarrollo del movimiento y unificar acciones de defensa y representación nacional o internacional.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 33.
 
-Los Organismos de Integración de tercer grado y cuarto grado deberán precisar claramente en sus estatutos su jurisdicción, así como los sectores económicos o las formas asociativas o solidarias que representan.
+Los Organismos de Representación deberán precisar claramente en sus estatutos su jurisdicción, así como los sectores económicos o las formas asociativas o solidarias que representan.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 34.
 
-Los Organismos de Integración ejercerán de pleno derecho la representación y defensa de los derechos e intereses de sus Asociados y de la rama de la actividad económica en que actúan, así como de los beneficios y preferencias que concede esta y demás leyes específicas a los Organismos del Sector.
+Los Organismos de Representación ejercerán de pleno derecho la representación y defensa de los derechos e intereses de sus Asociados y de la rama de la actividad económica en que actúan, así como de los beneficios y preferencias que concede ésta y demás leyes específicas a los Organismos del Sector.
+
+*Párrafo reformado DOF 11-06-2013*
 
 Podrán prestar u obtener en común servicios profesionales y técnicos de asesoría, apoyo financiero, asistencia técnica, educación, capacitación e investigación científica y tecnológica.
 
 #### Artículo 35.
 
-Los Organismos de Integración de segundo, tercer y cuarto grado deberán inscribirse en el Registro, a fin de que le sea reconocida su representatividad.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 ### CAPÍTULO IV · DEL REGISTRO
 
+(Se deroga)
+
+*Capítulo derogado DOF 11-06-2013*
+
 #### Artículo 36.
 
-El Registro Nacional de los Organismos del Sector Social de la Economía, es el instrumento público encargado de la sistematización de la información y registro de los Organismos del Sector.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 37.
 
-Los Organismos del Sector si desean acogerse a los beneficios y prerrogativas de los programas a que se refiere la presente Ley, además de constituirse y realizar su registro conforme lo establezcan las leyes especificas que los regulan según su naturaleza, podrán solicitar su inscripción ante el Registro, conforme a las disposiciones marcadas en el Reglamento del mismo.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 38.
 
-El Registro dependerá del Instituto de conformidad con su reglamento y será el encargado de llevar las inscripciones de los Organismos del Sector legalmente constituidos.
+(Se deroga).
 
-La Secretaría de Economía, a través del Instituto constituirá el Registro Nacional de los Organismos del Sector Social de la Economía, conformado por los asientos registrales siguientes:
-
-I. La denominación social;
-
-II. El domicilio social, y
-
-III. Los Estatutos Sociales.
-
-La información del Registro se integrara de manera económica, electrónica y simplificada; siendo el Instituto responsable de su elaboración, resguardado y actualización; pudiendo complementarse para reducir costos, con la información que la Secretaría de Relaciones Exteriores; el Instituto Nacional de Estadística, Geografía e Informática, el Registro Público del Comercio, así como las demás dependencias públicas que cuenten con información relativa a los organismos del sector, en estricto apego a sus atribuciones conferidas por su legislación específica le proporcione, para la integración del mismo.
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 39.
 
-El Registro será público, por lo que cualquier ciudadano podrá solicitar información, en cumplimiento con lo establecido en la Ley de Transparencia y Acceso a la Información Pública.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 40.
 
-El Instituto publicará anualmente un compendio de información básica sobre los Organismos del Sector registrados, así como su capacidad y cobertura de servicios.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 ## TÍTULO III · DE LOS ORGANISMOS DEL SECTOR
 
@@ -477,13 +607,21 @@ El Instituto publicará anualmente un compendio de información básica sobre lo
 
 #### Artículo 41.
 
-Se reconocerá el carácter de Organismo del Sector a todas aquellas organizaciones que hayan cumplido con los ordenamientos de la ley respectiva según su naturaleza para su constitución y registro, y además reúnan los siguientes requisitos:
+Se reconocerá el carácter de Organismo del Sector a todas aquellas organizaciones que, en su caso, hayan cumplido con los ordenamientos de la ley respectiva según su naturaleza para su constitución y registro, y estén considerados en alguna de las categorías del catálogo de los diferentes tipos de Organismos del Sector, elaborado por el Instituto.
 
-I. La aceptación y respeto de los principios, valores y prácticas enunciados en los artículos 9, 10 y 11 de la presente Ley;
+*Párrafo reformado DOF 11-06-2013*
 
-II. Estar considerado en alguna de las categorías del catalogo de Organismos del Sector, elaborado por el Instituto, y
+I. (Se deroga)
 
-III. Estar inscrito en el Registro en los términos de la presente Ley y del reglamento respectivo.
+*Fracción derogada DOF 11-06-2013*
+
+II. (Se deroga)
+
+*Fracción derogada DOF 11-06-2013*
+
+III. (Se deroga)
+
+*Fracción derogada DOF 11-06-2013*
 
 #### Artículo 42.
 
@@ -505,7 +643,9 @@ Los Organismos del Sector les estará prohibido realizar actividades de proselit
 
 #### Artículo 43.
 
-Los Organismos del Sector adoptarán la estructura interna que señale la legislación específica de cada una de las formas asociativas y sus propios estatutos, y que más se adecue a sus necesidades, debiendo contar al menos con los siguientes:
+Los Organismos del Sector, en su caso, adoptarán la estructura interna que señale la legislación específica de cada una de las formas asociativas y sus propios estatutos, y que más se adecue a sus necesidades, debiendo contar al menos con los siguientes:
+
+*Párrafo reformado DOF 11-06-2013*
 
 I. Un Órgano de Dirección, Asamblea General, u otra figura similar;
 
@@ -535,17 +675,21 @@ VI. Recibir asesoría, asistencia técnica y capacitación por parte de las auto
 
 VII. Celebrar contratos, actos, operaciones y acuerdos entre sí o con empresas del sector privado y con el sector público, siempre que fueren necesarios o convenientes a sus fines y objeto social, y
 
-VIII. Los organismos del sector de segundo, tercer y cuarto grado podrán elegir a los congresistas que participaran en el Congreso Nacional.
+VIII. (Se deroga).
+
+*Fracción derogada DOF 11-06-2013*
 
 #### Artículo 45.
 
-Los Organismos del Sector tendrán las siguientes obligaciones:
+Los Organismos del Sector deberán ajustarse a lo siguiente:
+
+*Párrafo reformado DOF 11-06-2013*
 
 I. Cumplir y hacer cumplir los principios, valores y prácticas consagrados en la presente Ley;
 
-II. Constituir fondos y reservas colectivos e irrepartibles destinados a cubrir pérdidas eventuales y a financiar servicios sociales en beneficio de sus Asociados y de la comunidad, con porcentajes de los excedentes o beneficios percibidos en sus actividades económicas.
+II. Establecer fondos de reserva, previsión social y educación de acuerdo a las leyes específicas, con porcentajes de los excedentes o beneficios percibidos en sus actividades económicas; sin que ello les implique mayores cargas de las que se consideren en los ordenamientos legales que, en su caso, las rijan en función de su naturaleza jurídica;
 
-En todo caso los fondos mínimos obligatorios serán de reserva, de previsión social y de educación en economía social. Los reglamentos internos definirán los porcentajes, reglas de operación y montos requeridos, y sin detrimento de otros fondos que establezcan las leyes específicas;
+*Fracción reformada DOF 11-06-2013*
 
 III. Utilizar los beneficios que consagra la presente Ley para los fines con que fueron autorizados;
 
@@ -571,9 +715,13 @@ XIII. Cumplir con las obligaciones derivadas de los convenios suscritos con el I
 
 XIV. Informar a sus Asociados a través de su Asamblea General u Órgano de Dirección sobre los servicios y beneficios económicos, educativos y sociales prestados en el respectivo ejercicio, así como de sus estados financieros;
 
-XV. Inscribirse al Registro, así como notificar al mismo de las modificaciones a su acta constitutiva, así como los cambios en sus órganos de dirección, administración y vigilancia en un plazo no mayor a cuarenta y cinco días hábiles contados a partir de la modificación respectiva;
+XV. (Se deroga).
 
-XVI. En caso de disolución, transmitir los bienes que haya adquirido con apoyos y estímulos públicos, a otra u otros Organismos del Sector que realicen actividades objeto de fomento y que estén inscritas en el Registro. El Organismo del Sector que se disuelva tendrá la facultad de elegir a quién transmitirá dichos bienes;
+*Fracción derogada DOF 11-06-2013*
+
+XVI. En caso de disolución, transmitir los bienes que haya adquirido con apoyos y estímulos públicos, a otro u otros Organismos del Sector que realicen actividades objeto de fomento. El Organismo del Sector que se disuelva tendrá la facultad de elegir a quién transmitirá dichos bienes;
+
+*Fracción reformada DOF 11-06-2013*
 
 XVII. Contribuir al desarrollo socioeconómico nacional;
 
@@ -583,11 +731,13 @@ XVIII. Las demás que señale la presente Ley y leyes aplicables.
 
 #### Artículo 46.
 
-La Secretaría creará el Programa de Fomento a la Economía Social, cuyo objeto será atender iniciativas productivas del Sector mediante el apoyo a proyectos productivos, la constitución, desarrollo, consolidación y expansión de Organismos del Sector y la participación en esquemas de financiamiento social.
+La Secretaría creará el Programa de Fomento a la Economía Social así como los programas regionales y especiales, cuyo objeto será atender iniciativas productivas del Sector mediante el apoyo a proyectos productivos, la constitución, desarrollo, consolidación y expansión de Organismos del Sector y la participación en esquemas de financiamiento social.
 
-El Programa operará con recursos públicos asignados en el Presupuesto de Egresos de la Federación, así como los recursos derivados de los convenios que se establezcan con las Entidades Federativas y Municipios.
+Los Programas operarán con recursos públicos asignados en el Presupuesto de Egresos de la Federación, así como con los recursos derivados de los convenios que se establezcan con las Entidades Federativas y Municipios.
 
-La operación del Programa se sujetará a las Reglas de Operación que al efecto emita la Secretaría.
+La operación de los programas se sujetará a las Reglas de Operación o Lineamientos que al efecto emita la Secretaría.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 47.
 
@@ -633,7 +783,9 @@ El proceso de evaluación de la Política de Economía Social, se realizará cad
 
 #### Artículo 55.
 
-Los resultados de las evaluaciones, serán entregados a la Secretaría de Economía, al Instituto, al Consejo Nacional, a la Comisión de Fomento Cooperativo y Economía Social de la Cámara de Diputados del Congreso de la Unión, a la Comisión de Fomento Económico de la Cámara de Senadores y puestos a la disposición del público en general a través de las páginas Web de esas instancias.
+Los resultados de las evaluaciones serán entregados a la Secretaría de Economía, al Instituto, al Consejo Consultivo de Fomento, a la Comisión de Fomento Cooperativo y Economía Social de la Cámara de Diputados del Congreso de la Unión, a la Comisión de Fomento Económico de la Cámara de Senadores y puestos a disposición del público en general a través de las páginas Web de esas instancias.
+
+*Artículo reformado DOF 11-06-2013*
 
 #### Artículo 56.
 
@@ -643,11 +795,15 @@ De acuerdo con los resultados de las evaluaciones, el Instituto podrá emitir la
 
 #### Artículo 57.
 
-Los Organismos del Sector serán sancionadas cuando a juicio del Instituto según disponga su reglamento, violen las disposiciones de la presente Ley.
+(Se deroga).
+
+*Artículo derogado DOF 11-06-2013*
 
 #### Artículo 58.
 
-El Instituto podrá imponer sanciones administrativas, en los términos previstos por el Reglamento que al efecto expida el Ejecutivo Federal, a los Organismos y sus administradores que simulando estar constituidos como Organismos del Sector gocen o pretendan gozar de los beneficios y prerrogativas por esta Ley.
+El Instituto podrá imponer sanciones administrativas, en los términos previstos por el Reglamento que al efecto expida el Ejecutivo Federal, a los Organismos y sus administradores que simulando ser Organismos del Sector gocen o pretendan gozar de los beneficios y prerrogativas por esta Ley.
+
+*Artículo reformado DOF 11-06-2013*
 
 ## TRANSITORIOS
 
@@ -710,3 +866,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de diciembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversos artículos de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+
+*Publicado en el Diario Oficial de la Federación el 11 de junio de 2013*
+
+**Artículo Único.** Se REFORMAN los artículos 2o. fracciones I y II; 3o., 5o., fracciones I y VII; 7o., 8o., fracción VI; 10, fracciones X y XI; 11, fracciones XII y XIII; 14, fracciones VIII, IX, X, XI y XIII; 15, fracción I, 16 fracción I; 18, fracciones IV y V; 19, 21, 22, 23, 24, 25, 26, 27 y el Capítulo II, del Título II, que se denomina “Del Congreso y Consejo Nacional”, 31, 32, 33, 34, primer párrafo, y el Capítulo III del Título II, que se denomina “De los Organismos de Integración y Representación”, el primer párrafo del artículo 41, 43, primer párrafo; 45, primer párrafo y las fracciones II y XVI; 46, 55 y 58; se ADICIONAN las fracciones XV, XVI y XVII al artículo 5o., fracciones VII, VIII y IX al artículo 8o., las fracciones XII y XIII al artículo 10, la fracción XIV al artículo 11, un párrafo tercero al artículo 13, las fracciones XVIII, XIX, XX y XXI, recorriendo el contenido de las fracciones XVIII a la XXII al artículo 14 y se adiciona un párrafo al artículo 31; y se DEROGAN las fracciones V, VI, VIII, X, XII, XIII y XIV del artículo 5o., las fracciones VII y XV del artículo 14, el artículo 17, los artículos 28, 29 y 30, el artículo 35, el Capítulo IV del Título II, denominado “Del Registro”, con los artículos 36, 37, 38, 39 y 40, las fracciones I, II y III del artículo 41, la fracción VIII del artículo 44, la fracción XV del artículo 45 y el artículo 57, de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación; y quedarán derogadas todas las disposiciones normativas que lo contravengan.
+
+**SEGUNDO.** La integración del Consejo Consultivo se tendrá que realizar en un plazo no mayor de doce meses posteriores a la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**TERCERO.** La Secretaría deberá expedir el Acuerdo a que se refiere esta Ley en un plazo no mayor a ciento ochenta días naturales, posteriores a la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**CUARTO.** En tanto la Secretaría no emita el Acuerdo a que se refiere esta Ley, el Instituto se regirá, en todo aquello que no la contravenga, de acuerdo con las disposiciones aplicables al momento de entrar en vigor este decreto.
+
+México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
