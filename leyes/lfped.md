@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2012-04-09
+last_reform_dof: 2013-06-12
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-archived: https://web.archive.org/web/20120511164000/http://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-source_sha256: 7d7db1d56aa2454cbe61b1979f5c586446afe1d516e0d5ec833f5dc6b4e91d01
-retrieved: 2012-05-11
+archived: https://web.archive.org/web/20130626044813/http://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
+source_sha256: 1971c469f6b1b29cca609ce82a023c2428304c9c4f519edc706fff49d4fbed1d
+retrieved: 2013-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 12-06-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -53,7 +53,9 @@ En el Presupuesto de Egresos de la Federación para cada ejercicio fiscal, se in
 
 #### Artículo 4.
 
-Para los efectos de esta Ley se entenderá por discriminación toda distinción, exclusión o restricción que, basada en el origen étnico o nacional, sexo, edad, discapacidad, condición social o económica, condiciones de salud, embarazo, lengua, religión, opiniones, preferencias sexuales, estado civil o cualquier otra, tenga por efecto impedir o anular el reconocimiento o el ejercicio de los derechos y la igualdad real de oportunidades de las personas.
+Para los efectos de esta Ley se entenderá por discriminación toda distinción, exclusión o restricción que, basada en el origen étnico o nacional, sexo, edad, talla pequeña, discapacidad, condición social o económica, condiciones de salud, embarazo, lengua, religión, opiniones, preferencias sexuales, estado civil o cualquier otra, tenga por efecto impedir o anular el reconocimiento o el ejercicio de los derechos y la igualdad real de oportunidades de las personas.
+
+*Párrafo reformado DOF 12-06-2013*
 
 También se entenderá como discriminación la xenofobia y el antisemitismo en cualquiera de sus manifestaciones.
 
@@ -119,7 +121,9 @@ IX. Negar o condicionar el derecho de participación política y, específicamen
 
 X. Impedir el ejercicio de los derechos de propiedad, administración y disposición de bienes de cualquier otro tipo;
 
-XI. Impedir el acceso a la procuración e impartición de justicia;
+XI. Impedir o limitar el acceso a la procuración e impartición de justicia;
+
+*Fracción reformada DOF 07-06-2013*
 
 XII. Impedir que se les escuche en todo procedimiento judicial o administrativo en que se vean involucrados, incluyendo a las niñas y los niños en los casos que la ley así lo disponga, así como negar la asistencia de intérpretes en procedimientos administrativos o judiciales, de conformidad con las normas aplicables;
 
@@ -167,9 +171,17 @@ I. Incentivar la educación mixta, fomentando la permanencia en el sistema educa
 
 II. Ofrecer información completa y actualizada, así como asesoramiento personalizado sobre salud reproductiva y métodos anticonceptivos;
 
-III. Garantizar el derecho a decidir sobre el número y espaciamiento de sus hijas e hijos, estableciendo en las instituciones de salud y seguridad social las condiciones para la atención obligatoria de las mujeres que lo soliciten, y
+III. Garantizar el derecho a decidir sobre el número y espaciamiento de sus hijas e hijos, estableciendo en las instituciones de salud y seguridad social las condiciones para la atención obligatoria de las mujeres que lo soliciten;
 
-IV. Procurar la creación de centros de desarrollo infantil y guarderías asegurando el acceso a los mismos para sus hijas e hijos cuando ellas lo soliciten.
+*Fracción reformada DOF 07-06-2013*
+
+IV. Procurar la creación de centros de desarrollo infantil y guarderías asegurando el acceso a los mismos para sus hijas e hijos cuando ellas lo soliciten, y
+
+*Fracción reformada DOF 07-06-2013*
+
+V. Ofrecer información completa y actualizada sobre los derechos de las mujeres y la forma e instituciones ante los cuales pueden ejercerse.
+
+*Fracción adicionada DOF 07-06-2013*
 
 #### Artículo 11.
 
@@ -828,3 +840,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XI del artículo 9 y se adiciona la fracción V al artículo 10 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 7 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción XI del artículo 9 y se adiciona la fracción V al artículo 10 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 4o. de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 12 de junio de 2013*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 4o. de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
