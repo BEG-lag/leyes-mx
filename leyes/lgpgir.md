@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2013-06-07
+last_reform_dof: 2013-11-05
 articles: 125
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20130626054421/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-source_sha256: dcf138793194b931b4bf91f21cee74309173f4fd0d2f381ee49f86a9f303f1a8
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20131107045721/http://www.diputados.gob.mx:80/LeyesBiblio/doc/263.doc
+source_sha256: 8b66d91364874ab7d30d660ca7a5b6c522b07d599bcd1943596b5ef9d05bfccd
+retrieved: 2013-11-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2013
-
-> Nota de vigencia: La reforma a los artículos 17 y 77; y la adición de un párrafo segundo al artículo 68, publicadas en el DOF 07-06-2013, entrarán en vigor el 7 de julio de 2013.
+Última reforma publicada DOF 05-11-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +41,9 @@ LEY GENERAL PARA LA PREVENCIÓN Y GESTIÓN INTEGRAL DE LOS RESIDUOS
 
 La presente Ley es reglamentaria de las disposiciones de la Constitución Política de los Estados Unidos Mexicanos que se refieren a la protección al ambiente en materia de prevención y gestión integral de residuos, en el territorio nacional.
 
-Sus disposiciones son de orden público e interés social y tienen por objeto garantizar el derecho de toda persona al medio ambiente adecuado y propiciar el desarrollo sustentable a través de la prevención de la generación, la valorización y la gestión integral de los residuos peligrosos, de los residuos sólidos urbanos y de manejo especial; prevenir la contaminación de sitios con estos residuos y llevar a cabo su remediación, así como establecer las bases para:
+Sus disposiciones son de orden público e interés social y tienen por objeto garantizar el derecho de toda persona al medio ambiente sano y propiciar el desarrollo sustentable a través de la prevención de la generación, la valorización y la gestión integral de los residuos peligrosos, de los residuos sólidos urbanos y de manejo especial; prevenir la contaminación de sitios con estos residuos y llevar a cabo su remediación, así como establecer las bases para:
+
+*Párrafo reformado DOF 05-11-2013*
 
 I. Aplicar los principios de valorización, responsabilidad compartida y manejo integral de residuos, bajo criterios de eficiencia ambiental, tecnológica, económica y social, los cuales deben de considerarse en el diseño de instrumentos, programas y planes de política ambiental para la gestión de residuos;
 
@@ -1604,3 +1604,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 1o. de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y el artículo 1 de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de noviembre de 2013*
+
+**Artículo Segundo.-** Se reforma el segundo párrafo del artículo 1 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 2 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
