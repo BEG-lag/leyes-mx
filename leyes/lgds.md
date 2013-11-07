@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2013-04-08
+last_reform_dof: 2013-11-07
 articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-archived: https://web.archive.org/web/20130626054833/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-source_sha256: 8aae23eea4d1358e6abfc8172bda4254d235d952856783628498e32a07acecef
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408233229/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
+source_sha256: 8a519fd110e7d1f9e63d13e4d118fabbb950eb38da4ae2e68d4f83042e0f23f5
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-04-2013
+Última reforma publicada DOF 07-11-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -349,9 +349,17 @@ V. Calidad y espacios de la vivienda;
 
 VI. Acceso a los servicios básicos en la vivienda;
 
-VII. Acceso a la alimentación, y
+VII. Acceso a la alimentación;
 
-VIII. Grado de cohesión social.
+*Fracción reformada DOF 07-11-2013*
+
+VIII. Grado de cohesión social, y
+
+*Fracción reformada DOF 07-11-2013*
+
+IX. Grado de Accesibilidad a carretera pavimentada.
+
+*Fracción adicionada DOF 07-11-2013*
 
 #### Artículo 37.
 
@@ -788,3 +796,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 7 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Fernando Bribiesca Sahagun, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción IX al artículo 36 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 7 de noviembre de 2013*
+
+**Artículo Único.-** Se adiciona la fracción IX al artículo 36 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de septiembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
