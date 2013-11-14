@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2012-03-06
+last_reform_dof: 2013-11-14
 articles: 49
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-archived: https://web.archive.org/web/20130626003135/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
-source_sha256: df9bf18887aa27d59c542251624f7522c0668e6d86ffc899aed6e50e5b831eff
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408230351/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH.doc
+source_sha256: dd23633c966b44461ea8218f8243de9986e7e808359c747fe50d972a3d808b1e
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-03-2012
+Última reforma publicada DOF 14-11-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,7 +39,9 @@ SE EXPIDE LA LEY GENERAL PARA LA IGUALDAD ENTRE MUJERES Y HOMBRES.
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto regular y garantizar la igualdad entre mujeres y hombres y proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
+La presente Ley tiene por objeto regular y garantizar la igualdad de oportunidades y de trato entre mujeres y hombres, proponer los lineamientos y mecanismos institucionales que orienten a la Nación hacia el cumplimiento de la igualdad sustantiva en los ámbitos público y privado, promoviendo el empoderamiento de las mujeres y la lucha contra toda discriminación basada en el sexo. Sus disposiciones son de orden público e interés social y de observancia general en todo el Territorio Nacional.
+
+*Artículo reformado DOF 14-11-2013*
 
 #### Artículo 2.
 
@@ -61,13 +63,41 @@ En lo no previsto en esta Ley, se aplicará en forma supletoria y en lo conducen
 
 Para los efectos de esta Ley se entenderá por:
 
-I. Acciones afirmativas.- Es el conjunto de medidas de carácter temporal encaminadas a acelerar la igualdad de hecho entre mujeres y hombre.
+I. Acciones Afirmativas. Es el conjunto de medidas de carácter temporal correctivo, compensatorio y/o de promoción, encaminadas a acelerar la igualdad sustantiva entre mujeres y hombres;
 
-II. Transversalidad.- Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas.
+*Fracción reformada DOF 14-11-2013*
 
-III. Sistema Nacional.- Sistema Nacional para la Igualdad entre Mujeres y Hombres.
+II. Discriminación. Toda distinción, exclusión o restricción que, basada en el origen étnico o nacional, sexo, edad, discapacidad, condición social o económica, condiciones de salud, embarazo, lengua, religión, opiniones, preferencias sexuales, estado civil o cualquier otra, tenga por efecto impedir o anular el reconocimiento o el ejercicio de los derechos y la igualdad real de oportunidades de las personas;
 
-IV. Programa Nacional.- Programa Nacional para la Igualdad entre Mujeres y Hombres.
+*Fracción adicionada DOF 14-11-2013*
+
+III. Discriminación contra la Mujer. Toda distinción, exclusión o restricción basada en el sexo que tenga por objeto o por resultado menoscabar o anular el reconocimiento, goce o ejercicio por la mujer, independientemente de su estado civil, sobre la base de la igualdad del hombre y la mujer, de los derechos humanos y las libertades fundamentales en las esferas política, económica, social, cultural y civil o en cualquier otra esfera;
+
+*Fracción adicionada DOF 14-11-2013*
+
+IV. Igualdad de Género. Situación en la cual mujeres y hombres acceden con las mismas posibilidades y oportunidades al uso, control y beneficio de bienes, servicios y recursos de la sociedad, así como a la toma de decisiones en todos los ámbitos de la vida social, económica, política, cultural y familiar;
+
+*Fracción adicionada DOF 14-11-2013*
+
+V. Igualdad Sustantiva. Es el acceso al mismo trato y oportunidades para el reconocimiento, goce o ejercicio de los derechos humanos y las libertades fundamentales;
+
+*Fracción adicionada DOF 14-11-2013*
+
+VI. Perspectiva de Género. Concepto que se refiere a la metodología y los mecanismos que permiten identificar, cuestionar y valorar la discriminación, desigualdad y exclusión de las mujeres, que se pretende justificar con base en las diferencias biológicas entre mujeres y hombres, así como las acciones que deben emprenderse para actuar sobre los factores de género y crear las condiciones de cambio que permitan avanzar en la construcción de la igualdad de género;
+
+*Fracción adicionada DOF 14-11-2013*
+
+VII. Transversalidad. Es el proceso que permite garantizar la incorporación de la perspectiva de género con el objetivo de valorar las implicaciones que tiene para las mujeres y los hombres cualquier acción que se programe, tratándose de legislación, políticas públicas, actividades administrativas, económicas y culturales en las instituciones públicas y privadas;
+
+*Fracción reformada y recorrida DOF 14-11-2013*
+
+VIII. Sistema Nacional. Sistema Nacional para la Igualdad entre Mujeres y Hombres, y
+
+*Fracción reformada y recorrida DOF 14-11-2013*
+
+IX. Programa Nacional. Programa Nacional para la Igualdad entre Mujeres y Hombres.
+
+*Fracción reformada y recorrida DOF 14-11-2013*
 
 #### Artículo 6.
 
@@ -189,9 +219,33 @@ III. Fomentar la participación y representación política equilibrada entre mu
 
 IV. Promover la igualdad de acceso y el pleno disfrute de los derechos sociales para las mujeres y los hombres;
 
-V. Promover la igualdad entre mujeres y hombres en la vida civil, y
+V. Promover la igualdad entre mujeres y hombres en la vida civil;
 
-VI. Promover la eliminación de estereotipos establecidos en función del sexo.
+*Fracción reformada DOF 14-11-2013*
+
+VI. Promover la eliminación de estereotipos establecidos en función del sexo;
+
+*Fracción reformada DOF 14-11-2013*
+
+VII. Adoptar las medidas necesarias para la erradicación de la violencia contra las mujeres;
+
+*Fracción adicionada DOF 14-11-2013*
+
+VIII. El establecimiento de medidas que aseguren la corresponsabilidad en el trabajo y la vida personal y familiar de las mujeres y hombres;
+
+*Fracción adicionada DOF 14-11-2013*
+
+IX. La utilización de un lenguaje no sexista en el ámbito administrativo y su fomento en la totalidad de las relaciones sociales;
+
+*Fracción adicionada DOF 14-11-2013*
+
+X. En el sistema educativo, la inclusión entre sus fines de la formación en el respeto de los derechos y libertades y de la igualdad entre mujeres y hombres, así como en el ejercicio de la tolerancia y de la libertad dentro de los principios democráticos de convivencia; así como la inclusión dentro de sus principios de calidad, de la eliminación de los obstáculos que dificultan la igualdad efectiva entre hombres y mujeres, y
+
+*Fracción adicionada DOF 14-11-2013*
+
+XI. Incluir en la formulación, desarrollo y evaluación de políticas, estrategias y programas de salud, los mecanismos para dar atención a las necesidades de mujeres y hombres en materia de salud.
+
+*Fracción adicionada DOF 14-11-2013*
 
 ### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -309,13 +363,23 @@ Será objetivo de la Política Nacional el fortalecimiento de la igualdad en mat
 
 I. Establecimiento y empleo de fondos para la promoción de la igualdad en el trabajo y los procesos productivos;
 
-II. Desarrollo de acciones para fomentar la integración de políticas públicas con perspectiva de género en materia económica, y
+II. Desarrollo de acciones para fomentar la integración de políticas públicas con perspectiva de género en materia económica;
 
-III. Impulsar liderazgos igualitarios.
+*Fracción reformada DOF 14-11-2013*
+
+III. Impulsar liderazgos igualitarios, y
+
+*Fracción reformada DOF 14-11-2013*
+
+IV. Establecimiento de medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres.
+
+*Fracción adicionada DOF 14-11-2013*
 
 #### Artículo 34.
 
-Para los efectos de lo previsto en el artículo anterior, las autoridades y organismos públicos desarrollarán las siguientes acciones:
+Para los efectos de lo previsto en el artículo anterior, las autoridades correspondientes garantizarán el principio de igualdad sustantiva entre mujeres y hombres en el ámbito del empleo, así como el derecho fundamental a la no discriminación de aquellas en las ofertas laborales, en la formación y promoción profesional, en las condiciones de trabajo, incluidas las retributivas, y en la afiliación y participación en las organizaciones sindicales, empresariales o en cualquier organización cuyos miembros ejerzan una profesión concreta, para lo cual desarrollarán las siguientes acciones:
+
+*Párrafo reformado DOF 14-11-2013*
 
 I. Promover la revisión de los sistemas fiscales para reducir los factores que relegan la incorporación de las personas al mercado de trabajo, en razón de su sexo;
 
@@ -335,9 +399,17 @@ VIII. Evitar la segregación de las personas por razón de su sexo, del mercado 
 
 IX. Diseñar y aplicar lineamientos que aseguren la igualdad en la contratación del personal en la administración pública;
 
-X. Diseñar políticas y programas de desarrollo y de reducción de la pobreza con perspectiva de género, y
+X. Diseñar políticas y programas de desarrollo y de reducción de la pobreza con perspectiva de género;
 
-XI. Establecer estímulos y certificados de igualdad que se concederán anualmente a las empresas que hayan aplicado políticas y prácticas en la materia.
+*Fracción reformada DOF 14-11-2013*
+
+XI. Establecer estímulos y certificados de igualdad que se concederán anualmente a las empresas que hayan aplicado políticas y prácticas en la materia, y
+
+*Fracción reformada DOF 14-11-2013*
+
+XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación.
+
+*Fracción adicionada DOF 14-11-2013*
 
 ### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA EQUILIBRADA DE LAS MUJERES Y LOS HOMBRES
 
@@ -371,9 +443,17 @@ Con el fin de promover la igualdad en el acceso a los derechos sociales y el ple
 
 I. Mejorar el conocimiento y la aplicación de la legislación existente en el ámbito del desarrollo social;
 
-II. Supervisar la integración de la perspectiva de género al concebir, aplicar y evaluar las políticas y actividades públicas, privadas y sociales que impactan la cotidianeidad, y
+II. Supervisar la integración de la perspectiva de género al concebir, aplicar y evaluar las políticas y actividades públicas, privadas y sociales que impactan la cotidianeidad;
 
-III. Revisar permanentemente las políticas de prevención, atención, sanción y erradicación de la violencia de género.
+*Fracción reformada DOF 14-11-2013*
+
+III. Revisar permanentemente las políticas de prevención, atención, sanción y erradicación de la violencia de género, y
+
+*Fracción reformada DOF 14-11-2013*
+
+IV. Modificar los patrones socioculturales de conducta de hombres y mujeres con miras a alcanzar la eliminación de los prejuicios y las prácticas consuetudinarias y de cualquier otra índole que estén basados en la idea de la inferioridad o superioridad de cualquiera de los sexos o en funciones estereotipadas de hombres y mujeres.
+
+*Fracción adicionada DOF 14-11-2013*
 
 #### Artículo 38.
 
@@ -417,11 +497,19 @@ IV. Apoyar las actividades de interlocución ciudadana respecto a la legislació
 
 V. Reforzar la cooperación y los intercambios de información sobre los derechos humanos e igualdad entre hombres y mujeres con organizaciones no gubernamentales y organizaciones internacionales de cooperación para el desarrollo;
 
-VIII. Impulsar las reformas legislativas y políticas públicas para prevenir, atender, sancionar y erradicar en los ámbitos público y privado;
+VIII (sic DOF 02-08-2006). Impulsar las reformas legislativas y políticas públicas para prevenir, atender, sancionar y erradicar en los ámbitos público y privado;
 
-IX. Establecer los mecanismos para la atención de las víctimas en todos los tipos de violencia contra las mujeres, y
+IX (sic DOF 14-11-2013). Establecer los mecanismos para la atención de las víctimas en todos los tipos de violencia contra las mujeres;
 
-X. Fomentar las investigaciones en materia de prevención, atención, sanción y erradicación de la violencia contra las mujeres.
+*Fracción reformada DOF 14-11-2013*
+
+X (sic DOF 14-11-2013). Fomentar las investigaciones en materia de prevención, atención, sanción y erradicación de la violencia contra las mujeres, y
+
+*Fracción reformada DOF 14-11-2013*
+
+XI (sic DOF 14-11-2013). Contribuir a un reparto más equilibrado de las responsabilidades familiares reconociendo a los padres el derecho a un permiso y a una prestación por paternidad.
+
+*Fracción adicionada DOF 14-11-2013*
 
 ### CAPÍTULO SEXTO · DE LA ELIMINACIÓN DE ESTEREOTIPOS ESTABLECIDOS EN FUNCIÓN DEL SEXO
 
@@ -435,9 +523,21 @@ Para los efectos de lo previsto en el artículo anterior, las autoridades corres
 
 I. Promover acciones que contribuyan a erradicar toda discriminación, basada en estereotipos de género;
 
-II. Desarrollar actividades de concientización sobre la importancia de la igualdad entre mujeres y hombres, y
+II. Desarrollar actividades de concientización sobre la importancia de la igualdad entre mujeres y hombres;
 
-III. Vigilar la integración de una perspectiva de género en todas las políticas públicas.
+*Fracción reformada DOF 14-11-2013*
+
+III. Vigilar la integración de una perspectiva de género en todas las políticas públicas;
+
+*Fracción reformada DOF 14-11-2013*
+
+IV. Promover la utilización de un lenguaje con perspectiva de género en la totalidad de las relaciones sociales, y
+
+*Fracción adicionada DOF 14-11-2013*
+
+V. Velar por que los medios de comunicación transmitan una imagen igualitaria plural y no estereotipada de mujeres y hombres en la sociedad, promuevan el conocimiento y la difusión del principio de igualdad entre mujeres y hombres y eviten la utilización sexista del lenguaje.
+
+*Fracción adicionada DOF 14-11-2013*
 
 ### CAPÍTULO SÉPTIMO · DEL DERECHO A LA INFORMACIÓN Y LA PARTICIPACIÓN SOCIAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -528,3 +628,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 1 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Gloria Romero León, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2013*
+
+**Artículo Único.** Se reforman los artículos 1; la fracción I y las actuales fracciones II y III que pasan a ser VII y VIII del artículo 5; las fracciones V y VI del artículo 17; las fracciones II y III del artículo 33; el primer párrafo y las fracciones X y XI del artículo 34; las fracciones II y III del artículo 37; las fracciones IX y X del artículo 40 y las fracciones II y III del artículo 42; y se adicionan las fracciones II; III, IV, V y VI al artículo 5, recorriéndose las subsecuentes; las fracciones VII, VIII, IX, X y XI del artículo 17; una fracción IV al artículo 33; una fracción XII al artículo 34; la fracción IV al artículo 37; una fracción XI al artículo 40 y las fracciones IV y V al artículo 42, de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 8 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de noviembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
