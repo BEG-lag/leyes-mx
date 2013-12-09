@@ -3,12 +3,12 @@ title: Ley General de Contabilidad Gubernamental
 abbreviation: LGCG
 slug: lgcg
 published_dof: 2008-12-31
-last_reform_dof: 2012-11-12
+last_reform_dof: 2013-12-09
 articles: 86
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
-archived: https://web.archive.org/web/20130626013041/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
-source_sha256: 9176dd9df3d8f1af2c28aaee41a69230db49b6273314d69ca64a36cddf3f6953
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408215050/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCG.doc
+source_sha256: 323bc711a924b939304bd7a6ba5f4e897d83af92e76b72daea6afaf24f897c06
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm
 history_since: 2008-12-31
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-11-2012
-
-> Nota de vigencia: Las reformas a los artículos 9, fracciones V y IX; 13, fracción I; 46, fracción II, inciso a); y actuales 56 y 57, pasando a ser 84 y 85; las adiciones a los artículos 5, con un tercer párrafo; 8, con un segundo párrafo; 9, con un último párrafo; 23, con un último párrafo; 46, fracción II, inciso b), con un segundo párrafo y, un último párrafo; así como la adición de un Título Quinto, denominado “De la Transparencia y Difusión de la Información Financiera”, que comprende los artículos 56 al 83, pasando el actual Título Quinto a ser Título Sexto, que comprende los artículos 84, 85 y 86, publicadas en el DOF 12-11-2012, entrarán en vigor el 1 de enero de 2013.
+Última reforma publicada DOF 09-12-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -853,7 +851,9 @@ La Secretaría de Hacienda dará acceso al sistema de información a la Auditor�
 
 #### Artículo 73.
 
-Sin perjuicio de lo dispuesto en esta Ley y en otros ordenamientos, las entidades federativas deberán presentar información relativa al Fondo de Aportaciones para la Educación Básica y Normal y al Fondo de Aportaciones para la Educación Tecnológica y de Adultos, conforme a lo siguiente:
+Sin perjuicio de lo dispuesto en esta Ley y en otros ordenamientos, las entidades federativas deberán presentar información relativa al Fondo de Aportaciones para la Educación Tecnológica y de Adultos, conforme a lo siguiente:
+
+*Párrafo reformado DOF 09-12-2013*
 
 I. Las entidades federativas deberán entregar a la Secretaría de Educación Pública del Gobierno Federal, de manera trimestral, a más tardar dentro de los veinte días naturales siguientes a la terminación del trimestre correspondiente, así como publicar en su respectiva página de Internet la siguiente información:
 
@@ -867,15 +867,21 @@ II. La Secretaría de Educación Pública del Gobierno Federal deberá:
 
 a) Conciliar las cifras de matrícula escolar, correspondiente al inicio del ciclo escolar, con las entidades federativas y enviar un reporte definitivo a la Cámara de Diputados del Congreso de la Unión durante el primer semestre del año;
 
-b) Conciliar el número, tipo de plazas docentes, administrativas y directivas, y número de horas, de nivel básico, normal, de educación tecnológica y de adultos, por escuela, con las entidades federativas, determinando aquéllas que cuentan con registro en la Secretaría de Educación Pública del Gobierno Federal y las que sólo lo tienen en las entidades federativas y, en su caso, aquéllas que lo tienen en ambas;
+b) Conciliar el número, tipo de plazas docentes, administrativas y directivas, y número de horas, de educación tecnológica y de adultos, por escuela, con las entidades federativas, determinando aquéllas que cuentan con registro en la Secretaría de Educación Pública del Gobierno Federal y las que sólo lo tienen en las entidades federativas y, en su caso, aquéllas que lo tienen en ambas;
+
+*Inciso reformado DOF 09-12-2013*
 
 c) Actualizar, a más tardar el último día hábil de julio, el registro de la totalidad del personal federalizado, sin importar su situación de ocupación o vacancia, por centro de trabajo, con el nombre de cada trabajador y su respectiva Clave Única de Registro de Población y Registro Federal de Contribuyentes con Homoclave, así como la función que desempeña.
 
 La Secretaría de Educación Pública del Gobierno Federal dará acceso al sistema establecido para el registro del personal federalizado, para efectos de consulta a las instancias locales y federales de control, evaluación y fiscalización que así lo soliciten;
 
-d) Incluir de conformidad con la normatividad aplicable, en su página de Internet la información que sea remitida por las entidades federativas en términos del inciso anterior, particularmente respecto a:
+d) Incluir de conformidad con la normatividad aplicable, en su página de Internet la información a que se refiere el inciso anterior, particularmente respecto a:
 
-1\. Número y tipo de las plazas docentes, administrativas y directivas existentes, el nombre y la Clave Única de Registro de Población y el Registro Federal de Contribuyentes con Homoclave de quienes las ocupan, así como número de horas de nivel básico, normal, de educación tecnológica y de adultos, por centros de trabajo, y el pago que reciben por concepto de servicios personales;
+*Párrafo reformado DOF 09-12-2013*
+
+1\. Número y tipo de las plazas docentes, administrativas y directivas existentes, el nombre y la Clave Única de Registro de Población y el Registro Federal de Contribuyentes con Homoclave de quienes las ocupan, así como número de horas de educación tecnológica y de adultos, por centros de trabajo, y el pago que reciben por concepto de servicios personales;
+
+*Numeral reformado DOF 09-12-2013*
 
 2\. Movimientos que se realicen a dichas plazas, tales como altas, bajas y cambios en su situación;
 
@@ -893,9 +899,13 @@ e) Coordinarse con las entidades federativas para que los pagos de nómina se re
 
 La Secretaría de Educación Pública del Gobierno Federal analizará la información proporcionada por las entidades federativas y les comunicará los casos en los que encuentre irregularidades, a efecto de corregir las mismas, a más tardar dentro de los 30 días naturales siguientes al término del trimestre respectivo;
 
-f) Enviar a la Cámara de Diputados del Congreso de la Unión, a la Secretaría de Hacienda y a la Secretaría de la Función Pública, durante el primer semestre del año, el listado de nombres, plazas y de entidades federativas en las que identifique doble asignación salarial que no sea compatible geográficamente, cuando la ocupación sea igual o superior a dos plazas en municipios no colindantes, o temporalmente, cuando el trabajador ocupe una cantidad de plazas que supere el número de horas hábiles en un plantel; y reportar durante el tercer trimestre del año, sobre la corrección de las irregularidades detectadas, y
+f) Enviar a la Cámara de Diputados del Congreso de la Unión, a la Secretaría de Hacienda y a la Secretaría de la Función Pública, durante el primer semestre del año, el listado de nombres, plazas y de entidades federativas en las que identifique doble asignación salarial que no sea compatible geográficamente, cuando la ocupación sea igual o superior a dos plazas en municipios no colindantes, y reportar durante el tercer trimestre del año, sobre la corrección de las irregularidades detectadas, y
 
-g) Vigilar el monto de las remuneraciones con cargo al fondo respectivo, informando a la Cámara de Diputados del Congreso de la Unión los casos en que superen los ingresos promedio de un docente en la categoría más alta del tabulador salarial correspondiente a cada entidad.
+*Inciso reformado DOF 09-12-2013*
+
+g) Vigilar el monto de las remuneraciones, informando a la Cámara de Diputados del Congreso de la Unión los casos en que superen los ingresos promedio de un docente en la categoría más alta del tabulador salarial correspondiente a cada entidad.
+
+*Inciso reformado DOF 09-12-2013*
 
 Para el cumplimiento de lo previsto en este artículo, el consejo solicitará a la Secretaría de Educación Pública del Gobierno Federal los formatos y el modelo de estructura de información que sean necesarios.
 
@@ -1212,3 +1222,92 @@ En los casos a que se refiere el párrafo anterior el consejo coordinará con la
 México, D.F., a 6 de noviembre de 2012.- Dip. Jesus Murillo Karam, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gomez Pozos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de noviembre de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2013*
+
+**ARTÍCULO SEGUNDO.-** Se reforma el artículo 73, párrafo primero y fracción II, incisos b), d) en su primer párrafo y numeral 1, f) y g), de la Ley General de Contabilidad Gubernamental, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el 1 de enero de 2014.
+
+**Segundo.-** Para efectos de lo dispuesto en los artículos 26 y 26-A de la Ley de Coordinación Fiscal, la Secretaría de Educación Pública, en un plazo no mayor a un año, contado a partir de la entrada en vigor de este Decreto, deberá:
+
+I. Conciliar con las autoridades educativas de los Estados, los registros de las plazas que les fueron transferidas en el marco del Acuerdo Nacional para la Modernización de la Educación Básica, publicado en el Diario Oficial de la Federación el 19 de mayo de 1992 y los convenios que de conformidad con el mismo fueron formalizados con los Estados, así como las plazas correspondientes a años posteriores que sean reconocidas, previa validación de la Secretaría de Hacienda y Crédito Público. Dicho registro incluirá los conceptos y montos de las remuneraciones correspondientes, y podrá incluir al personal docente que no es de jornada, de acuerdo a la asignación de horas correspondiente.
+
+Para lo anterior, la información que servirá de base para la conciliación a que se refiere esta fracción, será aquélla que corresponda al inicio del ciclo escolar 2013-2014. Asimismo, la Secretaría de Educación Pública y la Secretaría de Hacienda y Crédito Público, darán a conocer a las autoridades educativas de los Estados el procedimiento y los plazos para llevar a cabo el proceso de conciliación de los registros.
+
+La Secretaría de Hacienda y Crédito Público, la Secretaría de Educación Pública y las autoridades educativas de las entidades federativas establecerán mecanismos de transparencia para que el trabajador pueda verificar la información correspondiente a su nómina;
+
+II. Registrar las plazas a que se refiere la fracción anterior en el módulo correspondiente a los servicios personales del Sistema de Información y Gestión Educativa a que se refiere el artículo 12, fracción X, de la Ley General de Educación, y
+
+III. Integrar la nómina del personal educativo que ocupe las plazas previamente conciliadas a que se refiere este artículo, incluyendo los sueldos y prestaciones que correspondan en cada Estado, con el objeto de realizar los pagos correspondientes en términos del artículo 26-A de la Ley de Coordinación Fiscal.
+
+**Tercero.-** El Fondo de Aportaciones para la Nómina Educativa entrará en vigor en el ejercicio fiscal 2015.
+
+En tanto entra en vigor el Fondo de Aportaciones para la Nómina Educativa a que se refiere este artículo, seguirán aplicándose las disposiciones correspondientes a la distribución del Fondo de Aportaciones para la Educación Básica y Normal vigentes hasta antes de la entrada en vigor de este Decreto, con base en el presupuesto aprobado para el ejercicio fiscal 2014.
+
+**Cuarto.-** Una vez concluida la conciliación a que se refiere el artículo anterior, aquellos estados en donde los recursos por concepto del Fondo de Aportaciones para la Educación Básica y Normal, transferidos con anterioridad a la conciliación, resulten mayores al valor determinado del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, serán compensados por dicha diferencia a través del Fondo de Compensación, cuyos recursos serán destinados exclusivamente para cumplir con las atribuciones a las que se refieren los artículos 13 y 16 de la Ley General de Educación.
+
+El Fondo de Compensación será constituido en el ejercicio fiscal 2015 y se actualizará de manera anual, conforme a la inflación reportada por el Instituto Nacional de Estadística y Geografía mediante el Índice Nacional de Precios al Consumidor.
+
+**Quinto.-** Las autoridades competentes respetarán los derechos de los trabajadores de la educación en términos de las disposiciones jurídicas aplicables y las relaciones laborales correspondientes se mantendrán en los términos vigentes hasta la entrada en vigor del presente Decreto.
+
+**Sexto.-** A más tardar a los 45 días naturales siguientes a la entrada en vigor del presente Decreto, la Secretaría de Desarrollo Social, previa opinión de la Secretaría de Hacienda y Crédito Público, deberá publicar en el Diario Oficial de la Federación los Lineamientos del Fondo de Aportaciones para la Infraestructura Social, a que hace referencia el artículo 33 del presente Decreto.
+
+**Séptimo.-** Las retenciones y pagos que se realicen con cargo a los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y Demarcaciones Territoriales del Distrito Federal por adeudos que correspondan al municipio, demarcación territorial, sus organismos operadores de agua y, en su caso, sus organismos auxiliares, a que se refiere el artículo 51 de la Ley de Coordinación Fiscal, relativos a los derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, podrán efectuarse de manera gradual, con base en, al menos, los siguientes porcentajes aplicables sobre el total de los recursos que correspondan a cada municipio o demarcación territorial por concepto del citado Fondo, considerando el 100% de la facturación de los conceptos referidos:
+
+|   |   |
+|---|---|
+| Ejercicio Fiscal | Porcentaje de Retención |
+| 2014 | 50% |
+| 2015 | 60% |
+| 2016 | 75% |
+| 2017 | 85% |
+| 2018 | 100% |
+
+Lo anterior podrá ser aplicable sin perjuicio de lo establecido en las legislaciones locales en la materia, vigentes en la fecha de publicación de esta Ley.
+
+**Octavo.-** El coeficiente CPi,t a que se refiere la fórmula establecida en el artículo 2-A de la Ley de Coordinación Fiscal será aplicable a partir del ejercicio fiscal de 2015. La información considerada para el cálculo del mismo será aquélla que las entidades federativas proporcionen a la Secretaría de Hacienda y Crédito Público, a más tardar el 15 de agosto de 2014.
+
+El Distrito Federal queda considerado para efectos del cálculo del coeficiente CPi,t. En el ejercicio fiscal 2014, la totalidad del excedente a que se refiere dicha fórmula se distribuirá conforme al Coeficiente Ci,t.
+
+**Noveno.-** Lo previsto en la fracción II del artículo 2o. de la Ley de Coordinación Fiscal, respecto a la no inclusión en la recaudación federal participable del Impuesto sobre la Renta por concepto de salarios y, en general, por la prestación de un servicio personal subordinado causado por los servidores públicos; así como lo dispuesto en el artículo 3-B de dicha Ley, entrarán en vigor el 1 de enero de 2015.
+
+**Décimo.-** Lo dispuesto en el cuarto párrafo del artículo 9o. de la Ley de Coordinación Fiscal, respecto a la obligación de permitir la identificación del porcentaje total de participaciones federales afectadas por cada Entidad y Municipio, así como su destino en el Registro de Obligaciones y Empréstitos de Entidades y Municipios entrará en vigor a los 90 días posteriores a la entrada en vigor del presente Decreto en el Diario Oficial de la Federación.
+
+**Décimo Primero.-** En tanto el Consejo Nacional de Evaluación de la Política de Desarrollo Social emita una medición adicional del número de carencias promedio de la población en pobreza extrema por municipio y demarcación territorial, las entidades transferirán a los municipios y demarcaciones territoriales los recursos por concepto de Fondo de Aportaciones para la Infraestructura Social, de acuerdo con lo dispuesto en el primer párrafo del artículo 35 de esta Ley, utilizando la siguiente fórmula para la distribución de los mismos:
+
+Fi,t=Fi,2013+∆F2013,t zi,t
+
+En donde las variables se definen conforme a lo establecido en el artículo 34 de esta Ley.
+
+**Décimo Segundo.-** Los municipios que, en los términos del artículo 51 de la Ley de Coordinación Fiscal vigente hasta antes de la entrada en vigor de este Decreto, hayan afectado como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua, los recursos que les corresponden del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, continuarán sujetándose a las respectivas disposiciones emitidas con anterioridad a la entrada en vigor de este Decreto.
+
+Lo anterior, sin perjuicio de que dichos municipios podrán optar por lo dispuesto en el artículo 51 de dicha Ley, que se reforma conforme al presente Decreto, siempre y cuando cumplan lo previsto en dicho artículo.
+
+**Décimo Tercero.-** De conformidad con las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público, la Comisión Nacional del Agua podrá aplicar los pagos corrientes que reciba de los municipios o demarcaciones territoriales por concepto de derechos y aprovechamientos de agua, así como descargas de aguas residuales, a la disminución de adeudos históricos que registren tales conceptos al cierre del mes de diciembre de 2013. Lo anterior, siempre y cuando las entidades a las que pertenezcan los municipios o demarcaciones territoriales contemplen en su legislación local el destino y afectación de los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, para el pago de dichos derechos o aprovechamientos, en términos de lo previsto en el artículo 51 de la Ley de Coordinación Fiscal. En el caso de incumplimiento de los pagos correspondientes, la Comisión Nacional del Agua podrá solicitar las retenciones a las que hace referencia el artículo 51 de la Ley de Coordinación Fiscal, a partir del 1 de enero de 2014.
+
+Los municipios o demarcaciones territoriales que se acojan a lo dispuesto en este artículo y cumplan con las citadas reglas, gozarán de los siguientes estímulos fiscales:
+
+I. Una cantidad equivalente al total de los accesorios y actualización correspondientes al adeudo histórico generado hasta el 31 de diciembre de 2013 por concepto del derecho por la explotación, uso o aprovechamiento de aguas nacionales y del derecho por descargas de aguas residuales, a que se refieren los artículos 223 y 276 de la Ley Federal de Derechos y el aprovechamiento derivado del servicio de suministro de agua en bloque que proporciona la Federación, que se causen a partir del 1 de enero de 2014 y hasta la fecha en que se lleve a cabo el primer pago corriente que se realice después de haberse acogido a lo dispuesto por esta fracción. El estímulo que resulte se acreditará contra el monto de los accesorios y actualización causados durante dicho periodo por el citado adeudo histórico.
+
+II. Una cantidad equivalente al total de los accesorios y actualización correspondientes al adeudo histórico generado hasta el 31 de diciembre de 2013 por concepto de los derechos y aprovechamiento a que se refiere la fracción anterior, que se causen entre la fecha en que se lleve a cabo un pago corriente y la fecha de realización de cada pago corriente subsecuente. El estímulo se acreditará contra el monto de los accesorios y actualización del remanente del citado adeudo histórico, causados durante el mismo periodo a que corresponda el estímulo.
+
+III. A los municipios a los que se haya autorizado solicitud de adhesión a lo dispuesto por la fracción II del artículo Segundo del “Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios”, publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007, así como las Reglas para la aplicación del artículo segundo, fracción II, de las disposiciones transitorias de la Ley de Coordinación Fiscal contenidas en dicho Decreto, publicadas en el Diario Oficial de la Federación el 28 de marzo de 2008, y modificadas mediante acuerdo publicado en dicho órgano de difusión oficial el 12 de diciembre del mismo año, y que aún cuenten con remanente del adeudo histórico pendiente de disminuir, por concepto de derechos y aprovechamientos de agua generado hasta el 2007, se les disminuirá en su totalidad dicho remanente, siempre y cuando se cumpla con los requisitos, condiciones y plazos que se establezcan en las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+Los municipios o demarcaciones territoriales, y en su caso, las entidades en coordinación con sus municipios o demarcaciones territoriales, que acrediten ante la Comisión Nacional del Agua la instalación y funcionamiento de los dispositivos de medición de cada uno de sus aprovechamientos de agua y puntos de descarga, obtendrán la disminución de su adeudo histórico en una proporción mayor tal como se establezca en las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+Para el caso de los municipios o demarcaciones territoriales, y en su caso, las entidades en coordinación con sus municipios o demarcaciones territoriales, que estando adheridos a estos beneficios dejen de estar obligados al pago de derechos y aprovechamientos por agua y derechos por descargas por así disponerlo la ley respectiva, la Comisión Nacional del Agua podrá disminuir la totalidad de los adeudos a cargo de dichos contribuyentes de conformidad con las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+**Décimo Cuarto.-** A partir de la entrada en vigor del presente Decreto queda sin efectos el Artículo Segundo, fracción III, tercer párrafo del Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios, publicado en el Diario Oficial de la Federación el 21 de Diciembre de 2007.
+
+**Décimo Quinto.-** El artículo 33, Apartado B, fracción III de la Ley, entrará en vigor a partir del primero de enero de 2016.
+
+México, D. F., a 29 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
