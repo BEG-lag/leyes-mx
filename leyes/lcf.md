@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2011-12-12
-articles: 64
+last_reform_dof: 2013-12-09
+articles: 67
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20130626005327/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-source_sha256: 9e928391d1004ff28c998d9e9218580b206642bc73fe3ec262fb086dae1a5eb0
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408223421/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
+source_sha256: 5864d585c7ffc5bf48627d82398da031ba4283002f5d2b07e1c5d2ffdfb209b1
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,9 +19,12 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-12-2011
+Última reforma publicada DOF 09-12-2013
 
-> Nota de vigencia: La fracción I del artículo 4o.-A de esta Ley, quedará derogada el 1 de enero de 2015, de conformidad con el Artículo Segundo, fracción III, tercer párrafo, del Decreto publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007 y reformado el 12 de diciembre de 2011.
+> Notas de vigencia:
+> La adición del cuarto párrafo al artículo 9o., publicada en el DOF 09-12-2013, entrará en vigor el 1 de abril de 2014.
+> Las reformas a la fracción II del artículo 2o., y al artículo 3-B, publicadas en el DOF 09-12-2013, entrarán en vigor el 1 de enero de 2015.
+> La reforma a la fracción III, Apartado B, del artículo 33, publicada en el DOF 09-12-2013, entrará en vigor el 1 de enero de 2016.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,21 +42,41 @@ LEY DE COORDINACION FISCAL
 
 ### Artículo 1o.
 
-Esta Ley tiene por objeto coordinar el sistema fiscal de la Federación con los de los Estados, Municipios y Distrito Federal, establecer la participación que corresponda a sus haciendas públicas en los ingresos federales; distribuir entre ellos dichas participaciones; fijar reglas de colaboración administrativa entre las diversas autoridades fiscales; constituir los organismos en materia de coordinación fiscal y dar las bases de su organización y funcionamiento.
+Esta Ley tiene por objeto coordinar el sistema fiscal de la Federación con las entidades federativas, así como con los municipios y demarcaciones territoriales, para establecer la participación que corresponda a sus haciendas públicas en los ingresos federales; distribuir entre ellos dichas participaciones; fijar reglas de colaboración administrativa entre las diversas autoridades fiscales; constituir los organismos en materia de coordinación fiscal y dar las bases de su organización y funcionamiento.
 
-Cuando en esta Ley se utilice la expresión entidades, ésta se referirá a los Estados y al Distrito Federal.
+Cuando en esta Ley se utilicen los términos entidades federativas o entidades, éstos se referirán a los Estados y al Distrito Federal.
 
-La Secretaría de Hacienda y Crédito Público celebrará convenio con las Entidades que soliciten adherirse al Sistema Nacional de Coordinación Fiscal que establece esta Ley. Dichas Entidades participarán en el total de los impuestos federales y en los otros ingresos que señale esta Ley mediante la distribución de los fondos que en la misma se establecen.
+La Secretaría de Hacienda y Crédito Público celebrará convenio con las entidades que soliciten adherirse al Sistema Nacional de Coordinación Fiscal que establece esta Ley. Dichas entidades participarán en el total de los impuestos federales y en los otros ingresos que señale esta Ley mediante la distribución de los fondos que en la misma se establecen.
+
+La información financiera que generen las entidades federativas y los municipios, relativa a la coordinación fiscal, se deberá regir por los principios de transparencia y de contabilidad gubernamental, en los términos de la Ley General de Contabilidad Gubernamental.
 
 ### Artículo 2o.
 
 El Fondo General de Participaciones se constituirá con el 20% de la recaudación federal participable que obtenga la federación en un ejercicio.
 
-La recaudación federal participable será la que obtenga la Federación por todos sus impuestos, así como por los derechos sobre la extracción de petróleo y de minería, disminuidos con el total de las devoluciones por los mismos conceptos.
+La recaudación federal participable será la que obtenga la Federación por todos sus impuestos, así como por los derechos sobre la extracción de petróleo y de minería, disminuidos con el total de las devoluciones por dichas contribuciones y excluyendo los conceptos que a continuación se relacionan:
 
-No se incluirán en la recaudación federal participable, los impuestos adicionales del 3% sobre el impuesto general de exportación de petróleo crudo, gas natural y sus derivados y del 2% en las demás exportaciones; ni tampoco los derechos adicionales o extraordinarios, sobre la extracción de petróleo.
+I. Los derechos adicionales o extraordinarios, sobre la extracción de petróleo;
 
-Tampoco se incluirán en la recaudación federal participable los incentivos que se establezcan en los convenios de colaboración administrativa; ni el impuesto sobre automóviles nuevos; ni la parte de la recaudación correspondiente al impuesto especial sobre producción y servicios en que participen las entidades en los términos del artículo 3o.-A de esta Ley; ni la parte correspondiente al régimen de pequeños contribuyentes; ni la recaudación obtenida en términos de lo previsto en los artículos 2o., fracción II, inciso B) y 2o.-A, fracción II, de la Ley del Impuesto Especial sobre Producción y Servicios; ni las cantidades que se distribuyan a las entidades federativas de acuerdo con lo previsto en los artículos 4o.-A y 4o.-B de esta Ley; ni el excedente de los ingresos que obtenga la Federación por aplicar una tasa superior al 1% a los ingresos por la obtención de premios a que se refieren los artículos 163 y 202 de la Ley del Impuesto sobre la Renta.
+II. El impuesto sobre la renta por concepto de salarios y, en general, por la prestación de un servicio personal subordinado causado por los servidores públicos de la Federación, de las entidades federativas, de los municipios y las demarcaciones territoriales del Distrito Federal, así como de sus organismos autónomos y entidades paraestatales y paramunicipales;
+
+III. La recaudación total que se obtenga de los derechos a que se refieren los artículos 268, 269 y 270 de la Ley Federal de Derechos;
+
+IV. Los incentivos que se establezcan en los convenios de colaboración administrativa en materia fiscal federal;
+
+V. El impuesto sobre automóviles nuevos;
+
+VI. La parte de la recaudación correspondiente al impuesto especial sobre producción y servicios en que participen las entidades en los términos del artículo 3o.-A de esta Ley;
+
+VII. La recaudación obtenida en términos de lo previsto en los artículos 2o., fracción II, inciso B) y 2o.-A, fracción II, de la Ley del Impuesto Especial sobre Producción y Servicios;
+
+VIII. Las cantidades que se distribuyan a las entidades federativas de acuerdo con lo previsto en los artículos 4o.-A y 4o.-B de esta Ley, y
+
+IX. El excedente de los ingresos que obtenga la Federación por aplicar una tasa superior al 1% a los ingresos por la obtención de premios a que se refieren los artículos 138 y 169 de la Ley del Impuesto sobre la Renta.
+
+Tercer Párrafo (Se deroga)
+
+Cuarto Párrafo (Se deroga)
 
 El Fondo General de Participaciones se distribuirá conforme a la fórmula siguiente:
 
@@ -85,27 +108,37 @@ C3i,t = (IEi,t-1 ni) / Σi (IEi,t-1 ni)
 
 Donde:
 
-C1i,t, C2i,t, y C3i,t son los coeficientes de distribución del Fondo General de Participaciones de la entidad i en el año en que se efectúa el cálculo.
+C1i,t, C2i,t, y C3i,t son los coeficientes de distribución del Fondo General de Participaciones de la entidad i en el año t en que se efectúa el cálculo.
+
+Considerando los coeficientes C2 y C3 como incentivos recaudatorios.
 
 Pi,t es la participación del fondo a que se refiere este artículo, de la entidad i en el año t.
 
 Pi,07 es la participación del fondo a que se refiere este artículo que la entidad i recibió en el año 2007.
 
-(FGP07,t es el crecimiento en el Fondo General de Participaciones entre el año 2007 y el año t.
+FGP07,t es el crecimiento en el Fondo General de Participaciones entre el año 2007 y el año t.
 
-PIBi,t-1 es la información oficial del Producto Interno Bruto del último año que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+PIBi,t-1 es la información oficial del Producto Interno Bruto del último año que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
-PIBi,t-2 es la información oficial del Producto Interno Bruto del año anterior al definido en la variable anterior que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+PIBi,t-2 es la información oficial del Producto Interno Bruto del año anterior al definido en la variable anterior que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
-IEi,t es la información relativa a la recaudación de impuestos y derechos locales de la entidad i en el año t contenida en la última cuenta pública oficial. Para tal efecto, se considerarán impuestos y derechos locales todos aquellos que se recauden a nivel estatal, así como el impuesto predial y los derechos por suministro de agua. La Comisión Permanente de Funcionarios Fiscales podrá aprobar otros impuestos y derechos respecto de los cuales exista información certera y verificable, atendiendo a criterios de equidad entre las entidades federativas.
+IEi,t es la información relativa a la recaudación de impuestos y derechos locales de la entidad i en el año t contenida en la última cuenta pública oficial y reportados en los formatos que emita la Secretaría de Hacienda y Crédito Público.
 
-(IEi,t es un promedio móvil de tres años de las tasas de crecimiento en la recaudación de los impuestos y derechos locales de la entidad i, referidos en la variable anterior.
+Para tal efecto, se considerarán impuestos y derechos locales todos aquéllos que se recauden a nivel estatal, así como el impuesto predial y los derechos por suministro de agua que registren un flujo de efectivo.
 
-ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+Las cifras reportadas en la cuenta pública oficial de los citados ingresos, que estén relacionadas con el otorgamiento de beneficios, programas, subvenciones, o subsidios, aun cuando tengan una denominación distinta en la legislación local correspondiente, y que estén dirigidos a determinado sector de la población o de la economía, no se considerarán ingresos para efectos de la determinación de coeficientes de participaciones.
 
-<!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la suma sobre todas las entidades de la variable que le sigue.
+En lo que corresponde a los derechos, se considerarán aquellas contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público de la entidad, así como por los servicios que presten las entidades en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados. No obstante, se considerarán los derechos a cargo de los organismos públicos descentralizados que presten servicios exclusivos de las entidades.
 
-Las entidades deberán rendir cuenta comprobada de la totalidad de la recaudación que efectúen de cada uno de sus impuestos y derechos locales. La fórmula anterior no será aplicable en el evento de que en el año de cálculo la recaudación federal participable sea inferior a la observada en el año 2007. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo al coeficiente efectivo que cada entidad haya recibido de dicho Fondo en el año 2007. La Secretaría de Hacienda y Crédito Público podrá solicitar a las entidades la información que estime necesaria para verificar las cifras recaudatorias locales presentadas por las entidades.
+La Comisión Permanente de Funcionarios Fiscales podrá aprobar otros impuestos y derechos respecto de los cuales exista información certera y verificable, atendiendo a criterios de equidad entre las entidades federativas.
+
+IEi,t es un promedio móvil de tres años de las tasas de crecimiento en la recaudación de los impuestos y derechos locales de la entidad i, referidos en la variable anterior.
+
+ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
+
+<!-- imagen:dd11cfbd442b72eb -->Σi<!-- /imagen --> es la suma sobre todas las entidades de la variable que le sigue.
+
+Las entidades deberán informar de la totalidad de la recaudación que efectúen de cada uno de sus impuestos y derechos locales, en los formatos que para ello emita la Secretaría de Hacienda y Crédito Público. La fórmula anterior no será aplicable en el evento de que en el año de cálculo la recaudación federal participable sea inferior a la observada en el año 2007. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo al coeficiente efectivo que cada entidad haya recibido de dicho Fondo en el año 2007. La Secretaría de Hacienda y Crédito Público podrá solicitar a las entidades la información que estime necesaria para verificar las cifras recaudatorias locales presentadas por las entidades.
 
 También se adicionará al Fondo General un monto equivalente al 80% del impuesto recaudado en 1989 por las entidades federativas, por concepto de las bases especiales de tributación. Dicho monto se actualizará en los términos del artículo 17-A del Código Fiscal de la Federación, desde el sexto mes de 1989 hasta el sexto mes del ejercicio en el que se efectúe la distribución. Este monto se dividirá entre doce y se distribuirá mensualmente a las entidades, en la proporción que representa la recaudación de estas bases de cada entidad, respecto del 80% de la recaudación por bases especiales de tributación en el año de 1989.
 
@@ -119,7 +152,7 @@ Asimismo, las citadas entidades adheridas al Sistema Nacional de Coordinación F
 
 En el rendimiento de las contribuciones que a continuación se señalan, participarán los Municipios, en la forma siguiente:
 
-I.- En la proporción de la recaudación federal participable que a continuación se señala participarán los municipios, en la forma siguiente:
+I.- En la proporción de la recaudación federal participable en la forma siguiente:
 
 0.136% de la recaudación federal participable, a aquellos Municipios colindantes con la frontera o los litorales por los que se realicen materialmente la entrada al país o la salida de él de los bienes que se importen o exporten, siempre que la entidad federativa de que se trate celebre convenio con la Federación en materia de vigilancia y control de introducción ilegal al territorio nacional de mercancías de procedencia extranjera y en dichos convenios se establezcan descuentos en las participaciones a que se refiere esta fracción, en los casos en que se detecten mercancías de procedencia extranjera respecto de las cuales no se acredite su legal estancia en el país.
 
@@ -157,29 +190,67 @@ b) El 83.2% incrementará dicho Fondo de Fomento Municipal y sólo corresponder�
 
 El Fondo de Fomento Municipal se distribuirá entre las entidades conforme a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:3e4519808a1b2b05 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Fi,t = Fi,13 + ΔFFM13,t (0.7 Ci,t + 0.3 CPi,t)
+
+<!-- /imagen -->
+
+<!-- imagen:92d490aebcadafdb -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ci,t = [(Ri,t-1 / Ri,t-2) ni] / Σi [(Ri,t-1 / Ri,t-2) ni]
+
+<!-- /imagen -->
+
+<!-- imagen:9f6f28e83711dd40 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+CPi,t = (Ii,t nci) / Σi (Ii,t nci)
+
+<!-- /imagen -->
+
+<!-- imagen:dbca3e2f645956cb -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ii,t = min {RCi,t-1 / RCi,t-2 , 2}
+
+<!-- /imagen -->
 
 Donde:
 
-Ci,t es el coeficiente de distribución del Fondo de Fomento Municipal de la entidad i en el año en que se efectúa el cálculo.
+<!-- imagen:49698d254553192b -->Ci,t<!-- /imagen --> es el coeficiente de distribución del 70% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo.
+
+<!-- imagen:34b899a75a398cc3 -->CPi,t<!-- /imagen --> es el coeficiente de distribución del 30% del excedente del Fondo de Fomento Municipal con respecto a 2013 de la entidad i en el año t en que se efectúa el cálculo, siempre y cuando el gobierno de dicha entidad sea el responsable de la administración del impuesto predial por cuenta y orden del municipio.
+
+Para que un estado compruebe la existencia de la coordinación fiscal en el impuesto predial, se deberá haber celebrado un convenio con el municipio correspondiente y publicado en el medio de difusión oficial estatal, en el entendido de que la inexistencia o extinción de dicho convenio hará que se deje de ser elegible para la distribución de esta porción del Fondo.
 
 Fi,t es la participación del fondo al que se refiere este artículo de la entidad i en el año t.
 
-Fi,07 es la participación del fondo al que se refiere este artículo que la entidad i recibió en el año 2007.
+<!-- imagen:c302cf5a40ac71ca -->Fi,13<!-- /imagen --> es la participación del fondo al que se refiere este artículo que la entidad i recibió en el año 2013.
 
-(FFM07,t es el crecimiento en el Fondo de Fomento Municipal entre el año 2007 y el periodo t.
+<!-- imagen:88596c9606e86642 -->ΔFFM13,t<!-- /imagen --> es el crecimiento en el Fondo de Fomento Municipal entre el año 2013 y el periodo t.
 
-Ri,t es la recaudación local de predial y de los derechos de agua de la entidad i en el año t.
+<!-- imagen:bd988aa2bca41f51 -->Ri,t<!-- /imagen --> es la recaudación local de predial y de los derechos de agua, que registren un flujo de efectivo, de la entidad i en el año t, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
 
-ni es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+<!-- imagen:14787ebf46a74b87 -->Ii,t<!-- /imagen --> es el valor mínimo entre el resultado del cociente <!-- imagen:b4ee8abb98d844c9 -->RCi,t-1 / RCi,t-2<!-- /imagen --> y el número 2.
+
+<!-- imagen:f811021bbb75d5ae -->RCi,t<!-- /imagen --> es la suma de la recaudación de predial en los municipios que hayan convenido la coordinación del cobro de dicho impuesto con la entidad i en el año t y que registren un flujo de efectivo, o de las demarcaciones territoriales del Distrito Federal en su caso, reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
+
+<!-- imagen:d562b34054a8e3ba -->ni<!-- /imagen --> es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
+
+<!-- imagen:c3f7bf88f2fdeb7c -->nci<!-- /imagen --> es la última información oficial de población que hubiere dado a conocer el Instituto Nacional de Estadística y Geografía de los municipios que hayan convenido la coordinación del cobro de predial para la entidad i.
 
 Los Estados entregarán íntegramente a sus municipios las cantidades que reciban del Fondo de Fomento Municipal, de acuerdo con lo que establezcan las legislaturas locales, garantizando que no sea menor a lo recaudado por los conceptos que se dejan de recibir por la coordinación en materia de derechos.
 
 Las cantidades que correspondan a los Municipios en los términos de las fracciones I y II, se pagarán por la Federación directamente a dichos municipios.
 
-La fórmula del Fondo de Fomento Municipal no será aplicable en el evento de que en el año que se calcula el monto de dicho Fondo sea inferior al obtenido en el año 2007. En dicho supuesto, la distribución se realizará en relación con la cantidad efectivamente generada en el año que se calcula y de acuerdo al coeficiente efectivo que cada entidad haya recibido del Fondo de Fomento Municipal en el 2007.
+La fórmula del Fondo de Fomento Municipal no será aplicable en el evento de que en el año que se calcula, el monto de dicho Fondo sea inferior al obtenido en el año 2013. En dicho supuesto, la distribución se realizará en relación con la cantidad efectivamente generada en el año que se calcula y de acuerdo al coeficiente efectivo que cada entidad haya recibido del Fondo de Fomento Municipal en el 2013.
 
 ### Artículo 3o.
 
@@ -203,19 +274,29 @@ Los municipios recibirán como mínimo el 20% de la participación que le corres
 
 ### Artículo 3-B.
 
-Los Municipios de los Estados y el Distrito Federal participarán con el 80% de la recaudación que se obtenga de los contribuyentes que tributen en la Sección Tercera del Capítulo VI del Título IV de la Ley del Impuesto sobre la Renta, que a partir del 1o. de enero de 2000 se incorporen al Registro Federal de Contribuyentes como resultado de actos de verificación de las autoridades municipales. La Federación establecerá los mecanismos administrativos para que se formalice la aceptación del Municipio para la aplicación de la presente disposición, los términos y formas para realizar los actos de verificación a contribuyentes sin registro, así como para coadyuvar con la Federación en la detección y fiscalización de contribuyentes que tributen en este régimen.
+Las entidades adheridas al Sistema Nacional de Coordinación Fiscal participarán al 100% de la recaudación que se obtenga del impuesto sobre la renta que efectivamente se entere a la Federación, correspondiente al salario del personal que preste o desempeñe un servicio personal subordinado en las dependencias de la entidad federativa, del municipio o demarcación territorial del Distrito Federal, así como en sus respectivos organismos autónomos y entidades paraestatales y paramunicipales, siempre que el salario sea efectivamente pagado por los entes mencionados con cargo a sus participaciones u otros ingresos locales.
 
-Los Municipios recibirán esta participación durante todos los ejercicios fiscales en que los contribuyentes que las generen permanezcan en dicho régimen, domiciliados en su localidad. Asimismo, podrán convenir con los gobiernos de los Estados la coadyuvancia de estos últimos, en cuyo caso los Municipios participarán del 75% de la recaudación que se obtenga de los contribuyentes que tributen en la Sección Tercera del Capítulo VI del Título IV de la Ley del Impuesto sobre la Renta, que a partir del 1o. de enero de 2000 se incorporen al Registro Federal de Contribuyentes como resultado de actos de verificación de las autoridades municipales, los Estados con el 10% y la Federación con el 15%, de dicha recaudación.
+Para efectos del párrafo anterior, se considerará la recaudación que se obtenga por el Impuesto sobre la Renta, una vez descontadas las devoluciones por dicho concepto.
 
-Esta participación se distribuirá directamente con base en el impuesto pagado por el contribuyente domiciliado en su localidad y se liquidará en el mes siguiente al del pago de las contribuciones.
+Asimismo, para que resulte aplicable lo dispuesto en el primer párrafo de este artículo, las entidades deberán enterar a la Federación el 100% de la retención que deben efectuar del Impuesto sobre la Renta correspondiente a los ingresos por salarios que las entidades paguen con cargo a recursos federales.
+
+Las entidades deberán participar a sus municipios o demarcaciones territoriales, el 100% de la recaudación del impuesto al que se refiere el párrafo primero de este artículo, correspondiente al personal que preste o desempeñe un servicio personal subordinado en el municipio o demarcación territorial de que se trate.
 
 ### Artículo 4o.
 
-El Fondo de Fiscalización estará conformado por un monto equivalente al 1.25% de la recaudación federal participable de cada ejercicio.
+El Fondo de Fiscalización y Recaudación estará conformado por un monto equivalente al 1.25% de la recaudación federal participable de cada ejercicio.
 
-El Fondo a que se refiere este artículo se distribuirá en forma trimestral a las entidades que se ajusten estrictamente a lo establecido en el artículo 10-A de esta Ley, de acuerdo a la siguiente fórmula:
+Las entidades que se ajusten a lo establecido en el artículo 10-A de esta Ley, recibirán mensualmente un anticipo por concepto del Fondo a que se refiere este artículo, que ascenderá a la cantidad mensual promedio que corresponda a lo que la entidad recibió en el ejercicio de 2013 por concepto del Fondo de Fiscalización.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+Adicionalmente, de forma trimestral, se distribuirán los recursos de este Fondo, disminuyendo las cantidades entregadas mediante los anticipos señalados en el párrafo anterior, de acuerdo con la siguiente fórmula:
+
+<!-- imagen:9756de00d9cbe3a6 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+Ti,t = Ti,13 + ΔFOFIR13,t (0.3 C1i,t + 0.1 C2i,t + 0.3 C3i,t + 0.3 C4i,t)
+
+<!-- /imagen -->
 
 <!-- imagen:db9fc8b70ea69e34 -->
 
@@ -233,39 +314,53 @@ C2i,t = (VMi,t-1 ni) / Σi (VMi,t-1 ni)
 
 <!-- /imagen -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:e2e2e12728b8a1c0 -->
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+C3i,t = [(Ri,t-1 / Ri,t-2) ni] / Σi [(Ri,t-1 / Ri,t-2) ni]
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- /imagen -->
+
+<!-- imagen:ac26ca26462ce4ee -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C4i,t = [(Ri,t-1 / ILDi,t-1) ni] / Σi [(Ri,t-1 / ILDi,t-1) ni]
+
+<!-- /imagen -->
 
 Donde:
 
 Ti,t es la participación de la entidad i en el año t.
 
-Ti,07 es la participación que la entidad i recibió en el año 2007, por concepto de coordinación de derechos (1% de la recaudación federal participable) y por la reserva de contingencia (0.25% de la recaudación federal participable).
+Ti,13 es la participación que la entidad i recibió en el año 2013, por concepto del Fondo de Fiscalización.
 
-(FOFIE07,t es el crecimiento en el fondo de fiscalización entre el año 2007 y el año t.
+FOFIR13,t es la diferencia entre el Fondo de Fiscalización y Recaudación del año t y el Fondo de Fiscalización del año 2013.
 
 CVi,t son las cifras virtuales de la entidad i en el año t que dé a conocer el Servicio de Administración Tributaria.
 
-PIBi,t-1 es la información oficial del Producto Interno Bruto del último año que dé a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+PIBi,t-1 es la información oficial del Producto Interno Bruto del último año que dé a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
 VMi,t es el valor de la mercancía embargada o asegurada por la entidad i en el año t que dé a conocer el Servicio de Administración Tributaria.
 
-RRi,t es la recaudación del régimen de pequeños contribuyentes de la entidad i en el año t que dé a conocer el Servicio de Administración Tributaria.
+Ri,t es la recaudación de impuestos y derechos locales de la entidad i en el año t contenida en la última cuenta pública oficial y reportada en los formatos que emita la Secretaría de Hacienda y Crédito Público.
 
-RIi,t es la recaudación del régimen de contribuyentes intermedios de la entidad i en el año t que dé a conocer el Servicio de Administración Tributaria.
+ILDi,t corresponde a la recaudación de impuestos y derechos que se recauden en la entidad i en el año t, contenida en la última cuenta pública oficial más las Participaciones Federales que se hayan percibido en dicho ejercicio, incluyendo los incentivos derivados de la aplicación del Convenio de Colaboración Administrativa en Materia Fiscal Federal.
 
-ni es la última información oficial de población que dé a conocer el Instituto Nacional de Estadística, Geografía e Informática para la entidad i.
+ni es la última información oficial de población que dé a conocer el Instituto Nacional de Estadística y Geografía para la entidad i.
 
 <!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la suma sobre todas las entidades de la variable que le sigue.
 
-La fórmula del Fondo de Fiscalización no será aplicable en el evento de que en el año de cálculo dicho Fondo sea inferior a la participación que la totalidad de las entidades hayan recibido en el 2007 por concepto de coordinación de derechos y reserva de contingencia. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo al coeficiente efectivo que cada entidad haya recibido por concepto de coordinación de derechos y reserva de contingencia en el año 2007.
+Para los efectos de la fórmula a que se refiere este artículo, se considerarán impuestos y derechos locales todos aquéllos que se recauden a nivel estatal, así como el impuesto predial y los derechos por suministro de agua que registren un flujo de efectivo.
 
-Los municipios recibirán como mínimo el 20% de la recaudación que del Fondo de Fiscalización corresponda a las entidades federativas. Tratándose del Distrito Federal, la distribución de dichos recursos se efectuará a sus demarcaciones territoriales.
+Las cifras reportadas en la cuenta pública oficial de los citados ingresos, que estén relacionadas con el otorgamiento de beneficios, programas, subvenciones, o subsidios, aun cuando tengan una denominación distinta en la legislación local correspondiente, y que estén dirigidos a determinado sector de la población o de la economía, no se considerarán ingresos para efectos de la determinación de coeficientes de participaciones.
+
+En lo que corresponde a los derechos, se considerarán aquellas contribuciones establecidas en Ley por el uso o aprovechamiento de los bienes del dominio público de la entidad; así como por los servicios que presten las entidades en sus funciones de derecho público, excepto cuando se presten por organismos descentralizados u órganos desconcentrados. No obstante, se considerarán los derechos a cargo de los organismos públicos descentralizados que presten servicios exclusivos de las entidades.
+
+La fórmula del Fondo de Fiscalización y Recaudación no será aplicable en el evento de que en el año de cálculo dicho Fondo sea inferior a la participación que la totalidad de las entidades hayan recibido en el 2013 por concepto del Fondo de Fiscalización. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo con el coeficiente efectivo que cada entidad haya recibido por concepto del Fondo de Fiscalización en el año 2013.
+
+Los municipios y demarcaciones territoriales del Distrito Federal recibirán como mínimo el 20% de la recaudación que del Fondo de Fiscalización y Recaudación corresponda a las entidades.
 
 La Secretaría de Hacienda y Crédito Público podrá verificar el cumplimiento de las labores de fiscalización efectuadas por las entidades federativas en los términos de este artículo.
 
@@ -273,21 +368,13 @@ La Secretaría de Hacienda y Crédito Público podrá verificar el cumplimiento 
 
 La recaudación derivada de la aplicación de las cuotas previstas en el artículo 2o-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, se dividirá en dos partes:
 
-I. Del total recaudado 9/11 corresponderá a las entidades federativas en función del consumo efectuado en su territorio, siempre y cuando se encuentren adheridas al Sistema Nacional de Coordinación Fiscal y celebren con la Federación, a través de la Secretaría de Hacienda y Crédito Público, convenio de colaboración en términos del artículo 13 de esta Ley, mediante el cual se sujeten, entre otras cosas, al cumplimiento de las obligaciones siguientes:
-
-a) Administrar la totalidad de la recaudación del impuesto dentro de su territorio.
-
-b) Reintegrar a la Federación las cantidades equivalentes a los 2/11 restantes del total recaudado por la aplicación de las cuotas, a fin de que se proceda a su distribución en términos de la fracción II de este artículo, o bien, manifestar su autorización para que la Federación compense dichas cantidades contra sus participaciones federales, en términos de lo establecido en el artículo 9o. de esta Ley.
-
-c) Destinar los recursos que correspondan a la entidad por la administración del impuesto a la compensación de las pérdidas en participaciones estatales que sufran sus municipios y en el caso del Distrito Federal sus demarcaciones territoriales, derivadas de modificaciones en la forma de distribución de la entidad a sus municipios o demarcaciones territoriales.
-
-d) Incluir en las publicaciones a que se refiere el artículo 6o., último párrafo de esta Ley, el destino de los recursos que corresponderán a sus municipios y en el caso del Distrito Federal sus demarcaciones territoriales, así como acreditar su cumplimiento a la Secretaría de Hacienda y Crédito Público.
+I. Del total recaudado 9/11 corresponderá a las entidades federativas en función del consumo efectuado en su territorio, de acuerdo con la información que Petróleos Mexicanos proporcione a la Secretaría de Hacienda y Crédito Público, complementada, en su caso, con la información del Servicio de Administración Tributaria, siempre y cuando se encuentren adheridas al Sistema Nacional de Coordinación Fiscal.
 
 Los recursos que obtengan las entidades federativas, municipios y demarcaciones territoriales, de acuerdo a lo previsto en esta fracción, podrán afectarse en términos del artículo 9o. de esta Ley, siempre que la afectación correspondiente en ningún caso exceda del 25% de los recursos que les correspondan.
 
 Tratándose de obligaciones pagaderas en dos o más ejercicios fiscales, para cada año podrá destinarse al servicio de las mismas lo que resulte mayor entre aplicar el porcentaje a que se refiere el párrafo anterior a los recursos correspondientes al año de que se trate o a los recursos correspondientes al año en que las obligaciones hayan sido contratadas.
 
-II. Del total recaudado con motivo de la aplicación de las cuotas, 2/11 se destinarán a un Fondo de Compensación, el cual se distribuirá entre las 10 entidades federativas que, de acuerdo con la última información oficial del Instituto Nacional de Estadística, Geografía e Informática, tengan los menores niveles de Producto Interno Bruto per cápita no minero y no petrolero. Éste se obtendrá de la diferencia entre el Producto Interno Bruto Estatal total y el Producto Interno Bruto Estatal Minero, incluyendo todos los rubros contenidos en el mismo.
+II. Del total recaudado con motivo de la aplicación de las cuotas, 2/11 se destinarán a un Fondo de Compensación, el cual se distribuirá entre las 10 entidades federativas que, de acuerdo con la última información oficial del Instituto Nacional de Estadística y Geografía, tengan los menores niveles de Producto Interno Bruto per cápita no minero y no petrolero. Éste se obtendrá de la diferencia entre el Producto Interno Bruto Estatal total y el Producto Interno Bruto Estatal Minero, incluyendo todos los rubros contenidos en el mismo.
 
 El Fondo de Compensación se distribuirá conforme a la fórmula siguiente:
 
@@ -303,63 +390,87 @@ Donde:
 
 Ti,t es la transferencia de la entidad i en el año t.
 
-PIBpci,t-1 es el último Producto Interno Bruto per cápita no minero y no petrolero de la entidad i construido con los últimos datos oficiales del Instituto Nacional de Estadística, Geografía e Informática.
+PIBpci,t-1 es el último Producto Interno Bruto per cápita no minero y no petrolero de la entidad i construido con los últimos datos oficiales del Instituto Nacional de Estadística y Geografía.
 
 FCt es el Fondo de Compensación en el año t.
 
 <!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue.
 
-La Secretaría de Hacienda y Crédito Público enterará a las entidades federativas las cantidades a que se refiere esta fracción, dentro del mes siguiente al entero o compensación de dichas cantidades por parte de las entidades federativas que administren el impuesto.
+La Secretaría de Hacienda y Crédito Público enterará a las entidades las cantidades a que se refiere este artículo, dentro del mes siguiente al entero de dichas cantidades por parte de Petróleos Mexicanos.
 
-La Comisión Permanente de Funcionarios Fiscales conjuntamente con la Secretaría de Hacienda y Crédito Público deberán presentar al Congreso de la Unión una evaluación sobre los resultados y desempeño del Fondo a que se refiere esta fracción, así como sobre la conveniencia de conservar o modificar las reglas de su distribución. Dicha evaluación deberá presentarse en el mes de enero del año 2018 y posteriormente cada 5 años en caso de no modificarse las reglas de distribución.
+La Comisión Permanente de Funcionarios Fiscales, en conjunto con la Secretaría de Hacienda y Crédito Público, deberá presentar al Congreso de la Unión una evaluación sobre los resultados y desempeño del Fondo a que se refiere esta fracción, así como sobre la conveniencia de conservar o modificar las reglas de su distribución. Dicha evaluación deberá presentarse en el mes de enero del año 2018 y posteriormente cada 5 años en caso de no modificarse las reglas de distribución.
 
 Los municipios y demarcaciones territoriales recibirán como mínimo el 20% de la recaudación que corresponda a las entidades federativas en términos de este artículo. La distribución del porcentaje mencionado por parte de las entidades federativas a los municipios y demarcaciones territoriales deberá realizarse cuando menos en un 70% atendiendo a los niveles de población.
 
-[Los recursos que reciban las entidades federativas, municipios y demarcaciones territoriales, en términos de este artículo, deberán destinarse exclusivamente a infraestructura vial, sea rural o urbana; infraestructura hidráulica; movilidad urbana, y por lo menos 12.5 por ciento a programas para la protección y conservación ambiental.]
-
-*Nota: Último párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
+Las entidades deberán incluir en las publicaciones a que se refiere el artículo 6o., último párrafo de esta Ley, los recursos que en términos de este artículo correspondan a sus municipios, y en el caso del Distrito Federal, a sus demarcaciones territoriales, así como acreditar su cumplimiento a la Secretaría de Hacienda y Crédito Público.
 
 ### Artículo 4o-B.
 
 El Fondo de Extracción de Hidrocarburos estará conformado con el 0.6 por ciento del importe obtenido por el derecho ordinario sobre hidrocarburos pagado por Pemex Exploración y Producción, en términos de lo previsto en el artículo 254 de la Ley Federal de Derechos.
 
-El Fondo a que se refiere este artículo será distribuido entre aquellas entidades federativas que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía, de acuerdo a la fórmula siguiente:
+El Fondo a que se refiere este artículo será distribuido entre aquellas entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía, de acuerdo a la fórmula siguiente:
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:fb350e3c4d03bccd -->
 
-En donde FEXHIt se refiere al Fondo de Extracción de Hidrocarburos en el año a repartir.
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+Ti,t = (0.5 C1i,t + 0.5 C2i,t) FEXHIt
+
+<!-- /imagen -->
+
+Donde FEXHIt se refiere al Fondo de Extracción de Hidrocarburos en el año a repartir.
+
+<!-- imagen:584ce8957b3abf87 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C1i,t = EXPi,t-1 / Σi EXPi,t-1
+
+<!-- /imagen -->
 
 es el coeficiente relativo a la extracción de petróleo y gas.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+<!-- imagen:25370bbdf6ae1175 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+C2i,t = EXGi,t-1 / Σi EXGi,t-1
+
+<!-- /imagen -->
 
 es el coeficiente relativo a la producción de gas asociado y no asociado.
 
 EXPi,t-1 es el valor de extracción bruta de los hidrocarburos de la entidad federativa i conforme a la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
-EXGi,t-1 es el volumen de producción de gas natural asociado y no asociado de la entidad federativa i, en el año anterior para el cual se realiza el cálculo, según el Sistema de Información Energética.
+EXGi,t-1 es el volumen de producción de gas natural asociado y no asociado de la entidad i, en el año anterior para el cual se realiza el cálculo, según el Sistema de Información Energética.
 
-[imagen] es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
+<!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
 La Secretaría de Hacienda y Crédito Público enterará a las entidades federativas las cantidades correspondientes, a más tardar el día 25 del mes posterior a la presentación de los pagos provisionales a que se refiere el artículo 255 de la Ley Federal de Derechos. Asimismo, dicha dependencia efectuará el ajuste que corresponda a los enteros mensuales provisionales, de acuerdo con la declaración definitiva a que se refiere el artículo 254 de dicha Ley.
 
-Los municipios recibirán cuando menos el 20% de los recursos percibidos por las entidades federativas.
+Los municipios recibirán cuando menos el 20% de los recursos percibidos por las entidades federativas, incluyendo las cantidades que se perciban en tal caso por concepto de compensación.
+
+Las entidades adheridas al Sistema Nacional de Coordinación Fiscal que reciban ingresos por concepto del Fondo a que hace referencia el presente artículo, podrán celebrar con la Federación un convenio a fin de que los ingresos excedentes respecto a lo estimado y calendarizado en las disposiciones aplicables, se destinen en un porcentaje establecido en el citado convenio al Fondo de Estabilización de Extracción de Hidrocarburos.
+
+El Fondo de Estabilización de Extracción de Hidrocarburos tendrá por finalidad compensar la disminución en la ministración de los recursos obtenidos por el Fondo de Extracción de Hidrocarburos, respecto a lo estimado y calendarizado para el ejercicio fiscal en cuestión.
+
+El Fondo de Estabilización de Extracción de Hidrocarburos se sujetará a las reglas de operación que al efecto emita la Secretaría de Hacienda y Crédito Público, previa opinión de las entidades que reciban ingresos por concepto del Fondo de Extracción de Hidrocarburos.
 
 ### Artículo 5o.
 
-Los cálculos de participaciones a que se refieren los artículos 2o. y 2o.-A de esta Ley se harán para todas las entidades, aunque algunas o varias de ellas no se encuentren adheridas al Sistema Nacional de Coordinación Fiscal. Las participaciones que correspondan a las entidades que dejen de estar adheridas al Sistema Nacional de Coordinación Fiscal serán deducidas del Fondo General de Participaciones, del Fondo de Fomento Municipal y del Fondo de Fiscalización.
+Los cálculos de participaciones a que se refieren los artículos 2o. y 2o.-A de esta Ley se harán para todas las entidades, aunque algunas o varias de ellas no se encuentren adheridas al Sistema Nacional de Coordinación Fiscal. Las participaciones que correspondan a las entidades que dejen de estar adheridas al Sistema Nacional de Coordinación Fiscal serán deducidas del Fondo General de Participaciones, del Fondo de Fomento Municipal y del Fondo de Fiscalización y Recaudación.
 
 ### Artículo 6o.
 
-Las participaciones federales que recibirán los Municipios del total del Fondo General de Participaciones incluyendo sus incrementos, nunca serán inferiores al 20% de las cantidades que correspondan al Estado, el cual habrá de cubrírselas. Las legislaturas locales establecerán su distribución entre los Municipios mediante disposiciones de carácter general.
+Las participaciones federales que recibirán los Municipios del total del Fondo General de Participaciones incluyendo sus incrementos, nunca serán inferiores al 20% de las cantidades que correspondan al Estado, el cual habrá de cubrírselas. Las legislaturas locales establecerán su distribución entre los Municipios mediante disposiciones de carácter general, atendiendo principalmente a los incentivos recaudatorios y principios resarcitorios, en la parte municipal, considerados en el artículo 2o. del presente ordenamiento.
 
 La Federación entregará las participaciones a los municipios por conducto de los Estados; dentro de los cinco días siguientes a aquel en que el Estado las reciba; el retraso dará lugar al pago de intereses, a la tasa de recargos que establece el Congreso de la Unión para los casos de pago a plazos de contribuciones; en caso de incumplimiento la Federación hará la entrega directa a los Municipios descontando la participación del monto que corresponda al Estado, previa opinión de la Comisión Permanente de Funcionarios Fiscales.
 
 Los municipios y, tratándose del Distrito Federal, sus demarcaciones territoriales, recibirán como mínimo el 20% de la recaudación que corresponda al Estado en los términos del último párrafo del artículo 2o. de esta Ley.
 
-Las participaciones serán cubiertas en efectivo, no en obra, sin condicionamiento alguno y no podrán ser objeto de deducciones, sin perjuicio de lo dispuesto en el artículo 9 de esta Ley. Los Gobiernos de las entidades, quince días después de que la Secretaría de Hacienda y Crédito Público publique en el Diario Oficial de la Federación el calendario de entrega, porcentaje, fórmulas y variables utilizadas, así como el monto, estimados, a que está obligada conforme al artículo 3 de esta Ley, deberán publicar en el Periódico Oficial de la entidad los mismos datos antes referidos, de las participaciones que las entidades reciban y de las que tengan obligación de participar a sus municipios o Demarcaciones Territoriales. También deberán publicar trimestralmente el importe de las participaciones entregadas y, en su caso, el ajuste realizado al término de cada ejercicio fiscal. La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial de la Federación la lista de las entidades que incumplan con esta disposición.
+Las participaciones serán cubiertas en efectivo, no en obra, sin condicionamiento alguno y no podrán ser objeto de deducciones, sin perjuicio de lo dispuesto en el artículo 9 de esta Ley. Los Gobiernos de las entidades, a más tardar el 15 de febrero, deberán publicar en su Periódico Oficial, así como en su página oficial de Internet el calendario de entrega, porcentaje, fórmulas y variables utilizadas, así como los montos estimados, de las participaciones que las entidades reciban y de las que tengan obligación de participar a sus municipios o demarcaciones territoriales. También deberán publicar trimestralmente en el Periódico Oficial, así como en la página oficial de Internet del gobierno de la entidad, el importe de las participaciones entregadas y, en su caso, el ajuste realizado al término de cada ejercicio fiscal. La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial de la Federación la lista de las entidades que incumplan con esta disposición. Las publicaciones anteriores se deberán realizar conforme a los lineamientos que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+El incumplimiento a las obligaciones de información previstas en este artículo será sancionado en los términos de la legislación en materia de responsabilidades administrativas de los servidores públicos.
 
 ### Artículo 7o.
 
@@ -381,17 +492,23 @@ La Federación por conducto de la Secretaría de Hacienda y Crédito Público in
 
 ### Artículo 9o.
 
-Las participaciones que correspondan a las Entidades y Municipios son inembargables; no pueden afectarse a fines específicos, ni estar sujetas a retención, salvo para el pago de obligaciones contraídas por las Entidades o Municipios, con autorización de las legislaturas locales e inscritas a petición de dichas Entidades ante la Secretaría de Hacienda y Crédito Público en el Registro de Obligaciones y Empréstitos de Entidades y Municipios, a favor de la Federación, de las Instituciones de Crédito que operen en territorio nacional, así como de las personas físicas o morales de nacionalidad mexicana.
+Las participaciones que correspondan a las Entidades y Municipios son inembargables; no pueden afectarse a fines específicos, ni estar sujetas a retención, salvo aquéllas correspondientes al Fondo General de Participaciones, al Fondo de Fomento Municipal y a los recursos a que se refiere el Artículo 4-A, fracción I, de la presente Ley, que podrán ser afectadas para el pago de obligaciones contraídas por las Entidades o Municipios, con autorización de las legislaturas locales e inscritas a petición de dichas Entidades ante la Secretaría de Hacienda y Crédito Público en el Registro de Obligaciones y Empréstitos de Entidades y Municipios, a favor de la Federación, de las Instituciones de Crédito que operen en territorio nacional, así como de las personas físicas o morales de nacionalidad mexicana.
 
-Las obligaciones de los Municipios se registrarán cuando cuenten con la garantía solidaria del Estado, salvo cuando a juicio de la Secretaría de Hacienda y Crédito Público tengan suficientes participaciones para responder a sus compromisos.
+Las obligaciones de los Municipios se registrarán cuando cuenten con la garantía solidaria del Estado, salvo cuando a juicio de la Secretaría de Hacienda y Crédito Público tengan suficientes participaciones para responder a sus compromisos, de acuerdo con lo establecido en el Reglamento del presente artículo.
 
-Las Entidades y Municipios efectuarán los pagos de las obligaciones garantizadas con la afectación de sus participaciones, de acuerdo con los mecanismos y sistemas de registro establecidos en sus leyes estatales de deuda. En todo caso las Entidades Federativas deberán contar con un registro único de obligaciones y empréstitos, así como publicar en forma periódica su información con respecto a los registros de su deuda.
+Tratándose de obligaciones que se originen de la emisión de valores, para efectos de su inscripción en el Registro de Obligaciones y Empréstitos de Entidades y Municipios, bastará con que se presente evidencia de dichos valores de acuerdo al procedimiento establecido en el Reglamento, en el entendido que dentro de los diez días hábiles siguientes a la inscripción de los mismos, deberá notificarse a la Secretaría de Hacienda y Crédito Público, su circulación o colocación; de lo contrario, se procederá a la cancelación de la inscripción.
+
+El Registro de Obligaciones y Empréstitos de Entidades y Municipios a cargo de la Secretaría de Hacienda y Crédito Público será público a través de la página oficial de Internet de la Secretaría de Hacienda y Crédito Público y deberá permitir la identificación del porcentaje total de participaciones federales afectadas por cada Entidad y Municipio, así como el destino definido en los instrumentos que formalizan la obligación, en los términos que establezca el Reglamento del presente artículo.
+
+Las Entidades y Municipios efectuarán los pagos de las obligaciones contraídas en términos de este artículo, a través de fideicomisos o vehículos de fuente de pago o garantía, sin perjuicio de los instrumentos y sistemas de registro establecidos en sus leyes estatales de deuda. En todo caso, las Entidades Federativas deberán contar con un registro único de obligaciones y empréstitos, y deberán publicar en forma periódica su información y la de sus Municipios con respecto de las obligaciones garantizadas o aquéllas cuya fuente de pago son las participaciones, al menos en la página oficial de Internet del gobierno de la entidad.
 
 No estarán sujetas a lo dispuesto en el primer párrafo de este artículo, las compensaciones que se requieran efectuar a las Entidades como consecuencia de ajustes en participaciones o de descuentos originados del incumplimiento de metas pactadas con la Federación en materia de administración de contribuciones. Asimismo, procederán las compensaciones entre las participaciones federales e incentivos de las Entidades y de los Municipios y las obligaciones que tengan con la Federación, cuando exista acuerdo entre las partes interesadas o esta ley así lo autorice.
 
 El Gobierno Federal, por conducto de la Secretaría de Hacienda y Crédito Público, y los gobiernos de las entidades que se hubieren adherido al Sistema Nacional de Coordinación Fiscal, podrán celebrar convenios de coordinación en materia contable y de información de finanzas públicas.
 
 En el reglamento que expida el Ejecutivo Federal se señalarán los requisitos para el registro de las obligaciones de Entidades y Municipios.
+
+Las publicaciones anteriores se deberán realizar conforme a los lineamientos de homologación de información pública que establezca la Secretaría de Hacienda y Crédito Público.
 
 ### Artículo 9-A.
 
@@ -485,9 +602,7 @@ VI. El impuesto se cause en el momento en que efectivamente se perciban los ingr
 
 VII. El impuesto no se aplique en dos o más etapas del proceso de comercialización.
 
-VIII. [Tratándose de gasolinas y diesel, el monto recaudado se destine exclusivamente a infraestructura vial, rural y urbana; hidráulica: así como a programas ambientales, entre otros, de movilidad urbana.]
-
-*Nota: Fracción VIII declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
+VIII. (Se deroga).
 
 Las entidades podrán convenir con el Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, que los impuestos locales que en términos de este artículo, en su caso, establezca la entidad, se paguen en las mismas declaraciones del impuesto sobre la renta identificados por entidad.
 
@@ -499,17 +614,9 @@ Para los efectos de lo previsto en el artículo 10-C de esta Ley, se estará a l
 
 I. Serán aplicables las definiciones establecidas en la Ley del Impuesto Especial sobre Producción y Servicios.
 
-II. [Salvo que se trate de gasolina y diesel,] se considerará que la venta o consumo final de los bienes se efectúa en el territorio de una entidad cuando en el mismo se realice la entrega de los mismos por parte del productor, envasador, distribuidor o importador, según sea el caso, para su posterior venta al público en general o consumo.
+II. Se considerará que la venta o consumo final de los bienes se efectúa en el territorio de una entidad cuando en el mismo se realice la entrega de los mismos por parte del productor, envasador, distribuidor o importador, según sea el caso, para su posterior venta al público en general o consumo.
 
-*Nota: Primer párrafo de la fracción II declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
-
-(En la porción normativa que señala “Salvo que se trate de gasolina y diesel”)
-
-[Tratándose de gasolina y diesel se considerará que la venta final se lleva a cabo en el territorio de una entidad cuando en el mismo se realice la entrega al consumidor final, con independencia del domicilio fiscal del contribuyente o del consumidor.]
-
-*Nota: Segundo párrafo de la fracción II declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
-
-10-D, fracción II, exclusivamente en la porción normativa de su primer párrafo que señala “Salvo que se trate de gasolina y diesel”, así como por lo que se refiere a la totalidad del párrafo segundo de la citada fracción,
+Segundo párrafo (Se deroga).
 
 ### Artículo 10-E.
 
@@ -585,7 +692,7 @@ La Secretaría de Hacienda y Crédito Público conservará la facultad de fijar 
 
 La recaudación de los ingresos federales se hará por las oficinas autorizadas por la Secretaría de Hacienda y Crédito Público o por las oficinas autorizadas por las entidades, según se establezca en los convenios o acuerdos respectivos.
 
-Cuando la entidad recaude ingresos federales, los concentrará directamente a dicha Secretaría y rendirá cuenta pormenorizada de recaudación. La Secretaría, también directamente, hará el pago a las entidades de las cantidades que les correspondan en el Fondo establecido en el artículo 2o. y pondrá a su disposición la información correspondiente. Se podrá establecer, si existe acuerdo entre las partes interesadas, un procedimiento de compensación permanente.
+Cuando la entidad recaude ingresos federales, los concentrará directamente a dicha Secretaría y rendirá cuenta pormenorizada de recaudación. La Secretaría, también directamente, hará el pago a las entidades de las cantidades que les correspondan en el Fondo establecido en el artículo 2o. y 2-A, fracción III y pondrá a su disposición la información correspondiente. Se podrá establecer, si existe acuerdo entre las partes interesadas, un procedimiento de compensación permanente.
 
 Las entidades coordinadas con la Federación en materia de automóviles nuevos, deberán rendir cuenta comprobada por la totalidad de la recaudación que efectúen de cada uno de estos impuestos.
 
@@ -627,7 +734,7 @@ En la convocatoria se señalarán los asuntos de que deba ocuparse la Reunión.
 
 Serán facultades de la Reunión Nacional de Funcionarios Fiscales:
 
-I.- Aprobar los reglamentos de funcionamiento de la propia Reunión Nacional, de la Comisión Permanente de Funcionarios Fiscales, del Instituto para el Desarrollo Técnico de las Haciendas Públicas y de la Junta de Coordinación Fiscal.
+I.- Aprobar los reglamentos de funcionamiento de la propia Reunión Nacional, de la Comisión Permanente de Funcionarios Fiscales y de sus grupos de trabajo, del Instituto para el Desarrollo Técnico de las Haciendas Públicas y de la Junta de Coordinación Fiscal.
 
 II.- Establecer, en su caso, las aportaciones ordinarias y extraordinarias que deban cubrir la Federación y las entidades, para el sostenimiento de los órganos citados en la fracción anterior.
 
@@ -661,9 +768,13 @@ GRUPO SIETE: Chiapas, Oaxaca, Puebla y Veracruz.
 
 GRUPO OCHO: Campeche, Quintana Roo, Tabasco y Yucatán.
 
+Con base en un análisis de las características socio-económicas y geográficas que tengan las entidades federativas, cada 10 años, la Comisión Permanente de Funcionarios Fiscales podrá proponer a la Reunión Nacional de Funcionarios Fiscales una reclasificación de los ocho grupos señalados en esta fracción, que deberá ser aprobada mediante votación unánime de esta última.
+
 IV.- Las entidades miembros de la Comisión Permanente durarán en su encargo dos años y se renovarán anualmente por mitad; pero continuarán en funciones, aún después de terminado su período, en tanto no sean elegidas las que deban sustituirlas.
 
 V.- La Comisión Permanente será convocada por el Secretario de Hacienda y Crédito Público, por el Subsecretario de Ingresos o por tres de los miembros de dicha Comisión. En la convocatoria se señalarán los asuntos que deban tratarse.
+
+VI. Será invitado permanente a las reuniones de la Comisión Permanente de Funcionarios Fiscales, el Presidente de la Conferencia Nacional de Municipios de México, siempre que las reuniones no correspondan a sesiones de trabajo con la participación exclusiva de los funcionarios a que se refiere la fracción II de este artículo.
 
 ### Artículo 21.
 
@@ -723,7 +834,7 @@ La Junta de Coordinación Fiscal se integra por los representantes que designe l
 
 Con independencia de lo establecido en los capítulos I a IV de esta Ley, respecto de la participación de los Estados, Municipios y el Distrito Federal en la recaudación federal participable, se establecen las aportaciones federales, como recursos que la Federación transfiere a las haciendas públicas de los Estados, Distrito Federal, y en su caso, de los Municipios, condicionando su gasto a la consecución y cumplimiento de los objetivos que para cada tipo de aportación establece esta Ley, para los Fondos siguientes:
 
-I. Fondo de Aportaciones para la Educación Básica y Normal;
+I. Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo;
 
 II. Fondo de Aportaciones para los Servicios de Salud;
 
@@ -741,67 +852,111 @@ VIII.- Fondo de Aportaciones para el Fortalecimiento de las Entidades Federativa
 
 Dichos Fondos se integrarán, distribuirán, administrarán, ejercerán y supervisarán, de acuerdo a lo dispuesto en el presente Capítulo.
 
+El Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo será administrado por la Secretaría de Hacienda y Crédito Público, y la transferencia de los recursos de dicho Fondo se realizará en los términos previstos en el artículo 26-A de esta Ley.
+
 ### Artículo 26.
 
-Con cargo a las aportaciones del Fondo de Aportaciones para la Educación Básica y Normal que les correspondan, los Estados y el Distrito Federal recibirán los recursos económicos complementarios que les apoyen para ejercer las atribuciones que de manera exclusiva se les asignan, respectivamente, en los artículos 13 y 16 de la Ley General de Educación.
+Con cargo a las aportaciones del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo que les correspondan, los Estados y el Distrito Federal serán apoyados con recursos económicos complementarios para ejercer las atribuciones, en materia de educación básica y normal, que de manera exclusiva se les asignan, respectivamente, en los artículos 13 y 16 de la Ley General de Educación.
+
+La Federación apoyará a los Estados con los recursos necesarios para cubrir el pago de servicios personales correspondiente al personal que ocupa las plazas transferidas a los Estados, en el marco del Acuerdo Nacional para la Modernización de la Educación Básica, publicado en el Diario Oficial de la Federación el 19 de mayo de 1992 y los convenios que de conformidad con el mismo fueron formalizados con los Estados, que se encuentren registradas por la Secretaría de Educación Pública, previa validación de la Secretaría de Hacienda y Crédito Público, en el Sistema de Información y Gestión Educativa a que se refiere el artículo 12, fracción X, de la Ley General de Educación. Asimismo, el registro en el Sistema podrá incluir plazas del personal docente que no es de jornada, de acuerdo a la asignación de horas correspondiente.
+
+En el caso del Distrito Federal, el Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo incluirá los recursos correspondientes a las plazas federales que sean transferidas a éste, mediante el convenio de descentralización correspondiente y registradas en el Sistema a que se refiere el párrafo anterior.
+
+Asimismo, el Fondo incluirá recursos para apoyar a las entidades federativas a cubrir gastos de operación relacionados exclusivamente con las atribuciones a que se refiere el párrafo primero de este artículo.
+
+### Artículo 26-A.
+
+El ejercicio de los recursos en materia de servicios personales a que se refiere el artículo anterior, se sujetará a lo siguiente:
+
+I. La Secretaría de Educación Pública establecerá un sistema de administración de nómina, a través del cual se realizarán los pagos de servicios personales a que se refiere el artículo anterior. Para tal efecto, las secretarías de Hacienda y Crédito Público y de Educación Pública, emitirán las disposiciones que deberán observar las entidades federativas para registrar cada nómina. El sistema de administración de nómina deberá identificar al menos el nivel, tipo y modalidad educativa y la clave del centro de trabajo a la que corresponda la plaza.
+
+Las autoridades educativas de las entidades federativas deberán proporcionar a la Secretaría de Educación Pública toda la información que ésta les requiera en términos de este artículo;
+
+II. Las autoridades educativas de las entidades federativas deberán, en los plazos y condiciones establecidos en las disposiciones a que se refiere la fracción anterior, registrar en el sistema de administración de nómina la información relativa a los movimientos del personal que modifiquen cada nómina.
+
+La información que las autoridades educativas de las entidades federativas registren en el sistema de administración de nómina, deberá corresponder a aquélla registrada en el Sistema de Información y Gestión Educativa a que se refiere el artículo 12, fracción X, de la Ley General de Educación;
+
+III. Con base en la información registrada en el sistema de administración de nómina, la Secretaría de Educación Pública verificará que ésta corresponda con la contenida en el Sistema de Información y Gestión Educativa y solicitará a las autoridades educativas de las entidades federativas, la validación de la nómina correspondiente a cada una de ellas.
+
+Una vez validada la información por las autoridades educativas de las entidades federativas, la Secretaría de Educación Pública solicitará a la Tesorería de la Federación, realizar el pago correspondiente, con cargo a los recursos que correspondan del Fondo a cada entidad federativa;
+
+IV. Los recursos correspondientes a la nómina a que se refiere el artículo anterior serán pagados, por cuenta y orden de las entidades federativas en su calidad de patrones, a sus empleados del servicio educativo, a través de transferencias electrónicas a respectivas cuentas bancarias, salvo que los mismos se encuentren en localidades en donde no haya disponibilidad de servicios bancarios; en este último caso la Secretaría de Hacienda y Crédito Público determinará la forma y los medios a través de los cuales se entregarán los recursos correspondientes.
+
+La Secretaría de Educación Pública se coordinará con las entidades federativas para que los pagos de nómina se realicen solamente al personal que cuente con Registro Federal de Contribuyentes con Homoclave, de acuerdo con las disposiciones aplicables;
+
+V. Los pagos deberán hacerse por las cantidades líquidas que correspondan a cada empleado, considerando las cantidades devengadas en el periodo de pago correspondiente.
+
+En todo caso, sólo procederán pagos retroactivos hasta por cuarenta y cinco días naturales, siempre y cuando se acredite la asistencia del personal durante dicho periodo en la plaza respectiva, debiendo precisar la autoridad educativa de la entidad federativa el tipo de plaza y el periodo que comprende.
+
+En los casos en que por causa no imputable al personal no se realice el pago, a solicitud del interesado y conforme al procedimiento establecido en su caso, los pagos no realizados deberán efectuarse en un plazo no mayor a 30 días;
+
+VI. La Secretaría de Educación Pública retendrá y enterará las cantidades que por ley deban pagarse por concepto de impuestos y seguridad social, de conformidad con la normatividad aplicable; así como, otras cantidades que, en su caso, deban retenerse con base en la instrucción correspondiente de la autoridad educativa de la entidad federativa;
+
+VII. Para efectos de la comprobación de las erogaciones, los registros en medios electrónicos correspondientes a los abonos en las cuentas del personal, fungirán como comprobantes de la entrega de los recursos. Tratándose de los pagos que, por no existir servicios bancarios en la localidad correspondiente, se realicen a través de otros mecanismos, la comprobación de las erogaciones se realizará en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y demás disposiciones aplicables.
+
+Sin perjuicio de lo anterior, las autoridades educativas de las entidades federativas entregarán a cada uno de sus trabajadores el recibo de nómina respectivo, desglosando los conceptos de pago y descuentos correspondientes;
+
+VIII. Las entidades federativas realizarán los registros e informarán sobre las aportaciones federales a que se refiere este artículo, en los términos de los artículos 48 y 49 de esta Ley, y
+
+IX. La Secretaría de Educación Pública presentará a través de Internet la información a que se refiere el artículo 73 de la Ley General de Contabilidad Gubernamental, respecto al Fondo a que se refiere este artículo.
+
+Los recursos a que se refieren las fracciones anteriores sólo podrán erogarse en el ejercicio fiscal en que fueron presupuestados, exclusivamente para el pago de los conceptos relativos a servicios personales del personal a que se refiere el artículo anterior, incluyendo el incremento en remuneraciones que, en su caso, se acuerde en los términos del artículo 27-A de esta Ley.
+
+Tratándose del gasto de operación a que se refiere el último párrafo del artículo 26 de esta Ley, los recursos podrán utilizarse en los fines a que se refiere el párrafo anterior. Para tal efecto, las Secretarías de Hacienda y Crédito Público y de Educación Pública emitirán los lineamientos para especificar el destino de estos recursos.
 
 ### Artículo 27.
 
-El monto del Fondo de Aportaciones para la Educación Básica y Normal se determinará cada año en el Presupuesto de Egresos de la Federación correspondiente, exclusivamente a partir de los siguientes elementos:
+El monto del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo se determinará cada año en el Presupuesto de Egresos de la Federación correspondiente, exclusivamente a partir de los siguientes elementos:
 
-I. El Registro Común de Escuelas y de Plantilla de Personal, utilizado para los cálculos de los recursos presupuestarios transferidos a las entidades federativas con motivo de la suscripción de los Acuerdos respectivos, incluyendo las erogaciones que correspondan por conceptos de impuestos federales y aportaciones de seguridad social; y
+I. Las plazas registradas en términos de los artículos 26 y 26-A de esta Ley, con las erogaciones que correspondan por concepto de remuneraciones, incluyendo sueldos y prestaciones autorizados, impuestos federales y aportaciones de seguridad social;
 
-II. Por los recursos presupuestarios que con cargo al Fondo de Aportaciones para la Educación Básica y Normal se hayan transferido a las entidades federativas de acuerdo al Presupuesto de Egresos de la Federación durante el ejercicio inmediato anterior a aquél que se presupueste, adicionándole lo siguiente:
+II. Las ampliaciones presupuestarias que se hubieren autorizado al Fondo durante el ejercicio fiscal inmediato anterior a aquél que se presupueste, como resultado del incremento salarial que, en su caso, se pacte en términos del artículo 27-A de esta Ley;
 
-a) Las ampliaciones presupuestarias que en el transcurso de ese mismo ejercicio se hubieren autorizado con cargo a las Previsiones para el Fondo de Aportaciones para la Educación Básica y Normal, contenidas en el propio Presupuesto de Egresos de la Federación;
+III. La creación de plazas, que en su caso, se autorice.
 
-b) El importe que, en su caso, resulte de aplicar en el ejercicio que se presupueste las medidas autorizadas con cargo a las citadas Previsiones derivadas del ejercicio anterior; y
+No podrán crearse plazas con cargo a este Fondo, salvo que estén plenamente justificadas en términos de la Ley General del Servicio Profesional Docente y las demás disposiciones aplicables, así como los recursos necesarios para su creación estén expresamente aprobados en el Presupuesto de Egresos de la Federación del ejercicio fiscal correspondiente, y
 
-c) La actualización que se determine para el ejercicio que se presupueste de los gastos de operación, distintos de los servicios personales y de mantenimiento, correspondientes al Registro Común de Escuelas.
+IV. Los gastos de operación y la actualización que se determine para el ejercicio que se presupueste. La distribución de estos recursos se realizará cada año a nivel nacional entre las entidades federativas, de acuerdo con la siguiente fórmula:
 
-Sin perjuicio de la forma y variables utilizadas para la determinación del Fondo de Aportaciones para la Educación Básica y Normal, la distribución de la totalidad de dicho Fondo se realizará cada año a nivel nacional entre los estados, de acuerdo con la siguiente fórmula:
+GOi = GOi,2013 + ((GOt – GO2013) MPi)
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+Donde:
 
-En donde:
+𝑀𝑃𝑖=𝐻𝑛𝑖/𝐻𝑁
 
-[imagen] ,
+GOt es el monto total del recurso destinado a gasto operativo del FONE.
 
-y
+GOi es el monto del recurso destinado a gasto operativo del FONE para la entidad federativa i. 𝑀𝑃𝑖=𝐻𝑛𝑖/𝐻𝑁
 
-[imagen] .
+GOi,2013 es el Gasto de Operación presupuestado para la entidad federativa i en el PEF 2013.
 
-El coeficiente C1i,t se calculará para cada estado solamente cuando Bi,t sea positivo, de lo contrario será cero. De la misma forma, la sumatoria será solamente sobre aquellos estados para los que Bi,t sea positivo. Ningún estado recibirá, por concepto del 20% del incremento del Fondo de Aportaciones para la Educación Básica y Normal, más recursos de los necesarios para cerrar su brecha de gasto federal por alumno. Es decir, en un año determinado un estado no podrá recibir más de Bi,t por este concepto. De haber un sobrante del citado 20% se repartirá entre todos los estados de acuerdo al segundo coeficiente.
+GO2013 es el Gasto de Operación presupuestado en el PEF 2013.
 
-[imagen] ,
+MPi es la participación de la entidad federativa i en la matrícula potencial nacional en el año anterior para el cual se efectúa el cálculo. Por matrícula potencial se entiende el número de niños en edad de cursar educación básica.
 
-[imagen] ,
+Hni es el número de habitantes entre 5 y 14 años en la entidad federativa i.
 
-[Imagen en el documento original: su contenido no se incluye en este texto]
+HN es el número de habitantes entre 5 y 14 años del país.
 
-C1i,t, C2i,t, C3i,t y C4i,t son los coeficientes de distribución del Fondo de Aportaciones para la Educación Básica y Normal de la entidad i en el año en que se realiza el cálculo.
+### Artículo 27-A.
 
-Ti,t es la aportación del Fondo a que se refiere este artículo, que corresponde al estado i en el año para el cual se realiza el cálculo y que no podrá ser menor a Ti,t-1 actualizada por la inflación del año inmediato anterior.
+El Ejecutivo Federal y los gobiernos de las entidades federativas, conforme a lo dispuesto en el artículo 25 de la Ley General de Educación, concurrirán en el financiamiento del gasto en servicios personales para la educación pública, conforme a lo siguiente:
 
-Ti,t-1 es la aportación del Fondo a que se refiere este artículo que le correspondió al estado i en el año anterior para el cual se efectúa el cálculo.
+I. El Ejecutivo Federal proveerá los recursos necesarios para cubrir los pagos de servicios personales a que se refieren los artículos 26, 26-A y 43 de esta Ley;
 
-FAEBt es el Fondo de Aportaciones para la Educación Básica y Normal a nivel nacional determinado en el Presupuesto de Egresos de la Federación del año para el cual se efectúa el cálculo.
+II. Los gobiernos de las entidades federativas cubrirán, con cargo a sus propios ingresos, las erogaciones en materia de servicios personales de las plazas distintas a las señaladas en la fracción anterior, incluyendo el incremento salarial y de prestaciones correspondiente a dichas plazas;
 
-FAEBt-1 es el Fondo de Aportaciones para la Educación Básica y Normal a nivel nacional en el año anterior para el cual se efectúa el cálculo.
+III. Los incrementos en las remuneraciones del personal que ocupa las plazas a que se refieren los artículos 26 y 26-A de esta Ley, serán acordados con base en:
 
-Mi,t-1 es la matrícula pública de educación básica que determine la Secretaría de Educación Pública para el estado i en el año anterior para el cual se efectúa el cálculo.
+a) La disponibilidad de recursos públicos aprobada en el Presupuesto de Egresos de la Federación;
 
-MN,t-1 es la matrícula pública nacional de educación básica que determine la Secretaría de Educación Pública en el año anterior para el cual se efectúa el cálculo.
+b) Los objetivos, metas y resultados alcanzados del Servicio Profesional Docente, y
 
-ICi,t es el índice de calidad educativa que determine la Secretaría de Educación Pública para el estado i en el año t.
+c) La negociación del incremento en remuneraciones, la cual se llevará a cabo por parte de los patrones, por una representación de las autoridades educativas de las entidades federativas; por parte de los trabajadores, una representación de su sindicato, en términos de la legislación laboral; así como con la participación de la Secretaría de Educación Pública para efectos del financiamiento que corresponde a la Federación en los términos de los artículos 26 y 26-A de esta Ley y para vigilar su consistencia con los objetivos del Servicio Profesional Docente.
 
-Gi,t es el gasto estatal en educación básica del estado i en el año t, que determine la Secretaría de Educación Pública.
+El incremento en remuneraciones que, en su caso, se acuerde, aplicable al personal a que se refiere esta fracción, deberá publicarse en el Diario Oficial de la Federación para que produzca sus efectos, así como en los medios oficiales de difusión de las entidades federativas, y
 
-<!-- imagen:4c9fcfc4803e941c -->Σi<!-- /imagen --> es la sumatoria sobre todos los estados de la variable que le sigue.
-
-En caso de que después de aplicar la fórmula anterior haya sobrantes en el fondo, éstos se distribuirán entre todos los estados de acuerdo a su proporción de matrícula pública como porcentaje del total nacional; es decir, de acuerdo al segundo coeficiente de la fórmula.
-
-La fórmula del Fondo de Aportaciones para la Educación Básica y Normal no será aplicable en el evento de que en el año que se calcula el monto de dicho fondo éste sea inferior al obtenido en el año inmediato anterior. En dicho supuesto, la distribución se realizará en relación con la cantidad efectivamente generada en el año que se calcula y de acuerdo al coeficiente efectivo que cada estado haya recibido del Fondo de Aportaciones para la Educación Básica y Normal en el año inmediato anterior.
+IV. La Secretaría de Educación Pública y las autoridades educativas de las entidades federativas darán acceso al sistema establecido para el registro del personal educativo, para efectos de consulta, a las instancias locales y federales de control, evaluación y fiscalización que así lo soliciten. La información se hará pública en términos de las disposiciones aplicables en materia de transparencia y rendición de cuentas.
 
 ### Artículo 28.
 
@@ -865,149 +1020,123 @@ IEMi = Indice estandarizado de marginación de la i-ésima entidad federativa.
 
 Gti = Gasto total federal que para población abierta se ejerza en las entidades federativas sin incluir M del ejercicio correspondiente.
 
-La Secretaría de Salud dará a conocer anualmente, en el seno del Consejo Nacional de Salud, las cifras que corresponden a las variables integrantes de la fórmula anterior resultantes de los sistemas oficiales de información.
+La Secretaría de Salud dará a conocer anualmente, en el seno del Consejo Nacional de Salud y, a más tardar el 31 de enero, en el Diario Oficial de la Federación, las cifras que corresponden a las variables integrantes de la fórmula anterior resultantes de los sistemas oficiales de información.
 
 ### Artículo 32.
 
-El Fondo de Aportaciones para la Infraestructura Social se determinará anualmente en el Presupuesto de Egresos de la Federación con recursos federales por un monto equivalente, sólo para efectos de referencia, al 2.5% de la recaudación federal participable a que se refiere el artículo 2o. de esta Ley, según estimación que de la misma se realice en el propio presupuesto, con base en lo que al efecto establezca la Ley de Ingresos de la Federación para ese ejercicio. Del total de la recaudación federal participable el 0.303% corresponderá al Fondo para la Infraestructura Social Estatal y el 2.197% al Fondo para Infraestructura Social Municipal.
+El Fondo de Aportaciones para la Infraestructura Social se determinará anualmente en el Presupuesto de Egresos de la Federación con recursos federales por un monto equivalente, sólo para efectos de referencia, al 2.5294% de la recaudación federal participable a que se refiere el artículo 2o. de esta Ley, según estimación que de la misma se realice en el propio presupuesto, con base en lo que al efecto establezca la Ley de Ingresos de la Federación para ese ejercicio. Del total de la recaudación federal participable el 0.3066% corresponderá al Fondo para la Infraestructura Social de las Entidades y el 2.2228% al Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal.
 
-Este fondo se enterará mensualmente en los primeros diez meses del año por partes iguales a los Estados por conducto de la Federación y a los Municipios a través de los Estados, de manera ágil y directa, sin más limitaciones ni restricciones, incluyendo las de carácter administrativo, que las correspondientes a los fines que se establecen en el artículo 33 de esta Ley.
-
-Para efectos del entero a que se refiere el párrafo anterior no procederán los anticipos a que se refiere el segundo párrafo del artículo 7o. de esta Ley.
+Este fondo se enterará mensualmente en los primeros diez meses del año por partes iguales a las entidades por conducto de la Federación y, a los municipios y demarcaciones territoriales a través de las entidades, de manera ágil y directa, sin más limitaciones ni restricciones, incluyendo las de carácter administrativo, que las correspondientes a los fines que se establecen en el artículo 33 de esta Ley.
 
 ### Artículo 33.
 
-Las aportaciones federales que con cargo al Fondo de Aportaciones para la Infraestructura Social reciban los Estados y los Municipios, se destinarán exclusivamente al financiamiento de obras, acciones sociales básicas y a inversiones que beneficien directamente a sectores de su población que se encuentren en condiciones de rezago social y pobreza extrema en los siguientes rubros:
+Las aportaciones federales que con cargo al Fondo de Aportaciones para la Infraestructura Social reciban las entidades, los municipios y las demarcaciones territoriales, se destinarán exclusivamente al financiamiento de obras, acciones sociales básicas y a inversiones que beneficien directamente a población en pobreza extrema, localidades con alto o muy alto nivel de rezago social conforme a lo previsto en la Ley General de Desarrollo Social, y en las zonas de atención prioritaria.
 
-a) Fondo de Aportaciones para la Infraestructura Social Municipal: agua potable, alcantarillado, drenaje y letrinas, urbanización municipal, electrificación rural y de colonias pobres, infraestructura básica de salud, infraestructura básica educativa, mejoramiento de vivienda, caminos rurales, e infraestructura productiva rural, y
+A. Los recursos del Fondo de Aportaciones para la Infraestructura Social, se destinarán a los siguientes rubros:
 
-b) Fondo de Infraestructura Social Estatal: obras y acciones de alcance o ámbito de beneficio regional o intermunicipal.
+I. Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal: agua potable, alcantarillado, drenaje y letrinas, urbanización, electrificación rural y de colonias pobres, infraestructura básica del sector salud y educativo, mejoramiento de vivienda, así como mantenimiento de infraestructura, conforme a lo señalado en el catálogo de acciones establecido en los Lineamientos del Fondo que emita la Secretaría de Desarrollo Social.
 
-En caso de los Municipios, éstos podrán disponer de hasta un 2% del total de recursos del Fondo para la Infraestructura Social Municipal que les correspondan para la realización de un programa de desarrollo institucional. Este programa será convenido entre el Ejecutivo Federal a través de la Secretaría de Desarrollo Social, el Gobierno Estatal correspondiente y el Municipio de que se trate.
+II. Fondo de Infraestructura Social para las Entidades: obras y acciones que beneficien preferentemente a la población de los municipios, demarcaciones territoriales y localidades que presenten mayores niveles de rezago social y pobreza extrema en la entidad.
 
-Adicionalmente, los Estados y Municipios podrán destinar hasta el 3% de los recursos correspondientes en cada caso, para ser aplicados como gastos indirectos a las obras señaladas en el presente artículo. Respecto de dichas aportaciones, los Estados y los Municipios deberán:
+Asimismo, las obras y acciones que se realicen con los recursos del fondo a que se refiere este artículo, se deberán orientar preferentemente conforme al Informe anual de la situación de pobreza y rezago social de las entidades y sus respectivos municipios o demarcaciones territoriales que realice la Secretaría de Desarrollo Social, mismo que se deberá publicar en el Diario Oficial de la Federación a más tardar el último día hábil de enero.
 
-I.- Hacer del conocimiento de sus habitantes, los montos que reciban las obras y acciones a realizar, el costo de cada una, su ubicación, metas y beneficiarios;
+En el caso de los municipios y de las demarcaciones territoriales, éstos podrán disponer de hasta un 2% del total de recursos del Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal que les correspondan para la realización de un Programa de Desarrollo Institucional Municipal y de las Demarcaciones Territoriales del Distrito Federal. Este programa será convenido entre el Ejecutivo Federal a través de la Secretaría de Desarrollo Social, el Gobierno de la entidad correspondiente y el municipio o demarcación territorial de que se trate. Los recursos de este programa podrán utilizarse para la elaboración de proyectos con la finalidad de fortalecer las capacidades de gestión del municipio o demarcación territorial, de acuerdo con lo señalado en el catálogo de acciones establecido en los Lineamientos del Fondo que emita la Secretaría de Desarrollo Social.
 
-II.- Promover la participación de las comunidades beneficiarias en su destino, aplicación y vigilancia, así como en la programación, ejecución, control, seguimiento y evaluación de las obras y acciones que se vayan a realizar;
+Adicionalmente, las entidades, los municipios o demarcaciones territoriales podrán destinar hasta el 3% de los recursos que les correspondan de este Fondo para ser aplicados como gastos indirectos para la verificación y seguimiento de las obras y acciones que se realicen, así como para la realización de estudios y la evaluación de proyectos que cumplan con los fines específicos a que se refiere este artículo.
 
-III.- Informar a sus habitantes, al término de cada ejercicio, sobre los resultados alcanzados;
+B. La Secretaría de Desarrollo Social, las entidades y los municipios o demarcaciones territoriales y la Secretaría de Hacienda y Crédito Público, tendrán las siguientes obligaciones:
 
-IV.- Proporcionar a la Secretaría de Desarrollo Social, la información que sobre la utilización del Fondo de Aportaciones para la Infraestructura Social le sea requerida. En el caso de los Municipios lo harán por conducto de los Estados, y
+I. De la Secretaría de Desarrollo Social:
 
-V.- Procurar que las obras que realicen con los recursos de los Fondos sean compatibles con la preservación y protección del medio ambiente y que impulsen el desarrollo sustentable.
+a) Publicar el Informe anual sobre la situación de pobreza y rezago social de las entidades y sus respectivos municipios o demarcaciones territoriales, con base en lo que establece la Ley General de Desarrollo Social, para la medición de la pobreza, y
+
+b) Proporcionar capacitación a las entidades y a sus respectivos municipios o demarcaciones territoriales, sobre el funcionamiento del Fondo de Aportaciones para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, del Fondo de Aportaciones para la Infraestructura Social de las Entidades y del Programa de Desarrollo Institucional Municipal y de las Demarcaciones Territoriales del Distrito Federal, en términos de lo establecido en los Lineamientos del Fondo que emita la Secretaría de Desarrollo Social;
+
+II. De las entidades, municipios y demarcaciones territoriales:
+
+a) Hacer del conocimiento de sus habitantes, al menos a través de la página oficial de Internet de la entidad federativa conforme a los lineamientos de información pública financiera en línea del Consejo de Armonización Contable, los montos que reciban, las obras y acciones a realizar, el costo de cada una, su ubicación, metas y beneficiarios;
+
+b) Promover la participación de las comunidades beneficiarias en su destino, aplicación y vigilancia, así como en la programación, ejecución, control, seguimiento y evaluación de las obras y acciones que se vayan a realizar;
+
+c) Informar a sus habitantes los avances del ejercicio de los recursos trimestralmente y al término de cada ejercicio, sobre los resultados alcanzados; al menos a través de la página oficial de Internet de la entidad federativa, conforme a los lineamientos de información pública del Consejo Nacional de Armonización Contable, en los términos de la Ley General de Contabilidad Gubernamental;
+
+d) Proporcionar a la Secretaría de Desarrollo Social, la información que sobre la utilización del Fondo de Aportaciones para la Infraestructura Social le sea requerida. En el caso de los municipios y de las demarcaciones territoriales, lo harán por conducto de las entidades;
+
+e) Procurar que las obras que realicen con los recursos de los Fondos sean compatibles con la preservación y protección del medio ambiente y que impulsen el desarrollo sostenible;
+
+f) Reportar trimestralmente a la Secretaría de Desarrollo Social, a través de sus Delegaciones Estatales o instancia equivalente en el Distrito Federal, así como a la Secretaría de Hacienda y Crédito Público, el seguimiento sobre el uso de los recursos del Fondo, en los términos que establecen los artículos 48 y 49 de esta Ley, así como con base en el Informe anual sobre la situación de pobreza y rezago social de las entidades y sus respectivos municipios o demarcaciones territoriales. Asimismo, las entidades, los municipios y las demarcaciones territoriales, deberán proporcionar la información adicional que solicite dicha Secretaría para la supervisión y seguimiento de los recursos, y
+
+g) Publicar en su página oficial de Internet las obras financiadas con los recursos de este Fondo. Dichas publicaciones deberán contener, entre otros datos, la información del contrato bajo el cual se celebra, informes trimestrales de los avances y, en su caso, evidencias de conclusión.
+
+Los municipios que no cuenten con página oficial de Internet, convendrán con el gobierno de la entidad federativa correspondiente, para que éste publique la información correspondiente al municipio, y
+
+III. De la Secretaría de Hacienda y Crédito Público, generar un sistema geo referenciado para difundir a través de su página oficial de Internet, las obras en cada municipio o demarcación territorial financiadas con los recursos provenientes de este Fondo. Dicho sistema deberá contener la información del contrato bajo el cual se celebra, informes trimestrales de los avances y, en su caso, evidencias de conclusión.
 
 ### Artículo 34.
 
-El Ejecutivo Federal, a través de la Secretaría de Desarrollo Social, distribuirá el Fondo de Aportaciones para la Infraestructura Social entre los Estados, considerando criterios de pobreza extrema, conforme a la siguiente fórmula y procedimientos:
+El Ejecutivo Federal, a través de la Secretaría de Desarrollo Social, distribuirá el Fondo de Aportaciones para la Infraestructura Social entre las entidades, conforme a la siguiente fórmula:
 
-I. Fórmula:
+Fi,t=Fi,2013+ΔF2013,t (0.8zi,t+0.2ei,t)
 
-IGPj = Pj1β1 + Pj2β2 + Pj3β3 + Pj4β4 + Pj5β5
+Donde:
 
-En donde:
+<!-- imagen:9a93101772c454b0 -->
 
-Pjw = Brecha respecto a la norma de pobreza extrema de la necesidad básica w para el hogar j en estudio;
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-β1..... 5 = Ponderador asociado a la necesidad básica w; y
+zi,t = xi,t / Σi xi,t
 
-j = Hogar en estudio.
+<!-- /imagen -->
 
-Esta fórmula representa el Índice Global de Pobreza de un hogar, IGPj, el cual se conforma con las brechas Pj1, Pj2, Pj3, Pj4 y Pj5 de las necesidades básicas a que se refiere la fracción II; sus correspondientes ponderadores son β1=0.4616, β2=0.1250, β3=0.2386, β4=0.0608 y β5=0.1140.
+<!-- imagen:9d46c2951133e7b3 -->
 
-II. Las necesidades básicas, en el orden en el que aparecen en la fórmula anterior, son las siguientes:
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-w1 = Ingreso per cápita del hogar;
+xi,t = CPPEi (PPEi,T / Σi PPEi,T)
 
-w2 = Nivel educativo promedio por hogar;
+<!-- /imagen -->
 
-w3 = Disponibilidad de espacio de la vivienda;
+<!-- imagen:bf4e00a99f621c1d -->
 
-w4 = Disponibilidad de drenaje; y
+*Transcripción de la imagen que el documento original trae en este lugar.*
 
-w5 = Disponibilidad de electricidad-combustible para cocinar.
+ei,t = (PPEi,T-1 / PPEi,T) / Σi (PPEi,T-1 / PPEi,T)
 
-III. Para cada hogar se estiman las cinco brechas respecto a las normas de pobreza extrema que corresponden a cada una de las necesidades básicas, con base en la siguiente fórmula:
+<!-- /imagen -->
 
-Pj = [ Zw – Xjw ]
+Y las variables de cálculo se definen de la siguiente manera:
 
-\_\_\_\_\_\_\_\_\_\_\_\_
+Fi,t= Monto del FAIS de la entidad i en el año t.
 
-Zw
+Fi,2013= Monto del FAIS de la entidad i en 2013, en el caso del Distrito Federal dicho monto será equivalente a 686,880,919.32 pesos.
 
-En donde:
+(F2013,t= FAISt-Fi,2013, donde FAISt corresponde a los recursos del Fondo en el año de cálculo t.
 
-Zw = Norma establecida para la necesidad básica w.
+zi,t= La participación de la entidad i en el promedio nacional de las carencias de la población en pobreza extrema más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
 
-Xjw = Valor observado en cada hogar j, para la necesidad básica w.
+<!-- imagen:11109c0f60bbcc2d -->CPPEi<!-- /imagen --> = Número de carencias promedio de la población en pobreza extrema en la entidad i más reciente publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social al año t.
 
-IV. Los resultados de cada una de estas brechas se ubican dentro de un intervalo de –0.5 a 1. Cada brecha se multiplica por los ponderadores establecidos en la fracción I de este artículo para, una vez sumadas, obtener el Índice Global de Pobreza del hogar, que se encuentra en el mismo intervalo. Cabe señalar que para los cálculos subsecuentes, sólo se consideran a los hogares cuyo valor se ubique entre 0 y 1, que son aquellos en situación de pobreza extrema.
+<!-- imagen:beb7ab6bb593a047 -->PPEi,T<!-- /imagen --> = Población en Pobreza Extrema de la entidad i, de acuerdo con la información más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social; y
 
-V. El valor del IGP del hogar se eleva al cuadrado para atribuir mayor peso a los hogares más pobres. Después se multiplica por el tamaño del hogar, con lo cual se incorpora el factor poblacional. Con lo anterior se conforma la Masa Carencial del Hogar, determinada por la siguiente fórmula:
+<!-- imagen:5fe0778264aabd8d -->PPEi,T-1<!-- /imagen --> = Población en Pobreza Extrema de la entidad i, de acuerdo con la información inmediata anterior a la más reciente provista por el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
 
-MCHj = IGPj2 \* Tj
+La fórmula del Fondo de Aportaciones para la Infraestructura Social no será aplicable en el evento de que en el año de cálculo dicho Fondo sea inferior a la participación que la totalidad de los Estados hayan recibido en el 2013 por concepto del mismo Fondo. En dicho supuesto, la distribución se realizará en función de la cantidad efectivamente generada en el año de cálculo y de acuerdo con el coeficiente efectivo que cada Estado haya recibido por concepto del Fondo de Aportaciones para la Infraestructura Social en el año 2013. De cumplirse dicho supuesto el Distrito Federal recibirá la proporción que representen los 686,880,919.32 pesos que recibirá de Fi,2013.
 
-En donde:
-
-MCHj = Masa Carencial del Hogar j;
-
-Tj = Número de miembros en el hogar j en pobreza extrema.
-
-Al sumar el valor de MCHj para todos los hogares en pobreza extrema de un Estado, se obtiene la Masa Carencial Estatal, determinada por la siguiente fórmula:
-
-jk
-
-MCEk = ( MCHjk
-
-j=1
-
-En donde:
-
-MCEk = Masa Carencial del Estado k;
-
-MCHjk = Masa Carencial del Hogar j en pobreza extrema en el Estado k; y,
-
-jk = Número total de hogares pobres extremos en el Estado k.
-
-Una vez determinada la Masa Carencial Estatal, se hace una agregación similar de todos los Estados para obtener la Masa Carencial Nacional.
-
-Cada una de las masas carenciales estatales se divide entre la Masa Carencial Nacional, MCN, para determinar la participación porcentual que del Fondo de Aportaciones para la Infraestructura Social le corresponde a cada Estado, como lo indica la siguiente fórmula:
-
-MCEk
-
-PEk = ----------- \* 100
-
-MCN
-
-En donde:
-
-PEk = Participación porcentual del Estado k;
-
-MCEk = Masa Carencial del Estado k; y
-
-MCN = Masa Carencial Nacional.
-
-Así, la distribución del Fondo de Aportaciones para la Infraestructura Social se realiza en función de la proporción que corresponda a cada Estado de la pobreza extrema a nivel nacional, según lo establecido.
-
-Para efectos de la formulación anual del Proyecto de Presupuesto de Egresos de la Federación, el Ejecutivo Federal, por conducto de la Secretaría de Desarrollo Social, publicará, en el mes de octubre de cada año, en el Diario Oficial de la Federación las normas establecidas para necesidades básicas (Zw) y valores para el cálculo de esta fórmula y estimará los porcentajes de participación porcentual (PEk) que se asignará a cada Estado.
+Para efectos de la formulación anual del Proyecto de Presupuesto de Egresos de la Federación, el Ejecutivo Federal, por conducto de la Secretaría de Desarrollo Social, publicará, a más tardar el 15 de agosto de cada año, en el Diario Oficial de la Federación las variables y fuentes de información para el cálculo de esta fórmula y dará a conocer los porcentajes de participación que se asignará a cada entidad.
 
 ### Artículo 35.
 
-Los Estados distribuirán entre los Municipios los recursos del Fondo para la Infraestructura Social Municipal, con una fórmula igual a la señalada en el artículo anterior, que enfatice el carácter redistributivo de estas aportaciones hacia aquellos Municipios con mayor magnitud y profundidad de pobreza extrema. Para ello, utilizarán la información estadística más reciente de las variables de rezago social a que se refiere el artículo anterior publicada por el Instituto Nacional de Estadística, Geografía e Informática. En aquellos casos en que la disponibilidad de información no permita la aplicación de la fórmula antes señalada, se utilizarán las siguientes cuatro variables sumadas y ponderadas con igual peso cada una de ellas:
+Las entidades distribuirán entre los municipios y las demarcaciones territoriales los recursos del Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal, con una fórmula igual a la señalada en el artículo anterior, que enfatice el carácter redistributivo de estas aportaciones hacia aquellos municipios y demarcaciones territoriales con mayor magnitud y profundidad de pobreza extrema. Para ello, utilizarán la información de pobreza extrema más reciente a nivel municipal y de las demarcaciones territoriales, a que se refiere el artículo anterior, publicada por el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
 
-a) Población ocupada del Municipio que perciba menos de dos salarios mínimos respecto de la población del Estado en similar condición;
+Con objeto de apoyar a las entidades en la aplicación de sus fórmulas, la Secretaría de Desarrollo Social publicará en el Diario Oficial de la Federación, a más tardar en los primeros diez días del ejercicio fiscal de que se trate, las variables y fuentes de información disponibles a nivel municipal y de las demarcaciones territoriales para cada entidad.
 
-b) Población municipal de 15 años o más que no sepa leer y escribir respecto de la población del Estado en igual situación;
+Las entidades, con base en lo previsto en los párrafos anteriores y previo convenio con la Secretaría de Desarrollo Social, calcularán las distribuciones del Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal correspondientes a sus municipios y demarcaciones territoriales, debiendo publicarlas en sus respectivos órganos oficiales de difusión, a más tardar el 31 de enero del ejercicio fiscal aplicable, así como la fórmula y su respectiva metodología, justificando cada elemento.
 
-c) Población municipal que habite en viviendas particulares sin disponibilidad de drenaje conectado a fosa séptica o a la calle, respecto de la población estatal sin el mismo tipo de servicio; y
+A más tardar el 25 de enero del ejercicio fiscal de que se trate, los convenios referidos en el párrafo anterior deberán remitirse a la Secretaría de Desarrollo Social, a través de sus Delegaciones Estatales o instancia equivalente en el Distrito Federal, una vez que hayan sido suscritos por éstas y por el gobierno de la entidad correspondiente, con el fin de que dicha Secretaría publique las distribuciones convenidas en su página oficial de Internet a más tardar el 31 de enero de dicho ejercicio fiscal.
 
-d) Población municipal que habite en viviendas particulares sin disponibilidad de electricidad, entre la población del Estado en igual condición.
+En caso de que así lo requieran las entidades, la Secretaría de Desarrollo Social podrá coadyuvar en el cálculo de la distribución del Fondo para la Infraestructura Social Municipal y de las Demarcaciones Territoriales del Distrito Federal correspondientes a sus municipios y demarcaciones territoriales.
 
-Con objeto de apoyar a los Estados en la aplicación de sus fórmulas, la Secretaría de Desarrollo Social publicará en el Diario Oficial de la Federación, en los primeros quince días del ejercicio fiscal de que se trate, las variables y fuentes de información disponibles a nivel municipal para cada Estado.
-
-Los Estados, con base en los lineamientos anteriores y previo convenio con la Secretaría de Desarrollo Social, calcularán las distribuciones del Fondo para la Infraestructura Social Municipal correspondientes a sus Municipios, debiendo publicarlas en sus respectivos órganos oficiales de difusión a más tardar el 31 de enero del ejercicio fiscal aplicable, así como la fórmula y su respectiva metodología, justificando cada elemento.
-
-Los Estados deberán entregar a sus respectivos Municipios los recursos que les corresponden conforme al calendario de enteros en que la Federación lo haga a los Estados, en los términos del penúltimo párrafo del artículo 32 de la presente Ley. Dicho calendario deberá comunicarse a los gobiernos municipales por parte de los gobiernos estatales y publicarse por estos últimos a más tardar el día 31 de enero de cada ejercicio fiscal, en su respectivo órgano de difusión oficial.
+Las entidades deberán entregar a sus respectivos municipios y demarcaciones territoriales, los recursos que les corresponden conforme al calendario de enteros en que la Federación lo haga a las entidades, en los términos del último párrafo del artículo 32 de la presente Ley. Dicho calendario deberá comunicarse a los gobiernos municipales y de las demarcaciones territoriales por parte de los gobiernos de las entidades y publicarse por estos últimos a más tardar el día 31 de enero de cada ejercicio fiscal, en su respectivo órgano de difusión oficial.
 
 ### Artículo 36.
 
@@ -1019,11 +1148,11 @@ b) Al Distrito Federal y a sus Demarcaciones Territoriales, los fondos correspon
 
 Al efecto, los Gobiernos Estatales y del Distrito Federal deberán publicar en su respectivo Periódico Oficial las variables y fórmulas utilizadas para determinar los montos que correspondan a cada Municipio o Demarcación Territorial por concepto de este Fondo, así como el calendario de ministraciones, a más tardar el 31 de enero de cada año.
 
-Para efectos del entero a que se refiere el párrafo anterior no procederán los anticipos a que se refiere el segundo párrafo del artículo 7o. de esta Ley.
+Tercer párrafo. (Se deroga).
 
 ### Artículo 37.
 
-Las aportaciones federales que con cargo al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, reciban los municipios a través de las entidades y las Demarcaciones Territoriales por conducto del Distrito Federal, se destinarán a la satisfacción de sus requerimientos, dando prioridad al cumplimiento de sus obligaciones financieras, al pago de derechos y aprovechamientos por concepto de agua y a la atención de las necesidades directamente vinculadas con la seguridad pública de sus habitantes. Respecto de las aportaciones que reciban con cargo al Fondo a que se refiere este artículo, los municipios y las Demarcaciones Territoriales del Distrito Federal tendrán las mismas obligaciones a que se refieren las fracciones I y III del artículo 33 de esta Ley.
+Las aportaciones federales que, con cargo al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, reciban los municipios a través de las entidades y las demarcaciones territoriales por conducto del Distrito Federal, se destinarán a la satisfacción de sus requerimientos, dando prioridad al cumplimiento de sus obligaciones financieras, al pago de derechos y aprovechamientos por concepto de agua, descargas de aguas residuales, a la modernización de los sistemas de recaudación locales, mantenimiento de infraestructura, y a la atención de las necesidades directamente vinculadas con la seguridad pública de sus habitantes. Respecto de las aportaciones que reciban con cargo al Fondo a que se refiere este artículo, los municipios y las demarcaciones territoriales del Distrito Federal tendrán las mismas obligaciones a que se refiere el artículo 33, apartado B, fracción II, incisos a) y c), de esta Ley.
 
 ### Artículo 38.
 
@@ -1035,15 +1164,19 @@ Las Entidades a su vez distribuirán los recursos que correspondan a sus Municip
 
 ### Artículo 39.
 
-El Fondo de Aportaciones Múltiples se determinará anualmente en el Presupuesto de Egresos de la Federación por un monto equivalente, sólo para efectos de referencia, al 0.814% de la recaudación federal participable a que se refiere el artículo 2o. de esta Ley, según estimación que de la misma se realice en el propio presupuesto, con base a lo que al efecto establezca la Ley de Ingresos de la Federación para ese ejercicio. Para el entero de estos recursos, no procederán los anticipos a que se refiere el segundo párrafo del artículo 7o. de esta Ley.
+El Fondo de Aportaciones Múltiples se determinará anualmente en el Presupuesto de Egresos de la Federación por un monto equivalente, sólo para efectos de referencia, al 0.814% de la recaudación federal participable a que se refiere el artículo 2o. de esta Ley, según estimación que de la misma se realice en el propio presupuesto, con base a lo que al efecto establezca la Ley de Ingresos de la Federación para ese ejercicio.
 
 ### Artículo 40.
 
-Las aportaciones federales que con cargo al Fondo de Aportaciones Múltiples reciban los Estados de la Federación y el Distrito Federal se destinarán exclusivamente al otorgamiento de desayunos escolares, apoyos alimentarios y de asistencia social a la población en condiciones de pobreza extrema, apoyos a la población en desamparo, así como a la construcción, equipamiento y rehabilitación de infraestructura física de los niveles de educación básica, media superior y superior en su modalidad universitaria según las necesidades de cada nivel.
+Las aportaciones federales que con cargo al Fondo de Aportaciones Múltiples reciban los Estados de la Federación y el Distrito Federal se destinarán en un 46% al otorgamiento de desayunos escolares; apoyos alimentarios; y de asistencia social a través de instituciones públicas, con base en lo señalado en la Ley de Asistencia Social. Asimismo, se destinará el 54% restante a la construcción, equipamiento y rehabilitación de infraestructura física de los niveles de educación básica, media superior y superior en su modalidad universitaria según las necesidades de cada nivel.
+
+Las entidades tendrán la obligación de hacer del conocimiento de sus habitantes, los montos que reciban, las obras y acciones realizadas, el costo de cada una, su ubicación y beneficiarios. Asimismo, deberán informar a sus habitantes, al término de cada ejercicio, sobre los resultados alcanzados.
 
 ### Artículo 41.
 
 El Fondo de Aportaciones Múltiples se distribuirá entre las entidades federativas de acuerdo a las asignaciones y reglas que se establezcan en el Presupuesto de Egresos de la Federación.
+
+La Secretaría de Salud y la Secretaría de Educación Pública darán a conocer, a más tardar el 31 de enero del ejercicio de que se trate en el Diario Oficial de la Federación, el monto correspondiente a cada entidad por cada uno de los componentes del Fondo y la fórmula utilizada para la distribución de los recursos, así como las variables utilizadas y la fuente de la información de las mismas, para cada uno de los componentes del Fondo.
 
 ### Artículo 42.
 
@@ -1063,33 +1196,47 @@ b) El importe que, en su caso, resulte de aplicar en el ejercicio que se presupu
 
 c) La actualización que se determine para el ejercicio que se presupueste de los gastos de operación, distintos de los servicios personales, correspondientes a los registros de planteles y de instalaciones educativas, y
 
-III.- Adicionalmente, en el caso de los servicios de educación para adultos, la determinación de los recursos del Fondo de Aportaciones para la Educación Tecnológica y de Adultos y su consiguiente distribución, responderán a fórmulas que consideren las prioridades específicas y estrategias compensatorias para el abatimiento del rezago en materia de alfabetización, educación básica y formación para el trabajo. Las fórmulas a que se refiere esta fracción deberán publicarse por la Secretaría de Educación Pública en el Diario Oficial de la Federación.
+III.- Adicionalmente, en el caso de los servicios de educación para adultos, la determinación de los recursos del Fondo de Aportaciones para la Educación Tecnológica y de Adultos y su consiguiente distribución, responderán a fórmulas que consideren las prioridades específicas y estrategias compensatorias para el abatimiento del rezago en materia de alfabetización, educación básica y formación para el trabajo. Las fórmulas, así como las variables consideradas y la fuente de información correspondiente, a que se refiere esta fracción deberán publicarse por la Secretaría de Educación Pública, a más tardar el 31 de enero de cada año en el Diario Oficial de la Federación.
+
+La información que presenten las entidades y la Secretaría de Educación Pública, por este Fondo, deberá sujetarse al artículo 73 de la Ley General de Contabilidad Gubernamental.
 
 ### Artículo 44.
 
-El Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal se constituirá con cargo a recursos Federales, mismos que serán determinados anualmente en el Presupuesto de Egresos de la Federación. La Secretaría de Seguridad Pública formulará a la Secretaría de Hacienda y Crédito Público una propuesta para la integración de dicho Fondo.
+El Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal se constituirá con cargo a recursos federales, mismos que serán determinados anualmente en el Presupuesto de Egresos de la Federación. La Secretaría de Gobernación formulará a la Secretaría de Hacienda y Crédito Público una propuesta para la integración de dicho Fondo.
 
 En el Presupuesto de Egresos de la Federación de cada ejercicio fiscal se hará la distribución de los recursos federales que integran este Fondo entre los distintos rubros de gasto del Sistema Nacional de Seguridad Pública aprobados por el Consejo Nacional de Seguridad Pública.
 
-El Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, entregará a las entidades el Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal con base en los criterios que el Consejo Nacional de Seguridad Pública determine, a propuesta de la Secretaría de Seguridad Pública, utilizando para la distribución de los recursos, criterios que incorporen el número de habitantes de los Estados y del Distrito Federal; el índice de ocupación penitenciaria; la implementación de programas de prevención del delito; los recursos destinados a apoyar las acciones que en materia de seguridad pública desarrollen los municipios, y el avance en la aplicación del Programa Nacional de Seguridad Pública en materia de profesionalización, equipamiento, modernización tecnológica e infraestructura. La información relacionada con las fórmulas y variables utilizadas en el cálculo para la distribución y el resultado de su aplicación que corresponderá a la asignación por cada Estado y el Distrito Federal, deberá publicarse en el Diario Oficial de la Federación a más tardar a los 30 días naturales siguientes a la publicación en dicho Diario del Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate. Los convenios celebrados entre las partes integrantes del Sistema Nacional y los anexos técnicos, deberán firmarse en un término no mayor a sesenta días contados a partir de la publicación de la información antes mencionada.
+El Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, entregará a las entidades el Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal, con base en los criterios que el Consejo Nacional de Seguridad Pública determine, a propuesta de la Secretaría de Gobernación, por medio del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, utilizando para la distribución de los recursos, criterios que incorporen el número de habitantes de los Estados y del Distrito Federal; el índice de ocupación penitenciaria; la implementación de programas de prevención del delito; los recursos destinados a apoyar las acciones que en materia de seguridad pública desarrollen los municipios, y el avance en la aplicación del Programa Nacional de Seguridad Pública en materia de profesionalización, equipamiento, modernización tecnológica e infraestructura. La información relacionada con las fórmulas y variables utilizadas en el cálculo para la distribución y el resultado de su aplicación que corresponderá a la asignación por cada Estado y el Distrito Federal, deberá publicarse en el Diario Oficial de la Federación a más tardar a los 30 días naturales siguientes a la publicación en dicho Diario del Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate.
+
+Los convenios y anexos técnicos celebrados entre el Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública y las entidades, deberán firmarse en un término no mayor a sesenta días, contados a partir de la publicación del resultado de la aplicación de las fórmulas y variables mencionadas con anterioridad.
 
 Este Fondo se enterará mensualmente por la Secretaría de Hacienda y Crédito Público durante los primeros diez meses del año a los Estados y al Distrito Federal, de manera ágil y directa sin más limitaciones ni restricciones, incluyendo aquéllas de carácter administrativo, salvo que no se cumpla lo dispuesto en este artículo.
 
-Para los efectos del entero a que se refiere el párrafo anterior no procederán los anticipos a que se refiere el segundo párrafo del artículo 7o. de esta Ley.
+Los Estados y el Distrito Federal reportarán trimestralmente a la Secretaría de Gobernación, a través del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, el ejercicio de los recursos del Fondo y el avance en el cumplimiento de las metas, así como las modificaciones o adecuaciones realizadas a las asignaciones previamente establecidas en los convenios de coordinación y sus anexos técnicos en la materia; en este último caso deberán incluirse la justificación y la aprobación del Consejo Estatal de Seguridad Pública correspondiente, o la opinión favorable del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública. El Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública dará respuesta en un plazo no mayor a 30 días hábiles.
 
-Los Estados y el Distrito Federal reportarán trimestralmente a la Secretaría de Seguridad Pública federal el ejercicio de los recursos del Fondo y el avance en el cumplimiento de las metas, así como las modificaciones realizadas a los convenios de colaboración y sus anexos técnicos en la materia; en este último caso deberán incluirse los acuerdos del respectivo Consejo Estatal de Seguridad Pública o el acuerdo correspondiente del Consejo Nacional de Seguridad Pública, así como la justificación sobre las adecuaciones a las asignaciones previamente establecidas.
+Las entidades federativas, municipios y demarcaciones territoriales deberán informar a sus habitantes trimestralmente y al término de cada ejercicio, entre otros medios, a través de la página oficial de Internet de la entidad correspondiente, los montos que reciban, el ejercicio, destino y resultados obtenidos respecto de este Fondo. Lo anterior, en términos de la Ley General de Contabilidad Gubernamental y conforme a los formatos aprobados por el Consejo Nacional de Armonización Contable.
 
 ### Artículo 45.
 
-Las aportaciones federales que con cargo al Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal reciban dichas entidades se destinarán exclusivamente al reclutamiento, formación, selección, evaluación y depuración de los recursos humanos vinculados con tareas de seguridad pública; al otorgamiento de percepciones extraordinarias para los agentes del Ministerio Público, los peritos, los policías judiciales o sus equivalentes de las Procuradurías de Justicia de los Estados y del Distrito Federal, los policías preventivos o de custodia de los centros penitenciarios y de menores infractores; al equipamiento de las policías judiciales o de sus equivalentes, de los peritos, de los ministerios públicos y de los policías preventivos o de custodia de los centros penitenciarios y de menores infractores; al establecimiento y operación de la red nacional de telecomunicaciones e informática para la seguridad pública y el servicio telefónico nacional de emergencia; a la construcción, mejoramiento o ampliación de las instalaciones para la procuración e impartición de justicia, de los centros de readaptación social y de menores infractores, así como de las instalaciones de los cuerpos de seguridad pública y sus centros de capacitación; al seguimiento y evaluación de los programas señalados.
+Las aportaciones federales que, con cargo al Fondo de Aportaciones para la Seguridad Pública de los Estados y del Distrito Federal, reciban dichas entidades se destinarán exclusivamente a:
 
-Los recursos para el otorgamiento de percepciones extraordinarias para los agentes del Ministerio Público, los policías judiciales o sus equivalentes, los policías preventivos y de custodia, y los peritos de las procuradurías de justicia de los Estados y del Distrito Federal, tendrán el carácter de no regularizables para los presupuestos de egresos de la Federación de los ejercicios subsecuentes y las responsabilidades laborales que deriven de tales recursos estarán a cargo de los gobiernos de los Estados y del Distrito Federal.
+I. La profesionalización de los recursos humanos de las instituciones de seguridad pública vinculada al reclutamiento, ingreso, formación, selección, permanencia, evaluación, reconocimiento, certificación y depuración;
 
-Dichos recursos deberán aplicarse conforme a los programas estatales de seguridad pública derivados del Programa Nacional de Seguridad Pública, acordado por el Consejo Nacional de Seguridad Pública, de acuerdo a la Ley General que establece las Bases de Coordinación del Sistema Nacional de Seguridad Pública.
+II. Al otorgamiento de percepciones extraordinarias para los agentes del Ministerio Público, los peritos, los policías ministeriales o sus equivalentes de las Procuradurías de Justicia de los Estados y del Distrito Federal, los policías de vigilancia y custodia de los centros penitenciarios; así como, de los centros de reinserción social de internamiento para adolescentes;
 
-Serán materia de anexos específicos entre la Federación y los Estados y el Distrito Federal, los programas de la red nacional de telecomunicaciones e informática y el servicio telefónico nacional de emergencia del sistema nacional de información.
+III. Al equipamiento de los elementos de las instituciones de seguridad pública correspondientes a las policías ministeriales o de sus equivalentes, peritos, ministerios públicos y policías de vigilancia y custodia de los centros penitenciarios, así como, de los centros de reinserción social de internamiento para adolescentes;
 
-Los Estados y el Distrito Federal proporcionarán al Ejecutivo Federal, por conducto de la Secretaría de Gobernación, la información financiera, operativa y estadística que le sea requerida.
+IV. Al establecimiento y operación de las bases de datos criminalísticos y de personal, la compatibilidad de los servicios de telecomunicaciones de las redes locales, el servicio telefónico nacional de emergencia y el servicio de denuncia anónima;
+
+V. A la construcción, mejoramiento, ampliación o adquisición de las instalaciones para la procuración e impartición de justicia, de los centros penitenciarios, de los centros de reinserción social de internamiento para adolescentes que realizaron una conducta tipificada como delito, así como de las instalaciones de los cuerpos de seguridad pública de las academias o institutos encargados de aplicar los programas rectores de profesionalización y de los Centros de Evaluación y Control de Confianza, y
+
+VI. Al seguimiento y evaluación de los programas relacionados con las fracciones anteriores.
+
+Los recursos para el otorgamiento de percepciones extraordinarias para los agentes del Ministerio Público, los policías ministeriales o sus equivalentes, los policías de vigilancia y custodia y los peritos de las procuradurías de justicia de los Estados y del Distrito Federal, tendrán el carácter de no regularizables para los presupuestos de egresos de la Federación de los ejercicios subsecuentes y las responsabilidades laborales que deriven de tales recursos estarán a cargo de los gobiernos de los Estados y del Distrito Federal.
+
+Dichos recursos deberán aplicarse conforme a la Ley General del Sistema Nacional de Seguridad Pública y los acuerdos aprobados por el Consejo Nacional de Seguridad Pública.
+
+Los Estados y el Distrito Federal proporcionarán al Ejecutivo Federal, por conducto del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, la información financiera, operativa y estadística que les sea requerida.
 
 ### Artículo 46.
 
@@ -1165,11 +1312,15 @@ La Secretaría de Hacienda y Crédito Público incluirá los reportes señalados
 
 Los Estados, el Distrito Federal, los Municipios y las Demarcaciones Territoriales del Distrito Federal, publicarán los informes a que se refiere el párrafo primero de este artículo en los órganos locales oficiales de difusión y los pondrán a disposición del público en general a través de sus respectivas páginas electrónicas de Internet o de otros medios locales de difusión, a más tardar a los 5 días hábiles posteriores a la fecha señalada en el párrafo anterior.
 
+Las entidades federativas enterarán al ente ejecutor local del gasto, el presupuesto que le corresponda en un máximo de cinco días hábiles, una vez recibida la ministración correspondiente de cada uno de los Fondos contemplados en el Capítulo V del presente ordenamiento.
+
 ### Artículo 49.
 
-Las aportaciones y sus accesorios que con cargo a los Fondos a que se refiere este Capítulo reciban las entidades y, en su caso, los municipios y las Demarcaciones Territoriales del Distrito Federal, no serán embargables, ni los gobiernos correspondientes podrán, bajo ninguna circunstancia, gravarlas ni afectarlas en garantía o destinarse a mecanismos de fuente de pago, salvo por lo dispuesto en los artículos 50 y 51 de esta Ley. Dichas aportaciones y sus accesorios, en ningún caso podrán destinarse a fines distintos a los expresamente previstos en los artículos 26, 29, 33, 37, 40, 42, 45 y 47 de esta Ley.
+Las aportaciones y sus accesorios que con cargo a los Fondos a que se refiere este Capítulo reciban las entidades y, en su caso, los municipios y las demarcaciones territoriales del Distrito Federal, no serán embargables, ni los gobiernos correspondientes podrán, bajo ninguna circunstancia, gravarlas ni afectarlas en garantía o destinarse a mecanismos de fuente de pago, salvo por lo dispuesto en los artículos 50, 51 y 52 de esta Ley. Dichas aportaciones y sus accesorios, en ningún caso podrán destinarse a fines distintos a los expresamente previstos en los artículos 26, 29, 33, 37, 40, 42, 45 y 47 de esta Ley.
 
-Las aportaciones federales serán administradas y ejercidas por los gobiernos de las Entidades Federativas y, en su caso, de los Municipios y las Demarcaciones Territoriales del Distrito Federal que las reciban, conforme a sus propias leyes. Por tanto, deberán registrarlas como ingresos propios que deberán destinarse específicamente a los fines establecidos en los artículos citados en el párrafo anterior.
+Las aportaciones federales serán administradas y ejercidas por los gobiernos de las entidades federativas y, en su caso, de los municipios y las demarcaciones territoriales del Distrito Federal que las reciban, conforme a sus propias leyes, salvo en el caso de los recursos para el pago de servicios personales previsto en el Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, en el cual se observará lo dispuesto en el artículo 26 de esta Ley. En todos los casos deberán registrarlas como ingresos propios que deberán destinarse específicamente a los fines establecidos en los artículos citados en el párrafo anterior.
+
+Para efectos del entero de los Fondos de Aportaciones a que se refiere el artículo 25 de esta Ley, salvo por lo dispuesto en el artículo 52 de este capítulo, no procederán los anticipos a que se refiere el segundo párrafo del artículo 7o. de la misma.
 
 El control, la evaluación y fiscalización del manejo de los recursos federales a que se refiere este Capítulo quedará a cargo de las siguientes autoridades, en las etapas que se indican:
 
@@ -1185,15 +1336,17 @@ IV. La Auditoría Superior de la Federación de la Cámara de Diputados del Cong
 
 V. El ejercicio de los recursos a que se refiere el presente capítulo deberá sujetarse a la evaluación del desempeño a que se refiere el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. Los resultados del ejercicio de dichos recursos deberán ser evaluados, con base en indicadores, por instancias técnicas independientes de las instituciones que los ejerzan, designadas por las entidades, a fin de verificar el cumplimiento de los objetivos a los que se encuentran destinados los Fondos de Aportaciones Federales conforme a la presente Ley. Los resultados de las evaluaciones deberán ser informados en los términos del artículo 48 de la presente Ley.
 
-Cuando las autoridades de las Entidades Federativas, de los Municipios o de las Demarcaciones Territoriales del Distrito Federal, que en el ejercicio de sus atribuciones de control y supervisión conozcan que los recursos de los Fondos no han sido aplicados a los fines que por cada Fondo se señale en la Ley, deberán hacerlo del conocimiento de la Secretaría de la Función Pública en forma inmediata.
+En el caso de los recursos para el pago de servicios personales previsto en el Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, las autoridades de control interno de los gobiernos federal y de las entidades federativas supervisarán, en el ámbito de sus respectivas competencias, el proceso de integración y pago de la nómina del personal educativo. Asimismo, la Auditoría Superior de la Federación fiscalizará la aplicación de dichos recursos.
 
-Por su parte, cuando la Contaduría Mayor de Hacienda o el órgano equivalente del Poder Legislativo local, detecte que los recursos de los Fondos no se han destinado a los fines establecidos en esta Ley, deberá hacerlo del conocimiento inmediato de la Auditoría Superior de la Federación de la Cámara de Diputados del Congreso de la Unión.
+Cuando las autoridades de las entidades federativas, de los municipios o de las demarcaciones territoriales del Distrito Federal, que en el ejercicio de sus atribuciones de control y supervisión conozcan que los recursos de los Fondos no han sido aplicados a los fines que por cada Fondo se señale en la Ley, deberán hacerlo del conocimiento de la Auditoría Superior de la Federación y de la Secretaría de la Función Pública en forma inmediata.
 
-Las responsabilidades administrativas, civiles y penales en que incurran los servidores públicos federales o locales por el manejo o aplicación indebidos de los recursos de los Fondos a que se refiere este Capítulo, serán determinadas y sancionadas por las autoridades federales o locales, según corresponda conforme a las etapas a que se refiere este artículo, de conformidad con sus propias legislaciones.
+Por su parte, cuando la entidad de fiscalización del Poder Legislativo local, detecte que los recursos de los Fondos no se han destinado a los fines establecidos en esta Ley, deberá hacerlo del conocimiento inmediato de la Auditoría Superior de la Federación de la Cámara de Diputados del Congreso de la Unión.
+
+Las responsabilidades administrativas, civiles y penales en que incurran los servidores públicos federales o locales por el manejo o aplicación indebidos de los recursos de los Fondos a que se refiere este Capítulo, serán determinadas y sancionadas por las autoridades federales o locales competentes, en los términos de las leyes aplicables.
 
 ### Artículo 50.
 
-Las aportaciones que con cargo a los Fondos a que se refiere el artículo 25, en sus fracciones III y VIII, de esta Ley correspondan a las Entidades Federativas o Municipios, podrán afectarse para garantizar obligaciones en caso de incumplimiento, o servir como fuente de pago de dichas obligaciones que contraigan con la Federación, las instituciones de crédito que operen en territorio nacional o con personas físicas o morales de nacionalidad mexicana, siempre que cuenten con autorización de las legislaturas locales y se inscriban a petición de las Entidades Federativas o los Municipios, según corresponda, ante la Secretaría de Hacienda y Crédito Público, en el Registro de Obligaciones y Empréstitos de Entidades Federativas y Municipios, así como en el registro único de obligaciones y empréstitos a que se refiere el tercer párrafo del artículo 9o del presente ordenamiento.
+Las aportaciones que con cargo a los Fondos a que se refiere el artículo 25, en sus fracciones III y VIII, de esta Ley correspondan a las Entidades Federativas o Municipios, podrán afectarse para garantizar obligaciones en caso de incumplimiento, o servir como fuente de pago de dichas obligaciones que contraigan con la Federación, las instituciones de crédito que operen en territorio nacional o con personas físicas o morales de nacionalidad mexicana, siempre que cuenten con autorización de las legislaturas locales y se inscriban a petición de las Entidades Federativas o los Municipios, según corresponda, ante la Secretaría de Hacienda y Crédito Público, en el Registro de Obligaciones y Empréstitos de Entidades y Municipios, así como en el registro único de obligaciones y empréstitos a que se refiere el quinto párrafo del artículo 9o. del presente ordenamiento.
 
 Los financiamientos que den origen a las obligaciones a que hace referencia el párrafo anterior únicamente podrán destinarse a los fines establecidos en el artículo 33 de esta Ley, para el caso de las aportaciones con cargo al Fondo de Aportaciones para la Infraestructura Social, y a los fines establecidos en el artículo 47 de esta Ley por lo que se refiere al Fondo de Aportaciones Federales para el Fortalecimiento de las Entidades Federativas.
 
@@ -1207,13 +1360,25 @@ Las Entidades Federativas y Municipios efectuarán los pagos de las obligaciones
 
 ### Artículo 51.
 
-Las aportaciones que con cargo al Fondo a que se refiere el artículo 25, fracción IV de esta Ley correspondan a los municipios y a las Demarcaciones Territoriales del Distrito Federal podrán afectarse como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua, cuando así lo dispongan las leyes locales y de conformidad con lo dispuesto en este artículo.
+Las aportaciones que con cargo al Fondo a que se refiere el artículo 25, fracción IV de esta Ley correspondan a los municipios y a las demarcaciones territoriales del Distrito Federal podrán afectarse como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, cuando así lo dispongan las leyes locales y de conformidad con lo dispuesto en este artículo.
 
-En caso de incumplimiento por parte de los municipios o de las Demarcaciones Territoriales del Distrito Federal a sus obligaciones de pago de derechos y aprovechamientos por concepto de agua, la Comisión Nacional del Agua podrá solicitar al gobierno local correspondiente, previa acreditación del incumplimiento, la retención y pago del adeudo con cargo a los recursos del Fondo mencionado en el párrafo anterior que correspondan al municipio o Demarcación Territorial de que se trate, conforme a lo dispuesto por el artículo 36 de esta Ley. La Comisión Nacional del Agua sólo podrá solicitar la retención y pago señalados cuando el adeudo tenga una antigüedad mayor de 90 días naturales.
+En caso de incumplimiento por parte de los municipios o de las demarcaciones territoriales del Distrito Federal a sus obligaciones de pago de derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, la Comisión Nacional del Agua podrá solicitar al gobierno local correspondiente, previa acreditación del incumplimiento, la retención y pago del adeudo con cargo a los recursos del Fondo mencionado en el párrafo anterior que correspondan al municipio o Demarcación Territorial de que se trate, conforme a lo dispuesto por el artículo 36 de esta Ley. La Comisión Nacional del Agua sólo podrá solicitar la retención y pago señalados cuando el adeudo tenga una antigüedad mayor de 90 días naturales.
 
 Lo previsto en el párrafo anterior, será aplicable aun y cuando el servicio de suministro de agua no sea proporcionado directamente por la Comisión Nacional del Agua, sino a través de organismos prestadores del servicio.
 
 La Comisión Nacional del Agua podrá ceder, afectar y en términos generales transferir los recursos derivados de la retención a que se refiere este artículo a fideicomisos u otros mecanismos de fuente de pago o de garantía constituidos para el financiamiento de infraestructura prioritaria en las materias de abastecimiento de agua potable, drenaje o saneamiento de aguas residuales.
+
+### Artículo 52.
+
+Las aportaciones que con cargo a los Fondos de Aportaciones Múltiples y para la Seguridad Pública de los Estados y el Distrito Federal, a que se refiere el artículo 25 de esta Ley, fracciones V y VII, respectivamente, que correspondan a las entidades, podrán afectarse para garantizar obligaciones en caso de incumplimiento, o servir como fuente de pago de obligaciones que se contraigan en términos de los convenios que celebren las Entidades Federativas con la Federación, a través de la Secretaría de Hacienda y Crédito Público, mediante los cuales se establezcan mecanismos de potenciación, financiamiento o esquemas similares respecto de dichos Fondos.
+
+Las entidades convendrán con la Federación los términos y condiciones de dichos esquemas, incluyendo el reconocimiento de la recepción anticipada de recursos correspondientes a dichos Fondos como resultado de los mecanismos referidos, así como su compensación a través del tiempo.
+
+Los recursos netos que se obtengan de los mecanismos antes referidos, únicamente podrán destinarse a infraestructura directamente relacionada con los fines establecidos en los artículos 40 y 45 de esta Ley, en términos de los convenios respectivos.
+
+Para las obligaciones al amparo de este artículo, no podrán destinarse más del 25% de los recursos que anualmente correspondan por concepto de los fondos a que se refiere el párrafo anterior, para servir dichas obligaciones, excepto por lo establecido en el párrafo siguiente.
+
+Tratándose de obligaciones pagaderas en dos o más ejercicios fiscales, para cada año podrá destinarse al servicio de las mismas lo que resulte mayor entre aplicar el porcentaje a que se refiere el párrafo anterior a los recursos correspondientes al año de que se trate o a los recursos correspondientes al año en que las obligaciones hayan sido contratadas.
 
 ## TRANSITORIOS
 
@@ -1886,3 +2051,92 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de diciembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Contabilidad Gubernamental.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2013*
+
+**ARTÍCULO PRIMERO.-** Se REFORMAN los artículos 1o.; 2o., segundo, quinto y sexto párrafos; 2-A, primer párrafo, fracción I en su encabezado, segundo y quinto párrafos; 3-B; 4o.; 4o-A, fracciones I, II, y tercer párrafo del artículo; 4o-B, segundo y cuarto párrafos; 5o.; 6o. primer y cuarto párrafos; 9o., primer, segundo y actual tercer párrafos; 10-D, fracción II; 15, segundo párrafo; 19, fracción I; 25, fracción I; 26; 27; 31, segundo párrafo; 32; 33; 34; 35; 37; 39; 40; 43, fracción III; 44; 45; 49, primero, segundo, y los actuales cuarto, quinto y sexto párrafos; 50, primer párrafo; 51 primer y segundo párrafos; se ADICIONAN los artículos 4o-B, quinto, sexto y séptimo párrafos; 6o., quinto párrafo; 9o., tercer y cuarto párrafos, pasando los actuales tercer a sexto párrafos a ser quinto a octavo párrafos y un noveno párrafo; 20, fracciones III, con un segundo párrafo, y VI; 25, con un último párrafo; 26-A; 27-A; 41, segundo párrafo; 43, segundo párrafo; 48, quinto párrafo; 49, con los párrafos tercero y quinto, recorriéndose el actual párrafo tercero, el cual pasa a ser cuarto, así como recorriéndose los actuales párrafos cuarto a sexto, los cuales pasan a ser los párrafos sexto a octavo; 52, y se DEROGAN los artículos 2o., tercer y cuarto párrafos; 10-C, fracción VIII; 10-D, segundo párrafo; 36, tercer párrafo, de la Ley de Coordinación Fiscal para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el 1 de enero de 2014.
+
+**Segundo.-** Para efectos de lo dispuesto en los artículos 26 y 26-A de la Ley de Coordinación Fiscal, la Secretaría de Educación Pública, en un plazo no mayor a un año, contado a partir de la entrada en vigor de este Decreto, deberá:
+
+I. Conciliar con las autoridades educativas de los Estados, los registros de las plazas que les fueron transferidas en el marco del Acuerdo Nacional para la Modernización de la Educación Básica, publicado en el Diario Oficial de la Federación el 19 de mayo de 1992 y los convenios que de conformidad con el mismo fueron formalizados con los Estados, así como las plazas correspondientes a años posteriores que sean reconocidas, previa validación de la Secretaría de Hacienda y Crédito Público. Dicho registro incluirá los conceptos y montos de las remuneraciones correspondientes, y podrá incluir al personal docente que no es de jornada, de acuerdo a la asignación de horas correspondiente.
+
+Para lo anterior, la información que servirá de base para la conciliación a que se refiere esta fracción, será aquélla que corresponda al inicio del ciclo escolar 2013-2014. Asimismo, la Secretaría de Educación Pública y la Secretaría de Hacienda y Crédito Público, darán a conocer a las autoridades educativas de los Estados el procedimiento y los plazos para llevar a cabo el proceso de conciliación de los registros.
+
+La Secretaría de Hacienda y Crédito Público, la Secretaría de Educación Pública y las autoridades educativas de las entidades federativas establecerán mecanismos de transparencia para que el trabajador pueda verificar la información correspondiente a su nómina;
+
+II. Registrar las plazas a que se refiere la fracción anterior en el módulo correspondiente a los servicios personales del Sistema de Información y Gestión Educativa a que se refiere el artículo 12, fracción X, de la Ley General de Educación, y
+
+III. Integrar la nómina del personal educativo que ocupe las plazas previamente conciliadas a que se refiere este artículo, incluyendo los sueldos y prestaciones que correspondan en cada Estado, con el objeto de realizar los pagos correspondientes en términos del artículo 26-A de la Ley de Coordinación Fiscal.
+
+**Tercero.-** El Fondo de Aportaciones para la Nómina Educativa entrará en vigor en el ejercicio fiscal 2015.
+
+En tanto entra en vigor el Fondo de Aportaciones para la Nómina Educativa a que se refiere este artículo, seguirán aplicándose las disposiciones correspondientes a la distribución del Fondo de Aportaciones para la Educación Básica y Normal vigentes hasta antes de la entrada en vigor de este Decreto, con base en el presupuesto aprobado para el ejercicio fiscal 2014.
+
+**Cuarto.-** Una vez concluida la conciliación a que se refiere el artículo anterior, aquellos estados en donde los recursos por concepto del Fondo de Aportaciones para la Educación Básica y Normal, transferidos con anterioridad a la conciliación, resulten mayores al valor determinado del Fondo de Aportaciones para la Nómina Educativa y Gasto Operativo, serán compensados por dicha diferencia a través del Fondo de Compensación, cuyos recursos serán destinados exclusivamente para cumplir con las atribuciones a las que se refieren los artículos 13 y 16 de la Ley General de Educación.
+
+El Fondo de Compensación será constituido en el ejercicio fiscal 2015 y se actualizará de manera anual, conforme a la inflación reportada por el Instituto Nacional de Estadística y Geografía mediante el Índice Nacional de Precios al Consumidor.
+
+**Quinto.-** Las autoridades competentes respetarán los derechos de los trabajadores de la educación en términos de las disposiciones jurídicas aplicables y las relaciones laborales correspondientes se mantendrán en los términos vigentes hasta la entrada en vigor del presente Decreto.
+
+**Sexto.-** A más tardar a los 45 días naturales siguientes a la entrada en vigor del presente Decreto, la Secretaría de Desarrollo Social, previa opinión de la Secretaría de Hacienda y Crédito Público, deberá publicar en el Diario Oficial de la Federación los Lineamientos del Fondo de Aportaciones para la Infraestructura Social, a que hace referencia el artículo 33 del presente Decreto.
+
+**Séptimo.-** Las retenciones y pagos que se realicen con cargo a los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y Demarcaciones Territoriales del Distrito Federal por adeudos que correspondan al municipio, demarcación territorial, sus organismos operadores de agua y, en su caso, sus organismos auxiliares, a que se refiere el artículo 51 de la Ley de Coordinación Fiscal, relativos a los derechos y aprovechamientos por concepto de agua y descargas de aguas residuales, podrán efectuarse de manera gradual, con base en, al menos, los siguientes porcentajes aplicables sobre el total de los recursos que correspondan a cada municipio o demarcación territorial por concepto del citado Fondo, considerando el 100% de la facturación de los conceptos referidos:
+
+|   |   |
+|---|---|
+| Ejercicio Fiscal | Porcentaje de Retención |
+| 2014 | 50% |
+| 2015 | 60% |
+| 2016 | 75% |
+| 2017 | 85% |
+| 2018 | 100% |
+
+Lo anterior podrá ser aplicable sin perjuicio de lo establecido en las legislaciones locales en la materia, vigentes en la fecha de publicación de esta Ley.
+
+**Octavo.-** El coeficiente CPi,t a que se refiere la fórmula establecida en el artículo 2-A de la Ley de Coordinación Fiscal será aplicable a partir del ejercicio fiscal de 2015. La información considerada para el cálculo del mismo será aquélla que las entidades federativas proporcionen a la Secretaría de Hacienda y Crédito Público, a más tardar el 15 de agosto de 2014.
+
+El Distrito Federal queda considerado para efectos del cálculo del coeficiente CPi,t. En el ejercicio fiscal 2014, la totalidad del excedente a que se refiere dicha fórmula se distribuirá conforme al Coeficiente Ci,t.
+
+**Noveno.-** Lo previsto en la fracción II del artículo 2o. de la Ley de Coordinación Fiscal, respecto a la no inclusión en la recaudación federal participable del Impuesto sobre la Renta por concepto de salarios y, en general, por la prestación de un servicio personal subordinado causado por los servidores públicos; así como lo dispuesto en el artículo 3-B de dicha Ley, entrarán en vigor el 1 de enero de 2015.
+
+**Décimo.-** Lo dispuesto en el cuarto párrafo del artículo 9o. de la Ley de Coordinación Fiscal, respecto a la obligación de permitir la identificación del porcentaje total de participaciones federales afectadas por cada Entidad y Municipio, así como su destino en el Registro de Obligaciones y Empréstitos de Entidades y Municipios entrará en vigor a los 90 días posteriores a la entrada en vigor del presente Decreto en el Diario Oficial de la Federación.
+
+**Décimo Primero.-** En tanto el Consejo Nacional de Evaluación de la Política de Desarrollo Social emita una medición adicional del número de carencias promedio de la población en pobreza extrema por municipio y demarcación territorial, las entidades transferirán a los municipios y demarcaciones territoriales los recursos por concepto de Fondo de Aportaciones para la Infraestructura Social, de acuerdo con lo dispuesto en el primer párrafo del artículo 35 de esta Ley, utilizando la siguiente fórmula para la distribución de los mismos:
+
+Fi,t=Fi,2013+∆F2013,t zi,t
+
+En donde las variables se definen conforme a lo establecido en el artículo 34 de esta Ley.
+
+**Décimo Segundo.-** Los municipios que, en los términos del artículo 51 de la Ley de Coordinación Fiscal vigente hasta antes de la entrada en vigor de este Decreto, hayan afectado como garantía del cumplimiento de sus obligaciones de pago de derechos y aprovechamientos por concepto de agua, los recursos que les corresponden del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, continuarán sujetándose a las respectivas disposiciones emitidas con anterioridad a la entrada en vigor de este Decreto.
+
+Lo anterior, sin perjuicio de que dichos municipios podrán optar por lo dispuesto en el artículo 51 de dicha Ley, que se reforma conforme al presente Decreto, siempre y cuando cumplan lo previsto en dicho artículo.
+
+**Décimo Tercero.-** De conformidad con las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público, la Comisión Nacional del Agua podrá aplicar los pagos corrientes que reciba de los municipios o demarcaciones territoriales por concepto de derechos y aprovechamientos de agua, así como descargas de aguas residuales, a la disminución de adeudos históricos que registren tales conceptos al cierre del mes de diciembre de 2013. Lo anterior, siempre y cuando las entidades a las que pertenezcan los municipios o demarcaciones territoriales contemplen en su legislación local el destino y afectación de los recursos del Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, para el pago de dichos derechos o aprovechamientos, en términos de lo previsto en el artículo 51 de la Ley de Coordinación Fiscal. En el caso de incumplimiento de los pagos correspondientes, la Comisión Nacional del Agua podrá solicitar las retenciones a las que hace referencia el artículo 51 de la Ley de Coordinación Fiscal, a partir del 1 de enero de 2014.
+
+Los municipios o demarcaciones territoriales que se acojan a lo dispuesto en este artículo y cumplan con las citadas reglas, gozarán de los siguientes estímulos fiscales:
+
+I. Una cantidad equivalente al total de los accesorios y actualización correspondientes al adeudo histórico generado hasta el 31 de diciembre de 2013 por concepto del derecho por la explotación, uso o aprovechamiento de aguas nacionales y del derecho por descargas de aguas residuales, a que se refieren los artículos 223 y 276 de la Ley Federal de Derechos y el aprovechamiento derivado del servicio de suministro de agua en bloque que proporciona la Federación, que se causen a partir del 1 de enero de 2014 y hasta la fecha en que se lleve a cabo el primer pago corriente que se realice después de haberse acogido a lo dispuesto por esta fracción. El estímulo que resulte se acreditará contra el monto de los accesorios y actualización causados durante dicho periodo por el citado adeudo histórico.
+
+II. Una cantidad equivalente al total de los accesorios y actualización correspondientes al adeudo histórico generado hasta el 31 de diciembre de 2013 por concepto de los derechos y aprovechamiento a que se refiere la fracción anterior, que se causen entre la fecha en que se lleve a cabo un pago corriente y la fecha de realización de cada pago corriente subsecuente. El estímulo se acreditará contra el monto de los accesorios y actualización del remanente del citado adeudo histórico, causados durante el mismo periodo a que corresponda el estímulo.
+
+III. A los municipios a los que se haya autorizado solicitud de adhesión a lo dispuesto por la fracción II del artículo Segundo del “Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios”, publicado en el Diario Oficial de la Federación el 21 de diciembre de 2007, así como las Reglas para la aplicación del artículo segundo, fracción II, de las disposiciones transitorias de la Ley de Coordinación Fiscal contenidas en dicho Decreto, publicadas en el Diario Oficial de la Federación el 28 de marzo de 2008, y modificadas mediante acuerdo publicado en dicho órgano de difusión oficial el 12 de diciembre del mismo año, y que aún cuenten con remanente del adeudo histórico pendiente de disminuir, por concepto de derechos y aprovechamientos de agua generado hasta el 2007, se les disminuirá en su totalidad dicho remanente, siempre y cuando se cumpla con los requisitos, condiciones y plazos que se establezcan en las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+Los municipios o demarcaciones territoriales, y en su caso, las entidades en coordinación con sus municipios o demarcaciones territoriales, que acrediten ante la Comisión Nacional del Agua la instalación y funcionamiento de los dispositivos de medición de cada uno de sus aprovechamientos de agua y puntos de descarga, obtendrán la disminución de su adeudo histórico en una proporción mayor tal como se establezca en las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+Para el caso de los municipios o demarcaciones territoriales, y en su caso, las entidades en coordinación con sus municipios o demarcaciones territoriales, que estando adheridos a estos beneficios dejen de estar obligados al pago de derechos y aprovechamientos por agua y derechos por descargas por así disponerlo la ley respectiva, la Comisión Nacional del Agua podrá disminuir la totalidad de los adeudos a cargo de dichos contribuyentes de conformidad con las reglas que al efecto emita la Secretaría de Hacienda y Crédito Público.
+
+**Décimo Cuarto.-** A partir de la entrada en vigor del presente Decreto queda sin efectos el Artículo Segundo, fracción III, tercer párrafo del Decreto por el que se reforman, adicionan, derogan y abrogan diversas disposiciones de la Ley de Coordinación Fiscal, de la Ley del Impuesto sobre Tenencia o Uso de Vehículos y de la Ley del Impuesto Especial sobre Producción y Servicios, publicado en el Diario Oficial de la Federación el 21 de Diciembre de 2007.
+
+**Décimo Quinto.-** El artículo 33, Apartado B, fracción III de la Ley, entrará en vigor a partir del primero de enero de 2016.
+
+México, D. F., a 29 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
