@@ -3,12 +3,12 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2009-12-07
-articles: 61
+last_reform_dof: 2013-12-11
+articles: 63
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
-archived: https://web.archive.org/web/20130626004958/http://www.diputados.gob.mx/LeyesBiblio/doc/77.doc
-source_sha256: 5fc54496d48685e136373ab7df385109fc3cba6519bd564b4411dda79a1aaea2
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20160417101352/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77.doc
+source_sha256: c36ab137d726fca4d7f20ff27dcf088e58f0bde800d170cf7efddb5a10588092
+retrieved: 2016-04-17
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-12-2009
+Última reforma publicada DOF 11-12-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -87,27 +87,17 @@ III. Sean personas físicas o morales que adquieran bienes tangibles, o los usen
 
 *Fracción reformada DOF 30-12-2002*
 
-IV. Sean personas morales que cuenten con un programa autorizado conforme al Decreto que Establece Programas de Importación Temporal para Producir Artículos de Exportación o al Decreto para el Fomento y Operación de la Industria Maquiladora de Exportación, o tengan un régimen similar en los términos de la legislación aduanera, o sean empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte o de autopartes para su introducción a depósito fiscal, cuando adquieran bienes autorizados en sus programas de proveedores nacionales.
+IV. (Se deroga).
 
-Las personas morales que hayan efectuado la retención del impuesto, y que a su vez se les retenga dicho impuesto conforme a esta fracción o realicen la exportación de bienes tangibles en los términos previstos en la fracción I del artículo 29 de esta Ley, podrán considerar como impuesto acreditable, el impuesto que les trasladaron y retuvieron, aun cuando no hayan enterado el impuesto retenido de conformidad con lo dispuesto en la fracción IV del artículo 5o. de esta Ley.
-
-*Párrafo reformado DOF 01-12-2004, 07-06-2005*
-
-Cuando en el cálculo del impuesto mensual previsto en el artículo 5o.-D de este ordenamiento resulte saldo a favor, los contribuyentes a que se refiere esta fracción podrán obtener la devolución inmediata de dicho saldo disminuyéndolo del monto del impuesto que hayan retenido por las operaciones mencionadas en el mismo periodo y hasta por dicho monto.
-
-*Párrafo reformado DOF 07-06-2005*
-
-Las cantidades por las cuales los contribuyentes hayan obtenido la devolución en los términos de esta fracción, no podrán acreditarse en declaraciones posteriores.
-
-*Fracción adicionada DOF 30-12-2002*
+*Fracción adicionada DOF 30-12-2002. Reformada DOF 01-12-2004, 07-06-2005. Derogada DOF 11-12-2013*
 
 No efectuarán la retención a que se refiere este artículo las personas físicas o morales que estén obligadas al pago del impuesto exclusivamente por la importación de bienes.
 
 Quienes efectúen la retención a que se refiere este artículo sustituirán al enajenante, prestador de servicio u otorgante del uso o goce temporal de bienes en la obligación de pago y entero del impuesto.
 
-El retenedor efectuará la retención del impuesto en el momento en el que pague el precio o la contraprestación y sobre el monto de lo efectivamente pagado y lo enterará mediante declaración en las oficinas autorizadas, conjuntamente con el pago del impuesto correspondiente al mes en el cual se efectúe la retención o, en su defecto, a más tardar el día 17 del mes siguiente a aquél en el que hubiese efectuado la retención, sin que contra el entero de la retención pueda realizarse acreditamiento, compensación o disminución alguna, salvo lo dispuesto en la fracción IV de este artículo.
+El retenedor efectuará la retención del impuesto en el momento en el que pague el precio o la contraprestación y sobre el monto de lo efectivamente pagado y lo enterará mediante declaración en las oficinas autorizadas, conjuntamente con el pago del impuesto correspondiente al mes en el cual se efectúe la retención o, en su defecto, a más tardar el día 17 del mes siguiente a aquél en el que hubiese efectuado la retención, sin que contra el entero de la retención pueda realizarse acreditamiento, compensación o disminución alguna.
 
-*Párrafo reformado DOF 30-12-2002*
+*Párrafo reformado DOF 30-12-2002, 11-12-2013*
 
 El Ejecutivo Federal, en el reglamento de esta ley, podrá autorizar una retención menor al total del impuesto causado, tomando en consideración las características del sector o de la cadena productiva de que se trate, el control del cumplimiento de obligaciones fiscales, así como la necesidad demostrada de recuperar con mayor oportunidad el impuesto acreditable.
 
@@ -139,19 +129,19 @@ III. Los adquirentes de los documentos pendientes de cobro deberán entregar a l
 
 En todo caso, la persona que entregue al deudor los comprobantes de las operaciones que dieron lugar a la emisión de los documentos pendientes de cobro, deberá consignar en dichos comprobantes, la cantidad efectivamente pagada por el deudor, cuando los adquirentes les hayan otorgado descuentos, rebajas o bonificaciones.
 
-IV. Cuando los adquirentes cobren los documentos pendientes de cobro, ya sea en forma total o parcial, deberán manifestar el monto cobrado respecto del documento correspondiente en el estado de cuenta que emitan, con el cual los cedentes de los documentos deberán determinar el impuesto al valor agregado a su cargo, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente. Para tales efectos, el impuesto al valor agregado se calculará dividiendo la cantidad manifestada en el estado de cuenta como cobrada por el adquirente entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará a la cantidad manifestada en el estado de cuenta como cobrada y la diferencia será el impuesto al valor agregado causado a cargo del contribuyente que cedió los documentos pendientes de cobro.
+IV. Cuando los adquirentes cobren los documentos pendientes de cobro, ya sea en forma total o parcial, deberán manifestar el monto cobrado respecto del documento correspondiente en el estado de cuenta que emitan, con el cual los cedentes de los documentos deberán determinar el impuesto al valor agregado a su cargo, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente. Para tales efectos, el impuesto al valor agregado se calculará dividiendo la cantidad manifestada en el estado de cuenta como cobrada por el adquirente entre 1.16. El resultado obtenido se restará a la cantidad manifestada en el estado de cuenta como cobrada y la diferencia será el impuesto al valor agregado causado a cargo del contribuyente que cedió los documentos pendientes de cobro.
 
-*Fracción reformada DOF 07-12-2009*
+*Fracción reformada DOF 07-12-2009, 11-12-2013*
 
-V. Cuando hayan transcurrido seis meses a partir de la fecha de exigibilidad del pago de los documentos pendientes de cobro, sin que las cantidades reflejadas en dichos documentos se hayan cobrado por los adquirentes o un tercero directamente al deudor original y no sean exigibles al cedente de los documentos pendientes de cobro, este último considerará causado el impuesto al valor agregado a su cargo, en el primer día del mes siguiente posterior al periodo a que se refiere este párrafo, el cual se calculará dividiendo el monto pagado por el adquirente en la adquisición del documento, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente, entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará del monto pagado por el adquirente en la adquisición de los citados documentos, sin descontar de dicho valor el monto correspondiente al cargo financiero, y la diferencia será el impuesto al valor agregado a cargo del contribuyente que cedió los documentos pendientes de cobro.
+V. Cuando hayan transcurrido seis meses a partir de la fecha de exigibilidad del pago de los documentos pendientes de cobro, sin que las cantidades reflejadas en dichos documentos se hayan cobrado por los adquirentes o un tercero directamente al deudor original y no sean exigibles al cedente de los documentos pendientes de cobro, este último considerará causado el impuesto al valor agregado a su cargo, en el primer día del mes siguiente posterior al periodo a que se refiere este párrafo, el cual se calculará dividiendo el monto pagado por el adquirente en la adquisición del documento, sin descontar de dicho valor el monto correspondiente al cargo financiero cobrado por el adquirente, entre 1.16. El resultado obtenido se restará del monto pagado por el adquirente en la adquisición de los citados documentos, sin descontar de dicho valor el monto correspondiente al cargo financiero, y la diferencia será el impuesto al valor agregado a cargo del contribuyente que cedió los documentos pendientes de cobro.
 
-*Párrafo reformado DOF 07-12-2009*
+*Párrafo reformado DOF 07-12-2009, 11-12-2013*
 
 Cuando el adquirente haya efectuado algún cobro parcial a cuenta de la contraprestación total consignada en los documentos pendientes de cobro, el cedente de los documentos mencionados podrá disminuir del impuesto al valor agregado determinado a su cargo conforme al párrafo anterior, el impuesto al valor agregado que haya sido previamente determinado por dicho cobro parcial, conforme a lo señalado en la fracción IV anterior.
 
-VI. Tratándose de recuperaciones posteriores al sexto mes de la fecha de exigibilidad del pago de los documentos pendientes de cobro a que se refiere la fracción V anterior, de cantidades cuyo monto adicionado de las que se hubieran cobrado con anterioridad correspondientes al mismo documento sea mayor a la suma de las cantidades recibidas por el cedente como pago por la enajenación de los documentos pendientes de cobro, sin descontar el cargo financiero, e incluyendo los anticipos que, en su caso, haya recibido, el adquirente deberá reportar dichas recuperaciones en el estado de cuenta del mes en el que las cobre. El contribuyente calculará el impuesto al valor agregado a su cargo por el total de la cantidad cobrada por el adquirente, dividiendo el valor del cobro efectuado entre 1.16 ó 1.11, según se trate de documentos que deriven de operaciones afectas a la tasa del 16% o 11%, respectivamente. El resultado obtenido se restará del monto total cobrado y la diferencia será el impuesto al valor agregado a cargo del cedente.
+VI. Tratándose de recuperaciones posteriores al sexto mes de la fecha de exigibilidad del pago de los documentos pendientes de cobro a que se refiere la fracción V anterior, de cantidades cuyo monto adicionado de las que se hubieran cobrado con anterioridad correspondientes al mismo documento sea mayor a la suma de las cantidades recibidas por el cedente como pago por la enajenación de los documentos pendientes de cobro, sin descontar el cargo financiero, e incluyendo los anticipos que, en su caso, haya recibido, el adquirente deberá reportar dichas recuperaciones en el estado de cuenta del mes en el que las cobre. El contribuyente calculará el impuesto al valor agregado a su cargo por el total de la cantidad cobrada por el adquirente, dividiendo el valor del cobro efectuado entre 1.16. El resultado obtenido se restará del monto total cobrado y la diferencia será el impuesto al valor agregado a cargo del cedente.
 
-*Párrafo reformado DOF 07-12-2009*
+*Párrafo reformado DOF 07-12-2009, 11-12-2013*
 
 El impuesto a cargo del contribuyente determinado de conformidad con el párrafo anterior, se disminuirá con el impuesto a cargo que previamente se haya determinado de conformidad con lo establecido en la fracción V de este artículo.
 
@@ -169,23 +159,9 @@ Cuando los contribuyentes ejerzan la opción a que se refiere el segundo párraf
 
 ### Artículo 2o.
 
-El impuesto se calculará aplicando la tasa del 11% a los valores que señala esta Ley, cuando los actos o actividades por los que se deba pagar el impuesto, se realicen por residentes en la región fronteriza, y siempre que la entrega material de los bienes o la prestación de servicios se lleve a cabo en la citada región fronteriza.
+(Se deroga).
 
-*Párrafo reformado DOF 07-12-2009*
-
-Tratándose de importación, se aplicará la tasa del 11% siempre que los bienes y servicios sean enajenados o prestados en la mencionada región fronteriza.
-
-*Párrafo reformado DOF 07-12-2009*
-
-Tratándose de la enajenación de inmuebles en la región fronteriza, el impuesto al valor agregado se calculará aplicando al valor que señala esta Ley la tasa del 16%.
-
-*Párrafo reformado DOF 07-12-2009*
-
-Para efectos de esta Ley, se considera como región fronteriza, además de la franja fronteriza de 20 kilómetros paralela a las líneas divisorias internacionales del norte y sur del país, todo el territorio de los estados de Baja California, Baja California Sur y Quintana Roo, los municipios de Caborca y de Cananea, Sonora, así como la región parcial del Estado de Sonora comprendida en los siguientes límites: al norte, la línea divisoria internacional desde el cauce del Río Colorado hasta el punto situado en esa línea a 10 kilómetros al oeste del Municipio Plutarco Elías Calles; de ese punto, una línea recta hasta llegar a la costa, a un punto situado a 10 kilómetros, al este de Puerto Peñasco; de ahí, siguiendo el cauce de ese río, hacia el norte hasta encontrar la línea divisoria internacional.
-
-*Párrafo reformado DOF 30-12-2002*
-
-*Artículo derogado DOF 21-11-1991. Adicionado DOF 27-03-1995*
+*Artículo derogado DOF 21-11-1991. Adicionado DOF 27-03-1995. Reformado DOF 30-12-2002, 07-12-2009. Derogado DOF 11-12-2013*
 
 ### Artículo 2o.-A.
 
@@ -193,7 +169,9 @@ El impuesto se calculará aplicando la tasa del 0% a los valores a que se refier
 
 I.- La enajenación de:
 
-a).- Animales y Vegetales que no estén industrializados, salvo el hule.
+a) Animales y vegetales que no estén industrializados, salvo el hule, perros, gatos y pequeñas especies, utilizadas como mascotas en el hogar.
+
+*Párrafo reformado DOF 11-12-2013*
 
 Para estos efectos, se considera que la madera en trozo o descortezada no está industrializada.
 
@@ -212,6 +190,14 @@ b) Medicinas de patente y productos destinados a la alimentación a excepción d
 4\. Saborizantes, microencapsulados y aditivos alimenticios.
 
 *Numeral adicionado DOF 31-12-1999*
+
+5\. Chicles o gomas de mascar.
+
+*Numeral adicionado DOF 11-12-2013*
+
+6\. Alimentos procesados para perros, gatos y pequeñas especies, utilizadas como mascotas en el hogar.
+
+*Numeral adicionado DOF 11-12-2013*
 
 *Inciso reformado DOF 31-12-1982, 15-12-1995*
 
@@ -243,9 +229,9 @@ Igualmente se considera que forman parte de los libros, los materiales complemen
 
 *Inciso adicionado DOF 30-12-2002. Reformado DOF 31-12-2003*
 
-Se aplicará la tasa del 16% o del 11%, según corresponda, a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
+Se aplicará la tasa del 16% a la enajenación de los alimentos a que se refiere el presente artículo preparados para su consumo en el lugar o establecimiento en que se enajenen, inclusive cuando no cuenten con instalaciones para ser consumidos en los mismos, cuando sean para llevar o para entrega a domicilio.
 
-*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002, 01-10-2007, 07-12-2009*
+*Párrafo reformado DOF 31-12-1982, 26-12-1990, 21-11-1991, 30-12-2002, 01-10-2007, 07-12-2009, 11-12-2013*
 
 II.- La prestación de servicios independientes:
 
@@ -295,41 +281,11 @@ Los actos o actividades a los que se les aplica la tasa del 0%, producirán los 
 
 ### Artículo 2o.-C.
 
-Las personas físicas que reúnan los requisitos a que se refiere el artículo 137 de la Ley del Impuesto sobre la Renta, pagarán el impuesto al valor agregado en los términos generales que esta Ley establece, salvo que opten por hacerlo mediante estimativa del impuesto al valor agregado mensual que practiquen las autoridades fiscales. Para ello, dichas autoridades obtendrán el valor estimado mensual de las actividades por las que el contribuyente esté obligado al pago de este impuesto, pudiendo considerar el valor estimado de dichas actividades durante un año de calendario, en cuyo caso dicho valor se dividirá entre doce para obtener el valor de las actividades mensuales estimadas. Para los efectos del cálculo mencionado anteriormente, no se deberá considerar el valor de las actividades a las que se les aplique la tasa del 0%. Al valor estimado mensual de las actividades se aplicará la tasa del impuesto al valor agregado que corresponda. El resultado así obtenido será el impuesto a cargo estimado mensual.
-
-El contribuyente pagará en las oficinas autorizadas la diferencia entre el impuesto estimado a su cargo determinado en los términos del párrafo anterior y el impuesto acreditable estimado mensual. Para ello se estimará el impuesto acreditable mensual a que se refiere el artículo 4o. de la presente Ley, pudiendo estimar el que corresponda a un año de calendario, en cuyo caso dicha estimación se dividirá entre doce para obtener el impuesto acreditable estimado mensual.
-
-Para estimar el valor de las actividades, así como el impuesto acreditable de los contribuyentes, las autoridades fiscales tomarán en consideración los elementos que permitan conocer su situación económica, como son, entre otros: El inventario de las mercancías, maquinaria y equipo; el monto de la renta del establecimiento; las cantidades cubiertas por concepto de energía eléctrica, teléfonos y demás servicios; otras erogaciones destinadas a la adquisición de bienes, de servicios o al uso o goce temporal de bienes, utilizados para la realización de actividades por las que se deba pagar el impuesto al valor agregado; así como la información que proporcionen terceros que tengan relación de negocios con el contribuyente.
-
-El impuesto al valor agregado mensual que deban pagar los contribuyentes se mantendrá hasta el mes en el que las autoridades fiscales determinen otra cantidad a pagar por dicha contribución, en cualquiera de los supuestos a que se refieren los apartados siguientes:
-
-A. Cuando los contribuyentes manifiesten a las autoridades fiscales en forma espontánea que el valor mensual de sus actividades se ha incrementado en el 10% o más respecto del valor mensual estimado por las autoridades fiscales por dichas actividades.
-
-B. Cuando las autoridades fiscales, a través del ejercicio de sus facultades, comprueben una variación superior al 10% del valor mensual de las actividades estimadas.
-
-C. Cuando el incremento porcentual acumulado del Índice Nacional de Precios al Consumidor exceda el 10% del propio índice correspondiente al mes en el cual se haya realizado la última estimación del impuesto al valor agregado.
-
-Tratándose de los contribuyentes que inicien actividades y que reúnan los requisitos a que se alude en el primer párrafo de este artículo, dichos contribuyentes podrán ejercer la opción prevista en el mismo, en cuyo caso estimarán el valor mensual de las actividades por las que estén obligados a efectuar el pago del impuesto, sin incluir aquellas afectas a la tasa de 0%. Al valor mensual estimado se aplicará la tasa del impuesto al valor agregado que corresponda y el resultado será el impuesto a cargo estimado mensual. Dicho impuesto se deberá disminuir con la estimación que se haga del impuesto acreditable a que se refiere el artículo 4o. de esta Ley que corresponda al mes de que se trate y el resultado será el monto del impuesto a pagar. Dicho monto se mantendrá hasta el mes en el que las autoridades fiscales estimen otra cantidad a pagar, o bien, los contribuyentes soliciten una rectificación.
-
-Para los efectos del impuesto establecido en esta Ley, los contribuyentes que opten por pagar el mismo en los términos de este artículo, deberán cumplir la obligación prevista en la fracción IV del artículo 139 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 32 de esta Ley. Así mismo, deberán contar con comprobantes que reúnan requisitos fiscales, por las compras de bienes a que se refiere la fracción III del citado artículo 139.
-
-Los contribuyentes a que se refiere el presente artículo trasladarán el impuesto al valor agregado incluido en el precio a las personas que adquieran los bienes o reciban los servicios. Cuando los citados contribuyentes expidan uno o más comprobantes trasladando el impuesto en forma expresa y por separado, se considera que cambian la opción de pagar el impuesto al valor agregado mediante la estimativa a que se refiere este artículo, para pagar dicho impuesto en los términos generales establecidos en esta Ley, a partir del mes en el que se expida el primer comprobante, trasladando el impuesto en forma expresa y por separado.
-
-El pago del impuesto determinado conforme a lo dispuesto en el presente artículo deberá realizarse por los mismos periodos y en las mismas fechas en los que se efectúe el pago del impuesto sobre la renta.
-
-Las Entidades Federativas que tengan celebrado con la Secretaría de Hacienda y Crédito Público convenio de coordinación para la administración del impuesto sobre la renta a cargo de las personas físicas que tributen conforme al régimen de pequeños contribuyentes de acuerdo con lo previsto en el Título IV, Capítulo II, Sección III de la Ley del Impuesto sobre la Renta, estarán obligadas a ejercer las facultades a que se refiere el citado convenio a efecto de administrar también el impuesto al valor agregado a cargo de los contribuyentes que ejerzan la opción a que se refiere el presente artículo y deberán practicar la estimativa prevista en el mismo. Las Entidades Federativas recibirán como incentivo el 100% de la recaudación que obtengan por el citado concepto.
-
-Las Entidades Federativas que hayan celebrado el convenio a que se refiere el párrafo anterior deberán, en una sola cuota, recaudar el impuesto al valor agregado y el impuesto sobre la renta a cargo de los contribuyentes que ejerzan la opción a que se refiere este artículo y que tributen conforme al régimen de pequeños contribuyentes de acuerdo con lo previsto en el Título IV, Capítulo II, Sección III de la Ley del Impuesto sobre la Renta, así como las contribuciones y derechos locales que dichas Entidades determinen. Cuando los contribuyentes tengan establecimientos, sucursales o agencias, en dos o más Entidades Federativas, se establecerá una cuota en cada una de ellas, considerando el impuesto al valor agregado correspondiente a las actividades realizadas en la Entidad de que se trate y el impuesto sobre la renta que resulte por los ingresos obtenidos en la misma.
-
-Tratándose de los contribuyentes a que se refiere el presente artículo, que realicen únicamente actividades afectas a la tasa de 0%, podrán optar por tributar conforme a lo dispuesto en este artículo, en cuyo caso quedarán liberados de las obligaciones de presentar declaraciones y de llevar los registros de sus ingresos diarios.
-
-Los contribuyentes a que se refiere este artículo que no ejerzan la opción prevista en el mismo, deberán pagar el impuesto al valor agregado en los términos generales que establece esta Ley al menos durante 60 meses, transcurridos los cuales se tendrá derecho nuevamente a ejercer la opción de referencia.
-
-Cuando los contribuyentes opten por pagar el impuesto conforme a lo dispuesto en este artículo, podrán cambiar su opción en cualquier momento para pagar en los términos generales que establece esta Ley, en cuyo caso estarán a lo dispuesto en el párrafo anterior.
+(Se deroga).
 
 *Artículo adicionado DOF 31-12-1982. Reformado DOF 21-11-1991, 29-12-1997. Cantidades actualizadas DOF 12-02-2002, 05-07-2002,*
 
-20-01-2003. Reformado DOF 31-12-2003, 01-12-2004, 23-12-2005
+20-01-2003. Reformado DOF 31-12-2003, 01-12-2004, 23-12-2005. Derogado DOF 11-12-2013
 
 ### Artículo 2o.-D.
 
@@ -385,15 +341,21 @@ El derecho al acreditamiento es personal para los contribuyentes del impuesto al
 
 Para que sea acreditable el impuesto al valor agregado deberán reunirse los siguientes requisitos:
 
-I. Que el impuesto al valor agregado corresponda a bienes, servicios o al uso o goce temporal de bienes, estrictamente indispensables para la realización de actividades distintas de la importación, por las que se deba pagar el impuesto establecido en esta Ley o a las que se les aplique la tasa de 0%. Para los efectos de esta Ley, se consideran estrictamente indispensables las erogaciones efectuadas por el contribuyente que sean deducibles para los fines del impuesto sobre la renta, aun cuando no se esté obligado al pago de este último impuesto. Tratándose de erogaciones parcialmente deducibles para los fines del impuesto sobre la renta, únicamente se considerará para los efectos del acreditamiento a que se refiere esta Ley, el monto equivalente al impuesto al valor agregado que haya sido trasladado al contribuyente y el propio impuesto al valor agregado que haya pagado con motivo de la importación, en la proporción en la que dichas erogaciones sean deducibles para los fines del impuesto sobre la renta. Asimismo, la deducción inmediata de la inversión en bienes nuevos de activo fijo prevista en la Ley del Impuesto sobre la Renta, se considera como erogación totalmente deducible, siempre que se reúnan los requisitos establecidos en la citada Ley.
+I. Que el impuesto al valor agregado corresponda a bienes, servicios o al uso o goce temporal de bienes, estrictamente indispensables para la realización de actividades distintas de la importación, por las que se deba pagar el impuesto establecido en esta Ley o a las que se les aplique la tasa de 0%. Para los efectos de esta Ley, se consideran estrictamente indispensables las erogaciones efectuadas por el contribuyente que sean deducibles para los fines del impuesto sobre la renta, aun cuando no se esté obligado al pago de este último impuesto. Tratándose de erogaciones parcialmente deducibles para los fines del impuesto sobre la renta, únicamente se considerará para los efectos del acreditamiento a que se refiere esta Ley, el monto equivalente al impuesto al valor agregado que haya sido trasladado al contribuyente y el propio impuesto al valor agregado que haya pagado con motivo de la importación, en la proporción en la que dichas erogaciones sean deducibles para los fines del impuesto sobre la renta.
+
+*Párrafo reformado DOF 11-12-2013*
 
 Tratándose de inversiones o gastos en períodos preoperativos, se podrá estimar el destino de los mismos y acreditar el impuesto al valor agregado que corresponda a las actividades por las que se vaya a estar obligado al pago del impuesto que establece esta Ley. Si de dicha estimación resulta diferencia de impuesto que no exceda de 10% del impuesto pagado, no se cobrarán recargos, siempre que el pago se efectúe espontáneamente;
 
-II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes a que se refiere la fracción III del artículo 32 de esta Ley. Tratándose de los contribuyentes que ejerzan la opción a que se refiere el artículo 29-C del Código Fiscal de la Federación, el impuesto al valor agregado trasladado deberá constar en forma expresa y por separado en el reverso del cheque de que se trate o deberá constar en el estado de cuenta, según sea el caso;
+II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley;
+
+*Fracción reformada DOF 11-12-2013*
 
 III. Que el impuesto al valor agregado trasladado al contribuyente haya sido efectivamente pagado en el mes de que se trate;
 
-IV. Que tratándose del impuesto al valor agregado trasladado que se hubiese retenido conforme al artículo 1o.-A de esta Ley, dicha retención se entere en los términos y plazos establecidos en la misma, con excepción de lo previsto en la fracción IV de dicho artículo. El impuesto retenido y enterado, podrá ser acreditado en la declaración de pago mensual siguiente a la declaración en la que se haya efectuado el entero de la retención, y
+IV. Que tratándose del impuesto al valor agregado trasladado que se hubiese retenido conforme al artículo 1o.-A de esta Ley, dicha retención se entere en los términos y plazos establecidos en la misma. El impuesto retenido y enterado, podrá ser acreditado en la declaración de pago mensual siguiente a la declaración en la que se haya efectuado el entero de la retención, y
+
+*Fracción reformada DOF 11-12-2013*
 
 V. Cuando se esté obligado al pago del impuesto al valor agregado o cuando sea aplicable la tasa de 0%, sólo por una parte de las actividades que realice el contribuyente, se estará a lo siguiente:
 
@@ -417,11 +379,9 @@ A las inversiones cuyo acreditamiento se haya realizado conforme a lo dispuesto 
 
 4\. Cuando las inversiones a que se refieren los numerales 1 y 2 de este inciso dejen de destinarse en forma exclusiva a las actividades previstas en dichos numerales, en el mes en el que ello ocurra, se deberá aplicar el ajuste previsto en el artículo 5o.-A de esta Ley.
 
-Cuando el impuesto al valor agregado en la importación se hubiera pagado a la tasa de 11%, dicho impuesto será acreditable en los términos de este artículo siempre que los bienes o servicios importados sean utilizados o enajenados en la región fronteriza.
-
-*Párrafo reformado DOF 07-12-2009*
-
 *Artículo reformado DOF 30-04-1986, 28-12-1989, 26-12-1990, 21-11-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 31-12-2000, 30-12-2002, 07-06-2005*
+
+*Reforma DOF 11-12-2013: Derogó del artículo el entonces último párrafo (antes reformado por DOF 07-12-2009)*
 
 ### Artículo 5o.-A.
 
@@ -475,7 +435,9 @@ Para calcular la proporción a que se refieren los artículos 5o., fracción V, 
 
 I. Las importaciones de bienes o servicios, inclusive cuando sean temporales en los términos de la Ley Aduanera;
 
-II. Las enajenaciones de sus activos fijos y gastos y cargos diferidos a que se refiere el artículo 38 de la Ley del Impuesto sobre la Renta, así como la enajenación del suelo, salvo que sea parte del activo circulante del contribuyente, aun cuando se haga a través de certificados de participación inmobiliaria;
+II. Las enajenaciones de sus activos fijos y gastos y cargos diferidos a que se refiere el artículo 32 de la Ley del Impuesto sobre la Renta, así como la enajenación del suelo, salvo que sea parte del activo circulante del contribuyente, aun cuando se haga a través de certificados de participación inmobiliaria;
+
+*Fracción reformada DOF 11-12-2013*
 
 III. Los dividendos percibidos en moneda, en acciones, en partes sociales o en títulos de crédito, siempre que en este último caso su enajenación no implique la transmisión de dominio de un bien tangible o del derecho para adquirirlo, salvo que se trate de personas morales que perciban ingresos preponderantemente por este concepto;
 
@@ -495,13 +457,17 @@ X. La enajenación de los certificados de participación inmobiliarios no amorti
 
 *Fracción adicionada DOF 23-12-2005*
 
-Las instituciones de crédito, de seguros y de fianzas, almacenes generales de depósito, administradoras de fondos para el retiro, arrendadoras financieras, sociedades de ahorro y préstamo, uniones de crédito, empresas de factoraje financiero, casas de bolsa, casas de cambio, sociedades financieras de objeto limitado y las sociedades para el depósito de valores, no deberán excluir los conceptos señalados en las fracciones IV, V, VI y IX que anteceden.
+Las instituciones de crédito, de seguros y de fianzas, almacenes generales de depósito, administradoras de fondos para el retiro, arrendadoras financieras, sociedades de ahorro y préstamo, uniones de crédito, empresas de factoraje financiero, casas de bolsa, casas de cambio, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple que para los efectos del impuesto sobre la renta formen parte del sistema financiero y las sociedades para el depósito de valores, no deberán excluir los conceptos señalados en las fracciones IV, V, VI y IX que anteceden.
+
+*Párrafo reformado DOF 11-12-2013*
 
 *Artículo adicionado DOF 07-06-2005*
 
 ### Artículo 5o.-D.
 
-El impuesto se calculará por cada mes de calendario, salvo los casos señalados en el artículo 33 de esta Ley.
+El impuesto se calculará por cada mes de calendario, salvo los casos señalados en los artículos 5o.-E, 5o.-F y 33 de esta Ley.
+
+*Párrafo reformado DOF 11-12-2013*
 
 Los contribuyentes efectuarán el pago del impuesto mediante declaración que presentarán ante las oficinas autorizadas a más tardar el día 17 del mes siguiente al que corresponda el pago.
 
@@ -511,15 +477,37 @@ Tratándose de importación de bienes tangibles el pago se hará como lo estable
 
 *Artículo adicionado DOF 07-06-2005*
 
+### Artículo 5o.-E.
+
+Los contribuyentes que ejerzan la opción a que se refiere el artículo 111 de la Ley del Impuesto sobre la Renta, durante el periodo que permanezcan en el régimen previsto en dicho artículo, en lugar de presentar mensualmente la declaración a que se refiere el artículo 5o.-D de esta Ley, deberán calcular el impuesto al valor agregado de forma bimestral por los periodos comprendidos de enero y febrero; marzo y abril; mayo y junio; julio y agosto; septiembre y octubre, y noviembre y diciembre de cada año y efectuar el pago del impuesto a más tardar el día 17 del mes siguiente al bimestre que corresponda, mediante declaración que presentarán a través de los sistemas que disponga el Servicio de Administración Tributaria en su página de Internet, excepto en el caso de importaciones de bienes en el que se estará a lo dispuesto en los artículos 28 y 33 de esta Ley, según se trate. Los pagos bimestrales tendrán el carácter de definitivos.
+
+El pago bimestral será la diferencia entre el impuesto que corresponda al total de las actividades realizadas en el bimestre por el que se efectúa el pago, a excepción de las importaciones de bienes tangibles, y las cantidades correspondientes al mismo periodo por las que proceda el acreditamiento determinadas en los términos de esta Ley. En su caso, el contribuyente disminuirá del impuesto que corresponda al total de sus actividades, el impuesto que se le hubiere retenido en el bimestre de que se trate.
+
+Los contribuyentes a que se refiere el presente artículo que, en su caso, efectúen la retención a que se refiere el artículo 1o.-A de esta Ley, en lugar de enterar el impuesto retenido mensualmente mediante la declaración a que se refiere el penúltimo párrafo de dicho artículo, lo enterarán por los bimestres a que se refiere el primer párrafo de este artículo, conjuntamente con la declaración de pago prevista en el mismo o, en su defecto, a más tardar el día 17 del mes siguiente al bimestre que corresponda.
+
+Tratándose de contribuyentes que inicien actividades, en la declaración correspondiente al primer bimestre que presenten, deberán considerar únicamente los meses que hayan realizado actividades.
+
+Los contribuyentes a que se refiere este artículo, deberán cumplir la obligación prevista en la fracción III del artículo 112 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 32 de esta Ley. Asimismo, podrán conservar y expedir comprobantes fiscales de conformidad con lo establecido en las fracciones II y IV del citado artículo 112.
+
+Asimismo, los contribuyentes a que se refiere el presente artículo, no estarán obligados a presentar las declaraciones informativas previstas en esta Ley, siempre que presenten la información de las operaciones con sus proveedores en el bimestre inmediato anterior, de conformidad con la fracción VIII del artículo 112 de la Ley del Impuesto sobre la Renta.
+
+*Artículo adicionado DOF 11-12-2013*
+
+### Artículo 5o.-F.
+
+Los contribuyentes personas físicas que únicamente obtengan ingresos por el otorgamiento del uso o goce temporal de inmuebles, cuyo monto mensual no exceda de diez salarios mínimos generales del área geográfica del Distrito Federal, elevados al mes, que ejerzan la opción a que se refiere el artículo 116 de la Ley del Impuesto sobre la Renta de efectuar los pagos provisionales de forma trimestral para efectos de dicho impuesto, en lugar de presentar mensualmente la declaración a que se refiere el artículo 5o.-D de esta Ley, deberán calcular el impuesto al valor agregado de forma trimestral por los periodos comprendidos de enero, febrero y marzo; abril, mayo y junio; julio, agosto y septiembre, y octubre, noviembre y diciembre, de cada año, y efectuar el pago del impuesto mediante declaración que presentarán ante las oficinas autorizadas a más tardar el día 17 del mes siguiente al trimestre al que corresponda el pago. Los pagos trimestrales tendrán el carácter de definitivos.
+
+El pago trimestral será la diferencia entre el impuesto que corresponda al total de las actividades realizadas en el trimestre por el que se efectúa el pago y las cantidades correspondientes al mismo periodo por las que proceda el acreditamiento determinadas en los términos de esta Ley. En su caso, el contribuyente disminuirá del impuesto que corresponda al total de sus actividades, el impuesto que se le hubiere retenido en el trimestre de que se trate.
+
+Tratándose de contribuyentes que inicien actividades, en la declaración correspondiente al primer trimestre que presenten, deberán considerar únicamente los meses que hayan realizado actividades.
+
+*Artículo adicionado DOF 11-12-2013*
+
 ### Artículo 6o.
 
 Cuando en la declaración de pago resulte saldo a favor, el contribuyente podrá acreditarlo contra el impuesto a su cargo que le corresponda en los meses siguientes hasta agotarlo, solicitar su devolución o llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación. Cuando se solicite la devolución deberá ser sobre el total del saldo a favor. En el caso de que se realice la compensación y resulte un remanente del saldo a favor, el contribuyente podrá solicitar su devolución, siempre que sea sobre el total de dicho remanente.
 
 *Párrafo reformado DOF 31-12-1986, 31-12-1988, 28-12-1989, 26-12-1990, 31-12-1999, 30-12-2002, 01-12-2004*
-
-(Se deroga el segundo párrafo).
-
-*Párrafo derogado DOF 30-12-2002*
 
 Los saldos cuya devolución se solicite o sean objeto de compensación, no podrán acreditarse en declaraciones posteriores.
 
@@ -531,19 +519,25 @@ Tratándose de los contribuyentes que proporcionen los servicios a que se refier
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980*
 
+*Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo segundo*
+
 ### Artículo 7o.
 
 El contribuyente que reciba la devolución de bienes enajenados, otorgue descuentos o bonificaciones o devuelva los anticipos o los depósitos recibidos, con motivo de la realización de actividades gravadas por esta Ley, deducirá en la siguiente o siguientes declaraciones de pago del mes de calendario que corresponda, el monto de dichos conceptos del valor de los actos o actividades por los que deba pagar el impuesto, siempre que expresamente se haga constar que el impuesto al valor agregado que se hubiere trasladado se restituyó.
 
 *Párrafo reformado DOF 30-12-2002*
 
+La restitución del impuesto correspondiente deberá hacerse constar en un documento que contenga en forma expresa y por separado la contraprestación y el impuesto al valor agregado trasladado que se hubiesen restituido, así como los datos de identificación del comprobante fiscal de la operación original.
+
+*Párrafo adicionado DOF 11-12-2013*
+
 El contribuyente que devuelva los bienes que le hubieran sido enajenados, reciba descuentos o bonificaciones, así como los anticipos o depósitos que hubiera entregado, disminuirá el impuesto restituido del monto del impuesto acreditable en el mes en que se dé cualquiera de los supuestos mencionados; cuando el monto del impuesto acreditable resulte inferior al monto del impuesto que se restituya, el contribuyente pagará la diferencia entre dichos montos al presentar la declaración de pago que corresponda al mes en que reciba el descuento o la bonificación, efectúe la devolución de bienes o reciba los anticipos o depósitos que hubiera entregado.
 
 *Párrafo reformado DOF 31-12-1999, 30-12-2002, 01-12-2004*
 
-Lo dispuesto en los dos párrafos precedentes no será aplicable cuando por los actos que sean objeto de la devolución, descuento o bonificación, se hubiere efectuado la retención y entero en los términos de los artículos 1o.-A o 3o., tercer párrafo de esta Ley. En este supuesto los contribuyentes deberán presentar declaración complementaria para cancelar los efectos de la operación respectiva, sin que las declaraciones complementarias presentadas exclusivamente por este concepto se computen dentro del límite establecido en el artículo 32 del Código Fiscal de la Federación.
+Lo dispuesto en este artículo no será aplicable cuando por los actos que sean objeto de la devolución, descuento o bonificación, se hubiere efectuado la retención y entero en los términos de los artículos 1o.-A o 3o., tercer párrafo de esta Ley. En este supuesto los contribuyentes deberán presentar declaración complementaria para cancelar los efectos de la operación respectiva, sin que las declaraciones complementarias presentadas exclusivamente por este concepto se computen dentro del límite establecido en el artículo 32 del Código Fiscal de la Federación.
 
-*Párrafo adicionado DOF 31-12-1998*
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013*
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980, 26-12-1990*
 
@@ -591,15 +585,13 @@ VIII.- Lingotes de oro con un contenido mínimo de 99% de dicho material, siempr
 
 *Fracción reformada DOF 31-12-1982, 21-11-1991, 28-12-1994*
 
-IX.- La de bienes efectuada entre residentes en el extranjero o por un residente en el extranjero a una persona moral que cuente con un programa autorizado conforme al Decreto que Establece Programas de Importación Temporal para Producir Artículos de Exportación o al Decreto para el Fomento y Operación de la Industria Maquiladora de Exportación o un régimen similar en los términos de la Ley Aduanera, o sean empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte o de autopartes para su introducción a depósito fiscal, siempre que los bienes se hayan exportado o introducido al territorio nacional al amparo de un programa autorizado conforme a los decretos mencionados o de un régimen similar en los términos de la legislación aduanera o se trate de las empresas mencionadas, y los bienes se mantengan en el régimen de importación temporal, en un régimen similar de conformidad con la Ley Aduanera o en depósito fiscal.
+IX. La de bienes efectuada entre residentes en el extranjero, siempre que los bienes se hayan exportado o introducido al territorio nacional al amparo de un programa autorizado conforme al Decreto para el fomento de la industria manufacturera, maquiladora y de servicios de exportación, publicado en el Diario Oficial de la Federación el 1 de noviembre de 2006 o de un régimen similar en los términos de la legislación aduanera o se trate de las empresas de la industria automotriz terminal o manufacturera de vehículos de autotransporte o de autopartes para su introducción a depósito fiscal, y los bienes se mantengan en el régimen de importación temporal, en un régimen similar de conformidad con la Ley Aduanera o en depósito fiscal.
 
-*Fracción adicionada DOF 30-12-2002*
-
-Tampoco se pagará el impuesto en la enajenación de cualquier tipo de bienes que se encuentren sujetos al régimen aduanero de recinto fiscalizado estratégico.
-
-*Párrafo adicionado DOF 30-12-2002*
+*Fracción adicionada DOF 30-12-2002. Reformada DOF 11-12-2013*
 
 *Artículo reformado DOF 30-12-1980*
+
+*Reforma DOF 11-12-2013: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 30-12-2002)*
 
 ### Artículo 10.
 
@@ -614,6 +606,10 @@ Tratándose de bienes intangibles, se considera que la enajenación se realiza e
 Se considera que se efectúa la enajenación de los bienes en el momento en el que efectivamente se cobren las contraprestaciones y sobre el monto de cada una de ellas.
 
 Tratándose de la enajenación de títulos que incorporen derechos reales a la entrega y disposición de bienes, se considerará que los bienes que amparan dichos títulos se enajenan en el momento en que se pague el precio por la transferencia del título; en el caso de no haber transferencia, cuando se entreguen materialmente los bienes que estos títulos amparen a una persona distinta de quien constituyó dichos títulos. Tratándose de certificados de participación inmobiliaria se considera que la enajenación de los bienes que ampare el certificado se realiza cuando éste se transfiera.
+
+En el caso de faltante de bienes en los inventarios de las empresas, se considera que se efectúa la enajenación en el momento en que el contribuyente o las autoridades fiscales conozcan dicho faltante, lo que ocurra primero; tratándose de donaciones por las que se deba pagar el impuesto, en el momento en que se haga la entrega del bien donado o se extienda el comprobante que transfiera la propiedad, lo que ocurra primero.
+
+*Párrafo adicionado DOF 11-12-2013*
 
 *Artículo reformado DOF 30-12-2002*
 
@@ -675,9 +671,9 @@ IV.- Los de enseñanza que preste la Federación, el Distrito Federal, los Estad
 
 *Fracción reformada DOF 28-12-1994*
 
-V.- El transporte público terrestre de personas, excepto por ferrocarril.
+V. El transporte público terrestre de personas que se preste exclusivamente en áreas urbanas, suburbanas o en zonas metropolitanas.
 
-*Fracción reformada DOF 30-12-1980, 26-12-1990*
+*Fracción reformada DOF 30-12-1980, 26-12-1990, 11-12-2013*
 
 VI.- El transporte marítimo internacional de bienes prestado por personas residentes en el extranjero sin establecimiento permanente en el país. En ningún caso será aplicable lo dispuesto en esta fracción tratándose de los servicios de cabotaje en territorio nacional.
 
@@ -701,13 +697,13 @@ X.- Por los que deriven intereses que:
 
 a) Deriven de operaciones en las que el enajenante, el prestador del servicio o quien conceda el uso o goce temporal de bienes, proporcione financiamiento relacionado con actos o actividades por los que no se esté obligado al pago de este impuesto o a los que se les aplique la tasa del 0%.
 
-b) Reciban o paguen las instituciones de crédito, las uniones de crédito, las sociedades financieras de objeto limitado, las sociedades de ahorro y préstamo y las empresas de factoraje financiero, en operaciones de financiamiento, para las que requieran de autorización y por concepto de descuento en documentos pendientes de cobro; los que reciban y paguen las sociedades financieras de objeto múltiple que para los efectos del impuesto sobre la renta formen parte del sistema financiero, por el otorgamiento de crédito, de factoraje financiero o descuento en documentos pendientes de cobro; los que reciban los almacenes generales de depósito por créditos otorgados que hayan sido garantizados con bonos de prenda; así como las comisiones de los agentes y corresponsales de las instituciones de crédito por dichas operaciones.
+b) Reciban o paguen las instituciones de crédito, las uniones de crédito, las sociedades financieras de objeto limitado, las sociedades de ahorro y préstamo y las empresas de factoraje financiero, en operaciones de financiamiento, para las que requieran de autorización y por concepto de descuento en documentos pendientes de cobro; los que reciban y paguen las sociedades financieras de objeto múltiple que para los efectos del impuesto sobre la renta formen parte del sistema financiero, por el otorgamiento de crédito, de factoraje financiero o descuento en documentos pendientes de cobro; los que reciban los almacenes generales de depósito por créditos otorgados que hayan sido garantizados con bonos de prenda; los que reciban o paguen las sociedades cooperativas de ahorro y préstamo a que hace referencia la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo, así como las sociedades financieras populares, las sociedades financieras comunitarias y los organismos de integración financiera rural, a que hace referencia la Ley de Ahorro y Crédito Popular, a sus socios o clientes, según se trate, y que cumplan con los requisitos para operar como tales de conformidad con los citados ordenamientos; los que reciban o paguen en operaciones de financiamiento, los organismos descentralizados de la Administración Pública Federal y los fideicomisos de fomento económico del Gobierno Federal, que estén sujetos a la supervisión de la Comisión Nacional Bancaria y de Valores; así como las comisiones de los agentes y corresponsales de las instituciones de crédito por dichas operaciones.
 
-*Párrafo reformado DOF 28-12-1994, 29-12-1997, 18-07-2006*
+*Párrafo reformado DOF 28-12-1994, 29-12-1997, 18-07-2006, 11-12-2013*
 
-No será aplicable lo dispuesto en el párrafo anterior, tratándose de créditos otorgados a contribuyentes que opten por pagar el impuesto en los términos del artículo 2o.-C de esta Ley, o a personas físicas que no desarrollen actividades empresariales, o no presten servicios personales independientes, o no otorguen el uso o goce temporal de bienes inmuebles. Tratándose de créditos otorgados a personas físicas que realicen las actividades mencionadas, no se pagará el impuesto cuando los mismos sean para la adquisición de bienes de inversión en dichas actividades o se trate de créditos refaccionarios, de habilitación o avío, siempre que dichas personas se encuentren inscritas en el Registro Federal de Contribuyentes.
+No será aplicable lo dispuesto en el párrafo anterior, tratándose de créditos otorgados a personas físicas que no desarrollen actividades empresariales, o no presten servicios personales independientes, o no otorguen el uso o goce temporal de bienes inmuebles. Tratándose de créditos otorgados a personas físicas que realicen las actividades mencionadas, no se pagará el impuesto cuando los mismos sean para la adquisición de bienes de inversión en dichas actividades o se trate de créditos refaccionarios, de habilitación o avío, siempre que dichas personas se encuentren inscritas en el Registro Federal de Contribuyentes.
 
-*Párrafo adicionado DOF 21-11-1991. Reformado 28-12-1994, 07-12-2009*
+*Párrafo adicionado DOF 21-11-1991. Reformado 28-12-1994, 07-12-2009, 11-12-2013*
 
 Tampoco será aplicable la exención prevista en el primer párrafo de este inciso tratándose de créditos otorgados a través de tarjetas de crédito.
 
@@ -809,6 +805,10 @@ En el caso de intereses y demás contraprestaciones que paguen residentes en Mé
 
 En la prestación de servicios se tendrá obligación de pagar el impuesto en el momento en el que se cobren efectivamente las contraprestaciones y sobre el monto de cada una de ellas, salvo tratándose de los intereses a que se refiere el artículo 18-A de esta Ley, en cuyo caso se deberá pagar el impuesto conforme éstos se devenguen.
 
+Tratándose de la prestación de servicios en forma gratuita por los que se deba pagar el impuesto, se considera que se efectúa dicha prestación en el momento en que se proporcione el servicio.
+
+*Párrafo adicionado DOF 11-12-2013*
+
 *Artículo reformado DOF 31-12-1979, 31-12-1981, 31-12-1998, 30-12-2002*
 
 ### Artículo 18.
@@ -823,9 +823,9 @@ En el caso de mutuo y otras operaciones de financiamiento, se considerará como 
 
 ### Artículo 18-A.
 
-Se considerará como valor para los efectos del cálculo del impuesto, el valor real de los intereses devengados cuando éstos deriven de créditos otorgados por las instituciones del sistema financiero a que se refiere el artículo 8o. de la Ley del Impuesto sobre la Renta; en créditos otorgados a través de contratos de apertura de crédito o cuenta corriente en los que el acreditado o cuentacorrentista pueda disponer del crédito mediante el uso de tarjetas expedidas por el acreedor; y de operaciones de arrendamiento financiero.
+Se considerará como valor para los efectos del cálculo del impuesto, el valor real de los intereses devengados cuando éstos deriven de créditos otorgados por las instituciones del sistema financiero a que se refiere el artículo 7o. de la Ley del Impuesto sobre la Renta; en créditos otorgados a través de contratos de apertura de crédito o cuenta corriente en los que el acreditado o cuentacorrentista pueda disponer del crédito mediante el uso de tarjetas expedidas por el acreedor; y de operaciones de arrendamiento financiero.
 
-*Párrafo reformado DOF 29-12-1997, 30-12-2002*
+*Párrafo reformado DOF 29-12-1997, 30-12-2002, 11-12-2013*
 
 En el caso de las operaciones a que se refiere este artículo, las comisiones que se cobren al deudor, acreditado, cuentacorrentista o arrendatario, por la disposición de dinero en efectivo o por cualquier otro concepto y las penas convencionales, excepto los intereses moratorios, no se considerarán como parte de los intereses devengados.
 
@@ -847,10 +847,6 @@ II. Cuando las operaciones de que se trate se encuentren denominadas en unidades
 
 Tratándose de las operaciones a que se refiere este artículo, en las que los periodos de causación de los intereses sean mensuales o menores a un mes, y en dichos periodos no se encuentre fijado por el Banco de México el valor de la unidad de inversión para el último día del periodo de causación de los intereses, los contribuyentes considerarán el valor de la unidad de inversión determinado por el Banco de México para los días correspondientes al periodo inmediato anterior e igual en duración al de causación de los intereses.
 
-(Se deroga quinto párrafo).
-
-*Párrafo reformado DOF 29-12-1997. Derogado DOF 30-12-2002*
-
 Cuando no se reciba el pago de los intereses devengados mensualmente durante un periodo de tres meses consecutivos, el contribuyente podrá, a partir del cuarto mes, diferir el impuesto de los intereses que se devenguen a partir de dicho mes, hasta el mes en que efectivamente reciba el pago de los mismos. A partir del mes en el que se reciba el pago total de los intereses devengados no cobrados a que se refiere este párrafo, el impuesto correspondiente a los intereses que posteriormente se devenguen, se causará en el mes en que éstos se devenguen. Tratándose de arrendamiento financiero sólo será aplicable lo dispuesto en este párrafo en el caso de operaciones efectuadas con el público en general.
 
 *Párrafo adicionado DOF 29-12-1997*
@@ -860,6 +856,8 @@ Tratándose de operaciones de crédito o de arrendamiento financiero, pactadas e
 *Párrafo adicionado DOF 29-12-1997*
 
 *Artículo adicionado DOF 15-12-1995*
+
+*Reforma DOF 30-12-2002: Derogó del artículo el entonces párrafo quinto (antes reformado por DOF 29-12-1997)*
 
 ## CAPITULO IV · Del uso o goce temporal de bienes
 
@@ -917,6 +915,14 @@ Para los efectos de esta Ley, se considera importación de bienes o de servicios
 
 I.- La introducción al país de bienes.
 
+También se considera introducción al país de bienes, cuando éstos se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+No será aplicable lo dispuesto en el párrafo anterior a las mercancías nacionales o a las importadas en definitiva, siempre que no hayan sido consideradas como exportadas en forma previa para ser destinadas a los regímenes aduaneros mencionados.
+
+*Párrafo adicionado DOF 11-12-2013*
+
 *Fracción reformada DOF 30-12-1980*
 
 II.- La adquisición por personas residentes en el país de bienes intangibles enajenados por personas no residentes en él.
@@ -937,9 +943,9 @@ No se pagará el impuesto al valor agregado en las importaciones siguientes:
 
 I.- Las que, en los términos de la legislación aduanera, no lleguen a consumarse, sean temporales, tengan el carácter de retorno de bienes exportados temporalmente o sean objeto de tránsito o transbordo. Si los bienes importados temporalmente son objeto de uso o goce en el país, se estará a lo dispuesto en el Capítulo IV de esta Ley.
 
-Tampoco se pagará este impuesto por los bienes que se introduzcan al país mediante el régimen aduanero de recinto fiscalizado estratégico.
+No será aplicable la exención a que se refiere esta fracción tratándose de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico.
 
-*Párrafo adicionado DOF 30-12-2002*
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 11-12-2013*
 
 *Fracción reformada DOF 28-12-1989, 26-12-1990*
 
@@ -971,6 +977,10 @@ VIII.- La de vehículos, que se realice de conformidad con el artículo 62, frac
 
 *Fracción adicionada DOF 29-12-1997*
 
+IX. Las importaciones definitivas de los bienes por los que se haya pagado el impuesto al valor agregado al destinarse a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, o de mercancías que incluyan los bienes por los que se pagó el impuesto, siempre que la importación definitiva la realicen quienes hayan destinado los bienes a los regímenes mencionados. No será aplicable lo dispuesto en esta fracción, cuando el impuesto se haya pagado aplicando el crédito fiscal previsto en el artículo 28-A de esta Ley.
+
+*Fracción adicionada DOF 11-12-2013*
+
 ### Artículo 26.
 
 Se considera que se efectúa la importación de bienes o servicios:
@@ -991,7 +1001,13 @@ IV.- En el caso de aprovechamiento en territorio nacional de servicios prestados
 
 ### Artículo 27.
 
-Para calcular el impuesto al valor agregado tratándose de importación de bienes tangibles, se considerará el valor que se utilice para los fines del impuesto general de importación, adicionado con el monto de este último gravamen y de los demás que se tengan que pagar con motivo de la importación.
+Para calcular el impuesto al valor agregado tratándose de importación de bienes tangibles, se considerará el valor que se utilice para los fines del impuesto general de importación, adicionado con el monto de este último gravamen y del monto de las demás contribuciones y aprovechamientos que se tengan que pagar con motivo de la importación.
+
+*Párrafo reformado DOF 11-12-2013*
+
+Tratándose de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, para calcular el impuesto al valor agregado se considerará el valor en aduana a que se refiere la Ley Aduanera, adicionado del monto de las contribuciones y aprovechamientos que se tuvieran que pagar en caso de que se tratara de una importación definitiva.
+
+*Párrafo adicionado DOF 11-12-2013*
 
 El valor que se tomará en cuenta tratándose de importación de bienes o servicios a que se refieren las fracciones II, III y V del artículo 24, será el que les correspondería en esta Ley por enajenación de bienes, uso o goce de bienes o prestación de servicios, en territorio nacional, según sea el caso.
 
@@ -1007,6 +1023,10 @@ Tratándose de importación de bienes tangibles, el pago tendrá el carácter de
 
 *Párrafo reformado DOF 31-12-1987*
 
+En el caso de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, el pago se hará a más tardar en el momento en que se presente el pedimento respectivo para su trámite.
+
+*Párrafo adicionado DOF 11-12-2013*
+
 Cuando se trate de bienes por los que no se esté obligado al pago del impuesto general de importación, los contribuyentes efectuarán el pago del impuesto que esta Ley establece, mediante declaración que presentarán ante la aduana correspondiente.
 
 El impuesto al valor agregado pagado al importar bienes dará lugar a acreditamiento en los términos y con los requisitos que establece esta Ley.
@@ -1019,9 +1039,17 @@ No podrán retirarse mercancías de la aduana o recinto fiscal o fiscalizado, si
 
 ### Artículo 28-A.
 
-(Se deroga).
+Las personas que introduzcan bienes a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, podrán aplicar un crédito fiscal consistente en una cantidad equivalente al 100% del impuesto al valor agregado que deba pagarse por la importación, el cual será acreditable contra el impuesto al valor agregado que deba pagarse por las citadas actividades, siempre que obtengan una certificación por parte del Servicio de Administración Tributaria. Para obtener dicha certificación, las empresas deberán acreditar que cumplen con los requisitos que permitan un adecuado control de las operaciones realizadas al amparo de los regímenes mencionados, de conformidad con las reglas de carácter general que al efecto emita dicho órgano.
 
-*Artículo adicionado DOF 28-12-1989. Derogado DOF 26-12-1990*
+La certificación a que se refiere el párrafo anterior tendrá una vigencia de un año y podrá ser renovada por las empresas dentro de los treinta días anteriores a que venza el plazo de vigencia, siempre que acrediten que continúan cumpliendo con los requisitos para su certificación.
+
+El impuesto cubierto con el crédito fiscal previsto en este artículo, no será acreditable en forma alguna.
+
+El crédito fiscal a que se refiere este artículo no se considerará como ingreso acumulable para los efectos del impuesto sobre la renta.
+
+Las personas a que se refiere este artículo que no ejerzan la opción de certificarse, podrán no pagar el impuesto al valor agregado por la introducción de los bienes a los regímenes aduaneros antes mencionados, siempre que garanticen el interés fiscal mediante fianza otorgada por institución autorizada, de conformidad con las reglas de carácter general que al efecto emita el Servicio de Administración Tributaria.
+
+*Artículo adicionado DOF 28-12-1989. Derogado DOF 26-12-1990. Adicionado DOF 11-12-2013*
 
 ## CAPITULO VI · De la exportación de bienes o servicios
 
@@ -1081,17 +1109,13 @@ V.- La transportación internacional de bienes prestada por residentes en el pa�
 
 *Fracción adicionada DOF 31-12-1979. Reformada DOF 29-12-1993*
 
-VI.- La transportación aérea de personas, prestada por residentes en el país, por la parte del servicio que en los términos del penúltimo párrafo del artículo 16 no se considera prestada en territorio nacional.
+VI. La transportación aérea de personas y de bienes, prestada por residentes en el país, por la parte del servicio que en los términos del penúltimo párrafo del artículo 16 no se considera prestada en territorio nacional.
 
-*Fracción adicionada DOF 31-12-1979. Reformada DOF 31-12-1998*
+*Fracción adicionada DOF 31-12-1979. Reformada DOF 31-12-1998, 11-12-2013*
 
-VII.- La prestación de servicios de hotelería y conexos realizados por empresas hoteleras a turistas extranjeros que ingresen al país para participar exclusivamente en congresos, convenciones, exposiciones o ferias a celebrarse en México, siempre que dichos extranjeros les exhiban el documento migratorio que acredite dicha calidad en los términos de la Ley General de Población, paguen los servicios de referencia mediante tarjeta de crédito expedida en el extranjero y la contratación de los servicios de hotelería y conexos se hubiera realizado por los organizadores del evento.
+VII. (Se deroga).
 
-Para los efectos del párrafo anterior, se entiende por servicios de hotelería y conexos, los de alojamiento, la transportación de ida y vuelta del hotel a la terminal de autobuses, puertos y aeropuertos, así como los servicios complementarios que se les proporcionen dentro de los hoteles. Los servicios de alimentos y bebidas quedan comprendidos en los servicios de hotelería, cuando se proporcionen en paquetes turísticos que los integren.
-
-Los contribuyentes a que se refiere esta fracción deberán registrarse ante el Servicio de Administración Tributaria y cumplir los requisitos de control que establezca el reglamento de esta Ley, en el cual se podrá autorizar que el pago de los servicios se lleve a cabo desde el extranjero por otros medios. En dicho reglamento también se podrá autorizar el pago por otros medios, cuando los servicios a que se refiere esta fracción, se contraten con la intermediación de agencias de viajes.
-
-*Fracción adicionada DOF 15-12-1995. Reformada DOF 30-12-2002*
+*Fracción adicionada DOF 15-12-1995. Reformada DOF 30-12-2002. Derogada DOF 11-12-2013*
 
 VIII. (Se deroga).
 
@@ -1107,9 +1131,9 @@ Tratándose de los supuestos previstos en los artículos 9o. y 15 de esta Ley, e
 
 *Párrafo reformado DOF 31-12-1981*
 
-(Se deroga el segundo párrafo).
+Asimismo procederá el acreditamiento cuando las empresas residentes en el país retornen al extranjero los bienes que hayan destinado a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, siempre que dicho impuesto no haya sido acreditado en los términos de esta Ley.
 
-*Párrafo reformado DOF 31-12-1979. Derogado DOF 30-12-1980*
+*Párrafo reformado DOF 31-12-1979. Derogado DOF 30-12-1980. Adicionado DOF 11-12-2013*
 
 La devolución en el caso de exportación de bienes tangibles procederá hasta que la exportación se consume, en los términos de la legislación aduanera. En los demás casos, procederá hasta que se cobre la contraprestación y en proporción a la misma.
 
@@ -1139,51 +1163,15 @@ Los obligados al pago de este impuesto y las personas que realicen los actos o a
 
 *Párrafo reformado DOF 30-12-1980, 27-03-1995, 15-12-1995*
 
-I.- Llevar de conformidad con el Código Fiscal de la Federación, su Reglamento de esta Ley, y efectuar conforme a este último la separación de los actos o actividades de las operaciones por las que deba pagarse el impuesto por las distintas tasas, de aquellos por los cuales esta Ley libera de pago.
+I. Llevar contabilidad de conformidad con el Código Fiscal de la Federación y su Reglamento.
 
-*Fracción reformada DOF 30-12-1980, 31-12-1981*
+*Fracción reformada DOF 30-12-1980, 31-12-1981, 11-12-2013*
 
 II.- Realizar, tratándose de comisionistas, la separación en su contabilidad y registros de las operaciones que lleven a cabo por cuenta propia de las que efectúen por cuenta del comitente.
 
-III.- Expedir comprobantes señalando en los mismos, además de los requisitos que establezcan el Código Fiscal de la Federación y su Reglamento, el impuesto al valor agregado que se traslada expresamente y por separado a quien adquiera los bienes, los use o goce temporalmente o reciba los servicios. Dichos comprobantes deberán entregarse o enviarse a quien efectúa o deba efectuar la contraprestación, dentro de los 15 días siguientes a aquél en que se debió pagar el impuesto en los términos de los artículos 11, 17 y 22 de esta Ley.
+III. Expedir y entregar comprobantes fiscales.
 
-*Párrafo reformado DOF 30-12-1983*
-
-Cuando el comprobante ampare actos o actividades por los que se deba pagar el impuesto al valor agregado, en el mismo se deberá señalar en forma expresa si el pago de la contraprestación se hace en una sola exhibición o en parcialidades. Cuando la contraprestación se pague en una sola exhibición, en el comprobante se deberá indicar el importe total de la operación y el monto equivalente al impuesto que se traslada. Si la contraprestación se paga en parcialidades, en el comprobante que se expida por el acto o actividad de que se trate, se deberá indicar además el importe total de la parcialidad que se cubre en ese momento, y el monto equivalente al impuesto que se traslada sobre dicha parcialidad.
-
-*Párrafo adicionado DOF 30-12-2002*
-
-Cuando el pago de la contraprestación se haga en parcialidades, por el pago que de las mismas se haga con posterioridad a la fecha en la que se hubiera expedido el comprobante a que se refiere el párrafo anterior, los contribuyentes deberán expedir un comprobante por cada una de esas parcialidades, el cual deberá contener los requisitos previstos en las fracciones I, II, III, IV y VIII del artículo 29-A del Código Fiscal de la Federación, así como anotar el importe de la parcialidad que ampare, la forma como se realizó el pago de la parcialidad, el monto del impuesto trasladado, el monto del impuesto retenido, en su caso, y el número y fecha del documento que se hubiera expedido en los términos del párrafo anterior amparando la enajenación de bienes, el otorgamiento de su uso o goce temporal o la prestación del servicio de que se trate.
-
-*Párrafo adicionado DOF 30-12-2002. Reformado DOF 07-12-2009*
-
-Los contribuyentes que ejerzan la opción de anotar el importe de las parcialidades que se paguen, en el reverso del comprobante en los términos del artículo 134, fracción II de la Ley del Impuesto sobre la Renta, deberán anotar la fecha de pago, el monto del impuesto trasladado y, en su caso, el monto del impuesto retenido. En este supuesto, los contribuyentes no estarán obligados a expedir los comprobantes por cada una de las parcialidades.
-
-*Párrafo adicionado DOF 30-12-2002*
-
-Cuando se trate de actos o actividades que se realicen con el público en general, el impuesto se incluirá en el precio en el que los bienes y servicios se ofrezcan, así como en la documentación que se expida. Cuando el pago de estas operaciones se realice en parcialidades, los contribuyentes deberán señalar en los comprobantes que expidan, el importe de la parcialidad y la fecha de pago. En el caso de que los contribuyentes ejerzan la opción prevista en el artículo 134, fracción II de la Ley del Impuesto sobre la Renta, también deberán anotar en el reverso del comprobante la fecha de pago de la parcialidad, en cuyo caso no estarán obligados a expedir los comprobantes por cada una de las parcialidades.
-
-*Párrafo adicionado DOF 30-12-1980. Reformado DOF 31-12-1984, 30-12-2002*
-
-Tratándose de los contribuyentes que presten servicios personales, cada pago que perciban por la prestación de servicios se considerará como una sola exhibición y no como una parcialidad.
-
-*Párrafo adicionado DOF 30-12-2002*
-
-En todo caso, los contribuyentes estarán obligados a trasladar el impuesto en forma expresa y por separado en la documentación a que se refiere esta fracción, cuando el adquirente, el prestatario del servicio o quien use o goce temporalmente el bien, así lo solicite. Lo dispuesto en este párrafo no se aplicará tratándose de los contribuyentes a que se refiere el artículo 2o.-A de esta Ley.
-
-*Párrafo adicionado DOF 30-12-1980. Reformado DOF 27-03-1995, 15-12-1995*
-
-Los contribuyentes a los que se les retenga el impuesto deberán expedir comprobantes con la leyenda "Impuesto retenido de conformidad con la Ley del Impuesto al Valor Agregado" y consignar por separado el monto del impuesto retenido.
-
-*Párrafo adicionado DOF 31-12-1998. Reformado DOF 30-12-2002*
-
-Para los efectos del artículo 7o. de esta Ley, la restitución del impuesto correspondiente deberá hacerse constar en un documento que contenga en forma expresa y separada la contraprestación y el impuesto al valor agregado trasladado que se hubiesen restituido, así como los datos de identificación del comprobante de la operación original.
-
-*Párrafo adicionado DOF 30-12-2002*
-
-La Secretaría de Hacienda y Crédito Público, mediante disposiciones de carácter general, podrá establecer facilidades para cumplir con las obligaciones a que se refiere esta fracción.
-
-*Párrafo adicionado DOF 30-12-2002*
+*Fracción reformada DOF 30-12-1980, 30-12-1983, 31-12-1984, 27-03-1995, 15-12-1995, 31-12-1998, 30-12-2002, 07-12-2009, 11-12-2013*
 
 IV. Presentar en las oficinas autorizadas las declaraciones señaladas en esta Ley. Si un contribuyente tuviera varios establecimientos, presentará por todos ellos una sola declaración de pago, en las oficinas autorizadas correspondientes al domicilio fiscal del contribuyente. Lo dispuesto en esta fracción no es aplicable a los casos señalados en los artículos 28 y 33 de esta Ley.
 
@@ -1191,9 +1179,9 @@ Los contribuyentes que tengan varios establecimientos deberán conservar, en cad
 
 *Fracción reformada DOF 31-12-1979, 30-12-1980, 31-12-1985, 31-12-1987, 28-12-1989, 26-12-1990, 30-12-2002*
 
-V. Expedir constancias por las retenciones del impuesto que se efectúen en los casos previstos en el artículo 1-A, al momento de recibir el comprobante a que se refiere la fracción III de este artículo, y proporcionar mensualmente a las autoridades fiscales, a través de los medios y formatos electrónicos que señale el Servicio de Administración Tributaria, la información sobre las personas a las que les hubieren retenido el impuesto establecido en esta Ley, dicha información se presentará, a más tardar el día 17 del mes inmediato posterior al que corresponda dicha información.
+V. Expedir comprobantes fiscales por las retenciones del impuesto que se efectúen en los casos previstos en el artículo 1o.-A, y proporcionar mensualmente a las autoridades fiscales, a través de los medios y formatos electrónicos que señale el Servicio de Administración Tributaria, la información sobre las personas a las que les hubieren retenido el impuesto establecido en esta Ley, a más tardar el día 17 del mes inmediato posterior al que corresponda dicha información.
 
-*Párrafo reformado DOF 30-12-2002, 28-06-2006*
+*Párrafo reformado DOF 30-12-2002, 28-06-2006, 11-12-2013*
 
 La Federación y sus organismos descentralizados, en su caso, también estarán obligados a cumplir con lo establecido en esta fracción.
 
@@ -1229,19 +1217,15 @@ Tratándose de servicios personales independientes prestados a través de una as
 
 *Párrafo adicionado DOF 31-12-1982. Reformado DOF 30-12-1983*
 
-(Se deroga último párrafo).
-
-*Párrafo adicionado DOF 29-12-1997. Derogado DOF 31-12-2000*
+*Reforma DOF 31-12-2000: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 29-12-1997)*
 
 ### Artículo 33.
 
-Cuando se enajene un bien o se preste un servicio en forma accidental, por los que se deba pagar impuesto en los términos de esta Ley, el contribuyente lo pagará mediante declaración que presentará en las oficinas autorizadas, dentro de los 15 días hábiles siguientes a aquél en el que obtenga la contraprestación, sin que contra dicho pago se acepte acreditamiento. En las importaciones ocasionales el pago se hará como lo establece el artículo 28 de esta Ley. En estos casos no formulará declaración mensual ni llevará contabilidad; pero deberá expedir los documentos que señala la fracción III del artículo anterior y conservar la documentación correspondiente durante 5 años.
+Cuando se enajene un bien o se preste un servicio en forma accidental, por los que se deba pagar impuesto en los términos de esta Ley, el contribuyente lo pagará mediante declaración que presentará en las oficinas autorizadas, dentro de los 15 días siguientes a aquél en el que obtenga la contraprestación, sin que contra dicho pago se acepte acreditamiento. En las importaciones ocasionales el pago se hará como lo establece el artículo 28 de esta Ley. En estos casos no formulará declaración mensual ni llevará contabilidad; pero deberá expedir los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley y conservarlos durante el plazo a que se refiere el artículo 30, tercer párrafo del Código Fiscal de la Federación.
 
-*Párrafo reformado DOF 30-12-1980, 26-12-1990, 30-12-2002*
+Tratándose de enajenación de inmuebles por la que se deba pagar el impuesto en los términos de esta Ley, consignada en escritura pública, los notarios, corredores, jueces y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad y lo enterarán dentro de los quince días siguientes a la fecha en que se firme la escritura, en la oficina autorizada que corresponda a su domicilio; asimismo, expedirán un comprobante fiscal en el que conste el monto de la operación y el impuesto retenido. Lo dispuesto en este párrafo no es aplicable en el caso a que se refiere el artículo 1o.-A, fracción I de esta Ley.
 
-Tratándose de enajenación de inmuebles por la que se deba pagar el impuesto en los términos de esta Ley, consignada en escritura pública, los notarios, corredores, jueces y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad y lo enterarán dentro de los quince días siguientes a la fecha en que se firme la escritura, en la oficina autorizada que corresponda a su domicilio. Lo dispuesto en este párrafo no es aplicable en el caso a que se refiere el artículo 1o.-A, fracción I de esta Ley.
-
-*Párrafo adicionado DOF 31-12-1979. Reformado DOF 30-12-1983, 30-12-1996, 31-12-1998*
+*Artículo reformado DOF 31-12-1979, 30-12-1980, 30-12-1983, 26-12-1990, 30-12-1996, 31-12-1998, 30-12-2002, 11-12-2013*
 
 ### Artículo 34.
 
@@ -1315,9 +1299,9 @@ Los impuestos locales o municipales que establezcan las entidades federativas en
 
 *Fracción reformada DOF 31-12-1979, 15-12-1995, 30-12-1996*
 
-II.- La enajenación de bienes o prestación de servicios cuando una u otras se exporten o sean de los señalados en los artículos 2o.-A y 2o.-C de esta Ley.
+II. La enajenación de bienes o prestación de servicios cuando una u otras se exporten o sean de los señalados en el artículo 2o.-A de esta Ley.
 
-*Fracción reformada DOF 31-12-1979, 30-12-1980, 21-11-1991, 27-03-1995, 15-12-1995*
+*Fracción reformada DOF 31-12-1979, 30-12-1980, 21-11-1991, 27-03-1995, 15-12-1995, 11-12-2013*
 
 III.- Los bienes que integren el activo o sobre la utilidad o el capital de las empresas, excepto por la tenencia o uso de automóviles, ómnibuses, camiones y tractores no agrícolas tipo quinta rueda, aeronaves, embarcaciones, veleros, esquíes acuáticos motorizados, motocicleta acuática, tabla de oleaje con motor, automóviles eléctricos y motocicletas.
 
@@ -1347,9 +1331,7 @@ Tampoco mantendrán impuestos locales o municipales de carácter adicional sobre
 
 El Distrito Federal no establecerá ni mantendrá en vigor los gravámenes a que se refiere este artículo.
 
-(Se deroga el último párrafo).
-
-*Párrafo adicionado 15-12-1995. Derogado DOF 30-12-1996*
+*Reforma DOF 30-12-1996: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 15-12-1995)*
 
 ### Artículo 42.
 
@@ -1395,7 +1377,9 @@ Las Entidades Federativas podrán establecer impuestos cedulares sobre los ingre
 
 I. Tratándose de personas físicas que obtengan ingresos por la prestación de servicios profesionales, la tasa del impuesto que se podrá establecer será entre el 2% y el 5%.
 
-Para los efectos de esta fracción se entenderá por ingresos por la prestación de servicios profesionales, las remuneraciones que deriven de servicios personales independientes que no estén asimiladas a los ingresos por la prestación de servicios personales subordinados, conforme al artículo 110 de la Ley del Impuesto sobre la Renta. Las Entidades Federativas podrán gravar dentro del impuesto cedular sobre sueldos o salarios, los ingresos personales independientes que estén asimilados a los ingresos por la prestación de un servicio personal subordinado.
+Para los efectos de esta fracción se entenderá por ingresos por la prestación de servicios profesionales, las remuneraciones que deriven de servicios personales independientes que no estén asimiladas a los ingresos por la prestación de servicios personales subordinados, conforme al artículo 94 de la Ley del Impuesto sobre la Renta. Las Entidades Federativas podrán gravar dentro del impuesto cedular sobre sueldos o salarios, los ingresos personales independientes que estén asimilados a los ingresos por la prestación de un servicio personal subordinado.
+
+*Párrafo reformado DOF 11-12-2013*
 
 Las Entidades Federativas que establezcan el impuesto a que se refiere esta fracción, únicamente podrán considerar como afecto a dicho impuesto, la utilidad gravable de los contribuyentes que sea atribuida a las bases fijas en las que proporcionen los servicios que se encuentren en la Entidad Federativa de que se trate. Cuando se presten los servicios fuera de la base fija, se considerará que la actividad se realiza en el local que sirva de base a la persona que proporcione dichos servicios.
 
@@ -1413,15 +1397,17 @@ Las Entidades Federativas que establezcan el impuesto a que se refiere esta frac
 
 Cuando un contribuyente tenga establecimientos, sucursales o agencias, en dos o más Entidades Federativas, para determinar el impuesto que a cada una de ellas le corresponda, se deberá considerar la suma de la utilidad gravable obtenida por todos los establecimientos, sucursales o agencias que tenga, y el resultado se dividirá entre éstos en la proporción que representen los ingresos obtenidos por cada establecimiento, sucursal o agencia, respecto de la totalidad de los ingresos.
 
-En el caso de las personas físicas que tributen en los términos de la Sección III del Capítulo II del Título IV de la Ley del Impuesto sobre la Renta, las Entidades Federativas podrán estimar la utilidad fiscal de dichos contribuyentes y determinar el impuesto mediante el establecimiento de cuotas fijas.
+Cuarto párrafo. (Se deroga).
+
+*Párrafo derogado DOF 11-12-2013*
 
 Las Entidades Federativas podrán establecer distintas tasas dentro de los límites que establece el presente artículo por cada uno de los impuestos cedulares a que se refiere este artículo.
 
 La base de los impuestos cedulares a que se refiere el presente artículo, deberá considerar los mismos ingresos y las mismas deducciones que se establecen en la Ley del Impuesto sobre la Renta de carácter federal, para los ingresos similares a los contemplados en los impuestos cedulares citados, sin incluir el impuesto cedular local.
 
-Cuando el ingreso a que se refiere la fracción III de este artículo derive de la aportación de inmuebles que los fideicomitentes o accionistas, personas físicas realicen a los fideicomisos o sociedades mercantiles, a los que se refieren los artículos 223 y 224-A de la Ley del Impuesto sobre la Renta, según se trate, el impuesto cedular deberá considerar la ganancia en el mismo momento que la Ley del Impuesto sobre la Renta establece para la acumulación de dicho ingreso.
+Cuando el ingreso a que se refiere la fracción III de este artículo derive de la aportación de inmuebles que los fideicomitentes, personas físicas, realicen a los fideicomisos a los que se refiere el artículo 187 de la Ley del Impuesto sobre la Renta, el impuesto cedular deberá considerar la ganancia en el mismo momento que la Ley del Impuesto sobre la Renta establece para la acumulación de dicho ingreso.
 
-*Párrafo adicionado DOF 23-12-2005*
+*Párrafo adicionado DOF 23-12-2005. Reformado DOF 11-12-2013*
 
 Las Entidades Federativas que establezcan el impuesto cedular a que se refiere la fracción III de este artículo, no podrán gravar la enajenación de los certificados de participación inmobiliarios no amortizables, cuando se encuentren inscritos en el Registro Nacional de Valores e Intermediarios y su enajenación se realice en bolsa de valores concesionada en los términos de la Ley del Mercado de Valores o en mercados reconocidos de acuerdo a tratados internacionales que México tenga en vigor.
 
@@ -2800,3 +2786,47 @@ b. Tratándose del otorgamiento del uso o goce temporal de bienes, lo dispuesto 
 México, D.F., a 5 de noviembre de 2009.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado; de la Ley del Impuesto Especial sobre Producción y Servicios; de la Ley Federal de Derechos, se expide la Ley del Impuesto sobre la Renta, y se abrogan la Ley del Impuesto Empresarial a Tasa Única, y la Ley del Impuesto a los Depósitos en Efectivo.
+
+*Publicado en el Diario Oficial de la Federación el 11 de diciembre de 2013*
+
+**ARTÍCULO PRIMERO.** Se reforman los artículos 1o.-A, cuarto párrafo; 1o.-C, fracciones IV, V, primer párrafo y VI, primer párrafo; 2o.-A, fracción I, inciso a), primer párrafo, y último párrafo; 5o., fracciones I, primer párrafo, II y IV; 5o.-C, fracción II y último párrafo; 5o.-D, primer párrafo; 7o., último párrafo; 9o., fracción IX; 15, fracciones V y X, inciso b), primer y segundo párrafos; 18-A, primer párrafo; 25, fracción I, segundo párrafo; 27, primer párrafo; 29, fracción VI; 32, fracciones I, III y V, primer párrafo; 33; 41, fracción II, y 43, fracción I, segundo párrafo y antepenúltimo párrafo; se adicionan los artículos 2o.-A, fracción I, inciso b), con los numerales 5 y 6; 5o.-E; 5o.-F; 7o., con un segundo párrafo, pasando los actuales segundo y tercer párrafos a ser tercer y cuarto párrafos, respectivamente; 11, con un último párrafo; 17, con un último párrafo; 24, fracción I, con un segundo y tercer párrafos; 25, con una fracción IX; 27, con un segundo párrafo, pasando los actuales segundo y tercer párrafos a ser tercer y cuarto párrafos, respectivamente; 28, con un segundo párrafo, pasando los actuales segundo, tercer y cuarto párrafos a ser tercer, cuarto y quinto párrafos, respectivamente; 28-A, y 30, con un segundo párrafo, pasando el actual segundo párrafo a ser tercer párrafo, y se derogan los artículos 1o.-A, fracción IV; 2o.; 2o.-C; 5o., último párrafo; 9o., último párrafo; 29, fracción VII, y 43, fracción IV, cuarto párrafo, de la Ley del Impuesto al Valor Agregado, para quedar como sigue:
+
+………
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**ARTÍCULO SEGUNDO.** En relación con las modificaciones a que se refiere el Artículo Primero de este Decreto, se estará a lo siguiente:
+
+I. Tratándose de la enajenación de bienes, de la prestación de servicios o del otorgamiento del uso o goce temporal de bienes, que se hayan celebrado con anterioridad a la fecha de la entrada en vigor del presente Decreto, las contraprestaciones correspondientes que se cobren con posterioridad a la fecha mencionada, estarán afectas al pago del impuesto al valor agregado de conformidad con las disposiciones vigentes en el momento de su cobro.
+
+No obstante lo anterior, los contribuyentes podrán acogerse a lo siguiente:
+
+a) Tratándose de la enajenación de bienes y de la prestación de servicios que con anterioridad a la fecha de la entrada en vigor del presente Decreto hayan estado afectas a una tasa del impuesto al valor agregado menor a la que deban aplicar con posterioridad a la fecha mencionada, se podrá calcular el impuesto al valor agregado aplicando la tasa que corresponda conforme a las disposiciones vigentes con anterioridad a la fecha de entrada en vigor del presente Decreto, siempre que los bienes o los servicios se hayan entregado o proporcionado antes de la fecha mencionada y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+b) Tratándose del otorgamiento del uso o goce temporal de bienes, lo dispuesto en el inciso anterior se podrá aplicar a las contraprestaciones que correspondan al periodo en el que la actividad mencionada estuvo afecta al pago del impuesto al valor agregado conforme a la tasa menor, siempre que los bienes se hayan entregado antes de la fecha de la entrada en vigor del presente Decreto y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+c) En el caso de actos o actividades que con anterioridad a la fecha de la entrada en vigor del presente Decreto no hayan estado afectas al pago del impuesto al valor agregado y que con posterioridad a la fecha mencionada queden afectas al pago de dicho impuesto, no se estará obligado al pago del citado impuesto, siempre que los bienes o los servicios se hayan entregado o proporcionado antes de la fecha mencionada y el pago de las contraprestaciones respectivas se realice dentro de los diez días naturales inmediatos posteriores a dicha fecha.
+
+d) Tratándose de la prestación de servicios de hotelería y conexos a que se refiere la fracción VII del artículo 29 de la Ley del Impuesto al Valor Agregado que se deroga mediante el Artículo Primero del presente Decreto, cuyos contratos para proporcionar dichos servicios hayan sido celebrados con anterioridad al 8 de septiembre de 2013, las contraprestaciones que se perciban durante los primeros seis meses de 2014 estarán sujetas a las disposiciones vigentes hasta el 31 de diciembre de 2013.
+
+Se exceptúa del tratamiento establecido en los incisos a), b), c) y d) anteriores a las actividades que se lleven a cabo entre contribuyentes que sean partes relacionadas de conformidad con lo dispuesto por la Ley del Impuesto sobre la Renta, sean o no residentes en México.
+
+II. Tratándose de insumos destinados hasta antes de la entrada en vigor de los artículos a que se refiere la fracción III de este artículo a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, en caso de que éstos se incorporen en mercancías que también lleven incorporados insumos por los que se haya pagado el impuesto al valor agregado al destinarlos a los regímenes mencionados, cuando se importe en definitiva dicha mercancía estará sujeta al pago del impuesto al valor agregado conforme a las disposiciones vigentes con anterioridad a dicha entrada en vigor.
+
+Para los efectos del párrafo anterior, se considerará que, en las mercancías que se importen en definitiva, fueron incorporados en primer lugar los insumos que tengan mayor antigüedad de haber sido destinados a los regímenes mencionados, siempre que se trate de insumos genéricos que no estén identificados individualmente. Para ello, el inventario de los insumos mencionados deberá controlarse utilizando el método de primeras entradas primeras salidas.
+
+III. Lo dispuesto en los artículos 24, fracción I, segundo y tercer párrafos; 25, fracciones I, segundo párrafo y IX; 27, segundo párrafo; 28, segundo párrafo; 28-A, y 30, segundo párrafo, de la Ley del Impuesto al Valor Agregado, entrará en vigor un año después de que se hayan publicado en el Diario Oficial de la Federación las reglas sobre certificación a que se refiere el citado artículo 28-A.
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor el 1 de enero de 2014.
+
+**Segundo.** A la entrada en vigor del presente Decreto quedarán abrogadas la Ley del Impuesto Sobre la Renta, publicada en el Diario Oficial de la Federación el 1 de enero de 2002; la Ley del Impuesto Empresarial a Tasa Única, y la Ley del Impuesto a los Depósitos en Efectivo.
+
+México, D.F., a 31 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
