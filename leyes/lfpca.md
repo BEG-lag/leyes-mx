@@ -3,12 +3,12 @@ title: Ley Federal de Procedimiento Contencioso Administrativo
 abbreviation: LFPCA
 slug: lfpca
 published_dof: 2005-12-01
-last_reform_dof: 2011-01-28
+last_reform_dof: 2013-12-24
 articles: 116
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
-archived: https://web.archive.org/web/20130626033023/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
-source_sha256: 4f82228f2f45509a65459d15fe114c6edfafc3ec4f6b36d1d6c40abdc83d0de1
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408231500/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCA.doc
+source_sha256: 7c3a4c2eb91f490c2618bb0cab9e2d3d2454fe9c322bbb789a2c3f79810380a7
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpca.htm
 history_since: 2005-12-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1º de diciembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-01-2011
+Última reforma publicada DOF 24-12-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -287,9 +287,9 @@ La demanda deberá presentarse dentro de los plazos que a continuación se indic
 
 I. De cuarenta y cinco días siguientes a aquél en el que se dé alguno de los supuestos siguientes:
 
-a) Que haya surtido efectos la notificación de la resolución impugnada, de conformidad con lo dispuesto en esta Ley, inclusive cuando se controvierta simultáneamente como primer acto de aplicación una regla administrativa de carácter general.
+a) Que haya surtido efectos la notificación de la resolución impugnada, lo que se determinará conforme a la ley aplicable a ésta, inclusive cuando se controvierta simultáneamente como primer acto de aplicación una regla administrativa de carácter general.
 
-*Inciso reformado DOF 10-12-2010*
+*Inciso reformado DOF 10-12-2010, 24-12-2013*
 
 b) Hayan iniciado su vigencia el decreto, acuerdo, acto o resolución administrativa de carácter general impugnada cuando sea auto aplicativa.
 
@@ -1786,3 +1786,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 14 de diciembre de 2010.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Maria Guadalupe Garcia Almanza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de enero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 13, fracción I, inciso a) de la Ley Federal de Procedimiento Contencioso Administrativo.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforma el artículo 13, fracción I, inciso a) de la Ley Federal de Procedimiento Contencioso Administrativo, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 12 de noviembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
