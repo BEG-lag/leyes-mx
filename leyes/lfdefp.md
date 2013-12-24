@@ -3,12 +3,12 @@ title: Ley Federal de Defensoría Pública
 abbreviation: LFDefP
 slug: lfdefp
 published_dof: 1998-05-28
-last_reform_dof: 2012-12-27
-articles: 40
+last_reform_dof: 2013-12-24
+articles: 41
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/106.doc
-archived: https://web.archive.org/web/20130626042339/http://www.diputados.gob.mx/LeyesBiblio/doc/106.doc
-source_sha256: 7cf4b6bfac22aec85dd1c47c81bf116b540b57cf4d64b6917e9d1525cc149643
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408224735/http://www.diputados.gob.mx/LeyesBiblio/doc/106.doc
+source_sha256: 868151b346a1a9f49f1679336a80b8eef48048230ad7cded6535f06045172fcc
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
 history_since: 1998-05-28
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de mayo de 1998
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-12-2012
+Última reforma publicada DOF 24-12-2013
 
 > Nota de vigencia: La reforma a los artículos 4, fracción I, y 10; y la adición de un artículo 12 Bis, publicadas en el DOF 27-12-2012, entrarán en vigor el 27 de diciembre de 2014.
 
@@ -264,6 +264,14 @@ I. La contratación será para desempeñar funciones de consultoría externa en 
 II. La contratación se efectuará para apoyar las funciones de los defensores públicos y asesores jurídicos en los asuntos que determine el Instituto Federal de Defensoría Pública, y
 
 III. Los abogados correspondientes, en solidaridad con las finalidades sociales del Instituto Federal de Defensoría Pública, podrán hacer donación a éste, de los honorarios que les corresponda percibir por su actuación profesional. Dichas donaciones serán deducibles de impuestos en los términos que establezcan las disposiciones fiscales.
+
+#### Artículo 20 Bis.
+
+A fin de garantizar el derecho a la defensa en materia penal y a la asesoría jurídica a favor de las personas pertenecientes a los pueblos y comunidades indígenas, a través del acceso a la jurisdicción en la lengua indígena nacional en que sean hablantes, el Instituto Federal de Defensoría Pública actuará en coordinación con traductores e intérpretes que tengan conocimiento de la lengua y cultura a la que aquéllos pertenezcan.
+
+Para los efectos a que se refiere el párrafo anterior, el Instituto celebrará convenios de colaboración con las instituciones que puedan coadyuvar a la obtención de esos fines y promoverá la formación tanto de defensores públicos como de asesores jurídicos bilingües indígenas.
+
+*Artículo adicionado DOF 24-12-2013*
 
 #### Artículo 21.
 
@@ -514,3 +522,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 28 de noviembre de 2012.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jesús Murillo Karam, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de diciembre de dos mil doce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 20 Bis a la Ley Federal de Defensoría Pública.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2013*
+
+**ARTÍCULO ÚNICO.** Se adiciona un artículo 20 Bis a la Ley Federal de Defensoría Pública, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 12 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
