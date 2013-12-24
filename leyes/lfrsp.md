@@ -3,12 +3,12 @@ title: Ley Federal de Responsabilidades de los Servidores Públicos
 abbreviation: LFRSP
 slug: lfrsp
 published_dof: 1982-12-31
-last_reform_dof: 2012-04-09
+last_reform_dof: 2013-12-24
 articles: 94
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
-archived: https://web.archive.org/web/20130626010830/http://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
-source_sha256: e59c81f4df1a69681c02513dcee72f87fa2b439db6a582c9f10474c2bc68a658
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408230122/http://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
+source_sha256: 1d1dfeb184a9cb905fe53987870e7c0200cbf4e1d6c4ecea15f39d684da95076
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 24-12-2013
 
 > Nota: el artículo segundo transitorio de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, publicada en el Diario Oficial de la Federación el 13 de marzo de 2002, establece que:
 >
@@ -493,6 +493,10 @@ XX.- Supervisar que los servidores públicos sujetos a su dirección, cumplan co
 XXI.- Proporcionar en forma oportuna y veraz, toda la información y datos solicitados por la institución a la que legalmente le competa la vigilancia y defensa de los derechos humanos, a efecto de que aquélla pueda cumplir con las facultades y atribuciones que le correspondan.
 
 *Fracción adicionada DOF 11-01-1991*
+
+XXI bis. Las recomendaciones que les presente la institución a la que legalmente le competa la vigilancia y defensa de los derechos humanos, y en el supuesto de que se decida no aceptar o no cumplir las recomendaciones, deberá hacer pública su negativa, fundándola y motivándola en términos de lo dispuesto por el Apartado B, del artículo 102 de la Constitución Política de los Estados Unidos Mexicanos y por el artículo 46 de la Ley de la Comisión Nacional de los Derechos Humanos;
+
+*Fracción adicionada DOF 24-12-2013*
 
 XXII.- Abstenerse de cualquier acto u omisión que implique incumplimiento de cualquier disposición jurídica relacionada con el servicio público, y
 
@@ -1405,3 +1409,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción XXI bis al artículo 47 de la Ley Federal de Responsabilidades de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2013*
+
+**Artículo Único.** Se adiciona la fracción XXI bis al artículo 47 de la Ley Federal de Responsabilidades de los Servidores Públicos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 7 de noviembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
