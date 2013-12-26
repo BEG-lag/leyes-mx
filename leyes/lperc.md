@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2012-04-09
+last_reform_dof: 2013-12-26
 articles: 133
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-archived: https://web.archive.org/web/20130626030315/http://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-source_sha256: 328e7885898922f3bf06bb68234c8e61ec3c00a5cd074cd1c9ede045fedbe687
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408220025/http://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
+source_sha256: 5fd5267126325fac18b369e2db38bcb04f11710a135305e6eba69af0eaf41755
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 26-12-2013
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -571,7 +571,9 @@ El Premio Nacional de Mérito Deportivo, a que se refiere la fracción II del ar
 
 El mismo Consejo de Premiación designado para el Premio Nacional de Deportes funcionará para el Premio Nacional de Mérito Deportivo.
 
-Este se integrará por el Secretario de Educación Pública, quien lo presidirá, y por los titulares de las Comisiones de Juventud y Deporte de las Cámaras de Diputados y de Senadores, de la Comisión Nacional de Cultura Física y Deporte, de la Confederación Deportiva Mexicana, A.C., del Comité Olímpico Mexicano, A.C., y del Comité Paralímpico Mexicano, A.C.
+Este se integrará por el Secretario de Educación Pública, quien lo presidirá, y por los titulares de las Comisiones de Deporte de la Cámara de Diputados y de Juventud y Deporte de la Cámara de Senadores, de la Comisión Nacional de Cultura Física y Deporte, del Comité Olímpico Mexicano, A.C., y del Comité Paralímpico Mexicano, A.C.
+
+*Párrafo reformado DOF 26-12-2013*
 
 Cualquier controversia será resuelta por el Consejo.
 
@@ -593,17 +595,17 @@ Por cada año habrá una asignación de premios determinados atendiendo a lo est
 
 ### Artículo 62.
 
-Estos premios se concederán exclusivamente a candidatos propuestos por asociaciones deportivas nacionales y asociaciones deportivas registradas ante la Comisión Nacional de Cultura Física y Deporte y reconocidas ante la Confederación Deportiva Mexicana, A.C., o por los responsables de la información deportiva difundida por prensa escrita, radio o televisión, quienes lo podrán proponer a través de las asociaciones deportivas nacionales o asociaciones deportivas registradas.
+Estos premios se concederán exclusivamente a candidatos propuestos por asociaciones deportivas nacionales y asociaciones deportivas registradas y reconocidas por la Comisión Nacional de Cultura Física y Deporte o por los responsables de la información deportiva difundida por prensa escrita, radio o televisión, quienes lo podrán proponer a través de las asociaciones deportivas nacionales o asociaciones deportivas registradas.
 
-Las candidaturas se propondrán al consejo de premiación dentro del periodo comprendido del primero de octubre al cinco de noviembre de cada año. El Consejo integrará los expedientes que procedan dentro de los diez días naturales siguientes y a continuación los pondrá en manos del Jurado, quien entregará su dictamen debidamente fundado, motivado y por escrito al consejo, a más tardar el 28 de noviembre.
+Las candidaturas se propondrán al Consejo de Premiación dentro del periodo comprendido del 15 de septiembre al 20 de octubre de cada año. El Consejo integrará los expedientes que procedan dentro de los diez días naturales siguientes y a continuación los pondrá a consideración del Jurado, el cual entregará su dictamen debidamente fundado, motivado y por escrito al Consejo, a más tardar el 10 de noviembre.
 
-Una vez que el Consejo conozca los nombres de quienes serán premiados, se los hará de su conocimiento inmediatamente.
-
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 58), 14-12-2011*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 58), 14-12-2011, 26-12-2013*
 
 ### Artículo 63.
 
-Habrá un solo jurado para los dos premios, que se integrará por: un representante de la Comisión Nacional de Cultura Física y Deporte, uno de la Confederación Deportiva Mexicana, A.C., uno del Comité Olímpico Mexicano, A.C., y uno del Comité Paralímpico Mexicano, A.C., quienes serán designados por los titulares de dichos organismos, respectivamente. Asimismo, por un ex galardonado del Premio Nacional de Deportes, un ex galardonado del Premio Nacional de Mérito Deportivo, un medallista olímpico, un medallista paralímpico, un representante de la prensa escrita, un representante de la televisión y un representante de la radio.
+Habrá un solo jurado para los dos premios, que se integrará por: un representante de la Comisión Nacional de Cultura Física y Deporte, uno del Comité Olímpico Mexicano, A.C., y uno del Comité Paralímpico Mexicano, A.C., quienes serán designados por los titulares de dichos organismos, respectivamente. Asimismo, por un ex galardonado del Premio Nacional de Deportes, un ex galardonado del Premio Nacional de Mérito Deportivo, un medallista olímpico, un medallista paralímpico, un representante de la prensa escrita, un representante de la televisión y un representante de la radio.
+
+*Párrafo reformado DOF 26-12-2013*
 
 Los miembros del jurado deberán conducirse con imparcialidad, legalidad y equidad, y su actuación en los asuntos que conozcan en el ejercicio de sus funciones estará sujeta a la secrecía, a la ética y a la confidencialidad. Su incumplimiento será motivo de expulsión a consideración del consejo quien, en su caso, ordenará la reposición de las actuaciones afectadas por la falta de los miembros.
 
@@ -613,9 +615,9 @@ Además de las disposiciones previstas en esta ley, el jurado podrá proponer la
 
 ### Artículo 63 Bis.
 
-Los premios se entregarán el primer domingo del mes de diciembre de cada año.
+Los premios se entregarán en el mes de diciembre de cada año.
 
-*Artículo adicionado DOF 14-12-2011*
+*Artículo adicionado DOF 14-12-2011. Reformado DOF 26-12-2013*
 
 > Nota: Los artículos 60 al 68 del Capítulo IX “Premio Nacional de Periodismo y de Información”, formaban parte de la versión original de esta Ley, publicada el 31 de diciembre de 1975, y fueron derogados por decreto publicado en el Diario Oficial de la Federación el 23 de mayo de 2002.
 
@@ -1475,7 +1477,9 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **Tercero.** Durante el primer año de vigencia de la presente reforma, la conformación del jurado previsto en el artículo 63, referente a los ex galardonados, se integrará por única vez por dos ex galardonados del Premio Nacional de Deportes.
 
-**Cuarto.** Cuando el primer domingo del mes de diciembre al que se refiere el artículo 63 Bis coincida con el día del cambio del titular del Poder Ejecutivo, la entrega de los premios se recorrerá al siguiente domingo.
+**Cuarto.** Se deroga.
+
+*Artículo derogado DOF 26-12-2013*
 
 México, D. F., a 10 de noviembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. María Dolores Del Río Sánchez, Secretaria.- Rúbricas."
 
@@ -1514,3 +1518,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 59, 62, 63 y 63 Bis de la Ley de Premios, Estímulos y Recompensas Civiles, y se deroga el artículo cuarto transitorio del “Decreto por el que se reforma y adiciona la Ley de Premios, Estímulos y Recompensas Civiles”, publicado el 14 de diciembre de 2011.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2013*
+
+**ARTÍCULO PRIMERO.-** Se reforman los artículos 59, segundo párrafo; 62; 63, primer párrafo; 63 Bis de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+………
+
+**ARTÍCULO SEGUNDO.** Se deroga el Artículo Cuarto Transitorio del Decreto por el que se reforma y adiciona la Ley de Premios, Estímulos y Recompensas Civiles, publicado en el Diario Oficial de la Federación el 14 de diciembre de 2011, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Los Premios Nacionales de Deportes y de Mérito Deportivo correspondientes al año 2013, se entregarán el día del mes de diciembre que determine el Ejecutivo Federal.
+
+México, D.F., a 28 de noviembre de 2013.- Dip. José González Morfín, Vicepresidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
