@@ -3,12 +3,12 @@ title: Ley para Regular las Sociedades de Información Crediticia
 abbreviation: LRSIC
 slug: lrsic
 published_dof: 2002-01-15
-last_reform_dof: 2010-05-25
-articles: 76
+last_reform_dof: 2014-01-10
+articles: 85
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc
-archived: https://web.archive.org/web/20130515100325/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc
-source_sha256: 1c60e15aa1e25d1c9420471e423676b3e94d434a10768bb3ead1520864d53606
-retrieved: 2013-05-15
+archived: https://web.archive.org/web/20150315082334/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc
+source_sha256: 7bcc2fbbcd3e68cb0c1f5ee56a757fe3835984af260c661399b26c6017e9239b
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsic.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2010
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -161,11 +161,35 @@ V. Programa general de funcionamiento, que comprenda por lo menos:
 
 VI. La demás información y documentación conexa que la Secretaría le solicite por escrito a efecto de evaluar la solicitud respectiva.
 
+##### Artículo 7o. Bis.
+
+El Gobierno Federal podrá contar con una entidad paraestatal constituida como sociedad de información crediticia, que forme parte del sistema financiero, sin que al efecto se requiera la autorización prevista en el artículo 6 de esta Ley. No obstante, en todo momento deberá sujetarse a las disposiciones de este ordenamiento y las demás que resulten aplicables por la función que realice.
+
+*Artículo adicionado DOF 10-01-2014*
+
 ##### Artículo 8o.
 
 Las Sociedades deberán contar con un capital mínimo, íntegramente suscrito y pagado, el cual será determinado por la Comisión mediante disposiciones de carácter general.
 
-Las acciones representativas del capital social de las Sociedades serán de libre suscripción; sin embargo, no podrán participar en forma alguna en el capital social de las Sociedades, personas morales extranjeras que ejerzan funciones de autoridad.
+Las acciones representativas del capital social de las Sociedades serán de libre suscripción.
+
+*Párrafo reformado DOF 10-01-2014*
+
+Los gobiernos extranjeros no podrán participar, directa o indirectamente, en el capital social de las Sociedades, salvo en los casos siguientes:
+
+I. Cuando lo hagan, con motivo de medidas prudenciales de carácter temporal tales como apoyos o rescates financieros.
+
+Las Sociedades que se ubiquen en lo dispuesto en esta fracción, deberán entregar a la Comisión, la información y documentación que acredite satisfacer lo antes señalado, dentro de los quince días hábiles siguientes a que se encuentren en dicho supuesto. La Comisión tendrá un plazo de noventa días hábiles, contado a partir de que reciba la información y documentación correspondiente, para resolver, previo acuerdo de su Junta de Gobierno, si la participación de que se trata, se ubica en el supuesto de excepción previsto en esta fracción.
+
+II. Cuando la participación correspondiente implique que se tenga el control de la Sociedad, en términos del último párrafo de este artículo, y se realice por conducto de personas morales oficiales, tales como fondos, entidades gubernamentales de fomento, entre otros, previa autorización discrecional de la Comisión, con acuerdo de su Junta de Gobierno, siempre que a su juicio dichas personas acrediten que:
+
+a) No ejercen funciones de autoridad, y
+
+b) Sus órganos de decisión operan de manera independiente al gobierno extranjero de que se trate.
+
+III. Cuando la participación correspondiente sea indirecta y no implique que se tenga el control de la Sociedad, en términos del último párrafo de este artículo. Lo anterior, sin perjuicio de los avisos o solicitudes de autorización que se deban realizar conforme a lo establecido en esta Ley.
+
+*Párrafo con fracciones adicionado DOF 10-01-2014*
 
 Ningún Usuario podrá participar bajo cualquier título en más del 18% del capital social de una Sociedad o controlarla directa o indirectamente. Se incluirá dentro de dicho límite o control, en forma individual o en su conjunto a:
 
@@ -227,6 +251,14 @@ Los consejeros estarán obligados a abstenerse expresamente de participar en la 
 
 *Artículo adicionado DOF 01-02-2008*
 
+##### Artículo 8o. Bis 1.
+
+Las Sociedades se abstendrán, en su caso, de efectuar la inscripción en el registro a que se refieren los artículos 128 y 129 de la Ley General de Sociedades Mercantiles de las transmisiones de acciones que se efectúen en contravención de lo dispuesto por el artículo 8o. de esta Ley, y deberán informar tal circunstancia a la Comisión, dentro de los cinco días hábiles siguientes a la fecha en que tengan conocimiento de ello.
+
+Cuando las adquisiciones y demás actos jurídicos a través de los cuales se obtenga directa o indirectamente la titularidad de acciones representativas del capital social de una Sociedad, se realicen en contravención a lo dispuesto por el artículo 8o. de esta Ley, los derechos patrimoniales y corporativos inherentes a las acciones correspondientes de la Sociedad quedarán en suspenso y por lo tanto no podrán ser ejercidos, hasta que se acredite que se ha obtenido la autorización o resolución que corresponda.
+
+*Artículo adicionado DOF 10-01-2014*
+
 ##### Artículo 9o.
 
 El nombramiento de los consejeros y del director general de las Sociedades deberá recaer en personas de reconocida calidad técnica, honorabilidad e historial crediticio satisfactorio, así como de amplios conocimientos y experiencia en materia financiera o administrativa.
@@ -277,9 +309,13 @@ Las Sociedades sólo podrán llevar a cabo las actividades necesarias para la re
 
 Las Sociedades, al ofrecer servicios de calificación de créditos o de riesgos a que se refiere el párrafo anterior, deberán considerar toda la información disponible en su base de datos sin discriminar la información proporcionada por cualquier Usuario.
 
+Tratándose de servicios de calificación de crédito, las Sociedades podrán llevar a cabo valoraciones numéricas respecto de los Clientes, de conformidad con las disposiciones de carácter general que emita la Comisión, previo acuerdo de su Junta de Gobierno.
+
+En tales disposiciones se establecerán los casos y términos en que las Entidades Financieras podrán acceder a las citadas valoraciones exclusivamente para determinar la elegibilidad del Cliente en la oferta de productos financieros, sin necesidad de contar con la autorización a que se refiere el artículo 28 de esta Ley, siempre y cuando se protejan en todo momento los datos personales del mismo.
+
 Las Sociedades deberán ofrecer a los Clientes que lo soliciten, en los términos que al efecto acuerden con ellos, el servicio consistente en hacer de su conocimiento cuando los Usuarios consulten su historial crediticio, así como cuando envíen información relativa a la falta de pago puntual de cualquier obligación exigible.
 
-*Artículo reformado DOF 01-02-2008*
+*Artículo reformado DOF 01-02-2008, 10-01-2014*
 
 ##### Artículo 14.
 
@@ -297,13 +333,45 @@ Las Sociedades requerirán autorización de la Secretaría para fusionarse o esc
 
 Las Sociedades estarán sujetas a la inspección y vigilancia de la Comisión, a la que deberán cubrir las cuotas en los términos que establezca la Secretaría.
 
-Las Sociedades deberán proporcionar la información y documentos que el Banco de México y la Comisión determinen mediante disposiciones de carácter general, con el fin de que cumplan con sus funciones, en términos de la ley que les corresponda. Asimismo, las Sociedades deberán proporcionar a dichas autoridades, en los plazos y a través de los medios que éstas establezcan, la información que requieran con el propósito de supervisión y divulgación estadística.
+Las Sociedades deberán proporcionar a los Usuarios, Clientes y autoridades competentes la información y documentos que el Banco de México y la Comisión determinen mediante disposiciones de carácter general, en términos de la ley que les corresponda, con el fin de que las Sociedades cumplan debidamente con sus funciones y obligaciones. Asimismo, las Sociedades deberán proporcionar tanto al Banco de México como a la Comisión, en los plazos y a través de los medios que éstas establezcan mediante las respectivas disposiciones de carácter general que al efecto emitan, la información que requieran para el ejercicio de las atribuciones que la ley confiere a cada autoridad, así como con el propósito de divulgación estadística u otra que se determine mediante disposiciones de carácter general.
 
-La Comisión estará facultada para solicitar un informe trimestral a las Sociedades sobre el estado que guarda el proceso de borrado de registros en los términos de la presente ley. Las bases de datos que las Sociedades proporcionen a la Comisión podrán ser conservadas por ésta durante tres meses para su cotejo, estando obligados a destruirlas cuando haya fenecido éste último plazo. La Comisión no podrá proporcionar esta información a ningún tercero.
+La Comisión estará facultada para solicitar un informe trimestral a las Sociedades sobre el estado que guarda el proceso de borrado de registros en los términos de la presente Ley. La información y bases de datos que las Sociedades proporcionen al Banco de México y a la Comisión podrán ser conservadas por estas autoridades.
 
-*Párrafo adicionado DOF 25-05-2010*
+*Artículo reformado DOF 23-01-2004, 01-02-2008, 25-05-2010, 10-01-2014*
 
-*Artículo reformado DOF 23-01-2004, 01-02-2008*
+##### Artículo 17 Bis.
+
+Con el objeto de preservar la estabilidad financiera, evitar interrupciones o alteraciones en el funcionamiento del sistema financiero o del sistema de pagos, así como para facilitar el adecuado cumplimiento de sus funciones, la Secretaría, la Comisión y el Banco de México deberán, a solicitud de la autoridad interesada, y en términos de los convenios a que se refiere el último párrafo de este artículo, intercambiar entre sí la información que tengan en su poder por haberla obtenido:
+
+I. En el ejercicio de sus facultades;
+
+II. Como resultado de su actuación en coordinación con otras entidades, personas o autoridades o bien,
+
+III. Directamente de otras autoridades.
+
+A la facultad mencionada en el párrafo anterior, no le serán oponibles las restricciones relativas a la información reservada o confidencial en términos de las disposiciones legales aplicables. Quien reciba la información a que se refiere este artículo será responsable administrativa y penalmente, en términos de la legislación aplicable, por la difusión a terceros de información confidencial o reservada.
+
+Para efectos de lo dispuesto en el presente artículo, las autoridades señaladas deberán celebrar convenios de intercambio de información en los que especifiquen la información objeto de intercambio y determinen los términos y condiciones a los que deberán sujetarse para ello. Asimismo, dichos convenios deberán definir el grado de confidencialidad o reserva de la información, así como las instancias de control respectivas a las que se informarán los casos en que se niegue la entrega de información o su entrega se haga fuera de los plazos establecidos.
+
+*Artículo adicionado DOF 10-01-2014*
+
+##### Artículo 17 Bis 1.
+
+La Secretaría, la Comisión y el Banco de México, en el ámbito de su competencia, estarán facultados para proporcionar a las autoridades financieras del exterior toda clase de información que estimen procedente para atender los requerimientos que les formulen, tales como documentos, constancias, registros, declaraciones y demás evidencias que tales autoridades tengan en su poder por haberla obtenido en ejercicio de sus facultades.
+
+Para efectos de lo previsto en el párrafo anterior, las autoridades deberán tener suscrito un acuerdo de intercambio de información con las autoridades financieras del exterior de que se trate, en el que se contemple el principio de reciprocidad.
+
+La Comisión estará facultada para entregar a las autoridades financieras del exterior la información protegida por disposiciones de confidencialidad que obre en su poder por haberla obtenido en el ejercicio de sus facultades, actuando en coordinación con otras entidades, personas o autoridades o bien directamente de otras autoridades.
+
+El Banco de México estará facultado para entregar a las autoridades financieras del exterior la información protegida por disposiciones de confidencialidad que obre en su poder por haberla obtenido directamente en el ejercicio de sus facultades. Asimismo, el Banco de México estará facultado para entregar a las autoridades financieras del exterior información protegida o no por disposiciones de confidencialidad que obtenga de otras autoridades del país, únicamente en los casos en los que lo tenga expresamente autorizado en el convenio de intercambio de información por virtud del cual hubiere recibido dicha información.
+
+En todo caso, la Comisión y el Banco de México podrán abstenerse de proporcionar la información a que se refieren los dos párrafos anteriores, cuando el uso que se le pretenda dar a la misma sea distinto a aquel para el cual haya sido solicitada, sea contrario al orden público, a la seguridad nacional o a los términos convenidos en el acuerdo de intercambio de información respectivo.
+
+La Secretaría, la Comisión y el Banco de México deberán establecer mecanismos de coordinación para efectos de la entrega de la información a que se refiere este artículo a las autoridades financieras del exterior.
+
+La entrega de información que se efectúe en términos del presente artículo no implicará transgresión alguna a las obligaciones de reserva, confidencialidad, secrecía o análogas que se deban observar conforme a las disposiciones legales aplicables.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ##### Artículo 18.
 
@@ -359,27 +427,27 @@ La orden de suspensión a que se refiere este artículo es sin perjuicio de las 
 
 ##### Artículo 20.
 
-La base de datos de las Sociedades se integrará con la información sobre operaciones crediticias y otras de naturaleza análoga que le sea proporcionada por los Usuarios. Los Usuarios que entreguen dicha información a las Sociedades deberán hacerlo de manera completa y veraz; asimismo, estarán obligados a señalar expresamente la fecha de origen de los créditos que inscriban y la fecha del primer incumplimiento. Las Sociedades no deberán inscribir por ningún motivo, créditos cuya fecha de origen no sea especificado por los Usuarios, o cuando éste tenga una antigüedad en cartera vencida mayor a 72 meses. Lo anterior, de conformidad con lo establecido en los artículos 23 y 24 de esta ley.
-
-*Párrafo reformado DOF 01-02-2008, 20-01-2009, 25-05-2010*
+La base de datos de las Sociedades se integrará con la información sobre operaciones crediticias y otras de naturaleza análoga que le sea proporcionada por los Usuarios. Los Usuarios que entreguen dicha información a las Sociedades deberán hacerlo de manera completa y veraz; asimismo, estarán obligados a señalar expresamente la fecha de origen de los créditos que inscriban y la fecha del primer incumplimiento. Las Sociedades no deberán inscribir por ningún motivo, créditos cuya fecha de origen no sea especificado por los Usuarios, o cuando éste tenga una antigüedad en cartera vencida mayor a 72 meses. Lo anterior, de conformidad con lo establecido en los artículos 23 y 24 de esta Ley.
 
 En caso de que la información proporcionada por el Usuario sea relativa a una persona moral, el Usuario deberá incluir a los accionistas o titulares de las partes sociales, según corresponda, que sean propietarios del 10% o más del capital social.
 
-*Párrafo reformado DOF 01-02-2008*
-
-Cuando el Banco de México lo determine, considerando el comportamiento del mercado, el tamaño del sector financiero y las tarifas de aquellas Sociedades que se encuentren operando al amparo de esta ley, podrá emitir disposiciones de carácter general para que las Entidades Financieras proporcionen información relativa a sus operaciones crediticias a las Sociedades organizadas conforme a esta ley.
+Las Entidades Financieras deberán proporcionar, de conformidad con las disposiciones de carácter general que, al efecto, emita el Banco de México, la información relativa a sus operaciones crediticias, al menos, a una de las Sociedades organizadas conforme a esta Ley.
 
 Cuando el cliente realice el cumplimiento de una obligación, el Usuario deberá proporcionar a la Sociedad la información del pago correspondiente y la eliminación de la clave de prevención u observación correspondiente. El Usuario deberá enviar dicha información dentro de los cinco días hábiles posteriores al pago. En el caso a que se refiere el párrafo quinto del artículo 27 bis, los Usuarios contarán con un plazo de hasta diez días hábiles para enviar la información actualizada a la Sociedad.
 
-*Párrafo adicionado DOF 01-02-2008. Reformado DOF 20-01-2009*
-
 En el supuesto al que se refiere el párrafo anterior, las Sociedades tendrán un plazo de hasta tres días hábiles contados a partir de la fecha en que hayan recibido la información de los Usuarios, para actualizar dicha información en sus bases de datos.
 
-*Párrafo adicionado DOF 01-02-2008*
+Cuando los clientes se acojan a programas de recuperación de créditos de Entidades Financieras, Empresas Comerciales o Sofomes E.N.R. los Usuarios deberán reportar a las sociedades de Información Crediticia dichos créditos como saldados, en caso de que hayan sido finiquitados.
 
-Cuando los clientes se acojan a programas de recuperación de créditos de entidades financieras, Empresas Comerciales o Sofomes E.N.R. los usuarios deberán reportar a las sociedades de Información Crediticia dichos créditos como saldados, en caso de que hayan sido finiquitados.
+*Artículo reformado DOF 01-02-2008, 20-01-2009, 25-05-2010, 10-01-2014*
 
-*Párrafo adicionado DOF 20-01-2009*
+##### Artículo 20 Bis.
+
+Los Usuarios tienen prohibido reportar a las Sociedades de Información Crediticia información respecto de créditos no contratados por un Cliente.
+
+En relación con información respecto de créditos, préstamos o financiamientos revolventes asociados a una tarjeta que no haya sido solicitada ni contratada por un Usuario, las Sociedades de Información Crediticia procederán a borrar de la base de datos, dentro de los cinco días hábiles posteriores a la solicitud del Cliente afectado, la información que haya sido reportada. Para efectos de este párrafo se entenderá como tarjeta no solicitada ni contratada, salvo prueba en contrario, aquella que no haya tenido disposiciones de la línea de crédito y sólo presente cargos por comisiones.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ##### Artículo 21.
 
@@ -422,6 +490,14 @@ Las Sociedades incluirán en sus manuales operativos procedimientos que les perm
 Las Sociedades deberán establecer criterios aplicables a todas ellas para la implementación operativa del presente artículo, respecto de la información que reciban de Usuarios. La Comisión estará facultada para resolver consultas respecto de la implementación operativa del presente artículo.
 
 *Artículo reformado DOF 23-01-2004, 01-02-2008*
+
+##### Artículo 23 Bis.
+
+Las Sociedades, sin perjuicio de lo dispuesto en el artículo 23 de esta Ley podrán, bajo su más estricta responsabilidad, conservar información una vez vencidos los plazos a que se refiere dicho artículo, a fin de asegurarse de que la información que reciban de sus Usuarios con posterioridad a tales plazos, no esté relacionada con aquella que debió haber sido eliminada. En caso de recibirla, deberán dar aviso a la Comisión, si el Usuario que la entregue es supervisado por dicho órgano desconcentrado.
+
+Asimismo, las Sociedades deberán notificar a la Comisión, los controles con que cuentan para el resguardo de dicha información.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ##### Artículo 24.
 
@@ -481,10 +557,6 @@ Las Sociedades podrán proporcionar información a los Usuarios que adquieran o 
 
 *Párrafo adicionado DOF 23-01-2004*
 
-Se deroga el tercer párrafo.
-
-*Párrafo adicionado DOF 23-01-2004. Derogado DOF 01-02-2008*
-
 Asimismo, el Banco de México podrá autorizar a las Sociedades los términos y condiciones bajo los cuales podrán pactar con los Usuarios la sustitución de la firma autógrafa del Cliente, con alguna de las formas de manifestación de la voluntad señaladas en el artículo 1803 del Código Civil Federal.
 
 La autorización expresa a que se refiere este artículo será necesaria tratándose de:
@@ -493,7 +565,9 @@ I. Personas físicas, y
 
 II. Personas morales con créditos totales inferiores a cuatrocientas mil UDIS, de conformidad con el valor de dicha unidad publicado por el Banco de México a la fecha en que se presente la solicitud de información. Los Usuarios que realicen consultas relacionadas con personas morales con créditos totales superiores a cuatrocientas mil UDIS, no requerirán de la autorización expresa a que se refiere el presente artículo.
 
-La obligación de obtener las autorizaciones a que se refiere este artículo, no aplicará a la información solicitada por la Comisión, por las autoridades judiciales en virtud de providencia dictada en juicio en que el Cliente sea parte o acusado y por las autoridades hacendarias federales, cuando la soliciten a través de la Comisión, para fines fiscales, de combate al blanqueo de capitales o de acciones tendientes a prevenir y castigar el financiamiento del terrorismo.
+La obligación de obtener las autorizaciones a que se refiere este artículo, no aplicará a la información solicitada por el Banco de México, la Comisión, las autoridades judiciales en virtud de providencia dictada en juicio en que el Cliente sea parte o acusado y por las autoridades hacendarias federales, cuando la soliciten a través de la Comisión, para fines fiscales, de combate al blanqueo de capitales o de acciones tendientes a prevenir y castigar el financiamiento del terrorismo.
+
+*Párrafo reformado DOF 10-01-2014*
 
 La vigencia de la autorización prevista en el primer párrafo de este artículo será de un año contado a partir de su otorgamiento, o hasta dos años adicionales a ese año si el Cliente así lo autoriza expresamente. En todo caso, la vigencia permanecerá mientras exista relación jurídica entre el Usuario y el Cliente.
 
@@ -512,6 +586,8 @@ Se considerará que los Usuarios, así como sus empleados o funcionarios involuc
 Las Sociedades, sus empleados y funcionarios tendrán prohibido proporcionar información relativa a datos personales de los Clientes para comercialización de productos o servicios que pretendan ofrecer los Usuarios o cualquier tercero, salvo para la realización de consultas relativas al historial crediticio. Quien proporcione información en contravención a lo establecido en este párrafo, incurrirá en el delito de revelación de secretos a que se refiere el artículo 210 del Código Penal Federal.
 
 *Párrafo adicionado DOF 01-02-2008*
+
+*Reforma DOF 01-02-2008: Derogó del artículo el entonces párrafo tercero (antes adicionado por DOF 23-01-2004)*
 
 ##### Artículo 29.
 
@@ -669,13 +745,21 @@ Las Sociedades estarán obligadas a: a) Enviar o a poner a disposición de los C
 
 *Párrafo reformado DOF 23-01-2004, 01-02-2008*
 
-Las Sociedades deberán contar con un número telefónico gratuito para atender las solicitudes de Reportes de Crédito Especiales, así como para recibir las reclamaciones que sobre estos reportes presenten los Clientes en términos del artículo 42. Asimismo, a través de dicho número telefónico las Sociedades deberán atender las dudas de los Clientes en relación con dichas solicitudes y con los derechos que les confiere esta Ley y las disposiciones de carácter general a que se refiere el artículo 12.
+Las Sociedades deberán contar con un número telefónico gratuito y una página de Internet con disponibilidad de consulta permanente para atender las solicitudes de Reportes de Crédito Especiales, así como para recibir las reclamaciones que sobre estos reportes presenten los Clientes en términos del artículo 42. Asimismo, a través de dicho número telefónico las Sociedades deberán atender las dudas de los Clientes en relación con dichas solicitudes y con los derechos que les confiere esta Ley y las disposiciones de carácter general a que se refiere el artículo 12.
 
-*Párrafo adicionado DOF 01-02-2008*
+*Párrafo adicionado DOF 01-02-2008. Reformado DOF 10-01-2014*
 
 La Condusef en su página de la red mundial conocida como Internet, deberá incluir información sobre las Sociedades con su denominación, datos que la identifiquen y su vínculo por la aludida red. Por su parte, las Sociedades estarán obligadas a tener en lugar visible dentro de su página respectiva en dicha red, el vínculo a la página de la Condusef.
 
 *Párrafo adicionado DOF 01-02-2008*
+
+Los Usuarios deberán informar a los Clientes a través de correo electrónico o teléfono, en caso de que cuenten con ellos, sobre cualquier información que reporten a una Sociedad que cuente con las características para ser integrada a la Base Primaria de Datos.
+
+*Párrafo adicionado DOF 10-01-2014*
+
+Los Usuarios están obligados a registrar el correo electrónico de un Cliente en caso de que éste le sea proporcionado.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 ##### Artículo 41.
 
@@ -717,9 +801,9 @@ Una vez que la Sociedad notifique por escrito la reclamación al Usuario respect
 
 ##### Artículo 44.
 
-Si las Entidades Financieras o Sofomes E.N.R. por conducto de sus unidades especializadas o, en el caso de Empresas Comerciales, de quienes designen como responsables para esos efectos, no hacen llegar a la Sociedad su respuesta a la reclamación presentada por el Cliente dentro de un plazo de treinta días naturales contado a partir de que hayan recibido la notificación de la reclamación, la Sociedad deberá modificar o eliminar de su base de datos la información que conste en el registro de que se trate, según lo haya solicitado el Cliente, así como la leyenda "registro impugnado".
+Si las Entidades Financieras o Sofomes E.N.R. por conducto de sus unidades especializadas o, en el caso de Empresas Comerciales, de quienes designen como responsables para esos efectos, no hacen llegar a la Sociedad su respuesta a la reclamación presentada por el Cliente dentro de un plazo de quince días naturales contado a partir de que hayan recibido la notificación de la reclamación, la Sociedad deberá modificar o eliminar de su base de datos la información que conste en el registro de que se trate, según lo haya solicitado el Cliente, así como la leyenda "registro impugnado".
 
-*Artículo reformado DOF 01-02-2008*
+*Artículo reformado DOF 01-02-2008, 10-01-2014*
 
 ##### Artículo 45.
 
@@ -803,9 +887,9 @@ III. En la imposición de las sanciones se tomará en cuenta la gravedad de la i
 
 Por antecedentes personales, se entenderá:
 
-a) La calidad del infractor primario, así como la corrección espontánea, previo al inicio del procedimiento administrativo en términos de este artículo, de las omisiones o contravenciones en que incurrió el informe de las mismas por escrito a la autoridad que corresponda, y de ser necesario, presente un programa de cumplimiento forzoso tendiente a corregir las irregularidades. Cualquiera de estas situaciones o ambas, tendrán el carácter de atenuantes. Asimismo, se considerará como atenuante, cuando el presunto infractor acredite ante la autoridad de que se trate haber resarcido el daño causado, así como el hecho de que aporte información que coadyuve en el ejercicio de las atribuciones de las autoridades, a efecto de deslindar responsabilidades. La autoridad que corresponda también podrá considerar como atenuante o excluyente de la imposición de sanciones, la existencia de casos fortuitos o de fuerza mayor.
+a) La calidad del infractor primario. Asimismo, se considerará como atenuante, cuando el presunto infractor acredite ante la autoridad de que se trate haber resarcido el daño causado, así como el hecho de que aporte información que coadyuve en el ejercicio de las atribuciones de las autoridades, a efecto de deslindar responsabilidades. La autoridad que corresponda también podrá considerar como atenuante o excluyente de la imposición de sanciones, la existencia de casos fortuitos o de fuerza mayor.
 
-*Inciso reformado DOF 01-02-2008*
+*Inciso reformado DOF 01-02-2008, 10-01-2014*
 
 b) La reincidencia, así como la comisión de una infracción en forma continuada por más de seis meses. Se considerará reincidente, al que habiendo incurrido en una infracción y haya sido sancionado, cometa otra del mismo tipo o naturaleza, dentro del año inmediato siguiente a la fecha en que haya quedado firme la resolución correspondiente. Cualquiera de estas circunstancias se tomará como agravante y la sanción podrá ser hasta por el equivalente al doble de la prevista.
 
@@ -851,9 +935,23 @@ En el supuesto de que la multa de que se trate se pague en el citado plazo de qu
 
 *Párrafo reformado DOF 01-02-2008*
 
-En protección del interés público, el Banco de México, la Comisión, la Profeco o la Condusef podrán divulgar las sanciones que al efecto impongan por infracciones a esta ley o a las disposiciones de carácter general que de ella emanen, una vez que dichas resoluciones hayan quedado firmes o sean cosa juzgada, señalando exclusivamente la persona sancionada, el precepto infringido y la sanción impuesta.
+Para tutelar el ejercicio del derecho de acceso a la información pública gubernamental, el Banco de México, la Comisión, la Profeco o la Condusef, ajustándose a los lineamientos que apruebe su Junta de Gobierno u órgano equivalente, deberán hacer del conocimiento del público en general, a través de su portal de Internet las sanciones que al efecto impongan por infracciones a esta Ley, o a las disposiciones que emanen de ella, para lo cual deberán señalar:
 
-*Párrafo reformado DOF 01-02-2008*
+I. El nombre, denominación o razón social del infractor;
+
+II. El precepto legal infringido, el tipo de sanción impuesta, monto o plazo, según corresponda, la conducta infractora, y
+
+III. El estado que guarda la resolución, indicando si se encuentra firme o bien, si es susceptible de ser impugnada y en este último caso si se ha interpuesto algún medio de defensa y su tipo, cuando se tenga conocimiento de tal circunstancia por haber sido debidamente notificada por autoridad competente.
+
+*Párrafo reformado DOF 01-02-2008, 10-01-2014*
+
+En todo caso, si la sanción impuesta se deja sin efectos por alguna autoridad competente, deberá igualmente publicarse tal circunstancia.
+
+*Párrafo adicionado DOF 10-01-2014*
+
+La información antes señalada no será considerada como reservada o confidencial.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 Para la ejecución de las multas que imponga el Banco de México en términos de esta ley, se observará lo previsto en los artículos 66 y 67 de la Ley del Banco de México.
 
@@ -867,13 +965,61 @@ El Banco de México realizará los cargos respectivos en la fecha en que la Comi
 
 ##### Artículo 56 Bis.
 
-Atendiendo a las circunstancias de cada caso, la Comisión podrá imponer la sanción que corresponda y amonestar al infractor, o bien, solamente amonestarlo. En este último caso se deberá considerar sus antecedentes personales, la gravedad de la conducta, que no se afecten los intereses de terceros o del propio sistema financiero, así como la existencia de atenuantes.
+La Comisión o la Condusef, según sea el caso, podrá, además de la imposición de la sanción que corresponda, amonestar al infractor, o bien, solamente amonestarlo, considerando sus antecedentes personales, la gravedad de la conducta, que no se cuente con elementos que permitan demostrar que se afecten intereses de terceros o del propio sistema financiero, que habiéndose causado un daño este haya sido reparado, así como la existencia de atenuantes en términos de esta Ley.
 
-La Comisión podrá abstenerse de sancionar a las Sociedades y Entidades Financieras, cuando se trate de las conductas señaladas en el artículo 60, fracciones I, III y XX de esta Ley, siempre que a juicio de la propia Comisión se refieran a hechos, actos u omisiones que no sean graves, no constituyan delito y no pongan en peligro los intereses de terceros o del sistema financiero.
+*Párrafo reformado DOF 10-01-2014*
+
+En todo caso, la Comisión o la Condusef podrán abstenerse de sancionar a las Sociedades y Entidades Financieras, siempre y cuando se justifique la causa de tal abstención de acuerdo con los lineamientos que para tal efecto emita la Junta de Gobierno de la Comisión de que se trate y se refieran a hechos, actos u omisiones que no revistan gravedad, no exista reincidencia, no se cuente con elementos que permitan demostrar que se afecten los intereses de terceros o del propio sistema financiero y no constituyan delito.
+
+*Párrafo reformado DOF 10-01-2014*
 
 En la imposición de la sanción señalada en el artículo 61, fracción XI, la Comisión podrá considerar como atenuante de responsabilidad, o bien, podrá abstenerse de sancionar el incumplimiento de la obligación de seguir enviando la información relativa a los créditos que hubieren sido cedidos o vendidos de que se trate, prevista en el artículo 27 Bis, quinto y último párrafos, siempre y cuando el Usuario demuestre, a satisfacción de la Comisión, que el incumplimiento es consecuencia directa de que, no obstante haber realizado oportunamente las acciones necesarias para obtener la información correspondiente, el cesionario o comprador de la cartera no se la haya proporcionado.
 
+Se considerarán infracciones graves la violación a lo previsto por los artículos 60, fracciones VIII y XXII, 61, fracciones IV, VIII, IX, X y XVII, y 62, fracciones I, II y III de esta Ley. En todo caso, se considerará grave cuando se proporcione a la Comisión información falsa o que dolosamente induzca al error, por ocultamiento u omisión.
+
+*Párrafo adicionado DOF 10-01-2014*
+
 *Artículo adicionado DOF 01-02-2008*
+
+##### Artículo 56 Bis 1.
+
+Las Sociedades, Entidades Financieras y Sofomes E.N.R., por conducto de su director general y, con la opinión de la persona o área encargada de las funciones de vigilancia, podrán someter a la autorización de la Comisión, del Banco de México o de la Condusef, según corresponda, un programa de autocorrección cuando la Sociedad, Entidad Financiera o Sofom E.N.R., de que se trate, en la realización de sus actividades, o la persona o área que ejerza las funciones de vigilancia como resultado de las funciones que tiene conferidas, detecten irregularidades o incumplimientos a lo previsto en esta Ley y demás disposiciones aplicables.
+
+No podrán ser materia de un programa de autocorrección en los términos del presente artículo:
+
+I. Las irregularidades o incumplimientos que sean detectados por la Comisión, el Banco de México o la Condusef en ejercicio de sus facultades, antes de la presentación por parte de la interesada del programa de autocorrección respectivo.
+
+Se entenderá que la irregularidad fue detectada previamente por las autoridades señaladas, cuando se haya notificado a la Sociedad, Entidad Financiera o Sofom E.N.R., según sea el caso, la irregularidad o bien, cuando haya sido detectada en el transcurso de la visita de inspección, o bien, corregida con posterioridad a que haya mediado requerimiento en el transcurso de la visita;
+
+II. Cuando la contravención a la norma de que se trate, corresponda a la comisión de algún delito, o
+
+III. Cuando se trate de alguna de las infracciones consideradas como graves en términos de esta Ley.
+
+*Artículo adicionado DOF 10-01-2014*
+
+##### Artículo 56 Bis 2.
+
+Los programas de autocorrección a que se refiere el artículo 56 Bis 1 de esta Ley, se sujetarán a las disposiciones de carácter general que emitan cada una de las autoridades referidas en tal artículo, según su competencia. Adicionalmente, deberán ser firmados por la persona o área que ejerza las funciones de vigilancia de la Sociedad, Entidad Financiera o Sofom E.N.R., de que se trate, y ser presentados al consejo de administración en la sesión inmediata posterior a la solicitud de autorización presentada a la Comisión. Igualmente, deberá contener las irregularidades o incumplimientos cometidos indicando al efecto las disposiciones que se hayan considerado contravenidas; las circunstancias que originaron la irregularidad o incumplimiento cometido, así como señalar las acciones adoptadas o que se pretendan adoptar por parte de la Sociedad, Entidad Financiera o Sofom E.N.R., para corregir la irregularidad o incumplimiento que motivó el programa.
+
+En caso de que la Sociedad, Entidad Financiera o Sofom E.N.R., requiera de un plazo para subsanar la irregularidad o incumplimiento cometido, el programa de autocorrección deberá incluir un calendario detallado de actividades a realizar para ese efecto.
+
+Si la Comisión, el Banco de México o la Condusef, según sea el caso, no ordena a la Sociedad, Entidad Financiera o Sofom E.N.R., de que se trate, modificaciones o correcciones al programa de autocorrección dentro de los veinte días hábiles siguientes a su presentación, el programa se tendrá por autorizado en todos sus términos.
+
+Cuando la Comisión, el Banco de México o la Condusef ordene a la Sociedad, Entidad Financiera o Sofom E.N.R., modificaciones o correcciones con el propósito de que el programa se apegue a lo establecido en el presente artículo y demás disposiciones aplicables contarán con un plazo de cinco días hábiles contados a partir de la notificación respectiva para subsanar tales deficiencias. Dicho plazo podrá prorrogarse por única ocasión hasta por cinco días hábiles adicionales, previa autorización de la Comisión, el Banco de México o la Condusef, según corresponda.
+
+De no subsanarse las deficiencias a las que se refiere el párrafo anterior, el programa de autocorrección se tendrá por no presentado y, en consecuencia, las irregularidades o incumplimientos cometidos no podrán ser objeto de otro programa de autocorrección.
+
+*Artículo adicionado DOF 10-01-2014*
+
+##### Artículo 56 Bis 3.
+
+Durante la vigencia de los programas de autocorrección que hubieren autorizado las autoridades en términos de los artículos 56 Bis 1 y 56 Bis 2 anteriores, éstas se abstendrán de imponer a las Sociedades, Entidades Financieras o Sofomes E.N.R., según se trate, las sanciones previstas en esta Ley, por las irregularidades o incumplimientos cuya corrección contemplen dichos programas. Asimismo, durante tal periodo se interrumpirá el plazo de caducidad para imponer las sanciones, reanudándose hasta que se determine que no se subsanaron las irregularidades o incumplimientos objeto del programa de autocorrección.
+
+La persona o área encargada de ejercer las funciones de vigilancia estará obligada a dar seguimiento a la instrumentación del programa de autocorrección autorizado e informar de su avance tanto al consejo de administración y al director general como a las autoridades, según determine cada una de estas en la forma y términos que establezcan en las disposiciones de carácter general a que se refiere el artículo 56 Bis 2 de esta Ley. Lo anterior, con independencia de la facultad de la Comisión, el Banco de México y la Condusef, para supervisar en cualquier momento y, dentro del ámbito de su competencia, el grado de avance y cumplimiento del programa de autocorrección.
+
+Si la Comisión, el Banco de México y la Condusef, en ejercicio de sus funciones de vigilancia o de las labores de inspección y vigilancia, según se trate, determinan que no se subsanaron las irregularidades o incumplimientos objeto del programa de autocorrección en el plazo previsto, impondrán la sanción correspondiente aumentando el monto de ésta hasta en un cuarenta por ciento; siendo actualizable dicho monto en términos de las disposiciones fiscales aplicables.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ##### Artículo 57.
 
@@ -903,9 +1049,13 @@ La Sociedad que no cuente con el capital mínimo pagado en términos del artícu
 
 ##### Artículo 60.
 
-La Comisión sancionará con multa de 100 a 1,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
+La Comisión sancionará con multa de 300 a 5,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
 
-I. La Sociedad omita integrar los expedientes o no se informe a la Comisión de los nombramientos, en los términos establecidos en el artículo 9o., cuarto y quinto párrafos;
+*Párrafo reformado DOF 10-01-2014*
+
+I. La Sociedad omita integrar los expedientes o no se informe a la Comisión de los nombramientos, en los términos establecidos en el artículo 9o., cuarto y quinto párrafos de esta Ley así como que incumpla con las disposiciones a que se refiere el mencionado párrafo cuarto.
+
+*Fracción reformada DOF 10-01-2014*
 
 II. La Sociedad no presente el instrumento público por el que se modifiquen los estatutos sociales ante el Registro Público de Comercio o no informe a la Secretaría o a la Comisión, los datos de inscripción conforme a lo dispuesto en el artículo 11;
 
@@ -913,9 +1063,9 @@ II. La Sociedad no presente el instrumento público por el que se modifiquen los
 
 III. La Sociedad no dé aviso a la Comisión, del establecimiento, cambio de ubicación o clausura de cualquiera de sus oficinas, en los términos establecidos en el artículo 14;
 
-IV. La Sociedad omita presentar a la Secretaría o a la Comisión, la información o documentación que soliciten o determinen, en términos del artículo 17, segundo párrafo;
+IV. La Sociedad omita presentar a la Secretaría o a la Comisión, la información o documentación que soliciten o determinen, en términos del artículo 17, segundo párrafo o incumpla con las disposiciones que emanan de éste.
 
-*Fracción reformada DOF 01-02-2008*
+*Fracción reformada DOF 01-02-2008, 10-01-2014*
 
 V. La Sociedad, en términos del artículo 21, no cuente con las claves de prevención u observación; o con los manuales operativos; o bien, dichas claves o manuales o sus modificaciones no hayan sido aprobados por su consejo de administración o las referidas claves o sus modificaciones no hayan sido enviadas a la Comisión para su aprobación;
 
@@ -1009,7 +1159,9 @@ XXIX. La Sociedad no cuente con un número telefónico gratuito a través del cu
 
 ##### Artículo 61.
 
-La Comisión sancionará con multa de 200 a 2,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
+La Comisión sancionará con multa de 300 a 10,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
+
+*Párrafo reformado DOF 10-01-2014*
 
 I. La Sociedad omita dar aviso a la Secretaría, a la Comisión o al Banco de México, de la fecha de inicio de sus actividades, en términos de lo establecido en el artículo 11, segundo párrafo;
 
@@ -1077,17 +1229,25 @@ XVIII. La Entidad Financiera utilice información proporcionada por la Sociedad 
 
 *Artículo adicionado DOF 23-01-2004*
 
-##### Articulo 62.
+##### Artículo 62.
 
-La Comisión sancionará con multa de 1,000 a 15,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
+La Comisión sancionará con multa de 2,000 a 20,000 veces el salario mínimo general diario vigente en el Distrito Federal, cuando:
 
-*Párrafo reformado DOF 25-05-2010*
+*Párrafo reformado DOF 25-05-2010, 10-01-2014*
 
 I. La Sociedad lleve a cabo actividades distintas a las establecidas en el artículo 13, primer párrafo o prohibidas conforme al artículo 18;
 
 *Fracción reformada DOF 01-02-2008*
 
 II. La Sociedad o Entidad Financiera haga uso o manejo indebido de la información en términos del artículo 22;
+
+II Bis. La Sociedad haga uso indebido de la información a que se refiere el artículo 23 Bis de esta Ley o bien, omita dar el aviso señalado en dicho precepto.
+
+*Fracción adicionada DOF 10-01-2014*
+
+II Ter. Los Usuarios sujetos a su supervisión, envíen a las Sociedades información que debió eliminarse de conformidad con el artículo 23 Bis de esta Ley.
+
+*Fracción adicionada DOF 10-01-2014*
 
 III. La Sociedad, la Entidad Financiera, o sus funcionarios, empleados o prestadores de servicios incurran en violación al Secreto Financiero o en el delito de revelación de secretos en cualquier forma de las previstas en los artículos 28, antepenúltimo, penúltimo y último párrafos, 30, segundo y último párrafos, y 38;
 
@@ -1105,9 +1265,13 @@ VI. Omitan ajustarse a las disposiciones de carácter general que emita la Comis
 
 *Fracción adicionada DOF 25-05-2010*
 
-VII. Omitan aplicar la tarifa que determine la Comisión en términos de lo dispuesto por los artículos 36 y 36 Bis de esta ley.
+VII. Omitan aplicar la tarifa que determine la Comisión en términos de lo dispuesto por los artículos 36 y 36 Bis de esta Ley, así como que incumplan con las disposiciones a que se refiere el artículo 36 Bis.
 
-*Fracción adicionada DOF 25-05-2010*
+*Fracción adicionada DOF 25-05-2010. Reformada DOF 10-01-2014*
+
+En caso de que alguna de las infracciones contenidas en los artículos 60, 61 y 62 de esta Ley generen un daño patrimonial o un beneficio, se podrá imponer la sanción que corresponda adicionando a la misma hasta una y media veces el equivalente a dicho daño o al beneficio obtenido por el infractor, lo que resulte mayor. Se entenderá por beneficio la ganancia obtenida o la pérdida evitada para sí o para un tercero.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 *Artículo adicionado DOF 23-01-2004*
 
@@ -1119,9 +1283,9 @@ Las multas a que se refieren los artículos 59, 60 y 61, podrán ser impuestas t
 
 ##### Artículo 64.
 
-Las comisiones encargadas de la inspección y vigilancia de las Entidades Financieras o Sofomes E.N.R., podrán sancionarlas, según corresponda, con una multa de 100 a 500 veces el salario mínimo general diario vigente en el Distrito Federal cuando:
+Las comisiones encargadas de la inspección y vigilancia de las Entidades Financieras o Sofomes E.N.R., podrán sancionarlas, según corresponda, con una multa de 300 a 1,000 veces el salario mínimo general diario vigente en el Distrito Federal cuando:
 
-*Párrafo reformado DOF 01-02-2008*
+*Párrafo reformado DOF 01-02-2008, 10-01-2014*
 
 I. Soliciten información sin contar con la autorización prevista en el artículo 28, sin perjuicio de las demás sanciones a que se hagan acreedoras incluso de naturaleza penal, conforme a esta Ley u otros ordenamientos legales;
 
@@ -1147,7 +1311,9 @@ Las sanciones previstas en esta Sección, cuando correspondan a la Comisión, se
 
 ##### Artículo 66.
 
-El Banco de México sancionará con multa de 500 a 10,000 veces el salario mínimo general diario vigente en el Distrito Federal, a las Sociedades cuando:
+El Banco de México sancionará con multa de 1,000 a 15,000 veces el salario mínimo general diario vigente en el Distrito Federal, a las Sociedades cuando:
+
+*Párrafo reformado DOF 10-01-2014*
 
 I. Omitan ajustar sus operaciones y actividades a las disposiciones de carácter general a que se refiere el artículo 12;
 
@@ -1183,7 +1349,9 @@ IX. Se abstengan de atender las reclamaciones conforme a lo previsto en el artí
 
 ##### Artículo 67.
 
-El Banco de México sancionará con multa de 500 a 10,000 veces el salario mínimo general diario vigente en el Distrito Federal, a las Entidades Financieras cuando:
+El Banco de México sancionará con multa de 1,000 a 15,000 veces el salario mínimo general diario vigente en el Distrito Federal, a las Entidades Financieras cuando:
+
+*Párrafo reformado DOF 10-01-2014*
 
 I. Omitan proporcionar a las Sociedades información relativa a sus operaciones crediticias, de acuerdo con las disposiciones de carácter general que expida el propio Banco conforme al artículo 20, o bien, fuera de los plazos señalados por éste;
 
@@ -1273,11 +1441,9 @@ XVIII. Se utilice información proporcionada por la Sociedad con la finalidad de
 
 *Fracción adicionada DOF 20-01-2009*
 
-Se deroga el último párrafo.
-
-*Párrafo derogado DOF 01-02-2008*
-
 *Artículo adicionado DOF 23-01-2004*
+
+*Reforma DOF 01-02-2008: Derogó del artículo el entonces último párrafo*
 
 ##### Artículo 68 Bis.
 
@@ -1428,3 +1594,35 @@ Las sociedades de información crediticia deberán obtener la autorización de l
 México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO CUADRAGÉSIMO SEGUNDO.-** Se REFORMAN los artículos 8o, segundo párrafo; 17, segundo y último párrafo; 20, tercero y último párrafos; 28, quinto párrafo; 40, sexto párrafo; 44; 53, fracción III, inciso a); 56, tercer párrafo; 56 Bis, primer y segundo párrafos; 60, primer párrafo y fracciones I y IV; 61, primer párrafo; 62, primer párrafo y fracción VII; 64, primer párrafo; 66, primer párrafo, y 67, primer párrafo y se ADICIONAN los artículos 7o. Bis., 8o, con un tercer párrafo recorriéndose los párrafos de dicho artículo en su orden y según corresponda; 8o Bis 1; 13, con un tercer y cuarto párrafos, recorriéndose el último párrafo; 17 Bis; 17 Bis 1; 20 Bis; 23 Bis; 40, con un penúltimo y último párrafos; 56, con un cuarto y quinto párrafos recorriéndose los párrafos de dicho artículo en su orden y según corresponda; 56 Bis con un último párrafo; 56 Bis 1 a 56 Bis 3, y 62, con las fracciones II Bis y II Ter y con un último párrafo, de la Ley para Regular las Sociedades de Información Crediticia, para quedar como sigue:
+
+………
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO QUINCUAGÉSIMO.-** En relación con las modificaciones a que se refieren los Artículos Cuadragésimo Primero a Cuadragésimo Noveno de este Decreto, se estará a lo siguiente:
+
+I. Artículo Cuadragésimo Tercero, el cual entrará en vigor a los treinta días naturales siguientes a la publicación del presente Decreto, y
+
+II. Artículo Cuadragésimo Séptimo, el cual entrará en vigor a los setecientos treinta días naturales siguientes a la publicación del Decreto por el que se expide la Ley de Instituciones de Seguros y de Fianzas y se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro, publicado el 4 de abril de 2013 en el citado Diario Oficial.
+
+III. Las infracciones y delitos cometidos con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+IV. La obligación de contar con la certificación a que se refiere el artículo 4, fracción X, de la Ley de la Comisión Nacional Bancaria y de Valores, entrará en vigor a partir del 1 de enero del 2015. Las disposiciones de carácter general a que se refiere dicho precepto, se emitirán por la Comisión a más tardar en el mes de septiembre de 2014.
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
