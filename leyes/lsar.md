@@ -3,12 +3,12 @@ title: Ley de los Sistemas de Ahorro para el Retiro
 abbreviation: LSAR
 slug: lsar
 published_dof: 1996-05-23
-last_reform_dof: 2012-04-09
-articles: 146
+last_reform_dof: 2014-01-10
+articles: 147
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-archived: https://web.archive.org/web/20130515102842/http://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-source_sha256: 4144bfe8bf678ab237e7774ab417851f36d1b7d0066a5f662b787e950f41189e
-retrieved: 2013-05-15
+archived: https://web.archive.org/web/20181105064718/http://www.diputados.gob.mx:80/LeyesBiblio/doc/52.doc
+source_sha256: ce09b4ec734600b69300f992aca053743d1d3ca6a727fe206e2280691b83399a
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm
 history_since: 2005-01-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 1996
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -239,6 +239,12 @@ IX. Aprobar los presupuestos anuales de ingresos y egresos, para ser remitidos a
 
 Igualmente, aprobará los informes sobre el ejercicio del presupuesto de conformidad con las disposiciones legales aplicables;
 
+IX Bis. Aprobar anualmente los programas para el otorgamiento de estímulos económicos a los funcionarios de la Comisión, por el cumplimiento de metas sujetas a la evaluación del desempeño, tomando en cuenta las condiciones del mercado laboral imperante en el sistema financiero mexicano.
+
+Los estímulos económicos tendrán como objetivo reconocer el esfuerzo laboral y la contribución de los funcionarios al logro de los objetivos de la Comisión, sujetándose a los límites y erogaciones que se aprueben para dichos conceptos en el Presupuesto de Egresos de la Federación.
+
+*Fracción adicionada DOF 10-01-2014*
+
 X. Nombrar y remover a los Vicepresidentes, su Secretario y al suplente de éste, a propuesta del Presidente de la Comisión;
 
 XI. Aprobar la estructura y organización de la Comisión, así como el establecimiento o supresión de las Delegaciones de la misma, así como aprobar el proyecto de Reglamento de esta Ley y el proyecto de Reglamento Interior, determinando las atribuciones que correspondan a cada unidad administrativa; y
@@ -329,7 +335,11 @@ VIII. Proveer en los términos de esta ley y demás relativas, el eficaz cumplim
 
 IX. Informar a la Secretaría de Hacienda y Crédito Público anualmente y cuando ésta se lo solicite, sobre su actuación y sobre casos concretos que la misma requiera;
 
-X. Formular y presentar a la aprobación de la Junta de Gobierno el presupuesto de ingresos y egresos de la Comisión en los términos de las disposiciones aplicables;
+X. Formular y presentar a la aprobación de la Junta de Gobierno el presupuesto de ingresos y egresos de la Comisión, en los términos de las disposiciones aplicables, así como los programas de estímulos económicos para los funcionarios de la Comisión, los cuales una vez aprobados por la Junta de Gobierno, serán sometidos a la autorización de la Secretaría de Hacienda y Crédito Público.
+
+La Secretaría de Hacienda y Crédito Público establecerá criterios en materia de estímulos económicos que deberán ser observados por el Presidente de la Comisión en su propuesta a la Junta de Gobierno. Asimismo, la Comisión proporcionará a la citada Secretaría la información que solicite;
+
+*Fracción reformada DOF 10-01-2014*
 
 XI. Informar a la Junta de Gobierno sobre el ejercicio del presupuesto, con la periodicidad que la misma determine;
 
@@ -545,19 +555,33 @@ IV. Informar a la Comisión los nombramientos de los miembros de su consejo de a
 
 #### Artículo 21.
 
-El capital social de las administradoras estará formado por acciones de la serie “A” que representarán cuando menos el 51% de dicho capital. El 49% restante del capital social podrá integrarse indistinta o conjuntamente por acciones de las series “A” y “B”.
-
-Las acciones representativas de la serie “A únicamente podrán ser adquiridas por:
-
-I. Personas físicas mexicanas; y
-
-II. Personas morales mexicanas cuyo capital sea mayoritariamente propiedad de mexicanos y sean efectivamente controladas por los mismos.
-
-Las acciones representativas de la serie “B” serán de libre suscripción.
-
-No podrán participar en forma alguna en el capital social de las administradoras, personas morales extranjeras que ejerzan funciones de autoridad.
-
 La participación, directa o indirecta, de las instituciones financieras del exterior en el capital social de las administradoras, será de conformidad con lo establecido en los tratados y acuerdos internacionales aplicables y en las disposiciones que emita la Secretaría de Hacienda y Crédito Público para proveer a la observancia de los mismos.
+
+Los gobiernos extranjeros no podrán participar, directa o indirectamente, en el capital social de las administradoras, salvo en los casos siguientes:
+
+I. Cuando lo hagan, con motivo de medidas prudenciales de carácter temporal tales como apoyos o rescates financieros.
+
+Las administradoras que se ubiquen en lo dispuesto en esta fracción, deberán entregar a la Comisión, la información y documentación que acredite satisfacer lo antes señalado, dentro de los quince días hábiles siguientes a que se encuentren en dicho supuesto. La Comisión tendrá un plazo de noventa días hábiles, contado a partir de que reciba la información y documentación correspondiente, para resolver, previo acuerdo de su Junta de Gobierno, si la participación de que se trata, se ubica en el supuesto de excepción previsto en esta fracción.
+
+II. Cuando la participación correspondiente implique que se tenga el control de la administradora, y se realice por conducto de personas morales oficiales, tales como fondos, entidades gubernamentales de fomento, entre otros, previa autorización discrecional de la Comisión, con acuerdo de su Junta de Gobierno, siempre que a su juicio dichas personas acrediten que:
+
+a) No ejercen funciones de autoridad, y
+
+b) Sus órganos de decisión operan de manera independiente al gobierno extranjero de que se trate.
+
+III. Cuando la participación correspondiente sea indirecta y no implique que se tenga el control de la administradora. Lo anterior, sin perjuicio de los avisos o solicitudes de autorización que se deban realizar conforme a lo establecido en esta Ley.
+
+Para efectos de lo dispuesto en este artículo, por control se entenderá a la capacidad de imponer, directa o indirectamente, decisiones en las asambleas generales de accionistas de la administradora; el mantener la titularidad de derechos que permitan, directa o indirectamente, ejercer el voto respecto de más del cincuenta por ciento del capital social de la administradora, dirigir, directa o indirectamente, la administración, la estrategia o las principales políticas de la administradora, ya sea a través de la propiedad de valores o por cualquier otro acto jurídico.
+
+*Artículo reformado DOF 10-01-2014*
+
+#### Artículo 21 Bis.
+
+Las administradoras se abstendrán, en su caso, de efectuar la inscripción en el registro a que se refieren los artículos 128 y 129 de la Ley General de Sociedades Mercantiles, de las transmisiones de acciones que se efectúen en contravención de lo dispuesto por el artículo 21 de esta Ley, y deberán informar tal circunstancia a la Comisión, dentro de los cinco días hábiles siguientes a la fecha en que tengan conocimiento de ello.
+
+Cuando las adquisiciones y demás actos jurídicos a través de los cuales se obtenga directa o indirectamente la titularidad de acciones representativas del capital social de una administradora, se realicen en contravención a lo dispuesto por el artículo 21 de esta Ley, los derechos patrimoniales y corporativos inherentes a las acciones correspondientes de la administradora quedarán en suspenso y por lo tanto no podrán ser ejercidos, hasta que se acredite que se ha obtenido la autorización o resolución que corresponda.
+
+*Artículo adicionado DOF 10-01-2014*
 
 #### Artículo 22.
 
@@ -571,7 +595,9 @@ Para efectos de este artículo se considera que una entidad financiera no cumple
 
 #### Artículo 23.
 
-La adquisición de acciones de cualquier serie de una administradora o la incorporación de nuevos accionistas a ésta, que implique la participación del adquirente en 5% o más del capital social de dicha administradora, así como la fusión de administradoras, deberán ser autorizadas por la Comisión, siempre y cuando estas operaciones no impliquen conflicto de interés.
+La adquisición de acciones de una administradora o la incorporación de nuevos accionistas a ésta, que implique la participación del adquirente en 5% o más del capital social de dicha administradora, así como la fusión de administradoras, deberán ser autorizadas por la Comisión, siempre y cuando estas operaciones no impliquen conflicto de interés.
+
+*Párrafo reformado DOF 10-01-2014*
 
 La autorización para la adquisición de acciones que representen el 5% o más del capital social de una administradora, también se requerirá para el caso de personas físicas o morales que la Comisión considere para estos efectos como una sola persona, de conformidad con lo que disponga el reglamento de esta ley.
 
@@ -1791,7 +1817,13 @@ Los costos de la intervención administrativa o con carácter de gerencia estar�
 
 #### Artículo 99.
 
-El incumplimiento o la contravención a las normas previstas en la presente ley, en las leyes del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, así como en los reglamentos y disposiciones que de ellas emanen, en lo relacionado con los sistemas de ahorro para el retiro, por parte de las instituciones de crédito, las administradoras, las sociedades de inversión, las empresas operadoras, las empresas que presten servicios complementarios o auxiliares directamente relacionados con los sistemas de ahorro para el retiro y las entidades receptoras, serán sancionados con multa que impondrá administrativamente la Comisión, tomando como base el salario mínimo general diario vigente en el Distrito Federal al momento de cometerse la infracción, a excepción de que en la propia ley se disponga otra forma de sanción.
+El incumplimiento o la contravención a las normas previstas en la presente ley, en las leyes del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, así como en los reglamentos y disposiciones que de ellas emanen, en lo relacionado con los sistemas de ahorro para el retiro, por parte de los Participantes en los Sistemas de Ahorro para el Retiro, contralores normativos, consejeros independientes, consejeros, directores, administradores, funcionarios, apoderados, agentes, empleados y demás personas, serán sancionados con multa que impondrá administrativamente la Comisión, tomando como base el salario mínimo general diario vigente en el Distrito Federal al momento de cometerse la infracción, a excepción de que en la propia ley se disponga otra forma de sanción.
+
+*Párrafo reformado DOF 10-01-2014*
+
+Si después de haber sido sancionada una conducta hubiera reincidencia o el mismo incumplimiento en forma reiterada, ésta se sancionará con multa cuyo importe será equivalente de hasta el doble de la sanción impuesta originalmente. Igualmente, cuando la Comisión además de imponer la sanción que corresponda otorgue al infractor un plazo para que cumpla con la obligación omitida o para que normalice la operación irregular motivo de la sanción o realice el resarcimiento de daños a los Trabajadores y el infractor no dé cumplimiento a ello, este nuevo incumplimiento será sancionado como reincidencia.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 Para imponer la multa que corresponda, la Comisión deberá oír previamente al interesado. Para tal efecto, la Comisión deberá otorgar un plazo de diez días hábiles, que podrá prorrogar por una sola vez, para que el interesado manifieste lo que a su derecho convenga ofreciendo o acompañando, en su caso, las pruebas que considere convenientes. Agotado el plazo o la prórroga señalados anteriormente, si el interesado no ejerció su derecho de audiencia se tendrá por precluido el derecho y con los elementos existentes en el expediente administrativo correspondiente, se procederá a emitir la resolución que corresponda, ajustándose a lo dispuesto en el presente artículo.
 
@@ -1803,7 +1835,9 @@ b) Tomar en cuenta la gravedad del acto u omisión que dio origen a la imposici�
 
 Cuando la multa a imponer sea superior al mínimo establecido, en la resolución que al efecto se dicte, se deberán razonar las circunstancias y motivos por las que se considere aplicable al caso concreto un monto superior al mínimo previsto por la ley.
 
-Las multas que se impongan en términos de la presente ley no excederán en ningún caso del cinco por ciento del capital pagado y reservas de capital de la institución de crédito, administradora, sociedad de inversión o empresa operadora de que se trate, las cuales serán notificadas al representante legal de la institución de crédito, administradora, sociedad o empresa operadora que haya cometido la infracción. La imposición de sanciones no relevará al infractor de cumplir con las obligaciones o regularizar las situaciones que motivaron la determinación de las multas.
+Las multas que se impongan en términos de la presente ley no excederán en ningún caso del cinco por ciento del capital contable del Participante de que se trate, las cuales serán notificadas al representante legal del Participante en los Sistemas de Ahorro para el Retiro que haya cometido la infracción. La imposición de sanciones no relevará al infractor de cumplir con las obligaciones o regularizar las situaciones que motivaron la determinación de las multas.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Lo dispuesto en el presente artículo no excluye la imposición de las sanciones que conforme a ésta u otras leyes fueren aplicables por la comisión de otras infracciones o delitos, ni la revocación de las autorizaciones o concesiones otorgadas a los participantes en los sistemas de ahorro para el retiro a que alude la presente ley.
 
@@ -1811,21 +1845,25 @@ Lo dispuesto en el presente artículo no excluye la imposición de las sanciones
 
 #### Artículo 100.
 
-Las infracciones a que se refiere este artículo se sancionarán como sigue:
+Las infracciones a que se refiere este artículo cometidas por los Participantes en los Sistemas de Ahorro para el Retiro, contralores normativos, consejeros independientes, consejeros, directores, administradores, funcionarios, apoderados, agentes, empleados y demás personas, se sancionarán como sigue:
 
-I. Multa de doscientos a quinientos días de salario a la institución de crédito o administradora que no utilice para la apertura de cuentas individuales, la documentación que al efecto determinen las disposiciones aplicables, o en su caso, no se ajuste al procedimiento y a las características que regulan el procedimiento de registro de trabajadores previsto en esta ley y en las disposiciones que de ella emanen;
+*Párrafo reformado DOF 10-01-2014*
 
-I bis. Multa de cien a mil días de salario por cada cuenta individual a la administradora que registre a un trabajador o solicite el traspaso de la cuenta individual de un trabajador, sin su consentimiento, o cuando se haya obtenido el consentimiento del trabajador mediante dolo, mala fe o cualquier otra conducta similar, así como cuando el registro o traspaso se lleve a cabo mediante la utilización de documentos falsos o alterados o mediante la falsificación de documentos o firmas, o mediante la entrega de alguna contraprestación o beneficio;
+I. Multa de un mil a cinco mil días de salario a la Administradora que no utilice para la apertura de cuentas individuales, la documentación que al efecto determinen las disposiciones aplicables, o en su caso, no se ajuste al procedimiento y a las características que regulan el procedimiento de registro de Trabajadores previsto en esta ley y en las disposiciones que de ella emanen;
 
-*Fracción adicionada DOF 11-01-2005*
+*Fracción reformada DOF 10-01-2014*
+
+I bis. Multa de cien a mil días de salario por cada Cuenta Individual al Participante en los Sistemas de Ahorro para el Retiro que registre a un Trabajador o solicite el traspaso de la Cuenta Individual de un Trabajador, sin que conste de manera expresa, a través de los mecanismos autorizados por la Comisión, el consentimiento por parte del Trabajador para la realización del trámite de registro o traspaso correspondiente, o cuando se haya obtenido el consentimiento del Trabajador mediante dolo, mala fe o cualquier otra conducta similar, así como cuando el registro o traspaso se lleve a cabo mediante la utilización de documentos falsos o alterados o mediante la falsificación de documentos o firmas, o mediante la entrega de alguna contraprestación o beneficio;
+
+*Fracción adicionada DOF 11-01-2005. Reformada DOF 10-01-2014*
 
 I ter. Por cada acto que celebren las administradoras con empresas con las que tengan nexo patrimonial, en el cual el precio o monto de la contraprestación pactada a cargo de la administradora sea superior a la que hubieren acordado partes independientes según lo señala el artículo 64 bis de esta Ley, se aplicará una multa del 80% al 90% de la diferencia pagada por la administradora, respecto al precio promedio acordado por partes independientes que conste en el estudio realizado por un tercero independiente;
 
 *Fracción adicionada DOF 11-01-2005*
 
-II. Multa de cien a mil días de salario por cada cuenta individual, a la institución de crédito o administradora que no proporcione información a los trabajadores sobre el estado que guardan sus cuentas individuales, en los términos, periodicidad y forma que al efecto establezcan las disposiciones aplicables, así como cuando la institución de crédito o la administradora no atienda los trámites relacionados con las cuentas individuales;
+II. Multa de cien a mil días de salario al Participante en los Sistemas de Ahorro para el Retiro, por cada estado de cuenta que no entregue a los Trabajadores en los términos, periodicidad y forma que al efecto establezcan las disposiciones aplicables, así como cuando el Participante en los Sistemas de Ahorro para el Retiro no atienda los trámites relacionados con las cuentas individuales;
 
-*Fracción reformada DOF 11-01-2005*
+*Fracción reformada DOF 11-01-2005, 10-01-2014*
 
 III. Multa de cien a quinientos días de salario a la institución de crédito o administradora que al recibir recursos, y que disponiendo de la información y documentación necesaria para ello, no realicen la individualización de dichos recursos en el plazo establecido al efecto o ésta se efectúe en forma errónea. Para tal efecto se entenderá como individualización el proceso mediante el cual el participante en los sistemas de ahorro para el retiro que corresponda, con base en las aportaciones de recursos que efectúen los patrones, el Estado y los trabajadores en su caso, así como en los rendimientos financieros que se generen, determina el monto de recursos que corresponde a cada trabajador, para su abono en las subcuentas que correspondan y que integran las cuentas individuales propiedad de los trabajadores;
 
@@ -1841,7 +1879,9 @@ VII. Multa de dos mil a diez mil días de salario a la institución de crédito 
 
 VIII. Multa de doscientos a quince mil días de salario a la institución de crédito o administradora que omita traspasar parte o la totalidad de los recursos que integren las cuentas individuales de los trabajadores a otra institución de crédito o administradora, en la forma y términos establecidos por las disposiciones que regulan los sistemas de ahorro para el retiro;
 
-IX. Multa de un mil a cinco mil días de salario a la administradora que no entregue los recursos para la contratación del seguro de sobrevivencia a la institución de seguros elegida por el trabajador, en los términos, porcentajes y condiciones que determinen las disposiciones aplicables;
+IX. Multa de un mil a diez mil días de salario a la Administradora que no entregue los recursos para la contratación del seguro de sobrevivencia, retiro programado o renta vitalicia, a la institución de seguros o Administradora elegida por el Trabajador, en el plazo, términos, porcentajes y condiciones que determinen las disposiciones aplicables;
+
+*Fracción reformada DOF 10-01-2014*
 
 X. Multa de dos mil a quince mil días de salario a la institución de crédito o a la administradora que no entregue los recursos acumulados en la cuenta individual de los sistemas de ahorro para el retiro a los trabajadores o a sus beneficiarios, cuando tengan derecho a ello, en la forma y términos establecidos o para la adquisición de una pensión, de conformidad con lo previsto en esta ley y en las leyes de seguridad social o bien, cuando se les entreguen cantidades distintas a las que les correspondan;
 
@@ -1853,23 +1893,29 @@ XII. Multa de cinco mil a veinte mil días de salario a los participantes en los
 
 XIII. Multa de dos mil quinientos a cinco mil días de salario a las administradoras que operen a las sociedades de inversión, que den preferencia a sus intereses o a los de sus empresas frente a los de los trabajadores, que realicen operaciones que impliquen conflicto de interés, o intervengan en aquellas que no se ajusten a los usos y sanas prácticas del mercado de valores;
 
-XIV. Multa de dos mil quinientos a cinco mil días de salario a la sociedad de inversión que incumpla con el régimen de inversión señalado en los prospectos de información que dé a conocer al público inversionista previamente autorizados por esta Comisión, o que establezca un régimen de inversión que no se sujete a lo previsto por esta ley.
+XIV. Multa de cinco mil a veinte mil días de salario a la Sociedad de Inversión que incumpla con el régimen de inversión señalado en los prospectos de información que dé a conocer al público inversionista previamente autorizados por la Comisión, o que establezca un régimen de inversión que no se sujete a lo previsto por esta ley.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Igual sanción se impondrá si invierte los recursos de las cuentas individuales relativas a las cuentas de ahorro para el retiro o a los fondos de previsión social, en contravención a lo dispuesto por esta ley y las reglas de carácter general que le sean aplicables;
 
 XV. Multa de dos mil quinientos a cinco mil días de salario a la institución de crédito, administradora, sociedad de inversión o empresa operadora, que falseen, oculten, o disimulen sus registros contables y estados financieros, independientemente de las responsabilidades civiles o penales que resulten aplicables;
 
-XVI. Multa de un mil a seis mil días de salario a la administradora, sociedad de inversión o empresa operadora que omitan o no lleven su contabilidad de conformidad a lo previsto en la presente ley y en las disposiciones de carácter general que para tal efecto expida la Comisión o bien, que lleven su contabilidad conforme a la normatividad aplicable, pero que registren cantidades distintas a las que correspondan;
+XVI. Multa de un mil a diez mil días de salario a los Participantes en los Sistemas de Ahorro para el Retiro que omitan o no lleven su contabilidad de conformidad a lo previsto en la presente ley y en las disposiciones de carácter general que para tal efecto expida la Comisión o bien, que lleven su contabilidad conforme a la normatividad aplicable, pero que registren cantidades distintas a las que correspondan;
 
-XVII. Multa de un mil a veinte mil días de salario a la institución de crédito, administradora o empresa operadora, que cobre comisiones por los servicios que preste en materia de los sistemas de ahorro para el retiro por importes superiores a los ofrecidos conforme a las disposiciones aplicables.
+*Fracción reformada DOF 10-01-2014*
 
-*Párrafo reformado DOF 11-01-2005*
+XVII. Multa de un mil a veinte mil días de salario por cobrar comisiones por los servicios que preste en materia de los Sistemas de Ahorro para el Retiro por importes superiores a los autorizados conforme a las disposiciones aplicables.
+
+*Párrafo reformado DOF 11-01-2005, 10-01-2014*
 
 Igual sanción se impondrá a la administradora que calcule erróneamente las comisiones por cobrar;
 
 XVIII. Multa de dos mil a diez mil días de salario a los funcionarios de las instituciones de crédito, administradoras, sociedades de inversión y empresas operadoras que no observen el principio de confidencialidad y de reserva de información previsto por esta ley;
 
-XIX. Multa de dos mil quinientos a cinco mil días de salario a las instituciones de crédito, administradoras y sociedades de inversión que no ajusten la información, la publicidad y demás documentación de divulgación dirigida a los trabajadores y al público en general a las características y términos previstos por esta ley y disposiciones que emanen de ella, así como por no suspenderla, modificarla o rectificarla, según lo haya ordenado la Comisión;
+XIX. Multa de dos mil quinientos a diez mil días de salario a las Administradoras y sociedades de inversión que no ajusten la información, la publicidad y demás documentación de divulgación dirigida a los Trabajadores y al público en general a las características y términos previstos por esta ley y disposiciones que emanen de ella, así como por no suspenderla, modificarla o rectificarla, según lo haya ordenado la Comisión;
+
+*Fracción reformada DOF 10-01-2014*
 
 XX. Pérdida de la participación de capital en beneficio de la Nación, y en perjuicio de las administradoras, sociedades de inversión o empresas operadoras cuando participen en su capital social personas distintas a las autorizadas en los términos de esta ley;
 
@@ -1881,19 +1927,25 @@ XXIII. Multa de doscientos a un mil días de salario al contralor normativo de u
 
 Igual sanción se impondrá a la administradora que por cualquier medio impida que el contralor normativo realice sus funciones de conformidad a lo previsto en esta ley;
 
-XXIV. Multa de cien a un mil días de salario a la administradora que incurra en error en la valuación del precio de las acciones de cualquiera de las sociedades de inversión que administre o en el cálculo de intereses de los valores, títulos y documentos que integren la cartera de dichas sociedades de inversión;
+XXIV. Multa de un mil a diez mil días de salario a la Administradora que incurra en error en la valuación del precio de las acciones de cualquiera de las sociedades de inversión que administre o en el cálculo de intereses de los valores, títulos y documentos que integren la cartera de dichas sociedades de inversión;
 
-XXV. Multa de cien a dos mil días de salario a la administradora que no verifique el correcto depósito de los valores de cada una de las sociedades de inversión que administre;
+*Fracción reformada DOF 10-01-2014*
 
-XXVI. Multa de cien a cinco mil días de salario a la sociedad de inversión que no registre sus operaciones en la Bolsa Mexicana de Valores, en la forma y plazos establecidos al efecto en la legislación aplicable;
+XXV. Multa de un mil a diez mil días de salario a la Administradora que no verifique y compruebe el depósito de los valores, títulos y acciones de cada una de las Sociedades de inversión que administre, de conformidad con las disposiciones de carácter general emitidas por la Comisión;
+
+*Fracción reformada DOF 10-01-2014*
+
+XXVI. Multa de un mil a diez mil días de salario al Participante en los Sistemas de Ahorro para el Retiro que no registre sus operaciones en la Bolsa Mexicana de Valores, en la forma y plazos establecidos al efecto en la legislación aplicable;
+
+*Fracción reformada DOF 10-01-2014*
 
 XXVII. Multa de dos mil a veinte mil días de salario a la administradora que incumpla con las disposiciones de carácter general a que se refiere el artículo 108 Bis de esta Ley;
 
 *Fracción adicionada DOF 28-01-2004*
 
-XXVIII. Las infracciones a cualesquiera de las normas de esta Ley, de las leyes de seguridad social, así como las disposiciones que de ellas emanen en relación con los sistemas de ahorro para el retiro y que no tengan sanción especialmente señalada en este artículo serán sancionadas con multa de un mil a veinte mil días de salario.
+XXVIII. Las infracciones a cualesquiera de las normas de esta ley, de las leyes de seguridad social, así como las disposiciones que de ellas emanen en relación con los sistemas de ahorro para el retiro y que no tengan sanción especialmente señalada en este artículo serán sancionadas con multa de un mil a cincuenta mil días de salario.
 
-*Fracción reformada DOF 28-01-2004 (se recorre)*
+*Fracción reformada DOF 28-01-2004 (se recorre). Reformada DOF 10-01-2014*
 
 Si las multas a que se refiere esta ley son impuestas a alguno de los participantes en los sistemas de ahorro para el retiro, la Comisión también podrá imponer una multa de cien a cinco mil días de salario a cada uno de los consejeros, directores, administradores, funcionarios, apoderados, agentes, empleados y demás personas que en razón de sus actos hayan ocasionado o intervenido para que la sociedad incurriera en la irregularidad motivo de la sanción impuesta.
 
@@ -1933,9 +1985,17 @@ El programa de corrección previsto en el presente artículo, no procederá en l
 
 a) Incumplimiento al régimen de inversión de las sociedades de inversión;
 
-b) Cobro de comisiones que excedan el monto autorizado por la Comisión, y
+b) Cobro de comisiones que excedan el monto autorizado por la Comisión;
 
-c) Cuando las administradoras no proporcionen la información a que estén obligadas o no atiendan los trámites solicitados directamente por los trabajadores respecto de las cuentas individuales, conforme a lo previsto en esta Ley y demás disposiciones aplicables.
+*Inciso reformado DOF 10-01-2014*
+
+c) Cuando las administradoras no proporcionen la información a que estén obligadas o no atiendan los trámites solicitados directamente por los trabajadores respecto de las cuentas individuales, conforme a lo previsto en esta ley y demás disposiciones aplicables, y
+
+*Inciso reformado DOF 10-01-2014*
+
+d) Cuando se trate de omisiones o contravenciones a la normatividad que se identifiquen en un mismo proceso en forma reiterada.
+
+*Inciso adicionado DOF 10-01-2014*
 
 *Artículo adicionado DOF 10-12-2002. Reformado DOF 11-01-2005*
 
@@ -2672,3 +2732,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO CUADRAGÉSIMO CUARTO.-** Se REFORMAN los artículos 12, fracción X; 21; 23, primer párrafo; 99, primer y anterior quinto párrafos; 100, primer párrafo y fracciones I, I bis, II, IX, XIV primer párrafo, XVI, XVII primer párrafo, XIX, XXIV, XXV, XXVI y XXVIII, y 100 bis, incisos b) y c) y, se ADICIONAN los artículos 8o. con una fracción IX Bis; 21 Bis; 99 con un segundo párrafo, recorriéndose los demás en su orden, y 100 bis con un inciso d), de la Ley de los Sistemas de Ahorro para el Retiro, para quedar como sigue:
+
+………
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO QUINCUAGÉSIMO.-** En relación con las modificaciones a que se refieren los Artículos Cuadragésimo Primero a Cuadragésimo Noveno de este Decreto, se estará a lo siguiente:
+
+I. Artículo Cuadragésimo Tercero, el cual entrará en vigor a los treinta días naturales siguientes a la publicación del presente Decreto, y
+
+II. Artículo Cuadragésimo Séptimo, el cual entrará en vigor a los setecientos treinta días naturales siguientes a la publicación del Decreto por el que se expide la Ley de Instituciones de Seguros y de Fianzas y se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro, publicado el 4 de abril de 2013 en el citado Diario Oficial.
+
+III. Las infracciones y delitos cometidos con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+IV. La obligación de contar con la certificación a que se refiere el artículo 4, fracción X, de la Ley de la Comisión Nacional Bancaria y de Valores, entrará en vigor a partir del 1 de enero del 2015. Las disposiciones de carácter general a que se refiere dicho precepto, se emitirán por la Comisión a más tardar en el mes de septiembre de 2014.
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
