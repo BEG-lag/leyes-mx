@@ -3,12 +3,12 @@ title: Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 
 abbreviation: LRFXIIIB ART123
 slug: lrfxiiib_art123
 published_dof: 1983-12-30
-last_reform_dof: 2012-04-09
+last_reform_dof: 2014-01-10
 articles: 24
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/203.doc
-archived: https://web.archive.org/web/20130626020357/http://www.diputados.gob.mx/LeyesBiblio/doc/203.doc
-source_sha256: 7f6bbed22eb7614495e3bbf73e578e009b20ea1604a2e85f9099682ad22fa9d9
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20181105064041/http://www.diputados.gob.mx:80/LeyesBiblio/doc/203.doc
+source_sha256: 3b59c24761f19e810073fa16052862825ebee6e7b524f0151b32d9eaf0b935da
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfxiiib_art123.htm
 history_since: 1984-05-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -52,6 +52,10 @@ Los trabajadores serán de confianza o de base.
 Son trabajadores de confianza los Directores Generales y los Subdirectores Generales; los Directores y Subdirectores adjuntos; los Directores y Subdirectores de División o de Area; los Gerentes, Subgerentes y Jefes de División o de Area; los Subgerentes Generales; los Gerentes; las Secretarias de los Gerentes y de sus superiores; los Contadores Generales; los Contralores Generales; los Cajeros y Subcajeros Generales; los Representantes Legales y Apoderados Generales; así como aquellos que conforme al catálogo general de puestos de las instituciones administren, controlen, registren o custodien información confidencial básica de carácter general de las operaciones, o bien desempeñen funciones de dirección, inspección, vigilancia, fiscalización, investigación científica, asesoría o consultoría, cuando éstas tengan carácter general. En el Banco de México, además de los anteriores, son trabajadores de confianza los que señale su Ley Orgánica.
 
 En la formulación, aplicación y actualización del catálogo general de puestos de la institución, participarán conjuntamente ésta y el Sindicato. En los puestos de confianza, el sindicato participará para los efectos previstos en el párrafo anterior.
+
+Las remuneraciones, jubilaciones, pensiones, derechos, obligaciones y cualquier prestación aplicable al personal de confianza de las instituciones de banca de desarrollo, serán establecidas en los tabuladores y manuales de remuneraciones, jubilaciones, derechos y obligaciones que se establezcan en los términos del artículo 43 Bis de la Ley de Instituciones de Crédito, por lo que a dichos trabajadores no les resultarán aplicables las condiciones generales de trabajo de la respectiva institución.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 ### ARTICULO 4o.
 
@@ -350,3 +354,37 @@ VI.- Pago de las cuotas sindicales previstas en
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO DÉCIMO SEGUNDO.-** Se ADICIONA un cuarto párrafo al artículo 3º de la Ley Reglamentaria de la Fracción XIII Bis del Apartado B, del Artículo 123 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……….
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO VIGÉSIMO PRIMERO.-** En relación con las modificaciones a que se refieren los Artículos Undécimo, Duodécimo, Décimo Tercero, Décimo Cuarto, Décimo Quinto, Décimo Sexto, Décimo Séptimo, Décimo Octavo, Décimo Noveno y Vigésimo de este Decreto, se estará a lo siguiente:
+
+I. El Congreso de la Unión, al emitir las leyes reglamentarias a que se refiere el párrafo segundo del artículo segundo transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 2 de enero de 2013, preverá un sistema de control y evaluación especial para las instituciones de banca de desarrollo que sea acorde a su naturaleza y funciones, evite la duplicidad de mecanismos de supervisión vigilancia y contribuya a la eficiencia de dichas instituciones.
+
+II. A partir de la entrada en vigor de este Decreto, los trabajadores de confianza de las instituciones de banca de desarrollo quedarán excluidos de la aplicación de las condiciones generales de trabajo de la respectiva institución. Sin perjuicio de lo anterior, los derechos adquiridos de los trabajadores de confianza que se encuentren laborando en una institución de banca de desarrollo a la fecha de entrada en vigor de este Decreto, deberán ser respetados, previéndose lo conducente en los manuales de remuneraciones y jubilaciones a que se refiere el artículo 43 Bis de la Ley de Instituciones de Crédito, reformado en los términos del presente Decreto.
+
+III. En un plazo de sesenta días naturales siguientes a la entrada en vigor de este Decreto, las sociedades nacionales de crédito deberán extinguir el fideicomiso constituido en términos del artículo 55 Bis de la Ley de Instituciones de Crédito.
+
+IV. Las funciones de banca social previstas en la reforma al artículo 3 de la Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros, se deberán implementar por la institución a partir del 1o de enero de 2014, por lo que en el PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL 2014 deberá preverse la asignación de recursos para fortalecer el patrimonio del Banco del Ahorro Nacional y Servicios Financieros a fin de que pueda cumplir su objeto como Banca Social.
+
+V. En un plazo de noventa días naturales, la Secretaría de Hacienda y Crédito Público realizará una evaluación de los subsidios, apoyos, programas, fondos, fideicomisos otorgados y administrados por las entidades de la Administración Pública Federal, con la finalidad diagnosticar la factibilidad de que sean canalizados a través de un nuevo sistema único de financiamiento y fomento agropecuario y rural.
+
+VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones jurídicas emitidas con anterioridad al presente Decreto, así como todos los contratos, convenios y demás actos jurídicos celebrados por la institución, hagan referencia a la Financiera Rural, se entenderá que hacen referencia a la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero.
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
