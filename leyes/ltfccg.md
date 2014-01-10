@@ -3,12 +3,11 @@ title: Ley de Transparencia y de Fomento a la Competencia en el Crédito Garanti
 abbreviation: LTFCCG
 slug: ltfccg
 published_dof: 2002-12-30
-last_reform_dof: 2010-05-25
-articles: 22
+last_reform_dof: 2014-01-10
+articles: 23
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-archived: https://web.archive.org/web/20130515133714/http://www.diputados.gob.mx/LeyesBiblio/doc/256.doc
-source_sha256: ba9d2ecf73cb14ea3dcc5d10df293a64e7f7cb858c54404c22e02ee24803b416
-retrieved: 2013-05-15
+source_sha256: 4f3c0d317979d8940a8f99f893a5c24a46ecca282173bedeab383bb835120487
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ltfccg.htm
 history_since: 2005-02-07
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-05-2010
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -301,7 +300,27 @@ Cuando exista un Crédito Garantizado a un Desarrollador Inmobiliario con el fin
 
 #### Artículo 15.
 
-En caso de que un Crédito Garantizado se pague anticipadamente mediante la contratación de uno nuevo con otra Entidad o con dinero que un tercero le prestare con ese objeto, la Entidad o el tercero quedarán subrogados por ministerio de ley en los derechos del acreedor, y se mantendrá inalterada la garantía original y su prelación, a efecto de evitar la constitución de una nueva garantía y los gastos inherentes de la misma.
+En caso de que un Crédito Garantizado se pague anticipadamente mediante la contratación de uno nuevo con otra Entidad, dicha Entidad quedará subrogada por ministerio de ley en los derechos del acreedor subrogante y se mantendrá inalterada la garantía original y su prelación, a efecto de evitar la constitución de una nueva garantía y los gastos inherentes de la misma.
+
+En la Subrogación de Acreedor, cuando el acreedor subrogado sea una institución de crédito, una sociedad financiera de objeto múltiple de las reguladas por tener vínculos con una institución de banca múltiple, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado o el Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas; no será necesario formalizar dicha subrogación en escritura pública, siendo suficiente que se cumpla con el siguiente procedimiento:
+
+I. Que el acreedor subrogante, dentro de un plazo de quince días naturales contado a partir del requerimiento que le formule el deudor, emita un documento en el que conste el importe del total del adeudo del Crédito Garantizado, calculado a la fecha en que se pretenda liquidar dicho adeudo. El documento citado deberá incluir una descripción pormenorizada de los conceptos que integran el importe total.
+
+Cuando el deudor no esté de acuerdo con el importe contenido en el documento a que se refiere el párrafo anterior, podrá presentar una solicitud de aclaración al acreedor subrogante y éste deberá confirmar el importe o, en su caso, emitir un nuevo documento con el importe correcto en un plazo no mayor a diez días naturales contado a partir de la presentación de la solicitud mencionada.
+
+La solicitud respectiva podrá presentarse mediante escrito ante la sucursal en la que radica el crédito garantizado, o bien, en la unidad especializada de la institución de que se trate. En todos los casos, la institución estará obligada a acusar recibo de dicha solicitud.
+
+El incumplimiento a lo dispuesto en esta fracción por parte del acreedor subrogante, independientemente del pago de los daños y perjuicios a que haya lugar, será sancionado con multa administrativa por un importe de diez mil a quince mil días de salario mínimo general vigente en el Distrito Federal calculado en la fecha de la infracción, que será impuesta por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, conforme a los procedimientos establecidos en las leyes que le resulten aplicables;
+
+II. En el momento que se realice el pago al acreedor subrogante por el importe del documento a que se refiere la fracción I, se deberá hacer de su conocimiento que el mismo se efectúa para efectos de lo dispuesto en el primer párrafo de este artículo, a fin de que la garantía se mantenga inalterada. Una vez realizado dicho pago, el acreedor subrogante carecerá de derecho alguno para reclamar cualquier otro pago respecto del Crédito Garantizado de que se trate;
+
+III. Que para que surta efectos frente a tercero, el documento a que se refiere la fracción I de este artículo, el documento que acredite el pago total del adeudo del Crédito Garantizado y el documento público o privado ratificado ante fedatario público en el que conste la Subrogación de Acreedor, se inscriban en el folio electrónico a que hace referencia el artículo 21 del Código de Comercio, tanto del acreedor subrogante como del subrogado, de manera directa, inmediata, automatizada y sin costo alguno, y
+
+IV. Que el acreedor subrogado solicite la toma de razón del asiento registral efectuado en el Registro Público de Comercio, relativo a la subrogación referida en la fracción anterior, en el folio real del inmueble que corresponda en el Registro Público de la Propiedad o registros especiales. Lo anterior, a fin de que en dicho folio se mantenga la anotación relativa al acto de subrogación hasta en tanto subsista el gravamen correspondiente.
+
+De conformidad con lo establecido en el artículo 17 de la presente Ley, el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, el Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y el Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, no podrán ser acreedores subrogantes pero sí acreedores subrogados en los términos del párrafo segundo del presente artículo.
+
+*Artículo reformado DOF 10-01-2014*
 
 ## Título IV · Disposiciones Comunes
 
@@ -325,7 +344,9 @@ La Comisión Nacional Bancaria y de Valores respecto de las entidades financiera
 
 #### Artículo 19.
 
-A efecto de lograr plenamente el objetivo de disminuir los costos de transacción para la Subrogación de Deudor y la Subrogación de Acreedor conforme a los artículos 13, 14 y 15 de la presente Ley, la Secretaría de Economía podrá celebrar convenios de coordinación con los Estados y Municipios para eliminar los costos registrales y los aranceles notariales, procurando que en los casos de subrogación no se carguen los mismos costos de una nueva transacción, y si es posible, eliminarlos. Lo anterior, con el objeto de beneficiar a los acreditados incentivar la reactivación del crédito.
+Sin perjuicio de lo dispuesto en los artículos 13, 14 y 15 de la presente Ley y con el objetivo de lograr una mayor disminución de los costos de transacción para la Subrogación de Deudor y la Subrogación de Acreedor, la Secretaría de Economía podrá celebrar convenios de coordinación con los Estados y Municipios para eliminar los costos registrales y los aranceles notariales, procurando que en los casos de subrogación no se carguen los mismos costos de una nueva transacción, y si es posible, eliminarlos. Lo anterior, con el objeto de beneficiar a los acreditados a incentivar la reactivación del crédito.
+
+*Artículo reformado DOF 10-01-2014*
 
 #### Artículo 19-Bis.
 
@@ -335,7 +356,21 @@ La Entidad deberá poner a disposición del acreditado el primer testimonio del 
 
 En el caso de que la ley de la materia no exija instrumento público para la liberación del gravamen, la Entidad en un lapso no mayor a veinte días deberá de hacer entrega al acreditado de la constancia de liberación de la obligación a su cargo, por cumplimiento para su inscripción en el Registro Público de la Propiedad y del Comercio, corriendo a cargo de la Entidad las certificaciones o ratificaciones de firma ante notario para la cancelación.
 
+En caso de Subrogación de Acreedor, el acreedor subrogado deberá observar lo previsto en los tres párrafos anteriores, según corresponda.
+
+*Párrafo adicionado DOF 10-01-2014*
+
+El incumplimiento a lo dispuesto en este artículo será sancionado con multa administrativa por un importe de quince mil a veinte mil días de salario mínimo general vigente en el Distrito Federal calculado en la fecha de la infracción, que será impuesta por la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros respecto de las entidades financieras, y por la Procuraduría Federal del Consumidor respecto de las demás Entidades, en el ámbito de sus respectivas competencias, conforme a los procedimientos establecidos en las leyes que les resulten aplicables.
+
+*Párrafo adicionado DOF 10-01-2014*
+
 *Artículo adicionado DOF 25-05-2010*
+
+#### Artículo 20.
+
+Si en la contratación del Crédito Garantizado se ofrece al deudor un seguro con cargo a éste, el costo y consentimiento para contratar dicho seguro deberá constar expresamente en la misma sección en la que habrá de recabarse su consentimiento. Asimismo, si tal seguro se establece por la Entidad como requisito de contratación del crédito, deberá informarse al deudor que su contratación con la propia Entidad es opcional.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ## TRANSITORIOS
 
@@ -452,3 +487,29 @@ Las sociedades de información crediticia deberán obtener la autorización de l
 México, D.F., a 11 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Carlos Samuel Moreno Teran, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a catorce de mayo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+CRÉDITO GARANTIZADO
+
+**ARTÍCULO QUINCUAGÉSIMO TERCERO.** Se REFORMAN los artículos 15 y 19 y se ADICIONAN el artículo 19-Bis, con un cuarto y un quinto párrafos, y el artículo 20, todos de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado, para quedar como sigue:
+
+………
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO QUINCUAGÉSIMO CUARTO.-** En relación con las modificaciones a que se refiere el Artículo Quincuagésimo Tercero de este Decreto, se estará a lo siguiente:
+
+I. Las disposiciones generales que detallen los procedimientos registrales previstos en el artículo 15 de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado deberán ser emitidas por la Secretaría de Economía dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+Asimismo, la Secretaría de Economía deberá implementar un formato conforme al artículo 20 del Código de Comercio para la inscripción de la subrogación referida en el artículo 15 de la Ley de Transparencia y de Fomento a la Competencia en el Crédito Garantizado dentro de un plazo no mayor a 6 meses siguientes a la entrada en vigor del presente Decreto.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
