@@ -3,21 +3,23 @@ title: Ley de Instituciones de Seguros y de Fianzas
 abbreviation: LISF
 slug: lisf
 published_dof: 2013-04-04
-last_reform_dof: null
+last_reform_dof: 2014-01-10
 articles: 510
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
-archived: https://web.archive.org/web/20130626014423/http://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
-source_sha256: 26e6bf335c04663ec9acd99af4a4dca34eb7d852e951f831a83de51588c7cb3f
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20160221054441/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF.doc
+source_sha256: 01a62aa93067caefc023e48841d0886960d44cba4ec15d42528f03861c50b340
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm
 history_since: 2013-04-04
 ---
 
 # LEY DE INSTITUCIONES DE SEGUROS Y DE FIANZAS
 
-TEXTO VIGENTE a partir del 4 de abril de 2015
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 4 de abril de 2013
+
+TEXTO VIGENTE
+
+Ultima reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -699,7 +701,9 @@ Las acciones deberán pagarse íntegramente en el acto de ser suscritas. En caso
 
 El capital social de las Instituciones podrá integrarse con una parte representada por acciones de voto limitado hasta por un monto equivalente al 30% del capital pagado, previa autorización de la Comisión.
 
-La adquisición de acciones de voto limitado no estará sujeta a lo establecido en la fracción II del artículo 50 de esta Ley. Estas acciones no computarán para efecto del límite establecido en el penúltimo párrafo de la fracción I del artículo 50 de este ordenamiento.
+La adquisición de acciones de voto limitado no estará sujeta a lo establecido en la fracción II del artículo 50 de esta Ley.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Las acciones de voto limitado otorgarán derecho de voto únicamente en los asuntos relativos a cambio de objeto, fusión, escisión, transformación, disolución y liquidación, así como cancelación de su inscripción en cualquier bolsa de valores.
 
@@ -721,11 +725,29 @@ Lo dispuesto en el párrafo anterior no será aplicable cuando la participación
 
 La Comisión podrá autorizar a las instituciones de crédito para que adquieran acciones de Instituciones y de las sociedades a que se refiere el artículo 52 de este ordenamiento, actuando como fiduciarias en fideicomisos que no se utilicen como medio para contravenir lo dispuesto en esta Ley.
 
-Las entidades aseguradoras, afianzadoras, reaseguradoras o reafianzadoras del exterior, así como las personas físicas o morales extranjeras distintas de las excluidas en el primer párrafo de esta fracción, podrán adquirir acciones representativas del capital de estas Instituciones. La inversión mexicana siempre deberá mantener la facultad de determinar el manejo de las Instituciones y su Control.
+Las entidades aseguradoras, afianzadoras, reaseguradoras o reafianzadoras del exterior, así como las personas físicas o morales extranjeras distintas de las excluidas en el primer párrafo de esta fracción, podrán adquirir acciones representativas del capital de estas Instituciones.
 
-A tal efecto, la inversión extranjera deberá hacerse constar en una serie especial de acciones representativas del capital de la sociedad correspondiente, misma que en ningún caso podrá rebasar el 49% del capital pagado de la sociedad.
+*Párrafo reformado DOF 10-01-2014*
 
-No podrán participar en forma alguna en el capital de las Instituciones, personas morales extranjeras que ejerzan funciones de autoridad;
+Párrafo Quinto.- Se deroga
+
+*Párrafo derogado DOF 10-01-2014*
+
+Los gobiernos extranjeros no podrán participar, directa o indirectamente, en el capital de las Instituciones, con excepción de los casos siguientes:
+
+a) Cuando lo hagan, con motivo de medidas prudenciales de carácter temporal tales como apoyos o rescates financieros.
+
+Las Instituciones que se ubiquen en lo dispuesto en este inciso, deberán entregar a la Comisión, la información y documentación que acredite satisfacer lo antes señalado, dentro de los quince días hábiles siguientes a que se encuentren en dicho supuesto. La Comisión tendrá un plazo de noventa días hábiles, contado a partir de que reciba la información y documentación correspondiente, para resolver, previo acuerdo de su Junta de Gobierno, si la participación de que se trata, se ubica en el supuesto de excepción previsto en este inciso.
+
+b) Cuando la participación correspondiente implique que se tenga el Control de la Institución, en términos del artículo 2 de esta Ley, y se realice por conducto de personas morales oficiales, tales como fondos, entidades gubernamentales de fomento, entre otros, previa autorización discrecional de la Comisión, con acuerdo de su Junta de Gobierno, siempre que a su juicio dichas personas acrediten que:
+
+1\. No ejercen funciones de autoridad, y
+
+2\. Sus órganos de decisión operan de manera independiente al gobierno extranjero de que se trate.
+
+c) Cuando la participación correspondiente sea indirecta y no implique que se tenga el Control de la Institución, en términos del artículo 2 de esta Ley. Lo anterior, sin perjuicio de los avisos o solicitudes de autorización que se deban realizar conforme a lo establecido en esta Ley.
+
+*Párrafo con incisos reformado DOF 10-01-2014*
 
 II. Cuando se pretenda adquirir directa o indirectamente más del 5% del capital social pagado, o bien, otorgar garantía sobre las acciones que representen dicho porcentaje, se deberá obtener previamente la autorización de la Comisión, la que podrá otorgarla discrecionalmente. En estos casos, las personas que pretendan realizar la adquisición o afectación mencionada deberán acreditar el cumplimiento de los requisitos establecidos en la fracción II del artículo 41 de esta Ley, así como proporcionar a la Comisión la información que, para tal efecto, con acuerdo de su Junta de Gobierno, establezca mediante disposiciones de carácter general buscando preservar el sano desarrollo de los sistemas asegurador y afianzador.
 
@@ -759,9 +781,11 @@ V. Las Instituciones deberán proporcionar a la Comisión la información que é
 
 ##### ARTÍCULO 51.
 
-Las Instituciones se abstendrán, sin causa de responsabilidad, de efectuar la inscripción en el registro a que se refieren los artículos 128 y 129 de la Ley General de Sociedades Mercantiles, de aquellas transmisiones de acciones que se efectúen en contravención de lo dispuesto por los artículos 50, 79 y 80 de esta Ley, y deberán informar tal circunstancia a la Comisión, dentro de los cinco días hábiles siguientes a la fecha en que tengan conocimiento de ello.
+Las Instituciones se abstendrán, en su caso, de efectuar la inscripción en el registro a que se refieren los artículos 128 y 129 de la Ley General de Sociedades Mercantiles, de aquellas transmisiones de acciones que se efectúen en contravención de lo dispuesto por los artículos 50, 79 y 80 de esta Ley, y deberán informar tal circunstancia a la Comisión, dentro de los cinco días hábiles siguientes a la fecha en que tengan conocimiento de ello.
 
-Las adquisiciones de acciones y demás actos jurídicos para obtener el Control de una Institución, que se realicen en contravención a lo dispuesto por los artículos 50, 79 y 80 de este ordenamiento, estarán afectos de nulidad y no surtirán efectos hasta que se acredite que se ha obtenido la autorización que corresponda, de modo que las personas que las hubieren adquirido o los hayan celebrado no podrán ejercer los derechos corporativos y patrimoniales respectivos. Una vez obtenidas las autorizaciones correspondientes, las adquisiciones y actos antes referidos serán convalidados.
+Cuando las adquisiciones y demás actos jurídicos a través de los cuales se obtenga directa o indirectamente la titularidad de acciones representativas del capital social de una Institución, se realicen en contravención a lo dispuesto por los artículos 50, 79 y 80 de esta Ley, los derechos patrimoniales y corporativos inherentes a las acciones correspondientes de la Institución quedarán en suspenso y por lo tanto no podrán ser ejercidos, hasta que se acredite que se ha obtenido la autorización o resolución que corresponda o que se han satisfecho los requisitos que esta Ley contempla.
+
+*Artículo reformado DOF 10-01-2014*
 
 ##### ARTÍCULO 52.
 
@@ -1281,7 +1305,9 @@ Cuando el adquirente sea una Institución Financiera del Exterior, una Sociedad 
 
 Las personas que pretendan adquirir, directa o indirectamente, acciones Serie “E” representativas del capital social de una Filial, deberán obtener previamente la autorización de la Comisión, quien podrá otorgarla discrecionalmente, con aprobación de su Junta de Gobierno.
 
-Las autorizaciones anteriores estarán sujetas a las disposiciones de carácter general que emita dicha Comisión propiciando el sano desarrollo de los sistemas asegurador y afianzador, y se otorgarán, en su caso, sin perjuicio de lo establecido por el artículo 50 de esta Ley.
+Las autorizaciones anteriores estarán sujetas a las disposiciones de carácter general que emita dicha Comisión propiciando el sano desarrollo de los sistemas asegurador y afianzador. En el otorgamiento de dichas autorizaciones, se observará, en lo conducente, lo establecido por el artículo 50 de esta Ley, incluyendo lo relativo a la participación de gobiernos extranjeros en el capital de las Instituciones.
+
+*Párrafo reformado DOF 10-01-2014*
 
 ##### ARTÍCULO 81.
 
@@ -5281,6 +5307,12 @@ XXII. Nombrar y remover, a propuesta del Presidente de la Comisión, a su secret
 
 XXIII. Aprobar las condiciones generales de trabajo que, a propuesta del Presidente, deban observarse entre la Comisión y su personal;
 
+XXIII Bis. Aprobar anualmente los programas para el otorgamiento de estímulos económicos a los funcionarios de la Comisión, por el cumplimiento de metas sujetas a la evaluación del desempeño, tomando en cuenta las condiciones del mercado laboral imperante en el sistema financiero mexicano.
+
+Los estímulos económicos tendrán como objetivo reconocer el esfuerzo laboral y la contribución de los funcionarios al logro de los objetivos de la Comisión, sujetándose a los límites y erogaciones que se aprueben para dichos conceptos en el Presupuesto de Egresos de la Federación;
+
+*Fracción adicionada DOF 10-01-2014*
+
 XXIV. Conocer y tomar en consideración el informe anual de labores desarrolladas por la Comisión, que le sea presentado por el Presidente de la misma;
 
 XXV. Resolver sobre otros asuntos que el Presidente de la Comisión someta a su consideración;
@@ -5377,7 +5409,11 @@ XXIII. Investigar aquellos actos de personas físicas y de personas morales que 
 
 XXIV. Ordenar la suspensión de operaciones o la intervención administrativa, según se prevea en este ordenamiento, de negociaciones, empresas o establecimientos de personas físicas o a las personas morales que, sin la autorización correspondiente, realicen actividades que la requieran en términos de esta Ley, o bien proceder a la clausura de sus oficinas;
 
-XXV. Formular y presentar para la aprobación de la Junta de Gobierno los presupuestos de ingresos y egresos de la Comisión, en los términos de las disposiciones aplicables;
+XXV. Formular y presentar para la aprobación de la Junta de Gobierno los presupuestos de ingresos y egresos de la Comisión, en los términos de las disposiciones aplicables, así como los programas de estímulos económicos para los funcionarios de la Comisión, los cuales una vez aprobados por la Junta de Gobierno, serán sometidos a la autorización de la Secretaría.
+
+La Secretaría establecerá criterios en materia de estímulos económicos que deberán ser observados por el Presidente de la Comisión en su propuesta a la Junta de Gobierno. Asimismo, la Comisión proporcionará a la citada Secretaría la información que solicite;
+
+*Fracción reformada DOF 10-01-2014*
 
 XXVI. Formular y publicar estadísticas y documentos relativos al comportamiento, organización y funcionamiento de los sistemas asegurador y afianzador;
 
@@ -7072,3 +7108,37 @@ Los procedimientos sancionadores, incluyendo lo relacionado con los recursos de 
 México, D.F., a 28 de febrero de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de marzo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO CUADRAGÉSIMO SÉPTIMO.-** Se REFORMAN los artículos 49, décimo párrafo; 50, fracción I, cuarto y sexto párrafos, 51, 80 último párrafo y 372, fracción XXV, se ADICIONA el artículo 369 con una fracción XXIII Bis. y se DEROGA el quinto párrafo de la fracción I del artículo 50 de la Ley de Instituciones de Seguros y de Fianzas, para quedar como sigue:
+
+……….
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO QUINCUAGÉSIMO.-** En relación con las modificaciones a que se refieren los Artículos Cuadragésimo Primero a Cuadragésimo Noveno de este Decreto, se estará a lo siguiente:
+
+I. Artículo Cuadragésimo Tercero, el cual entrará en vigor a los treinta días naturales siguientes a la publicación del presente Decreto, y
+
+II. Artículo Cuadragésimo Séptimo, el cual entrará en vigor a los setecientos treinta días naturales siguientes a la publicación del Decreto por el que se expide la Ley de Instituciones de Seguros y de Fianzas y se reforman y adicionan diversas disposiciones de la Ley sobre el Contrato de Seguro, publicado el 4 de abril de 2013 en el citado Diario Oficial.
+
+III. Las infracciones y delitos cometidos con anterioridad a la fecha de entrada en vigor del presente Decreto, se sancionarán conforme a la ley vigente al momento de cometerse las citadas infracciones o delitos.
+
+En los procedimientos administrativos que se encuentren en trámite, el interesado podrá optar por su continuación conforme al procedimiento vigente durante su iniciación o por la aplicación de las disposiciones aplicables a los procedimientos administrativos que se estipulan mediante el presente Decreto.
+
+IV. La obligación de contar con la certificación a que se refiere el artículo 4, fracción X, de la Ley de la Comisión Nacional Bancaria y de Valores, entrará en vigor a partir del 1 de enero del 2015. Las disposiciones de carácter general a que se refiere dicho precepto, se emitirán por la Comisión a más tardar en el mes de septiembre de 2014.
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
