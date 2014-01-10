@@ -3,12 +3,12 @@ title: Ley Orgánica del Banco Nacional de Obras y Servicios Públicos
 abbreviation: LOBNOSP
 slug: lobnosp
 published_dof: 1986-01-20
-last_reform_dof: 2012-04-09
-articles: 35
+last_reform_dof: 2014-01-10
+articles: 36
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/166.doc
-archived: https://web.archive.org/web/20130626015612/http://www.diputados.gob.mx/LeyesBiblio/doc/166.doc
-source_sha256: 48f9ca620445c2706e10dbe348a52502d797d555d9fa4ae1d1c9aa813c6aab65
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20181105063835/http://www.diputados.gob.mx:80/LeyesBiblio/doc/166.doc
+source_sha256: 73084a10aabb297783eb8b24605685a627417cb0a30cb86c55ccf55db8f6ef47
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lobnosp.htm
 history_since: 2005-08-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 198
 
 TEXTO VIGENTE.
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,7 +45,9 @@ La Sociedad, en su carácter de banca de desarrollo, prestará el servicio públ
 
 ### Artículo 3o.
 
-El Banco Nacional de Obras y Servicios Públicos, como institución de banca de desarrollo, tendrá por objeto financiar o refinanciar proyectos de inversión pública o privada en infraestructura y servicios públicos, así como coadyuvar al fortalecimiento institucional de los gobiernos Federal, estatales y municipales, con el propósito de contribuir al desarrollo sustentable del país.
+El Banco Nacional de Obras y Servicios Públicos, como institución de banca de desarrollo, tendrá por objeto financiar o refinanciar proyectos relacionados directa o indirectamente con inversión pública o privada en infraestructura y servicios públicos, así como con las mismas operaciones coadyuvar al fortalecimiento institucional de los gobiernos Federal, estatales y municipales, con el propósito de contribuir al desarrollo sustentable del país.
+
+*Párrafo reformado DOF 10-01-2014*
 
 La operación y funcionamiento de la Institución, se realizará con apego al marco legal aplicable y a las sanas prácticas y usos bancarios, buscando alcanzar dentro de los sectores encomendados al prestar el servicio público de banca y crédito, los objetivos de carácter general señalados en el artículo 4o. de la Ley de Instituciones de Crédito.
 
@@ -95,9 +97,11 @@ VII. Propiciar acciones conjuntas de financiamiento y asistencia con otras insti
 
 Para el cumplimiento de los objetivos a que se refieren los artículos 3o. y 6o. anteriores, la Sociedad podrá:
 
-I. Realizar las operaciones y prestar los servicios a que se refiere el artículo 30 de la Ley Reglamentaria del Servicio Público de Banca y Crédito.
+I. Realizar las operaciones y prestar los servicios a que se refiere el artículo 46 de la Ley de Instituciones de Crédito.
 
-Las operaciones señaladas en las fracciones I y II del citado artículo, las realizará con vistas a facilitar a los beneficiarios de sus actividades el acceso al servicio público de banca y crédito y propiciar en ellos el hábito del ahorro y uso de los servicios que presta el sistema bancario nacional, de manera que no produzca desajustes en el sistema de captación de recursos del público en los términos del artículo 31 de la citada Ley;
+Las operaciones señaladas en el citado artículo 46, fracciones I y II, las realizará en los términos del artículo 47 de dicho ordenamiento;
+
+*Fracción reformada DOF 10-01-2014*
 
 II. Emitir bonos bancarios de desarrollo. Dichos títulos procurarán fomentar el desarrollo del mercado de capitales y la inversión institucional, serán susceptibles de colocarse entre el gran público inversionista, caso en el cual le serán aplicables las disposiciones legales respectivas;
 
@@ -107,7 +111,9 @@ IV. Tomar a su cargo o garantizar las emisiones de valores y de títulos de cré
 
 V. Otorgar garantías y, en su caso, conceder financiamiento a empresas mexicanas para la elaboración de proyectos o la ejecución de obras públicas en el extranjero;
 
-VI. Otorgar avales y garantías con autorización previa, en cada caso, de la Secretaría de Hacienda y Crédito Público;
+VI. Otorgar avales y garantías;
+
+*Fracción reformada DOF 10-01-2014*
 
 VII. Promover y dar asistencia técnica para la identificación, formulación y ejecución de proyectos de los sujetos de crédito que operen en los sectores encomendados a la Institución;
 
@@ -120,6 +126,10 @@ IX. Podrá actuar a solicitud de los gobiernos del Distrito Federal, de los Esta
 X. Participar temporalmente en el capital social de empresas vinculadas con el objeto a que se refiere el artículo 3o. de esta Ley, de acuerdo con los parámetros establecidos en el reglamento orgánico de la Sociedad;
 
 *Fracción reformada DOF 24-06-2002*
+
+X Bis. Realizar las inversiones previstas en los artículos 75, 88 y 89 de la Ley de Instituciones de Crédito;
+
+*Fracción adicionada DOF 10-01-2014*
 
 XI. Garantizar obligaciones de terceros, ya sea a través de operaciones particulares o de programas masivos de garantías, sin que sean aplicables las limitantes previstas en el artículo 46 fracción VIII de la Ley de Instituciones de Crédito, y
 
@@ -135,7 +145,9 @@ Los créditos que se otorguen a las entidades federativas y a los municipios y a
 
 ### Artículo 9o.
 
-Como excepción a lo dispuesto en el último párrafo del artículo 348 de la Ley General de Títulos y Operaciones de Crédito en los contratos de fideicomiso que se constituyan para garantizar los derechos del Banco Nacional de Obras y Servicios Públicos, Sociedad Nacional de Crédito, éste podrá actuar en el mismo negocio como fiduciario y fideicomisario.
+En los contratos de fideicomiso que celebre la Sociedad, ésta podrá actuar en el mismo negocio como fiduciaria y como fideicomisaria y realizar operaciones con la propia Sociedad en el cumplimiento de fideicomisos.
+
+*Artículo reformado DOF 10-01-2014*
 
 ### Artículo 10.
 
@@ -197,31 +209,21 @@ I. Siete consejeros representarán a la serie “A” de certificados de aportac
 
 a) El Secretario de Hacienda y Crédito Público, quien presidirá el Consejo Directivo.
 
-b) Los titulares de las Secretarías de Desarrollo Social; de Turismo; de Comunicaciones y Transportes; el Subsecretario de Hacienda y Crédito Público; el Subsecretario de Egresos, y el Gobernador del Banco de México.
+b) Los titulares de las Secretarías de Desarrollo Social; de Turismo; de Comunicaciones y Transportes; el Subsecretario de Hacienda y Crédito Público; el Subsecretario de Egresos, y un representante designado por el Gobernador del Banco de México dentro de los 3 niveles jerárquicos superiores del instituto central.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Serán suplentes de los consejeros mencionados, preferentemente, los servidores públicos del nivel inferior inmediato siguiente.
 
-En las ausencias del Secretario de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, tendrá el carácter de presidente del Consejo Directivo.
+En las ausencias del Secretario de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público tendrá el carácter de presidente del Consejo Directivo, en ausencia de este último, tendrá el carácter de presidente el suplente del Secretario de Hacienda y Crédito Público y a falta de todos los anteriores, quien designen los consejeros presentes de entre los consejeros de la serie “A”.
+
+*Párrafo reformado DOF 10-01-2014*
 
 *Inciso reformado DOF 24-06-2002*
 
-II. Cinco consejeros de serie “B” de certificados de aportación patrimonial, representados por tres Gobernadores y dos Presidentes Municipales, que serán designados de entre los Gobiernos de los Estados, Municipios y del Distrito Federal.
+II. Cinco consejeros de serie “B” de certificados de aportación patrimonial, representados por tres Gobernadores o dos de éstos y el Jefe de Gobierno del Distrito Federal y dos Presidentes Municipales, que serán designados de entre los Gobiernos de los Estados y Municipios.
 
-*Párrafo reformado DOF 24-06-2002*
-
-La designación de estos consejeros se hará con base en los criterios establecidos en el Reglamento Orgánico de la Sociedad.
-
-*Párrafo adicionado DOF 24-06-2002*
-
-(Derogado)
-
-*Párrafo derogado DOF 24-06-2002*
-
-Por cada consejero propietario se nombrará un suplente, en la forma y términos en que lo sean los propietarios.
-
-(Derogados los dos párrafos finales)
-
-*Párrafos derogados DOF 24-06-2002*
+*Fracción reformada DOF 24-06-2002, 10-01-2014*
 
 III. Dos consejeros externos de la serie "B" designados por el Ejecutivo Federal, a través de la Secretaría de Hacienda y Crédito Público, que tendrán el carácter de consejeros independientes. El nombramiento de consejeros independientes deberá recaer en personas de nacionalidad mexicana que por sus conocimientos, honorabilidad, prestigio profesional y experiencia sean ampliamente reconocidos.
 
@@ -237,7 +239,9 @@ En el orden del día de las sesiones del Consejo Directivo se deberán listar lo
 
 ### Artículo 18.
 
-El Consejo Directivo se reunirá por lo menos una vez al mes y sesionará válidamente con la asistencia de cinco consejeros, siempre y cuando, entre ellos se encuentren por lo menos tres de los nombrados por la serie "A".
+El Consejo Directivo se reunirá por lo menos trimestralmente y sesionará válidamente con la asistencia de seis o más consejeros, siempre y cuando entre ellos se encuentre un mínimo de cuatro de los nombrados por la serie "A".
+
+*Párrafo reformado DOF 10-01-2014*
 
 Las resoluciones se tomarán por mayoría de votos de los consejeros presentes, teniendo el Presidente voto de calidad, en caso de empate.
 
@@ -291,9 +295,9 @@ III. Expedir las normas y criterios a los cuales deberá sujetarse la elaboraci�
 
 *Fracción adicionada DOF 24-06-2002*
 
-IV. Aprobar, a propuesta del director general, la estructura orgánica, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; programas de estímulos, ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad, previa opinión y recomendación que en su caso emita el comité de recursos humanos y desarrollo institucional.
+IV. Aprobar, a propuesta del comité de recursos humanos y desarrollo institucional, de conformidad con lo previsto en el artículo 42, fracción XVIII de la Ley de Instituciones de Crédito, la estructura orgánica, tabuladores de sueldos y prestaciones, política salarial y para el otorgamiento de percepciones extraordinarias por el cumplimiento de metas sujetas a la evaluación del desempeño, tomando en cuenta las condiciones del mercado laboral imperante en el sistema financiero mexicano; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; y las demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad.
 
-*Fracción adicionada DOF 24-06-2002*
+*Fracción adicionada DOF 24-06-2002. Reformada DOF 10-01-2014*
 
 ### Artículo 22.
 
@@ -307,6 +311,10 @@ I. En el ejercicio de sus atribuciones de representación legal, podrá celebrar
 
 *Fracción reformada DOF 24-06-2002*
 
+I Bis. Informar a la Secretaría, previo a la autorización de las instancias correspondientes, las operaciones que pudiesen estar vinculadas con el objeto de las otras instituciones de banca de desarrollo;
+
+*Fracción adicionada DOF 10-01-2014*
+
 II. Ejecutar las resoluciones del Consejo Directivo;
 
 III. Llevar la firma social;
@@ -317,9 +325,9 @@ V. Las que le señale el Reglamento Orgánico; y
 
 VI. Las que le delegue el Consejo Directivo.
 
-VII. Decidir la designación y contratación de los servidores públicos de la Sociedad, distintos de los señalados en el artículo 42 de la Ley de Instituciones de Crédito, administrar al personal en su conjunto y establecer y organizar las oficinas de la institución;
+VII. Decidir la designación y contratación de los servidores públicos de la Sociedad, distintos de los señalados en el artículo 42 de la Ley de Instituciones de Crédito, así como la designación y remoción de los delegados fiduciarios; administrar al personal en su conjunto, y establecer y organizar las oficinas de la institución;
 
-*Fracción adicionada DOF 24-06-2002*
+*Fracción adicionada DOF 24-06-2002. Reformada DOF 10-01-2014*
 
 VIII. Autorizar la publicación de los balances mensuales de la institución, conforme a las bases acordadas por el Consejo Directivo, y
 
@@ -331,9 +339,9 @@ IX. Participar en las sesiones del Consejo Directivo con voz, pero sin voto.
 
 ### Artículo 24.
 
-La vigilancia de la Sociedad estará encomendada a dos comisarios designados, uno por la Secretaría de la Contraloría General de la Federación y el otro por los consejeros de la serie "B". Por cada Comisario se nombrará el respectivo suplente.
+La vigilancia de la Sociedad se realizará por los órganos y en los términos señalados en la Ley de Instituciones de Crédito y las disposiciones de carácter general que emita la Comisión Nacional Bancaria y de Valores.
 
-Los comisarios tendrán, en los términos de la Ley Reglamentaria del Servicio Público de Banca y Crédito y del Reglamento Orgánico de la Sociedad, las facultades y obligaciones que requieran para el adecuado cumplimiento de sus funciones, las que podrán ejercer conjunta o separadamente.
+*Artículo reformado DOF 10-01-2014*
 
 ### Artículo 24 bis.
 
@@ -409,13 +417,9 @@ Los financiamientos a que se refiere esta fracción, se podrán otorgar siempre 
 
 La Sociedad tendrá un comité de recursos humanos y desarrollo institucional, que estará integrado de la siguiente forma:
 
-Dos representantes de la Secretaría de Hacienda y Crédito Público; el Subsecretario de Egresos y el Subsecretario de Hacienda y Crédito Público;
+Tres representantes de la Secretaría de Hacienda y Crédito Público, el Subsecretario de Egresos, el Subsecretario de Hacienda y Crédito Público y el Titular de la Unidad de Banca de Desarrollo;
 
-Una persona que por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos;
-
-Un representante de la Secretaría de la Función Pública que será el Subsecretario de Desarrollo y Simplificación Administrativa;
-
-*Párrafo reformado DOF 09-04-2012*
+Una persona designada por el Consejo Directivo, que por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos;
 
 El consejero independiente;
 
@@ -425,13 +429,17 @@ Un representante de la Comisión Nacional Bancaria y de Valores con voz, pero si
 
 El Director General de la Sociedad se abstendrá de participar en las sesiones del Comité, que tengan por objeto emitir opiniones o recomendaciones con respecto a su sueldo, prestaciones económicas y de seguridad social.
 
-Este Comité opinará y propondrá en términos de las condiciones generales de trabajo, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; programas de estímulos, ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad.
+Este Comité opinará y propondrá, los tabuladores de sueldos y prestaciones, política salarial y para el otorgamiento de percepciones extraordinarias por el cumplimiento de metas sujetas a la evaluación del desempeño; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; y las demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad.
 
-Este Comité sesionará a petición del director general de la Sociedad, quien enviará la convocatoria respectiva a los miembros del mismo, en donde establecerá el orden del día, así como el lugar y fecha para la celebración de la sesión. De entre los miembros del Comité se designará a un presidente y sus decisiones se tomarán por mayoría de votos. El Subsecretario de Hacienda y Crédito Público contará con voto de calidad en caso de empate. Asimismo, el Comité contará con un secretario técnico, quien tendrá voz, pero sin voto.
+La Secretaría de Hacienda y Crédito Público establecerá criterios en materia de estructura ocupacional, movimientos salariales, percepciones extraordinarias y prestaciones, los cuales deberán ser observados por el Comité. Asimismo, la Sociedad proporcionará a la Secretaría señalada la información que solicite.
+
+Este Comité sesionará a petición del director general de la Sociedad, quien enviará la convocatoria respectiva a los miembros del mismo, en donde establecerá el orden del día, así como el lugar y fecha para la celebración de la sesión. Sus decisiones se tomarán por mayoría de votos. El Subsecretario de Hacienda y Crédito Público, quien lo presidirá, contará con voto de calidad en caso de empate. Asimismo, el Comité contará con un secretario técnico, quien tendrá voz, pero sin voto.
 
 Salvo el consejero independiente y el profesional con experiencia en el área de recursos humanos, los demás miembros del Comité contarán con sus respectivos suplentes, quienes serán preferentemente servidores públicos del nivel inferior inmediato siguiente y deberán tener cuando menos nivel de director general.
 
-*Artículo adicionado DOF 24-06-2002*
+En caso de ausencia del Subsecretario de Hacienda y Crédito Público, sin perjuicio del derecho de voto de su suplente, presidirá el Comité y ejercerá el voto de calidad el Titular de la Unidad de Banca de Desarrollo.
+
+*Artículo adicionado DOF 24-06-2002. Reformado DOF 09-04-2012, 10-01-2014*
 
 ### Artículo 33.
 
@@ -478,6 +486,18 @@ Los cargos de presidente y secretario, tendrán duración de un año contado a p
 Las convocatorias y sesiones del Consejo Consultivo Nacional, así como los demás asuntos de carácter corporativo de éste, se ajustarán a lo establecido para el Consejo Directivo de la Sociedad.
 
 *Artículo adicionado DOF 24-06-2002*
+
+### Artículo 35.
+
+La Sociedad prestará los servicios de asistencia y defensa legal a los integrantes de su Consejo Directivo, comités establecidos por el mismo o previstos por disposición normativa y a los servidores públicos que laboren o hubieren laborado en la propia institución, con respecto a los actos que dichas personas realicen en el ejercicio de las funciones que tengan encomendadas por ley y de conformidad con los lineamientos que para tal efecto emita la Secretaría de Hacienda y Crédito Público.
+
+La mencionada asistencia y defensa legal se proporcionará aun cuando las personas indicadas dejen de desempeñar sus funciones o prestar sus servicios a la Sociedad, siempre que se trate de actos realizados en el desempeño de sus funciones o actividades al servicio de la Sociedad.
+
+La asistencia y defensa legal se proporcionará con cargo a los recursos con los que cuente la Sociedad para estos fines. En caso de que la autoridad competente dicte al sujeto de la asistencia legal resolución definitiva que cause ejecutoria en su contra, dicha persona deberá rembolsar a la Sociedad los gastos y cualquier otra erogación que ésta hubiere efectuado con motivo de la asistencia y defensa legal.
+
+Lo dispuesto en este artículo se aplicará sin perjuicio de la obligación que tienen los sujetos de asistencia y defensa legal, de rendir los informes que les sean requeridos en términos de las disposiciones legales aplicables como parte del desempeño de sus funciones.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ## TRANSITORIOS
 
@@ -672,3 +692,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO DÉCIMO QUINTO.-** Se REFORMAN los artículos 3, primer párrafo; 7, fracciones I y VI; 9; 17, fracción I, inciso b) párrafos primero y tercero, y fracción II; 18, primer párrafo; 21, fracción IV; 23, fracción VII; 24, y 32; y se ADICIONAN los artículos 7, con una fracción X Bis; 23, con una fracción I Bis, y 35 de la Ley Orgánica del Banco Nacional de Obras y Servicios Públicos, para quedar como sigue:
+
+………
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO VIGÉSIMO PRIMERO.-** En relación con las modificaciones a que se refieren los Artículos Undécimo, Duodécimo, Décimo Tercero, Décimo Cuarto, Décimo Quinto, Décimo Sexto, Décimo Séptimo, Décimo Octavo, Décimo Noveno y Vigésimo de este Decreto, se estará a lo siguiente:
+
+I. El Congreso de la Unión, al emitir las leyes reglamentarias a que se refiere el párrafo segundo del artículo segundo transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 2 de enero de 2013, preverá un sistema de control y evaluación especial para las instituciones de banca de desarrollo que sea acorde a su naturaleza y funciones, evite la duplicidad de mecanismos de supervisión vigilancia y contribuya a la eficiencia de dichas instituciones.
+
+II. A partir de la entrada en vigor de este Decreto, los trabajadores de confianza de las instituciones de banca de desarrollo quedarán excluidos de la aplicación de las condiciones generales de trabajo de la respectiva institución. Sin perjuicio de lo anterior, los derechos adquiridos de los trabajadores de confianza que se encuentren laborando en una institución de banca de desarrollo a la fecha de entrada en vigor de este Decreto, deberán ser respetados, previéndose lo conducente en los manuales de remuneraciones y jubilaciones a que se refiere el artículo 43 Bis de la Ley de Instituciones de Crédito, reformado en los términos del presente Decreto.
+
+III. En un plazo de sesenta días naturales siguientes a la entrada en vigor de este Decreto, las sociedades nacionales de crédito deberán extinguir el fideicomiso constituido en términos del artículo 55 Bis de la Ley de Instituciones de Crédito.
+
+IV. Las funciones de banca social previstas en la reforma al artículo 3 de la Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros, se deberán implementar por la institución a partir del 1o de enero de 2014, por lo que en el PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL 2014 deberá preverse la asignación de recursos para fortalecer el patrimonio del Banco del Ahorro Nacional y Servicios Financieros a fin de que pueda cumplir su objeto como Banca Social.
+
+V. En un plazo de noventa días naturales, la Secretaría de Hacienda y Crédito Público realizará una evaluación de los subsidios, apoyos, programas, fondos, fideicomisos otorgados y administrados por las entidades de la Administración Pública Federal, con la finalidad diagnosticar la factibilidad de que sean canalizados a través de un nuevo sistema único de financiamiento y fomento agropecuario y rural.
+
+VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones jurídicas emitidas con anterioridad al presente Decreto, así como todos los contratos, convenios y demás actos jurídicos celebrados por la institución, hagan referencia a la Financiera Rural, se entenderá que hacen referencia a la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero.
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
