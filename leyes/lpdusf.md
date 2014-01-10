@@ -3,12 +3,12 @@ title: Ley de Protección y Defensa al Usuario de Servicios Financieros
 abbreviation: LPDUSF
 slug: lpdusf
 published_dof: 1999-01-18
-last_reform_dof: 2012-04-09
-articles: 118
+last_reform_dof: 2014-01-10
+articles: 129
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-archived: https://web.archive.org/web/20130515120656/http://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-source_sha256: 0b415f33aa9aadd519100ffde327604179e638776364e327a4bbcc792f9792b5
-retrieved: 2013-05-15
+archived: https://web.archive.org/web/20140408225742/http://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
+source_sha256: f79063847f2d43d85532a027b4094dcf15cb86055868a242c606f92f26380db2
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,9 +55,9 @@ II. Comisión Nacional, a la Comisión Nacional para la Protección y Defensa de
 
 III. Comisiones Nacionales, a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas, y a la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
-IV. Institución Financiera, en singular o plural, a las sociedades controladoras, instituciones de crédito, sociedades financieras de objeto limitado, sociedades financieras de objeto múltiple, sociedades de información crediticia, casas de bolsa, especialistas bursátiles, sociedades de inversión, almacenes generales de depósito, uniones de crédito, arrendadoras financieras, empresas de factoraje financiero, sociedades de ahorro y préstamo, casas de cambio, instituciones de seguros, sociedades mutualistas de seguros, instituciones de fianzas, administradoras de fondos para el retiro, empresas operadoras de la base de datos nacional del sistema de ahorro para el retiro, y cualquiera otra sociedad que requiera de la autorización de la Secretaría de Hacienda y Crédito Público o de cualesquiera de las Comisiones Nacionales para constituirse y funcionar como tales y ofrecer un producto o servicio financiero a los Usuarios.
+IV. Institución Financiera, en singular o plural, a las sociedades controladoras, instituciones de crédito, sociedades financieras de objeto múltiple, sociedades de información crediticia, casas de bolsa, especialistas bursátiles, fondos de inversión, almacenes generales de depósito, uniones de crédito, casas de cambio, instituciones de seguros, sociedades mutualistas de seguros, instituciones de fianzas, administradoras de fondos para el retiro, PENSIONISSSTE, empresas operadoras de la base de datos nacional del sistema de ahorro para el retiro, Instituto del Fondo Nacional para el Consumo de los Trabajadores, sociedades cooperativas de ahorro y préstamo, sociedades financieras populares, sociedades financieras comunitarias, y cualquiera otra sociedad que requiera de la autorización de la Secretaría de Hacienda y Crédito Público o de cualesquiera de las Comisiones Nacionales para constituirse y funcionar como tales y ofrecer un producto o servicio financiero a los Usuarios.
 
-*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009*
+*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009, 10-01-2014*
 
 V. Junta, a la Junta de Gobierno de la Comisión Nacional;
 
@@ -89,6 +89,10 @@ La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios
 
 La Comisión Nacional procurará el establecimiento de programas educativos, y de otra índole en materia de cultura financiera, para lo cual los elaborará y propondrá a las autoridades competentes.
 
+Las Instituciones Financieras por conducto de sus organismos de representación o por sí solas colaborarán con la Comisión Nacional en la elaboración de los programas educativos a que se refiere el párrafo anterior.
+
+*Párrafo adicionado DOF 10-01-2014*
+
 *Artículo reformado DOF 05-01-2000, 15-06-2007, 25-06-2009*
 
 #### Artículo 6o.
@@ -97,11 +101,11 @@ El Ejecutivo Federal, a través de la Secretaría, podrá interpretar para efect
 
 #### Artículo 7o.
 
-En lo no previsto por esta Ley, se aplicará supletoriamente, para efectos de las notificaciones, el Código Fiscal de la Federación.
+Para efecto de las notificaciones de los actos administrativos que emita la Comisión Nacional, a falta de norma que provea un procedimiento específico, se aplicará lo dispuesto en la Ley Federal de Procedimiento Administrativo.
 
-Esta disposición no será aplicable a las notificaciones y resoluciones dictadas dentro de procesos de conciliación y arbitraje seguidos conforme a lo previsto en esta Ley.
+Esta disposición no será aplicable a las notificaciones y resoluciones dictadas dentro del procedimiento de arbitraje seguido conforme a lo previsto en esta Ley.
 
-*Artículo reformado DOF 05-01-2000*
+*Artículo reformado DOF 05-01-2000, 10-01-2014*
 
 #### Artículo 8o.
 
@@ -120,6 +124,20 @@ Los usuarios se podrán inscribir gratuitamente en el Registro Público de Usuar
 Las Instituciones Financieras que incumplan lo dispuesto por el presente artículo, se harán acreedoras a las sanciones que establece esta Ley.
 
 *Artículo reformado DOF 15-06-2007*
+
+#### Artículo 8o. Bis.
+
+La Comisión Nacional, establecerá y mantendrá un Buró de Entidades Financieras, el cual se integrará con la información que aquella haya obtenido de las Instituciones Financieras y de los Usuarios en el ejercicio de sus atribuciones, así como la que le proporcionen las autoridades competentes. Su organización y funcionamiento se sujetará a las disposiciones que al efecto expida la propia Comisión Nacional.
+
+La información contenida en el Buró de Entidades Financieras se referirá a los productos que ofrecen las Instituciones Financieras, sus comisiones, sus prácticas, sus sanciones administrativas, sus reclamaciones, y otra información que resulte relevante para informar a los Usuarios del desempeño en la prestación de sus servicios y contribuir así a la adecuada toma de decisiones de los Usuarios de servicios financieros.
+
+La Comisión Nacional al establecer el Buró de Entidades Financieras, tomará en consideración la experiencia internacional en materia de calificación de instituciones financieras, con especial énfasis en el riesgo para los Usuarios en la contratación de servicios financieros.
+
+La información del Buró de Entidades Financieras será pública, y la Comisión Nacional deberá difundirla en su portal de internet. Asimismo, la Comisión Nacional emitirá una publicación periódica con información relevante para la toma de decisiones de los Usuarios de servicios financieros.
+
+Las Instituciones Financieras deberán publicar a través de su Portal de Internet y en sus sucursales la información que sobre ellas conste en el Buró de Entidades Financieras, en los términos que establezca la Comisión Nacional mediante disposiciones de carácter general que al efecto emita.
+
+*Artículo adicionado DOF 10-01-2014*
 
 #### Artículo 9o.
 
@@ -147,17 +165,21 @@ III. Llevar a cabo el procedimiento conciliatorio entre el Usuario y la Instituc
 
 *Fracción reformada DOF 05-01-2000, 25-06-2009*
 
-IV. Actuar como árbitro en amigable composición o en juicio arbitral de estricto derecho, de conformidad con esta Ley o con los convenios de colaboración que al efecto se celebren con las Instituciones Financieras y las asociaciones gremiales que las agrupen en los conflictos originados por operaciones o servicios que hayan contratado los Usuarios con las Instituciones Financieras, así como emitir dictámenes de conformidad con esta Ley.
+IV. Actuar como árbitro en amigable composición o en juicio arbitral de estricto derecho, de conformidad con esta Ley y con los convenios arbitrales celebrados entre las partes en conflicto, así como llevar a cabo las acciones necesarias para la organización, funcionamiento y promoción del Sistema Arbitral en Materia Financiera, en los términos previstos en esta Ley, y mantener un padrón de árbitros independientes;
 
-*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009*
+*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009, 10-01-2014*
+
+IV Bis. Emitir dictámenes de conformidad con esta Ley;
+
+*Fracción adicionada DOF 10-01-2014*
 
 V. De conformidad con lo señalado por el artículo 86 de esta Ley, procurar, proteger y representar individualmente los intereses de los Usuarios, en las controversias entre éstos y las Instituciones Financieras mediante el ejercicio de las acciones, recursos, trámites o gestiones que procedan ante autoridades administrativas y jurisdiccionales, con motivo de operaciones o servicios que los primeros hayan contratado por montos inferiores a tres millones de unidades de inversión, salvo tratándose de reclamaciones en contra de instituciones de seguros en cuyo caso la cuantía deberá de ser inferior a seis millones de unidades de inversión.
 
 *Fracción reformada DOF 12-05-2005, 25-06-2009*
 
-V Bis.- Ejercitar la acción colectiva de conformidad con lo dispuesto en el Libro Quinto del Código Federal de Procedimientos Civiles, cuando se realicen actos, hechos u omisiones que vulneren los derechos e intereses de una colectividad de usuarios.
+V. Bis. Ejercitar la acción colectiva o asumir la representación de la colectividad de conformidad con lo dispuesto en el Libro Quinto del Código Federal de Procedimientos Civiles, cuando se realicen actos, hechos u omisiones que vulneren los derechos e intereses de una colectividad de Usuarios;
 
-*Fracción adicionada DOF 30-08-2011*
+*Fracción adicionada DOF 30-08-2011. Reformada DOF 10-01-2014*
 
 VI. Promover y proteger los derechos del Usuario, así como aplicar las medidas necesarias para propiciar la seguridad jurídica en las relaciones entre Instituciones Financieras y Usuarios;
 
@@ -171,7 +193,9 @@ VII. Coadyuvar con otras autoridades en materia financiera para lograr una relac
 
 VIII. Emitir recomendaciones a las autoridades federales y locales para coadyuvar al cumplimiento del objeto de esta Ley y al de la Comisión Nacional;
 
-IX. Emitir recomendaciones a las Instituciones Financieras para alcanzar el cumplimiento del objeto de esta Ley y de la Comisión Nacional, así como para el sano desarrollo del sistema financiero mexicano;
+IX. Emitir recomendaciones a las Instituciones Financieras y hacerlas del conocimiento de sus organismos, asociaciones gremiales y del público en general, así como emitir recomendaciones generales, en las materias de su competencia;
+
+*Fracción reformada DOF 10-01-2014*
 
 X. Formular recomendaciones al Ejecutivo Federal a través de la Secretaría, para la elaboración de iniciativas de leyes, reglamentos, decretos y acuerdos en las materias de su competencia, a fin de dar cumplimiento al objeto de esta Ley y al de la Comisión Nacional, así como para el sano desarrollo del sistema financiero mexicano;
 
@@ -185,7 +209,9 @@ XIII. Celebrar convenios con organismos y participar en foros nacionales e inter
 
 XIV. Proporcionar información a los Usuarios relacionada con los servicios y productos que ofrecen las Instituciones Financieras, y elaborar programas de difusión con los diversos beneficios que se otorguen a los Usuarios;
 
-XV. Analizar y, en su caso, autorizar, la información dirigida a los Usuarios sobre los servicios y productos financieros que ofrezcan las Instituciones Financieras, cuidando en todo momento que la publicidad que éstas utilicen sea dirigida en forma clara, para evitar que la misma pueda dar origen a error o inexactitud;
+XV. Analizar y, en su caso, ordenar la suspensión de la información que induzca a error dirigida a los Usuarios sobre los servicios y productos financieros que ofrezcan las Instituciones Financieras, así como aquella que no cumpla con las disposiciones de carácter general que la Comisión Nacional emita para tal efecto;
+
+*Fracción reformada DOF 10-01-2014*
 
 XVI. Informar al público sobre la situación de los servicios que prestan las Instituciones Financieras y sus niveles de atención, así como de aquellas Instituciones Financieras que presentan los niveles más altos de reclamaciones por parte de los Usuarios. Esta información podrá incluir la clasificación de Instituciones Financieras en aspectos cualitativos y cuantitativos de sus productos y servicios;
 
@@ -193,13 +219,13 @@ XVI. Informar al público sobre la situación de los servicios que prestan las I
 
 XVII. Orientar y asesorar a las Instituciones Financieras sobre las necesidades de los Usuarios;
 
-XVIII. Revisar y, en su caso, proponer modificaciones a los contratos de adhesión utilizados por Instituciones Financieras para la celebración de sus operaciones o la prestación de sus servicios;
+XVIII. Revisar y ordenar modificaciones a los contratos de adhesión utilizados por Instituciones Financieras para la celebración de sus operaciones o la prestación de sus servicios, en caso de que incumplan con las disposiciones de carácter general que establezca la Comisión Nacional;
 
-*Fracción reformada DOF 05-01-2000*
+*Fracción reformada DOF 05-01-2000, 10-01-2014*
 
-XIX. Revisar y, en su caso, proponer a las Instituciones Financieras, modificaciones a los documentos que se utilicen para informar a los Usuarios sobre el estado que guardan las operaciones o servicios contratados;
+XIX. Revisar y ordenar a las Instituciones Financieras, modificaciones a los documentos que se utilicen para informar a los Usuarios sobre el estado que guardan las operaciones o servicios contratados, en caso de que incumplan con las disposiciones de carácter general que establezca la Comisión Nacional;
 
-*Fracción reformada DOF 05-01-2000*
+*Fracción reformada DOF 05-01-2000, 10-01-2014*
 
 XX. Solicitar la información y los reportes de crédito necesarios para la substanciación de los procedimientos de conciliación y de arbitraje a que se refiere esta Ley. Para todos los efectos legales, la sola presentación de la reclamación por parte del Usuario, faculta a la Comisión Nacional para exigir la información relativa.
 
@@ -233,9 +259,9 @@ XXVIII. Vigilar y verificar el cumplimiento de las disposiciones contenidas en e
 
 *Fracción adicionada DOF 25-06-2009*
 
-XXIX. Actuar como consultor en materia de productos y servicios financieros y elaborar estudios relacionados con dichas materias;
+XXIX. Actuar como consultor en materia de productos y servicios financieros y elaborar estudios relacionados con dichas materias. Asimismo, emitir las opiniones técnicas financieras para resolver las consultas de los Usuarios;
 
-*Fracción adicionada DOF 25-06-2009*
+*Fracción adicionada DOF 25-06-2009. Reformada DOF 10-01-2014*
 
 XXX. Requerir a las Instituciones Financieras que tomen medidas adecuadas para combatir, detener, modificar o evitar todo género de prácticas que lesionen los derechos de los Usuarios, así como publicar dichos requerimientos, en cumplimiento del objeto de esta Ley y al de la Comisión Nacional;
 
@@ -285,13 +311,25 @@ XLI. Regular y supervisar en el ámbito de su competencia el cumplimiento de la 
 
 *Fracción adicionada DOF 25-06-2009*
 
-XLII. Las demás que le sean conferidas por esta Ley o cualquier otro ordenamiento.
+XLII. Emitir, con el acuerdo de su Junta de Gobierno, disposiciones de carácter general en las que se definan las actividades que se aparten de las sanas prácticas y usos relativos al ofrecimiento y comercialización de las operaciones y servicios financieros por parte de las Instituciones Financieras.
 
-*Fracción adicionada DOF 15-06-2007. Reformada DOF 25-06-2009 (se recorre)*
+Dichas disposiciones no podrán oponerse a las demás disposiciones o reglas que emitan otras autoridades en el ejercicio de sus atribuciones.
+
+*Fracción adicionada DOF 10-01-2014*
+
+XLIII. Las disposiciones de carácter general, ordenamientos y recomendaciones contenidas en las fracciones IX, XV, XVIII, XIX y XLII, deberán ser difundidas a los Usuarios del sistema financiero a través del Buró de Entidades Financieras, y
+
+*Fracción adicionada DOF 10-01-2014*
+
+XLIV. Las demás que le sean conferidas por esta Ley o cualquier otro ordenamiento.
+
+*Fracción adicionada DOF 15-06-2007. Reformada DOF 25-06-2009 (se recorre). Recorrida DOF 10-01-2014*
 
 #### Artículo 12.
 
-Para el debido cumplimiento de las facultades que esta Ley atribuye a la Comisión Nacional, las unidades administrativas de la Secretaría, las Comisiones Nacionales, así como las Instituciones Financieras, deberán proporcionarle la información y datos que les solicite.
+Para el debido cumplimiento de las facultades que esta Ley atribuye a la Comisión Nacional, las Instituciones Financieras, las unidades administrativas de la Secretaría, las Comisiones Nacionales, así como las demás dependencias y entidades de la Administración Pública Federal y órganos constitucionales autónomos que tengan competencia en materia financiera, deberán proporcionarle la información y documentación que se les solicite, en el ámbito de su competencia, en términos de los convenios de intercambio de información en los que se determinen los términos y condiciones a los que deberán sujetarse para llevar a cabo el citado intercambio de información.
+
+*Artículo reformado DOF 10-01-2014*
 
 #### Artículo 13.
 
@@ -419,21 +457,19 @@ I. Ser ciudadano mexicano y estar en pleno goce de sus derechos civiles y polít
 
 II. Haber ocupado, por lo menos durante cinco años, cargos de alto nivel en el sistema financiero mexicano o en las dependencias, organismos o instituciones que ejerzan funciones de autoridad en materia financiera;
 
-III. No desempeñar cargos de elección popular, ni ser accionista, consejero, funcionario, comisario, apoderado o agente de las entidades.
-
-No se incumplirá este requisito cuando se tengan inversiones en términos de lo dispuesto por el artículo 16 Bis 7 de la Ley del Mercado de Valores;
+III. No desempeñar cargos de elección popular, ni ser accionista, consejero, funcionario, comisario, apoderado o agente de las entidades;
 
 IV. No tener litigio pendiente con la Comisión, y
 
 V. No haber sido condenado por sentencia irrevocable por delito intencional que le imponga más de un año de prisión, y si se tratare de delito patrimonial, cometido intencionalmente, cualquiera que haya sido la pena, ni inhabilitado para ejercer el comercio o para desempeñar un empleo, cargo o comisión en el servicio público o en el sistema financiero mexicano.
 
-A los Vicepresidentes, Contralor Interno y Directores Generales les será aplicable lo establecido en las fracciones I, y III a V de este artículo.
-
-*Artículo reformado DOF 25-06-2009*
+*Artículo reformado DOF 25-06-2009, 10-01-2014*
 
 #### Artículo 25.
 
-A los Vicepresidentes de la Comisión Nacional les serán aplicables las disposiciones contenidas en las fracciones I, III, IV, V, VI y VII del artículo anterior.
+A los Vicepresidentes, Contralor Interno y Directores Generales les será aplicable lo establecido en las fracciones I, III, IV y V del artículo anterior.
+
+*Artículo reformado DOF 10-01-2014*
 
 #### Artículo 26.
 
@@ -637,7 +673,9 @@ La Comisión Nacional tendrá a su cargo el Registro de Prestadores de Servicios
 
 #### Artículo 47.
 
-Las autoridades financieras que tengan a su cargo otorgar las autorizaciones para el funcionamiento y operación de las Instituciones Financieras, deberán dar aviso a la Comisión Nacional del otorgamiento de tales autorizaciones para el registro de éstas, dentro de los noventa días hábiles siguientes a la fecha de su publicación en el Diario Oficial de la Federación. También deberán informar a la Comisión Nacional de la revocación de dichas autorizaciones, así como de la fusión, escisión, transformación o liquidación de las Instituciones Financieras, para lo cual contarán con un plazo igual al anteriormente señalado.
+Las autoridades financieras que tengan a su cargo otorgar las autorizaciones para el funcionamiento y operación de las Instituciones Financieras, deberán dar aviso a la Comisión Nacional del otorgamiento de tales autorizaciones para el registro de éstas, dentro de los treinta días hábiles siguientes a la fecha de su publicación en el Diario Oficial de la Federación. También deberán informar a la Comisión Nacional de la revocación de dichas autorizaciones, así como de la fusión, escisión, transformación o liquidación de las Instituciones Financieras, para lo cual contarán con un plazo igual al anteriormente señalado.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Independientemente de lo anterior, las autoridades competentes, la Secretaría, las Comisiones Nacionales y las Instituciones Financieras, deberán proporcionar a la Comisión Nacional, la información adicional que ésta les solicite y que sea necesaria para establecer y mantener actualizado el Registro de Prestadores de Servicios Financieros.
 
@@ -649,7 +687,9 @@ La omisión en los informes a que se refiere el artículo anterior, dará lugar 
 
 #### Artículo 49.
 
-Los avisos a que se refiere este Capítulo se deberán acompañar de los siguientes documentos:
+La Comisión Nacional, en el ámbito de su competencia y bajo los términos de los convenios de intercambio de información a los que se refiere el artículo 12 de la presente Ley, solicitará a las autoridades financieras que tengan a su cargo otorgar las autorizaciones para el funcionamiento y operación de las Instituciones Financieras, los siguientes documentos:
+
+*Párrafo reformado DOF 10-01-2014*
 
 I. Copia de la escritura constitutiva de la Institución Financiera y sus reformas o modificaciones;
 
@@ -661,7 +701,9 @@ III. Copia de la autorización expedida por la autoridad competente, para operar
 
 #### Artículo 50.
 
-La cancelación del registro como Institución Financiera únicamente procederá con la revocación, que emita la autoridad competente, de la autorización para operar como Institución Financiera.
+La cancelación del registro como Institución Financiera procederá con la revocación de la autorización para operar que haya emitido la autoridad competente, o en su caso, con el documento en el que conste su extinción, y en los demás casos que establezcan las leyes.
+
+*Artículo reformado DOF 10-01-2014*
 
 #### Artículo 50 Bis.
 
@@ -669,17 +711,27 @@ Cada Institución Financiera deberá contar con una Unidad Especializada que ten
 
 I. El Titular de la Unidad deberá tener facultades para representar y obligar a la Institución Financiera al cumplimiento de los acuerdos derivados de la atención que se dé a la reclamación;
 
-II. Contará con personal en cada entidad federativa en que la Institución Financiera tenga sucursales u oficinas;
+II. Contará con encargados regionales en cada entidad federativa en que la Institución Financiera tenga sucursales u oficinas de atención al público;
+
+*Fracción reformada DOF 10-01-2014*
 
 III. Los gastos derivados de su funcionamiento, operación y organización correrán a cargo de las Instituciones Financieras;
 
-IV. Deberá responder por escrito al Usuario dentro de un plazo que no exceda de treinta días hábiles, contado a partir de la fecha de recepción de las consultas o reclamaciones, y
+IV. Deberá recibir la consulta, reclamación o aclaración del Usuario por cualquier medio que facilite su recepción, incluida la recepción en las sucursales u oficinas de atención al público y responder por escrito dentro de un plazo que no exceda de treinta días hábiles, contado a partir de la fecha de su recepción, y
 
-V. El titular de la Unidad Especializada deberá presentar un informe trimestral a la Comisión Nacional diferenciado por producto o servicio, identificando las operaciones o áreas que registren el mayor número de consultas o reclamaciones, con el alcance que la Comisión Nacional estime procedente. Dicho informe deberá realizarse en el formato que al efecto autorice, o en su caso proponga la propia Comisión Nacional.
+*Fracción reformada DOF 10-01-2014*
+
+V. El titular de la Unidad Especializada deberá presentar dentro de los diez días hábiles siguientes al cierre de cada trimestre, un informe a la Comisión Nacional de todas las consultas, reclamaciones y aclaraciones recibidas y atendidas por la Institución Financiera en los términos que la Comisión Nacional establezca a través de disposiciones de carácter general que para tal efecto emita.
+
+*Fracción reformada DOF 10-01-2014*
 
 La presentación de reclamaciones ante la Unidad Especializada suspenderá la prescripción de las acciones a que pudieren dar lugar.
 
 Las Instituciones Financieras deberán informar mediante avisos colocados en lugares visibles en todas sus sucursales la ubicación, horario de atención y responsable o responsables de la Unidad Especializada. Los Usuarios podrán a su elección presentar su consulta o reclamación ante la Unidad Especializada de la Institución Financiera de que se trate o ante la Comisión Nacional.
+
+Las Unidades Especializadas serán supervisadas por la Comisión Nacional.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 *Artículo adicionado DOF 05-01-2000*
 
@@ -725,6 +777,22 @@ Se entenderá por contrato de adhesión, para efectos de esta Ley, aquél elabor
 
 *Artículo reformado DOF 05-01-2000*
 
+#### Artículo 56 Bis.
+
+Los contratos de adhesión que utilicen las Instituciones Financieras para la celebración de operaciones con Usuarios, en adición a los requisitos a los que están sujetos conforme a ésta y, en su caso, otras leyes, no deberán contener cláusulas abusivas.
+
+La Comisión Nacional, mediante disposiciones de carácter general que emita con el acuerdo de su Junta de Gobierno establecerá los casos y supuestos bajo los cuales se considere la existencia de una cláusula abusiva.
+
+Las disposiciones referidas en el párrafo anterior podrán referirse a cualesquiera términos y condiciones de los contratos de adhesión, excepto tasas de interés, comisiones, o cualquier otro concepto que implique la contraprestación recibida por una Institución Financiera por la operación de que se trate. Dichas disposiciones no podrán oponerse a las demás disposiciones o reglas que emitan otras autoridades en el ejercicio de sus atribuciones.
+
+En los casos de comisiones y otros conceptos que impliquen contraprestación recibida por una Institución Financiera por la operación de que se trate, la Junta de Gobierno de la Comisión Nacional emitirá opinión sobre éstas, misma que se publicará a través del Buró de Entidades Financieras.
+
+La Comisión Nacional en todo momento podrá ordenar la supresión de cláusulas abusivas en los contratos de adhesión a que se refiere este artículo y dará publicidad a dichas resoluciones utilizando los medios que estime convenientes. Dicha resolución deberá integrarse en la información contenida en el Buró de Entidades Financieras.
+
+Las Instituciones Financieras a petición de un Usuario deberán modificar los contratos de adhesión que hubiera celebrado con éste, a fin de eliminar las cláusulas que en términos de este artículo la Comisión Nacional haya ordenado suprimir.
+
+*Artículo adicionado DOF 10-01-2014*
+
 #### Artículo 57.
 
 La revisión que, en su caso, se haga de los contratos de adhesión, tendrá por objeto determinar que se ajusten a los ordenamientos correspondientes y a las disposiciones emitidas conforme a ellos, así como verificar que dichos documentos no contengan estipulaciones confusas o que no permitan a los Usuarios conocer claramente el alcance de las obligaciones de los contratantes.
@@ -737,9 +805,11 @@ De igual forma, la Comisión Nacional podrá ordenar a las Instituciones Financi
 
 Asimismo, la Comisión Nacional revisará y, en su caso, propondrá modificaciones a los documentos que se utilicen para informar a los Usuarios sobre el estado que guardan las operaciones relacionadas con el servicio que éste haya contratado con las Instituciones Financieras, en términos de lo dispuesto por la fracción XIX del artículo 11 de esta Ley.
 
-#### Artículo 59-Bis.
+#### Artículo 59 Bis.
 
-Independientemente de las atribuciones que le confieren los artículos 56, 57, 58 y 59 de esta Ley a la Comisión Nacional, en caso de que de la revisión que efectúe de contratos de adhesión, los documentos que se utilicen para informar a los Usuarios sobre el estado que guarda la operación o servicio que éste haya contratado con las Instituciones Financieras, así como la publicidad que emitan éstas, se desprenda que éstos no se ajustan a los ordenamientos correspondientes y las disposiciones emitidas conforme a ellos, la Comisión Nacional deberá de hacer del conocimiento de las Comisiones Nacionales competentes, dicha situación y adjuntar los elementos de que disponga.
+Independientemente de las atribuciones que le confieren los artículos 56, 56 Bis, 57, 58 y 59 de esta Ley a la Comisión Nacional, en caso de que de la revisión que efectúe de contratos de adhesión, los documentos que se utilicen para informar a los Usuarios sobre el estado que guarda la operación o servicio que éste haya contratado con las Instituciones Financieras, así como la publicidad que emitan éstas, se desprenda que éstos no se ajustan a los ordenamientos correspondientes y las disposiciones emitidas conforme a ellos, la Comisión Nacional deberá de hacer del conocimiento de las Comisiones Nacionales competentes, dicha situación y adjuntar los elementos de que disponga.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Cuando derivado de las reclamaciones presentadas por los usuarios de servicios financieros, la Comisión Nacional detecte deficiencia de alguna operación o servicio financiero, lo hará del conocimiento de la Comisión Nacional supervisora correspondiente.
 
@@ -805,7 +875,9 @@ Las autoridades a que se refiere la fracción IV del artículo anterior, deberá
 
 #### Artículo 65.
 
-Las reclamaciones deberán presentarse dentro del término de dos años contados a partir de que se presente el hecho que les dio origen, o en su caso, a partir de la negativa de la Institución Financiera a satisfacer las pretensiones del Usuario.
+Las reclamaciones deberán presentarse dentro del término de dos años contados a partir de que se presente el hecho que les dio origen, a partir de la negativa de la Institución Financiera a satisfacer las pretensiones del Usuario o, en caso de que se trate de reclamaciones por servicios no solicitados, a partir de que tuvo conocimiento del mismo.
+
+*Párrafo reformado DOF 10-01-2014*
 
 La reclamación podrá presentarse por escrito o por cualquier otro medio, a elección del Usuario, en el domicilio de la Comisión Nacional o en cualquiera de las Delegaciones o en la Unidad Especializada a que se refiere el artículo 50 Bis de esta Ley, de la Institución Financiera que corresponda.
 
@@ -859,9 +931,11 @@ La institución financiera deberá acompañar al informe, la documentación, inf
 
 *Fracción reformada DOF 05-01-2000, 12-05-2005*
 
-IV. La Comisión Nacional podrá suspender cuando lo estime pertinente o a instancia de cualquiera de las partes, la audiencia de conciliación hasta en dos ocasiones. En caso de que se suspenda la audiencia, la Comisión Nacional señalará día y hora para su reanudación, la cual deberá llevarse a cabo dentro de los diez días hábiles siguientes. La falta de presentación del informe, no podrá ser causa para suspender o diferir la audiencia referida.
+IV. La Comisión Nacional podrá suspender justificadamente y por una sola ocasión, la audiencia de conciliación. En este caso, la Comisión Nacional señalará día y hora para su reanudación, la cual deberá llevarse a cabo dentro de los diez días hábiles siguientes.
 
-*Fracción reformada DOF 05-01-2000, 25-06-2009*
+La falta de presentación del informe no podrá ser causa para suspender la audiencia referida.
+
+*Fracción reformada DOF 05-01-2000, 25-06-2009, 10-01-2014*
 
 V. La falta de presentación del informe dará lugar a que la Comisión Nacional valore la procedencia de las pretensiones del Usuario con base en los elementos con que cuente o se allegue conforme a la fracción VI, y para los efectos de la emisión del dictamen, en su caso, a que se refiere el artículo 68 Bis.
 
@@ -875,7 +949,17 @@ Asimismo, podrá acordar la práctica de diligencias que permitan acreditar los 
 
 *Fracción reformada DOF 05-01-2000*
 
-VII. En la audiencia respectiva se exhortará a las partes a conciliar sus intereses, para tal efecto, el conciliador formulará propuestas de solución y procurará que la audiencia se desarrolle en forma ordenada y congruente. Si las partes no llegan a una conciliación, la Comisión Nacional las invitará a que, de común acuerdo, designen como árbitro para resolver su controversia a la propia Comisión Nacional o a alguno o algunos de los árbitros que ésta les proponga, quedando a elección de las mismas que el juicio arbitral sea en amigable composición o de estricto derecho. El compromiso correspondiente se hará constar en el acta que al efecto se firme ante la Comisión Nacional. En caso de no someterse al arbitraje se dejarán a salvo sus derechos para que los hagan valer ante los tribunales competentes o en la vía que proceda.
+VII. En la audiencia respectiva se exhortará a las partes a conciliar sus intereses, para tal efecto, el conciliador deberá formular propuestas de solución y procurar que la audiencia se desarrolle en forma ordenada y congruente. Si las partes no llegan a un arreglo, el conciliador deberá consultar el Registro de Ofertas Públicas del Sistema Arbitral en Materia Financiera, previsto en esta misma Ley, a efecto de informar a las mismas que la controversia se podrá resolver mediante el arbitraje de esa Comisión Nacional, para lo cual las invitará a que, de común acuerdo y voluntariamente, designen como árbitro para resolver sus intereses a la propia Comisión Nacional, quedando a elección de las mismas, que sea en amigable composición o de estricto derecho.
+
+*Párrafo reformado DOF 10-01-2014*
+
+Para el caso de la celebración del convenio arbitral correspondiente, a elección del Usuario la audiencia respectiva podrá diferirse para el solo efecto de que el Usuario desee asesorarse de un representante legal. El convenio arbitral correspondiente se hará constar en el acta que al efecto firmen las partes ante la Comisión Nacional.
+
+*Párrafo adicionado DOF 10-01-2014*
+
+En caso que las partes no se sometan al arbitraje de la Comisión Nacional se dejarán a salvo sus derechos para que los hagan valer ante los tribunales competentes o en la vía que proceda.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 En el evento de que la Institución Financiera no asista a la junta de conciliación se le impondrá sanción pecuniaria y se emplazará a una segunda audiencia, la cual deberá llevarse a cabo en un plazo no mayor a diez días hábiles; en caso de no asistir a ésta se le impondrá una nueva sanción pecuniaria.
 
@@ -893,13 +977,17 @@ VIII. En caso de que las partes lleguen a un acuerdo para la resolución de la r
 
 IX. La carga de la prueba respecto del cumplimiento del convenio corresponde a la Institución Financiera y, en caso de omisión, se hará acreedora de la sanción que proceda conforme a la presente Ley, y
 
-X. Concluidas las audiencias de conciliación y en caso de que las partes no lleguen a un acuerdo, la Comisión Nacional levantará el acta respectiva. En el caso de que la Institución Financiera no firme el acta, ello no afectará su validez, debiéndose hacer constancia de la negativa.
+X. Concluidas las audiencias de conciliación y en caso de que las partes no lleguen a un acuerdo se levantará el acta respectiva. En el caso de que la Institución Financiera no firme el acta, ello no afectará su validez, debiéndose hacer constar la negativa.
 
-En el caso de Instituciones y Sociedades Mutualistas de Seguros, ordenará la constitución e inversión conforme a la Ley General de Instituciones y Sociedades Mutualistas de Seguros de una reserva técnica especifica para obligaciones pendientes de cumplir, cuyo monto no deberá exceder de la suma asegurada y dará aviso de ello, en su caso, a la Comisión Nacional de Seguros y Fianzas. Dicha reserva se registrará en una partida contable determinada. Ese registro contable podrá ser cancelado por la Institución o Sociedad, bajo su estricta responsabilidad, si transcurridos ciento ochenta días naturales después de su anotación, el reclamante no ha hecho valer sus derechos ante la autoridad judicial competente o no ha dado inicio al procedimiento arbitral conforme a esta Ley.
+Adicionalmente, la Comisión Nacional ordenará a la Institución Financiera correspondiente que registre el pasivo contingente totalmente reservado que derive de la reclamación, y dará aviso de ello a las Comisiones Nacionales a las que corresponda su supervisión.
 
-Si de las constancias que obren en el expediente respectivo se desprende, a juicio de la Comisión Nacional, la improcedencia de las pretensiones del Usuario, ésta podrá abstenerse de ordenar la reserva técnica.
+En el caso de instituciones y sociedades mutualistas de seguros, la orden mencionada en el segundo párrafo de esta fracción se referirá a la constitución e inversión conforme a la Ley en materia de seguros, de una reserva técnica específica para obligaciones pendientes de cumplir, cuyo monto no deberá exceder la suma asegurada. Dicha reserva se registrará en una partida contable determinada.
 
-*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009*
+En los supuestos previstos en los dos párrafos anteriores, el registro contable podrá ser cancelado por la Institución Financiera bajo su estricta responsabilidad, si transcurridos ciento ochenta días naturales después de su anotación, el reclamante no ha hecho valer sus derechos ante la autoridad judicial competente o no ha dado inicio el procedimiento arbitral conforme a esta Ley.
+
+El registro del pasivo contingente o la constitución de la reserva técnica, según corresponda, será obligatoria para el caso de que la Comisión Nacional emita el dictamen a que hace referencia el artículo 68 Bis de la presente Ley. Si de las constancias que obren en el expediente respectivo se desprende, a juicio de la Comisión Nacional, la improcedencia de las pretensiones del Usuario, ésta se abstendrá de ordenar el registro del pasivo contingente o la constitución de la reserva técnica, según corresponda.
+
+*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009, 10-01-2014*
 
 XI. Los acuerdos de trámite que emita la Comisión Nacional no admitirán recurso alguno.
 
@@ -907,13 +995,17 @@ XI. Los acuerdos de trámite que emita la Comisión Nacional no admitirán recur
 
 #### Artículo 68 Bis.
 
-Cuando las partes no se sometan al arbitraje, y siempre que del expediente se desprendan elementos que a juicio de la Comisión Nacional permitan suponer la procedencia de lo reclamado, ésta podrá emitir, previa solicitud por escrito del Usuario, un acuerdo de trámite que contenga el dictamen, siempre y cuando la obligación contractual incumplida que en el se consigne sea válida, cierta, exigible y líquida a juicio de la autoridad judicial, ante la que la Institución Financiera podrá controvertir el monto del título, presentar las pruebas y oponer las excepciones que estime convenientes.
+Cuando las partes no se sometan al arbitraje, y siempre que del expediente se desprendan elementos que a juicio de la Comisión Nacional permitan suponer la procedencia de lo reclamado, ésta podrá emitir, previa solicitud por escrito del Usuario, un acuerdo de trámite que contenga un dictamen.
+
+Cuando este dictamen consigne una obligación contractual incumplida, cierta, exigible y líquida, a juicio de la Comisión Nacional, se considerará título ejecutivo no negociable, en favor del Usuario.
+
+La Institución Financiera podrá controvertir el monto del título, presentar las pruebas y oponer las excepciones que estime convenientes ante la autoridad judicial competente. La acción ejecutiva derivada del dictamen prescribirá a un año de su emisión.
 
 Para la elaboración del dictamen, la Comisión Nacional podrá allegarse todos los elementos que juzgue necesarios.
 
-El dictamen a que se refiere el presente artículo sólo podrá emitirse en asuntos de cuantías inferiores a tres millones de unidades de inversión, salvo tratándose de reclamaciones en contra de instituciones de seguros en cuyo caso la cuantía deberá de ser inferior a seis millones de unidades de inversión.
+El dictamen a que se refiere el presente artículo sólo podrá emitirse en asuntos de cuantías inferiores a tres millones de unidades de inversión, salvo tratándose de reclamaciones en contra de instituciones de seguros en cuyo caso la cuantía deberá de ser inferior a seis millones de unidades de inversión. El dictamen sólo podrá tener el carácter de título ejecutivo, en los términos de este artículo, en asuntos por cuantías inferiores al equivalente en moneda nacional a cincuenta mil unidades de inversión, salvo que se trate de instituciones de seguros, sociedades mutualistas de seguros y administradoras de fondos para el retiro, en los cuales el monto deberá ser inferior a cien mil unidades de inversión. En ambos supuestos se considerará la suerte principal y sus accesorios.
 
-*Artículo adicionado DOF 25-06-2009*
+*Artículo adicionado DOF 25-06-2009. Reformado DOF 10-01-2014*
 
 #### Artículo 68 Bis 1.
 
@@ -939,7 +1031,9 @@ La Comisión Nacional contará con un término de sesenta días hábiles para ex
 
 #### Artículo 69.
 
-En el caso de que el Usuario no acuda a la audiencia de conciliación y no presente dentro de los diez días hábiles siguientes a la fecha fijada para su celebración justificación de su inasistencia, se le tendrá por desistido de la reclamación y no podrá presentar otra ante la Comisión Nacional por los mismos hechos, debiendo levantarse acta en donde se haga constar la inasistencia del Usuario.
+En el caso de que el Usuario no acuda a la audiencia de conciliación y no presente dentro de los diez días hábiles siguientes a la fecha fijada para su celebración justificación de su inasistencia, se acordará como falta de interés del Usuario y no podrá presentar la reclamación ante la Comisión Nacional por los mismos hechos, debiendo levantarse acta en donde se haga constar la inasistencia del Usuario.
+
+*Párrafo reformado DOF 10-01-2014*
 
 La falta de comparecencia del fiado o de su representante, no impedirá que se lleve a cabo la audiencia de conciliación.
 
@@ -967,39 +1061,21 @@ Las Instituciones Financieras podrán cancelar el pasivo o reserva, cuando haya 
 
 En los juicios arbitrales en amigable composición o de estricto derecho, las partes de común acuerdo, podrán adherirse a las reglas de procedimiento establecidas por la Comisión Nacional, total o parcialmente, las cuales serán publicadas en el Diario Oficial de la Federación.
 
-En aquellos casos en que un asunto represente, en cualquier forma, un conflicto de intereses entre el árbitro propuesto por la Comisión Nacional y cualquiera de las partes, el árbitro deberá excusarse para conocer del asunto, caso en el cual la Comisión Nacional deberá, dentro de los dos días hábiles siguientes, proponer a las partes un nuevo árbitro, quien podrá, a elección de las partes, continuar el procedimiento arbitral en la etapa en que se encontraba al momento de ser designado o bien reponer total o parcialmente el procedimiento.
-
-Los árbitros que conforme al párrafo anterior deban excusarse y no lo hagan, podrán ser recusados por la parte afectada, sin perjuicio de la responsabilidad en que incurran por los daños causados.
-
-Las causas de remoción a que se refiere este artículo se determinarán conforme a lo dispuesto en el artículo 39 del Código Federal de Procedimientos Civiles.
-
-*Artículo adicionado DOF 05-01-2000*
+*Artículo adicionado DOF 05-01-2000. Reformado DOF 10-01-2014*
 
 #### Artículo 72 Ter.
 
-Para poder ser propuesto como árbitro por la Comisión Nacional, deberán reunirse los siguientes requisitos:
+Se deroga
 
-I. Ser ciudadano mexicano en pleno goce de sus derechos;
-
-II. Tener título y cédula profesional de Licenciado en Derecho o su equivalente;
-
-III. Contar por lo menos con tres años de práctica legal en asuntos financieros;
-
-IV. Haber residido en el país durante el año inmediato anterior a su designación;
-
-V. Gozar de reconocida competencia y honorabilidad, y
-
-VI. No ser accionista, consejero, comisario o ejercer cualquier tipo de empleo en alguna Institución Financiera.
-
-Para que la Comisión Nacional pueda proponer al árbitro que conocerá de la controversia, será requisito indispensable que la práctica legal a que se refiere la fracción III, sea en el área a la que corresponda la materia objeto de la reclamación presentada.
-
-*Artículo adicionado DOF 05-01-2000*
+*Artículo adicionado DOF 05-01-2000. Derogado DOF 10-01-2014*
 
 ### CAPÍTULO II · DEL PROCEDIMIENTO DE ARBITRAJE, EN AMIGABLE COMPOSICIÓN Y EN ESTRICTO DERECHO
 
 #### Artículo 73.
 
-En el convenio que fundamente el juicio arbitral en amigable composición, las partes facultarán, a su elección, a la Comisión Nacional o a alguno o algunos de los árbitros propuestos por ésta, para resolver en conciencia, a verdad sabida y buena fe guardada, la controversia planteada, y fijarán de común acuerdo y de manera específica las cuestiones que deberán ser objeto del arbitraje, estableciendo las etapas, formalidades, términos y plazos a que deberá sujetarse el arbitraje.
+En el convenio que fundamente el juicio arbitral en amigable composición, las partes facultarán a la Comisión Nacional para resolver en conciencia, a verdad sabida y buena fe guardada, la controversia planteada, y fijarán de común acuerdo y de manera específica las cuestiones que deberán ser objeto del arbitraje, estableciendo las etapas, formalidades, términos y plazos a que deberá sujetarse el arbitraje.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Para todo lo no previsto en el procedimiento arbitral se aplicará supletoriamente el Código de Comercio.
 
@@ -1007,9 +1083,9 @@ Para todo lo no previsto en el procedimiento arbitral se aplicará supletoriamen
 
 #### Artículo 74.
 
-En el convenio que fundamente el juicio arbitral de estricto derecho, las partes facultarán, a su elección, a la Comisión Nacional o a alguno o algunos de los árbitros propuestos por ésta, a resolver la controversia planteada con estricto apego a las disposiciones legales aplicables, y determinarán las etapas, formalidades, términos y plazos a que se sujetará el arbitraje, con arreglo a lo dispuesto en el artículo 75 de esta Ley.
+En el convenio que fundamente el juicio arbitral de estricto derecho, las partes facultarán a la Comisión Nacional, a resolver la controversia planteada con estricto apego a las disposiciones legales aplicables, y determinarán las etapas, formalidades, términos y plazos a que se sujetará el arbitraje, con arreglo a lo dispuesto en el artículo 75 de esta Ley.
 
-*Artículo reformado DOF 05-01-2000*
+*Artículo reformado DOF 05-01-2000, 10-01-2014*
 
 #### Artículo 75.
 
@@ -1053,11 +1129,9 @@ La Comisión Nacional tendrá la facultad de allegarse todos los elementos de ju
 
 #### Artículo 77.
 
-Quien funja como árbitro, después de analizar y valorar las pruebas y alegatos aportados por las partes, emitirá un laudo que resolverá la controversia planteada por el Usuario.
+La Comisión Nacional, después de analizar y valorar las pruebas y alegatos aportados por las partes, emitirá un laudo que resolverá la controversia planteada por el Usuario.
 
-Los laudos dictados por los árbitros propuestos por la Comisión Nacional que no hayan sido cumplidos en el plazo a que se refiere el primer párrafo del artículo 81 de esta Ley, deberán ser enviados por el árbitro a la Comisión Nacional, a fin de que ésta proceda conforme a lo dispuesto en los artículos 80 y 81.
-
-*Artículo reformado DOF 05-01-2000*
+*Artículo reformado DOF 05-01-2000, 10-01-2014*
 
 #### Artículo 78.
 
@@ -1071,7 +1145,9 @@ Todas las demás resoluciones dictadas en el procedimiento previsto en este Cap�
 
 #### Artículo 80.
 
-Corresponde a la Comisión Nacional adoptar todas aquellas medidas necesarias para el cumplimiento de los laudos dictados por la propia Comisión, así como de aquéllos emitidos por los árbitros propuestos por ella, para lo cual mandará, en su caso, que se pague a la persona en cuyo favor se hubiere emitido el laudo, o se le restituya el servicio financiero que demande.
+Corresponde a la Comisión Nacional adoptar todas aquellas medidas necesarias para el cumplimiento de los laudos dictados por la misma, para lo cual mandará, en su caso, que se pague a la persona en cuyo favor se hubiere emitido el laudo, o se le restituya el servicio financiero que demande.
+
+*Párrafo reformado DOF 10-01-2014*
 
 Los convenios celebrados ante la Comisión Nacional tendrán el carácter de una sentencia ejecutoria.
 
@@ -1110,6 +1186,68 @@ Para verificar el cumplimiento de los laudos, la Comisión Nacional requerirá a
 Sin perjuicio de lo anterior, la parte afectada podrá solicitar a la Comisión Nacional el envío del expediente al juez competente para su ejecución, la cual realizará conforme a lo previsto en su propia ley.
 
 *Artículo reformado DOF 05-01-2000*
+
+### CAPÍTULO III · DEL SISTEMA ARBITRAL EN MATERIA FINANCIERA, DEL REGISTRO DE OFERTAS PÚBLICAS ARBITRAL Y DEL COMITÉ ARBITRAL ESPECIALIZADO
+
+*Capítulo adicionado DOF 10-01-2014*
+
+#### ARTÍCULO 84 Bis.
+
+La Comisión Nacional tendrá a su cargo la organización, funcionamiento y promoción del Sistema Arbitral en Materia Financiera.
+
+A través del Sistema Arbitral en Materia Financiera, las Instituciones Financieras podrán otorgar al público usuario la facilidad de solucionar mediante arbitraje controversias futuras sobre operaciones y servicios previamente determinados. Dichas determinaciones serán hechas del conocimiento público, a través de los medios que esta Ley prevé, las cuales constituirán ofertas públicas.
+
+La Comisión Nacional, emitirá los lineamientos necesarios para que opere el Sistema Arbitral en Materia Financiera, con sujeción a lo previsto en este Capítulo y conforme a las disposiciones compatibles de los Capítulos I y II del Título Quinto de esta Ley.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### ARTÍCULO 84 Ter.
+
+Las ofertas públicas del Sistema Arbitral en Materia Financiera que emitan las Instituciones Financieras para la solución de controversias futuras originadas por operaciones o servicios contratados con los Usuarios, se inscribirán en el Registro de Ofertas Públicas del Sistema Arbitral, que tendrá a su cargo la Comisión Nacional.
+
+Las solicitudes de registro que efectúen las Instituciones Financieras deberán contener:
+
+I. Sometimiento expreso al arbitraje y a los lineamientos de la Comisión Nacional sobre el Sistema Arbitral en Materia Financiera;
+
+II. Indicación de por lo menos tres productos o servicios financieros.
+
+Una vez registrados el producto o servicio, se entenderá que son por tiempo indefinido, sin embargo podrá revocarse su inscripción a solicitud de la Institución Financiera en cualquier momento, y
+
+III. Los demás requisitos que determine la Comisión Nacional en los lineamientos que expida.
+
+La Comisión Nacional entregará la constancia y distintivo del registro a la Institución Financiera, cuyas características y modalidades para su empleo se establecerán en los lineamientos que expida.
+
+La lista de las Instituciones Financieras inscritas se divulgará en el portal de internet de la Comisión Nacional y, por otros medios de comunicación.
+
+La inscripción de las Instituciones Financieras en este registro es voluntaria y no obligatoria.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### Artículo 84 Quáter.
+
+Sin perjuicio de lo previsto en el artículo 62 de esta Ley, no podrán ser objeto del Sistema Arbitral en Materia Financiera:
+
+a) Las cuestiones sobre las que haya recaído resolución judicial firme y definitiva, y
+
+b) Cuando se trate de Instituciones Financieras que sean declaradas en concurso mercantil, en liquidación administrativa, o haya sido revocada su autorización.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### Artículo 84 Quinquies.
+
+Los laudos se aprobarán por el Comité Arbitral Especializado que se integrará por servidores públicos de la propia Comisión Nacional, de las Comisiones Nacionales y de la Secretaría, así como en su caso de árbitros independientes, de acuerdo con los lineamientos que al efecto expida esa Comisión Nacional por acuerdo de su Junta de Gobierno.
+
+Como excepción a lo señalado en el párrafo anterior, y a petición de la Institución Financiera, el Comité Arbitral Especializado únicamente se integrará por árbitros independientes, que serán elegidos del registro de árbitros que para tal efecto lleve la Comisión Nacional, de conformidad con los lineamientos que expida la propia Comisión Nacional, a través de su Junta de Gobierno.
+
+Los lineamientos a que se refiere el párrafo anterior establecerán las reglas de funcionamiento del Comité Arbitral Especializado integrado por árbitros independientes, incluidas la conformación del padrón de los mismos, los requisitos de independencia así como la forma en que las Instituciones Financieras integrarán el fondo que se constituiría para el pago de los costos que genere dicho Comité.
+
+En aquellos casos en que un asunto represente, en cualquier forma, un conflicto de intereses entre el árbitro propuesto por la Comisión Nacional y cualquiera de las partes, el árbitro deberá excusarse para conocer del asunto, caso en el cual la Comisión Nacional deberá, dentro de los dos días hábiles siguientes, proponer a las partes un nuevo árbitro, quien podrá, a elección de las partes, continuar el procedimiento arbitral en la etapa en que se encontraba al momento de ser designado o bien reponer total o parcialmente el procedimiento.
+
+Los árbitros que conforme al párrafo anterior deban excusarse y no lo hagan, podrán ser recusados por la parte afectada, sin perjuicio de la responsabilidad en que incurran por los daños causados.
+
+Las causas de excusa y recusación a que se refiere este artículo se determinarán conforme a lo dispuesto en el artículo 39 del Código Federal de Procedimientos Civiles.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ## TÍTULO SEXTO · DE LA DEFENSA DE LOS USUARIOS
 
@@ -1195,6 +1333,54 @@ Las Instituciones Financieras sujetas a la supervisión de la Comisión Nacional
 
 *Artículo adicionado DOF 25-06-2009*
 
+#### Artículo 92 Bis 2.
+
+La Comisión Nacional podrá, además de la imposición de la sanción que corresponda, amonestar al infractor, o bien, solamente amonestarlo, considerando sus antecedentes personales, la gravedad de la conducta, que no se cuente con elementos que permitan demostrar que se afecten intereses de terceros o del propio sistema financiero, así como la existencia de atenuantes.
+
+En todo caso, la Comisión Nacional podrá abstenerse de sancionar a las Instituciones Financieras, siempre y cuando se justifique la causa de tal abstención y se refieran a hechos, actos u omisiones que no revistan gravedad, no exista reincidencia, no se cuente con elementos que permitan demostrar que se afecten los intereses de terceros o del propio sistema financiero y no constituyan delito.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### Artículo 92 Bis 3.
+
+Las Instituciones Financieras por conducto de su director general o equivalente y con la opinión de la persona o área que ejerza las funciones de vigilancia de la propia Institución Financiera, podrán someter a la autorización de la Comisión Nacional un programa de autocorrección cuando la Institución Financiera de que se trate, en la realización de sus actividades, o la persona o área que ejerza las funciones de vigilancia como resultado de las funciones que tiene conferidas, detecten irregularidades o incumplimientos a lo previsto en esta Ley.
+
+No podrán ser materia de un programa de autocorrección en los términos del presente artículo:
+
+I. Las irregularidades o incumplimientos que sean detectados por la Comisión Nacional en ejercicio de sus atribuciones, antes de la presentación por parte de la entidad del programa de autocorrección respectivo.
+
+Se entenderá que la irregularidad fue detectada previamente por la Comisión Nacional, cuando se haya notificado a la Institución Financiera la irregularidad o cuando haya sido detectada en el transcurso de la visita de inspección, o bien, corregida con posterioridad a que haya mediado requerimiento en el transcurso de la visita;
+
+II. Cuando la contravención a la norma de que se trate, corresponda a la comisión de algún delito, o
+
+III. Cuando se trate de alguna de las infracciones consideradas como graves en términos de esta Ley.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### Artículo 92 Bis 4.
+
+Los programas de autocorrección a que se refiere el artículo 92 Bis 3 de esta Ley, se sujetarán a las disposiciones de carácter general que emita la Comisión Nacional. Adicionalmente, deberán ser firmados por la persona o área que ejerza las funciones de vigilancia de la propia Institución Financiera, y ser presentados al consejo de administración u órgano equivalente en la sesión inmediata posterior a la solicitud de autorización presentada a la Comisión Nacional. Igualmente, deberá contener las irregularidades o incumplimientos cometidos indicando al efecto las disposiciones que se hayan considerado contravenidas; las circunstancias que originaron la irregularidad o incumplimiento cometido, así como señalar las acciones adoptadas o que se pretendan adoptar por parte de la Institución Financiera para corregir la irregularidad o incumplimiento que motivó el programa.
+
+En caso de que la Institución Financiera requiera de un plazo para subsanar la irregularidad o incumplimiento cometido, el programa de autocorrección deberá incluir un calendario detallado de actividades a realizar para ese efecto.
+
+Si la Comisión Nacional no ordena a la Institución Financiera modificaciones o correcciones al programa de autocorrección dentro de los veinte días hábiles siguientes a su presentación, el programa se tendrá por autorizado en todos sus términos.
+
+Cuando la Comisión Nacional ordene a la Institución Financiera modificaciones o correcciones con el propósito de que el programa se apegue a lo establecido en el presente artículo y demás disposiciones aplicables, la Institución Financiera contará con un plazo de cinco días hábiles contados a partir de la notificación respectiva para subsanar tales deficiencias. Dicho plazo podrá prorrogarse por única ocasión hasta por cinco días hábiles adicionales, previa autorización de la Comisión Nacional.
+
+De no subsanarse las deficiencias a las que se refiere el párrafo anterior, el programa de autocorrección se tendrá por no presentado y, en consecuencia, las irregularidades o incumplimientos cometidos no podrán ser objeto de otro programa de autocorrección.
+
+*Artículo adicionado DOF 10-01-2014*
+
+#### Artículo 92 Bis 5.
+
+Durante la vigencia de los programas de autocorrección que hubiere autorizado la Comisión Nacional en términos de los artículos 92 Bis 3 y 92 Bis 4 anteriores, esta se abstendrá de imponer a las Instituciones Financieras las sanciones previstas en esta Ley, por las irregularidades o incumplimientos cuya corrección contemplen dichos programas. Asimismo, durante tal periodo se interrumpirá el plazo de caducidad para imponer las sanciones, reanudándose hasta que se determine que no se subsanaron las irregularidades o incumplimientos objeto del programa de autocorrección.
+
+La persona o área encargada de ejercer las funciones de vigilancia en las Instituciones Financieras estará obligada a dar seguimiento a la instrumentación del programa de autocorrección autorizado, e informar de su avance tanto al consejo de administración y al director general como a la Comisión Nacional, en la forma y términos que establezca en las disposiciones de carácter general a que se refiere el artículo 92 Bis 4 de esta Ley. Lo anterior, con independencia de la facultad de la Comisión Nacional para supervisar, en cualquier momento, el grado de avance y cumplimiento del programa de autocorrección.
+
+Si la Comisión Nacional determina que no se subsanaron las irregularidades o incumplimientos objeto del programa de autocorrección en el plazo previsto, impondrá la sanción correspondiente aumentando el monto de ésta hasta en un cuarenta por ciento; siendo actualizable dicho monto en términos de las disposiciones fiscales aplicables.
+
+*Artículo adicionado DOF 10-01-2014*
+
 ## TÍTULO OCTAVO · DE LAS SANCIONES Y DEL RECURSO ADMINISTRATIVO
 
 *Título reubicado DOF 25-06-2009 (antes Título Séptimo)*
@@ -1219,9 +1405,9 @@ I. Multa de 200 a 1000 días de salario, a la Institución Financiera que no pro
 
 *Fracción reformada DOF 05-01-2000*
 
-II. Multa de 200 a 1000 días de salario, a la Institución Financiera que no proporcione la información que le solicite la Comisión Nacional, para el cumplimiento de su objeto, de acuerdo con los artículos 12, 53, 58 y 92 Bis 1 de esta Ley;
+II. Multa de 200 a 1000 días de salario, a la Institución Financiera que no proporcione la información o la documentación que le solicite la Comisión Nacional, para el cumplimiento de su objeto, de acuerdo con los artículos 12, 49, 53, 58 y 92 Bis 1 de esta Ley;
 
-*Fracción reformada DOF 05-01-2000, 25-06-2009*
+*Fracción reformada DOF 05-01-2000, 25-06-2009, 10-01-2014*
 
 III. Multa de 500 a 2000 días de salario a la Institución Financiera que no presente:
 
@@ -1259,9 +1445,9 @@ VII. Multa de 100 a 1000 días de salario, a la Institución Financiera que no c
 
 *Fracción reformada DOF 05-01-2000*
 
-VIII. Multa de 500 a 2000 días de salario, a la Institución Financiera que no cumpla con lo previsto en el artículo 50 Bis de esta Ley; y
+VIII. Multa de 500 a 2000 días de salario, a la Institución Financiera que no cumpla con lo previsto en el artículo 50 Bis de esta Ley, así como a lo establecido en las disposiciones de carácter general que la Comisión Nacional emita en términos de la fracción V del referido artículo;
 
-*Fracción reformada DOF 05-01-2000*
+*Fracción reformada DOF 05-01-2000, 10-01-2014*
 
 IX. La multa a que se refiere el artículo 84 de esta Ley.
 
@@ -1283,6 +1469,32 @@ XIII. Multa de 500 a 2000 días de salario, a la Institución Financiera que cel
 
 *Fracción adicionada DOF 15-06-2007*
 
+XIV. Multa de 500 a 2000 días de salario, a la Institución Financiera que no atienda:
+
+a) La orden de suspensión de la información dirigida a los Usuarios sobre los servicios y productos financieros que ofrezca, y
+
+b) Las disposiciones de carácter general que la Comisión Nacional emita en términos de las fracciones XV, XVIII y XIX del artículo 11 de la Ley.
+
+*Fracción adicionada DOF 10-01-2014*
+
+XV. Multa de 500 a 2000 días de salario, a la Institución Financiera que:
+
+a) No modifique los contratos de adhesión utilizados para la celebración de sus operaciones o la prestación de sus servicios, en términos de la normatividad que resulte aplicable.
+
+b) No modifique los documentos que se utilicen para informar a los Usuarios sobre el estado que guardan las operaciones o servicios contratados, y
+
+c) No modifique los contratos de adhesión que hubiera celebrado con sus Usuarios, a fin de eliminar cláusulas abusivas, a solicitud de éstos.
+
+*Fracción adicionada DOF 10-01-2014*
+
+XVI. Multa de 200 a 1000 días de salario, a la Sociedad Financiera de Objeto Múltiple, Entidad No Regulada, que no proporcione la información que le solicite esa Comisión Nacional, relativa a sus operaciones financieras, y
+
+*Fracción adicionada DOF 10-01-2014*
+
+XVII. Multa de 500 a 2000 días de salario, a la Institución Financiera que realice actividades que se aparten de las sanas prácticas y usos relativos al ofrecimiento y comercialización de las operaciones y servicios financieros de conformidad con las disposiciones de carácter general que la Comisión Nacional emita en términos de la fracción XLII del artículo 11 de la Ley.
+
+*Fracción adicionada DOF 10-01-2014*
+
 Las Instituciones Financieras que sean objeto de publicidad serán acreedoras a la misma sanción.
 
 *Párrafo adicionado DOF 15-06-2007*
@@ -1297,13 +1509,27 @@ Cuando la Comisión Nacional, además de imponer la sanción respectiva, requier
 
 Para poder imponer la multa que corresponda, la Comisión Nacional deberá oír previamente a la Institución Financiera presuntamente infractora, dentro del plazo que fije la propia Comisión Nacional y que no podrá ser inferior a cinco días hábiles y tener en cuenta las condiciones económicas de la misma, la gravedad de la falta cometida, así como la necesidad de evitar reincidencias y prácticas tendientes a contravenir las disposiciones contenidas en esta Ley.
 
+La facultad de la Comisión Nacional para imponer sanciones caducará en un plazo de cinco años, contado a partir del día siguiente a aquel en que se realizó la conducta o se actualizó el supuesto de la infracción.
+
+*Párrafo adicionado DOF 10-01-2014*
+
 *Artículo reformado DOF 05-01-2000*
 
 #### Artículo 97.
 
 Las multas deberán ser pagadas por la Institución Financiera sancionada, dentro de los quince días hábiles siguientes a la fecha de su notificación. Cuando como resultado de la interposición de algún medio de defensa la multa resulte confirmada total o parcialmente, su importe se actualizará en términos del Código Fiscal de la Federación y deberá ser cubierta dentro de los cinco días hábiles siguientes a aquél en que la autoridad competente le notifique al infractor la resolución definitiva. En caso de que las multas no sean cubiertas oportunamente por los infractores, se harán efectivas a través de la Secretaría.
 
+Cuando el infractor pague las multas impuestas dentro del plazo establecido en el párrafo anterior, se aplicará una reducción de un veinte por ciento de su monto, siempre y cuando no se hubiere interpuesto medio de defensa alguno en contra de dicha multa.
+
+*Párrafo adicionado DOF 10-01-2014*
+
 *Artículo reformado DOF 05-01-2000*
+
+#### Artículo 97 Bis.
+
+Para tutelar el ejercicio del derecho de acceso a la información pública gubernamental, la Comisión Nacional deberá hacer del conocimiento del público en general, a través del Buró de Entidades Financieras, las sanciones que al efecto imponga, por infracciones a las leyes que regulan a las Instituciones Financieras o a las disposiciones que emanen de ellas.
+
+*Artículo adicionado DOF 10-01-2014*
 
 #### Artículo 98.
 
@@ -1648,3 +1874,45 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO PRIMERO.-** Se REFORMAN los artículos 2o., fracción IV; 7o.; 11, fracciones IV, V Bis, IX, XV, XVIII, XIX y XXIX; 12; 25; 47, primer párrafo; 49, primer párrafo; 50; 50 Bis, fracciones II, IV y V; 59 Bis, primer párrafo; 65, primer párrafo; 68, fracciones IV, VII, primer párrafo, X primero, segundo y último párrafos actuales; 68 Bis; 69, primer párrafo; 72 Bis; 73, primer párrafo; 74; 77; 80, primer párrafo, y 94, fracción II y VIII, se ADICIONAN los artículos 5o., con un tercer párrafo; 8o. Bis, 11, con las fracciones IV Bis, XLII y XLIII, recorriéndose la actual fracción XLII para quedar como fracción XLIV; 50 Bis, con un último párrafo; 56 Bis; 68, fracciones VII con un segundo y tercer párrafos recorriéndose los párrafos segundo, tercero, cuarto y quinto para quedar como párrafos cuarto, quinto, sexto y séptimo respectivamente, y X, con un segundo y cuarto párrafos recorriéndose el actual segundo y tercero para quedar como tercero y último párrafos respectivamente; el Capítulo Tercero denominado del Sistema Arbitral en Materia Financiera, del Registro de Ofertas Públicas Arbitral y del Comité Arbitral Especializado que comprende los artículos 84 Bis; 84 Ter; 84 Quáter, y 84 Quinquies; 92 Bis 2 a 92 Bis 5, 94, con las fracciones XIV, XV, XVI y XVII, 96; con un segundo párrafo, 97, con un segundo párrafo, y 97 Bis, y se DEROGAN el segundo párrafo de la fracción III y último párrafo del artículo 24, 72 Ter y segundo párrafo del artículo 77; de la Ley de Protección y Defensa al Usuario de Servicios Financieros, para quedar como sigue:
+
+……….
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO QUINTO.-** En relación con las modificaciones a que se refieren los Artículos Primero, Segundo, Tercero y Cuarto de este Decreto, se estará a lo siguiente:
+
+I. La Comisión Federal de Competencia Económica contará con un plazo de ciento ochenta días naturales contados a partir de la entrada en vigor del presente Decreto para llevar a cabo una investigación sobre las condiciones de competencia en el sistema financiero y sus mercados, para lo cual deberá escuchar la opinión no vinculante de la Secretaría de Hacienda y Crédito Público. Como resultado de dicha investigación la Comisión Federal de Competencia Económica podrá, en su caso, formular recomendaciones a las autoridades financieras para mejorar la competencia en este sistema y sus mercados y ejercer las demás atribuciones que le confiere la Ley Federal de Competencia Económica a fin de evitar prácticas monopólicas, concentraciones y demás restricciones al funcionamiento eficiente de los mercados en este sistema, incluyendo, según corresponda, ordenar medidas para eliminar las barreras a la competencia y la libre concurrencia; ordenar la desincorporación de activos, derechos, partes sociales o acciones de los agentes económicos, en las proporciones necesarias para eliminar efectos anticompetitivos, y el resto de las medidas facultadas por la Constitución y la ley de la materia.
+
+II. Las obligaciones derivadas del presente Decreto a cargo de las Instituciones Financieras entrarán en vigor a los noventa días naturales siguientes a su entrada en vigor.
+
+III. La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros para emitir las disposiciones de carácter general a que se refiere este Decreto, tendrá un plazo de trescientos sesenta y cinco días naturales siguientes a la entrada en vigor del presente Decreto.
+
+IV. La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros contará con el plazo citado en el transitorio anterior para emitir los lineamientos a que se refiere el artículo 84 Bis de la Ley de Protección y Defensa al Usuario de Servicios Financieros y poner en funcionamiento el Sistema Arbitral en Materia Financiera.
+
+V. La Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros contará con un plazo de ciento ochenta días naturales para poner en funcionamiento el Buró de Entidades Financieras, contados a partir de la entrada en vigor del presente Decreto.
+
+Además de lo estipulado por el artículo 8o. Bis de la Ley de Protección y Defensa al Usuario de Servicios Financieros respecto a la información del Buró de Entidades Financieras; se deberá incluir como mínimo la información relacionada con reclamaciones, consultas, dictámenes, sanciones administrativas, así como, la eliminación o modificación de cláusulas abusivas, cuya identificación deberá ser por productos o servicios.
+
+VI. La Comisión Nacional Bancaria y de Valores, dentro de los cuarenta y cinco días naturales siguientes a partir de la entrada en vigor de este Decreto, establecerá un programa de identificación, revisión e inspección de las Redes de Medios de Disposición actualmente en operación.
+
+VII. La Comisión Nacional Bancaria y de Valores y el Banco de México, de manera conjunta, emitirán las disposiciones de carácter general a que se refiere el artículo 4 Bis 3 de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros dentro de los sesenta días naturales siguientes a partir de la entrada en vigor del presente Decreto. Al vencimiento de dicho plazo el Presidente de la Comisión Nacional Bancaria y de Valores, y el Gobernador del Banco de México, comparecerán conjuntamente ante la Cámara de Diputados para informar acerca del ejercicio de esta atribución, y deberán comparecer además a los seis y doce meses siguientes para informar respecto de la evolución del mercado de redes de disposición y respecto de la aplicación de las disposiciones antes referidas.
+
+VIII. El Banco de México emitirá las disposiciones de carácter general a que se refiere el artículo 19 Bis de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros dentro de los sesenta días naturales siguientes a partir de la entrada en vigor del presente Decreto.
+
+IX. La Cámara de Diputados procurará destinar recursos en el presupuesto de la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros para el desarrollo de los diferentes programas de educación y cultura financiera que ejerza.
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
