@@ -3,12 +3,12 @@ title: Ley Orgánica de Sociedad Hipotecaria Federal
 abbreviation: LOSHF
 slug: loshf
 published_dof: 2001-10-11
-last_reform_dof: 2008-08-20
-articles: 37
+last_reform_dof: 2014-01-10
+articles: 38
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/234.doc
-archived: https://web.archive.org/web/20130626051926/http://www.diputados.gob.mx/LeyesBiblio/doc/234.doc
-source_sha256: 3f157892cbbaa663730410010b4a9947befc3f328c0d8f7f6601022eb44febe5
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20181105064255/http://www.diputados.gob.mx:80/LeyesBiblio/doc/234.doc
+source_sha256: 672144acda0576a4055d00788b7cb2ca5f0605069a2e78460226178775a5be1c
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loshf.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-08-2008
+Última reforma publicada DOF 10-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -79,17 +79,17 @@ V. Garantizar créditos y valores relacionados con financiamientos a la vivienda
 
 *Fracción reformada DOF 22-06-2006*
 
-V Bis. Otorgar créditos relacionados con la vivienda con el fin de impulsar el desarrollo de algún segmento de los mercados primario y secundario de crédito a la vivienda o de procurar la estabilidad de dichos mercados conforme a los criterios que defina su Consejo Directivo;
+V Bis. Otorgar créditos relacionados con su objeto con el fin de impulsar el desarrollo de algún segmento de los mercados primario y secundario de crédito a la vivienda o de procurar la estabilidad de dichos mercados conforme a los criterios que defina su Consejo Directivo;
 
-*Fracción adicionada DOF 20-08-2008*
+*Fracción adicionada DOF 20-08-2008. Reformada DOF 10-01-2014*
 
 V Ter. Prestar servicios de consultoría;
 
 *Fracción adicionada DOF 20-08-2008*
 
-VI. Celebrar contratos para cubrir, total o parcialmente, los riesgos que asuma la Sociedad por las operaciones a que se refiere la fracción anterior;
+VI. Celebrar contratos para cubrir, total o parcialmente, los riesgos que asuma la Sociedad por las operaciones a que se refieren las fracciones V y V Bis anteriores;
 
-*Fracción reformada DOF 22-06-2006*
+*Fracción reformada DOF 22-06-2006, 10-01-2014*
 
 VII. Promover esquemas para constituir pagos iniciales o enganches destinados a la adquisición de vivienda;
 
@@ -105,17 +105,27 @@ X Bis. Realizar aportaciones para la constitución de instituciones de seguros d
 
 *Fracción adicionada DOF 22-06-2006*
 
-X Ter. Invertir, con la previa autorización de la Secretaría de Hacienda y Crédito Público, en el capital social de las empresas que le presten servicios complementarios o auxiliares en la administración o en la realización del objeto de la propia Sociedad o realizar aportaciones para la constitución de este tipo de empresas, en cuyo caso éstas no serán consideradas de participación estatal y, por lo tanto, no estarán sujetas a las disposiciones aplicables a las entidades de la Administración Pública Federal Paraestatal, así como contratar sus servicios sin que resulte aplicable para tal efecto la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público, y
+X Ter. Invertir, con la previa autorización de la Secretaría de Hacienda y Crédito Público, en el capital social de las empresas que le presten servicios complementarios o auxiliares en la administración o en la realización del objeto de la propia Sociedad o realizar aportaciones para la constitución de este tipo de empresas, en cuyo caso éstas no serán consideradas de participación estatal y, por lo tanto, no estarán sujetas a las disposiciones aplicables a las entidades de la Administración Pública Federal Paraestatal, así como contratar sus servicios sin que resulte aplicable para tal efecto la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público;
 
-*Fracción adicionada DOF 22-06-2006. Reformada DOF 20-08-2008*
+*Fracción adicionada DOF 22-06-2006. Reformada DOF 20-08-2008, 10-01-2014*
 
-XI. Las demás operaciones a que se refiere la Ley de Instituciones de Crédito, así como las análogas y conexas que autorice la Secretaría de Hacienda y Crédito Público.
+X Quáter. Realizar las inversiones previstas en los artículos 75, 88 y 89 de la Ley de Instituciones de Crédito;
+
+*Fracción adicionada DOF 10-01-2014*
+
+XI. Fomentar la instrumentación de programas de aseguramiento complementarios a los créditos a la vivienda, que permitan ampliar la cobertura de riesgos y facilitar la liberación de las obligaciones, gravámenes o limitaciones de dominio a cargo de los acreditados o sus beneficiarios, cuando se presenten condiciones económicas adversas no imputables a ellos, que afecten de manera relevante su situación patrimonial, a fin de proteger el patrimonio de los acreditados, y
+
+*Fracción adicionada DOF 10-01-2014*
+
+XII. Las demás operaciones a que se refiere la Ley de Instituciones de Crédito, así como las análogas y conexas que autorice la Secretaría de Hacienda y Crédito Público.
+
+*Fracción recorrida DOF 10-01-2014*
 
 ### Artículo 5o.
 
-Las operaciones a que se refiere el artículo 4o. deberán contratarse en términos que guarden congruencia con la consecución del objetivo de la Sociedad y con la sana administración de su patrimonio. Con este propósito, cualquier financiamiento que otorgue la Sociedad deberá contar con garantía y satisfacer los criterios que defina su Consejo Directivo.
+Las operaciones a que se refiere el artículo 4 deberán contratarse en términos que guarden congruencia con la consecución del objeto de la Sociedad y con la sana administración de su patrimonio. Con este propósito los financiamientos que otorgue la Sociedad deberán contar con garantía y satisfacer los criterios que defina su Consejo Directivo.
 
-*Artículo reformado DOF 20-08-2008*
+*Artículo reformado DOF 20-08-2008, 10-01-2014*
 
 ### Artículo 6o.
 
@@ -132,6 +142,16 @@ En los contratos de fideicomiso que celebre la Sociedad, ésta podrá actuar en 
 El monto total nominal de las emisiones de certificados de participación relativos a bienes inmuebles destinados a la construcción de vivienda, podrá ser fijado mediante dictamen que formule la Sociedad, previo peritaje que practique de los bienes fideicomitidos materia de esa emisión.
 
 La Sociedad al formular su dictamen y fijar el monto total nominal de una emisión, tomará como base el valor comercial de los bienes, y si se tratare de certificados amortizables estimará sobre éste un margen prudente de seguridad para la inversión de los tenedores correspondientes. El dictamen que formule la Sociedad será definitivo.
+
+### Artículo 8 Bis.
+
+El Gobierno Federal responderá en todo tiempo, de las operaciones pasivas concertadas por Sociedad Hipotecaria Federal, Sociedad Nacional de Crédito, Institución de banca de desarrollo:
+
+I. Con personas físicas o morales nacionales; y
+
+II. Con instituciones del extranjero privadas, gubernamentales e intergubernamentales.
+
+*Artículo adicionado DOF 10-01-2014*
 
 ## CAPITULO TERCERO · Capital social
 
@@ -167,25 +187,43 @@ La administración de la Sociedad estará encomendada a un Consejo Directivo y a
 
 ### Artículo 14.
 
-El Consejo Directivo estará integrado por nueve consejeros, distribuidos de la siguiente forma:
+El Consejo Directivo estará integrado por diez consejeros, distribuidos de la siguiente forma:
 
-I. Cinco consejeros representarán a la serie "A" de los certificados de aportación patrimonial de la Sociedad, que serán:
+*Párrafo reformado DOF 10-01-2014*
+
+I. Seis consejeros representarán a la serie "A" de los certificados de aportación patrimonial de la Sociedad, que serán:
+
+*Párrafo reformado DOF 10-01-2014*
 
 a) El Secretario de Hacienda y Crédito Público, quien presidirá el Consejo Directivo;
 
-b) El Subsecretario de Hacienda y Crédito Público, quien, en ausencia del Secretario de Hacienda y Crédito Público, presidirá el Consejo Directivo;
+b) El Subsecretario de Hacienda y Crédito Público;
 
-c) El Gobernador del Banco de México;
+*Inciso reformado DOF 10-01-2014*
 
-d) Un Subgobernador del Banco de México, designado por el propio Gobernador, y
+c) Un Subgobernador del Banco de México, designado por el propio Gobernador;
 
-e) El Titular de la Comisión Nacional de Vivienda, y
+*Inciso reformado DOF 10-01-2014*
 
-*Inciso reformado DOF 20-08-2008*
+d) Un representante designado por el Gobernador del Banco de México dentro de los 3 niveles jerárquicos superiores del instituto central;
+
+*Inciso reformado DOF 10-01-2014*
+
+e) El Secretario de Desarrollo Agrario, Territorial y Urbano, y
+
+*Inciso adicionado DOF 10-01-2014*
+
+f) El Titular de la Comisión Nacional de Vivienda, y
+
+*Inciso reformado DOF 20-08-2008. Recorrido DOF 10-01-2014*
 
 II. Cuatro consejeros externos representarán a la serie "B" de los certificados de aportación patrimonial de la Sociedad; serán designados por el titular o titulares de esos certificados que representen, cuando menos, el 51% de éstos y, en el supuesto de que el titular sea el Gobierno Federal, la designación correspondiente la realizará el Secretario de Hacienda y Crédito Público.
 
 Los consejeros externos no tendrán suplentes. Los demás consejeros designarán a sus suplentes, quienes deberán tener, preferentemente, nivel de director general en la Administración Pública Federal Centralizada o su equivalente.
+
+En ausencia del Secretario de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público tendrá el carácter de presidente del Consejo Directivo, en ausencia de este último, tendrá el carácter de presidente el suplente del Secretario de Hacienda y Crédito Público y a falta de todos los anteriores, quien designen los consejeros presentes de entre los consejeros de la serie “A”.
+
+*Párrafo adicionado DOF 10-01-2014*
 
 El Consejo Directivo podrá invitar a sus sesiones a personas cuyas actividades estén relacionadas con los temas a tratar.
 
@@ -193,9 +231,9 @@ El Consejo Directivo podrá invitar a sus sesiones a personas cuyas actividades 
 
 ### Artículo 15.
 
-El Consejo Directivo se reunirá, por lo menos, cuatro veces al año y sesionará válidamente con la asistencia, cuando menos, de cinco de sus miembros, siempre y cuando entre ellos se encuentren dos de los consejeros de la serie "A" de los certificados de aportación patrimonial y dos consejeros externos.
+El Consejo Directivo se reunirá, por lo menos, trimestralmente y sesionará válidamente con la asistencia, cuando menos, de seis de sus miembros, siempre y cuando entre ellos se encuentren dos de los consejeros de la serie "A" de los certificados de aportación patrimonial y dos consejeros externos.
 
-*Párrafo reformado DOF 22-06-2006*
+*Párrafo reformado DOF 22-06-2006, 10-01-2014*
 
 Las resoluciones se tomarán por mayoría de votos de los consejeros presentes, teniendo el presidente voto de calidad en caso de empate.
 
@@ -225,7 +263,7 @@ I. Estar en pleno goce de sus derechos;
 
 *Fracción reformada DOF 20-08-2008*
 
-II. aber ocupado, por lo menos durante cinco años, cargos de alto nivel en materia financiera, jurídica, administrativa o contable;
+II. Haber ocupado, por lo menos durante cinco años, cargos de alto nivel en materia financiera, jurídica, administrativa o contable;
 
 III. No ser accionista, funcionario, apoderado o agente de empresa dedicada a la construcción, comercialización o financiamiento de vivienda, o pariente en primer grado, por consanguinidad o afinidad, de personas que tengan algún carácter de los mencionados en esta fracción;
 
@@ -335,9 +373,9 @@ V. Expedir las normas y criterios a los cuales deberán sujetarse la elaboració
 
 *Fracción reformada DOF 22-06-2006, 20-08-2008*
 
-VI. Aprobar, a propuesta del director general, la estructura orgánica, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; programas de estímulos, ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad, previa opinión y recomendación que en su caso emita el comité de recursos humanos y desarrollo institucional;
+VI. Aprobar, a propuesta del comité de recursos humanos y desarrollo institucional, de conformidad con lo previsto en el artículo 42, fracción XVIII de la Ley de Instituciones de Crédito, la estructura orgánica, tabuladores de sueldos y prestaciones, política salarial y para el otorgamiento de percepciones extraordinarias por el cumplimiento de metas sujetas a la evaluación del desempeño, tomando en cuenta las condiciones del mercado laboral imperante en el sistema financiero mexicano; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; y las demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad;
 
-*Fracción reformada DOF 24-06-2002, 20-08-2008*
+*Fracción reformada DOF 24-06-2002, 20-08-2008, 10-01-2014*
 
 VII. Expedir las normas y bases que habrán de seguirse para la enajenación a precio de mercado de bienes muebles o inmuebles recibidos en pago o adjudicados a la Sociedad y a las instituciones de seguros en cuyo capital participe la primera, sin que le resulten aplicables la Ley General de Bienes Nacionales ni la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público;
 
@@ -349,17 +387,19 @@ a) Las características para delimitar los segmentos de mercado que requieran de
 
 b) Los plazos o metas para determinar cuándo la Sociedad deberá concluir con el otorgamiento de créditos al respectivo segmento del mercado, para lo cual deberá considerar que se hayan desarrollado sanas prácticas de competencia y se cuente con participación suficiente y adecuada del sector privado.
 
-c) Los criterios para autorizar la participación de la Sociedad en el otorgamiento de créditos durante circunstancias inusuales en los mercados, con el propósito de mantener la liquidez y sana operación del sector de crédito a la vivienda;
+c) Los criterios para autorizar la participación de la Sociedad en el otorgamiento de créditos durante circunstancias inusuales en los mercados, con el propósito de mantener la liquidez y sana operación del sector de crédito a la vivienda, y
+
+*Inciso reformado DOF 10-01-2014*
 
 *Fracción adicionada DOF 20-08-2008*
 
-IX. Establecer políticas de carácter prudencial que fijen límites a la exposición de la Sociedad en su función de proveedor de liquidez al mercado, y
+IX. Establecer políticas de carácter prudencial que fijen límites a la exposición de la Sociedad en su función de proveedor de liquidez al mercado.
 
-*Fracción adicionada DOF 20-08-2008*
+*Fracción adicionada DOF 20-08-2008. Reformada DOF 10-01-2014*
 
-X. Designar a propuesta del Director General al titular de la contraloría interna quien además será el responsable del área de auditoría interna de la Sociedad, la cual estará integrada y desempeñará funciones en materia de vigilancia y control interno de la Sociedad, conforme a las disposiciones que expida la Comisión Nacional Bancaria y de Valores y demás disposiciones normativas aplicables, así como aprobar sus lineamientos generales y planes de trabajo.
+X. Se deroga
 
-*Fracción adicionada DOF 20-08-2008*
+*Fracción adicionada DOF 20-08-2008. Derogada DOF 10-01-2014*
 
 ### Artículo 21.
 
@@ -375,6 +415,10 @@ También podrá representar a la Sociedad cuando ésta actúe como Autoridad Res
 
 *Fracción reformada DOF 20-08-2008*
 
+I Bis. Informar a la Secretaría, previo a la autorización de las instancias correspondientes, las operaciones que pudiesen estar vinculadas con el objeto de las otras instituciones de banca de desarrollo;
+
+*Fracción adicionada DOF 10-01-2014*
+
 II. Ejecutar los acuerdos del Consejo Directivo;
 
 II Bis. Formular el plan de trabajo de largo plazo de la Sociedad de cuando menos cinco años, para someterlo a consideración del Consejo Directivo, que comprenda las proyecciones financieras, operativas y estrategias de la Institución. Este plan estratégico se revisará al menos cada tres años o antes en caso que se requiriera ajustar;
@@ -385,7 +429,9 @@ II Bis 1. Formular el plan de trabajo anual relacionado con la estrategia, así 
 
 *Fracción adicionada DOF 20-08-2008*
 
-III. Actuar con el carácter de apoderado y como delegado fiduciario general, así como proponer al Consejo Directivo la designación de delegados fiduciarios y de los servidores públicos de la Sociedad que ocupen cargos con las dos jerarquías inmediatas inferiores a la de su rango y presentar las solicitudes de licencia, así como las renuncias de los mismos;
+III. Actuar con el carácter de apoderado y como delegado fiduciario general, así como proponer al Consejo Directivo la designación de los servidores públicos de la Sociedad que ocupen cargos con las dos jerarquías inmediatas inferiores a la de su rango y presentar las solicitudes de licencia, así como las renuncias de los mismos;
+
+*Fracción reformada DOF 10-01-2014*
 
 III Bis. Expedir certificaciones de constancias de los expedientes de la Sociedad y determinar a los servidores públicos de la Sociedad que cuenten con esta atribución;
 
@@ -397,7 +443,9 @@ V. Administrar los bienes y negocios celebrando los convenios de la Sociedad y e
 
 VI. Ser el enlace de la Sociedad con la Administración Pública Federal y con el Congreso de la Unión;
 
-VII. Nombrar y remover al personal de la Sociedad, distintos de los señalados en la fracción I del artículo 42 de la Ley de Instituciones de Crédito;
+VII. Decidir la designación y contratación de los servidores públicos de la Sociedad, distintos de los señalados en el artículo 42 de la Ley de Instituciones de Crédito, así como la designación y remoción de los delegados fiduciarios; administrar al personal en su conjunto, y establecer y organizar las oficinas de la institución;
+
+*Fracción reformada DOF 10-01-2014*
 
 VIII. Presentar al Consejo Directivo las propuestas de modificación al Reglamento Orgánico;
 
@@ -409,75 +457,15 @@ X. Las demás que le encomiende el Consejo Directivo o que le correspondan de ac
 
 ### Artículo 23.
 
-La vigilancia de la Sociedad estará encomendada a un comisario, que será designado por la Secretaría de la Función Pública, y a un Comité de Auditoría, que será una instancia auxiliar del Consejo Directivo de la Sociedad y reportará a éste la información que conozca con motivo del ejercicio de sus funciones.
+La vigilancia de la Sociedad se realizará por los órganos y en los términos señalados en la Ley de Instituciones de Crédito y las disposiciones de carácter general que emita la Comisión Nacional Bancaria y de Valores.
 
-Cuando el Gobierno Federal no sea el tenedor de la mayoría de los certificados de aportación patrimonial de la serie "B" de la Sociedad, los titulares de los mismos podrán designar a otro comisario. Por cada comisario se nombrará un suplente.
-
-El comisario tendrá, en los términos que establezca la Ley de Instituciones de Crédito y el Reglamento Orgánico de la Sociedad, las facultades y obligaciones que requiera para el adecuado cumplimiento de sus funciones.
-
-El Comité de Auditoría vigilará que la información financiera y contable de la Sociedad se formule de conformidad con los lineamientos, normativa y principios de contabilidad que le sean aplicables, y que se presente en tiempo y forma a las instancias que correspondan, en los términos de las disposiciones aplicables.
-
-El Comité de Auditoría estará integrado por dos de los consejeros externos de la Sociedad designados por el propio Consejo, quien de entre los cuales determinará al presidente, así como por una persona designada también por el Consejo Directivo de la Sociedad, quien deberá contar con experiencia en materia de auditoría y cubrir los requisitos previstos en el primer párrafo y las fracciones I a VI del artículo 17 de esta Ley, y permanecerá en su encargo dos ejercicios fiscales consecutivos, pudiendo el Consejo volver a designarlo, así como removerlo cuando incurra en alguna de las causales a que se refieren las fracciones I, I Bis, I Ter, III y VI del artículo 18 de esta Ley. El contralor interno de la Sociedad fungirá como secretario de dicho Comité y el titular del órgano interno de control de la Sociedad participará en el mismo, con voz pero sin voto.
-
-*Párrafo reformado DOF 20-08-2008*
-
-El Comité de Auditoría sesionará en forma ordinaria trimestralmente y, en forma extraordinaria, cuando sea necesario, previa convocatoria que realicen por lo menos dos de sus miembros. Las sesiones del Comité serán válidas con la asistencia de al menos dos de sus miembros. Los acuerdos que se emitan se tomarán por mayoría de votos de los miembros presentes y, en caso de empate, el presidente tendrá voto de calidad.
-
-*Párrafo reformado DOF 20-08-2008*
-
-*Artículo reformado DOF 22-06-2006*
+*Artículo reformado DOF 22-06-2006, 20-08-2008, 10-01-2014*
 
 ### Artículo 23 Bis.
 
-El Comité de Auditoría tendrá a su cargo las facultades siguientes:
+Se deroga
 
-I. Proponer, para la aprobación del Consejo Directivo:
-
-a) Las políticas contables referentes al registro, valuación de rubros de los estados financieros y presentación y revelación de información financiera, con el fin de que sea correcta, precisa, íntegra, confiable, oportuna, apegada a las disposiciones legales y administrativas aplicables y que coadyuve con la toma de decisiones;
-
-b) Los lineamientos generales a seguir para la selección, contratación y determinación de los honorarios de los asesores ligados a las funciones del propio Comité de Auditoría;
-
-c) Los objetivos, lineamientos y políticas generales del sistema de control interno de la Sociedad, así como sus actualizaciones;
-
-d) El código de conducta de los servidores públicos y consejeros de la Sociedad;
-
-*Inciso reformado DOF 20-08-2008*
-
-e) Las políticas y reglas de operación del propio Comité de Auditoría, las cuales deberán sujetarse a las disposiciones aplicables, y
-
-*Inciso reformado DOF 20-08-2008*
-
-f) El programa de auditoría de cada ejercicio elaborado por el contralor interno;
-
-*Inciso adicionado DOF 20-08-2008*
-
-II. Verificar, cuando menos una vez al año o cuando lo requiera la Secretaría de la Función Pública, que el programa de auditoría de la Sociedad se esté aplicando de conformidad con estándares de calidad adecuados y que las actividades respectivas se realicen con efectividad;
-
-II Bis. Recibir del contralor interno los informes de la auditoría interna, el cual se coordinará con el órgano interno de control dependiente de la Secretaría de la Función Pública a efecto de que pueda desempeñar las funciones de su competencia conforme a las disposiciones de la Comisión Nacional Bancaria y de Valores, y establecer los lineamientos para no duplicar las funciones de auditoría interna;
-
-*Fracción adicionada DOF 20-08-2008*
-
-III. Con base en los resultados de las auditorías que realicen las instancias competentes, verificar la aplicación del sistema de control interno de la Sociedad, así como evaluar su eficiencia y efectividad;
-
-IV. Informar al Consejo Directivo, cuando menos una vez al año:
-
-a) La situación que guarda el sistema de control interno de la Sociedad, mediante la descripción de las deficiencias, desviaciones o aspectos que requieran una mejoría, derivadas de los resultados de las revisiones de los auditores internos y externos;
-
-b) El seguimiento de las medidas preventivas y correctivas implementadas al interior de la Sociedad, y
-
-c) Los resultados de la revisión del dictamen, informes, opiniones y comunicados del auditor externo;
-
-V. Vigilar áreas proclives a la corrupción en la Sociedad y proponer las medidas de control necesarias;
-
-VI. Vigilar que la información financiera y contable de la Sociedad cumpla con los requisitos establecidos en las disposiciones aplicables y se presente en tiempo y forma a las autoridades competentes, todo ello con base en los informes de auditoría emitidos por el auditor externo, así como, en su caso, efectuar las recomendaciones correspondientes al Consejo Directivo, y
-
-VII. Las demás que le encomiende el Consejo Directivo, así como las derivadas de la normatividad aplicable.
-
-Los miembros del Comité de Auditoría tomarán como base para el desempeño de las actividades que le corresponden la información que elaboren los auditores externos e internos, así como los servidores públicos de la Sociedad, para lo cual dicha información deberá estar suscrita por la persona responsable de su elaboración.
-
-Cuando las determinaciones del Consejo Directivo no sean acordes con las opiniones que le proporcione el Comité de Auditoría, o éstas no sean consideradas para la resolución correspondiente, el citado Comité deberá hacerlo del conocimiento de la Secretaría de la Función Pública, en el ámbito de sus atribuciones.
-
-*Artículo adicionado DOF 22-06-2006*
+*Artículo adicionado DOF 22-06-2006. Reformado DOF 20-08-2008. Derogado DOF 10-01-2014*
 
 ### Artículo 24.
 
@@ -513,9 +501,9 @@ Para los efectos de este artículo, quedarán excluidas todas aquellas obligacio
 
 ### Artículo 24 Quáter.
 
-Como excepción a lo dispuesto por el artículo 29, fracciones VII, VII Bis y VII Bis 2 de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, en lo que respecta a los consejos de administración de las instituciones de seguros de que trata este capítulo, éstos quedarán integrados por los mismos consejeros que conforman el Consejo Directivo de la Sociedad y tendrán las facultades que establezca la normativa aplicable. El Comité de Auditoría y el comisario de la Sociedad fungirán como tales en las instituciones de seguros, así como el contralor interno de la Sociedad podrá fungir como contralor normativo de las mismas.
+Como excepción a lo dispuesto por el artículo 29, fracciones VII, VII Bis y VII Bis 2 de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, en lo que respecta a los consejos de administración de las instituciones de seguros de que trata este capítulo, éstos quedarán integrados por los mismos consejeros que conforman el Consejo Directivo de la Sociedad y tendrán las facultades que establezca la normativa aplicable. La vigilancia de la sociedad se realizará por los órganos y en los términos señalados en la Ley General de Instituciones y Sociedades Mutualistas de Seguros y las disposiciones de carácter general que emita la Comisión Nacional de Seguros y Fianzas.
 
-*Párrafo reformado DOF 20-08-2008*
+*Párrafo reformado DOF 20-08-2008, 10-01-2014*
 
 El director general de cada institución de seguros a que se refiere este artículo será designado por la Sociedad, mediante acuerdo de su Consejo Directivo, a propuesta del Secretario de Hacienda y Crédito Público. La designación del director general podrá recaer en el Director General de la Sociedad.
 
@@ -563,25 +551,21 @@ Las operaciones de la Sociedad podrán hacerse constar en documento privado que,
 
 ### Artículo 31.
 
-La Sociedad tendrá un Comité de Recursos Humanos y Desarrollo Institucional, que estará integrado de la siguiente forma: dos representantes de la Secretaría de Hacienda y Crédito Público, que serán los subsecretarios de Hacienda y Crédito Público y de Egresos; dos de los consejeros externos de la Sociedad, designados por su Consejo Directivo; una persona ajena a la Sociedad que, por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos y que designe el mencionado Consejo Directivo, a propuesta del Director General de la Sociedad; el Subsecretario de la Función Pública de la Secretaría de la Función Pública, así como el Director General de la Sociedad. Las decisiones de dicho Comité serán tomadas por mayoría de votos. El Subsecretario de Hacienda y Crédito Público fungirá como presidente del Comité y tendrá voto de calidad en caso de empate. El Comité contará con un secretario técnico, quien tendrá derecho a opinar pero no a votar.
-
-*Párrafo reformado DOF 24-06-2002, 22-06-2006*
+La Sociedad tendrá un Comité de Recursos Humanos y Desarrollo Institucional, que estará integrado de la siguiente forma: tres representantes de la Secretaría de Hacienda y Crédito Público, que serán el Subsecretario de Egresos, el Subsecretario de Hacienda y Crédito Público y el Titular de la Unidad de Banca de Desarrollo; uno de los consejeros externos de la Sociedad, designados por su Consejo Directivo; una persona ajena a la Sociedad que, por sus conocimientos y desarrollo profesional, tenga amplia experiencia en el área de recursos humanos y que designe el mencionado Consejo Directivo, a propuesta del Director General de la Sociedad, así como el Director General de la Sociedad. Las decisiones de dicho Comité serán tomadas por mayoría de votos. El Subsecretario de Hacienda y Crédito Público fungirá como presidente del Comité y tendrá voto de calidad en caso de empate. El Comité contará con un secretario técnico, quien tendrá derecho a opinar pero no a votar.
 
 El Director General se abstendrá de participar en las sesiones del Comité que tengan por objeto emitir opiniones o recomendaciones con respecto a su sueldo, prestaciones económicas y de seguridad social.
 
-*Párrafo reformado DOF 24-06-2002*
-
 El Comité se reunirá cuantas veces sea necesario a petición de su presidente, del Director General de la Sociedad o de los consejeros externos. Quien solicite llevar a cabo una sesión del Comité deberá requerir al secretario técnico que expida la convocatoria respectiva a los miembros del mismo, a la que deberá acompañar el orden del día, así como el lugar y la fecha para la celebración de dicha sesión.
 
-*Párrafo reformado DOF 22-06-2006*
+Este Comité opinará y propondrá, los tabuladores de sueldos y prestaciones, política salarial y para el otorgamiento de percepciones extraordinarias por el cumplimiento de metas sujetas a la evaluación del desempeño; políticas de ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; y las demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad.
 
-Este Comité opinará y propondrá en términos de las condiciones generales de trabajo, las bases para la elaboración de tabuladores de sueldos, política salarial y para el otorgamiento de incentivos; programas de estímulos, ascensos, promociones y jubilaciones; lineamientos de selección, reclutamiento y capacitación; criterios de separación; indicadores de evaluación de desempeño para la determinación de compensaciones y demás prestaciones económicas y de seguridad social establecidas en beneficio de los servidores públicos que laboren en la Sociedad.
+La Secretaría de Hacienda y Crédito Público establecerá criterios en materia de estructura ocupacional, movimientos salariales, percepciones extraordinarias y prestaciones, los cuales deberán ser observados por el Comité. Asimismo, la Sociedad proporcionará a la Secretaría y Subsecretaría señaladas la información que soliciten.
 
-*Párrafo reformado DOF 24-06-2002*
+Salvo el consejero externo y la persona designada por el Consejo Directivo en términos del primer párrafo de este artículo, los demás miembros del Comité contarán con sus respectivos suplentes, quienes serán preferentemente servidores públicos del nivel inferior inmediato siguiente al de los propietarios y deberán tener, cuando menos, nivel de director general en la Administración Pública Federal Centralizada, o su equivalente.
 
-Salvo los consejeros externos y la persona designada por el Consejo Directivo en términos del primer párrafo de este artículo, los demás miembros del Comité contarán con sus respectivos suplentes, quienes serán preferentemente servidores públicos del nivel inferior inmediato siguiente al de los propietarios y deberán tener, cuando menos, nivel de director general en la Administración Pública Federal Centralizada, o su equivalente.
+En caso de ausencia del Subsecretario de Hacienda y Crédito Público, sin perjuicio del derecho de voto de su suplente, presidirá el Comité y ejercerá el voto de calidad el Titular de la Unidad de Banca de Desarrollo.
 
-*Párrafo adicionado DOF 24-06-2002. Reformado DOF 22-06-2006*
+*Artículo reformado DOF 24-06-2002, 22-06-2006, 10-01-2014*
 
 ### Artículo 32.
 
@@ -591,13 +575,15 @@ Salvo los consejeros externos y la persona designada por el Consejo Directivo en
 
 ### Artículo 33.
 
-La Sociedad prestará los servicios de asistencia y defensa legal a los integrantes de su Consejo Directivo y a los servidores públicos que laboren en la propia Sociedad o en las instituciones de seguros en cuyo capital participe, con respecto a los actos que las personas antes referidas lleven a cabo en el ejercicio de las funciones que por ley les estén encomendadas.
+La Sociedad prestará los servicios de asistencia y defensa legal a los integrantes de su Consejo Directivo, comités establecidos por el mismo o previstos por disposición normativa y a los servidores públicos que laboren o hubieren laborado en la propia institución o en las instituciones de seguros en cuyo capital participe, con respecto a los actos que las personas antes referidas lleven a cabo en el ejercicio de las funciones que por ley les estén encomendadas y de conformidad con los lineamientos que para tal efecto emita la Secretaría de Hacienda y Crédito Público.
 
-La mencionada asistencia y defensa se proporcionará aun cuando las personas indicadas dejaren de desempeñar sus funciones o prestar sus servicios, según corresponda a la Sociedad o a las instituciones de seguros, siempre que se trate de actos realizados en el desempeño de sus funciones o actividades al servicio de la Sociedad o de las instituciones de seguros.
+La mencionada asistencia y defensa legal se proporcionará aun cuando las personas indicadas dejaren de desempeñar sus funciones o prestar sus servicios, según corresponda a la Sociedad o a las instituciones de seguros, siempre que se trate de actos realizados en el desempeño de sus funciones o actividades al servicio de la Sociedad o de las instituciones de seguros.
 
-La asistencia y defensa legal se proporcionará con cargo a los recursos con los que para estos fines cuente la Sociedad de acuerdo con los lineamientos de carácter general que apruebe su Consejo Directivo, en los cuales deberá preverse el supuesto de que si la autoridad competente le dicta al sujeto de la asistencia legal resolución definitiva que cause ejecutoria en su contra, dicho sujeto deberá rembolsar a la Sociedad los gastos y cualquier otra erogación en que se hubiere incurrido con motivo de la asistencia y defensa legal.
+La asistencia y defensa legal se proporcionará con cargo a los recursos con los que cuente la Sociedad para estos fines, en los cuales deberá preverse el supuesto de que si la autoridad competente le dicta al sujeto de la asistencia legal resolución definitiva que cause ejecutoria en su contra, dicho sujeto deberá rembolsar a la Sociedad los gastos y cualquier otra erogación en que se hubiere incurrido con motivo de la asistencia y defensa legal.
 
-*Artículo adicionado DOF 20-08-2008*
+Lo dispuesto en este artículo se aplicará sin perjuicio de la obligación que tienen los sujetos de asistencia y defensa legal, de rendir los informes que les sean requeridos en términos de las disposiciones legales aplicables como parte del desempeño de sus funciones.
+
+*Artículo adicionado DOF 20-08-2008. Reformado DOF 10-01-2014*
 
 ## TRANSITORIOS
 
@@ -611,9 +597,9 @@ El Gobierno Federal responderá en todo tiempo de las obligaciones que la Socied
 
 *Párrafo reformado DOF 24-06-2002. Fe de erratas DOF 08-07-2002*
 
-Las nuevas obligaciones que suscriba o contraiga la Sociedad a partir del 1o. de enero del 2014, no contarán con la garantía del Gobierno Federal.
+Cuarto párrafo.- Se deroga
 
-*Párrafo adicionado DOF 24-06-2002. Fe de erratas DOF 08-07-2002*
+*Párrafo adicionado DOF 24-06-2002. Fe de erratas DOF 08-07-2002. Derogado DOF 10-01-2014*
 
 **TERCERO.-** Las inscripciones y anotaciones marginales de cualquier naturaleza efectuadas en los Registros Públicos de la Propiedad y del Comercio, así como cualquier otro Registro, relativas al Banco de México en su carácter de fiduciario del Fondo de Operación y Financiamiento Bancario a la Vivienda, respecto de inmuebles, contratos, convenios, títulos de crédito, comisiones de carácter mercantil y cualesquiera otras, se entenderán referidas a Sociedad Hipotecaria Federal, a partir de que ésta funja como fiduciario sustituto de ese Fondo, de acuerdo a lo previsto en el artículo segundo transitorio de este Decreto.
 
@@ -740,3 +726,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de abril de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Gabino Cué Monteagudo, Secretario.- Dip. Jacinto Gomez Pasillas, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de agosto de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones en materia financiera y se expide la Ley para Regular las Agrupaciones Financieras.
+
+*Publicado en el Diario Oficial de la Federación el 10 de enero de 2014*
+
+**ARTÍCULO DÉCIMO OCTAVO.-** Se REFORMAN los artículos 4, fracciones V Bis, VI y X Ter; 5; 14, párrafo primero y la fracción I, párrafo primero incisos b), c) y d); 15, primer párrafo; 20, fracciones VI, VIII inciso c), y IX; 22, fracciones III y VII; 23; 24 Quáter, primer párrafo; 31, y 33; se ADICIONAN los artículos 4, con unas fracciones X Quáter y XI pasando la actual fracción XI a ser la fracción XII; 8 Bis; 14, con un inciso e) recorriéndose el orden de los incisos y con un tercer párrafo, pasando el actual párrafo tercero a ser el párrafo cuarto; 22, con una fracción I Bis, y 33, con un último párrafo; y se DEROGAN los artículos 20, fracción X; y 23 Bis, de la Ley Orgánica de Sociedad Hipotecaria Federal, así como el cuarto párrafo del artículo Segundo Transitorio, del Decreto por el que se expide la Ley Orgánica de Sociedad Hipotecaria Federal, publicado en el Diario Oficial de la Federación el 11 de octubre de 2001, para quedar como sigue:
+
+……….
+
+**Disposiciones Transitorias**
+
+**ARTÍCULO VIGÉSIMO PRIMERO.-** En relación con las modificaciones a que se refieren los Artículos Undécimo, Duodécimo, Décimo Tercero, Décimo Cuarto, Décimo Quinto, Décimo Sexto, Décimo Séptimo, Décimo Octavo, Décimo Noveno y Vigésimo de este Decreto, se estará a lo siguiente:
+
+I. El Congreso de la Unión, al emitir las leyes reglamentarias a que se refiere el párrafo segundo del artículo segundo transitorio del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 2 de enero de 2013, preverá un sistema de control y evaluación especial para las instituciones de banca de desarrollo que sea acorde a su naturaleza y funciones, evite la duplicidad de mecanismos de supervisión vigilancia y contribuya a la eficiencia de dichas instituciones.
+
+II. A partir de la entrada en vigor de este Decreto, los trabajadores de confianza de las instituciones de banca de desarrollo quedarán excluidos de la aplicación de las condiciones generales de trabajo de la respectiva institución. Sin perjuicio de lo anterior, los derechos adquiridos de los trabajadores de confianza que se encuentren laborando en una institución de banca de desarrollo a la fecha de entrada en vigor de este Decreto, deberán ser respetados, previéndose lo conducente en los manuales de remuneraciones y jubilaciones a que se refiere el artículo 43 Bis de la Ley de Instituciones de Crédito, reformado en los términos del presente Decreto.
+
+III. En un plazo de sesenta días naturales siguientes a la entrada en vigor de este Decreto, las sociedades nacionales de crédito deberán extinguir el fideicomiso constituido en términos del artículo 55 Bis de la Ley de Instituciones de Crédito.
+
+IV. Las funciones de banca social previstas en la reforma al artículo 3 de la Ley Orgánica del Banco del Ahorro Nacional y Servicios Financieros, se deberán implementar por la institución a partir del 1o de enero de 2014, por lo que en el PRESUPUESTO DE EGRESOS DE LA FEDERACIÓN PARA EL EJERCICIO FISCAL 2014 deberá preverse la asignación de recursos para fortalecer el patrimonio del Banco del Ahorro Nacional y Servicios Financieros a fin de que pueda cumplir su objeto como Banca Social.
+
+V. En un plazo de noventa días naturales, la Secretaría de Hacienda y Crédito Público realizará una evaluación de los subsidios, apoyos, programas, fondos, fideicomisos otorgados y administrados por las entidades de la Administración Pública Federal, con la finalidad diagnosticar la factibilidad de que sean canalizados a través de un nuevo sistema único de financiamiento y fomento agropecuario y rural.
+
+VI. Cuando éste u otros decretos, códigos, leyes, reglamentos o disposiciones jurídicas emitidas con anterioridad al presente Decreto, así como todos los contratos, convenios y demás actos jurídicos celebrados por la institución, hagan referencia a la Financiera Rural, se entenderá que hacen referencia a la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero.
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, salvo lo dispuesto en los ARTÍCULOS VIGÉSIMO QUINTO, fracción I; TRIGÉSIMO, fracciones IV y VI; CUADRAGÉSIMO, fracciones I y II y; QUINCUAGÉSIMO, fracciones I y II, las cuales entrarán en vigor en las fechas que en dichas disposiciones se establecen.
+
+México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
