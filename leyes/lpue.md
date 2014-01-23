@@ -3,12 +3,12 @@ title: Ley de Puertos
 abbreviation: LPUE
 slug: lpue
 published_dof: 1993-07-19
-last_reform_dof: 2012-06-11
-articles: 70
+last_reform_dof: 2014-01-23
+articles: 72
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/65.doc
-archived: https://web.archive.org/web/20130626051144/http://www.diputados.gob.mx/LeyesBiblio/doc/65.doc
-source_sha256: 4b064d29d82f1cb905571eff532781950c98ea511ac4afbf44a153dfedb00c4d
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408224820/http://www.diputados.gob.mx/LeyesBiblio/doc/65.doc
+source_sha256: 08b56f1518a07116edb500de3ea631ed243a14a15cfc9148d26413a79fc4e02f
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpue.htm
 history_since: 1993-07-19
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-06-2012
+Última reforma publicada DOF 23-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,7 +37,9 @@ LEY DE PUERTOS
 
 ### ARTICULO 1o.
 
-La presente ley es de orden público y de observancia en todo el territorio nacional, y tiene por objeto regular los puertos, terminales, marinas e instalaciones portuarias, su construcción, uso, aprovechamiento, explotación, operación y formas de administración, así como la prestación de los servicios portuarios.
+La presente ley es de orden público y de observancia en todo el territorio nacional, y tiene por objeto regular los puertos, terminales, marinas e instalaciones portuarias, su construcción, uso, aprovechamiento, explotación, operación, protección y formas de administración, así como la prestación de los servicios portuarios.
+
+*Párrafo reformado DOF 26-12-2013*
 
 Los puertos, terminales e instalaciones portuarias de carácter militar, destinados por el Ejecutivo Federal a la Secretaría de Marina para uso de la Armada de México, se regirán por las disposiciones aplicables en la materia.
 
@@ -64,6 +66,14 @@ VII. Servicios portuarios: Los que se proporcionan en puertos, terminales, marin
 VIII. Zona de desarrollo portuario: El área constituida con los terrenos de propiedad privada o del dominio privado de la Federación, de las entidades federativas o de los municipios, para el establecimiento de instalaciones industriales y de servicios o de cualesquiera otras relacionadas con la función portuaria y, en su caso, para la ampliación del puerto.
 
 IX. Administrador portuario: El titular de una concesión para la administración portuaria integral.
+
+X. CUMAR: El Centro Unificado para la Protección Marítima y Portuaria.
+
+*Fracción adicionada DOF 26-12-2013*
+
+XI. Protección Marítima y Portuaria: Las medidas, mecanismos, acciones o instrumentos que permitan un nivel de riesgo aceptable en los puertos y en la administración, operación y servicios portuarios, así como en las actividades marítimas, en los términos que establezcan los tratados o convenios internacionales en los que México sea parte en materia de Protección Marítima y Portuaria.
+
+*Fracción adicionada DOF 26-12-2013*
 
 ### ARTICULO 3o.
 
@@ -237,6 +247,34 @@ La Armada de México, así como las corporaciones federales, estatales y municip
 
 Las capitanías de puerto, así como las autoridades aduanales, sanitarias, migratorias o cualquier otra que ejerza sus funciones dentro de los puertos, se coordinarán en los términos que establezca el reglamento que para tal efecto se expida.
 
+### ARTICULO 19 BIS.
+
+El CUMAR es un grupo de coordinación interinstitucional entre la Secretaría de Marina y la Secretaría, para la aplicación de las medidas de Protección Marítima y Portuaria y la atención eficaz de incidentes marítimos y portuarios, que determine la Secretaría de Marina.
+
+La organización y funcionamiento del CUMAR se regulará en el reglamento que al efecto se expida.
+
+*Artículo adicionado DOF 26-12-2013*
+
+### ARTICULO 19 TER.
+
+EL CUMAR tendrá las funciones siguientes:
+
+I. Coadyuvar en el cumplimiento de los tratados o convenios internacionales en los que México sea parte en materia de Protección Marítima y Portuaria;
+
+II. Aplicar las disposiciones y medidas de reacción que se dispongan dentro del marco del capítulo XI-2 del Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974 y el Código de Protección a Buques e Instalaciones Portuarias para que se cumplan los niveles de protección marítima y portuaria conforme a lo siguiente:
+
+a) Nivel de protección 1: Establecer en todo momento medidas mínimas de Protección Marítima y Portuaria;
+
+b) Nivel de protección 2: Establecer medidas adicionales de Protección Marítima y Portuaria a las establecidas en el inciso anterior por aumentar el riesgo de que ocurra un suceso que afecte la Protección Marítima y Portuaria, durante un determinado periodo, y
+
+c) Nivel de protección 3: Establecer medidas específicas adicionales de Protección Marítima y Portuaria a las establecidas en los incisos anteriores por un tiempo limitado, cuando sea probable o inminente un suceso que afecte la Protección Marítima y Portuaria, aún en el caso de que no pudiera localizarse el objetivo específico que dicho suceso afecte;
+
+III. Fungir como instancia coordinadora de las acciones que realicen las autoridades de los tres órdenes de gobierno en materia de Protección Marítima y Portuaria, y
+
+IV. Las demás que le confieran otras disposiciones jurídicas.
+
+*Artículo adicionado DOF 26-12-2013*
+
 ## CAPITULO IV · Concesiones y permisos
 
 ### ARTICULO 20.
@@ -341,7 +379,9 @@ II. La descripción de los bienes, obras e instalaciones del dominio público qu
 
 III. Los compromisos de dragado, ayudas a la navegación y señalamiento marítimo;
 
-IV. Las características de prestación de los servicios portuarios y la determinación de las áreas reservadas para servicio al público y para las funciones del capitán de puerto, de aduana y otras autoridades;
+IV. Las características de prestación de los servicios portuarios y la determinación de las áreas reservadas para el servicio al público y para las funciones del capitán de puerto, de aduanas, del CUMAR, y otras autoridades;
+
+*Fracción reformada DOF 26-12-2013*
 
 V. Las bases de regulación tarifaria;
 
@@ -513,9 +553,17 @@ VIII. Asignar las posiciones de atraque en los términos de las reglas de operac
 
 IX. Operar los servicios de vigilancia, así como el control de los accesos y tránsito de personas, vehículos y bienes en el área terrestre del recinto portuario, de acuerdo con las reglas de operación del mismo y sin perjuicio de las facultades del capitán de puerto y de las autoridades competentes;
 
-X. Percibir, en los términos que fijen los reglamentos correspondientes y el título de concesión, ingresos por el uso de la infraestructura portuaria, por la celebración de contratos, por los servicios que presten directamente, así como por las demás actividades comerciales que realicen, y
+X. Percibir, en los términos que fijen los reglamentos correspondientes y el título de concesión, ingresos por el uso de la infraestructura portuaria, por la celebración de contratos, por los servicios que presten directamente, así como por las demás actividades comerciales que realicen;
 
-XI. Proporcionar la información estadística portuaria.
+*Fracción reformada DOF 26-12-2013*
+
+XI. Proporcionar la información estadística portuaria, y
+
+*Fracción reformada DOF 26-12-2013*
+
+XII. Proporcionar al CUMAR la información que les sea requerida relacionada con la Protección Marítima y Portuaria, así como tomar en cuenta sus recomendaciones para mantener los niveles establecidos en el artículo 19 Ter de la presente Ley.
+
+*Fracción adicionada DOF 26-12-2013*
 
 ### ARTICULO 41.
 
@@ -558,6 +606,10 @@ La utilización de los bienes y la prestación de los servicios portuarios const
 Los servicios portuarios se clasifican en:
 
 I. Servicios a las embarcaciones para realizar sus operaciones de navegación interna, tales como el pilotaje, remolque, amarre de cabos y lanchaje;
+
+El servicio de pilotaje se regirá por la Ley de Navegación y Comercio Marítimos y Reglamentos aplicables.
+
+*Párrafo adicionado DOF 23-01-2014*
 
 II. Servicios generales a las embarcaciones, tales como el avituallamiento, agua potable, combustible, comunicación, electricidad, recolección de basura o desechos y eliminación de aguas residuales, y
 
@@ -832,3 +884,41 @@ El Ejecutivo Federal publicará en el Diario Oficial de la Federación las regla
 México, D.F., a 25 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Mariano Quihuis Fragoso, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de Puertos y de la Ley de Navegación y Comercio Marítimos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2013*
+
+**ARTÍCULO SEGUNDO.-** Se reforman el párrafo primero del artículo 1o.; la fracción IV del artículo 26 y se adicionan las fracciones X y XI al artículo 2o.; los artículos 19 Bis y 19 Ter, y la fracción XII al artículo 40 de la Ley de Puertos, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Ejecutivo Federal deberá promover la expedición de las disposiciones reglamentarias necesarias, dentro de un término de ciento ochenta días posteriores a la entrada en vigor del presente Decreto.
+
+**TERCERO.** Las acciones que deban realizar las dependencias y entidades de la Administración Pública Federal para dar cumplimiento a lo dispuesto por el presente Decreto, deberán sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación.
+
+México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Navegación y Comercio Marítimos y la fracción I del artículo 44 de la Ley de Puertos.
+
+*Publicado en el Diario Oficial de la Federación el 23 de enero de 2014*
+
+**Artículo Segundo.-** Se adiciona un segundo párrafo a la fracción I del artículo 44, de la Ley de Puertos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las erogaciones que deban realizarse a fin de dar cumplimiento a las disposiciones del presente Decreto, se llevarán a cabo con base en la disponibilidad presupuestaria de la Secretaría de Comunicaciones y Transportes.
+
+México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
