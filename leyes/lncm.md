@@ -3,12 +3,12 @@ title: Ley de Navegación y Comercio Marítimos
 abbreviation: LNCM
 slug: lncm
 published_dof: 2006-06-01
-last_reform_dof: 2013-06-07
-articles: 329
+last_reform_dof: 2014-01-23
+articles: 331
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-archived: https://web.archive.org/web/20130626010855/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-source_sha256: 4e0b1f3eb587e69cdf0752afb8919a9fbb5682a8f3ed6ff531239bba99f8afdd
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408222948/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
+source_sha256: 3c66acdf6ed6198fcc388f2f01240636d61a64e08bba6742544e9eddfd881cf8
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm
 history_since: 2006-06-01
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2013
-
-> Nota de vigencia: La adición del artículo 77 BIS, publicada en el DOF 07-06-2013, entrará en vigor el 7 de julio de 2013.
+Última reforma publicada DOF 23-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +41,9 @@ ARTÍCULO ÚNICO.- Se expide la Ley de Navegación y Comercio Marítimos.
 
 #### Artículo 1.
 
-Esta Ley es de orden público y tiene por objeto regular las vías generales de comunicación por agua, la navegación y los servicios que en ellas se prestan, la marina mercante mexicana, así como los actos, hechos y bienes relacionados con el comercio marítimo.
+Esta ley es de orden público y tiene por objeto regular las vías generales de comunicación por agua, la navegación, su protección y los servicios que en ellas se prestan, la marina mercante mexicana, así como los actos, hechos y bienes relacionados con el comercio marítimo.
+
+*Párrafo reformado DOF 26-12-2013*
 
 Quedan exceptuadas de las disposiciones de esta Ley las embarcaciones y artefactos navales de uso militar, pertenecientes a la Secretaría de Marina.
 
@@ -52,6 +52,10 @@ Quedan exceptuadas de las disposiciones de esta Ley las embarcaciones y artefact
 Para efectos de esta Ley se entenderá por:
 
 I. Secretaría: La Secretaría de Comunicaciones y Transportes.
+
+I Bis. SEMAR: La Secretaría de Marina;
+
+*Fracción adicionada DOF 26-12-2013*
 
 II. Navegación: La actividad que realiza una embarcación, para trasladarse por vías navegables de un punto a otro, con dirección y fines determinados.
 
@@ -65,6 +69,14 @@ VI. Marina Mercante: El conjunto formado por las personas físicas o morales, em
 
 VII. Contaminación Marina: La introducción por el hombre, directa o indirectamente de substancias o de energía en el medio marino que produzcan o puedan producir efectos nocivos a la vida y recursos marinos, a la salud humana, o la utilización legítima de las vías generales de comunicación por agua en cualquier tipo de actividad, de conformidad con los Tratados Internacionales.
 
+VII Bis. Protección Marítima y Portuaria: Las medidas, mecanismos, acciones o instrumentos que permitan un nivel de riesgo aceptable en los puertos y en la administración, operación y servicios portuarios, así como en las actividades marítimas, en los términos que establezcan los tratados o convenios internacionales en los que México sea parte en materia de Protección Marítima y Portuaria;
+
+*Fracción adicionada DOF 26-12-2013*
+
+VII Ter. CUMAR: El Centro Unificado para la Protección Marítima y Portuaria establecido en la Ley de Puertos;
+
+*Fracción adicionada DOF 26-12-2013*
+
 VIII. Propietario: la persona física o moral titular del derecho real de propiedad de una o varias embarcaciones, y/o artefactos navales, bajo cualquier título legal.
 
 IX. Naviero o empresa naviera: Armador o empresa armadora, de modo sinónimo: la persona física o moral que teniendo bajo su propiedad o posesión una o varias embarcaciones, y/o artefactos navales, y sin que necesariamente constituya su actividad principal, realice las siguientes funciones: equipar, avituallar, aprovisionar, dotar de tripulación, mantener en estado de navegabilidad, operar por sí mismo y explotar embarcaciones.
@@ -76,6 +88,14 @@ XI. Tratados Internacionales: los Tratados Internacionales en la materia en los 
 XII. Desguace: El desmantelamiento de una embarcación y la separación de sus elementos estructurales, casco y cubiertas, así como la destrucción total, deliberada y metódica de la embarcación.
 
 XIII. Dragado: Retiro, movimiento y/o excavación de suelos cubiertos o saturados por agua. Acción de ahondar y limpiar para mantener o incrementar las profundidades de puertos, vías navegables ó terrenos saturados por agua; sanear terrenos pantanosos, abriendo zanjas que permitan el libre flujo de las aguas; eliminar en las zonas donde se proyectan estructuras, los suelos de mala calidad.
+
+XIV. Pilotaje o practicaje: Es la actividad que realiza una persona física de nacionalidad mexicana por nacimiento, llamado práctico o piloto de puerto, consistente en realizar maniobras de entrada, salida, fondeo, enmienda, atraque o desatraque con las embarcaciones, a fin de preservar la vida humana, el medio ambiente marino, la seguridad de las embarcaciones y de las instalaciones portuarias en las zonas de pilotaje.
+
+*Fracción adicionada DOF 23-01-2014*
+
+XV. Zona de Pilotaje: Los puertos, terminales, terminales costa afuera, marinas, instalaciones portuarias, canales de navegación, áreas de fondeo, áreas de seguridad y vías navegables, delimitadas y aquellas en que se determine como obligatorio el Pilotaje.
+
+*Fracción adicionada DOF 23-01-2014*
 
 #### Artículo 3.
 
@@ -149,7 +169,9 @@ IV.- Integrar la información estadística de la flota mercante, el transporte y
 
 V.- Abanderar y matricular las embarcaciones, así como los artefactos navales mexicanos y llevar el Registro Público Marítimo Nacional;
 
-VI.- Otorgar permisos y autorizaciones de navegación y para prestar servicios en vías generales de comunicación por agua, en los términos de esta Ley; vigilar su cumplimiento y revocarlos o suspenderlos en su caso;
+VI. Otorgar permisos y autorizaciones de navegación para prestar servicios en vías generales de comunicación por agua, así como certificados de competencia, en los términos de esta Ley; vigilar su cumplimiento y revocarlos o suspenderlos en su caso;
+
+*Fracción reformada DOF 23-01-2014*
 
 VII.- Otorgar concesiones para la construcción, operación y explotación de vías navegables, en los términos del reglamento respectivo;
 
@@ -183,6 +205,18 @@ XXI.- Imponer sanciones por infracciones a esta Ley, a sus reglamentos, y a los 
 
 XXII.- Las demás que señalen otras disposiciones legales aplicables.
 
+#### Artículo 8 Bis.
+
+Son atribuciones de la SEMAR, sin perjuicio de las que correspondan a otras dependencias de la Administración Pública Federal:
+
+I. Establecer, en coordinación con la Secretaría, la Protección Marítima y Portuaria que aplicará el CUMAR conforme a lo dispuesto en la Ley de Puertos;
+
+II. Dirigir, organizar y llevar a cabo la búsqueda y rescate para la salvaguarda de la vida humana en las Zonas Marinas Mexicanas, y
+
+III. Las demás que le señalen otras disposiciones jurídicas.
+
+*Artículo adicionado DOF 26-12-2013*
+
 #### Artículo 9.
 
 Cada puerto habilitado tendrá una capitanía de puerto, dependiente de la Secretaría, con una jurisdicción territorial y marítima delimitada; con las siguientes atribuciones:
@@ -202,6 +236,10 @@ VI.- Requerir los certificados e inspeccionar a cualquier embarcación, de confo
 VII.- Certificar las singladuras, expedir las libretas de mar e identidad marítima del personal embarcado de la marina mercante mexicana;
 
 VIII.- Ordenar las maniobras que se requieran de las embarcaciones cuando se afecte la eficiencia del puerto; turnar a la Secretaría las quejas que presenten los navieros en relación con la asignación de posiciones de atraque y fondeo, para que ésta resuelva lo conducente;
+
+VIII Bis. Ordenar las medidas que le sean requeridas por el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
+
+*Fracción adicionada DOF 26-12-2013*
 
 IX.- Coordinar las labores de auxilio y salvamento en caso de accidentes o incidentes de embarcaciones en las aguas de su jurisdicción;
 
@@ -667,6 +705,10 @@ Salvo en el caso de las arribadas forzosas, en la autorización o rechazo de arr
 
 La autoridad marítima, en su ámbito de competencia, estará obligada a verificar que en la autorización de arribo a puerto de embarcaciones se respeten las normas aplicables en materia de seguridad en la navegación y la vida humana en el mar, prevención de la contaminación marina, así como las demás que establezcan los Tratados Internacionales.
 
+En caso de encontrarse algún incumplimiento a las normas aplicables en materia de Protección Marítima y Portuaria, la autoridad marítima dará vista al CUMAR para que intervenga en los términos que establezca la Ley de Puertos.
+
+*Párrafo adicionado DOF 26-12-2013*
+
 #### Artículo 47.
 
 Se entiende por recalada la aproximación de las embarcaciones a las costas o riberas, para reconocerlas o rectificar la posición, prosiguiendo el viaje. En este caso y cuando hayan llegado a la rada o al antepuerto sólo a buscar abrigo, o que sólo se hayan comunicado a tierra a distancia, podrán abandonar su lugar de fondeo sin aviso o formalidad alguna.
@@ -700,6 +742,12 @@ V. Por falta del número, calificación o certificación de los tripulantes seg�
 VI. Por tener conocimiento de algún accidente, incidente o situación de riesgo de importancia para la seguridad de los tripulantes, sucedida a la embarcación y de conformidad con las disposiciones de esta Ley en materia de investigación de accidentes marítimos, a menos que se haya acreditado fehacientemente la compostura correspondiente a la embarcación, de acuerdo con el criterio de la autoridad marítima, cuando la reparación no sea de importancia y mediante la certificación de la casa clasificadora cuando la reparación sea mayor; y
 
 VII. En el caso de las embarcaciones extranjeras, por lo dispuesto en el artículo 264 de esta Ley.
+
+#### Artículo 49 Bis.
+
+La capitanía de puerto a requerimiento del CUMAR podrá negar o dejar sin efectos el despacho de salida de cualquier embarcación como medida precautoria cuando se haya decretado un Nivel 3 de Protección Marítima y Portuaria en términos de la Ley de Puertos.
+
+*Artículo adicionado DOF 26-12-2013*
 
 #### Artículo 50.
 
@@ -747,19 +795,33 @@ Las embarcaciones cargadas con substancias explosivas o inflamables, ejecutarán
 
 #### Artículo 55.
 
-El servicio de pilotaje o practicaje es de interés público y consiste en conducir una embarcación mediante la utilización por parte de los capitanes de éstas, de un piloto o practico de puerto para efectuar las maniobras de entrada, salida, fondeo, enmienda, atraque o desatraque en los puertos. Su finalidad es garantizar y preservar la seguridad de las embarcaciones e instalaciones portuarias. La Secretaría determinará la asignación de pilotos, con base en el reglamento correspondiente y en las reglas de operación de pilotaje de cada puerto.
+El servicio de pilotaje o practicaje es de interés público. La Secretaría determinará la asignación de pilotos de puerto, con base en el reglamento correspondiente, las reglas de pilotaje, las reglas de operación de cada puerto y de acuerdo con las necesidades del tráfico.
 
-El servicio de pilotaje, se prestará a toda embarcación mayor que arribe o zarpe de un puerto y que esté legalmente obligada a utilizarlo, así como a las demás que sin estar obligadas, lo soliciten.
+*Párrafo reformado DOF 23-01-2014*
+
+El servicio de practicaje o de pilotaje, se prestará a toda embarcación mayor que arribe o zarpe de un puerto o zona de pilotaje y que esté legalmente obligada a utilizarlo, así como a las demás que sin estar obligadas, lo soliciten.
+
+*Párrafo reformado DOF 23-01-2014*
 
 El pago por la prestación del servicio de pilotaje será el que se indique en la tarifa respectiva autorizada por la Secretaría.
 
-La Secretaría determinará, con base en los criterios de seguridad, economía y eficiencia, los puertos, áreas de fondeo, áreas de seguridad y vías navegables en las cuales sea obligatoria la utilización del servicio de pilotaje, mismo que será prestado en la forma que prevenga el reglamento correspondiente y las reglas de operación de pilotaje de cada puerto. Asimismo, la Secretaría estará facultada de acuerdo a dichos criterios, a establecer en el reglamento de operación de pilotaje de cada puerto, los supuestos mediante los cuales se exima de la obligatoriedad del servicio de pilotaje.
+La Secretaría determinará, con base en criterios de seguridad, economía y eficiencia, los puertos, zonas de pilotaje, áreas de fondeo, áreas de seguridad y vías navegables en las cuales sea obligatoria la utilización del servicio de pilotaje, mismos que será prestado en la forma que prevenga el Reglamento correspondiente y las reglas de pilotaje de cada puerto. Asimismo, la Secretaría estará facultada de acuerdo a dichos criterios, a establecer las reglas de pilotaje de cada puerto, los supuestos mediante los cuales se exima de la obligatoriedad del servicio de pilotaje.
 
-En el ámbito de sus funciones, corresponderá sólo a los pilotos de puerto tomar las decisiones técnicas tendientes a la seguridad de la navegación y la vida humana en el mar, así como la protección del ambiente marino.
+*Párrafo reformado DOF 23-01-2014*
+
+En el ámbito de sus atribuciones y responsabilidad, corresponderá sólo a los pilotos de puerto tomar decisiones técnicas tendientes a la seguridad de la navegación y la vida humana en el mar, así como la protección del ambiente marino.
+
+*Párrafo reformado DOF 23-01-2014*
+
+El servicio público de pilotaje o practicaje se prestará en forma continua, permanente, uniforme, regular y por turnos durante todo el año, las veinticuatro horas del día, exceptuado los periodos en que el estado del tiempo, las marejadas o corrientes y la saturación del puerto impidan prestar ininterrumpidamente el servicio de pilotaje, y cuando el servicio sea alterado por causas de interés público o cuando así lo determine la autoridad competente.
+
+*Párrafo adicionado DOF 23-01-2014*
 
 #### Artículo 56.
 
-En todo lo relativo al servicio de pilotaje, el reglamento correspondiente y las reglas de operación de pilotaje de cada puerto que expida la Secretaría, contendrán los elementos mínimos que establezca el reglamento de la presente Ley y la Ley de Puertos. Considerando al servicio de pilotaje como un servicio profesional. Para ello, la Secretaría deberá valorar las consultas que se formulen a los interesados en la operación de cada puerto.
+En todo lo relativo al servicio de pilotaje, el Reglamento correspondiente y las reglas de pilotaje de cada puerto que expida la Secretaría, contendrán los elementos mínimos que establezcan el Reglamento de la presente Ley y la Ley de Puertos. El servicio público de pilotaje se considera como un servicio profesional. La Secretaría deberá valorar las consultas técnicas que le formulen a los pilotos o prácticos de puerto y a todas las partes interesadas en la operación de cada puerto.
+
+*Artículo reformado DOF 23-01-2014*
 
 #### Artículo 57.
 
@@ -769,9 +831,13 @@ I. Ser mexicano por nacimiento y no adquirir otra nacionalidad;
 
 II. Contar con título profesional de una escuela náutica acreditada ante la Secretaría;
 
-III. Contar con el certificado de competencia para el puerto respectivo, expedido por la Secretaría; y
+III. Contar con el certificado de competencia y la autorización para prestar el servicio de pilotaje para el puerto respectivo y zona de pilotaje, expedido por la Secretaría, y
 
-IV. Certificado de competencia, por el que la Secretaría autoriza la prestación del servicio de pilotaje.
+*Fracción reformada DOF 23-01-2014*
+
+IV. Realizar prácticas obligatorias en el puerto y zona de pilotaje donde se aspire a prestar el servicio.
+
+*Fracción reformada DOF 23-01-2014*
 
 La Secretaría estará facultada para implementar programas de certificación continua de pilotos de puerto.
 
@@ -1593,11 +1659,15 @@ Las consecuencias por el incumplimiento de esta obligación se regirán de acuer
 
 #### Artículo 163.
 
-La organización y dirección del servicio de búsqueda, rescate y salvamento marítimos corresponderá a la autoridad marítima conforme a lo dispuesto por el artículo 7 de esta Ley, la cual deberá determinar las estaciones de salvamento que deban establecerse en los litorales. La Secretaría estará facultada para autorizar a los particulares a establecer estaciones de salvamento de conformidad con lo dispuesto por el reglamento respectivo.
+La organización y dirección del Servicio de Búsqueda y Rescate para la salvaguarda de la vida humana en las Zonas Marinas Mexicanas corresponderá a SEMAR, conforme a lo dispuesto por el artículo 8 Bis de esta Ley. La SEMAR determinará las estaciones de búsqueda y rescate que deban establecerse en los litorales, de conformidad con lo dispuesto por el reglamento respectivo.
+
+*Artículo reformado DOF 26-12-2013*
 
 #### Artículo 164.
 
-La búsqueda, rescate y salvamento de las personas y embarcaciones dentro de la jurisdicción de la capitanía de puerto serán coordinados por su titular, quien estará facultado para utilizar los elementos disponibles en el puerto a costa del propietario o naviero, por el tiempo necesario que dure la operación.
+El salvamento de embarcaciones en los términos que señala el artículo 161 de esta Ley, dentro de la jurisdicción de la capitanía de puerto será coordinado por su titular, quien estará facultado para utilizar los elementos disponibles en el puerto a costa del propietario o naviera de la embarcación de que se trate, por el tiempo necesario que dure la operación.
+
+*Artículo reformado DOF 26-12-2013*
 
 #### Artículo 165.
 
@@ -1619,7 +1689,9 @@ I. La autoridad marítima notificará al propietario o naviero la orden para que
 
 II. Previa notificación de la orden al propietario o naviero, en los supuestos en que exista una posible afectación al ambiente marino, la autoridad marítima estará obligada a obtener una opinión de la autoridad ambiental competente;
 
-III. El plazo para cumplir con la orden será de tres meses contados a partir de la fecha de la notificación. De no cumplirse con tal requerimiento, la autoridad marítima estará facultada para removerlo o hundirlo, a costa del propietario o naviero, sin perjuicio de la aplicación de las sanciones administrativas conducentes; y
+III. El plazo para cumplir con la orden será de tres meses contados a partir de la fecha de la notificación. De no cumplirse con tal requerimiento, la autoridad marítima estará facultada para removerlo o hundirlo, a costa del propietario o naviero, sin perjuicio de la aplicación de las sanciones administrativas conducentes. En caso de hundimiento, se deberá contar con la autorización de la SEMAR, como autoridad en materia de vertimientos, y
+
+*Fracción reformada DOF 26-12-2013*
 
 IV. Durante el transcurso de las actividades que den cumplimiento a la orden, el naviero o el propietario deberá informar a la autoridad marítima sobre cualquier contingencia o posible afectación al medio marino. Esta obligación no suspenderá el plazo para el cumplimiento de la orden.
 
@@ -2720,3 +2792,41 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de Puertos y de la Ley de Navegación y Comercio Marítimos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2013*
+
+**ARTÍCULO TERCERO.-** Se reforman el párrafo primero del artículo 1; el artículo 163, el artículo 164 y la fracción III del artículo 167; y se adicionan las fracciones I Bis, VII Bis y VII Ter al artículo 2; el artículo 8 Bis; la fracción VIII Bis al artículo 9; el tercer párrafo al artículo 46 y el artículo 49 Bis, de la Ley de Navegación y Comercio Marítimos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Ejecutivo Federal deberá promover la expedición de las disposiciones reglamentarias necesarias, dentro de un término de ciento ochenta días posteriores a la entrada en vigor del presente Decreto.
+
+**TERCERO.** Las acciones que deban realizar las dependencias y entidades de la Administración Pública Federal para dar cumplimiento a lo dispuesto por el presente Decreto, deberán sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación.
+
+México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Navegación y Comercio Marítimos y la fracción I del artículo 44 de la Ley de Puertos.
+
+*Publicado en el Diario Oficial de la Federación el 23 de enero de 2014*
+
+**Artículo Primero.-** Se reforman los artículos 8, fracción VI; 55, párrafos primero, segundo, cuarto y quinto; 56; 57, fracciones III y IV, y se adicionan las fracciones XIV y XV al artículo 2; un párrafo sexto al artículo 55 de la Ley de Navegación y Comercio Marítimos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las erogaciones que deban realizarse a fin de dar cumplimiento a las disposiciones del presente Decreto, se llevarán a cabo con base en la disponibilidad presupuestaria de la Secretaría de Comunicaciones y Transportes.
+
+México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
