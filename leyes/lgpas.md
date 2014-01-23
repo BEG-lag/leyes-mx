@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2012-06-07
+last_reform_dof: 2014-01-23
 articles: 165
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-archived: https://web.archive.org/web/20130626052451/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-source_sha256: 0c188a603b7d2ac6b512e0976f4d95889acaf08d1e3f5fbb41b8bd3c02e66346
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408225228/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
+source_sha256: 0b35acf34af1c5816bf17c7acb45c3847e8d44544df5bb4580cf036f9a009875
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2012
+Última reforma publicada DOF 23-01-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -293,9 +293,17 @@ XXXVII. Expedir los lineamientos y llevar a cabo la operación del Fondo Mexican
 
 XXXVIII. Realizar la inspección y vigilancia del cumplimiento de esta Ley, sus reglamentos, normas oficiales y demás disposiciones que de ella se deriven;
 
-XXXIX. Determinar las infracciones e imponer las sanciones administrativas que correspondan por incumplimiento o violación a los ordenamientos mencionados en la presente Ley, y
+XXXIX. Determinar las infracciones e imponer las sanciones administrativas que correspondan por incumplimiento o violación a los ordenamientos mencionados en la presente Ley;
 
-XL. Las demás que expresamente le atribuya esta Ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
+*Fracción reformada DOF 23-01-2014*
+
+XL. Promover, regular, dirigir e implementar la ejecución de acciones de mitigación y adaptación al cambio climático en materia de pesca y acuacultura sustentables, en concordancia con la Política Nacional de Pesca y Acuacultura Sustentables, y
+
+*Fracción adicionada DOF 23-01-2014*
+
+XLI. Las demás que expresamente le atribuya esta ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
+
+*Fracción reformada y recorrida DOF 23-01-2014*
 
 ##### ARTÍCULO 9o.
 
@@ -407,9 +415,17 @@ f) Establecer viveros, criaderos, reservas de especies acuáticas y épocas y zo
 
 g) Participar con las dependencias competentes de la Administración Pública Federal, en la elaboración de normas oficiales y planes de manejo relativos al aprovechamiento integral y sustentable de los recursos pesqueros y acuícolas;
 
-XVI. El ejercicio de las funciones que les transfiera la Federación, conforme a lo dispuesto por la presente Ley, y
+XVI. El ejercicio de las funciones que les transfiera la Federación, conforme a lo dispuesto por la presente Ley;
 
-XVII. Las demás que no estén otorgadas expresamente a la Federación.
+*Fracción reformada DOF 23-01-2014*
+
+XVII. Coordinarse con la Federación, sus Municipios y con otras Entidades Federativas en materia de pesca y acuacultura sustentables, para la implementación de acciones para la mitigación y adaptación al cambio climático, y
+
+*Fracción adicionada DOF 23-01-2014*
+
+XVIII. Las demás que no estén otorgadas expresamente a la Federación.
+
+*Fracción recorrida DOF 23-01-2014*
 
 ##### ARTÍCULO 14.
 
@@ -457,7 +473,9 @@ II. Que la pesca y la acuacultura se orienten a la producción de alimentos para
 
 III. Que el aprovechamiento de los recursos pesqueros y acuícolas, su conservación, restauración y la protección de los ecosistemas en los que se encuentren, sea compatible con su capacidad natural de recuperación y disponibilidad;
 
-IV. Que la investigación científica y tecnológica se consolide como herramienta fundamental para la definición e implementación de políticas, instrumentos, medidas, mecanismos y decisiones relativos a la conservación, restauración, protección y aprovechamiento sustentable de los recursos pesqueros y acuícolas;
+IV. Que la investigación científica y tecnológica se consolide como herramienta fundamental para la definición e implementación de políticas, instrumentos, medidas, mecanismos y decisiones relativos a la conservación, restauración, protección y aprovechamiento sustentable de los recursos pesqueros y acuícolas, además de ser un instrumento que considere la implementación de acciones en materia de pesca y acuacultura sustentables para la mitigación y adaptación al cambio climático;
+
+*Fracción reformada DOF 23-01-2014*
 
 V. Reconocer a la acuacultura como una actividad productiva que permita la diversificación pesquera, ofrecer opciones de empleo en el medio rural, incrementar la producción pesquera y la oferta de alimentos que mejoren la dieta de la población mexicana, así como la generación de divisas;
 
@@ -1225,9 +1243,17 @@ VII. Acciones de protección y aprovechamiento sustentable de los recursos natur
 
 VIII. Acciones de sanidad, inocuidad y calidad acuícola;
 
-IX. Acciones de crecimiento y tecnificación, y
+IX. Acciones de crecimiento y tecnificación;
 
-X. El programa de prevención y control de contingencias, de monitoreo y las demás que por las características propias de la unidad de manejo acuícola se requieran.
+*Fracción reformada DOF 23-01-2014*
+
+X. El programa de prevención y control de contingencias, de monitoreo y las demás que por las características propias de la unidad de manejo acuícola se requieran, y
+
+*Fracción reformada DOF 23-01-2014*
+
+XI. Acciones de mitigación y adaptación a realizar ante la vulnerabilidad actual y futura del cambio climático, en concordancia con el Atlas Nacional de Riesgo.
+
+*Fracción adicionada DOF 23-01-2014*
 
 ##### ARTÍCULO 87.
 
@@ -2060,3 +2086,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Martin García Avilés, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 23 de enero de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción IV del artículo 17; y se adiciona una fracción XL, recorriéndose la actual en su orden, al Artículo 8; una fracción XVII, recorriéndose la actual en su orden, al artículo 13; una fracción XI al Artículo 86, a la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Con la entrada en vigor del presente Decreto, el Poder Ejecutivo Federal deberá revisar y modificar el Reglamento de la Ley General de Pesca y Acuacultura Sustentables, en un término que no exceda los 60 días naturales.
+
+México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
