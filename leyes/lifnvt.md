@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2012-04-09
-articles: 84
+last_reform_dof: 2014-03-19
+articles: 86
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
-archived: https://web.archive.org/web/20130626011719/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
-source_sha256: bbf1753326541f822e7d2d19ae824004df43ef8ff1ccb848cb060c3ca2c86e51
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20150315105337/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
+source_sha256: d94bad8787d0b9873b2a46e8e512f32998048276807bf85821a191a60756b6a7
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 19-03-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -749,13 +749,11 @@ XI.- Las demás previstas en la Ley.
 
 *Fracción adicionada DOF 06-01-1997*
 
-*Párrafo reformado DOF 24-02-1992*
-
-(Se derogan párrafos tercero y cuarto).
-
-*Párrafos derogados DOF 24-02-1992*
+*Párrafo con fracciones reformado DOF 24-02-1992*
 
 *Artículo reformado DOF 30-12-1983*
+
+*Reforma DOF 24-02-1992: Derogó del artículo los entonces párrafos tercero y cuarto*
 
 ## Artículo 31.
 
@@ -962,6 +960,16 @@ En el caso de que el trabajador obtenga crédito de alguna entidad financiera y 
 Previo convenio con la entidad financiera participante, el Instituto podrá incluir en el porcentaje de descuento que el patrón efectúe al salario del trabajador acreditado, el importe que corresponda a los créditos otorgados en los términos del presente artículo.
 
 *Artículo adicionado DOF 24-02-1992. Reformado DOF 06-01-1997*
+
+## Artículo 43 Ter.
+
+El Instituto podrá celebrar convenios con las instituciones de seguridad social para definir los procedimientos de transferencia de las aportaciones acumuladas en la subcuenta de vivienda de los trabajadores que por cuestiones laborales o de contratación cambien de sistema.
+
+Los trabajadores que obtengan un crédito de vivienda bajo el régimen de otros institutos de seguridad social o del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, que tengan recursos acumulados por concepto de vivienda en su cuenta individual conforme al régimen de los mismos, podrán solicitar que se acumulen para aplicarse como pago inicial de su crédito y que las aportaciones sucesivas a cualquiera de los institutos sean destinadas a reducir el saldo insoluto a cargo del propio trabajador.
+
+En el caso que los trabajadores se encuentren amortizando un crédito de vivienda otorgado por el Instituto o por algún instituto de seguridad social, y que por establecer una nueva relación laboral cambien de régimen de seguridad social, deberán seguir utilizando sus aportaciones de vivienda para el pago del crédito correspondiente.
+
+*Artículo adicionado DOF 19-03-2014*
 
 ## Artículo 44.
 
@@ -1276,6 +1284,12 @@ El Instituto podrá celebrar convenios de coordinación y colaboración con las 
 El Instituto no será sujeto de contribuciones federales, salvo los derechos de carácter federal correspondientes a la prestación de servicios públicos. El Instituto cubrirá el pago de los impuestos y derechos de carácter municipal, en las mismas condiciones en que deben pagar los demás causantes.
 
 *Artículo adicionado DOF 06-01-1997*
+
+## Artículo 71.
+
+Con el objeto de preservar y fortalecer el ahorro de los derechohabientes depositado en su subcuenta de vivienda y atendiendo los balances necesarios que su naturaleza social exige, el Instituto brindará opciones que ayuden a los acreditados a conservar su patrimonio, por lo que el Instituto llevará a cabo la recuperación de los créditos que hubiera otorgado partiendo de un esquema de cobranza social aprobado por el Consejo de Administración.
+
+*Artículo adicionado DOF 15-01-2014*
 
 ## TRANSITORIOS
 
@@ -1806,3 +1820,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 71 a la Ley del Instituto del Fondo Nacional para la Vivienda de los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2014*
+
+**ARTÍCULO ÚNICO.-** Se adiciona el artículo 71 a la Ley del Instituto del Fondo Nacional para la Vivienda de los Trabajadores, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de diciembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 43 Ter a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 19 de marzo de 2014*
+
+**Artículo Único.** Se adiciona un artículo 43 Ter a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la publicación de este ordenamiento, el Instituto del Fondo Nacional de la Vivienda para los trabajadores contará con 8 meses para la creación de las reglas y convenios necesarios para dar cumplimiento a este ordenamiento.
+
+México, D.F., a 11 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
