@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2013-11-05
+last_reform_dof: 2014-03-19
 articles: 125
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20131107045721/http://www.diputados.gob.mx:80/LeyesBiblio/doc/263.doc
-source_sha256: 8b66d91364874ab7d30d660ca7a5b6c522b07d599bcd1943596b5ef9d05bfccd
-retrieved: 2013-11-07
+archived: https://web.archive.org/web/20140408224810/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
+source_sha256: f5275ab1cbda6e18b46c3d811389131a8db2d9a7ce7d9f7361b0b75b652d9539
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-11-2013
+Última reforma publicada DOF 19-03-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -227,7 +227,9 @@ La Federación, las entidades federativas y los municipios, ejercerán sus atrib
 
 Son facultades de la Federación:
 
-I. Formular, conducir y evaluar la política nacional en materia de residuos así como elaborar el Programa Nacional para la Prevención y Gestión Integral de los Residuos y el de Remediación de Sitios Contaminados con éstos, en el marco del Sistema Nacional de Planeación Democrática, establecido en el artículo 25 de la Constitución Política de los Estados Unidos Mexicanos;
+I. Formular, conducir y evaluar la política nacional en materia de residuos así como elaborar el Programa Nacional para la Prevención y Gestión Integral de los Residuos, el Programa Nacional para la Prevención y Gestión Integral de los Residuos de Manejo Especial y el Programa Nacional de Remediación de Sitios Contaminados y coordinar su instrumentación con las entidades federativas y municipios, en el marco del Sistema Nacional de Planeación Democrática, establecido en el artículo 25 de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 19-03-2014*
 
 II. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurídicas para regular el manejo integral de los residuos peligrosos, su clasificación, prevenir la contaminación de sitios o llevar a cabo su remediación cuando ello ocurra;
 
@@ -345,11 +347,17 @@ Las dependencias y entidades de la Administración Pública Federal, que ejerzan
 
 Son facultades de las Entidades Federativas:
 
-I. Formular, conducir y evaluar la política estatal, así como elaborar los programas en materia de residuos de manejo especial, acordes al Programa Nacional para la Prevención y Gestión Integral de los Residuos y el de Remediación de Sitios Contaminados con éstos, en el marco del Sistema Nacional de Planeación Democrática, establecido en el artículo 25 de la Constitución Política de los Estados Unidos Mexicanos;
+I. Formular, conducir y evaluar la política estatal, así como elaborar de manera coordinada con la Federación los programas en materia de residuos de manejo especial, acordes al Programa Nacional para la Prevención y Gestión Integral de los Residuos, el Programa Nacional para la Prevención y Gestión Integral de los Residuos de Manejo Especial y el Programa Nacional de Remediación de Sitios Contaminados, en el marco del Sistema Nacional de Planeación Democrática, establecido en el artículo 25 de la Constitución Política de los Estados Unidos Mexicanos;
 
-II. Expedir conforme a sus respectivas atribuciones, y de acuerdo con las disposiciones de esta Ley, los ordenamientos jurídicos que permitan darle cumplimiento conforme a sus circunstancias particulares, en materia de manejo de residuos de manejo especial, así como de prevención de la contaminación de sitios con dichos residuos y su remediación;
+*Fracción reformada DOF 19-03-2014*
 
-III. Autorizar el manejo integral de residuos de manejo especial, e identificar los que dentro de su territorio puedan estar sujetos a planes de manejo;
+II. Expedir conforme a sus respectivas atribuciones, y de acuerdo con las disposiciones de esta Ley, en coordinación con la Federación y de conformidad con el Programa Nacional para la Prevención y Gestión Integral de los Residuos, el Programa Nacional para la Prevención y Gestión Integral de los Residuos de Manejo Especial y el Programa Nacional de Remediación de Sitios Contaminados, los ordenamientos jurídicos que permitan darle cumplimiento conforme a sus circunstancias particulares, en materia de manejo de residuos de manejo especial, así como de prevención de la contaminación de sitios con dichos residuos y su remediación;
+
+*Fracción reformada DOF 19-03-2014*
+
+III. Autorizar el manejo integral de residuos de manejo especial, e identificar los que dentro de su territorio puedan estar sujetos a planes de manejo, en coordinación con la Federación y de conformidad con el Programa Nacional para la Prevención y Gestión Integral de los Residuos, el Programa Nacional para la Prevención y Gestión Integral de los Residuos de Manejo Especial y el Programa Nacional de Remediación de Sitios Contaminados;
+
+*Fracción reformada DOF 19-03-2014*
 
 IV. Verificar el cumplimiento de los instrumentos y disposiciones jurídicas referidas en la fracción anterior en materia de residuos de manejo especial e imponer las sanciones y medidas de seguridad que resulten aplicables;
 
@@ -503,9 +511,17 @@ VI. Residuos de tiendas departamentales o centros comerciales generados en grand
 
 VII. Residuos de la construcción, mantenimiento y demolición en general;
 
-VIII. Residuos tecnológicos provenientes de las industrias de la informática, fabricantes de productos electrónicos o de vehículos automotores y otros que al transcurrir su vida útil, por sus características, requieren de un manejo específico, y
+VIII. Residuos tecnológicos provenientes de las industrias de la informática, fabricantes de productos electrónicos o de vehículos automotores y otros que al transcurrir su vida útil, por sus características, requieren de un manejo específico;
 
-IX. Otros que determine la Secretaría de común acuerdo con las entidades federativas y municipios, que así lo convengan para facilitar su gestión integral.
+*Fracción reformada DOF 19-03-2014*
+
+IX. Pilas que contengan litio, níquel, mercurio, cadmio, manganeso, plomo, zinc, o cualquier otro elemento que permita la generación de energía en las mismas, en los niveles que no sean considerados como residuos peligrosos en la norma oficial mexicana correspondiente, y
+
+*Fracción adicionada DOF 19-03-2014*
+
+X. Otros que determine, la Secretaría de común acuerdo con las entidades federativas y municipios, que así lo convengan para facilitar su gestión integral.
+
+*Fracción recorrida DOF 19-03-2014*
 
 #### Artículo 20.
 
@@ -561,7 +577,9 @@ El Diagnóstico Básico para la Gestión Integral de Residuos es el estudio que 
 
 #### Artículo 26.
 
-Las entidades federativas y los municipios, en el ámbito de sus respectivas competencias, deberán elaborar e instrumentar los programas locales para la prevención y gestión integral de los residuos sólidos urbanos y de manejo especial, de conformidad con esta Ley, con el Diagnóstico Básico para la Gestión Integral de Residuos y demás disposiciones aplicables. Dichos programas deberán contener al menos lo siguiente:
+Las entidades federativas y los municipios, en el ámbito de sus respectivas competencias y en coordinación con la Federación, deberán elaborar e instrumentar los programas locales para la prevención y gestión integral de los residuos sólidos urbanos y de manejo especial, de conformidad con esta Ley, con el Diagnóstico Básico para la Gestión Integral de Residuos y demás disposiciones aplicables. Dichos programas deberán contener al menos lo siguiente:
+
+*Párrafo reformado DOF 19-03-2014*
 
 I. El diagnóstico básico para la gestión integral de residuos de su competencia, en el que se precise la capacidad y efectividad de la infraestructura disponible para satisfacer la demanda de servicios;
 
@@ -597,9 +615,17 @@ Estarán obligados a la formulación y ejecución de los planes de manejo, segú
 
 I. Los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en los residuos peligrosos a los que hacen referencia las fracciones I a XI del artículo 31 de esta Ley y los que se incluyan en las normas oficiales mexicanas correspondientes;
 
-II. Los generadores de los residuos peligrosos a los que se refieren las fracciones XII a XV del artículo 31 y de aquellos que se incluyan en las normas oficiales mexicanas correspondientes, y
+II. Los generadores de los residuos peligrosos a los que se refieren las fracciones XII a XV del artículo 31 y de aquellos que se incluyan en las normas oficiales mexicanas correspondientes;
 
-III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes; así como los residuos de envases plásticos, incluyendo los de poliestireno expandido.
+*Fracción reformada DOF 19-03-2014*
+
+III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes; así como los residuos de envases plásticos, incluyendo los de poliestireno expandido, y
+
+*Fracción reformada DOF 19-03-2014*
+
+IV. Los grandes generadores y los productores, importadores, exportadores y distribuidores de pilas y baterías eléctricas que sean considerados como residuos de manejo especial en la norma oficial mexicana correspondiente.
+
+*Fracción adicionada DOF 19-03-2014*
 
 *Artículo reformado DOF 21-05-2013*
 
@@ -1620,3 +1646,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 2 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de marzo de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforman la fracción I del artículo 7; las fracciones I; II y III del artículo 9, y el primer párrafo del artículo 26, y se adiciona una fracción IX al artículo 19, recorriendo la actual fracción IX para que pase a ser fracción X del mismo artículo; una fracción IV al artículo 28, de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** La Secretaría de Medio Ambiente y Recursos Naturales, realizará las modificaciones necesarias a la Norma Oficial Mexicana correspondiente y demás disposiciones que considere aplicables a fin de adecuarlas al contenido del presente decreto, en un plazo no mayor de 180 días posteriores a la entrada en vigor.
+
+México, D.F., a 6 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
