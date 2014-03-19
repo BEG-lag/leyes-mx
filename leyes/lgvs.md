@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2013-11-05
-articles: 142
+last_reform_dof: 2014-03-19
+articles: 143
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20131107045141/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146.doc
-source_sha256: 79790d1880d96facf54eecd1018801e31b7fbb7280202368db6e0d886d0db123
-retrieved: 2013-11-07
+archived: https://web.archive.org/web/20140408220014/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
+source_sha256: 04d4ba0342f1131567c72e771686cf548c282b1a4a91095ce4474fb1983421d5
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-11-2013
+Última reforma publicada DOF 19-03-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -505,7 +505,13 @@ La Secretaría determinará, a través de las normas oficiales mexicanas corresp
 
 ##### Artículo 27.
 
-El manejo de ejemplares y poblaciones exóticos sólo se podrá llevar a cabo en condiciones de confinamiento, de acuerdo con un plan de manejo que deberá ser previamente aprobado por la Secretaría y en el que se establecerán las condiciones de seguridad y de contingencia, para evitar los efectos negativos que los ejemplares y poblaciones exóticos pudieran tener para la conservación de los ejemplares y poblaciones nativos de la vida silvestre y su hábitat.
+El manejo de ejemplares y poblaciones exóticos sólo se podrá llevar a cabo en condiciones de confinamiento que garanticen la seguridad de la sociedad civil y trato digno y respetuoso hacia los ejemplares, de acuerdo con un plan de manejo que deberá ser previamente aprobado por la Secretaría y el que deberá contener lo dispuesto por el artículo 78 Bis, para evitar los efectos negativos que los ejemplares y poblaciones exóticos pudieran tener para la conservación de los ejemplares y poblaciones nativos de la vida silvestre y su hábitat.
+
+Las personas que posean algún o algunos ejemplares referidos en el párrafo anterior, como mascota o animal de compañía, deberán de contar con autorización expresa de la Secretaría.
+
+Aquellos ejemplares de especies que por su naturaleza, ante un inadecuado manejo o evento que ponga en riesgo a la población civil, deberán ser reubicados por la Secretaría.
+
+*Artículo reformado DOF 26-12-2013*
 
 ##### Artículo 27 Bis.
 
@@ -969,7 +975,9 @@ Las listas a que se refiere este artículo serán actualizadas por lo menos cada
 
 ##### Artículo 62.
 
-La Secretaría promoverá el desarrollo de proyectos para la conservación, recuperación de especies y poblaciones prioritarias para la conservación, con la participación en su caso de las personas que manejen dichas especies o poblaciones y demás involucrados.
+La Secretaría deberá implementar programas para la conservación, recuperación, reproducción y reintroducción en su hábitat, de especies y poblaciones prioritarias para la conservación, con la participación en su caso de las personas que manejen dichas especies o poblaciones y demás involucrados.
+
+*Párrafo reformado DOF 19-03-2014*
 
 La información relativa a los proyectos de conservación y recuperación de especies y poblaciones prioritarias para la conservación, estará a disposición del público.
 
@@ -1095,11 +1103,51 @@ La Secretaría dará prioridad a la reproducción de vida silvestre fuera de su 
 
 ##### Artículo 78.
 
-Las colecciones científicas y museográficas, públicas o privadas, de especímenes de especies silvestres, deberán registrarse y actualizar sus datos ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
+Las colecciones científicas y museográficas, públicas o privadas, de especímenes de especies silvestres, deberán registrarse y actualizar sus datos anualmente ante la autoridad correspondiente en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento, y para el caso de ejemplares vivos, contar con un plan de manejo autorizado por la Secretaría.
 
-Los parques zoológicos deberán contemplar en sus planes de manejo, aspectos de educación ambiental, de conservación y reproducción de las especies, con especial atención a las que se encuentren en alguna categoría de riesgo y además deberán registrarse y actualizar sus datos ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
+Los predios e instalaciones que manejen vida silvestre en forma confinada, como zoológicos, espectáculos públicos fijos o itinerantes, circos y colecciones privadas, sólo podrán operar si cuentan con planes de manejo autorizados por la Secretaría, y además deberán registrarse y actualizar sus datos anualmente ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
 
-Todos aquellos espectáculos públicos que manejen vida silvestre fuera de su hábitat, deberán contemplar en sus planes de manejo, aspectos de educación ambiental y de conservación, con especial atención a las que se encuentren en alguna categoría de riesgo y además deberán registrarse y actualizar sus datos ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
+*Artículo reformado DOF 26-12-2013*
+
+##### Artículo 78 Bis.
+
+Los planes de manejo a los que se refiere el artículo anterior deberán contener como mínimo los siguientes elementos:
+
+a) Especies, número de ejemplares e información biológica de cada una de ellas;
+
+b) Tipo de confinamiento por especie y número de ejemplares;
+
+c) La descripción física y biológica del área y su infraestructura, y sus medidas de manejo por especie y número de ejemplares;
+
+d) Dieta a proporcionar a cada ejemplar de acuerdo a su especie;
+
+e) Cuidados clínicos y de salud animal;
+
+f) Medio de transporte para movilización;
+
+g) Medidas de mantenimiento, seguridad e higiene;
+
+h) Aspectos de educación ambiental, de conservación y reproducción de las especies, con especial atención en aquéllas que estén en alguna categoría de riesgo;
+
+i) Medidas para garantizar el trato digno y respetuoso durante su confinamiento, manejo, traslado, exhibición, adaptación a un nuevo espacio y entrenamiento responsable, entre otros;
+
+j) Calendario de actividades;
+
+k) Las medidas de seguridad civil y contingencia;
+
+l) Los mecanismos de vigilancia;
+
+m) Los métodos de contención a utilizar en caso de alguna emergencia o contingencia;
+
+n) El tipo de marcaje de los ejemplares por especie, y
+
+o) Aquellas establecidas en el Reglamento y demás disposiciones que resulten aplicables.
+
+Previo a la autorización del plan de manejo, la Secretaría, considerando las dimensiones, características, número de especies o ejemplares, estará facultada para constatar físicamente que los predios o instalaciones que manejan vida silvestre en forma confinada, cuenten con el área e infraestructura necesarias para su manejo, así como la capacidad técnica y operativa suficiente para ejecutar los planes de manejo.
+
+La Secretaría emitirá los requerimientos mínimos necesarios para el manejo de cada especie para su vida en confinamiento.
+
+*Artículo adicionado DOF 26-12-2013*
 
 ### CAPÍTULO X · LIBERACIÓN DE EJEMPLARES AL HÁBITAT NATURAL
 
@@ -1951,3 +1999,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 3 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de noviembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 27 y 78 y se adiciona un artículo 78 Bis a la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2013*
+
+**Artículo Único.** Se reforman los artículos 27 y 78; y se adiciona un artículo 78 Bis a la Ley General de Vida Silvestre, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal contará con un plazo de dieciocho meses para armonizar el Reglamento respectivo.
+
+**Tercero.** La Secretaría emitirá guías técnicas que establezcan los requerimientos mínimos necesarios para el manejo de cada especie en confinamiento de acuerdo a lo establecido en el último párrafo del artículo 78 Bis, en un plazo de dieciocho meses.
+
+México, D. F., a 21 de noviembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 62 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 19 de marzo de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforma el primer párrafo del artículo 62 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 6 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
