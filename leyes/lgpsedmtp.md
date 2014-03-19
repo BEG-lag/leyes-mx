@@ -3,21 +3,23 @@ title: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia d
 abbreviation: LGPSEDMTP
 slug: lgpsedmtp
 published_dof: 2012-06-14
-last_reform_dof: null
+last_reform_dof: 2014-03-19
 articles: 126
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-archived: https://web.archive.org/web/20130626021148/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-source_sha256: a86d2b0dbb9e22f17aef7ac4f8d506ff2f7977255d667309c51558aed4713e81
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408224959/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
+source_sha256: a962363cff700cebaf0d18b20bbe282164f566581060aff951f098c281d742cf
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm
 history_since: 2012-06-14
 ---
 
 # LEY GENERAL PARA PREVENIR, SANCIONAR Y ERRADICAR LOS DELITOS EN MATERIA DE TRATA DE PERSONAS Y PARA LA PROTECCIÓN Y ASISTENCIA A LAS VÍCTIMAS DE ESTOS DELITOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 2012
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 2012
+Última reforma publicada DOF 19-03-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -711,7 +713,11 @@ Las autoridades responsables de atender a las víctimas del delito en los ámbit
 
 I. Establecer mecanismos adecuados para identificar a las víctimas y posibles víctimas;
 
-II. Crear programas de protección y asistencia previos, durante y posteriores al proceso judicial, así como de asistencia jurídica durante todas las etapas del procedimiento penal, civil y administrativo;
+II. Crear programas de protección y asistencia previos, durante y posteriores al proceso judicial, así como de asistencia jurídica durante todas las etapas del procedimiento penal, civil y administrativo.
+
+Asimismo, deberán proporcionar a las víctimas en un idioma o lengua con su respectiva variante lingüística que comprendan, y de acuerdo a su edad, información sobre sus derechos, garantizando su integridad psicológica y la protección de su identidad e intimidad;
+
+*Fracción reformada DOF 19-03-2014*
 
 III. Diseñar y poner en marcha modelos de protección y asistencia inmediatas a víctimas o posibles víctimas ante la comisión o posible comisión de los delitos previstos en esta Ley;
 
@@ -1626,3 +1632,21 @@ Las Fiscalías Especializadas de investigación, en el ámbito de sus competenci
 México, D. F., a 27 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de marzo de 2014*
+
+**Artículo Único.-** Se adiciona un segundo párrafo a la fracción II del artículo 62 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 11 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
