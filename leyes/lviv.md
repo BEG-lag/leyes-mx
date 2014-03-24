@@ -3,12 +3,12 @@ title: Ley de Vivienda
 abbreviation: LViv
 slug: lviv
 published_dof: 2006-06-27
-last_reform_dof: 2011-06-16
+last_reform_dof: 2014-03-24
 articles: 97
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
-archived: https://web.archive.org/web/20130626023211/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
-source_sha256: e8c070d7c9cfa463cb87b2ba64ec1cdf6f9a559c1a162286cd81b5dfcfd22004
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408224948/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
+source_sha256: 15467939467b6f4ee6aaf647bea69a3c91e2ff0f6b0369c1c0672a6ba52b86e4
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
 history_since: 2006-06-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-06-2011
+Última reforma publicada DOF 24-03-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,7 +47,9 @@ La presente Ley es reglamentaria del artículo 4o. de la Constitución Política
 
 La vivienda es un área prioritaria para el desarrollo nacional. El Estado impulsará y organizará las actividades inherentes a la materia, por sí y con la participación de los sectores social y privado, de acuerdo con las disposiciones de esta Ley.
 
-La política nacional y los programas, así como el conjunto de instrumentos y apoyos que señala este ordenamiento, conducirán el desarrollo y promoción de las actividades de las dependencias y entidades de la Administración Pública Federal en materia de vivienda, su coordinación con los gobiernos de las entidades federativas y municipios, y la concertación con los sectores social y privado.
+La política nacional y los programas, así como el conjunto de instrumentos y apoyos que señala este ordenamiento, conducirán el desarrollo y promoción de las actividades de las dependencias y entidades de la Administración Pública Federal en materia de vivienda, su coordinación con los gobiernos de las entidades federativas y municipios, y la concertación con los sectores social y privado, a fin de sentar las bases para aspirar a un desarrollo nacional más equitativo, que integre entre sí a los centros de población más desarrollados con los centros de desarrollo productivo, considerando también a los de menor desarrollo, para corregir las disparidades regionales y las inequidades sociales derivadas de un desordenado crecimiento de las zonas urbanas.
+
+*Párrafo reformado DOF 24-03-2014*
 
 #### ARTÍCULO 2.
 
@@ -121,9 +123,25 @@ VI. Propiciar que las acciones de vivienda constituyan un factor de sustentabili
 
 VII. Promover que los proyectos urbanos y arquitectónicos de vivienda, así como sus procesos productivos y la utilización de materiales se adecuen a los rasgos culturales y locales para procurar su identidad y diversidad;
 
-VIII. Promover una distribución y atención equilibrada de las acciones de vivienda en todo el territorio nacional, considerando las necesidades y condiciones locales y regionales, así como los distintos tipos y modalidades del proceso habitacional, y
+VIII. Promover una distribución y atención equilibrada de las acciones de vivienda en todo el territorio nacional, considerando las necesidades y condiciones locales y regionales, así como los distintos tipos y modalidades del proceso habitacional;
 
-IX. Promover medidas que proporcionen a la población información suficiente para la toma de decisiones sobre las tendencias del desarrollo urbano en su localidad y acerca de las opciones que ofrecen los programas institucionales y el mercado, de acuerdo con sus necesidades, posibilidades y preferencias.
+*Fracción reformada DOF 24-03-2014*
+
+IX. Promover medidas que proporcionen a la población información suficiente para la toma de decisiones sobre las tendencias del desarrollo urbano en su localidad y acerca de las opciones que ofrecen los programas institucionales y el mercado, de acuerdo con sus necesidades, posibilidades y preferencias;
+
+*Fracción reformada DOF 24-03-2014*
+
+X. Establecer esquemas y mecanismos institucionales de coordinación intergubernamental e interestatal en las zonas urbanas para hacer viable la convivencia en esos espacios que exhiben la diversidad social, política y cultural de la nación;
+
+*Fracción adicionada DOF 24-03-2014*
+
+XI. Proveer esquemas que permitan la participación de las comunidades de las diversas regiones del país, principalmente las situadas en zonas en alta y muy alta marginación, de acuerdo con los indicadores del Consejo Nacional de Evaluación de la Política de Desarrollo Social, con la finalidad del mejoramiento continúo de sus viviendas e infraestructura pública, y
+
+*Fracción adicionada DOF 24-03-2014*
+
+XII. Vigilar la correcta aplicación de los indicadores de marginación, que emite el Consejo Nacional de Evaluación de la Política de Desarrollo Social, para atender el direccionamiento de los programas federales, estatales y municipales en materia de vivienda.
+
+*Fracción adicionada DOF 24-03-2014*
 
 ### CAPÍTULO II · De la programación
 
@@ -271,7 +289,9 @@ I. Formular y aprobar los programas estatales de vivienda, en congruencia con lo
 
 II. Instrumentar mecanismos indicativos de las tendencias del desarrollo urbano y el ordenamiento territorial a mediano y largo plazo, así como realizar la planeación, programación y presupuestación de las acciones de suelo y vivienda de la entidad federativa, otorgando atención preferente a la población en situación de pobreza;
 
-III. Convenir programas y acciones de suelo y vivienda con el Gobierno Federal, con los gobiernos de otras entidades federativas y con municipios;
+III. Convenir programas y acciones de suelo y vivienda con el Gobierno Federal, con los gobiernos de las entidades federativas y de los municipios; bajo criterios de desarrollo regional, ordenamiento territorial, planeación urbana y vivienda sustentable, procurando el aprovechamiento y explotación racional de los recursos naturales y el respeto al medio ambiente;
+
+*Fracción reformada DOF 24-03-2014*
 
 IV. Apoyar a las autoridades municipales que lo soliciten, en la planeación, gestión de recursos, operación de programas y en la ejecución de acciones en materia de suelo y vivienda;
 
@@ -293,7 +313,9 @@ V. Prestar, en términos de las disposiciones jurídicas aplicables, los servici
 
 VI. Coordinar acciones con el gobierno de su entidad federativa con la finalidad de recibir apoyo para la planeación, gestión de recursos, operación de programas y ejecución de acciones en materia de suelo y vivienda, y
 
-VII. Coordinar acciones en materia de suelo y vivienda con otros municipios.
+VII. Coordinar acciones en materia de suelo y vivienda con otros municipios, bajo criterios de desarrollo regional, ordenamiento territorial, planeación urbana y vivienda sustentable, procurando el aprovechamiento y explotación racional de los recursos naturales y el respeto al medio ambiente.
+
+*Fracción reformada DOF 24-03-2014*
 
 ### CAPÍTULO III · De la Comisión Nacional de Vivienda
 
@@ -383,7 +405,9 @@ V. El Titular de la Secretaría de Comunicaciones y Transportes;
 
 VI. El Titular de la Secretaría de Medio Ambiente y Recursos Naturales;
 
-VII. El Titular de la Secretaría de la Reforma Agraria, y
+VII. El Titular de la Secretaría de Desarrollo Agrario, Territorial y Urbano, y
+
+*Fracción reformada DOF 24-03-2014*
 
 VIII. El Director General de la Comisión, quien fungirá como Secretario Técnico, que tendrá voz pero no voto;
 
@@ -541,7 +565,9 @@ IX. Trabajo y Previsión Social;
 
 X. Salud, y
 
-XI. Reforma Agraria.
+XI. Desarrollo Agrario, Territorial y Urbano.
+
+*Fracción reformada DOF 24-03-2014*
 
 A las sesiones de la Comisión Intersecretarial podrán ser invitados a participar otras dependencias y entidades de la Administración Pública Federal, de acuerdo con los temas de que se trate.
 
@@ -609,9 +635,21 @@ IX. Establecer medidas que fortalezcan la capacidad de gestión de los municipio
 
 X. Promover la homologación normativa y la simplificación de los trámites administrativos que se requieran para la ejecución de acciones de vivienda, reconociendo los distintos tipos y modalidades de producción habitacional;
 
-XI. Facilitar mecanismos de información y elaboración de estudios sobre las necesidades, inventario, modalidades y características de la vivienda, y
+XI. Facilitar mecanismos de información y elaboración de estudios sobre las necesidades, inventario, modalidades y características de la vivienda;
 
-XII. La realización de las demás acciones tendientes a cumplir con los fines previstos en esa Ley.
+*Fracción reformada DOF 24-03-2014*
+
+XII. Impulsar estrategias incluyentes para incrementar el impacto social de los recursos fiscales, con el objetivo de promover programas de vivienda a partir de la planeación para el desarrollo regional y la ordenación urbana y territorial;
+
+*Fracción adicionada DOF 24-03-2014*
+
+XIII. Promover mecanismos de coordinación y planeación que permitan identificar las prioridades comunes para la región y conjuntar recursos para financiar proyectos que detonen los programas de vivienda y del desarrollo regional, y
+
+*Fracción adicionada DOF 24-03-2014*
+
+XIV. La realización de las demás acciones tendientes a cumplir con los fines previstos en esa Ley.
+
+*Fracción recorrida DOF 24-03-2014*
 
 En los convenios y acuerdos que señala este artículo, lo referido al suelo tendrá que observar las disposiciones correspondientes que establece la Ley General de Asentamientos Humanos y demás ordenamientos aplicables.
 
@@ -683,7 +721,9 @@ La Comisión diseñará y promoverá mecanismos e instrumentos de acceso a la in
 
 #### ARTÍCULO 46.
 
-Los gobiernos de las entidades federativas y de los municipios, las organizaciones de los sectores social y privado, así como las instituciones de educación superior y de investigación, proporcionarán la información correspondiente en el marco de los acuerdos y convenios que al efecto se celebren con la Comisión.
+Los gobiernos de las entidades federativas y de los municipios, las organizaciones de los sectores social y privado, así como las instituciones de educación superior y de investigación, proporcionarán la información correspondiente en el marco de los acuerdos y convenios que al efecto se celebren con la Comisión, en la que se deberá tomar en cuenta las prioridades comunes para la región y la conjunción de recursos para financiar proyectos que detonen el desarrollo de la vivienda.
+
+*Artículo reformado DOF 24-03-2014*
 
 ## TÍTULO CUARTO · DEL FINANCIAMIENTO PARA LA VIVIENDA
 
@@ -842,6 +882,10 @@ El Gobierno Federal promoverá e impulsará proyectos inmobiliarios en los que s
 #### ARTÍCULO 71.
 
 Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Comisión promoverá, en coordinación con las autoridades competentes tanto federales como locales, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y de higiene suficientes en función al número de usuarios, provea de los servicios de agua potable, desalojo de aguas residuales y energía eléctrica que contribuyan a disminuir los vectores de enfermedad, así como garantizar la seguridad estructural y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
+
+Asimismo, promoverá el uso de energías renovables mediante las nuevas ecotecnologías aplicables a la vivienda, de acuerdo a las regiones bioclimáticas del país, utilizando equipos y sistemas normalizados en cualquiera de sus modalidades.
+
+*Párrafo adicionado DOF 26-12-2013*
 
 Las autoridades del Gobierno Federal, las entidades federativas y los municipios en el ámbito de sus respectivas competencias, verificarán que se dé cumplimiento a lo dispuesto en esta Ley en materia de calidad y sustentabilidad de la vivienda, y a las disposiciones legales y reglamentarias correspondientes.
 
@@ -1052,3 +1096,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Dolores Del Rio Sanchez, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 71 de la Ley de Vivienda.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2013*
+
+**Artículo Único.** Se adiciona un segundo párrafo, recorriéndose el subsecuente en su orden, al artículo 71 de la Ley de Vivienda, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 21 de noviembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos de la Ley de Vivienda.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2014*
+
+**Artículo Único.-** Se reforman el tercer párrafo del Artículo 1; la fracción III del Apartado A y la fracción VII del Apartado B del Artículo 17; la fracción VII del Artículo 22; la fracción XI del Artículo 33 y el Artículo 46; y se adicionan las fracciones X, XI y XII al Artículo 6; dos nuevas fracciones XII y XIII al Artículo 38, recorriéndose la actual XII para ser XIV, todos de la Ley de Vivienda, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
