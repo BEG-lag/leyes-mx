@@ -3,12 +3,12 @@ title: Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del
 abbreviation: LFTSE
 slug: lftse
 published_dof: 1963-12-28
-last_reform_dof: 2006-05-03
+last_reform_dof: 2014-04-02
 articles: 175
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/111.doc
-archived: https://web.archive.org/web/20130626055015/http://www.diputados.gob.mx/LeyesBiblio/doc/111.doc
-source_sha256: f01869aefa71bf21d0c5fd9c1e9786b6422870bc0c6166ed028688c7a81dd9e4
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20170518232838/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111.doc
+source_sha256: bab39136c150c175f1063cbb42e5c7130434e1aeb22b29a07752a2f18287537b
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lftse.htm
 history_since: 2006-05-03
 ---
@@ -19,7 +19,7 @@ Nueva Ley Publicada en el Diario Oficial de la Federación el 28 de diciembre de
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 03-05-2006
+Ultima reforma publicada DOF 02-04-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,9 +39,13 @@ LEY FEDERAL DE LOS TRABAJADORES AL SERVICIO DEL ESTADO, REGLAMENTARIA DEL APARTA
 
 La presente Ley es de observancia general para los titulares y trabajadores de las dependencias de los Poderes de la Unión, del Gobierno del Distrito Federal, de las Instituciones que a continuación se enumeran: Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, Juntas Federales de Mejoras Materiales, Instituto Nacional de la Vivienda, Lotería Nacional, Instituto Nacional de Protección a la Infancia, Instituto Nacional Indigenista, Comisión Nacional Bancaria y de Seguros, Comisión Nacional de Valores, Comisión de Tarifas de Electricidad y Gas, Centro Materno-Infantil Maximino Avila Camacho y Hospital Infantil; así como de los otros organismos descentralizados, similares a los anteriores que tengan a su cargo función de servicios públicos.
 
+*Artículo reformado DOF 23-12-1974*
+
 #### Artículo 2o.
 
 Para los efectos de esta ley, la relación jurídica de trabajo se entiende establecida entre los titulares de las dependencias e instituciones citadas y los trabajadores de base a su servicio. En el Poder Legislativo los órganos competentes de cada Cámara asumirán dicha relación.
+
+*Artículo reformado DOF 03-05-2006*
 
 #### Artículo 3o.
 
@@ -57,7 +61,9 @@ Son trabajadores de confianza:
 
 I.- Los que integran la planta de la Presidencia de la República y aquéllos cuyo nombramiento o ejercicio requiera la aprobación expresa del Presidente de la República;
 
-II.- En el Poder Ejecutivo, los de las dependencias y los de las entidades comprendidas dentro del régimen del apartado B del artículo 123 Constitucional, que desempeñan funciones que conforme a los catálogos a que alude el artículo 20 de esta Ley sean de:
+*Fracción reformada DOF 21-02-1983*
+
+II.- En el Poder Ejecutivo, los de las dependencias y los de las entidades comprendidas dentro del régimen del apartado “B” del artículo 123 Constitucional, que desempeñan funciones que conforme a los catálogos a que alude el artículo 20 de esta Ley sean de:
 
 a).- Dirección, como consecuencia del ejercicio de sus atribuciones legales, que de manera permanente y general le confieren la representatividad e implican poder de decisión en el ejercicio del mando a nivel directores generales, directores de área, adjuntos, subdirectores y jefes de departamento.
 
@@ -87,6 +93,8 @@ Han de considerarse de base todas las categorías que con aquella clasificación
 
 La clasificación de los puestos de confianza en cada una de las dependencias o entidades, formará parte de su catálogo de puestos.
 
+*Fracción reformada DOF 31-12-1975, 21-02-1983, 12-01-1984*
+
 III.- En el Poder Legislativo:
 
 A. En la Cámara de Diputados: Secretario General, Secretarios de Servicios, Coordinadores, Contralor Interno, Directores Generales, Directores, Subdirectores, Jefes de Departamento, Secretarios Particulares, Secretarías Privadas, Subcontralores, Auditores, Secretarios Técnicos, Asesores, Consultores, Investigadores, Secretarios de Enlace, Titulares de la Unidad o Centro de Estudios, Agentes de Resguardo Parlamentario, Agentes de Protección Civil, Supervisores de las áreas administrativas, técnicas y parlamentarias, y el personal del Servicio de Carrera.
@@ -111,9 +119,15 @@ f) En almacén e inventarios, el responsable de autorizar el ingreso o salida de
 
 g) Todos aquellos trabajadores que desempeñen funciones que por su naturaleza sean análogas a las anteriores.
 
+*Fracción reformada DOF 29-12-1978, 03-05-2006*
+
 IV.- En el Poder Judicial: los Secretarios de los Ministros de la Suprema Corte de Justicia de la Nación y en el Tribunal Superior de Justicia del Distrito Federal, los Secretarios del Tribunal Pleno y de las Salas;
 
+*Fracción reformada DOF 23-12-1974*
+
 V.- (Se deroga).
+
+*Fracción derogada DOF 21-02-1983*
 
 #### Artículo 6o.
 
@@ -128,6 +142,8 @@ Al crearse categorías o cargos no comprendidos en el Artículo 5o., la clasific
 #### Artículo 8o.
 
 Quedan excluidos del régimen de esta ley los Trabajadores de confianza a que se refiere el artículo 5o.; los miembros del Ejército y Armada Nacional con excepción del personal civil de las Secretarías de la Defensa Nacional y de Marina; el personal militarizado o que se militarice legalmente; los miembros del Servicio Exterior Mexicano; el personal de vigilancia de los establecimientos penitenciarios, cárceles o galeras y aquellos que presten sus servicios mediante contrato civil o que sean sujetos al pago de honorarios.
+
+*Artículo reformado DOF 21-02-1983*
 
 #### Artículo 9o.
 
@@ -161,7 +177,11 @@ I.- Una jornada mayor de la permitida por esta ley;
 
 II.- Las labores peligrosas o insalubres o nocturnas para menores de dieciséis años;
 
+*Fracción reformada DOF 31-12-1974*
+
 III.- Una jornada inhumana por lo notoriamente excesiva o peligrosa para el trabajador, o para la salud de la trabajadora embarazada o el producto de la concepción;
+
+*Fracción reformada DOF 31-12-1974*
 
 IV.- Un salario inferior al mínimo establecido para los trabajadores en general, en el lugar donde se presten los servicios, y
 
@@ -199,6 +219,8 @@ III.- Por permuta debidamente autorizada; y
 
 IV.- Por fallo del Tribunal Federal de Conciliación y Arbitraje.
 
+*Artículo reformado DOF 31-12-1975*
+
 #### Artículo 17.
 
 Las actuaciones o certificaciones que se hicieren con motivo de la aplicación de la presente ley no causarán impuesto alguno.
@@ -214,6 +236,8 @@ En ningún caso el cambio de funcionarios de una dependencia podrá afectar los 
 #### Artículo 20.
 
 Los trabajadores de los Poderes de la Unión y del Gobierno del Distrito Federal, se clasificarán conforme a lo señalado por el Catálogo General de Puestos del Gobierno Federal, el cual deberá contener los Catálogos de Puestos que definan los Órganos competentes de cada uno de los Poderes y del Gobierno del Distrito Federal. Los trabajadores de las entidades sometidas al régimen de esta Ley se clasificarán conforme a sus propios catálogos que establezcan dentro de su régimen interno. En la formulación, aplicación y actualización de los catálogos de puestos, participarán conjuntamente los titulares o los representantes de las dependencias y de los sindicatos respectivos, en los temas que les sean aplicables.
+
+*Artículo reformado DOF 21-02-1983, 03-05-2006*
 
 ### CAPITULO II
 
@@ -247,11 +271,15 @@ Por cada seis días de trabajo disfrutará el trabajador de un día de descanso,
 
 #### Artículo 28.
 
-Las mujeres disfrutarán de un mes de descanso antes de la fecha que aproximadamente se fije para el parto, y de otros dos después del mismo. Durante la lactancia tendrán dos descansos extraordinarios por día, de media hora cada uno para amamantar a sus hijos.
+Las mujeres disfrutarán de un mes de descanso antes de la fecha que aproximadamente se fije para el parto, y de otros dos después del mismo. Durante la lactancia tendrán derecho a decidir entre contar con dos reposos extraordinarios por día, de media hora cada uno, o bien, un descanso extraordinario por día, de una hora para amamantar a sus hijos o para realizar la extracción manual de leche, en lugar adecuado e higiénico que designe la institución o dependencia y tendrán acceso a la capacitación y fomento para la lactancia materna y amamantamiento, incentivando a que la leche materna sea alimento exclusivo durante seis meses y complementario hasta avanzado el segundo año de edad.
+
+*Artículo reformado DOF 02-04-2014*
 
 #### Artículo 29.
 
 Serán días de descanso obligatorio los que señale el calendario oficial y el que determinen las Leyes Federales y Locales Electorales, en el caso de elecciones ordinarias, para efectuar la jornada electoral.
+
+*Artículo reformado DOF 22-12-1987*
 
 #### Artículo 30.
 
@@ -269,15 +297,27 @@ Durante las horas de jornada legal, los trabajadores tendrán obligación de des
 
 El sueldo o salario que se asigna en los tabuladores regionales para cada puesto, constituye el sueldo total que debe pagarse al trabajador a cambio de los servicios prestados, sin perjuicio de otras prestaciones ya establecidas.
 
+*Párrafo reformado DOF 31-12-1984*
+
 Los niveles de sueldo del tabulador que consignen sueldos equivalentes al salario mínimo deberán incrementarse en el mismo porcentaje en que se aumente éste.
+
+*Párrafo reformado DOF 31-12-1984*
 
 La Secretaría de Hacienda y Crédito Público, tomando en cuenta la opinión de la Federación de Sindicatos de Trabajadores al Servicio del Estado, fijará las normas, lineamientos y políticas que permitan establecer las diferencias en las remuneraciones asignadas para los casos de alcances en los niveles de tabulador que se originen con motivo de los incrementos a que se refiere el párrafo anterior.
 
+*Párrafo reformado DOF 03-05-2006*
+
 En los Poderes de la Unión, los tabuladores salariales serán determinados por sus respectivos órganos competentes, de conformidad con su régimen interno y se integrarán a sus respectivos presupuestos anuales de egresos.
+
+*Párrafo adicionado DOF 03-05-2006*
+
+*Artículo reformado DOF 21-02-1983, 12-01-1984*
 
 #### Artículo 33.
 
 El sueldo o salario será uniforme para cada uno de los puestos consignados en el catálogo general de puestos del Gobierno Federal y se fijará en los tabuladores regionales, quedando comprendidos en los Presupuestos de Egresos respectivos.
+
+*Artículo reformado DOF 31-12-1984*
 
 #### Artículo 34.
 
@@ -285,15 +325,21 @@ La cuantía del salario uniforme fijado en los términos del artículo anterior 
 
 Por cada cinco años de servicios efectivos prestados hasta llegar a veinticinco, los trabajadores tendrán derecho al pago de una prima como complemento del salario. En los Presupuestos de Egresos correspondientes, se fijará oportunamente el monto o proporción de dicha prima.
 
+*Párrafo reformado DOF 31-12-1979*
+
 #### Artículo 35.
 
 Se establecerán tabuladores regionales que serán elaborados tomando en consideración el distinto costo medio de la vida en diversas zonas económicas de la República.
 
 La Comisión Intersecretarial del Servicio Civil, conforme a lo dispuesto en el párrafo anterior, realizará y someterá a las autoridades que corresponda, los estudios técnicos pertinentes para la revisión, actualización y fijación de los tabuladores regionales, y las zonas en que éstos deberán regir.
 
+*Artículo reformado DOF 31-12-1975, 31-12-1984*
+
 #### Artículo 36.
 
 (Se deroga).
+
+*Artículo derogado DOF 31-12-1984*
 
 #### Artículo 37.
 
@@ -315,7 +361,11 @@ V.- De cubrir obligaciones a cargo del trabajador, en las que haya consentido, d
 
 VI.- Del pago de abonos para cubrir préstamos provenientes del fondo de la vivienda destinados a la adquisición, construcción, reparación o mejoras de casas habitación o al pago de pasivos adquiridos por estos conceptos. Estos descuentos deberán haber sido aceptados libremente por el trabajador y no podrán exceder del 20% del salario.
 
+*Fracción adicionada DOF 28-12-1972*
+
 El monto total de los descuentos no podrá exceder del treinta por ciento del importe del salario total, excepto en los casos a que se refieren las fracciones III, IV, V y VI de este artículo.
+
+*Párrafo reformado DOF 28-12-1972*
 
 #### Artículo 39.
 
@@ -325,9 +375,13 @@ Las horas extraordinarias de trabajo se pagarán con un ciento por ciento más d
 
 En los días de descanso obligatorio y en las vacaciones a que se refieren los artículos del 27 al 30, los trabajadores recibirán salario íntegro; cuando el salario se pague por unidad de obra, se promediará el salario del último mes.
 
-Los trabajadores que presten sus servicios durante el día domingo, tendrán derecho a un pago adicional de un veinticinco por ciento sobre el monto de su sueldo presupuestal de los días ordinarios de trabajo.
+Los trabajadores que presten sus servicios durante el día domingo, tendrán derecho a un pago adicional de un veinticinco por ciento sobre el monto de su sueldo o salario de los días ordinarios de trabajo.
 
-Los trabajadores que en los términos del Artículo 30 de esta Ley disfruten de uno o de los dos períodos de diez días hábiles de vacaciones, percibirán una prima adicional de un treinta por ciento, sobre el sueldo presupuestal que les corresponda durante dichos períodos.
+*Párrafo adicionado DOF 24-12-1974. Reformado DOF 31-12-1984*
+
+Los trabajadores que en los términos del Artículo 30 de esta Ley disfruten de uno o de los dos períodos de diez días hábiles de vacaciones, percibirán una prima adicional de un treinta por ciento, sobre el sueldo o salario que les corresponda durante dichos períodos.
+
+*Párrafo adicionado DOF 24-12-1974. Reformado DOF 31-12-1984*
 
 #### Artículo 41.
 
@@ -341,13 +395,19 @@ Es nula la cesión de salarios en favor de tercera persona.
 
 Los trabajadores tendrán derecho a un aguinaldo anual que estará comprendido en el Presupuesto de Egresos, el cual deberá pagarse en un 50% antes del 15 de diciembre y el otro 50% a más tardar el 15 de enero, y que será equivalente a 40 días del salario, cuando menos, sin deducción alguna. El Ejecutivo Federal dictará las normas conducentes para fijar las proporciones y el procedimiento para los pagos en caso de que el trabajador hubiere prestado sus servicios menos de un año.
 
+*Artículo adicionado DOF 31-12-1975. Reformado DOF 23-10-1978*
+
 ### CAPITULO IV
 
 #### Artículo 43.
 
 Son obligaciones de los titulares a que se refiere el Artículo 1o. de esta Ley:
 
+*Párrafo reformado DOF 31-12-1975, 31-12-1984*
+
 I.- Preferir en igualdad de condiciones, de conocimientos, aptitudes y de antigüedad, a los trabajadores sindicalizados respecto de quienes no lo estuvieren; a quienes representen la única fuente de ingreso familiar; a los Veteranos de la Revolución; a los supervivientes de la invasión norteamericana de 1914; a los que con anterioridad les hubieren prestado servicios y a los que acrediten tener mejores derechos conforme al escalafón.
+
+*Párrafo reformado DOF 31-12-1974*
 
 Para los efectos del párrafo que antecede, en cada una de las dependencias se formarán los escalafones de acuerdo con las bases establecidas en el título tercero de esta ley;
 
@@ -356,6 +416,8 @@ II.- Cumplir con todos los servicios de higiene y de prevención de accidentes a
 III.- Reinstalar a los trabajadores en las plazas de las cuales los hubieren separado y ordenar el pago de los salarios caídos, a que fueren condenados por laudo ejecutoriado. En los casos de supresión de plazas, los trabajadores afectados tendrán derecho a que se les otorgue otra equivalente en categoría y sueldo;
 
 IV.- De acuerdo con la partida que en el Presupuesto de Egresos se haya fijado para tal efecto, cubrir la indemnización por separación injustificada cuando los trabajadores hayan optado por ella y pagar en una sola exhibición los sueldos o salarios caídos, prima vacacional, prima dominical, aguinaldo y quinquenios en los términos del laudo definitivo.
+
+*Fracción reformada DOF 31-12-1975, 31-12-1984*
 
 V.- Proporcionar a los trabajadores los útiles, instrumentos y materiales necesarios para ejecutar el trabajo convenido;
 
@@ -379,6 +441,8 @@ h) Constitución de depósitos en favor de los trabajadores con aportaciones sob
 
 Las aportaciones que se hagan a dicho fondo serán enteradas al Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, cuya Ley regulará los procedimientos y formas conforme a los cuales se otorgarán y adjudicarán los créditos correspondientes.
 
+*Inciso adicionado DOF 28-12-1972*
+
 VII.- Proporcionar a los trabajadores que no estén incorporados al régimen de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, las prestaciones sociales a que tengan derecho de acuerdo con la ley y los reglamentos en vigor;
 
 VIII.- Conceder licencias a sus trabajadores, sin menoscabo de sus derechos y antigüedad y en los términos de las Condiciones Generales de Trabajo, en los siguientes casos:
@@ -393,9 +457,13 @@ d).- A trabajadores que sufran enfermedades no profesionales, en los términos d
 
 e).- Por razones de carácter personal del trabajador.
 
+*Fracción reformada DOF 12-01-1984*
+
 IX.- Hacer las deducciones, en los salarios, que soliciten los sindicatos respectivos, siempre que se ajusten a los términos de esta ley.
 
 X.- Integrar los expedientes de los trabajadores y remitir los informes que se le soliciten para el trámite de las prestaciones sociales, dentro de los términos que señalen los ordenamientos respectivos.
+
+*Fracción adicionada DOF 31-12-1975*
 
 ### CAPITULO V
 
@@ -441,6 +509,8 @@ Ningún trabajador podrá ser cesado sino por justa causa. En consecuencia, el n
 
 I.- Por renuncia, por abandono de empleo o por abandono o repetida falta injustificada a labores técnicas relativas al funcionamiento de maquinaria o equipo, o a la atención de personas, que ponga en peligro esos bienes o que cause la suspensión o la deficiencia de un servicio, o que ponga en peligro la salud o vida de las personas, en los términos que señalen los Reglamentos de Trabajo aplicables a la dependencia respectiva.
 
+*Fracción reformada DOF 20-01-1967*
+
 II.- Por conclusión del término o de la obra determinantes de la designación;
 
 III.- Por muerte del trabajador;
@@ -471,15 +541,23 @@ j) Por prisión que sea el resultado de una sentencia ejecutoria.
 
 En los casos a que se refiere esta fracción, el Jefe superior de la oficina respectiva podrá ordenar la remoción del trabajador que diere motivo a la terminación de los efectos de su nombramiento, a oficina distinta de aquella en que estuviere prestando sus servicios, dentro de la misma Entidad Federativa cuando esto sea posible, hasta que sea resuelto en definitiva el conflicto por el Tribunal Federal de Conciliación y Arbitraje.
 
+*Párrafo reformado DOF 31-12-1975*
+
 Por cualquiera de las causas a que se refiere esta fracción, el titular de la Dependencia podrá suspender los efectos del nombramiento si con ello está conforme el Sindicato correspondiente; pero si este no estuviere de acuerdo, y cuando se trate de alguna de las causas graves previstas en los incisos a), c), e), y h), el Titular podrá demandar la conclusión de los efectos del nombramiento, ante el Tribunal Federal de Conciliación y Arbitraje, el cual proveerá de plano, en incidente por separado, la suspensión de los efectos del nombramiento, sin perjuicio de continuar el procedimiento en lo principal hasta agotarlo en los términos y plazos que correspondan, para determinar en definitiva sobre la procedencia o improcedencia de la terminación de los efectos del nombramiento.
 
+*Párrafo adicionado DOF 31-12-1975*
+
 Cuando el Tribunal resuelva que procede dar por terminados los efectos del nombramiento sin responsabilidad para el Estado, el trabajador no tendrá derecho al pago de los salarios caídos.
+
+*Párrafo reformado DOF 31-12-1975*
 
 #### Artículo 46 Bis.
 
 Cuando el trabajador incurra en alguna de las causales a que se refiere la fracción V del artículo anterior, el jefe superior de la oficina procederá a levantar acta administrativa, con intervención del trabajador y un representante del Sindicato respectivo, en la que con toda precisión se asentarán los hechos, la declaración del trabajador afectado y las de los testigos de cargo y de descargo que se propongan, la que se firmará por los que en ella intervengan y por dos testigos de asistencia, debiendo entregarse en ese mismo acto, una copia al trabajador y otra al representante sindical.
 
 Si a juicio del Titular procede demandar ante el Tribunal Federal de Conciliación y Arbitraje la terminación de los efectos del nombramiento del trabajador, a la demanda se acompañarán, como instrumentos base de la acción, el acta administrativa y los documentos que, al formularse ésta, se hayan agregado a la misma.
+
+*Artículo adicionado DOF 31-12-1975*
 
 ## TITULO TERCERO · Del Escalafón
 
@@ -517,6 +595,8 @@ b) Por aptitud: La suma de facultades físicas y mentales, la iniciativa, labori
 
 c) Por antigüedad: El tiempo de servicios prestados a la dependencia correspondiente, o a otra distinta cuyas relaciones laborales se rijan por la presente Ley, siempre que el trabajador haya sido sujeto de un proceso de reasignación con motivo de la reorganización de servicios, o de los efectos de la desconcentración administrativa aun cuando la reasignación tuviere lugar por voluntad del trabajador.
 
+*Inciso reformado DOF 15-01-1980*
+
 En el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, las plazas de Directores y Subdirectores de Clínicas, Jefes de División Quirúrgica y de División Médica; Jefes de Servicios de Especialidad Médica y Quirúrgica y Jefes de Laboratorio Médico, serán ocupadas por oposición entre los trabajadores de la misma Institución. Para calificar la oposición, la Comisión de Escalafón se asesorará de las Academias Nacionales de Medicina y de Cirugía, según el caso, las que rendirán el dictamen correspondiente, mismo que servirá de base para la designación. En el caso de que las Academias mencionadas declaren desierto el concurso para ocupar las plazas de Jefes de División de Medicina y Cirugía y Jefes de Especialidad Médica y Quirúrgica, podrá convocarse a oposición abierta entre todos los especialistas de la rama en la República.
 
 #### Artículo 51.
@@ -524,6 +604,8 @@ En el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado
 Las vacantes se otorgarán a los trabajadores de la categoría inmediata inferior que acrediten mejores derechos en la valoración y calificación de los factores escalafonarios.
 
 En igualdad de condiciones tendrá prioridad el trabajador que acredite ser la única fuente de ingresos de su familia y cuando existan varios en esta situación, se preferirá al que demuestre mayor tiempo de servicios prestados dentro de la misma unidad burocrática.
+
+*Párrafo reformado DOF 31-12-1974*
 
 #### Artículo 52.
 
@@ -575,6 +657,8 @@ Las plazas de última categoría de nueva creación o las disponibles en cada gr
 
 Los aspirantes para ocupar las plazas vacantes deberán reunir los requisitos que para esos puestos, señala cada una de las Dependencias.
 
+*Artículo reformado DOF 15-01-1980*
+
 #### Artículo 63.
 
 Cuando se trate de vacantes temporales que no excedan de seis meses no se moverá el escalafón; el titular de la dependencia de que se trate nombrará y removerá libremente al empleado interino que deba cubrirla.
@@ -586,6 +670,8 @@ Las vacantes temporales mayores de seis meses serán ocupadas por riguroso escal
 #### Artículo 65.
 
 Las vacantes temporales mayores de seis meses serán las que se originen por licencias otorgadas a un trabajador de base en los términos del artículo 43 fracción VIII de esta Ley.
+
+*Artículo reformado DOF 12-01-1984*
 
 #### Artículo 66.
 
@@ -715,6 +801,8 @@ Las remuneraciones que se paguen a los directivos y empleados de los sindicatos 
 
 Las Condiciones Generales de Trabajo se fijarán por el Titular de la Dependencia respectiva, tomando en cuenta la opinión del Sindicato correspondiente a solicitud de éste, se revisarán cada tres años.
 
+*Artículo reformado DOF 31-12-1975*
+
 #### Artículo 88.
 
 Las condiciones generales de trabajo establecerán:
@@ -729,7 +817,11 @@ IV.- Las fechas y condiciones en que los trabajadores deben someterse a exámene
 
 V.- Las labores insalubres y peligrosas que no deben desempeñar los menores de edad y la protección que se dará a las trabajadoras embarazadas; y
 
+*Fracción adicionada DOF 31-12-1974*
+
 VI.- Las demás reglas que fueren convenientes para obtener mayor seguridad y eficacia en el trabajo.
+
+*Fracción recorrida DOF 31-12-1974*
 
 #### Artículo 89.
 
@@ -929,15 +1021,21 @@ Además de las Salas a que se refiere el párrafo anterior, en las capitales de 
 
 El Pleno se integrará con la totalidad de los Magistrados de las Salas y un Magistrado adicional, designado por el Presidente de la República, que fungirá como Presidente del propio Tribunal.
 
+*Artículo reformado DOF 12-01-1984*
+
 #### Artículo 119.
 
 Para la designación de nuevos Magistrados si quedan vacantes, se seguirá el procedimiento indicado en el artículo anterior.
 
 El Presidente del Tribunal será sustituido en sus faltas temporales, y en las definitivas en tanto se expide nuevo nombramiento, por el Secretario General de Acuerdos del Tribunal. Las faltas temporales de los Presidentes de las Salas serán cubiertas por el Secretario General Auxiliar de la Sala o Sala Auxiliar correspondiente y la de los demás Magistrados por la persona que señale quien haya hecho la designación original.
 
+*Artículo reformado DOF 20-01-1967, 12-01-1984*
+
 #### Artículo 120.
 
 El Presidente del Tribunal y los Presidentes de Sala y Sala Auxiliar, durarán en su encargo seis años. Los Magistrados representantes del Gobierno Federal y de los Trabajadores al Servicio del Estado, podrán ser removidos libremente por quienes los designaron.
+
+*Artículo reformado DOF 12-01-1984*
 
 #### Artículo 120-A.
 
@@ -963,6 +1061,8 @@ IX.- Llevar la correspondencia oficial del Tribunal salvo las reservadas a los P
 
 X.- Las demás que le confieran las Leyes.
 
+*Artículo adicionado DOF 12-01-1984*
+
 #### Artículo 120-B.
 
 El Presidente de cada una de las Salas, tiene las facultades y obligaciones siguientes:
@@ -979,6 +1079,8 @@ V.- Tramitar la correspondencia relacionada con los asuntos de la competencia de
 
 VI.- Las demás que le confieran las Leyes.
 
+*Artículo adicionado DOF 12-01-1984*
+
 #### Artículo 120-C.
 
 Los Presidentes de las Salas Auxiliares, tendrán las facultades y obligaciones siguientes:
@@ -993,11 +1095,17 @@ IV.- Tramitar la correspondencia relacionada con los asuntos de la competencia d
 
 V.- Las demás que le confieran las Leyes.
 
+*Artículo adicionado DOF 12-01-1984*
+
 #### Artículo 121.
 
-Para ser Magistrado del Tribunal Federal de Conciliación y Arbitraje, se requiere:
+Para ser Magistrado del Tribunal Federal de Conciliación y Arbitraje se requiere:
+
+*Párrafo reformado DOF 12-01-1984*
 
 I.- Ser ciudadano mexicano por nacimiento que no adquiera otra nacionalidad y estar en pleno goce de sus derechos civiles y políticos;
+
+*Fracción reformada DOF 23-01-1998*
 
 II.- Ser mayor de 25 años, y
 
@@ -1005,11 +1113,17 @@ III.- No haber sido condenado, por delitos contra la propiedad o a sufrir pena m
 
 El Presidente del Tribunal y los Presidentes de Sala y de Sala Auxiliar, así como el Magistrado nombrado por el Gobierno Federal, deberán poseer título profesional de Licenciado en Derecho, legalmente expedido cuando menos cinco años antes de la designación, y tener un mínimo de tres años de experiencia acreditable en materia laboral.
 
+*Párrafo reformado DOF 12-01-1984*
+
 El Magistrado representate de los trabajadores, deberá haber servido al Estado como empleado de base, por período no menor de cinco años, precisamente anterior a la fecha de la designación.
+
+*Párrafo reformado DOF 12-01-1984*
 
 #### Artículo 121-A.
 
 El Presidente del Tribunal Federal de Conciliación y Arbitraje disfrutará de emolumentos iguales a los de los Ministros de la Suprema Corte de Justicia de la Nación, y los Presidentes de las Salas y Salas Auxiliares, así como los magistrados de las mismas disfrutarán de los que correspondan a los que perciben los Jueces de Distrito.
+
+*Artículo adicionado DOF 12-01-1984*
 
 #### Artículo 122.
 
@@ -1031,6 +1145,8 @@ II.- Tener título legalmente expedido de Licenciado en Derecho, y
 
 III.- No haber sido condenados por delito intencional sancionado con pena corporal.
 
+*Artículo reformado DOF 12-01-1984*
+
 #### Artículo 123.
 
 El Tribunal, por conducto del Pleno, nombrará, removerá o suspenderá a sus trabajadores en los términos de esta Ley.
@@ -1038,6 +1154,8 @@ El Tribunal, por conducto del Pleno, nombrará, removerá o suspenderá a sus tr
 Los gastos que origine el funcionamiento del Tribunal serán cubiertos por el Estado, consignándose en el presupuesto de la Secretaría de Gobernación.
 
 El personal jurídico y administrativo del Tribunal Federal de Conciliación y Arbitraje, tendrá las facultades y atribuciones específicas que determinen esta Ley y el Reglamento Interior del Tribunal.
+
+*Artículo reformado DOF 12-01-1984*
 
 ### CAPITULO II
 
@@ -1047,6 +1165,8 @@ El Tribunal Federal de Conciliación y Arbitraje será competente para:
 
 I.- Conocer de los conflictos individuales que se susciten entre titulares de una dependencia o entidad y sus trabajadores.
 
+*Fracción reformada DOF 12-01-1984*
+
 II.- Conocer de los conflictos colectivos que surjan entre el Estado y las organizaciones de trabajadores a su servicio;
 
 III.- Conceder el registro de los sindicatos o, en su caso, dictar la cancelación del mismo;
@@ -1054,6 +1174,8 @@ III.- Conceder el registro de los sindicatos o, en su caso, dictar la cancelaci�
 IV.- Conocer de los conflictos sindicales e intersindicales, y
 
 V.- Efectuar el registro de las Condiciones Generales de Trabajo, Reglamentos de Escalafón, Reglamentos de las Comisiones Mixtas de Seguridad e Higiene y de los Estatutos de los Sindicatos.
+
+*Fracción reformada DOF 12-01-1984*
 
 #### Artículo 124-A.
 
@@ -1069,6 +1191,8 @@ IV.- Determinar, en función de las necesidades del servicio, la ampliación de 
 
 V.- Las demás que le confieran las disposiciones legales aplicables.
 
+*Artículo adicionado DOF 12-01-1984*
+
 #### Artículo 124-B.
 
 A cada una de las Salas corresponde:
@@ -1076,6 +1200,8 @@ A cada una de las Salas corresponde:
 I.- Conocer, tramitar y resolver los conflictos individuales que se susciten entre los titulares de las dependencias o entidades y sus trabajadores, y que le sean asignados, de conformidad con lo establecido en el Reglamento Interior, y
 
 II.- Las demás que les confieran las Leyes.
+
+*Artículo adicionado DOF 12-01-1984*
 
 #### Artículo 124-C.
 
@@ -1086,6 +1212,8 @@ I.- Conocer de los conflictos individuales que se susciten entre las dependencia
 II.- Tramitar todos los conflictos a que se refiere la fracción anterior hasta agotar el procedimiento, sin emitir laudo, debiendo turnar el expediente al Presidente del Tribunal Federal de Conciliación y Arbitraje, dentro de los diez días siguientes a aquél en que se declare cerrada la instrucción, para que éste lo turne a la sala correspondiente que dictará el laudo, y
 
 III.- Las demás que les confieran las Leyes.
+
+*Artículo adicionado DOF 12-01-1984*
 
 ### CAPITULO III
 
@@ -1111,6 +1239,8 @@ II.- Dentro de los tres días siguientes a la presentación de la demanda se cor
 
 III.- Fijados los términos de la controversia y reunidas las pruebas que se hubiesen presentado con la demanda y la contestación, el Tribunal citara a una audiencia que se celebrará dentro de los quince días siguientes de recibida la contestación, en la que se desahogaran pruebas, se escucharán los alegatos de las partes y se dictarán los puntos resolutivos del laudo, que se engrosará dentro de los cinco días siguientes a la fecha de la celebración de la audiencia, salvo cuando a juicio del Tribunal se requiera la práctica de otras diligencias para mejor proveer, en cuyo caso se ordenará que se lleven a cabo y una vez desahogadas se dictará el laudo dentro de quince días.
 
+*Artículo adicionado DOF 31-12-1975*
+
 #### Artículo 128.
 
 Las audiencias, según corresponda, estarán a cargo de los Secretarios de Audiencias, del Pleno o de las Salas y Salas Auxiliares. El Secretario General de Acuerdos del Tribunal o los Secretarios Generales Auxiliares de las Salas y Salas Auxiliares, resolverán todas las cuestiones que en ellas se susciten. A petición de parte, formulada dentro de las veinticuatro horas siguientes, estas resoluciones serán revisadas por el Pleno o por las Salas respectivas.
@@ -1129,6 +1259,8 @@ V.- El laudo, en el caso de las Salas, y
 
 VI.- Las que versen sobre el desistimiento de la acción de los trabajadores, en los términos del artículo 140 de esta Ley.
 
+*Artículo reformado DOF 20-01-1967, 12-01-1984*
+
 #### Artículo 129.
 
 La demanda deberá contener:
@@ -1141,7 +1273,7 @@ III.- El objeto de la demanda;
 
 IV.- Una relación de los hechos, y
 
-V.- La indicación del lugar en que puedan obtenerse las pruebas que el reglamante no pudiere aportar directamente y que tengan por objeto la verificación de los hechos en que funde su demanda, y las diligencias cuya práctica solicite con el mismo fin.
+V.- La indicación del lugar en que puedan obtenerse las pruebas que el reclamante no pudiere aportar directamente y que tengan por objeto la verificación de los hechos en que funde su demanda, y las diligencias cuya práctica solicite con el mismo fin.
 
 A la demanda acompañará las pruebas de que disponga y los documentos que acrediten la personalidad de su representante, si no concurre personalmente.
 
@@ -1195,6 +1327,8 @@ Se tendrá por desistida de la acción y de la demanda intentada, a toda persona
 
 No operará la caducidad, aún cuando el término transcurra, por el desahogo de diligencias que deban practicarse fuera del local del Tribunal o por estar pendientes de recibirse informes o copias certificadas que hayan sido solicitadas.
 
+*Artículo reformado DOF 20-01-1967*
+
 #### Artículo 141.
 
 Los incidentes que se susciten con motivo de la personalidad de las partes o de sus representantes de la competencia del Tribunal, del interés de tercero, de nulidad de actuaciones u otros motivos, serán resueltos de plano.
@@ -1204,6 +1338,8 @@ Los incidentes que se susciten con motivo de la personalidad de las partes o de 
 La demanda, la citación para absolver posiciones, la declaratoria de caducidad, el laudo y los acuerdos con apercibimiento, se notificarán personalmente a las partes. Las demás notificaciones se harán por estrados.
 
 Todos los términos correrán a partir del día hábil siguiente a aquél en que se haga el emplazamiento, citación notificación, y se contará en ellos el día del vencimiento.
+
+*Artículo reformado DOF 20-01-1967*
 
 #### Artículo 143.
 
@@ -1349,6 +1485,8 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
+A partir de 1998
+
 ### DECRETO por el que se reforman diversos ordenamientos legales.
 
 *Publicado en el Diario Oficial de la Federación el 23 de enero de 1998*
@@ -1388,3 +1526,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 6 de abril de 2006.- Dip. Marcela González Salas P., Presidenta.- Sen. Carlos Chaurand Arzate, Vicepresidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los veintiocho días del mes de abril de dos mil seis.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se adicionan y reforman diversas disposiciones de la Ley General de Salud; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2014*
+
+**Artículo Segundo.-** Se reforma el artículo 28 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional, para quedar como sigue:
+
+……..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se concede un plazo de trescientos sesenta y cinco días naturales, contados a partir de la fecha en que entren en vigor estas modificaciones, para que las empresas, instituciones, dependencias y, en general, todos los obligados conforme a este Decreto efectúen las adecuaciones físicas necesarias para dar cumplimiento a las disposiciones de la ley correspondiente.
+
+México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
