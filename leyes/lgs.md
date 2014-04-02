@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2013-04-24
-articles: 634
+last_reform_dof: 2014-04-02
+articles: 636
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-archived: https://web.archive.org/web/20130626014558/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
-source_sha256: a8676de7845820ed3fdaeaa114ee94a9f13f3937b29c6042f5bff5be692636eb
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408230649/http://www.diputados.gob.mx/LeyesBiblio/doc/142.doc
+source_sha256: 7120739ec5e6ad552a1a5d348596cf264298e73ac79f9d40214e93c0a0442e97
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-04-2013
+Última reforma publicada DOF 02-04-2014
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -40,6 +40,10 @@ LEY GENERAL DE SALUD
 #### Artículo 1o.
 
 La presente ley reglamenta el derecho a la protección de la salud que tiene toda persona en los términos del Artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, establece las bases y modalidades para el acceso a los servicios de salud y la concurrencia de la Federación y las entidades federativas en materia de salubridad general. Es de aplicación en toda la República y sus disposiciones son de orden público e interés social.
+
+#### Artículo 1o. Bis.
+
+Se entiende por salud como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.
 
 #### Artículo 2o.
 
@@ -157,9 +161,9 @@ El Sistema Nacional de Salud está constituido por las dependencias y entidades 
 
 #### Artículo 6o.
 
-El sistema nacional de salud tiene los siguientes objetivos:
+El Sistema Nacional de Salud tiene los siguientes objetivos:
 
-I. Proporcionar servicios de salud a toda la población y mejorar la calidad de los mismos, atendiendo a los problemas sanitarios prioritarios y a los factores que condicionen y causen daños a la salud, con especial interés en las acciones preventivas;
+I.- Proporcionar servicios de salud a toda la población y mejorar la calidad de los mismos, atendiendo a los problemas sanitarios prioritarios y a los factores que condicionen y causen daños a la salud, con especial interés en la promoción, implementación e impulso de acciones de atención integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
 
 II. Contribuir al desarrollo demográfico armónico del país;
 
@@ -188,6 +192,8 @@ La coordinación del Sistema Nacional de Salud estará a cargo de la Secretaría
 I. Establecer y conducir la política nacional en materia de salud, en los términos de las leyes aplicables y de conformidad con lo dispuesto por el Ejecutivo Federal;
 
 II. Coordinar los programas de servicios de salud de las dependencias y entidades de la Administración Pública Federal, así como los agrupamientos por funciones y programas afines que, en su caso, se determinen;
+
+II Bis. Promover e impulsar que las instituciones del Sistema Nacional de Salud implementen programas cuyo objeto consista en brindar atención médica integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
 
 III. Impulsar la desconcentración y descentralización de los servicios de salud;
 
@@ -479,7 +485,9 @@ I. La educación para la salud, la promoción del saneamiento básico y el mejor
 
 II. La prevención y el control de las enfermedades transmisibles de atención prioritaria, de las no transmisibles más frecuentes y de los accidentes;
 
-III. La atención médica integral, que comprende actividades preventivas, curativas, paliativas y de rehabilitación, incluyendo la atención de urgencias;
+III. La atención médica integral, que comprende la atención médica integrada de carácter preventivo, acciones curativas, paliativas y de rehabilitación, incluyendo la atención de urgencias.
+
+Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos y psíquicos de las personas, realizadas preferentemente en una sola consulta;
 
 IV. La atención materno-infantil;
 
@@ -745,6 +753,8 @@ La atención materno-infantil tiene carácter prioritario y comprende, entre otr
 
 I. La atención integral de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;
 
+I Bis. La atención de la transmisión del VIH/Sida y otras Infecciones de Transmisión Sexual, en mujeres embarazadas a fin de evitar la transmisión perinatal;
+
 II. La atención del niño y la vigilancia de su crecimiento, desarrollo integral, incluyendo la promoción de la vacunación oportuna, atención prenatal, así como la prevención y detección de las condiciones y enfermedades hereditarias y congénitas, y en su caso atención, que incluya la aplicación de la prueba del tamiz ampliado, y su salud visual;
 
 III. La revisión de retina y tamiz auditivo al prematuro;
@@ -771,7 +781,7 @@ En la organización y operación de los servicios de salud destinados a la atenc
 
 I. Procedimientos que permitan la participación activa de la familia en la prevención y atención oportuna de los padecimientos de los usuarios;
 
-II. Acciones de orientación y vigilancia institucional, fomento para la lactancia materna, promoviendo que la leche materna sea alimento exclusivo durante los primeros seis meses de vida y complementario hasta avanzado el segundo año de vida y, en su caso, la ayuda alimentaria directa tendiente a mejorar el estado nutricional del grupo materno infantil;
+II. Acciones de orientación y vigilancia institucional, capacitación y fomento para la lactancia materna y amamantamiento, incentivando a que la leche materna sea alimento exclusivo durante seis meses y complementario hasta avanzado el segundo año de vida y, en su caso, la ayuda alimentaria directa tendiente a mejorar el estado nutricional del grupo materno infantil;
 
 II Bis.- Acciones de promoción para la creación de bancos de leche humana en los establecimientos de salud que cuenten con servicios neonatales;
 
@@ -1579,7 +1589,7 @@ El genoma humano es el material genético que caracteriza a la especie humana y 
 
 #### Artículo 103 Bis 1.
 
-El genoma humano y el conocimiento sobre este es patrimonio de la humanidad. El genoma individual de cada ser humano pertenece a cada individuo.
+El genoma humano y el conocimiento sobre éste son patrimonio de la humanidad. El genoma individual de cada ser humano pertenece a cada individuo.
 
 #### Artículo 103 Bis 2.
 
@@ -1587,7 +1597,7 @@ Nadie podrá ser objeto de discriminación, conculcación de derechos, libertade
 
 #### Artículo 103 Bis 3.
 
-Todo estudio en este campo deberá contar con la aceptación expresa de la persona sujeta al mismo o de su representante legal en términos de la legislación aplicable.
+Todo estudio sobre el genoma humano deberá contar con la aceptación expresa de la persona sujeta al mismo o de su representante legal en términos de la legislación aplicable.
 
 En el manejo de la información deberá salvaguardarse la confidencialidad de los datos genéticos de todo grupo o individuo, obtenidos o conservados con fines de diagnóstico y prevención, investigación, terapéuticos o cualquier otro propósito, salvo en los casos que exista orden judicial.
 
@@ -2787,6 +2797,8 @@ La Secretaría de Salud, en su caso, publicará en el Diario Oficial de la Feder
 
 En ningún caso y de ninguna forma se podrán expender o suministrar bebidas alcohólicas a menores de edad.
 
+La violación a esta disposición será equiparable con el delito de Corrupción de Personas Menores de Dieciocho Años de Edad o de Personas que no tienen Capacidad para comprender el Significado del Hecho o de Personas que no tienen Capacidad para Resistirlo.
+
 ### CAPITULO IV · Medicamentos
 
 #### Artículo 221.
@@ -3285,7 +3297,7 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 |---|---|---|
 | Denominación<br>Común Internacional | Otras Denominaciones<br>Comunes o Vulgares | Denominación<br>Química |
 |  |  |  |
-| CATINONA | NO TIENE | (-)-(-aminopropiofenona. |
+| CATINONA<br>MEFEDRONA | NO TIENE<br>4- METILMETCATITONA | (-)-(-aminopropiofenona.<br>2-methylamino-1ptolylpropan-1-one |
 | NO TIENE | DET | n,n-dietiltriptamina |
 | NO TIENE | DMA | dl-2,5-dimetoxi-(-metilfeniletilamina. |
 | NO TIENE | DMHP | 3-(1,2-dimetilhetil)-1-hidroxi-7,8,9,10-tetrahidro-6,6,9-trimetil-6H dibenzo (b,d) pirano. |
@@ -3305,8 +3317,10 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 | PSILOCIBINA | HONGOS ALUCINANTES DE CUALQUIER VARIEDAD BOTANICA, EN ESPECIAL LAS ESPECIES PSILOCYBE MEXICANA, STOPHARIA CUBENSIS Y CONOCYBE, Y SUS PRINCIPIOS ACTIVOS. | fosfato dihidrogenado de 3-(2-dimetil-aminoetil)-indol-4-ilo. |
 | NO TIENE | STP, DOM | 2-amino-1-(2,5 dimetoxi-4-metil) fenilpropano. |
 | TENOCICLIDINA | TCP | 1-[1-(2-tienil) ciclohexil]-piperi-dina. |
-| NO TIENE | THC | Tetrahidrocannabinol, los si-guientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) ysus variantes estereoquímicas. |
+| NO TIENE | THC | Tetrahidrocannabinol, los si-guientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas. |
+| CANABINOIDES<br>SINTÉTICOS | K2 |  |
 | NO TIENE | TMA | dl-3,4,5-trimetoxi--metilfeniletilamina. |
+| PIPERAZINA TFMPP | NO TIENE | 1,3- trifluoromethylphenylpiperazina |
 | PIPERONAL O HELIOTROPINA |  |  |
 | ISOSAFROL |  |  |
 | SAFROL |  |  |
@@ -3413,6 +3427,8 @@ LORAZEPAM
 LORMETAZEPAM
 
 MEDAZEPAM
+
+MIDAZOLAM
 
 NIMETAZEPAM
 
@@ -4628,7 +4644,7 @@ La disposición de sangre, componentes sanguíneos y células progenitoras hemat
 
 #### Artículo 341 Bis.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de células progenitoras hematopoyéticas, para coadyuvar en el tratamiento o curación de los pacientes que las requieran, asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, componentes sanguíneos y células troncales o progenitoras, para coadyuvar en el tratamiento o curación de los pacientes que las requieran, asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
 
 La Secretaría de Salud, emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células progenitoras hematopoyéticas, como la obtención, procesamiento y distribución de dichas células.
 
@@ -5683,6 +5699,10 @@ La mujer casada no podrá otorgar su consentimiento para ser inseminada sin la c
 #### Artículo 467.
 
 Al que induzca o propicie que menores de edad o incapaces consuman, mediante cualquier forma, substancias que produzcan efectos psicotrópicos, se le aplicará de siete a quince años de prisión.
+
+#### Artículo 467 Bis.
+
+Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones IV y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
 
 #### Artículo 468.
 
@@ -7417,3 +7437,139 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 12 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Tanya Rellstab Carreto, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Salud, en materia de Genoma Humano.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2013*
+
+**ARTÍCULO ÚNICO.** Se reforman los artículos 103 Bis 1 y 103 Bis 3, de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de octubre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zúñiga, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 1o. Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2013*
+
+**Artículo Único.-** Se adiciona un artículo 1°. Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de octubre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al Artículo 220 y un Artículo 467 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2013*
+
+**ARTÍCULO ÚNICO.** Se adiciona un segundo párrafo al Artículo 220 y un Artículo 467 Bis a la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de octubre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman las fracciones I y III del artículo 245 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforman las fracciones I y III del artículo 245 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Los procedimientos penales iniciados antes de la entrada en vigor del presente Decreto se seguirán tramitando hasta su conclusión, conforme a las disposiciones vigentes al momento de la comisión de los hechos que les dieron origen. Lo mismo se observará respecto de la ejecución de las penas correspondientes.
+
+México, D.F., a 21 de noviembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zúñiga, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Atención Preventiva Integrada a la Salud.
+
+*Publicado en el Diario Oficial de la Federación el 13 de enero de 2014*
+
+**Artículo Único.-** Se reforman los artículos 6o, fracción I; y 27, fracción III; y se adiciona el artículo 7o., con una fracción II Bis de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** A partir de la entrada en vigor del presente Decreto, la Secretaría de Salud y todas las instituciones relacionadas, contarán con 180 días para realizar los ajustes necesarios a fin de poder otorgar la Atención Preventiva Integrada a la Salud.
+
+México, D.F., a 27 de noviembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción I Bis al artículo 61 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 15 de enero de 2014*
+
+**ARTÍCULO ÚNICO.-** Se adiciona una fracción I Bis al artículo 61 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las erogaciones que en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal en sus ámbitos de competencia, para dar cumplimiento a lo dispuesto por el presente decreto, deberán cubrirse en función de sus respectivas disponibilidades presupuestarias.
+
+México, D.F., a 3 de diciembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Fernando Bribiesca Sahagun, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 341 Bis de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 19 de marzo de 2014*
+
+**Artículo Único.** Se reforma el primer párrafo del artículo 341 Bis de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 6 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan y reforman diversas disposiciones de la Ley General de Salud; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2014*
+
+**Artículo Primero.-** Se reforma la fracción II del artículo 64 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se concede un plazo de trescientos sesenta y cinco días naturales, contados a partir de la fecha en que entren en vigor estas modificaciones, para que las empresas, instituciones, dependencias y, en general, todos los obligados conforme a este Decreto efectúen las adecuaciones físicas necesarias para dar cumplimiento a las disposiciones de la ley correspondiente.
+
+México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
