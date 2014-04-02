@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2012-05-28
+last_reform_dof: 2014-04-02
 articles: 255
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20130626005049/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: 826622dbf359fc67f25165a5c0a5a1b9ce7ca13378233edd875d81062b96e67b
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408222742/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
+source_sha256: bbe26019f29dfb7dae9750ac40854c1b29344bcf87e1efa5b8c18e06c6698edb
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-05-2012
+Última reforma publicada DOF 02-04-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -519,9 +519,17 @@ La mujer Trabajadora, la pensionada, la cónyuge del Trabajador o del Pensionado
 
 I. Asistencia obstétrica necesaria a partir del día en que el Instituto certifique el estado de embarazo. La certificación señalará la fecha probable del parto para los efectos del artículo 28 de la Ley Federal de los Trabajadores al Servicio del Estado, reglamentaria del Apartado B del artículo 123 Constitucional;
 
-II. Ayuda para la lactancia cuando, según dictamen médico, exista incapacidad física o laboral para amamantar al hijo. Esta ayuda será proporcionada en especie, hasta por un lapso de seis meses con posterioridad al nacimiento, y se entregará a la madre o, a falta de ésta, a la persona encargada de alimentarlo, y
+II. A la capacitación y fomento para la lactancia materna y amamantamiento, incentivando a que la leche materna sea alimento exclusivo durante seis meses y complementario hasta avanzado el segundo año de vida y ayuda para la lactancia cuando, según dictamen médico, exista incapacidad física o laboral para amamantar al hijo. Esta ayuda será proporcionada en especie, hasta por un lapso de seis meses con posterioridad al nacimiento, y se entregará a la madre o, a falta de esta, a la persona encargada de alimentarlo;
 
-III. Con cargo al seguro de salud, una canastilla de maternidad, al nacer el hijo, cuyo costo será señalado periódicamente por el Instituto, mediante acuerdo de la Junta Directiva.
+*Fracción reformada DOF 02-04-2014*
+
+III. Durante el período de lactancia tendrán derecho a decidir entre contar con dos reposos extraordinarios por día, de media hora cada uno, o bien, un descanso extraordinario por día, de una hora para amamantar a sus hijos o para realizar la extracción manual de leche, en lugar adecuado e higiénico que designe la institución o dependencia, y
+
+*Fracción adicionada DOF 02-04-2014*
+
+IV. Con cargo al seguro de salud, una canastilla de maternidad, al nacer el hijo, cuyo costo será señalado periódicamente por el Instituto, mediante acuerdo de la Junta Directiva.
+
+*Fracción recorrida DOF 02-04-2014*
 
 ##### Artículo 40.
 
@@ -3156,3 +3164,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adicionan y reforman diversas disposiciones de la Ley General de Salud; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2014*
+
+**Artículo Cuarto.-** Se reforma la fracción II, y se adiciona una fracción III, recorriéndose la actual en su orden, al artículo 39 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se concede un plazo de trescientos sesenta y cinco días naturales, contados a partir de la fecha en que entren en vigor estas modificaciones, para que las empresas, instituciones, dependencias y, en general, todos los obligados conforme a este Decreto efectúen las adecuaciones físicas necesarias para dar cumplimiento a las disposiciones de la ley correspondiente.
+
+México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
