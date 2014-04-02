@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2012-05-28
+last_reform_dof: 2014-04-02
 articles: 371
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20130626044149/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-source_sha256: afbfc662507dc2666976fa2da2db1a83ddb37faef8f3e22ddbdaf57c2f71b4f0
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140827210839/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
+source_sha256: e65833876b0e7ad6969005f2ee0cfbb13b8289b1996ae72b239b14dbcd019728
+retrieved: 2014-08-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-05-2012
+Última reforma publicada DOF 02-04-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1222,9 +1222,17 @@ En caso de maternidad, el Instituto otorgará a la asegurada durante el embarazo
 
 I. Asistencia obstétrica;
 
-II. Ayuda en especie por seis meses para lactancia, y
+II. Ayuda en especie por seis meses para lactancia y capacitación y fomento para la lactancia materna y amamantamiento, incentivando a que la leche materna sea alimento exclusivo durante seis meses y complementario hasta avanzado el segundo año de vida;
 
-III. Una canastilla al nacer el hijo, cuyo importe será señalado por el Consejo Técnico.
+*Fracción reformada DOF 02-04-2014*
+
+III. Durante el período de lactancia tendrán derecho a decidir entre contar con dos reposos extraordinarios por día, de media hora cada uno, o bien, un descanso extraordinario por día, de una hora para amamantar a sus hijos o para efectuar la extracción manual de leche, en lugar adecuado e higiénico que designe la institución o dependencia, y
+
+*Fracción adicionada DOF 02-04-2014*
+
+IV. Una canastilla al nacer el hijo, cuyo importe será señalado por el Consejo Técnico.
+
+*Fracción recorrida DOF 02-04-2014*
 
 ##### Artículo 95.
 
@@ -2507,25 +2515,17 @@ Todas las familias en México tienen derecho a un seguro de salud para sus miemb
 
 Los sujetos amparados por el seguro de salud para la familia son los señalados en el artículo 84 de esta Ley y se sujetarán a los requisitos que se indican en el mismo.
 
-(Se deroga segundo párrafo).
-
-*Párrafo derogado DOF 20-12-2001*
+*Reforma DOF 20-12-2001: Derogó del artículo el entonces párrafo segundo*
 
 ##### Artículo 242.
 
-Todos los sujetos que voluntariamente se incorporen al seguro de salud para la familia, incluidos los familiares a que se refiere el artículo anterior y cualquier familiar adicional pagarán anualmente la cuota establecida correspondiente, clasificándose por el grupo de edad a que pertenezcan. Las cuotas serán calculadas de acuerdo a la siguiente tabla, la cual será actualizada en febrero de cada año de acuerdo al incremento en el Índice Nacional de Precios al Consumidor del año calendario anterior.
+Todos los sujetos que voluntariamente se incorporen al seguro de salud para la familia, incluido los familiares a que se refiere el artículo anterior y cualquier familiar adicional pagarán anualmente la cuota establecida correspondiente, clasificándose por el grupo de edad a que pertenezcan.
 
-|   |   |
-|---|---|
-| Edad del miembro de la familia en años cumplidos | Cuota total en moneda nacional por miembro del grupo de edad señalado |
-| 0 a 19 | 889\. |
-| 20 a 39 | 1,039. |
-| 40 a 59 | 1,553. |
-| 60 o más | 2,337. |
+El Consejo Técnico podrá determinar anualmente el importe de las cuotas a aplicar, previa realización de los análisis y estudios actuariales pertinentes, sin detrimento del principio de solidaridad social.
 
 El Estado contribuirá conforme a lo dispuesto en la fracción III del artículo 106 de la presente Ley por familia, independientemente del tamaño de la familia.
 
-*Artículo reformado DOF 20-12-2001*
+*Artículo reformado DOF 20-12-2001, 16-01-2014*
 
 ##### Artículo 243.
 
@@ -4452,3 +4452,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 242 de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 16 de enero de 2014*
+
+**Artículo Único.-** Se reforma el artículo 242 de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de diciembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan y reforman diversas disposiciones de la Ley General de Salud; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes, y de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2014*
+
+**Artículo Tercero.-** Se reforma la fracción II y se adiciona una fracción III, recorriéndose la actual en su orden, al artículo 94 de la Ley del Seguro Social, para quedar como sigue.
+
+……..
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Se concede un plazo de trescientos sesenta y cinco días naturales, contados a partir de la fecha en que entren en vigor estas modificaciones, para que las empresas, instituciones, dependencias y, en general, todos los obligados conforme a este Decreto efectúen las adecuaciones físicas necesarias para dar cumplimiento a las disposiciones de la ley correspondiente.
+
+México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
