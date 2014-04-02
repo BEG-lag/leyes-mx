@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2013-06-10
+last_reform_dof: 2014-04-02
 articles: 77
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-archived: https://web.archive.org/web/20130626041008/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
-source_sha256: 3ae3f44a9937a209013db9608837765da30670ee50fb84a55bd23422f6745eaf
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140408230627/http://www.diputados.gob.mx/LeyesBiblio/doc/47.doc
+source_sha256: 699fb81a39909235220c8a8cc9e664edf254ef36bdac8c73c8441ba32261a041
+retrieved: 2014-04-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 10-06-2013
+Última reforma publicada DOF 02-04-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -269,9 +269,25 @@ Tanto el Presidente de la Comisión, como los Visitadores Generales y los visita
 
 El Consejo a que se refiere el artículo 5o. de esta ley, estará integrado por diez personas que gocen de reconocido prestigio en la sociedad, mexicanos en pleno ejercicio de sus derechos ciudadanos, y cuando menos siete de entre ellos no deben desempeñar ningún cargo o comisión como servidor público.
 
-El Presidente de la Comisión Nacional lo será también del Consejo Consultivo. Los cargos de los demás miembros del Consejo serán honorarios. A excepción de su Presidente, anualmente, durante el mes de octubre, serán sustituidos los dos consejeros de mayor antigüedad en el cargo, salvo que fuesen propuestos y ratificados para un segundo periodo. Para el caso de que existan más de dos consejeros con la misma antigüedad, será el propio Consejo quien proponga el orden cronológico que deba seguirse.
+El Presidente de la Comisión Nacional lo será también del Consejo Consultivo. Los cargos de los demás miembros del Consejo serán honorarios. A excepción de su Presidente, anualmente, durante el mes de octubre, serán sustituidos los dos consejeros de mayor antigüedad en el cargo, salvo que fuesen propuestos y ratificados para un segundo periodo. Para el caso de que existan más de dos consejeros con la misma antigüedad, será el propio Consejo quién disponga el orden cronológico que deba seguirse; sin que puedan ser más de dos nombramientos, derivados por el principio de renovación anual a que se refiere este artículo.
 
-*Párrafo reformado DOF 26-11-2001*
+*Párrafo reformado DOF 26-11-2001, 02-04-2014*
+
+En caso de falta absoluta de cualquier integrante del Consejo Consultivo, el Presidente de la Comisión Nacional notificará inmediatamente a la Cámara de Senadores o, en su caso, a la Comisión Permanente; y se llevará a cabo el procedimiento establecido en el artículo 18 de esta Ley, dentro de los 90 días siguientes, independientemente de la renovación anual a que se refiere este artículo y por procedimiento separado. Esta designación será por un periodo completo.
+
+*Párrafo adicionado DOF 02-04-2014*
+
+De realizarse más de un procedimiento de selección y designación de miembros del Consejo Consultivo, en el mismo año natural a aquel en que haya participado un candidato, éste podrá acudir al segundo o ulteriores procedimientos, siempre que haya cubierto los requisitos en aquel en que participó.
+
+*Párrafo adicionado DOF 02-04-2014*
+
+En tal caso, bastará con que manifieste su deseo e interés de volver a participar, por escrito, sin necesidad de realizar trámite de registro adicional, siempre que su manifestación se realice hasta antes de que fenezca el periodo para registrarse conforme a la convocatoria correspondiente.
+
+*Párrafo adicionado DOF 02-04-2014*
+
+Quienes en su calidad de integrantes del Consejo Consultivo deseen ser ratificados para un segundo periodo, deberán manifestar su interés por escrito al Senado de la República o, en su caso, a la Comisión Permanente, a efecto de ser considerados en los mismos términos de los demás participantes. Dicha manifestación de interés deberá presentarse antes de que concluya el periodo de inscripción de candidaturas que haya determinado la convocatoria respectiva.
+
+*Párrafo adicionado DOF 07-11-2013*
 
 #### Artículo 18.
 
@@ -924,3 +940,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un último párrafo al artículo 17 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 7 de noviembre de 2013*
+
+**Artículo Único.** Se adiciona un último párrafo al artículo 17 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor un día después de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de septiembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 17 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2014*
+
+**Artículo Único.** Se reforma el párrafo segundo y se adiciona un párrafo tercero, un párrafo cuarto y un párrafo quinto, recorriéndose el orden del actual párrafo tercero del artículo 17 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor un día después de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 5 de marzo de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
