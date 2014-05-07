@@ -3,21 +3,23 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: null
+last_reform_dof: 2014-05-07
 articles: 116
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
-archived: https://web.archive.org/web/20131107050350/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC.doc
-source_sha256: 9c845b999ea5cb313dddf1b7fc63611a65573ffcdf6d7395cc9474370ea2a968
-retrieved: 2013-11-07
+archived: https://web.archive.org/web/20140701201004/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
+source_sha256: 924d7b874a7ef92ea4effd0aa8de333e5ea968300e08a93adfb10f891b8a9fb4
+retrieved: 2014-07-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
 
 # LEY GENERAL DE CAMBIO CLIMÁTICO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
+Última reforma publicada DOF 07-05-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -197,7 +199,9 @@ IX. Crear, autorizar y regular el comercio de emisiones;
 
 X. Fomentar la investigación científica y tecnológica, el desarrollo, transferencia y despliegue de tecnologías, equipos y procesos para la mitigación y adaptación al cambio climático;
 
-XI. Promover la educación y difusión de la cultura en materia de cambio climático en todos los niveles educativos, así como realizar campañas de educación e información para sensibilizar a la población sobre los efectos de la variación del clima;
+XI. Promover la educación y difusión de la cultura en materia de cambio climático en todos los niveles educativos, así como realizar campañas de educación e información para sensibilizar a la población sobre las causas y los efectos de la variación del clima;
+
+*Fracción reformada DOF 07-05-2014*
 
 XII. Promover la participación corresponsable de la sociedad en las materias previstas en esta ley;
 
@@ -1672,3 +1676,21 @@ El Banco Mexicano de Comercio Exterior, SC, extinguirá el Fondo Mexicano del Ca
 México, D.F., a 19 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Mariano Quihuis Fragoso, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la fracción XI del artículo 7o. de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 7 de mayo de 2014*
+
+**ARTÍCULO ÚNICO.** Se reforma la fracción XI del artículo 7o. de la Ley General de Cambio Climático, para quedar como sigue:
+
+……..
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 20 de marzo de 2014.- Dip. José Gonzalez Morfin, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
