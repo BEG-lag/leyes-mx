@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lgvs",
+  "title": "Reglamento de la Ley General de Vida Silvestre",
+  "abbreviation": "RLGVS",
+  "published_dof": "2006-11-30",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2006-11-30",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGVS_orig_30nov06.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General de Vida Silvestre.",
+      "dof_date": "2014-04-17",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGVS_ref02_17abr14.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General de Vida Silvestre.",
+      "dof_date": "2014-05-09",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGVS_ref03_09may14.doc"
+    }
+  ]
+}
