@@ -3,12 +3,12 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 2012-04-09
+last_reform_dof: 2014-05-19
 articles: 159
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-archived: https://web.archive.org/web/20130626042038/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-source_sha256: 02503cbf7c7b684e269a8d4bec39a8e3809961741972a3964cca8b330dc5de51
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140701184910/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
+source_sha256: c1a66622e3668e32a16ecb20e9346bbab076f703ed339b364bc7a43c27e21bfa
+retrieved: 2014-07-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 19-05-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -429,9 +429,27 @@ La Secretaría estará facultada para coordinar de manera institucional las acci
 
 La Secretaría en coordinación con la Secretaría de Relaciones Exteriores podrá suscribir acuerdos interinstitucionales con otros países y organismos internacionales, en materia de repatriación segura, digna y ordenada de mexicanos.
 
-Asimismo, la Secretaría vigilará que en la recepción de mexicanos regresados por gobiernos extranjeros, se respeten sus derechos y se cumpla con los acuerdos internacionales en la materia.
+Asimismo, la Secretaría vigilará que en los lugares destinados para la recepción de mexicanos repatriados, se respeten los siguientes derechos y se cumpla con los acuerdos internacionales en la materia:
 
-Para efectos de la recepción de los mexicanos repatriados, la Secretaría promoverá acciones de coordinación interinstitucional para brindarles una adecuada recepción, poniendo especial énfasis en la revisión de su estado de salud, en la comunicación con sus familiares y apoyándolos en el traslado a su lugar de residencia en México.
+I. Acceder a comunicación telefónica;
+
+II. Recibir agua y alimentos, un espacio digno, enseres básicos para su aseo personal y atención legal, psicológica y médica;
+
+III. Ser informado respecto de los diversos programas y apoyos que puede recibir;
+
+IV. No ser discriminado por las autoridades a causa de su origen étnico, sexo, género, edad, discapacidad, condición social o económica, estado de salud, embarazo, lengua, religión o cualquier otra circunstancia que tenga por objeto impedir el reconocimiento de los derechos y la igualdad real de oportunidades de las personas;
+
+V. Ser apoyado en el traslado a su lugar de residencia en México;
+
+VI. Que se cuente con áreas de estancia separadas para mujeres y hombres, garantizando el derecho a la preservación de la unidad familiar, excepto en los casos en los que la separación sea considerada en razón del interés superior de la niña, niño o adolescente;
+
+VII. Que se cuente con espacios separados para niñas, niños y adolescentes repatriados no acompañados para su alojamiento en tanto son canalizados a instituciones en donde se les brinde una atención adecuada;
+
+VIII. Que en las instalaciones se evite el hacinamiento, y
+
+IX. Recibir un trato digno y humano.
+
+Para efectos de la recepción de los mexicanos repatriados, la Secretaría promoverá acciones de coordinación interinstitucional para brindarles una adecuada recepción.
 
 ## CAPITULO VI · Registro nacional de población
 
@@ -982,3 +1000,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 84 de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 19 de mayo de 2014*
+
+**Artículo Único.-** Se reforman los párrafos segundo y tercero del artículo 84 de la Ley General de Población, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** Las erogaciones que deban realizarse a fin de dar cumplimiento con las disposiciones en materia de recepción de repatriados, deberán cubrirse en función de los ingresos disponibles conforme a la Ley de Ingresos de la Federación y sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en el Presupuesto de Egresos de la Federación y a las disposiciones de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+**Segundo.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 8 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
