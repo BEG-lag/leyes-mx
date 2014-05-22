@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lce",
+  "title": "Reglamento de la Ley de Comercio Exterior",
+  "abbreviation": "RLCE",
+  "published_dof": "1993-12-30",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1993-12-30",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCE_orig_30dic93.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforma el primer párrafo del artículo 48 del Reglamento de la Ley de Comercio Exterior.",
+      "dof_date": "2000-12-29",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCE_ref01_29dic00.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Comercio Exterior.",
+      "dof_date": "2014-05-22",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LCE_ref02_22may14.doc"
+    }
+  ]
+}
