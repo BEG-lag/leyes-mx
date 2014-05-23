@@ -3,12 +3,12 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2008-07-01
-articles: 111
+last_reform_dof: 2014-05-23
+articles: 115
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/149.doc
-archived: https://web.archive.org/web/20130626035410/http://www.diputados.gob.mx/LeyesBiblio/doc/149.doc
-source_sha256: c641837d8f31198eb5e89f5dd52a5d5a76e93acc9a5142f60b2e8ba5440d3ef0
-retrieved: 2013-06-26
+archived: https://web.archive.org/web/20140701183014/http://www.diputados.gob.mx/LeyesBiblio/doc/149.doc
+source_sha256: 6c7f4ed514866321c37b50de5e3888456fa63ad352060e7617000c621e79a8e7
+retrieved: 2014-07-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-07-2008
+Última reforma publicada DOF 23-05-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,11 +51,13 @@ LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACION EN MATERIA ELECTORAL
 
 ##### Artículo 2.
 
-1\. Para la resolución de los medios de impugnación previstos en esta ley, las normas se interpretarán conforme a los criterios gramatical, sistemático y funcional. A falta de disposición expresa, se aplicarán los principios generales del derecho.
+1\. Para la resolución de los medios de impugnación previstos en esta ley, las normas se interpretarán conforme a la Constitución, los tratados o instrumentos internacionales celebrados por el Estado Mexicano, así como a los criterios gramatical, sistemático y funcional. A falta de disposición expresa, se aplicarán los principios generales del derecho.
 
-2\. La conservación de la libertad de decisión política y el derecho a la auto organización de los partidos políticos, deberá ser considerada por las autoridades electorales competentes, al momento de resolver las impugnaciones relativas a los asuntos internos de los partidos políticos.
+2\. La interpretación del orden jurídico deberá realizarse conforme a los derechos humanos reconocidos en la Constitución, favoreciendo en todo tiempo a las personas con la protección más amplia.
 
-*Párrafo adicionado DOF 01-07-2008*
+3\. En la interpretación sobre la resolución de conflictos de asuntos internos de los partidos políticos, se deberá tomar en cuenta el carácter de entidad de interés público de éstos como organización de ciudadanos, así como su libertad de decisión interna, el derecho a la auto organización de los mismos y el ejercicio de los derechos de sus militantes.
+
+*Artículo reformado DOF 01-07-2008, 23-05-2014*
 
 #### CAPITULO II · De los medios de impugnación
 
@@ -63,7 +65,9 @@ LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACION EN MATERIA ELECTORAL
 
 1\. El sistema de medios de impugnación regulado por esta ley tiene por objeto garantizar:
 
-a) Que todos los actos y resoluciones de las autoridades electorales se sujeten invariablemente, según corresponda, a los principios de constitucionalidad y de legalidad; y
+a) Que todos los actos y resoluciones de las autoridades electorales en los procesos electorales y de consulta popular se sujeten invariablemente, según corresponda, a los principios de constitucionalidad y de legalidad, y
+
+*Inciso reformado DOF 23-05-2014*
 
 b) La definitividad de los distintos actos y etapas de los procesos electorales.
 
@@ -75,11 +79,17 @@ b) El recurso de apelación, el juicio de inconformidad y el recurso de reconsid
 
 c) El juicio para la protección de los derechos político–electorales del ciudadano;
 
-d) El juicio de revisión constitucional electoral, para garantizar la constitucionalidad de actos o resoluciones definitivos y firmes de las autoridades competentes de las entidades federativas para organizar y calificar los comicios o resolver las controversias que surjan durante los mismos.
+d) El juicio de revisión constitucional electoral, para garantizar la constitucionalidad de actos o resoluciones definitivos y firmes de las autoridades competentes de las entidades federativas para organizar y calificar los comicios o resolver las controversias que surjan durante los mismos;
 
-*Inciso reformado DOF 01-07-2008*
+*Inciso reformado DOF 01-07-2008, 23-05-2014*
 
-e) El juicio para dirimir los conflictos o diferencias laborales entre el Instituto Federal Electoral y sus servidores.
+e) El juicio para dirimir los conflictos o diferencias laborales entre el Instituto Nacional Electoral y sus servidores, y
+
+*Inciso reformado DOF 23-05-2014*
+
+f) El recurso de revisión en contra de las resoluciones y sentencias emitidas en los procedimientos especiales sancionadores para garantizar la legalidad de actos y resoluciones de la autoridad electoral federal y del Tribunal Electoral del Poder Judicial de la Federación.
+
+*Inciso adicionado DOF 23-05-2014*
 
 ##### Artículo 4.
 
@@ -245,9 +255,17 @@ II. Los miembros de los comités nacionales, estatales, distritales, municipales
 
 III. Los que tengan facultades de representación conforme a sus estatutos o mediante poder otorgado en escritura pública por los funcionarios del partido facultados para ello.
 
-b) Los ciudadanos y los candidatos por su propio derecho, sin que sea admisible representación alguna. Los candidatos deberán acompañar el original o copia certificada del documento en el que conste su registro; y
+b) Los ciudadanos y los candidatos por su propio derecho, sin que sea admisible representación alguna. Los candidatos deberán acompañar el original o copia certificada del documento en el que conste su registro;
 
-c) Las organizaciones o agrupaciones políticas o de ciudadanos, a través de sus representantes legítimos, de conformidad con los estatutos respectivos o en los términos de la legislación electoral o civil aplicable.
+*Inciso reformado DOF 23-05-2014*
+
+c) Las organizaciones o agrupaciones políticas o de ciudadanos, a través de sus representantes legítimos, de conformidad con los estatutos respectivos o en los términos de la legislación electoral o civil aplicable, y
+
+*Inciso reformado DOF 23-05-2014*
+
+d) Los candidatos independientes, a través de sus representantes legítimos, entendiéndose por éstos a los que se encuentren acreditados ante el Instituto.
+
+*Inciso adicionado DOF 23-05-2014*
 
 #### CAPITULO VII · De las pruebas
 
@@ -589,7 +607,9 @@ a) El recurso de revisión; y
 
 b) El recurso de apelación.
 
-2\. Durante el proceso electoral, para garantizar la constitucionalidad y legalidad de los actos, resoluciones y resultados electorales, además de los medios de impugnación señalados en el párrafo anterior, podrán interponerse los siguientes, en los términos previstos en este Libro:
+2\. Durante el proceso electoral y de consulta popular, para garantizar la constitucionalidad y legalidad de los actos, resoluciones y resultados electorales, además de los medios de impugnación señalados en el párrafo anterior, podrán interponerse los siguientes, en los términos previstos en este Libro:
+
+*Párrafo reformado DOF 23-05-2014*
 
 a) El juicio de inconformidad; y
 
@@ -665,7 +685,9 @@ c) A los terceros interesados, por correo certificado.
 
 ##### Artículo 40.
 
-1\. Durante el tiempo que transcurra entre dos procesos electorales federales, y durante la etapa de preparación del proceso electoral federal, el recurso de apelación será procedente para impugnar:
+1\. Durante el tiempo que transcurra entre dos procesos electorales federales, y durante la etapa de preparación del proceso electoral federal o de consulta popular, el recurso de apelación será procedente para impugnar:
+
+*Párrafo reformado DOF 23-05-2014*
 
 a) Las resoluciones que recaigan a los recursos de revisión previstos en el Título Segundo del presente Libro; y
 
@@ -696,6 +718,14 @@ c) De no cumplirse con dichos requisitos, independientemente de los demás casos
 1\. El recurso de apelación será procedente para impugnar la resolución del Órgano Técnico de Fiscalización del Instituto, que ponga fin al procedimiento de liquidación, y los actos que integren ese procedimiento, que causen una afectación sustantiva al promovente.
 
 *Artículo adicionado DOF 01-07-2008*
+
+##### Artículo 43 Ter.
+
+1\. El recurso de apelación será procedente para impugnar el informe que rinda el Secretario Ejecutivo del Instituto Nacional Electoral a la Cámara solicitante del Congreso de la Unión, relativo al resultado de la revisión del porcentaje de ciudadanos que hayan suscrito la iniciativa ciudadana, atendiendo lo señalado en el artículo 71, fracción IV de la Constitución Política de los Estados Unidos Mexicanos.
+
+2\. El recurso se interpondrá ante el Instituto Nacional Electoral dentro de los tres días siguientes a aquél en que el Presidente de la Cámara notifique el informe al representante de los promoventes de la iniciativa ciudadana.
+
+*Artículo adicionado DOF 20-05-2014*
 
 #### CAPITULO II · De la competencia
 
@@ -1223,6 +1253,28 @@ c) Cuando el candidato ganador de la elección resulte inelegible.
 
 1\. Las Salas del Tribunal Electoral podrán declarar la nulidad de una elección de diputados o senadores cuando se hayan cometido en forma generalizada violaciones sustanciales en la jornada electoral, en el distrito o entidad de que se trate, se encuentren plenamente acreditadas y se demuestre que las mismas fueron determinantes para el resultado de la elección, salvo que las irregularidades sean imputables a los partidos promoventes o sus candidatos.
 
+#### CAPÍTULO IV · De la nulidad de las elecciones federales y locales
+
+*Capítulo adicionado DOF 23-05-2014*
+
+##### Artículo 78 bis.
+
+1\. Las elecciones federales o locales serán nulas por violaciones graves, dolosas y determinantes en los casos previstos en la Base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos.
+
+2\. Dichas violaciones deberán acreditarse de manera objetiva y material. Se presumirá que las violaciones son determinantes cuando la diferencia entre la votación obtenida entre el primero y el segundo lugar sea menor al cinco por ciento.
+
+3\. En caso de nulidad de la elección, se convocará a una elección extraordinaria, en la que no podrá participar la persona sancionada.
+
+4\. Se entenderá por violaciones graves, aquellas conductas irregulares que produzcan una afectación sustancial a los principios constitucionales en la materia y pongan en peligro el proceso electoral y sus resultados.
+
+5\. Se calificarán como dolosas aquellas conductas realizadas con pleno conocimiento de su carácter ilícito, llevadas a cabo con la intención de obtener un efecto indebido en los resultados del proceso electoral.
+
+6\. Para efectos de lo dispuesto en la Base VI del artículo 41 de la Constitución Política de los Estados Unidos Mexicanos, se presumirá que se está en presencia de cobertura informativa indebida cuando, tratándose de programación y de espacios informativos o noticiosos, sea evidente que, por su carácter reiterado y sistemático, se trata de una actividad publicitaria dirigida a influir en las preferencias electorales de los ciudadanos y no de un ejercicio periodístico.
+
+A fin de salvaguardar las libertades de expresión, información y a fin de fortalecer el Estado democrático, no serán objeto de inquisición judicial ni censura, las entrevistas, opiniones, editoriales, y el análisis de cualquier índole que, sin importar el formato sean el reflejo de la propia opinión o creencias de quien las emite.
+
+*Artículo adicionado DOF 23-05-2014*
+
 ## LIBRO TERCERO · Del juicio para la protección de los derechos político–electorales del ciudadano
 
 ### TITULO UNICO · De las reglas particulares
@@ -1549,6 +1601,40 @@ b) El Instituto Federal Electoral, que actuará por conducto de sus representant
 
 *Artículo reformado DOF 01-07-2008*
 
+## LIBRO SEXTO · Del Recurso de Revisión del Procedimiento Especial Sancionador
+
+*Libro adicionado DOF 23-05-2014*
+
+### TÍTULO ÚNICO · De las Reglas Particulares
+
+*Título adicionado DOF 23-05-2014*
+
+#### CAPÍTULO ÚNICO · De la Procedencia y Competencia
+
+*Capítulo adicionado DOF 23-05-2014*
+
+##### Artículo 109.
+
+1\. Procede el recurso de revisión respecto del procedimiento especial sancionador previsto en la Ley General de Instituciones y Procedimientos Electorales, en contra:
+
+a) De las sentencias dictadas por la Sala Regional Especializada del Tribunal Electoral;
+
+b) De las medidas cautelares que emita el Instituto a que se refiere el Apartado D, Base III del artículo 41 de la Constitución, y
+
+c) Del acuerdo de desechamiento que emita el Instituto a una denuncia.
+
+2\. La Sala Superior del Tribunal Electoral será competente para conocer de este recurso.
+
+3\. El plazo para impugnar las sentencias emitidas por la Sala Regional Especializada del Tribunal Electoral referidas en el presente artículo, será de tres días, contados a partir del día siguiente al en que se haya notificado la resolución correspondiente, con excepción del recurso que se interponga en contra de las medidas cautelares emitidas por el Instituto, en cuyo caso el plazo será de cuarenta y ocho horas, contadas a partir de la imposición de dichas medidas.
+
+*Artículo adicionado DOF 23-05-2014*
+
+##### Artículo 110.
+
+1\. Para la tramitación, sustanciación y resolución del recurso previsto en este Libro, serán aplicables, en lo conducente, las reglas de procedimiento establecidas en esta Ley y en particular las señaladas en el recurso de apelación contenidas en el Título Tercero del Libro Segundo.
+
+*Artículo adicionado DOF 23-05-2014*
+
 ## TRANSITORIOS
 
 **Primero.-** Esta ley entrará en vigor el día de la publicación del presente Decreto en el Diario Oficial de la Federación.
@@ -1626,3 +1712,51 @@ DISPOSICIONES TRANSITORIAS DE LA LEY GENERAL DEL SISTEMA DE MEDIOS DE IMPUGNACI�
 México, D.F., a 20 de Junio de 2008.- Sen. Santiago Creel Miranda, Presidente.- Dip. Ruth Zavaleta Salgado, Presidenta.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Dip. Ma. Mercedes Maciel Ortiz, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de junio de dos mil ocho.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Juan Camilo Mouriño Terrazo.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley Orgánica de la Administración Pública Federal y del Código Federal de Instituciones y Procedimientos Electorales en materia de Iniciativa Ciudadana e Iniciativa Preferente.
+
+*Publicado en el Diario Oficial de la Federación el 20 de mayo de 2014*
+
+**Artículo Segundo.-** Se adiciona un artículo 43 Ter a la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Cada una de las Cámaras realizará las adecuaciones necesarias a sus respectivos reglamentos, derivadas del presente Decreto en un plazo no mayor a 180 días, contados a partir de su entrada en vigor.
+
+**Tercero.-** Las Cámaras del Congreso a través de la oficina de atención ciudadana, en un plazo no mayor a 90 días establecerán mecanismos de apoyo a los ciudadanos que buscan presentar iniciativas.
+
+México, D.F., a 9 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a 19 de mayo de 2014.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General de Instituciones y Procedimientos Electorales; y se reforman y adicionan diversas disposiciones de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2014*
+
+**ARTÍCULO SEGUNDO.-** Se REFORMAN los párrafos 1 y 2 del artículo 2; los incisos a), del párrafo 2 del artículo 3; el párrafo 2 del artículo 34 y el párrafo 1 del artículo 40; se ADICIONAN un párrafo 3 al artículo 2; un inciso f) al párrafo 2 del artículo 3; un inciso d) al párrafo primero del artículo 13; un CAPÍTULO CUARTO que se denominará “De la nulidad de las elecciones federales y locales” que contiene un artículo 78 Bis al TÍTULO SEXTO del LIBRO SEGUNDO; y un LIBRO SEXTO denominado “Del recurso de revisión del Procedimiento Especial Sancionador” con un TÍTULO ÚNICO denominado “De las reglas particulares” y un CAPÍTULO ÚNICO denominado “De la procedencia y competencia” conformado por los artículos 109 y 110, a la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Los asuntos que a la entrada en vigor del presente Decreto se encuentren en proceso, se resolverán conforme a las disposiciones vigentes al momento en que iniciaron, hasta en tanto entre en funcionamiento la Sala Especializada establecida en el Decreto que reforma y adiciona diversas disposiciones de la Ley Orgánica del Poder Judicial de la Federación.
+
+**TERCERO.** Todas las referencias al Instituto Federal Electoral contenidas en la Ley General del Sistema de Medios de Impugnación en Materia Electoral deberán entenderse realizadas al Instituto Nacional Electoral.
+
+**CUARTO.** Todas las referencias al Código Federal de Instituciones y Procedimientos Electorales contenidas en la Ley General del Sistema de Medios de Impugnación en Materia Electoral deberán entenderse a la Ley General de Instituciones y Procedimientos Electorales y a la Ley General de Partidos Políticos según corresponda.
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de mayo de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
