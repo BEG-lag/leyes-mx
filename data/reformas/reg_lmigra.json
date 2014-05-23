@@ -1,0 +1,28 @@
+{
+  "slug": "reg_lmigra",
+  "title": "Reglamento de la Ley de Migración",
+  "abbreviation": "RLMigra",
+  "published_dof": "2012-09-28",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2012-09-28",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMigra_orig_28sep12.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman los artículos 42, 53 y 247 del Reglamento de la Ley de Migración.",
+      "dof_date": "2013-12-02",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMigra_ref01_02dic13.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley de Migración.",
+      "dof_date": "2014-05-23",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LMigra_ref02_23may14.doc"
+    }
+  ]
+}
