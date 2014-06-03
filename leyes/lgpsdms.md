@@ -3,12 +3,12 @@ title: Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro
 abbreviation: LGPSDMS
 slug: lgpsdms
 published_dof: 2010-11-30
-last_reform_dof: 2011-02-27
+last_reform_dof: 2014-06-03
 articles: 48
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS.doc
-archived: https://web.archive.org/web/20130626033723/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS.doc
-source_sha256: cac5faa91f5b443f6f0e9d4befb4b78d81a02a2ed557a4537b306e822a8f6c41
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS_030614.doc
+archived: https://web.archive.org/web/20140701191529/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS_030614.doc
+source_sha256: f01e1fe06804868039ba645e9622538d36178c97296e7cd531a9055a92627487
+retrieved: 2014-07-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsdms.htm
 history_since: 2011-02-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-02-2011
+Última reforma publicada DOF 03-06-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +103,9 @@ En todos los casos, la sentencia condenatoria que se dicte por los delitos conte
 
 Al que prive de la libertad a otro se le aplicarán:
 
-I. De veinte a cuarenta años de prisión y de quinientos a dos mil días multa, si la privación de la libertad se efectúa con el propósito de:
+I. De cuarenta a ochenta años de prisión y de mil a cuatro mil días multa, si la privación de la libertad se efectúa con el propósito de:
+
+*Párrafo reformado DOF 03-06-2014*
 
 a) Obtener, para sí o para un tercero, rescate o cualquier beneficio;
 
@@ -117,7 +119,9 @@ d) Cometer secuestro exprés, desde el momento mismo de su realización, entendi
 
 Las penas a que se refiere el artículo 9 de la presente Ley, se agravarán:
 
-I. De veinticinco a cuarenta y cinco años de prisión y de dos mil a cuatro mil días multa, si en la privación de la libertad concurre alguna o algunas de las circunstancias siguientes:
+I. De cincuenta a noventa años de prisión y de cuatro mil a ocho mil días multa, si en la privación de la libertad concurre alguna o algunas de las circunstancias siguientes:
+
+*Párrafo reformado DOF 03-06-2014*
 
 a) Que se realice en camino público o en lugar desprotegido o solitario;
 
@@ -131,7 +135,9 @@ e) Que la víctima sea menor de dieciocho años o mayor de sesenta años de edad
 
 f) Que la víctima sea una mujer en estado de gravidez;
 
-II. De veinticinco a cincuenta años de prisión y de cuatro mil a ocho mil días multa, si en la privación de la libertad concurren cualquiera de las circunstancias siguientes:
+II. De cincuenta a cien años de prisión y de ocho mil a dieciséis mil días multa, si en la privación de la libertad concurren cualquiera de las circunstancias siguientes:
+
+*Párrafo reformado DOF 03-06-2014*
 
 a) Que el o los autores sean o hayan sido integrantes de alguna institución de seguridad pública, de procuración o administración de justicia, o de las Fuerzas Armadas Mexicanas, o se ostenten como tales sin serlo;
 
@@ -147,37 +153,47 @@ Las sanciones señaladas en el presente artículo se impondrán, sin perjuicio o
 
 ### Artículo 11.
 
-Si la víctima de los delitos previstos en la presente Ley es privada de la vida por los autores o partícipes de los mismos, se impondrá a éstos una pena de cuarenta a setenta años de prisión y de seis mil a doce mil días multa.
+Si la víctima de los delitos previstos en la presente Ley es privada de la vida por los autores o partícipes de los mismos, se impondrá a estos una pena de ochenta a ciento cuarenta años de prisión y de doce mil a veinticuatro mil días multa.
+
+*Artículo reformado DOF 03-06-2014*
 
 ### Artículo 12.
 
-Si espontáneamente se libera a la víctima del secuestro dentro de los tres días siguientes al de la privación de la libertad, sin lograr alguno de los propósitos a que se refiere el artículo 9 de esta Ley y sin que se haya presentado alguna de las circunstancias agravantes del delito, la pena será de dos a seis años de prisión y de cincuenta a ciento cincuenta días multa.
+Si espontáneamente se libera a la víctima del secuestro dentro de los tres días siguientes al de la privación de la libertad, sin lograr alguno de los propósitos a que se refiere el artículo 9 de esta Ley y sin que se haya presentado alguna de las circunstancias agravantes del delito, la pena será de cuatro a doce años de prisión y de cien a trescientos días multa.
 
-*Párrafo reformado DOF 27-02-2011*
+*Párrafo reformado DOF 27-02-2011, 03-06-2014*
 
 La misma pena se aplicará a aquél que habiendo participado en la planeación de alguna de las conductas a que hace referencia el presente Capítulo, dé noticia de ese hecho a la autoridad y la víctima sea rescatada con vida.
 
 La pena señalada en el párrafo primero de este artículo se aplicará a aquél que habiendo participado en la comisión de alguna de las conductas a que hace referencia el presente Capítulo, dé noticia de ese hecho a la autoridad para evitar que se cometa el delito y proporcione datos fehacientes o suficientes elementos de convicción contra los demás participantes del hecho o, ya cometido, antes de que se libere a la víctima, proporcione, los datos o elementos referidos, además dé información eficaz para liberar o localizar a la víctima.
 
-No obstante lo anterior, si a la víctima se le hubiere causado alguna lesión de las previstas en los artículos 291 a 293 del Código Penal Federal, la pena será de nueve a dieciséis años de prisión y de trescientos a quinientos días multa, así como la colocación de los dispositivos de localización y vigilancia por la autoridad policial hasta por los cinco años posteriores a su liberación.
+No obstante lo anterior, si a la víctima se le hubiere causado alguna lesión de las previstas en los artículos 291 a 293 del Código Penal Federal, la pena será de dieciocho a treinta y dos años de prisión y de seiscientos a mil días multa, así como la colocación de los dispositivos de localización y vigilancia por la autoridad policial hasta por los cinco años posteriores a su liberación.
 
-*Párrafo reformado DOF 27-02-2011*
+*Párrafo reformado DOF 27-02-2011, 03-06-2014*
 
-En caso de que espontáneamente se libere al secuestrado dentro de los primeros diez días, sin lograr alguno de los propósitos a que se refiere el artículo 9 de la presente Ley, y sin que se haya presentado alguna de las circunstancias agravantes del delito, la pena de prisión aplicable será de ocho a quince años y de doscientos cincuenta hasta quinientos días multa.
+En caso de que espontáneamente se libere al secuestrado dentro de los primeros diez días, sin lograr alguno de los propósitos a que se refiere el artículo 9 de la presente Ley, y sin que se haya presentado alguna de las circunstancias agravantes del delito, la pena de prisión aplicable será de dieciséis a treinta años y de quinientos hasta mil días multa.
+
+*Párrafo reformado DOF 03-06-2014*
 
 ### Artículo 13.
 
-Se impondrá pena de cien a trescientas cincuenta jornadas de trabajo a favor de la comunidad, al que simule por sí o por interpósita persona, la privación de su libertad con alguno de los propósitos señalados en el artículo 9 de la presente Ley.
+Se impondrá pena de doscientas a setecientas jornadas de trabajo a favor de la comunidad, al que simule por sí o por interpósita persona, la privación de su libertad con alguno de los propósitos señalados en el artículo 9 de la presente Ley.
+
+*Artículo reformado DOF 03-06-2014*
 
 ### Artículo 14.
 
-Se impondrán de dos a ocho años de prisión al que simule la privación de la libertad de una persona, con la intención de conseguir alguno de los propósitos señalados en el artículo 9 de esta Ley.
+Se impondrán de cuatro a dieciséis años de prisión al que simule la privación de la libertad de una persona, con la intención de conseguir alguno de los propósitos señalados en el artículo 9 de esta Ley.
+
+*Párrafo reformado DOF 03-06-2014*
 
 La misma pena se impondrá al que amenace de cualquier modo a una persona con privarla de la libertad o con privar de la libertad a algún miembro de su familia o con quien esté ligada por algún vínculo, con alguno de los propósitos señalados en el artículo 9 de la presente Ley.
 
 ### Artículo 15.
 
-Se aplicará pena de dos a ocho años de prisión y de setecientos a mil quinientos días multa, al que:
+Se aplicará pena de cuatro a dieciséis años de prisión y de mil cuatrocientos a tres mil días multa, al que:
+
+*Párrafo reformado DOF 03-06-2014*
 
 I. Después de la ejecución de cualquiera de las conductas previstas en los artículos 9 y 10 de la presente Ley, y sin haber participado en cualquiera de ellas, adquiera o reciba el producto de las mismas a sabiendas de esta circunstancia;
 
@@ -197,7 +213,9 @@ b) El cónyuge, la concubina, el concubinario y parientes colaterales por consan
 
 ### Artículo 16.
 
-Se aplicará pena de dos a ocho años de prisión, de doscientos a mil días multa, al servidor público que:
+Se aplicará pena de cuatro a dieciséis años de prisión y de cuatrocientos a dos mil días multa, al servidor público que:
+
+*Párrafo reformado DOF 03-06-2014*
 
 I. Divulgue, sin motivo fundado, información reservada o confidencial, relacionada con las conductas sancionadas por esta Ley, salvo que se refiera a la información o imágenes obtenidas en una intervención de comunicación privada, en este caso se aplicará lo dispuesto por el Código Penal Federal, o
 
@@ -207,7 +225,9 @@ Si el sujeto es o hubiere sido integrante de una institución de seguridad públ
 
 ### Artículo 17.
 
-Se aplicará pena de cuatro años seis meses a trece años de prisión, de doscientos a mil días multa al servidor público que, teniendo atribuciones en materia de prevención, investigación, procuración o impartición de justicia o de vigilancia y custodia en los centros de privación de la libertad o penitenciaria, se abstenga de denunciar ante el Ministerio Público o, en caso de urgencia, ante la policía, la comisión de cualquiera de los delitos previstos en esta Ley, o de hacer saber de inmediato al Ministerio Público información, evidencias o cualquier otro dato relacionado, directa o indirectamente, con la preparación o comisión de las conductas previstas en esta Ley.
+Se aplicará pena de nueve años a veintiséis años de prisión y de cuatrocientos a dos mil días de multa al servidor público que, teniendo atribuciones en materia de prevención, investigación, procuración o impartición de justicia o de vigilancia y custodia en los centros de privación de la libertad o penitenciaria, se abstenga de denunciar ante el Ministerio Público o, en caso de urgencia, ante la policía, la comisión de cualquiera de los delitos previstos en esta Ley, o de hacer saber de inmediato al Ministerio Público información, evidencias o cualquier otro dato relacionado, directa o indirectamente, con la preparación o comisión de las conductas previstas en esta Ley.
+
+*Artículo reformado DOF 03-06-2014*
 
 ### Artículo 18.
 
@@ -654,3 +674,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 24 de febrero de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Adrián Rivera Pérez, Secretario.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticinco de febrero de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y se adiciona el artículo 25 del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación el 3 de junio de 2014*
+
+**Artículo Primero.-** Se reforman la fracción I del artículo 9; las fracciones I y II del artículo 10; el artículo 11; el primero, cuarto y quinto párrafos del artículo 12; el artículo 13; el primer párrafo del artículo 14; el primer párrafo del artículo 15; el primer párrafo del artículo 16 y el artículo 17, de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 29 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
