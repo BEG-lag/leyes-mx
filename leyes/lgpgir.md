@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2014-03-19
+last_reform_dof: 2014-06-04
 articles: 125
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-archived: https://web.archive.org/web/20140408224810/http://www.diputados.gob.mx/LeyesBiblio/doc/263.doc
-source_sha256: f5275ab1cbda6e18b46c3d811389131a8db2d9a7ce7d9f7361b0b75b652d9539
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_040614.doc
+archived: https://web.archive.org/web/20140701182300/http://www.diputados.gob.mx/LeyesBiblio/doc/263_040614.doc
+source_sha256: 80bd81b7480bea44b00e0cc666f557b313cff92643ac39cdcee96b1d3f1f1657
+retrieved: 2014-07-01
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-03-2014
+Última reforma publicada DOF 04-06-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -515,13 +515,17 @@ VIII. Residuos tecnológicos provenientes de las industrias de la informática, 
 
 *Fracción reformada DOF 19-03-2014*
 
-IX. Pilas que contengan litio, níquel, mercurio, cadmio, manganeso, plomo, zinc, o cualquier otro elemento que permita la generación de energía en las mismas, en los niveles que no sean considerados como residuos peligrosos en la norma oficial mexicana correspondiente, y
+IX. Pilas que contengan litio, níquel, mercurio, cadmio, manganeso, plomo, zinc, o cualquier otro elemento que permita la generación de energía en las mismas, en los niveles que no sean considerados como residuos peligrosos en la norma oficial mexicana correspondiente;
 
-*Fracción adicionada DOF 19-03-2014*
+*Fracción adicionada DOF 19-03-2014. Reformada DOF 04-06-2014*
 
-X. Otros que determine, la Secretaría de común acuerdo con las entidades federativas y municipios, que así lo convengan para facilitar su gestión integral.
+X. Los neumáticos usados, y
 
-*Fracción recorrida DOF 19-03-2014*
+*Fracción adicionada DOF 04-06-2014*
+
+XI. Otros que determine la Secretaría de común acuerdo con las entidades federativas y municipios, que así lo convengan para facilitar su gestión integral.
+
+*Fracción recorrida DOF 19-03-2014, 04-06-2014*
 
 #### Artículo 20.
 
@@ -619,9 +623,9 @@ II. Los generadores de los residuos peligrosos a los que se refieren las fraccio
 
 *Fracción reformada DOF 19-03-2014*
 
-III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes; así como los residuos de envases plásticos, incluyendo los de poliestireno expandido, y
+III. Los grandes generadores y los productores, importadores, exportadores y distribuidores de los productos que al desecharse se convierten en residuos sólidos urbanos o de manejo especial que se incluyan en los listados de residuos sujetos a planes de manejo de conformidad con las normas oficiales mexicanas correspondientes; los residuos de envases plásticos, incluyendo los de poliestireno expandido; así como los importadores y distribuidores de neumáticos usados, bajo los principios de valorización y responsabilidad compartida, y
 
-*Fracción reformada DOF 19-03-2014*
+*Fracción reformada DOF 19-03-2014, 04-06-2014*
 
 IV. Los grandes generadores y los productores, importadores, exportadores y distribuidores de pilas y baterías eléctricas que sean considerados como residuos de manejo especial en la norma oficial mexicana correspondiente.
 
@@ -1199,7 +1203,9 @@ Los municipios regularán los usos del suelo de conformidad con los programas de
 
 #### Artículo 98.
 
-Para la prevención de la generación, la valorización y la gestión integral de los residuos de manejo especial, las entidades federativas establecerán las obligaciones de los generadores, distinguiendo grandes y pequeños, y las de los prestadores de servicios de residuos de manejo especial, y formularán los criterios y lineamientos para su manejo integral.
+Para la prevención de la generación, la valorización y la gestión integral de los residuos de manejo especial, en particular de los neumáticos usados, las entidades federativas establecerán las obligaciones de los generadores, distinguiendo grandes y pequeños, y las de los prestadores de servicios de residuos de manejo especial, y formularán los criterios y lineamientos para su manejo integral.
+
+*Artículo reformado DOF 04-06-2014*
 
 #### Artículo 99.
 
@@ -1220,6 +1226,14 @@ I. Verter residuos en la vía pública, predios baldíos, barrancas, cañadas, d
 II. Incinerar residuos a cielo abierto, y
 
 III. Abrir nuevos tiraderos a cielo abierto.
+
+Asimismo prohibir la disposición final de neumáticos en predios baldíos, barrancas, cañadas, ductos de drenaje y alcantarillado, en cuerpos de agua y cavidades subterráneas.
+
+*Párrafo adicionado DOF 04-06-2014*
+
+Los fabricantes, importadores, distribuidores, gestores y generadores quedan obligados a hacerse cargo de la gestión de los neumáticos usados y a garantizar su recolección de acuerdo con lo determinado por la norma oficial mexicana correspondiente y sus planes de manejo.
+
+*Párrafo adicionado DOF 04-06-2014*
 
 ## TÍTULO SÉPTIMO · MEDIDAS DE CONTROL Y DE SEGURIDAD, INFRACCIONES Y SANCIONES
 
@@ -1664,3 +1678,31 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 6 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos, y de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2014*
+
+**ARTÍCULO PRIMERO.-** Se reforman la fracción VIII del artículo 19, la fracción III del artículo 28 y el artículo 98; se adicionan una fracción X al artículo 19, recorriéndose la subsecuente en su orden y dos párrafos al artículo 100, a la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** En términos de lo establecido por la fracción XXVIII del artículo 7 de la Ley General para la Prevención y Gestión Integral de los Residuos, el Ejecutivo Federal deberá desarrollar una “Estrategia Nacional para la Gestión Integral de Neumáticos Usados”.
+
+**TERCERO.-** Los responsables de formular los planes de manejo para los residuos que se incluyan en los listados a los que hace referencia el artículo 28, fracción III de la Ley General para la Prevención y Gestión Integral de los Residuos, así como los productores, fabricantes, importadores y distribuidores de neumáticos usados contarán con un plazo no mayor a dos años para formular y someter a consideración de la autoridad correspondiente dichos planes a partir de que sean publicadas las listas.
+
+**CUARTO.-** El Ejecutivo Federal deberá publicar la norma oficial mexicana que establezca los criterios de gestión, responsabilidad compartida y valorización para el manejo integral de los neumáticos usados.
+
+**QUINTO.-** Las concesiones y permisos otorgados para construir, operar, explotar, conservar y mantener los caminos y puentes federales con anterioridad a la entrada en vigor del presente Decreto continuarán en vigor en los términos y condiciones consignados en los mismos, hasta el término de su vigencia.
+
+Por lo que se refiere a las concesiones y permisos en trámite se estará a lo dispuesto en la presente Ley de conformidad con las disposiciones aplicables al momento de iniciar dicho trámite.
+
+**SEXTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+México, D.F., a 29 de abril de 2014.- Dip. Jose Gonzalez Morfin, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zuñiga, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
