@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2013-12-16
+last_reform_dof: 2014-06-04
 articles: 91
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-archived: https://web.archive.org/web/20140408225832/http://www.diputados.gob.mx/LeyesBiblio/doc/27.doc
-source_sha256: 71b4616b0d8bd383e44818c063b4a1e49cd08d49c65d6f8caeae3fe302e6b210
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_040614.doc
+archived: https://web.archive.org/web/20160221050751/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_040614.doc
+source_sha256: 221f3764e9fc143e84f8c3775b8c7ed8f4570d35ba551b81d77bd1574199e12d
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-12-2013
-
-> Nota de vigencia: La reforma al primer párrafo del artículo 74 Bis; las adiciones de la fracción XV al artículo 2o.; así como de los artículos 63 Bis y 63 Ter; y la adición de la fracción II al artículo 74 Bis, publicadas por Decreto DOF 21-05-2013, entrarán en vigor de conformidad con lo que establece el Artículo Primero Transitorio de dicho decreto.
+Última reforma publicada DOF 04-06-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -161,6 +159,10 @@ Las concesiones se otorgarán hasta por un plazo de 30 años. Éstas podrán ser
 
 La Secretaría contestará en definitiva las solicitudes de prórroga a que se refiere el párrafo anterior, dentro de un plazo de 60 días naturales contado a partir de la fecha de presentación de la misma debidamente requisitada y establecerá las nuevas condiciones de la concesión, para lo cual deberá tomar en cuenta la inversión, los costos futuros de ampliación y mejoramiento y las demás proyecciones financieras y operativas que considere la rentabilidad de la concesión.
 
+Las concesiones que se otorguen para construir, conservar y mantener los caminos y puentes federales, podrán solicitar en sus características de construcción que se emplee caucho reciclado proveniente de neumáticos usados.
+
+*Párrafo adicionado DOF 04-06-2014*
+
 #### Artículo 7o.
 
 Las concesiones a que se refiere este capítulo se otorgarán mediante concurso público, conforme a lo siguiente:
@@ -295,31 +297,61 @@ Las concesiones y permisos se podrán revocar por cualquiera de las causas sigui
 
 I. No cumplir, sin causa justificada, con el objeto, obligaciones o condiciones de las concesiones y permisos en los términos establecidos en ellos;
 
-II. Interrumpir el concesionario la operación de la vía total o parcialmente, sin causa justificada;
+II. No cumplir con las características de construcción y operación, establecidos en las concesiones y permisos;
 
-III. Interrumpir el permisionario la prestación del servicio de autotransporte de pasajeros total o parcialmente, sin causa justificada;
+*Fracción adicionada DOF 04-06-2014*
 
-IV. Reincidir en la aplicación de tarifas superiores a las autorizadas o registradas;
+III. Interrumpir el concesionario la operación de la vía total o parcialmente, sin causa justificada;
 
-V. Ejecutar actos que impidan o tiendan a impedir la actuación de otros prestadores de servicios o permisionarios que tengan derecho a ello;
+*Fracción recorrida DOF 04-06-2014*
 
-VI. No cubrir las indemnizaciones por daños que se originen con motivo de la prestación de los servicios;
+IV. Interrumpir el permisionario la prestación del servicio de autotransporte de pasajeros total o parcialmente, sin causa justificada;
 
-VII. Cambiar de nacionalidad el concesionario o permisionario;
+*Fracción recorrida DOF 04-06-2014*
 
-VIII. Ceder, hipotecar, gravar o transferir las concesiones y permisos, los derechos en ellos conferidos o los bienes afectos a los mismos, a algún gobierno o estado extranjero o admitir a éstos como socios de las empresas concesionarias o permisionarias;
+V. Reincidir en la aplicación de tarifas superiores a las autorizadas o registradas;
 
-IX. Ceder o transferir las concesiones, permisos o los derechos en ellos conferidos, sin autorización de la Secretaría;
+*Fracción recorrida DOF 04-06-2014*
 
-X. Modificar o alterar substancialmente la naturaleza o condiciones de los caminos y puentes o servicios sin autorización de la Secretaría;
+VI. Ejecutar actos que impidan o tiendan a impedir la actuación de otros prestadores de servicios o permisionarios que tengan derecho a ello;
 
-XI. Prestar servicios distintos a los señalados en el permiso respectivo;
+*Fracción recorrida DOF 04-06-2014*
 
-XII. No otorgar o no mantener en vigor la garantía de daños contra terceros;
+VII. No cubrir las indemnizaciones por daños que se originen con motivo de la prestación de los servicios;
 
-XIII. Incumplir reiteradamente cualquiera de las obligaciones o condiciones establecidas en esta Ley o en sus reglamentos; y
+*Fracción recorrida DOF 04-06-2014*
 
-XIV. Las demás previstas en la concesión o el permiso respectivo.
+VIII. Cambiar de nacionalidad el concesionario o permisionario;
+
+*Fracción recorrida DOF 04-06-2014*
+
+IX. Ceder, hipotecar, gravar o transferir las concesiones y permisos, los derechos en ellos conferidos o los bienes afectos a los mismos, a algún gobierno o estado extranjero o admitir a éstos como socios de las empresas concesionarias o permisionarias;
+
+*Fracción recorrida DOF 04-06-2014*
+
+X. Ceder o transferir las concesiones, permisos o los derechos en ellos conferidos, sin autorización de la Secretaría;
+
+*Fracción recorrida DOF 04-06-2014*
+
+XI. Modificar o alterar substancialmente la naturaleza o condiciones de los caminos y puentes o servicios sin autorización de la Secretaría;
+
+*Fracción recorrida DOF 04-06-2014*
+
+XII. Prestar servicios distintos a los señalados en el permiso respectivo;
+
+*Fracción recorrida DOF 04-06-2014*
+
+XIII. No otorgar o no mantener en vigor la garantía de daños contra terceros;
+
+*Fracción recorrida DOF 04-06-2014*
+
+XIV. Incumplir reiteradamente cualquiera de las obligaciones o condiciones establecidas en esta Ley o en sus reglamentos, y
+
+*Fracción recorrida DOF 04-06-2014*
+
+XV. Las demás previstas en la concesión o el permiso respectivo.
+
+*Fracción recorrida DOF 04-06-2014*
 
 El titular de una concesión o permiso que hubiere sido revocado, estará imposibilitado para obtener otro nuevo dentro de un plazo de 5 años, contado a partir de que hubiere quedado firme la resolución respectiva.
 
@@ -1110,3 +1142,31 @@ En el caso de los vehículos que causen abandono con más de cinco años en dep�
 México, D.F., a 3 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zúñiga, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos, y de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2014*
+
+**ARTÍCULO SEGUNDO.-** Se adicionan un párrafo quinto al artículo 6°. y una fracción II al artículo 17 recorriéndose las subsecuentes en su orden, de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** En términos de lo establecido por la fracción XXVIII del artículo 7 de la Ley General para la Prevención y Gestión Integral de los Residuos, el Ejecutivo Federal deberá desarrollar una “Estrategia Nacional para la Gestión Integral de Neumáticos Usados”.
+
+**TERCERO.-** Los responsables de formular los planes de manejo para los residuos que se incluyan en los listados a los que hace referencia el artículo 28, fracción III de la Ley General para la Prevención y Gestión Integral de los Residuos, así como los productores, fabricantes, importadores y distribuidores de neumáticos usados contarán con un plazo no mayor a dos años para formular y someter a consideración de la autoridad correspondiente dichos planes a partir de que sean publicadas las listas.
+
+**CUARTO.-** El Ejecutivo Federal deberá publicar la norma oficial mexicana que establezca los criterios de gestión, responsabilidad compartida y valorización para el manejo integral de los neumáticos usados.
+
+**QUINTO.-** Las concesiones y permisos otorgados para construir, operar, explotar, conservar y mantener los caminos y puentes federales con anterioridad a la entrada en vigor del presente Decreto continuarán en vigor en los términos y condiciones consignados en los mismos, hasta el término de su vigencia.
+
+Por lo que se refiere a las concesiones y permisos en trámite se estará a lo dispuesto en la presente Ley de conformidad con las disposiciones aplicables al momento de iniciar dicho trámite.
+
+**SEXTO.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+México, D.F., a 29 de abril de 2014.- Dip. Jose Gonzalez Morfin, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zuñiga, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
