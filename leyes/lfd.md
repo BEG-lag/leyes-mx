@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2013-12-30
+last_reform_dof: 2014-06-13
 articles: 719
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-archived: https://web.archive.org/web/20140408230301/http://www.diputados.gob.mx/LeyesBiblio/doc/107.doc
-source_sha256: 42d8f7bcdc87d2fd75420b585f4ef8f6816508929614f7351b698184e4ef2a1a
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/107_130614.doc
+archived: https://web.archive.org/web/20140722064159/http://www.diputados.gob.mx/LeyesBiblio/doc/107_130614.doc
+source_sha256: 26906e60528a368ef477f1f338be1efc1c90775f9ae2c75672a38b83ea90d10b
+retrieved: 2014-07-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,13 +19,10 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-12-2013
+Última reforma publicada DOF 13-06-2014
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 30-12-2013
-
-> Notas de vigencia:
+> Nota de vigencia:
 > Las reformas y adiciones a los artículos 1o., párrafos cuarto, quinto y sexto; y 239, párrafos quinto y sexto, publicadas en el DOF 11-12-2013, entrarán en vigor el 1 de enero de 2015.
-> La reforma al artículo 3o., sexto párrafo, publicada en el DOF 11-12-2013, entrará en vigor el 1 de julio de 2014.
 >
 > Nota sobre las Cantidades de la Ley:
 > Todas las cantidades de esta Ley establecidas para el año 2014, han sido actualizadas con base en la “cuota sin ajuste” del ANEXO 19 incluido en la “RESOLUCIÓN Miscelánea Fiscal para 2014 y su anexo 19”, publicada en el Diario Oficial de la Federación el 30 de diciembre de 2013.
@@ -782,13 +779,11 @@ X.- Por la presentación de cada aviso de adquisición de bienes inmuebles por s
 
 XI.- Por la presentación extemporánea de los siguientes avisos:
 
-a) De uso del permiso para la constitución de sociedades o asociaciones y de cambio de denominación o razón social \$1,638.32
+a) (Se deroga)
 
-b) De liquidación, fusión o escisión de sociedades \$1,638.32
+b) (Se deroga)
 
-c) De modificación de la cláusula de exclusión por la de admisión de
-
-extranjeros \$1,638.32
+c) (Se deroga)
 
 d).- De aviso de adquisición de bienes inmuebles por sociedades mexicanas con cláusula de admisión de extranjeros en zona restringida, destinados a fines no
 
@@ -15672,3 +15667,23 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2014
 Atentamente.
 
 México, D. F., a 18 de diciembre de 2013.- El Jefe del Servicio de Administración Tributaria, Aristóteles Núñez Sánchez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código de Comercio, de la Ley General de Sociedades Mercantiles, de la Ley de Fondos de Inversión, de la Ley General de Títulos y Operaciones de Crédito, de la Ley Federal de Derechos y de la Ley Orgánica de la Administración Pública Federal, en relación con la Miscelánea en Materia Mercantil.
+
+*Publicado en el Diario Oficial de la Federación el 13 de junio de 2014*
+
+**Artículo Quinto.** Se derogan los incisos a), b) y c) de la fracción XI del artículo 25 de la Ley Federal de Derechos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Secretaría de Economía contará con el plazo de un año contado a partir del día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación, para establecer mediante publicación en este medio de difusión, el sistema electrónico señalado en los artículos 50 Bis y 600 del Código de Comercio; los artículos 9, 99, 119, 132, 136, 186, 223, 228 Bis, 243, 247 y 251 de la Ley General de Sociedades Mercantiles; el artículo 212 de la Ley General de Títulos y Operaciones de Crédito, así como en la fracción XXXI del artículo 34 de la Ley Orgánica de la Administración Pública Federal.
+
+**Tercero.** Las disposiciones previstas en los artículos 163, 199 y 201 de la Ley General de Sociedades Mercantiles, entrarán en vigor, en lo relativo a los derechos de minorías, a partir del décimo día hábil posterior a la fecha de publicación del presente decreto. Por lo anterior, todas las sociedades que se constituyan a partir del día antes referido tendrán que respetar los nuevos derechos de minorías en sus estatutos.
+
+México, D.F., a 29 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
