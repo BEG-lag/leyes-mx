@@ -1,0 +1,77 @@
+{
+  "slug": "egdf",
+  "title": "Estatuto de Gobierno del Distrito Federal",
+  "abbreviation": "EGDF",
+  "published_dof": "1994-07-26",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf.htm",
+  "original": {
+    "dof_date": "1994-07-26",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_orig_26jul94_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman los artículos 123 y 125 del Estatuto de Gobierno del Distrito Federal y se adiciona un artículo décimo séptimo transitorio al Decreto de fecha 14 de junio de 1994 por el que se expidió dicho Estatuto.",
+      "dof_date": "1995-06-03",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref01_03jun95_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Estatuto de Gobierno del Distrito Federal y de la Ley Federal de Responsabilidades de los Servidores Públicos.",
+      "dof_date": "1995-12-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref02_12dic95.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Federal de Instituciones y Procedimientos Electorales; de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos; de la Ley Orgánica del Poder Judicial de la Federación; del Código Penal para el Distrito Federal en Materia de Fuero Común y para toda la República en Materia de Fuero Federal; del Estatuto de Gobierno del Distrito Federal; y se expide la Ley General del Sistema de Medios de Impugnación en Materia Electoral.",
+      "dof_date": "1996-11-22",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref03_22nov96.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto de Gobierno del Distrito Federal; de la Ley Federal de Responsabilidades de los Servidores Públicos; de la Ley de Expropiación y de la Ley Orgánica de la Administración Pública Federal.",
+      "dof_date": "1997-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref04_04dic97.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Estatuto de Gobierno del Distrito Federal.",
+      "dof_date": "1999-10-14",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref05_14oct99.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman los artículos 37, 106, 120, 121, 122, 123, 124, 125, 132 y 134 del Estatuto de Gobierno del Distrito Federal.",
+      "dof_date": "2008-04-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref06_28abr08.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref06_28abr08.doc"
+    },
+    {
+      "number": 7,
+      "title": "DECRETO por el que se reforman los artículos 80 y 83 del Estatuto de Gobierno del Distrito Federal.",
+      "dof_date": "2011-01-28",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref07_28ene11.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref07_28ene11.doc"
+    },
+    {
+      "number": 8,
+      "title": "DECRETO por el que se reforma la fracción II del artículo 46 del Estatuto de Gobierno del Distrito Federal.",
+      "dof_date": "2013-01-07",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref08_07ene13.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref08_07ene13.doc"
+    },
+    {
+      "number": 9,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Estatuto de Gobierno del Distrito Federal, en materia político-electoral.",
+      "dof_date": "2014-06-27",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref09_27jun14.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/egdf/EGDF_ref09_27jun14.doc"
+    }
+  ]
+}
