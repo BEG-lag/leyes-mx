@@ -3,12 +3,12 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 abbreviation: LOPSRM
 slug: lopsrm
 published_dof: 2000-01-04
-last_reform_dof: 2012-04-09
+last_reform_dof: 2014-08-11
 articles: 113
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-archived: https://web.archive.org/web/20130626050042/http://www.diputados.gob.mx/LeyesBiblio/doc/56.doc
-source_sha256: 5bbdca3fc24befb2f5d4aba5f507c1fdf474a92805b657d917e4fead1bbc19f2
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/56_110814.doc
+archived: https://web.archive.org/web/20150315080139/http://www.diputados.gob.mx/LeyesBiblio/doc/56_110814.doc
+source_sha256: 5692c861370921b9b5de305f88dd59244c7dfedd5db37e671e2dd5b4d08b2369
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
 history_since: 2005-07-07
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 11-08-2014
+
+> Nota de vigencia: La reforma al párrafo tercero del artículo 1, publicada por Decreto DOF 11-08-2014, entrará en vigor de conformidad con lo que establece el Artículo Segundo Transitorio de dicho Decreto.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -63,9 +65,9 @@ Las personas de derecho público de carácter federal con autonomía derivada de
 
 *Párrafo reformado DOF 28-05-2009*
 
-Las obras públicas y servicios relacionados con las mismas, relativos a las actividades sustantivas de carácter productivo a que se refieren los artículos 3o. y 4o. de la Ley Reglamentaría del Artículo 27 Constitucional en el Ramo del Petróleo que realicen Petróleos Mexicanos y sus organismos subsidiarios quedan excluidos de la aplicación de este ordenamiento, por lo que se regirán por lo dispuesto en su Ley, salvo en lo que expresamente ésta remita al presente ordenamiento.
+Las obras públicas y servicios relacionados con las mismas que contraten las empresas productivas del Estado y sus empresas productivas subsidiarias quedan excluidos de la aplicación de este ordenamiento.
 
-*Párrafo adicionado DOF 28-11-2008*
+*Párrafo adicionado DOF 28-11-2008. Reformado DOF 11-08-2014*
 
 Los contratos que celebren las dependencias con las entidades, o entre entidades y los actos jurídicos que se celebren entre dependencias, o bien, los que se lleven a cabo entre alguna dependencia o entidad de la Administración Pública Federal con alguna perteneciente a la administración pública de una entidad federativa, no estarán dentro del ámbito de aplicación de esta Ley. Cuando la dependencia o entidad obligada a realizar los trabajos no tenga la capacidad para hacerlo por sí misma y contrate a un tercero para llevarlos a cabo, este acto quedará sujeto a este ordenamiento.
 
@@ -2150,3 +2152,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expiden la Ley de Petróleos Mexicanos y la Ley de la Comisión Federal de Electricidad, y se reforman y derogan diversas disposiciones de la Ley Federal de las Entidades Paraestatales; la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y la Ley de Obras Públicas y Servicios Relacionados con las Mismas.
+
+*Publicado en el Diario Oficial de la Federación el 11 de agosto de 2014*
+
+**ARTÍCULO QUINTO.** Se reforma el párrafo tercero del artículo 1 de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las reformas a las leyes de Adquisiciones, Arrendamientos y Servicios del Sector Público y de Obras Públicas y Servicios Relacionados con las Mismas a que se refieren los artículos cuarto y quinto del presente Decreto, entrarán en vigor para Petróleos Mexicanos y la Comisión Federal de Electricidad y sus respectivas empresas productivas subsidiarias, conforme a la declaratoria que emita la Secretaría de Energía en términos del Décimo Transitorio de la Ley de Petróleos Mexicanos prevista en el artículo primero del presente Decreto y en el Décimo Cuarto Transitorio de la Ley de la Comisión Federal de Electricidad prevista en el artículo Segundo del presente Decreto.
+
+**Tercero.** La reforma al artículo 3o. de la Ley Federal de las Entidades Paraestatales entrará en vigor a los treinta días naturales siguientes a la entrada en vigor del presente Decreto.
+
+México, D.F., a 5 de agosto de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
