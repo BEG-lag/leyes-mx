@@ -3,12 +3,12 @@ title: Ley de Coordinación Fiscal
 abbreviation: LCF
 slug: lcf
 published_dof: 1978-12-27
-last_reform_dof: 2013-12-09
+last_reform_dof: 2014-08-11
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-archived: https://web.archive.org/web/20140408223421/http://www.diputados.gob.mx/LeyesBiblio/doc/31.doc
-source_sha256: 5864d585c7ffc5bf48627d82398da031ba4283002f5d2b07e1c5d2ffdfb209b1
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/31_110814.doc
+archived: https://web.archive.org/web/20160421080833/http://www.diputados.gob.mx/LeyesBiblio/doc/31_110814.doc
+source_sha256: 8d55af2d87ae3e6b5ed43e717ad0b5a6c4a49b9d6f04330d6d9afde63d61c183
+retrieved: 2016-04-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcf.htm
 history_since: 2006-12-27
 ---
@@ -19,12 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-12-2013
-
-> Notas de vigencia:
-> La adición del cuarto párrafo al artículo 9o., publicada en el DOF 09-12-2013, entrará en vigor el 1 de abril de 2014.
-> Las reformas a la fracción II del artículo 2o., y al artículo 3-B, publicadas en el DOF 09-12-2013, entrarán en vigor el 1 de enero de 2015.
-> La reforma a la fracción III, Apartado B, del artículo 33, publicada en el DOF 09-12-2013, entrará en vigor el 1 de enero de 2016.
+Última reforma publicada DOF 11-08-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -54,9 +49,9 @@ La información financiera que generen las entidades federativas y los municipio
 
 El Fondo General de Participaciones se constituirá con el 20% de la recaudación federal participable que obtenga la federación en un ejercicio.
 
-La recaudación federal participable será la que obtenga la Federación por todos sus impuestos, así como por los derechos sobre la extracción de petróleo y de minería, disminuidos con el total de las devoluciones por dichas contribuciones y excluyendo los conceptos que a continuación se relacionan:
+La recaudación federal participable será la que obtenga la Federación por todos sus impuestos, así como por los derechos de minería, disminuidos con el total de las devoluciones por dichas contribuciones y excluyendo los conceptos que a continuación se relacionan:
 
-I. Los derechos adicionales o extraordinarios, sobre la extracción de petróleo;
+I. El impuesto sobre la renta derivado de los contratos y asignaciones para la exploración y extracción de hidrocarburos a que se refiere la Ley de Ingresos sobre Hidrocarburos;
 
 II. El impuesto sobre la renta por concepto de salarios y, en general, por la prestación de un servicio personal subordinado causado por los servidores públicos de la Federación, de las entidades federativas, de los municipios y las demarcaciones territoriales del Distrito Federal, así como de sus organismos autónomos y entidades paraestatales y paramunicipales;
 
@@ -70,13 +65,13 @@ VI. La parte de la recaudación correspondiente al impuesto especial sobre produ
 
 VII. La recaudación obtenida en términos de lo previsto en los artículos 2o., fracción II, inciso B) y 2o.-A, fracción II, de la Ley del Impuesto Especial sobre Producción y Servicios;
 
-VIII. Las cantidades que se distribuyan a las entidades federativas de acuerdo con lo previsto en los artículos 4o.-A y 4o.-B de esta Ley, y
+VIII. Las cantidades que se distribuyan a las entidades federativas de acuerdo con lo previsto en los artículos 4o.-A y 4o.-B de esta Ley;
 
-IX. El excedente de los ingresos que obtenga la Federación por aplicar una tasa superior al 1% a los ingresos por la obtención de premios a que se refieren los artículos 138 y 169 de la Ley del Impuesto sobre la Renta.
+IX. El excedente de los ingresos que obtenga la Federación por aplicar una tasa superior al 1% a los ingresos por la obtención de premios a que se refieren los artículos 138 y 169 de la Ley del Impuesto sobre la Renta, y
 
-Tercer Párrafo (Se deroga)
+X. El impuesto por la actividad de exploración y extracción de hidrocarburos previsto en el Título Cuarto de la Ley de Ingresos sobre Hidrocarburos.
 
-Cuarto Párrafo (Se deroga)
+Adicionalmente, la recaudación federal participable estará integrada por el 80.29% de los ingresos petroleros del Gobierno Federal a que se refiere el artículo 2, fracción XXX Bis, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, así como de los ingresos excedentes a que se refiere el tercer párrafo del artículo 93 de la misma ley.
 
 El Fondo General de Participaciones se distribuirá conforme a la fórmula siguiente:
 
@@ -144,8 +139,6 @@ También se adicionará al Fondo General un monto equivalente al 80% del impuest
 
 Adicionalmente, las entidades participarán en los accesorios de las contribuciones que forman parte de la recaudación federal participable, que se señalen en los convenios respectivos. En los productos de la Federación relacionados con bienes o bosques, que las leyes definen como nacionales, ubicados en el territorio de cada entidad, ésta recibirá el 50% de su monto, cuando provenga de venta o arrendamiento de terrenos nacionales o de la explotación de tales terrenos o de bosques nacionales.
 
-Noveno párrafo (Se deroga)
-
 Asimismo, las citadas entidades adheridas al Sistema Nacional de Coordinación Fiscal podrán celebrar con la Federación convenio de colaboración administrativa en materia del impuesto sobre automóviles nuevos, supuesto en el cual la entidad de que se trate recibirá el 100% de la recaudación que se obtenga por este impuesto, del que corresponderá cuando menos el 20% a los municipios de la entidad, que se distribuirá entre ellos en la forma que determine la legislatura respectiva.
 
 ### Artículo 2-A.
@@ -178,9 +171,9 @@ IPDAiT-1 = Recaudación local de predial y de los derechos de agua en el municip
 
 IPDAiT-2 = Recaudación local del predial y de los derechos de agua en el municipio i en el segundo año inmediato anterior para el cual se efectúa el cálculo.
 
-II.- 3.17% del derecho adicional sobre la extracción de petróleo, excluyendo el derecho extraordinario sobre el mismo, a los municipios colindantes con la frontera o litorales por los que se realice materialmente la salida del país de dichos productos.
+II.- La transferencia del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo que, en términos del artículo 92 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, se realice a los municipios colindantes con la frontera o litorales por los que se realice materialmente la salida del país de los hidrocarburos.
 
-Petróleos Mexicanos y sus organismos subsidiarios, por conducto de Petróleos Mexicanos, informará mensualmente a la Secretaría de Hacienda y Crédito Público los montos y municipios a que se refiere el párrafo anterior.
+La Comisión Nacional de Hidrocarburos informará mensualmente a la Secretaría de Hacienda y Crédito Público los montos y municipios a que se refiere el párrafo anterior.
 
 III.- 1% de la recaudación federal participable, en la siguiente forma:
 
@@ -368,7 +361,7 @@ La Secretaría de Hacienda y Crédito Público podrá verificar el cumplimiento 
 
 La recaudación derivada de la aplicación de las cuotas previstas en el artículo 2o-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, se dividirá en dos partes:
 
-I. Del total recaudado 9/11 corresponderá a las entidades federativas en función del consumo efectuado en su territorio, de acuerdo con la información que Petróleos Mexicanos proporcione a la Secretaría de Hacienda y Crédito Público, complementada, en su caso, con la información del Servicio de Administración Tributaria, siempre y cuando se encuentren adheridas al Sistema Nacional de Coordinación Fiscal.
+I. Del total recaudado 9/11 corresponderá a las entidades federativas en función del consumo efectuado en su territorio, de acuerdo con la información que Petróleos Mexicanos y los demás permisionarios para el expendio al público y la distribución de gasolinas y diésel proporcione a la Secretaría de Hacienda y Crédito Público, complementada, en su caso, con la información del Servicio de Administración Tributaria y de la Comisión Reguladora de Energía, siempre y cuando se encuentren adheridas al Sistema Nacional de Coordinación Fiscal.
 
 Los recursos que obtengan las entidades federativas, municipios y demarcaciones territoriales, de acuerdo a lo previsto en esta fracción, podrán afectarse en términos del artículo 9o. de esta Ley, siempre que la afectación correspondiente en ningún caso exceda del 25% de los recursos que les correspondan.
 
@@ -396,7 +389,7 @@ FCt es el Fondo de Compensación en el año t.
 
 <!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue.
 
-La Secretaría de Hacienda y Crédito Público enterará a las entidades las cantidades a que se refiere este artículo, dentro del mes siguiente al entero de dichas cantidades por parte de Petróleos Mexicanos.
+La Secretaría de Hacienda y Crédito Público enterará a las entidades las cantidades a que se refiere este artículo, dentro del mes siguiente al entero de dichas cantidades por parte de Petróleos Mexicanos, de los permisionarios para actividades de tratamiento y refinación de petróleo, y por aquéllos que realicen la importación al país de gasolinas y diesel.
 
 La Comisión Permanente de Funcionarios Fiscales, en conjunto con la Secretaría de Hacienda y Crédito Público, deberá presentar al Congreso de la Unión una evaluación sobre los resultados y desempeño del Fondo a que se refiere esta fracción, así como sobre la conveniencia de conservar o modificar las reglas de su distribución. Dicha evaluación deberá presentarse en el mes de enero del año 2018 y posteriormente cada 5 años en caso de no modificarse las reglas de distribución.
 
@@ -406,7 +399,7 @@ Las entidades deberán incluir en las publicaciones a que se refiere el artícul
 
 ### Artículo 4o-B.
 
-El Fondo de Extracción de Hidrocarburos estará conformado con el 0.6 por ciento del importe obtenido por el derecho ordinario sobre hidrocarburos pagado por Pemex Exploración y Producción, en términos de lo previsto en el artículo 254 de la Ley Federal de Derechos.
+El Fondo de Extracción de Hidrocarburos estará conformado por los recursos que le transfiera el Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo, en términos del artículo 91 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
 
 El Fondo a que se refiere este artículo será distribuido entre aquellas entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía, de acuerdo a la fórmula siguiente:
 
@@ -446,7 +439,7 @@ EXGi,t-1 es el volumen de producción de gas natural asociado y no asociado de l
 
 <!-- imagen:452ccd7c23c3bd82 -->Σi<!-- /imagen --> es la sumatoria de la variable que le sigue, sobre las entidades que formen parte de la clasificación de extracción de petróleo y gas definida en el último censo económico realizado por el Instituto Nacional de Estadística y Geografía.
 
-La Secretaría de Hacienda y Crédito Público enterará a las entidades federativas las cantidades correspondientes, a más tardar el día 25 del mes posterior a la presentación de los pagos provisionales a que se refiere el artículo 255 de la Ley Federal de Derechos. Asimismo, dicha dependencia efectuará el ajuste que corresponda a los enteros mensuales provisionales, de acuerdo con la declaración definitiva a que se refiere el artículo 254 de dicha Ley.
+La Secretaría de Hacienda y Crédito Público enterará a las entidades federativas las cantidades correspondientes mensualmente, de forma provisional y, en su caso, efectuará el ajuste anual que corresponda, conforme a las disposiciones que al efecto emita.
 
 Los municipios recibirán cuando menos el 20% de los recursos percibidos por las entidades federativas, incluyendo las cantidades que se perciban en tal caso por concepto de compensación.
 
@@ -616,8 +609,6 @@ I. Serán aplicables las definiciones establecidas en la Ley del Impuesto Especi
 
 II. Se considerará que la venta o consumo final de los bienes se efectúa en el territorio de una entidad cuando en el mismo se realice la entrega de los mismos por parte del productor, envasador, distribuidor o importador, según sea el caso, para su posterior venta al público en general o consumo.
 
-Segundo párrafo (Se deroga).
-
 ### Artículo 10-E.
 
 Las entidades que estén adheridas al Sistema Nacional de Coordinación Fiscal deberán llevar un registro estatal vehicular, que se integrará con los datos de los vehículos que los contribuyentes inscriban o registren en la circunscripción territorial de cada entidad.
@@ -657,8 +648,6 @@ III.- El plazo para resolver el recurso será de un mes a partir de la fecha en 
 IV.- La resolución podrá ordenar a la Tesorería de la Federación la devolución de las cantidades indebidamente cobradas, con cargo a las participaciones de la entidad. A estas devoluciones les será aplicable lo que al respecto establece el Código Fiscal de la Federación.
 
 La resolución podrá ser impugnada por los promoventes del recurso ante el Tribunal Federal de Justicia Fiscal y Administrativa y por la entidad afectada ante la Suprema Corte de Justicia de la Nación, en los términos establecidos en el artículo 12 de la presente Ley.
-
-Quinto párrafo (Se deroga).
 
 ### Artículo 12.
 
@@ -1147,8 +1136,6 @@ a) Con el 2.35% de la recaudación federal participable a que se refiere el art�
 b) Al Distrito Federal y a sus Demarcaciones Territoriales, los fondos correspondientes les serán entregados en la misma forma que al resto de los Estados y Municipios, pero calculados como el 0.2123% de la recaudación federal participable, según estimación que de la misma se realice en el propio presupuesto, con base en lo que al efecto establezca la Ley de Ingresos de la Federación para ese ejercicio.
 
 Al efecto, los Gobiernos Estatales y del Distrito Federal deberán publicar en su respectivo Periódico Oficial las variables y fórmulas utilizadas para determinar los montos que correspondan a cada Municipio o Demarcación Territorial por concepto de este Fondo, así como el calendario de ministraciones, a más tardar el 31 de enero de cada año.
-
-Tercer párrafo. (Se deroga).
 
 ### Artículo 37.
 
@@ -2140,3 +2127,49 @@ Para el caso de los municipios o demarcaciones territoriales, y en su caso, las 
 México, D. F., a 29 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Ingresos sobre Hidrocarburos, se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos y de la Ley de Coordinación Fiscal y se expide la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.
+
+*Publicado en el Diario Oficial de la Federación el 11 de agosto de 2014*
+
+**ARTÍCULO QUINTO.** Se reforman los artículos 2o., párrafo segundo y fracciones I, VIII y IX; 2-A, fracción II; 4o-A, fracciones I, primer párrafo y II, tercer párrafo y 4o-B, párrafos primero y tercero y, se adicionan una fracción X y un tercer párrafo al artículo 2o. de la Ley de Coordinación Fiscal, para quedar como sigue:
+
+……….
+
+**ARTÍCULO SEXTO.** Se establecen las siguientes disposiciones transitorias de la Ley de Coordinación Fiscal:
+
+I. Las reformas a la Ley de Coordinación Fiscal entrarán en vigor el 1 de enero de 2015;
+
+II. Durante los ejercicios 2015 a 2018, la recaudación federal participable que provenga de los ingresos petroleros del Gobierno Federal a que se refiere el artículo 2, fracción XXX Bis, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, así como de los ingresos excedentes a que se refiere el tercer párrafo del artículo 93 de la misma ley, estará integrada por los ingresos que resulten de los derechos y de los contratos para la exploración y extracción de hidrocarburos, a que se refiere la Ley de Ingresos sobre Hidrocarburos, que se determinen conforme a las proporciones previstas en la Ley de Ingresos de la Federación del año de que se trate.
+
+Para determinar la recaudación federal participable referida en el párrafo anterior, se deberá considerar lo siguiente:
+
+a) Tratándose de la proporción de ingresos por derechos a que se refiere la Ley de Ingresos sobre Hidrocarburos, en lugar de aplicar el porcentaje establecido en el párrafo tercero del artículo 2o. de la Ley de Coordinación Fiscal, para determinar los ingresos participables, durante los ejercicios fiscales 2015 al 2018 se aplicarán los siguientes:
+
+|   |   |
+|---|---|
+| Ejercicio Fiscal | Porcentaje |
+| 2015 | 73.00% |
+| 2016 | 74.82% |
+| 2017 | 76.65% |
+| 2018 | 78.47% |
+
+b) Tratándose de la proporción de ingresos por contratos para la exploración y extracción de hidrocarburos a que se refiere la Ley de Ingresos sobre Hidrocarburos, se estará a lo dispuesto por el párrafo tercero del artículo 2o. de la Ley de Coordinación Fiscal.
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Durante los ejercicios 2015, 2016, 2017 y 2018 se está a lo siguiente:
+
+I. Cuando los ingresos observados totales del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo en el ejercicio correspondiente sean superiores a los ingresos estimados para el mismo año de que se trate, en ambos casos descontando los pagos establecidos en la fracción I del artículo 16 de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo y los rendimientos de la Reserva del Fondo, el Gobierno Federal entregará a las entidades federativas y municipios, con cargo al Presupuesto de Egresos de la Federación del siguiente ejercicio fiscal, una cantidad equivalente al monto que les correspondería como participaciones de considerar participable, en términos de la Ley de Ingresos del año de que se trate, el monto que resulte de descontar del excedente que se registre entre los ingresos observados y los ingresos estimados, la diferencia existente entre el monto observado correspondiente a la transferencia del Fondo Mexicano del Petróleo a que se refiere el artículo 93 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y la estimación por el mismo concepto contenida en la Ley de Ingresos de la Federación del año de que se trate.
+
+II. Cuando los recursos recibidos por las entidades federativas y los municipios procedentes de los ingresos que, en términos de este Decreto, se integran a la Recaudación Federal Participable conforme a lo dispuesto en el párrafo tercero del artículo 2o. de la Ley de Coordinación Fiscal, sean menores a las que hubieran recibido de haber aplicado a las asignaciones vigentes en el año que corresponda, las disposiciones de la Ley Federal de Derechos y la Ley de Coordinación Fiscal vigentes hasta antes de la entrada en vigor de este Decreto, el Gobierno Federal entregará a las entidades federativas y los municipios, con cargo al Presupuesto de Egresos de la Federación del siguiente ejercicio fiscal, una cantidad equivalente a la diferencia entre el monto que les hubiera correspondido como participaciones conforme a las disposiciones citadas, y el monto efectivamente observado conforme a lo dispuesto en el párrafo tercero del artículo 2o. de la Ley de Coordinación Fiscal.
+
+Los recursos que se entreguen a las entidades federativas y municipios en términos de la fracción I de este transitorio no podrán ser mayores a 11,800 millones de pesos en el ejercicio correspondiente. El Gobierno Federal realizará la entrega de los recursos que procedan conforme a las fracciones I y II anteriores a más tardar en el mes de febrero del ejercicio siguiente al que corresponda.
+
+México, D.F., a 5 de agosto de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
