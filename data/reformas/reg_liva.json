@@ -1,0 +1,21 @@
+{
+  "slug": "reg_liva",
+  "title": "Reglamento de la Ley del Impuesto al Valor Agregado",
+  "abbreviation": "RLIVA",
+  "published_dof": "2006-12-04",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "2006-12-04",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIVA_orig_04dic06.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley del Impuesto al Valor Agregado.",
+      "dof_date": "2014-09-25",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LIVA_ref01_25sep14.doc"
+    }
+  ]
+}
