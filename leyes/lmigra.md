@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2013-06-07
+last_reform_dof: 2014-10-30
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-archived: https://web.archive.org/web/20130626031946/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra.doc
-source_sha256: bc9a7655cf9d947d54dbe3d2b50f94dd3a72fa8eb14b055a3b639e1265411bb6
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_301014.doc
+archived: https://web.archive.org/web/20150315112549/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_301014.doc
+source_sha256: 1196bee9f2d13897845c2b1459c1f343757e4e6b173a83b24373992b57e12ac2
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2013
+Última reforma publicada DOF 30-10-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -85,7 +85,9 @@ I. Autoridad migratoria, al servidor público que ejerce la potestad legal expre
 
 II. Acuerdo de readmisión: al acto por el cual la Secretaría determina autorizar la internación al país de un extranjero deportado con anterioridad;
 
-III. Asilado político: a quien solicita el ingreso a territorio nacional para proteger su libertad o su vida de persecuciones políticas, en los términos de los tratados y convenios internacionales de los cuales sea parte el Estado mexicano;
+III. Asilado: a todo extranjero que sea reconocido como tal en los términos de la Ley sobre Refugiados, Protección Complementaria y Asilo Político;
+
+*Fracción reformada DOF 30-10-2014*
 
 IV. Apátrida: toda persona que no sea considerada como nacional por, ningún Estado, conforme a su legislación. La ley concederá igual trato a las personas que tienen una nacionalidad pero que no es efectiva.
 
@@ -731,7 +733,9 @@ IV. Hijos del residente permanente y los hijos del cónyuge o concubinario o con
 
 V. Hermanos del residente permanente, siempre y cuando sean niñas, niños y adolescentes y no hayan contraído matrimonio, o estén bajo su representación legal.
 
-Para el ejercicio del derecho consagrado en el presente artículo de las personas que obtengan el reconocimiento de la condición de refugiado, se atenderá a lo dispuesto en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano y demás legislación aplicable.
+Para el ejercicio del derecho consagrado en el presente artículo de las personas que se les otorgue asilo político u obtengan el reconocimiento de la condición de refugiado, se atenderá a lo dispuesto en los tratados internacionales de los que el Estado Mexicano sea parte y demás legislación aplicable.
+
+*Párrafo reformado DOF 30-10-2014*
 
 #### Artículo 56.
 
@@ -1680,3 +1684,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Tanya Rellstab Carreto, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones, así como la denominación de la Ley sobre Refugiados y Protección Complementaria; y se reforman y adicionan diversos artículos de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 30 de octubre de 2014*
+
+**Artículo Segundo.-** Se reforman los artículos 3, fracción III; y 55, segundo párrafo de la Ley de Migración, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los asilados reconocidos anteriormente a la entrada en vigor del presente Decreto podrán solicitar que se les expida el documento migratorio, que acredite su condición de estancia en el país de conformidad con lo establecido en la Ley de Migración.
+
+**Tercero.** La Secretaría de Gobernación y la Secretaría de Relaciones Exteriores realizarán las acciones necesarias para que la implementación de las presentes modificaciones se lleven a cabo con los recursos aprobados en su presupuesto, por lo que no requerirán recursos adicionales para tales efectos y no incrementarán su presupuesto regularizable para el presente ejercicio fiscal y los subsecuentes.
+
+**Cuarto.** Se deberá establecer en los reglamentos respectivos el procedimiento por medio del cual la Comisión Mexicana de Ayuda a Refugiados atenderá y desahogará los casos a los que hacen referencia los artículos 35 Bis y 70 de la presente Ley.
+
+México, D.F., a 25 de septiembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de octubre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
