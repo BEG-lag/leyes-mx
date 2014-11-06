@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2012-04-03
-articles: 211
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
-archived: https://web.archive.org/web/20130626034412/http://www.diputados.gob.mx/LeyesBiblio/doc/169.doc
-source_sha256: a36f8e4bc748d46e1d0a3dc2d6eba57c0ffb88afbe0f8a1057e32870c9438655
-retrieved: 2013-06-26
+last_reform_dof: 2014-11-06
+articles: 213
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc
+archived: https://web.archive.org/web/20150315111103/http://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc
+source_sha256: 8722763184063e6eed7198f5457f7adb127bd1062ae482a81798b912d7730c37
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-04-2012
+Última reforma publicada DOF 06-11-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -515,11 +515,21 @@ IX. Justicia;
 
 X. Veterinaria y Remonta;
 
-XI. Meteorológico;
+XI. Informática;
 
-XII. Control de Vuelo; y
+*Fracción adicionada DOF 06-11-2014*
 
-XIII. Material Aéreo.
+XII. Meteorológico;
+
+*Fracción recorrida DOF 06-11-2014*
+
+XIII. Control de vuelo; y
+
+*Fracción reformada y recorrida DOF 06-11-2014*
+
+XIV. Material aéreo.
+
+*Fracción reformada y recorrida DOF 06-11-2014*
 
 ##### ARTICULO 69.
 
@@ -762,6 +772,34 @@ V. Recibir, almacenar, abastecer, reparar, mantener, recuperar y controlar el ma
 ##### ARTICULO 95.
 
 El jefe del Servicio de Veterinaria y Remonta será un Coronel Médico Veterinario.
+
+Servicio de Informática
+
+*Apartado adicionado DOF 06-11-2014*
+
+##### ARTICULO 95 BIS.
+
+El servicio de informática tendrá a su cargo la instalación, operación y mantenimiento de los bienes y servicios informáticos del Ejército y Fuerza Aérea; además realizará las actividades siguientes:
+
+I. Diseñar, desarrollar, recibir, almacenar, abastecer, evacuar, reparar, recuperar y controlar los bienes y servicios informáticos del Ejército y Fuerza Aérea;
+
+II. Fijar normas técnicas para los bienes y servicios informáticos;
+
+III. Planear, organizar, implementar, conservar, explotar y adaptar bienes y servicios informáticos del Ejército y Fuerza Aérea, así como los que queden bajo control militar;
+
+IV. Auxiliar en los procedimientos de auditoría y seguridad informática;
+
+V. Auxiliar a los mandos en todos los niveles en el empleo, operación y conservación de los bienes informáticos, capacitar al personal del servicio y fomentar la cultura informática, y
+
+VI. Las demás que le confieran esta Ley y cualquier disposición aplicable.
+
+*Artículo adicionado DOF 06-11-2014*
+
+##### ARTICULO 95 TER.
+
+El Director del Servicio de informática será un General Ingeniero en Computación e Informática.
+
+*Artículo adicionado DOF 06-11-2014*
 
 Servicio Meteorológico
 
@@ -1203,7 +1241,13 @@ II. Por enganche voluntario, seleccionando a los individuos que lo soliciten, ba
 
 El personal civil o militar que sea admitido para efectuar Cursos de Formación en los Planteles de Educación Militar, deberá firmar contrato o compromiso, respectivamente, en el que se establezca que queda obligado a servir al Ejército y Fuerza Aérea, como mínimo, un tiempo doble al que haya durado el Curso correspondiente.
 
-Los miembros del Ejército y Fuerza Aérea, que sean designados o autorizados a su solicitud, para efectuar Cursos de Aplicación, Especialización, Perfeccionamiento, de Postgraduados, Superiores y otros en el país, además del tiempo a que ya están obligados por disposición legal o por compromiso suscrito, servirán un año adicional por cada año o fracción que duren en esa situación; en el caso de que los Cursos se realicen en el Extranjero y a su costa, ese tiempo adicional se duplicará y si las erogaciones que causen sus gastos son a cargo del Erario Nacional, el tiempo adicional de servicios se triplicará.
+Los miembros del Ejército y Fuerza Aérea, que sean designados o autorizados a su solicitud, para efectuar Cursos de Capacitación, Actualización, Aplicación, Especialización, Perfeccionamiento, de Postgraduados, Superiores y otros en el país, además del tiempo a que ya están obligados por disposición legal o por compromiso suscrito, servirán un año adicional por cada año o fracción igual o mayor a seis meses y, en el supuesto que dicho periodo sea menor de seis meses, el tiempo adicional será igual a la duración del Curso.
+
+*Párrafo reformado DOF 06-11-2014*
+
+En todos los casos, cuando los Cursos se realicen en el extranjero y a costa del interesado, el tiempo adicional se duplicará y, si las erogaciones son a cargo del Erario Nacional, el tiempo adicional de servicios se triplicará.
+
+*Párrafo adicionado DOF 06-11-2014*
 
 ##### ARTICULO 151.
 
@@ -1369,9 +1413,9 @@ F. Por adquirir otra nacionalidad, y
 
 *Inciso adicionado DOF 23-01-1998. Reformado DOF 01-06-2011*
 
-G. Por rescisión del contrato de enganche, conforme a las disposiciones jurídicas aplicables.
+G. Para los Soldados y Cabos, por la rescisión del contrato de enganche o del de su renovación, otorgándoles la garantía de audiencia por quince días hábiles en los términos del Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos.
 
-*Inciso adicionado DOF 01-06-2011*
+*Inciso adicionado DOF 01-06-2011. Reformado DOF 06-11-2014*
 
 Salvo los casos de la Fracción I apartado A y Fracción II apartado E, la baja del Ejército y Fuerza Aérea, implica la pérdida del derecho a reclamar prestaciones o beneficios con base en el tiempo de servicios que se tuvo y en todos los casos el de usar uniformes, condecoraciones y divisas militares.
 
@@ -1685,7 +1729,9 @@ De Subteniente a General de Brigada, y
 
 B. De Materiales de Guerra.
 
-De Soldado a Teniente Coronel.
+De Soldado a Coronel.
+
+*Inciso reformado DOF 06-11-2014*
 
 VI. De Transportes, que se divide en cuatro grupos:
 
@@ -1745,11 +1791,15 @@ De Subteniente a General Brigadier;
 
 C. Personal de Sanidad.
 
-De Soldado a Teniente Coronel;
+De Soldado a Coronel;
+
+*Inciso reformado DOF 06-11-2014*
 
 D. Enfermeras.
 
-De Soldados a Teniente Coronel; y
+De Soldado a Coronel; y
+
+*Inciso reformado DOF 06-11-2014*
 
 E. Especialistas del Servicio de Sanidad.
 
@@ -1779,7 +1829,19 @@ B. Personal de Veterinaria y Remonta.
 
 De Soldado a Teniente Coronel.
 
-XII. Del Servicio Meteorológico Militar, que se divide en tres grupos:
+XII. De Informática, que se divide en dos grupos:
+
+A. Ingeniero en Computación e Informática.
+
+De Subteniente a General de Brigada; y
+
+B. Especialistas del Servicio de Informática.
+
+De Soldado a Teniente Coronel.
+
+*Fracción adicionada DOF 06-11-2014*
+
+XIII. Del Servicio Meteorológico Militar, que se divide en tres grupos:
 
 A. Meteorólogos.
 
@@ -1795,19 +1857,21 @@ C. Especialistas del Servicio Meteorológico.
 
 De Soldado a Teniente Coronel.
 
-XIII. Del Servicio de Control de Vuelo.
+*Fracción recorrida DOF 06-11-2014*
+
+XIV. Del Servicio de Control de Vuelo.
 
 De Subteniente a Coronel.
 
-XIV. Del Servicio del Material Aéreo, que se divide en seis grupos;
+*Fracción recorrida DOF 06-11-2014*
+
+XV. Del Servicio de Material Aéreo, que se divide en seis grupos;
 
 A. Mantenimiento de Material Aéreo, que se subdivide en:
 
 a. Ingenieros en Aeronáutica.
 
 De Subteniente a General de Brigada, y
-
-*Subinciso reformado DOF 01-06-2011*
 
 b. Especialistas en Mantenimiento de Aviación.
 
@@ -1823,8 +1887,6 @@ a. Ingenieros en Electrónica de Aviación.
 
 De Subteniente a General de Brigada, y
 
-*Subinciso reformado DOF 01-06-2011*
-
 b. Especialistas en Electrónica de Aviación.
 
 De Sargento Segundo a Coronel;
@@ -1839,9 +1901,9 @@ De Cabo a Capitán Primero; y
 
 F. Especialistas del Servicio de Material Aéreo.
 
-*Fe de erratas al párrafo DOF 13-02-1987*
-
 De Soldado a Teniente Coronel.
+
+*Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 01-06-2011. Fracción reformada y recorrida DOF 06-11-2014*
 
 ##### ARTICULO 194.
 
@@ -2058,3 +2120,29 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 16 de febrero de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Herón Escobar García, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 6 de noviembre de 2014*
+
+**Artículo Único.-** Se reforman el segundo párrafo del artículo 150; el inciso G de la fracción II del artículo 170; el inciso B de la fracción V, y los incisos C y D de la fracción IX del artículo 193; y se adicionan la fracción XI, recorriéndose las subsecuentes en su orden, al artículo 68; los artículos 95 Bis y 95 Ter; un tercer párrafo al artículo 150; y la fracción XII, recorriéndose las subsecuentes en su orden, al artículo 193, todos de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El personal de Servicio de Materiales de Guerra y de Sanidad, comprendidos en el artículo 193 fracción V inciso B, fracción IX, incisos C y D; que ostentan el grado de Teniente Coronel y perciben un haber complementario por encontrarse en los supuestos que establece el artículo 45 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, conservarán sus derechos adquiridos, hasta en tanto asciendan al grado de Coronel, o bien pasen a situación de retiro.
+
+**Tercero.-** Para los efectos de lo previsto en el artículo 95 Ter, en tanto no exista un General Ingeniero en Computación e Informática, se podrá nombrar como Director General del servicio a quien designe la Secretaría de la Defensa Nacional.
+
+**Cuarto.-** El Ejecutivo Federal deberá realizar las reformas necesarias al Reglamento de Reclutamiento de Personal para el Ejército y Fuerza Aérea Mexicanos de conformidad con lo previsto en este Decreto, dentro de los 180 días naturales posteriores a su entrada en vigor.
+
+**Quinto.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Sexto.-** Las erogaciones que deriven de la aplicación de este Decreto serán realizadas mediante movimientos compensados y no se requerirán recursos adicionales por lo que la Secretaría de la Defensa Nacional, debe sujetarse a su presupuesto autorizado para el presente ejercicio fiscal y no incrementar su presupuesto regularizable.
+
+México, D.F., a 16 de octubre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de noviembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
