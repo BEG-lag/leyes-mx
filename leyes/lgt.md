@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2013-05-28
+last_reform_dof: 2014-11-10
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-archived: https://web.archive.org/web/20130626031335/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT.doc
-source_sha256: 70c4dd3cf2ed5c7bd66fe34af4a78c98028deddaf9ba15fe6f86f6a9abb368f6
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_101114.doc
+archived: https://web.archive.org/web/20150315094839/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT_101114.doc
+source_sha256: b4d1b978f39ab3a07968bacfd92c7a0f24bea6b4f6eac3f76848192962836c9b
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,11 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-04-2013
+Última reforma publicada DOF 10-11-2014
 
-Declaratoria de Invalidez de artículos por Sentencia de la SCJN DOF 28-05-2013
-
-> Nota: Los efectos de la declaratoria de invalidez del artículo 39; del artículo 54, en la porción normativa que indica “la Secretaría mediante”; del primer párrafo del artículo cuarto transitorio de esta Ley; y del primer párrafo del artículo 48, en la porción normativa que indica “la Secretaría a través del”, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
+> Nota: Los efectos de la declaratoria de invalidez del artículo 39, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -677,11 +675,9 @@ Corresponde a la Secretaría regular y coordinar la operación del Registro Naci
 
 #### Artículo 48.
 
-La inscripción al Registro Nacional de Turismo será obligatoria para los prestadores de servicios turísticos, quienes deberán proveer a las autoridades competentes la información que determine [la Secretaría, a través del] Reglamento correspondiente.
+La inscripción al Registro Nacional de Turismo será obligatoria para los prestadores de servicios turísticos, quienes deberán cumplir con la información que determine el Reglamento.
 
-*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
-
-(En la porción normativa que indica “la Secretaría, a través del”)
+*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013. Reformado DOF 10-11-2014*
 
 Los prestadores de servicios turísticos, a partir de que inicien operaciones, contarán con un plazo de treinta días naturales para inscribirse al Registro Nacional de Turismo.
 
@@ -709,11 +705,9 @@ Las relaciones entre los prestadores de servicios turísticos y el turista se re
 
 #### Artículo 54.
 
-Para operar, los prestadores de servicios turísticos, deberán cumplir con los elementos y requisitos que determinen [la Secretaría mediante] las disposiciones reglamentarias correspondientes, y las Normas Oficiales Mexicanas, sin perjuicio de las obligaciones que les sean impuestas por otras autoridades.
+Para operar, los prestadores de servicios turísticos, deberán cumplir con los elementos y requisitos que determinen el Reglamento y las Normas Oficiales Mexicanas, sin perjuicio de las obligaciones que les sean impuestas por otras autoridades.
 
-*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
-
-(En la porción normativa que indica “la Secretaría mediante”)
+*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013. Reformado DOF 10-11-2014*
 
 #### Artículo 55.
 
@@ -911,9 +905,9 @@ Segundo. Se abroga la Ley Federal de Turismo publicada en el Diario Oficial de l
 
 Tercero. Las disposiciones emitidas con fundamento en la Ley Federal de Turismo que no se opongan a la presente Ley, mantendrán su vigencia hasta en tanto no se publiquen nuevas disposiciones.
 
-Cuarto. [La Secretaría deberá, emitir el Reglamento de la presente Ley, dentro de los ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto, el cual incluirá su reestructuración administrativa en los términos de la presente Ley.]
+Cuarto. El Ejecutivo Federal deberá emitir el Reglamento de la presente Ley, dentro de los ciento ochenta días naturales a partir de la entrada en vigor del presente Decreto.
 
-*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
+*Párrafo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013. Reformado DOF 10-11-2014*
 
 Los Estados y el Distrito Federal deberán adecuar a la presente Ley, su legislación en la materia, dentro de un año contado a partir de entrado en vigor el presente Decreto.
 
@@ -1100,3 +1094,19 @@ Firman los Ministros Presidente y Ponente con el Secretario General de Acuerdos 
 El Ministro Presidente: Juan N. Silva Meza.- Rúbrica.- El Ministro Ponente: José Fernando Franco González Salas.- Rúbrica.- El Secretario General de Acuerdos: Rafael Coello Cetina.- Rúbrica.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACION, CERTIFICA: Que esta fotocopia constante de cincuenta y ocho fojas útiles, concuerda fiel y exactamente con su original que corresponde a la sentencia del veinticuatro de enero de dos mil trece, dictada por el Tribunal Pleno en la controversia constitucional 71/2009, promovida por el Jefe de Gobierno del Distrito Federal. Se certifica para su publicación en el Diario Oficial de la Federación.- México, Distrito Federal, a nueve de mayo de dos mil trece.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 48, 54 y Cuarto Transitorio de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 10 de noviembre de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 48, párrafo primero, 54 y Cuarto Transitorio, párrafo primero de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de noviembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
