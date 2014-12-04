@@ -3,21 +3,23 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: null
+last_reform_dof: 2014-12-04
 articles: 75
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc
-archived: https://web.archive.org/web/20130626013656/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII.doc
-source_sha256: 7cb65b1100b3d440a8c843244b29f6c56e7ecd541e9fb3f779f9dd2f3423f451
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc
+archived: https://web.archive.org/web/20150315084146/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc
+source_sha256: 14bd901f890e937b9875d9d5f263d2256212c85f13bff6199b90137d217c3b43
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
 
 # LEY GENERAL DE PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN, CUIDADO Y DESARROLLO INTEGRAL INFANTIL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2011
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2011
+Última reforma publicada DOF 04-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -313,19 +315,19 @@ El Consejo es una instancia normativa, de consulta y coordinación, a través de
 
 ### Artículo 25.
 
-El Consejo se integrará con los Titulares de las siguientes dependencias y entidades:
+El Consejo se integrará con los Titulares de las siguientes dependencias y entidades de la Administración Pública Federal:
 
-I. La Secretaría, quien lo presidirá;
+I. El Sistema Nacional DIF, quien lo presidirá;
 
-II. La Secretaría de Gobernación;
+II. La Secretaría;
 
-III. La Secretaría de Desarrollo Social;
+III. La Secretaría de Gobernación;
 
-IV. La Secretaría de Educación Pública;
+IV. La Secretaría de Desarrollo Social;
 
-V. La Secretaría del Trabajo y Previsión Social;
+V. La Secretaría de Educación Pública;
 
-VI. El Sistema Nacional para el Desarrollo Integral de la Familia;
+VI. La Secretaría del Trabajo y Previsión Social;
 
 VII. El Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas;
 
@@ -337,13 +339,17 @@ X. La Comisión Nacional para el Desarrollo de los Pueblos Indígenas, y
 
 XI. Un representante del sector obrero y otro del sector empresarial, que lo serán los representantes en el Instituto Mexicano del Seguro Social.
 
+*Párrafo con fracciones reformado DOF 04-12-2014*
+
 Serán invitados permanentes a las sesiones del Consejo, el Instituto Nacional de las Mujeres y la Comisión Nacional de los Derechos Humanos, quienes tendrán derecho a voz.
 
 Los nombramientos en el Consejo serán honoríficos e institucionales.
 
 ### Artículo 26.
 
-El Ejecutivo Federal, a través de la Secretaría, podrá integrar al Consejo a los titulares de otras dependencias y entidades federales que presten servicios para la atención, cuidado y desarrollo integral infantil, o cuyo ámbito de atribuciones esté vinculado con estos servicios.
+El Ejecutivo Federal, a través del Sistema Nacional DIF, podrá integrar al Consejo a los titulares de otras dependencias y entidades federales que presten servicios para la atención, cuidado y desarrollo integral infantil o cuyo ámbito de atribuciones esté vinculado con estos servicios.
+
+*Artículo reformado DOF 04-12-2014*
 
 ### Artículo 27.
 
@@ -780,3 +786,51 @@ Será sancionada la comisión de delitos en contra de niñas y niños en los Cen
 México, D.F., a 14 de septiembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Cleominio Zoreda Novelo, Secretario.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de octubre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se expide la Ley General de los Derechos de Niñas, Niños y Adolescentes, y se reforman diversas disposiciones de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2014*
+
+**ARTÍCULO SEGUNDO.** Se reforman los artículos 25 y 26 de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Congreso de la Unión y las legislaturas de las entidades federativas, en el ámbito de sus respectivas competencias, realizarán las modificaciones legislativas conforme a lo dispuesto en el presente Decreto, dentro de los ciento ochenta días naturales siguientes a su entrada en vigor.
+
+**TERCERO.** Los Sistemas de Protección Locales y Municipales deberán integrarse a más tardar dentro de los noventa días siguientes a la entrada en vigor de las modificaciones legislativas a que se refiere el transitorio anterior.
+
+**CUARTO.** Se abroga la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
+
+**QUINTO.** Las disposiciones reglamentarias derivadas de esta Ley deberán ser expedidas por el Ejecutivo Federal en un plazo no mayor a los ciento ochenta días naturales, contados a partir de la entrada en vigor del presente Decreto.
+
+**SEXTO.** La Procuraduría Federal de Protección de Niñas, Niños y Adolescentes deberá constituirse a partir del siguiente ejercicio presupuestal a la publicación del presente Decreto.
+
+Para efectos del párrafo anterior, el Sistema Nacional DIF deberá reformar su Estatuto Orgánico, a fin de que en un plazo no mayor a noventa días naturales, a partir de la entrada en vigor del presente Decreto, se formalice la creación de la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes, con sus respectivas unidades administrativas.
+
+**SÉPTIMO.** El Sistema Nacional de Protección Integral deberá quedar instalado dentro de los ciento ochenta días naturales, posteriores a la publicación del presente Decreto. En su primera sesión, el Presidente del Sistema Nacional de Protección Integral someterá a consideración y aprobación del mismo los lineamientos para su integración, organización y funcionamiento, así como la designación del Titular de la Secretaría Ejecutiva del Sistema.
+
+El Titular de la Secretaría Ejecutiva del Sistema, una vez instalado el Sistema Nacional de Protección Integral, dentro de los siguientes treinta días naturales, deberá presentar a consideración y en su caso aprobación de los integrantes del Pleno, el proyecto de lineamientos a que se refiere el artículo 129 de la Ley General de Derechos de Niñas, Niños y Adolescentes.
+
+El Presidente del Sistema Nacional de Protección Integral realizará las acciones necesarias para la elaboración del Programa Nacional, el cual deberá aprobarse dentro de los ciento ochenta días naturales siguientes a la instalación del Sistema Nacional de Protección.
+
+**OCTAVO.** Las referencias que esta Ley hace a la Fiscalía General de la República, se entenderán realizadas a la Procuraduría General de la República, hasta en tanto entre en vigor la autonomía constitucional de dicha Fiscalía.
+
+**NOVENO.** Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales del Distrito Federal, celebrarán convenios y programas especiales para abatir el rezago de registro de nacimientos de niñas, niños y adolescentes.
+
+**DÉCIMO.** Para efectos de lo dispuesto en la fracción VI del artículo 122 de la Ley que se emite por virtud del presente Decreto, en tanto entran en vigor las disposiciones aplicables del Código Nacional de Procedimientos Penales, se aplicarán las medidas establecidas en la legislación procesal penal correspondiente.
+
+**DÉCIMO PRIMERO.** Los centros de asistencia que se encuentren operando con antelación a la entrada en vigor del presente Decreto contarán con un plazo de 180 días a partir de su publicación en el Diario Oficial de la Federación para realizar las adecuaciones conducentes en términos de lo previsto por la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+**DÉCIMO SEGUNDO.** La Cámara de Diputados del Congreso de la Unión, a propuesta del Ejecutivo Federal, establecerá una partida presupuestal para coadyuvar en la implementación de las adecuaciones a las que se refiere el transitorio anterior y la operación de los Centros de Asistencia Social.
+
+**DÉCIMO TERCERO.** Las autoridades de la federación, de las entidades federativas, de los municipios y de las demarcaciones territoriales del Distrito Federal, con el objeto de dar cumplimiento a lo previsto en la Ley que se expide por virtud del presente Decreto, deberán implementar las políticas y acciones correspondientes conforme a los programas aplicables y los que deriven de la misma.
+
+México, D.F., a 6 de noviembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
