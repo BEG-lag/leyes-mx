@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2014-01-23
+last_reform_dof: 2014-12-05
 articles: 165
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-archived: https://web.archive.org/web/20140408225228/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS.doc
-source_sha256: 0b35acf34af1c5816bf17c7acb45c3847e8d44544df5bb4580cf036f9a009875
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_051214.doc
+archived: https://web.archive.org/web/20150315072654/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_051214.doc
+source_sha256: 289d97749293816f308e782bfc754e0427c1f3b495335bc485979cee129931fe
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-2014
+Últimas reformas publicadas DOF 05-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -100,6 +100,14 @@ II. Acuacultura comercial: Es la que se realiza con el propósito de obtener ben
 III. Acuacultura de fomento: Es la que tiene como propósito el estudio, la investigación científica y la experimentación en cuerpos de agua de jurisdicción federal, orientada al desarrollo de biotecnologías o a la incorporación de algún tipo de innovación tecnológica, así como la adopción o transferencia de tecnología, en alguna etapa del cultivo de especies de la flora y fauna, cuyo medio de vida total o parcial sea el agua;
 
 IV. Acuacultura didáctica: Es la que se realiza con fines de capacitación y enseñanza de las personas que en cualquier forma intervengan en la acuacultura en cuerpos de agua de jurisdicción federal;
+
+IV Bis. Acuacultura industrial: Sistema de producción de organismos acuáticos a gran escala, con alto nivel de desarrollo empresarial y tecnológico y gran inversión de capital de origen público o privado;
+
+*Fracción adicionada DOF 05-12-2014*
+
+IV Ter. Acuacultura rural: Sistema de producción de organismos acuáticos a pequeña escala, realizada de forma familiar o en pequeños grupos rurales, llevada a cabo en cultivos extensivos o semi-intensivos, para el autoconsumo o venta parcial de los excedentes de la cosecha;
+
+*Fracción adicionada DOF 05-12-2014*
 
 V. Arte de pesca: Es el instrumento, equipo o estructura con que se realiza la captura o extracción de especies de flora y fauna acuáticas;
 
@@ -189,9 +197,9 @@ XLVI. Unidad de manejo acuícola: Se integra con las áreas comprendidas en una 
 
 XLVII. Veda: Es el acto administrativo por el que se prohíbe llevar a cabo la pesca en un periodo o zona específica establecido mediante acuerdos o normas oficiales, con el fin de resguardar los procesos de reproducción y reclutamiento de una especie;
 
-L. Zona de escasa prevalencia: Área geográfica determinada en donde se presenta una frecuencia mínima de casos recientes de una enfermedad o plaga de especies acuáticas vivas, en una especie y periodo específicos;
+L (sic DOF 24-07-2007). Zona de escasa prevalencia: Área geográfica determinada en donde se presenta una frecuencia mínima de casos recientes de una enfermedad o plaga de especies acuáticas vivas, en una especie y periodo específicos;
 
-LI. Zona de Refugio: Las áreas delimitadas en las aguas de jurisdicción federal, con la finalidad primordial de conservar y contribuir, natural o artificialmente, al desarrollo de los recursos pesqueros con motivo de su reproducción, crecimiento o reclutamiento, así como preservar y proteger el ambiente que lo rodea.
+LI (sic DOF 24-07-2007). Zona de Refugio: Las áreas delimitadas en las aguas de jurisdicción federal, con la finalidad primordial de conservar y contribuir, natural o artificialmente, al desarrollo de los recursos pesqueros con motivo de su reproducción, crecimiento o reclutamiento, así como preservar y proteger el ambiente que lo rodea.
 
 ##### ARTÍCULO 5o.
 
@@ -479,7 +487,9 @@ IV. Que la investigación científica y tecnológica se consolide como herramien
 
 V. Reconocer a la acuacultura como una actividad productiva que permita la diversificación pesquera, ofrecer opciones de empleo en el medio rural, incrementar la producción pesquera y la oferta de alimentos que mejoren la dieta de la población mexicana, así como la generación de divisas;
 
-VI. El ordenamiento de la acuacultura a través de programas que incluyan la definición de sitios para su realización, su tecnificación, diversificación, buscando nuevas tecnologías que reduzcan los impactos ambientales y que permitan ampliar el número de especies nativas que se cultiven;
+VI. El ordenamiento de la acuacultura a través de programas que incluyan la definición de sitios para su realización, su tecnificación, diversificación, buscando nuevas tecnologías que reduzcan los impactos ambientales y que permitan ampliar el número de especies nativas que se cultiven, dando prioridad en todo momento al cultivo de especies nativas sobre las especies exóticas;
+
+*Fracción reformada DOF 05-12-2014*
 
 VII. El uso de artes y métodos de pesca selectivos y de menor impacto ambiental, a fin de conservar y mantener la disponibilidad de los recursos pesqueros, la estructura de las poblaciones, la restauración de los ecosistemas costeros y acuáticos, así como, la calidad de los productos de la pesca;
 
@@ -529,9 +539,17 @@ XI. Planes de manejo pesquero y de acuacultura publicados por la autoridad corre
 
 XII. Programas que impulsen el desarrollo de la investigación científica y tecnológica para la diversificación productiva y el aprovechamiento de la acuacultura de especies nativas;
 
-XIII. Programas que promuevan la acuacultura rural e industrial, así como la reconversión productiva como una alternativa de desarrollo, y
+XIII. Programas que promuevan la acuacultura rural e industrial, así como la reconversión productiva como una alternativa de desarrollo;
 
-XIV. El Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal.
+*Fracción reformada DOF 10-11-2014*
+
+XIV. El Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal, y
+
+*Fracción reformada DOF 10-11-2014*
+
+XV. Apoyos a los pescadores y acuacultores que se dediquen de manera legal y sustentable a la captura y al cultivo de los recursos pesqueros y acuícolas en aguas nacionales, tanto marinas como continentales.
+
+*Fracción adicionada DOF 10-11-2014*
 
 ##### ARTÍCULO 21.
 
@@ -1155,13 +1173,29 @@ I. Fomentar el desarrollo de la acuacultura como una actividad productiva que pe
 
 II. Incrementar la producción acuícola y la oferta de alimentos que mejoren la dieta de la población mexicana, así como generar divisas;
 
+II Bis. Fortalecer el programa de acuacultura rural, que atienda la demanda alimentaria de las comunidades de escasos recursos, se mejore el ingreso de las mismas y se incentive el arraigo en la localidad;
+
+*Fracción adicionada DOF 05-12-2014*
+
+II Ter. Fortalecer los programas de capacitación de acuacultura rural, para los productos de localidades rurales;
+
+*Fracción adicionada DOF 05-12-2014*
+
 III. Promover la definición de sitios para su realización, su tecnificación y diversificación, orientándola para incrementar su eficiencia productiva reduciendo los impactos ambientales y buscando nuevas tecnologías que permitan ampliar el número de especies que se cultiven;
 
 IV. Impulsar el desarrollo de las actividades acuícolas para revertir los efectos de sobreexplotación pesquera;
 
-V. Aprovechar de manera responsable, integral y sustentable recursos acuícolas, para asegurar su producción óptima y su disponibilidad; y
+V. Aprovechar de manera responsable, integral y sustentable recursos acuícolas, para asegurar su producción óptima y su disponibilidad;
 
-VI. Fomentar y promover la calidad y la diversidad de los recursos acuícolas.
+*Fracción reformada DOF 05-12-2014*
+
+VI. Fomentar y promover la calidad y la diversidad de los recursos acuícolas, y
+
+*Fracción reformada DOF 05-12-2014*
+
+VII. Fomentar la transferencia y uso de tecnología en los procesos de producción acuícola en poblaciones rurales y de escasos recursos.
+
+*Fracción adicionada DOF 05-12-2014*
 
 ##### ARTÍCULO 79.
 
@@ -1187,7 +1221,11 @@ La Federación y las Entidades Federativas, en los términos de la presente Ley,
 
 ##### ARTÍCULO 82.
 
-Para regular e inducir las actividades de acuacultura llevadas a cabo en una región del país, con el propósito de garantizar la productividad, la funcionalidad y sustentabilidad del medio natural, las entidades federativas podrán establecer planes regionales de acuacultura, como instrumentos de planeación, conforme a las disposiciones de la presente Ley.
+Para regular e inducir las actividades de acuacultura llevadas a cabo en las distintas regiones del país, con el propósito de garantizar la productividad, la funcionalidad y la protección del medio natural, las entidades federativas deberán establecer planes de desarrollo regional en la materia con el apoyo del Gobierno Federal, que fungirán como instrumentos de planeación, conforme a las disposiciones de la presente Ley.
+
+Dichos planes deberán contemplar como eje rector la orientación de la acuacultura bajo un esquema de producción sustentable, cuidando la conservación y cultivo de especies endémicas. En los planes se establecerán metas cuantificables en períodos de tres a seis años, que permitan observar el crecimiento en la producción de especies nativas y su impacto en los mercados regionales.
+
+*Artículo reformado DOF 05-12-2014*
 
 ### CAPÍTULO II · DE LA CARTA NACIONAL ACUÍCOLA
 
@@ -1209,7 +1247,9 @@ III. Análisis de capacidad instalada por región;
 
 IV. Las especificaciones respecto al dominio de la tecnología para la reproducción y cultivo de las especies acuícolas;
 
-V. Los planes de ordenamiento acuícola;
+V. Los planes de ordenamiento acuícola, los cuales irán acompañados de especificaciones sobre los sistemas de información geográfica y programas de monitoreo ambiental empleados en su elaboración. Los programas de monitoreo ambiental deberán arrojar información, de ser el caso, del impacto sobre los ecosistemas de la pesca selectiva, de la introducción de fauna exótica y de la monoexplotación;
+
+*Fracción reformada DOF 05-12-2014*
 
 VI. Las normas aplicables a aspectos de conservación, protección y/o aprovechamiento de los recursos acuícolas, incluyendo las relativas a la sanidad, calidad e inocuidad de los productos acuícolas;
 
@@ -2104,3 +2144,53 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 20 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 10 de noviembre de 2014*
+
+**Artículo Único.-** Se reforman las fracciones XIII y XIV; y se adiciona la fracción XV, del artículo 20 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor el día 1 de enero del año 2015.
+
+**Artículo Segundo.-** Las erogaciones que, en su caso, deban realizarse con el fin de dar cumplimiento al presente Decreto estarán sujetas al presupuesto autorizado en el Presupuesto de Egresos de la Federación y se ejecutarán observando las prioridades que se establezcan en el Plan Nacional de Desarrollo, debiendo observar las disposiciones aplicables en materia presupuestaria a partir del ejercicio fiscal 2015.
+
+México, D.F., a 14 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de noviembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 5 de diciembre de 2014*
+
+**Artículo Único.-** Se adicionan las fracciones IV Bis y IV Ter al artículo 4o.; las fracciones II Bis, II Ter y VII al artículo 78 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrara en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 21 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 5 de diciembre de 2014*
+
+**Artículo Único.** Se reforman los artículos 17, fracción VI, 82 y 84, fracción V de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente decreto entrará en vigor el siguiente día al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 16 de octubre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
