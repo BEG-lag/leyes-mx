@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2014-06-04
+last_reform_dof: 2014-12-05
 articles: 125
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_040614.doc
-archived: https://web.archive.org/web/20140701182300/http://www.diputados.gob.mx/LeyesBiblio/doc/263_040614.doc
-source_sha256: 80bd81b7480bea44b00e0cc666f557b313cff92643ac39cdcee96b1d3f1f1657
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_051214.doc
+archived: https://web.archive.org/web/20150315095124/http://www.diputados.gob.mx/LeyesBiblio/doc/263_051214.doc
+source_sha256: bb6cd9e6e3525683a7e7d5440173b13dbe92e50b50521f7134eb81d15511ed7c
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2014
+Última reforma publicada DOF 05-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -725,7 +725,9 @@ IV. Celebrarán convenios con medios de comunicación masiva para la promoción 
 
 V. Promoverán el reconocimiento a los esfuerzos más destacados de la sociedad en materia de prevención y gestión integral de los residuos;
 
-VI. Impulsarán la conciencia ecológica y la aplicación de la presente Ley, a través de la realización de acciones conjuntas con la comunidad para la prevención y gestión integral de los residuos. Para ello, podrán celebrar convenios de concertación con comunidades urbanas y rurales, así como con diversas organizaciones sociales, y
+VI. Impulsarán la conciencia ecológica y la aplicación de la presente Ley, a través de la realización de acciones conjuntas con la comunidad para la prevención y gestión integral de los residuos, así como el uso de materiales que cumplan con criterios de eficiencia ambiental y tecnológica. Para ello, podrán celebrar convenios de concertación con comunidades urbanas y rurales, así como con diversas organizaciones sociales, y
+
+*Fracción reformada DOF 05-12-2014*
 
 VII. Concertarán acciones e inversiones con los sectores social y privado, instituciones académicas, grupos y organizaciones sociales y demás personas físicas y morales interesadas.
 
@@ -741,7 +743,9 @@ Las autoridades de los tres órdenes de gobierno, en el ámbito de sus respectiv
 
 #### Artículo 38.
 
-Las autoridades de los tres órdenes de gobierno elaborarán y difundirán informes periódicos, sobre los aspectos relevantes contenidos en los sistemas de información a los que se hace referencia en el presente capítulo.
+Las autoridades de los tres órdenes de gobierno elaborarán y difundirán, anualmente, informes sobre los aspectos relevantes contenidos en los sistemas de información a los que se hace referencia en el presente capítulo.
+
+*Artículo reformado DOF 05-12-2014*
 
 #### Artículo 39.
 
@@ -1706,3 +1710,19 @@ Por lo que se refiere a las concesiones y permisos en trámite se estará a lo d
 México, D.F., a 29 de abril de 2014.- Dip. Jose Gonzalez Morfin, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Xavier Azuara Zuñiga, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 35 y 38 de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 5 de diciembre de 2014*
+
+**Artículo Único.-** Se reforman los artículos 35, fracción VI y 38 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 22 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
