@@ -3,12 +3,12 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2013-04-23
+last_reform_dof: 2014-12-19
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-archived: https://web.archive.org/web/20130626030209/http://www.diputados.gob.mx/LeyesBiblio/doc/270.doc
-source_sha256: 984b134dc580f733aa851dc5f418f437941717f6aa9f5aa16a5b3c63ac986bdb
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc
+archived: https://web.archive.org/web/20150315073020/http://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc
+source_sha256: 3b037de1c71d0f9817aa2b04adb5992d492ad932c479b1bb983bfa3f9634f50a
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-04-2013
+Última reforma publicada DOF 19-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,15 +81,25 @@ i) Infractores y víctimas del delito;
 
 j) Ser hijos de padres que padezcan enfermedades terminales o en condiciones de extrema pobreza;
 
-k) Ser migrantes y repatriados, y
+k) Ser migrantes y repatriados;
 
-l) Ser víctimas de conflictos armados y de persecución étnica o religiosa.
+*Inciso reformado DOF 19-12-2014*
+
+l) Ser víctimas de conflictos armados y de persecución étnica o religiosa, y
+
+*Inciso reformado DOF 19-12-2014*
+
+m) Ser huérfanos.
+
+*Inciso adicionado DOF 19-12-2014*
 
 Para los efectos de esta Ley son niñas y niños las personas hasta 12 años incompletos, y adolescentes los que tienen entre 12 años cumplidos y 18 años incumplidos, tal como lo establece el Artículo 2 de la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
 
 II. Las mujeres:
 
-a) En estado de gestación o lactancia y las madres adolescentes;
+a) En estado de gestación o lactancia, las madres adolescentes y madres solas que tengan a su cuidado hijos menores de dieciocho años de edad;
+
+*Inciso reformado DOF 19-12-2014*
 
 b) En situación de maltrato o abandono, y
 
@@ -99,7 +109,15 @@ III. Indígenas migrantes, desplazados o en situación vulnerable;
 
 IV. Migrantes;
 
-V. Adultos mayores en desamparo, incapacidad, marginación o sujetos a maltrato;
+V. Personas adultas mayores:
+
+a) En desamparo, marginación o sujetos a maltrato;
+
+b) Con discapacidad, o
+
+c) Que ejerzan la patria potestad;
+
+*Fracción reformada DOF 19-12-2014*
 
 VI. Personas con algún tipo de discapacidad o necesidades especiales;
 
@@ -798,3 +816,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de marzo de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciocho de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el inciso a) de la fracción II, así como la fracción V, y se adiciona un inciso m) a la fracción I y los incisos a), b) y c) a la fracción V, del artículo 4 de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2014*
+
+**Artículo Único.-** Se reforman el inciso a) de la fracción II, así como la fracción V, y se adiciona un inciso m) a la fracción I y los incisos a), b) y c) a la fracción V, del artículo 4 de la Ley de Asistencia Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 19 de noviembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
