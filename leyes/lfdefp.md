@@ -3,12 +3,12 @@ title: Ley Federal de Defensoría Pública
 abbreviation: LFDefP
 slug: lfdefp
 published_dof: 1998-05-28
-last_reform_dof: 2013-12-24
+last_reform_dof: 2014-12-24
 articles: 41
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/106.doc
-archived: https://web.archive.org/web/20140408224735/http://www.diputados.gob.mx/LeyesBiblio/doc/106.doc
-source_sha256: 868151b346a1a9f49f1679336a80b8eef48048230ad7cded6535f06045172fcc
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/106_241214.doc
+archived: https://web.archive.org/web/20150315081717/http://www.diputados.gob.mx/LeyesBiblio/doc/106_241214.doc
+source_sha256: 6a34c18cd6ec9030441fc0b19a29e8b385c9c0e6525978b9f4979d1c7b1cc737
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfdefp.htm
 history_since: 1998-05-28
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de mayo de 1998
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-12-2013
+Última reforma publicada DOF 24-12-2014
 
-> Nota de vigencia: La reforma a los artículos 4, fracción I, y 10; y la adición de un artículo 12 Bis, publicadas en el DOF 27-12-2012, entrarán en vigor el 27 de diciembre de 2014.
+> Nota de vigencia: La reforma a los artículos 4, fracción I, y 10; y la adición de un artículo 12 Bis, publicadas mediante Decreto DOF 27-12-2012, entrarán en vigor de conformidad con el Artículo Primero Transitorio de dicho Decreto.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -501,7 +501,9 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **TRANSITORIOS**
 
-**PRIMERO.** El presente Decreto entrará en vigor a los dos años siguientes al día de su publicación en el Diario Oficial de la Federación.
+**PRIMERO.** El presente Decreto entrará en vigor una vez que haya entrado en vigor el Código Nacional de Procedimientos Penales en la Federación, en todas las Entidades Federativas y del Distrito Federal, en los términos previstos en la declaratoria a que hace referencia el Artículo Segundo Transitorio del Decreto por el que se expide el Código Nacional de Procedimientos Penales, publicado en el Diario Oficial de la Federación el 5 de marzo de 2014, sin que pueda exceder del 18 de junio de 2016.
+
+*Artículo reformado DOF 24-12-2014*
 
 **SEGUNDO.** Se abroga, en su aplicación de ámbito federal, la Ley para el Tratamiento de Menores Infractores para el Distrito Federal en materia de Fuero Común y para toda la República en materia de Fuero Federal.
 
@@ -538,3 +540,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 12 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo primero transitorio del Decreto por el que se expide la Ley Federal de Justicia para Adolescentes y se adiciona la Ley Orgánica del Poder Judicial de la Federación, se reforma la Ley Orgánica de la Administración Pública Federal, se adiciona la Ley Orgánica de la Procuraduría General de la República y se reforma la Ley Federal de Defensoría Pública, publicado el 27 de diciembre de 2012.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2014*
+
+**Artículo Único.** Se reforma el Artículo Primero Transitorio del Decreto por el que se expide la Ley Federal de Justicia para Adolescentes y se adiciona la Ley Orgánica del Poder Judicial de la Federación, se reforma la Ley Orgánica de la Administración Pública Federal, se adiciona la Ley Orgánica de la Procuraduría General de la República y se reforma la Ley Federal de Defensoría Pública, publicado en el Diario Oficial de la Federación el 27 de diciembre de 2012, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
