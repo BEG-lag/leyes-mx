@@ -3,12 +3,12 @@ title: Ley que Establece Bases para la Ejecución en México, por el Poder Ejecu
 abbreviation: LCCAIF
 slug: lccaif
 published_dof: 1960-12-31
-last_reform_dof: 2009-01-22
+last_reform_dof: 2014-12-29
 articles: 11
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/199.doc
-archived: https://web.archive.org/web/20130626010130/http://www.diputados.gob.mx/LeyesBiblio/doc/199.doc
-source_sha256: 6ac1fd8e15b058c1f04ba88088916172e4a6c6c1389ef8fd706f006efa9445b4
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/199_291214.doc
+archived: https://web.archive.org/web/20181105064026/http://www.diputados.gob.mx:80/LeyesBiblio/doc/199_291214.doc
+source_sha256: 2330e5e8a37e4c21cf3847ba8b23a14a4c2764a36db68779781000a7ab107701
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lccaif.htm
 history_since: 1997-05-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-01-2009
+Última reforma publicada DOF 29-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -39,15 +39,19 @@ Se aprueba el Convenio Constitutivo de la Asociación Internacional de Fomento, 
 
 ## ARTICULO 2o.
 
-Se autoriza al Gobierno Federal para que por conducto del Banco de México efectúe las siguientes aportaciones a la Asociación Internacional de Fomento hasta por el equivalente en Derechos Especiales de Giro, que a continuación se indican:
+Se autoriza al Gobierno Federal para que por conducto del Banco de México efectúe la siguiente aportación a la Asociación Internacional de Fomento hasta por el equivalente en Derechos Especiales de Giro, que a continuación se indica:
 
-a) 7’070,000 (siete millones setenta mil), por concepto de suscripción adicional correspondiente a la Decimocuarta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
+a) 66´140,000 (sesenta y seis millones ciento cuarenta mil), por concepto de suscripción adicional correspondiente a la Decimosexta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
 
-b) 10’180,000 (diez millones ciento ochenta mil), por concepto de suscripción adicional correspondiente a la Decimoquinta Reposición de Capital, cantidad que se adicionará a las suscripciones anteriores efectuadas por nuestro país.
+*Artículo reformado DOF 08-01-1981, 28-12-1981, 04-11-1983. Fe de erratas al artículo DOF 21-05-1984. Reformado DOF 24-12-1984,*
+
+13-01-1986, 19-01-1988, 26-07-1990, 16-07-1993, 07-05-1997, 30-12-2008, 22-01-2009, 29-12-2014
 
 ## ARTICULO 3o.
 
 La Secretaría de Hacienda y Crédito Público será la única dependencia autorizada para tratar todo lo relativo a la Asociación Internacional de Fomento y ejercer al respecto toda clase de facultades.
+
+*Artículo reformado DOF 13-01-1986*
 
 ## ARTICULO 4o.
 
@@ -57,23 +61,33 @@ El Banco de México, S. A. será el depositario en México de las disponibilidad
 
 (Se deroga).
 
+*Artículo derogado DOF 07-05-1997*
+
 ## ARTICULO 6o.
 
 Los Gobernadores Propietario y Suplente que representen a México ante la Asociación Internacional de Fomento, serán los mismos que funjan con tal carácter en el Banco Internacional de Reconstrucción y Fomento.
+
+*Artículo reformado DOF 13-01-1986*
 
 ## ARTICULO 7o.
 
 El Gobernador Suplente tendrá las facultades del Propietario, en caso de ausencia de éste, salvo las restricciones que establezca la Secretaría de Hacienda y Crédito Público.
 
+*Artículo reformado DOF 13-01-1986*
+
 ## ARTICULO 8o.
 
 (Se deroga).
+
+*Artículo derogado DOF 13-01-1986*
 
 ## ARTICULO 9o.
 
 El Estado Mexicano reconoce la personalidad jurídica de la Asociación Internacional de Fomento. Los tribunales federales serán los únicos competentes para conocer de los negocios en que sea parte la Asociación Internacional de Fomento, sus funcionarios o empleados residentes en México o que en alguna forma puedan afectar bienes propiedad de dicha Institución.
 
 En ningún caso los Tribunales dictarán providencias precautorias sobre los bienes de la Asociación Internacional de Fomento y sólo podrán dictar mandamiento de embargo o ejecución, cuando exista sentencia ejecutoriada en su contra.
+
+*Párrafo reformado DOF 13-01-1986*
 
 ## ARTICULO 10.
 
@@ -92,6 +106,8 @@ Enrique Sada Baigts, D. P.- Guillermo Ramírez Valadez, S. P.- Juan José Osorio
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido la presente Ley en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos sesenta.- Adolfo López Mateos.- Rúbrica.- El Secretario de Hacienda y Crédito Público, Antonio Ortiz Mena.- Rúbrica.- El Secretario de Relaciones Exteriores, Manuel Tello.- Rúbrica.- El Secretario de Gobernación, Gustavo Díaz Ordaz.- Rúbrica.
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+A partir de 1993
 
 ### DECRETO por el que se reforma el Artículo 2o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento.
 
@@ -162,3 +178,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 11 de diciembre de 2008.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Renan C. Zoreda Novelo, Secretario.- Dip. Rosa Elia Romero Guzmán, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 2o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2014*
+
+**ARTICULO PRIMERO.-** Se reforma el Artículo 2o. de la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1960, modificada por Decretos publicados en el propio Diario Oficial de la Federación el 8 de enero de 1981, 28 de diciembre de 1981, 4 de noviembre de 1983, 24 de diciembre de 1984, 19 de enero de 1988, 26 de julio de 1990, 16 de julio de 1993, 7 de mayo de 1997, 01 de junio de 2001, 30 de diciembre de 2008 y 22 de enero de 2009, para quedar como sigue:
+
+………
+
+**ARTÍCULO SEGUNDO.-** Se autoriza al Ejecutivo Federal para actualizar las aportaciones a que se refiere la Ley que Establece Bases para la Ejecución en México, por el Poder Ejecutivo Federal, del Convenio Constitutivo de la Asociación Internacional de Fomento, para dar cumplimiento a lo dispuesto en el artículo anterior.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
