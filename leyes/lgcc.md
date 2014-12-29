@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2014-05-07
+last_reform_dof: 2014-12-29
 articles: 116
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
-archived: https://web.archive.org/web/20140701201004/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC.doc
-source_sha256: 924d7b874a7ef92ea4effd0aa8de333e5ea968300e08a93adfb10f891b8a9fb4
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc
+archived: https://web.archive.org/web/20150315093637/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc
+source_sha256: 67a5755520fc137c2b8354b0c2d13c288309393f3976f531cbc0408d49757314
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-05-2014
+Última reforma publicada DOF 29-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -69,7 +69,9 @@ Para efectos de esta Ley se entenderá por:
 
 I. Adaptación: Medidas y ajustes en sistemas humanos o naturales, como respuesta a estímulos climáticos, proyectados o reales, o sus efectos, que pueden moderar el daño, o aprovechar sus aspectos beneficiosos.
 
-II. Atlas de riesgo: Documento dinámico cuyas evaluaciones de riesgo en regiones o zonas geográficas vulnerables, consideran los actuales y futuros escenarios climáticos.
+II. Atlas de riesgo: Documento dinámico cuyas evaluaciones de riesgo en asentamientos humanos, regiones o zonas geográficas vulnerables, consideran los actuales y futuros escenarios climáticos.
+
+*Fracción reformada DOF 16-10-2014*
 
 III. Cambio climático: Variación del clima atribuido directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables.
 
@@ -421,7 +423,9 @@ VII. Los demás bienes, derechos y aprovechamientos que le fijen las leyes y reg
 
 ##### Artículo 17.
 
-La Junta de Gobierno será la máxima autoridad del organismo, estará presidida por el titular de la Secretaría de Medio Ambiente y Recursos Naturales e integrada por los titulares de las Secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; de Gobernación; de Desarrollo Social; de Hacienda y Crédito Público; de Energía; de Salud; y del Consejo Nacional de Ciencia y Tecnología.
+La Junta de Gobierno será la máxima autoridad del organismo, estará presidida por el titular de la Secretaría de Medio Ambiente y Recursos Naturales e integrada por los titulares de las Secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; de Gobernación; de Desarrollo Social; de Hacienda y Crédito Público; de Energía; de Salud; de Desarrollo Agrario, Territorial y Urbano, y del Consejo Nacional de Ciencia y Tecnología.
+
+*Párrafo reformado DOF 29-12-2014*
 
 Cada integrante de este órgano colegiado deberá nombrar un suplente con nivel jerárquico de subsecretario.
 
@@ -951,7 +955,9 @@ Los mecanismos de funcionamiento y operación del Sistema Nacional de Cambio Cli
 
 La Comisión tendrá carácter permanente y será presidida por el titular del Ejecutivo federal, quién podrá delegar esa función al titular de la Secretaría de Gobernación o al titular de la Secretaría de Medio Ambiente y Recursos Naturales.
 
-Se integrará por los titulares de las Secretarías de Medio Ambiente y Recursos Naturales; de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; de Salud; de Comunicaciones y Transportes; de Economía; de Turismo; de Desarrollo Social; de Gobernación; de Marina; de Energía; de Educación Pública; de Hacienda y Crédito Público, y de Relaciones Exteriores.
+Se integrará por los titulares de las Secretarías de Medio Ambiente y Recursos Naturales; de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; de Salud; de Comunicaciones y Transportes; de Economía; de Turismo; de Desarrollo Social; de Gobernación; de Marina; de Energía; de Educación Pública; de Hacienda y Crédito Público; de Relaciones Exteriores, y de Desarrollo Agrario, Territorial y Urbano.
+
+*Párrafo reformado DOF 29-12-2014*
 
 Cada secretaría participante deberá designar a una de sus unidades administrativas, por lo menos a nivel de dirección general, como la encargada de coordinar y dar seguimiento permanente a los trabajos de la comisión.
 
@@ -1357,7 +1363,9 @@ El Fondo operará a través de un Fideicomiso público creado por la Secretaría
 
 ##### Artículo 84.
 
-El Fondo contará con un Comité Técnico presidido por la Secretarías de Medio Ambiente y Recursos Naturales; y con representantes de las secretarías de Hacienda y Crédito Público; Economía; Gobernación; Desarrollo Social; Comunicaciones y Transportes; Energía; Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+El Fondo contará con un Comité Técnico presidido por la Secretaría de Medio Ambiente y Recursos Naturales; y con representantes de las Secretarías de Hacienda y Crédito Público; de Economía; de Gobernación; de Desarrollo Social; de Comunicaciones y Transportes; de Energía; de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, y de Desarrollo Agrario, Territorial y Urbano.
+
+*Artículo reformado DOF 29-12-2014*
 
 ##### Artículo 85.
 
@@ -1694,3 +1702,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de marzo de 2014.- Dip. José Gonzalez Morfin, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 3o. de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 16 de octubre de 2014*
+
+**Artículo Único.** Se reforma la fracción II del artículo 3o. de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de septiembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de octubre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2014*
+
+**Artículo Único.** Se reforman los artículos 17, párrafo primero; 45, párrafo segundo y 84 de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 2 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
