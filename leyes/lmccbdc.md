@@ -3,12 +3,11 @@ title: Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banc
 abbreviation: LMCCBDC
 slug: lmccbdc
 published_dof: 1982-01-05
-last_reform_dof: 2011-06-16
+last_reform_dof: 2014-12-29
 articles: 10
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/187.doc
-archived: https://web.archive.org/web/20130626032448/http://www.diputados.gob.mx/LeyesBiblio/doc/187.doc
-source_sha256: 1b6b2eac573198c4ce25584a24191680f2a06b1d934793f4a4a2a27fba65051d
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/187_291214.doc
+source_sha256: 744ae3158892c66bf7379cac09663d10f29d4980c21b2bda2ed2dccd102818f3
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmccbdc.htm
 history_since: 1991-12-24
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1982
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-06-2011
+Última reforma publicada DOF 29-12-2014
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,11 +48,15 @@ De igual manera, el Banco de México hará, con la Garantía del Gobierno Federa
 
 *Párrafo adicionado DOF 04-01-1991*
 
+Se autoriza al Gobierno Federal, para que, por conducto del Banco de México, efectúe la suscripción de acciones o partes sociales del Banco de Desarrollo del Caribe hasta por el equivalente a 28´210,000 (veintiocho millones doscientos diez mil) dólares de los Estados Unidos de América, de los cuales, serían pagaderos en efectivo 6´206,000 (seis millones doscientos seis mil) dólares de los Estados Unidos de América.
+
+*Párrafo adicionado DOF 29-12-2014*
+
 ## ARTICULO 4o.
 
-El Ejecutivo Federal por conducto del Banco de México cubrirá, el equivalente a 3,000,000.00 (tres millones) de dólares de los Estados Unidos de América, correspondiente a la última reposición de capital del Fondo Especial para el Desarrollo del Banco de Desarrollo del Caribe, a que se refiere el artículo 8o del Convenio Constitutivo del propio Banco. En consecuencia, el monto total aportado por México al Fondo Especial para el Desarrollo asciende a la cantidad de 29,333,000.00 (veintinueve millones trescientos treinta y tres mil) dólares de los Estados Unidos de América.
+El Ejecutivo Federal por conducto del Banco de México cubrirá el equivalente a 3´000,000 ( tres millones) de dólares de los Estados Unidos de América, correspondiente a la séptima reposición de capital del Fondo Especial de Desarrollo del Banco de Desarrollo del Caribe, a que se refiere el artículo 8o. del Convenio Constitutivo del propio Banco. En consecuencia, el monto total aportado por México al Fondo Especial de Desarrollo asciende a la cantidad de 32´333,000 (treinta y dos millones trescientos treinta y tres mil) dólares de los Estados Unidos de América.
 
-*Artículo reformado DOF 14-01-1985, 19-01-1988, 24-12-1991, 16-06-2011*
+*Artículo reformado DOF 14-01-1985, 19-01-1988, 24-12-1991, 16-06-2011, 29-12-2014*
 
 ## ARTICULO 5o.
 
@@ -178,3 +181,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 23 de marzo de 2011.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Balfre Vargas Cortez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de junio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un tercer párrafo al artículo 3o. y se reforma el artículo 4o. de la Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su ejecución.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2014*
+
+**Artículo Único.-** Se adiciona un tercer párrafo al artículo 3o. y se reforma el artículo 4o. de la Ley que Aprueba la Adhesión de México al Convenio Constitutivo del Banco de Desarrollo del Caribe y su Ejecución, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
