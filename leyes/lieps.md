@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2013-12-11
+last_reform_dof: 2015-01-01
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-archived: https://web.archive.org/web/20140408224401/http://www.diputados.gob.mx/LeyesBiblio/doc/78.doc
-source_sha256: 7206e63cb5e54436d904a5483d117630dacaf011ea1ecdb068e09f72c8d05553
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_010115.doc
+archived: https://web.archive.org/web/20150315111848/http://www.diputados.gob.mx/LeyesBiblio/doc/78_010115.doc
+source_sha256: 0d8702b6b99006cc8388db53979f2e1e970be426228da2b03b21f56fd49f7709
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -21,8 +21,9 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 11-12-2013
 
-> Notas de vigencia:
-> La reforma al artículo 19, fracción XXII y la adición del artículo 19-A, publicadas en el DOF 11-12-2013, entrarán en vigor el 1 de enero de 2015.
+Cuotas actualizadas por Acuerdo DOF 01-01-2015
+
+> Nota de vigencia:
 > La reforma al artículo 13, fracción I, segundo párrafo; y las adiciones a los artículos 13, fracción VI; 14, segundo párrafo; 15, segundo párrafo, y 15-A, publicadas por Decreto DOF 11-12-2013, entrarán en vigor de conformidad con lo que establece la fracción V del Artículo Cuarto “Disposiciones Transitorias de la Ley del Impuesto Especial sobre Producción y Servicios” de dicho Decreto.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
@@ -101,16 +102,18 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 5.91 | centavos por litro. |
-| 2\. Butano | 7.66 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 10.38 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 12.40 | centavos por litro. |
-| 5\. Diesel | 12.59 | centavos por litro. |
-| 6\. Combustóleo | 13.45 | centavos por litro. |
-| 7\. Coque de petróleo | 15.60 | pesos por tonelada. |
-| 8\. Coque de carbón | 36.57 | pesos por tonelada. |
-| 9\. Carbón mineral | 27.54 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 39.80 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 6.15 | centavos por litro. |
+| 2\. Butano | 7.97 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 10.81 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 12.91 | centavos por litro. |
+| 5\. Diesel | 13.11 | centavos por litro. |
+| 6\. Combustóleo | 14.00 | centavos por litro. |
+| 7\. Coque de petróleo | 16.24 | pesos por tonelada. |
+| 8\. Coque de carbón | 38.09 | pesos por tonelada. |
+| 9\. Carbón mineral | 28.68 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 41.45 | pesos por tonelada de carbono que contenga el combustible. |
+
+Nota: Cuotas de este inciso actualizadas por Acuerdo DOF 22-12-2014
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -216,11 +219,13 @@ Se continuarán aplicando las tasas publicadas en el mes inmediato anterior hast
 
 II. Sin perjuicio de lo previsto en la fracción anterior, y en lo dispuesto en el artículo 2o., fracción I, inciso H), se aplicarán las cuotas siguientes:
 
-a) Gasolina Magna 36 centavos por litro.
+a) Gasolina Magna 36.68 centavos por litro.
 
-b) Gasolina Premium UBA 43.92 centavos por litro.
+b) Gasolina Premium UBA 44.75 centavos por litro.
 
-c) Diesel 29.88 centavos por litro.
+c) Diesel 30.44 centavos por litro.
+
+Nota: Cuotas de los incisos de esta fracción actualizadas por Acuerdo DOF 01-01-2015
 
 Los contribuyentes trasladarán en el precio, a quien adquiera gasolinas o diesel, un monto equivalente al impuesto establecido en esta fracción, pero en ningún caso lo harán en forma expresa y por separado.
 
@@ -380,8 +385,6 @@ Los contribuyentes a que se refiere esta Ley, pagarán el impuesto a su cargo, s
 
 Únicamente procederá el acreditamiento del impuesto trasladado al contribuyente por la adquisición de los bienes a que se refieren los incisos A), F), G), I) y J) de la fracción I del artículo 2o. de esta Ley, así como el pagado por el propio contribuyente en la importación de los bienes a que se refieren los incisos A), C), D), E), F), G), H), I) y J) de dicha fracción, siempre que sea acreditable en los términos de la citada Ley.
 
-Tercer párrafo. (Se deroga).
-
 El acreditamiento consiste en restar el impuesto acreditable, de la cantidad que resulte de aplicar a los valores señalados en esta Ley, las tasas a que se refiere la fracción I, incisos A), F), I) y J) del artículo 2o. de la misma, o de la que resulte de aplicar las cuotas a que se refieren los artículos 2o., fracción I, incisos C), segundo y tercer párrafos, G) y H) y 2o.-C de esta Ley. Se entiende por impuesto acreditable, un monto equivalente al del impuesto especial sobre producción y servicios efectivamente trasladado al contribuyente o el propio impuesto que él hubiese pagado con motivo de la importación, exclusivamente en los supuestos a que se refiere el segundo párrafo de este artículo, en el mes al que corresponda.
 
 Para que sea acreditable el impuesto especial sobre producción y servicios en términos de los párrafos que anteceden, deberán reunirse los siguientes requisitos:
@@ -489,8 +492,6 @@ Para los efectos de esta Ley, también se considera enajenación de los bienes a
 Igualmente, se considera enajenación de los bienes a que hace referencia el inciso C) de la fracción I del artículo 2o. de esta Ley, el retiro del lugar en el que se fabricaron o, en su caso, del almacén del contribuyente, cuando los mismos no se destinen a su comercialización y se encuentren empaquetados en cajas o cajetillas. En este caso, el impuesto se pagará a más tardar el día 17 del mes siguiente a aquél en el que sean retirados los bienes de los citados lugares, considerando como contraprestación el precio promedio de venta al detallista, tratándose de cigarros, o el precio promedio de enajenación, en el caso de puros y otros tabacos labrados, de los tres meses inmediatos anteriores a aquél en el que se efectúe el pago.
 
 Se equipara a la enajenación el consumo que efectúe Petróleos Mexicanos de los productos gravados por esta Ley.
-
-Quinto párrafo. (Se deroga).
 
 También se considera enajenación el autoconsumo de los bienes que realicen los contribuyentes del impuesto a que se refiere el inciso H), de la fracción I, del artículo 2o. de esta Ley.
 
@@ -707,8 +708,6 @@ Quienes importen bebidas alcohólicas y estén obligados al pago del impuesto en
 El marbete para bebidas alcohólicas podrá colocarse en el cuello de la botella, abarcando la tapa y parte del propio envase. En los casos en que por la forma de la tapa no sea posible adherir el marbete en el cuello de la botella, éste podrá colocarse en la etiqueta frontal del envase, abarcando parte de la etiqueta y parte del propio envase, previa autorización de la autoridad fiscal.
 
 Para los casos de vinos de mesa de hasta 14° GL podrán adherir el marbete en el cuello de la botella o en la etiqueta frontal del envase, abarcando parte de la etiqueta y del propio envase.
-
-Último párrafo. (Se deroga)
 
 VI. Proporcionar a las autoridades fiscales durante el mes de marzo de cada año, la información que corresponda de los bienes que produjeron, enajenaron o importaron en el año inmediato anterior, respecto de su consumo por entidad federativa e impuesto correspondiente, así como de los servicios prestados por establecimiento en cada entidad federativa. Para los efectos de esta fracción, se considera que los bienes se consumen en el lugar en el que se hace la entrega material del producto, de acuerdo con el comprobante fiscal.
 
@@ -2601,3 +2600,49 @@ VII. Durante 2014, en lugar del factor a que se refiere el inciso b) de la fracc
 México, D.F., a 31 de octubre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### ACUERDO 13/2014 por el que se actualizan las cuotas del Impuesto Especial sobre Producción y Servicios aplicables a los combustibles fósiles.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2014*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2015 a las cuotas de los combustibles fósiles establecidas en el artículo 2, fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios es de 1.0416, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2014, que fue de 115.493 puntos entre el mencionado índice correspondiente al mes de noviembre de 2013, que fue de 110.872 puntos, conforme al procedimiento establecido por lo dispuesto en el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2, fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2015, son las siguientes:
+
+|   |   |   |
+|---|---|---|
+| Combustibles fósiles | Cuota | Unidad de medida |
+| 1\. Propano | 6.15 | centavos por litro. |
+| 2\. Butano | 7.97 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 10.81 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 12.91 | centavos por litro. |
+| 5\. Diésel | 13.11 | centavos por litro. |
+| 6\. Combustóleo | 14.00 | centavos por litro. |
+| 7\. Coque de petróleo | 16.24 | pesos por tonelada. |
+| 8\. Coque de carbón | 38.09 | pesos por tonelada. |
+| 9\. Carbón mineral | 28.68 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 41.45 | pesos por tonelada de carbono que contenga el combustible. |
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2015.
+
+México, D.F., a 15 de diciembre de 2014.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público, el Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
+
+### ACUERDO 017/2014 por el que se actualizan las cuotas aplicables a las gasolinas y al diésel establecidas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+*Publicado en el Diario Oficial de la Federación el 1 de enero de 2015*
+
+**ARTÍCULO ÚNICO.-** Conforme al ajuste de 1.9% respecto de los precios vigentes en diciembre de 2014 aplicable a partir del 1 de enero de 2015 a los precios máximos de gasolinas Pemex Magna y Pemex Premium, así como al Diésel, se actualizan las cuotas establecidas en el artículo 2o.-A, fracción II de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar de la forma siguiente:
+
+a) Gasolina Magna 36.68 centavos por litro.
+
+b) Gasolina Premium UBA 44.75 centavos por litro.
+
+c) Diésel 30.44 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2015.
+
+México, D.F., a 24 de diciembre de 2014.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público, el Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
