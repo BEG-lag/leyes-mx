@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2012-01-18
+last_reform_dof: 2015-01-21
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
-archived: https://web.archive.org/web/20130626054941/http://www.diputados.gob.mx/LeyesBiblio/doc/247.doc
-source_sha256: 144f300c1393334d6ded8fd7c9fadac6507e4d699aa9f61ed68d9b2d05ba8112
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc
+archived: https://web.archive.org/web/20150315234757/http://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc
+source_sha256: 2e4c6e2c5f1aafccab6f369fcff9dadfd6042bab56e7a9b82fd2764f74719355
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-01-2012
+Última reforma publicada DOF 21-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -149,7 +149,9 @@ La Secretaría en el ámbito de su competencia, promoverá la participación de 
 
 ### Artículo 7.
 
-La Secretaría diseñará, fomentará y promoverá la creación de instrumentos y mecanismos de garantía, así como de otros esquemas que faciliten el acceso al financiamiento a las MIPYMES.
+La Secretaría diseñará, fomentará y promoverá la creación de instrumentos y mecanismos de garantía, así como de otros esquemas que faciliten el acceso al financiamiento a las MIPYMES, en igualdad de oportunidades para mujeres y hombres.
+
+*Artículo reformado DOF 21-01-2015*
 
 ### Artículo 8.
 
@@ -163,9 +165,17 @@ I. La definición de los sectores prioritarios para el desarrollo económico;
 
 II. Las líneas estratégicas para el desarrollo empresarial;
 
-III. Los mecanismos y esquemas mediante los cuales se ejecutarán las líneas estratégicas, y
+III. Los mecanismos y esquemas mediante los cuales se ejecutarán las líneas estratégicas;
 
-IV. Los criterios, mecanismos y procedimientos para dar seguimiento, a la evolución y desempeño de los beneficios previstos en esta Ley.
+*Fracción reformada DOF 21-01-2015*
+
+IV. Los criterios, mecanismos y procedimientos para dar seguimiento, a la evolución y desempeño de los beneficios previstos en esta Ley, y
+
+*Fracción reformada DOF 21-01-2015*
+
+V. Perspectiva de género.
+
+*Fracción adicionada DOF 21-01-2015*
 
 ### Artículo 10.
 
@@ -175,7 +185,9 @@ I. Propiciar la participación y toma de decisiones de las Entidades Federativas
 
 II. Procurar esquemas de apoyo a las MIPYMES a través de la concurrencia de recursos de la Federación, de las Entidades Federativas, del Distrito Federal y de los Municipios, así como de los Sectores;
 
-III. Enfocar los esfuerzos de acuerdo con las necesidades, el potencial y las vocaciones regionales, estatales y municipales;
+III. Enfocar los esfuerzos de acuerdo con las necesidades, el potencial y las vocaciones regionales, estatales y municipales, atendiendo la perspectiva de género e impulsando en todo momento la igualdad entre mujeres y hombres;
+
+*Fracción reformada DOF 21-01-2015*
 
 IV. Contener objetivos a corto, mediano y largo plazo;
 
@@ -211,7 +223,9 @@ VII. Información general en materia económica acordes a las necesidades de las
 
 VIII. Fomento para el desarrollo sustentable en el marco de la normativa ecológica aplicable.
 
-Adicionalmente, la Secretaría promoverá esquemas para facilitar el acceso al financiamiento público y privado a las MIPYMES.
+Adicionalmente, la Secretaría promoverá esquemas para facilitar el acceso al financiamiento público y privado a las MIPYMES, en igualdad de oportunidades para las mujeres y los hombres. Poniendo especial énfasis en garantizar el acceso a dicho financiamiento para la mujeres.
+
+*Párrafo reformado DOF 21-01-2015*
 
 ### Artículo 12.
 
@@ -265,7 +279,9 @@ VI. Impulsar la creación, desarrollo y crecimiento de MIPYMES localizadas en re
 
 La Secretaría promoverá la participación del Sector Público y de los Sectores para la consecución de los objetivos de esta Ley, a través de los convenios que celebre, de acuerdo a lo siguiente:
 
-I. La formación de una cultura empresarial enfocada al desarrollo de la competitividad en las MIPYMES a través de la detección de necesidades en Capacitación, Asesoría y Consultoría;
+I. La formación de una cultura empresarial con perspectiva de género enfocada al desarrollo de la competitividad en las MIPYMES a través de la detección de necesidades en Capacitación, Asesoría y Consultoría;
+
+*Fracción reformada DOF 21-01-2015*
 
 II. El fomento a la constitución de incubadoras de empresas, y a la iniciativa y creatividad de los emprendedores;
 
@@ -510,3 +526,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 13 de diciembre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversos artículos de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 21 de enero de 2015*
+
+**Artículo Único.-** Se reforman los artículos 7; 10, fracción III; 11, último párrafo y 14, fracción I; y se adiciona el artículo 9, con una fracción V; de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
