@@ -3,12 +3,12 @@ title: Ley de Aeropuertos
 abbreviation: LAero
 slug: laero
 published_dof: 1995-12-22
-last_reform_dof: 2009-01-21
+last_reform_dof: 2015-01-26
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/15.doc
-archived: https://web.archive.org/web/20130626010331/http://www.diputados.gob.mx/LeyesBiblio/doc/15.doc
-source_sha256: 5ef8f07965b8b6b7f3e07b29f80396be30eec99ee9e823e74e1156f966c58fd3
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/15_260115.doc
+archived: https://web.archive.org/web/20150316023854/http://www.diputados.gob.mx/LeyesBiblio/doc/15_260115.doc
+source_sha256: f9d0495726f676e974b09014b3d2d2dc99a30985daa030c30a8102c8500e8b24
+retrieved: 2015-03-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/laero.htm
 history_since: 2006-07-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-01-2009
+Última reforma publicada DOF 26-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,9 +65,17 @@ VII. Administrador aeroportuario: persona física designada por el concesionario
 
 VIII. Secretaría: la Secretaría de Comunicaciones y Transportes;
 
-IX. Servicios: comprenden los aeroportuarios, complementarios y comerciales, y
+IX. Servicios: comprenden los aeroportuarios, complementarios y comerciales;
 
-X. Zona de protección: espacio aéreo de dimensiones definidas, destinado a proteger los procedimientos de aproximación y salida de las aeronaves en los aeródromos civiles.
+*Fracción reformada DOF 26-01-2015*
+
+X. Base fija de operaciones: es la instalación a través de la cual un tercero brinda y proporciona dentro de la misma, la prestación de determinados servicios aeroportuarios, complementarios y comerciales a favor de transportistas y operadores aéreos, nacionales o extranjeros a que se refieren los artículos 27 y 28 de la Ley de Aviación Civil relativos a la aviación privada no comercial y privada comercial, incluyendo al taxi aéreo que reúna los requisitos y condiciones establecidas en el artículo 23 de la Ley de Aviación Civil. Lo anterior, de conformidad con las reglas y lineamientos que en su caso expida la Secretaría, y
+
+*Fracción adicionada DOF 26-01-2015*
+
+XI. Zona de protección: espacio aéreo de dimensiones definidas, destinado a proteger los procedimientos de aproximación y salida de las aeronaves en los aeródromos civiles.
+
+*Fracción recorrida DOF 26-01-2015*
 
 #### ARTICULO 3.
 
@@ -255,6 +263,10 @@ Cuando la Secretaría resuelva negativamente sobre el otorgamiento de un permiso
 
 *Párrafo adicionado DOF 05-07-2006*
 
+Los interesados en obtener un permiso, no requerirán estudio operacional de trayectorias, ni estudio de espacio aéreo, cuando se trate de aeródromos o helipuertos, ambos no controlados y de operación bajo reglas visuales de vuelo, siempre y cuando su punto de referencia de aeródromo o helipuerto esté alejado al menos a una distancia de 10 millas náuticas del punto de referencia del aeropuerto más cercano.
+
+*Párrafo adicionado DOF 26-01-2015*
+
 ### Sección tercera · Disposiciones comunes
 
 #### ARTICULO 19.
@@ -375,13 +387,23 @@ XII. No cubrir las indemnizaciones por daños que se originen con motivo de la p
 
 XIII. Aplicar tarifas y precios que excedan a los registrados o, en su caso, sujetos a regulación;
 
-XIV. Ejecutar u omitir actos que impidan o tiendan a impedir la actuación de otros prestadores de servicios que tengan derecho a ello, así como la de autoridades que ejerzan atribuciones dentro del aeródromo civil, y
+XIV. Ejecutar u omitir actos que impidan o tiendan a impedir la actuación de otros prestadores de servicios que tengan derecho a ello, así como la de autoridades que ejerzan atribuciones dentro del aeródromo civil;
 
-XV. En general, incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, sus reglamentos y en el título de concesión o permiso respectivos, siempre que por el incumplimiento se haya impuesto una sanción y ésta haya quedado firme en términos de ley.
+*Fracción reformada DOF 26-01-2015*
+
+XV. Limitar el número de prestadores de servicios complementarios o negar su operación mediante actos de simulación, por razones distintas a las contempladas por el artículo 57 de esta Ley, y
+
+*Fracción adicionada DOF 26-01-2015*
+
+XVI. En general, incumplir cualquiera de las obligaciones o condiciones establecidas en esta Ley, sus reglamentos y en el título de concesión o permiso respectivos, siempre que por el incumplimiento se haya impuesto una sanción y ésta haya quedado firme en términos de ley.
+
+*Fracción recorrida DOF 26-01-2015*
 
 La Secretaría podrá revocar las concesiones o permisos de manera inmediata únicamente en los supuestos de las fracciones I a VI anteriores.
 
-En los casos de las fracciones VII a XV, la Secretaría sólo podrá revocar la concesión o permiso cuando previamente hubiese sancionado al respectivo concesionario o permisionario, por lo menos en tres ocasiones por las causas previstas en la misma fracción.
+En los casos de las fracciones VII a XVI, la Secretaría sólo podrá revocar la concesión o permiso cuando previamente hubiese sancionado al respectivo concesionario o permisionario, por lo menos en tres ocasiones por las causas previstas en la misma fracción dentro de un periodo de cinco años.
+
+*Párrafo reformado DOF 26-01-2015*
 
 #### ARTICULO 28.
 
@@ -515,6 +537,18 @@ Para la prestación de estos servicios deberá suscribirse contrato con el conce
 
 III. Servicios comerciales: los que se refieren a la venta de diversos productos y servicios a los usuarios del aeródromo civil y que no son esenciales para la operación del mismo, ni de las aeronaves. Estos servicios pueden ser prestados directamente por el concesionario o permisionario, o por terceros que con él contraten el arrendamiento de áreas para comercios, restaurantes, arrendamiento de vehículos, publicidad, telégrafos, correo, casas de cambio, bancos y hoteles, entre otros.
 
+Los Servicios a que se refieren las fracciones anteriores podrán ser proporcionados de manera conjunta por un tercero, exclusivamente cuando se trate de una instalación denominada Base Fija de Operaciones y a favor de prestadores de servicios de transporte aéreo no regular y no comercial, bajo condiciones equitativas y no discriminatoria y sujetándose a las disposiciones relativas contenidas en la presente Ley y su Reglamento, para lo cual deberá de celebrar los contratos respectivos con el concesionario o permisionario aeroportuario en los espacios destinados para tal fin en el programa maestro de desarrollo.
+
+*Párrafo adicionado DOF 26-01-2015*
+
+Para efectos de lo dispuesto en el párrafo anterior, una Base Fija de Operaciones se define como una instalación a través de la cual un tercero brinda y proporciona dentro de la misma, la prestación de determinados servicios aeroportuarios, complementarios y comerciales a favor de transportistas y operadores aéreos, nacionales o extranjeros a que se refieren los artículos 27 y 28 de la Ley de Aviación Civil relativos a la aviación privada no comercial y privada comercial, incluyendo al taxi aéreo que reúna los requisitos y condiciones establecidas en el artículo 23 de la Ley de Aviación Civil.
+
+*Párrafo adicionado DOF 26-01-2015*
+
+Lo anterior, de conformidad con las reglas y lineamientos que en su caso expida la Secretaría.
+
+*Párrafo adicionado DOF 26-01-2015*
+
 #### ARTICULO 49.
 
 Todos los concesionarios y permisionarios de aeródromos civiles están obligados a permitir su uso y prestar los servicios aeroportuarios y complementarios con que cuenten, en forma prioritaria, a las aeronaves militares; a aquéllas que apoyen en casos de desastre; y a las que se encuentren en condiciones de emergencia.
@@ -559,9 +593,13 @@ Cuando el incumplimiento de los contratos a que se refiere el párrafo anterior,
 
 #### ARTICULO 57.
 
-El concesionario proveerá lo necesario para que el aeropuerto cuente con opciones competitivas de servicios complementarios que permitan a los usuarios seleccionar al prestador de servicios que convenga a sus intereses.
+El concesionario proveerá lo necesario para que el aeropuerto cuente con opciones competitivas de servicios complementarios y base fija de operaciones, el número de estos no podrá ser limitado, salvo por razones de disponibilidad de espacio, eficiencia operativa y seguridad.
 
-Por razones de disponibilidad de espacio, eficiencia operativa y seguridad, el concesionario podrá limitar el número de los prestadores de servicios complementarios, después de escuchar la opinión del comité de operación y horarios del aeropuerto a que se refiere el artículo 61 de esta Ley. En este caso, el concesionario, con participación de los concesionarios y permisionarios del servicio de transporte aéreo, adjudicará los contratos correspondientes a los prestadores que ofrezcan las mejores condiciones para una operación eficiente y segura del aeropuerto, así como de calidad y precios para los usuarios.
+En caso de que se niegue la entrada a una empresa que provee servicios complementarios por parte de un concesionario, ésta puede inconformarse ante la Secretaría.
+
+La autoridad determinará en un plazo de 60 días si se autoriza la entrada de la empresa proveedora de servicios complementarios y base fija de operaciones.
+
+*Artículo reformado DOF 26-01-2015*
 
 #### ARTICULO 58.
 
@@ -874,3 +912,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 11 de diciembre de 2008.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Manuel Portilla Dieguez, Secretario.- Sen. Gabino Cué Monteagudo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de enero de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Aviación Civil y de la Ley de Aeropuertos.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2015*
+
+**Artículo Segundo.** Se reforman los artículos 27, tercer párrafo, y 57, y se adicionan los artículos 2, con una fracción X recorriéndose en su orden la subsecuente; los artículos 18, con un último párrafo; 27, con una fracción XV, recorriéndose en su orden la subsecuente y 48, con tres párrafos de la Ley de Aeropuertos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal a través de la Secretaría de Comunicaciones y Transportes, contarán con un plazo de 180 días hábiles, contados a partir de la entrada en vigor del presente Decreto, para realizar en el ámbito de su competencia, las adecuaciones y modificaciones a los reglamentos y a las demás disposiciones administrativas que posibiliten el cumplimiento del mismo.
+
+**Tercero.** La vigencia de las licencias del personal técnico aeronáutico será de dos años y la Secretaría podrá ampliar la vigencia de las mismas, una vez que realice las adecuaciones y modificaciones necesarias que posibiliten su cumplimiento.
+
+México, D.F., a 15 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Laura Barrera Fortoul, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
