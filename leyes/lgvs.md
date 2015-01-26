@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2014-03-19
+last_reform_dof: 2015-01-26
 articles: 143
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-archived: https://web.archive.org/web/20140408220014/http://www.diputados.gob.mx/LeyesBiblio/doc/146.doc
-source_sha256: 04d4ba0342f1131567c72e771686cf548c282b1a4a91095ce4474fb1983421d5
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_260115.doc
+archived: https://web.archive.org/web/20160221050417/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_260115.doc
+source_sha256: a44ab59433f63b72c2fe6c72f87bae7d0bfefb17da0c10d0676dba29a3219a30
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-03-2014
+Última reforma publicada DOF 26-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -925,6 +925,10 @@ Para el caso de varamientos de mamíferos marinos se procederá siempre a lo det
 
 *Párrafo adicionado DOF 16-11-2011*
 
+Queda prohibida la utilización de ejemplares de mamíferos marinos en espectáculos itinerantes.
+
+*Párrafo adicionado DOF 26-01-2015*
+
 Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial. Sólo se podrá autorizar la captura para actividades de restauración, repoblamiento y de reintroducción de dichas especies en su hábitat natural.
 
 *Párrafo adicionado DOF 26-01-2006*
@@ -1105,7 +1109,13 @@ La Secretaría dará prioridad a la reproducción de vida silvestre fuera de su 
 
 Las colecciones científicas y museográficas, públicas o privadas, de especímenes de especies silvestres, deberán registrarse y actualizar sus datos anualmente ante la autoridad correspondiente en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento, y para el caso de ejemplares vivos, contar con un plan de manejo autorizado por la Secretaría.
 
-Los predios e instalaciones que manejen vida silvestre en forma confinada, como zoológicos, espectáculos públicos fijos o itinerantes, circos y colecciones privadas, sólo podrán operar si cuentan con planes de manejo autorizados por la Secretaría, y además deberán registrarse y actualizar sus datos anualmente ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
+Los predios e instalaciones que manejen vida silvestre en forma confinada, como zoológicos, espectáculos públicos y colecciones privadas, sólo podrán operar si cuentan con planes de manejo autorizados por la Secretaría, y además deberán registrarse y actualizar sus datos anualmente ante la autoridad correspondiente, en el padrón que para tal efecto se lleve, de conformidad con lo establecido en el reglamento.
+
+*Párrafo reformado DOF 09-01-2015*
+
+Queda prohibido el uso de ejemplares de vida silvestre en circos.
+
+*Párrafo adicionado DOF 09-01-2015*
 
 *Artículo reformado DOF 26-12-2013*
 
@@ -1387,9 +1397,7 @@ La Procuraduría Federal de Protección al Ambiente evaluará cuidadosamente la 
 
 En el caso de que el demandado sea algún órgano de la administración pública federal o una empresa de participación estatal mayoritaria, la acción de responsabilidad por daño a la vida silvestre y su hábitat, podrá ser ejercida por cualquier persona directamente ante el tribunal competente.
 
-(Se deroga el último párrafo)
-
-*Párrafo derogado DOF 07-06-2013*
+*Reforma DOF 07-06-2013: Derogó del artículo el entonces último párrafo*
 
 ##### Artículo 108.
 
@@ -1563,6 +1571,10 @@ XXII. Exportar o importar ejemplares, partes o derivados de la vida silvestre, o
 
 XXIII. Realizar actos que contravengan las disposiciones de trato digno y respetuoso a la fauna silvestre, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
 
+XXIV. Realizar actos que contravengan las disposiciones de conservación de vida silvestre fuera de su hábitat natural, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
+
+*Fracción adicionada DOF 09-01-2015*
+
 Se considerarán infractores no sólo las personas que hayan participando en su comisión, sino también quienes hayan participado en su preparación o en su encubrimiento.
 
 ##### Artículo 123.
@@ -1613,9 +1625,9 @@ I. Con el equivalente de 20 a 5000 veces de salario mínimo a quien cometa las i
 
 *Fracción reformada DOF 10-01-2002*
 
-II. Con el equivalente de 50 a 50000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX y XXII del artículo 122 de la presente Ley.
+II. Con el equivalente de 50 a 50000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXII y XXIV del artículo 122 de la presente Ley.
 
-*Fracción reformada DOF 10-01-2002*
+*Fracción reformada DOF 10-01-2002, 09-01-2015*
 
 La imposición de las multas se realizará con base en el salario mínimo general diario vigente para el Distrito Federal al momento de cometerse la infracción.
 
@@ -2035,3 +2047,43 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 6 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General del Equilibrio Ecológico y la Protección al Ambiente y de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 9 de enero de 2015*
+
+**Artículo Segundo.-** Se reforma el segundo párrafo y se adiciona un último párrafo al artículo 78; se adiciona una fracción XXIV al artículo 122 y se reforma la fracción II del artículo 127 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los ciento ochenta días naturales posteriores a su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los circos presentarán a la Secretaría de Medio Ambiente y Recursos Naturales de forma inmediata una base de datos que incluya el número y características de los ejemplares de vida silvestre que posean. Estas bases de datos se pondrán a disposición de los zoológicos del país para que éstos estén en posibilidades de seleccionar a los ejemplares que sean susceptibles de ser integrados a sus colecciones.
+
+Los ejemplares de vida silvestre incluidos en las bases de datos a que hace referencia el párrafo anterior que no sean seleccionados por los zoológicos, podrán ser entregados por sus poseedores a los Centros para la Conservación e Investigación de la Vida Silvestre pertenecientes a la Secretaría de Medio Ambiente y Recursos Naturales con el objeto de que no impliquen gasto por concepto de manutención de animales que ya no podrán ser utilizados en sus centros de trabajo.
+
+**Tercero.** Las Legislaturas de los Estados y la Asamblea Legislativa del Distrito Federal, en el ámbito de sus respectivas competencias, deberán adecuar sus legislaciones para dar cumplimiento al presente Decreto en un plazo que no exceda de ciento ochenta días naturales posteriores a la publicación del mismo en el Diario Oficial de la Federación.
+
+**Cuarto.** Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
+
+México, D.F., a 11 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a ocho de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo al artículo 60 Bis de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2015*
+
+**Artículo Único.-** Se adiciona un párrafo cuarto y se recorre el subsecuente al artículo 60 Bis de la Ley General de Vida Silvestre para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 9 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
