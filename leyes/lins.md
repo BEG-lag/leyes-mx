@@ -3,12 +3,12 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2012-05-30
+last_reform_dof: 2015-01-27
 articles: 59
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-archived: https://web.archive.org/web/20130626044750/http://www.diputados.gob.mx/LeyesBiblio/doc/51.doc
-source_sha256: 96d7a25d707ad4078f63176c040aa4d655e03747a41e3f59689731e66ad33530
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/51_270115.doc
+archived: https://web.archive.org/web/20150316000039/http://www.diputados.gob.mx/LeyesBiblio/doc/51_270115.doc
+source_sha256: 1e373053c22f6d0afc2c9ecccc66abd5b43cf7da8dd6dde7c085e07a9d5591df
+retrieved: 2015-03-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-05-2012
+Última reforma publicada DOF 27-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -111,9 +111,9 @@ VII. Instituto Nacional de Perinatología Isidro Espinosa de los Reyes, para la 
 
 VIII. Instituto Nacional de Psiquiatría Ramón de la Fuente Muñiz, para la psiquiatría y la salud mental;
 
-VIII Bis. Instituto Nacional de Rehabilitación;
+VIII Bis. Instituto Nacional de Rehabilitación Luis Guillermo Ibarra Ibarra;
 
-*Fracción adicionada DOF 22-06-2005*
+*Fracción adicionada DOF 22-06-2005. Reformada DOF 27-01-2015*
 
 IX. Instituto Nacional de Salud Pública, para la investigación y enseñanza en salud pública;
 
@@ -786,3 +786,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 17 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Martha Leticia Sosa Govea, Secretaria.- Dip. Mariano Quihuis Fragoso, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VIII Bis del artículo 5 de la Ley de los Institutos Nacionales de Salud.
+
+*Publicado en el Diario Oficial de la Federación 27 de enero de 2015*
+
+**Artículo Único.** Se reforma la fracción VIII Bis del artículo 5 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
