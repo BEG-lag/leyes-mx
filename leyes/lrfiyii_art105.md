@@ -3,12 +3,12 @@ title: Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Consti
 abbreviation: LRFIYII ART105
 slug: lrfiyii_art105
 published_dof: 1995-05-11
-last_reform_dof: 2013-04-02
+last_reform_dof: 2015-01-27
 articles: 74
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/205.doc
-archived: https://web.archive.org/web/20130626010528/http://www.diputados.gob.mx/LeyesBiblio/doc/205.doc
-source_sha256: 889e9b7eddbd70114236e668694f01ff2e3676b6456ee11919d99a1764c7855f
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/205_270115.doc
+archived: https://web.archive.org/web/20190711031018/http://www.diputados.gob.mx:80/LeyesBiblio/doc/205_270115.doc
+source_sha256: 0b760a0f952e46c4eb83aeae4ecb304648ebb48d136d7700eec9e38dd2c7ad42
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrfiyii_art105.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-04-2013
+Última reforma publicada DOF 27-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -491,7 +491,9 @@ II. Los órganos legislativos y ejecutivo que hubieran emitido y promulgado las 
 
 III. La norma general cuya invalidez se reclame y el medio oficial en que se hubiere publicado;
 
-IV. Los preceptos constitucionales que se estimen violados; y
+IV.- Los preceptos constitucionales que se estimen violados y, en su caso, los derechos humanos consagrados en los tratados internacionales de los que México sea parte que se estimen vulnerados; y
+
+*Fracción reformada DOF 27-01-2015*
 
 V. Los conceptos de invalidez.
 
@@ -571,9 +573,11 @@ En materia electoral el plazo para interponer el recurso de reclamación a que s
 
 ### Capítulo III · De las sentencias
 
-##### ARTICULO 71.
+##### ARTÍCULO 71.
 
-Al dictar sentencia, la Suprema Corte de Justicia de la Nación deberá corregir los errores que advierta en la cita de los preceptos invocados y suplirá los conceptos de invalidez planteados en la demanda. La Suprema Corte de Justicia de la Nación podrá fundar su declaratoria de inconstitucionalidad en la violación de cualquier precepto constitucional, haya o no sido invocado en el escrito inicial.
+Al dictar sentencia, la Suprema Corte de Justicia de la Nación deberá corregir los errores que advierta en la cita de los preceptos invocados y suplirá los conceptos de invalidez planteados en la demanda. La Suprema Corte de Justicia de la Nación podrá fundar su declaratoria de inconstitucionalidad en la violación de cualquier precepto constitucional, haya o no sido invocado en el escrito inicial. Igualmente, la Suprema Corte de Justicia de la Nación podrá fundar su declaración de invalidez en la violación de los derechos humanos consagrados en cualquier tratado internacional del que México sea parte, haya o no sido invocado en el escrito inicial.
+
+*Párrafo reformado DOF 27-01-2015*
 
 Las sentencias que dicte la Suprema Corte de Justicia de la Nación sobre la no conformidad de leyes electorales a la Constitución, sólo podrán referirse a la violación de los preceptos expresamente señalados en el escrito inicial.
 
@@ -672,3 +676,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de marzo de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de abril de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 61 y 71 de la Ley Reglamentaria de las fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2015*
+
+**Artículo Único.-** Se reforman los artículos 61, fracción IV y 71, primer párrafo, de la Ley Reglamentaria de las fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
