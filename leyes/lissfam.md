@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2013-01-14
-articles: 230
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-archived: https://web.archive.org/web/20130626040159/http://www.diputados.gob.mx/LeyesBiblio/doc/84.doc
-source_sha256: 3db3924dab27c11854014ab2aae642f77ccd042a06f4109cfd746caed3b90c2e
-retrieved: 2013-06-26
+last_reform_dof: 2015-01-27
+articles: 231
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_270115.doc
+archived: https://web.archive.org/web/20150316022756/http://www.diputados.gob.mx/LeyesBiblio/doc/84_270115.doc
+source_sha256: a5f00f545e78cce7abdc2c09c17a7602c8502ddb28ffe4ea28c113f36fed8eb6
+retrieved: 2015-03-16
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-01-2013
+Última reforma publicada DOF 27-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -385,10 +385,6 @@ Situación de retiro es aquella en que son colocados, mediante órdenes expresas
 
 Haber de retiro es la prestación económica vitalicia a que tienen derecho los militares retirados en los casos y condiciones que fija esta Ley. Una vez integrado el haber de retiro en los términos del artículo 31 de la presente Ley, será considerado como un solo concepto para todos los efectos legales.
 
-(cuarto párrafo, se deroga)
-
-*Párrafo derogado DOF 20-11-2008*
-
 Pensión es la prestación económica vitalicia a que tienen derecho los familiares de los militares en los casos y condiciones que fije esta Ley.
 
 *Fe de erratas al párrafo DOF 24-02-2004*
@@ -396,6 +392,8 @@ Pensión es la prestación económica vitalicia a que tienen derecho los familia
 Compensación es la prestación económica a que tienen derecho los militares y sus familiares, en una sola exhibición, en los términos y condiciones que fije esta Ley.
 
 *Párrafo reformado DOF 20-11-2008*
+
+*Reforma DOF 20-11-2008: Derogó del artículo el entonces párrafo cuarto*
 
 #### Artículo 22.
 
@@ -435,9 +433,9 @@ III. Quedar incapacitado en otros actos del servicio o como consecuencia de ello
 
 *Fracción reformada DOF 20-11-2008*
 
-IV. Quedar incapacitado en actos fuera del servicio;
+IV. Quedar incapacitado en actos fuera del servicio, conforme a lo establecido en los artículos 174 y 183 de esta Ley.
 
-*Fracción reformada DOF 20-11-2008*
+*Fracción reformada DOF 20-11-2008, 27-01-2015*
 
 V. Estar imposibilitados para el desempeño de las obligaciones militares, por enfermedad que dure más de seis meses, pudiendo el Secretario de la Defensa Nacional o, en su caso, el de Marina prorrogar este lapso hasta por tres meses más con base en el dictamen expedido por dos médicos militares o navales en activo, en el que se establezca la posibilidad de recuperación en ese tiempo, y
 
@@ -2465,11 +2463,13 @@ Primera Categoría
 
 81\. Los padecimientos de origen inmunológico rebeldes al tratamiento y de difícil control.
 
-82\. Los estados de inmunodeficiencia de cualquier etiología, con susceptibilidad a infecciones recurrentes.
+82\. (Se deroga)
 
-83\. La seropositividad a los anticuerpos contra los virus de la inmunodeficiencia humana, confirmada con pruebas suplementarias más infecciones por gérmenes oportunistas y/o neoplasias malignas, en etapa terminal por más de seis meses.
+*Numeral derogado DOF 27-01-2015*
 
-*Numeral reformado DOF 20-11-2008*
+83\. El Síndrome de Inmunodeficiencia Adquirida, manifestado por la seropositividad a los anticuerpos contra el virus de la inmunodeficiencia humana, confirmada con pruebas suplementarias más infecciones por gérmenes oportunistas y/o neoplasias malignas, que impliquen la pérdida de la funcionalidad para el desempeño de los actos del servicio.
+
+*Numeral reformado DOF 20-11-2008, 27-01-2015*
 
 84\. Las secuelas no tratables de la enfermedad injerto contra huésped.
 
@@ -2557,9 +2557,7 @@ d. De tres dedos de la mano dominante que no incluyan el pulgar.
 
 122\. Otras alteraciones o estados que se constituyen con la suma de diversas categorías o trastornos funcionales, y que a criterio médico ocasionen incapacidades mayores al 60% de función en relación a la actividad del sujeto.
 
-(Último párrafo, se deroga)
-
-*Párrafo derogado DOF 20-11-2008*
+*Reforma DOF 20-11-2008: Derogó de esta Categoría el entonces último párrafo*
 
 Segunda Categoría
 
@@ -2663,9 +2661,7 @@ d) De todos los dedos de un pie.
 
 *Numeral derogado DOF 20-11-2008*
 
-(Último párrafo, se deroga)
-
-*Párrafo derogado DOF 20-11-2008*
+*Reforma DOF 20-11-2008: Derogó de esta Categoría el entonces último párrafo*
 
 Tercera Categoría
 
@@ -2779,15 +2775,17 @@ b) Del cuarto y quinto dedos de la mano dominante.
 
 53\. Las alteraciones permanentes anatómicas o funcionales de los diversos aparatos o sistemas, que disminuyan la capacidad funcional del individuo entre el 20% y el 40% y que no han quedado comprendidas en esta categoría, o que se constituyan con los diversos grados de ella.
 
-(Último párrafo, se deroga)
+*Reforma DOF 20-11-2008: Derogó de esta Categoría el entonces último párrafo*
 
-*Párrafo derogado DOF 20-11-2008*
+(Se deroga.- Lista de padecimientos que por producir trastornos funcionales de menos del 20% ameritan cambio de Arma o Servicio a petición de un Consejo Médico)
+
+Lista reformada DOF 20-11-2008. Lista con sus numerales derogada DOF 27-01-2015
+
+#### Artículo 226 Bis.
 
 Lista de padecimientos que por producir trastornos funcionales de menos del 20% ameritan cambio de Arma o Servicio a petición de un Consejo Médico.
 
-*Párrafo reformado DOF 20-11-2008*
-
-1\. Las alteraciones orgánicas o funcionales irreparables que provoquen que la visión central en cada ojo, aun después de corregir los vicios de refracción, alcance a lo sumo 20/40.
+1\. Las alteraciones orgánicas o funcionales irreparables que provoquen que la visión central en cada ojo, aún después de corregir los vicios de refracción, alcance a lo sumo 20/40.
 
 2\. El desprendimiento de la retina tratado, cuando a juicio del médico limite la actividad física.
 
@@ -2799,7 +2797,7 @@ Lista de padecimientos que por producir trastornos funcionales de menos del 20% 
 
 6\. Las alteraciones alérgicas o vasomotoras de vías respiratorias que requieren que el individuo cambie de medio ambiente.
 
-7\. Las insuficiencias respiratorias menores del 20%, valoradas por espirometría consecutivas a padecimientos pulmonares, pleurales, mediastinales, diafragmáticos o de pared torácica, aun cuando estos padecimientos hayan sido tratados hasta su curación.
+7\. Las insuficiencias respiratorias menores del 20%, valoradas por espirometría consecutivas a padecimientos pulmonares, pleurales, mediastinales, diafragmáticos o de pared torácica, aún cuando estos padecimientos hayan sido tratados hasta su curación.
 
 8\. La insuficiencia coronaria crónica o aguda, incluyendo al infarto del miocardio, no complicado y sin isquemia residual.
 
@@ -2815,8 +2813,6 @@ Lista de padecimientos que por producir trastornos funcionales de menos del 20% 
 
 14\. La diabetes mellitus tipo 2 sin complicación crónica.
 
-*Numeral reformado DOF 20-11-2008*
-
 15\. Las lesiones permanentes orgánicas o funcionales de cualquiera de los tejidos o glándulas del sistema endocrino, que ocasionen hiperfunción o hipofunción de menos del 20%.
 
 16\. Los individuos en quienes se haya realizado trasplante de un tejido, que queden con trastornos funcionales mínimos.
@@ -2829,17 +2825,13 @@ a) Pérdida parcial o incompleta de 2 o más dedos de una mano.
 
 b) De falange distal de uno o de ambos pulgares.
 
-19\. La seropositividad a los anticuerpos contra los virus de la inmunodeficiencia humana confirmada con pruebas suplementarias, que limite la actividad funcional militar por requerir de control y tratamiento médico.
-
-*Numeral adicionado DOF 20-11-2008*
+19\. La infección por el virus de la inmunodeficiencia humana confirmada con pruebas suplementarias, cuyo control y tratamiento médico limite el desempeño de los actos del servicio.
 
 20\. Las alteraciones permanentes, anatómicas o funcionales, de los diversos aparatos y sistemas, que disminuyen la capacidad funcional del individuo entre el 10% y el 20% y que no han quedado comprendidas en esta categoría.
 
-*Numeral reformado DOF 20-11-2008 (se recorre)*
+En todos los casos en que sea médicamente posible, se deberá ajustar el control y tratamiento médico a las actividades específicas del militar, sin afectar al servicio y sin ningún tipo de discriminación.
 
-(Último párrafo, se deroga)
-
-*Párrafo derogado DOF 20-11-2008*
+*Artículo adicionado DOF 27-01-2015*
 
 #### Artículo 227.
 
@@ -3050,3 +3042,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 18 de diciembre de 2012.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Merilyn Gomez Pozos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de enero de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2015*
+
+**Artículo Único.-** Se reforman la fracción IV del artículo 24, y el numeral 83 de la Primera Categoría del artículo 226; se adiciona el artículo 226 Bis; y se derogan el numeral 82 de la Primera Categoría y la Lista de padecimientos que por producir trastornos funcionales de menos del 20% ameritan cambio de Arma o Servicio a petición de un Consejo Médico, del artículo 226 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
