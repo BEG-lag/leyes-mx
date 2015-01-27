@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2014-04-16
+last_reform_dof: 2015-01-27
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/213.doc
-archived: https://web.archive.org/web/20140520222109/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213.doc
-source_sha256: 9197d3a59ca0317e6c03b459867c7a5aa16b1e460e36595c3b98f66204130062
-retrieved: 2014-05-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_270115.doc
+archived: https://web.archive.org/web/20150315072747/http://www.diputados.gob.mx/LeyesBiblio/doc/213_270115.doc
+source_sha256: daa6733e8a57d6a05d3176d656f3e51bebe14ac21ab6d71f0ae4c94d3d4e04c1
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-04-2014
+Última reforma publicada DOF 27-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -138,6 +138,12 @@ a) A toda asta en las siguientes fechas y conmemoraciones:
 21 de enero:
 
 Aniversario del nacimiento de Ignacio Allende, 1779.
+
+26 de enero:
+
+Aniversario del nacimiento de Justo Sierra Méndez, en 1848.
+
+Fecha adicionada DOF 27-01-2015
 
 1 de febrero:
 
@@ -1024,3 +1030,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de marzo de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de abril de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona la fecha 26 de enero, “Aniversario del natalicio de Justo Sierra Méndez en 1848”, al inciso a) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2015*
+
+**Artículo Único.-** Se adiciona la fecha 26 de enero, “Aniversario del natalicio de Justo Sierra Méndez en 1848”, al inciso a) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
