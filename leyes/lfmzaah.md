@@ -3,12 +3,12 @@ title: Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Histó
 abbreviation: LFMZAAH
 slug: lfmzaah
 published_dof: 1972-05-06
-last_reform_dof: 2012-04-09
-articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/131.doc
-archived: https://web.archive.org/web/20130626005217/http://www.diputados.gob.mx/LeyesBiblio/doc/131.doc
-source_sha256: 78695491b815a2fe329fe86a4e6222ebad15f2313f39e85223ffb623e9a5223f
-retrieved: 2013-06-26
+last_reform_dof: 2015-01-28
+articles: 62
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/131_280115.doc
+archived: https://web.archive.org/web/20150315081005/http://www.diputados.gob.mx/LeyesBiblio/doc/131_280115.doc
+source_sha256: f617591c94277af991f9abb95e292e1f966ef8519af5ee3c11574d8bda373587
+retrieved: 2015-03-15
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm
 history_since: 1986-01-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 1972
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 28-01-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +73,63 @@ Las autoridades de los estados y municipios tendrán, en la aplicación de esta 
 
 Son monumentos arqueológicos, artísticos, históricos y zonas de monumentos los determinados expresamente en esta Ley y los que sean declarados como tales, de oficio o a petición de parte.
 
-El Presidente de la República, o en su caso el Secretario de Educación Pública, expedirá o revocará la declaratoria correspondiente, que será publicada en el "Diario Oficial" de la Federación.
+El Presidente de la República, o en su caso el Secretario de Educación Pública, previo procedimiento establecido en los artículos 5o. Bis y 5o. Ter de la presente Ley, expedirá o revocará la declaratoria correspondiente, que será publicada en el Diario Oficial de la Federación.
+
+*Párrafo reformado DOF 13-06-2014*
+
+### ARTICULO 5o. BIS.
+
+En los procedimientos de declaratorias que se inicien a petición de parte, la solitud respectiva deberá presentarse ante el Instituto competente y reunir los siguientes requisitos:
+
+a) El nombre, denominación o razón social de quién o quiénes la promuevan y, en su caso, de su representante legal;
+
+b) Domicilio para recibir notificaciones;
+
+c) Nombre de la persona o personas autorizadas para oír y recibir notificaciones;
+
+d) La información necesaria que permita identificar inequívocamente el bien o zona objeto de la petición de declaratoria;
+
+e) Nombre y domicilio de quienes pudieren tener interés jurídico, si los conociere, y
+
+f) Los hechos y razones por las que considera que el bien o zona de que se trate es susceptible de declaratoria.
+
+*Artículo adicionado DOF 13-06-2014*
+
+### ARTICULO 5o. TER.
+
+La expedición de las declaratorias a las que se refiere la presente Ley se sujetará al siguiente procedimiento:
+
+I. Se iniciará de oficio o a petición de parte, de conformidad con el acuerdo que al respecto emita el Presidente de la República o el Secretario de Educación Pública, por conducto del titular del Instituto competente, según corresponda, y será tramitado ante este último.
+
+Tratándose de declaratorias seguidas a petición de parte, el Instituto competente revisará si la solicitud respectiva reúne los requisitos señalados en el artículo que antecede, en cuyo caso se admitirá a trámite. En caso contrario, dentro de un plazo de diez días hábiles siguientes a la presentación de la solicitud, el Instituto competente prevendrá por una sola vez al promovente para que subsane las omisiones dentro del término de cinco días hábiles contados a partir de que haya surtido efectos la notificación. Transcurrido el término sin que la prevención haya sido desahogada, el trámite será desechado.
+
+II. El acuerdo de inicio de procedimiento de declaratorias de monumentos se notificará personalmente a quienes pudieren tener interés jurídico y, en su caso, al promovente con un resumen del acuerdo. Tratándose de declaratorias de zonas de monumentos arqueológicos, artísticos e históricos, el Instituto competente procederá a realizar la notificación mediante publicaciones que contendrán un resumen del acuerdo, el área que abarque la poligonal, precisando sus límites, así como la identificación de los inmuebles incluidos dentro del área que se pretende declarar. Dichas publicaciones deberán efectuarse por tres días consecutivos en el Diario Oficial de la Federación, en uno de los periódicos diarios de mayor circulación en la entidad en la que se localice la zona objeto de la declaratoria y en uno de mayor circulación nacional, dentro de los diez días hábiles siguientes a la emisión de dicho acuerdo.
+
+Tratándose de declaratorias de monumentos artísticos o de zonas de monumentos artísticos, previo a la notificación de inicio de procedimiento, el titular del Instituto Nacional de Bellas Artes y Literatura enviará el expediente del proyecto de declaratoria a la Comisión Nacional de Zonas y Monumentos Artísticos, para los efectos procedentes. En caso de que dicha Comisión Nacional emita opinión favorable respecto de la expedición de la declaratoria, el titular de dicho Instituto procederá en los términos establecidos en esta fracción. En caso contrario, el procedimiento se dará por concluido debiéndose emitir el acuerdo correspondiente por la autoridad que le dio inicio, por conducto del titular del Instituto competente. Si se tratara de una declaratoria seguida a petición de parte, el Instituto notificará la resolución al promovente dentro de un plazo de diez días hábiles contados a partir de la fecha en que ésta se emita, concluyendo así el procedimiento.
+
+III. Los interesados tendrán un término de quince días hábiles a partir de la notificación o de la última de las publicaciones a que se refiere la fracción anterior, para manifestar ante el Instituto competente lo que a su derecho convenga y presentar las pruebas y alegatos que estimen pertinentes.
+
+IV. Manifestado por los interesados lo que a su derecho convenga y presentadas las pruebas y alegatos o transcurrido el término para ello, el titular del Instituto competente enviará al Secretario de Educación Pública el expediente respectivo, junto con su opinión sobre la procedencia de la declaratoria, dentro de en un plazo de treinta días hábiles.
+
+V. Recibido el expediente por el Secretario de Educación Pública, si se tratara de una declaratoria que le corresponda expedir, tendrá un plazo de ciento veinte días hábiles para hacerlo o para emitir resolución en contrario, por conducto del titular del Instituto competente, la cual será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+
+Si se tratara de una declaratoria que corresponda expedir al Presidente de la República, el Secretario de Educación Pública enviará a aquél el expediente dentro de un plazo de noventa días hábiles. El Presidente de la República expedirá la declaratoria o emitirá resolución en contrario por conducto del titular del Instituto competente, dentro de un plazo de ciento veinte días hábiles. Dicha resolución será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+
+VI. Las resoluciones a que se refiere la fracción anterior únicamente podrán ser impugnadas en términos de lo dispuesto por el artículo 83 de la Ley Federal de Procedimiento Administrativo.
+
+VII. Durante la tramitación del procedimiento, el Presidente de la República o el Secretario de Educación Pública, según corresponda, por conducto del titular del Instituto competente, podrá dictar las medidas precautorias para preservar y conservar el bien de que se trate, en términos de esta Ley, la Ley Federal de Procedimiento Administrativo y el Código Federal de Procedimientos Civiles.
+
+El presente procedimiento no será aplicable en el caso previsto en el artículo 34 Bis de esta Ley.
+
+Para lo no previsto en la presente Ley se aplicará supletoriamente la Ley Federal de Procedimiento Administrativo.
+
+*Artículo adicionado DOF 13-06-2014*
+
+### ARTICULO 5o. QUÁTER.
+
+En los demás actos de autoridad a que se refiere la presente ley, diferentes a los señalados en el artículo anterior, la garantía de audiencia se otorgará conforme a lo establecido en la Ley Federal de Procedimiento Administrativo.
+
+*Artículo adicionado DOF 13-06-2014*
 
 ### ARTICULO 6o.
 
@@ -83,7 +139,9 @@ Los propietarios de bienes inmuebles colindantes a un monumento, que pretendan r
 
 ### ARTICULO 7o.
 
-Las autoridades de los Estados, Territorios y Municipios cuando decidan restaurar y conservar los monumentos arqueológicos e históricos lo harán siempre, previo permiso y bajo la dirección del Instituto Nacional de Antropología e Historia.
+Las autoridades de los Estados, Distrito Federal y Municipios cuando decidan restaurar y conservar los monumentos arqueológicos e históricos lo harán siempre, previo permiso y bajo la dirección del Instituto Nacional de Antropología e Historia.
+
+*Párrafo reformado DOF 28-01-2015*
 
 Asimismo dichas autoridades cuando resuelvan construir o acondicionar edificios para que el Instituto Nacional de Antropología e Historia exhiba los monumentos arqueológicos e históricos de esa región, podrán solicitarle el permiso correspondiente, siendo requisito el que estas construcciones tengan las seguridades y los dispositivos de control que fija el Reglamento.
 
@@ -91,7 +149,9 @@ El Instituto Nacional de Antropología e Historia podrá recibir aportaciones de
 
 ### ARTICULO 8o.
 
-Las autoridades de los Estados, Territorios y Municipios podrán colaborar con el Instituto Nacional de Bellas Artes y Literatura para la conservación y exhibición de los monumentos artísticos en los términos que fije dicho Instituto.
+Las autoridades de los Estados, Distrito Federal y Municipios podrán colaborar con el Instituto Nacional de Bellas Artes y Literatura para la conservación y exhibición de los monumentos artísticos en los términos que fije dicho instituto.
+
+*Artículo reformado DOF 28-01-2015*
 
 ### ARTICULO 9o.
 
@@ -185,7 +245,9 @@ Se crea el Registro Público de Monumentos y Zonas Arqueológicos e Históricos,
 
 Los Institutos respectivos harán el registro de los monumentos pertenecientes a la Federación, Estados y Municipios y los organismos descentralizados, empresas de participación estatal y las personas físicas o morales privadas, deberán inscribir ante el Registro que corresponda, los monumentos de su propiedad.
 
-La declaratoria de que un bien inmueble es monumento, deberá inscribirse, además, en el Registro Público de la Propiedad de su jurisdicción.
+La declaratoria de que un bien inmueble es monumento, deberá inscribirse, además, en el Registro Público de la Propiedad de su jurisdicción, en un plazo de quince días contados a partir de su publicación en el Diario Oficial de la Federación.
+
+*Párrafo reformado DOF 13-06-2014*
 
 ### ARTICULO 23.
 
@@ -222,6 +284,16 @@ Son monumentos arqueológicos los bienes muebles e inmuebles, producto de cultur
 Para los efectos de esta Ley y de su Reglamento, las disposiciones sobre monumentos y zonas arqueológicos serán aplicables a los vestigios o restos fósiles de seres orgánicos que habitaron el territorio nacional en épocas pretéritas y cuya investigación, conservación, restauración, recuperación o utilización revistan interés paleontológico, circunstancia que deberá consignarse en la respectiva declaratoria que expedirá el Presidente de la República.
 
 *Artículo adicionado DOF 13-01-1986*
+
+### ARTICULO 28 TER.
+
+Las disposiciones sobre preservación e investigación en materia de monumentos y zonas de monumentos arqueológicos e históricos serán aplicables a los rastros de existencia humana que tengan un carácter cultural, histórico o arqueológico, localizados en la zona marina de los Estados Unidos Mexicanos, que hayan estado bajo el agua parcial o totalmente, de forma periódica o continua, tales como: los sitios, estructuras, edificios, objetos y restos humanos, junto con su contexto arqueológico y natural; los buques, aeronaves, otros medios de transporte o cualquier parte de ellos. Su cargamento u otro contenido, junto con su contexto arqueológico y natural; y los objetos de carácter prehistórico.
+
+Quedan exceptuados del párrafo anterior los buques y aeronaves de Estados extranjeros, cualquier parte de ellos, su cargamento u otro contenido, que gocen de inmunidad soberana conforme a derecho internacional.
+
+Las autorizaciones para realizar investigación y exploración de los bienes a que se refiere el primer párrafo, se sujetarán a lo establecido en el artículo 30 de esta Ley.
+
+*Artículo adicionado DOF 13-06-2014*
 
 ### ARTICULO 29.
 
@@ -261,7 +333,9 @@ La obra mural de valor estético relevante será conservada y restaurada por el 
 
 Se crea la Comisión Nacional de Zonas y Monumentos Artísticos, la que tendrá por objeto dar su opinión a la autoridad competente sobre la expedición de declaratorias de monumentos artísticos y de zonas de monumentos artísticos.
 
-La opinión de la Comisión será necesaria para la validez de las declaratorias.
+La opinión de la comisión será necesaria para la emisión de las declaratorias.
+
+*Párrafo reformado DOF 13-06-2014*
 
 La Comisión se integrará por:
 
@@ -287,7 +361,9 @@ Cuando exista el riesgo de que se realicen actos de efectos irreparables sobre b
 
 Los interesados podrán presentar ante el Instituto Nacional de Bellas Artes y Literatura objeciones fundadas, dentro del término de 15 días contados a partir de la notificación de la declaratoria, que se harán del conocimiento de la Comisión de Zonas y Monumentos Artísticos y de la Secretaría de Educación Pública para que ésta resuelva.
 
-Dentro del plazo de noventa días que se prevé en este artículo, se expedirá y publicará, en su caso, en el Diario Oficial de la Federación, la declaratoria definitiva de monumento o de zona de monumentos artísticos. En caso contrario, la suspensión quedará automáticamente sin efecto.
+Dentro del plazo de noventa días que se prevé en este artículo, se dictará, en su caso, un acuerdo de inicio de Procedimiento y se seguirá lo previsto en el artículo 5o. Ter de la presente Ley. En caso contrario, la suspensión quedará automáticamente sin efectos.
+
+*Párrafo reformado DOF 13-06-2014*
 
 *Artículo adicionado DOF 26-11-1984*
 
@@ -359,43 +435,71 @@ Para los efectos de competencia, el carácter arqueológico de un bien tiene pri
 
 ### ARTICULO 47.
 
-Al que realice trabajos materiales de exploración arqueológica, por excavación, remoción o por cualquier otro medio, en monumentos arqueológicos inmuebles, o en zonas de monumentos arqueológicos, sin la autorización del Instituto Nacional de Antropología e Historia, se le impondrá prisión de uno a diez años y multa de cien a diez mil pesos.
+Al que realice trabajos materiales de exploración arqueológica, por excavación, remoción o por cualquier otro medio, en monumentos arqueológicos inmuebles, o en zonas de monumentos arqueológicos, sin la autorización del Instituto Nacional de Antropología e Historia, se le impondrá prisión de tres a diez años y de mil a tres mil días multa.
+
+Al que ordene, induzca, dirija, organice o financie las conductas descritas en el presente artículo, se les incrementará hasta por una mitad las penas antes señaladas.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 48.
 
-Al que valiéndose del cargo o comisión del Instituto Nacional de Antropología e Historia o de la autorización otorgada por éste para la ejecución de trabajos arqueológicos, disponga para sí o para otro de un monumento arqueológico mueble, se le impondrá prisión de uno a diez años y multa de tres mil a quince mil pesos.
+Al que valiéndose del cargo o comisión del Instituto Nacional de Antropología e Historia o de la autorización otorgada por éste para la ejecución de trabajos arqueológicos, disponga para sí o para otro de un monumento arqueológico mueble, se le impondrá prisión de tres a diez años y de dos mil a cinco mil días multa.
 
-Si los delitos previstos en esta Ley, los cometen funcionarios encargados de la aplicación de la misma, las sanciones relativas se les aplicarán independientemente de las que les correspondan conforme a la Ley de Responsabilidades de Funcionarios y Empleados Públicos.
+Si los delitos previstos en esta Ley los cometen funcionarios encargados de la aplicación de la misma, las sanciones relativas se les aplicarán independientemente de las que les correspondan conforme a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 49.
 
-Al que efectúe cualquier acto traslativo de dominio de un monumento arqueológico mueble o comercie con él y al que lo transporte, exhiba o reproduzca sin el permiso y la inscripción correspondiente, se le impondrá prisión de uno a diez años y multa de mil a quince mil pesos.
+Al que efectúe cualquier acto traslativo de dominio de un monumento arqueológico mueble o comercie con él y al que lo transporte, exhiba o reproduzca sin el permiso y la inscripción correspondiente, se le impondrá prisión de tres a diez años y de dos mil a tres mil días multa.
+
+Al que ordene, induzca, dirija, organice o financie los actos descritos en este artículo, se le incrementará hasta por una mitad las penas antes señaladas.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 50.
 
-Al que ilegalmente tenga en su poder un monumento arqueológico o un monumento histórico mueble y que éste se haya encontrado en o que proceda de un inmueble a los que se refiere la fracción I del artículo 36, se le impondrá prisión de uno a seis años y multa de cien a cincuenta mil pesos.
+Al que ilegalmente tenga en su poder un monumento arqueológico o un monumento histórico mueble y que éste se haya encontrado en o que proceda de un inmueble a los que se refiere la fracción I del artículo 36, se le impondrá prisión de tres a nueve años y de dos mil a tres mil días multa.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 51.
 
-Al que se apodere de un monumento mueble arqueológico, histórico o artístico sin consentimiento de quien puede disponer de él con arreglo a la Ley, se le impondrá prisión de dos a diez años y multa de tres mil a quince mil pesos.
+Al que se apodere de un monumento mueble arqueológico, histórico o artístico sin consentimiento de quien puede disponer de él con arreglo a la Ley, se le impondrá prisión de tres a diez años y de dos mil a tres mil días multa.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 52.
 
-Al que por medio de incendio, inundación o explosión dañe o destruya un monumento arqueológico, artístico o histórico, se le impondrá prisión de dos a diez años y multa hasta por el valor del daño causado.
+Al que por cualquier medio dañe, altere o destruya un monumento arqueológico, artístico o histórico, se le impondrá prisión de tres a diez años y multa hasta por el valor del daño causado.
 
-Al que por cualquier otro medio dañe o destruya un monumento arqueológico, artístico o histórico, se le impondrá prisión de uno a diez años y multa hasta por el valor del daño causado.
+Cuando el daño no sea intencional, se estará a lo dispuesto en el capítulo de aplicación de sanciones a los delitos culposos del Código Penal Federal.
+
+*Artículo reformado DOF 13-06-2014*
 
 ### ARTICULO 53.
 
-Al que por cualquier medio pretenda sacar o saque del país un monumento arqueológico, artístico o histórico, sin permiso del Instituto competente, se le impondrá prisión de dos a doce años y multa de cien a cincuenta mil pesos.
+Al que por cualquier medio pretenda sacar o saque del país un monumento arqueológico, artístico o histórico, sin permiso del Instituto competente, se le impondrá prisión de cinco a doce años y de tres mil a cinco mil días multa.
+
+Al que ordene, induzca, dirija, organice o financie las conductas descritas en el párrafo anterior, se les incrementará hasta por una mitad las penas antes señaladas.
+
+*Artículo reformado DOF 13-06-2014*
+
+### ARTICULO 53 Bis.
+
+Al que introduzca al territorio nacional, saque del país o transfiera la propiedad de bienes culturales, infringiendo las disposiciones legales adoptadas en el país de origen de los mismos, se le impondrá prisión de tres a doce años y multa de dos mil a cuatro mil días de salario mínimo general vigente en el Distrito Federal.
+
+Los bienes de que se trate serán incautados y quedarán a disposición de las autoridades del país de origen.
+
+*Artículo adicionado DOF 13-06-2014*
 
 ### ARTICULO 54.
 
 A los reincidentes en los delitos tipificados en esta Ley, se les aumentará la sanción desde dos tercios hasta otro tanto de la duración de la pena. La sanción para quienes resulten delincuentes habituales se aumentará de uno a dos tantos de la que corresponda al delito mayor.
 
-Para resolver sobre reincidencia y habitualidad se estará a los principios del Código Penal para el Distrito Federal, aplicable en toda la República en materia federal.
+Para resolver sobre reincidencia, habitualidad y determinación de multas, se estará a lo dispuesto en el Código Penal Federal.
 
-*Párrafo reformado DOF 23-12-1974*
+*Párrafo reformado DOF 23-12-1974, 13-06-2014*
 
 Los traficantes de monumentos arqueológicos serán considerados delincuentes habituales para los efectos de esta Ley.
 
@@ -403,7 +507,9 @@ La graduación de las sanciones a que esta Ley se refiere se hará tomando en cu
 
 ### ARTICULO 55.
 
-Cualquier infracción a esta Ley o a su Reglamento, que no esté prevista en este capítulo, será sancionada por los Institutos competentes, con multa de cien a cincuenta mil pesos, la que podrá ser impugnada mediante el recurso de reconsideración, en los términos del Reglamento de esta Ley.
+Cualquier infracción a esta Ley o a su Reglamento, que no esté prevista en este capítulo, será sancionada por los Institutos competentes, con multa de doscientos a mil días de salario mínimo general vigente para el Distrito Federal, la que podrá ser impugnada mediante el recurso de revisión previsto en la Ley Federal de Procedimiento Administrativo.
+
+*Artículo reformado DOF 13-06-2014*
 
 ## TRANSITORIOS
 
@@ -506,3 +612,73 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 28 TER a la Ley Federal Sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, en Materia de Patrimonio Cultural Subacuático.
+
+*Publicado en el Diario Oficial de la Federación el 13 de junio de 2014*
+
+**Artículo Único.-** Se adiciona un artículo 28 TER a la Ley Federal Sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 29 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Merilyn Gómez Pozos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, en Materia de Procedimiento de Declaratorias.
+
+*Publicado en el Diario Oficial de la Federación el 13 de junio de 2014*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 5o., segundo párrafo; 22, segundo párrafo; 34, segundo párrafo y 34 Bis, tercer párrafo, y se adicionan los artículos 5o. Bis; 5o. Ter y 5o. Quáter de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro de los noventa días hábiles siguientes a la entrada en vigor del presente Decreto, el Ejecutivo Federal publicará las reformas conducentes al reglamento correspondiente.
+
+México, D.F., a 29 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, en Materia de Sanciones.
+
+*Publicado en el Diario Oficial de la Federación el 13 de junio de 2014*
+
+**ARTÍCULO PRIMERO.-** Se reforman los artículos 47, 48, 49, 50, 51, 52, 53, 54, segundo párrafo y 55 de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como siguen:
+
+………
+
+**ARTICULO SEGUNDO.-** Se adiciona el artículo 53 bis a la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 29 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dos de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 7o. y 8o. de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
+
+*Publicado en el Diario Oficial de la Federación el 28 de enero de 2015*
+
+**Artículo Único.-** Se reforman los artículos 7o. y 8o. de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
