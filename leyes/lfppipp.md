@@ -3,21 +3,23 @@ title: Ley Federal para la Protección a Personas que Intervienen en el Procedim
 abbreviation: LFPPIPP
 slug: lfppipp
 published_dof: 2012-06-08
-last_reform_dof: null
+last_reform_dof: 2015-03-12
 articles: 50
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc
-archived: https://web.archive.org/web/20140408224806/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP.doc
-source_sha256: 1f6be11770b4b399ebfa4dbc0634a9b1dfe5bbeec2c1a871c4f0b0f8ee2401e9
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_120315.doc
+archived: https://web.archive.org/web/20160328120541/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_120315.doc
+source_sha256: d801e7fd8df3f8c90839c61ab5e9d9cd1cc84ec3e13641bbcb380d624fd6c7db
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppipp.htm
 history_since: 2012-06-08
 ---
 
 # LEY FEDERAL PARA LA PROTECCIÓN A PERSONAS QUE INTERVIENEN EN EL PROCEDIMIENTO PENAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 8 de junio de 2012
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 8 de junio de 2012
+Última reforma publicada DOF 12-03-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -197,7 +199,9 @@ La Unidad contará con un área de análisis de riesgo que apoyará en la elabor
 
 #### ARTÍCULO 13.
 
-El presente Programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos graves o delincuencia organizada.
+El presente Programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos graves, delincuencia organizada o cuando las disposiciones de los Tratados Internacionales de los que el Estado mexicano sea parte establezcan expresamente la obligación de proporcionar dicha protección.
+
+*Párrafo reformado DOF 12-03-2015*
 
 En los demás casos corresponderá al Ministerio Público y a sus auxiliares dictar y ejecutar las medidas de protección distintas a las de aplicación exclusiva por el Director del Centro, tendientes a garantizar la seguridad de las personas que se encuentren en una situación de riesgo, por su participación dentro de alguna de las etapas del procedimiento penal, entre las cuales se podrán tomar en cuenta las previstas en los artículos 17, fracciones I, II y V, y 18, fracciones I, incisos a) y b), II, IV, V, VIII, incisos a), b) y c) y X del presente ordenamiento; así como las demás que estime pertinentes o las que se encuentren previstas en los ordenamientos legales aplicables.
 
@@ -646,3 +650,21 @@ La Procuraduría General de la República realizará las acciones administrativa
 México, D.F., a 27 de abril de 2012.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Mariano Quihuis Fragoso, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 222 y 222 Bis del Código Penal Federal y el artículo 13 de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal.
+
+*Publicado en el Diario Oficial de la Federación el 12 de marzo de 2015*
+
+**Artículo Tercero.** Se reforma el primer párrafo del artículo 13 de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Artículo Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 5 de febrero de 2015.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
