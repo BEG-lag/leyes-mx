@@ -3,12 +3,12 @@ title: Ley del Instituto Mexicano de la Juventud
 abbreviation: LIMJ
 slug: limj
 published_dof: 1999-01-06
-last_reform_dof: 2013-05-14
+last_reform_dof: 2015-04-02
 articles: 20
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-archived: https://web.archive.org/web/20130626032844/http://www.diputados.gob.mx/LeyesBiblio/doc/87.doc
-source_sha256: 44b7617a465155e49006c703cea5cf1d2cefb19e3e6fe94e6d53ab6d71254c8b
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/87_020415.doc
+archived: https://web.archive.org/web/20181105065106/http://www.diputados.gob.mx:80/LeyesBiblio/doc/87_020415.doc
+source_sha256: 7b67070000f22f17177b17fc488ab10c774677d9e9ffafb2ee1b7294a3ec22cb
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/limj.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de enero de 1999
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-05-2013
+Últimas reformas publicadas DOF 02-04-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,9 +37,11 @@ LEY DEL INSTITUTO MEXICANO DE LA JUVENTUD
 
 ### Artículo 1.
 
-Se crea el Instituto Mexicano de la Juventud como organismo público descentralizado, con personalidad jurídica, patrimonio propio y domicilio en el Distrito Federal.
+Se crea el Instituto Mexicano de la Juventud como un organismo público descentralizado de la Administración Pública Federal, con personalidad jurídica, patrimonio propio, autonomía técnica, operativa y de gestión y con domicilio en el Distrito Federal.
 
 Cuando la presente Ley se refiera al Instituto, se entenderá por éste al Instituto Mexicano de la Juventud.
+
+*Artículo reformado DOF 02-04-2015*
 
 ### Artículo 2.
 
@@ -83,7 +85,9 @@ VII. Fungir como representante del Gobierno Federal en materia de juventud, ante
 
 ### Artículo 3 Bis.
 
-El Instituto en la definición e instrumentación de la política nacional de juventud a la que hace referencia la fracción II del artículo 3, deberá considerar los siguientes lineamientos:
+El Instituto en la definición e instrumentación de la política nacional de juventud a la que hace referencia la fracción II del artículo 3, deberá trabajar en colaboración con la Secretaría de Desarrollo Social, conforme los siguientes lineamientos:
+
+*Párrafo reformado DOF 02-04-2015*
 
 I. Impulsar el mejoramiento de la calidad de vida de los jóvenes;
 
@@ -219,7 +223,9 @@ La Junta Directiva se integrará por diecisiete miembros, de los cuales serán:
 
 I. Diez Miembros Propietarios:
 
-a) El Secretario de Educación Pública, quien lo presidirá;
+a) El Secretario de Desarrollo Social, quien la presidirá;
+
+*Inciso reformado DOF 02-04-2015*
 
 b) El Secretario de Hacienda y Crédito Público;
 
@@ -233,7 +239,9 @@ e) El Secretario del Trabajo y Previsión Social;
 
 f) El Secretario de Salud;
 
-g) El Secretario de Desarrollo Social;
+g) El Secretario de Educación Pública;
+
+*Inciso reformado DOF 02-04-2015*
 
 h) El Secretario de Economía;
 
@@ -241,7 +249,9 @@ i) El Secretario de Comunicaciones y Transportes, y
 
 j) El Director General de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas.
 
-Por cada Miembro Propietario, el titular podrá nombrar a un suplente, y
+Por cada Miembro Propietario, el titular podrá nombrar a un suplente, quien deberá tener el nivel de Director General Adjunto o equivalente, y
+
+*Párrafo reformado DOF 02-04-2015*
 
 II. Siete miembros más que serán:
 
@@ -251,7 +261,9 @@ b) Dos rectores o directores de universidades o instituciones públicas de educa
 
 c) Dos jóvenes, integrantes del Consejo de Seguimiento de Proyectos y Programas.
 
-Estos siete miembros formarán parte de la Junta Directiva a invitación del Secretario de Educación Pública, durarán en su encargo un año y serán designados de acuerdo al procedimiento que se señale en el Estatuto Orgánico.
+Estos siete miembros formarán parte de la Junta Directiva a invitación del titular de la Secretaría de Desarrollo Social, durarán en su encargo un año y serán designados de acuerdo al procedimiento que se señale en el Estatuto Orgánico.
+
+*Párrafo reformado DOF 02-04-2015*
 
 La Junta Directiva podrá invitar a los representantes de otras dependencias e instituciones públicas, privadas y sociales, quienes tendrán derecho a voz, pero sin voto.
 
@@ -315,9 +327,9 @@ XIII. Analizar y, en su caso, aprobar los informes periódicos que rinda el Dire
 
 *Fracción recorrida DOF 05-08-2011*
 
-XIV. Aprobar las normas y bases para la cancelación de adeudos a favor del Instituto y con cargo a terceros, cuando fuere notoria la imposibilidad práctica de su cobro, informando lo conducente a la Secretaría de Hacienda y Crédito Público por conducto de la Secretaría de Educación Pública, y
+XIV. Aprobar las normas y bases para la cancelación de adeudos a favor del Instituto y con cargo a terceros, cuando fuere notoria la imposibilidad práctica de su cobro, informando lo conducente a la Secretaría de Hacienda y Crédito Público por conducto de la Secretaría de Desarrollo Social, y
 
-*Fracción recorrida DOF 05-08-2011*
+*Fracción recorrida DOF 05-08-2011. Reformada DOF 02-04-2015*
 
 XV. Las demás que, con el carácter de indelegables, se le atribuyan en los términos de la Ley Federal de Entidades Paraestatales y otras disposiciones legales aplicables.
 
@@ -526,3 +538,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de marzo de 2013.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de mayo de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3 Bis y 9, fracción XIV, de la Ley del Instituto Mexicano de la Juventud y el artículo 73, primer párrafo, de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2015*
+
+**Artículo Primero.-** Se reforman los artículos 3 Bis, primer párrafo y 9, fracción XIV de la Ley del Instituto Mexicano de la Juventud, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El Presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de marzo de 2015.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Sergio Augusto Chan Lugo, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 1 y 8 de la Ley del Instituto Mexicano de la Juventud.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2015*
+
+**Artículo Único.-** Se reforman los artículos 1 y 8, fracciones I, incisos a) y g) y II, inciso c), segundo párrafo, de la Ley del Instituto Mexicano de la Juventud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de marzo de 2015.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
