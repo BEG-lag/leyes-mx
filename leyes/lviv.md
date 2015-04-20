@@ -3,12 +3,12 @@ title: Ley de Vivienda
 abbreviation: LViv
 slug: lviv
 published_dof: 2006-06-27
-last_reform_dof: 2014-03-24
+last_reform_dof: 2015-04-20
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
-archived: https://web.archive.org/web/20140408224948/http://www.diputados.gob.mx/LeyesBiblio/doc/LViv.doc
-source_sha256: 15467939467b6f4ee6aaf647bea69a3c91e2ff0f6b0369c1c0672a6ba52b86e4
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_200415.doc
+archived: https://web.archive.org/web/20160328121324/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_200415.doc
+source_sha256: 0f98c3b09cd6eda91418c1f85ddb1280c1b73eeb08265b00890725b8ffe98880
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
 history_since: 2006-06-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-03-2014
+Última reforma publicada DOF 20-04-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -53,7 +53,9 @@ La política nacional y los programas, así como el conjunto de instrumentos y a
 
 #### ARTÍCULO 2.
 
-Se considerará vivienda digna y decorosa la que cumpla con las disposiciones jurídicas aplicables en materia de asentamientos humanos y construcción, habitabilidad, salubridad, cuente con los servicios básicos y brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión, y contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos.
+Se considerará vivienda digna y decorosa la que cumpla con las disposiciones jurídicas aplicables en materia de asentamientos humanos y construcción, salubridad, cuente con espacios habitables y auxiliares, así como con los servicios básicos y brinde a sus ocupantes seguridad jurídica en cuanto a su propiedad o legítima posesión, y contemple criterios para la prevención de desastres y la protección física de sus ocupantes ante los elementos naturales potencialmente agresivos.
+
+*Artículo reformado DOF 20-04-2015*
 
 #### ARTÍCULO 3.
 
@@ -79,23 +81,49 @@ II. Autoconstrucción de vivienda: el proceso de construcción o edificación de
 
 III. Estímulos: las medidas de carácter jurídico, administrativo, fiscal o financiero que establezcan los diferentes órdenes de gobierno para promover y facilitar la participación de los sectores social y privado, en la ejecución de acciones, procesos o programas habitacionales;
 
-IV. Comisión: la Comisión Nacional de Vivienda;
+IV. Espacios Habitables: el lugar de la vivienda donde se desarrollan actividades de reunión o descanso, que cuenten con las dimensiones mínimas de superficie, altura, ventilación e iluminación natural, además de contar como mínimo con un baño, cocina, estancia-comedor y dos recamaras, de conformidad con las características y condiciones mínimas necesarias que establezcan las leyes y las normas oficiales mexicanas;
 
-V. Comisión Intersecretarial: la Comisión Intersecretarial de Vivienda;
+*Fracción adicionada DOF 20-04-2015*
 
-VI. Consejo: el Consejo Nacional de Vivienda;
+V. Espacios Auxiliares: el lugar de la vivienda donde se desarrollan actividades de trabajo, higiene y circulación;
 
-VII. Mejoramiento de vivienda: la acción tendiente a consolidar o renovar las viviendas deterioradas física o funcionalmente, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda digna y decorosa;
+*Fracción adicionada DOF 20-04-2015*
 
-VIII. Producción social de vivienda: aquella que se realiza bajo el control de autoproductores y autoconstructores que operan sin fines de lucro y que se orienta prioritariamente a atender las necesidades habitacionales de la población de bajos ingresos, incluye aquella que se realiza por procedimientos autogestivos y solidarios que dan prioridad al valor de uso de la vivienda por sobre la definición mercantil, mezclando recursos, procedimientos constructivos y tecnologías con base en sus propias necesidades y su capacidad de gestión y toma de decisiones;
+VI. Comisión: la Comisión Nacional de Vivienda;
 
-IX. Productor social de vivienda: la persona física o moral que en forma individual o colectiva produce vivienda sin fines de lucro;
+*Fracción recorrida DOF 20-04-2015*
 
-X. Política Nacional de Vivienda: el conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades federales, de las entidades federativas y municipales, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda digna y decorosa;
+VII. Comisión Intersecretarial: la Comisión Intersecretarial de Vivienda;
 
-XI. Sistema de Información: el Sistema Nacional de Información e Indicadores de Vivienda, como el conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación de la vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia, y
+*Fracción recorrida DOF 20-04-2015*
 
-XII. Suelo: los terrenos física y legalmente susceptibles de ser destinados predominantemente al uso habitacional conforme a las disposiciones aplicables.
+VIII. Consejo: el Consejo Nacional de Vivienda;
+
+*Fracción recorrida DOF 20-04-2015*
+
+IX. Mejoramiento de vivienda: la acción tendiente a consolidar o renovar las viviendas deterioradas física o funcionalmente, mediante actividades de ampliación, reparación, reforzamiento estructural o rehabilitación que propicien una vivienda digna y decorosa;
+
+*Fracción recorrida DOF 20-04-2015*
+
+X. Producción social de vivienda: aquella que se realiza bajo el control de autoproductores y autoconstructores que operan sin fines de lucro y que se orienta prioritariamente a atender las necesidades habitacionales de la población de bajos ingresos, incluye aquella que se realiza por procedimientos autogestivos y solidarios que dan prioridad al valor de uso de la vivienda por sobre la definición mercantil, mezclando recursos, procedimientos constructivos y tecnologías con base en sus propias necesidades y su capacidad de gestión y toma de decisiones;
+
+*Fracción recorrida DOF 20-04-2015*
+
+XI. Productor social de vivienda: la persona física o moral que en forma individual o colectiva produce vivienda sin fines de lucro;
+
+*Fracción recorrida DOF 20-04-2015*
+
+XII. Política Nacional de Vivienda: el conjunto de disposiciones, criterios, lineamientos y medidas de carácter general que se establecen para coordinar las acciones de vivienda que realicen las autoridades federales, de las entidades federativas y municipales, así como su concertación con los sectores privado y social, con la finalidad de cumplir con el mandato constitucional del derecho a la vivienda digna y decorosa;
+
+*Fracción recorrida DOF 20-04-2015*
+
+XIII. Sistema de Información: el Sistema Nacional de Información e Indicadores de Vivienda, como el conjunto de datos producidos por los sectores público, social y privado, organizados bajo una estructura conceptual predeterminada, que permita mostrar la situación de la vivienda y el mercado habitacional, así como los efectos de las políticas públicas en la materia, y
+
+*Fracción recorrida DOF 20-04-2015*
+
+XIV. Suelo: los terrenos física y legalmente susceptibles de ser destinados predominantemente al uso habitacional conforme a las disposiciones aplicables.
+
+*Fracción recorrida DOF 20-04-2015*
 
 #### ARTÍCULO 5.
 
@@ -115,7 +143,9 @@ II. Incorporar estrategias que fomenten la concurrencia de los sectores público
 
 III. Promover medidas de mejora regulatoria encaminadas a fortalecer la seguridad jurídica y disminuir los costos de la vivienda;
 
-IV. Fomentar la calidad de la vivienda;
+IV. Fomentar la calidad de la vivienda y fijar los criterios mínimos de los espacios habitables y auxiliares;
+
+*Fracción reformada DOF 20-04-2015*
 
 V. Establecer los mecanismos para que la construcción de vivienda respete el entorno ecológico, y la preservación y el uso eficiente de los recursos naturales;
 
@@ -363,7 +393,9 @@ XV. Promover, en coordinación con las demás autoridades competentes, que la vi
 
 XVI. Coordinar la operación y funcionamiento del Sistema de Información;
 
-XVII. Participar en la definición de los lineamientos de información y estadística en materia de vivienda y suelo, con sujeción a la Ley de Información Estadística y Geográfica, así como integrar y administrar el Sistema de Información;
+XVII. Participar en la definición de los lineamientos de información y estadística en materia de vivienda y suelo, con sujeción a la Ley del Sistema Nacional de Información Estadística y Geográfica, así como integrar y administrar el Sistema de Información;
+
+*Fracción reformada DOF 20-04-2015*
 
 XVIII. Otorgar asesoría a las autoridades de las entidades federativas y municipios que lo soliciten, en la elaboración, ejecución y evaluación de programas de vivienda, así como para la modernización del marco legal en materia de vivienda y suelo;
 
@@ -703,7 +735,9 @@ X. Las demás acciones que acuerden las partes para el cumplimiento de esta Ley.
 
 Se crea el Sistema de Información, que tendrá por objeto integrar, generar y difundir la información que se requiera para la adecuada planeación, instrumentación y seguimiento de la Política Nacional de Vivienda, así como para el fortalecimiento de la oferta articulada de vivienda en el país.
 
-La Comisión integrará y administrará el Sistema de Información, el cual se sujetará, en lo conducente, a las disposiciones previstas en la Ley de Información Estadística y Geográfica y se conformará con la información que proporcionen las dependencias y entidades de la Administración Pública Federal en aspectos vinculados con la vivienda y el suelo, así como la que permita identificar la evolución y crecimiento del mercado con el objeto de contar con información suficiente para evaluar los efectos de la política habitacional.
+La Comisión integrará y administrará el Sistema de Información, el cual se sujetará, en lo conducente, a las disposiciones previstas en la Ley del Sistema Nacional de Información Estadística y Geográfica y se conformará con la información que proporcionen las dependencias y entidades de la Administración Pública Federal en aspectos vinculados con la vivienda y el suelo, así como la que permita identificar la evolución y crecimiento del mercado con el objeto de contar con información suficiente para evaluar los efectos de la política habitacional.
+
+*Párrafo reformado DOF 20-04-2015*
 
 La Comisión propondrá al Instituto Nacional de Estadística, Geografía e Informática los indicadores que en materia de vivienda deberán considerarse en el levantamiento de censos nacionales, encuestas de vivienda, económicas y sociodemográficas, y otros conteos.
 
@@ -881,7 +915,9 @@ El Gobierno Federal promoverá e impulsará proyectos inmobiliarios en los que s
 
 #### ARTÍCULO 71.
 
-Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Comisión promoverá, en coordinación con las autoridades competentes tanto federales como locales, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y de higiene suficientes en función al número de usuarios, provea de los servicios de agua potable, desalojo de aguas residuales y energía eléctrica que contribuyan a disminuir los vectores de enfermedad, así como garantizar la seguridad estructural y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
+Con el propósito de ofrecer calidad de vida a los ocupantes de las viviendas, la Comisión promoverá, en coordinación con las autoridades competentes tanto federales como locales, que en el desarrollo de las acciones habitacionales en sus distintas modalidades y en la utilización de recursos y servicios asociados, se considere que las viviendas cuenten con los espacios habitables y espacios auxiliares suficientes en función al número de usuarios, provea de los servicios de agua potable, desalojo de aguas residuales y energía eléctrica que contribuyan a disminuir los vectores de enfermedad, así como garantizar la seguridad estructural y la adecuación al clima con criterios de sustentabilidad, eficiencia energética y prevención de desastres, utilizando preferentemente bienes y servicios normalizados.
+
+*Párrafo reformado DOF 20-04-2015*
 
 Asimismo, promoverá el uso de energías renovables mediante las nuevas ecotecnologías aplicables a la vivienda, de acuerdo a las regiones bioclimáticas del país, utilizando equipos y sistemas normalizados en cualquiera de sus modalidades.
 
@@ -925,7 +961,9 @@ Asimismo, promoverá que las tecnologías, sean acordes con los requerimientos s
 
 El modelo normativo, las normas mexicanas aplicables al diseño arquitectónico de la vivienda y los prototipos constructivos deberán considerar los espacios interiores y exteriores; la eficiencia de los sistemas funcionales, constructivos y de servicio; la tipificación y modulación de sus elementos y componentes, respetando las distintas zonas del país, los recursos naturales, el ahorro de energía y las modalidades habitacionales.
 
-En este tipo de normas se deberá considerar las condiciones y características de habitabilidad y seguridad para los diferentes tipos de vivienda y de sus etapas de construcción.
+En este tipo de normas se deberá considerar las condiciones y características de los espacios habitables y auxiliares y seguridad para los diferentes tipos de vivienda y de sus etapas de construcción.
+
+*Párrafo reformado DOF 20-04-2015*
 
 #### ARTÍCULO 79.
 
@@ -1128,3 +1166,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Angelina Carreño Mijares, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 2, 6, 19, 43, 71 y 78; y se adicionan las fracciones IV y V al artículo 4 de la Ley de Vivienda.
+
+*Publicado en el Diario Oficial de la Federación el 20 de abril de 2015*
+
+**Artículo Único.** Se reforman los artículos 2, 6, fracción IV; 19, fracción XVII; 43, segundo párrafo, 71, primer párrafo, y 78, segundo párrafo; y se adicionan las fracciones IV y V al artículo 4, recorriéndose las subsecuentes, de la Ley de Vivienda, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de abril de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
