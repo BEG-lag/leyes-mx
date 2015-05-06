@@ -3,12 +3,12 @@ title: Ley de Planeación
 abbreviation: LPlan
 slug: lplan
 published_dof: 1983-01-05
-last_reform_dof: 2012-04-09
-articles: 45
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/59.doc
-archived: https://web.archive.org/web/20130626060317/http://www.diputados.gob.mx/LeyesBiblio/doc/59.doc
-source_sha256: 55571abb99d1cc49eac35a06c47136e48e0b87db233d22beb3d8fc3f43956ea5
-retrieved: 2013-06-26
+last_reform_dof: 2015-05-06
+articles: 46
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/59_060515.doc
+archived: https://web.archive.org/web/20160328120324/http://www.diputados.gob.mx:80/LeyesBiblio/doc/59_060515.doc
+source_sha256: 2883cef31ac8d9318c24783e55cbf127c4a2666ab87b87accc1580d055fb1178
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lplan.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1983
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 06-05-2015
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -313,6 +313,18 @@ El Plan Nacional de Desarrollo precisará los objetivos nacionales, estrategia y
 
 La categoría de Plan queda reservada al Plan Nacional de Desarrollo.
 
+### Artículo 21 Bis.
+
+El Plan Nacional de Desarrollo considerará una visión de largo plazo de la política nacional de fomento económico, a fin de impulsar como elementos permanentes del desarrollo nacional y el crecimiento económico elevado, sostenido y sustentable, la promoción permanente del incremento continuo de la productividad y la competitividad, y la implementación de una política nacional de fomento económico, que incluya vertientes sectoriales y regionales.
+
+Para tal efecto, el Ejecutivo Federal incluirá, como parte del Plan, consideraciones de largo plazo, con un horizonte de hasta veinte años, respecto de la política nacional de fomento económico a que se refiere este.
+
+La política nacional de fomento económico de largo plazo podrá ajustarse durante el proceso de emisión del Plan Nacional de Desarrollo para el período de gobierno correspondiente; manteniendo en todo momento el horizonte de hasta veinte años para la política nacional de fomento económico.
+
+Los programas derivados del Plan Nacional de Desarrollo deberán guardar congruencia, en lo que corresponda, con el horizonte de veinte años y la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+*Artículo adicionado DOF 06-05-2015*
+
 ### Artículo 22.
 
 El Plan indicará los programas sectoriales, institucionales, regionales y especiales que deban ser elaborados conforme a este capítulo.
@@ -588,3 +600,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional, y se adiciona un artículo 21 Bis a la Ley de Planeación.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2015*
+
+**ARTÍCULO SEGUNDO.-** Se adiciona un artículo 21 Bis a la Ley de Planeación, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Durante la presente Administración del Ejecutivo Federal, la política nacional de fomento económico se implementará a través del Programa para Democratizar la Productividad 2013 – 2018, aprobado por Decreto publicado en el Diario Oficial de la Federación el 30 de agosto de 2013, sin perjuicio de que, en su caso, éste pueda modificarse en términos de la Ley de Planeación, previa opinión del Comité Nacional de Productividad.
+
+**Tercero.-** El Comité Nacional de Productividad seguirá funcionando conforme a lo dispuesto en el Decreto por el que se establece el Comité Nacional de Productividad, publicado en el Diario Oficial de la Federación el 17 de mayo de 2013, en tanto no se reforme el mismo, salvo en lo que dicho instrumento se oponga a la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+Las designaciones de los integrantes del Comité Nacional de Productividad que se hayan realizado de conformidad con el Decreto antes señalado, se mantendrán en sus términos.
+
+**Cuarto.-** Dentro de un plazo de sesenta días naturales contado a partir de la entrada en vigor del presente Decreto, el Comité Nacional de Productividad deberá, en su caso, hacer las adecuaciones correspondientes a sus lineamientos de operación, a efecto de dar cumplimiento a las disposiciones establecidas en la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+**Quinto.-** La Secretaría enviará al Congreso de la Unión el primero de los informes semestrales a los que hace referencia el artículo 19, párrafo segundo, de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional, a más tardar 60 días naturales después de haber concluido el primer semestre posterior a la entrada en vigor del presente Decreto.
+
+La Secretaría contará con un plazo de seis meses contados a partir de la entrada en vigor del presente Decreto, para cumplir con lo establecido en el artículo 18, párrafo primero de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+**Sexto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto deberán cubrirse con cargo al presupuesto aprobado a las dependencias y entidades de la Administración Pública Federal en el Presupuesto de Egresos de la Federación para el ejercicio fiscal que corresponda.
+
+**Séptimo.-** Se derogan todas las disposiciones jurídicas que se opongan a lo establecido en este Decreto.
+
+México, D.F., a 19 de marzo de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
