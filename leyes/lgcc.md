@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2014-12-29
+last_reform_dof: 2015-05-13
 articles: 116
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc
-archived: https://web.archive.org/web/20150315093637/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_291214.doc
-source_sha256: 67a5755520fc137c2b8354b0c2d13c288309393f3976f531cbc0408d49757314
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130515.doc
+archived: https://web.archive.org/web/20160328120612/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_130515.doc
+source_sha256: 8cde1b00047396064eb621940742d2a7011b74fd513a43980d601448368dc368
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-12-2014
+Últimas reformas publicadas DOF 13-05-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -169,7 +169,9 @@ V. Establecer procedimientos para realizar consultas públicas a la sociedad en 
 
 VI. Establecer, regular e instrumentar las acciones para la mitigación y adaptación al cambio climático, de conformidad con esta Ley, los tratados internacionales aprobados y demás disposiciones jurídicas aplicables, en las materias siguientes:
 
-a) Preservación, restauración, conservación, manejo y aprovechamiento sustentable de los recursos naturales, los ecosistemas terrestres y acuáticos, y los recursos hídricos;
+a) Preservación, restauración, conservación, manejo y aprovechamiento sustentable de los recursos naturales, los ecosistemas terrestres, acuáticos, marinos, costeros, islas, cayos, arrecifes y los recursos hídricos;
+
+*Inciso reformado DOF 13-05-2015*
 
 b) Agricultura, ganadería, desarrollo rural, pesca y acuacultura;
 
@@ -352,6 +354,10 @@ X. Elaborar e integrar, en colaboración con el INECC, la información de las ca
 XI. Vigilar y promover, en el ámbito de su competencia, el cumplimiento de esta ley, sus disposiciones reglamentarias y los demás ordenamientos que deriven de ella, y
 
 XII. Las demás que señale esta ley y las disposiciones jurídicas aplicables.
+
+Los municipios, con acuerdo de sus ayuntamientos podrán coordinarse y/o asociarse para una eficiente implementación de las disposiciones previstas en este artículo.
+
+*Párrafo adicionado DOF 02-04-2015*
 
 ##### Artículo 10.
 
@@ -993,7 +999,9 @@ XI. Promover, difundir y dictaminar en su caso, proyectos de reducción o captur
 
 XII. Promover el fortalecimiento de las capacidades nacionales de monitoreo, reporte y verificación, en materia de mitigación o absorción de emisiones;
 
-XIII. Difundir sus trabajos y resultados así como publicar un informe anual de actividades;
+XIII. Difundir sus trabajos y resultados así como publicar en el mes de septiembre un informe anual de actividades en la página de Internet prevista en el artículo 107 de esta Ley;
+
+*Fracción reformada DOF 13-05-2015*
 
 XIV. Convocar a las organizaciones de los sectores social y privado, así como a la sociedad en general a que manifiesten su opinión y propuestas con relación al cambio climático;
 
@@ -1373,7 +1381,9 @@ El Comité Técnico solicitará la opinión de la Comisión respecto de sus regl
 
 ##### Artículo 86.
 
-El Fondo se sujetará a los procedimientos de control, auditoría, transparencia, evaluación y rendición de cuentas que establecen las disposiciones legales aplicables.
+El Fondo se sujetará a los procedimientos de control, auditoría, transparencia, evaluación y rendición de cuentas que establecen esta Ley y las disposiciones legales aplicables.
+
+*Artículo reformado DOF 13-05-2015*
 
 ### CAPÍTULO VIII · REGISTRO
 
@@ -1551,7 +1561,9 @@ Toda persona tendrá derecho a que las autoridades en materia de cambio climáti
 
 ##### Artículo 107.
 
-La Comisión, en coordinación con el Instituto Nacional de Geografía y Estadística y el INECC, deberá elaborar y desarrollar una página de Internet que incluya el informe anual detallado de la situación general del país en materia de cambio climático y los resultados de las evaluaciones de la Política Nacional de Cambio Climático. En dicha página de internet los particulares podrán revisar el inventario y el registro.
+La Comisión, en coordinación con el Instituto Nacional de Geografía y Estadística y el INECC, deberá elaborar y desarrollar una página de Internet que incluya el informe anual detallado de la situación general del país en materia de cambio climático, el informe anual de la Comisión que alude la fracción XIII del artículo 47 de esta Ley, las acciones que se llevaron a cabo con recursos del Fondo para el Cambio Climático, los recursos que anualmente se asignan en el Presupuesto de Egresos de la Federación a las dependencias que integran la Comisión para cumplir con las obligaciones de esta Ley y la forma en que se ejercieron; así como los resultados de las evaluaciones de la Política Nacional de Cambio Climático. En dicha página de Internet los particulares podrán revisar el inventario y el registro.
+
+*Artículo reformado DOF 13-05-2015*
 
 ##### Artículo 108.
 
@@ -1734,3 +1746,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 2 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un último párrafo al artículo 9o. de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2015*
+
+**Artículo Único.-** Se adiciona un último párrafo al artículo 9o. de la Ley General de Cambio Climático, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación
+
+México, D.F., a 3 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 47, 86 y 107 de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2015*
+
+**Artículo Único.-** Se reforman los artículos 47, fracción XIII; 86 y 107 de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el inciso a) de la fracción VI del artículo 7o. de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2015*
+
+**Artículo Único.** Se reforma el inciso a) de la fracción VI del artículo 7o. de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 26 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
