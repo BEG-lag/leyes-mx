@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2014-12-05
+last_reform_dof: 2015-05-22
 articles: 125
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_051214.doc
-archived: https://web.archive.org/web/20150315095124/http://www.diputados.gob.mx/LeyesBiblio/doc/263_051214.doc
-source_sha256: bb6cd9e6e3525683a7e7d5440173b13dbe92e50b50521f7134eb81d15511ed7c
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_220515.doc
+archived: https://web.archive.org/web/20160328115205/http://www.diputados.gob.mx:80/LeyesBiblio/doc/263_220515.doc
+source_sha256: ca5d912fbc06c3f2cbc216b7440d09842effb96ccdf08c30709587c9875724ec
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-12-2014
+Última reforma publicada DOF 22-05-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -803,7 +803,13 @@ Los grandes generadores de residuos peligrosos, están obligados a registrarse a
 
 #### Artículo 47.
 
-Los pequeños generadores de residuos peligrosos, deberán de registrarse ante la Secretaría y contar con una bitácora en la que llevarán el registro del volumen anual de residuos peligrosos que generan y las modalidades de manejo, sujetar sus residuos a planes de manejo, cuando sea el caso, así como cumplir con los demás requisitos que establezcan el Reglamento y demás disposiciones aplicables.
+Los pequeños generadores de residuos peligrosos, deberán de registrarse ante la Secretaría y contar con una bitácora en la que llevarán el registro del volumen anual de residuos peligrosos que generan y las modalidades de manejo, así como el registro de los casos en los que transfieran residuos peligrosos a industrias para que los utilicen como insumos o materia prima dentro de sus procesos indicando la cantidad o volumen transferidos y el nombre, denominación o razón social y domicilio legal de la empresa que los utilizará.
+
+Aunado a lo anterior deberán sujetar sus residuos a planes de manejo, cuando sea el caso, así como cumplir con los demás requisitos que establezcan el reglamento y demás disposiciones aplicables.
+
+La información a que se refiere este artículo deberá ser publicada en el Sistema Nacional de Información Nacional para la Gestión Integral de Residuos, conforme a lo previsto por las disposiciones aplicables en materia de transparencia y acceso a la información.
+
+*Artículo reformado DOF 22-05-2015*
 
 #### Artículo 48.
 
@@ -1726,3 +1732,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 47 de la Ley General para la Prevención y Gestión Integral de los Residuos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de mayo de 2015*
+
+**Artículo Único.** Se reforma el artículo 47 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** En un plazo no mayor a 180 días naturales a partir de la entrada en vigor del presente Decreto, la Secretaría realizará las reformas a que haya lugar al Reglamento de la presente Ley.
+
+México, D.F., a 8 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
