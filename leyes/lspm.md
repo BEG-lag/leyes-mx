@@ -3,12 +3,12 @@ title: Ley del Servicio Postal Mexicano
 abbreviation: LSPM
 slug: lspm
 published_dof: 1986-12-24
-last_reform_dof: 2010-03-26
+last_reform_dof: 2015-06-04
 articles: 72
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/98.doc
-archived: https://web.archive.org/web/20130626022837/http://www.diputados.gob.mx/LeyesBiblio/doc/98.doc
-source_sha256: 72f50fe08d51de066ba675132cd235f393c31abe8dffa01d7df7411b6187b3f5
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/98_040615.doc
+archived: https://web.archive.org/web/20160421194810/http://www.diputados.gob.mx/LeyesBiblio/doc/98_040615.doc
+source_sha256: 8e3d02fd6c058495fe217662d1021215e3b5214ecaea660e6592a7d53c658654
+retrieved: 2016-04-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lspm.htm
 history_since: 1986-12-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-03-2010
+Última reforma publicada DOF 04-06-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -62,6 +62,10 @@ Los actos relativos a la prestación del servicio público de correos y de los s
 #### ARTICULO 4o.
 
 El Gobierno Federal, por conducto del Organismo, tendrá a su cargo la recepción, transportación y entrega de la correspondencia, así como la planeación, establecimiento, conservación, operación, organización y administración de los servicios diversos contenidos en esta Ley.
+
+El Organismo utilizará para la continuidad y modernización del Servicio Postal Mexicano, tecnologías de la información y comunicación gestionando nuevos productos y servicios que permitan de acuerdo con los estándares de eficiencia y calidad del mercado nacional, agilizar la recepción, transportación y entrega de correspondencia, así como de la prestación de los diversos servicios a que se refiere esta Ley.
+
+*Artículo reformado DOF 04-06-2015*
 
 #### ARTICULO 5o.
 
@@ -612,3 +616,19 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 México, D.F., a 16 de febrero de 2010.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Renan Cleominio Zoreda Novelo, Secretario.- Dip. Georgina Trujillo Zentella, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de marzo de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo segundo al artículo 4o. de la Ley del Servicio Postal Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.** Se adiciona un párrafo segundo al artículo 4o. de la Ley del Servicio Postal Mexicano, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 29 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
