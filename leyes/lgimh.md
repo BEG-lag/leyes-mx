@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2014-12-05
+last_reform_dof: 2015-06-04
 articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_051214.doc
-archived: https://web.archive.org/web/20150315234858/http://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_051214.doc
-source_sha256: b3942be2e09c544cec2ef1338aea90933ff29d6c55fcb366d792606fb8caea95
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_040615.doc
+archived: https://web.archive.org/web/20160328120629/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_040615.doc
+source_sha256: d2be46987211b4959b0a342a5fa1e1814932b30fecf426c5b2bf2d0702a1c42a
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-12-2014
+Última reforma publicada DOF 04-06-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -197,7 +197,11 @@ II. Coadyuvar con el Gobierno Federal y con el gobierno de la entidad federativa
 
 III. Proponer al Poder Ejecutivo de la entidad correspondiente, sus necesidades presupuestarias para la ejecución de los programas de igualdad;
 
-IV. Diseñar, formular y aplicar campañas de concientización, así como programas de desarrollo de acuerdo a la región, en las materias que esta Ley le confiere, y
+IV. Diseñar, formular y aplicar campañas permanentes de concientización, así como programas de desarrollo de acuerdo a la región, en las materias que esta Ley le confiere.
+
+El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos establecidos en función del sexo de las personas, y
+
+*Fracción reformada DOF 04-06-2015*
 
 V. Fomentar la participación social, política y ciudadana dirigida a lograr la igualdad entre mujeres y hombres, tanto en las áreas urbanas como en las rurales.
 
@@ -479,9 +483,13 @@ III. Difundir en la sociedad el conocimiento de sus derechos y los mecanismos pa
 
 IV. Integrar el principio de igualdad en el ámbito de la protección social;
 
-VI. Impulsar acciones que aseguren la igualdad de acceso de mujeres y de hombres a la alimentación, la educación y la salud, y
+VI (sic DOF 02-08-2006). Impulsar acciones que aseguren la igualdad de acceso de mujeres y de hombres a la alimentación, la educación y la salud, y
 
-VII. Promover campañas nacionales de concientización para mujeres y hombres sobre su participación equitativa en la atención de las personas dependientes de ellos.
+VII (sic DOF 04-06-2015). Promover campañas nacionales permanentes de concientización para mujeres y hombres sobre su participación equitativa en la atención de las personas dependientes de ellos.
+
+El contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta fracción, deberá estar desprovisto de estereotipos establecidos en función del sexo de las personas.
+
+*Fracción reformada DOF 04-06-2015*
 
 ### CAPÍTULO QUINTO · DE LA IGUALDAD ENTRE MUJERES Y HOMBRES EN LA VIDA CIVIL
 
@@ -543,13 +551,17 @@ III. Vigilar la integración de una perspectiva de género en todas las polític
 
 *Fracción reformada DOF 14-11-2013*
 
-IV. Promover la utilización de un lenguaje con perspectiva de género en la totalidad de las relaciones sociales, y
+IV. Promover la utilización de un lenguaje con perspectiva de género en la totalidad de las relaciones sociales;
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 04-06-2015*
 
-V. Velar por que los medios de comunicación transmitan una imagen igualitaria plural y no estereotipada de mujeres y hombres en la sociedad, promuevan el conocimiento y la difusión del principio de igualdad entre mujeres y hombres y eviten la utilización sexista del lenguaje.
+V. Velar por que los medios de comunicación transmitan una imagen igualitaria plural y no estereotipada de mujeres y hombres en la sociedad, promuevan el conocimiento y la difusión del principio de igualdad entre mujeres y hombres y eviten la utilización sexista del lenguaje, y
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 04-06-2015*
+
+VI. Vigilar que el contenido de la publicidad gubernamental o institucional a través de la cual se difundan las campañas a que se refiere esta Ley esté desprovisto de estereotipos establecidos en función del sexo de las personas.
+
+*Fracción adicionada DOF 04-06-2015*
 
 ### CAPÍTULO SÉPTIMO · DEL DERECHO A LA INFORMACIÓN Y LA PARTICIPACIÓN SOCIAL EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -690,3 +702,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 16 de octubre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman la fracción IV del artículo 16 y la fracción VII del artículo 38 y se adiciona la fracción VI al artículo 42 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.-** Se reforman la fracción IV del artículo 16 y la fracción VII del artículo 38 y se adiciona la fracción VI del artículo 42 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 23 de abril de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Luis Antonio González Roldán, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
