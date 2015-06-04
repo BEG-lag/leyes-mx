@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2014-12-05
+last_reform_dof: 2015-06-04
 articles: 165
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_051214.doc
-archived: https://web.archive.org/web/20150315072654/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_051214.doc
-source_sha256: 289d97749293816f308e782bfc754e0427c1f3b495335bc485979cee129931fe
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_040615.doc
+archived: https://web.archive.org/web/20160328120635/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_040615.doc
+source_sha256: 1d74a68213905841926da8456d7bdf5c1aa405e0188d10f58ce4048a7ac20022
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 05-12-2014
+Última reforma publicada DOF 04-06-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -495,9 +495,37 @@ VII. El uso de artes y métodos de pesca selectivos y de menor impacto ambiental
 
 VIII. Con el fin de conservar y proteger los recursos pesqueros y los ecosistemas en los que se encuentran las autoridades administrativas competentes en materia de pesca y acuacultura adoptarán el enfoque precautorio que incluya la definición de límites de captura y esfuerzo aplicables, así como la evaluación y monitoreo del impacto de la actividad pesquera sobre la sustentabilidad a largo plazo de las poblaciones;
 
-IX. La transparencia en los procedimientos administrativos relativos al otorgamiento de concesiones y permisos para realizar actividades pesqueras y acuícolas, así como en las medidas para el control del esfuerzo pesquero, para que sean eficaces e incorporen mecanismos de control accesibles a los productores, y
+IX. Posicionar los productos pesqueros y acuícolas nacionales en los mercados de alto valor, garantizando la eficiencia y sanidad a lo largo de la cadena productiva, dándoles valor agregado;
 
-X. La participación, consenso y compromiso de los productores y sus comunidades en la corresponsabilidad de aprovechar de forma integral y sustentable los recursos pesqueros y acuícolas.
+*Fracción adicionada DOF 17-03-2015*
+
+X. Impulsar el establecimiento de una cultura de inocuidad en el manejo, distribución y comercialización de productos pesqueros y acuícolas;
+
+*Fracción adicionada DOF 17-03-2015*
+
+XI. Los sectores pesquero y acuícola se desarrollarán desde una perspectiva sostenible, que integre y concilie los factores económicos, sociales y ambientales, a través de un enfoque estratégico y ecoeficiente;
+
+*Fracción adicionada DOF 17-03-2015*
+
+XII. Transversalidad para la instrumentación de políticas públicas con enfoque interdisciplinario para el fortalecimiento y desarrollo de una cultura empresarial pesquera y acuícola, orientada a toda la cadena productiva, que aumente la productividad y mejore la competitividad;
+
+*Fracción adicionada DOF 17-03-2015*
+
+XIII. Impulso regional equilibrado y equitativo, que priorice el desarrollo de las comunidades y pueblos indígenas;
+
+*Fracción adicionada DOF 17-03-2015*
+
+XIV. Financiamiento para el desarrollo e innovación tecnológica y científica, modernización de la flota pesquera, unidades de cultivo, técnicas ecoeficientes, plantas procesadoras, métodos y artes de captura;
+
+*Fracción adicionada DOF 17-03-2015*
+
+XV. La transparencia en los procedimientos administrativos relativos al otorgamiento de concesiones y permisos para realizar actividades pesqueras y acuícolas, así como en las medidas para el control del esfuerzo pesquero, para que sean eficaces e incorporen mecanismos de control accesibles a los productores, y
+
+*Fracción recorrida DOF 17-03-2015*
+
+XVI. La participación, consenso y compromiso de los productores y sus comunidades en la corresponsabilidad de aprovechar de forma integral y sustentable los recursos pesqueros y acuícolas.
+
+*Fracción recorrida DOF 17-03-2015*
 
 ##### ARTÍCULO 18.
 
@@ -1077,7 +1105,9 @@ Los titulares de los permisos para pescar en altamar o en aguas de jurisdicción
 
 La Secretaría podrá otorgar permisos para realizar pesca de fomento a las personas que acrediten capacidad técnica y científica para tal fin, en los términos de la presente Ley, de su reglamento y de las normas oficiales que al efecto se expidan.
 
-La Secretaría podrá permitir la pesca de fomento, en el caso de científicos, técnicos e instituciones de investigación extranjeros, para lo cual hará del conocimiento de las Secretarías de Relaciones Exteriores y de Marina, las peticiones que reciba de extranjeros o de organismos internacionales, sin perjuicio de los demás requisitos que deban cumplirse en términos de la legislación aplicable.
+La Secretaría deberá coordinarse con el INAPESCA para que éste emita las opiniones de carácter técnico y científicas para permitir la pesca de fomento, en el caso de científicos, técnicos e instituciones de investigación extranjeros, para lo cual hará del conocimiento de las Secretarías de Relaciones Exteriores y de Marina, las peticiones que reciba de extranjeros o de organismos internacionales, sin perjuicio de los demás requisitos que deban cumplirse en términos de la legislación aplicable.
+
+*Párrafo reformado DOF 04-06-2015*
 
 ##### ARTÍCULO 65.
 
@@ -1795,15 +1825,21 @@ El personal de la Secretaría debidamente autorizado para la realización de los
 
 ##### ARTÍCULO 127.
 
-En toda visita de inspección se levantará acta, en la que se harán constar en forma circunstanciada los hechos u omisiones que se hubiesen presentado durante la diligencia, así como lo previsto en la Ley Federal de Procedimiento Administrativo.
+En toda visita de inspección se levantará acta, en la que se harán constar en forma circunstanciada los hechos que se hubiesen presentado durante la diligencia, cumpliendo las formalidades previstas para tal efecto en la Ley Federal de Procedimiento Administrativo.
 
-Concluida la inspección, se dará oportunidad a la persona con la que se entendió la diligencia para que en el mismo acto formule observaciones en relación con los hechos u omisiones asentados en el acta respectiva, y para que ofrezca las pruebas que considere convenientes o haga uso de ese derecho en el término de cinco días siguientes a la fecha en que la diligencia se hubiere practicado.
+Concluido el levantamiento del acta, el inspector o verificador proporcionará al visitado o a la persona con quien se entienda la diligencia, la información respecto a la autoridad que emitió la orden de visita de inspección o verificación; asimismo, hará de su conocimiento el plazo o término con el que cuenta para manifestar lo que a su derecho convenga ante dicha autoridad, y los demás datos sobre las consecuencias jurídicas de la visita de inspección o verificación.
+
+Los hechos, omisiones o irregularidades administrativas detectadas en las visitas de inspección que estén debidamente asentados en el acta respectiva se tendrán por ciertos, salvo prueba en contrario.
 
 A continuación se procederá a firmar el acta por la persona con quien se entendió la diligencia, por los testigos y por el personal autorizado, quien entregará copia del acta al interesado. Si la persona con quien se entendió la diligencia o los testigos, se negaren a firmar el acta, o el interesado se negare a aceptar copia de la misma, dichas circunstancias se asentarán en ella, sin que esto afecte su validez y valor probatorio.
 
+*Artículo reformado DOF 02-06-2015*
+
 ##### ARTÍCULO 128.
 
-La persona con quien se entienda la diligencia estará obligada a permitir al personal autorizado el acceso al lugar o lugares sujetos a inspección en los términos previstos en la orden escrita a que se hace referencia el artículo 124, así como a proporcionar toda clase de información que conduzca a la verificación del cumplimiento de esta Ley y demás disposiciones que de ella deriven. La información deberá mantenerse por la autoridad en absoluta reserva, si así lo solicita el interesado, salvo en caso de requerimiento judicial.
+La persona con quien se entienda la diligencia estará obligada a permitir al personal autorizado el acceso al lugar o lugares sujetos a inspección en los términos previstos en la orden escrita a que se hace referencia en el artículo 126, así como a proporcionar toda clase de información que conduzca a la verificación del cumplimiento de esta Ley y demás disposiciones que de ella deriven. La información deberá mantenerse por la autoridad en absoluta reserva, si así lo solicita el interesado, salvo en caso de requerimiento judicial.
+
+*Artículo reformado DOF 02-06-2015*
 
 ##### ARTÍCULO 129.
 
@@ -1813,7 +1849,13 @@ La autoridad competente podrá solicitar el auxilio de la fuerza pública para e
 
 Recibida el acta de inspección por la autoridad ordenadora, requerirá al interesado, mediante notificación personal o por correo certificado con acuse de recibo, para que adopte de inmediato las medidas necesarias para cumplir con las disposiciones jurídicas aplicables, así como con las concesiones y permisos respectivos, fundando y motivando el requerimiento, señalando el plazo que corresponda, y para que dentro del término de quince días exponga lo que a su derecho convenga, y en su caso, aporte las pruebas que considere procedentes, en relación con la actuación de la autoridad.
 
-Admitidas y desahogadas las pruebas ofrecidas por el interesado, o habiendo transcurrido el plazo a que se refiere el párrafo anterior, sin que haya hecho uso de ese derecho, se pondrán a su disposición las actuaciones, para que en un plazo tres días hábiles presente por escrito sus alegatos.
+Si el visitado, en el plazo que señala el primer párrafo de éste artículo ofrece pruebas, la autoridad, en el término de tres días hábiles, acordará su admisión y en el mismo proveído fijará fecha para la audiencia de desahogo de pruebas, la que deberá celebrarse dentro de los cinco días hábiles siguientes a la fecha en que se notifique; y de la cual se levantará acta que será suscrita por los que hayan intervenido.
+
+*Párrafo adicionado DOF 02-06-2015*
+
+Admitidas y desahogadas las pruebas ofrecidas por el interesado, o habiendo transcurrido el plazo a que se refiere el primer párrafo de este artículo, sin que haya hecho uso de ese derecho, se pondrán a su disposición las actuaciones, para que en un plazo de tres días hábiles presente por escrito sus alegatos.
+
+*Párrafo reformado DOF 02-06-2015*
 
 Una vez recibidos los alegatos o transcurrido el término para presentarlos, la Secretaría procederá, dentro de los veinte días siguientes, a dictar por escrito la resolución respectiva, misma que se notificará al interesado, personalmente o por correo certificado con acuse de recibo.
 
@@ -2194,3 +2236,53 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 16 de octubre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones al artículo 17 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 17 de marzo de 2015*
+
+**Artículo Único.** Se adicionan las fracciones IX, X, XI, XII, XIII y XIV, pasando las actuales IX y X a ser XV y XVI al artículo 17 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el siguiente día al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las medidas, programas e instrumentos económicos relativos al desarrollo de la actividad pesquera y acuícola, estarán sujetas a lo establecido en las Leyes de Ingresos, Federal de Presupuesto y Responsabilidad Hacendaria y de Presupuesto de Egresos de la Federación para el ejercicio fiscal que corresponda.
+
+México, D.F., a 5 de febrero de 2015.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona la Ley General de Pesca y Acuacultura Sustentables, en materia de inspección y vigilancia.
+
+*Publicado en el Diario Oficial de la Federación el 2 de junio de 2015*
+
+**Artículo Único.** Se reforman los artículos 127, párrafos primero y segundo; 128 y 130, actual párrafo segundo, y se adicionan los artículos 127, con un tercer párrafo, recorriéndose el actual en su orden; y 130, con un segundo párrafo, recorriéndose los actuales en su orden, a la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 9 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 64 de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.** Se reforma el segundo párrafo del artículo 64 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 28 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
