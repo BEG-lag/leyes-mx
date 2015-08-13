@@ -5,10 +5,10 @@ slug: lgpp
 published_dof: 2014-05-23
 last_reform_dof: null
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
-archived: https://web.archive.org/web/20140701201234/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPP.doc
-source_sha256: 393c441464fbd2278562fc2f678e85e650b451cb4ae888cb4c82c47ef59dc44d
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP_130815.doc
+archived: https://web.archive.org/web/20181105070039/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPP_130815.doc
+source_sha256: bc232f618c3d31a9d4bdc607016de969fe5460789a4b09707847eb1c9ae89e53
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
 history_since: 2014-05-23
 ---
@@ -18,6 +18,10 @@ history_since: 2014-05-23
 TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
+
+Declaratoria de invalidez de artículos por Sentencia de la SCJN,
+
+notificada para efectos legales 10-09-2014 y publicada en el DOF 13-08-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -177,11 +181,19 @@ b) Registrar los partidos políticos locales;
 
 c) Verificar que la Legislatura de la entidad federativa se integre con diputados electos, según los principios de mayoría relativa y de representación proporcional, en los términos que señalen sus leyes. En ningún caso, un partido político podrá contar con un número de diputados por ambos principios que representen un porcentaje del total de la Legislatura que exceda en ocho puntos su porcentaje de votación emitida. Esta norma no se aplicará al partido político que por sus triunfos en distritos uninominales obtenga un porcentaje de curules del total de la Legislatura, superior a la suma del porcentaje de su votación emitida más el ocho por ciento. Para reconocer y garantizar la representación y pluralidad de las fuerzas políticas que contiendan en la entidad federativa, la asignación de diputados locales y diputados a la Asamblea Legislativa del Distrito Federal de representación proporcional, se realizará conforme a lo siguiente:
 
-I. Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida emitida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido;
+I. [Al partido político que obtenga en las respectivas elecciones el tres por ciento de la votación válida emitida, se le asignará una curul por el principio de representación proporcional, independientemente de los triunfos de mayoría que hubiese obtenido;]
 
-II. Realizada la distribución anterior, se procederá a asignar el resto de las diputaciones de representación proporcional conforme a la fórmula establecida en las leyes locales, y
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
-III. En la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación. Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.
+II. [Realizada la distribución anterior, se procederá a asignar el resto de las diputaciones de representación proporcional conforme a la fórmula establecida en las leyes locales, y]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+III. En la integración de la Legislatura, el porcentaje de representación de un partido político no podrá ser menor al porcentaje de votación que hubiere recibido menos ocho puntos porcentuales. En todo caso, la fórmula establecerá las reglas para la deducción del número de diputados de representación proporcional que sean necesarios para asignar diputados a los partidos políticos que se encuentren en ese supuesto, de mayor o menor subrepresentación. [Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+(En la porción normativa que indica “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”)
 
 d) Las demás que establezca la Constitución y esta Ley.
 
@@ -1155,7 +1167,9 @@ e) La franquicia telegráfica no surtirá efecto para fines de propaganda, asunt
 
 a) El gasto programado que comprende los recursos utilizados por el partido político con el objetivo de conseguir la participación ciudadana en la vida democrática, la difusión de la cultura política y el liderazgo político de la mujer;
 
-b) Los gastos de estructura partidista de campaña realizados dentro de los procesos electorales;
+b) [Los gastos de estructura partidista de campaña realizados dentro de los procesos electorales;]
+
+*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
 c) El gasto de los procesos internos de selección de candidatos, el cual no podrá ser mayor al dos por ciento del gasto ordinario establecido para el año en el cual se desarrolle el proceso interno;
 
@@ -1163,9 +1177,11 @@ d) Los sueldos y salarios del personal, arrendamiento de bienes muebles e inmueb
 
 e) La propaganda de carácter institucional que lleven a cabo únicamente podrá difundir el emblema del partido político, así como las diferentes campañas de consolidación democrática, sin que en las mismas se establezca algún tipo de frase o leyenda que sugiera posicionamiento político alguno, y
 
-f) Los gastos relativos a estructuras electorales que comprenden el conjunto de erogaciones necesarias para el sostenimiento y funcionamiento del personal que participa a nombre o beneficio del partido político en el ámbito sectorial, distrital, municipal, estatal o nacional de los partidos políticos en las campañas.
+f) [Los gastos relativos a estructuras electorales que comprenden el conjunto de erogaciones necesarias para el sostenimiento y funcionamiento del personal que participa a nombre o beneficio del partido político en el ámbito sectorial, distrital, municipal, estatal o nacional de los partidos políticos en las campañas.]
 
-3\. Los gastos de estructuras electorales comprenderán los realizados para el pago de viáticos y alimentos de:
+*Inciso declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+3\. [Los gastos de estructuras electorales comprenderán los realizados para el pago de viáticos y alimentos de:
 
 a) Los integrantes de los órganos internos de los partidos políticos en sus actividades estatutarias ordinarias y extraordinarias;
 
@@ -1179,7 +1195,9 @@ e) Los representantes de los partidos políticos en las casillas de recepción d
 
 f) Los que deriven del acuerdo emitido por el Consejo General a propuesta de la Comisión de Fiscalización, previo a la entrega de los informes de gastos ordinarios de cada uno de los ejercicios, y
 
-g) La propaganda institucional que difunda los logros de gobierno de cada uno de los partidos políticos o coaliciones.
+g) La propaganda institucional que difunda los logros de gobierno de cada uno de los partidos políticos o coaliciones.]
+
+*Párrafo 3 declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
 
 #### Artículo 73.
 
@@ -1235,7 +1253,11 @@ h) Los gastos que el Consejo General a propuesta de la Comisión de Fiscalizaci�
 
 2\. No se considerarán dentro de los gastos de campaña los gastos que realicen los partidos para su operación ordinaria, para el cumplimiento de sus obligaciones estatutarias y para el sostenimiento de sus órganos directivos y de sus organizaciones.
 
-3\. Todos los bienes o servicios que se destinen a la campaña deberán tener como propósito directo la obtención del voto en las elecciones federales o locales; con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.
+3\. Todos los bienes o servicios que se destinen a la campaña deberán tener como propósito directo la obtención del voto en las elecciones federales o locales; [con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+(En la porción normativa que indica “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”)
 
 ### CAPÍTULO III · De los Informes de Ingresos y Gastos de los Partidos Políticos
 
@@ -1479,7 +1501,11 @@ d) La forma que convengan los partidos políticos para ejercer en común sus pre
 
 12\. Independientemente del tipo de elección, convenio y términos que en el mismo adopten los partidos coaligados, cada uno de ellos aparecerá con su propio emblema en la boleta electoral, según la elección de que se trate; los votos se sumarán para el candidato de la coalición y contarán para cada uno de los partidos políticos para todos los efectos establecidos en esta Ley.
 
-13\. Los votos en los que se hubiesen marcado más de una opción de los partidos coaligados, serán considerados válidos para el candidato postulado, contarán como un solo voto y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.
+13\. Los votos en los que se hubiesen marcado más de una opción de los partidos coaligados, serán considerados válidos para el candidato postulado, contarán como un solo voto [y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas].
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada 10-09-2014 y publicada DOF 13-08-2015*
+
+(En la porción normativa que indica “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”)
 
 14\. En todo caso, cada uno de los partidos coaligados deberá registrar listas propias de candidatos a diputados por el principio de representación proporcional y su propia lista de candidatos a senadores por el mismo principio.
 
@@ -1658,3 +1684,199 @@ VII. En todo tiempo deberá garantizarse al partido político de que se trate el
 México, D.F., a 15 de mayo de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Ángel Cedillo Hernández, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+PUNTOS RESOLUTIVOS DE SENTENCIA DE LA SCJN
+
+SENTENCIA de nueve de septiembre de dos mil catorce, dictada en la Acción de Inconstitucionalidad 22/2014 y sus acumuladas 26/2014, 28/2014 y 30/2014, promovidas por los partidos políticos Movimiento Ciudadano, del Trabajo y de la Revolución Democrática, en contra del Congreso de la Unión y del Presidente de la República.
+
+Notificada al Congreso de la Unión para efectos legales el 10 de septiembre de 2014
+
+PUNTOS RESOLUTIVOS
+
+**PRIMERO.** Es procedente y parcialmente fundada la acción de inconstitucionalidad 22/2014, promovida por el partido político Movimiento Ciudadano.
+
+**SEGUNDO.** Es procedente e infundada la acción de inconstitucionalidad 30/2014, promovida por el partido político Movimiento Ciudadano.
+
+**TERCERO.** Son parcialmente procedentes y parcialmente fundadas las acciones de inconstitucionalidad 26/2014 y 28/2014, promovidas respectivamente por el Partido del Trabajo y por el Partido de la Revolución Democrática.
+
+**CUARTO.** Se sobresee en las acciones de inconstitucionalidad 26/2014 y 28/2014, promovidas respectivamente por el Partido del Trabajo y por el Partido de la Revolución Democrática, respecto del artículo 209, fracción XXXI, de la Ley Orgánica del Poder Judicial de la Federación, en términos del considerando cuarto de la presente ejecutoria.
+
+**QUINTO.** Se reconoce la validez del procedimiento legislativo, relativo al decreto por el que se expide la Ley General de Instituciones y Procedimientos Electorales; y se reforman y adicionan diversas disposiciones de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, publicado en el Diario Oficial de la Federación el veintitrés de mayo de dos mil catorce; por lo que se refiere a las reformas y adiciones de los tres últimos ordenamientos citados, en los términos indicados en el considerando quinto de la presente ejecutoria.
+
+**SEXTO.** Se declara la invalidez del artículo 28, párrafo 2, incisos a), b) y c), este último en la porción normativa que dice “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”; de la Ley General de Instituciones y Procedimientos Electorales, en términos del considerando vigésimo primero de la presente ejecutoria.
+
+**SÉPTIMO.** Se declara la invalidez de los siguientes artículos de la Ley General de Partidos Políticos, en términos de los considerandos de la presente ejecutoria que a continuación se indican: 1) 9º, párrafo 1, inciso c), fracciones I y II; considerando vigésimo primero; 2) 72, párrafo 2, incisos b) y f); y del párrafo 3 del mismo artículo; considerando vigésimo cuarto; y 3) 87, párrafo 13; en la porción que establece “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”; considerando vigésimo sexto.
+
+**OCTAVO.** Se declara la invalidez de los enunciados jurídicos contenidos en los siguientes artículos de la Ley General de Partidos Políticos en términos de los considerandos de la presente ejecutoria que a continuación se indican: 1) del artículo 9º, párrafo 1, inciso c), fracción III, en la porción normativa que dice: “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”; considerando vigésimo primero; 2) del artículo 76, párrafo 3, en la porción normativa que dice “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”; considerando vigésimo cuarto.
+
+**NOVENO.** Se declara la invalidez del enunciado jurídico contenido en el artículo 209, párrafo 5, de la Ley General de Instituciones y Procedimientos Electorales, en la porción normativa que dice: “…que contenga propaganda política o electoral de partidos, coaliciones o candidatos…”; en términos del considerando décimo octavo.
+
+**DÉCIMO.** Con la salvedad a que se refieren los puntos resolutivos sexto a noveno anteriores, se reconoce la validez de las restantes normas reclamadas, pero a condición de que los siguientes preceptos se interpreten como se indica a continuación: 1) el artículo 218, numeral 6, inciso b), de la Ley General de Instituciones y Procedimientos Electorales, en el sentido de que, para la realización de los debates que prevé, es obligatorio que se convoque fehacientemente a todos los candidatos, en términos del considerando décimo tercero de la presente ejecutoria; 2) el artículo 85, párrafo 5, de la Ley General de Partidos Políticos, en el sentido de que la expresión “…en sus Constituciones locales…”; debe comprender al propio Estatuto de Gobierno del Distrito Federal, por tener éste un rango al menos equivalente a la que tendrían las Constituciones locales en el ámbito espacial de las demás entidades federativas, en términos del considerando vigésimo quinto; y 3) el artículo 13, párrafo 1, inciso d), de la Ley General del Sistema de Medios de Impugnación en Materia Electoral no impide a los candidatos independientes promover recursos por cuenta propia sin la intervención de sus representantes, en términos del considerando cuadragésimo sexto.
+
+**DÉCIMO PRIMERO.** Se desestiman las acciones de inconstitucionalidad 26/2014 y 28/2014 promovidas, respectivamente, por el Partido del Trabajo y por el Partido de la Revolución Democrática, respecto de los artículos 44, párrafo 1, inciso u), y 320, párrafo 1, incisos d), e), j) y k), de la Ley General de Instituciones y Procedimientos Electorales, en términos del considerando décimo cuarto de la presente ejecutoria.
+
+**DÉCIMO SEGUNDO.** Las declaraciones de invalidez contenidas en este fallo surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+### SENTENCIA dictada por el Tribunal Pleno en la Acción de Inconstitucionalidad 22/2014 y sus acumuladas 26/2014, 28/2014 y 30/2014, así como los Votos Concurrentes y Particulares y Concurrentes formulados, respectivamente, por los Ministros Luis María Aguilar Morales, Jorge Mario Pardo Rebolledo, José Ramón Cossío Díaz y Alfredo Gutiérrez Ortiz Mena.
+
+*Publicada en el Diario Oficial de la Federación el 13 de agosto de 2015*
+
+Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Suprema Corte de Justicia de la Nación.- Secretaría General de Acuerdos.
+
+ACCIONES DE INCONSTITUCIONALIDAD ACUMULADAS 22/2014, 26/2014, 28/2014 Y 30/2014
+
+PROMOTORES: movimiento ciudadano, partido del trabajo, PARTIDO DE LA REVOLUCIÓN DEMOCRÁTICA Y MOVIMIENTO CIUDADANO, RESPECTIVAMENTE
+
+MINISTRa margarita beaTriz luna ramos
+
+SECRETARIO alfredo villeda ayala
+
+SECRETARIOS ENCARGADOS DEL CONSIDERANDO VIGÉSIMO SEXTO, María Vianney Amezcua Salazar Y Alejandro Cruz Ramírez
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al nueve de septiembre de dos mil catorce.
+
+RESULTANDO:
+
+PRIMERO A DÉCIMO. ………
+
+CONSIDERANDO
+
+PRIMERO A CUADRAGÉSIMO SÉPTIMO. ……….
+
+**CUADRAGÉSIMO OCTAVO.** Efectos. La invalidez de las disposiciones y enunciados jurídicos contenidos en las porciones normativas declaradas inválidas a lo largo de la presente ejecutoria, surtirá efectos en cuanto se notifiquen sus puntos resolutivos a las Cámaras de Senadores y de Diputados del Congreso de la Unión, sin menoscabo de que también se notifique al titular del Poder Ejecutivo Federal, por conducto de su representante.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la acción de inconstitucionalidad 22/2014, promovida por el partido político Movimiento Ciudadano.
+
+**SEGUNDO.** Es procedente e infundada la acción de inconstitucionalidad 30/2014, promovida por el partido político Movimiento Ciudadano.
+
+**TERCERO.** Son parcialmente procedentes y parcialmente fundadas las acciones de inconstitucionalidad 26/2014 y 28/2014, promovidas respectivamente por el Partido del Trabajo y por el Partido de la Revolución Democrática.
+
+**CUARTO.** Se sobresee en las acciones de inconstitucionalidad 26/2014 y 28/2014, promovidas respectivamente por el Partido del Trabajo y por el Partido de la Revolución Democrática, respecto del artículo 209, fracción XXXI, de la Ley Orgánica del Poder Judicial de la Federación, en términos del considerando cuarto de la presente ejecutoria.
+
+**QUINTO.** Se reconoce la validez del procedimiento legislativo, relativo al decreto por el que se expide la Ley General de Instituciones y Procedimientos Electorales; y se reforman y adicionan diversas disposiciones de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, publicado en el Diario Oficial de la Federación el veintitrés de mayo de dos mil catorce; por lo que se refiere a las reformas y adiciones de los tres últimos ordenamientos citados, en los términos indicados en el considerando quinto de la presente ejecutoria.
+
+**SEXTO.** Se declara la invalidez del artículo 28, párrafo 2, incisos a), b) y c), este último en la porción normativa que dice “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”; de la Ley General de Instituciones y Procedimientos Electorales, en términos del considerando vigésimo primero de la presente ejecutoria.
+
+**SÉPTIMO.** Se declara la invalidez de los siguientes artículos de la Ley General de Partidos Políticos, en términos de los considerandos de la presente ejecutoria que a continuación se indican: 1) 9º, párrafo 1, inciso c), fracciones I y II; considerando vigésimo primero; 2) 72, párrafo 2, incisos b) y f); y del párrafo 3 del mismo artículo; considerando vigésimo cuarto; y 3) 87, párrafo 13; en la porción que establece “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”; considerando vigésimo sexto.
+
+**OCTAVO.** Se declara la invalidez de los enunciados jurídicos contenidos en los siguientes artículos de la Ley General de Partidos Políticos en términos de los considerandos de la presente ejecutoria que a continuación se indican: 1) del artículo 9º, párrafo 1, inciso c), fracción III, en la porción normativa que dice: “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”; considerando vigésimo primero; 2) del artículo 76, párrafo 3, en la porción normativa que dice “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”; considerando vigésimo cuarto.
+
+**NOVENO.** Se declara la invalidez del enunciado jurídico contenido en el artículo 209, párrafo 5, de la Ley General de Instituciones y Procedimientos Electorales, en la porción normativa que dice: “…que contenga propaganda política o electoral de partidos, coaliciones o candidatos…”; en términos del considerando décimo octavo.
+
+**DÉCIMO.** Con la salvedad a que se refieren los puntos resolutivos sexto a noveno anteriores, se reconoce la validez de las restantes normas reclamadas, pero a condición de que los siguientes preceptos se interpreten como se indica a continuación: 1) el artículo 218, numeral 6, inciso b), de la Ley General de Instituciones y Procedimientos Electorales, en el sentido de que, para la realización de los debates que prevé, es obligatorio que se convoque fehacientemente a todos los candidatos, en términos del considerando décimo tercero de la presente ejecutoria; 2) el artículo 85, párrafo 5, de la Ley General de Partidos Políticos, en el sentido de que la expresión “…en sus Constituciones locales…”; debe comprender al propio Estatuto de Gobierno del Distrito Federal, por tener éste un rango al menos equivalente a la que tendrían las Constituciones locales en el ámbito espacial de las demás entidades federativas, en términos del considerando vigésimo quinto; y 3) el artículo 13, párrafo 1, inciso d), de la Ley General del Sistema de Medios de Impugnación en Materia Electoral no impide a los candidatos independientes promover recursos por cuenta propia sin la intervención de sus representantes, en términos del considerando cuadragésimo sexto.
+
+**DÉCIMO PRIMERO.** Se desestiman las acciones de inconstitucionalidad 26/2014 y 28/2014 promovidas, respectivamente, por el Partido del Trabajo y por el Partido de la Revolución Democrática, respecto de los artículos 44, párrafo 1, inciso u), y 320, párrafo 1, incisos d), e), j) y k), de la Ley General de Instituciones y Procedimientos Electorales, en términos del considerando décimo cuarto de la presente ejecutoria.
+
+**DÉCIMO SEGUNDO.** Las declaraciones de invalidez contenidas en este fallo surtirán sus efectos a partir de la notificación de estos puntos resolutivos al Congreso de la Unión.
+
+Notifíquese por medio de oficio a las partes; en su oportunidad, archívese el asunto como totalmente concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+Respecto de los puntos resolutivos primero, segundo y tercero:
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto de los considerandos primero, segundo y tercero.
+
+El señor Ministro Valls Hernández no asistió a la sesión de primero de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo cuarto:
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando cuarto.
+
+El señor Ministro Valls Hernández no asistió a la sesión de primero de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo quinto:
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando quinto. El señor Ministro Cossío Díaz votó en contra y anunció voto particular. Los señores Ministros Gutiérrez Ortiz Mena y Presidente Silva Meza anunciaron sendos votos concurrentes. Los señores Ministros Franco González Salas (reserva genérica), Zaldívar Lelo de Larrea, Pardo Rebolledo y Aguilar Morales reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de primero de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo sexto:
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando vigésimo primero, en el cual se declara la invalidez del artículo 28, párrafo 2, incisos a), b) y c), este último en la porción normativa que dice “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”, de la Ley General de Instituciones y Procedimientos Electorales. El señor Ministro Zaldívar Lelo de Larrea votó en contra y anunció voto particular. El señor Ministro Franco González Salas (reserva genérica) reservó su derecho de formular voto concurrente.
+
+El señor Ministro Valls Hernández no asistió a la sesión de cuatro de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo séptimo:
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando vigésimo primero, en el cual se declara la invalidez del artículo 9º, párrafo 1, inciso c), fracciones I y II, de la Ley General de Partidos Políticos. El señor Ministro Zaldívar Lelo de Larrea votó en contra y anunció voto particular. El señor Ministro Franco González Salas (reserva genérica) reservó su derecho de formular voto concurrente.
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas y Presidente Silva Meza, respecto del considerando vigésimo cuarto, en el cual se declara la invalidez del artículo 72, párrafo 2, incisos b) y f), y del párrafo 3 del mismo artículo, de la Ley General de Partidos Políticos. El señor Ministro Pérez Dayán votó en contra. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de cuatro de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo con salvedades, Aguilar Morales con salvedades, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando vigésimo sexto, en el cual se declara la invalidez del artículo 87, párrafo 13; en la porción que establece “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”, de la Ley General de Partidos Políticos, en su primer rubro atinente a la competencia exclusiva del Congreso de la Unión para regular sobre coaliciones de partidos políticos. El señor Ministro Franco González Salas se manifestó parcialmente a favor de la propuesta modificada y en contra de lo establecido en las páginas seis, último párrafo, y siete, primer párrafo. Los señores Ministros Franco González Salas (reserva genérica), Zaldívar Lelo de Larrea (reserva genérica) y Aguilar Morales reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando vigésimo sexto, en el cual se declara la invalidez del artículo 87, párrafo 13; en la porción que establece “…y sin que puedan ser tomados en cuenta para la asignación de representación proporcional u otras prerrogativas.”, de la Ley General de Partidos Políticos, en su segundo rubro atinente a la representación proporcional y al principio de mayoría relativa. El señor Ministro Aguilar Morales votó en contra. Los señores Ministros Franco González Salas y Zaldívar Lelo de Larrea reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de ocho de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo octavo:
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando vigésimo primero, en el cual se declara la invalidez del artículo 9º, párrafo 1, inciso c), fracción III, en la porción normativa que dice: “Esta fórmula se aplicará una vez que le sea asignado un diputado por la vía de representación proporcional a los partidos políticos que hayan obtenido el porcentaje de votación mínima para conservar el registro de conformidad a la normatividad electoral.”, de la Ley General de Partidos Políticos. El señor Ministro Zaldívar Lelo de Larrea votó en contra y anunció voto particular. El señor Ministro Franco González Salas (reserva genérica) reservó su derecho de formular voto concurrente.
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas y Presidente Silva Meza, respecto del considerando vigésimo cuarto, en el cual se declara la invalidez del artículo 76, párrafo 3, en la porción normativa que dice “…con excepción del gasto relativo a estructuras electorales mismo que será estimado como un gasto operativo ordinario.”, de la Ley General de Partidos Políticos. El señor Ministro Pérez Dayán votó en contra. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de cuatro de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo noveno:
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas con salvedades, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando décimo octavo, en el cual se declara la invalidez del artículo 209, párrafo 5, en la porción normativa que dice: “…que contenga propaganda política o electoral de partidos, coaliciones o candidatos…”, de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de cuatro de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo décimo:
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto de los considerandos sexto (en el cual se reconoce la validez de los artículos noveno y vigésimo primero transitorios de la Ley General de Instituciones y Procedimientos Electorales) y séptimo (en el cual se reconoce la validez del artículo décimo transitorio de la Ley General de Instituciones y Procedimientos Electorales). El señor Ministro Franco González Salas (reserva genérica) reservó su derecho de formular voto concurrente.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando octavo, en el cual se precisaron los temas diversos abordados en la ejecutoria.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena en contra de las consideraciones, Cossío Díaz, Luna Ramos, Franco González Salas en contra de las consideraciones, Zaldívar Lelo de Larrea en contra de las consideraciones, Pardo Rebolledo con salvedades en cuanto al último párrafo del estudio, Aguilar Morales con salvedades en cuanto al último párrafo del estudio, Sánchez Cordero de García Villegas en contra de las consideraciones, Pérez Dayán y Presidente Silva Meza en contra de algunas consideraciones, respecto del considerando noveno, en el cual se reconoció la validez de los artículos que integran el Libro Tercero, denominado “de las autoridades electorales jurisdiccionales locales”, por lo que se refiere a la renovación de los magistrados electorales locales, así como vigésimo primero transitorio, de la Ley General de Instituciones y Procedimientos Electorales. El señor Ministro Cossío Díaz anunció voto concurrente. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por mayoría de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Luna Ramos, Franco González Salas con reservas, Zaldívar Lelo de Larrea con salvedades, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando décimo, en el cual se reconoció la validez del artículo 242, párrafo 5, de la Ley General de Instituciones y Procedimientos Electorales. El señor Ministro Cossío Díaz votó en contra y anunció voto particular. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de primero de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Se aprobó por unanimidad de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz apartándose de la afirmación de la página cuarenta y ocho del proyecto, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea con razones adicionales, Pardo Rebolledo con salvedades, Aguilar Morales con salvedades, Pérez Dayán y Presidenta en funciones Sánchez Cordero de García Villegas con precisiones, respecto del considerando décimo primero, en el cual se reconoció la validez del artículo 15, párrafos 1 y 2, de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Luna Ramos, Franco González Salas (reserva genérica), Zaldívar Lelo de Larrea (reserva genérica) y Presidenta en funciones Sánchez Cordero de García Villegas reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por unanimidad de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas con reservas, Zaldívar Lelo de Larrea, Pardo Rebolledo con salvedades, Aguilar Morales con reservas, Pérez Dayán y Presidenta en funciones Sánchez Cordero de García Villegas, respecto del considerando décimo segundo, en el cual se reconoció la validez del artículo 250, párrafo 1, incisos a), b) y d), de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Franco González Salas (reserva genérica), Zaldívar Lelo de Larrea (reserva genérica) y Aguilar Morales reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por unanimidad de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Pérez Dayán y Presidenta en funciones Sánchez Cordero de García Villegas, respecto del considerando décimo tercero, en el cual se reconoció la validez del artículo 218, numeral 6, inciso b), de la Ley General de Instituciones y Procedimientos Electorales, y se fijó su interpretación. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Los señores Ministros Sergio A. Valls Hernández y Presidente Silva Meza no asistieron a la sesión de dos de septiembre de dos mil catorce, el primero previo aviso a la Presidencia y el segundo por estar desempeñando una comisión de carácter oficial.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto de los considerandos décimo quinto (en el cual se reconoció la validez del artículo 223 de la Ley General de Instituciones y Procedimientos Electorales), décimo sexto (en el cual se reconoció la validez de los artículos 190, párrafo 2, 192, párrafo 1, incisos f), g), j), k), m) y n), 199, párrafo 1, incisos f) y o), y 427, párrafo 1, incisos b) y c), de la Ley General de Instituciones y Procedimientos Electorales), décimo séptimo (en el cual se reconoció la validez de los artículos 229, párrafo 2, de la Ley General de Instituciones y Procedimientos Electorales y 79, párrafo 1, inciso a), fracción i, de la Ley General de Partidos Políticos), décimo octavo ( en el cual se reconoció la validez del artículo 3, párrafo 1, incisos a) y b) de la Ley General de Instituciones y Procedimientos Electorales), vigésimo (en el cual se reconoció la validez de los artículos 167, párrafos 6 y 7, 180, párrafo 1, 181, párrafo 1, y 182, párrafo 1, incisos a) y b) de la Ley General de Instituciones y Procedimientos Electorales), vigésimo bis (en el cual se reconoció la validez del artículo 178, párrafos 1 y 2, de la Ley General de Instituciones y Procedimientos Electorales), vigésimo segundo (en el cual se reconoció la validez del artículo 476, párrafo 2, incisos a, b), c) y d), de la Ley General de Instituciones y Procedimientos Electorales), vigésimo tercero (en el cual se reconoció la validez del artículo 40 de la Ley General de Partidos Políticos), vigésimo quinto (en el cual se reconoció la validez del artículo 85, párrafo 5, de la Ley General de Partidos Políticos, y se fijó su interpretación), vigésimo séptimo (en el cual se reconoció la validez del artículo 78 bis, párrafo 5, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral), vigésimo octavo (en el cual se reconoció la validez de los artículos 185, 192 y 195 de la Ley Orgánica del Poder Judicial de la Federación), vigésimo noveno (en el cual se fijaron los temas relacionados con las candidaturas independientes), trigésimo primero (en el cual se reconoció la validez del artículo 371, párrafos 1, 2 y 3, de la Ley General de Instituciones y Procedimientos Electorales), trigésimo segundo (en el cual se reconoció la validez de los artículos 383 y 386, párrafo 1, de la Ley General de Instituciones y Procedimientos Electorales), trigésimo tercero (en el cual se reconoció la validez del artículo 384 de la Ley General de Instituciones y Procedimientos Electorales), trigésimo quinto (en el cual se reconoció la validez de los artículos 372, párrafos 1 y 2, 374, párrafo 2, y 375, párrafo 1, de la Ley General de Instituciones y Procedimientos Electorales), trigésimo sexto (en el cual se reconoció la validez de los artículos 15, párrafo 2, y 437 de la Ley General de Instituciones y Procedimientos Electorales), trigésimo séptimo (en el cual se reconoció la validez del artículo 412 de la Ley General de Instituciones y Procedimientos Electorales), trigésimo octavo (en el cual se reconoció la validez de los artículos 407 y 408 de la Ley General de Instituciones y Procedimientos Electorales), trigésimo noveno (en el cual se reconoció la validez de los artículos 393 y 394 de la Ley General de Instituciones y Procedimientos Electorales) y cuadragésimo (en el cual se reconoció la validez del artículo 400 de la Ley General de Instituciones y Procedimientos Electorales). Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por mayoría de ocho votos de los señores Ministros Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea en contra de las consideraciones, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas en contra de las consideraciones, Pérez Dayán en contra de las consideraciones y Presidente Silva Meza, respecto del considerando décimo noveno, en el cual se reconoció la validez del artículo 329 de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Gutiérrez Ortiz Mena y Cossío Díaz votaron en contra y anunciaron voto particular. Los señores Ministros Franco González Salas (reserva genérica), Zaldívar Lelo de Larrea (reserva genérica) y Aguilar Morales reservaron su derecho de formular voto concurrente.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando trigésimo, en el cual se reconoció la validez del artículo 369 de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Gutiérrez Ortiz Mena y Aguilar Morales anunciaron sendos votos concurrentes. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por mayoría de ocho votos de los señores Ministros Cossío Díaz, Luna Ramos, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando trigésimo segundo, en el cual se reconoció la validez del artículo 385, párrafo 2, incisos b) y g), de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Gutiérrez Ortiz Mena y Franco González Salas votaron en contra. El señor Ministro Zaldívar Lelo de Larrea (reserva genérica) reservó su derecho de formular voto concurrente.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas con reservas, Zaldívar Lelo de Larrea en contra de las consideraciones, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando trigésimo cuarto, en el cual se reconoció la validez del artículo 378, párrafos 1 y 2, de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de cuatro de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Se aprobó por mayoría de seis votos a favor de los señores Ministros Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Sánchez Cordero de García Villegas y Pérez Dayán, respecto del considerando cuadragésimo primero, en el cual se reconoció la validez de los artículos 391 y 392 de la Ley General de Instituciones y Procedimientos Electorales. Los señores Ministros Gutiérrez Ortiz Mena, Pardo Rebolledo, Aguilar Morales y Presidente Silva Meza votaron en contra. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto de los considerandos cuadragésimo segundo (en el cual se reconoció la validez del artículo 401, párrafo 1, inciso i), de la Ley General de Instituciones y Procedimientos Electorales), cuadragésimo tercero (en el cual se reconoció la validez del artículo 403 de la Ley General de Instituciones y Procedimientos Electorales), cuadragésimo cuarto (en el cual se reconoció la validez del artículo 423 de la Ley General de Instituciones y Procedimientos Electorales), cuadragésimo quinto (en el cual se reconoció la validez de los artículos 425 a 431 de la Ley General de Instituciones y Procedimientos Electorales) y cuadragésimo sexto (en el cual se reconoció la validez del artículo 13, párrafo 1, inciso d), de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, y se fijó su interpretación). Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando cuadragésimo séptimo, en el cual se reconoció la validez del contenido del Libro Séptimo (artículos 357 al 439) de la Ley General de Instituciones y Procedimientos Electorales, por lo que se refiere al trato desigual a las candidaturas independientes en comparación con los partidos políticos. La señora Ministra Sánchez Cordero de García Villegas anunció voto concurrente. Los señores Ministros Franco González Salas (reserva genérica) y Zaldívar Lelo de Larrea (reserva genérica) reservaron su derecho de formular sendos votos concurrentes.
+
+El señor Ministro Valls Hernández no asistió a la sesión de ocho de septiembre de dos mil catorce previo aviso a la Presidencia.
+
+Respecto del punto resolutivo décimo primero:
+
+En cuanto a la propuesta del considerando décimo cuarto consistente en declarar la invalidez de los artículos 44, párrafo 1, inciso u), y 320, párrafo 1, incisos d), e), j) y k), de la Ley General de Instituciones y Procedimientos Electorales, se expresó una mayoría de siete votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea por la invalidez parcial, Sánchez Cordero de García Villegas y Presidente Silva Meza. Los señores Ministros Pardo Rebolledo, Aguilar Morales, Valls Hernández y Pérez Dayán votaron en contra. Por ende, al no obtenerse una mayoría calificada a favor de esta propuesta, con fundamento en lo dispuesto en los artículos 105, fracción II, párrafo quinto, de la Constitución Política de los Estados Unidos Mexicanos y 72 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 de la Constitución Política de los Estados Unidos Mexicanos, el Tribunal Pleno determinó desestimar la acción por lo que refiere exclusivamente a dichos preceptos.
+
+Respecto del punto resolutivo décimo segundo:
+
+Se aprobó por unanimidad de once votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Valls Hernández, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza.
+
+Firman los señores Ministro Presidente y Ministra Ponente, con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Ministro Presidente: Juan N. Silva Meza.- Rúbrica.- La Ministra Ponente: Ministra Margarita Beatriz Luna Ramos.- Rúbrica.- El Secretario General de Acuerdos: Rafael Coello Cetina.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de ciento ochenta y cuatro fojas útiles, concuerda fiel y exactamente con la sentencia de nueve de septiembre dos mil catorce, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 22/2014 y sus acumuladas, 26/2014, 28/2014 y 30/2014. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- México, Distrito Federal, a veinticinco de junio de dos mil quince.- Rúbrica.
