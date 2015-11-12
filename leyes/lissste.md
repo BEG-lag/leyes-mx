@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2014-04-02
-articles: 255
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-archived: https://web.archive.org/web/20140408222742/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE.doc
-source_sha256: bbe26019f29dfb7dae9750ac40854c1b29344bcf87e1efa5b8c18e06c6698edb
-retrieved: 2014-04-08
+last_reform_dof: 2015-11-12
+articles: 256
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_12nov15.doc
+archived: https://web.archive.org/web/20160221051915/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_12nov15.doc
+source_sha256: 53e9e77a40fdd7a42115f10ac43828642961934336cb3ae215117ed7b0bf9a88
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-04-2014
+Últimas reformas publicadas DOF 12-11-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -361,11 +361,11 @@ La Secretaría de Hacienda y Crédito Público incluirá en las partidas necesar
 
 ##### Artículo 25.
 
-En caso de que alguna Dependencia o Entidad incumpla por más de seis meses en el entero de las Cuotas, Aportaciones y Descuentos previstos en esta Ley, el Instituto estará obligado a hacer público el adeudo correspondiente.
+En caso de que alguna Dependencia o Entidad incumpla por más de seis meses en el entero de las Cuotas, Aportaciones y Descuentos previstos en esta Ley, el Instituto estará obligado a hacer público el adeudo correspondiente, así como a lo previsto en el artículo 22 de esta Ley.
 
-Transcurridos doce meses, consecutivos o dentro de un periodo de dieciocho meses, de incumplimiento parcial o total del entero de Cuotas, Aportaciones y Descuentos, el Instituto podrá suspender, parcial o totalmente, los seguros, prestaciones y servicios que correspondan al adeudo, para lo cual bastará con una notificación por escrito al titular de la Dependencia o Entidad respectiva con sesenta días de anticipación. La Junta Directiva y el Director General del Instituto decidirán sobre el ejercicio de la suspensión dispuesta en el presente párrafo.
+En ningún caso el Instituto podrá suspender, parcial o totalmente, los seguros, prestaciones y servicios que está obligado a prestar.
 
-En el caso previsto en el párrafo anterior, la Dependencia o Entidad morosa asumirá la responsabilidad y las consecuencias legales que resulten por la suspensión de los beneficios previstos en esta Ley.
+*Artículo reformado DOF 12-11-2015*
 
 ##### Artículo 26.
 
@@ -406,6 +406,12 @@ En tales casos, las instituciones que hubiesen suscrito esos convenios, estarán
 El Instituto, previo análisis de la oferta y la demanda y de su capacidad resolutiva, y una vez garantizada la prestación a sus Derechohabientes, podrá ofrecer a las instituciones del sector salud la capacidad excedente de sus unidades prestadoras de servicios de salud, de acuerdo con el reglamento respectivo.
 
 En estos casos, el Instituto determinará los costos de recuperación que le garanticen el equilibrio financiero.
+
+##### Artículo 31 Bis.
+
+Para el Instituto, será obligatoria la atención de las mujeres embarazadas que presenten una urgencia obstétrica, solicitada de manera directa o a través de la referencia de otra unidad médica, en las unidades con capacidad para la atención de urgencias obstétricas, independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
+
+*Artículo adicionado DOF 12-11-2015*
 
 #### Sección II · Del Comité de Evaluación y Seguimiento de los Servicios de Salud
 
@@ -3182,3 +3188,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 25 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2015*
+
+**Artículo Único.-** Se reforma el artículo 25 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud, de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2015*
+
+**Artículo Tercero.-** Se adiciona un artículo 31 Bis a la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Corresponderá a las autoridades encargadas de las presentes disposiciones emitir y efectuar las adecuaciones normativas y reglamentos correspondientes a fin de dar cumplimiento al presente Decreto. Para ello contarán con un plazo no mayor de 120 días.
+
+México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
