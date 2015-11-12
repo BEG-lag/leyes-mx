@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2014-12-19
-articles: 637
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_191214.doc
-archived: https://web.archive.org/web/20150315095710/http://www.diputados.gob.mx/LeyesBiblio/doc/142_191214.doc
-source_sha256: 175b47d630ab4953c172c73ba561aec00ac3f9a72829641fceb06fa695207545
-retrieved: 2015-03-15
+last_reform_dof: 2015-11-12
+articles: 646
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_121115.doc
+archived: https://web.archive.org/web/20160328112826/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_121115.doc
+source_sha256: 6dfb63445a65a21a7b1298d70722a96b2d964b03c1e9bc25d3105be736d29780
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-12-2014
+Última reforma publicada DOF 12-11-2015
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -99,7 +99,7 @@ X. La información relativa a las condiciones, recursos y servicios de salud en 
 
 XI. La educación para la salud;
 
-XII. La prevención, orientación, control y vigilancia en materia de nutrición, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
+XII. La prevención, orientación, control y vigilancia en materia de nutrición, sobrepeso, obesidad y otros trastornos de la conducta alimentaria, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
 
 XIII. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
 
@@ -115,7 +115,7 @@ XVII. La prevención de la discapacidad y la rehabilitación de las personas con
 
 XVIII. La asistencia social;
 
-XIX. El programa contra el alcoholismo;
+XIX. El programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo, así como la protección de la salud de terceros y de la sociedad frente al uso nocivo del alcohol;
 
 XX. El programa contra el tabaquismo;
 
@@ -181,9 +181,13 @@ VI Bis. Promover el conocimiento y desarrollo de la medicina tradicional indíge
 
 VII.- Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección;
 
-VIII.- Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud, y
+VIII. Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud;
 
-IX.- Promover el desarrollo de los servicios de salud con base en la integración de las Tecnologías de la Información y las Comunicaciones para ampliar la cobertura y mejorar la calidad de atención a la salud.
+IX. Promover el desarrollo de los servicios de salud con base en la integración de las Tecnologías de la Información y las Comunicaciones para ampliar la cobertura y mejorar la calidad de atención a la salud;
+
+X. Proporcionar orientación a la población respecto de la importancia de la alimentación nutritiva, suficiente y de calidad y su relación con los beneficios a la salud; y
+
+XI. Diseñar y ejecutar políticas públicas que propicien la alimentación nutritiva, suficiente y de calidad, que contrarreste eficientemente la desnutrición, el sobrepeso, la obesidad y otros trastornos de la conducta alimentaria.
 
 #### Artículo 7o.
 
@@ -218,6 +222,8 @@ XI. Apoyar la coordinación entre las instituciones de salud y las educativas, p
 XII. Coadyuvar a que la formación y distribución de los recursos humanos para la salud sea congruente con las prioridades del Sistema Nacional de Salud;
 
 XIII. Promover e impulsar la participación de la comunidad en el cuidado de su salud;
+
+XIII Bis. Promover e impulsar programas y campañas de información sobre los buenos hábitos alimenticios, una buena nutrición y la activación física;
 
 XIV. Impulsar la permanente actualización de las disposiciones legales en materia de salud, y
 
@@ -499,7 +505,7 @@ VII. La prevención y el control de las enfermedades bucodentales;
 
 VIII. La disponibilidad de medicamentos y otros insumos esenciales para la salud;
 
-IX. La promoción del mejoramiento de la nutrición;
+IX. La promoción de un estilo de vida saludable;
 
 X. La asistencia social a los grupos más vulnerables y, de éstos, de manera especial, a los pertenecientes a las comunidades indígenas, y
 
@@ -643,7 +649,7 @@ Corresponde a la Secretaría de Salud vigilar y controlar la creación y funcion
 
 #### Artículo 46.
 
-La construcción y equipamiento de los establecimientos dedicados a la prestación de servicios de salud, en cualquiera de sus modalidades, se sujetará a las normas oficiales mexicanas que, con fundamento en esta Ley y demás disposiciones generales aplicables, expida la Secretaría de Salud, sin perjuicio de la intervención que corresponda a otras autoridades competentes.
+La construcción, mantenimiento, operación y equipamiento de los establecimientos dedicados a la prestación de servicios de salud, en cualquiera de sus modalidades podrán aplicar las tecnologías factibles y ambientalmente adecuadas para promover mayor autosuficiencia, sustentabilidad y salud ambiental además, se sujetará a las normas oficiales mexicanas que, con fundamento en esta Ley y demás disposiciones generales aplicables, expida la Secretaría de Salud, sin perjuicio de la intervención que corresponda a otras autoridades.
 
 #### Artículo 47.
 
@@ -793,6 +799,10 @@ IV. Acciones de capacitación para fortalecer la competencia técnica de las par
 
 La Secretaría de Salud impulsará la participación de los sectores social y privado, así como de la sociedad en general, para el fortalecimiento de los servicios de salud en materia de atención materno-infantil. Para tal efecto, promoverá la creación de Redes de Apoyo a la Salud Materno-Infantil, tanto en el ámbito federal, como en las entidades federativas, con la finalidad de facilitar el acceso a las mujeres embarazadas a información relativa a la prestación de servicios de atención médica en esta materia, y en su caso, brindarles apoyo para el acceso a ellos.
 
+#### Artículo 64 Bis 1.
+
+Los servicios de salud a que hace referencia el artículo 34 de la presente Ley, prestarán atención expedita a las mujeres embarazadas que presenten una urgencia obstétrica, solicitada de manera directa o a través de la referencia de otra unidad médica, en las unidades con capacidad para la atención de urgencias obstétricas, independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
+
 #### Artículo 65.
 
 Las autoridades sanitarias, educativas y laborales, en sus respectivos ámbitos de competencia, apoyarán y fomentarán:
@@ -865,7 +875,7 @@ La atención de los trastornos mentales y del comportamiento deberá brindarse c
 
 Para la promoción de la salud mental y la atención de las personas con trastornos mentales y del comportamiento, la Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
 
-I. El desarrollo de actividades educativas, socioculturales y recreativas que contribuyan a la salud mental, preferentemente a grupos en situación de vulnerabilidad.
+I. El desarrollo de actividades educativas, socioculturales y recreativas con carácter permanente que contribuyan a la salud mental, preferentemente a grupos en situación de vulnerabilidad.
 
 II. La difusión de las orientaciones para la promoción de la salud mental, así como el conocimiento y prevención de los trastornos mentales y del comportamiento;
 
@@ -873,13 +883,17 @@ III. La realización de programas para la prevención y control del uso de subst
 
 IV. Las acciones y campañas de promoción de los derechos de las personas con trastornos mentales y del comportamiento, así como de sensibilización para reducir el estigma y la discriminación, a fin de favorecer el acceso oportuno de la atención;
 
-V. La implementación estratégica y gradual de servicios de salud mental en establecimientos de la red del Sistema Nacional de Salud, que permita abatir la brecha de atención;
+V. La implementación estratégica y gradual de servicios de salud mental en establecimientos de la red del Sistema Nacional de Salud en todos sus niveles de atención, que permita abatir la brecha de atención;
+
+V Bis. La promoción de programas de atención, que consideren, entre otros, los hospitales de día, servicios de consulta externa, centros de día, casas de medio camino y talleres protegidos;
 
 VI. La investigación multidisciplinaria en materia de salud mental;
 
-VII. La participación de observadores externos para vigilar el pleno respeto de los derechos humanos de las personas con trastornos mentales y del comportamiento, que son atendidas en los establecimientos de la red del Sistema Nacional de Salud, y
+VII. La participación de observadores externos para vigilar el pleno respeto de los derechos humanos de las personas con trastornos mentales y del comportamiento, que son atendidas en los establecimientos de la red del Sistema Nacional de Salud;
 
-VIII. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención y fomento de la salud mental de la población.
+VIII. La detección de los grupos poblacionales en riesgo de sufrir trastornos mentales y del comportamiento, preferentemente niñas, niños y adolescentes, y
+
+IX. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención y fomento de la salud mental de la población.
 
 #### Artículo 74.
 
@@ -933,7 +947,7 @@ A estos efectos, se establecerá la coordinación necesaria entre las autoridade
 
 Los padres, tutores, quienes ejercen la patria potestad o quienes ostenten la representación legal de personas con trastornos mentales y del comportamiento, serán responsables de la guardia o custodia. Las autoridades educativas y cualquier persona que esté en contacto con las personas con trastornos mentales y del comportamiento, procurarán la oportuna y debida atención de los mismos.
 
-A estos efectos, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de las personas con trastornos mentales y del comportamiento.
+A estos efectos, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de las personas con trastornos mentales y del comportamiento, con énfasis en niñas, niños, adolescentes y personas adultas mayores.
 
 En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
 
@@ -1441,9 +1455,9 @@ IV. Las leyes que expidan los estados, con fundamento en los Artículos 5o. y 12
 
 #### Artículo 79.
 
-Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
+Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
-Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
+Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, optometría, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
 #### Artículo 80.
 
@@ -1727,7 +1741,7 @@ La promoción de la salud comprende:
 
 I. Educación para la salud;
 
-II. Nutrición;
+II. Nutrición, orientación alimentaria y activación física;
 
 III. Control de los efectos nocivos del ambiente en la salud, adoptando medidas y promoviendo estrategias de mitigación y de adaptación a los efectos del cambio climático;
 
@@ -1745,11 +1759,11 @@ I. Fomentar en la población el desarrollo de actitudes y conductas que le permi
 
 II. Proporcionar a la población los conocimientos sobre las causas de las enfermedades y de los daños provocados por los efectos nocivos del ambiente en la salud, y
 
-III. Orientar y capacitar a la población preferentemente en materia de nutrición, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de farmacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, prevención de la discapacidad y rehabilitación de las personas con discapacidad y detección oportuna de enfermedades.
+III. Orientar y capacitar a la población preferentemente en materia de nutrición, alimentación nutritiva, suficiente y de calidad, activación física para la salud, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de farmacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, donación de órganos, tejidos y células con fines terapéuticos, prevención de la discapacidad y rehabilitación de las personas con discapacidad y detección oportuna de enfermedades.
 
 #### Artículo 113.
 
-La Secretaría de Salud, en coordinación con la Secretaría de Educación Pública y los gobiernos de las entidades federativas, y con la colaboración de las dependencias y entidades del sector salud, formulará, propondrá y desarrollará programas de educación para la salud, procurando optimizar los recursos y alcanzar una cobertura total de la población.
+La Secretaría de Salud, en coordinación con la Secretaría de Educación Pública y los gobiernos de las entidades federativas, y con la colaboración de las dependencias y entidades del sector salud, formulará, propondrá y desarrollará programas de educación para la salud, entre otros, aquellos orientados a la alimentación nutritiva, suficiente y de calidad y a la activación física, procurando optimizar los recursos y alcanzar una cobertura total de la población. Así como, llevar a cabo la detección y seguimiento de peso, talla e índice de masa corporal, en los centros escolares de educación básica.
 
 Tratándose de las comunidades indígenas, los programas a los que se refiere el párrafo anterior, deberán difundirse en español y la lengua o lenguas indígenas que correspondan.
 
@@ -1765,7 +1779,7 @@ La Secretaría de Salud, las entidades del sector salud y los gobiernos de las e
 
 La Secretaría de Salud tendrá a su cargo:
 
-I. Establecer un sistema permanente de vigilancia epidemiológica de la nutrición;
+I. Establecer un sistema permanente de vigilancia epidemiológica de los trastornos de la conducta alimentaria;
 
 II. Normar el desarrollo de los programas y actividades de educación en materia de nutrición, prevención, tratamiento y control de la desnutrición y obesidad, encaminados a promover hábitos alimentarios adecuados, preferentemente en los grupos sociales más vulnerables.
 
@@ -1780,6 +1794,12 @@ VI. Recomendar las dietas y los procedimientos que conduzcan al consumo efectivo
 VII. Establecer las necesidades nutritivas que deban satisfacer los cuadros básicos de alimentos. Tratándose de las harinas industrializadas de trigo y de maíz, se exigirá la fortificación obligatoria de éstas, indicándose los nutrientes y las cantidades que deberán incluirse.
 
 VIII. Proporcionar a la Secretaría de Economía los elementos técnicos en materia nutricional, para los efectos de la expedición de las normas oficiales mexicanas.
+
+IX. Impulsar, en coordinación con las entidades federativas, la prevención y el control del sobrepeso, obesidad y otros trastornos de la conducta alimentaria y, en coordinación con la Secretaría de Educación Pública, la detección y seguimiento de peso, talla e índice de masa corporal, en los centros escolares de educación básica;
+
+X. Difundir en los entornos familiar, escolar, laboral y comunitario la alimentación nutritiva, suficiente y de calidad, y
+
+XI. Expedir, en coordinación con la Secretaría de Educación Pública, los lineamientos generales para el expendio y distribución de alimentos y bebidas preparadas y procesadas en las escuelas del Sistema Educativo Nacional, a fin de eliminar dentro de estos centros escolares el consumo y expendio de aquellos que no cumplan con los criterios nutrimentales que al efecto determine la Secretaría de Salud y, en consecuencia, no favorezcan la salud de los educandos y la pongan en riesgo.
 
 ### CAPITULO IV · Efectos del Ambiente en la Salud
 
@@ -2071,7 +2091,7 @@ Se prohíbe la introducción o el transporte por el territorio nacional de anima
 
 #### Artículo 157 Bis.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas en el ámbito de sus respectivas competencias, se coordinarán para la promoción del uso del condón, priorizando a las poblaciones de mayor vulnerabilidad y riesgo de contraer la infección del VIH/SIDA.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, se coordinarán para la promoción del uso del condón, priorizando a las poblaciones de mayor vulnerabilidad y riesgo de contraer la infección del VIH/SIDA y demás enfermedades de transmisión sexual.
 
 ### CAPITULO III · Enfermedades no Transmisibles
 
@@ -2469,25 +2489,77 @@ V. Las demás que determine la propia Secretaría.
 
 #### Artículo 184 Bis.
 
-Se crea el Consejo Nacional Contra las Adiciones, que tendrá por objeto promover y apoyar las acciones de los sectores público, social y privado tendientes a la prevención y combate de los problemas de salud pública causados por las Adicciones que regula el presente Título, así como proponer y evaluar los programas a que se refieren los Artículos 185, 188 y 191 de esta Ley. Dicho Consejo estará integrado por el Secretario de Salud, quien lo presidirá, por los titulares de las dependencias y entidades de la Administración Pública Federal cuyas atribuciones tengan relación con el objeto del Consejo y por representantes de organizaciones sociales y privadas relacionadas con la salud. El Secretario de Salud podrá invitar, cuando lo estime conveniente, a los titulares de los gobiernos de las entidades federativas a asistir a las sesiones del Consejo.
+Se crea el Consejo Nacional Contra las Adicciones, que tendrá por objeto promover y apoyar las acciones de los sectores público, social y privado tendientes a la prevención y combate de los problemas de salud pública causados por las Adicciones que regula la presente Ley, así como proponer y evaluar los programas a que se refieren los artículos 185 y 191 de esta Ley, así como el Programa contra el Tabaquismo previsto en la Ley General para Control del Tabaco. Dicho Consejo estará integrado por el Secretario de Salud, quien lo presidirá, por los titulares de las dependencias y entidades de la Administración Pública Federal cuyas atribuciones tengan relación con el objeto del Consejo y por representantes de organizaciones sociales y privadas relacionadas con la salud. El Secretario de Salud podrá invitar, cuando lo estime conveniente, a los titulares de los gobiernos de las entidades federativas a asistir a las sesiones del Consejo.
 
 La organización y funcionamiento del Consejo se regirán por las disposiciones que expida el Ejecutivo Federal.
 
-### CAPITULO II · Programa Contra el Alcoholismo y el Abuso de Bebidas Alcohólicas
+### CAPITULO II · Programa para la Prevención, Reducción y Tratamiento del uso nocivo del Alcohol, la Atención del Alcoholismo y la Prevención de Enfermedades derivadas del mismo
 
 #### Artículo 185.
 
-La Secretaría de Salud, los gobiernos de las entidades federativas y el Consejo de Salubridad General, en el ámbito de sus respectivas competencias, se coordinarán para la ejecución del programa contra el alcoholismo y el abuso de bebidas alcohólicas que comprenderá, entre otras, las siguientes acciones:
+La Secretaría de Salud, los gobiernos de las entidades federativas y el Consejo de Salubridad General, en el ámbito de sus respectivas competencias, se coordinarán para la ejecución del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo que comprenderá, entre otras, las siguientes acciones:
 
 I. La prevención y el tratamiento del alcoholismo y, en su caso, la rehabilitación de los alcohólicos;
 
-II. La educación sobre los efectos del alcohol en la salud y en las relaciones sociales, dirigida especialmente a niños, adolescentes, obreros y campesinos, a través de métodos individuales, sociales o de comunicación masiva, y
+II. La educación sobre los efectos del alcohol en la salud y en las relaciones sociales, dirigida especialmente a menores de edad y grupos vulnerables, a través de métodos individuales, sociales o de comunicación masiva;
 
-III. El fomento de actividades cívicas, deportivas y culturales que coadyuven en la lucha contra el alcoholismo, especialmente en zonas rurales y en los grupos de población considerados de alto riesgo.
+III. El fomento de actividades cívicas, deportivas y culturales que coadyuven en la lucha contra el alcoholismo, especialmente en zonas rurales y en los grupos de población considerados de alto riesgo;
+
+IV. La promoción de los servicios de prevención, detección temprana, orientación, atención, derivación y tratamiento a personas y grupos con uso nocivo del alcohol; y
+
+V. El fomento de la protección de la salud considerando la educación, promoción de actitudes, factores de protección, habilidades y conductas que favorezcan estilos de vida activa y saludable en los individuos, la familia, la escuela, el trabajo y la comunidad.
+
+#### Artículo 185 Bis.
+
+Para efectos de esta Ley, se entenderá por uso nocivo del alcohol:
+
+I. El consumo de bebidas alcohólicas en cualquier cantidad por menores de edad;
+
+II. El consumo en exceso de bebidas alcohólicas por mujeres embarazadas;
+
+III. El consumo en cualquier cantidad de alcohol en personas que van a manejar vehículos de transporte público de pasajeros, así como automotores, maquinaria o que se van a desempeñar en tareas que requieren habilidades y destrezas, especialmente las asociadas con el cuidado de la salud o la integridad de terceros;
+
+IV. El consumo de alcohol en exceso, definido por la Secretaría de Salud en el programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo;
+
+V. El consumo en personas con alguna enfermedad crónica como hipertensión, diabetes, enfermedades hepáticas, cáncer y otras, siempre y cuando haya sido indicado por prescripción médica, y
+
+VI. Aquel que sea determinado por la Secretaría de Salud.
+
+#### Artículo 185 Bis 1.
+
+Las acciones que se desarrollen en la ejecución del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo tendrán las siguientes finalidades:
+
+I. Proteger la salud y el bienestar de la población frente al uso nocivo del alcohol y prevenir los riesgos a la salud que éste genera;
+
+II. Promover medidas para evitar el consumo de bebidas alcohólicas por menores de edad o por personas incapaces, en términos del Código Civil Federal;
+
+III. Promover la detección temprana, la atención oportuna y el tratamiento efectivo en los casos de uso nocivo del alcohol y de su dependencia;
+
+IV. Fomentar las acciones de promoción y de educación para conservar y proteger la salud, así como la difusión de la información sobre daños, riesgos y costos atribuibles al uso nocivo del alcohol, con base en evidencia científica;
+
+V. Fomentar el establecimiento de medidas para prevenir el uso nocivo del alcohol en grupos vulnerables; y
+
+VI. Establecer los lineamientos generales para el diseño y evaluación de programas y políticas públicas contra el uso nocivo del alcohol, basadas en evidencia y en experiencia aplicada.
+
+#### Artículo 185 Bis 2.
+
+Para la ejecución del Programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo, la Secretaría de Salud promoverá que en los establecimientos públicos, privados y sociales del Sistema Nacional de Salud, en los que se presten servicios de prevención y atención contra el uso nocivo del alcohol, se realicen las siguientes acciones:
+
+I. La promoción de la salud y de estilos de vida activa y saludable, para prevenir y combatir el uso nocivo del alcohol;
+
+II. La prevención, detección temprana, diagnóstico oportuno, derivación, tratamiento efectivo y rehabilitación del individuo, a causa del uso nocivo del alcohol y de los padecimientos originados por él, evitando toda forma de estigmatización y discriminación;
+
+III. El fomento de la creación de redes de apoyo de la sociedad civil, para miembros de la familia y otros miembros de la comunidad que pudieran resultar afectados directa o indirectamente por dicho uso nocivo;
+
+IV. La educación que promueva el conocimiento sobre los efectos del uso nocivo del alcohol en la salud y en las relaciones sociales, dirigida a la población en general, especialmente a la familia, niñas, niños, adolescentes, jóvenes, mujeres embarazadas, comunidades indígenas y otros grupos vulnerables;
+
+V. El establecimiento de un sistema de monitoreo interno y un programa de seguimiento y evaluación de metas y logros internos del Programa para la prevención y reducción del uso nocivo del alcohol que incluya al menos el uso nocivo del alcohol, las conductas relacionadas al uso nocivo del alcohol y su impacto en la salud; y
+
+VI. El fomento a la aplicación de intervenciones breves; de servicios de cesación y otras opciones terapéuticas que ayuden a dejar de beber alcohol en forma nociva, combinadas con consejería, grupos de ayuda mutua y apoyo terapéutico a familiares.
 
 #### Artículo 186.
 
-Para obtener la información que oriente las acciones contra el alcoholismo y el abuso de bebidas alcohólicas, se realizarán actividades de investigación en los siguientes aspectos:
+La Secretaría de Salud fomentará las actividades de investigación que permitan obtener la información que oriente las acciones contra el alcoholismo y el uso nocivo del alcohol, en los siguientes aspectos:
 
 I. Causas del alcoholismo y acciones para controlarlas.
 
@@ -2497,9 +2569,49 @@ III. Hábitos de consumo de alcohol en los diferentes grupos de población y
 
 IV. Efectos del abuso de bebidas alcohólicas en los ámbitos familiar social, deportivo, de los espectáculos, laboral y educativo.
 
+#### Artículo 186 Bis.
+
+Para poner en práctica las acciones del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo, se tendrán en cuenta los siguientes aspectos:
+
+I. El uso de la evidencia científica acumulada a nivel internacional y nacional y la generación del conocimiento sobre las causas y las consecuencias del uso nocivo del alcohol, intervenciones efectivas y evaluación de programas o estrategias;
+
+II. La vulnerabilidad de los diferentes grupos de población, por género, edad y etnicidad; y
+
+III. La vigilancia e intercambio de información y cumplimiento de normas y acuerdos entre los sectores y niveles de gobierno involucrados.
+
 #### Artículo 187.
 
 En el marco del Sistema Nacional de Salud, la Secretaría de Salud coordinará las acciones que se desarrollen contra el alcoholismo y el abuso de bebidas alcohólicas. La coordinación en la adopción de medidas, en los ámbitos federal y local, se llevará a cabo a través de los acuerdos de coordinación que celebre la Secretaría de Salud con los gobiernos de las entidades federativas.
+
+### CAPITULO II BIS · Protección de la Salud de Terceros y de la Sociedad frente al Uso Nocivo del Alcohol
+
+#### Artículo 187 Bis.
+
+Son facultades de la Secretaría de Salud en el marco de la protección de la salud de terceros y de la sociedad frente al uso nocivo del alcohol:
+
+I. Establecer los límites de alcohol en sangre y en aire expirado para conducir vehículos automotores, los cuales deberán ser tomados en cuenta por las autoridades federales y por las de las entidades federativas, en sus respectivos ámbitos de competencia. Tratándose de vehículos que presten un servicio público, personas que hagan uso de mecanismos, instrumentos, aparatos o substancias peligrosas por sí mismos, por la velocidad que desarrollen, por su naturaleza explosiva o inflamable, por la energía de la corriente eléctrica que conduzcan o por otras causas análogas, así como los profesionales, técnicos y auxiliares de la salud que participen en la atención médico-quirúrgica de un usuario, los límites de alcohol en sangre y aire expirado serán cero;
+
+II. Promover la participación de la sociedad civil en la ejecución del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo, con base en las disposiciones que para tales efectos establezca la Secretaría de Salud;
+
+III. Proponer al Ejecutivo Federal las políticas públicas y fiscales para la prevención y disminución del uso nocivo del alcohol; y
+
+IV. Promover ante las autoridades competentes federales y de las entidades federativas, la implementación de medidas y acciones que favorezcan la disminución del uso nocivo del alcohol y de los efectos de éste en terceros, tales como:
+
+a) Limitar los horarios para consumo del alcohol, y
+
+b) Otras que sirvan o prevengan los fines a que se refiere este artículo.
+
+#### Artículo 187 Bis 1.
+
+Para el tratamiento de enfermedades derivadas del alcoholismo, las dependencias y entidades de la administración pública en materia de salubridad general, tanto federales como locales, fomentarán la creación de centros especializados en tratamiento, atención y rehabilitación, con base en sistemas modernos de tratamiento y rehabilitación, fundamentados en el respeto a la integridad y a la libre decisión de la persona que padece alguna enfermedad derivada del alcoholismo.
+
+Los centros especializados en tratamiento, atención y rehabilitación deberán:
+
+I. Crear un padrón de instituciones y organismos públicos y privados que realicen actividades de prevención, tratamiento, atención y reinserción social en materia de alcoholismo, que contenga las características de atención, condiciones y requisitos para acceder a los servicios que ofrecen; y
+
+II. Celebrar convenios de colaboración con instituciones nacionales e internacionales de los sectores social y privado, y con personas físicas que se dediquen a la prevención, tratamiento, atención y reinserción social en materia de alcoholismo, con el fin de que quienes requieran de asistencia, puedan, conforme a sus necesidades, características, posibilidades económicas, acceder a los servicios que todas estas instituciones o personas físicas ofrecen.
+
+La ubicación de los centros, se basará en estudios epidemiológicos de las enfermedades derivadas del alcoholismo en cada región del país.
 
 ### CAPITULO III · Programa Contra el Tabaquismo
 
@@ -2799,7 +2911,7 @@ Los productos que deben expenderse empacados o envasados llevarán etiquetas que
 
 La naturaleza del producto, la fórmula, la composición, calidad, denominación distintiva o marca, denominación genérica y específica, etiquetas y contra etiquetas, deberán corresponder a las especificaciones establecidas por la Secretaría de Salud, de conformidad con las disposiciones aplicables, y responderán exactamente a la naturaleza del producto que se consume, sin modificarse; para tal efecto se observará lo señalado en la fracción VI del artículo 115.
 
-Las etiquetas o contra etiquetas para los alimentos y bebidas no alcohólicas, deberán incluir datos de valor nutricional, y tener elementos comparativos con los recomendados por las autoridades sanitarias, a manera de que contribuyan a la educación nutricional de la población.
+Las etiquetas o contra etiquetas para los alimentos y bebidas no alcohólicas, deberán incluir datos de valor nutricional, que consideren el contenido energético total que aporta el producto, así como el contenido de grasas saturadas, otras grasas, azúcares totales y sodio. Dicha información será presentada en los términos que determine la Secretaría de Salud conforme a lo previsto en las disposiciones reglamentarias y demás disposiciones jurídicas aplicables, la cual deberá contener elementos comparativos con los recomendados por las autoridades sanitarias, a manera de que contribuyan a la educación nutricional de la población.
 
 En la marca o denominación de los productos, no podrán incluirse clara o veladamente indicaciones con relación a enfermedades, síndromes, signos o síntomas, ni aquellos que refieran datos anatómicos o fisiológicos.
 
@@ -4180,6 +4292,8 @@ Con el fin de proteger la salud pública, es competencia de la Secretaría de Sa
 
 Será objeto de autorización por parte de la Secretaría de Salud, la publicidad que se realice sobre la existencia, calidad y características, así como para promover el uso, venta o consumo en forma directa o indirecta de los insumos para la salud, las bebidas alcohólicas, así como los productos y servicios que se determinen en el reglamento de esta Ley en materia de publicidad.
 
+Queda prohibida la publicidad de alimentos y bebidas con bajo valor nutricional y alta densidad energética, dentro de los centros escolares.
+
 #### Artículo 301 bis.
 
 Las disposiciones reglamentarias determinarán los productos y servicios en los que el interesado sólo requerirá dar aviso a la Secretaría de Salud, para su difusión publicitaria.
@@ -4294,7 +4408,7 @@ La Secretaría de Salud determinará en qué casos la publicidad de productos y 
 
 Compete a la Secretaría de Salud:
 
-I. El control y la vigilancia sanitarios de la disposición y trasplantes de órganos, tejidos y células de seres humanos, por conducto del órgano desconcentrado denominado Comisión Federal para la Protección contra Riesgos Sanitarios;
+I. El control y la vigilancia sanitarios de la disposición y trasplantes de órganos, tejidos y células de seres humanos, en los términos establecidos por esta Ley y demás disposiciones jurídicas aplicables;
 
 II. La regulación sobre cadáveres, en los términos de esta Ley;
 
@@ -4302,7 +4416,7 @@ III. Establecer y dirigir las políticas en salud en materia de donación, procu
 
 IV. Emitir las disposiciones de carácter general que permitan la homologación de los criterios de atención médica integral en la materia, y
 
-V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación y los trasplantes.
+V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación de órganos, tejidos y células para fines de trasplantes, así como de sangre y sus componentes para efectos de transfusiones y otros usos terapéuticos.
 
 #### Artículo 314.
 
@@ -4310,7 +4424,7 @@ Para efectos de este título se entiende por:
 
 I. Células germinales, a las células reproductoras masculinas y femeninas capaces de dar origen a un embrión;
 
-I Bis. Células progenitoras o troncales, aquellas capaces de autoreplicarse y diferenciarse hacia diversos linajes celulares especializados;
+I Bis. Células Troncales, aquellas capaces de autoreplicarse y diferenciarse hacia diversos linajes celulares especializados;
 
 II. Cadáver, el cuerpo humano en el que se haya comprobado la pérdida de la vida;
 
@@ -4334,9 +4448,15 @@ XI. Producto, a todo tejido o sustancia extruida, excretada o expelida por el cu
 
 XII. Receptor, a la persona que recibe para su uso terapéutico un órgano, tejido, células o productos;
 
-XIII. Tejido, a la entidad morfológica compuesta por la agrupación de células de la misma naturaleza, ordenadas con regularidad y que desempeñen una misma función;
+XII Bis. Sangre, es el tejido hemático con todos sus componentes;
+
+XII Bis 1. Plasma, el componente específico separado de las células de la sangre;
+
+XIII. Tejido, agrupación de células especializadas que realizan una o más funciones;
 
 XIV. Trasplante, a la transferencia de un órgano, tejido o células de una parte del cuerpo a otra, o de un individuo a otro y que se integren al organismo;
+
+XIV Bis. Transfusión, procedimiento terapéutico consistente en la aplicación de sangre o de componentes sanguíneos a un ser humano;
 
 XV. Banco de tejidos con fines de trasplante, establecimiento autorizado que tenga como finalidad primordial mantener el depósito temporal de tejidos para su preservación y suministro terapéutico;
 
@@ -4360,9 +4480,11 @@ XXIV. Institución de salud, a la agrupación de establecimientos de salud bajo 
 
 XXV. Preservación, a la utilización de agentes químicos y/o modificación de las condiciones del medioambiente durante la extracción, envase, traslado o trasplante de órganos, tejidos o células, con el propósito de impedir o retrasar su deterioro;
 
-XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante, y
+XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante;
 
-XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos y sus componentes, y células, en cualquier momento desde la donación, y en su caso, hasta el trasplante o la transfusión.
+XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos, sus componentes y células, en cualquier momento desde la donación y, en su caso, hasta el uso terapéutico, procesamiento o destino final, y
+
+XXVIII. Hemoderivados, los productos obtenidos de algunos componentes sanguíneos, especialmente el plasma, mediante procesos fisicoquímicos o biológicos, para aplicación terapéutica, diagnóstica, preventiva o en investigación.
 
 #### Artículo 314 Bis.
 
@@ -4380,19 +4502,23 @@ El Centro Nacional de Trasplantes tendrá a su cargo la coordinación del Subsis
 
 #### Artículo 315.
 
-Los establecimientos de salud que requieren de autorización sanitaria son los dedicados a:
+Los establecimientos de salud que requieren de licencia sanitaria son los dedicados a:
 
 I. La extracción, análisis, conservación, preparación y suministro de órganos, tejidos y células;
 
-II. Los trasplantes de órganos y tejidos;
+II. Los trasplantes de órganos, tejidos y células;
 
-III. Los bancos de órganos, tejidos y células;
+III. Los bancos de órganos, tejidos no hemáticos y células;
 
-IV. Los bancos de sangre y servicios de transfusión, y
+IV. Los servicios de sangre;
 
-V. La disposición de células progenitoras o troncales.
+V. La disposición de células troncales, y
 
-La Secretaría otorgará la autorización a que se refiere el presente artículo a los establecimientos que cuenten con el personal, infraestructura, equipo, instrumental e insumos necesarios para la realización de los actos relativos, conforme a lo que establezcan las disposiciones de esta Ley y demás aplicables.
+VI. Los establecimientos de medicina regenerativa.
+
+La Secretaría de Salud otorgará la licencia a que se refiere el presente artículo a los establecimientos que cuenten con el personal, infraestructura, equipo, instrumental e insumos necesarios para la realización de los actos relativos, conforme a lo que establezcan las disposiciones de esta Ley y demás aplicables.
+
+Para el caso de los establecimientos de salud a que se refiere la fracción IV del presente artículo, la licencia sanitaria tendrá una vigencia de 5 años prorrogables por plazos iguales de conformidad con las disposiciones aplicables.
 
 #### Artículo 316.
 
@@ -4444,13 +4570,15 @@ X. Lo que le atribuya esta Ley y las demás disposiciones aplicables.
 
 #### Artículo 316 Bis 1.
 
-Los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley deberán contar con el apoyo, a través de un convenio, de bancos de sangre externos, cuando el establecimiento no tuviere uno propio, para garantizar la disponibilidad oportuna de dicho tejido en aquellos casos en que éste se llegara a requerir.
+Para garantizar la disponibilidad oportuna de sangre o sus componentes, los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley que no cuenten con bancos de sangre o centros de procesamiento, deberán tener convenio con algún establecimiento de banco de sangre, un centro de procesamiento o un centro de distribución de sangre y componentes sanguíneos.
 
 #### Artículo 317.
 
 Los órganos no podrán ser sacados del territorio nacional.
 
-Los permisos para que los tejidos y sus componentes, así como las células puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades de ellos en el país, salvo casos de urgencia.
+Los permisos para que los tejidos y sus componentes, así como las células puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades terapéuticas de éstos en el país, salvo casos de urgencia. Para la entrada o salida de sangre y sus componentes, se estará en lo dispuesto en la fracción VI del artículo 375.
+
+En el caso de plasma residual se concederán los permisos siempre que se trate de realizar su procesamiento para la obtención de hemoderivados y se garantice su retorno al territorio nacional con fines terapéuticos.
 
 #### Artículo 317 Bis.
 
@@ -4500,7 +4628,7 @@ Los disponentes secundarios, podrán otorgar el consentimiento a que se refieren
 
 La donación expresa, cuando corresponda a mayores de edad con capacidad jurídica, no podrá ser revocada por terceros, pero el donante podrá revocar su consentimiento en cualquier momento, sin responsabilidad de su parte.
 
-En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, componentes sanguíneos y células progenitoras hematopoyéticas se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
+En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, componentes sanguíneos y células troncales se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
 
 #### Artículo 323.
 
@@ -4508,7 +4636,7 @@ Se requerirá que el consentimiento expreso conste por escrito:
 
 I. Para la donación de órganos y tejidos en vida, y
 
-II. Para la donación de sangre, componentes sanguíneos y células progenitoras hematopoyéticas en vida.
+II. Para la donación de sangre, componentes sanguíneos y células troncales en vida.
 
 #### Artículo 324.
 
@@ -4534,9 +4662,9 @@ II. El expreso otorgado por una mujer embarazada sólo será admisible si el rec
 
 #### Artículo 327.
 
-Está prohibido el comercio de órganos, tejidos y células. La donación de éstos con fines de trasplantes, se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
+Está prohibido el comercio de órganos, tejidos y células. La donación de éstos se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
 
-No se considerarán actos de comercio la recuperación de los costos derivados de la obtención o extracción, análisis, conservación, preparación, distribución, transportación y suministro de órganos, tejidos, incluyendo la sangre y sus componentes, y células progenitoras o troncales.
+No se considerarán actos de comercio la recuperación de los costos derivados de la obtención o extracción, análisis, conservación, preparación, distribución, transportación y suministro de órganos, tejidos y células, incluyendo la sangre y sus componentes.
 
 #### Artículo 328.
 
@@ -4552,7 +4680,7 @@ Con base en el formato señalado en el párrafo anterior, el Centro Nacional de 
 
 #### Artículo 329 Bis.
 
-El Centro Nacional de Trasplantes fomentará la cultura de la donación, en coordinación con el Consejo Nacional de Trasplantes y los centros estatales de trasplantes.
+El Centro Nacional de Trasplantes fomentará la cultura de la donación para fines de trasplantes, en coordinación con los centros estatales de trasplantes.
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias determinar los mecanismos para impulsar el fomento a la cultura de la donación al momento de la realización de trámites públicos o la obtención de documentos oficiales.
 
@@ -4660,27 +4788,27 @@ El traslado de órganos, tejidos y células adecuadamente etiquetados e identifi
 
 El Centro Nacional de Trasplantes tendrá a su cargo el Registro Nacional de Trasplantes, el cual integrará y mantendrá actualizada la siguiente información:
 
-I. El registro de establecimientos autorizados conforme al artículo 315 de esta Ley;
+I. El registro de establecimientos autorizados a que se refieren las fracciones I, II y III del artículo 315 de esta Ley;
 
 II. Los cirujanos de trasplantes responsables de la extracción y trasplantes, y los coordinadores hospitalarios de la donación;
 
 III. Los datos de las donaciones de las personas fallecidas;
 
-IV. Los datos de los trasplantes con excepción de los autotrasplantes y los relativos a células progenitoras o troncales;
+IV. Los datos de los trasplantes con excepción de los autotrasplantes y los relativos a células troncales;
 
 V. Los datos de los receptores considerados candidatos a recibir el trasplante de un órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
 
 VI. Los casos de muerte encefálica en los que se haya concretado la donación, así como los órganos y tejidos que fueron trasplantados en su caso.
 
-En los términos que precisen las disposiciones reglamentarias, los establecimientos de salud referidos en el artículo 315 de esta Ley, a través del responsable sanitario en coordinación con los Comités internos señalados en el artículo 316 del mismo ordenamiento legal citado, deberán proporcionar la información relativa a las fracciones II, III, IV y V de este artículo.
+En los términos que precisen las disposiciones reglamentarias, los establecimientos de salud referidos en las fracciones I, II y III del artículo 315 de esta Ley, a través del responsable sanitario en coordinación con los Comités Internos señalados en el artículo 316 del mismo ordenamiento, deberán proporcionar la información relativa a las fracciones II, III, IV y V de este artículo.
 
-El registro de los trasplantes de células progenitoras o troncales estará a cargo del Centro Nacional de la Transfusión Sanguínea.
+El registro de los trasplantes de células troncales estará a cargo del Centro Nacional de la Transfusión Sanguínea.
 
 #### Artículo 339.
 
 La distribución y asignación en el territorio nacional de órganos, tejidos y células, con excepción de las progenitoras o troncales, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios previstos en la presente Ley y los emitidos por la Secretaría de Salud, mediante disposiciones de carácter general que deberán publicarse en el Diario Oficial de la Federación.
 
-La asignación y la distribución en el territorio nacional de órganos, tejidos y células, con excepción de las progenitoras o troncales, se realizará por los comités internos de trasplantes y por los comités internos de coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
+La asignación y la distribución en el territorio nacional de órganos, tejidos y células, con excepción de las troncales, se realizará por los comités internos de trasplantes y por los comités internos de coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
 
 La coordinación para la asignación y distribución de órganos y tejidos de donador con pérdida de la vida para trasplante estará a cargo del Centro Nacional de Trasplantes, por conducto del Registro Nacional de Trasplantes, el cual se podrá apoyar en los Centros Estatales de Trasplantes, conforme a lo previsto en la presente Ley y en las disposiciones reglamentarias que al efecto se emitan.
 
@@ -4690,19 +4818,45 @@ El Centro Nacional de Trasplantes dará aviso a la Comisión Federal para la Pro
 
 El Centro Nacional de Trasplantes impulsará, junto con las Organizaciones de la Sociedad Civil, las acciones que permitan la trazabilidad de los órganos y tejidos donados para trasplante, misma que estará a cargo de cada establecimiento de salud en el desarrollo de sus actividades de disposición y de trasplante de órganos y tejidos, conforme a las disposiciones de carácter general que establezca la Secretaría de Salud.
 
+### CAPÍTULO III BIS · Disposición de sangre, componentes sanguíneos, hemoderivados y células troncales de seres humanos.
+
 #### Artículo 340.
 
 El control sanitario de la disposición de sangre lo ejercerá la Secretaría de Salud a través de la Comisión Federal para la Protección contra Riesgos Sanitarios.
 
 #### Artículo 341.
 
-La disposición de sangre, componentes sanguíneos y células progenitoras hematopoyéticas con fines terapéuticos estará a cargo de bancos de sangre y servicios de transfusión que se instalarán y funcionarán de acuerdo con las disposiciones aplicables. La sangre será considerada como tejido.
+La disposición de sangre, componentes sanguíneos y células troncales, con fines terapéuticos estará a cargo de los establecimientos siguientes:
+
+A) Los servicios de sangre que son:
+
+I. Banco de sangre;
+
+II. Centro de procesamiento de sangre;
+
+III. Centro de colecta;
+
+IV. Centro de distribución de sangre y componentes sanguíneos;
+
+V. Servicio de transfusión hospitalario, y
+
+VI. Centro de calificación biológica.
+
+B) Los que hacen disposición de células troncales que son:
+
+I. Centro de colecta de células troncales, y
+
+II. Banco de células troncales.
+
+C) Los establecimientos de medicina regenerativa.
+
+Los establecimientos que lleven a cabo la transfusión sanguínea, serán los responsables de la seguridad transfusional.
 
 #### Artículo 341 Bis.
 
-La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, componentes sanguíneos y células troncales o progenitoras, para coadyuvar en el tratamiento o curación de los pacientes que las requieran, asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
+La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, componentes sanguíneos y células troncales, para coadyuvar en el tratamiento o curación de los pacientes que las requieran; asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
 
-La Secretaría de Salud, emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células progenitoras hematopoyéticas, como la obtención, procesamiento y distribución de dichas células.
+La Secretaría de Salud emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células troncales, como la obtención, procesamiento y distribución de dichas células.
 
 #### Artículo 342.
 
@@ -4724,9 +4878,33 @@ El plasma residual podrá destinarse a procedimientos de fraccionamiento para ob
 
 Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los mecanismos de aprovechamiento, procesamiento o utilización bajo condiciones que garanticen calidad, seguridad y eficacia.
 
+Para dotar de transparencia a los procesos y la valoración de donantes, la obtención de sangre y sus componentes, su análisis, procesamiento, conservación, transporte, control sanitario y uso terapéutico, se sujetarán a las disposiciones emitidas por la Secretaría de Salud.
+
+La distribución de sangre y sus componentes deberá ser equitativa y dar prioridad a las instituciones públicas del Sistema Nacional de Salud.
+
+Se deberán realizar las pruebas necesarias que determine la Secretaría de Salud de acuerdo con los estándares internacionales de calidad y seguridad sanguínea a efecto de disminuir el riesgo de transmisión de enfermedades por transfusión.
+
 #### Artículo 342 Bis 2.
 
 La Secretaría de Salud establecerá las disposiciones aplicables para regular la disposición y procesamiento de los tejidos y el plasma residual referidos en los artículos 342 Bis y 342 Bis 1 de esta Ley, a fin de garantizar la trazabilidad en cuanto a origen y destino de los mismos. Asimismo, establecerá los mecanismos para promover la accesibilidad a los hemoderivados del plasma residual y de los insumos para la salud a que se refiere el artículo 342 Bis, en condiciones de equidad y seguridad en beneficio para la salud pública.
+
+Las disposiciones que emita la Secretaría de Salud para garantizar la trazabilidad en cuanto a origen y destino de los tejidos y el plasma residual, así como las relativas a la farmacovigilancia y control sanitarios de los mismos, tomarán en cuenta la experiencia en la materia, de agencias reguladoras nacionales e internacionales y a la evidencia científica y tecnológica.
+
+#### Artículo 342 Bis 3.
+
+El Centro Nacional de la Transfusión Sanguínea tendrá a su cargo el Registro Nacional de Sangre y de Células Troncales, el cual integrará y mantendrá actualizada la información relativa a la disposición de sangre, componentes sanguíneos y células troncales e incluirá lo siguiente:
+
+I. El registro de establecimientos a que se refiere el artículo 341 de esta Ley, así como de sus respectivos responsables sanitarios, en coordinación con la Comisión Federal para la Protección contra Riesgos Sanitarios;
+
+II. El registro de los comités de medicina transfusional, así como de los comités o subcomités de trasplantes de células troncales;
+
+III. Información relativa a la disposición de sangre, componentes sanguíneos y células troncales que se lleven a cabo en el país;
+
+IV. El Sistema Nacional de Biovigilancia;
+
+V. El registro único de unidades de células troncales que se tengan en existencia, así como de los donantes potenciales de dichas células, con el fin de actuar como enlace nacional e internacional para su localización, y
+
+VI. Los demás que prevean las disposiciones reglamentarias.
 
 ### CAPITULO IV · Pérdida de la Vida
 
@@ -5670,6 +5848,12 @@ Al que saque o pretenda sacar del territorio nacional derivados de la sangre hum
 
 Si el responsable es un profesional, técnico o auxiliar de las disciplinas para la salud, a la pena anterior se añadirá suspensión en el ejercicio de su profesión u oficio hasta por cuatro años.
 
+#### Artículo 460 Bis.
+
+Al que introduzca o pretenda introducir en el territorio nacional sangre humana o cualquiera de sus componentes, sin permiso de la Secretaría de Salud, se le impondrá prisión de uno a cinco años y multa por el equivalente de diez a ciento veinticinco días de salario mínimo general vigente en la zona económica de que se trate.
+
+Si la introducción de sangre humana o de cualquiera de sus componentes a que se refiere el párrafo anterior produce algún contagio en la población se impondrán de seis a diecisiete años de prisión y multa por el equivalente de ocho mil a diecisiete mil días de salario mínimo vigente en la zona económica de que se trate.
+
 #### Artículo 461.
 
 Al que traslade o realice actos tendientes a trasladar fuera del territorio nacional, órganos, tejidos y sus componentes de seres humanos vivos o de cadáveres, sin permiso de la Secretaría de Salud, se le impondrá prisión de cuatro a quince años y multa por el equivalente de trescientos a setecientos días de salario mínimo general vigente en la zona económica de que se trate.
@@ -5690,9 +5874,11 @@ III. Al que trasplante un órgano o tejido, sin atender las preferencias y el or
 
 IV. A los que promuevan, favorezcan, faciliten o publiciten la obtención o la procuración ilegal de órganos, tejidos y células o el trasplante de los mismos;
 
-V. Al receptor del órgano que consienta la realización del trasplante conociendo su origen ilícito, y
+V. Al receptor del órgano que consienta la realización del trasplante conociendo su origen ilícito;
 
-VI. Al que trasplante un órgano o tejido cuando el receptor y/o donador sean extranjeros, sin seguir el procedimiento establecido para tal efecto.
+VI. Al que trasplante un órgano o tejido cuando el receptor y/o donador sean extranjeros, sin seguir el procedimiento establecido para tal efecto, y
+
+VII. Aquella persona que con intención cause infección de receptores por agentes transmisibles por transfusión de sangre y sus componentes.
 
 En el caso de las fracciones III, IV, V y VI se aplicarán al responsable, además de otras penas, de cinco a diez años de prisión. Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además suspensión de cinco a ocho años en el ejercicio profesional, técnico o auxiliar y hasta seis años más, en caso de reincidencia.
 
@@ -5734,9 +5920,11 @@ En materia de medicamentos se aplicarán las penas que a continuación se mencio
 
 I.- A quien adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de medicamentos, fármacos, materias primas o aditivos, de sus envases finales para uso o consumo humanos o los fabrique sin los registros, licencias o autorizaciones que señala esta Ley, se le aplicará una pena de tres a quince años de prisión y multa de cincuenta mil a cien mil días de salario mínimo general vigente en la zona económica de que se trate;
 
-II.- A quien falsifique o adultere o permita la adulteración o falsificación de material para envase o empaque de medicamentos, etiquetado, sus leyendas, la información que contenga o sus números o claves de identificación, se le aplicará una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate, y
+II.- A quien falsifique o adultere o permita la adulteración o falsificación de material para envase o empaque de medicamentos, etiquetado, sus leyendas, la información que contenga o sus números o claves de identificación, se le aplicará una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate;
 
-III.- A quien venda u ofrezca en venta, comercie, distribuya o transporte medicamentos, fármacos, materias primas o aditivos falsificados, alterados, contaminados o adulterados, ya sea en establecimientos o en cualquier otro lugar, o bien venda u ofrezca en venta, comercie, distribuya o transporte materiales para envase o empaque de medicamentos, fármacos, materias primas o aditivos, sus leyendas, información que contenga números o claves de identificación, que se encuentran falsificados, alterados o adulterados, le será impuesta una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate.
+III.- A quien venda u ofrezca en venta, comercie, distribuya o transporte medicamentos, fármacos, materias primas o aditivos falsificados, alterados, contaminados o adulterados, ya sea en establecimientos o en cualquier otro lugar, o bien venda u ofrezca en venta, comercie, distribuya o transporte materiales para envase o empaque de medicamentos, fármacos, materias primas o aditivos, sus leyendas, información que contenga números o claves de identificación, que se encuentran falsificados, alterados o adulterados, le será impuesta una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate, y
+
+IV. A quien venda, ofrezca en venta o comercie muestras médicas, le será impuesta una pena de uno a nueve años de prisión y multa equivalente de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate.
 
 Para los efectos del presente artículo, se entenderá por medicamento, fármaco, materia prima, aditivo y material, lo preceptuado en las fracciones I, II, III, IV y V del artículo 221 de esta Ley; y se entenderá por adulteración, contaminación, alteración y falsificación, lo previsto en los artículos 206, 207, 208 y 208 bis de esta Ley.
 
@@ -5758,7 +5946,9 @@ Al que induzca o propicie que menores de edad o incapaces consuman, mediante cua
 
 #### Artículo 467 Bis.
 
-Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones IV y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
+Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones [IV] y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
+
+*Nota: Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015 (En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)*
 
 #### Artículo 468.
 
@@ -7699,3 +7889,239 @@ Asimismo, las acciones que deban realizar las dependencias o entidades de la Adm
 México, D.F., a 19 de noviembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 157 Bis de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 17 de marzo de 2015*
+
+**Único.-** Se reforma el artículo 157 Bis de la Ley General de Salud, en materia de enfermedades de transmisión sexual, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de febrero de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 79 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 17 de marzo de 2015*
+
+**Artículo Único.** Se reforma el artículo 79 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 12 de febrero de 2015.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción IV al artículo 464 Ter de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 17 de marzo de 2015*
+
+**Artículo Único.** Se adiciona una fracción IV al artículo 464 Ter de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 17 de febrero de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### SENTENCIA dictada por el Tribunal Pleno en la Acción de Inconstitucionalidad 2/2014 y Votos Concurrente y Particular formulados por los Ministros José Ramón Cossío Díaz y José Fernando Franco González Salas.
+
+*Publicada en el Diario Oficial de la Federación el 23 de marzo de 2015*
+
+ACCIÓN DE INCONSTITUCIONALIDAD 2/2014.
+
+PROMOVENTE: PROCURADOR GENERAL DE LA REPÚBLICA.
+
+PONENTE: MINISTRO JORGE MARIO PARDO REBOLLEDO.
+
+SECRETARIA: NÍNIVE ILEANA PENAGOS ROBLES.
+
+México, Distrito Federal. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al uno de diciembre de dos mil catorce.
+
+VISTOS para resolver la acción de inconstitucionalidad 2/2014, promovida por el Procurador General de la República, y
+
+RESULTANDO:
+
+PRIMERO A QUINTO. ………
+
+**SEXTO.** Efectos de la sentencia. De conformidad con los artículos 41, fracción IV, y 73 de la Ley Reglamentaria de las Fracciones I y II del Artículo 105 Constitucional, las sentencias dictadas en acciones de inconstitucionalidad deberán establecer sus alcances y efectos, fijando con precisión, en su caso, los órganos obligados a cumplirla, las normas o actos respecto de los cuales opere y todos aquellos elementos necesarios para su plena eficacia en el ámbito que corresponda.
+
+Asimismo, conforme al artículo 45 de la Ley Reglamentaria de la materia, esta sentencia tendrá efectos retroactivos en beneficio de las personas a las que se les haya aplicado el precepto impugnado a partir del cinco de diciembre de dos mil trece, fecha en la que entró en vigor el artículo 467 Bis de la Ley General de Salud; esto al tratarse de una norma en materia penal, en la que regirán los principios generales y disposiciones legales aplicables de esta materia.
+
+Así, de acuerdo con la parte considerativa de este fallo, se debe declarar la invalidez del artículo 467 Bis, de la Ley General de Salud, publicado en el Periódico Oficial de la Federación el cuatro de diciembre de dos mil trece; en la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley. En la inteligencia de que dichos efectos se surtirán con motivo de la notificación de los puntos resolutivos de este fallo al Congreso de la Unión.
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y fundada la presente acción de inconstitucionalidad.
+
+**SEGUNDO.** Se declara la invalidez del artículo 467 Bis, de la Ley General de Salud, publicado en el Periódico Oficial de la Federación el cuatro de diciembre de dos mil trece; en la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley, la cual será retroactiva al cinco del citado mes y año, en términos del último considerando de esta sentencia. En la inteligencia de que dichos efectos se surtirán con motivo de la notificación de los puntos resolutivos de este fallo al Congreso de la Unión.
+
+**TERCERO.** Publíquese esta sentencia en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Notifíquese por medio de oficio a las partes y, en su oportunidad, archívese el expediente como asunto concluido.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+En relación con el punto resolutivo primero:
+
+Se aprobó por unanimidad de nueve votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Pérez Dayán y Presidenta en funciones Sánchez Cordero de García Villegas, respecto de los considerandos primero, segundo, tercero y cuarto relativos, respectivamente, a la competencia, a la oportunidad, a la legitimación y a las causas de improcedencia.
+
+Los señores Ministros Sergio A. Valls Hernández y Presidente Juan N. Silva Meza no asistieron a la sesión de veintisiete de noviembre de dos mil catorce, el primero previo aviso a la Presidencia y el segundo por encontrarse desempeñando una comisión de carácter oficial.
+
+En relación con el punto resolutivo segundo:
+
+Se aprobó por mayoría de ocho votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz en contra de algunas consideraciones, Zaldívar Lelo de Larrea apartándose de las consideraciones alusivas al derecho a la salud, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza, respecto del considerando quinto, relativo al estudio de fondo. Los señores Ministros Luna Ramos, por la invalidez exclusiva de la porción normativa que indica “mediante cualquier forma”, y Franco González Salas votaron en contra. Los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz y Aguilar Morales reservaron su derecho de formular sendos votos concurrentes. El señor Ministro Zaldívar Lelo de Larrea anunció voto concurrente. El señor Ministro Franco González Salas anunció voto particular.
+
+En relación con el punto resolutivo tercero:
+
+Se aprobó por unanimidad de diez votos de los señores Ministros Gutiérrez Ortiz Mena, Cossío Díaz, Luna Ramos, Franco González Salas, Zaldívar Lelo de Larrea, Pardo Rebolledo, Aguilar Morales, Sánchez Cordero de García Villegas, Pérez Dayán y Presidente Silva Meza.
+
+El señor Ministro Sergio A. Valls Hernández no asistió a la sesión de primero de diciembre de dos mil catorce previo aviso a la Presidencia.
+
+El señor Ministro Presidente Silva Meza declaró que el asunto se resolvió en los términos precisados. Doy fe.
+
+Firman los señores Ministro Presidente y Ministro Ponente, con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Ministro Presidente, Juan N. Silva Meza.- Rúbrica.- El Ministro Ponente, Jorge Mario Pardo Rebolledo.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de treinta y cinco fojas útiles, concuerda fiel y exactamente con la sentencia de uno de diciembre de dos mil catorce, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 2/2014. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- México, Distrito Federal, a cuatro de marzo de dos mil quince.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Seguridad Sanguínea.
+
+*Publicado en el Diario Oficial de la Federación el 20 de abril de 2015*
+
+**Artículo Único.-** Se reforman los artículos: 112, fracción III; 313, fracciones I y V; 314, fracciones I Bis, XIII, XXVI y XXVII; 315; 316 Bis 1; el segundo párrafo del 317; el párrafo quinto del 322; la fracción II del 323; 327; el primer párrafo del 329 Bis; las fracciones I y IV y los párrafos segundo y tercero del 338; el segundo párrafo del 339; 341 y 341 Bis; y se adicionan las fracciones XII Bis, XII Bis 1, XIV Bis y XXVIII al artículo 314; un tercer párrafo al artículo 317; el Capítulo III Bis al Título Décimo Cuarto, tres párrafos al artículo 342 Bis 1; un segundo párrafo al artículo 342 Bis 2, los artículos 342 Bis 3, 460 Bis y una fracción VII al artículo 462, todos de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Para los efectos de lo establecido por el artículo 315 de esta Ley, a la entrada en vigor de este Decreto, las solicitudes de licencia sanitaria que se encuentren en trámite por parte de los establecimientos de salud a que se refieren la fracción IV de dicho artículo y que cuenten con el personal, infraestructura, equipo, instrumental e insumos necesarios para la realización de los actos relativos, tendrán a partir de la fecha de su expedición una vigencia de 5 años.
+
+**Tercero.** Las autorizaciones sanitarias de los establecimientos de salud mencionados en la fracción IV del artículo 315 de esta Ley, otorgadas por tiempo indeterminado deberán someterse a revisión para obtener la licencia sanitaria correspondiente en un plazo de hasta cinco años a partir de la entrada en vigor del presente Decreto.
+
+**Cuarto.** Los gobiernos Federal, de las entidades federativas y de los municipios, desarrollarán de manera coordinada y en el ámbito de su competencia, las políticas públicas previstas en el presente Decreto a partir de los recursos presupuestarios disponibles, para lograr de manera progresiva, el cumplimiento del mismo.
+
+México, D.F., a 12 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de abril de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de Bebidas Alcohólicas.
+
+*Publicado en el Diario Oficial de la Federación el 20 de abril de 2015*
+
+**Artículo Único.-** Se reforman los artículos 3o., fracción XIX; 184 Bis, primer párrafo; 185, primer párrafo y fracción II; 186, primer párrafo y la denominación del Capítulo II del Título Décimo Primero; se adicionan las fracciones IV y V al artículo 185; los artículos 185 Bis, 185 Bis 1, 185 Bis 2 y 186 Bis; un Capítulo II Bis al Título Décimo Primero, que se denominará “Protección de la Salud de Terceros y de la Sociedad frente al uso nocivo del Alcohol”, con los artículos 187 Bis y 187 Bis 1 a la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Para efectos de lo dispuesto en la fracción II del artículo 187 Bis, la Secretaría de Salud contará con un plazo de 180 días naturales a partir de la entrada en vigor del presente Decreto para emitir las disposiciones que resulten aplicables.
+
+**Tercero.** Los gobiernos Federal, de las entidades federativas y de los municipios, desarrollarán de manera coordinada, las políticas públicas previstas en el presente Decreto a partir de los recursos presupuestarios disponibles, para lograr de manera progresiva, el cumplimiento del mismo.
+
+México, D.F., a 12 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de abril de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de salud mental.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.-** Se reforma la fracción V y se adiciona una fracción V Bis, al artículo 73, y se reforma el párrafo segundo del artículo 77 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la reforma al artículo 73, se harán con los recursos financieros y materiales con los que cuente la dependencia, por lo que no requerirá transferencias presupuestarias para su cumplimiento.
+
+México, D. F., a 29 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 46 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.-** Se reforma el artículo 46 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 29 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, para el control del sobrepeso, la obesidad y los trastornos de la conducta alimentaria.
+
+*Publicado en el Diario Oficial de la Federación el 14 de octubre de 2015*
+
+**Artículo Único.** Se reforman los artículos 3o., fracción XII; 27, fracción IX; 111, fracción II; 112, fracción III; 113, primer párrafo; 115, fracción I; 212, segundo párrafo, y se adicionan los artículos 6o., con las fracciones X y XI; 7o., con una fracción XIII Bis; 115, con las fracciones IX, X y XI; y 301, con un segundo párrafo de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de septiembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Juan Manuel Celis Aguirre, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de octubre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 73 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 4 de noviembre de 2015*
+
+**Artículo Único.** Se reforma la fracción I y se adiciona una fracción VIII, recorriéndose la actual para ser fracción IX, del artículo 73 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 18 de septiembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud, de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2015*
+
+**Artículo Primero.-** Se adiciona un artículo 64 Bis 1 a la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Corresponderá a las autoridades encargadas de las presentes disposiciones emitir y efectuar las adecuaciones normativas y reglamentos correspondientes a fin de dar cumplimiento al presente Decreto. Para ello contarán con un plazo no mayor de 120 días.
+
+México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
