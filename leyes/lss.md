@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2014-04-02
+last_reform_dof: 2015-11-12
 articles: 371
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-archived: https://web.archive.org/web/20140827210839/http://www.diputados.gob.mx/LeyesBiblio/doc/92.doc
-source_sha256: e65833876b0e7ad6969005f2ee0cfbb13b8289b1996ae72b239b14dbcd019728
-retrieved: 2014-08-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_121115.doc
+archived: https://web.archive.org/web/20160221053727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92_121115.doc
+source_sha256: be654a0d2291ab7f858e3bdd7795d76f2295a30d8f21fd47653765accf4cdb6e
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-04-2014
+Última reforma publicada DOF 12-11-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1184,13 +1184,17 @@ II. Indirectamente, en virtud de convenios con otros organismos públicos o part
 
 *Fracción reformada DOF 20-12-2001*
 
-III. Asimismo, podrá celebrar convenios con quienes tuvieren establecidos servicios médicos y hospitalarios, pudiendo convenirse, si se tratare de patrones con obligación al seguro, en la reversión de una parte de la cuota patronal y obrera en proporción a la naturaleza y cuantía de los servicios relativos. En dichos convenios se pactará, en su caso, el pago de subsidios mediante un sistema de reembolsos. Estos convenios no podrán celebrarse sin la previa anuencia de los trabajadores o de su organización representativa, y
+III. Asimismo, podrá celebrar convenios con quienes tuvieren establecidos servicios médicos y hospitalarios, pudiendo convenirse, si se tratare de patrones con obligación al seguro, en la reversión de una parte de la cuota patronal y obrera en proporción a la naturaleza y cuantía de los servicios relativos. En dichos convenios se pactará, en su caso, el pago de subsidios mediante un sistema de reembolsos. Estos convenios no podrán celebrarse sin la previa anuencia de los trabajadores o de su organización representativa;
 
-*Fracción reformada DOF 20-12-2001*
+*Fracción reformada DOF 20-12-2001, 12-11-2015*
 
-IV. Mediante convenios de cooperación y colaboración con instituciones y organismos de salud de los sectores públicos federal, estatal y municipal, en términos que permitan el óptimo aprovechamiento de la capacidad instalada de todas las instituciones y organismos. De igual forma, el Instituto podrá dar servicio en sus instalaciones a la población atendida por dichas instituciones y organismos, de acuerdo a su disponibilidad y sin perjuicio de su capacidad financiera.
+IV. Mediante convenios de cooperación y colaboración con instituciones y organismos de salud de los sectores públicos federal, estatal y municipal, en términos que permitan el óptimo aprovechamiento de la capacidad instalada de todas las instituciones y organismos. De igual forma, el Instituto podrá dar servicio en sus instalaciones a la población atendida por dichas instituciones y organismos, de acuerdo a su disponibilidad y sin perjuicio de su capacidad financiera, y
 
-*Fracción adicionada DOF 20-12-2001*
+*Fracción adicionada DOF 20-12-2001. Reformada DOF 12-11-2015*
+
+V. Para el Instituto, será obligatoria la atención de las mujeres embarazadas que presenten una urgencia obstétrica, solicitada de manera directa o a través de la referencia de otra unidad médica, en términos de las disposiciones aplicables para tal efecto, en las unidades con capacidad para la atención de urgencias obstétricas, independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
+
+*Fracción adicionada DOF 12-11-2015*
 
 En todo caso, las personas, empresas o entidades a que se refiere este artículo, estarán obligadas a proporcionar al Instituto los informes y estadísticas médicas o administrativas que éste les exigiere y a sujetarse a las instrucciones, normas técnicas, inspecciones y vigilancia prescritas por el mismo Instituto, en los términos de los reglamentos que con respecto a los servicios médicos se expidan.
 
@@ -4486,3 +4490,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Salud, de la Ley del Seguro Social y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2015*
+
+**Artículo Segundo.-** Se adiciona una fracción V al artículo 89 de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Corresponderá a las autoridades encargadas de las presentes disposiciones emitir y efectuar las adecuaciones normativas y reglamentos correspondientes a fin de dar cumplimiento al presente Decreto. Para ello contarán con un plazo no mayor de 120 días.
+
+México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
