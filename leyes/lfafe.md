@@ -3,12 +3,12 @@ title: Ley Federal de Armas de Fuego y Explosivos
 abbreviation: LFAFE
 slug: lfafe
 published_dof: 1972-01-11
-last_reform_dof: 2004-01-23
-articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/102.doc
-archived: https://web.archive.org/web/20130626031221/http://www.diputados.gob.mx/LeyesBiblio/doc/102.doc
-source_sha256: 2f95adb74c5e696fee7160bbe635223802b36c6ce9a689fedc01b21f99031136
-retrieved: 2013-06-26
+last_reform_dof: 2015-11-12
+articles: 99
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/102_12nov15.doc
+archived: https://web.archive.org/web/20181105061917/http://www.diputados.gob.mx:80/LeyesBiblio/doc/102_12nov15.doc
+source_sha256: 60f12c8be1dbfb18979076fca275eef45dbef24a203f1988e01cc7ca41f15070
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfafe.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de enero de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-2004
+Última reforma publicada DOF 12-11-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -57,6 +57,8 @@ IV.- A las demás autoridades federales en los casos de su competencia.
 
 Las autoridades de los Estados, del Distrito Federal y de los Municipios, en sus correspondientes ámbitos de competencia, tendrán la intervención que esta Ley y su Reglamento señalan.
 
+*Artículo reformado DOF 23-12-1974, 08-02-1985*
+
 #### Artículo 4o.
 
 Corresponde al Ejecutivo de la Unión por conducto de las Secretarías de Gobernación y de la Defensa Nacional, dentro de las respectivas atribuciones que ésta Ley y su Reglamento les señalen, el control de todas las armas en el país, para cuyo efecto se llevará un Registro Federal de Armas.
@@ -64,6 +66,8 @@ Corresponde al Ejecutivo de la Unión por conducto de las Secretarías de Gobern
 #### Artículo 5o.
 
 El Ejecutivo Federal, los Gobiernos de los Estados, del Distrito Federal y los Ayuntamientos, realizarán campañas educativas permanentes que induzcan a reducir la posesión, la portación y el uso de armas de cualquier tipo.
+
+*Párrafo reformado DOF 23-12-1974, 08-02-1985*
 
 Por razones de interés público, sólo se autorizará la publicidad de las armas deportivas para fines cinegéticos y de tiro, en los términos del Reglamento de esta Ley.
 
@@ -109,17 +113,25 @@ III.- Escopetas en todos sus calibres y modelos, excepto las de cañón de longi
 
 IV.- Escopetas de 3 cañones en los calibres autorizados en la fracción anterior, con un cañón para cartuchos metálicos de distinto calibre.
 
-V.- Rifles de alto poder, de repetición o de funcionamiento semi-automático, no convertibles en automáticos, con la excepción de carabinas calibre, 30, fusil, mosquetones y carabinas calibre .223, 7 y 7. 62 mm. y fusiles Garand calibre .30.
+V.- Rifles de alto poder, de repetición o de funcionamiento semi-automático, no convertibles en automáticos, con la excepción de carabinas calibre, 30”, fusil, mosquetones y carabinas calibre .223”, 7 y 7. 62 mm. y fusiles Garand calibre .30”.
+
+*Fracción reformada DOF 08-02-1985*
 
 VI.- Rifles de alto poder de calibres superiores a los señalados en el inciso anterior, con permiso especial para su empleo en el extranjero, en cacería de piezas mayores no existentes en la fauna nacional.
 
 VII.- Las demás armas de características deportivas de acuerdo con las normas legales de cacería, aplicables por las Secretarías de Estado u Organismos que tengan injerencia, así como los reglamentos nacionales e internacionales para tiro de competencia.
 
+*Fracción reformada DOF 08-02-1985*
+
 A las personas que practiquen el deporte de la charrería podrá autorizárseles revólveres de mayor calibre que el de los señalados en el artículo 9o. de ésta Ley, únicamente como complemento del atuendo charro, debiendo llevarlos descargados.
+
+*Párrafo reformado DOF 08-02-1985*
 
 #### Artículo 10 Bis.
 
 La posesión de cartuchos correspondientes a las armas que pueden poseerse o portarse se limitará a las cantidades que se establecen en el artículo 50 de esta Ley, por cada arma manifestada en el Registro Federal de Armas.
+
+*Artículo adicionado DOF 24-12-1998*
 
 #### Artículo 11.
 
@@ -129,7 +141,9 @@ a).- Revólveres calibre .357 Magnum y los superiores a .38 Especial.
 
 b).- Pistolas calibre 9 mm. Parabellum, Luger y similares, las .38 Super y Comando, y las de calibres superiores.
 
-c).- Fusiles, mosquetones, carabinas y tercerolas en calibre .223, 7 mm., 7. 62 mm. y carabinas calibre .30 en todos sus modelos.
+c).- Fusiles, mosquetones, carabinas y tercerolas en calibre .223”, 7 mm., 7.62 mm. y carabinas calibre .30” en todos sus modelos.
+
+*Inciso reformado DOF 08-02-1985*
 
 d).- Pistolas, carabinas y fusiles con sistema de ráfaga, sub-ametralladoras, metralletas y ametralladoras en todos sus calibres.
 
@@ -151,11 +165,15 @@ l).- Artificios de guerra, gases y substancias químicas de aplicación exclusiv
 
 En general, todas las armas, municiones y materiales destinados exclusivamente para la guerra.
 
-Las de este destino, mediante la justificación de la necesidad, podrán autorizarse por la Secretaría de la Defensa Nacional, individualmente o como corporación, a quienes desempeñen empleos o cargos de la Federación, del Distrito Federal, de los Estados o de los Municipios.
+Las de este destino, mediante la justificación de la necesidad, podrán autorizarse por la Secretaría de la Defensa Nacional, individualmente o como corporación, a quienes desempeñen empleos o cargos de la Federación, del Distrito Federal, de los Estados o de los Municipios, así como a servidores públicos extranjeros en los casos a que se refieren los artículos 28 y 28 Bis de esta Ley.
+
+*Párrafo reformado DOF 23-12-1974, 08-02-1985, 22-05-2015*
 
 #### Artículo 12.
 
 Son armas prohibidas, para los efectos de esta Ley, las ya señaladas en el Código Penal para el Distrito Federal en Materia del Fuero Común y para toda la República en Materia del Fuero Federal.
+
+*Artículo reformado DOF 23-12-1974, 08-02-1985*
 
 #### Artículo 13.
 
@@ -166,6 +184,8 @@ Cuando esos instrumentos sean portados por necesidades de trabajo o para el ejer
 #### Artículo 14.
 
 El extravío, robo, destrucción, aseguramiento o decomiso de un arma que se posea o se porte, debe hacerse del conocimiento de la Secretaría de la Defensa Nacional, en los términos y por los conductos que establezca el Reglamento de esta Ley.
+
+*Artículo reformado DOF 08-02-1985*
 
 ### CAPITULO II · Posesión de armas en el domicilio
 
@@ -183,13 +203,19 @@ Para los efectos del control de la posesión de armas, las personas físicas deb
 
 Toda persona que adquiera una o más armas, está obligada a manifestarlo a la Secretaría de la Defensa Nacional en un plazo de treinta días. La manifestación se hará por escrito, indicando, marca, calibre, modelo y matrícula si la tuviera.
 
+*Artículo reformado DOF 08-02-1985*
+
 #### Artículo 18.
 
 Los servidores públicos y jefes de los cuerpos de policía federales, del Distrito Federal, de los Estados y de los Municipios, están obligados a hacer la manifestación a que se refiere el artículo anterior.
 
+*Artículo reformado DOF 23-12-1974, 08-02-1985*
+
 #### Artículo 19.
 
 La Secretaría de la Defensa Nacional tendrá la facultad de determinar en cada caso, qué armas para tiro o cacería de las señaladas en el artículo 10, por sus características, pueden poseerse, así como las dotaciones de municiones correspondientes. Respecto a las armas de cacería, se requerirá previamente la opinión de las Secretarías de Estado u Organismos que tengan injerencia.
+
+*Párrafo reformado DOF 08-02-1985*
 
 Las solicitudes de autorización se harán directamente o por conducto del Club o Asociación.
 
@@ -221,7 +247,11 @@ Para portar armas se requiere la licencia respectiva.
 
 Los miembros del Ejército, Armada y Fuerza Aérea quedan exceptuados de lo anterior, en los casos y condiciones que señalen las leyes y reglamentos aplicables.
 
+*Párrafo reformado DOF 21-12-1995*
+
 Los integrantes de las instituciones policiales, federales, estatales, del Distrito Federal y municipales, así como de los servicios privados de seguridad, podrán portar armas en los casos, condiciones y requisitos que establecen la presente ley y las demás disposiciones legales aplicables
+
+*Párrafo adicionado DOF 21-12-1995*
 
 #### Artículo 25.
 
@@ -275,13 +305,69 @@ Previa autorización de la Secretaría de la Defensa Nacional, los titulares de 
 
 El término para expedir las licencias particulares y colectivas será de cincuenta días hábiles, contados a partir de que se presenta la solicitud correspondiente.
 
+*Fe de erratas al artículo DOF 25-01-1972. Artículo reformado DOF 08-02-1985, 21-12-1995*
+
 #### Artículo 27.
 
-A los extranjeros sólo se les podrá autorizar la portación de armas cuando, además de satisfacer los requisitos señalados en el artículo anterior, acrediten su calidad de inmigrados, salvo el caso del permiso de licencia temporal para turistas con fines deportivos.
+A los extranjeros sólo se les podrá autorizar la portación de armas cuando, además de satisfacer los requisitos señalados en el artículo anterior, acrediten su calidad de residentes permanentes, salvo en los casos de permisos de licencia temporal para turistas con fines deportivos.
+
+La Secretaría de la Defensa Nacional podrá expedir permisos extraordinarios de ingreso y portación temporal de armas de fuego a servidores públicos extranjeros de migración o aduanas, en los casos y con los requisitos previstos en los artículos 28 y 28 Bis de esta Ley, los cuales podrán cancelarse, sin perjuicio de aplicar las sanciones que procedan, en los casos que prevé el artículo 31 de la presente Ley.
+
+*Artículo reformado DOF 22-05-2015*
 
 #### Artículo 28.
 
-(Se deroga).
+Con base en el principio de reciprocidad, la Secretaría de la Defensa Nacional podrá autorizar la portación temporal de armas a los servidores públicos extranjeros de migración o aduanas, debidamente acreditados ante el Gobierno Federal, que participen en la revisión migratoria en los puntos de tránsito internacionales o el despacho conjunto de mercancías en las aduanas nacionales, respectivamente, conforme a la legislación aplicable y a los acuerdos interinstitucionales que deberán celebrarse para tal efecto.
+
+La Secretaría de Gobernación o la Secretaría de Hacienda y Crédito Público, según sea el caso, serán responsables de tramitar ante la Secretaría de la Defensa Nacional, cuando menos con 15 días de anticipación al inicio de la comisión, los permisos extraordinarios de ingreso y portación temporal de armas de fuego respectivos, proporcionando para tal efecto la siguiente información:
+
+I. Copia del acuerdo interinstitucional a que se refiere el primer párrafo de este artículo;
+
+II. Nombre y fecha de nacimiento del servidor público extranjero;
+
+III. Local o instalación en que se realizará la comisión oficial;
+
+IV. Duración de la comisión oficial;
+
+V. Acciones que pretenda realizar el servidor público extranjero;
+
+VI. Datos de las armas y calibres que pretenda portar el servidor público extranjero, incluyendo la huella balística, y
+
+VII. Opinión de la Secretaría de Gobernación o de la Secretaría de Hacienda y Crédito Público, según sea el caso.
+
+Dichos permisos tendrán una vigencia de 6 meses; en caso de que la comisión sea mayor a este período podrán renovarse semestralmente.
+
+Los servidores públicos extranjeros a que se refiere este artículo sólo podrán portar las armas que utilizan en su país de origen, como parte del equipamiento asignado por la institución a la que pertenecen, siempre que se trate de revólveres o pistolas de funcionamiento semiautomático cuyo calibre no sea superior a .40” o equivalente.
+
+La Secretaría de la Defensa Nacional determinará en los permisos extraordinarios el arma autorizada, el local o la instalación en que será válida la portación y los demás límites o restricciones que sean aplicables.
+
+La Secretaría de Gobernación o la Secretaría de Hacienda y Crédito Público, según sea el caso, serán responsables de dar aviso a la Secretaría de la Defensa Nacional, respecto del cambio de local o instalación, así como la finalización de la comisión, para los efectos correspondientes.
+
+En el caso de servidores públicos mexicanos que, con base en el principio de reciprocidad y los acuerdos interinstitucionales a que se refiere el primer párrafo del presente artículo, participen en las actividades migratorias o aduaneras realizadas en instalaciones de países extranjeros, la Secretaría de Gobernación o la Secretaría de Hacienda y Crédito Público, según sea el caso, serán responsables de dar aviso a la Secretaría de la Defensa Nacional respecto de la salida y retorno de las armas que porten dichos servidores públicos.
+
+El personal y armamento considerado para prestar el apoyo en el extranjero deberá estar previamente incluido en la licencia oficial colectiva respectiva.
+
+*Artículo derogado DOF 31-12-1981. Adicionado DOF 22-05-2015*
+
+#### Artículo 28 Bis.
+
+La Secretaría de la Defensa Nacional podrá otorgar, con base en el principio de reciprocidad, permisos extraordinarios de ingreso y portación temporal de armas de fuego a los servidores públicos extranjeros que acompañen como agentes de seguridad, en visitas oficiales, a Jefes de Estado, jefes de gobierno, ministros o equivalentes, siempre que se trate de revólveres o pistolas de funcionamiento semiautomático, cuyo calibre no sea superior a .40” o equivalente.
+
+En casos excepcionales, se podrá autorizar el ingreso y portación de otro tipo de armas, siempre que a juicio de la Secretaría de la Defensa Nacional se justifique la necesidad de su uso.
+
+La Secretaría de Relaciones Exteriores será responsable de tramitar dichos permisos ante la Secretaría de la Defensa Nacional, cuando menos con quince días de anticipación al inicio de la visita y a solicitud del Estado o sujeto de derecho internacional correspondiente, proporcionando para tal efecto la siguiente información:
+
+I. Nombres y fechas de nacimiento de los servidores públicos extranjeros que fungirán como agentes de seguridad;
+
+II. Duración y lugar de la visita oficial;
+
+III. Datos de las armas y calibres que pretendan portar dichos servidores públicos extranjeros, y
+
+IV. Opinión de la Secretaría de Relaciones Exteriores para conceder el permiso.
+
+Dicho permiso tendrá una vigencia durante el tiempo que dure la comisión de la visita oficial.
+
+*Artículo adicionado DOF 22-05-2015*
 
 #### Artículo 29.
 
@@ -310,6 +396,8 @@ E. La Secretaría de la Defensa Nacional inspeccionará periódicamente el armam
 II. Las licencias individuales se expedirán a quienes desempeñen cargos o empleos en la Federación o en las Entidades Federativas, que para el cumplimiento de sus obligaciones requieran, en opinión de la autoridad competente, la portación de armas.
 
 III. Los servidores públicos a que se refiere este artículo deberán cumplir, además, con los requisitos establecidos en los cinco primeros incisos de la fracción I del artículo 26 de esta ley.
+
+*Artículo reformado DOF 23-12-1974, 08-02-1985, 21-12-1995*
 
 #### Artículo 30.
 
@@ -346,6 +434,8 @@ La suspensión de las licencias de portación de armas, sólo procederá cuando 
 Corresponde a la Secretaría de Gobernación la expedición, suspensión y cancelación de licencias oficiales individuales de portación de armas a los empleados federales, de las que dará aviso a la Secretaría de la Defensa Nacional para los efectos de la inscripción de las armas en el Registro Federal de Armas.
 
 A la Secretaría de Gobernación también corresponde la suspensión y cancelación de las credenciales de identificación que expidan los responsables de las instituciones policiales, al amparo de una licencia colectiva oficial de la portación de armas y que se asimilan a licencias individuales.
+
+*Artículo reformado DOF 21-12-1995*
 
 #### Artículo 33.
 
@@ -388,6 +478,8 @@ En los casos a que se refieren los artículos 37 y 38 de esta Ley, se requerirá
 #### Artículo 40.
 
 Las actividades industriales y comerciales relacionadas con armas, municiones, explosivos y demás objetos que regula esta Ley, se sujetarán a las disposiciones que dicte la Secretaría de la Defensa Nacional. Cuando el material sea para el uso exclusivo de la Armada de México, esas actividades se sujetarán a las disposiciones de la Secretaría de Marina.
+
+*Artículo reformado DOF 21-12-1995*
 
 #### Artículo 41.
 
@@ -445,6 +537,8 @@ p).- Ciclonita (R.D.X.).
 
 q).- En general, toda substancia, mezcla o compuesto con propiedades explosivas.
 
+*Inciso adicionado DOF 08-02-1985*
+
 IV.- ARTIFICIOS
 
 a).- Iniciadores;
@@ -458,6 +552,8 @@ d).- Cordones detonantes;
 e).- Pirotécnicos.
 
 f).- Cualquier instrumento, máquina o ingenio con aplicación al uso de explosivos.
+
+*Inciso adicionado DOF 08-02-1985*
 
 V.- SUBSTANCIAS QUIMICAS RELACIONADAS CON EXPLOSIVOS
 
@@ -473,6 +569,8 @@ e).- Fósforo.
 
 f).- Todas aquellas que por sí solas o combinadas sean susceptibles de emplearse como explosivos.
 
+*Inciso adicionado DOF 08-02-1985*
+
 #### Artículo 42.
 
 Los permisos específicos a que se refiere el artículo 37 de esta Ley, pueden ser:
@@ -486,6 +584,8 @@ III.- Extraordinarios, que se otorgarán a quienes de manera eventual tengan nec
 #### Artículo 43.
 
 La Secretaría de la Defensa Nacional podrá negar, suspender o cancelar discrecionalmente los permisos a que se refiere el artículo anterior, cuando las actividades amparadas con los permisos entrañen peligro para la seguridad de las personas, instalaciones, o puedan alterar la tranquilidad o el orden público.
+
+*Artículo reformado DOF 08-02-1985*
 
 #### Artículo 44.
 
@@ -503,9 +603,13 @@ Las fábricas, plantas industriales, talleres, comercios y demás establecimient
 
 (Se deroga).
 
+*Artículo derogado DOF 27-12-1993*
+
 #### Artículo 47.
 
 (Se deroga).
+
+*Artículo derogado DOF 27-12-1993*
 
 ### CAPITULO II · De las actividades y operaciones industriales y comerciales
 
@@ -535,11 +639,15 @@ El Reglamento de esta Ley, señalará los plazos para efectuar nuevas ventas a u
 
 La compraventa de armas y cartuchos de uso exclusivo del Ejército, Armada y Fuerza Aérea, se hará por conducto de la institución oficial que señale el Presidente de la República; y se realizará en los términos y condiciones que señalen los ordenamientos que expida la Secretaría de la Defensa Nacional o la Secretaría de Marina, según corresponda.
 
+*Artículo reformado DOF 21-12-1995*
+
 #### Artículo 52.
 
 La Secretaría de la Defensa Nacional podrá establecer, mediante disposiciones administrativas generales, términos y condiciones relativos a la adquisición de armas y municiones que realicen las dependencias y entidades del Ejecutivo Federal, de los estados, del Distrito Federal y de los municipios, así como los particulares para los servicios de seguridad autorizados o para actividades deportivas de tiro y cacería.
 
 Dichas disposiciones deberán coadyuvar a lograr los fines de esta ley y propiciar las condiciones que permitan a las autoridades federales y locales cumplir con la función de seguridad pública a su cargo.
+
+*Artículo reformado DOF 21-12-1995*
 
 #### Artículo 53.
 
@@ -570,6 +678,8 @@ Los particulares que adquieran armas o municiones en el extranjero, deberán sol
 #### Artículo 59.
 
 Las importaciones y exportaciones temporales de armas y municiones de turistas cinegéticos y deportistas de tiro, deberán estar amparadas por el permiso extraordinario correspondiente, en el que se señalen las condiciones que se deban cumplir de acuerdo con el Reglamento de esta Ley.
+
+*Artículo reformado DOF 08-02-1985*
 
 ### CAPITULO IV · Del transporte
 
@@ -663,6 +773,8 @@ IV. Quienes posean cartuchos en cantidades superiores a las que se refiere el ar
 
 Para efectos de la imposición de las sanciones administrativas a que se refiere este artículo, se turnará el caso al conocimiento de la autoridad administrativa local a la que competa el castigo de las infracciones de policía.
 
+*Artículo reformado DOF 08-02-1985, 22-07-1994, 24-12-1998*
+
 #### Artículo 78.
 
 La Secretaría de la Defensa Nacional, así como las demás autoridades federales, estatales, del Distrito Federal o municipales que desempeñen funciones de seguridad, recogerán las armas, previa expedición obligatoria del recibo correspondiente, a todas aquellas personas que las porten sin licencia, sin llevar ésta consigo, o a quienes teniéndola, hayan hecho mal uso de las armas.
@@ -671,11 +783,15 @@ El arma recogida por no llevar el interesado la licencia, será devuelta previo 
 
 Para los efectos del pago de la multa antes mencionada, se turnará la infracción, a la brevedad, a la autoridad fiscal federal correspondiente.
 
+*Artículo reformado DOF 08-02-1985, 21-12-1995*
+
 #### Artículo 79.
 
 Cuando se asegure o recoja un arma en términos del artículo anterior, el funcionario que lo realice deberá informarlo de inmediato a su superior, quien lo hará del conocimiento del Registro Federal de Armas de la Secretaría de la Defensa Nacional, así como de las demás autoridades que establezcan las disposiciones legales aplicables, para los efectos que procedan. Si no se dan los informes citados, el responsable deberá cubrir el importe de diez días multa.
 
 Se equipara al delito de robo previsto en el artículo 367 del Código Penal para el Distrito Federal en materia de fuero común y para toda la República en materia de fuero federal, y se aplicarán las mismas penas, cuando el servidor público que asegure o recoja un arma no la entregue a su superior jerárquico o, en su caso, a la autoridad competente.
+
+*Artículo reformado DOF 21-12-1995*
 
 #### Artículo 80.
 
@@ -691,11 +807,15 @@ Se sancionará con penas de dos a siete años de prisión y de cincuenta a dosci
 
 En caso de que se porten dos o más armas, la pena correspondiente se aumentará hasta en dos terceras partes.
 
+*Artículo reformado DOF 08-02-1985, 22-07-1994, 24-12-1998*
+
 #### Artículo 82.
 
 Se impondrá de uno a seis años de prisión y de cien a quinientos días multa, a quienes transmitan la propiedad de un arma sin el permiso correspondiente.
 
 La transmisión de la propiedad de dos o más armas, sin permiso, o la reincidencia en la conducta señalada en el párrafo anterior, se sancionará conforme al artículo 85 Bis de esta Ley.
+
+*Artículo reformado DOF 08-02-1985, 24-12-1998*
 
 #### Artículo 83.
 
@@ -705,11 +825,17 @@ I. Con prisión de tres meses a un año y de uno a diez días multa, cuando se t
 
 II. Con prisión de tres a diez años y de cincuenta a doscientos días multa, cuando se trate de armas comprendidas en los incisos a) y b) del artículo 11 de esta Ley, y
 
+*Fracción reformada DOF 05-11-2003*
+
 III. Con prisión de cuatro a quince años y de cien a quinientos días multa, cuando se trate de cualquiera de las otras armas comprendidas en el artículo 11 de esta Ley.
+
+*Fracción reformada DOF 05-11-2003*
 
 En caso de que se porten dos o más armas, la pena correspondiente se aumentará hasta en dos terceras partes.
 
 Cuando tres o más personas, integrantes de un grupo, porten armas de las comprendidas en la fracción III del presente artículo, la pena correspondiente a cada una de ellas se aumentará al doble.
+
+*Artículo reformado DOF 08-02-1985, 03-01-1989, 22-07-1994, 24-12-1998*
 
 #### Artículo 83 Bis.
 
@@ -717,11 +843,17 @@ Al que sin el permiso correspondiente hiciere acopio de armas, se le sancionará
 
 I.- Con prisión de dos a nueve años y de diez a trescientos días multa, si las armas están comprendidas en los incisos a) o b) del artículo 11, de esta Ley. En el caso del inciso i) del mismo artículo, se impondrá de uno a tres años de prisión y de cinco a quince días multa; y
 
+*Fracción reformada DOF 03-01-1989*
+
 II.- Con prisión de cinco a treinta años y de cien a quinientos días multa, si se trata de cualquiera otra de las armas comprendidas en el artículo 11 de esta Ley.
+
+*Fracción reformada DOF 03-01-1989*
 
 Por acopio debe entenderse la posesión de más de cinco armas de las de uso exclusivo del Ejército, Armada y Fuerza Aérea.
 
 Para la aplicación de la sanción por delitos de portación o acopio de armas, el Juez deberá tomar en cuenta la actividad a que se dedica el autor, sus antecedentes y las circunstancias en que fue detenido.
+
+*Artículo adicionado DOF 08-02-1985*
 
 #### Artículo 83 Ter.
 
@@ -731,13 +863,31 @@ I. Con prisión de tres meses a un año y de uno a diez días multa, cuando se t
 
 II.- Con prisión de uno a siete años y de veinte a cien días multa, cuando se trate de las armas comprendidas en los incisos a) y b) del artículo 11 de esta Ley, y
 
+*Fracción reformada DOF 05-11-2003, 23-01-2004*
+
 III. Con prisión de dos a doce años y de cincuenta a doscientos días multa, cuando se trate de cualquiera de las otras armas comprendidas en el artículo 11 de esta Ley.
+
+*Fracción reformada DOF 05-11-2003*
+
+*Artículo adicionado DOF 24-12-1998*
 
 Artículo 83 Quat.- Al que posea cartuchos en cantidades mayores a las permitidas, se le sancionará:
 
 I. Con prisión de uno a cuatro años y de diez a cincuenta días multa, si son para las armas que están comprendidas en los artículos 9, 10 y 11, incisos a) y b), de esta Ley, y
 
 II. Con prisión de dos a seis años y de veinticinco a cien días multa, si son para las armas que están comprendidas en los restantes incisos del artículo 11 de esta Ley.
+
+*Artículo adicionado DOF 24-12-1998*
+
+#### Artículo 83 Quintus.
+
+Al que de manera ilícita posea cargadores de cartuchos para armas de fuego de uso exclusivo del Ejército, Armada y Fuerza Aérea, se le sancionará:
+
+I.- Con prisión de uno a dos años y de cincuenta a cien días multa, cuando se trate de dos y hasta cinco cargadores.
+
+II.- Con prisión de dos a cinco años y de cien a doscientos días multa, cuando se trate de más de cinco cargadores.
+
+*Artículo adicionado DOF 12-11-2015*
 
 #### Artículo 84.
 
@@ -749,19 +899,27 @@ II. Al servidor público, que estando obligado por sus funciones a impedir esta 
 
 III. A quien adquiera los objetos a que se refiere la fracción I para fines mercantiles.
 
+*Artículo reformado DOF 08-02-1985, 03-01-1989, 24-12-1998*
+
 #### Artículo 84 Bis.
 
 Al que introduzca al territorio nacional en forma clandestina armas de fuego de las que no están reservadas para el uso del Ejército, Armada y Fuerza Aérea, se le impondrá de tres a diez años de prisión.
 
 Al residente en el extranjero que por primera ocasión introduzca una sola arma de las referidas en el párrafo anterior, únicamente se le impondrá sanción administrativa de doscientos días multa y se le recogerá el arma previa expedición del recibo correspondiente. Cuando a la persona a quien se le haya recogido el arma salga del país, se le devolverá el arma previa entrega del recibo correspondiente.
 
+*Artículo adicionado DOF 24-12-1998*
+
 #### Artículo 84 Ter.
 
 Las penas a que se refieren los artículos 82, 83, 83 Bis, 83 Ter, 83 Quat, 84 y 84 Bis de esta Ley se aumentarán hasta en una mitad cuando el responsable sea o haya sido servidor público de alguna corporación policial, miembro de algún servicio privado de seguridad o miembro del Ejército, Armada o Fuerza Aérea en situación de retiro, de reserva o en activo.
 
+*Artículo adicionado DOF 24-12-1998*
+
 #### Artículo 85.
 
 Se impondrá de dos a diez años de prisión y de veinte a quinientos días multa a los comerciantes en armas, municiones y explosivos, que los adquieran sin comprobar la procedencia legal de los mismos.
+
+*Artículo reformado DOF 08-02-1985, 03-01-1989, 24-12-1998*
 
 #### Artículo 85 Bis.
 
@@ -773,9 +931,13 @@ II. A los comerciantes en armas que sin permiso transmitan la propiedad de los o
 
 III. A quienes dispongan indebidamente de las armas con que se haya dotado a los cuerpos de policía federales, estatales o municipales o al Ejército, Armada o Fuerza Aérea.
 
+*Artículo adicionado DOF 24-12-1998*
+
 #### Artículo 86.
 
-Se impondrá de tres meses a tres años de prisión y de dos a doscientos días multa, a quienes sin el permiso respectivo:
+Se impondrá de seis meses a seis años de prisión y de diez a trescientos días multa, a quienes sin el permiso respectivo:
+
+*Párrafo reformado DOF 08-02-1985, 03-01-1989*
 
 I.- Compren explosivos, y
 
@@ -783,11 +945,17 @@ II.- Transporten, organicen, reparen, transformen o almacenen los objetos aludid
 
 La pena de prisión prevista por este artículo se aumentará al doble cuando el transporte a que se refiere la fracción II sea de las armas señaladas en los incisos a) o b) del artículo 11 de esta Ley.
 
+*Párrafo adicionado DOF 03-01-1989*
+
 Si el transporte es de las armas comprendidas en el artículo 11 de esta Ley, excepto las mencionadas en los incisos a), b) e i), la pena será de cinco a treinta años de prisión y de veinte a quinientos días multa.
+
+*Párrafo adicionado DOF 03-01-1989*
 
 #### Artículo 87.
 
 Se impondrá de un mes a dos años de prisión y de dos a cien días multa, a quienes:
+
+*Párrafo reformado DOF 08-02-1985*
 
 I.- Manejen fábricas, plantas industriales, talleres, almacenes y demás establecimientos que se dediquen a las actividades reguladas por esta Ley, sin ajustarse a las condiciones de seguridad a que estén obligados;
 
@@ -809,9 +977,13 @@ Por la infracción de cualquiera de las normas de la presente Ley, independiente
 
 Las demás infracciones a la presente Ley o su Reglamento, no expresamente previstas, podrán sancionarse con la pena de uno a doscientos días multa.
 
+*Artículo reformado DOF 08-02-1985*
+
 #### Artículo 91.
 
 Para la aplicación de la sanción pecuniaria en días multa, se estará a lo dispuesto en el artículo 29 del Código Penal para el Distrito Federal en Materia de Fuero Común y para toda la República en Materia de Fuero Federal.
+
+*Artículo adicionado DOF 08-02-1985*
 
 ## TRANSITORIOS
 
@@ -836,6 +1008,8 @@ México, D. F., a 29 de diciembre de 1971.- Víctor Manzanilla Schaffer, S. P.- 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos setenta y uno.- Luis Echeverría Alvarez.- Rúbrica.- El Secretario de la Defensa Nacional, Hermenegildo Cuenca Díaz.- Rúbrica.- El Secretario de Gobernación, Mario Moya Palencia.- Rúbrica.- El Secretario de Relaciones Exteriores, Emilio O. Rabasa.- Rúbrica.- El Secretario de Marina, Luis M. Bravo Carrera.- Rúbrica.- El Secretario de Hacienda y Crédito Público, Hugo B. Margáin.- Rúbrica.- El Secretario del Patrimonio Nacional, Horacio Flores de la Peña.- Rúbrica.- El Secretario de Industria y Comercio, Carlos Torres Manzo.- Rúbrica.- El Secretario de Agricultura y Ganadería, Manuel Bernardo Aguirre.- Rúbrica.- El Secretario de Comunicaciones y Transportes, Eugenio Méndez Docurro.- Rúbrica.- El Secretario de Obras Públicas, Luis Enrique Bracamontes.- Rúbrica.- El Secretario de Recursos Hidráulicos, Leandro Rovirosa Wade.- Rúbrica.- El Secretario de Educación Pública, Víctor Bravo Ahuja.- Rúbrica.- El Secretario de Salubridad y Asistencia, Jorge Jiménez Cantú.- Rúbrica.- El Secretario del Trabajo y Previsión Social, Rafael Hernández Ochoa.- Rúbrica.- El Secretario de la Presidencia, Hugo Cervantes del Río.- Rúbrica.- El Jefe del Departamento de Asuntos Agrarios y Colonización, Augusto Gómez Villanueva.- Rúbrica.- El Jefe del Departamento de Turismo, Agustín Olanchea Borbón.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Octavio Sentíes Gómez.- Rúbrica.
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+A partir de 1993
 
 ### LEY de Inversión Extranjera.
 
@@ -986,3 +1160,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 27 de diciembre de 2003.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Juan de Dios Castro Lozano, Presidente.- Sen. Rafael Melgoza Radillo, Secretario.- Dip. Ma. de Jesús Aguirre Maldonado, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de enero de dos mil cuatro.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Santiago Creel Miranda.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal de Armas de Fuego y Explosivos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de mayo de 2015*
+
+**Artículo Único.-** Se reforman los artículos 11, último párrafo; 27 y 28, y se adiciona un artículo 28 Bis a la Ley Federal de Armas de Fuego y Explosivos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor de las presentes modificaciones y adiciones a la presente Ley se realizarán con cargo al presupuesto autorizado para tal fin a las dependencias de la Administración Pública Federal que correspondan, por lo que no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+México, D.F., a 23 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 83 Quintus a la Ley Federal de Armas de Fuego y Explosivos.
+
+*Publicado en el Diario Oficial de la Federación el 12 de noviembre de 2015*
+
+**Artículo Único.-** Se adiciona un artículo 83 Quintus a la Ley Federal de Armas de Fuego y Explosivos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
