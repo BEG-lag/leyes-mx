@@ -3,12 +3,12 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 2014-05-19
+last_reform_dof: 2015-12-01
 articles: 159
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-archived: https://web.archive.org/web/20140701184910/http://www.diputados.gob.mx/LeyesBiblio/doc/140.doc
-source_sha256: c1a66622e3668e32a16ecb20e9346bbab076f703ed339b364bc7a43c27e21bfa
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/140_011215.doc
+archived: https://web.archive.org/web/20170518225123/http://www.diputados.gob.mx:80/LeyesBiblio/doc/140_011215.doc
+source_sha256: 67bc4b37643fa773e0a4f15884112f73106597b224740d818f8ad9216feee731
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-05-2014
+Última reforma publicada DOF 01-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,23 +57,43 @@ IV.- Influir en la dinámica de la población a través de los sistemas educativ
 
 V.- Promover la plena integración de la mujer al proceso económico, educativo, social y cultural;
 
+*Fracción adicionada DOF 31-12-1974*
+
 VI.- Promover la plena integración de los grupos marginados al desarrollo nacional;
+
+*Fracción recorrida DOF 31-12-1974*
 
 VII.- (Se deroga)
 
+*Fracción recorrida DOF 31-12-1974. Derogada DOF 25-05-2011*
+
 VIII.- (Se deroga)
+
+*Fracción recorrida DOF 31-12-1974. Derogada DOF 25-05-2011*
 
 IX.- Procurar la planificación de los centros de población urbanos, para asegurar una eficaz prestación de los servicios públicos que se requieran;
 
+*Fracción recorrida DOF 31-12-1974*
+
 X.- Estimular el establecimiento de fuertes núcleos de población nacional en los lugares fronterizos que se encuentren escasamente poblados;
+
+*Fracción recorrida DOF 31-12-1974*
 
 XI.- Procurar la movilización de la población entre distintas regiones de la República con objeto de adecuar su distribución geográfica a las posibilidades de desarrollo regional, con base en programas especiales de asentamiento de dicha población;
 
+*Fracción recorrida DOF 31-12-1974*
+
 XII.- Promover la creación de poblados, con la finalidad de agrupar a los núcleos que viven geográficamente aislados;
 
-XIII.- Coordinar las actividades de las dependencias del sector público federal estatal y municipal, así como las de los organismos, privados para el auxilio de la población en las áreas en que se prevea u ocurra algún desastre; y
+*Fracción recorrida DOF 31-12-1974*
+
+XIII.- Coordinar las actividades de las dependencias del sector público federal, estatal y municipal, así como las de los organismos privados para el auxilio de la población en las áreas en que se prevea u ocurra algún desastre; y
+
+*Fracción reformada y recorrida DOF 31-12-1974*
 
 XIV.- Las demás finalidades que esta Ley u otras disposiciones legales determinen.
+
+*Fracción recorrida DOF 31-12-1974*
 
 ### Artículo 4o.
 
@@ -93,109 +113,161 @@ De la misma manera, cuando el Consejo lo considere procedente, podrá invitar a 
 
 El Consejo podrá contar con el auxilio de consultorías técnicas e integrar las unidades interdisciplinarias de asesoramiento que estime pertinentes, con especialistas en problemas de desarrollo y demográfica.
 
+*Artículo reformado DOF 03-01-1975, 17-07-1990, 17-04-2009*
+
 ## CAPITULO II · Migración
 
 ### Artículo 7o.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990. Derogado DOF 25-05-2011*
+
 ### Artículo 8o.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 9o.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 10.
 
 Es facultad exclusiva de la Secretaría de Gobernación fijar los lugares destinados al tránsito de personas y regular el mismo, por puertos marítimos, aéreos y fronteras, previa opinión de las Secretarías de Hacienda y Crédito Público, Comunicaciones y Transportes, Salud, Relaciones Exteriores, Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación y en su caso la de Marina; asimismo consultará a las demás dependencias y organismos que juzgue conveniente.
 
-> Nota: El artículo 10 de esta Ley fue derogado por Decreto publicado en el Diario Oficial de la Federación el 25-05-2011. Sin embargo, el Decreto posterior del DOF 09-04-2012 lo “reformó” (en realidad lo adicionó) para quedar tal como aquí aparece.
+*Artículo derogado DOF 25-05-2011. Adicionado DOF 09-04-2012*
+
+> Nota: El artículo 10 de esta Ley fue derogado por Decreto DOF 25-05-2011. Sin embargo, el Decreto posterior del DOF 09-04-2012 estableció que “se reforma el artículo 10, primer párrafo”, con lo cual el artículo 10 se adicionó nuevamente a la Ley, para quedar con un párrafo tal como aquí aparece.
 
 ### Artículo 11.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 12.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 13.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 14.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 15.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 16.
 
 (Se deroga)
+
+*Artículo reformado DOF 04-01-1999. Derogado DOF 25-05-2011*
 
 ### Artículo 17.
 
 (Se deroga)
 
+*Artículo reformado DOF 04-01-1999. Derogado DOF 25-05-2011*
+
 ### Artículo 18.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 19.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 20.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 21.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 22.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 23.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 24.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 25.
 
 (Se deroga)
 
+*Artículo reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 26.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 27.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 28.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 29.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 30.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 31.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ## CAPITULO III · Inmigración
 
@@ -203,177 +275,265 @@ Es facultad exclusiva de la Secretaría de Gobernación fijar los lugares destin
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 33.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 34.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 35.
 
 (Se deroga).
+
+*Artículo reformado DOF 17-07-1990. Derogado DOF 27-01-2011*
 
 ### Artículo 36.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 37.
 
 (Se deroga)
+
+*Artículo reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 38.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 39.
 
 (Se deroga)
+
+*Artículo reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 40.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 41.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 42.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990, 08-11-1996, 02-07-2010, 27-01-2011. Derogado DOF 25-05-2011*
+
 ### Artículo 43.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 44.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 45.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 46.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 47.
 
 (Se deroga)
+
+*Artículo reformado DOF 17-07-1990. Derogado DOF 25-05-2011*
 
 ### Artículo 48.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990, 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 49.
 
 (Se deroga)
+
+*Artículo reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 50.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 51.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 52.
 
 (Se deroga)
 
+*Artículo reformado DOF 27-01-2011. Derogado DOF 25-05-2011*
+
 ### Artículo 53.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 54.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 55.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 56.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990. Derogado DOF 25-05-2011*
+
 ### Artículo 57.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 58.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 59.
 
 (Se deroga)
+
+*Artículo reformado DOF 31-12-1979, 31-12-1981. Derogado DOF 25-05-2011*
 
 ### Artículo 60.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 61.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 62.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 63.
 
 (Se deroga)
+
+*Artículo reformado DOF 17-07-1990, 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 64.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990. Derogado DOF 25-05-2011*
+
 ### Artículo 65.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 66.
 
 (Se deroga)
 
+*Artículo reformado DOF 17-07-1990. Derogado DOF 25-05-2011*
+
 ### Artículo 67.
 
 (Se deroga)
+
+*Artículo reformado DOF 17-07-1990, 22-11-2010. Derogado DOF 25-05-2011*
 
 ### Artículo 68.
 
 (Se deroga)
 
+*Artículo reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 69.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 70.
 
 (Se deroga)
 
+*Artículo reformado DOF 31-12-1979. Derogado DOF 31-12-1981. Adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 71.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 72.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 73.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 74.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 75.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ## CAPITULO IV · Emigración
 
@@ -383,25 +543,39 @@ Por lo que se refiere a emigración, a la Secretaría de Gobernación correspond
 
 I. Investigar las causas que den o puedan dar origen a la emigración de nacionales y dictar medidas para regularla;
 
+*Fracción reformada DOF 25-05-2011*
+
 II. Dictar medidas en colaboración con la Secretaría de Relaciones Exteriores, tendientes a la protección de los emigrantes mexicanos, y
 
+*Fracción reformada DOF 25-05-2011*
+
 III. Promover en coordinación con las dependencias competentes, la celebración de acuerdos con los gobiernos de otros países, para que la emigración se realice por canales legales, seguros y ordenados, a través de programas de trabajadores temporales u otras formas de migración.
+
+*Fracción adicionada DOF 25-05-2011*
 
 ### Artículo 77.
 
 Se considera emigrante al mexicano o extranjero que se desplace desde México con la intención de cambiar de residencia o país.
 
+*Artículo reformado DOF 25-05-2011*
+
 ### Artículo 78.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 79.
 
 (Se deroga)
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 80.
 
 (Se deroga)
+
+*Artículo derogado DOF 25-05-2011*
 
 ### Artículo 80 bis.
 
@@ -411,19 +585,27 @@ I. Promover el desarrollo y fomentar el arraigo de los mexicanos al territorio n
 
 II. Crear programas para atender los impactos de la emigración en las comunidades de origen, especialmente en lo relacionado con la problemática de la desintegración familiar y con la atención de personas en situación de vulnerabilidad.
 
+*Artículo adicionado DOF 25-05-2011*
+
 ## CAPITULO V · Repatriación
 
 ### Artículo 81.
 
 Se consideran como repatriados a los emigrantes nacionales que regresan al país.
 
+*Artículo reformado DOF 25-05-2011*
+
 ### Artículo 82.
 
 (Se deroga).
 
+*Artículo derogado DOF 25-05-2011*
+
 ### Artículo 83.
 
 La Secretaría estará facultada para coordinar de manera institucional las acciones de atención y reintegración de mexicanos repatriados, poniendo especial énfasis en que sean orientados acerca de las opciones de empleo y vivienda que haya en el lugar del territorio nacional en el que manifiesten su intención de residir.
+
+*Artículo reformado DOF 03-01-1975, 25-05-2011*
 
 ### Artículo 84.
 
@@ -449,17 +631,29 @@ VIII. Que en las instalaciones se evite el hacinamiento, y
 
 IX. Recibir un trato digno y humano.
 
+*Párrafo reformado DOF 19-05-2014*
+
 Para efectos de la recepción de los mexicanos repatriados, la Secretaría promoverá acciones de coordinación interinstitucional para brindarles una adecuada recepción.
 
-## CAPITULO VI · Registro nacional de población
+*Párrafo reformado DOF 19-05-2014*
+
+*Artículo reformado DOF 25-05-2011*
+
+## CAPITULO VI · Registro Nacional de Población
+
+*Denominación del Capítulo reformada DOF 22-07-1992*
 
 ### Artículo 85.
 
 La Secretaría de Gobernación tiene a su cargo el registro y la acreditación de la identidad de todas las personas residentes en el país y de los nacionales que residan en el extranjero.
 
+*Artículo reformado DOF 22-07-1992*
+
 ### Artículo 86.
 
 El Registro Nacional de Población tiene como finalidad registrar a cada una de las personas que integran la población del país, con los datos que permitan certificar y acreditar fehacientemente su identidad.
+
+*Artículo reformado DOF 22-07-1992*
 
 ### Artículo 87.
 
@@ -469,25 +663,37 @@ I. A los mexicanos, mediante el Registro Nacional de Ciudadanos y el Registro de
 
 II. A los extranjeros, a través del Catálogo de los Extranjeros residentes en la República Mexicana.
 
+*Artículo reformado DOF 22-07-1992*
+
 ### Artículo 88.
 
 El Registro Nacional de Ciudadanos se integra con la información certificada de los mexicanos mayores de 18 años, que soliciten su inscripción en los términos establecidos por esta ley y su reglamento.
+
+*Artículo reformado DOF 22-07-1992*
 
 ### Artículo 89.
 
 El Registro de Menores de Edad, se conforma con los datos de los mexicanos menores de 18 años, que se recaben a través de los registros civiles.
 
+*Artículo reformado DOF 22-07-1992*
+
 ### Artículo 90.
 
 El Catálogo de los Extranjeros residentes en la República Mexicana se integra con la información de carácter migratorio existente en la propia Secretaría de Gobernación.
+
+*Artículo reformado DOF 22-07-1992*
 
 ### Artículo 91.
 
 Al incorporar a una persona en el Registro Nacional de Población, se le asignará una clave que se denominará Clave Unica de Registro de Población. Esta servirá para registrarla e identificarla en forma individual.
 
+*Artículo reformado DOF 22-07-1992*
+
 ### Artículo 92.
 
 La Secretaría de Gobernación establecerá las normas, métodos y procedimientos técnicos del Registro Nacional de Población. Asimismo, coordinará los métodos de identificación y registro de las dependencias de la administración pública federal.
+
+*Artículo reformado DOF 31-12-1981, 22-07-1992*
 
 ### Artículo 93.
 
@@ -499,29 +705,43 @@ II. Recabar la información relativa a los nacimientos y defunciones de las pers
 
 III. Incluir en el acta correspondiente la Clave Unica de Registro de Población al registrar el nacimiento de las personas.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 94.
 
 Las autoridades de la Federación, de los estados y de los municipios, serán auxiliares de la Secretaría de Gobernación en las funciones que a ésta correspondan en materia de registro de población.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 95.
 
 Las autoridades judiciales deberán informar a la Secretaría de Gobernación sobre las resoluciones que afecten los derechos ciudadanos, o que impliquen modificar los datos del registro de la persona.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 96.
 
 La Secretaría de Relaciones Exteriores informará a la de Gobernación, sobre la expedición y cancelación de cartas de naturalización, certificados de nacionalidad y renuncias a la nacionalidad que reciba. De igual manera, proporcionará la información necesaria para que los mexicanos residentes en el extranjero, queden incorporados al Registro Nacional de Población, en los términos establecidos por el reglamento.
 
-## CAPITULO VII · Registro nacional de ciudadanos y cédula de identidad ciudadana
+*Artículo adicionado DOF 22-07-1992*
+
+## CAPITULO VII · Registro Nacional de Ciudadanos y Cédula de Identidad Ciudadana
+
+*Capítulo adicionado DOF 22-07-1992*
 
 ### Artículo 97.
 
 El Registro Nacional de Ciudadanos y la expedición de la Cédula de Identidad Ciudadana son servicios de interés público que presta el Estado, a través de la Secretaría de Gobernación.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 98.
 
 Los ciudadanos mexicanos tienen la obligación de inscribirse en el Registro Nacional de Ciudadanos y obtener su Cédula de Identidad Ciudadana.
 
 El Registro Nacional de Ciudadanos contará con el apoyo de un Comité Técnico Consultivo, en los términos que establezca el Reglamento.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 99.
 
@@ -531,9 +751,13 @@ I. Presentar la solicitud de inscripción correspondiente; y
 
 II. Entregar copia certificada del acta de nacimiento o, en su caso, del certificado de nacionalidad o de la carta de naturalización.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 100.
 
 En los casos en que por causas fundadas el ciudadano no pudiera entregar la copia certificada del acta de nacimiento, podrá ser sustituida por los documentos que garanticen fehacientemente la veracidad de los datos personales del interesado, conforme lo disponga el reglamento de esta ley.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 101.
 
@@ -541,27 +765,39 @@ La Secretaría de Gobernación podrá verificar los datos relativos a la identid
 
 Las dependencias y entidades que se encuentren en el supuesto anterior estarán obligadas a proporcionar la información que para este efecto solicite la Secretaría de Gobernación.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 102.
 
 Cuando la Secretaría de Gobernación encuentre alguna irregularidad en los documentos presentados por el interesado, suspenderá el registro correspondiente e informará por escrito las causas por las cuales no procede su trámite.
 
 Los ciudadanos que estén en el supuesto anterior, podrán solicitar ante la Secretaría de Gobernación la aclaración respectiva, en los términos establecidos en el reglamento correspondiente
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 103.
 
 Una vez cumplidos los requisitos establecidos, la Secretaría de Gobernación deberá expedir y poner a disposición del ciudadano la respectiva Cédula de Identidad Ciudadana.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 104.
 
 La Cédula de Identidad Ciudadana es el documento oficial de identificación, que hace prueba plena sobre los datos de identidad que contiene en relación con su titular.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 105.
 
 La Cédula de Identidad Ciudadana tendrá valor como medio de identificación personal ante todas las autoridades mexicanas ya sea en el país o en el extranjero, y las personas físicas y morales con domicilio en el país.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 106.
 
 Ninguna persona podrá ser sancionada por la no portación de la Cédula de Identificación Ciudadana.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 107.
 
@@ -579,9 +815,13 @@ V. Fecha de nacimiento; y
 
 VI. Firma y huella dactilar.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 108.
 
 Corresponde al titular de la Cédula de Identidad Ciudadana su custodia y conservación.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 109.
 
@@ -595,19 +835,29 @@ III. Cuando los rasgos físicos de una persona cambien de tal suerte que no se c
 
 En todos los casos, el portador deberá devolver la Cédula de Identidad Ciudadana anterior al momento de recoger la nueva.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 110.
 
 Cuando a un ciudadano se le extravíe o destruya su Cédula de Identidad Ciudadana deberá dar aviso a la Secretaría de Gobernación, dentro de los 30 días siguientes a que esto suceda, y tramitar su reposición.
+
+*Artículo adicionado DOF 22-07-1992*
 
 ### Artículo 111.
 
 La Secretaría de Gobernación podrá expedir un documento de identificación a los mexicanos menores de 18 años, en los términos establecidos por el reglamento de esta ley.
 
+*Artículo adicionado DOF 22-07-1992*
+
 ### Artículo 112.
 
-La Secretaría de Gobernación proporcionará al Instituto Federal Electoral, la información del Registro Nacional de Ciudadanos que sea necesaria para la integración de los instrumentos electorales, en los términos previstos por la ley. Igualmente podrá proporcionarla a las demás dependencias y entidades públicas que la requieran para el ejercicio de sus atribuciones.
+La Secretaría de Gobernación proporcionará al Instituto Nacional Electoral, la información del Registro Nacional de Ciudadanos que sea necesaria para la integración de los instrumentos electorales, en los términos previstos por la ley. Igualmente podrá proporcionarla a las demás dependencias y entidades públicas que la requieran para el ejercicio de sus atribuciones.
+
+*Artículo adicionado DOF 22-07-1992. Reformado DOF 01-12-2015*
 
 ## CAPITULO VIII · Sanciones
+
+*Capítulo recorrido (antes Capítulo VII) DOF 22-07-1992*
 
 ### Artículo 113.
 
@@ -617,197 +867,307 @@ I. Sin estar autorizados, den a conocer asuntos de carácter confidencial;
 
 II. (Se deroga).
 
+*Fracción derogada DOF 25-05-2011*
+
 III. (Se deroga).
+
+*Fracción derogada DOF 25-05-2011*
 
 IV. No expidan la Cédula de Identidad a la persona que se presente con los documentos requeridos o retengan indebidamente dicha Cédula una vez expedida;
 
+*Fracción reformada DOF 22-11-2010*
+
 V. (Se deroga).
 
+*Fracción reformada DOF 22-11-2010. Derogada DOF 25-05-2011*
+
 VI. Cometan actos u omisiones que violen los derechos humanos de las personas que se encuentran sujetas a esta ley.
+
+*Fracción adicionada DOF 22-11-2010*
+
+*Artículo recorrido (antes artículo 93) DOF 22-07-1992*
 
 ### Artículo 114.
 
 Las autoridades federales, estatales o municipales que incurran en violaciones a la presente Ley o a las disposiciones que la reglamenten, que no constituyan delitos, serán sancionados con multa hasta de cinco mil pesos y destitución en caso de reincidencia.
 
+*Artículo recorrido (antes artículo 94) DOF 22-07-1992*
+
 ### Artículo 115.
 
 El que auxilie, encubra o aconseje a cualquier individuo violar las disposiciones de esta Ley y su Reglamento en materia que no constituya delito, será castigado con multa hasta de cien días de salario mínimo general vigente en el Distrito Federal en el momento de consumar la conducta, o bien arresto hasta por treinta y seis horas si no pagare la multa.
+
+*Artículo recorrido (antes artículo 95) DOF 22-07-1992. Reformado DOF 08-11-1996*
 
 ### Artículo 116.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 96) DOF 22-07-1992. Reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 117.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 97) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 118.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 98) DOF 22-07-1992. Reformado DOF 21-07-2008, 27-01-2011. Derogado DOF 25-05-2011*
+
 ### Artículo 119.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 99) DOF 22-07-1992. Derogado DOF 21-07-2008*
 
 ### Artículo 120.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 100) DOF 22-07-1992. Derogado DOF 21-07-2008*
+
 ### Artículo 121.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 101) DOF 22-07-1992. Derogado DOF 21-07-2008*
 
 ### Artículo 122.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 102) DOF 22-07-1992. Derogado DOF 21-07-2008*
+
 ### Artículo 123.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 103) DOF 22-07-1992. Derogado DOF 21-07-2008*
 
 ### Artículo 124.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 104) DOF 22-07-1992. Derogado DOF 21-07-2008*
+
 ### Artículo 125.
 
 (Se deroga).
+
+*Artículo reformado y recorrido (antes artículo 105) DOF 22-07-1992. Reformado DOF 21-07-2008. Derogado DOF 25-05-2011*
 
 ### Artículo 126.
 
 (Se deroga).
 
+*Artículo reformado DOF 17-07-1990. Recorrido (antes artículo 106) DOF 22-07-1992. Reformado DOF 08-11-1996.*
+
+*Derogado DOF 25-05-2011*
+
 ### Artículo 127.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 107) DOF 22-07-1992. Reformado DOF 21-07-2008. Derogado DOF 25-05-2011*
 
 ### Artículo 128.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 108) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 129.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 109) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 130.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 110) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 131.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 111) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 132.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 112) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 133.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 113) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 134.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 114) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 135.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 115) DOF 22-07-1992. Reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 136.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 116) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 137.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 117) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 138.
 
 (Se deroga).
 
+*Artículo reformado DOF 17-07-1990. Recorrido (antes artículo 118) DOF 22-07-1992. Reformado DOF 08-11-1996, 02-07-2010.*
+
+*Derogado DOF 25-05-2011*
+
 ### Artículo 139.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 119) DOF 22-07-1992. Derogado DOF 25-05-2011*
 
 ### Artículo 139 Bis.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 140.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 120) DOF 22-07-1992. Reformado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 141.
 
 (Se deroga).
 
+*Artículo reformado DOF 17-07-1990. Recorrido (antes artículo 121) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
 ### Artículo 142.
 
 (Se deroga).
+
+*Artículo recorrido (antes artículo 122) DOF 22-07-1992. Derogado DOF 08-11-1996*
 
 ### Artículo 143.
 
 (Se deroga).
 
+*Artículo recorrido (antes artículo 123) DOF 22-07-1992. Reformado DOF 02-07-2010. Derogado DOF 25-05-2011*
+
 ### Artículo 144.
 
 (Se deroga).
 
-## CAPITULO IX · DEL PROCEDIMIENTO MIGRATORIO
+*Artículo adicionado DOF 26-12-1990. Recorrido (antes artículo 124) DOF 22-07-1992. Derogado DOF 25-05-2011*
+
+## CAPÍTULO IX · DEL PROCEDIMIENTO MIGRATORIO
+
+*Capítulo adicionado DOF 08-11-1996*
 
 ### Artículo 145.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 146.
 
 (Se deroga).
+
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 147.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 148.
 
 (Se deroga).
+
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 149.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 150.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ## CAPÍTULO X · DEL PROCEDIMIENTO DE VERIFICACIÓN Y VIGILANCIA
+
+*Capítulo adicionado DOF 08-11-1996*
 
 ### Artículo 151.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Reformado DOF 04-01-1999. Derogado DOF 25-05-2011*
+
 ### Artículo 152.
 
 (Se deroga).
+
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 153.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 154.
 
 (Se deroga).
+
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ### Artículo 155.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 156.
 
 (Se deroga).
 
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
+
 ### Artículo 157.
 
 (Se deroga).
+
+*Artículo adicionado DOF 08-11-1996. Derogado DOF 25-05-2011*
 
 ## ARTICULOS TRANSITORIOS
 
@@ -824,6 +1184,8 @@ México, D. F., a 11 de diciembre de 1973.- Rafael Hernández Ochoa, D. P.- Vice
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los once días del mes de diciembre de mil novecientos setenta y tres.- Luis Echeverría Alvarez.- Rúbrica.- El Secretario de Gobernación, Mario Moya Palencia.- Rúbrica.- El Secretario de Relaciones Exteriores, Emilio O. Rabasa.- Rúbrica.- El Secretario de la Defensa Nacional, Hermenegildo Cuenca Díaz.- Rúbrica.- El Secretario de Marina, Luis M. Bravo Carrera.- Rúbrica.- El Secretario de Hacienda y Crédito Público, José López Portillo.- Rúbrica.- El Secretario del Patrimonio Nacional, Horacio Flores de la Peña.- Rúbrica.- El Secretario de Industria y Comercio, Carlos Torres Manzo.- Rúbrica.- El Secretario de Agricultura y Ganadería, Manuel Bernardo Aguirre.- Rúbrica.- El Secretario de Comunicaciones y Transportes, Eugenio Méndez Docurro. - Rúbrica.- El Secretario de Obras Públicas, Luis Enrique Bracamontes.- Rúbrica.- El Secretario de Recursos Hidráulicos, Leandro Rovirosa Wade.- Rúbrica.- El Secretario de Educación Pública, Víctor Bravo Ahuja.- Rúbrica.- El Secretario de Salubridad y Asistencia, Jorge Jiménez Cantú.- Rúbrica.- El Secretario del Trabajo y Previsión Social, Porfirio Muñoz Ledo.- Rúbrica.- El Secretario de la Presidencia, Hugo Cervantes del Río.- Rúbrica.- El Jefe del Departamento de Asuntos Agrarios y Colonización, Augusto Gómez Villanueva.- Rúbrica.- El Jefe del Departamento de Turismo, Julio Hirschfeld Almada.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Octavio Sentíes Gómez.- Rúbrica.
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+A partir de 1996
 
 ### DECRETO por el que se reforma, adiciona y deroga diversas disposiciones de la Ley General de Población.
 
@@ -1018,3 +1380,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D. F., a 8 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 112 de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2015*
+
+**Artículo Único.-** Se reforma el artículo 112 de la Ley General de Población, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 4 de noviembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
