@@ -3,12 +3,12 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2014-04-02
-articles: 61
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-archived: https://web.archive.org/web/20140701194504/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV.doc
-source_sha256: 66e29d43d20e978a9e8249112f0d0df80bd3fc323866016144816bbde68e96cd
-retrieved: 2014-07-01
+last_reform_dof: 2015-12-17
+articles: 62
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_171215.doc
+archived: https://web.archive.org/web/20160328120607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_171215.doc
+source_sha256: 9620527fb262431e09e2ea7bf003b653e7f5752e5c975476724bcbbcfef6e109
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-04-2014
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -405,7 +405,9 @@ Todas las medidas que lleve a cabo el Estado deberán ser realizadas sin discrim
 
 ##### ARTÍCULO 36.
 
-El Sistema se conformará por las y los titulares de:
+El Sistema se conformará por los titulares de:
+
+*Párrafo reformado DOF 17-12-2015*
 
 I. La Secretaría de Gobernación, quien lo presidirá;
 
@@ -417,27 +419,35 @@ IV. La Procuraduría General de la República;
 
 V. La Secretaría de Educación Pública;
 
+V Bis. La Secretaría de Cultura;
+
+*Fracción adicionada DOF 17-12-2015*
+
 VI. La Secretaría de Salud;
 
 VII. La Secretaría del Trabajo y Previsión Social;
 
 *Fracción adicionada DOF 18-05-2012*
 
-VIII. El Instituto Nacional de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema;
+VIII. Secretaría de Desarrollo Agrario, Territorial y Urbano;
 
-*Fracción recorrida DOF 18-05-2012*
+*Fracción adicionada DOF 04-06-2015*
 
-IX. El Consejo Nacional para Prevenir la Discriminación;
+IX. El Instituto Nacional de las Mujeres, quien ocupará la Secretaría Ejecutiva del Sistema;
 
-*Fracción recorrida DOF 18-05-2012*
+*Fracción recorrida DOF 18-05-2012, 04-06-2015*
 
-X. El Sistema Nacional para el Desarrollo Integral de la Familia, y
+X. El Consejo Nacional para Prevenir la Discriminación;
 
-*Fracción recorrida DOF 18-05-2012*
+*Fracción recorrida DOF 18-05-2012, 04-06-2015*
 
-XI. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+XI. El Sistema Nacional para el Desarrollo Integral de la Familia, y
 
-*Fracción recorrida DOF 18-05-2012*
+*Fracción recorrida DOF 18-05-2012, 04-06-2015*
+
+XII. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+
+*Fracción recorrida DOF 18-05-2012, 04-06-2015*
 
 ##### ARTÍCULO 37.
 
@@ -655,7 +665,9 @@ V. Desarrollar investigación multidisciplinaria encaminada a crear modelos de d
 
 VI. Capacitar al personal docente en derechos humanos de las mujeres y las niñas;
 
-VII. Incorporar en los programas educativos, en todos los niveles de la instrucción, el respeto a los derechos humanos de las mujeres, así como contenidos educativos tendientes a modificar los modelos de conducta sociales y culturales que impliquen prejuicios y que estén basados en la idea de la inferioridad o superioridad de uno de los sexos y en funciones estereotipadas asignadas a las mujeres y a los hombres;
+VII. Incorporar, con la opinión de la Secretaría de Cultura, en los programas educativos, en todos los niveles de la instrucción, el respeto a los derechos humanos de las mujeres, así como contenidos educativos tendientes a modificar los modelos de conducta sociales y culturales que impliquen prejuicios y que estén basados en la idea de la inferioridad o superioridad de uno de los sexos y en funciones estereotipadas asignadas a las mujeres y a los hombres;
+
+*Fracción reformada DOF 17-12-2015*
 
 VIII. Formular y aplicar programas que permitan la detección temprana de los problemas de violencia contra las mujeres en los centros educativos, para que se dé una primera respuesta urgente a las alumnas que sufren algún tipo de violencia;
 
@@ -721,7 +733,11 @@ XIII. Celebrar convenios de cooperación, coordinación y concertación en la ma
 
 XIV. Las demás previstas para el cumplimiento de la presente ley.
 
-##### Artículo 46 Bis.
+#### Sección Séptima · De la Secretaría del Trabajo y Previsión Social
+
+*Sección adicionada DOF 04-06-2015*
+
+##### ARTÍCULO 46 Bis.
 
 Corresponde a la Secretaría del Trabajo y Previsión Social:
 
@@ -745,7 +761,35 @@ IX. Las demás previstas para el cumplimiento de la presente ley.
 
 *Artículo adicionado DOF 18-05-2012*
 
-#### Sección Séptima · De la Procuraduría General de la República
+#### Sección Octava · De la Secretaría de Desarrollo Agrario, Territorial y Urbano
+
+*Sección adicionada DOF 04-06-2015*
+
+##### ARTÍCULO 46 Ter.
+
+Corresponde a la Secretaría de Desarrollo Agrario, Territorial y Urbano:
+
+I. Coordinar acciones que propicien la igualdad de oportunidades y la no discriminación de mujeres y de hombres en materia agraria;
+
+II. Delinear, con una visión transversal, la política integral con perspectiva de género orientada a la prevención, atención, sanción y erradicación de la violencia contra las mujeres en las comunidades agrarias y ejidos, incluyendo a las de origen étnico;
+
+III. Fomentar la cultura de respeto a los derechos humanos de las mujeres que habitan en zonas rurales, incluyendo a las de origen étnico;
+
+IV. Diseñar y difundir materiales que promuevan la prevención, atención y erradicación de la violencia contra las mujeres en los ejidos y comunidades agrarias;
+
+V. Tomar medidas y realizar las acciones necesarias, en coordinación con las demás autoridades, para alcanzar los objetivos previstos en la presente ley;
+
+VI. Constituir un padrón sobre las unidades destinadas para las mujeres a las que se refieren los artículos 63 y 71 de la Ley Agraria, con base en la información contenida en el Registro Agrario Nacional;
+
+VII. Establecer, utilizar, supervisar y mantener todos los instrumentos y acciones encaminados al mejoramiento del Sistema y del Programa, y
+
+VIII. Las demás previstas para el cumplimiento de la presente ley.
+
+*Artículo adicionado DOF 04-06-2015*
+
+#### Sección Novena · De la Procuraduría General de la República
+
+*Sección recorrida (antes Sección Séptima) DOF 04-06-2015*
 
 ##### ARTÍCULO 47.
 
@@ -761,8 +805,6 @@ c) Incorporación de la perspectiva de género en los servicios periciales;
 
 d) Eliminación de estereotipos sobre el rol social de las mujeres, entre otros.
 
-*Fracción reformada DOF 14-06-2012*
-
 II. Proporcionar a las víctimas orientación y asesoría para su eficaz atención y protección, de conformidad con la Ley Orgánica de la Procuraduría General de la República, su Reglamento y demás ordenamientos aplicables;
 
 III. Dictar las medidas necesarias para que la Víctima reciba atención médica de emergencia;
@@ -777,27 +819,21 @@ VII. Promover la cultura de respeto a los derechos humanos de las mujeres y gara
 
 VIII. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
-*Fracción reformada DOF 14-06-2012*
-
 IX. Crear un registro público sistemático de los delitos cometidos en contra de mujeres, que incluya la clasificación de los hechos de los que tenga conocimiento, lugar de ocurrencia y lugar de hallazgo de los cuerpos, características sociodemográficas de las víctimas y del sujeto activo, especificando su tipología, relación entre el sujeto activo y pasivo, móviles, diligencias básicas a realizar, así como las dificultades para la práctica de diligencias y determinaciones; los índices de incidencia y reincidencia, consignación, sanción y reparación del daño. Este registro se integrará a la estadística criminal y victimal para definir políticas en materia de prevención del delito, procuración y administración de justicia;
 
-*Fracción reformada DOF 14-06-2012*
-
 X. Elaborar y aplicar protocolos especializados con perspectiva de género en la búsqueda inmediata de mujeres y niñas desaparecidas, para la investigación de los delitos de discriminación, feminicidio, trata de personas y contra la libertad y el normal desarrollo psicosexual;
-
-*Fracción adicionada DOF 14-06-2012*
 
 XI. Crear una base nacional de información genética que contenga la información personal disponible de mujeres y niñas desaparecidas a nivel nacional; la información genética y muestras celulares de los familiares de las personas desaparecidas que lo consientan; la información genética y muestras celulares provenientes de los cuerpos de cualquier mujer o niña no identificada.
 
 La información integrada en esta base deberá ser resguardada y únicamente podrá ser utilizada para la confrontación de información genética entre cuerpos no identificados y personas desaparecidas, y
 
-*Fracción adicionada DOF 14-06-2012*
-
 XII. Las demás previstas para el cumplimiento de la presente ley.
 
-*Fracción adicionada DOF 14-06-2012*
+*Artículo reformado DOF 14-06-2012. Publicado íntegro DOF 04-06-2015*
 
-#### Sección Octava · Del Instituto Nacional de las Mujeres
+#### Sección Décima · Del Instituto Nacional de las Mujeres
+
+*Sección recorrida (antes Sección Octava) DOF 04-06-2015*
 
 ##### ARTÍCULO 48.
 
@@ -806,8 +842,6 @@ Corresponde al Instituto Nacional de las Mujeres:
 I. Fungir como Secretaría Ejecutiva del Sistema, a través de su titular;
 
 II. Integrar las investigaciones promovidas por las dependencias de la Administración Pública Federal sobre las causas, características y consecuencias de la violencia en contra de las mujeres, así como la evaluación de las medidas de prevención, atención y erradicación, y la información derivada a cada una de las instituciones encargadas de promover los derechos humanos de las mujeres en las entidades federativas, el Distrito Federal o municipios. Los resultados de dichas investigaciones serán dados a conocer públicamente para tomar las medidas pertinentes hacia la erradicación de la violencia;
-
-*Fracción reformada DOF 20-01-2009*
 
 III. Proponer a las autoridades encargadas de la aplicación de la presente ley, los programas, las medidas y las acciones que consideren pertinentes, con la finalidad de erradicar la violencia contra las mujeres;
 
@@ -825,13 +859,15 @@ IX. Celebrar convenios de cooperación, coordinación y concertación en la mate
 
 X. Las demás previstas para el cumplimiento de la ley.
 
-#### Sección Novena · De las Entidades Federativas
+*Artículo reformado DOF 20-01-2009. Publicado íntegro DOF 04-06-2015*
+
+#### Sección Décima Primera · De las Entidades Federativas
+
+*Sección recorrida (antes Sección Novena) DOF 04-06-2015*
 
 ##### ARTÍCULO 49.
 
 Corresponde a las entidades federativas y al Distrito Federal, de conformidad con lo dispuesto por esta ley y los ordenamientos locales aplicables en la materia:
-
-*Párrafo reformado DOF 20-01-2009*
 
 I. Instrumentar y articular sus políticas públicas en concordancia con la política nacional integral desde la perspectiva de género para prevenir, atender, sancionar y erradicar la violencia contra las mujeres;
 
@@ -842,8 +878,6 @@ III. Coadyuvar en la adopción y consolidación del Sistema;
 IV. Participar en la elaboración del Programa;
 
 V. Fortalecer e impulsar la creación de las instituciones públicas y privadas que prestan atención a las víctimas;
-
-*Fracción reformada DOF 28-01-2011*
 
 VI. Integrar el Sistema Estatal de Prevención, Erradicación y Sanción de la Violencia contra las Mujeres e incorporar su contenido al Sistema;
 
@@ -867,7 +901,7 @@ XV. Promover investigaciones sobre las causas y las consecuencias de la violenci
 
 XVI. Revisar y evaluar la eficacia de las acciones, las políticas públicas, los programas estatales, con base en los resultados de las investigaciones previstas en la fracción anterior;
 
-XVII. Impulsar la participación de las organizaciones privadas de dedicadas a la promoción y defensa de los derechos humanos de las mujeres, en la ejecución de los programas estatales;
+XVII. Impulsar la participación de las organizaciones privadas dedicadas a la promoción y defensa de los derechos humanos de las mujeres, en la ejecución de los programas estatales;
 
 XVIII. Recibir de las organizaciones privadas, las propuestas y recomendaciones sobre la prevención, atención y sanción de la violencia contra mujeres, a fin de mejorar los mecanismos para su erradicación;
 
@@ -877,8 +911,6 @@ XX. Impulsar reformas, en el ámbito de su competencia, para el cumplimiento de 
 
 XXI. Celebrar convenios de cooperación, coordinación y concertación en la materia;
 
-*Fracción reformada DOF 14-06-2012*
-
 XXII. Especializar a las y los agentes del Ministerio Público, peritos, personal que atiende a víctimas a través de programas y cursos permanentes en:
 
 a) Derechos humanos y género;
@@ -887,23 +919,19 @@ b) Perspectiva de género para la debida diligencia en la conducción de averigu
 
 c) Incorporación de la perspectiva de género en los servicios periciales; eliminación de estereotipos sobre el rol social de las mujeres, entre otros.
 
-*Fracción reformada DOF 14-06-2012*
-
 XXIII. Crear un registro público sistemático de los delitos cometidos en contra de mujeres, que incluya la clasificación de los hechos de los que tenga conocimiento, lugar de ocurrencia y lugar de hallazgo de los cuerpos, características socio demográficas de las víctimas y del sujeto activo, especificando su tipología, relación entre el sujeto activo y pasivo, móviles, diligencias básicas a realizar, así como las dificultades para la práctica de diligencias y determinaciones; los índices de incidencia y reincidencia, consignación, sanción y reparación del daño. Este registro se integrará a la estadística criminal y victimal para definir políticas en materia de prevención del delito, procuración y administración de justicia;
-
-*Fracción adicionada DOF 14-06-2012*
 
 XXIV. Elaborar y aplicar protocolos especializados con perspectiva de género en la búsqueda inmediata de mujeres y niñas desaparecidas, para la investigación de los delitos de discriminación, feminicidio, trata de personas y contra la libertad y el normal desarrollo psicosexual, y
 
-*Fracción adicionada DOF 14-06-2012*
-
 XXV. Las demás aplicables a la materia, que les conceda la ley u otros ordenamientos legales.
-
-*Fracción adicionada DOF 14-06-2012*
 
 Las autoridades federales, harán las gestiones necesarias para propiciar que las autoridades locales reformen su legislación, para considerar como agravantes los delitos contra la vida y la integridad corporal cometidos contra mujeres.
 
-#### Sección Décima · De los Municipios
+*Artículo reformado DOF 20-01-2009, 28-01-2011, 14-06-2012. Reformado y publicado íntegro DOF 04-06-2015*
+
+#### Sección Décima Segunda · De los Municipios
+
+*Sección recorrida (antes Sección Décima) DOF 04-06-2015*
 
 ##### ARTÍCULO 50.
 
@@ -930,6 +958,8 @@ IX. Llevar a cabo, de acuerdo con el Sistema, programas de información a la pob
 X. Celebrar convenios de cooperación, coordinación y concertación en la materia, y
 
 XI. La atención de los demás asuntos que en materia de violencia contra las mujeres que les conceda esta ley u otros ordenamientos legales.
+
+*Artículo publicado íntegro DOF 04-06-2015*
 
 ### CAPÍTULO IV · DE LA ATENCIÓN A LAS VÍCTIMAS
 
@@ -1180,3 +1210,59 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.-** Se adiciona una fracción VIII al Artículo 36, recorriéndose las demás en su orden; las secciones Séptima, que comprende el artículo 46 Bis y Octava, que comprende el artículo 46 Ter, al Capítulo III del Título III; recorriéndose las actuales Secciones Séptima, Octava, Novena y Décima a ser Novena, Décima, Décima Primera y Décima Segunda, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D. F., a 29 de abril de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO QUINTO.-** Se REFORMAN los artículos 36, párrafo primero y 45, fracción VII, y se ADICIONA la fracción V Bis al artículo 36 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
