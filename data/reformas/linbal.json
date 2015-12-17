@@ -1,0 +1,28 @@
+{
+  "slug": "linbal",
+  "title": "Ley que crea el Instituto Nacional de Bellas Artes y Literatura",
+  "abbreviation": "LINBAL",
+  "published_dof": "1946-12-31",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/linbal.htm",
+  "original": {
+    "dof_date": "1946-12-31",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/linbal/LINBAL_orig_31dic46_ima.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que modifica la fracción III del artículo 4º de la ley de 31 de diciembre de 1946, que creó el Instituto Nacional de Bellas Artes y Literatura, desincorporando de su patrimonio la finca Núms. 14 y 16 de las calles de Moneda, en esta capital.",
+      "dof_date": "1950-12-11",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/linbal/LINBAL_ref01_11dic50_ima.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.",
+      "dof_date": "2015-12-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/linbal/LINBAL_ref02_17dic15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/linbal/LINBAL_ref02_17dic15.doc"
+    }
+  ]
+}
