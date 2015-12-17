@@ -3,12 +3,12 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2012-04-09
+last_reform_dof: 2015-12-17
 articles: 25
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
-archived: https://web.archive.org/web/20130626041135/http://www.diputados.gob.mx/LeyesBiblio/doc/257.doc
-source_sha256: 8daefe803a82871c0da970f606a326fe69a5b6f9cdc8d3b5055736ca7676bffe
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/257_171215.doc
+archived: https://web.archive.org/web/20160328115135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_171215.doc
+source_sha256: 1c6d82c6b68faca856d25d5d7dac54d51a8beab839bd78bc8441da320801dc9b
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,7 +41,9 @@ LEY GENERAL DE DERECHOS LINGÜÍSTICOS DE LOS PUEBLOS INDÍGENAS
 
 ### ARTÍCULO 1.
 
-La presente Ley es de orden público e interés social, de observancia general en los Estados Unidos Mexicanos y tiene por objeto regular el reconocimiento y protección de los derechos lingüísticos, individuales y colectivos de los pueblos y comunidades indígenas, así como la promoción del uso y desarrollo de las lenguas indígenas.
+La presente Ley es de orden público e interés social, de observancia general en los Estados Unidos Mexicanos y tiene por objeto regular el reconocimiento y protección de los derechos lingüísticos, individuales y colectivos de los pueblos y comunidades indígenas, así como la promoción del uso cotidiano y desarrollo de las lenguas indígenas, bajo un contexto de respeto a sus derechos.
+
+*Artículo reformado DOF 15-12-2015*
 
 ### ARTÍCULO 2.
 
@@ -49,11 +51,15 @@ Las lenguas indígenas son aquellas que proceden de los pueblos existentes en el
 
 ### ARTÍCULO 3.
 
-Las lenguas indígenas son parte integrante del patrimonio cultural y lingüístico nacional. La pluralidad de lenguas indígenas es una de las principales expresiones de la composición pluricultural de la Nación Mexicana.
+Las lenguas indígenas son parte integrante del patrimonio cultural y lingüístico nacional. La diversidad de lenguas indígenas es una de las principales expresiones de la composición pluricultural de la Nación Mexicana.
+
+*Artículo reformado DOF 15-12-2015*
 
 ### ARTÍCULO 4.
 
-Las lenguas indígenas que se reconozcan en los términos de la presente Ley y el español son lenguas nacionales por su origen histórico, y tienen la misma validez en su territorio, localización y contexto en que se hablen.
+Las lenguas indígenas que se reconozcan en los términos de la presente Ley y el español son lenguas nacionales por su origen histórico y tendrán la misma validez, garantizando en todo momento los derechos humanos a la no discriminación y acceso a la justicia de conformidad con la Constitución Política de los Estados Unidos Mexicanos y los tratados internacionales en la materia de los que el Estado Mexicano sea parte.
+
+*Artículo reformado DOF 15-12-2015*
 
 ### ARTÍCULO 5.
 
@@ -93,7 +99,9 @@ En los términos del artículo 5o., en las entidades federativas y en los munici
 
 ### ARTÍCULO 11.
 
-Las autoridades educativas federales y de las entidades federativas, garantizarán que la población indígena tenga acceso a la educación obligatoria, bilingüe e intercultural, y adoptarán las medidas necesarias para que en el sistema educativo se asegure el respeto a la dignidad e identidad de las personas, independientemente de su lengua. Asimismo, en los niveles medio y superior, se fomentará la interculturalidad, el multilingüismo y el respeto a la diversidad y los derechos lingüísticos.
+Las autoridades educativas federales y de las entidades federativas, garantizarán que la población indígena tenga acceso a la educación obligatoria, bilingüe e intercultural, y adoptarán las medidas necesarias para que en el sistema educativo se asegure el respeto a la dignidad e identidad de las personas, así como a la práctica y uso de su lengua indígena. Asimismo, en los niveles medio y superior, se fomentará la interculturalidad, el multilingüismo y el respeto a la diversidad y los derechos lingüísticos.
+
+*Artículo reformado DOF 15-12-2015*
 
 ### ARTÍCULO 12.
 
@@ -105,7 +113,9 @@ La sociedad y en especial los habitantes y las instituciones de los pueblos y la
 
 Corresponde al Estado en sus distintos órdenes de gobierno la creación de instituciones y la realización de actividades en sus respectivos ámbitos de competencia, para lograr los objetivos generales de la presente Ley, y en particular las siguientes:
 
-I. Incluir dentro de los planes y programas, nacionales, estatales y municipales en materia de educación y cultura indígena las políticas y acciones tendientes a la protección, preservación, promoción y desarrollo de las diversas lenguas indígenas nacionales, contando con la participación de los pueblos y comunidades indígenas;
+I. Incluir dentro de los planes y programas, nacionales, estatales y municipales en materia de educación y cultura indígena las políticas y acciones tendientes a la protección, preservación, promoción y desarrollo bajo un contexto de respeto y reconocimiento de las diversas lenguas indígenas nacionales, contando con la participación de los pueblos y comunidades indígenas;
+
+*Fracción reformada DOF 15-12-2015*
 
 II. Difundir en las lenguas indígenas nacionales de los beneficiarios, el contenido de los programas, obras y servicios dirigidos a las comunidades indígenas;
 
@@ -145,7 +155,9 @@ XV. Instrumentar las medidas necesarias para que en los municipios indígenas de
 
 ### ARTÍCULO 14.
 
-Se crea el Instituto Nacional de Lenguas Indígenas, como organismo descentralizado de la Administración Pública Federal, de servicio público y social, con personalidad jurídica y patrimonio propio, sectorizado en la Secretaría de Educación Pública, cuyo objeto es promover el fortalecimiento, preservación y desarrollo de las lenguas indígenas que se hablan en el territorio nacional, el conocimiento y disfrute de la riqueza cultural de la Nación, y asesorar a los tres órdenes de gobierno para articular las políticas públicas necesarias en la materia. Para el cumplimiento de este objeto, el Instituto tendrá las siguientes características y atribuciones:
+Se crea el Instituto Nacional de Lenguas Indígenas, como organismo descentralizado de la Administración Pública Federal, de servicio público y social, con personalidad jurídica y patrimonio propio, sectorizado en la Secretaría de Cultura, cuyo objeto es promover el fortalecimiento, preservación y desarrollo de las lenguas indígenas que se hablan en el territorio nacional, el conocimiento y disfrute de la riqueza cultural de la Nación, y asesorar a los tres órdenes de gobierno para articular las políticas públicas necesarias en la materia. Para el cumplimiento de este objeto, el Instituto tendrá las siguientes características y atribuciones:
+
+*Párrafo reformado DOF 17-12-2015*
 
 a) Diseñar estrategias e instrumentos para el desarrollo de las lenguas indígenas nacionales, en coordinación con los tres órdenes de gobierno y los pueblos y comunidades indígenas.
 
@@ -183,7 +195,9 @@ El Consejo Nacional se integrará con: siete representantes de la administració
 
 Los representantes de la Administración Pública Federal son los siguientes:
 
-1).- El Secretario de Educación Pública, quien lo presidirá en su carácter de titular de la coordinadora de sector, con fundamento en lo establecido en la Ley Federal de Entidades Paraestatales.
+1).- El Secretario de Cultura, quien lo presidirá en su carácter de titular de la coordinadora de sector, con fundamento en lo establecido en la Ley Federal de Entidades Paraestatales.
+
+*Inciso reformado DOF 17-12-2015*
 
 2).- Un representante de la Secretaría de Hacienda y Crédito Público con el nivel de Subsecretario.
 
@@ -191,9 +205,13 @@ Los representantes de la Administración Pública Federal son los siguientes:
 
 4).- Un representante de la Secretaría de Comunicaciones y Transportes.
 
-5).- Un representante del Consejo Nacional para la Cultura y las Artes.
+5).- Un representante de la Secretaría de Educación Pública.
 
-6).- Un representante del Instituto Nacional Indigenista.
+*Inciso reformado DOF 17-12-2015*
+
+6).- Un representante de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas.
+
+*Inciso reformado DOF 15-12-2015*
 
 7).- Un representante de la Secretaría de Relaciones Exteriores.
 
@@ -338,3 +356,75 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 4 y el numeral 6 del artículo 16 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 2015*
+
+**Artículo Único.-** Se reforman el artículo 4 y el numeral 6 del artículo 16 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de noviembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Juan Manuel Celis Aguirre, Secretario.- Sen. Hilda E. Flores Escalera, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 1, 3, 11 y la fracción I del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 15 de diciembre de 2015*
+
+**Artículo Único.-** Se reforman los artículos 1, 3, 11 y la fracción I del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 10 de noviembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Hilda E. Flores Escalera, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO CUARTO.-** Se REFORMAN los artículos 14, párrafo primero y 16, párrafo segundo, numerales 1 y 5 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
