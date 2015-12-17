@@ -3,12 +3,11 @@ title: Ley Orgánica del Instituto Nacional de Antropología e Historia
 abbreviation: LOINAH
 slug: loinah
 published_dof: 1939-02-03
-last_reform_dof: 1998-01-23
+last_reform_dof: 2015-12-17
 articles: 20
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/170.doc
-archived: https://web.archive.org/web/20130626010206/http://www.diputados.gob.mx/LeyesBiblio/doc/170.doc
-source_sha256: f5d053ef6bd94df7a99120a7c0ce3d34d09dbd8694dcfa18f88fd1c4014c54f7
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/170_171215.doc
+source_sha256: 572146aef5bb61f8a6d57a0fe9aaeac9d098a77a9280f0b1db177c2e4f8d88bc
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loinah.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-1998
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -35,7 +34,9 @@ LEY ORGANICA DEL INSTITUTO NACIONAL DE ANTROPOLOGIA E HISTORIA
 
 ## ARTICULO 1o.
 
-Se crea el Instituto Nacional de Antropología e Historia, con personalidad jurídica propia y dependiente de la Secretaría de Educación Pública.
+El Instituto Nacional de Antropología e Historia tiene personalidad jurídica propia y depende de la Secretaría de Cultura.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## ARTICULO 2o.
 
@@ -51,7 +52,9 @@ III. En los términos del artículo 7o. de la Ley Federal sobre Monumentos y Zon
 
 IV. Proponer a la autoridad competente, la expedición de reglamentos que contengan normas generales y técnicas para la conservación y restauración de zonas y monumentos arqueológicos, históricos y paleontológicos, que sean aplicados en forma coordinada con los gobiernos estatales y municipales.
 
-V. Proponer al Secretario de Educación Pública la celebración de acuerdos de coordinación con las autoridades federales, estatales y municipales, tendientes a la mejor protección y conservación del patrimonio histórico, arqueológico y paleontológico de la nación y del carácter típico y tradicional de las ciudades y poblaciones.
+V. Proponer al Secretario de Cultura la celebración de acuerdos de coordinación con las autoridades federales, estatales y municipales, tendientes a la mejor protección y conservación del patrimonio histórico, arqueológico y paleontológico de la nación y del carácter típico y tradicional de las ciudades y poblaciones.
+
+*Fracción reformada DOF 17-12-2015*
 
 VI. Promover, conjuntamente con los gobiernos de los estados y los municipios, la elaboración de manuales y cartillas de protección de patrimonio arqueológico, histórico y paleontológico, en su ámbito territorial, que adecúen los lineamientos nacionales de conservación y restauración a las condiciones concretas del estado y del municipio.
 
@@ -63,7 +66,9 @@ IX. Identificar, investigar, recuperar, rescatar, proteger, restaurar, rehabilit
 
 X. Investigar, identificar, recuperar y proteger las tradiciones, las historias orales y los usos, como herencia viva de la capacidad creadora y de la sensibilidad de todos los pueblos y grupos sociales del país.
 
-XI. Proponer al ejecutivo federal las declaratorias de zonas y monumentos arqueológicos e históricos y de restos paleontológicos, sin perjuicio de la facultad del ejecutivo para expedirlas directamente.
+XI. Proponer al Secretario de Cultura las declaratorias de zonas y monumentos arqueológicos e históricos y de restos paleontológicos, sin perjuicio de la facultad del ejecutivo para expedirlas directamente;
+
+*Fracción reformada DOF 17-12-2015*
 
 XII. Llevar el registro público de las zonas y monumentos arqueológicos e históricos y de los restos paleontológicos.
 
@@ -75,7 +80,9 @@ XV. Formular y difundir el catálogo de las zonas y monumentos arqueológicos e 
 
 XVI. Publicar obras relacionadas con las materias de su competencia y participar en la difusión y divulgación de los bienes y valores que constituyen el acervo cultural de la nación, haciéndolos accesibles a la comunidad y promoviendo el respeto y uso social del patrimonio cultural.
 
-XVII. Impulsar, previo acuerdo del Secretario de Educación Pública, la formación de Consejos consultivos estatales para la protección y conservación del patrimonio arqueológico, histórico y paleontológico, conformados por instancias estatales y municipales, así como por representantes de organizaciones sociales, académicas y culturales que se interesen en la defensa de este patrimonio.
+XVII. Impulsar, previo acuerdo del Secretario de Cultura, la formación de Consejos consultivos estatales para la protección y conservación del patrimonio arqueológico, histórico y paleontológico, conformados por instancias estatales y municipales, así como por representantes de organizaciones sociales, académicas y culturales que se interesen en la defensa de este patrimonio.
+
+*Fracción reformada DOF 17-12-2015*
 
 XVIII. Impartir enseñanza en las áreas de Antropología e Historia, conservación, restauración y museografía, en los niveles de técnico-profesional, profesional, de posgrado y de extensión educativa, y acreditar estudios para la expedición de los títulos y grados correspondientes.
 
@@ -137,13 +144,11 @@ III. De acuerdo con su estructura administrativa, en las unidades que el reglame
 
 ## ARTICULO 6o.
 
-El Instituto estará a cargo de un Director General, nombrado y removido libremente por el Secretario de Educación Pública.
+El Instituto estará a cargo de un Director General, nombrado y removido libremente por el Secretario de Cultura.
 
-Para ser Director General del Instituto Nacional de Antropología e Historia se requiere ser mexicano por nacimiento que no adquiera otra nacionalidad, estar en pleno goce y ejercicio de sus derechos civiles y políticos, mayor de 30 años de edad, con grado académico y méritos reconocidos en alguna de las materias de competencia del Instituto.
+Para ser Director General del Instituto Nacional de Antropología e Historia se requiere ser mexicano por nacimiento, estar en pleno goce y ejercicio de sus derechos civiles y políticos, mayor de 30 años de edad, con grado académico y méritos reconocidos en alguna de las materias de competencia del Instituto.
 
-*Párrafo reformado DOF 23-01-1998*
-
-*Artículo reformado DOF 13-01-1986*
+*Artículo reformado DOF 13-01-1986, 23-01-1998, 17-12-2015*
 
 ## ARTICULO 7o.
 
@@ -153,7 +158,9 @@ I. Representar legalmente al Instituto.
 
 II. Otorgar, revocar y sustituir poderes.
 
-III. Acordar con el Secretario de Educación Pública en los asuntos de su competencia.
+III. Acordar con el Secretario de Cultura los asuntos de su competencia.
+
+*Fracción reformada DOF 17-12-2015*
 
 IV. Presidir las sesiones del Consejo General Consultivo y propiciar sus resoluciones.
 
@@ -161,17 +168,23 @@ V. Autorizar y hacer cumplir los programas de trabajo del Instituto.
 
 VI. Nombrar y remover al personal de confianza en los términos de la legislación aplicable.
 
-VII. Proponer los proyectos de reglamentos y aprobar los manuales necesarios para el funcionamiento del Instituto.
+VII. Proponer al Secretario de Cultura los proyectos de reglamentos y aprobar los manuales internos necesarios para el funcionamiento y operación del Instituto.
+
+*Fracción reformada DOF 17-12-2015*
 
 VIII. Celebrar contratos y realizar toda clase de actos de dominio.
 
 IX. Presentar oportunamente, a las autoridades federales competentes, el proyecto de presupuesto anual.
 
-X. Presentar al Secretario de Educación Pública un informe anual de actividades del Instituto y el programa de trabajo a desarrollar durante el ejercicio correspondiente.
+X. Presentar al Secretario de Cultura un informe anual de actividades del Instituto y el programa de trabajo anual a desarrollar.
+
+*Fracción reformada DOF 17-12-2015*
 
 XI. Celebrar convenios con personas físicas o jurídicas y con organismos públicos o privados, nacionales, internacionales o extranjeros.
 
-XII. Las demás que le confieran las leyes, el Secretario de Educación Pública y las que para el ejercicio de su cargo deba desempeñar.
+XII. Las demás que le confieran otras leyes, los reglamentos y el Secretario de Cultura.
+
+*Fracción reformada DOF 17-12-2015*
 
 *Artículo reformado DOF 13-01-1986*
 
@@ -294,3 +307,43 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 México, D.F., a 12 de diciembre de 1997.- Sen. Heladio Ramírez López, Presidente.- Dip. Luis Meneses Murillo, Presidente.- Sen. José Antonio Valdivia, Secretario.- Dip. Jaime Castro López, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO DÉCIMO NOVENO.-** Se REFORMAN los artículos 1o.; 2o., segundo párrafo, fracciones V, XI y XVII; 6o. y 7o., fracciones III, VII, IX, X y XII de la Ley Orgánica del Instituto Nacional de Antropología e Historia, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
