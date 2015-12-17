@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2012-04-25
-articles: 50
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
-archived: https://web.archive.org/web/20130626020824/http://www.diputados.gob.mx/LeyesBiblio/doc/245.doc
-source_sha256: 0917c19af2a36e88db165f58ad34b0c1654c78f2e86380f635c799a54e023c63
-retrieved: 2013-06-26
+last_reform_dof: 2015-12-17
+articles: 51
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/245_171215.doc
+archived: https://web.archive.org/web/20160328115116/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245_171215.doc
+source_sha256: 9ebf83a355db8c73dbd4643c1e2941e6faf01d151ae187644ce1f8cfc9815603
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-04-2012
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -339,17 +339,37 @@ II. La formulación de programas educativos de licenciatura y posgrado en geriat
 
 III. En los planes y programas de estudio de todos los niveles educativos, la incorporación de contenidos sobre el proceso de envejecimiento;
 
-IV. Facilitar el acceso a la cultura promoviendo su expresión a través de talleres, exposiciones, concursos y eventos comunitarios, nacionales e internacionales;
+IV. Derogada.
 
-V. El acceso gratuito o con descuentos especiales a eventos culturales que promuevan las instituciones públicas y privadas, previa acreditación de edad, a través de una identificación personal;
+*Fracción derogada DOF 17-12-2015*
 
-VI. Programas culturales y concursos en los que participen exclusivamente personas adultas mayores, otorgando a los ganadores los reconocimientos y premios correspondientes;
+V. Derogada.
 
-VII. El derecho de hacer uso de las bibliotecas públicas que facilitarán el préstamo a domicilio del material de las mismas, con la presentación de su identificación personal, credencial de jubilado o pensionado y/o credencial de persona adulta mayor, y
+*Fracción derogada DOF 17-12-2015*
 
-*Fracción reformada DOF 26-01-2005*
+VI. Derogada.
+
+*Fracción derogada DOF 17-12-2015*
+
+VII. Derogada.
+
+*Fracción reformada DOF 26-01-2005. Derogada DOF 17-12-2015*
 
 VIII. Fomentar entre toda la población una cultura de la vejez, de respeto, aprecio y reconocimiento a la capacidad de aportación de las personas adultas mayores.
+
+#### Artículo 17 Bis.
+
+Corresponde a la Secretaría de Cultura, garantizar a las personas adultas mayores:
+
+I. El acceso a la cultura, promoviendo su expresión a través de talleres, exposiciones, concursos y eventos comunitarios, nacionales e internacionales;
+
+II. El acceso gratuito o con descuentos especiales a eventos culturales que promuevan las instituciones públicas o privadas, previa acreditación de edad;
+
+III. Programas culturales y concursos en los que participen exclusivamente personas adultas mayores, otorgando a los ganadores los reconocimientos y premios correspondientes, y
+
+IV. El derecho de hacer uso de las bibliotecas públicas que facilitarán el préstamo a domicilio del material de las mismas, con la presentación de su identificación personal, credencial de jubilado o pensionado y/o credencial de persona adulta mayor.
+
+*Artículo adicionado DOF 17-12-2015*
 
 #### Artículo 18.
 
@@ -457,7 +477,9 @@ I. Impulsar la participación de las personas adultas mayores en actividades de 
 
 II. Promover actividades de recreación turística con tarifas preferentes, diseñadas para personas adultas mayores, y
 
-III. En coordinación con la Secretaría de Comunicaciones y Transportes y la Secretaría de Educación Pública, el establecimiento de convenios con las empresas del ramo para ofrecer tarifas especiales y/o gratuitas en los centros públicos o privados de entretenimiento, recreación, cultura y deporte, hospedajes en hoteles y centros turísticos.
+III. Promover y, en su caso suscribir, en coordinación con la secretarías de Comunicaciones y Transportes, de Educación Pública y de Cultura, convenios con las empresas del ramo turístico para ofrecer tarifas especiales o gratuitas en los centros públicos o privados de entretenimiento, recreación, cultura y deporte, hospedajes en hoteles y centros turísticos.
+
+*Fracción reformada DOF 17-12-2015*
 
 ## TÍTULO QUINTO · DEL INSTITUTO NACIONAL DE LAS PERSONAS ADULTAS MAYORES
 
@@ -611,11 +633,17 @@ g. Sistema Nacional para el Desarrollo Integral de la Familia.
 
 h. Instituto Mexicano del Seguro Social.
 
-i. Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+i. Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
 
-j. Secretaría de Comunicaciones y Transportes.
+*Inciso reformado DOF 17-12-2015*
 
-*Inciso adicionado DOF 25-04-2012*
+j. Secretaría de Comunicaciones y Transportes, y
+
+*Inciso adicionado DOF 25-04-2012. Reformado DOF 17-12-2015*
+
+k. Secretaría de Cultura.
+
+*Inciso adicionado DOF 17-12-2015*
 
 Los representantes propietarios designarán a sus suplentes, quienes deberán tener un nivel mínimo de Director General.
 
@@ -878,3 +906,43 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de marzo de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Heron Escobar Garcia, Secretario.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de abril de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2012*
+
+**ARTÍCULO DÉCIMO QUINTO.-** Se REFORMAN los artículos 23, fracción III y 30, incisos i. y j., se ADICIONAN el artículo 17 Bis, y el inciso k del artículo 30, y se DEROGAN las fracciones IV, V, VI y VII del artículo 17 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
