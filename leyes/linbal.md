@@ -3,12 +3,11 @@ title: Ley que crea el Instituto Nacional de Bellas Artes y Literatura
 abbreviation: LINBAL
 slug: linbal
 published_dof: 1946-12-31
-last_reform_dof: 1950-12-11
+last_reform_dof: 2015-12-17
 articles: 16
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/193.doc
-archived: https://web.archive.org/web/20130626060655/http://www.diputados.gob.mx/LeyesBiblio/doc/193.doc
-source_sha256: df26e593968b272b616783259cd921fb4020ac08c2545f57dde119afa37370ee
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/193_171215.doc
+source_sha256: e3f03a61ef3d83bc16aa04904e09d989a8eba1a9ebfe702148c778cc01fe654d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/linbal.htm
 history_since: 1950-12-11
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-12-1950
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -35,15 +34,19 @@ DECRETO:
 
 Se crea por medio de la presente Ley el Instituto Nacional de Bellas Artes y Literatura, con personalidad jurídica propia.
 
-## ARTICULO 2°.
+## ARTICULO 2º.
 
-El Instituto Nacional de Bellas Artes y Literatura dependerá de la Secretaría de Educación Pública y tendrá las finalidades siguientes:
+El Instituto Nacional de Bellas Artes y Literatura dependerá de la Secretaría de Cultura y tendrá las funciones siguientes:
+
+*Párrafo reformado DOF 17-12-2015*
 
 I.- El cultivo, fomento, estímulo, creación e investigación de las bellas artes en las ramas de la música, las artes plásticas, las artes dramáticas y la danza, las bellas letras en todos sus géneros y la arquitectura.
 
-II.- La organización y desarrollo de la educación profesional en todas las ramas de las Bellas Artes; de la educación artística y literaria comprendida en la educación general que se imparte en los establecimientos de enseñanza preescolar, primaria, de segunda enseñanza y normal.
+II. La organización y desarrollo de la educación profesional en todas las ramas de las Bellas Artes; así como participar en la implementación de los programas y planes en materia artística y literaria que establezca la Secretaría de Educación Pública para la educación inicial, básica y normal.
 
-Para la coordinación, planeación, organización y funcionamiento de la finalidad a que se contrae el presente inciso, se creará un Consejo Técnico Pedagógico como órgano del Instituto Nacional de Bellas Artes y Literatura, que bajo la presidencia de su director se integrará con representantes de las dependencias técnicas correspondientes de la Secretaría de Educación Pública y con representantes de las dependencias también técnicas del propio Instituto.
+Para la coordinación, planeación, organización y funcionamiento a que se refiere esta fracción, se creará un Consejo Técnico Pedagógico como órgano del Instituto Nacional de Bellas Artes y Literatura, que bajo la presidencia de su director se integrará con representantes de las unidades administrativas de la Secretaría de Cultura y de la Secretaría de Educación Pública, así como de las unidades administrativas del propio Instituto.
+
+*Fracción reformada DOF 17-12-2015*
 
 III.- El fomento, la organización y la difusión de las Bellas Artes, inclusive las bellas letras, por todos los medios posibles y orientada esta última hacia el público en general y en especial hacia las clases populares y la población escolar.
 
@@ -89,13 +92,17 @@ Ninguno de los bienes, muebles e inmuebles, que proporcione al Instituto el Gobi
 
 Para su funcionamiento el Instituto se compondrá de las direcciones, departamentos, establecimientos técnicos y dependencias administrativas y docentes que su reglamento determine, y entre otros se compondrá del Conservatorio Nacional de Música, de la Escuela de Danza, de la Escuela de Pintura y Escultura, del Palacio de Bellas Artes, del Departamento de Música, del Departamento de Artes Plásticas, del Departamento de Teatro y Danza, así como de las demás dependencias de estos géneros que sean creadas en lo futuro.
 
-## ARTICULO 7°.
+## ARTICULO 7º.
 
-El Instituto estará regido por un Director y un Subdirector Generales nombrados por el C. Secretario de Educación Pública, sus funciones serán las que señale el Reglamento correspondiente y serán designados escogiéndose entre personas que hayan realizado en la rama artística de su especialidad obra de notoria importancia y de mérito superior. Los directores, jefes de departamento y en general los técnicos del Instituto deberán tener la misma calidad y serán designados por el C. Secretario de Educación Pública, a propuesta del Director General del Instituto, debiendo tener en todo caso el carácter de empleados de confianza.
+El Instituto estará regido por un Director y un Subdirector Generales nombrados por el C. Secretario de Cultura, sus funciones serán las que señale el Reglamento correspondiente y serán designados escogiéndose entre personas que hayan realizado en la rama artística de su especialidad obra de notoria importancia y de mérito superior. Los directores, jefes de departamento y en general los técnicos del Instituto deberán tener la misma calidad y serán designados por el C. Secretario de Cultura, a propuesta del Director General del Instituto, debiendo tener en todo caso el carácter de empleados de confianza.
 
-## ARTICULO 8°.
+*Artículo reformado DOF 17-12-2015*
 
-El personal que no esté considerado en el artículo anterior y que no forme parte del que la Secretaría de Educación Pública con cargo a su propio presupuesto destine al Instituto, será designado por el Director General del mismo, quien tendrá facultad para delegar esta función y sólo para determinada clase de empleados en los directores técnicos o administrativos competentes.
+## ARTICULO 8º.
+
+El personal que no esté considerado en el artículo anterior y que no forme parte del que la Secretaría de Cultura con cargo a su propio presupuesto destine al Instituto, será designado por el Director General del mismo, quien tendrá facultad para delegar esta función y sólo para determinada clase de empleados en los directores técnicos o administrativos competentes.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## ARTICULO 9°.
 
@@ -103,7 +110,9 @@ El Director y Subdirector Generales, los directores técnicos, los jefes de depa
 
 ## ARTICULO 10.
 
-El Consejo del Instituto funcionará como Cuerpo Consultivo en asuntos técnicos que no sean por su naturaleza de la exclusiva competencia del Consejo Técnico Pedagógico y en materia administrativa tendrá, además de las funciones que deriven de los términos de la presente Ley, específicamente la de formular y proponer a la Secretaría de Educación Pública los presupuestos anuales del propio Instituto.
+El Consejo del Instituto funcionará como Cuerpo Consultivo en asuntos técnicos que no sean por su naturaleza de la exclusiva competencia del Consejo Técnico Pedagógico y en materia administrativa tendrá, además de las funciones que deriven de los términos de la presente Ley, específicamente la de formular y proponer a la Secretaría de Cultura los presupuestos anuales del propio Instituto.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## ARTICULO 11.
 
@@ -111,7 +120,9 @@ El Consejo del Instituto tendrá obligación de reunirse mensualmente en las fec
 
 ## ARTICULO 12.
 
-La administración interna del Instituto, la vigilancia de su marcha y el manejo de las erogaciones aprobadas por la Secretaría de Educación Pública estarán a cargo de un Jefe de Departamento Administrativo, subordinado jerárquicamente al Director General y realizará sus labores en los términos que al efecto prevenga el reglamento respectivo. El Jefe del Departamento Administrativo será designado por el Secretario de Educación Pública a propuesta del Director General y será en todo caso considerado como empleado de confianza que deba rendir fianza.
+La administración interna del Instituto, la vigilancia de su marcha y el manejo de las erogaciones aprobadas por la Secretaría de Cultura estarán a cargo de un Jefe de Departamento Administrativo, subordinado jerárquicamente al Director General y realizará sus labores en los términos que al efecto prevenga el reglamento respectivo. El Jefe del Departamento Administrativo será designado por el Secretario de Cultura a propuesta del Director General y será en todo caso considerado como empleado de confianza que deba rendir fianza.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## ARTICULO 13.
 
@@ -123,11 +134,15 @@ Los bienes, aportaciones, o liberalidades que el Instituto adquiera o reciba de 
 
 ## ARTICULO 15.
 
-El Gobierno Federal, por conducto de su Secretaría de Educación Pública, asignará anualmente al Instituto el subsidio y las partidas presupuestales necesarias para su funcionamiento.
+El Gobierno Federal, por conducto de su Secretaría de Cultura, asignará anualmente al Instituto el subsidio y las partidas presupuestales necesarias para su funcionamiento.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## ARTICULO 16.
 
-Corresponderá al Instituto otorgar los premios nacionales de Arte y de Literatura actualmente establecidos por la Ley y los que se establezcan de la misma naturaleza, por su iniciativa propia o de cualquiera dependencia del Estado.
+Corresponderá a la Secretaría de Cultura, a través del Instituto otorgar el premio nacional de Arte y Literatura, en términos de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Artículo reformado DOF 17-12-2015*
 
 ## TRANSITORIOS:
 
@@ -154,3 +169,43 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 Pedro Guerrero Martínez, S. P.- Tito Ortega Sánchez, D. P.- Ruffo Figueroa Figueroa, S. S.- J. Rodolfo Suárez Coello, D. S.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a primero de noviembre de mil novecientos cincuenta.- Miguel Alemán.- Rúbrica- El Secretario de Educación Pública, Manuel Gual Vidal.- Rúbrica.- El Subsecretario de Bienes Nacionales e Inspección Administrativa, Encargado del Despacho, Hugo Rangel Couto.- Rúbrica.- El Secretario de Hacienda y Crédito Público, Ramón Beteta.- Rúbrica.- El Secretario de Gobernación, Adolfo Ruiz Cortines.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO VIGÉSIMO.-** Se REFORMAN los artículos 2o., primer párrafo y su fracción II; 7o.; 8o.; 10; 12; 15 y 16 de la Ley que Crea el Instituto Nacional de Bellas Artes y Literatura, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
