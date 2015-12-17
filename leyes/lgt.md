@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2014-11-10
+last_reform_dof: 2015-12-17
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_101114.doc
-archived: https://web.archive.org/web/20150315094839/http://www.diputados.gob.mx/LeyesBiblio/doc/LGT_101114.doc
-source_sha256: b4d1b978f39ab3a07968bacfd92c7a0f24bea6b4f6eac3f76848192962836c9b
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_171215.doc
+archived: https://web.archive.org/web/20160221054311/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_171215.doc
+source_sha256: 4c46089c5db0f61f1285595c33b1057d7912b1be65c0e15e21d6c36618bd957f
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-11-2014
+Última reforma publicada DOF 17-12-2015
 
 > Nota: Los efectos de la declaratoria de invalidez del artículo 39, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
 
@@ -153,7 +153,9 @@ IV. Atender los asuntos relacionados con la actividad turística del país;
 
 V. Regular las acciones para la planeación, programación, fomento y desarrollo de la actividad turística en el país;
 
-VI. Coadyuvar a la aplicación de los instrumentos de política ambiental en materia de turismo;
+VI. Coadyuvar a la aplicación de los instrumentos de política ambiental y de cambio climático, en materia de turismo;
+
+*Fracción reformada DOF 20-04-2015*
 
 VII. Formular las bases de coordinación entre los ámbitos de gobierno, para el establecimiento, regulación, administración y vigilancia de las Zonas de Desarrollo Turístico Sustentable;
 
@@ -227,7 +229,9 @@ XI. Colaborar con la Secretaría del Trabajo y Previsión Social, en el desarrol
 
 XII. Coadyuvar con los comités locales de seguridad aeroportuaria y marítima de los destinos turísticos, que determine la propia Secretaría;
 
-XIII. Promover con el Consejo Nacional para la Cultura y las Artes, el Instituto Nacional de Bellas Artes y Literatura, y el Instituto Nacional de Antropología e Historia, el patrimonio histórico, artístico, arqueológico y cultural del país, de acuerdo con el marco jurídico vigente;
+XIII. Promover con la Secretaría de Cultura, incluyendo a sus órganos administrativos desconcentrados, Instituto Nacional de Bellas Artes y Literatura e Instituto Nacional de Antropología e Historia, el patrimonio histórico, artístico, arqueológico y cultural del país, de acuerdo con el marco jurídico vigente;
+
+*Fracción reformada DOF 17-12-2015*
 
 XIV. Instrumentar, en coordinación con la Procuraduría Federal del Consumidor, normas de procedimientos tendientes a garantizar la protección de los derechos de los usuarios de los servicios turísticos, tales como métodos alternativos que resuelvan conflictos ante incumplimientos por parte de prestadores de servicios turísticos;
 
@@ -413,7 +417,9 @@ La Secretaría, en coordinación con los Estados, los Municipios, el Distrito Fe
 
 #### Artículo 21.
 
-La Secretaría en conjunto con la Secretaría de Educación Pública, promoverá programas que difundan la importancia de respetar y conservar los atractivos turísticos, así como mostrar un espíritu de servicio y hospitalidad hacia el turista nacional y extranjero.
+La Secretaría en conjunto con la Secretaría de Cultura, promoverá programas que difundan la importancia de respetar y conservar el patrimonio histórico, artístico, arqueológico y cultural, así como mostrar un espíritu de servicio y hospitalidad hacia el turista nacional y extranjero.
+
+*Artículo reformado DOF 17-12-2015*
 
 ### CAPÍTULO VI · Del Programa Sectorial de Turismo
 
@@ -1110,3 +1116,59 @@ EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA
 México, D.F., a 14 de octubre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de noviembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VI del artículo 4 de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 20 de abril de 2015*
+
+**Artículo Único.** Se reforma la fracción VI del artículo 4 de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 24 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de abril de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO SÉPTIMO.-** Se REFORMAN los artículos 7, fracción XIII y 21 de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
