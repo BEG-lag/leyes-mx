@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2013-12-26
-articles: 133
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-archived: https://web.archive.org/web/20140408220025/http://www.diputados.gob.mx/LeyesBiblio/doc/60.doc
-source_sha256: 5fd5267126325fac18b369e2db38bcb04f11710a135305e6eba69af0eaf41755
-retrieved: 2014-04-08
+last_reform_dof: 2015-12-17
+articles: 145
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/60_171215.doc
+archived: https://web.archive.org/web/20181105064742/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60_171215.doc
+source_sha256: d2db31825e6d93dda3d41bc5884150d0d026b9af593b39a9a80c88db23a02147
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-12-2013
+Última reforma publicada DOF 17-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,7 +51,7 @@ Se exceptúa la condecoración de la Orden Mexicana del Águila Azteca, que se o
 
 Los premios se otorgarán por el reconocimiento público de una conducta o trayectoria vital singularmente ejemplares como también de determinados actos u obras valiosos o relevantes, realizados en beneficio de la humanidad, del país o de cualesquiera personas.
 
-En consecuencia, no es obligatorio el otorgamiento de premios cuando esté ordenado que haya una asignación anual, si no sobreviene el reconocimiento que se estatuye; caso en el cual deberá hacerce la declaración de vacancia de los premios establecidos.
+En consecuencia, no es obligatorio el otorgamiento de premios cuando esté ordenado que haya una asignación anual, si no sobreviene el reconocimiento que se estatuye; caso en el cual deberá hacerse la declaración de vacancia de los premios establecidos.
 
 ### Artículo 4.
 
@@ -73,7 +73,13 @@ I.- Condecoración Miguel Hidalgo;
 
 II.- Orden Mexicana del Aguila Azteca;
 
-III.- de Ciencias y Artes;
+II Bis. De Ciencias;
+
+*Fracción adicionada DOF 17-12-2015*
+
+III. De Artes y Literatura;
+
+*Fracción reformada DOF 17-12-2015*
 
 III-Bis.- De Demografía.
 
@@ -136,6 +142,10 @@ XVI.- De Seguridad Pública.
 XVII. Premio Nacional de la Cerámica.
 
 *Fracción adicionada DOF 30-06-2006*
+
+XVIII.- De Cultura Contributiva.
+
+*Fracción adicionada DOF 27-01-2015*
 
 La misma persona puede recibir dos o más premios distintos, pero sólo una vez el premio correspondiente a uno de los campos de los conceptos instituidos, o a un solo concepto si éste no se divide en campos, a excepción del Premio Nacional de la Cerámica, el cual podrá otorgarse a una misma persona las veces que lo amerite, considerando su desempeño, virtud, actuación y trayectoria.
 
@@ -329,7 +339,9 @@ La Condecoración "Miguel Hidalgo" es la más alta presea que otorgan los Estado
 
 ### Artículo 35.
 
-La Condecoración se tramitará en la Secretaría de Gobernación, por conducto de un Consejo de Premiación compuesto por los Secretarios de Gobernación, de Educación Pública y de la Presidencia, y por un representante de cada una de las Cámaras del Congreso de la Unión. El Consejo será presidido por el Secretario de Gobernación.
+La Condecoración se tramitará en la Secretaría de Gobernación, por conducto de un Consejo de Premiación compuesto por los Secretarios de Gobernación, de Educación Pública y de Cultura, y por un representante de cada una de las Cámaras del Congreso de la Unión. El Consejo será presidido por el Secretario de Gobernación.
+
+*Artículo reformado DOF 17-12-2015*
 
 ### Artículo 36.
 
@@ -429,41 +441,31 @@ A los diplomáticos extranjeros acreditados en México, sólo se les otorgará l
 
 *Artículo reformado DOF 01-06-2011*
 
-## CAPITULO VII · Premio Nacional de Ciencias y Artes
+## CAPÍTULO VII · Premio Nacional de Ciencias
+
+*Denominación del Capítulo reformada DOF 17-12-2015*
 
 ### Artículo 44.
 
-Habrá Premio Nacional de Ciencias y Artes en cada uno de los siguientes campos:
+Habrá Premio Nacional de Ciencias en cada uno de los siguientes campos:
 
-I.- Lingüística y Literatura;
+I. Ciencias Físico-Matemáticas y Naturales, y
 
-II.- Bellas Artes;
+II. Tecnología, Innovación y Diseño.
 
-III.- Historia, Ciencias Sociales y Filosofía;
-
-IV.- Ciencias Físico-Matemáticas y Naturales;
-
-V. Tecnología, Innovación y Diseño;
-
-*Fracción reformada DOF 10-01-2012*
-
-VI.- Artes y Tradiciones Populares.
-
-*Fracción adicionada DOF 27-12-1983*
+*Artículo reformado DOF 27-12-1983, 10-01-2012, 17-12-2015*
 
 ### Artículo 45.
 
-Merecerán estos premios quienes, por sus producciones o trabajos docentes de investigación o de divulgación, hayan contribuido a enriquecer el acervo cultural del país o el progreso de la ciencia, de la tecnología, de la innovación, del arte o de la filosofía.
+Merecerán estos premios quienes, por sus producciones o trabajos docentes de investigación o de divulgación, hayan contribuido al progreso de la ciencia, de la tecnología y de la innovación.
 
-*Artículo reformado DOF 10-01-2012*
+*Artículo reformado DOF 10-01-2012, 17-12-2015*
 
 ### Artículo 46.
 
 El premio se tramitará en la Secretaría de Educación Pública, cuyo titular presidirá el Consejo de Premiación. Este se integrará, además, con el Rector de la Universidad Nacional Autónoma de México, el de la Universidad Autónoma Metropolitana, los Directores Generales del Instituto Politécnico Nacional y del Consejo Nacional de Ciencia y Tecnología y por sendos representantes de la Asociación Nacional de Universidades e Institutos de Enseñanza Superior y del Colegio Nacional.
 
-Para el otorgamiento del premio en el campo de Artes y Tradiciones Populares, el Consejo se integrará, aparte de los representantes de las instituciones señaladas, con los directores generales de Culturas Populares de la Secretaría de Educación Pública, del Instituto Nacional Indigenista y del Fondo Nacional para el Fomento de las Artesanías.
-
-*Párrafo adicionado DOF 27-12-1983*
+*Reforma DOF 17-12-2015: Derogó del artículo el entonces párrafo segundo (antes adicionado por DOF 27-12-1983)*
 
 ### Artículo 47.
 
@@ -471,9 +473,9 @@ Los premios consistirán en venera y mención honorífica y se acompañarán de 
 
 ### Artículo 48.
 
-Solamente las personas físicas podrán ser beneficiarias de los premios de Ciencias y Artes, salvo en el campo de Artes y Tradiciones Populares, que podrán también otorgarse a comunidades y grupos. Por cada año habrá una asignación de premios; pero no será necesario que las obras o actos que acrediten su merecimiento, se hayan realizado dentro de ese lapso.
+Solamente las personas físicas podrán ser beneficiarias de los premios de Ciencias. Por cada año habrá una asignación de premios, pero no será necesario que las obras o actos que acrediten su merecimiento, se hayan realizado dentro de ese lapso.
 
-*Artículo reformado DOF 27-12-1983*
+*Artículo reformado DOF 27-12-1983, 17-12-2015*
 
 ### Artículo 49.
 
@@ -486,6 +488,68 @@ El Consejo integrará un Jurado por cada campo de premiación. A tal fin dará p
 ### Artículo 51.
 
 La convocatoria fijará plazos dentro de los cuales las instituciones y agrupaciones incluidas en la lista que prevé el artículo 49, podrán ampliar informaciones ante el Consejo.
+
+## CAPÍTULO VII BIS · Premio Nacional de Artes y Literatura
+
+*Capítulo adicionado DOF 17-12-2015*
+
+### Artículo 51-A.
+
+Habrá Premio Nacional de Artes y Literatura en cada uno de los siguientes campos:
+
+I. Lingüística y Literatura;
+
+II. Bellas Artes;
+
+III. Historia, Ciencias Sociales y Filosofía, y
+
+IV. Artes y Tradiciones Populares.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-B.
+
+Merecerán estos premios quienes, por sus producciones o trabajos docentes de investigación o de divulgación, hayan contribuido a enriquecer el acervo cultural del país o el progreso del arte o de la filosofía.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-C.
+
+El premio se tramitará en la Secretaría de Cultura, cuyo titular presidirá el Consejo de Premiación. Este se integrará, además, con el Rector de la Universidad Nacional Autónoma de México, el de la Universidad Autónoma Metropolitana, los Directores Generales del Instituto Politécnico Nacional y del Consejo Nacional de Ciencia y Tecnología y por sendos representantes de la Asociación Nacional de Universidades e Institutos de Enseñanza Superior y del Colegio Nacional.
+
+Para el otorgamiento del premio en el campo de Artes y Tradiciones Populares, el Consejo se integrará, aparte de los representantes de las instituciones señaladas en el párrafo anterior, con los directores generales de Culturas Populares de la Secretaría de Cultura, del Instituto Nacional Indigenista y del Fondo Nacional para el Fomento de las Artesanías.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-D.
+
+Los premios consistirán en venera y mención honorífica y se acompañarán de una entrega en numerario por 100 mil pesos. Podrán concurrir hasta tres personas para el premio del mismo campo, y cuando haya concurrencia, la entrega en numerario será por 50 mil pesos para cada concurrente. Si llegare a haber más de tres concurrentes, los excedentes de este número serán premiados hasta el siguiente año.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-E.
+
+Solamente las personas físicas podrán ser beneficiarias de los premios de Artes y Literatura, salvo en el campo de Artes y Tradiciones Populares que podrán también otorgarse a comunidades y grupos. Por cada año habrá una asignación de premios, pero no será necesario que las obras o actos que acrediten su merecimiento, se hayan realizado dentro de ese lapso.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-F.
+
+Para conceder estos premios debe mediar convocatoria y que el beneficiario haya sido propuesto conforme a ésta. Al efecto, dentro de los tres primeros meses del año, el Consejo de Premiación formulará y dará publicidad a la lista de las instituciones o agrupaciones a las que habrá de dirigirse para invitarlas a que propongan candidatos y éstas serán las únicas con facultad para hacerlo. A su vez toda institución o agrupación tienen derecho de dirigirse al Consejo para solicitar ser incluidas en dicha lista, a lo que se accederá si a juicio del propio Consejo se justifica la pretensión. El propio Consejo fijará los términos de la convocatoria y de su distribución.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-G.
+
+El Consejo integrará un Jurado por cada campo de premiación. A tal fin dará preferencia a quienes con anterioridad hayan obtenido el premio y podrá solicitar proposiciones de las mismas instituciones o agrupaciones incluidas en la lista a que se refiere el artículo anterior.
+
+*Artículo adicionado DOF 17-12-2015*
+
+### Artículo 51-H.
+
+La convocatoria fijará plazos dentro de los cuales las instituciones y agrupaciones incluidas en la lista que prevé el artículo 51-F de esta Ley, podrán ampliar informaciones ante el Consejo.
+
+*Artículo adicionado DOF 17-12-2015*
 
 ## CAPÍTULO VIII · Premio Nacional de Demografía
 
@@ -719,7 +783,9 @@ X.- Ciencia y tecnología.
 
 ### Artículo 73.
 
-Este premio se tramitará en la Secretaría de Educación Pública, por conducto del Consejo de Premiación, que presidirá el titular de dicho ramo y que lo integrará junto con representantes de las Secretarías de Gobernación, del Trabajo y Previsión Social y de Desarrollo Social, el Director del Instituto Mexicano de la Juventud, más un representante de cada una de las Cámaras del Congreso de la Unión.
+Este premio se tramitará en la Secretaría de Desarrollo Social, por conducto del Consejo de Premiación, que presidirá el titular de dicho ramo y que lo integrará junto con representantes de las Secretarías de Gobernación, del Trabajo y Previsión Social, y de Educación Pública, el Director del Instituto Mexicano de la Juventud, más un representante de cada una de las Cámaras del Congreso de la Unión.
+
+*Párrafo reformado DOF 02-04-2015*
 
 En todo caso formará parte del jurado un representante del Instituto Mexicano de la Juventud.
 
@@ -1045,9 +1111,9 @@ VI.- Equidad de Género.
 
 ### Artículo 108.
 
-Para la Entrega anual del Premio Nacional de Trabajo y Cultura Indígena, su Consejo de Premiación se integrará de la siguiente manera: un representante de la Secretaría de Desarrollo Social, un representante de la Secretaría de Educación Pública, un representante de la Cámara de Senadores, un representante de la Cámara de Diputados, el titular de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas, el titular del Instituto Nacional de Antropología e Historia y un representante de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas que estará a cargo de la Secretaría Técnica del Consejo de Premiación.
+Para la entrega anual del Premio Nacional de Trabajo y Cultura Indígena, su Consejo de Premiación se integrará de la siguiente manera: un representante de la Secretaría de Desarrollo Social, un representante de la Secretaría de Cultura, un representante de la Cámara de Senadores, un representante de la Cámara de Diputados, el titular de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas, el titular del Instituto Nacional de Antropología e Historia y un representante de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas que estará a cargo de la Secretaría Técnica del Consejo de Premiación.
 
-*Artículo adicionado DOF 07-03-2003. Reformado DOF 15-06-2004*
+*Artículo adicionado DOF 07-03-2003. Reformado DOF 15-06-2004, 17-12-2015*
 
 ## Capítulo XIX · Premio Nacional de Derechos Humanos
 
@@ -1201,37 +1267,71 @@ VII.- Figura en arcilla.
 
 ### Artículo 123.
 
-Para la entrega del Premio Nacional de la Cerámica, el Consejo de Premiación se integrará por el Presidente de la República, el titular del Consejo Nacional para la Cultura y las Artes, el titular del Fondo Nacional para el Fomento de las Artesanías, el Gobernador del Estado de Jalisco y el Presidente municipal de Tlaquepaque, localidad que será sede oficial del concurso.
+Para la entrega del Premio Nacional de la Cerámica, el Consejo de Premiación se integrará por el Presidente de la República, el Secretario de Cultura, el titular del Fondo Nacional para el Fomento de las Artesanías, el Gobernador del Estado de Jalisco y el Presidente municipal de Tlaquepaque, localidad que será sede oficial del concurso.
 
-*Artículo adicionado DOF 15-06-2004. Reformado DOF 30-06-2006*
+*Artículo adicionado DOF 15-06-2004. Reformado DOF 30-06-2006, 17-12-2015*
 
-## CAPÍTULO XXIII · Disposiciones Generales
+## CAPITULO XXIII · Premio Nacional de Cultura Contributiva
 
-*Capítulo adicionado DOF 30-06-2006*
+*Capítulo adicionado DOF 27-01-2015*
 
 ### Artículo 124.
 
-Las erogaciones que deban hacerse con motivo de esta Ley, serán con cargo a la partida correspondiente de la Secretaría donde se tramite cada premio, y en caso de falta o insuficiencia de partida, con cargo al presupuesto del ramo de la Presidencia. Las recompensas de que trata el capítulo XVI únicamente podrán recaer sobre el presupuesto de la dependencia u organismo al que pertenezca el beneficiario.
+El Premio Nacional de Cultura Contributiva se entregará a las personas físicas o morales que realicen actividades sobresalientes que propicien en la ciudadanía la divulgación, el fomento y desarrollo de la Cultura Contributiva como la vía para incentivar el cumplimiento voluntario del pago de contribuciones y mejorar el desarrollo social de la Nación, así como a aquellos ciudadanos que realicen investigaciones o estudios en materia jurídica y/o tecnologías de la información de aplicación práctica para fortalecer el Sistema de Administración Tributaria o en materia de Cultura Contributiva.
 
-*Artículo adicionado DOF 30-06-2006*
+*Artículo adicionado DOF 27-01-2015*
 
 ### Artículo 125.
 
-Los premios y las entregas adicionales en numerario o en especie, así como las recompensas, estarán exentos de cualquier impuesto o deducción.
+El Premio Nacional de Cultura Contributiva se entregará en las siguientes categorías:
 
-*Artículo adicionado DOF 30-06-2006*
+I.- Promoción, divulgación y defensa de los derechos humanos de los contribuyentes en el marco de la Cultura Contributiva.
+
+II.- Generación de mecanismos para el fortalecimiento del sistema tributario justo, equitativo y solidario en el régimen democrático.
+
+III.- Investigaciones y estudios académicos, jurídicos o tecnológicos sobre fortalecimiento del Sistema de Administración Tributaria o de la Cultura Contributiva.
+
+*Artículo adicionado DOF 27-01-2015*
 
 ### Artículo 126.
 
-Salvo que esta Ley contenga disposición expresa al respecto, los jurados están facultados para proponer que dos o más personas con iguales merecimientos participen entre sí el mismo premio, o que éste se otorgue a cada una de ellas.
+El Premio Nacional de Cultura Contributiva consistirá en medalla, diploma y podrá adicionarse con una entrega en numerario o especie cuyo monto determinará el Consejo de Premiación. Será entregado anualmente por el Presidente de la República y el Titular de la Procuraduría de la Defensa del Contribuyente.
 
-*Artículo adicionado DOF 30-06-2006*
+*Artículo adicionado DOF 27-01-2015*
 
 ### Artículo 127.
 
+El Premio se tramitará ante el organismo federal Procuraduría de la Defensa del Contribuyente, en ejercicio de su autonomía, y a través de sus instancias competentes emitirá las reglas para la integración del Consejo de Premiación que se constituirá por personas de reconocida calidad moral, académica o intelectual y representantes de los sectores público y privado, así como un representante de cada una de las Cámaras del Congreso de la Unión.
+
+*Artículo adicionado DOF 27-01-2015*
+
+## CAPÍTULO XXIV · Disposiciones Generales
+
+*Capítulo adicionado DOF 30-06-2006. Recorrido (antes Capítulo XXIII) DOF 27-01-2015*
+
+### Artículo 128.
+
+Las erogaciones que deban hacerse con motivo de esta Ley, serán con cargo a la partida correspondiente de la Secretaría donde se tramite cada premio, y en caso de falta o insuficiencia de partida, con cargo al presupuesto del ramo de la Presidencia. Las recompensas de que trata el capítulo XVI únicamente podrán recaer sobre el presupuesto de la dependencia u organismo al que pertenezca el beneficiario.
+
+*Artículo adicionado DOF 30-06-2006. Recorrido (antes Artículo 124) DOF 27-01-2015*
+
+### Artículo 129.
+
+Los premios y las entregas adicionales en numerario o en especie, así como las recompensas, estarán exentos de cualquier impuesto o deducción, en los términos de las leyes fiscales aplicables.
+
+*Artículo adicionado DOF 30-06-2006. Reformado y recorrido (antes Artículo 125) DOF 27-01-2015*
+
+### Artículo 130.
+
+Salvo que esta Ley contenga disposición expresa al respecto, los jurados están facultados para proponer que dos o más personas con iguales merecimientos participen entre sí el mismo premio, o que éste se otorgue a cada una de ellas.
+
+*Artículo adicionado DOF 30-06-2006. Recorrido (antes Artículo 126) DOF 27-01-2015*
+
+### Artículo 131.
+
 Las recompensas señaladas en efectivo por la presente Ley, se ajustarán en la proporción en que se modifique el salario mínimo general en el Distrito Federal.
 
-*Artículo adicionado DOF 30-06-2006*
+*Artículo adicionado DOF 30-06-2006. Recorrido (antes Artículo 127) DOF 27-01-2015*
 
 ## TRANSITORIOS:
 
@@ -1540,3 +1640,75 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 28 de noviembre de 2013.- Dip. José González Morfín, Vicepresidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley de Premios, Estímulos y Recompensas Civiles, para crear el Premio Nacional de Cultura Contributiva.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2015*
+
+**Artículo Único.-** Se adicionan el artículo 6, con una fracción XVIII; un Capítulo XXIII denominado “Premio Nacional de Cultura Contributiva”, que comprende los artículos 124, 125, 126 y 127, recorriéndose los actuales para ser los artículos 128, 129, 130 y 131 en un Capítulo XXIV denominado “Disposiciones Generales” de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3 Bis y 9, fracción XIV, de la Ley del Instituto Mexicano de la Juventud y el artículo 73, primer párrafo, de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 2 de abril de 2015*
+
+**Artículo Segundo.-** Se reforma el artículo 73, primer párrafo, de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El Presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 3 de marzo de 2015.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Sergio Augusto Chan Lugo, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
+
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
+
+**ARTÍCULO OCTAVO.-** Se REFORMAN los artículos 6, fracción III; 35; 44; 45; 48; 108 y 123, así como la denominación del Capítulo VII; se ADICIONAN la fracción II Bis al artículo 6, y un Capítulo VII Bis denominado “Premio Nacional de Artes y Literatura” que comprende los artículos 51-A a 51-H, y se DEROGA el segundo párrafo del artículo 46 de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El Consejo Nacional para la Cultura y las Artes se transforma en la Secretaría de Cultura, por lo que todos sus bienes y recursos materiales, financieros y humanos se transferirán a la mencionada Secretaría, junto con los expedientes, archivos, acervos y demás documentación, en cualquier formato, que se encuentre bajo su resguardo.
+
+A partir de la entrada en vigor del presente Decreto, las menciones contenidas en leyes, reglamentos y disposiciones de cualquier naturaleza, respecto del Consejo Nacional para la Cultura y las Artes, se entenderán referidas a la Secretaría de Cultura.
+
+**TERCERO.** Los derechos laborales de los trabajadores que presten sus servicios en el Consejo Nacional para la Cultura y las Artes, en la Secretaría de Educación Pública, en los órganos administrativos desconcentrados y en las entidades paraestatales que, con motivo de la entrada en vigor del presente Decreto, queden adscritos o coordinados a la Secretaría de Cultura, respectivamente, serán respetados en todo momento, de conformidad con lo dispuesto en las leyes y demás disposiciones aplicables.
+
+**CUARTO.** El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, continuarán rigiéndose por sus respectivas leyes y demás disposiciones aplicables y dependerán de la Secretaría de Cultura, misma que ejercerá las atribuciones que en dichos ordenamientos se otorgaban a la Secretaría de Educación Pública.
+
+Los órganos administrativos desconcentrados denominados Radio Educación e Instituto Nacional de Estudios Históricos de las Revoluciones de México, se adscribirán a la Secretaría de Cultura y mantendrán su naturaleza jurídica.
+
+**QUINTO.** La Secretaría de Cultura integrará los diversos consejos, comisiones intersecretariales y órganos colegiados previstos en las disposiciones jurídicas aplicables, según el ámbito de sus atribuciones.
+
+**SEXTO.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto y sean competencia de la Secretaría de Cultura conforme a dicho Decreto, continuarán su despacho por esta dependencia, conforme a las disposiciones jurídicas aplicables.
+
+**SÉPTIMO.** Todas las disposiciones, normas, lineamientos, criterios y demás normativa emitida por el Consejo Nacional para la Cultura y las Artes continuará en vigor hasta en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa emitida por el Secretario de Educación Pública que contengan disposiciones concernientes al Consejo Nacional para la Cultura y las Artes o los órganos administrativos desconcentrados que éste coordina, continuará en vigor en lo que no se opongan al presente Decreto, en tanto las unidades administrativas competentes de la Secretaría de Cultura determinen su modificación o abrogación.
+
+**OCTAVO.** Las atribuciones y referencias que se hagan a la Secretaría de Educación Pública o al Secretario de Educación Pública que en virtud del presente Decreto no fueron modificadas, y cuyas disposiciones prevén atribuciones y competencias en las materias de cultura y arte que son reguladas en este Decreto se entenderán referidas a la Secretaría de Cultura o Secretario de Cultura.
+
+**NOVENO.** Las erogaciones que se generen con motivo de la entrada en vigor de este Decreto, se cubrirán con cargo al presupuesto aprobado al Consejo Nacional para la Cultura y las Artes, así como a las entidades paraestatales y órganos administrativos desconcentrados que quedan agrupados en el sector coordinado por la Secretaría de Cultura, por lo que no se autorizarán recursos adicionales para tal efecto durante el ejercicio fiscal que corresponda, sin perjuicio de aquellos recursos económicos que, en su caso, puedan destinarse a los programas o proyectos que esa dependencia del Ejecutivo Federal considere prioritarios, con cargo al presupuesto autorizado para tales efectos y en términos de las disposiciones aplicables.
+
+**DÉCIMO.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
