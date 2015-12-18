@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2014-09-08
+last_reform_dof: 2015-12-18
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080914.doc
-archived: https://web.archive.org/web/20150315105121/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080914.doc
-source_sha256: 03c42e2d86081ae6aa13105f61cb6f1394bedb0b6415546e98ee3d01f10bea03
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181215.doc
+archived: https://web.archive.org/web/20160221052219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181215.doc
+source_sha256: a9879b1c74268d1d521d0064434ae65ffcf1c3f9560ed4adde46b6f50e22f0c0
+retrieved: 2016-02-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-09-2014
+Últimas reformas publicadas DOF 18-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -95,77 +95,85 @@ V. Declaratoria de publicidad: Es el anuncio formal que hace el Presidente, ante
 
 VI. Dieta: Es la remuneración irrenunciable por el desempeño del cargo de Diputado Federal;
 
-VII. Gaceta Parlamentaria de la Cámara de Diputados: Es la publicación a través de la cual se difunden las actividades, comunicaciones, documentos o acuerdos que tienen que ver con la Cámara;
+VII. Diputado Independiente: La Diputada o el Diputado que emana de una contienda electoral y haya solicitado su registro ante la autoridad competente con tal carácter, en términos de lo dispuesto por el artículo 35 de la Constitución Política de los Estados Unidos Mexicanos.
 
-VIII. Iniciativa: Es el acto jurídico por el cual da inicio el proceso legislativo;
+*Fracción adicionada DOF 18-12-2015*
 
-IX. Iniciativa preferente: Es la que presenta el Ejecutivo Federal en términos de lo señalado por el segundo párrafo del artículo 71 de la Constitución Política de los Estados Unidos Mexicanos;
+VIII. Gaceta Parlamentaria de la Cámara de Diputados: Es la publicación a través de la cual se difunden las actividades, comunicaciones, documentos o acuerdos que tienen que ver con la Cámara;
 
-*Fracción adicionada DOF 31-12-2012*
+*Fracción recorrida DOF 18-12-2015*
 
-X. Legislatura: Es el periodo durante el cual funciona la Cámara, que será de tres años, contados a partir de su instalación;
+IX. Iniciativa: Es el acto jurídico por el cual da inicio el proceso legislativo;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 18-12-2015*
 
-XI. Licencia: Es la autorización concedida por la Cámara, a la solicitud presentada por el diputado o diputada para separarse del ejercicio de su cargo;
+X. Iniciativa preferente: Es la que presenta el Ejecutivo Federal en términos de lo señalado por el segundo párrafo del artículo 71 de la Constitución Política de los Estados Unidos Mexicanos;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción adicionada DOF 31-12-2012. Recorrida DOF 18-12-2015*
 
-XII. Mayoría absoluta: Es el resultado de la suma de diputadas y diputados o votos que representen, cuando menos, la mitad más uno de los presentes;
+XI. Legislatura: Es el periodo durante el cual funciona la Cámara, que será de tres años, contados a partir de su instalación;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XIII. Mayoría calificada: Es el resultado de la suma de diputadas y diputados o votos que representa, cuando menos, las dos terceras partes de los presentes;
+XII. Licencia: Es la autorización concedida por la Cámara, a la solicitud presentada por el diputado o diputada para separarse del ejercicio de su cargo;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XIV. Mayoría simple: Es el resultado de la suma de votos de los presentes, que constituye la cantidad superior frente a otra u otras opciones;
+XIII. Mayoría absoluta: Es el resultado de la suma de diputadas y diputados o votos que representen, cuando menos, la mitad más uno de los presentes;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XV. Minuta: Es el proyecto de ley o de decreto que se recibe de la Cámara de Senadores o que se envía a ella, en cualquiera de las etapas del proceso legislativo;
+XIV. Mayoría calificada: Es el resultado de la suma de diputadas y diputados o votos que representa, cuando menos, las dos terceras partes de los presentes;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XVI. Orden del día: Es el listado de asuntos que formula la Mesa Directiva o la Junta Directiva para ser tratados en una Sesión o Reunión;
+XV. Mayoría simple: Es el resultado de la suma de votos de los presentes, que constituye la cantidad superior frente a otra u otras opciones;
 
-*Fracción reformada DOF 20-04-2011. Recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XVII. Permiso: Es la autorización de un órgano de la Cámara para que alguno de sus integrantes pueda retirarse de una Sesión o Reunión;
+XVI. Minuta: Es el proyecto de ley o de decreto que se recibe de la Cámara de Senadores o que se envía a ella, en cualquiera de las etapas del proceso legislativo;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XVIII. Pleno: Es la Asamblea general de la Cámara de Diputados;
+XVII. Orden del día: Es el listado de asuntos que formula la Mesa Directiva o la Junta Directiva para ser tratados en una Sesión o Reunión;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción reformada DOF 20-04-2011. Recorrida DOF 31-12-2012, 18-12-2015*
 
-XIX. Proposición con punto de acuerdo: Es una petición para que la Cámara asuma una postura institucional respecto a un asunto no legislativo;
+XVIII. Permiso: Es la autorización de un órgano de la Cámara para que alguno de sus integrantes pueda retirarse de una Sesión o Reunión;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XX. Quórum: Es el número mínimo de diputados y diputadas requerido para que el Pleno, las comisiones y los comités puedan abrir sus sesiones y reuniones respectivamente, así como para realizar votaciones nominales. Este número equivale a la mitad más uno del total de sus integrantes;
+XIX. Pleno: Es la Asamblea general de la Cámara de Diputados;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XXI. Reunión: Es la asamblea que realiza cada órgano de la Cámara;
+XX. Proposición con punto de acuerdo: Es una petición para que la Cámara asuma una postura institucional respecto a un asunto no legislativo;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XXII. Sesión: Es la asamblea de los integrantes de la Cámara en Pleno;
+XXI. Quórum: Es el número mínimo de diputados y diputadas requerido para que el Pleno, las comisiones y los comités puedan abrir sus sesiones y reuniones respectivamente, así como para realizar votaciones nominales. Este número equivale a la mitad más uno del total de sus integrantes;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XXIII. Suplencia: Es el mecanismo de ocupación del cargo de diputado o diputada, que se presenta cuando el propietario fallece, está imposibilitado física o jurídicamente, o bien, manifiesta a través actos u omisiones, su decisión de no aceptar el cargo o de obtener licencia;
+XXII. Reunión: Es la asamblea que realiza cada órgano de la Cámara;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XXIV. Turno: Es la resolución de trámite que dicta el Presidente, durante las sesiones, para enviar los asuntos que se presentan en el Pleno a la instancia respectiva, con el fin de darles el curso legal que corresponda dentro del procedimiento, y
+XXIII. Sesión: Es la asamblea de los integrantes de la Cámara en Pleno;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
-XXV. Vacante: Es la declaración hecha por la Cámara sobre la situación de ausencia en el ejercicio del cargo de diputado o diputada propietario y suplente.
+XXIV. Suplencia: Es el mecanismo de ocupación del cargo de diputado o diputada, que se presenta cuando el propietario fallece, está imposibilitado física o jurídicamente, o bien, manifiesta a través actos u omisiones, su decisión de no aceptar el cargo o de obtener licencia;
 
-*Fracción recorrida DOF 31-12-2012*
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
+
+XXV. Turno: Es la resolución de trámite que dicta el Presidente, durante las sesiones, para enviar los asuntos que se presentan en el Pleno a la instancia respectiva, con el fin de darles el curso legal que corresponda dentro del procedimiento, y
+
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
+
+XXVI. Vacante: Es la declaración hecha por la Cámara sobre la situación de ausencia en el ejercicio del cargo de diputado o diputada propietario y suplente.
+
+*Fracción recorrida DOF 31-12-2012, 18-12-2015*
 
 ##### Artículo 4.
 
@@ -207,9 +215,9 @@ IX. Tener asesoría y personal de apoyo que coadyuven al desarrollo de su cargo;
 
 X. Participar en los debates, votaciones y cualquier otro proceso parlamentario para el que se encuentre facultado;
 
-XI. Proponer a través de su grupo la incorporación de asuntos para ser considerados en la Agenda política y efemérides;
+XI. Proponer a través de su grupo o de manera directa en el caso de los diputados y diputadas independientes la incorporación de asuntos para ser considerados en la Agenda política y efemérides;
 
-*Fracción adicionada DOF 20-04-2011*
+*Fracción adicionada DOF 20-04-2011. Reformada DOF 18-12-2015*
 
 XII. Formar parte de un Grupo o separarse de él, de acuerdo a sus ordenamientos;
 
@@ -435,11 +443,21 @@ V. Para ocupar un cargo dentro de su partido político.
 
 ##### Artículo 24.
 
-1\. En el desarrollo de sus tareas administrativas, los grupos observarán las disposiciones normativas aprobadas por el Pleno.
+1\. En la primera Sesión ordinaria de la Legislatura, el Presidente hará la declaratoria de constitución de los grupos e informará al Pleno de aquellos diputados y diputadas que no forman parte de algún Grupo, así como aquellos que son independientes.
 
-2\. El ejercicio de las prerrogativas, derechos y obligaciones se mantendrá hasta el término de la Legislatura en la que fueron constituidos.
+*Numeral reformado DOF 18-12-2015*
 
-3\. La Mesa Directiva hará la declaratoria respectiva cuando un Grupo deje de tener representación en la Cámara.
+2\. Una vez que el Presidente haya realizado la declaratoria prevista en el numeral anterior, no se podrán integrar nuevos grupos por el resto de la Legislatura.
+
+3\. En el desarrollo de sus tareas administrativas, los grupos y los diputados y diputadas independientes observarán las disposiciones normativas aprobadas por el pleno.
+
+*Numeral reformado DOF 18-12-2015*
+
+4\. El ejercicio de las prerrogativas, derechos y obligaciones se mantendrá hasta el término de la Legislatura en la que fueron constituidos.
+
+5\. La Mesa Directiva hará la declaratoria respectiva cuando un Grupo deje de tener representación en la Cámara.
+
+*Artículo reformado DOF 06-05-2015*
 
 ## TITULO SEGUNDO · De los Espacios de la Cámara
 
@@ -467,7 +485,9 @@ V. Para ocupar un cargo dentro de su partido político.
 
 1\. Los grupos, los diputados y diputadas, tendrán espacios dentro del Recinto, de conformidad con lo que establece la Ley.
 
-2\. El Presidente tendrá la responsabilidad de vigilar que se haga buen uso de los espacios, de la Cámara, asignados a los grupos o diputados y diputadas sin partido.
+2\. El presidente tendrá la responsabilidad de vigilar que se haga buen uso de los espacios, de la Cámara, asignados a los grupos, diputados y diputadas sin partido e independientes.
+
+*Numeral reformado DOF 18-12-2015*
 
 3\. Si ocurriere algún daño a los espacios o recursos de la Cámara, por los grupos o diputados y diputadas, será cubierto con recursos de éstos, de conformidad con la normatividad administrativa aplicable.
 
@@ -1393,7 +1413,9 @@ V. Cuando la minuta que contenga un proyecto de ley o decreto con carácter pref
 
 2\. Las que presenten las diputadas y diputados, se sujetarán a lo siguiente:
 
-I. Se deberán registrar ante la Junta, a través de su Grupo. Los diputados y diputadas sin partido podrán hacerlo directamente ante la Junta;
+I. Se deberán registrar ante la Junta, a través de su grupo. Los diputados y diputadas sin partido y los independientes podrán hacerlo directamente ante la Junta;
+
+*Fracción reformada DOF 18-12-2015*
 
 II. La Junta la remitirá a la Mesa Directiva, quien revisará que la iniciativa reúna los elementos necesarios establecidos en el artículo 78 de este Reglamento;
 
@@ -1437,9 +1459,9 @@ III. Si hubiera voto particular, su autor o uno de sus autores podrán exponer l
 
 *Fracción reformada DOF 20-04-2011*
 
-IV. Un integrante de cada Grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, podrá disponer de hasta cinco minutos para exponer su postura. El orador no podrá ser interrumpido por moción de cuestionamiento;
+IV. Un integrante de cada Grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrán disponer de hasta cinco minutos para exponer su postura. El orador no podrá ser interrumpido por moción de cuestionamiento;
 
-*Fracción reformada DOF 20-04-2011*
+*Fracción reformada DOF 20-04-2011, 18-12-2015*
 
 V. A continuación, el Presidente formulará una lista de oradores en contra y otra a favor;
 
@@ -1487,7 +1509,9 @@ I. Se discutirán y votarán en lo general y después en lo particular;
 
 II. Serán leídos por un Secretario de la Mesa Directiva;
 
-III. Un integrante de cada Grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, podrá disponer de hasta tres minutos para exponer su postura;
+III. Un integrante de cada grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrán disponer de hasta tres minutos para exponer su postura.
+
+*Fracción reformada DOF 18-12-2015*
 
 IV. A continuación, el Presidente formulará una lista de oradores en contra y otra a favor;
 
@@ -1573,13 +1597,19 @@ VI. Cuando no hubiere oradores inscritos, el Presidente ordenará que se pase a 
 
 1\. Las proposiciones consideradas de urgente u obvia resolución por el Pleno se discutirán, en un solo acto, de la siguiente forma:
 
-I. A través de una lista de oradores, uno por cada Grupo, quienes podrán hablar hasta por tres minutos;
+I. A través de una lista de oradores, uno por cada grupo, así como un diputado o diputada independientes propuesto entre ellos, quienes podrán hablar hasta por tres minutos.
 
-II. Cuando concluyan las intervenciones de los oradores, el Presidente preguntará al Pleno, quien resolverá a través de una votación económica, si el asunto está suficientemente discutido. Si el Pleno decide continuar la discusión, podrá hablar hasta un orador más de cada Grupo, pero si la resolución fuese negativa, el Presidente anunciará el término de la discusión y el inicio de la votación nominal;
+*Fracción reformada DOF 18-12-2015*
+
+II. Cuando concluyan las intervenciones de los oradores, el presidente preguntará al pleno, quien resolverá a través de una votación económica, si el asunto está suficientemente discutido. Si el pleno decide continuar la discusión, podrá hablar hasta un orador más de cada grupo, así como un diputado o diputada independiente propuesto entre ellos, pero si la resolución fuese negativa, el Presidente anunciará el término de la discusión y el inicio de la votación nominal;
+
+*Fracción reformada DOF 18-12-2015*
 
 III. Las proposiciones se votarán sucesivamente, de acuerdo con el turno que tengan en el Orden del día, inmediatamente después de terminadas las discusiones previstas. El Secretario leerá la proposición y el nombre del Grupo antes de iniciar la votación, y
 
-IV. El Grupo que haya presentado la proposición podrá sugerir alguna modificación, siempre que la presenten durante su discusión, por escrito y firmada por su coordinador.
+IV. El grupo o el diputado independiente que haya presentado la proposición podrá sugerir alguna modificación, siempre que la presenten durante su discusión, por escrito y firmada por su coordinador cuando corresponda.
+
+*Fracción reformada DOF 18-12-2015*
 
 #### Sección Cuarta · Mociones
 
@@ -1755,13 +1785,19 @@ IV. Los directores y administradores generales de las empresas de participación
 
 1\. Para la formulación de la pregunta parlamentaria en el Pleno, los diputados y diputadas formularán sus propuestas ante sus respectivos grupos.
 
+El mismo derecho de formulación (sic DOF 18-12-2015) la pregunta parlamentaria la tendrán los diputados independientes.
+
+*Párrafo adicionado DOF 18-12-2015*
+
 2\. Las áreas temáticas de referencia de las preguntas serán política interior, política exterior, política social y política económica.
 
 3\. La redacción de la propuesta de pregunta deberá ser concisa y referirse a un solo tema de interés general para permitir una respuesta directa.
 
 4\. Las propuestas que sean de interés personal de quien las formula y las preguntas múltiples, no serán admitidas.
 
-5\. La Junta recibirá las propuestas de los grupos, revisará que reúnan los elementos establecidos en este precepto y en un lapso no mayor a diez días, hará la propuesta de acuerdo en donde establezca:
+5\. La Junta recibirá las propuestas de los grupos y las realizadas por los diputados independientes, revisará que reúnan los elementos establecidos en este precepto y en un lapso no mayor a diez días, hará la propuesta de acuerdo en donde establezca:
+
+*Párrafo reformado DOF 18-12-2015*
 
 I. Número total de preguntas,
 
@@ -1977,7 +2013,9 @@ III. Terminada la votación, la Secretaría comunicará el resultado al Presiden
 
 ##### Artículo 148.
 
-1\. Las comisiones o comités, para el despacho de los asuntos, deberán contar con asesores parlamentarios de carrera que proporcionará el Comité de Administración conforme a la disponibilidad de los recursos humanos y el perfil del conocimiento requerido para cada tema.
+1\. Las comisiones o comités, para el despacho de los asuntos, deberán contar con un Secretario Técnico y asesores parlamentarios, preferentemente del servicio de carrera, que autorizará el Comité de Administración conforme a la disponibilidad de los recursos humanos y el perfil del conocimiento requerido para cada tema.
+
+*Numeral reformado DOF 25-03-2015*
 
 2\. Podrán además, en los casos que así lo amerite, tener personal de confianza y, en su caso, de base, que reúna el perfil del conocimiento requerido para cada tema.
 
@@ -2116,6 +2154,26 @@ IX. Remitir las versiones estenográficas de las reuniones en que se discutan pr
 *Fracción reformada DOF 20-04-2011*
 
 X. Aquellas que le sean encomendadas por el Presidente de la Junta Directiva.
+
+2\. Serán tareas y atribuciones del Secretario Técnico:
+
+I. Coordinar los trabajos de la comisión o comité, bajo la dirección del Presidente de la Junta Directiva;
+
+II. Desarrollar el análisis y las investigaciones correspondientes para el desahogo de los asuntos turnados a la comisión o comité;
+
+III. Elaborar las actas de las reuniones;
+
+IV. Llevar el registro de los integrantes y del estado que guarden los asuntos turnados a la comisión o comité;
+
+V. Asistir a la Junta Directiva de la comisión o comité en la planeación y organización de sus actividades, así como formular las convocatorias de las reuniones, órdenes del día, informes, memorias y publicaciones;
+
+VI. Llevar el archivo de la comisión, con el apoyo y articulación de los servicios a la sesión, a las comisiones y el archivo;
+
+VII. Dirigir los trabajos de los asesores y del personal administrativo de apoyo a la Junta Directiva, y
+
+VIII. Atender y dar cumplimiento a los acuerdos de la Junta Directiva y del pleno de las comisiones y comités.
+
+*Numeral con fracciones adicionado DOF 25-03-2015*
 
 #### Sección Cuarta · Subcomisiones
 
@@ -2729,7 +2787,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 2\. En caso de que el diputado o diputada acumule cuatro inasistencias a Reunión, sin justificar durante un semestre, causará baja de manera automática.
 
-3\. En el caso del numeral anterior, el Presidente o la Secretaría de la Junta Directiva deberá informar de la baja a la Junta, para que ésta lo comunique al Coordinador del Grupo que corresponda.
+3\. En el caso del numeral anterior, el presidente o la Secretaría de la junta directiva deberá informar de la baja a la Junta, para que ésta lo comunique al coordinador del grupo que corresponda, en su caso.
+
+*Numeral reformado DOF 18-12-2015*
 
 4\. Para efectos de este artículo, el cómputo de los semestres correrá a partir de la fecha en que se instale la Cámara.
 
@@ -2741,7 +2801,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 1\. En caso de baja de diputados o diputadas en comisiones, por causas distintas a las señaladas en el artículo anterior, el Coordinador dispondrá de diez días para hacer la propuesta de sustitución. El término comenzará a correr a partir del día siguiente en que se comunique la baja del diputado o diputada a la Junta.
 
-2\. En caso de baja por cualquier causa de un diputado o diputada sin partido, la Junta propondrá quien deberá sustituirlo, en un plazo no mayor a diez días.
+2\. En caso de baja por cualquier causa de un diputado o diputada sin partido o independiente, la Junta propondrá quien deberá sustituirlo, en un plazo no mayor a diez días.
+
+*Numeral reformado DOF 18-12-2015*
 
 *Artículo reformado DOF 20-04-2011*
 
@@ -3023,7 +3085,9 @@ II. Acerca de la aplicación y el destino final de los recursos que les haya asi
 
 ##### Artículo 221.
 
-1\. El dictamen con Proyecto de Decreto del Presupuesto de Egresos de la Federación se discute por el Pleno en lo general y en lo particular de acuerdo con las reglas que éste apruebe a propuesta de la Junta. La propuesta deberá contemplar los principios de representatividad e inclusión que garantice la participación de todos los grupos representados en la Cámara.
+1\. El dictamen con proyecto de decreto del Presupuesto de Egresos de la Federación se discute por el pleno en lo general y en lo particular de acuerdo con las reglas que éste apruebe a propuesta de la Junta. La propuesta deberá contemplar los principios de representatividad e inclusión que garantice la participación de todos los grupos representados en la Cámara y de los diputados o diputadas independientes.
+
+*Numeral reformado DOF 18-12-2015*
 
 2\. La Comisión de Presupuesto y Cuenta Pública será la responsable de hacer las correcciones al Decreto del Presupuesto de Egresos de la Federación aprobado por la Cámara y realizará sólo las adecuaciones de estilo, cálculo, ajustes de cifras y cantidades que sean necesarias, las cuales deberán estar en plena correspondencia con las modificaciones o adiciones aprobadas por el Pleno. La Mesa Directiva vigilará que se cumpla, antes de remitir el proyecto.
 
@@ -3091,7 +3155,9 @@ II. Acerca de la aplicación y el destino final de los recursos que les haya asi
 
 *Numeral reformado DOF 20-04-2011*
 
-2\. En una primera ronda de intervenciones podrá participar el Presidente de la Comisión de Puntos Constitucionales y un diputado o diputada por cada Grupo, hasta por quince minutos y posteriormente se abrirán rondas de discusión.
+2\. En una primera ronda de intervenciones podrá participar el presidente de la Comisión de Puntos Constitucionales, un diputado o diputada por cada grupo y un diputado o diputada independiente propuesto de entre ellos, hasta por quince minutos y posteriormente se abrirán rondas de discusión.
+
+*Numeral reformado DOF 18-12-2015*
 
 3\. Posteriormente, podrán abrirse otras rondas de discusión. El Presidente deberá elaborar listas de oradores, de hasta 6 a favor y 6 en contra, que intervendrán hasta por cinco minutos. Las listas deberán leerse completas antes de iniciar la discusión.
 
@@ -3479,6 +3545,10 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 
 1\. La Cámara otorgará la Medalla Eduardo Neri – Legisladores de 1913, de conformidad con lo que establece el decreto de su creación, así como el Reglamento que regula su entrega.
 
+2\. La Cámara otorgará anualmente la Medalla de Honor Gilberto Rincón Gallardo de la H. Cámara de Diputados, de conformidad con lo que estable (sic DOF 18-12-2015) el Decreto de su institución, así como su Reglamento.
+
+*Numeral adicionado DOF 18-12-2015*
+
 ##### Artículo 262.
 
 1\. La Cámara podrá realizar inscripciones dentro del Recinto, en los espacios adecuados para tal fin, conforme a los Criterios para las Inscripciones de Honor en el Recinto de la Cámara de Diputados que emita la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias. Para ello, deberá presentarse iniciativa en los términos de este Reglamento.
@@ -3850,3 +3920,63 @@ México, D.F., a 12 de noviembre de 2013.- Dip. Ricardo Anaya Cortés, President
 **Segundo.** Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 México, D.F., a 4 de septiembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Rúbrica.- Dip. Laura Barrera Fortoul, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 148 y adiciona un numeral 2 al artículo 151 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 25 de marzo de 2015*
+
+**Artículo Único.** Se reforma el numeral 1 del artículo 148; se adiciona un numeral 2 al artículo 151, del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN. México, D.F., a 19 de marzo de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Rúbrica.- Dip. Graciela Saldaña Fraire, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adicionan los numerales 1 y 2 al artículo 24 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 6 de mayo de 2015*
+
+**Artículo Único.-** Se adicionan los numerales 1 y 2, recorriéndose los actuales en su orden, al artículo 24 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN, México, D.F., a 28 de abril de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Rúbrica.- Dip. Sergio Augusto Chan Lugo, Secretario.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 2 al artículo 261 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2015*
+
+**Artículo Único.-** Se adiciona un numeral 2 al artículo 261 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Cámara de Diputados contará con un plazo de 90 días a partir de la entrada en vigor del presente Decreto, para expedir el Reglamento.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- México, D.F., a 14 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2015*
+
+**ARTÍCULO ÚNICO:** Se reforman los artículos 6, numeral 1, fracción XI; 24, numerales 1 y 3; 27, numeral 2; 102, numeral 2, fracción I; 104, numeral 1, fracción IV; 105, numeral 1, fracción III; 113, numeral 1, fracciones I, II y IV; 130, numeral 5; 193, numeral 3; 194, numeral 2; 221, numeral 1 y 230, numeral 2; y se adicionan una fracción VII, al numeral 1, del artículo 3, recorriéndose en su orden las actuales fracciones; y al artículo 130, numeral 1, con un segundo párrafo, del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se entenderá como diputado independiente aquel que emana de una contienda electoral y haya solicitado su registro ante la autoridad competente con tal carácter, en términos del artículo 35 de la Constitución Política de los Estados Unidos Mexicanos.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- México, D.F., a 14 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbrica.
