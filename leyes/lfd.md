@@ -3,12 +3,12 @@ title: Ley Federal de Derechos
 abbreviation: LFD
 slug: lfd
 published_dof: 1981-12-31
-last_reform_dof: 2014-12-30
-articles: 720
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/107_301214.doc
-archived: https://web.archive.org/web/20150316023819/http://www.diputados.gob.mx/LeyesBiblio/doc/107_301214.doc
-source_sha256: 58d364a0a789dd38427a8d13208749541bd5df04babd513e351ab0eb3071b014
-retrieved: 2015-03-16
+last_reform_dof: 2015-12-23
+articles: 725
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/107_23dic15.doc
+archived: https://web.archive.org/web/20160328112721/http://www.diputados.gob.mx:80/LeyesBiblio/doc/107_23dic15.doc
+source_sha256: 4bab7fbbf2cea91697148e326ea428ada94ae37c475c29797796733590d1b093
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfd.htm
 history_since: 2006-02-03
 ---
@@ -19,14 +19,13 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-08-2014
+Última reforma publicada DOF 18-11-2015
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 30-12-2014
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 23-12-2015
 
-> Nota de vigencia: La derogación de los artículos 61-D, 267 y del párrafo sexto del artículo 268, publicados en el DOF 11-08-2014, entrará en vigor “a los ciento ochenta días naturales siguientes a la entrada en vigor de la Ley de Hidrocarburos”.
+> Nota de vigencia: La derogación del artículo 243 y la adición del artículo 244-E-1, publicadas en el DOF 18-11-2015, entrarán en vigor el 1 de enero de 2018.
 >
-> Nota sobre las Cantidades de la Ley:
-> Todas las cantidades de esta Ley establecidas para el año 2015, han sido actualizadas con base en la “cuota sin ajuste” del “ANEXO 19 de la Resolución Miscelánea Fiscal para 2015”, publicado en el DOF 30-12-2014.
+> Nota sobre las Cantidades de la Ley: Para la actualización de las cantidades de esta Ley establecidas para el año 2016, véase el Anexo 19 de la “Resolución Miscelánea Fiscal para 2016 y su anexo 19”, publicada en el DOF 23-12-2015.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -158,6 +157,8 @@ VII.- Por la prestación de servicios fuera de la población donde radique la au
 
 Los ingresos a que se refiere esta fracción, se destinarán a la unidad generadora de los mismos, excepto cuando dichos ingresos se encuentren presupuestados en el ejercicio que corresponda.
 
+Lo dispuesto en el presente artículo, también será aplicable a cualquier órgano del Estado que preste servicios públicos, en el ejercicio de sus funciones.
+
 Por la expedición de documentos o copias certificadas de los mismos que sean solicitados por la Federación, el Distrito Federal, Estados y Municipios de asuntos oficiales y de su competencia, siempre que esta solicitud no derive de la petición de un particular, así como por la expedición de copias certificadas para la substanciación del juicio de amparo, no se pagarán derechos.
 
 Cuando por causas no imputables a los solicitantes de alguno de los servicios a que se refiere el Título I de esta Ley, fuere necesario reponer o modificar algún registro, documento o trámite, no se los derechos correspondientes a la reposición o modificación.
@@ -202,9 +203,9 @@ Lo dispuesto en el presente artículo, también será aplicable a cualquier órg
 
 ##### Artículo 8o.
 
-Por la expedición del documento migratorio que acredita la condición de estancia se pagarán derechos conforme a las siguientes cuotas:
+Por la recepción, estudio de la solicitud y, en su caso, la expedición del documento migratorio que acredita la condición de estancia se pagarán derechos conforme a las siguientes cuotas:
 
-I. Visitante sin permiso para realizar actividades remuneradas \$331.63
+I. Visitante sin permiso para realizar actividades remuneradas \$390.00
 
 II. Visitante con permiso para realizar actividades remuneradas \$2,641.80
 
@@ -292,9 +293,9 @@ II. Permiso de salida y regreso al país \$359.73
 
 III. Autorización para realizar actividades remuneradas al Residente Temporal y al Residente Temporal estudiante \$2,641.80
 
-IV. Autorización de la condición de estancia de Residente Temporal, cuando el extranjero acredite ser ministro de culto o pertenecer a una asociación religiosa, por cada
+IV. Autorización o reposición de la condición de estancia de Residente Temporal, cuando el extranjero acredite ser ministro de culto o pertenecer a una asociación religiosa, por cada año \$833.28
 
-año \$833.28
+No pagarán la cuota señalada en la fracción III del presente artículo, los extranjeros cuando sean autorizados al amparo de un instrumento jurídico de movilidad de personas o convenios de cooperación internacional en consideración a aspectos de reciprocidad internacional.
 
 ##### Artículo 14.
 
@@ -360,7 +361,7 @@ Los ingresos que se destinen al Fondo Nacional de Fomento al Turismo de conformi
 
 ##### Artículo 18-B.
 
-No pagarán los derechos a los que se refiere esta Sección los extranjeros que tengan la característica de refugiado, con base en la legislación nacional y en los tratados internacionales en los que México es parte.
+No pagarán los derechos a los que se refiere esta Sección los extranjeros que obtengan de la Secretaría de Gobernación el reconocimiento de la condición de refugiado o el otorgamiento de protección complementaria, con base en la legislación nacional y en los tratados internacionales en los que México es parte.
 
 #### Sección Segunda · Certificados de Licitud
 
@@ -570,11 +571,11 @@ III. Pasaportes ordinarios y documentos de identidad y viaje con validez mayor a
 
 IV.- Pasaportes ordinarios con validez hasta por diez años \$2,264.73
 
-V.- Pasaportes oficiales con validez hasta por un año \$426.63
+V. Pasaportes oficiales \$426.63
 
-VI.- Pasaportes oficiales con validez hasta por dos años \$426.63
+VI. (Se deroga).
 
-VII.- Por el refrendo de pasaportes oficiales \$255.89
+VII. (Se deroga).
 
 Los derechos que se obtengan por concepto de las fracciones anteriores únicamente se destinarán al gasto de los consulados en los términos del fondo a que se refiere la fracción XI del artículo 2do. de la Ley del Servicio Exterior Mexicano, con excepción de los servicios que sean prestados en el territorio nacional.
 
@@ -654,9 +655,9 @@ III.- Por cada testamento público abierto \$4,904.80
 
 IV.- Por la expedición de subsecuentes Testimonios, por hoja \$120.54
 
-V.- Por la recepción de cada testamento ológrafo \$2,452.34
+V. (Se deroga).
 
-VI.- Por cada testamento público cerrado \$670.03
+VI. (Se deroga).
 
 VII.- Por las autorizaciones que otorguen las personas que ejerzan la patria potestad o la tutela sobre menores o incapaces. \$737.01
 
@@ -690,7 +691,7 @@ II. Los que soliciten indigentes de nacionalidad mexicana, para su repatriación
 
 III. Los que soliciten los pensionados para justificar su situación legal en el país en que residan o para comprobar su existencia física ante las autoridades mexicanas que así lo requieran.
 
-IV. El registro de nacimientos y el registro de defunciones, así como las copias certificadas de este último, en casos de protección consular.
+IV. El registro de nacimientos y la expedición de la primera copia certificada del acta, así como el registro de defunciones y las copias certificadas de este último, en casos de protección consular.
 
 V.- El visado a los permisos de tránsito y certificado de embalsamamiento de cadáveres.
 
@@ -911,6 +912,16 @@ XXV. Por la autorización para el inicio de operaciones de instituciones de banc
 múltiple: \$2,016,488.49
 
 XXVI. Por el estudio, trámite y, en su caso, emisión o renovación del dictamen técnico en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139, 148 Bis o 400 Bis del Código Penal Federal, que soliciten los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas para obtener su registro: \$20,832.00
+
+XXVII. Por la solicitud, análisis y, en su caso, aprobación para que una sociedad financiera de objeto múltiple sea considerada como entidad regulada, en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito: \$24,706.61
+
+XXVIII. Por la solicitud, análisis y, en su caso, inscripción en el registro para actuar como asesor en inversiones en términos de la Ley del Mercado de Valores: \$27,901.67
+
+XXIX. Por la solicitud, análisis y, en su caso, inscripción o renovación en el registro para actuar como centro cambiario o transmisor de dinero, en términos de la Ley General de Organizaciones y Actividades Auxiliares del Crédito: \$2,060.00
+
+XXX. Por la solicitud, análisis y, en su caso, la certificación o renovación de los auditores externos independientes y demás profesionales, así como a los oficiales de cumplimiento, que presten sus servicios a las entidades y personas sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores para la verificación del cumplimiento de las leyes financieras y de las disposiciones que emanen de ellas en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139 Quáter o 400 Bis del Código Penal Federal: \$11,175.50
+
+XXXI. Por la solicitud, análisis y, en su caso, la certificación o renovación de los auditores y demás profesionales, que coadyuven con la Comisión Nacional Bancaria y de Valores, cuando ésta los contrate, para la verificación del cumplimiento de las leyes financieras y de las disposiciones que emanen de ellas en materia de prevención, detección y reporte de actos, omisiones u operaciones que pudiesen ubicarse en los supuestos de los artículos 139 Quáter o 400 Bis del Código Penal Federal: \$11,175.50
 
 ##### Artículo 29-A.
 
@@ -1586,29 +1597,45 @@ VI. (Se deroga).
 
 ##### Artículo 30-C.
 
-Por la presentación de los exámenes de acreditación de conocimientos de los actuarios que presten sus servicios a las instituciones y sociedades mutualistas de seguros, se pagarán los derechos conforme a lo siguiente:
+Por la presentación de cada examen de acreditación de conocimientos de los actuarios que presten sus servicios a las instituciones y sociedades mutualistas de seguros, ya sea como personas físicas o morales, se pagará una cuota de \$1,367.01 por concepto de derechos por cada una de las pruebas siguientes:
 
-I. Por el examen de acreditación de los conocimientos requeridos por los actuarios encargados de la elaboración y firma de las notas técnicas para el registro de los productos de seguros, que ofrezcan al público las instituciones y sociedades mutualistas de
+I. Elaboración y firma de las notas técnicas de los productos de seguros, que ofrezcan al público las instituciones y sociedades mutualistas de seguros.
 
-seguros \$1,367.01
+II. Elaboración y firma de la valuación de las reservas técnicas, así como los métodos para la evaluación de las mismas.
 
-II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones y sociedades mutualistas de seguros \$1,367.01
+III. Elaboración de los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico.
 
-III. Por el examen de acreditación de los conocimientos requeridos por los actuarios independientes que realicen los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico, que deben constituir las instituciones y sociedades mutualistas de seguros \$1,367.01
+IV. Elaboración y firma de la prueba de solvencia dinámica.
 
 ##### Artículo 30-D.
 
 Por la presentación del examen de evaluación y certificación de la capacidad de los empleados o apoderados de la persona moral que celebren con el público operaciones de promoción o venta de productos de seguros, se pagarán derechos conforme a la cuota de: \$598.29
 
+##### Artículo 30-E.
+
+Por los siguientes servicios que presta la Comisión Nacional de Seguros y Fianzas, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por el estudio, trámite de la solicitud y, en su caso, el otorgamiento del reconocimiento como organización aseguradora u organización afianzadora \$34,784.43
+
+II. Por el estudio, trámite de la solicitud y, en su caso, la autorización para el establecimiento de oficinas de representación de Reaseguradoras Extranjeras \$20,870.66
+
+III. Por el estudio y trámite de la solicitud de autorización para la constitución y operación de instituciones de seguros, sociedades mutualistas de seguros o instituciones de
+
+fianzas \$42,850.38
+
+IV. Por la autorización para la constitución y operación de instituciones de seguros, sociedades mutualistas de seguros o instituciones de fianzas \$64,275.57
+
+V. Por la emisión del dictamen para el inicio de operaciones de instituciones de seguros, sociedades mutualistas de seguros o instituciones de fianzas \$116,440.51
+
 ##### Artículo 31.
 
-Las instituciones de fianzas y los establecimientos que conforme a la Ley Federal de Instituciones de Fianzas deban estar sometidos a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, deberán pagar por tal concepto un derecho, de acuerdo con lo siguiente:
+Las instituciones que emitan fianzas conforme a la Ley de Instituciones de Seguros y de Fianzas sometidas a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, deberán pagar por tal concepto un derecho, de acuerdo con lo siguiente:
 
-I. Las instituciones de fianzas pagarán el equivalente al 3.5% de las primas que perciban.
+I. Las instituciones que emitan fianzas pagarán el equivalente al 3.5% de las primas que perciban.
 
 Tratándose de primas por concepto de reafianzamiento recibido de empresas extranjeras, el derecho se causará sobre la prima deducido el importe de la comisión pagada a la empresa extranjera: y
 
-II.- Las demás personas y entidades sujetas a la inspección y vigilancia de la Comisión Nacional de Seguros y Fianzas, de acuerdo a lo dispuesto por la Ley Federal de Instituciones de Fianzas, deberán pagar un derecho cuya cuota determinará la Secretaría de Hacienda y Crédito Público a propuesta de la señalada Comisión, tomando en cuenta la estimación de la incidencia que en el presupuesto de esta última tenga el ejercicio de tales funciones.
+II. (Se deroga).
 
 III. Las sociedades controladoras de grupos financieros \$618,292.68 anuales.
 
@@ -1648,21 +1675,19 @@ IX. Por la presentación de una sola prueba del examen de acreditación de la ca
 
 ##### Artículo 31-A-1.
 
-Por la presentación de los exámenes de acreditación de conocimientos de los actuarios que presten sus servicios a las instituciones de fianzas, se pagarán los derechos conforme a lo siguiente:
+Por la presentación de cada examen de acreditación de conocimientos de los actuarios que presten sus servicios a las instituciones de fianzas, ya sea como personas físicas o morales, se pagará una cuota de \$1,367.01 por concepto de derechos por cada una de las pruebas siguientes:
 
-I. Por el examen de acreditación de los conocimientos requeridos por los actuarios encargados de la elaboración y firma de las notas técnicas, que registren las instituciones de fianzas para soportar la adecuada operación de los productos que ofrezcan al
+I. Elaboración y firma de las notas técnicas para soportar la adecuada operación de los productos que ofrezcan al público las instituciones de fianzas.
 
-público \$1,367.01
+II. Elaboración y firma de la valuación de las reservas técnicas, así como los métodos para la evaluación de las mismas.
 
-II. Por el examen de acreditación de los conocimientos requeridos por los actuarios que elaboren y firmen la valuación de las reservas técnicas, que deben calcular y registrar las instituciones de fianzas \$1,367.01
+III. Elaboración de los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico.
 
-III. Por el examen de acreditación de los conocimientos requeridos por los actuarios independientes que realicen los dictámenes actuariales sobre la situación y suficiencia de las reservas de carácter técnico, que deben constituir las instituciones de
-
-fianza \$1,367.01
+IV. Elaboración y firma de la prueba de solvencia dinámica.
 
 ##### Artículo 31-A-2.
 
-Los ingresos que se obtengan por los derechos a que se refieren los artículos 30, 30-A, 30-B, 30-C, 31, 31-A y 31-A-1 de esta Ley, se destinarán a la Comisión Nacional de Seguros y Fianzas.
+Los ingresos que se obtengan por los derechos a que se refieren los artículos 30, 30-A, 30-B, 30-C, 30-D, 30-E, 31, 31-A y 31-A-1 de esta Ley, se destinarán a la Comisión Nacional de Seguros y Fianzas.
 
 #### Sección Segunda · De la Comisión Nacional del Sistema de Ahorro para el Retiro
 
@@ -2232,7 +2257,11 @@ cuota: \$2,457.60
 
 ##### Artículo 61-A.
 
-(Se deroga).
+Por la recepción y análisis de la solicitud y, en su caso, la expedición de cada uno de los títulos de permiso de Tratamiento de Petróleo, Refinación de Petróleo o Procesamiento de gas natural, se pagarán derechos conforme a la cuota de \$125,879.53
+
+Por la recepción y análisis de la solicitud y, en su caso, la expedición de la prórroga de cada uno de los permisos descritos en el párrafo anterior, se pagará el derecho conforme a la cuota referida en dicho párrafo.
+
+Por la recepción y análisis de la solicitud y, en su caso, la cesión de cada permiso o modificación de los títulos de permiso antes mencionados, se pagará el derecho equivalente al 50 por ciento de la cuota a que se refiere el primer párrafo del presente artículo.
 
 ##### Artículo 61-B.
 
@@ -2254,7 +2283,7 @@ Tratándose de solicitudes para la autorización de prórroga, transferencia y m
 
 ##### Artículo 61-F.
 
-Los ingresos que se obtengan por el pago de derechos por los servicios a los que se refiere este Capítulo, se destinarán a la Comisión Reguladora de Energía.
+Los ingresos que se obtengan por el pago de derechos por los servicios que sean prestados por la Comisión Reguladora de Energía a los que se refiere este Capítulo, se destinarán a dicha Comisión.
 
 ### CAPITULO VI · De la Secretaría de Comercio y Fomento Industrial
 
@@ -2393,7 +2422,9 @@ VI.- Replanteamiento a resoluciones específicas o autorizaciones y exención de
 
 VII.- Reconsideraciones o revisiones de resoluciones específicas \$732.14
 
-VIII.- Por recepción, estudio o resolución de consultas o confirmaciones de criterio que se presenten sobre la legislación aplicable en materia de inversión extranjera \$613.06
+VIII.- Por recepción, estudio o resolución de consultas o confirmaciones de criterio que se presenten sobre la legislación aplicable en materia de inversión
+
+extranjera \$613.06
 
 IX.- Por recepción y estudio de solicitudes para el otorgamiento de prórrogas:
 
@@ -2401,9 +2432,9 @@ a).- Por la primera prórroga \$613.06
 
 b).- Por la segunda y ulteriores prórrogas \$1,226.31
 
-X.- (Se deroga).
+X. Por la recepción, estudio de la solicitud y, en su caso, el otorgamiento de la opinión de la Comisión Nacional de Inversiones Extranjeras a que se refiere el artículo 77 de la Ley Federal de Telecomunicaciones y Radiodifusión \$18,459.73
 
-XI.- Se deroga).
+XI.- (Se deroga).
 
 XII.- (Se deroga).
 
@@ -2445,6 +2476,10 @@ Por la autorización para el uso de hologramas con que marcarán las obras o ins
 
 de \$595.14
 
+##### Artículo 73-G.
+
+Por el análisis de la solicitud y, en su caso, la autorización que emita la Secretaría de Economía para utilizar o aplicar materiales, equipos, procesos, métodos de prueba, mecanismos, procedimientos o tecnologías alternativos en las normas oficiales mexicanas expedidas por esta dependencia, a que se refiere el artículo 49 de la Ley Federal sobre Metrología y Normalización, se pagarán derechos conforme a la cuota de \$9,768.27
+
 #### SECCIÓN QUINTA · Permisos de Importación
 
 (Se deroga)
@@ -2477,7 +2512,11 @@ de \$595.14
 
 ##### Artículo 77.
 
-(Se deroga).
+Por la recepción, estudio y trámite de cada notificación de concentración a que se refiere la Ley Federal de Competencia Económica, cualquiera que sea la resolución que emita la Comisión Federal de Competencia Económica, se pagarán derechos conforme a la cuota de \$160,000.00
+
+##### Artículo 77-A.
+
+Los ingresos que se obtengan por la recaudación del derecho a que se refiere el artículo anterior, se destinarán a la Comisión Federal de Competencia Económica.
 
 #### Sección Séptima · Servicios de Certificación de Firma Electrónica en Actos de Comercio
 
@@ -2639,21 +2678,13 @@ En caso de que la expedición de los certificados señalados en las fracciones V
 
 ##### Artículo 86-C.
 
-Por los servicios técnicos que soliciten las empresas que realicen actividades en materia de plaguicidas agrícolas o pecuarios, se pagará el derecho de sanidad agropecuaria, conforme a las siguientes cuotas:
-
-I.- Por el dictamen técnico de efectividad biológica de plaguicidas agrícolas o
-
-pecuarios. \$2,289.62
-
-II. (Se deroga).
-
-III. (Se deroga).
+Por la solicitud, análisis y, en su caso, expedición del dictamen técnico de efectividad biológica que presenten las empresas que realicen actividades en materia de plaguicidas agrícolas o pecuarios, o de insumos de nutrición vegetal, se pagará el derecho de sanidad agropecuaria, conforme a la cuota de \$2,289.62
 
 ##### Artículo 86-D.
 
 Por el estudio, trámite y, en su caso, la aprobación o autorización para el funcionamiento de órganos de coadyuvancia se pagará el derecho de aprobación o autorización en materia de sanidad agropecuaria conforme a las siguientes cuotas:
 
-I. Personas Físicas: Médico Veterinario Responsable o Tercero Especialista \$704.15
+I. Personas Físicas: Médico Veterinario Responsable, Tercero Especialista o Profesional Autorizado \$704.15
 
 II.- Organismos de certificación \$83,697.30
 
@@ -2670,6 +2701,12 @@ V. (Se deroga).
 ##### Artículo 86-D-1.
 
 Por el estudio y análisis de la solicitud y, en su caso, la autorización para funcionar como laboratorio zoosanitario para diagnóstico o laboratorio zoosanitario de constatación, se pagarán derechos conforme a la cuota de \$6,055.01
+
+##### Artículo 86-D-2.
+
+Por el estudio, análisis de la solicitud, visita de evaluación y, en su caso, la autorización para operar como Punto de Verificación e Inspección Zoosanitaria para Importación o como Punto de Inspección Internacional en Materia de Sanidad Vegetal, por cada tipo de establecimiento, se pagarán derechos conforme a la cuota de \$56,515.00
+
+En caso de que los autorizados para operar alguno de los establecimientos antes señalados, solicite un cambio o ampliación de mercancías, cambio de domicilio del punto o ampliación de las instalaciones, se pagará el 50% de los derechos previstos en el párrafo anterior.
 
 ##### Artículo 86-E.
 
@@ -2747,7 +2784,7 @@ Por los servicios de certificación sobre producción de semillas, se pagará el
 
 I. Por la expedición de certificado de origen para exportación, por cada uno \$349.08
 
-II. Por la expedición de certificados de calidad, por etiqueta \$1.3727
+II. Por la expedición de certificados de calidad, por etiqueta \$2.00
 
 III. Por la autorización a personas físicas o morales como organismos de certificación de semillas o como mantenedores de la identidad varietal:
 
@@ -2853,13 +2890,11 @@ Tratándose de la solicitud de reconsideración de resolución negativa de cada 
 
 #### Sección Primera · Servicios de Telecomunicaciones
 
+(Se deroga).
+
 ##### Artículo 91.
 
-Por la verificación e inspección de las instalaciones que constituyen las redes de los servicios de telecomunicaciones, solicitada expresamente por los concesionarios, permisionarios y asignatarios, se pagará el derecho de verificación, por cada visita, conforme a la cuota
-
-de \$8,956.31
-
-Las verificaciones realizadas a usuarios del servicio de aficionados o radioaficionados, a usuarios de banda civil o a usuarios de bandas de uso libre, que conforme a esta Ley, no están obligados al pago de derechos por el uso del espectro, no causarán este derecho de verificación.
+(Se deroga).
 
 ##### Artículo 92.
 
@@ -2871,161 +2906,39 @@ Las verificaciones realizadas a usuarios del servicio de aficionados o radioafic
 
 ##### Artículo 93.
 
-Por el estudio de la solicitud, expedición de título y prórroga de concesiones para el uso, aprovechamiento o explotación de frecuencias o bandas de frecuencias en el territorio nacional, independientemente de la contraprestación a que se refiere el artículo 14 de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la documentación inherente a la solicitud para obtener uno o más títulos de concesión \$33,606.02
-
-II. Por la expedición del título de concesión, por cada uno \$24,163.82
-
-III. Por el estudio de la solicitud de prórroga del título de concesión \$13,799.26
-
-IV. Por la autorización de prórroga de concesión \$10,845.69
+(Se deroga).
 
 ##### Artículo 94.
 
-Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la instalación, operación o explotación de redes públicas de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$38,243.88
-
-II. Por la expedición del título de concesión \$43,252.77
-
-III. Por el estudio de la solicitud de prórroga del título de concesión \$27,023.18
-
-IV.- Por la autorización de prórroga de concesión. \$22,907.65
+(Se deroga).
 
 ##### Artículo 94-A.
 
-Por el estudio de la solicitud y, en su caso, expedición del título de concesión para el uso, aprovechamiento o explotación de bandas de frecuencias para uso experimental que operen con carácter privado y sin fines de lucro, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio \$13,513.03
-
-II. Por la autorización \$6,206.58
-
-No pagarán este derecho las instituciones de enseñanza educativa sin fines de lucro cuando utilicen las bandas de frecuencia para investigación.
+(Se deroga).
 
 ##### Artículo 95.
 
-Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la ocupación de posiciones orbitales geoestacionarias y órbitas satelitales asignadas al país y la explotación de sus respectivas frecuencias o bandas de frecuencias, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$31,636.99
-
-II. Por la expedición del título de concesión \$20,787.20
-
-III. Por el estudio de la solicitud de prórroga del título de concesión \$11,124.42
-
-IV. Por la autorización de prórroga de concesión \$10,394.54
+(Se deroga).
 
 ##### Artículo 96.
 
-Por el estudio de la solicitud, expedición de título y prórroga de concesiones para la explotación de los derechos de emisión y recepción de señales de frecuencias o bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en el territorio nacional, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$38,767.25
-
-II.- Por la expedición del título de concesión \$43,449.24
-
-III.- Por el estudio de la solicitud de prórroga del título de concesión. \$22,907.65
-
-IV.- Por la autorización de prórroga de concesión. \$22,907.65
+(Se deroga).
 
 ##### Artículo 97.
 
-Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de los títulos de concesión en materia de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el registro de representantes o apoderados, después de los primeramente
-
-designados \$7,623.43
-
-II. Por cambio en la titularidad de las concesiones:
-
-a) Por el estudio \$34,151.44
-
-b) Por la autorización \$12,664.36
-
-III. Por cambio en la escritura constitutiva del concesionario:
-
-a) Por el estudio \$19,413.63
-
-b) Por la autorización \$8,632.04
-
-IV. Por el estudio y, en su caso, autorización para prestar un servicio adicional:
-
-a) Por el estudio \$14,489.02
-
-b) Por la autorización \$4,543.55
-
-V. Por ampliación al área de cobertura de la red:
-
-a) Por el estudio \$12,548.07
-
-b) Por la autorización \$4,543.55
-
-VI. Por modificación de las características de uso, aprovechamiento o explotación de frecuencias o bandas de frecuencias concesionadas:
-
-a) Por el estudio \$11,266.79
-
-b) Por la autorización \$4,543.55
-
-VII. Por el estudio de prórrogas, solicitadas para el cumplimiento de obligaciones establecidas en el título de concesión y, en su caso, por la autorización de las prórrogas \$3,440.71
-
-VIII. Por cambio de razón social o cambio en la titularidad de acciones o partes sociales y de aportaciones de capital social de sociedades mercantiles:
-
-a). Por el estudio \$7,288.45
-
-b). Por la autorización \$2,325.60
-
-IX. Por el estudio y autorización de otras modificaciones de los títulos de concesión, no consideradas en las fracciones anteriores:
-
-a). Por el estudio \$11,009.17
-
-b). Por la autorización \$4,439.67
+(Se deroga).
 
 ##### Artículo 98.
 
-Por el estudio de la solicitud, expedición y prórroga de permisos para el establecimiento, operación o explotación de una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud y de la documentación técnica, administrativa y legal inherente a la misma \$21,930.11
-
-II. Por la expedición del permiso \$24,410.46
-
-III. Por el estudio de la solicitud de prórroga del permiso \$17,354.35
-
-IV. Por la autorización de prórroga del permiso \$14,541.19
+(Se deroga).
 
 ##### Artículo 99.
 
-Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de permisos para establecer, operar o explotar una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por el registro de representantes o apoderados, después de los primeramente
-
-designados \$9,742.88
-
-II.- Por cambio en la titularidad del permiso:
-
-a).- Por el estudio \$17,118.33
-
-b).- Por la autorización \$5,789.18
-
-III.- Por cambios en la escritura constitutiva del permisionario:
-
-a).- Por el estudio \$3,423.50
-
-b).- Por la autorización \$1,158.99
-
-IV.- Por ampliación al área de cobertura de los servicios:
-
-a) Por el estudio \$14,771.78
-
-b) Por la autorización \$6,799.32
-
-V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas \$2,024.37
+(Se deroga).
 
 ##### Artículo 100.
 
-Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de permisos o autorizaciones de servicios de radiocomunicación privada incluyendo enlaces, otorgados con anterioridad a la entrada en vigor de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por la autorización de modificaciones que requieran estudio técnico \$6,658.95
-
-II. Por la autorización de modificaciones que no requieran estudio técnico \$2,373.98
+(Se deroga).
 
 ##### Artículo 100-A.
 
@@ -3033,41 +2946,11 @@ II. Por la autorización de modificaciones que no requieran estudio técnico \$2
 
 ##### Artículo 101.
 
-Por el estudio de la solicitud y por la expedición del permiso para la instalación, operación o explotación de estaciones terrenas transmisoras o transreceptoras, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud y de la documentación técnica administrativa y legal inherente a la misma \$13,642.86
-
-II. Por la expedición del permiso \$6,237.87
-
-III.- (Se deroga).
+(Se deroga).
 
 ##### Artículo 102.
 
-Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de permisos para instalar y operar estaciones terrenas transmisoras o transreceptoras, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por el registro de representantes o apoderados, después de los primeramente
-
-designados \$5,824.84
-
-II.- Por cambio en la titularidad del permiso:
-
-a).- Por el estudio \$17,118.33
-
-b).- Por la autorización \$5,789.18
-
-III.- Por cambio en la escritura constitutiva del permisionario:
-
-a).- Por el estudio \$4,597.69
-
-b).- Por la autorización \$1,158.99
-
-IV.- Por cambio en las características técnicas y de operación del permiso de la estación terrena transmisora:
-
-a).- Por el estudio \$4,956.62
-
-b).- Por la autorización \$2,017.10
-
-V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligaciones establecidas en el permiso y, en su caso, por la autorización de las prórrogas . \$2,024.37
+(Se deroga).
 
 ##### Artículo 103.
 
@@ -3079,17 +2962,7 @@ V.- Por el estudio de prórrogas solicitadas para el cumplimiento de obligacione
 
 ##### Artículo 105.
 
-Por el estudio de la solicitud, por el otorgamiento del título de asignación de frecuencias o bandas de frecuencias para uso oficial, incluyendo las asociadas a la capacidad satelital reservada al Estado y por la autorización de modificaciones o ampliaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud de asignación \$5,969.23
-
-II. Por el otorgamiento del título de asignación \$7,194.34
-
-III. Por la autorización de modificaciones o ampliaciones al título de
-
-asignación \$4,260.83
-
-Los estudios para la asignación de las frecuencias que vayan a ser utilizadas durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores estarán exentas del pago del derecho previsto en este artículo.
+(Se deroga).
 
 ##### Artículo 106.
 
@@ -3215,9 +3088,11 @@ Los estudios para la asignación de las frecuencias que vayan a ser utilizadas d
 
 #### Sección Tercera · Concesiones, Permisos, Autorizaciones e Inspecciones
 
+(Se deroga).
+
 ##### Artículo 120.
 
-Por el estudio de cada solicitud y expedición de la constancia de modificaciones o ampliaciones a permisos, autorizaciones o registros de servicios de telecomunicaciones, incluidos los de valor agregado, que se presten al público y que hayan sido otorgados con anterioridad a la entrada en vigor de la Ley Federal de Telecomunicaciones, se pagará la cuota de \$9,604.53
+(Se deroga).
 
 ##### Artículo 120-A.
 
@@ -3237,53 +3112,7 @@ Por el estudio de cada solicitud y expedición de la constancia de modificacione
 
 ##### Artículo 123.
 
-Por el estudio y autorización de la solicitud de modificaciones técnicas, administrativas, operativas y legales de los títulos de concesión para la instalación, operación y aprovechamiento de sistemas de televisión por cable y redes públicas de radiocomunicación fija para prestar servicios públicos de radio restringido con señal digitalizada, de televisión restringida y de música continua, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Modificación del sistema:
-
-a) Por el estudio \$17,631.10
-
-b) Por la autorización \$2,845.20
-
-II.- Generación de nuevos canales:
-
-a) Por el estudio \$4,062.33
-
-b) Por la autorización \$1,225.05
-
-III.- Por cambios en la escritura constitutiva del concesionario:
-
-a) Por el estudio \$4,416.32
-
-b) Por la autorización \$1,471.97
-
-IV.- Por el registro de representantes o apoderados, después de los primeramente
-
-designados \$2,355.06
-
-V.- Por cambio en la titularidad de las concesiones, traspasos, arrendamientos o cesión de derechos en los títulos de concesión:
-
-a) Por el estudio \$9,426.08
-
-b) Por la autorización \$1,018.22
-
-VI.- Por cambio en la titularidad de las acciones o partes sociales y de aportaciones de capital social de sociedades mercantiles:
-
-a) Por el estudio \$7,459.02
-
-b) Por la autorización \$2,380.01
-
-VII.- Ampliación del sistema de otra población:
-
-a) Por el estudio \$14,326.60
-
-b) Por la autorización \$4,375.12
-
-VIII.- Por la autorización de prórroga de la concesión:
-
-a) Por el estudio de la solicitud de prórroga del título de concesión \$17,666.51
-
-b) Por la autorización de prórroga del título de concesión \$5,888.75
+(Se deroga).
 
 ##### Artículo 123-A.
 
@@ -3315,145 +3144,23 @@ b) Por la autorización de prórroga del título de concesión \$5,888.75
 
 ##### Artículo 124.
 
-Por el otorgamiento de concesiones para establecer estaciones de radiodifusión sonora, así como por sus modificaciones, se pagará el derecho por cada concesión de radiodifusión sonora, conforme a las siguientes cuotas:
-
-I. Por estaciones de radio en la banda de 535 a 1705 Kilohertz (AM), de 3 a 30 Megahertz (OC) y de 88 a 108 Megahertz (FM):
-
-a).- Por el estudio de la solicitud y de la documentación inherente a la
-
-misma. \$6,316.60
-
-b) (Se deroga).
-
-c).- Por expedición del título de concesión. \$11,777.47
-
-d).- Por el estudio de la documentación solicitada con motivo de la expedición del título de
-
-concesión \$3,158.22
-
-II. Por cada estudio de solicitud y documentación inherente a la misma, de cambios o modificaciones de características técnicas, administrativas o legales correspondiente a:
-
-a) Equipo de transmisión principal o auxiliar \$4,712.12
-
-b) Frecuencia \$7,851.54
-
-c) Potencia \$7,851.54
-
-d) Ubicación de los estudios \$1,962.75
-
-e) Ubicación de la planta transmisora \$7,851.54
-
-f). Para instalar y operar un equipo complementario de zona de sombra de estaciones de radiodifusoras en FM. \$4,456.38
-
-g) Horario de operación de estaciones de radio moduladas en
-
-amplitud \$3,925.51
-
-h) Por estudio de mediciones de intensidad de campo \$68,723.89
-
-i) Distintivo de llamada \$1,962.54
-
-j) (Se deroga).
-
-k) Escritura constitutiva de sociedades mercantiles \$5,888.45
-
-l) Representante o apoderado legal después del primeramente
-
-aceptado \$2,355.06
-
-m) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$3,925.51
-
-n) Titularidad de los derechos de concesión \$3,925.51
-
-III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas
-
-autorizaciones \$9,162.32
-
-IV.- Por el estudio y revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se solicita refrendar \$9,272.89
-
-V.- Por la expedición del título del refrendo de la concesión \$9,272.89
+(Se deroga).
 
 ##### Artículo 124-A.
 
-Por el otorgamiento de la autorización para uso y aprovechamiento de la subportadora múltiplex subordinada al canal principal de radiodifusión modulada en frecuencia, independientemente de la contraprestación que corresponda conforme al Transitorio Sexto de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por el estudio técnico y legal de la solicitud \$4,712.12
-
-II.- Por la expedición de la autorización \$7,851.64
+(Se deroga).
 
 ##### Artículo 125.
 
-Por el otorgamiento de concesiones para establecer estaciones de televisión, así como por modificaciones, se pagará el derecho por concesión de televisión conforme, a las siguientes cuotas:
-
-I. Por estaciones de televisión en las bandas de VHF (canales del 2 al 13) y UHF (canales del 14 al 69):
-
-a) Por el estudio de la solicitud y de la documentación inherente a la
-
-misma. \$6,316.60
-
-b) (Se deroga).
-
-c) Por la expedición del título de concesión \$9,272.89
-
-d).- Por el estudio de la documentación solicitada con motivo de la expedición del título de
-
-concesión \$3,158.22
-
-II. Por cada estudio de solicitud y documentación inherente a la misma, de cambios o modificaciones de características técnicas, administrativas o legales, correspondiente a:
-
-a) Cambio de equipo transmisor principal o auxiliar \$8,833.86
-
-b).- Cambio de canal \$11,777.52
-
-c). Cambio de potencia radiada aparente \$11,777.52
-
-d).- Cambio de ubicación de los estudios \$2,944.11
-
-e).- Cambio de ubicación de la planta transmisora \$11,777.52
-
-f).- (Se deroga).
-
-g). Por estudio de mediciones de intensidad de campo \$68,723.89
-
-h). Distintivo de llamada \$2,944.01
-
-i) (Se deroga)
-
-j) Escritura constitutiva de sociedades mercantiles \$8,833.05
-
-k) Representante o apoderado legal, después del primeramente
-
-aceptado \$2,944.01
-
-l) Titularidad de acciones o partes sociales y de aportaciones integrantes del capital social de sociedades mercantiles \$5,888.45
-
-m) Titularidad de los derechos de concesión \$5,888.45
-
-III. Por el otorgamiento de prórroga para modificaciones de características técnicas autorizadas, así como para cumplir con la documentación fijada en dichas
-
-autorizaciones \$9,165.46
-
-IV. Por el estudio de cada solicitud y de la documentación técnica, administrativa y legal inherente a la misma, para instalar y operar un equipo complementario de zona de sombra o un canal adicional para las transmisiones de la televisión digital terrestre \$4,834.29
-
-V. Por la revisión del cumplimiento de obligaciones por cada estación que esté incluida en la concesión que se pretende refrendar \$11,455.32
-
-VI.- Por la expedición del título de refrendo de la concesión \$11,455.32
+(Se deroga).
 
 ##### Artículo 125-A.
 
-Por el otorgamiento de la autorización para el uso y aprovechamiento de la subportadora múltiplex subordinada al canal principal de televisión, independientemente de la contraprestación que corresponda conforme al Transitorio Sexto de la Ley Federal de Telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por el estudio técnico y legal de la solicitud \$4,712.12
-
-II.- Por la expedición de la autorización \$6,183.92
+(Se deroga).
 
 ##### Artículo 126.
 
-Por cada frecuencia solicitada para la utilización de servicios auxiliares a la radiodifusión de enlace estudio-planta y control remoto, así como por sus modificaciones, se pagarán derechos conforme a las siguientes cuotas:
-
-I. Por el estudio de la solicitud y de la documentación inherente a la misma \$6,243.91
-
-II. Por el estudio de la solicitud y documentación inherente a la misma, por modificación al circuito de enlace estudio-planta o control remoto \$4,607.76
+(Se deroga).
 
 ##### Artículo 127.
 
@@ -3497,13 +3204,11 @@ II. Por el estudio de la solicitud y documentación inherente a la misma, por mo
 
 ##### Artículo 130.
 
-Por el otorgamiento del permiso para la instalación y operación de estaciones de radiodifusión sonora y de televisión, se pagará el 50% de los derechos establecidos en los artículos 124 y 125 de esta Ley, según corresponda.
+(Se deroga).
 
 ##### Artículo 131.
 
-Por la expedición de licencias de estaciones de radio a bordo de barcos
-
-y aviones \$742.44
+(Se deroga).
 
 ##### Artículo 132.
 
@@ -3551,105 +3256,7 @@ y aviones \$742.44
 
 ##### Artículo 138.
 
-Por la revisión y estudio de la documentación de la solicitud de homologación de equipos de telecomunicaciones y, en su caso, por el otorgamiento del certificado de homologación provisional o definitivo, se pagarán derechos conforme a las siguientes cuotas:
-
-A.- Por el estudio de la solicitud y de la documentación técnica, administrativa, operativa y legal inherente a la misma y, en su caso, por el otorgamiento del certificado de homologación provisional:
-
-I. De conmutadores hasta de 30 líneas \$4,631.81
-
-II. De equipo transreceptor de radioenlace de hasta 30 canales o 2 megabits por segundo (mbps) \$6,925.66
-
-III. De conmutadores de 31 hasta 60 líneas \$8,074.62
-
-IV. De equipo transreceptor de radioenlace de más de 30 y hasta 60 canales o 2x2 megabits por segundo (mbps) \$12,090.89
-
-V. De conmutadores de 61 hasta 120 líneas \$14,964.24
-
-VI. De equipo transreceptor de radioenlace de más de 60 y hasta 120 canales o 4x2 megabits por segundo (mbps) \$22,437.45
-
-VII. De conmutadores de 121 hasta 240 líneas \$21,863.94
-
-VIII. De equipo transreceptor de radioenlace de más de 120 y hasta 240 canales u 8x2 megabits por segundo (mbps) \$32,769.90
-
-IX. De conmutadores de más de 240 líneas \$36,218.73
-
-X. De equipo transreceptor de radio enlace de más de 240 canales o de más de 8x2 megabits por segundo (mbps) \$54,315.10
-
-XI. De centrales telefónicas públicas \$64,938.32
-
-XII. De centrales telefónicas privadas digitales \$14,964.24
-
-XIII. De estaciones terrenas transreceptoras maestras \$36,218.73
-
-XIV. De estaciones terrenas transreceptoras remotas \$14,964.24
-
-XV. De estaciones terminales móviles terrestres por satélite \$12,098.92
-
-XVI. De equipo terminal satelital \$6,925.66
-
-XVII. De ruteadores de baja y mediana capacidad \$10,272.20
-
-XVIII. De ruteadores de alta capacidad \$36,218.73
-
-XIX. De conmutadores y multilíneas digitales de baja y mediana
-
-capacidad \$10,272.20
-
-XX. De conmutadores y multilíneas digitales de alta capacidad \$36,218.73
-
-XXI. De multiplexores digitales de baja y mediana capacidad \$14,863.98
-
-XXII. De multiplexores digitales de alta capacidad \$14,964.24
-
-XXIII. De terminal de datos \$12,098.92
-
-XXIV. De transreceptores de facsímiles y de facsímil-modem \$6,925.66
-
-XXV. De teléfonos analógicos alámbricos y accesorios telefónicos \$6,925.66
-
-XXVI. De teléfonos inalámbricos, digitales, celulares y sistemas personales de
-
-comunicación \$6,925.66
-
-XXVII. De módem \$6,925.66
-
-XXVIII. De equipo de fibra óptica \$22,437.45
-
-XXIX. De centrales celulares \$16,423.47
-
-XXX. De estación base celular \$12,098.92
-
-XXXI. De equipo transreceptor monocanal base \$12,098.92
-
-XXXII. De equipo transreceptor monocanal móvil \$6,925.66
-
-XXXIII. De equipo transreceptor monocanal portátil \$2,945.44
-
-XXXIV. De equipo repetidor fijo \$12,098.92
-
-XXXV. De equipo receptor terminal \$6,925.66
-
-XXXVI. De equipo transmisor terminal \$6,925.66
-
-XXXVII. De equipo de radiocomunicación que emplea la técnica de espectro
-
-disperso \$7,120.15
-
-XXXVIII. De equipo conmutador telefónico privado con acceso inalámbrico \$12,098.92
-
-XXXIX. De equipos multilíneas \$12,098.92
-
-XL. Otros equipos no contemplados en este apartado \$6,129.60
-
-Por la expedición de un certificado de homologación definitivo, con antecedentes de homologación y el solicitante presente pruebas fehacientes del funcionamiento del equipo, estipulado en el proceso de homologación vigente, avaladas por dos peritos en telecomunicaciones o por un laboratorio autorizado por la autoridad competente, se pagará el equivalente al 50% de las cuotas establecidas según el producto a homologar establecido en este apartado.
-
-Por la primera o segunda renovación de un certificado de homologación provisional, cuando no se hayan modificado las características técnicas y operativas autorizadas, se pagará la cuota
-
-de: \$2,906.37
-
-Por la expedición de una ampliación a un certificado de homologación provisional o definitivo, cuando el equipo no cambie de normatividad y se trate del mismo equipo homologado, se pagará la cuota
-
-de: \$2,906.37
+(Se deroga).
 
 ##### Artículo 139.
 
@@ -3665,61 +3272,11 @@ de: \$2,906.37
 
 ##### Artículo 141-A.
 
-Por la expedición de la constancia de peritos en telecomunicaciones de profesionales técnicos responsables, de radioclubes y de certificados de aptitud para instalar y operar estaciones radioeléctricas y redes públicas de telecomunicaciones, respecto de los servicios que a continuación se señalan, se pagarán derechos conforme a las siguientes cuotas:
-
-I. (Se deroga).
-
-II.- (Se deroga).
-
-III.- Certificados de aptitud para instalar y operar estaciones radioeléctricas del servicio de aficionados:
-
-a) Expedición \$1,425.58
-
-b) Revalidación \$729.76
-
-c) Modificaciones \$729.76
-
-IV.- Radioclubes:
-
-a).- Expedición:
-
-1\. (Se deroga).
-
-2.- Permiso para operar estaciones de servicio de aficionados \$1,425.58
-
-3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$1,425.58
-
-b).- Revalidación:
-
-1\. (Se deroga).
-
-2.- Permiso para operar estaciones del servicio de aficionados \$729.76
-
-3.- Permiso para instalar y operar estaciones repetidoras del servicio de aficionados \$729.76
-
-c).- Modificaciones \$729.76
-
-V. Constancia de registro de profesional técnico responsable o de radioperadores de estaciones radioeléctricas civiles:
-
-a) Expedición \$1,722.34
-
-b) Revalidación \$878.16
-
-c) Responsiva, por cada estación o red pública \$878.16
+(Se deroga).
 
 ##### Artículo 141-B.
 
-Por los servicios prestados por las estaciones de la red nacional de radiomonitoreo y medición, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Por ajustes de frecuencia, ancho de banda y modulación a estaciones radioeléctricas:
-
-a).- Radiodifusión \$8,038.50
-
-b).- Servicios privados por cada transreceptor fijo \$1,466.45
-
-c).- Servicios privados por cada transreceptor móvil \$488.51
-
-II.- Medición de los parámetros técnicos de la señal de televisión \$9,778.44
+(Se deroga).
 
 #### Sección Cuarta · Servicio de Correos
 
@@ -3787,6 +3344,8 @@ Cuando los servicios a que se refiere el presente numeral sean solicitados a tra
 
 Cuando los servicios a que se refiere el presente numeral sean solicitados a través de medios electrónicos \$194.49
 
+4\. Especiales en rutas específicas para vehículos que transportan pasajeros y cargas de hasta 4.50 metros de altura, por permiso especial \$599.18
+
 Si los permisos que se otorgan conforme a los numerales 1 y 2 de este inciso amparan más de un vehículo motriz o unidad de arrastre, se pagará por cada uno de los subsecuentes únicamente el derecho por el alta, a que se refiere la fracción I del apartado D de este artículo.
 
 b). Para la construcción, operación y explotación de terminales de pasajeros del autotransporte federal, por permiso \$1,903.29
@@ -3806,6 +3365,8 @@ c). Para el inicio de operación de terminal de autotransporte de pasajeros, por
 1\. Central \$11,504.72
 
 2\. Individual \$2,050.85
+
+d) Especiales de conectividad a usuarios o transportistas de carga consolidada, permisionarios de pasaje o turismo, para utilizar un camino de menor clasificación, por autorización \$599.18
 
 III. Placas metálicas, calcomanía de identificación vehicular y tarjeta de circulación:
 
@@ -3839,6 +3400,16 @@ d). Renovación \$254.87
 
 e). Duplicado \$254.87
 
+Cuando las licencias para conducir sean solicitadas a través de medios electrónicos, se pagarán derechos conforme a las siguientes cuotas:
+
+a). Expedición \$121.11
+
+b). Expedición de categoría adicional de licencia \$117.10
+
+c). Renovación \$112.95
+
+d). Duplicado \$108.93
+
 Las cuotas a que se refiere este apartado, se aplicarán por servicio prestado, no debiendo pagarse los refrendos o renovación vencidos.
 
 D. Servicios diversos:
@@ -3861,7 +3432,9 @@ Cuando los servicios a que se refiere el presente inciso sean solicitados a trav
 
 semirremolque \$361.44
 
-II. (Se deroga).
+II. Por la emisión del dictamen sobre condiciones de seguridad para utilizar un camino de menor clasificación para autotransporte federal de pasajeros o de turismo, por
+
+dictamen \$599.18
 
 III. Suscripción de convenio anual celebrado por la Secretaría de Comunicaciones y Transportes con las empresas fabricantes y distribuidoras de vehículos nuevos y empresas trasladistas, por convenio \$134.15
 
@@ -3877,11 +3450,13 @@ V. Por el otorgamiento de cada juego de calcomanías y certificado de baja emisi
 
 de los vehículos de pasaje y carga \$14.90
 
-VI. (Se deroga).
+VI. Por el estudio y, en su caso, aprobación para la autorregulación y verificación en materia de peso y dimensiones máximos, a usuarios y transportistas que cuenten dentro de su proceso de embarque con básculas de plataforma y equipo de medición de dimensiones de su propiedad donde se garantice el cumplimiento del peso y dimensiones máximos que establece la Norma Oficial Mexicana correspondiente, en cada embarque transportado, por aprobación \$1,140.18
 
-VII. (Se deroga).
+VII. Por el estudio y, en su caso, aprobación para la autorregulación y verificación en materia de peso y dimensiones máximos, a usuarios y transportistas que cuenten con un mismo proceso de embarque donde se garantice el cumplimiento de peso y dimensiones máximos que establece la Norma Oficial Mexicana correspondiente, en cada embarque transportado, por aprobación \$1,140.18
 
 VIII. Por el estudio y, en su caso, aprobación de la instalación de unidades de verificación o laboratorios de prueba, por unidad \$1,140.18
+
+IX. Por el estudio y, en su caso, aprobación de terceros para que lleven a cabo verificaciones de la Norma Oficial Mexicana correspondiente, de acuerdo con lo que establece la Ley Federal sobre Metrología y Normalización, por aprobación \$1,140.18
 
 ##### Artículo 149.
 
@@ -4163,9 +3738,9 @@ Por la expedición de certificados de inscripción y no inscripción en el Regis
 
 ##### Artículo 165.
 
-Por los servicios que preste la Secretaría de Comunicaciones y Transportes para la navegación marítima, servicios principales, auxiliares o conexos a la vía de navegación por agua, se pagará el derecho de navegación marítima conforme a las siguientes cuotas:
+Por la solicitud, análisis y, en su caso, resolución de trámites a cargo de la Secretaría de Comunicaciones y Transportes en sus funciones de autoridad marítima, se pagarán derechos conforme a las siguientes cuotas:
 
-I.- Por el otorgamiento de abanderamiento y dimisión de bandera de embarcaciones, tomando en cuenta el arqueo bruto:
+I. Por el otorgamiento de abanderamiento y dimisión de bandera de embarcaciones o artefactos navales, tomando en cuenta el arqueo bruto:
 
 a).- Hasta de 50 toneladas \$597.52
 
@@ -4183,7 +3758,7 @@ g).- De más de 50,000. 01 toneladas \$11,960.09
 
 II.- Por la expedición, revalidación o reposición del certificado de matrícula:
 
-a) Tratándose de embarcaciones para tráfico de recreo:
+a). Tratándose de embarcaciones para el servicio de recreo:
 
 1\. Hasta de 5 toneladas brutas de arqueo \$597.52
 
@@ -4191,7 +3766,7 @@ a) Tratándose de embarcaciones para tráfico de recreo:
 
 3\. De 10.01 hasta 20 toneladas brutas de arqueo \$1,195.16
 
-b) Embarcaciones para tráfico interior de carga, pasajeros o carga y pasajeros:
+b). Embarcaciones para navegación interior de carga, pasajeros o carga y pasajeros:
 
 1\. Hasta de 5 toneladas brutas de arqueo \$297.52
 
@@ -4215,7 +3790,7 @@ d) Tratándose de embarcaciones pesqueras en cualquier clase de pesca:
 
 3\. De 10.01 hasta 20 toneladas brutas de arqueo \$1,032.57
 
-e) Para embarcaciones que efectúen en cualquier clase de tráfico, navegación de altura, cabotaje e interior:
+e). Para embarcaciones que efectúen en cualquier tipo de servicio, navegación de altura, cabotaje e interior, o para artefactos navales que efectúen cualquier tipo de servicio:
 
 1\. De 20.01 hasta 100 toneladas brutas de arqueo \$1,215.05
 
@@ -4293,7 +3868,7 @@ d). De 5,000.01 hasta 15,000 toneladas \$16.98
 
 e). De 15,000.01 en adelante \$11.29
 
-VII.- Por la expedición del permiso especial para tráfico de pasajeros, a partir de 2 toneladas por tonelada bruta de arqueo o fracción \$7.66
+VII. Por la expedición del permiso especial para servicio de pasajeros a partir de 2 toneladas, por tonelada bruta de arqueo o fracción \$7.66
 
 VIII. (Se deroga).
 
@@ -4315,7 +3890,7 @@ XIII. Por autorizar el embarque de técnicos extranjeros en embarcaciones mexica
 
 ##### Artículo 166.
 
-No pagarán los derechos a que se refiere el artículo 165 de esta Ley, las embarcaciones siguientes:
+No pagarán los derechos a que se refiere el artículo 165 de esta Ley, las embarcaciones o artefactos navales siguientes:
 
 I.- Las dedicadas exclusivamente a fines humanitarios o científicos.
 
@@ -4403,7 +3978,7 @@ II. Servicio de turismo náutico, con embarcaciones de recreo o deportivas tipo 
 
 ##### Artículo 169.
 
-Por las inspecciones de seguridad para salvaguardar la vida humana en el mar y prevenir la contaminación por las embarcaciones, se pagará el derecho de reconocimiento, certificación o revalidación anual de los certificados, según corresponda, conforme a las siguientes cuotas:
+Por las inspecciones de seguridad para salvaguardar la vida humana en el mar y prevenir la contaminación por las embarcaciones o artefactos navales, se pagará el derecho de reconocimiento, certificación o revalidación anual de los certificados, según corresponda, conforme a las siguientes cuotas:
 
 I.- Por reconocimiento:
 
@@ -4429,41 +4004,41 @@ j) De más de 1,000 y hasta 2,000 toneladas \$10,458.58
 
 k) De más de 2,000 toneladas brutas de arqueo, por las primeras 2,000 la cuota señalada en el inciso anterior, y por cada una o fracción de las excedentes \$2.6129
 
-Si se efectúa a la embarcación un segundo o subsecuente reconocimiento, se pagará lo que resulte de aplicar el factor de 0.15 a la cuota correspondiente.
+Si se efectúa un segundo o subsecuente reconocimiento, se pagará lo que resulte de aplicar el factor de 0.15 a la cuota correspondiente.
 
 II. (Se deroga).
 
 III.- Por la revisión y, en su caso, aprobación de especificaciones técnicas, planos y proyectos de construcción.
 
-a).- En barcos hasta de 100 toneladas \$2,629.48
+a). Hasta de 100 toneladas \$2,629.48
 
-b).- En barcos de más de 100 hasta 500 toneladas \$3,506.04
+b). De más de 100 hasta 500 toneladas \$3,506.04
 
-c).- En barcos de más de 500 hasta 1,000 toneladas \$4,382.72
+c). De más de 500 hasta 1,000 toneladas \$4,382.72
 
-d).- En barcos de 1,000 a 5,000 toneladas \$5,697.68
+d). De más de 1,000 a 5,000 toneladas \$5,697.68
 
-e).- En barcos de 5,000 a 10,000 toneladas \$7,012.56
+e). De más de 5,000 a 10,000 toneladas \$7,012.56
 
-f).- En barcos de más de 10,000 toneladas \$8,765.79
+f). De más de 10,000 toneladas \$8,765.79
 
 IV.- Por la revisión y, en su caso, aprobación de especificaciones técnicas, planos o proyectos que impliquen reformas o modificaciones:
 
-a).- En barcos hasta de 100 toneladas \$876.16
+a). Hasta de 100 toneladas \$876.16
 
-b).- En barcos de más de 100 hasta 500 toneladas \$1,752.78
+b). De más de 100 hasta 500 toneladas \$1,752.78
 
-c).- En barcos de más de 500 hasta 1,000 toneladas \$3,067.74
+c). De más de 500 hasta 1,000 toneladas \$3,067.74
 
-d).- En barcos de 1,000 a 5,000 toneladas \$4,382.72
+d). De más de 1,000 a 5,000 toneladas \$4,382.72
 
-e).- En barcos de 5,000 a 10,000 toneladas \$6,136.04
+e). De más de 5,000 a 10,000 toneladas \$6,136.04
 
-f).- En barcos de más de 10,000 toneladas \$7,889.22
+f). De más de 10,000 toneladas \$7,889.22
 
 V.- (Se deroga).
 
-VI.- Por el reconocimiento total a una embarcación en construcción o en reparación o modificación para verificar su estado de avance y el cumplimiento de las especificaciones y normas que le son aplicables, se pagarán los derechos correspondientes de acuerdo al tonelaje conforme a las siguientes cuotas:
+VI. Por el reconocimiento total en los casos de construcción, reparación o modificación para verificar el estado de avance y el cumplimiento de las especificaciones y normas aplicables, se pagarán los derechos correspondientes de acuerdo al tonelaje conforme a las siguientes cuotas:
 
 a).- Hasta 50 toneladas brutas de arqueo comprendiendo 3 inspecciones
 
@@ -4498,8 +4073,6 @@ i).- De más de 15000 hasta 25000 toneladas brutas de arqueo, comprendiendo 5 re
 j).- De más de 25000 hasta 50000 toneladas brutas de arqueo, comprendiendo 6 inspecciones parciales \$73,052.23
 
 k).- De más de 50,000 toneladas brutas de arqueo en adelante, comprendiendo 6 inspecciones parciales, la cuota indicada en el inciso anterior, más \$2.9154 por cada tonelada o fracción excedente.
-
-Tratándose de artefactos navales, se pagarán las cuotas establecidas en las fracciones III, IV y VI de este artículo, según el rango de peso que les corresponda.
 
 ##### Artículo 169-A.
 
@@ -4751,6 +4324,8 @@ b).- Personal titulado \$916.28
 
 VI.- Expedición de refrendos de títulos a oficialidad de la marina mercante \$457.95
 
+VII. Por la expedición de la autorización para prestar el servicio de pilotaje \$701.85
+
 ##### Artículo 171-A.
 
 Por la autorización para ejercer como Agente Naviero Consignatario de Buques, Agente Naviero General o Agente Naviero Protector, se pagará el derecho de agente naviero, conforme a las siguientes cuotas:
@@ -4769,7 +4344,13 @@ II. Por la expedición de la autorización para actuar como Agente Naviero Gener
 
 ##### Artículo 171-B.
 
-(Se deroga).
+Por la solicitud, análisis y, en su caso, la expedición de la autorización, certificado o su renovación, para ejercer como institución educativa particular o como instructor en instituciones educativas particulares, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Para ejercer como institución educativa particular, o su renovación \$10,354.51
+
+II. Para ejercer como instructor en instituciones educativas particulares, o su
+
+renovación \$1,034.59
 
 ##### Artículo 171-C.
 
@@ -5029,85 +4610,219 @@ Por el trámite de la solicitud y, en su caso, registro o aprobación de tarifas
 
 Por la autorización para constituir gravámenes sobre los derechos derivados de la concesión del sistema ferroviario, se pagará la cuota de \$15,925.34
 
-### CAPITULO IX · De la Secretaría de Desarrollo Social
-
-#### Sección Primera · De los Parques Nacionales
+### CAPÍTULO IX · Del Instituto Federal de Telecomunicaciones
 
 ##### Artículo 173.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición de título o prórroga de concesiones en materia de telecomunicaciones o radiodifusión, para el uso, aprovechamiento o explotación de bandas de frecuencias del espectro radioeléctrico de uso determinado, o para la ocupación y explotación de recursos orbitales, se pagarán derechos conforme a las siguientes cuotas:
+
+A. Para uso comercial:
+
+I. Por la expedición del título de concesión \$29,582.17
+
+II. Por la prórroga \$12,520.82
+
+B. Para uso privado:
+
+I. Con propósitos de comunicación privada:
+
+a). Por la expedición del título de concesión \$29,582.17
+
+b). Por la prórroga \$12,520.82
+
+II. Por la expedición del título de concesión con propósitos de experimentación, comprobación de viabilidad técnica y económica de tecnologías en desarrollo o pruebas temporales de equipos \$13,513.03
+
+No pagarán derechos las instituciones de enseñanza educativa sin fines de lucro cuando utilicen las bandas de frecuencia para experimentación, comprobación de viabilidad técnica y económica de tecnologías en desarrollo o pruebas temporales de equipo.
+
+III. Con propósitos de radioaficionados:
+
+a). Por la expedición del título de concesión \$1,425.58
+
+b). Por la prórroga \$729.76
+
+C. Para uso público y social:
+
+I. Por la expedición del título de concesión \$29,582.17
+
+II. Por la prórroga \$12,520.82
+
+Cuando la explotación de los servicios objeto de la concesión de bandas de frecuencias a las que se refieren los apartados A, B, fracciones I y II y C, requiera el otorgamiento de un título de concesión única, en términos del artículo 75 de la Ley Federal de Telecomunicaciones y Radiodifusión, el pago de derechos correspondiente al de bandas de frecuencias, comprenderá la expedición de la concesión única respectiva.
+
+Los estudios de solicitudes y, en su caso, la expedición de título o prórroga de concesiones o de autorizaciones de bandas de frecuencias que vayan a ser utilizadas por embajadas o durante las visitas al país de jefes de estado y misiones diplomáticas extranjeras, cuyas autorizaciones sean gestionadas por conducto de las embajadas en el país o por la Secretaría de Relaciones Exteriores, estarán exentas del pago del derecho previsto en este artículo.
 
 ##### Artículo 173-A.
 
-(Se deroga).
-
-#### Sección Segunda · De la Zona Marítimo Terrestre
+Por el estudio de la solicitud y, en su caso, la autorización de arrendamiento de bandas de frecuencias concesionadas para uso comercial o privado, en este último caso con propósitos de comunicación privada, se pagarán derechos conforme a la cuota de \$11,923.41
 
 ##### Artículo 173-B.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, la autorización para la compartición de bandas de frecuencias entre dependencias y entidades del Ejecutivo Federal para uso público, se pagarán derechos conforme a la cuota de \$6,532.65
 
 ##### Artículo 174.
 
-(Se deroga).
-
-#### Sección Tercera · Servicios de Flora y Fauna
+Por el estudio de la solicitud y, en su caso, la autorización o modificación de cada frecuencia para la utilización de servicios auxiliares a la radiodifusión de enlace estudio-planta y control remoto, se pagarán derechos conforme a la cuota de \$9,930.05
 
 ##### Artículo 174-A.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, la autorización para el acceso a la multiprogramación, se pagarán derechos conforme a la cuota de \$12,373.95
 
 ##### Artículo 174-B.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición de título o prórroga de concesión única para prestar todo tipo de servicios de telecomunicaciones y radiodifusión, se pagarán derechos conforme a las siguientes cuotas:
 
-#### Sección Cuarta · Impacto Ambiental
+I. Para uso comercial:
+
+a). Por la expedición del título de concesión \$16,911.01
+
+b). Por la prórroga \$7,481.90
+
+II. Para uso social:
+
+a). Por la expedición del título de concesión \$16,911.01
+
+b). Por la prórroga \$7,481.90
 
 ##### Artículo 174-C.
 
-(Se deroga).
+Por el estudio y, en su caso, la autorización de las solicitudes de modificaciones técnicas, administrativas, operativas y legales de los títulos de concesión en materia de telecomunicaciones y radiodifusión, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la acreditación de representantes o apoderados, después de los primeramente designados \$1,365.18
+
+II. Por el cambio de la titularidad por cesión de derechos \$14,816.10
+
+III. Por reformas a los estatutos sociales \$2,955.81
+
+IV. Por la prestación de un servicio adicional para concesiones que hagan uso del espectro radioeléctrico \$18,686.30
+
+V. Por la prestación de un servicio adicional para concesiones que no hagan uso del espectro radioeléctrico \$6,832.24
+
+VI. Por la ampliación de plazos para el cumplimiento de obligaciones establecidas en el título de concesión . \$1,040.43
+
+VII. Por cualquier supuesto de suscripción o enajenación de acciones o partes sociales que requiera autorización en términos de la Ley Federal de Telecomunicaciones y Radiodifusión \$10,670.82
+
+VIII. Por las modificaciones a cada estación de radiodifusión que requiera de estudio técnico, tales como potencia, ubicación de planta transmisora, instalación y operación de equipo complementario de zona de sombra y cambio de altura del centro eléctrico o soporte estructural \$9,930.05
+
+IX. Por las modificaciones a cada estación de radiodifusión que no requiera de estudio técnico, tales como cambio de equipo transmisor principal o auxiliar, ubicación de estudios, horario de operación, distintivo de llamada \$5,431.25
+
+X. Por el cambio de canal, frecuencias, bandas de frecuencias o recursos
+
+orbitales \$11,952.32
+
+XI. Por la instalación y operación de un equipo complementario de zona de sombra, un canal adicional u operación intermitente para la televisión digital terrestre . \$9,930.05
+
+XII. Por la transición a concesión única o la consolidación de una o más concesiones para instalar, operar y explotar una red pública de telecomunicaciones \$11,253.59
 
 ##### Artículo 174-D.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición de la autorización o prórroga para el establecimiento y operación o explotación de una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la autorización \$5,850.27
+
+II. Por la prórroga \$3,215.31
 
 ##### Artículo 174-E.
 
-(Se deroga).
+Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas, legales y otras, de permisos o autorizaciones para establecer y operar o explotar una comercializadora de servicios de telecomunicaciones, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la acreditación de representantes o apoderados, después de los primeramente designados \$1,365.18
+
+II. Por cambio en la titularidad por cesión o transferencia de derechos, según
+
+corresponda \$2,842.94
+
+III. Por reformas a los estatutos sociales \$2,955.81
+
+IV. Por la ampliación de plazos para el cumplimiento de obligaciones \$1,040.43
+
+V. Tratándose de permisos, por la ampliación al área de cobertura de los
+
+servicios \$1,167.10
+
+VI. Por modificaciones en las características técnicas \$1,365.11
 
 ##### Artículo 174-F.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición de autorización o prórroga para instalar, operar o explotar estaciones terrenas para transmitir señales satelitales, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la expedición de la autorización \$3,495.43
+
+II. Por la prórroga \$2,678.74
 
 ##### Artículo 174-G.
 
-(Se deroga).
+Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas, operativas y legales de las autorizaciones para instalar, operar o explotar estaciones terrenas para transmitir señales satelitales, o de permisos para instalar y operar estaciones terrenas transmisoras, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la acreditación de representantes o apoderados, después de los primeramente designados \$1,365.18
+
+II. Por cambio en la titularidad por cesión o transferencia de derechos, según
+
+corresponda \$2,842.94
+
+III. Por reformas a los estatutos sociales \$2,955.81
+
+IV. Por la ampliación de plazos para el cumplimiento de obligaciones \$1,040.43
+
+V. Por modificación en las características técnicas y de operación \$2,293.84
 
 ##### Artículo 174-H.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición de autorización o prórroga para explotar los derechos de emisión y recepción de señales y bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en el territorio nacional, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la expedición de autorización \$9,075.65
+
+II. Por la prórroga \$5,144.52
 
 ##### Artículo 174-I.
 
-(Se deroga).
+Por el estudio y, en su caso, aprobación de las solicitudes de modificaciones técnicas, administrativas y legales de la autorización para la explotación de los derechos de emisión y recepción de señales y bandas de frecuencias asociadas a sistemas satelitales extranjeros que cubran y puedan prestar servicios en el territorio nacional, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por la acreditación de representantes o apoderados, después de los primeramente designados \$1,365.18
+
+II. Por el cambio en la titularidad por transferencia de derechos \$2,842.94
+
+III. Por reformas a los estatutos sociales \$2,955.81
+
+IV. Por la ampliación de plazos para el cumplimiento de obligaciones establecidas en la autorización \$1,040.43
+
+V. Por modificación en las características técnicas \$3,174.45
 
 ##### Artículo 174-J.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, expedición del certificado de homologación provisional o definitivo de productos, equipos, dispositivos o aparatos destinados a telecomunicaciones o radiodifusión, así como por su ampliación, o la renovación del certificado de homologación provisional, se pagarán derechos conforme a las siguientes cuotas:
 
-#### Sección Quinta · Prevención y Control de la Contaminación
+I. Por el certificado de homologación provisional \$5,865.74
+
+II. Por el certificado de homologación definitivo \$2,222.65
+
+III. Por la renovación o ampliación de los certificados previstos en las fracciones anteriores, según corresponda \$1,730.10
 
 ##### Artículo 174-K.
 
-(Se deroga).
+Por el estudio de la solicitud y, en su caso, la expedición de certificados de aptitud para instalar y operar estaciones radioeléctricas civiles, se pagarán derechos conforme a las siguientes cuotas:
+
+I. Por Expedición \$1,207.73
+
+II. Por Exámenes \$606.29
+
+III. Por Revalidación \$878.17
 
 ##### Artículo 174-L.
 
-(Se deroga).
+Para los efectos de los artículos 173, 174-B y 174-C, se estará a lo siguiente:
+
+I. Tratándose de las concesiones para uso público y social, previstas en el artículo 173, se pagará el 20% de las cuotas establecidas en el apartado C del mismo.
+
+II. Tratándose de las concesiones para uso social, previstas en el artículo 174-B, se pagará el 20% de las cuotas establecidas en la fracción II del mismo.
+
+III. No se pagarán los derechos a que se refieren los artículos 173 y 174-B, cuando el servicio se vincule a concesiones para uso social comunitario o indígena.
+
+IV. Tratándose de las modificaciones de concesiones para uso público y social previstas en el artículo 174-C, se pagará el 50% de las cuotas establecidas en el mismo, según corresponda.
+
+V. Tratándose de las modificaciones de concesiones para uso social comunitario o indígena, previstas en el artículo 174-C, se pagará el 20% de las cuotas establecidas en el mismo, según corresponda.
 
 ##### Artículo 174-M.
 
-(Se deroga).
+El pago de los derechos a que se refiere este capítulo se realizará sin perjuicio del pago de las contraprestaciones que resulten aplicables de conformidad con la Ley Federal de Telecomunicaciones y Radiodifusión y de los derechos por el uso, goce o explotación del espectro radioeléctrico que correspondan.
 
 ##### Artículo 174-N.
 
@@ -5124,8 +4839,6 @@ Por la autorización para constituir gravámenes sobre los derechos derivados de
 ##### Artículo 174-Q.
 
 (Se deroga).
-
-#### Sección Sexta · Del Registro Público de la Propiedad Federal
 
 ##### Artículo 175.
 
@@ -6027,33 +5740,18 @@ b). \$76,997.42
 
 c). \$115,495.42
 
-IV. (Se deroga).
+IV. (Se deroga el primer párrafo).
 
 |   |   |   |   |
 |---|---|---|---|
 | TABLA A |  |  |  |
-| No. | CRITERIOS AMBIENTALES | Respuesta | Valor |
-| 1 | Incide en áreas ambientalmente sensibles o ecosistemas únicos (bosque mesófilo, matorrales xerófilos, matorral costero, selva alta perennifolia o humedales). | No | 1 |
-|  |  | Si | 3 |
-| 2 | Requirió estimar capacidad de uso de recursos naturales renovables (aprovechamientos). | No | 1 |
-|  |  | Si | 3 |
-| 3 | Requirió del análisis de compatibilidad con algún instrumento de planeación y regulación ambiental. | No | 1 |
-|  |  | Si | 3 |
-| 4 | Requirió evaluar impactos ambientales ocasionados por la pérdida de vegetación (cambio del uso del suelo). | No | 1 |
-|  |  | Si | 3 |
-| 5 | Se realizaron análisis específicos sobre especies bajo alguna de las categorías de riesgo en el área del proyecto. | No | 1 |
-|  |  | Si | 3 |
-| 6 | Se requirió evaluar el efecto acumulativo y/o sinérgico del proyecto en el área de influencia. | No | 1 |
-|  |  | Si | 3 |
-| 7 | Requirió del análisis y comparación de distintas opciones de manejo, tratamiento y disposición de los residuos de manejo especial y/o peligrosos. | No | 1 |
-|  |  | Si | 3 |
-| 8 | Requirió del análisis de riesgo por estar considerada como una actividad altamente riesgosa. | No | 1 |
-|  |  | Si | 3 |
-| 9 | El proyecto comprende una de las actividades listadas en el artículo 5o. del Reglamento de la Ley General del Equilibrio Ecológico y la Protección al Ambiente en materia de evaluación del impacto ambiental, o un conjunto de las actividades antes mencionadas. | Una actividad | 1 |
-|  |  | Un conjunto de actividades | 3 |
-| 10 | El área de influencia del proyecto o sistema ambiental regional es: | Hasta 10 hectáreas | 1 |
-|  |  | De más de 10 y hasta 100 hectáreas | 2 |
-|  |  | De más de 100 hectáreas | 3 |
+| No. | CRITERIOS AMBIENTALES | RESPUESTA | VALOR |
+| 1 | ¿Se trata de obras o actividades en áreas naturales protegidas de competencia de la Federación? | No | 1 |
+|  |  | Sí | 3 |
+| 2 | ¿Para el desarrollo del proyecto se requiere la autorización de impacto ambiental por el cambio de uso del suelo de áreas forestales, en selvas o zonas áridas? | No | 1 |
+|  |  | Sí | 3 |
+| 3 | ¿El proyecto implica el uso o manejo de al menos una sustancia considerada dentro de las actividades consideradas altamente riesgosas? | No | 1 |
+|  |  | Sí | 3 |
 
 Para determinar la cuota que le corresponde pagar, se debe calificar cada uno de los criterios anteriores y su clasificación será de acuerdo a la suma de los valores obtenidos.
 
@@ -6062,9 +5760,9 @@ Para determinar la cuota que le corresponde pagar, se debe calificar cada uno de
 | TABLA B |  |  |
 | GRADO | CUOTA A PAGAR SEGÚN EL INCISO CORRESPONDIENTE A LAS FRACCIONES II Y III DE ESTE ARTÍCULO | RANGO |
 |  |  | (CLASIFICACIÓN) |
-| Mínimo | a) | Hasta 16 |
-| Medio | b) | De más de 16 y hasta 23 |
-| Alto | c) | De más de 23 |
+| Mínimo | a) | 3 |
+| Medio | b) | De 5 a 7 |
+| Alto | c) | 9 |
 
 El pago de los derechos de las fracciones II y III de este artículo se hará conforme a los criterios ambientales señalados en la TABLA A y los rangos de clasificación de la TABLA B, para lo cual se deberán sumar los valores que correspondan de cada criterio establecido en la TABLA A, y conforme al resultado de dicha suma se deberá clasificar el proyecto conforme a los rangos señalados en la TABLA B.
 
@@ -6326,9 +6024,9 @@ la cuota de \$4,016.46
 
 Por el otorgamiento de actas, constancias, certificaciones o registros de verificación, que efectúe la Procuraduría Federal de Protección al Ambiente, se pagarán derechos conforme a las siguientes cuotas:
 
-I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$605.47
+I. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias de cada contenedor sujeto a revisión y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea el comercio o la industrialización de los mismos; así como por la importación, exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea el comercio, la industrialización, la reutilización, el reciclaje, el co-procesamiento o el tratamiento de los mismos \$605.47
 
-II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$162.33
+II. Por la verificación del cumplimiento de regulaciones y restricciones no arancelarias de cada contenedor sujeto a revisión y, en su caso, la emisión del registro de verificación a la importación o exportación de ejemplares, productos y subproductos de flora y fauna silvestre; recursos acuáticos y marinos; ejemplares, productos y subproductos forestales; cuyo objetivo final sea distinto al comercio o la industrialización; así como la exportación y retorno de materiales y residuos peligrosos cuyo objetivo final sea la disposición final o incineración de los mismos en el país importador, o bien, sea distinto al comercio o la industrialización \$162.33
 
 III. Por la constancia de cumplimiento de la inspección ocular de las envolturas, tarimas y embalajes de madera que se importan como soporte de mercancías \$168.31
 
@@ -6468,7 +6166,7 @@ V. Por la solicitud y, en su caso, el registro de cada producto que contenga sus
 
 VI. Por la solicitud y, en su caso, el registro de cada producto que contenga sustancias tóxicas de bajo riesgo para la salud \$1,475.67
 
-Por las modificaciones de la razón o denominación social o de propietario, de los registros señalados en las fracciones anteriores de este artículo, se pagará el 50% del derecho de registro que corresponda.
+Por las modificaciones de la razón o denominación social del titular del registro o por cualquier otro cambio respecto al titular de los registros señalados en las fracciones anteriores de este artículo, se pagará el 50% del derecho de registro que corresponda.
 
 Por otras modificaciones, renovación o prórroga que se soliciten a los registros señalados en las fracciones anteriores de este artículo, se pagará el 75% del derecho que corresponda al registro.
 
@@ -6488,9 +6186,9 @@ f). Nutrientes vegetales \$3,475.95
 
 g). Sustancias tóxicas \$3,453.35
 
-VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria de Bancos de Sangre, se pagará el derecho conforme a la cuota de \$10,433.09
+VIII. Por la solicitud y, en su caso, expedición de la licencia sanitaria para establecimientos de servicios de sangre, con excepción de lo establecido en la fracción I del artículo 195-K-2 de esta Ley \$10,433.09
 
-Por la modificación a la licencia sanitaria de bancos de sangre se pagará el 75% del derecho que corresponda.
+Por la modificación a la licencia sanitaria de servicios de sangre se pagará el 75% del derecho que corresponda.
 
 No pagarán el derecho a que se refiere esta fracción, la Federación, el Distrito Federal, los Estados y los Municipios, así como sus organismos descentralizados.
 
@@ -6498,11 +6196,7 @@ IX. Por cada solicitud y, en su caso, autorización del permiso de importación 
 
 Por las modificaciones o prórrogas que se soliciten a los permisos señalados en esta fracción, se pagará el 75% del derecho que corresponda.
 
-X. Por la solicitud y, en su caso, expedición de la licencia sanitaria para:
-
-a). Establecimientos con disposición de órganos, tejidos y células \$10,017.91
-
-b). Bancos de órganos, tejidos y células \$10,017.91
+X. Por la solicitud y, en su caso, expedición de la licencia sanitaria para establecimientos con disposición de órganos, tejidos y células; centros de colecta de células troncales; bancos de órganos, tejidos y células; bancos de células troncales o establecimientos de medicina regenerativa \$10,017.91
 
 Por la modificación a la licencia sanitaria a que se refiere esta fracción, se pagará el 75% de la cuota del derecho que corresponda conforme a los incisos anteriores.
 
@@ -6876,85 +6570,21 @@ Los ingresos que se obtengan por la recaudación de los derechos a que se refier
 
 (Se deroga).
 
-### CAPITULO XVI · De la Scretaría de Turismo
+### CAPITULO XVI · De la Secretaría de Turismo
 
 #### Sección Unica · Registro Nacional de Turismo
 
 ##### Artículo 195-P.
 
-Por los servicios que se presten en el Registro Nacional de Turismo, se pagará el derecho de registro turístico, conforme a las siguientes cuotas:
-
-I.- Por la inscripción de:
-
-a).- Establecimiento de alimentos y bebidas \$799.14
-
-b).- Transportación turística \$864.95
-
-c).- Agencias de viajes \$639.23
-
-d).- Establecimiento de hospedaje, campamentos y paradores de casas
-
-rodantes \$1,128.43
-
-e).- Operadores de marinas turísticas \$1,692.78
-
-f).- Guías de turistas \$469.98
-
-g).- (Se deroga).
-
-h).- Empresas de sistemas de intercambio de servicios turísticos \$636.91
-
-i).- Operadoras turísticas de buceo \$470.16
-
-II.- Por la reposición de comprobantes de inscripción:
-
-a).- Establecimientos de alimentos y bebidas \$517.00
-
-b).- Transportación turística \$300.52
-
-c).- Agencias de viajes \$357.05
-
-d).- Establecimientos de hospedaje, campamentos y paradores de casas
-
-rodantes \$846.12
-
-e).- Operadores de marinas turísticas \$940.29
-
-f).- Guías de turistas \$281.69
-
-g).- (Se deroga).
-
-h).- Empresas de sistemas de intercambio de servicios turísticos \$357.05
-
-i).- Operadoras turísticas de buceo \$279.57
+(Se deroga).
 
 ##### Artículo 195-Q.
 
-Por la expedición de la constancia de inscripción en el Registro Nacional de Turismo, se pagarán derechos conforme a las siguientes cuotas:
-
-I.- Establecimientos de alimentos y bebidas \$799.14
-
-II.- Transportación turística \$864.95
-
-III.- Agencias de viajes \$644.60
-
-IV.- Establecimientos de hospedaje, campamentos y paradores de casas
-
-rodantes \$1,128.43
-
-V.- Operadores de marinas turísticas \$1,881.00
-
-VI.- Guías de turistas \$469.98
-
-VII.- (Se deroga).
-
-VIII.- Empresas de sistemas de intercambio de servicios turísticos \$642.81
-
-IX.- Operadoras turísticas de buceo. \$470.16
+(Se deroga).
 
 ##### Artículo 195-R.
 
-En aquellos casos en que las entidades federativas hayan celebrado Convenio de Colaboración Administrativa en esta materia con la Federación, los ingresos que se obtengan por el cobro de los derechos señalados en el propio Convenio, relativos a esta Sección, se destinarán a la entidad federativa que los recaude para mejorar el ejercicio y desempeño de las facultades legales en materia de planeación, programación, vigilancia de los prestadores de servicios, capacitación, protección y asistencia al turista.
+(Se deroga).
 
 ### CAPITULO XVII · Secretaría de la Defensa Nacional
 
@@ -8349,15 +7979,17 @@ Con independencia que los contribuyentes puedan determinar la zona de disponibil
 
 ##### Artículo 231-A.
 
-Los ingresos que se obtengan de las empresas públicas o privadas a que se refiere el apartado B, fracción I del artículo 223 de esta Ley, se destinarán a la Comisión Nacional del Agua para la realización de acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales.
+Los ingresos que se obtengan de las entidades y organismos públicos o privados a que se refiere el apartado B, fracción I del artículo 223 de esta Ley, se destinarán a la Comisión Nacional del Agua para la realización de programas que contemplen acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales en una cantidad equivalente de hasta por el monto de los derechos cubiertos por las personas antes mencionadas, en el ejercicio de que se trate.
 
-Los ingresos que se obtengan por la recaudación del derecho a que se refiere el párrafo anterior se destinarán a la Comisión Nacional del Agua, para la realización de los programas que al efecto establezca dicha Comisión, en una cantidad equivalente de hasta por el monto de los derechos cubiertos por las personas antes mencionadas, en el ejercicio de que se trate.
+Los ingresos que se obtengan por la recaudación del derecho a que se refiere el apartado B, fracción I del artículo 223 de esta Ley por concepto de trasvase de aguas nacionales en términos del diverso 223-Bis de la presente Ley, se destinarán a la Comisión Nacional del Agua, para la realización de programas que contemplen acciones de restauración, rescate y preservación de acuíferos y cuencas de la zona o región exportadora.
 
 La Comisión Nacional del Agua, previa solicitud que formulen las personas que se mencionan en el párrafo primero de este artículo, emitirá un dictamen con base en el programa de acciones que deberán presentar y, en su caso, asignará recursos para la realización del mismo, hasta por una suma igual a la inversión que realicen, la cual no podrá exceder del monto de los derechos que hubiesen cubierto.
 
-Las empresas quedarán obligadas a acreditar trimestralmente ante la Comisión Nacional del Agua, los avances en el cumplimiento de los programas a que se refiere este artículo.
+La Comisión Nacional del Agua en conjunto con los organismos y entidades estará obligada a formalizar trimestralmente las acciones contenidas en los programas a que se refiere el párrafo primero de este artículo con la asignación efectiva de los recursos.
 
-La Comisión Nacional del Agua informará, trimestralmente, al H. Congreso de la Unión acerca de la devolución de los recursos destinados a las acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales
+Los organismos y entidades quedarán obligadas a acreditar trimestralmente ante la Comisión Nacional del Agua, los avances en el cumplimiento de los programas a que se refiere este artículo.
+
+La Comisión Nacional del Agua informará, trimestralmente, al H. Congreso de la Unión acerca de la devolución de los recursos destinados a las acciones de mejoramiento de eficiencia y de infraestructura de agua potable, alcantarillado y tratamiento de aguas residuales.
 
 ### CAPITULO IX · Uso o Goce de Inmuebles
 
@@ -8568,7 +8200,9 @@ II.- Tratándose del uso o goce de bienes de dominio público, se estará obliga
 
 Se entenderá por aprovechamiento especial el que se obtenga por usar, gozar o aprovechar un bien nacional de uso común, comprendido en los artículos 232 y 232-C de esta Ley, de modo que se limite el derecho de terceros para su libre uso.
 
-III.- No se pagará el derecho a que se refiere este artículo cuando el inmueble sea destinado a labores de investigación científica.
+III. No se pagará el derecho a que se refiere este artículo cuando el inmueble sea otorgado en destino para labores de investigación científica.
+
+Para efectos del artículo 232-C de esta Ley, también estarán exentos los concesionarios de los sectores social y privado, que realicen en el inmueble concesionado labores de investigación científica, siempre y cuando estén inscritos en el Registro Nacional de Instituciones y Empresas Científicas y Tecnológicas a que se refiere el artículo 17, fracción II de la Ley de Ciencia y Tecnología.
 
 IV. No pagarán las asociaciones y sociedades civiles sin fines de lucro que tengan concesión o permiso para el uso de las playas, la zona federal marítima terrestre o a cualquier otro depósito de aguas marítimas, así como la zona federal administrada por la Comisión Nacional del Agua y que realicen acciones destinadas a la conservación o restauración del medio ambiente en la superficie concesionada, entendiendo por conservación lo establecido en la fracción IX del artículo 3o. de la Ley General de Vida Silvestre y por restauración lo establecido en la fracción XXXIV del artículo 3o. de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
 
@@ -8926,47 +8560,7 @@ Cuando se reutilicen las frecuencias a que se refieren las fracciones anteriores
 
 ##### Artículo 243.
 
-Por el uso, goce, aprovechamiento o explotación del espectro radioeléctrico, para prestar el servicio de televisión restringida de servicio fijo de distribución terrenal punto a multipunto, de señales codificadas de audio y video por microondas, se pagará por cada megahertz concesionado, la cuota que corresponda de conformidad con la tabla siguiente:
-
-|   |   |
-|---|---|
-| Entidad Federativa | Cuota por cada megahertz concesionado o permisionado |
-| Aguascalientes | \$2,300.46 |
-| Baja California | \$9,867.91 |
-| Baja California Sur | \$1,330.05 |
-| Campeche | \$1,268.73 |
-| Coahuila | \$4,738.89 |
-| Colima | \$1,221.76 |
-| Chiapas | \$3,231.94 |
-| Chihuahua | \$9,342.56 |
-| Distrito Federal | \$34,459.49 |
-| Durango | \$2,642.86 |
-| Guanajuato | \$7,581.74 |
-| Guerrero | \$2,532.97 |
-| Hidalgo | \$2,015.33 |
-| Jalisco | \$15,040.82 |
-| Estado de México | \$29,392.41 |
-| Michoacán | \$5,217.61 |
-| Morelos | \$2,702.46 |
-| Nayarit | \$1,491.93 |
-| Nuevo León | \$13,955.55 |
-| Oaxaca | \$2,397.21 |
-| Puebla | \$6,801.32 |
-| Querétaro | \$2,171.48 |
-| Quintana Roo | \$2,755.21 |
-| Sinaloa | \$6,990.68 |
-| San Luis Potosí | \$3,248.19 |
-| Sonora | \$7,885.66 |
-| Tabasco | \$2,335.04 |
-| Tamaulipas | \$6,805.13 |
-| Tlaxcala | \$1,289.65 |
-| Veracruz | \$13,484.72 |
-| Yucatán | \$1,921.70 |
-| Zacatecas | \$1,627.57 |
-
-En los casos en que el área de cobertura no abarque la totalidad del territorio de una entidad federativa, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla anterior corresponda a la entidad federativa en la que la concesión autorice prestar los servicios, por la proporción que represente la población total del área en la que la concesión autorice prestar los servicios entre la población total de la entidad federativa. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población derivados de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía, o en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
-
-Para los casos en que el área de cobertura de una concesión cubra más de una entidad federativa, las operaciones señaladas en el párrafo que antecede se realizarán por cada entidad federativa y el monto del derecho a pagar será la suma de las cantidades que se obtengan de dichas operaciones.
+(Se deroga).
 
 ##### Artículo 243-A.
 
@@ -8986,11 +8580,67 @@ Para los casos en que el área de cobertura de una concesión cubra más de una 
 
 ##### Artículo 244.
 
-(Se deroga).
+Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, de conformidad con la tabla B, como sigue:
+
+Tabla A
+
+|   |   |
+|---|---|
+| Rango de frecuencias en Megahertz |  |
+| De 2500 MHz | A 2690 MHz |
+
+Tabla B
+
+|   |   |
+|---|---|
+| Cobertura | Cuota por cada kilohertz concesionado o permisionado<br>1 MHz=1000 KHz |
+| Todos los municipios de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$1,482.41 |
+| Todos los municipios de Sinaloa y todos los de Sonora, excepto el municipio de San Luis Río Colorado. | \$219.75 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$933.38 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca. | \$4,642.47 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo. | \$1,803.03 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$752.24 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$128.51 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$86.86 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$6,752.31 |
+
+Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
+
+Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
+
+El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
 ##### Artículo 244-A.
 
-(Se deroga).
+Los concesionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en el rango de frecuencias en megahertz señalados en la tabla A, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado, de conformidad con la tabla B, como sigue:
+
+Tabla A
+
+|   |   |
+|---|---|
+| Rango de frecuencias en Megahertz |  |
+| De 698 MHz | A 806 MHz |
+
+Tabla B
+
+|   |   |
+|---|---|
+| Cobertura | Cuota por cada kilohertz concesionado<br>1 MHz=1000 KHz |
+| Todos los municipios de los estados de Baja California, Baja California Sur y el municipio de San Luis Río Colorado del estado de Sonora. | \$358.94 |
+| Todos los municipios de los estados de Sinaloa y Sonora, excepto el municipio de San Luis Río Colorado del estado de Sonora. | \$53.21 |
+| Todos los municipios de los estados de Chihuahua y Durango y los municipios Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$226.00 |
+| Todos los municipios de los estados de Nuevo León, Tamaulipas y Coahuila, con excepción de los municipios de Francisco I. Madero, Matamoros, San Pedro, Torreón y Viesca del estado de Coahuila. | \$1,124.08 |
+| Todos los municipios de los estados de Colima, Michoacán, Nayarit y Jalisco, excepto los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$436.57 |
+| Todos los municipios de Aguascalientes, Guanajuato, Querétaro, San Luis Potosí, Zacatecas y los municipios de Bolaños, Colotlán, Encarnación de Díaz, Huejúcar, Huejuquilla, Lagos de Moreno, Mezquitic, Ojuelos de Jalisco, Santa María de los Ángeles, Teocaltiche, Villa Guerrero y Villa Hidalgo del estado de Jalisco. | \$182.14 |
+| Todos los municipios de los estados de Guerrero, Oaxaca, Puebla, Tlaxcala y Veracruz. | \$31.12 |
+| Todos los municipios de los estados de Campeche, Chiapas, Quintana Roo, Tabasco y Yucatán. | \$21.03 |
+| Todos los municipios de los estados de Hidalgo, Morelos y Estado de México, y todas las delegaciones del Distrito Federal. | \$1,634.94 |
+
+Para las concesiones cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión, por la proporción que represente la población total del área concesionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población, provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto, provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
+
+Para los casos en que el área de cobertura de una concesión cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
+
+El pago de los derechos previstos en el presente artículo se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
 ##### Artículo 244-B.
 
@@ -9134,6 +8784,22 @@ Para las concesiones y permisos cuya área de cobertura sea menor que el área d
 Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
 
 El pago del derecho a que se refiere este artículo, se realizará sin perjuicio de lo dispuesto por el artículo 14 de la Ley Federal de Telecomunicaciones.
+
+##### Artículo 244-E-1.
+
+Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico comprendidas en los rangos de frecuencias en megahertz señalados en la tabla de Rango de frecuencias en megahertz que a continuación se indica, pagarán anualmente el derecho por el uso, goce, aprovechamiento o explotación de bandas de frecuencia del espectro radioeléctrico, por cada región en la que operen y por cada kilohertz concesionado o permisionado, conforme a las cuotas y coberturas señaladas en la tabla B del artículo 244-E de esta Ley, según corresponda.
+
+|   |   |
+|---|---|
+| Rango de frecuencias en Megahertz |  |
+| De 1770 MHz | A 1780 MHz |
+| De 2170 MHz | A 2180 MHz |
+
+Para las concesiones y permisos cuya área de cobertura sea menor que el área de la región en la que se ubique de acuerdo con la tabla B del artículo 244-E de esta Ley, la cuota del derecho que se deberá pagar será la que se obtenga de multiplicar la cuota que de conformidad con la tabla señalada corresponda a la región en la que se ubique la concesión o permiso, por la proporción que represente la población total del área concesionada o permisionada entre la población total del área en la que se ubique según la tabla mencionada. Para estos cálculos se deberá utilizar la población indicada en los resultados definitivos del ejercicio inmediato anterior, referidos exclusivamente a población, provenientes de los conteos de Población y Vivienda publicados por el Instituto Nacional de Estadística y Geografía o, en su defecto, provenientes del último Censo General de Población y Vivienda publicado por dicho Instituto.
+
+Para los casos en que el área de cobertura de una concesión o permiso cubra más de una región de las que se señalan en la tabla B del artículo 244-E de esta Ley, se deberá realizar para cada región, en su caso, las operaciones descritas en el párrafo anterior y el monto del derecho a pagar será la suma de las cuotas que correspondan.
+
+El pago de los derechos previstos en el presente artículo se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
 
 ##### Artículo 244-F.
 
@@ -10071,10 +9737,6 @@ Están obligados al pago del derecho por el acceso a los museos, monumentos y zo
 
 Áreas tipo AAA: \$64.25
 
-y después del horario normal de
-
-operación \$214.21
-
 Áreas tipo AA: \$61.60
 
 Áreas tipo A: \$52.22
@@ -10083,29 +9745,33 @@ operación \$214.21
 
 Áreas tipo C: \$38.83
 
+Tratándose del pago del derecho previsto en el párrafo anterior, después del horario normal de operación se pagará la cuota de \$214.21
+
 Para efectos de este artículo se consideran:
 
 Áreas tipo AAA:
 
-Zona Arqueológica de Palenque (con museo); Museo y Zona Arqueológica de Templo Mayor; Museo Nacional de Antropología; Museo Nacional de Historia; Zona Arqueológica de Teotihuacán (con museos); Zona Arqueológica de Monte Albán (con museo); Museo de las Culturas de Oaxaca; Zona Arqueológica de Tulum; Zona Arqueológica de Cobá; Zona Arqueológica de Tajín (con museo); Zona Arqueológica de Chichén Itzá (con museo); Zona Arqueológica Uxmal (con museo); Zona Arqueológica de Xochicalco (con museo); y Museo Maya de Cancún y Sitio Arqueológico de San Miguelito;
+Zona Arqueológica de Palenque (con museo); Museo y Zona Arqueológica de Templo Mayor; Museo Nacional de Antropología; Museo Nacional de Historia; Zona Arqueológica de Teotihuacán (con museos); Zona Arqueológica de Monte Albán (con museo); Museo de las Culturas de Oaxaca; Zona Arqueológica de Tulum; Zona Arqueológica de Cobá; Zona Arqueológica de Tajín (con museo); Zona Arqueológica de Chichén Itzá (con museo); Zona Arqueológica Uxmal (con museo); Zona Arqueológica de Xochicalco (con museo); Museo Maya de Cancún y Sitio Arqueológico de San Miguelito; Zona Arqueológica Paquime; Sitio Arqueológico Calakmul; Monumento Inmueble Histórico Templo San Francisco Javier (Museo Nacional del Virreinato); Monumento Inmueble Histórico Ex Convento San Diego (Museo Nacional de las Intervenciones); Zona Arqueológica Cholula (con museo); Sitio Arqueológico San Gervasio; y Galería de Historia.
 
 Áreas tipo AA:
 
-Zona Arqueológica de Paquimé y Museo de las Culturas del Norte; Museo Nacional del Virreinato; Zona Arqueológica Kohunlich; Zona Arqueológica Cacaxtla y Xochitécatl (con museo); Zona Arqueológica de Dzibilchaltún y Museo del Pueblo Maya; Zona Arqueológica Yaxchilán; Sitio Arqueológico de Tamtoc y Zona Arqueológica de Plazuelas; Sitio Arqueológico Ek-Balam; y Sitio Arqueológico Xcambó;
+Zona Arqueológica Kohunlich; Zona Arqueológica Cacaxtla y Xochitécatl (con museo); Zona Arqueológica de Dzibilchaltún y Museo del Pueblo Maya; Sitio Arqueológico de Tamtoc; Sitio Arqueológico Ek-Balam; Sitio Arqueológico Xcambó; Sitio Arqueológico Bonampak; Zona Arqueológica Tula (con museo); Zona Arqueológica Mitla; Zona Arqueológica Xelhá; Sitio Arqueológico Xcaret; Zona Arqueológica Yagul; y Sitio Arqueológico Sierra de San Francisco.
 
 Áreas tipo A:
 
-Zona Arqueológica Becán; Zona Arqueológica de Edzná; Zona Arqueológica de Calakmul; Zona Arqueológica Bonampak; Zona Arqueológica de Tonina (con museo); Museo Regional de Chiapas; Museo Regional de los Altos de Chiapas; Museo Histórico Ex-aduana de Cd. Juárez; Museo del Carmen; Galería de Historia; Museo Nacional de las Intervenciones; Museo Histórico de Acapulco Fuerte de San Diego; Zona Arqueológica Tula (con museo); Museo Regional de Hidalgo; Museo Regional de Guadalajara; Zona Arqueológica de Malinalco; Museo Regional Cuauhnáhuac; Museo Regional de Nuevo León Ex Obispado; Zona Arqueológica de Cholula (con museo); Museo Regional de Puebla; Zona Arqueológica de Cantoná; Museo Regional de Querétaro; Zona Arqueológica San Gervasio; Zona Arqueológica Dzibanché; Zona Arqueológica de Kinichna; Zona Arqueológica Chacchobén; Zona Arqueológica Comalcalco (con museo); Museo Regional de Tlaxcala; Museo Fuerte San Juan de Ulúa; Museo Local Baluarte de Santiago; Zona Arqueológica Vega de la Peña; Zona Arqueológica de Cuajilote; Museo Regional de Yucatán “Palacio Cantón”; Museo de Guadalupe; Zona Arqueológica de la Quemada (con museo); Museo Regional de la Laguna; Museo Regional de Colima; Zona Arqueológica Tzin tzun tzan (con museo); Museo de la Cultura Huasteca; y Zona Arqueológica de las Labradas.
+Zona Arqueológica Becán; Zona Arqueológica de Edzná; Zona Arqueológica de Tonina (con museo); Museo Regional de Chiapas; Museo Regional de los Altos de Chiapas; Museo del Carmen; Museo Histórico de Acapulco Fuerte de San Diego; Museo Regional de Guadalajara; Zona Arqueológica de Malinalco; Museo Regional Cuauhnáhuac; Museo Regional de Nuevo León Ex Obispado; Museo Regional de Puebla; Zona Arqueológica de Cantoná; Museo Regional de Querétaro; Zona Arqueológica Dzibanché; Zona Arqueológica de Kinichna; Zona Arqueológica Chacchobén; Zona Arqueológica Comalcalco (con museo); Museo Regional de Tlaxcala; Museo Fuerte San Juan de Ulúa; Museo Local Baluarte de Santiago; Zona Arqueológica Vega de la Peña; Zona Arqueológica de Cuajilote; Museo Regional de Yucatán “Palacio Cantón”; Museo de Guadalupe; Zona Arqueológica de la Quemada (con museo); Museo Regional de la Laguna; Museo Regional de Colima; Zona Arqueológica Tzin tzun tzan (con museo); Museo de la Cultura Huasteca; y Zona Arqueológica de las Labradas.
 
 Áreas tipo B:
 
-Museo Regional Histórico de Aguascalientes; Museo de las Misiones Jesuitas; Zona Arqueológica de San Francisco; Zona Arqueológica Chicanná; Zona Arqueológica Xpuhil; Zona Arqueológica de Chinkultic; Museo Casa Carranza; Ex convento de Actopan; Zona Arqueológica Calixtlahuaca; Museo Virreinal de Acolman; Zona Arqueológica Santa Cecilia Acatitlán (con museo); Zona Arqueológica de San Bartolo Tenayuca (con museo); Zona Arqueológica Tingambato; Zona Arqueológica Teopanzolco; Zona Arqueológica El Tepoxteco (Tepoztlán); Zona Arqueológica de Mitla; Museo Casa de Juárez; Zona Arqueológica de Yagul; Museo Histórico de la No Intervención; Museo del Valle de Tehuacán; Museo de la Evangelización; Fuerte de Guadalupe; Zona Arqueológica Xel-Ha; Zona Arqueológica El Rey; Zona Arqueológica de X-Caret; Zona Arqueológica Oxtankah; Museo Regional de Sonora; Zona Arqueológica de Cempoala (con museo); Museo de Artes e Industrias Populares; Museo Tuxteco; Zona Arqueológica de Kabah; Zona Arqueológica de Labná; Zona Arqueológica de Sayil; Zona Arqueológica Gruta de Balankanché; Zona Arqueológica de Chacmultún; Zona Arqueológica Gruta de Loltún; Zona Arqueológica de Oxkintok; Museo Regional de Nayarit; Museo Arqueológico de Cancún; Museo Arqueológico de Campeche; Museo Regional Potosino; Museo Casa de Allende; Museo Regional Michoacano; Zona Arqueológica la Venta (con museo); Zona Arqueológica la Campana; Zona Arqueológica San Felipe Los Alzati; Zona Arqueológica Chalcatzingo; Zona Arqueológica La Ferrería; Zona Arqueológica Ixtlán del Río-Los Toriles; y Zona Arqueológica el Meco.
+Museo Regional Histórico de Aguascalientes; Museo de las Misiones Jesuitas; Zona Arqueológica Chicanná; Zona Arqueológica Xpuhil; Museo Casa Carranza; Ex convento de Actopan; Zona Arqueológica Calixtlahuaca; Museo Virreinal de Acolman; Zona Arqueológica Santa Cecilia Acatitlán (con museo); Zona Arqueológica de San Bartolo Tenayuca (con museo); Zona Arqueológica Tingambato; Zona Arqueológica Teopanzolco; Zona Arqueológica El Tepoxteco (Tepoztlán); Museo Casa de Juárez; Museo Histórico de la No Intervención; Museo del Valle de Tehuacán; Museo de la Evangelización; Fuerte de Guadalupe; Zona Arqueológica El Rey; Zona Arqueológica Oxtankah; Museo Regional de Sonora; Zona Arqueológica de Cempoala (con museo); Museo de Artes e Industrias Populares; Museo Tuxteco; Zona Arqueológica de Kabah; Zona Arqueológica de Labná; Zona Arqueológica de Sayil; Zona Arqueológica Gruta de Balankanché; Zona Arqueológica de Chacmultún; Zona Arqueológica Gruta de Loltún; Zona Arqueológica de Oxkintok; Museo Regional de Nayarit; Museo Arqueológico de Campeche; Museo Regional Potosino; Museo Casa de Allende; Museo Regional Michoacano; Zona Arqueológica la Venta (con museo); Zona Arqueológica la Campana; Zona Arqueológica San Felipe Los Alzati; Zona Arqueológica Chalcatzingo; Zona Arqueológica Ixtlán del Río-Los Toriles; y Zona Arqueológica el Meco.
 
 Áreas tipo C:
 
-Zona Arqueológica el Vallecito; Museo Regional Baja California Sur; Museo Arqueológico Camino Real Hecelchacán; Museo de las Estelas Mayas Baluarte de la Soledad; Museo Histórico Reducto San José El Alto "Armas y Marinería"; Zona Arqueológica de Balamkú; Zona Arqueológica de Hochob; Zona Arqueológica de Santa Rosa Xtampak; Zona Arqueológica El Tigre; Zona Arqueológica el Chanal; Museo Arqueológico del Soconusco; Museo Ex convento Agustino de San Pablo; Museo de Guillermo Spratling; Ex Convento de San Andrés Epazoyucan; Ex-convento de Ixmiquilpan; Museo Arqueológico de Cd. Guzmán; Zona Arqueológica Los Melones; Zona Arqueológica de Tlapacoya; Monumento Histórico Capilla de Tlalmanalco; Ex Convento de Oxtotipac; Museo de Sitio Casa de Morelos; Zona Arqueológica de Ihuatzio; Zona Arqueológica Huandacareo La Nopalera; Zona Arqueológica Tres Cerritos; Museo Histórico del Oriente de Morelos; Zona Arqueológica Las Pilas; Zona Arqueológica Coatetelco (con museo); Ex convento y Templo de Santiago; Cuilapan; Zona Arqueológica de Dainzu; Zona Arqueológica Lambityeco; Capilla de Teposcolula; Ex convento de Yanhuitlán; Zona Arqueológica de Zaachila; Ex convento de Tecali; Museo del Arte Religioso de Santa Mónica; Zona Arqueológica de Yohualichan; Casa del Dean; Ex convento San Francisco, Tecamachalco; Ex convento de San Francisco Huaquechula; Zona Arqueológica de Toluquilla; Zona Arqueológica de Malpasito; Zona Arqueológica de Tizatlán (con museo); Zona Arqueológica de Ocotelulco (con museo); Zona Arqueológica de Tres Zapotes (con museo); Zona Arqueológica Las Higueras (con museo); Zona Arqueológica de Quiahiztlan; Zona Arqueológica Mayapán; Zona Arqueológica de Acanceh; Zona Arqueológica Ruinas de Ake; Zona Arqueológica Chalchihuites; Museo Arqueológico de Mazatlán; Museo de la Estampa Ex Convento de Santa María Magdalena Cuitzeo; Museo Local del Cuale, Puerto Vallarta; Casa de Hidalgo, Dolores Hidalgo, Gto.; Pinacoteca del Estado Juan Gamboa Guzmán; Zona Arqueológica de Tenam Puente; Zona Arqueológica Las Ranas; y Zona Arqueológica de Muyil.
+Zona Arqueológica el Vallecito; Museo Regional Baja California Sur; Museo Arqueológico Camino Real Hecelchacán; Museo de las Estelas Mayas Baluarte de la Soledad; Museo Histórico Reducto San José El Alto "Armas y Marinería"; Zona Arqueológica de Balamkú; Zona Arqueológica de Hochob; Zona Arqueológica de Santa Rosa Xtampak; Zona Arqueológica El Tigre; Zona Arqueológica el Chanal; Museo Arqueológico del Soconusco; Museo Ex convento Agustino de San Pablo; Museo de Guillermo Spratling; Ex Convento de San Andrés Epazoyucan; Museo Arqueológico de Cd. Guzmán; Zona Arqueológica Los Melones; Zona Arqueológica de Tlapacoya; Monumento Histórico Capilla de Tlalmanalco; Ex Convento de Oxtotipac; Museo de Sitio Casa de Morelos; Zona Arqueológica de Ihuatzio; Zona Arqueológica Huandacareo La Nopalera; Zona Arqueológica Tres Cerritos; Museo Histórico del Oriente de Morelos; Zona Arqueológica Las Pilas; Zona Arqueológica Coatetelco (con museo); Ex convento y Templo de Santiago; Cuilapan; Zona Arqueológica de Dainzu; Zona Arqueológica Lambityeco; Capilla de Teposcolula; Ex convento de Yanhuitlán; Zona Arqueológica de Zaachila; Ex convento de Tecali; Museo del Arte Religioso de Santa Mónica; Zona Arqueológica de Yohualichan; Casa del Dean; Ex convento San Francisco, Tecamachalco; Ex convento de San Francisco Huaquechula; Zona Arqueológica de Toluquilla; Zona Arqueológica de Malpasito; Zona Arqueológica de Tizatlán (con museo); Zona Arqueológica de Tres Zapotes (con museo); Zona Arqueológica Las Higueras (con museo); Zona Arqueológica de Quiahiztlan; Zona Arqueológica Mayapán; Zona Arqueológica de Acanceh; Zona Arqueológica Ruinas de Ake; Zona Arqueológica Chalchihuites; Museo Arqueológico de Mazatlán; Museo de la Estampa Ex Convento de Santa María Magdalena Cuitzeo; Casa de Hidalgo, Dolores Hidalgo, Gto.; Pinacoteca del Estado Juan Gamboa Guzmán; Zona Arqueológica de Tenam Puente; Zona Arqueológica Las Ranas; y Zona Arqueológica de Muyil.
 
 El pago de este derecho deberá hacerse previamente al ingreso a los museos, monumentos y zonas arqueológicas a que se refiere este artículo.
+
+Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
 
 No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Antropología e Historia, para realizar estudios afines a los museos, monumentos y zonas arqueológicas a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos, monumentos y zonas arqueológicas los domingos.
 
@@ -10139,47 +9805,31 @@ b). Las instituciones públicas que realicen conjuntamente con el Instituto Naci
 
 Están obligadas al pago del derecho por el acceso a los museos propiedad de la Federación y administrados por el Instituto Nacional de Bellas Artes y Literatura, las personas que tengan acceso a los mismos, conforme a las siguientes cuotas:
 
-Recinto tipo 1: \$48.69
+Recinto tipo 1: \$60.00
 
-Recinto tipo 2: \$41.74
+Recinto tipo 2: \$45.00
 
-Recinto tipo 3: \$34.79
-
-Recinto tipo 4: \$27.82
-
-Recinto tipo 5: \$20.88
-
-Recinto tipo 6: \$13.92
+Recinto tipo 3: \$30.00
 
 Para los efectos de este artículo se consideran:
 
-Recinto tipo 1:
+Recintos tipo 1 Museos Históricos:
 
-Museo del Palacio de Bellas Artes
+Museo del Palacio de Bellas Artes; Museo Nacional de Arte; Museo de Arte Moderno y Museo Tamayo Arte Contemporáneo Internacional “Rufino Tamayo”.
 
-Recinto tipo 2:
+Recintos tipo 2 Museos Emblemáticos:
 
-Museo Nacional de Arte
+Museo Alvar y Carmen T. Carrillo Gil; Museo Nacional de San Carlos; Museo Nacional de la Estampa y Museo Nacional de Arquitectura.
 
-Recinto tipo 3:
+Recintos tipo 3 Centros Expositivos:
 
-Museo Nacional de San Carlos
-
-Recintos tipo 4:
-
-Museo de Arte Moderno y Museo Nacional de Arquitectura.
-
-Recintos tipo 5:
-
-Museo de Arte Alvar y Carmen T. De Carrillo Gil, Museo Mural Diego Rivera, Museo de Arte Contemporáneo Internacional “Rufino Tamayo” y Laboratorio Arte Alameda.
-
-Recintos tipo 6:
-
-Museo Casa Estudio Diego Rivera y Frida Kahlo, Museo Nacional de la Estampa y Sala de Arte Público “David Alfaro Siqueiros”.
+Museo Casa Estudio Diego Rivera y Frida Kahlo; Sala de Arte Público Siqueiros/La Tallera; Laboratorio Arte Alameda y Museo Mural Diego Rivera.
 
 El pago del derecho a que se refiere este precepto deberá hacerse previo al ingreso a los recintos correspondientes.
 
-No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos.
+Las cuotas de los derechos señalados en el presente artículo, se ajustarán para su pago a múltiplos de \$5.00. Para efectuar este ajuste, las cuotas aumentarán o disminuirán, según sea el caso, a la unidad de ajuste más próxima. Cuando la cuota se encuentre a la misma distancia de dos unidades de ajuste, se disminuirá a la unidad inmediata anterior.
+
+No pagarán el derecho a que se refiere este artículo, las personas mayores de 60 años, menores de 13 años, jubilados, pensionados, discapacitados, profesores y estudiantes en activo, así como los pasantes o investigadores que cuenten con permiso del Instituto Nacional de Bellas Artes y Literatura, para realizar estudios afines a los museos, a que se refiere este artículo. Asimismo, estarán exentos del pago de este derecho, los visitantes nacionales y extranjeros residentes en México que accedan a los museos los domingos. Los miembros del Consejo Internacional de Museos pagarán el 50% de la cuota a que se refiere el presente artículo.
 
 ##### Artículo 288-A-2.
 
@@ -15145,7 +14795,7 @@ Para los efectos de lo establecido en este numeral, los contribuyentes deberán 
 
 La Comisión Nacional del Agua podrá expedir las disposiciones de carácter general que sean necesarias para la correcta y debida aplicación de la presente disposición.
 
-**Décimo.** Para los efectos del artículo 291, en relación con el 3o., cuarto párrafo fracciones I y II, de la Ley Federal de Derechos, el Servicio a la Navegación en el Espacio Aéreo Mexicano no está obligado a llevar a cabo el procedimiento descrito en dichos numerales, respecto de aquellos usuarios que no cuenten con registro federal de contribuyentes, domicilio fiscal y/o representante legal en territorio nacional.
+**Décimo.** (Se deroga)
 
 **Décimo Primero.** Cuando en la Ley Federal de Derechos se haga referencia a los artículos 92, 215 y 216 de la Ley del Impuesto sobre la Renta que se abroga, se entenderá que se refiere a los artículos 11, 179 y 180 de la Ley del Impuesto sobre la Renta, respectivamente.
 
@@ -15250,3 +14900,81 @@ Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2015
 Atentamente.
 
 México, D. F., a 17 de diciembre de 2014.- El Jefe del Servicio de Administración Tributaria, Aristóteles Núñez Sánchez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de Derechos.
+
+*Publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015*
+
+**ARTÍCULO ÚNICO.** Se REFORMAN los artículos 8o., primer párrafo y fracción I; 13, fracción IV; 18-B; 20, fracción V; 24, fracción IV; 30-C; 31, primer párrafo y fracción I; 31-A-1; 31-A-2; 61-F; 86-C; 86-D, fracción I; 90, fracción II; 165, primer párrafo y fracciones I, primer párrafo, II, incisos a), primer párrafo, b), primer párrafo, y e) primer párrafo, y VII; 166, primer párrafo; 169, primer párrafo, fracciones I, segundo párrafo, III, incisos a), b), c), d), e) y f), IV, incisos a), b), c), d), e) y f), y VI, primer párrafo; 194-H, Tablas A y B; 194-U, fracciones I y II; 195-A, fracciones VI, segundo párrafo, VIII, primer y segundo párrafos y X, primer párrafo; 231-A; 233, fracción III; 288, primer párrafo; Áreas tipo AAA, AA, A, B y C; 288-A-1; se ADICIONAN los artículos 5o., con un segundo párrafo, pasando los actuales segundo, tercer, cuarto y quinto párrafos a ser tercer, cuarto, quinto y sexto párrafos; 13, con un segundo párrafo; 29, fracciones XXVII, XXVIII, XXIX, XXX y XXXI; 30-E; 61-A; 72, con una fracción X; 73-G; 77; 77-A; 86-D-2; 148, Apartados A, fracciones I, inciso a) con un numeral 4, II, con un inciso d), C, con un segundo párrafo, pasando el actual segundo párrafo a ser tercer párrafo, y D, con las fracciones II, VI, VII y IX; 171, con una fracción VII; 171-B; el Capítulo IX del Título I denominado “Del Instituto Federal de Telecomunicaciones” que comprende los artículos 173; 173-A; 173-B; 174; 174-A; 174-B; 174-C; 174-D; 174-E; 174-F; 174-G; 174-H; 174-I; 174-J; 174-K; 174-L y 174-M; 244; 244-A; 244-E-1; 288, con un segundo y quinto párrafos, pasando los actuales segundo, tercer, cuarto y quinto párrafos a ser tercer, cuarto, sexto y séptimo párrafos; y se DEROGAN los artículos 20, fracciones VI y VII; 23, fracciones V y VI; 31, fracción II; la Sección Primera del Capítulo VIII del Título I denominada “Servicios de Telecomunicaciones” con los artículos 91; 93; 94; 94-A; 95; 96; 97; 98; 99; 100; 101; 102 y 105; la Sección Tercera del Capítulo VIII del Título I denominada “Concesiones, Permisos, Autorizaciones e Inspecciones” con los artículos 120; 123; 124; 124-A; 125; 125-A; 126; 130; 131; 138; 141-A y 141-B; 169, segundo párrafo; 195-P; 195-Q; 195-R, y 243 de la Ley Federal de Derechos para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2016, salvo la derogación del artículo 243 y la adición del artículo 244-E-1, las cuales entrarán en vigor a partir del 1 de enero de 2018.
+
+**Segundo.** Durante el año 2016, en materia de derechos se aplicarán las siguientes disposiciones:
+
+I. Por el registro de título de técnico o profesional técnico expedidos por Instituciones del Sistema Educativo Nacional que impartan educación del tipo medio superior, así como la expedición de la respectiva cédula profesional, se pagará el 30% del monto que corresponda en términos de las fracciones IV y IX del artículo 185 de la Ley Federal de Derechos.
+
+II. Las entidades financieras sujetas a la supervisión de la Comisión Nacional Bancaria y de Valores a que se refiere el artículo 29-D de la Ley Federal de Derechos vigente para el ejercicio fiscal de 2016, con excepción de las instituciones de banca múltiple, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refiere el citado artículo 29-D, podrán optar por pagar la cuota que de conformidad con las disposiciones vigentes en el ejercicio fiscal de 2015 hubieren optado por pagar para el referido ejercicio fiscal, más el 3% de dicha cuota. En ningún caso los derechos a pagar para el ejercicio fiscal de 2016 por concepto de inspección y vigilancia, podrán ser inferiores a la cuota mínima establecida para cada sector para el ejercicio fiscal de 2016, conforme a lo previsto en el propio artículo 29-D.
+
+Las entidades financieras a que se refiere el artículo 29-D, fracciones I, III, V, VI, VIII, IX, XI, XIII, XV, XVIII y XIX de la Ley Federal de Derechos, que se hayan constituido en el ejercicio fiscal de 2015, podrán optar por pagar la cuota mínima correspondiente para el ejercicio fiscal de 2016 conforme a las citadas fracciones del artículo 29-D, en lugar de pagar el derecho por concepto de inspección y vigilancia en términos de lo dispuesto en tales fracciones, de la referida Ley.
+
+Tratándose de las casas de bolsa, para determinar la cuota mínima correspondiente al ejercicio fiscal de 2016 para los efectos de la opción a que se refieren los párrafos anteriores, se considerará como capital mínimo requerido para funcionar como casa de bolsa el equivalente en moneda nacional a tres millones de unidades de inversión.
+
+III. Las instituciones de banca múltiple a que se refiere el artículo 29-D, fracción IV de la Ley Federal de Derechos, en lugar de pagar el derecho por concepto de inspección y vigilancia a que se refiere dicha fracción, podrán optar por pagar la cuota que de conformidad con las disposiciones vigentes en el ejercicio fiscal de 2015 hubieren optado por pagar para dicho ejercicio fiscal, más el 10% del resultado de la suma de los incisos a) y b) de la propia fracción IV del citado artículo 29-D. En ningún caso los derechos a pagar para el ejercicio fiscal de 2016 por concepto de inspección y vigilancia podrán ser inferiores a la cuota mínima establecida para dicho sector para el ejercicio fiscal en cita, conforme a lo previsto en la mencionada fracción IV del artículo 29-D de la Ley Federal de Derechos.
+
+Las entidades financieras a que se refiere el párrafo anterior que se hayan constituido en el ejercicio fiscal de 2015, podrán optar por pagar la cuota mínima para el ejercicio fiscal de 2016 conforme a la citada fracción del referido artículo 29-D, en lugar de pagar el derecho por concepto de inspección y vigilancia en términos de lo dispuesto en dicha fracción.
+
+IV. Cuando los contribuyentes ejerzan la opción de pagar los derechos por concepto de inspección y vigilancia en los términos previstos por las fracciones II y III de este artículo y realicen el pago anual durante el primer trimestre del ejercicio fiscal de 2016, no les será aplicable el descuento del 5% establecido en la fracción I del artículo 29-K de la Ley Federal de Derechos.
+
+**Tercero.** Se deroga el artículo Décimo de las Disposiciones Transitorias de la Ley Federal de Derechos contenidas en el artículo Sexto del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto al Valor Agregado; de la Ley del Impuesto Especial sobre Producción y Servicios; de la Ley Federal de Derechos, se expide la Ley del Impuesto sobre la Renta, y se abrogan la Ley del Impuesto Empresarial a Tasa Única, y la Ley del Impuesto a los Depósitos en Efectivo, publicado en el Diario Oficial de la Federación el 11 de diciembre de 2013.
+
+**Cuarto.** Para los efectos de los artículos 150-C y 291, en relación con el 3o., cuarto párrafo, fracciones I y II de la Ley Federal de Derechos, Servicios a la Navegación en el Espacio Aéreo Mexicano no está obligado a llevar a cabo el procedimiento descrito en dichos numerales, respecto de aquellos usuarios que no cuenten con registro federal de contribuyentes, domicilio fiscal y/o representante legal en territorio nacional.
+
+**Quinto.** Los concesionarios y permisionarios de bandas de frecuencias del espectro radioeléctrico cuyos títulos sean otorgados, prorrogados, renovados o se les autoricen servicios adicionales a los autorizados en dichos títulos, a partir de la entrada en vigor del presente Decreto en la banda de frecuencias de 2500 MHz a 2690 MHz, pagarán los derechos establecidos en el artículo 244 de la Ley Federal de Derechos.
+
+Lo dispuesto en el párrafo anterior, también será aplicable cuando en los términos del artículo Cuarto Transitorio del Decreto por el que se reforman y adicionan diversas disposiciones de los artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos, en materia de telecomunicaciones, publicado en el Diario Oficial de la Federación el 11 de junio de 2013, los concesionarios y permisionarios de dicha banda de frecuencias presten servicios a través de sus redes con un modelo de concesión única o estén efectivamente prestando servicios de acceso inalámbrico fijo o móvil.
+
+Los concesionarios y permisionarios a los que se refiere este artículo no estarán obligados al pago de otros derechos por el uso, goce, aprovechamiento o explotación de bandas de frecuencias del espectro radioeléctrico establecidos en el Capítulo XI del Título II de la Ley Federal de Derechos.
+
+El pago de los derechos previstos en este artículo, se deberá realizar sin perjuicio del cumplimiento de las obligaciones fiscales contenidas en los respectivos títulos de concesión, así como contraprestaciones a que se refiere la Ley Federal de Telecomunicaciones y Radiodifusión aplicables con motivo del otorgamiento, renovación o prórroga de títulos de concesión o autorización de servicios adicionales.
+
+**Sexto.** Los contribuyentes obligados a pagar el derecho por la explotación, uso o aprovechamiento de aguas nacionales, a que se refiere el Capítulo VIII del Título II de la Ley Federal de Derechos, siempre que la zona de disponibilidad de la cuenca donde se extrae el recurso hídrico se modifique a una con menor disponibilidad en términos del artículo 231, fracción I de la citada Ley como consecuencia del establecimiento de reservas de agua para garantizar el caudal ecológico en la cuenca, podrán acreditar contra el derecho por uso, explotación o aprovechamiento de aguas nacionales de la misma fuente de extracción a su cargo, el porcentaje que corresponda de la diferencia resultante de disminuir al monto del derecho citado que se calcule conforme a la zona de disponibilidad de la cuenca determinada en términos del artículo 231, fracción I de la Ley Federal de Derechos, un monto equivalente a la cantidad del citado derecho que corresponda sin considerar el volumen de la reserva de agua para caudal ecológico. Para el cálculo de la diferencia se tomará en consideración el mismo trimestre y fuente de extracción que resulte de la zona de disponibilidad.
+
+Durante el primer ejercicio fiscal en el que se apruebe el programa a que se hace referencia en el párrafo siguiente, el contribuyente podrá acreditar contra el derecho a su cargo, un importe equivalente al 100% de la diferencia citada en el párrafo que antecede, durante el segundo ejercicio fiscal, podrá acreditar el 75% de la diferencia; en el tercer ejercicio fiscal, podrá acreditar el 50% de la diferencia; para el cuarto ejercicio fiscal podrá acreditar el 25% de la diferencia; y finalmente, para el quinto ejercicio fiscal se deberá de cubrir el monto total del derecho.
+
+Los contribuyentes que opten por pagar el derecho conforme a lo previsto en el presente artículo, deberán obtener autorización previa por parte de la Comisión Nacional del Agua para realizar un programa de acciones que tenga como resultado el uso eficiente de aguas nacionales extraídas en la fuente de extracción correspondiente a través del reúso de aguas residuales. El contribuyente acreditará el uso eficiente a través de la metodología que publique la Comisión Nacional del Agua en el Diario Oficial de la Federación o, en su caso, la Norma Mexicana que corresponda en materia de uso eficiente del agua, en las cuales deberán preverse acciones alternativas para el caso de que exista imposibilidad de utilizar aguas residuales.
+
+Para los efectos del párrafo anterior, los contribuyentes estarán obligados a presentar ante la Comisión Nacional del Agua, en los primeros diez días posteriores a la conclusión de cada ejercicio fiscal donde se aplique el presente mecanismo, un informe con los resultados del programa de acciones autorizado por dicha Comisión. En caso de que los contribuyentes no presenten el informe señalado en este párrafo en los plazos establecidos para ello o no acrediten los resultados comprometidos, el mecanismo previsto en este artículo quedará sin efectos, en cuyo caso la cantidad que se disminuyó con motivo del presente beneficio deberá ser cubierta por el contribuyente con las actualizaciones y recargos correspondientes dentro del plazo de 30 días hábiles contados a partir del día siguiente en que surta efectos la notificación de la resolución que dé a conocer la no presentación del informe o el no cumplimiento del programa autorizado.
+
+Se otorga un crédito fiscal a los contribuyentes a que se refiere el primer párrafo de este numeral y que con anterioridad a la entrada en vigor del presente Decreto se haya modificado la zona de disponibilidad de la cuenca en donde se extrae el recurso hídrico a una con menor disponibilidad en términos del artículo 231, fracción I de la Ley Federal de Derechos como consecuencia del establecimiento de reservas de agua para garantizar el caudal ecológico en la cuenca respecto del derecho por uso de aguas nacionales correspondiente a los ejercicios de 2014 y 2015, en un importe igual al resultado de disminuir al monto del derecho que se calcule conforme a la zona de disponibilidad de la cuenca determinada en términos del artículo 231, fracción I de la Ley Federal de Derechos, la cantidad de la misma contribución, periodo y fuente de extracción que resulte de la zona de disponibilidad que corresponde sin considerar el volumen de la reserva de agua para caudal ecológico; en caso de que se haya cubierto el derecho correspondiente a los ejercicios fiscales de 2014 y 2015, incluyendo la diferencia antes mencionada, el crédito fiscal podrá ser acreditado para cubrir la misma contribución que se cause a partir del ejercicio fiscal de 2016.
+
+Para poder optar por aplicar el mecanismo a que se refiere el primer y quinto párrafos de este artículo, el contribuyente deberá, a más tardar en la fecha límite para presentar la declaración y pago a que se refiere el artículo 226 de la Ley Federal de Derechos, cumplir con los siguientes requisitos:
+
+I. Estar al corriente en el pago y demás obligaciones fiscales en materia de los derechos por uso de aguas nacionales y sus bienes públicos inherentes;
+
+II. Llenar y mantener actualizada toda la información en el Padrón Único de Usuarios y Contribuyentes, y
+
+III. No tener créditos fiscales determinados pendientes de pago o, en caso de haber sido impugnados en algún medio de defensa, estén totalmente garantizados.
+
+México, D.F., a 28 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Juan Manuel Celis Aguirre, Secretario.- Sen. Hilda E. Flores Escalera, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### RESOLUCIÓN Miscelánea Fiscal para 2016 y su anexo 19.
+
+*Publicada en el Diario Oficial de la Federación el 23 de diciembre de 2015*
+
+Anexo 19 de la Resolución Miscelánea Fiscal para 2016
+
+Contenido
+
+Cantidades actualizadas establecidas en la Ley Federal de Derechos del año 2016
+
+………
+
+Atentamente.
+
+Ciudad de México a 14 de diciembre de 2015.- Por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en los artículos 2, apartado B, fracción VIII y 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria, publicado en el Diario Oficial de la Federación el 24 de agosto de 2015, en vigor a partir del 22 de noviembre del mismo año, firma en suplencia el Administrador General Jurídico, Jaime Eusebio Flores Carrasco.- Rúbrica.
