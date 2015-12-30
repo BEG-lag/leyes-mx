@@ -3,12 +3,12 @@ title: Ley Federal de Presupuesto y Responsabilidad Hacendaria
 abbreviation: LFPRH
 slug: lfprh
 published_dof: 2006-03-30
-last_reform_dof: 2014-08-11
-articles: 119
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_110814.doc
-archived: https://web.archive.org/web/20150316000542/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_110814.doc
-source_sha256: c506f58be351c3a514eaf03387b2f095206b9ba03cda1afd52b995527ddbefb0
-retrieved: 2015-03-16
+last_reform_dof: 2015-12-30
+articles: 120
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPRH_301215.doc
+archived: https://web.archive.org/web/20181105065547/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPRH_301215.doc
+source_sha256: ac9bfc81d37ba9169143d3c6724460ceb93478bd4e3dace4d7ac6a02ab3a9729
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfprh.htm
 history_since: 2006-03-30
 ---
@@ -19,12 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-08-2014
-
-> Notas de vigencia:
-> Las modificaciones a los artículos 2, fracciones XXIII-Bis, XXX-Bis, XLVII-Bis y LIV-Bis; 17, octavo y décimo párrafos; 19, fracción IV, incisos b) y c) y párrafos segundo y quinto, y fracción V; 21; 40, fracción II, inciso f); y 41, fracción II, inciso n), así como la adición del nuevo Título Quinto denominado “De las Transferencias del Fondo Mexicano del Petróleo”, con artículos 87 al 97, publicadas por DOF 11-08-2014, entrarán en vigor el 1 de enero de 2015.
-> La derogación del párrafo noveno del artículo 17, publicada por Decreto DOF 11-08-2014, entrará en vigor de conformidad con lo que establece la fracción II del Artículo Segundo “disposiciones transitorias de la Ley Federal de Presupuesto y Responsabilidad Hacendaria”, de dicho Decreto.
-> La reforma al párrafo segundo de la fracción I del artículo 19, publicada por Decreto DOF 11-08-2014, entrará en vigor de conformidad con lo que establece la fracción IV del Artículo Segundo “disposiciones transitorias de la Ley Federal de Presupuesto y Responsabilidad Hacendaria”, de dicho Decreto.
+Última reforma publicada DOF 30-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -288,7 +283,9 @@ Los ejecutores de gasto público que cuenten con autonomía presupuestaria deber
 
 #### Artículo 6.
 
-El Ejecutivo Federal, por conducto de la Secretaría, estará a cargo de la programación y presupuestación del gasto público federal correspondiente a las dependencias y entidades. El control y la evaluación de dicho gasto corresponderán a la Secretaría y a la Función Pública, en el ámbito de sus respectivas atribuciones. Asimismo, la Función Pública inspeccionará y vigilará el cumplimiento de las disposiciones de esta Ley y de las que de ella emanen, respecto de dicho gasto.
+El Ejecutivo Federal, por conducto de la Secretaría, estará a cargo de la programación, presupuestación, evaluación y control presupuestario del gasto público federal correspondiente a las dependencias y entidades. Asimismo, la Función Pública, en términos de las disposiciones jurídicas que rigen sus funciones de control y auditoría, inspeccionará y vigilará el cumplimiento de las disposiciones de esta Ley y de las que de ella emanen, respecto de dicho gasto por parte de las dependencias y entidades.
+
+*Párrafo reformado DOF 30-12-2015*
 
 Los Poderes Legislativo y Judicial y los entes autónomos, por conducto de sus respectivas unidades de administración, deberán coordinarse con la Secretaría para efectos de la programación y presupuestación en los términos previstos en esta Ley. El control y la evaluación de dicho gasto corresponderán a los órganos competentes, en los términos previstos en sus respectivas leyes orgánicas.
 
@@ -529,6 +526,18 @@ V. Una vez que las reservas del Fondo de Estabilización de los Ingresos de las 
 Las erogaciones adicionales a que se refiere este artículo se autorizarán en los términos del Reglamento y sólo procederán cuando éstas no afecten negativamente el equilibrio presupuestario o, en su caso, no aumenten el déficit presupuestario.
 
 El Ejecutivo Federal reportará en los informes trimestrales y la Cuenta Pública, las erogaciones adicionales aprobadas en los términos del presente artículo.
+
+#### Artículo 19 Bis.
+
+El Ejecutivo Federal, por conducto de la Secretaría, deberá destinar los ingresos que correspondan al importe del remanente de operación que el Banco de México entere al Gobierno Federal en términos de la Ley del Banco de México, a lo siguiente:
+
+I. Cuando menos el setenta por ciento a la amortización de la deuda pública del Gobierno Federal contratada en ejercicios fiscales anteriores o a la reducción del monto de financiamiento necesario para cubrir el Déficit Presupuestario que, en su caso, haya sido aprobado para el ejercicio fiscal en que se entere el remanente, o bien, una combinación de ambos conceptos, y
+
+II. El monto restante, a fortalecer el Fondo de Estabilización de los Ingresos Presupuestarios o al incremento de activos que fortalezcan la posición financiera del Gobierno Federal.
+
+La Secretaría deberá dar a conocer la aplicación específica de los recursos del remanente de operación que, en su caso, hubiese recibido del Banco de México, así como la reducción que ésta hubiere generado en el Saldo Histórico de los Requerimientos Financieros del Sector Público, en el último informe trimestral del ejercicio fiscal de que se trate.
+
+*Artículo adicionado DOF 18-11-2015*
 
 #### Artículo 20.
 
@@ -1858,7 +1867,9 @@ La transferencia del Fondo Mexicano del Petróleo a que se refiere el artículo 
 
 En caso que, al cierre del ejercicio fiscal, los recursos del Fondo Mexicano del Petróleo no sean suficientes para cubrir la transferencia a que se refiere el párrafo anterior, ésta será igual al total de recursos del Fondo Mexicano del Petróleo que, en su caso, sean susceptibles de ser transferidos al Gobierno Federal de acuerdo con esta Ley y el Reglamento.
 
-Asimismo, en caso que los montos de ingresos correspondientes al Fondo Mexicano del Petróleo no sean suficientes para cubrir la transferencia a que se refiere el primer párrafo de este artículo, la Ley de Ingresos podrá prever un monto inferior por este concepto. Los recursos excedentes que durante el ejercicio fiscal reciba el Fondo Mexicano del Petróleo por encima del monto establecido en la Ley de Ingresos y hasta por el monto suficiente para cubrir los fines señalados en el artículo 19, fracción I, párrafos primero y segundo, de esta Ley, no podrán ser superiores a lo establecido en el primer párrafo de este artículo. Los recursos excedentes del Fondo Mexicano del Petróleo que no sean empleados para cubrir los fines señalados permanecerán en la Reserva del Fondo.
+Asimismo, en caso que los montos de ingresos correspondientes al Fondo Mexicano del Petróleo no sean suficientes para cubrir la transferencia a que se refiere el primer párrafo de este artículo, la Ley de Ingresos podrá prever un monto inferior por este concepto. Los recursos excedentes que durante el ejercicio fiscal reciba el Fondo Mexicano del Petróleo por encima del monto establecido en la Ley de Ingresos y hasta por el monto suficiente para cubrir los fines señalados en el artículo 19, fracción I, párrafos primero y segundo, de esta Ley y las compensaciones entre rubros de ingreso a que se refiere el artículo 21, fracción I, de esta Ley, no podrán ser superiores a lo establecido en el primer párrafo de este artículo. Los recursos excedentes del Fondo Mexicano del Petróleo que no sean empleados para cubrir los fines señalados permanecerán en la Reserva del Fondo.
+
+*Párrafo reformado DOF 18-11-2015*
 
 *Artículo derogado DOF 31-12-2008. Adicionado DOF 11-08-2014*
 
@@ -2174,13 +2185,13 @@ VI. Deberán dar seguimiento a la atención de las recomendaciones que se emitan
 
 #### Artículo 111.
 
-La Secretaría y la Función Pública, en el ámbito de sus respectivas competencias, verificarán periódicamente, al menos cada trimestre, los resultados de recaudación y de ejecución de los programas y presupuestos de las dependencias y entidades, con base en el sistema de evaluación del desempeño, entre otros, para identificar la eficiencia, economía, eficacia, y la calidad en la Administración Pública Federal y el impacto social del ejercicio del gasto público, así como aplicar las medidas conducentes. Igual obligación y para los mismos fines, tendrán las dependencias, respecto de sus entidades coordinadas.
+La Secretaría verificará periódicamente, al menos cada trimestre, los resultados de recaudación y de ejecución de los programas y presupuestos de las dependencias y entidades, con base en el sistema de evaluación del desempeño, entre otros, para identificar la eficiencia, economía, eficacia, y la calidad en la Administración Pública Federal y el impacto social del ejercicio del gasto público, así como aplicar las medidas conducentes. Igual obligación y para los mismos fines, tendrán las dependencias, respecto de sus entidades coordinadas.
 
-*Párrafo reformado DOF 24-01-2014*
+*Párrafo reformado DOF 24-01-2014, 30-12-2015*
 
-El sistema de evaluación del desempeño a que se refiere el párrafo anterior del presente artículo será obligatorio para los ejecutores de gasto. Dicho sistema incorporará indicadores para evaluar los resultados presentados en los informes trimestrales, enfatizando en la calidad de los bienes y servicios públicos, la satisfacción del ciudadano y el cumplimiento de los criterios establecidos en el párrafo segundo del artículo 1 de esta Ley. La Secretaría y la Función Pública emitirán las disposiciones para la aplicación y evaluación de los referidos indicadores en las dependencias y entidades; los Poderes Legislativo y Judicial y los entes autónomos emitirán sus respectivas disposiciones por conducto de sus unidades de administración.
+El sistema de evaluación del desempeño a que se refiere el párrafo anterior será obligatorio para los ejecutores de gasto. Dicho sistema incorporará indicadores para evaluar los resultados presentados en los informes trimestrales, enfatizando en la calidad de los bienes y servicios públicos, la satisfacción del ciudadano y el cumplimiento de los criterios establecidos en el párrafo segundo del artículo 1 de esta Ley. La Secretaría emitirá las disposiciones para la aplicación y evaluación de los indicadores estratégicos en las dependencias y entidades. Los Poderes Legislativo y Judicial y los entes autónomos emitirán sus respectivas disposiciones por conducto de sus unidades de administración.
 
-*Párrafo reformado DOF 24-01-2014*
+*Párrafo reformado DOF 24-01-2014, 30-12-2015*
 
 En la elaboración de los anteproyectos de presupuesto a los que se refiere el artículo 25 de esta Ley, las dependencias y entidades deberán considerar los indicadores del sistema de evaluación de desempeño, mismos que formarán parte del Presupuesto de Egresos e incorporarán sus resultados en la Cuenta Pública, explicando en forma detallada las causas de las variaciones y su correspondiente efecto económico.
 
@@ -2599,3 +2610,81 @@ La Oficialía Mayor de la Secretaría de Energía será responsable de la separa
 México, D.F., a 6 de agosto de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, del Código Fiscal de la Federación y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015*
+
+LEY FEDERAL DE PRESUPUESTO Y RESPONSABILIDAD HACENDARIA
+
+**ARTÍCULO OCTAVO.-** Se reforma el artículo 93, tercer párrafo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+………
+
+DISPOSICIONES TRANSITORIAS DE LA LEY FEDERAL DE PRESUPUESTO Y RESPONSABILIDAD HACENDARIA
+
+**ARTÍCULO NOVENO.-** De conformidad con el artículo 79 constitucional, la Auditoría Superior de la Federación, revisará de manera directa y suficiente los proyectos de infraestructura de las entidades federativas y los municipios, no incluidos en el proyecto de Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2016 enviado por el poder Ejecutivo Federal que, en su caso, apruebe la Cámara de Diputados en dicho Presupuesto. Esta revisión deberá realizarse de manera simultánea a la ejecución de los recursos, durante el ejercicio presupuestal correspondiente.
+
+Lo anterior, con objeto de verificar el cumplimiento de las disposiciones aplicables respecto de los recursos federales que reciban las entidades federativas y municipios que correspondan.
+
+Para efecto de lo anterior, se destinarán recursos a la Auditoría Superior de la Federación, a través del mecanismo que para tal efecto se establezca en el Presupuesto de Egresos de la Federación para el ejercicio fiscal 2016.
+
+La Auditoría Superior de la Federación emitirá informes específicos a la Cámara de Diputados y al Senado de la República de la revisión y evaluación correspondiente.
+
+Para efectos de lo previsto en el presente transitorio, y con fundamento en el artículo 107, fracción I y el artículo 19, fracción II de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Secretaría de Hacienda y Crédito Público deberá incluir en los informes trimestrales, sobre la situación económica, las finanzas públicas y la deuda pública, la información sobre el ejercicio del gasto en los proyectos de infraestructura a los que se refiere el presente artículo; indicando el uso y destino de los recursos asignados.
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2016.
+
+México, D.F., a 29 de octubre de 2015.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 19 Bis a la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015*
+
+**ARTÍCULO UNICO.-** Se adiciona el artículo 19 Bis a la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2016.
+
+México, D.F., a 28 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. Hilda E. Flores Escalera, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a trece de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Contabilidad Gubernamental y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria.
+
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2015*
+
+**Artículo Segundo.-** Se reforman los artículos 6, párrafo primero y 111, párrafos primero y segundo de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Consejo Nacional de Armonización Contable, dentro de los sesenta días naturales siguientes a la entrada en vigor del presente Decreto, emitirá las reglas de operación que deberán cumplir las entidades federativas para la integración y funcionamiento de sus consejos de armonización contable.
+
+**Tercero.** Las entidades federativas deberán instalar sus consejos de armonización contable a más tardar a los treinta días naturales siguientes a la emisión de las reglas a que se refiere el artículo transitorio anterior.
+
+**Cuarto.** En la fecha a que se refiere el transitorio Primero del presente Decreto, entrará en vigor la modificación prevista a la fracción XIX del artículo 31 de la Ley Orgánica de la Administración Pública Federal, establecida en el Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, publicado en el Diario Oficial de la Federación el 2 de enero de 2013.
+
+**Quinto.** El Ejecutivo Federal deberá realizar las reformas necesarias al Reglamento de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y demás disposiciones aplicables, de conformidad con lo previsto en este Decreto, dentro de los noventa días naturales posteriores a la entrada en vigor del presente Decreto.
+
+**Sexto.** Derivado de lo previsto en el presente Decreto, los trámites que se hayan iniciado ante la Secretaría de la Función Pública serán concluidos por la Secretaría de Hacienda y Crédito Público.
+
+Las secretarías de Hacienda y Crédito Público y de la Función Pública realizarán las acciones que correspondan en el ámbito administrativo para que, dentro de los noventa días naturales posteriores a la entrada en vigor del presente Decreto, la Secretaría de Hacienda y Crédito Público reciba los asuntos en trámite, a fin de dar cumplimiento a lo previsto en el párrafo anterior.
+
+Las erogaciones que, en su caso, realicen las dependencias a que se refiere el párrafo anterior en cumplimiento a este Decreto, se cubrirán con cargo a sus respectivos presupuestos aprobados para el ejercicio fiscal correspondiente.
+
+**Séptimo.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+México, D.F., a 14 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
