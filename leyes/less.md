@@ -3,23 +3,23 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2013-06-11
+last_reform_dof: 2015-12-30
 articles: 58
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-archived: https://web.archive.org/web/20130626023414/http://www.diputados.gob.mx/LeyesBiblio/doc/LESS.doc
-source_sha256: 0576127e4acbfe763323eb5c7e2b2cf4abbeac1a8ffdbabe901f736724c92ca1
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_301215.doc
+archived: https://web.archive.org/web/20181105065414/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_301215.doc
+source_sha256: e170be239149227676691fdd88f762031af0c1d5052d717317f061ca1db31478
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
 
-# LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO SÉPTIMO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
+# LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-06-2013
+Última reforma publicada DOF 30-12-2015
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -31,17 +31,25 @@ DECRETO
 
 "EL CONGRESO GENERAL DE LOS ESTADOS UNIDOS MEXICANOS, DECRETA:
 
-SE EXPIDE LA LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO SÉPTIMO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
+SE EXPIDE LA LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA
 
-Artículo Único. Se expide la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+*Denominación de la Ley reformada DOF 30-12-2015*
 
-LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO SÉPTIMO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA.
+Artículo Único. Se expide la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+
+*Denominación de la Ley reformada DOF 30-12-2015*
+
+LEY DE LA ECONOMÍA SOCIAL Y SOLIDARIA, REGLAMENTARIA DEL PÁRRAFO OCTAVO DEL ARTÍCULO 25 DE LA CONSTITUCIÓN POLÍTICA DE LOS ESTADOS UNIDOS MEXICANOS, EN LO REFERENTE AL SECTOR SOCIAL DE LA ECONOMÍA.
+
+*Denominación de la Ley reformada DOF 30-12-2015*
 
 ## TÍTULO I · DISPOSICIONES GENERALES
 
 #### Artículo 1o.
 
-La presente Ley es reglamentaria del párrafo séptimo del artículo 25 de la Constitución Política de los Estados Unidos Mexicanos en lo concerniente al Sector Social de la Economía.
+La presente Ley es reglamentaria del párrafo octavo del artículo 25 de la Constitución Política de los Estados Unidos Mexicanos en lo concerniente al Sector Social de la Economía.
+
+*Párrafo reformado DOF 30-12-2015*
 
 La presente Ley es de orden público, interés social y de observancia general en todo el territorio nacional y se aplicará sin perjuicio de otras disposiciones que dicten los Poderes Ejecutivo y Legislativo Federal y de las Entidades Federativas, así como municipales, en el ámbito de sus respectivas competencias.
 
@@ -59,9 +67,9 @@ II. Definir las reglas para la promoción, fomento y fortalecimiento del Sector 
 
 #### Artículo 3o.
 
-El Sector Social de la Economía es el sector de la economía a que hace mención el párrafo séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, el cual funciona como un sistema socioeconómico creado por organismos de propiedad social, basados en relaciones de solidaridad, cooperación y reciprocidad, privilegiando al trabajo y al ser humano, conformados y administrados en forma asociativa, para satisfacer las necesidades de sus integrantes y comunidades donde se desarrollan, en concordancia con los términos que establece la presente Ley.
+El Sector Social de la Economía es el sector de la economía a que se refiere el párrafo octavo del artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, el cual funciona como un sistema socioeconómico creado por organismos de propiedad social, basados en relaciones de solidaridad, cooperación y reciprocidad, privilegiando al trabajo y al ser humano, conformados y administrados en forma asociativa, para satisfacer las necesidades de sus integrantes y comunidades donde se desarrollan, en concordancia con los términos que establece la presente Ley.
 
-*Artículo reformado DOF 11-06-2013*
+*Artículo reformado DOF 11-06-2013, 30-12-2015*
 
 #### Artículo 4o.
 
@@ -89,7 +97,9 @@ I. Sector, el que se refiere en el artículo 3o. de la presente Ley;
 
 II. Organismos del Sector, a las organizaciones, empresas y sociedades del Sector Social de la Economía;
 
-III. Secretaría, a la Secretaría de Economía;
+III. Secretaría, a la Secretaría de Desarrollo Social;
+
+*Fracción reformada DOF 30-12-2015*
 
 IV. Instituto, al Instituto Nacional de la Economía Social;
 
@@ -137,9 +147,9 @@ XVI. Consejo, al Consejo Consultivo de Fomento a la Economía Social, y
 
 *Fracción adicionada DOF 11-06-2013*
 
-XVII. Acuerdo, al Acuerdo de Organización y Funcionamiento del Instituto.
+XVII. Acuerdo, al Acuerdo de Organización y Funcionamiento del Instituto, que emita el titular de la Secretaría.
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 30-12-2015*
 
 #### Artículo 6o.
 
@@ -279,7 +289,9 @@ II. En su caso la Legislación Civil Federal, y
 
 III. Los usos y prácticas imperantes entre los Organismos del Sector.
 
-El Ejecutivo Federal, a través de la Secretaría de Economía, interpretará para efectos administrativos los preceptos de la presente Ley.
+El Ejecutivo Federal, a través de la Secretaría, interpretará para efectos administrativos los preceptos de la presente Ley.
+
+*Párrafo reformado DOF 30-12-2015*
 
 ## TÍTULO II · DE LA ESTRUCTURA DEL SECTOR SOCIAL DE LA ECONOMÍA
 
@@ -287,19 +299,21 @@ El Ejecutivo Federal, a través de la Secretaría de Economía, interpretará pa
 
 #### Artículo 13.
 
-Se crea el Instituto Nacional de la Economía Social como un órgano administrativo desconcentrado de la Secretaría de Economía, el cual contará con autonomía técnica, operativa y de gestión en los términos establecidos en esta Ley.
+Se crea el Instituto Nacional de la Economía Social como un órgano administrativo desconcentrado de la Secretaría, el cual contará con autonomía técnica, operativa y de gestión.
 
-El Instituto tiene como objeto instrumentar políticas públicas de fomento al sector social de la economía, con el fin de fortalecer y consolidar al sector como uno de los pilares de desarrollo económico del país, a través de la participación, capacitación, investigación, difusión y apoyo a proyectos productivos del sector.
+El Instituto tiene como objeto instrumentar, como parte de la Política Nacional de Desarrollo Social, las políticas públicas de fomento y desarrollo del sector social de la economía, con el fin de fortalecer y consolidar al Sector como uno de los pilares de desarrollo económico y social del país, a través de la participación, capacitación, investigación, difusión y apoyo a proyectos productivos del Sector.
 
-La organización y funcionamiento del Instituto, además de lo previsto en la Ley, será determinada en términos del Acuerdo que al respecto emita el Secretario de Economía.
+La organización y funcionamiento del Instituto, además de lo previsto en esta Ley, será determinada en términos del Acuerdo.
 
-*Párrafo adicionado DOF 11-06-2013*
+*Artículo reformado DOF 11-06-2013, 30-12-2015*
 
 #### Artículo 14.
 
 El Instituto tendrá como funciones las siguientes:
 
-I. Instrumentar la Política Nacional de Fomento y Desarrollo del Sector Social de la Economía;
+I. Instrumentar, como parte de la Política Nacional de Desarrollo Social, la política de fomento y desarrollo del sector social de la economía;
+
+*Fracción reformada DOF 30-12-2015*
 
 II. Propiciar condiciones favorables para el crecimiento y consolidación del Sector, mediante el establecimiento del Programa de Fomento a la Economía Social;
 
@@ -333,9 +347,9 @@ XI. Promover la creación de Organismos de Representación del Sector de conform
 
 XII. Promover y apoyar la creación de Organismos del Sector que se constituyan y operen conforme a las Leyes que regulan sus materias específicas, para la prestación de servicios financieros al mismo Sector;
 
-XIII. Difundir los valores, principios y fines del Sector, así como sus principales logros empresariales y asociativos, y las demás que se establezcan en el Acuerdo que emita el Secretario de Economía;
+XIII. Difundir los valores, principios y fines del Sector, así como sus principales logros empresariales y asociativos, y las demás que se establezcan en el Acuerdo;
 
-*Fracción reformada DOF 11-06-2013*
+*Fracción reformada DOF 11-06-2013, 30-12-2015*
 
 XIV. Elaborar y mantener actualizado el catálogo de los diferentes tipos de Organismos del Sector, teniendo en cuenta los principios, valores y fines establecidos en la presente Ley;
 
@@ -363,9 +377,9 @@ XXI. El Instituto en materia de fomento, determinará las reglas, lineamientos y
 
 *Fracción adicionada DOF 11-06-2013*
 
-XXII. Las demás que señale el Acuerdo que emita el Secretario de Economía.
+XXII. Las demás que señale el Acuerdo.
 
-*Fracción reformada y recorrida DOF 11-06-2013*
+*Fracción reformada y recorrida DOF 11-06-2013. Reformada DOF 30-12-2015*
 
 #### Artículo 15.
 
@@ -385,7 +399,9 @@ I. Un Consejo Consultivo;
 
 *Fracción reformada DOF 11-06-2013*
 
-II. Un Director General, designado y removido libremente por el Titular del Ejecutivo Federal a propuesta del Secretario de Economía, y
+II. Un Director General, designado y removido libremente por el Titular del Ejecutivo Federal a propuesta del titular de la Secretaría, y
+
+*Fracción reformada DOF 30-12-2015*
 
 III. Las instancias, unidades administrativas y servidores públicos necesarios para la consecución de su objeto.
 
@@ -403,7 +419,9 @@ I. Ejercer la representación legal del Instituto;
 
 II. Elaborar el programa anual de actividades del Instituto;
 
-III. Elaborar, proponer y someter a consideración del Secretario de Economía, para su aprobación, los programas y acciones de fomento a la actividad económica del Sector;
+III. Elaborar, proponer y someter a consideración del titular de la Secretaría, para su aprobación, los programas y acciones de fomento y desarrollo a la actividad económica del Sector;
+
+*Fracción reformada DOF 30-12-2015*
 
 IV. Presentar un informe anual de actividades a la Secretaría, y turnarlo a las Comisiones competentes del Congreso de la Unión, para su conocimiento, y
 
@@ -415,7 +433,9 @@ V. Las demás que señale el Acuerdo del Instituto.
 
 #### Artículo 19.
 
-El Instituto contará con delegaciones en términos del Acuerdo que emita el Secretario de Economía.
+El Instituto contará con delegaciones en términos del Acuerdo.
+
+*Párrafo reformado DOF 30-12-2015*
 
 Los titulares de las delegaciones tendrán las atribuciones que determine el Acuerdo referido en el párrafo anterior.
 
@@ -437,9 +457,9 @@ El Consejo es el órgano del Instituto de participación ciudadana y conformaci�
 
 #### Artículo 22.
 
-La regulación del Consejo, se regirá en términos del Acuerdo que emita el Secretario de Economía, así como por sus Normas Internas de Funcionamiento.
+El Consejo se regirá en términos del Acuerdo, así como por sus Normas Internas de Funcionamiento.
 
-*Artículo reformado DOF 11-06-2013*
+*Artículo reformado DOF 11-06-2013, 30-12-2015*
 
 #### Artículo 23.
 
@@ -783,9 +803,9 @@ El proceso de evaluación de la Política de Economía Social, se realizará cad
 
 #### Artículo 55.
 
-Los resultados de las evaluaciones serán entregados a la Secretaría de Economía, al Instituto, al Consejo Consultivo de Fomento, a la Comisión de Fomento Cooperativo y Economía Social de la Cámara de Diputados del Congreso de la Unión, a la Comisión de Fomento Económico de la Cámara de Senadores y puestos a disposición del público en general a través de las páginas Web de esas instancias.
+Los resultados de las evaluaciones serán entregados a la Secretaría, al Instituto y al Consejo, así como a las comisiones de Fomento Cooperativo y Economía Social y de Desarrollo Social de la Cámara de Diputados y a las comisiones de Fomento Económico y de Desarrollo Social de la Cámara de Senadores. Asimismo, los resultados de las evaluaciones serán puestos a disposición del público en general a través de las páginas web de dichas instancias públicas.
 
-*Artículo reformado DOF 11-06-2013*
+*Artículo reformado DOF 11-06-2013, 30-12-2015*
 
 #### Artículo 56.
 
@@ -888,3 +908,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de abril de 2013.- Dip. Francisco Arroyo Vieyra, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Magdalena del Socorro Nuñez Monreal, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de junio de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman la denominación y diversas disposiciones de la Ley de la Economía Social y Solidaria, reglamentaria del párrafo séptimo del artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía, y se adicionan las fracciones XIV y XV al artículo 32 y se deroga la fracción X del artículo 34 de la Ley Orgánica de la Administración Pública Federal.
+
+*Publicado en el Diario Oficial de la Federación el 30 de diciembre de 2015*
+
+**Artículo Primero.** Se reforman la denominación de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo Referente al Sector Social de la Economía, así como los artículos 1o., primer párrafo; 3o.; 5o., fracciones III y XVII; 12, último párrafo; 13; 14, fracciones I, XIII y XXII; 16, fracción II; 18, fracción III; 19, primer párrafo; 22 y 55 de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Séptimo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo Referente al Sector Social de la Economía, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el primero de enero del año dos mil dieciséis, sin perjuicio de lo señalado en las siguientes disposiciones transitorias.
+
+**Segundo.** El Ejecutivo Federal, a más tardar a los ciento veinte días naturales siguientes a la entrada en vigor del presente Decreto, deberá realizar las modificaciones a las disposiciones reglamentarias correspondientes.
+
+**Tercero.** El Acuerdo de organización y funcionamiento del Instituto Nacional de la Economía Social publicado el 22 de julio de 2013 en el Diario Oficial de la Federación, continuará aplicándose en lo que no se oponga a este Decreto, hasta que la Secretaría de Desarrollo Social emita el nuevo Acuerdo. En tanto ello sucede, dicha Secretaría resolverá respecto de aquello que no se encuentre previsto.
+
+**Cuarto.** Los oficiales mayores de la secretarías de Desarrollo Social y de Economía, con la participación que corresponda al Instituto Nacional de la Economía Social y el apoyo de la Secretaría de Hacienda y Crédito Público, realizarán todas las acciones administrativas para dar cumplimiento a lo establecido en el presente Decreto, mismas que deberán estar concluidas a más tardar en el plazo a que se refiere el transitorio Segundo de este Decreto.
+
+**Quinto.** Los derechos laborales de los trabajadores del Instituto Nacional de la Economía Social no se verán afectados con motivo de la entrada en vigor de este Decreto.
+
+En caso de que la Secretaría de Desarrollo Social determine, con base en las prioridades de gasto público del ejercicio fiscal de que se trate, así como en las necesidades y funciones del Instituto Nacional de la Economía Social, que se deben realizar modificaciones a la estructura orgánica de éste, los derechos laborales de los trabajadores deberán ser respetados conforme a la Ley.
+
+**Sexto.** En el plazo referido en el transitorio segundo de este Decreto, la Secretaría de Desarrollo Social emitirá las reglas de operación, que contendrán al menos lo siguiente:
+
+a) Para la consolidación empresarial y el desarrollo de organismos del sector social de la economía que cumplan con los requisitos establecidos en las propias reglas de operación recibirán los apoyos del Instituto.
+
+b) Los beneficiarios de los programas que actualmente opera la Secretaría correspondientes y que se incorporen a los programas operados por el Instituto, serán sujetos de las reglas de operación del programa de fomento a la economía social y deberán cumplir con los criterios vigentes de elegibilidad y requisitos para ser beneficiarios de los programas operados por el Instituto.
+
+c) Los mecanismos de evaluación y transparencia sobre los resultados de los programas a cargo del Instituto y el padrón de beneficiarios a través de las disposiciones aplicables.
+
+Con la finalidad de verificar el cumplimiento de las políticas públicas de fomento y apoyo, el Consejo Nacional de Evaluación de la Política de Desarrollo Social realizará la evaluación de los programas a cargo de la Secretaría de Desarrollo Social, y los remitirá a la Cámara de Diputados, en los términos que establece la Ley de la Economía Social y Solidaria Reglamentaria del párrafo octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al Sector Social de la Economía.
+
+México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
