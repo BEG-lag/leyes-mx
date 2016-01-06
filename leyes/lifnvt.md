@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2014-03-19
-articles: 86
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
-archived: https://web.archive.org/web/20150315105337/http://www.diputados.gob.mx/LeyesBiblio/doc/86.doc
-source_sha256: d94bad8787d0b9873b2a46e8e512f32998048276807bf85821a191a60756b6a7
-retrieved: 2015-03-15
+last_reform_dof: 2016-01-06
+articles: 89
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/86_060116.doc
+archived: https://web.archive.org/web/20160328120407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_060116.doc
+source_sha256: 11a34a0e10609c2aeace4ced17b0aa2bfa5ad91781ed53cfafa97b11b0299e40
+retrieved: 2016-03-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-03-2014
+Última reforma publicada DOF 06-01-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -649,9 +649,11 @@ V.- Permitir las inspecciones y visitas domiciliarias que practique el Instituto
 
 *Fracción adicionada DOF 06-01-1997*
 
-VI.- Atender los requerimientos de pago e información que les formule el Instituto, de conformidad con las disposiciones legales y reglamentarias correspondientes;
+VI.- Atender los requerimientos de pago e información que les formule el Instituto a través de cualquier medio, incluyendo los electrónicos, que el Instituto ponga a su alcance, de conformidad con las disposiciones legales y reglamentarias correspondientes.
 
-*Fracción adicionada DOF 06-01-1997*
+A los medios electrónicos a los que se refiere el párrafo anterior le será aplicable, en lo conducente, lo dispuesto en el Código Fiscal de la Federación;
+
+*Fracción adicionada DOF 06-01-1997. Reformada DOF 06-01-2016*
 
 VII.- Expedir y entregar, semanal o quincenalmente, a cada trabajador constancia escrita del número de días trabajados y del salario percibido, conforme a los períodos de pago establecidos, tratándose de patrones que se dediquen en forma permanente o esporádica a la actividad de la construcción.
 
@@ -678,6 +680,48 @@ La obligación de efectuar las aportaciones y hacer los descuentos a que se refi
 En caso de sustitución patronal, el patrón sustituido será solidariamente responsable con el nuevo de las obligaciones derivadas de esta Ley, nacidas antes de la fecha de la sustitución, hasta por el término de dos años, concluido el cual todas las responsabilidades serán atribuibles al nuevo patrón.
 
 *Párrafo adicionado DOF 06-01-1997*
+
+## Artículo 29 Bis.
+
+Cuando en la contratación de trabajadores para un patrón, a fin de que ejecuten trabajos o presten servicios para él, participe un intermediario laboral o contratista, cualquiera que sea la denominación que patrón e intermediarios asuman, ambos serán responsables solidarios entre sí y en relación con el trabajador, respecto del cumplimiento de las obligaciones contenidas en esta Ley.
+
+No serán considerados intermediarios, sino patrones, las empresas contratistas establecidas que presten servicios con sus trabajadores a otras, para ejecutarlos con elementos propios y suficientes para cumplir con las obligaciones que deriven de las relaciones con sus trabajadores, en los términos de los artículos 12, 13, 14, 15, 15-A y 15-B de la Ley Federal del Trabajo.
+
+Sin perjuicio de lo dispuesto en los párrafos anteriores, cuando un patrón o sujeto obligado, cualquiera que sea su personalidad jurídica o su naturaleza económica, en virtud de un contrato, cualquiera que sea su forma o denominación, como parte de las obligaciones contraídas, ponga a disposición trabajadores u otros prestadores para que ejecuten los servicios o trabajos acordados bajo la dirección del beneficiario de los mismos, el beneficiario de los trabajos o servicios asumirá las obligaciones establecidas en esta Ley en relación con dichos trabajadores, en el supuesto de que el patrón contratista omita el cumplimiento de las condiciones señaladas en los artículos 15-A y 15-B de la Ley Federal del Trabajo, siempre y cuando el Instituto hubiese notificado previamente al patrón contratista el requerimiento correspondiente y éste no lo hubiera atendido.
+
+Asimismo, el Instituto dará aviso al beneficiario de los trabajos o servicios, del requerimiento a que se refiere el párrafo anterior.
+
+Las empresas contratantes y contratistas deberán comunicar trimestralmente ante la delegación de recaudación correspondiente al domicilio del patrón o sujeto obligado, en los mismos términos de los artículos 29, 30, 31, 32, 33, 34 y 35 de esta ley, en relación con los contratos celebrados en el trimestre de que se trate la información siguiente:
+
+I. De las partes en el contrato: Nombre, denominación o razón social; clase de persona moral de que se trate, en su caso; objeto social; domicilio social, fiscal y, en su caso, convencional para efectos del contrato; número del Registro Federal de Contribuyentes y del Registro Patronal ante el Instituto Mexicano del Seguro Social y el Instituto; datos de su acta constitutiva, tales como número de escritura pública, fecha, nombre del notario público que da fe de la misma, número de la notaría y ciudad a la que corresponde, sección, partida, volumen, foja o folio mercantil, en su caso, y fecha de inscripción en el Registro Público de la Propiedad y el Comercio; nombre de los representantes legales de las partes que suscribieron el contrato.
+
+II. Del contrato: Objeto; periodo de vigencia; perfiles, puestos o categorías indicando en este caso si se trata de personal operativo, administrativo o profesional, la justificación de su trabajo especializado y el número estimado mensual de trabajadores de que se pondrán a disposición del beneficiario de los servicios o trabajos contratados.
+
+El patrón contratista incorporará por cada uno de sus trabajadores, el nombre del beneficiario de los servicios o trabajos contratados en el sistema de cómputo autorizado por el Instituto.
+
+Cuando el patrón contratista se obligue a poner a disposición del beneficiario, trabajadores para prestar los servicios o ejecutar los trabajos en varios centros de trabajo ubicados en la circunscripción territorial de más de una delegación recaudadora del Instituto, el patrón y el beneficiario deberán comunicar la información a que se refiere el quinto párrafo de este artículo, únicamente ante la delegación de recaudación dentro de cuya circunscripción se ubique su respectivo domicilio fiscal.
+
+*Artículo adicionado DOF 04-06-2015*
+
+## Artículo 29 Ter.
+
+Los patrones podrán presentar solicitudes o promociones al Instituto, por escrito o a través de cualquier medio electrónico. El Reglamento de inscripción, Pago de Aportaciones y Entero de Descuentos al Instituto del Fondo Nacional de la Vivienda para los Trabajadores establecerá los requisitos para efectuar las promociones por medios electrónicos.
+
+En materia de promociones y notificaciones a través de medios electrónicos, serán aplicables las disposiciones del Código Fiscal de la Federación, en lo que no se opongan a la presente Ley.
+
+*Artículo adicionado DOF 06-01-2016*
+
+## Artículo 29 Quáter.
+
+El Instituto utilizará medios electrónicos para el cumplimiento de su objeto y podrá tener el carácter de autoridad certificadora, en términos de lo dispuesto por la Ley de Firma Electrónica Avanzada, para emitir certificados digitales a efecto de aplicar el uso de firma electrónica avanzada en las formas y procedimientos a su cargo.
+
+Las disposiciones del Código Fiscal de la Federación en materia de medios electrónicos serán aplicables a las contribuciones administradas por el Instituto como organismo fiscal autónomo, mismo que actuará como autoridad certificadora y proporcionará los servicios de certificación de firmas electrónicas avanzadas en tal contexto.
+
+El Instituto podrá reconocer el uso de los certificados digitales emitidos por otras autoridades certificadoras en el ámbito de la competencia a que se refiere esta Ley, surtiendo los mismos efectos jurídicos.
+
+El Consejo de Administración del Instituto, en términos de lo dispuesto por el Código Fiscal de la Federación, o en su caso, la Ley de Firma Electrónica Avanzada, aprobará la normatividad en materia de uso de medios electrónicos, mensajes de datos, firma electrónica avanzada, así como esquemas de almacenamiento electrónico, misma que deberá publicarse en el Diario Oficial de la Federación.
+
+*Artículo adicionado DOF 06-01-2016*
 
 ## Artículo 30.
 
@@ -795,7 +839,9 @@ Al terminarse la relación laboral, el patrón deberá entregar al trabajador un
 
 ## Artículo 35.
 
-El pago de las aportaciones y descuentos señalados en el artículo 29 será por mensualidades vencidas, a más tardar los días diecisiete del mes inmediato siguiente.
+El pago de las aportaciones y descuentos señalados en el artículo 29, será por mensualidades vencidas, a más tardar los días diecisiete del mes inmediato siguiente, a través de los formularios electrónicos o impresos que determine el Instituto.
+
+*Párrafo reformado DOF 06-01-2016*
 
 El Instituto podrá emitir y notificar liquidaciones para el cobro de las aportaciones y descuentos a que se refiere el artículo 29. Estas liquidaciones podrán ser emitidas y notificadas por el Instituto Mexicano del Seguro Social conjuntamente con las liquidaciones del seguro de retiro, cesantía en edad avanzada y vejez, previo convenio de coordinación entre ambas instituciones.
 
@@ -1854,3 +1900,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 11 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Fernando Bribiesca Sahagún, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 29 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2015*
+
+**Artículo Único.** Se adiciona un artículo 29 Bis a la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 23 de abril de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Luis Antonio González Roldán, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 29, fracción VI y 35, primer párrafo; y se adicionan los artículos29 Ter y 29 Quáter de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 6 de enero de 2016*
+
+**Artículo Único.-** Se reforman los artículos 29, fracción VI y 35, primer párrafo; y se adicionan los artículos 29 Ter y 29 Quáter de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto del Fondo Nacional de la Vivienda para los Trabajadores dentro de los 180 días siguientes a partir de la entrada en vigor del presente Decreto, expedirá las reformas y adiciones correspondientes relativas a las disposiciones materia de este Decreto.
+
+México, D.F., a 19 de noviembre de 2015.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de enero de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
