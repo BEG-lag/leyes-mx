@@ -3,12 +3,12 @@ title: Ley de Obras Públicas y Servicios Relacionados con las Mismas
 abbreviation: LOPSRM
 slug: lopsrm
 published_dof: 2000-01-04
-last_reform_dof: 2014-08-11
+last_reform_dof: 2016-01-13
 articles: 113
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/56_110814.doc
-archived: https://web.archive.org/web/20150315080139/http://www.diputados.gob.mx/LeyesBiblio/doc/56_110814.doc
-source_sha256: 5692c861370921b9b5de305f88dd59244c7dfedd5db37e671e2dd5b4d08b2369
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/56_130116.doc
+archived: https://web.archive.org/web/20181105064727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/56_130116.doc
+source_sha256: 05a0f94b986e2e80989e688c49a84b80676f9b0d4d2fd504959e66c70f642549
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lopsrm.htm
 history_since: 2005-07-07
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 11-08-2014
-
-> Nota de vigencia: La reforma al párrafo tercero del artículo 1, publicada por Decreto DOF 11-08-2014, entrará en vigor de conformidad con lo que establece el Artículo Segundo Transitorio de dicho Decreto.
+Última reforma publicada DOF 13-01-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -617,29 +615,57 @@ XIX. Relación de materiales y equipo de instalación permanente que, en su caso
 
 XX. En su caso, el señalamiento del porcentaje de contenido nacional del valor de la obra que deberán cumplir los licitantes en materiales, maquinaria y equipo de instalación permanente, que serían utilizados en la ejecución de los trabajos;
 
-XXI. Información específica sobre las partes de los trabajos que podrán subcontratarse;
+XXI. El porcentaje mínimo de mano de obra local que los licitantes deberán incorporar en las obras o servicios a realizarse;
 
-XXII. Criterios claros y detallados para la evaluación de las proposiciones y la adjudicación de los contratos, de conformidad con lo establecido por el artículo 38 de esta Ley;
+*Fracción adicionada DOF 13-01-2016*
 
-XXIII. Señalamiento de las causas expresas de desechamiento, que afecten directamente la solvencia de las proposiciones, entre las que se incluirá la comprobación de que algún licitante ha acordado con otro u otros elevar el costo de los trabajos, o cualquier otro acuerdo que tenga como fin obtener una ventaja sobre los demás licitantes;
+XXII. Información específica sobre las partes de los trabajos que podrán subcontratarse;
 
-XXIV. Porcentaje, forma y términos de las garantías que deban otorgarse;
+*Fracción recorrida DOF 13-01-2016*
 
-XXV. Modelo de contrato al que para la licitación de que se trate se sujetarán las partes, el cual deberá contener los requisitos a que se refiere el artículo 46 de esta Ley;
+XXIII. Criterios claros y detallados para la evaluación de las proposiciones y la adjudicación de los contratos, de conformidad con lo establecido por el artículo 38 de esta Ley;
 
-XXVI. La indicación de que el licitante ganador que no firme el contrato por causas imputables al mismo será sancionado en los términos del artículo 78 de esta Ley;
+*Fracción recorrida DOF 13-01-2016*
 
-XXVII. El procedimiento de ajuste de costos que deberá aplicarse, según el tipo de contrato;
+XXIV. Señalamiento de las causas expresas de desechamiento, que afecten directamente la solvencia de las proposiciones, entre las que se incluirá la comprobación de que algún licitante ha acordado con otro u otros elevar el costo de los trabajos, o cualquier otro acuerdo que tenga como fin obtener una ventaja sobre los demás licitantes;
 
-XXVIII. Atendiendo al tipo de contrato, la información necesaria para que los licitantes integren sus proposiciones técnica y económica. En caso de que exista información que no pueda ser proporcionada a través de CompraNet, la indicación de que la misma estará a disposición de los interesados en el domicilio que se señale por la convocante;
+*Fracción recorrida DOF 13-01-2016*
 
-XXIX. La relación de documentos que los licitantes deberán integrar a sus proposiciones, atendiendo al tipo de contrato, así como a las características, magnitud y complejidad de los trabajos.
+XXV. Porcentaje, forma y términos de las garantías que deban otorgarse;
 
-XXX. El domicilio de las oficinas de la Secretaría de la Función Pública o de los gobiernos de las entidades federativas, o en su caso el medio electrónico en que podrán presentarse inconformidades, de acuerdo a lo dispuesto en el artículo 84 de la presente Ley;
+*Fracción recorrida DOF 13-01-2016*
 
-XXXI. Precisar que será requisito el que los licitantes presenten una declaración de integridad, en la que manifiesten, bajo protesta de decir verdad, que por sí mismos o a través de interpósita persona, se abstendrán de adoptar conductas, para que los servidores públicos de la dependencia o entidad, induzcan o alteren las evaluaciones de las proposiciones, el resultado del procedimiento, u otros aspectos que otorguen condiciones más ventajosas con relación a los demás participantes, y
+XXVI. Modelo de contrato al que para la licitación de que se trate se sujetarán las partes, el cual deberá contener los requisitos a que se refiere el artículo 46 de esta Ley;
 
-XXXII. Los demás requisitos generales que, por las características, complejidad y magnitud de los trabajos, deberán cumplir los interesados, precisando cómo serán utilizados en la evaluación.
+*Fracción recorrida DOF 13-01-2016*
+
+XXVII. La indicación de que el licitante ganador que no firme el contrato por causas imputables al mismo será sancionado en los términos del artículo 78 de esta Ley;
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXVIII. El procedimiento de ajuste de costos que deberá aplicarse, según el tipo de contrato;
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXIX. Atendiendo al tipo de contrato, la información necesaria para que los licitantes integren sus proposiciones técnica y económica. En caso de que exista información que no pueda ser proporcionada a través de CompraNet, la indicación de que la misma estará a disposición de los interesados en el domicilio que se señale por la convocante;
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXX. La relación de documentos que los licitantes deberán integrar a sus proposiciones, atendiendo al tipo de contrato, así como a las características, magnitud y complejidad de los trabajos;
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXXI. El domicilio de las oficinas de la Secretaría de la Función Pública o de los gobiernos de las entidades federativas, o en su caso el medio electrónico en que podrán presentarse inconformidades, de acuerdo a lo dispuesto en el artículo 84 de la presente Ley;
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXXII. Precisar que será requisito el que los licitantes presenten una declaración de integridad, en la que manifiesten, bajo protesta de decir verdad, que por sí mismos o a través de interpósita persona, se abstendrán de adoptar conductas, para que los servidores públicos de la dependencia o entidad, induzcan o alteren las evaluaciones de las proposiciones, el resultado del procedimiento, u otros aspectos que otorguen condiciones más ventajosas con relación a los demás participantes, y
+
+*Fracción recorrida DOF 13-01-2016*
+
+XXXIII. Los demás requisitos generales que, por las características, complejidad y magnitud de los trabajos, deberán cumplir los interesados, precisando cómo serán utilizados en la evaluación.
+
+*Fracción recorrida DOF 13-01-2016*
 
 Para la participación, adjudicación o contratación de obras públicas o servicios relacionados con las mismas no podrán establecerse requisitos que tengan por objeto o efecto limitar el proceso de competencia y libre concurrencia. En ningún caso se deberán establecer requisitos o condiciones imposibles de cumplir. La dependencia o entidad convocante tomará en cuenta las recomendaciones previas que, en su caso, emita la Comisión Federal de Competencia, en términos de la Ley Federal de Competencia Económica.
 
@@ -2172,3 +2198,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 5 de agosto de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción XXI al artículo 31 de la Ley de Obras Públicas y Servicios Relacionados con las Mismas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de enero de 2016*
+
+**Artículo Único.-** Se adiciona la fracción XXI al artículo 31, recorriéndose las demás de manera subsecuente, de la Ley de Obras Públicas y Servicios Relacionados con las Mismas, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+México, D.F., a 14 de diciembre de 2015.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
