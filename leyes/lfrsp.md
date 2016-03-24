@@ -3,12 +3,12 @@ title: Ley Federal de Responsabilidades de los Servidores Públicos
 abbreviation: LFRSP
 slug: lfrsp
 published_dof: 1982-12-31
-last_reform_dof: 2013-12-24
+last_reform_dof: 2016-03-24
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
-archived: https://web.archive.org/web/20140408230122/http://www.diputados.gob.mx/LeyesBiblio/doc/115.doc
-source_sha256: 1d1dfeb184a9cb905fe53987870e7c0200cbf4e1d6c4ecea15f39d684da95076
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/115_240316.doc
+archived: https://web.archive.org/web/20160430030816/http://www.diputados.gob.mx:80/LeyesBiblio/doc/115_240316.doc
+source_sha256: fd2b21c3b1997f858eecfaaa824225e65173fbd53d88e8049478b8fca507de33
+retrieved: 2016-04-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfrsp.htm
 history_since: 2003-06-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-12-2013
+Última reforma publicada DOF 24-03-2016
 
 > Nota: el artículo segundo transitorio de la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, publicada en el Diario Oficial de la Federación el 13 de marzo de 2002, establece que:
 >
@@ -128,7 +128,9 @@ I.- El ataque a las instituciones democráticas;
 
 II.- El ataque a la forma de gobierno republicano, representativo, federal;
 
-III.- Las violaciones graves y sistemáticas a las garantías individuales o sociales;
+III.- Las violaciones a los derechos humanos;
+
+*Fracción reformada DOF 24-03-2016*
 
 IV.- El ataque a la libertad de sufragio;
 
@@ -450,9 +452,13 @@ III.- Utilizar los recursos que tengan asignados para el desempeño de su empleo
 
 IV.- Custodiar y cuidar la documentación e información que por razón de su empleo, cargo o comisión, conserve bajo su cuidado o a la cual tenga acceso, impidiendo o evitando el uso, la sustracción, destrucción, ocultamiento o inutilización indebidas de aquéllas;
 
-V.- Observar buena conducta en su empleo, cargo o comisión, tratando con respeto, diligencia, imparcialidad y rectitud a las personas con las que tenga relación con motivo de éste.
+V.- Observar buena conducta en su empleo, cargo o comisión, tratando con respeto, diligencia, igualdad y sin discriminación a las personas con las que tenga relación con motivo de éste;
 
-VI.- Observar en la dirección de sus inferiores jerárquicos las debidas reglas del trato y abstenerse de incurrir en agravio, desviación o abuso de autoridad;
+*Fracción reformada DOF 24-03-2016*
+
+VI.- Observar en la dirección de sus inferiores jerárquicos un trato digno, de respeto y no discriminación y abstenerse de incurrir en agravio, desviación o abuso de autoridad;
+
+*Fracción reformada DOF 24-03-2016*
 
 VII.- Observar respeto y subordinación legítimas con respecto a sus superiores jerárquicos inmediatos o mediatos, cumpliendo las disposiciones que éstos dicten en el ejercicio de sus atribuciones;
 
@@ -462,7 +468,9 @@ VIII.- Comunicar por escrito al titular de la dependencia o entidad en la que pr
 
 IX.- Abstenerse de ejercer las funciones de un empleo, cargo o comisión después de concluido el período para el cual se le designó o de haber cesado, por cualquier otra causa, en el ejercicio de sus funciones;
 
-X.- Abstenerse de disponer o autorizar a un subordinado a no asistir sin causa justificada a sus labores por más de quince días continuos o treinta discontinuos en un año, así como de otorgar indebidamente licencias, permisos o comisiones con goce parcial o total de sueldo y otras percepciones, cuando las necesidades del servicio público no lo exijan;
+X.- Abstenerse de disponer o autorizar a un subordinado a no asistir sin causa justificada a sus labores por más de quince días continuos o treinta discontinuos en un año, así como de otorgar indebidamente licencias, permisos o comisiones con goce parcial o total de sueldo y otras percepciones o en su caso no otorgar licencias de maternidad o paternidad de conformidad con las disposiciones aplicables;
+
+*Fracción reformada DOF 24-03-2016*
 
 XI.- Abstenerse de desempeñar algún otro empleo, cargo o comisión oficial o particular que la Ley le prohiba.
 
@@ -1425,3 +1433,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 7 de noviembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de Responsabilidades de los Servidores Públicos.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2016*
+
+**Artículo Único.-** Se reforma la fracción III del artículo 7o., las fracciones V, VI y X del artículo 47 de la Ley Federal de Responsabilidades de los Servidores Públicos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de febrero de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Luis Humberto Fernández Fuentes, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintidós de marzo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
