@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2015-11-12
+last_reform_dof: 2016-03-24
 articles: 256
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_12nov15.doc
-archived: https://web.archive.org/web/20160221051915/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_12nov15.doc
-source_sha256: 53e9e77a40fdd7a42115f10ac43828642961934336cb3ae215117ed7b0bf9a88
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_240316.doc
+archived: https://web.archive.org/web/20160430034208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_240316.doc
+source_sha256: ca1a1a6e88cca03dcd094f4dab1700a29636fefec6c9431ed8b7068fcd31475b
+retrieved: 2016-04-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 12-11-2015
+Última reforma publicada DOF 24-03-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1647,7 +1647,9 @@ El Instituto administrará el Fondo de la Vivienda que se integre con las Aporta
 
 El Instituto contará con una Comisión Ejecutiva, que coadyuvará en la administración del Fondo de la Vivienda de acuerdo con el reglamento que emita la Junta Directiva.
 
-El Fondo de la Vivienda tiene por objeto establecer y operar un sistema de financiamiento que permita a los Trabajadores obtener crédito barato y suficiente, mediante préstamos con garantía hipotecaria en los casos que expresamente determine la Comisión Ejecutiva del Fondo de la Vivienda. Estos préstamos se harán por una sola vez.
+El Fondo de la Vivienda tiene por objeto establecer y operar un sistema de financiamiento que permita a los Trabajadores obtener crédito barato y suficiente, mediante préstamos con garantía hipotecaria en los casos que expresamente determine la Comisión Ejecutiva del Fondo de la Vivienda. Estos préstamos se harán hasta por dos ocasiones, una vez que el primer crédito se encuentre totalmente liquidado.
+
+*Párrafo reformado DOF 24-03-2016*
 
 El Instituto podrá celebrar convenios de coordinación y colaboración con las autoridades federales, Entidades Federativas y municipios, según corresponda, para el mejor cumplimiento del objeto del Fondo de la Vivienda. Asimismo, para el ejercicio de las funciones del Fondo de la Vivienda se podrá contratar cualquier tipo de servicios.
 
@@ -1789,7 +1791,9 @@ Los créditos a que se refiere esta Sección se otorgarán y adjudicarán tomand
 
 La Junta Directiva expedirá las reglas operativas conforme a las cuales se otorgarán los créditos a que se refiere el párrafo anterior.
 
-Los Trabajadores podrán recibir crédito del Fondo de la Vivienda por una sola vez.
+Los Trabajadores podrán recibir crédito del Fondo de la Vivienda hasta por dos ocasiones. Para el caso del otorgamiento del segundo crédito, los Trabajadores deberán cubrir los mismos requisitos previstos por la Ley para el otorgamiento del primer crédito, relativos a contar con más de dieciocho meses de depósitos constituidos a su favor en las Subcuentas del Fondo de la Vivienda, además deberán demostrar que el primer crédito se encuentra totalmente liquidado y que fue pagado de manera regular. El importe de estos créditos se aplicará para los fines previstos por el artículo 169 de este ordenamiento.
+
+*Párrafo reformado DOF 24-03-2016*
 
 ##### Artículo 180.
 
@@ -3222,3 +3226,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 167 y 179 de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2016*
+
+**Artículo Único.-** Se reforman los artículos 167, tercer párrafo y 179, tercer párrafo de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Junta Directiva del Instituto incluirá en las reglas operativas que al efecto emita, los términos, modalidades, proporciones y condiciones bajo las cuales se otorgue el segundo crédito previsto en los artículos 167 y 179 de esta Ley, estableciendo criterios de equidad y de prelación que garanticen el ejercicio de este derecho por parte de los Trabajadores que aún no lo ejerzan. Asimismo, aprobará las modificaciones que en su caso correspondan a los programas de crédito y de financiamiento vigentes.
+
+Ciudad de México, a 16 de febrero de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. César Octavio Pedroza Gaitán, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintidós de marzo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
