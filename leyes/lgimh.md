@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2015-06-04
+last_reform_dof: 2016-03-24
 articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_040615.doc
-archived: https://web.archive.org/web/20160328120629/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_040615.doc
-source_sha256: d2be46987211b4959b0a342a5fa1e1814932b30fecf426c5b2bf2d0702a1c42a
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_240316.doc
+archived: https://web.archive.org/web/20160430031708/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_240316.doc
+source_sha256: c56f2cd7a2397781d38edadf2dc815393a4807eee32d40848dc8115467892e9d
+retrieved: 2016-04-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2015
+Última reforma publicada DOF 24-03-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -527,9 +527,9 @@ X (sic DOF 14-11-2013). Fomentar las investigaciones en materia de prevención, 
 
 *Fracción reformada DOF 14-11-2013*
 
-XI (sic DOF 14-11-2013). Contribuir a un reparto más equilibrado de las responsabilidades familiares reconociendo a los padres el derecho a un permiso y a una prestación por paternidad.
+XI (sic DOF 24-03-2016). Contribuir a un reparto más equilibrado de las responsabilidades familiares reconociendo a los padres biológicos y por adopción el derecho a un permiso y a una prestación por paternidad, en términos de la Ley Federal del Trabajo.
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 24-03-2016*
 
 ### CAPÍTULO SEXTO · DE LA ELIMINACIÓN DE ESTEREOTIPOS ESTABLECIDOS EN FUNCIÓN DEL SEXO
 
@@ -718,3 +718,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 23 de abril de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Luis Antonio González Roldán, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción XI del artículo 40 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 24 de marzo de 2016*
+
+**Artículo Único.-** Se reforma la fracción XI del artículo 40 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de febrero de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintidós de marzo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
