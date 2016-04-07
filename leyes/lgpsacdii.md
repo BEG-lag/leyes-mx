@@ -3,12 +3,12 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: 2014-12-04
+last_reform_dof: 2016-04-07
 articles: 75
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc
-archived: https://web.archive.org/web/20150315084146/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_041214.doc
-source_sha256: 14bd901f890e937b9875d9d5f263d2256212c85f13bff6199b90137d217c3b43
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_070416.doc
+archived: https://web.archive.org/web/20160430032302/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_070416.doc
+source_sha256: 50933859abc48115007ff072abd2f4e2d31bf5e1fded9e39d4ff92205811041d
+retrieved: 2016-04-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-12-2014
+Última reforma publicada DOF 07-04-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -495,7 +495,9 @@ Los Centros de Atención deberán contar con un Programa Interno de Protección 
 
 ### Artículo 42.
 
-Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, contra incendios, de gas, intercomunicación y especiales, de acuerdo con los reglamentos establecidos por la Federación, las entidades federativas y el Distrito Federal. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros.
+Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, de gas, equipos portátiles y fijos contra incendios, de intercomunicación y especiales, de acuerdo con los reglamentos establecidos por la Federación, las entidades federativas y el Distrito Federal, observando en todo momento la clasificación de riesgos establecidos en las Normas Oficiales Mexicanas para tal efecto. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros.
+
+*Artículo reformado DOF 07-04-2016*
 
 ### Artículo 43.
 
@@ -834,3 +836,21 @@ El Presidente del Sistema Nacional de Protección Integral realizará las accion
 México, D.F., a 6 de noviembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a tres de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 42 de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.
+
+*Publicado en el Diario Oficial de la Federación el 7 de abril de 2016*
+
+**Artículo Único.-** Se reforma el artículo 42 de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas aquellas disposiciones que se opongan a este Decreto.
+
+Ciudad de México, a 10 de marzo de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Luis Humberto Fernández Fuentes, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
