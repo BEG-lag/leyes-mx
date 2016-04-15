@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2015-12-18
+last_reform_dof: 2016-04-15
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181215.doc
-archived: https://web.archive.org/web/20160221052219/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181215.doc
-source_sha256: a9879b1c74268d1d521d0064434ae65ffcf1c3f9560ed4adde46b6f50e22f0c0
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150416.doc
+archived: https://web.archive.org/web/20160430033023/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150416.doc
+source_sha256: 9d62e159a1671ee8059f7689859703473b5398cd425229d60edd7e8db06b7bf4
+retrieved: 2016-04-30
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 18-12-2015
+Última reforma publicada DOF 15-04-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -3749,6 +3749,10 @@ VII. Extender invitaciones, en acuerdo con el Presidente y la Junta, para recibi
 
 2\. El Servicio de Carrera tendrá por objetivo la profesionalización de los trabajadores que pertenezcan a él y favorecer su permanencia, promoción y ascenso, bajo los principios de legalidad, objetividad, productividad, imparcialidad, disposición y compromiso institucional, de acuerdo con lo que establece el Estatuto.
 
+3\. El Centro de Estudios de Derecho e Investigaciones Parlamentarias, en el ámbito de sus atribuciones, podrá crear y organizar una academia de formación de cuadros y personal parlamentarios que se denominará Academia de Gobierno y Derecho Parlamentario que podrá actuar interinstitucionalmente con instancias afines, cuyos programas se establecerán tomando en cuenta las observaciones y opiniones de las Instituciones Nacionales Públicas de Educación Superior.
+
+*Numeral adicionado DOF 15-04-2016*
+
 ##### Artículo 284.
 
 1\. Para ingresar al Servicio de Carrera se deberán cumplir los requisitos que establece el Estatuto, independientemente del régimen jurídico contractual de los trabajadores de la Cámara.
@@ -3980,3 +3984,21 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Segundo.-** Se entenderá como diputado independiente aquel que emana de una contienda electoral y haya solicitado su registro ante la autoridad competente con tal carácter, en términos del artículo 35 de la Constitución Política de los Estados Unidos Mexicanos.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- México, D.F., a 14 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 3 al artículo 283 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 15 de abril de 2016*
+
+**Artículo Único.-** Se adiciona un numeral 3 al artículo 283 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La implementación del presente Decreto no comprometerá la erogación de mayores recursos que los presupuestados a la Cámara de Diputados en el Presupuesto de Egresos para el Ejercicio Fiscal 2016 y por tanto se recurrirá a ajustes, ahorros y reasignaciones para ello.
+
+**Tercero.** Se derogan las disposiciones que contravengan el presente Decreto.
+
+Ciudad de México, a 12 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
