@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2014-10-30
+last_reform_dof: 2016-04-21
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_301014.doc
-archived: https://web.archive.org/web/20150315112549/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_301014.doc
-source_sha256: 1196bee9f2d13897845c2b1459c1f343757e4e6b173a83b24373992b57e12ac2
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_210416.doc
+archived: https://web.archive.org/web/20160429195542/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_210416.doc
+source_sha256: bdfe8ceb6cf4b72b28fbbadedb5aac5e86cec4f59eb0684ac5a599ecdffc374d
+retrieved: 2016-04-29
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-10-2014
+Última reforma publicada 21-04-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -615,9 +615,17 @@ II. Que se encuentre bajo libertad caucional por vinculación a proceso;
 
 III. Que goce de libertad preparatoria o condicional, salvo con permiso de la autoridad competente;
 
-IV. Por razones de seguridad nacional, de conformidad con las disposiciones jurídicas aplicables, y
+IV. Por razones de seguridad nacional, de conformidad con las disposiciones jurídicas aplicables;
 
-V. Tratándose de niñas, niños y adolescentes sujetos a un procedimiento de restitución internacional, de conformidad con lo establecido en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano.
+*Fracción reformada DOF 21-04-2016*
+
+V. Tratándose de niñas, niños y adolescentes sujetos a un procedimiento de restitución internacional, de conformidad con lo establecido en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano, y
+
+*Fracción reformada DOF 21-04-2016*
+
+VI. Las personas que, en su carácter de deudoras alimentarias, dejen de cumplir con las obligaciones que impone la legislación civil en materia de alimentos por un período mayor de sesenta días, previa solicitud de la autoridad judicial competente, sin perjuicio de las excepciones previstas por la legislación civil aplicable, así como de aquellas conductas consideradas como delitos por las leyes penales correspondientes. Para efectos de esta fracción y tratándose de extranjeros, el Instituto definirá su situación migratoria y resolverá con base en lo que se establezca en otros ordenamientos y en el reglamento de esta Ley.
+
+*Fracción adicionada DOF 21-04-2016*
 
 El Instituto contará con los medios adecuados para verificar los supuestos anteriores, de conformidad con lo dispuesto en el Reglamento.
 
@@ -1706,3 +1714,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de septiembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de octubre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción VI al artículo 48 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 21 de abril de 2016*
+
+**Artículo Único.-** Se adiciona una fracción VI al artículo 48 de la Ley de Migración, para quedar como sigue:
+
+……..
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 16 de marzo de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciocho de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
