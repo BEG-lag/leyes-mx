@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2016-01-06
+last_reform_dof: 2016-04-27
 articles: 89
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/86_060116.doc
-archived: https://web.archive.org/web/20160328120407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_060116.doc
-source_sha256: 11a34a0e10609c2aeace4ced17b0aa2bfa5ad91781ed53cfafa97b11b0299e40
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/86_270416.doc
+archived: https://web.archive.org/web/20160519000703/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_270416.doc
+source_sha256: be3fce92e0cd995019ad3d126c0c3a6b3d62f38b9b24696fe7c383b6adb54507
+retrieved: 2016-05-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-01-2016
+Última reforma publicada DOF 27-04-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -877,11 +877,21 @@ La documentación y demás características de estas cuentas no previstas en est
 
 ## Artículo 39.
 
-El saldo de las subcuentas de vivienda causará intereses a la tasa que determine el Consejo de Administración del Instituto, la cual deberá ser superior al incremento del salario mínimo del Distrito Federal.
+El saldo de las subcuentas de vivienda causará intereses a la tasa que determine el Consejo de Administración del Instituto.
+
+*Párrafo reformado DOF 27-04-2016*
 
 El interés anual que se acreditará a las subcuentas de vivienda, se integrará con una cantidad básica que se abonará en doce exhibiciones al final de cada uno de los meses de enero a diciembre, más una cantidad de ajuste al cierre del ejercicio.
 
-Para obtener la cantidad básica, se aplicará al saldo de las subcuentas de vivienda, la tasa de incremento del salario mínimo del Distrito Federal que resulte de la revisión que para ese año haya aprobado la Comisión Nacional de los Salarios Mínimos.
+Para obtener la cantidad básica se aplicarán, al saldo de las subcuentas de vivienda, las tasas aplicables a cada una de las denominaciones que integren los activos financieros del Instituto, con base en la proporción que cada una de estas denominaciones guarde sobre la suma del total de los activos financieros. Dichas tasas aplicables serán las siguientes:
+
+I. Para la proporción asociada a los créditos hipotecarios denominados en Salarios Mínimos, será la tasa de incremento al Salario Mínimo, sin que ésta pueda exceder la tasa de incremento porcentual de la Unidad de Medida y Actualización (UMA) para el mismo periodo.
+
+II. Para la proporción asociada a los créditos hipotecarios denominados en Pesos, será la tasa de interés nominal anual que resulte de promediar de manera aritmética, los incrementos anuales que hubiese observado el Índice Nacional de Precios al Consumidor durante los últimos cinco años calendario.
+
+III. Para la proporción asociada a los activos financieros no considerados en los párrafos anteriores, se le aplicará el retorno del portafolio de referencia que haya aprobado para tal fin el Consejo de Administración a través de su Comité de Inversiones o cualquier otro Órgano Colegiado designado para la gestión de las inversiones del Instituto.
+
+*Párrafo con fracciones reformado DOF 27-04-2016*
 
 El Consejo de Administración procederá, al cierre de cada ejercicio, a calcular los ingresos y egresos del Instituto de acuerdo con los criterios y disposiciones emitidas por la Comisión Nacional Bancaria y de Valores, en el ejercicio de las atribuciones que le son conferidas en el Artículo 66 de la presente Ley, para determinar el remanente de operación. No se considerarán remanentes de operación las cantidades que se lleven a las reservas previstas en esta misma Ley, así como aquellas destinadas a preservar el patrimonio del Instituto.
 
@@ -1019,19 +1029,17 @@ En el caso que los trabajadores se encuentren amortizando un crédito de viviend
 
 ## Artículo 44.
 
-El saldo de los créditos otorgados a los trabajadores a que se refiere la fracción II del artículo 42, se revisará cada vez que se modifiquen los salarios mínimos, incrementándose en la misma proporción en que aumente el salario mínimo general que rija en el Distrito Federal.
+El saldo de los créditos otorgados a los trabajadores a que se refiere la fracción II del artículo 42, se actualizará bajo los términos y condiciones que hayan sido estipulados.
 
-*Párrafo reformado DOF 06-01-1997*
+Sin perjuicio de lo señalado en el párrafo anterior, para el caso de los créditos otorgados en veces salario mínimo, en el evento de que el salario mínimo se incremente por encima de la Unidad de Medida y Actualización, el Instituto no podrá actualizar el saldo en moneda nacional de este tipo de créditos a una tasa que supere el crecimiento porcentual de dicha Unidad de Medida y Actualización durante el mismo año.
 
 Asimismo, los créditos citados devengarán intereses sobre el saldo ajustado de los mismos, a la tasa que determine el Consejo de Administración. Dicha tasa no será menor del cuatro por ciento anual sobre saldos insolutos.
 
-El Instituto también otorgará, a solicitud del trabajador créditos, en pesos o veces en salarios mínimos, conforme a las reglas que al efecto determine su Consejo de Administración, las cuales deberán propiciar que las condiciones financieras para los trabajadores no sean más altas que las previstas en los párrafos anteriores y previendo en todo momento las medidas para que se preserve la estabilidad financiera del Instituto y se cubran los riesgos de su cartera de créditos.
-
-*Párrafo adicionado DOF 12-01-2012*
+El Instituto también otorgará, a solicitud del trabajador, créditos, en pesos o Unidades de Medida y Actualización conforme a las reglas que al efecto determine su Consejo de Administración, las cuales deberán propiciar que las condiciones financieras para los trabajadores no sean más altas que las previstas en los párrafos anteriores y previendo en todo momento las medidas para que se preserve la estabilidad financiera del Instituto y se cubran los riesgos de su cartera de créditos.
 
 Los créditos se otorgarán a un plazo no mayor de 30 años.
 
-*Artículo reformado DOF 13-01-1986, 24-02-1992*
+*Artículo reformado DOF 13-01-1986, 24-02-1992, 06-01-1997, 12-01-2012, 27-04-2016*
 
 ## Artículo 45.
 
@@ -1211,7 +1219,9 @@ Será optativo para los patrones agotar el recurso de inconformidad o acudir dir
 
 ## Artículo 55.
 
-Independientemente de las sanciones específicas que establece esta Ley, las infracciones a la misma que en perjuicio de sus trabajadores o del Instituto cometan los patrones, se castigarán con multas por el equivalente de tres a trescientas cincuenta veces el salario mínimo general diario vigente en el Distrito Federal en el tiempo en el que se cometa la violación.
+Independientemente de las sanciones específicas que establece esta Ley, las infracciones a la misma que en perjuicio de sus trabajadores o del Instituto cometan los patrones, se castigarán con multas por el equivalente de tres a trescientas cincuenta veces el valor diario de la Unidad de Medida y Actualización vigente en el tiempo en el que se cometa la violación.
+
+*Párrafo reformado DOF 27-04-2016*
 
 Cuando la infracción consista en la falta de información que impida la individualización de las aportaciones a la subcuenta de vivienda de las cuentas del sistema de ahorro para el retiro, la sanción que se imponga al patrón infractor será la que resulte mayor de entre el cincuenta por ciento de las aportaciones no individualizadas y la que corresponda al máximo en términos del párrafo anterior y del reglamento, independientemente de que se hayan enterado las aportaciones respectivas en los plazos establecidos en ley.
 
@@ -1934,3 +1944,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de noviembre de 2015.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de enero de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de los artículos 39, 44 y 55 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 27 de abril de 2016*
+
+**Artículo Único.-** Se reforman los artículos 39, primer y tercer párrafo; 44; y 55, primer párrafo de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto podrá seguir otorgando créditos para la adquisición de vivienda que se referencien o actualicen con base en el salario mínimo, en términos de lo dispuesto por el sexto transitorio del Decreto por el que se declara reformadas y adicionadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de desindexación del salario mínimo, publicado en el Diario Oficial de la Federación el 27 de enero de 2016, a partir del cual y hasta 720 días naturales posteriores a la entrada en vigor del mismo se podrán otorgar dichos créditos.
+
+**Tercero.** Los contratos que tenga celebrado el Instituto, vigentes a la fecha de entrada en vigor del presente Decreto, que utilicen el salario mínimo como referencia para cualquier efecto, no se modificarán por la Unidad de Medida y Actualización, salvo que las partes acuerden expresamente lo contrario. Lo anterior, sin perjuicio de que, a partir de la entrada en vigor de este Decreto, los contratantes puedan utilizar como índice o referencia a la Unidad de Medida y Actualización.
+
+Ciudad de México, a 20 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiséis de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
