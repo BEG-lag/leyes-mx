@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2016-04-15
+last_reform_dof: 2016-05-13
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150416.doc
-archived: https://web.archive.org/web/20160430033023/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150416.doc
-source_sha256: 9d62e159a1671ee8059f7689859703473b5398cd425229d60edd7e8db06b7bf4
-retrieved: 2016-04-30
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130516.doc
+archived: https://web.archive.org/web/20160606055249/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130516.doc
+source_sha256: 791056813536987c9eeff663782e6c4eb388f527ae4ab428c2b2e53a843a905d
+retrieved: 2016-06-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-04-2016
+Últimas reformas publicadas DOF 13-05-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -319,9 +319,17 @@ XVII. Permitir la libre discusión y decisión parlamentaria en las sesiones, as
 
 XVIII. Retirar cualquier expresión material que haya utilizado para su intervención en el Pleno, una vez que ésta haya concluido;
 
-XIX. Acatar las sanciones que establece este Reglamento y otros ordenamientos aplicables, y
+XIX. Acatar las sanciones que establece este Reglamento y otros ordenamientos aplicables;
 
-XX. Las demás previstas en este Reglamento.
+*Fracción reformada DOF 10-05-2016*
+
+XX. Acatar las disposiciones y procedimientos del Código de Ética de la Cámara de Diputados del Honorable Congreso de la Unión, y
+
+*Fracción adicionada DOF 10-05-2016*
+
+XXI. Las demás previstas en este Reglamento.
+
+*Fracción recorrida DOF 10-05-2016*
 
 2\. Para los efectos de la fracción VI, la Mesa Directiva deberá llevar y mantener actualizado un registro de los asuntos que estará vigente durante toda la Legislatura.
 
@@ -337,7 +345,9 @@ II. Obtenga licencia;
 
 III. No se presente diez días de sesiones consecutivos, sin causa justificada;
 
-IV. Desempeñe una comisión o empleo de la Federación, de los estados, del Distrito Federal, de los municipios o cualquier empleo remunerado del sector público, sin la licencia previa de la Cámara, con excepción de las actividades que desempeñen en instituciones y asociaciones docentes, científicas, culturales y de investigación;
+IV. Desempeñe una comisión o empleo de la Federación, de las Entidades Federativas, de los Municipios o cualquier empleo remunerado del sector público, sin la licencia previa de la Cámara, con excepción de las actividades que desempeñen en instituciones y asociaciones docentes, científicas, culturales y de investigación;
+
+*Fracción reformada DOF 04-05-2016*
 
 V. Fallezca o padezca una enfermedad, que provoque una incapacidad física que le impida el desempeño del cargo, y
 
@@ -371,7 +381,9 @@ VII. Imposibilidad jurídica determinada por una autoridad competente, a través
 
 I. Enfermedad que incapacite para el desempeño de la función;
 
-II. Optar por el desempeño de una comisión o empleo de la Federación, de los estados, del Distrito Federal y de los municipios, por el que se disfrute de sueldo;
+II. Optar por el desempeño de una comisión o empleo de la Federación, de las Entidades Federativas y de los Municipios, por el que se disfrute de sueldo;
+
+*Fracción reformada DOF 04-05-2016*
 
 III. Postularse a otro cargo de elección popular, cuando tal licencia sea una condición establecida en las normas internas del partido político o en las disposiciones electorales correspondientes;
 
@@ -799,7 +811,9 @@ IV. Los nombres de las diputadas y de los diputados que no hayan participado en 
 
 ##### Artículo 59.
 
-1\. La Mesa Directiva integrará el proyecto del Orden del día de las sesiones que dará a conocer al Pleno con las propuestas que reciba oportunamente de la Junta, los dictámenes y resoluciones que le turnen las comisiones, así como los asuntos que reciba de la Cámara de Senadores, los otros dos Poderes de la Unión, los Poderes de los Estados, las autoridades locales del Distrito Federal, los municipios y los organismos públicos o en su caso, de los particulares.
+1\. La Mesa Directiva integrará el proyecto del Orden del día de las sesiones que dará a conocer al Pleno con las propuestas que reciba oportunamente de la Junta, los dictámenes y resoluciones que le turnen las comisiones, así como los asuntos que reciba de la Cámara de Senadores, los otros dos Poderes de la Unión, los Poderes de los Estados, los poderes locales de la Ciudad de México, los Municipios y los organismos públicos o en su caso, de los particulares.
+
+*Numeral reformado DOF 04-05-2016*
 
 2\. Cuando la Junta remita los asuntos a la Mesa Directiva, señalará los nombres de los diputados o diputadas que intervendrán en tribuna.
 
@@ -1372,6 +1386,10 @@ V. Cuando la minuta que contenga un proyecto de ley o decreto con carácter pref
 ##### Artículo 97.
 
 1\. Las iniciativas, minutas e iniciativas con vencimiento de plazo a discusión, dictámenes, votos particulares, actas, proposiciones o acuerdos deberán publicarse en la Gaceta a más tardar, a las 22:00 horas del día anterior a la Sesión en la que se presenten.
+
+2\. La Junta Directiva de cada Comisión, deberá circular a los diputados en formato electrónico, en un plazo máximo de veinticuatro horas a partir de su aprobación en el seno de la Comisión, el dictamen o la opinión que se turnará al Pleno de la Cámara para su discusión y eventual aprobación.
+
+*Numeral adicionado DOF 04-05-2016*
 
 *Artículo reformado DOF 20-04-2011*
 
@@ -3293,7 +3311,9 @@ XVI. Significado de las siglas y abreviaturas incluidas.
 
 ##### Artículo 239.
 
-1\. La Gaceta es el órgano oficial de difusión de la Cámara y su propósito es divulgar sus actividades como:
+1\. La Gaceta Parlamentaria es el órgano oficial de difusión electrónico de la Cámara y su propósito es divulgar sus actividades como:
+
+*Párrafo reformado DOF 13-05-2016*
 
 I. Orden del día de las sesiones de la Cámara;
 
@@ -3383,9 +3403,9 @@ XXIX. Todos aquellos asuntos o labores de la Cámara que el Presidente considere
 
 *Numeral reformado DOF 20-04-2011*
 
-4\. Los días de Sesión habrá ejemplares de la Gaceta en el Salón de Sesiones, disponibles para los diputados y diputadas que lo soliciten.
+4\. Los días de Sesión la Gaceta Parlamentaria estará disponible en el sistema electrónico de cada curul. Sólo se imprimirá la Gaceta a petición de las diputadas y diputados que lo soliciten.
 
-*Numeral adicionado DOF 20-04-2011*
+*Numeral adicionado DOF 20-04-2011. Reformado DOF 13-05-2016*
 
 ### CAPITULO II · De los Instrumentos de Difusión
 
@@ -3548,6 +3568,10 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 2\. La Cámara otorgará anualmente la Medalla de Honor Gilberto Rincón Gallardo de la H. Cámara de Diputados, de conformidad con lo que estable (sic DOF 18-12-2015) el Decreto de su institución, así como su Reglamento.
 
 *Numeral adicionado DOF 18-12-2015*
+
+3\. La Cámara otorgará anualmente la medalla de reconocimiento al mérito deportivo a ciudadanos nacionales, destacados por su actuación y trayectoria en el deporte mexicano, o a aquellos destacados por el fomento, la protección o el impulso del deporte social, de conformidad con lo que establece el decreto de su creación, así como el Reglamento que regula su entrega.
+
+*Numeral adicionado DOF 13-05-2016*
 
 ##### Artículo 262.
 
@@ -4002,3 +4026,79 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Tercero.** Se derogan las disposiciones que contravengan el presente Decreto.
 
 Ciudad de México, a 12 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 9, 12 y 59 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 4 de mayo de 2016*
+
+**Artículo Único.-** Se reforma la fracción IV del artículo 9; la fracción II del numeral 1 del artículo 12 y el numeral 1 del artículo 59 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 2 al artículo 97 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 4 de mayo de 2016*
+
+**Artículo Único.-** Se adiciona un numeral 2 al artículo 97 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 8 del Reglamento de la Cámara de Diputados y se expide el Código de Ética de la Cámara de Diputados del Honorable Congreso de la Unión.
+
+*Publicado en el Diario Oficial de la Federación el 10 de mayo de 2016*
+
+**Artículo Primero.-** Se adiciona una fracción XX, recorriéndose en su orden la actual, del numeral 1 del artículo 8 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Junta de Coordinación Política, tendrá noventa días a partir de la entrada en vigor del presente Decreto, para emitir la propuesta de constitución del Comité de Ética de la Cámara de Diputados de la LXIII Legislatura.
+
+Ciudad de México, a 29 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 239 y 241 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2016*
+
+**Artículo Único.-** Se reforma el numeral 1 del artículo 239 y el numeral 4 del artículo 241 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** En un plazo no mayor a sesenta días a partir de la entrada en vigor del presente Decreto, la Secretaría de Servicios Parlamentarios realizará las acciones pertinentes a efecto de cumplimentar lo dispuesto en el artículo 241, numeral 4 del Reglamento de la Cámara de Diputados.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 3 al artículo 261 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2016*
+
+**Artículo Único.-** Se adiciona un numeral 3 al artículo 261 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, emitirá en los sesenta días siguientes a la aprobación del presente Decreto, el Reglamento que regula la entrega de esta condecoración.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Ramón Bañales Arambula, Secretario.- Rúbrica.
