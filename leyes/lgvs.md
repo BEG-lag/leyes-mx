@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2015-01-26
+last_reform_dof: 2016-05-13
 articles: 143
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_260115.doc
-archived: https://web.archive.org/web/20160221050417/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_260115.doc
-source_sha256: a44ab59433f63b72c2fe6c72f87bae7d0bfefb17da0c10d0676dba29a3219a30
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_130516.doc
+archived: https://web.archive.org/web/20160806092738/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_130516.doc
+source_sha256: aefd47491cb39699e8aa13abe2ff6fc5654897d3674d7de55add2bbe68b273c9
+retrieved: 2016-08-06
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2015
+Últimas reformas publicadas DOF 13-05-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -859,6 +859,10 @@ b) Material biológico de vida silvestre de colecciones científicas o museográ
 
 c) Los artículos de uso personal, siempre y cuando no excedan de dos piezas del mismo producto.
 
+Queda prohibida la exportación de marfil, en cualquiera de sus tipos y derivados, cuando no cumplan con los tratados internacionales de los que México es parte y con la legislación aplicable.
+
+*Párrafo adicionado DOF 13-05-2016*
+
 ##### Artículo 54.
 
 La importación de ejemplares, partes y derivados de especies silvestres, requerirá de autorización expedida por la Secretaría, de conformidad con lo establecido en el reglamento.
@@ -869,9 +873,15 @@ a) Material biológico de vida silvestre de colecciones científicas o museográ
 
 b) Los artículos de uso personal, siempre y cuando no excedan de dos piezas del mismo producto.
 
+Queda prohibida la importación de marfil, en cualquiera de sus tipos y derivados, cuando no cumplan con los tratados internacionales de los que México es parte y con la legislación aplicable.
+
+*Párrafo adicionado DOF 13-05-2016*
+
 ##### Artículo 55.
 
-La importación, exportación y reexportación de ejemplares, partes y derivados de especies silvestres incluidas en la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, se llevarán a cabo de acuerdo con esa Convención, lo dispuesto en la presente Ley y las disposiciones que de ellas se deriven.
+La importación, exportación y reexportación de ejemplares, partes y derivados de especies silvestres incluidas en la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres, se llevarán a cabo de acuerdo con esa Convención, lo dispuesto en la presente Ley y las disposiciones que de ellas se deriven; quedando prohibida la importación, exportación, reexportación y comercialización del marfil, cuando no cumplan con los tratados internacionales de los que México es parte y con la legislación aplicable.
+
+*Artículo reformado DOF 13-05-2016*
 
 ##### Artículo 55 bis.
 
@@ -938,6 +948,10 @@ Ningún ejemplar de primate, cualquiera que sea la especie, podrá ser sujeto de
 ##### Artículo 60 Bis 1.
 
 Ningún ejemplar de tortuga marina, cualquiera que sea la especie, podrá ser sujeto de aprovechamiento extractivo, ya sea de subsistencia o comercial, incluyendo sus partes y derivados.
+
+Queda prohibido, el aprovechamiento extractivo con fines de subsistencia o comercial, de las especies de tiburón blanco (Carcharodon carcharias) tiburón ballena (Rhincodon typus), tiburón peregrino (Cetorhinus maximus), pez sierra peine (Squalus pristis) y pez sierra de estero (Pristis pectinata). Sólo se podrá autorizar su captura para actividades de restauración, repoblamiento o de reintroducción de dichas especies en su hábitat natural.
+
+*Párrafo adicionado DOF 13-05-2016*
 
 *Artículo adicionado DOF 26-06-2006*
 
@@ -1569,6 +1583,10 @@ XXI. Poseer colecciones de especímenes de vida silvestre sin contar con el regi
 
 XXII. Exportar o importar ejemplares, partes o derivados de la vida silvestre, o transitar dentro del territorio nacional los ejemplares, partes o derivados procedentes del y destinados al extranjero en contravención a esta Ley, a las disposiciones que de ella deriven y a las medidas de regulación o restricción impuestas por la autoridad competente o, en su caso, de la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestre.
 
+XXII Bis. Importar, exportar, reexportar y comercializar marfil, cuando no cumplan con los tratados internacionales de los que México es parte y con la legislación aplicable.
+
+*Fracción adicionada DOF 13-05-2016*
+
 XXIII. Realizar actos que contravengan las disposiciones de trato digno y respetuoso a la fauna silvestre, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
 
 XXIV. Realizar actos que contravengan las disposiciones de conservación de vida silvestre fuera de su hábitat natural, establecidas en la presente Ley y en las disposiciones que de ella se deriven.
@@ -1625,9 +1643,9 @@ I. Con el equivalente de 20 a 5000 veces de salario mínimo a quien cometa las i
 
 *Fracción reformada DOF 10-01-2002*
 
-II. Con el equivalente de 50 a 50000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXII y XXIV del artículo 122 de la presente Ley.
+II. Con el equivalente de 50 a 50000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXII, XXII Bis y XXIV del artículo 122 de la presente Ley.
 
-*Fracción reformada DOF 10-01-2002, 09-01-2015*
+*Fracción reformada DOF 10-01-2002, 09-01-2015, 13-05-2016*
 
 La imposición de las multas se realizará con base en el salario mínimo general diario vigente para el Distrito Federal al momento de cometerse la infracción.
 
@@ -2087,3 +2105,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 9 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Laura Barrera Fortoul, Secretaria.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 60 Bis 1 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2016*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al artículo 60 Bis 1 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 53, 54, 55, 122 y 127 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 13 de mayo de 2016*
+
+**Artículo Único.-** Se reforma el artículo 55 y la fracción II del artículo 127 y se adicionan un último párrafo al artículo 53; un último párrafo al artículo 54 y una fracción XXII Bis al artículo 122 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
