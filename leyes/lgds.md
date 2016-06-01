@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2013-11-07
+last_reform_dof: 2016-06-01
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-archived: https://web.archive.org/web/20140408233229/http://www.diputados.gob.mx/LeyesBiblio/doc/264.doc
-source_sha256: 8a519fd110e7d1f9e63d13e4d118fabbb950eb38da4ae2e68d4f83042e0f23f5
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/264_010616.doc
+archived: https://web.archive.org/web/20160607053512/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264_010616.doc
+source_sha256: fe31a2b9821f7911656edf9e3f1748b072cf0b44f497bc4f6e9811937f000c9c
+retrieved: 2016-06-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-11-2013
+Últimas reformas publicadas DOF 01-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -81,7 +81,9 @@ V. Participación social: Derecho de las personas y organizaciones a intervenir 
 
 VI. Sustentabilidad: Preservación del equilibrio ecológico, protección del ambiente y aprovechamiento de recursos naturales, para mejorar la calidad de vida y la productividad de las personas, sin comprometer la satisfacción de las necesidades de las generaciones futuras;
 
-VII. Respeto a la diversidad: Reconocimiento en términos de origen étnico, género, edad, capacidades diferentes, condición social, condiciones de salud, religión, las opiniones, preferencias, estado civil o cualquier otra, para superar toda condición de discriminación y promover un desarrollo con equidad y respeto a las diferencias;
+VII. Respeto a la diversidad: Reconocimiento en términos de origen étnico, género, edad, discapacidad, condición social, condiciones de salud, religión, las opiniones, preferencias, estado civil o cualquier otra, para superar toda condición de discriminación y promover un desarrollo con equidad y respeto a las diferencias;
+
+*Fracción reformada DOF 01-06-2016*
 
 VIII. Libre determinación y autonomía de los pueblos indígenas y sus comunidades: Reconocimiento en el marco constitucional a las formas internas de convivencia y de organización; ámbito de aplicación de sus propios sistemas normativos; elección de sus autoridades o representantes; medios para preservar y enriquecer sus lenguas y cultura; medios para conservar y mejorar su hábitat; acceso preferente a sus recursos naturales; elección de representantes ante los ayuntamientos y acceso pleno a la jurisdicción del Estado;
 
@@ -129,7 +131,9 @@ X. Padrón: Relación oficial de beneficiarios que incluye a las personas atendi
 
 #### Artículo 6.
 
-Son derechos para el desarrollo social la educación, la salud, la alimentación, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos.
+Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo reformado DOF 01-06-2016*
 
 #### Artículo 7.
 
@@ -195,7 +199,9 @@ La planeación del desarrollo social incluirá los programas municipales; planes
 
 La Política Nacional de Desarrollo Social debe incluir, cuando menos, las siguientes vertientes:
 
-I. Superación de la pobreza a través de la educación, la salud, la alimentación, la generación de empleo e ingreso, autoempleo y capacitación;
+I. Superación de la pobreza a través de la educación, la salud, de la alimentación nutritiva y de calidad, la generación de empleo e ingreso, autoempleo y capacitación;
+
+*Fracción reformada DOF 01-06-2016*
 
 II. Seguridad social y programas asistenciales;
 
@@ -235,7 +241,9 @@ III. Los programas dirigidos a las personas en condiciones de pobreza, marginaci
 
 IV. Los programas dirigidos a zonas de atención prioritaria;
 
-V. Los programas y acciones públicas para asegurar la alimentación y nutrición materno-infantil;
+V. Los programas y acciones públicas para asegurar la alimentación nutritiva y de calidad y nutrición materno-infantil;
+
+*Fracción reformada DOF 01-06-2016*
 
 VI. Los programas de abasto social de productos básicos;
 
@@ -349,9 +357,9 @@ V. Calidad y espacios de la vivienda;
 
 VI. Acceso a los servicios básicos en la vivienda;
 
-VII. Acceso a la alimentación;
+VII. Acceso a la alimentación nutritiva y de calidad;
 
-*Fracción reformada DOF 07-11-2013*
+*Fracción reformada DOF 07-11-2013, 01-06-2016*
 
 VIII. Grado de cohesión social, y
 
@@ -812,3 +820,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de septiembre de 2013.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil trece.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 6, 14, 19 y 36 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se reforman los artículos 6; 14, fracción I; 19, fracción V, y 36, fracción VII de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VII del artículo 3 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se reforma la fracción VII del artículo 3 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
