@@ -3,12 +3,12 @@ title: Ley del Servicio Exterior Mexicano
 abbreviation: LSEM
 slug: lsem
 published_dof: 1994-01-04
-last_reform_dof: 2012-04-09
+last_reform_dof: 2016-06-01
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/96.doc
-archived: https://web.archive.org/web/20130626024611/http://www.diputados.gob.mx/LeyesBiblio/doc/96.doc
-source_sha256: f00b0d0f0a047024542eec4c4ea6c0fa4ddd6ecb1093608407ba778fe1ffa249
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/96_010616.doc
+archived: https://web.archive.org/web/20160607055017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/96_010616.doc
+source_sha256: 59c68c7321493b490c5b96d154f08413965543d3e8721915e9e28d8845c6bb05
+retrieved: 2016-06-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsem.htm
 history_since: 2002-01-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de enero de 1994
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-04-2012
+Últimas reformas publicadas DOF 01-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -523,9 +523,9 @@ IV. Ser apto física y mentalmente para el desempeño de las funciones del Servi
 
 V. No pertenecer al estado eclesiástico ni ser ministro de algún culto; y
 
-VI. Tener por lo menos el grado académico de licenciatura por una universidad o institución de enseñanza superior mexicana o extranjera, con reconocimiento de validez oficial.
+VI. Tener por lo menos el grado académico de licenciatura por una universidad o institución de enseñanza superior mexicana o extranjera, con reconocimiento de validez oficial. Así como acreditar los conocimientos en materia de derechos humanos necesarios para el ejercicio de sus funciones, privilegiadamente aquellos relativos a la protección de los mexicanos en el exterior.
 
-*Fracción reformada DOF 25-01-2002*
+*Fracción reformada DOF 25-01-2002, 01-06-2016*
 
 ### ARTÍCULO 33.
 
@@ -752,6 +752,18 @@ I. Proteger, en sus respectivas circunscripciones consulares, los intereses de M
 II. Fomentar, en sus respectivas circunscripciones consulares, el intercambio comercial y el turismo con México e informar periódicamente a la Secretaría al respecto;
 
 III. Ejercer, cuando corresponda, funciones de Juez del Registro Civil;
+
+En uso de esta facultad, y cuando así les sea solicitado por los interesados, la autoridad consular en funciones de Juez del Registro Civil expedirá actas del registro civil a favor de mexicanos con domicilio fuera de territorio nacional, incluyendo actas de nacimiento de los que no fueron registrados en su oportunidad conforme a las disposiciones aplicables.
+
+*Párrafo adicionado DOF 01-06-2016*
+
+La autoridad consular en funciones de Juez del Registro Civil deberá actuar con base en lo previsto en el Reglamento de esta Ley y en las disposiciones que al efecto emita la Secretaría, las que deberán procurar la protección más amplia de los derechos de los mexicanos en el exterior, bajo el principio de no discriminación.
+
+*Párrafo adicionado DOF 01-06-2016*
+
+La Secretaría podrá celebrar convenios de coordinación con las entidades federativas, para establecer acciones conjuntas que permitan el adecuado cumplimiento de las funciones del registro civil en las oficinas consulares.
+
+*Párrafo adicionado DOF 01-06-2016*
 
 IV. Ejercer funciones notariales en los actos y contratos celebrados en el extranjero que deban ser ejecutados en territorio mexicano, en los términos señalados por el Reglamento. Su fe pública será equivalente en toda la República, a la que tienen los actos de los notarios en el Distrito Federal;
 
@@ -1180,3 +1192,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VI del artículo 32 de la Ley del Servicio Exterior Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se reforma la fracción VI del artículo 32 de la Ley del Servicio Exterior Mexicano, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan un segundo, tercero y cuarto párrafos a la fracción III del artículo 44 de la Ley del Servicio Exterior Mexicano.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se adicionan un segundo, tercero y cuarto párrafos a la fracción III del artículo 44 de la Ley del Servicio Exterior Mexicano, para quedar de la siguiente manera:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Dentro de los noventa días siguientes a su publicación, el Ejecutivo Federal realizará las modificaciones necesarias al Reglamento de esta Ley para hacer efectivas las funciones de Juez del Registro Civil que ejerzan las autoridades consulares por virtud del presente Decreto.
+
+Ciudad de México, a 28 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
