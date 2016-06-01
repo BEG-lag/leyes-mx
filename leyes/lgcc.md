@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2015-05-13
+last_reform_dof: 2016-06-01
 articles: 116
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130515.doc
-archived: https://web.archive.org/web/20160328120612/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_130515.doc
-source_sha256: 8cde1b00047396064eb621940742d2a7011b74fd513a43980d601448368dc368
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_010616.doc
+archived: https://web.archive.org/web/20160607053522/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_010616.doc
+source_sha256: 6e8c337bd75f0016a32d1b408b37446c59398161d937d82a79529ab86d55f701
+retrieved: 2016-06-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 13-05-2015
+Última reforma publicada DOF 01-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -643,7 +643,9 @@ V. Energía, industria y servicios;
 
 VI. Infraestructura de transportes y comunicaciones;
 
-VII. Ordenamiento ecológico del territorio, asentamientos humanos y desarrollo urbano;
+VII. Ordenamiento ecológico del territorio, desplazamiento interno de personas provocado por fenómenos relacionados con el cambio climático, asentamientos humanos y desarrollo urbano;
+
+*Fracción reformada DOF 01-06-2016*
 
 VIII. Salubridad general e infraestructura de salud pública, y
 
@@ -695,7 +697,9 @@ Las dependencias y entidades de la administración pública federal centralizada
 
 I. Elaborar y publicar los atlas de riesgo que consideren los escenarios de vulnerabilidad actual y futura ante el cambio climático, atendiendo de manera preferencial a la población más vulnerable y a las zonas de mayor riesgo, así como a las islas, zonas costeras y deltas de ríos;
 
-II. Utilizar la información contenida en los atlas de riesgo para la elaboración de los planes de desarrollo urbano, reglamentos de construcción y ordenamiento territorial de las entidades federativas y municipios;
+II. Utilizar la información contenida en los atlas de riesgo para la elaboración de los planes de desarrollo urbano, reglamentos de construcción y ordenamiento territorial de las entidades federativas y municipios; y para prevenir y atender el posible desplazamiento interno de personas provocado por fenómenos relacionados con el cambio climático;
+
+*Fracción reformada DOF 01-06-2016*
 
 III. Proponer e impulsar mecanismos de recaudación y obtención de recursos, para destinarlos a la protección y reubicación de los asentamientos humanos más vulnerables ante los efectos del cambio climático;
 
@@ -1794,3 +1798,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a siete de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se reforman las fracciones VII del artículo 28 y II del artículo 30 de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Luis Humberto Fernández Fuentes, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
