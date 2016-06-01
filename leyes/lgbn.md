@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2015-12-17
+last_reform_dof: 2016-06-01
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_171215.doc
-archived: https://web.archive.org/web/20160221053635/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267_171215.doc
-source_sha256: 9e635e225786afa73e6978753af36ac81dca4920909d07c46ea7d77a36233883
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_010616.doc
+archived: https://web.archive.org/web/20160607055012/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267_010616.doc
+source_sha256: e4e1580e1039e9dd2085ca91637be0564fa157b33381ca83d81201b35d5a4402
+retrieved: 2016-06-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 01-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -208,6 +208,10 @@ El decreto o acuerdo mediante el cual la Federación adquiera, afecte o destine 
 Se presumirá que la legislatura local de que se trate ha dado su consentimiento, cuando no dicte resolución alguna dentro de los cuarenta y cinco días naturales posteriores al de la publicación en el Diario Oficial de la Federación, excepto cuando esté en receso, caso en el cual el término se computará a partir del día en que inaugure su periodo inmediato de sesiones. La negativa expresa de la legislatura correspondiente, dejará al inmueble sujeto a la jurisdicción local.
 
 Una vez obtenido el consentimiento, en cualquiera de los supuestos señalados en los párrafos primero y tercero de este artículo, será irrevocable.
+
+Los inmuebles federales en los que se establezcan Zonas Económicas Especiales en los términos de la ley en la materia, se considerarán comprendidos en el supuesto a que se refiere el artículo 6, fracción VI, de esta Ley y se sujetarán a lo previsto en el presente artículo.
+
+*Párrafo adicionado DOF 01-06-2016*
 
 ##### ARTÍCULO 10.
 
@@ -2096,3 +2100,25 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Zonas Económicas Especiales y se adiciona un quinto párrafo al artículo 9 de la Ley General de Bienes Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**ARTÍCULO SEGUNDO.-** Se adiciona un quinto párrafo al artículo 9 de la Ley General de Bienes Nacionales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal, en un plazo de 180 días posteriores a la entrada en vigor de este Decreto, emitirá el Reglamento de la Ley Federal de Zonas Económicas Especiales.
+
+**Tercero.-** Las erogaciones que, en su caso, deban realizar las dependencias y entidades paraestatales de la Administración Pública Federal con motivo de la entrada en vigor del presente Decreto deberán cubrirse con cargo a su presupuesto autorizado para el ejercicio fiscal que corresponda.
+
+**Cuarto.-** En tanto entra en vigor la legislación secundaria a que se refiere el Decreto por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de Desindexación del Salario Mínimo, publicado en el Diario Oficial de la Federación el 27 de enero de 2016, las referencias contenidas en el presente Decreto a la Unidad de Medida y Actualización se entenderán hechas al salario mínimo diario general vigente en la Ciudad de México.
+
+Ciudad de México, a 27 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en Lázaro Cárdenas, Michoacán, a treinta y uno de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
