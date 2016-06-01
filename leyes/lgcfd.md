@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2014-05-09
+last_reform_dof: 2016-06-01
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-archived: https://web.archive.org/web/20140701201041/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD.doc
-source_sha256: 3a80c188c4891754b8304645841d9a758dc43605b64ba996f4e025f3d523ec01
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_010616.doc
+archived: https://web.archive.org/web/20161109031208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCFD_010616.doc
+source_sha256: fa12101d205391ac5c259fd2b7f23800bd12bac3884944a1a402034b8f27035d
+retrieved: 2016-11-09
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-05-2014
+Última reforma publicada DOF 01-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -297,7 +297,7 @@ g) Secretaría de Marina;
 
 h) Secretaría de Salud;
 
-Secretaría de Desarrollo Social, y
+i) Secretaría de Desarrollo Social, y
 
 j) Procuraduría General de la República.
 
@@ -1393,7 +1393,9 @@ La CONADE promoverá la creación de un Comité Nacional Antidopaje, involucrand
 
 ##### Artículo 121.
 
-El Comité Nacional Antidopaje será junto con las asociaciones deportivas nacionales, la instancia responsable de conocer de los resultados, controversias e irregularidades en las normas y procedimientos que surjan de los controles dentro y fuera de competición a que sean sometidos los deportistas en el territorio nacional.
+El Comité Nacional Antidopaje será la única autoridad facultada para recolectar muestras biológicas e iniciar la gestión de investigación, para los resultados analíticos adversos y/o atípicos y también para las infracciones no analíticas descritas en el Código Mundial Antidopaje. Asimismo, dará inicio y seguimiento al procedimiento disciplinario hasta su terminación, pronunciando la resolución respectiva, en los términos establecidos en el Código referido en el presente párrafo.
+
+*Artículo reformado DOF 01-06-2016*
 
 ##### Artículo 122.
 
@@ -1451,7 +1453,11 @@ La CONADE, será responsable del manejo y funcionamiento del laboratorio central
 
 ##### Artículo 135.
 
-El laboratorio central antidopaje tendrá carácter nacional en tanto no exista otro homologado en el país, obligándose las asociaciones deportivas nacionales a enviar a dicho laboratorio para su análisis, todas las muestras biológicas que se recolecten en los eventos y competiciones de carácter nacional o internacional que se realicen en el país.
+El laboratorio central antidopaje denominado Laboratorio Nacional de Prevención y Control del Dopaje, tendrá carácter nacional en tanto no exista otro homologado en el país. El Comité Nacional Antidopaje deberá enviar a dicho laboratorio o en su caso al laboratorio homologado, para su análisis, todas las muestras biológicas que recolecte en los eventos deportivos y competiciones de carácter nacional e internacional que se realicen en el país.
+
+Cuando se trate de eventos internacionales y la autoridad de gestión de los resultados tenga el carácter internacional, se deberá observar el mandato del Código Mundial Antidopaje.
+
+*Artículo reformado DOF 01-06-2016*
 
 ##### Artículo 136.
 
@@ -1810,3 +1816,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 1 de abril de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de mayo de dos mil catorce.-Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 121 y 135 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2016*
+
+**Artículo Único.-** Se reforman los artículos 121 y 135 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 29 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
