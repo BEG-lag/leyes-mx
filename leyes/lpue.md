@@ -3,12 +3,12 @@ title: Ley de Puertos
 abbreviation: LPUE
 slug: lpue
 published_dof: 1993-07-19
-last_reform_dof: 2014-01-23
-articles: 72
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/65.doc
-archived: https://web.archive.org/web/20140408224820/http://www.diputados.gob.mx/LeyesBiblio/doc/65.doc
-source_sha256: 08b56f1518a07116edb500de3ea631ed243a14a15cfc9148d26413a79fc4e02f
-retrieved: 2014-04-08
+last_reform_dof: 2016-06-08
+articles: 73
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/65_080616.doc
+archived: https://web.archive.org/web/20160626145428/http://www.diputados.gob.mx:80/LeyesBiblio/doc/65_080616.doc
+source_sha256: 406af7c48cb6a0b12abeb9ac6f818c7ea860a2c982eeeee9ad9d98846cd58670
+retrieved: 2016-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpue.htm
 history_since: 1993-07-19
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-2014
+Última reforma publicada DOF 08-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -328,6 +328,22 @@ Todas las concesiones a que se refiere esta ley, así como los permisos establec
 La Secretaría podrá otorgar las concesiones hasta por un plazo de 50 años, tomando en cuenta las características de los proyectos y los montos de inversión. Las concesiones podrán ser prorrogadas hasta por un plazo igual al señalado originalmente. Para tales efectos, el concesionario deberá presentar la solicitud correspondiente durante la última quinta parte del periodo original de vigencia y a más tardar un año antes de su conclusión. La Secretaría fijará los requisitos que deberán cumplirse.
 
 La Secretaría contestará en definitiva las solicitudes de prórroga a que se refiere el párrafo anterior, dentro de un plazo de 120 días naturales contados a partir de la fecha de presentación de la misma.
+
+### ARTICULO 23 BIS.
+
+Para el otorgamiento de los títulos de concesión o la resolución de las prórrogas a que se refiere la presente Ley, la Secretaría deberá tramitar ante la Secretaría de Hacienda y Crédito Público, en términos del Reglamento de esta Ley, lo siguiente:
+
+I. La opinión favorable sobre la rentabilidad económica del proyecto respectivo.
+
+Se entenderá por rentabilidad económica, el resultado de comparar los ingresos monetarios susceptibles de ser generados por el uso, aprovechamiento o explotación de los bienes de dominio público y servicios públicos concesionados, con respecto a los costos que se generarían por la realización del proyecto que se pretende concesionar, durante el horizonte temporal de evaluación.
+
+Para efectos de esta fracción, la Secretaría deberá remitir a la Secretaría de Hacienda y Crédito Público la evaluación que llevó a cabo sobre la rentabilidad económica del proyecto, así como la documentación que utilizó para realizar dicha evaluación, a fin de que esta última dependencia en un plazo no mayor a treinta días naturales, contado a partir de la fecha en que recibió la evaluación y documentación a que se refiere este párrafo, emita su opinión al respecto. En caso de que la Secretaría de Hacienda y Crédito Público no emita esta opinión en el plazo establecido, se entenderá emitida en sentido afirmativo;
+
+II. El registro en la cartera de programas y proyectos de inversión, en términos del artículo 34 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, cuando se consideren recursos públicos federales como parte de su financiamiento, y
+
+III. La determinación de las contraprestaciones que el concesionario deba cubrir al Gobierno Federal, en términos de las disposiciones jurídicas aplicables. Para efectos de esta fracción, la Secretaría deberá presentar a la Secretaría de Hacienda y Crédito Público la propuesta de dichas contraprestaciones.
+
+*Artículo adicionado DOF 08-06-2016*
 
 ### ARTICULO 24.
 
@@ -922,3 +938,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes de Caminos, Puentes y Autotransporte Federal, de Puertos, de Aeropuertos, y Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 8 de junio de 2016*
+
+**Artículo Segundo.-** Se adiciona un artículo 23 BIS a la Ley de Puertos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las concesiones otorgadas con anterioridad a la entrada en vigor del presente Decreto y las que estuvieren en proceso de otorgamiento antes de dicha fecha, se sujetarán a las disposiciones vigentes anteriores a este Decreto.
+
+**Tercero.-** El Ejecutivo Federal expedirá las disposiciones reglamentarias a que se refiere este Decreto, dentro de los ciento ochenta días hábiles posteriores a su entrada en vigor.
+
+Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a tres de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
