@@ -3,12 +3,12 @@ title: Ley Reglamentaria del Servicio Ferroviario
 abbreviation: LRSF
 slug: lrsf
 published_dof: 1995-05-12
-last_reform_dof: 2015-01-26
-articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_260115.doc
-archived: https://web.archive.org/web/20150316021243/http://www.diputados.gob.mx/LeyesBiblio/doc/209_260115.doc
-source_sha256: 856a7d77267590cbbbb4d03dafbfd87440066c279284bcae7f9b810fdfa21a6e
-retrieved: 2015-03-16
+last_reform_dof: 2016-06-08
+articles: 69
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_080616.doc
+archived: https://web.archive.org/web/20160626145856/http://www.diputados.gob.mx:80/LeyesBiblio/doc/209_080616.doc
+source_sha256: 99777afda4c561dcbaf3c2733934455452b66bb25018791e0961e5de726a3506
+retrieved: 2016-06-26
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsf.htm
 history_since: 1995-05-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2015
+Última reforma publicada DOF 08-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -208,6 +208,24 @@ Las concesiones de que trata el presente artículo podrán comprender los permis
 #### Artículo 8.
 
 Las vías generales de comunicación ferroviaria se mantendrán en todo momento dentro del dominio público de la Federación. Las vías férreas que se construyan al amparo de un título de concesión, pasarán a formar parte del dominio público inmediatamente, con independencia de las condiciones y plazo de la concesión.
+
+#### Artículo 8 Bis.
+
+Para el otorgamiento de los títulos de concesión o la resolución de las prórrogas a que se refiere la presente Ley, la Secretaría deberá tramitar ante la Secretaría de Hacienda y Crédito Público, en términos del Reglamento de esta Ley, lo siguiente:
+
+I. La opinión favorable sobre la rentabilidad económica del proyecto respectivo.
+
+Se entenderá por rentabilidad económica, el resultado de comparar los ingresos monetarios susceptibles de ser generados por el uso, aprovechamiento o explotación de los bienes de dominio público y servicios públicos concesionados, con respecto a los costos que se generarían por la realización del proyecto que se pretende concesionar, durante el horizonte temporal de evaluación.
+
+Para efectos de esta fracción, la Secretaría deberá remitir a la Secretaría de Hacienda y Crédito Público la evaluación que llevó a cabo sobre la rentabilidad económica del proyecto, así como la documentación que utilizó para realizar dicha evaluación, a fin de que esta última dependencia en un plazo no mayor a treinta días naturales, contado a partir de la fecha en que recibió la evaluación y documentación a que se refiere este párrafo, emita su opinión al respecto. En caso de que la Secretaría de Hacienda y Crédito Público no emita esta opinión en el plazo establecido, se entenderá emitida en sentido afirmativo.
+
+En todo caso, los recursos que se destinen para liberar el derecho de vía, se considerarán dentro de los costos totales del proyecto;
+
+II. El registro en la cartera de programas y proyectos de inversión, en términos del artículo 34 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, cuando se consideren recursos públicos federales como parte de su financiamiento, y
+
+III. La determinación de las contraprestaciones que el concesionario deba cubrir al Gobierno Federal, en términos de las disposiciones jurídicas aplicables. Para efectos de esta fracción, la Secretaría deberá presentar a la Secretaría de Hacienda y Crédito Público la propuesta de dichas contraprestaciones.
+
+*Artículo adicionado DOF 08-06-2016*
 
 #### Artículo 9.
 
@@ -904,3 +922,23 @@ A partir de la reintegración de los ramales o vías para ser concesionadas cada
 México, D.F., a 15 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de las Leyes de Caminos, Puentes y Autotransporte Federal, de Puertos, de Aeropuertos, y Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 8 de junio de 2016*
+
+**Artículo Cuarto.-** Se adiciona un artículo 8 Bis a la Ley Reglamentaria del Servicio Ferroviario, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las concesiones otorgadas con anterioridad a la entrada en vigor del presente Decreto y las que estuvieren en proceso de otorgamiento antes de dicha fecha, se sujetarán a las disposiciones vigentes anteriores a este Decreto.
+
+**Tercero.-** El Ejecutivo Federal expedirá las disposiciones reglamentarias a que se refiere este Decreto, dentro de los ciento ochenta días hábiles posteriores a su entrada en vigor.
+
+Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a tres de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
