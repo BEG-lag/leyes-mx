@@ -3,12 +3,12 @@ title: Ley Federal para la Protección a Personas que Intervienen en el Procedim
 abbreviation: LFPPIPP
 slug: lfppipp
 published_dof: 2012-06-08
-last_reform_dof: 2015-03-12
-articles: 50
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_120315.doc
-archived: https://web.archive.org/web/20160328120541/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_120315.doc
-source_sha256: d801e7fd8df3f8c90839c61ab5e9d9cd1cc84ec3e13641bbcb380d624fd6c7db
-retrieved: 2016-03-28
+last_reform_dof: 2016-06-17
+articles: 51
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPPIPP_170616.doc
+archived: https://web.archive.org/web/20190711024149/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPPIPP_170616.doc
+source_sha256: cf7a46974ba35a797b188f2aa6cde90fe55f672705d05c9865545a7a46e29ad8
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfppipp.htm
 history_since: 2012-06-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-03-2015
+Última reforma publicada DOF 17-06-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,9 +65,15 @@ VIII. Convenio de Entendimiento: Documento que suscribe el Titular del Centro y 
 
 IX. Persona Protegida: Todo aquel individuo que pueda verse en situación de riesgo o peligro por su intervención en un procedimiento penal. Asimismo, dentro de dicho concepto se considerarán a las personas ligadas con vínculos de parentesco o afectivos con el testigo, víctima, ofendido o servidores públicos, que se vean en situación de riesgo o peligro por las actividades de aquellos en el proceso.
 
-X. Testigo Colaborador: Es la persona que habiendo sido miembro de la delincuencia organizada accede voluntariamente a prestar ayuda eficaz a la autoridad investigadora, rindiendo al efecto su testimonio o aportando otras pruebas conducentes para investigar, procesar o sentenciar a otros miembros de la organización delictiva.
+X. Testigo Colaborador: Es la persona que accede voluntariamente a prestar ayuda eficaz a la autoridad investigadora, rindiendo al efecto su testimonio o aportando otros medios de prueba conducentes para investigar, procesar o sentenciar a otros sujetos.
 
-XI. Procedimiento Penal: Son aquellas etapas procesales que comprenden desde el inicio de la averiguación previa hasta la sentencia de segunda instancia.
+Podrá ser testigo colaborador, aquella persona que haya sido o sea integrante de la delincuencia organizada, de una asociación delictiva, o que pueda ser beneficiario de un criterio de oportunidad.
+
+*Fracción reformada DOF 17-06-2016*
+
+XI. Procedimiento penal: Son aquellas etapas procedimentales que comprenden desde el inicio de la investigación hasta la sentencia firme.
+
+*Fracción reformada DOF 17-06-2016*
 
 XII. Riesgo: Amenaza real e inminente que, de actualizarse, expone la vida e integridad física de la Persona Protegida, por su intervención en un Procedimiento Penal.
 
@@ -103,7 +109,9 @@ La protección de personas se regirá por los siguientes principios:
 
 I. Proporcionalidad y Necesidad: Las Medidas de Protección que se acuerden en virtud de la presente Ley y demás disposiciones aplicables, deberán responder al nivel de riesgo o peligro en que se encuentre la persona y sólo podrán ser aplicadas en cuanto fueren necesarias para garantizar su seguridad, así como su identidad personal.
 
-II. Secrecía: Los servidores públicos y las personas sujetas a protección mantendrán el sigilo de todas las actuaciones relacionadas con las Medidas de Protección adoptadas por el Centro, así como lo referente a los aspectos operativos del Programa.
+II. Secrecía: Los servidores públicos y las personas sujetas a protección, así como cualquier persona relacionada con la aplicación de la presente Ley, mantendrán el sigilo de todas las actuaciones relacionadas con las Medidas de Protección adoptadas por el Centro, así como lo referente a los aspectos operativos del Programa.
+
+*Fracción reformada DOF 17-06-2016*
 
 III. Voluntariedad: La persona expresará por escrito su voluntad de acogerse y recibir las medidas de protección y en su caso los beneficios que la ley en la materia prevé, además de obligarse a cumplir con todas las disposiciones establecidas en el mismo. Asimismo, en cualquier momento podrá solicitar su retiro, sin perjuicio de los casos en que proceda su separación del Programa por las causales establecidas en esta Ley y en las demás disposiciones reglamentarias del Programa.
 
@@ -147,9 +155,17 @@ IX. Acordar con el Procurador el cese de las Medidas de Protección cuando se en
 
 X. Gestionar ante la Oficialía Mayor de la Procuraduría lo relativo a la obtención de los recursos humanos, materiales, tecnológicos y financieros para la correcta aplicación de sus obligaciones, una vez que se haya autorizado el presupuesto para tal efecto.
 
-XI. Ejercer el mando directo e inmediato sobre el personal que le esté adscrito, y
+XI. Ejercer el mando directo e inmediato sobre el personal que le esté adscrito;
 
-XII. Las demás que determinen otras disposiciones y el Procurador, cuando sean inherentes a sus funciones.
+*Fracción reformada DOF 17-06-2016*
+
+XII. Gestionar ante las autoridades competentes la documentación soporte para el cambio de identidad de la persona sujeta a protección, y
+
+*Fracción adicionada DOF 17-06-2016*
+
+XIII. Las demás que determinen otras disposiciones y el Procurador, cuando sean inherentes a sus funciones.
+
+*Fracción recorrida DOF 17-06-2016*
 
 ### SECCIÓN I · DEL PERSONAL DEL CENTRO
 
@@ -199,11 +215,11 @@ La Unidad contará con un área de análisis de riesgo que apoyará en la elabor
 
 #### ARTÍCULO 13.
 
-El presente Programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos graves, delincuencia organizada o cuando las disposiciones de los Tratados Internacionales de los que el Estado mexicano sea parte establezcan expresamente la obligación de proporcionar dicha protección.
+El presente programa tendrá aplicación exclusivamente para aquellos casos en los que se encuentren relacionadas personas que estén en una situación de riesgo por su participación de forma directa o indirecta en un procedimiento penal que verse sobre delitos que ameriten prisión preventiva oficiosa en términos de lo previsto por la Constitución y la legislación aplicable. También podrá ser aplicable en asuntos relacionados con otros delitos cuando se considere necesario atendiendo a las características propias del hecho, a las circunstancias de ejecución, la relevancia social del mismo, por razones de seguridad o por otras que impidan garantizar el adecuado desarrollo del procedimiento para lo cual el Procurador emitirá el Acuerdo respectivo. Asimismo, cuando las disposiciones de los Tratados Internacionales de los que el Estado Mexicano sea parte establezcan expresamente la obligación de proporcionar dicha protección.
 
-*Párrafo reformado DOF 12-03-2015*
+En los demás casos corresponderá al Ministerio Público y a sus auxiliares dictar y ejecutar las medidas de protección distintas a las de aplicación exclusiva por el Director del Centro, tendientes a garantizar la seguridad de las personas que se encuentren en una situación de riesgo, por su participación dentro de alguna de las etapas del procedimiento penal, entre las cuales se podrán tomar en cuenta las previstas en los artículos 17 fracciones I, II y V, y 18, fracciones I, incisos a) y b), II, IV, VIII, incisos a), b) y c) y X del presente ordenamiento; así como las demás que estime pertinentes o las que se encuentren previstas en los ordenamientos legales aplicables.
 
-En los demás casos corresponderá al Ministerio Público y a sus auxiliares dictar y ejecutar las medidas de protección distintas a las de aplicación exclusiva por el Director del Centro, tendientes a garantizar la seguridad de las personas que se encuentren en una situación de riesgo, por su participación dentro de alguna de las etapas del procedimiento penal, entre las cuales se podrán tomar en cuenta las previstas en los artículos 17, fracciones I, II y V, y 18, fracciones I, incisos a) y b), II, IV, V, VIII, incisos a), b) y c) y X del presente ordenamiento; así como las demás que estime pertinentes o las que se encuentren previstas en los ordenamientos legales aplicables.
+*Artículo reformado DOF 12-03-2015, 17-06-2016*
 
 #### ARTÍCULO 14.
 
@@ -283,11 +299,17 @@ V. Suministrar a la persona alojamiento temporal o los medios económicos para t
 
 VI. Facilitar la reubicación, entendida como el cambio de domicilio y/o residencia, lugar de trabajo y centro de estudios de la persona.
 
-VII. En los casos que así se justifiquen, previo acuerdo del Procurador, se podrá otorgar, con base en las circunstancias del caso, la autorización para que ante las autoridades competentes se gestione una nueva identidad de la Persona Protegida, dotándolo de la documentación soporte.
+VII. Previa determinación del Procurador se podrá otorgar y ordenar, con base en las circunstancias del caso, la autorización para que ante las autoridades competentes se gestione una nueva identidad de la Persona Protegida, dotándolo de la documentación soporte.
 
-VIII. Durante el proceso el Ministerio Público, podrá solicitar las siguientes medidas procesales:
+*Fracción reformada DOF 17-06-2016*
 
-a) La reserva de la identidad en las diligencias en que intervenga la Persona Protegida, imposibilitando que en las actas se haga mención expresa a sus nombres, apellidos, domicilio, lugar de trabajo, profesión o cualquier otro dato que lo ponga en evidencia en términos de lo dispuesto en la legislación aplicable.
+VIII. Durante el procedimiento el Ministerio Público, podrá solicitar las siguientes medidas:
+
+*Párrafo reformado DOF 17-06-2016*
+
+a) La reserva de la identidad en las actuaciones en que intervenga la Persona Protegida, imposibilitando que en los registros se haga mención expresa a sus nombres, apellidos, domicilio, lugar de trabajo, profesión o cualquier otro dato que lo ponga en evidencia en términos de lo dispuesto en la legislación aplicable.
+
+*Inciso reformado DOF 17-06-2016*
 
 b) El uso de métodos que imposibiliten la identificación visual o auditiva de la persona, en las diligencias en que intervenga. La aplicación de esta medida, no deberá coartar la defensa adecuada del imputado.
 
@@ -307,7 +329,9 @@ c) Otras que considere el Centro para garantizar la protección de las personas 
 
 Las autoridades penitenciarias federales deberán otorgar todas las facilidades al Centro para garantizar las medidas de seguridad de los internos que se encuentran incorporados al Programa.
 
-Cuando la persona o Testigo Colaborador se encuentre recluso en alguna prisión administrada por una entidad federativa, el Centro con apoyo de la Secretaría de Seguridad Pública Federal, podrá suscribir los convenios necesarios para garantizar la protección de las personas o Testigos Colaboradores incorporados al Programa.
+Cuando la persona o Testigo Colaborador se encuentre internado en alguna prisión administrada por una entidad federativa, el Centro con apoyo de la Secretaría de Gobernación, podrá suscribir los convenios necesarios para garantizar la protección de las personas o Testigos Colaboradores incorporados al Programa.
+
+*Párrafo reformado DOF 17-06-2016*
 
 X. Implementar cualquier otra medida de seguridad que de conformidad con la valoración de las circunstancias, se estime necesario adoptar con la finalidad de proteger la vida y/o la integridad física de la persona.
 
@@ -359,7 +383,9 @@ a) Nombre completo del candidato a protección, su dirección o lugar de ubicaci
 
 b) Datos acerca de la investigación o proceso penal en la que interviene.
 
-c) Papel que detenta en la investigación o en el proceso y la importancia que reviste su participación.
+c) Papel que detenta en el procedimiento y la importancia que reviste su participación.
+
+*Inciso reformado DOF 17-06-2016*
 
 d) Datos que hagan presumir que se encuentra en una situación de riesgo su integridad física o la de personas cercanas a él.
 
@@ -517,7 +543,9 @@ La anterior resolución en todo caso será notificada por escrito a la Persona P
 
 #### ARTÍCULO 35.
 
-El Centro, una vez concluido el Proceso Penal e impuestas las sanciones del caso podrá, siempre que estime que se mantiene la circunstancia de amenaza o peligro, extender la continuación de las Medidas de Protección.
+El Centro, una vez concluido el Procedimiento Penal e impuestas las sanciones del caso podrá, siempre que estime que se mantiene la circunstancia de amenaza o peligro extender la continuación de las Medidas de Protección.
+
+*Artículo reformado DOF 17-06-2016*
 
 #### ARTÍCULO 36.
 
@@ -533,7 +561,9 @@ I. La extinción de los supuestos que señala el artículo 24 de esta Ley, a cri
 
 II. La Persona Protegida se haya conducido con falta de veracidad.
 
-III. La Persona Protegida haya ejecutado un delito doloso durante la permanencia en el Programa.
+III. La Persona Protegida haya ejecutado o intervenido en la comisión de un delito doloso durante la permanencia en el Programa.
+
+*Fracción reformada DOF 17-06-2016*
 
 IV. La Persona Protegida no cumpla con las Medidas de Protección correspondientes.
 
@@ -589,7 +619,9 @@ Las solicitudes de asistencia en relación a la protección de personas, se tram
 
 #### ARTÍCULO 44.
 
-En atención a lo dispuesto por el artículo 59 del Código Federal de Procedimientos Penales, la práctica de diligencias tendentes a obtener la declaración de un Testigo residente en el extranjero, se deberá realizar conforme a las disposiciones jurídicas aplicables y a través de la representación diplomática o consular del Estado mexicano en el país que corresponda, con intervención en la diligencia del personal de la Procuraduría General de la República que para tal efecto se designe.
+Cuando se requiera la práctica de diligencias tendientes a obtener la declaración de un Testigo residente en el extranjero, se deberá realizar conforme a lo previsto en el Título XI del Libro Segundo, del Código Nacional de Procedimientos Penales.
+
+*Artículo reformado DOF 17-06-2016*
 
 #### ARTÍCULO 45.
 
@@ -602,6 +634,24 @@ En el supuesto caso de que una persona que se encuentre dentro del Programa mani
 Este traslado no ocasionará responsabilidad alguna para el Estado mexicano y las autoridades encargadas del Programa.
 
 En el supuesto de que el país receptor de la persona requerida, pretenda procesarla penalmente, deberá estarse a lo establecido en la Ley de Extradición Internacional y en los Tratados Internacionales en la materia.
+
+#### ARTÍCULO 46 Bis.
+
+En caso de que un Estado extranjero, solicite la cooperación del Estado mexicano, para el internamiento de una persona protegida en el territorio nacional el Director del Centro determinará su procedencia, para lo cual deberán satisfacerse los siguientes requisitos:
+
+I. Que la persona se encuentre inscrita en el programa de protección de personas del país solicitante;
+
+II. Que el delito con el que se relaciona a la persona sea equiparable a alguno de los delitos por lo que procede la aplicación del programa de protección de personas en términos de lo previsto por el artículo 13 de esta Ley;
+
+III. Que en caso de que la persona requiera además la medida de cambio de identidad, cuente con la documentación necesaria de una nueva identidad, emitida por el Estado solicitante, y
+
+IV. Que el Estado solicitante, cubra con los costos del internamiento de la persona, garantizando que cuente con los medios para vivir de forma digna.
+
+Cuando el ingreso de la persona sea determinado por el Director del Centro, deberá ordenar a las autoridades competentes la gestión de la calidad migratoria de la persona, quedando obligadas a colaborar para la expedición de los documentos necesarios para su adecuado internamiento, sin que para ello sea necesario realizar los procedimientos ordinarios.
+
+Además de los requisitos antes señalados, la persona que sea admitida para internarse en el país, deberá cumplir con todas las obligaciones establecidas en el Programa, en caso de incumplimiento, el Director del Centro podrá revocar la admisión y deberá ser enviado al país remitente.
+
+*Artículo adicionado DOF 17-06-2016*
 
 ## CAPÍTULO XIV · DE LA TRANSPARENCIA DEL PROGRAMA
 
@@ -621,7 +671,7 @@ A la persona que conozca información relacionada con la aplicación, ejecución
 
 En caso de que sea un servidor público el que revele la información, la pena se incrementara hasta en una tercera parte, esto con independencia de otros posibles delitos en que pueda incurrir.
 
-Los imputados por la comisión de este delito, durante el proceso penal estarán sujetos a prisión preventiva.
+*Reforma DOF 17-06-2016: Derogó del artículo el entonces párrafo tercero*
 
 ## CAPÍTULO XVI · DE LOS FONDOS DEL PROGRAMA
 
@@ -668,3 +718,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 5 de febrero de 2015.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Fernando Bribiesca Sahagún, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de marzo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Nacional de Procedimientos Penales; del Código Penal Federal; de la Ley General del Sistema Nacional de Seguridad Pública; de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal; de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, de la Ley Orgánica del Poder Judicial de la Federación, de la Ley Federal de Defensoría Pública, del Código Fiscal de la Federación y de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 17 de junio de 2016*
+
+**Artículo Cuarto.-** Se reforman los artículos 2, fracciones X y XI; 5, fracción II; 13; 18, fracciones VII, VIII y su inciso a) y párrafo tercero de la fracción IX; 22, inciso c); 35; 37, fracción III y 44. Se adicionan un segundo párrafo a la fracción X del artículo 2; una fracción XII al artículo 7, recorriéndose en su orden la subsecuente; y un artículo 46 Bis. Se deroga el tercer párrafo del artículo 49, de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación salvo lo previsto en el siguiente artículo.
+
+**Segundo.-** Las reformas al Código Nacional de Procedimientos Penales, al Código Penal Federal, a la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, los artículos 2, 13, 44 y 49 de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal y los artículos 21 en su fracción X, 50 Bis y 158 de la Ley Orgánica del Poder Judicial de la Federación, entrarán en vigor en términos de lo previsto por el Artículo Segundo Transitorio del Decreto por el que se expide el Código Nacional de Procedimientos Penales publicado en el Diario Oficial de la Federación el 5 de marzo de 2014.
+
+Los procedimientos que se encuentren en trámite, relacionados con las modificaciones a los preceptos legales contemplados en el presente Decreto, se resolverán de conformidad con las disposiciones que les dieron origen.
+
+**Tercero.-** Dentro de los 180 días naturales a la entrada en vigor del presente Decreto, la Federación y las entidades federativas en el ámbito de sus respectivas competencias, deberán contar con una Autoridad de Supervisión de Medidas Cautelares y de la Suspensión Condicional del Proceso.
+
+Asimismo, dentro de los 30 días siguientes a la fecha de creación de las autoridades de medidas cautelares y de la suspensión condicional del proceso de la Federación y de las entidades federativas, se deberán emitir los acuerdos y lineamientos que regulen su organización y funcionamiento.
+
+**Cuarto.-** Las disposiciones del presente Decreto relativas a la ejecución penal, entrarán en vigor una vez que entre en vigor la legislación en la materia prevista en el artículo 73, fracción XXI, inciso c) de la Constitución Política de los Estados Unidos Mexicanos.
+
+**Quinto.-** Tratándose de aquellas medidas privativas de la libertad personal o de prisión preventiva que hubieren sido decretadas por mandamiento de autoridad judicial durante los procedimientos iniciados con base en la legislación procesal penal vigente con anterioridad a la entrada en vigor del sistema de justicia penal acusatorio adversarial, el inculpado o imputado podrá solicitar al órgano jurisdiccional competente la revisión de dichas medidas, para efecto de que, el juez de la causa, en los términos de los artículos 153 a 171 del Código Nacional de Procedimientos Penales, habiéndose dado vista a las partes, para que el Ministerio Público investigue y acredite lo conducente, y efectuada la audiencia correspondiente, el órgano jurisdiccional, tomando en consideración la evaluación del riesgo, resuelva sobre la imposición, revisión, sustitución, modificación o cese, en términos de las reglas de prisión preventiva del artículo 19 de la Constitución Política de los Estados Unidos Mexicanos, así como del Código Nacional de Procedimientos Penales. En caso de sustituir la medida cautelar, aplicará en lo conducente la vigilancia de la misma en términos de los artículos 176 a 182 del citado Código.
+
+**Sexto.-** La Procuraduría General de la República propondrá al seno del Consejo Nacional de Seguridad Pública la consecución de los acuerdos que estime necesarios entre las autoridades de las entidades federativas y la federación en el marco de la Ley Federal para la Protección a Personas que Intervienen en el Procedimiento Penal.
+
+Ciudad de México, a 15 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Verónica Delgadillo García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
