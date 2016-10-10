@@ -3,12 +3,12 @@ title: Ley de Aviación Civil
 abbreviation: LAC
 slug: lac
 published_dof: 1995-05-12
-last_reform_dof: 2015-01-26
+last_reform_dof: 2016-10-10
 articles: 107
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/25_260115.doc
-archived: https://web.archive.org/web/20160328115147/http://www.diputados.gob.mx:80/LeyesBiblio/doc/25_260115.doc
-source_sha256: 7c9d7772f7270c2e6e6e901daa4d8c3b0f796b04471dc606f2e90792c74509e2
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/25_101016.doc
+archived: https://web.archive.org/web/20170223223450/http://www.diputados.gob.mx/LeyesBiblio/doc/25_101016.doc
+source_sha256: 2fe34948540c60ecadaa14d40519e806825a43402a65e84e344b382ee1bf3fab
+retrieved: 2017-02-23
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lac.htm
 history_since: 2006-07-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2015
+Última reforma publicada DOF 10-10-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -799,7 +799,9 @@ El contrato deberá constar en un billete de pasaje o boleto, cuyo formato se su
 
 #### Artículo 50.
 
-En servicios de transporte aéreo nacional, los pasajeros tendrán derecho al transporte de su equipaje dentro de los límites de peso, volumen o número de piezas establecidos en el reglamento y disposiciones correspondientes, y al efecto se expedirá un talón de equipaje. En vuelos internacionales, dichos límites serán los fijados de conformidad con los tratados.
+En servicios de transporte aéreo nacional, los pasajeros tendrán derecho al transporte de su equipaje dentro de los límites de peso, volumen o número de piezas establecidos en el reglamento y disposiciones correspondientes, y al efecto se expedirá un talón de equipaje. Los pasajeros con alguna discapacidad tendrán derecho a transportar sillas de ruedas, andadores, prótesis, muletas, bastones o cualquier otro instrumento, siempre y cuando la persona que viaja haga uso de ésta de manera personal y se encuentre directamente asociado con la discapacidad que presenta. En vuelos internacionales, dicho límites serán los fijados de conformidad con los tratados.
+
+*Artículo reformado DOF 10-10-2016*
 
 #### Artículo 51.
 
@@ -1554,3 +1556,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Laura Barrera Fortoul, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 50 de la Ley de Aviación Civil.
+
+*Publicado en el Diario Oficial de la Federación el 10 de octubre de 2016*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 50 de la Ley de Aviación Civil, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de septiembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de octubre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
