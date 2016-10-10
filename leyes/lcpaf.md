@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2016-06-08
+last_reform_dof: 2016-10-10
 articles: 92
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_080616.doc
-archived: https://web.archive.org/web/20160626152004/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_080616.doc
-source_sha256: 92e55763429e5ebd43cde8531a786962c591db45fee099228e96589c947e4e04
-retrieved: 2016-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_101016.doc
+archived: https://web.archive.org/web/20170224060746/http://www.diputados.gob.mx/LeyesBiblio/doc/27_101016.doc
+source_sha256: fa0b7a5e7970e97c32f79db43ea764e03342b3f86ddcba170ffc5151a7b65a50
+retrieved: 2017-02-24
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-06-2016
+Última reforma publicada DOF 10-10-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -129,7 +129,9 @@ IV. Vigilar, verificar e inspeccionar que los caminos y puentes, así como los s
 
 *Fracción reformada DOF 04-01-1999*
 
-V. Determinar las características y especificaciones técnicas de los caminos y puentes;
+V. Determinar las características y especificaciones técnicas de los caminos y puentes; así como actualizar y publicar cuando se requiera la clasificación carretera en el Diario Oficial de la Federación;
+
+*Fracción reformada DOF 10-10-2016*
 
 VI. Expedir las normas oficiales mexicanas de caminos y puentes así como de vehículos de autotransporte y sus servicios auxiliares;
 
@@ -1208,3 +1210,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a tres de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción V del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 10 de octubre de 2016*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción V del artículo 5o. de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** La Secretaría de Comunicaciones y Transportes tiene 90 días a partir de su publicación, para informar en el Diario Oficial de la Federación la clasificación de caminos y puentes en el país.
+
+Ciudad de México, a 8 de septiembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de octubre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
