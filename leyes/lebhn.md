@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2015-12-17
+last_reform_dof: 2016-12-01
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_171215.doc
-archived: https://web.archive.org/web/20160328115024/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213_171215.doc
-source_sha256: 6aa555497cd45317f08a11aed3b5cc7d7dd8e7049a5935add1898b6c258cd046
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_011216.doc
+archived: https://web.archive.org/web/20170518231857/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213_011216.doc
+source_sha256: c11006b34679a90f78cbddddbfb9f082b9b5dbdd6336aae1d087502f68def84b
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 01-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -134,6 +134,12 @@ Las Banderas para los inmuebles a que se refieren los artículos anteriores, ten
 En los términos del artículo 15 de esta Ley, la Bandera Nacional deberá izarse:
 
 a) A toda asta en las siguientes fechas y conmemoraciones:
+
+16 de enero:
+
+Aniversario del nacimiento de Mariano Escobedo, en 1826.
+
+*Fracción adicionada DOF 01-12-2016*
 
 21 de enero:
 
@@ -356,6 +362,12 @@ Fecha adicionada DOF 03-01-2005
 21 de mayo:
 
 Aniversario de la muerte de Venustiano Carranza en 1920.
+
+22 de mayo:
+
+Aniversario de la muerte de Mariano Escobedo, en 1902.
+
+Fecha adicionada DOF 01-12-2016
 
 17 de julio:
 
@@ -1088,3 +1100,19 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan las fechas 16 de enero “Aniversario del nacimiento de Mariano Escobedo”, en 1826 al inciso a) y 22 de mayo “Aniversario de la muerte de Mariano Escobedo”, en 1902 al inciso b) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2016*
+
+**Artículo Único.-** Se adicionan las fechas 16 de enero “Aniversario del nacimiento de Mariano Escobedo”, en 1826 al inciso a) y 22 de mayo “Aniversario de la muerte de Mariano Escobedo”, en 1902 al inciso b) del artículo 18 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 11 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
