@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2015-01-21
+last_reform_dof: 2016-12-01
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc
-archived: https://web.archive.org/web/20150315234757/http://www.diputados.gob.mx/LeyesBiblio/doc/247_210115.doc
-source_sha256: 2e4c6e2c5f1aafccab6f369fcff9dadfd6042bab56e7a9b82fd2764f74719355
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_011216.doc
+archived: https://web.archive.org/web/20170518231608/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_011216.doc
+source_sha256: 4e42511f8380a6bbaa05e4ff97c953535e613a76cde55cde61ebecf6d8d4e908
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 21-01-2015
+Última reforma publicada DOF 01-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -99,9 +99,17 @@ XIV. Sistema: El Sistema Nacional para el Desarrollo de la Competitividad de la 
 
 XV. Consejo: El Consejo Nacional para la Competitividad de la Micro, Pequeña y Mediana Empresa;
 
-XVI. Consejo Estatal: El Consejo que en cada Entidad Federativa o en el Distrito Federal se establezca para la Competitividad de la Micro, Pequeña y Mediana Empresa, y
+XVI. Consejo Estatal: El Consejo que en cada Entidad Federativa o en el Distrito Federal se establezca para la Competitividad de la Micro, Pequeña y Mediana Empresa;
 
-XVII. Reglamento: El Reglamento de esta Ley.
+*Fracción reformada DOF 01-12-2016*
+
+XVII. Reglamento: El Reglamento de esta Ley, y
+
+*Fracción reformada DOF 01-12-2016*
+
+XVIII. INADEM: Instituto Nacional del Emprendedor.
+
+*Fracción adicionada DOF 01-12-2016*
 
 ### Artículo 4.
 
@@ -345,7 +353,9 @@ VIII. El Secretario de Comunicaciones y Transportes;
 
 IX. El Secretario de Turismo;
 
-X. El Subsecretario para la Pequeña y Mediana Empresa de la Secretaría de Economía;
+X. El Presidente del INADEM;
+
+*Fracción reformada DOF 01-12-2016*
 
 XI. El Director General de Nacional Financiera, S.N.C.;
 
@@ -375,11 +385,15 @@ El Consejo podrá invitar a participar en las sesiones, con voz pero sin voto, a
 
 Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el caso de las dependencias y entidades de la Administración Pública Federal, deberá tener al menos el nivel de director general o su equivalente.
 
-En las ausencias del presidente del Consejo, el Subsecretario para la Pequeña y Mediana Empresa asumirá dichas funciones.
+En las ausencias del presidente del Consejo, el Presidente del INADEM asumirá dichas funciones.
+
+*Párrafo reformado DOF 01-12-2016*
 
 ### Artículo 19.
 
-El Consejo contará con un secretario técnico, a cargo de la Subsecretaría para la Pequeña y Mediana Empresa, quien dará seguimiento a los acuerdos que emanen de dicha instancia; informará semestralmente al Congreso de la Unión sobre la evolución de los Programas y los resultados alcanzados; y se coordinará con los Consejos Estatales en lo conducente.
+El Consejo contará con un secretario técnico, a cargo del Presidente del INADEM, quien dará seguimiento a los acuerdos que emanen de dicha instancia; informará semestralmente al Congreso de la Unión sobre la evolución de los Programas y los resultados alcanzados; y se coordinará con los Consejos Estatales en lo conducente.
+
+*Artículo reformado DOF 01-12-2016*
 
 ### Artículo 20.
 
@@ -542,3 +556,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 3, 18 y 19 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2016*
+
+**Artículo Único.-** Se reforman los artículos 18, fracción X y párrafo cuarto; 19; y se adiciona una fracción XVIII al artículo 3 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Dentro del término de 180 días posteriores a la entrada en vigor del presente Decreto, el Ejecutivo Federal y las Secretarías del ramo competentes, deberán realizar las adecuaciones normativas al Reglamento de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+**TERCERO.** En tanto no sea modificado el Reglamento a que se refiere el transitorio segundo, respecto a las facultades y obligaciones de la Subsecretaría para la Pequeña y Mediana Empresa, continuarán aplicándose las normas vigentes al Instituto Nacional del Emprendedor.
+
+Ciudad de México, a 18 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
