@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2014-03-20
+last_reform_dof: 2016-12-01
 articles: 112
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-archived: https://web.archive.org/web/20140408230843/http://www.diputados.gob.mx/LeyesBiblio/doc/262.doc
-source_sha256: c51157800dd7ea70f5c2f679534ef1348992af407c9dde8794d8420ebfb74452
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/262_011216.doc
+archived: https://web.archive.org/web/20170518225910/http://www.diputados.gob.mx:80/LeyesBiblio/doc/262_011216.doc
+source_sha256: f0ba588bb993b3df312ac19c6bd87be37b03cee329fab17bcb89c0b3e7e7062f
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-03-2014
+Última reforma publicada DOF 01-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -75,7 +75,9 @@ Corresponde al Estado promover las condiciones para que la libertad y la igualda
 
 Cada uno de los poderes públicos federales adoptará las medidas que estén a su alcance, tanto por separado como coordinadamente, de conformidad con la disponibilidad de recursos que se haya determinado para tal fin en el Presupuesto de Egresos de la Federación del ejercicio correspondiente, para que toda persona goce, sin discriminación alguna, de todos los derechos y libertades consagrados en la Constitución Política de los Estados Unidos Mexicanos, en las leyes y en los tratados internacionales de los que el estado mexicano sea parte.
 
-En el Presupuesto de Egresos de la Federación, para cada ejercicio fiscal, se incluirán las asignaciones correspondientes para promover las acciones de nivelación, de inclusión y las acciones afirmativas a que se refiere el capítulo III de esta Ley.
+En el Presupuesto de Egresos de la Federación, para cada ejercicio fiscal, se incluirán las asignaciones correspondientes para promover las acciones de nivelación, de inclusión y las acciones afirmativas a que se refiere el Capítulo IV de esta Ley.
+
+*Párrafo reformado DOF 01-12-2016*
 
 *Artículo reformado DOF 20-03-2014*
 
@@ -817,9 +819,13 @@ X. Proponer a la Junta de Gobierno, para su aprobación, el tabulador salarial d
 
 *Fracción reformada DOF 20-03-2014*
 
-XI. Solicitar a la Asamblea Consultiva opiniones relacionadas con el desarrollo de los programas y actividades que realice el Consejo, y con cuestiones en materia de prevención y eliminación de la discriminación, y
+XI. Solicitar a la Asamblea Consultiva opiniones relacionadas con el desarrollo de los programas y actividades que realice el Consejo, y con cuestiones en materia de prevención y eliminación de la discriminación;
 
-*Fracción adicionada DOF 20-03-2014*
+*Fracción adicionada DOF 20-03-2014. Reformada DOF 01-12-2016*
+
+XI Bis. Emitir y suscribir resoluciones por disposición e informes especiales, así como establecer medidas administrativas y de reparación derivadas de las quejas que por los presuntos actos, omisiones o prácticas sociales discriminatorias a que se refiere esta Ley resulten y sean atribuidas a particulares, personas físicas o morales, a personas servidoras públicas federales y a los poderes públicos federales, teniendo la facultad de delegar dichas atribuciones a la persona titular de la Dirección General Adjunta de Quejas, y
+
+*Fracción adicionada DOF 01-12-2016*
 
 XII. Las demás que le confieran esta ley u otros ordenamientos.
 
@@ -881,9 +887,9 @@ VIII. Las demás que señalen el Estatuto Orgánico y otras disposiciones aplica
 
 #### Artículo 35.
 
-Las personas integrantes de la Asamblea Consultiva durarán en su cargo tres años, y podrán ser ratificadas por un período igual, en los términos de lo dispuesto en el Estatuto Orgánico. Cada año se renovará al menos cuatro de sus integrantes.
+Las personas integrantes de la Asamblea Consultiva durarán en su cargo tres años, y podrán ser ratificadas por un período igual, en los términos de lo dispuesto en el Estatuto Orgánico. Cada año podrán renovarse máximo seis de sus integrantes.
 
-*Artículo reformado DOF 20-03-2014*
+*Artículo reformado DOF 20-03-2014, 01-12-2016*
 
 #### Artículo 36.
 
@@ -1612,3 +1618,23 @@ Entre tanto se expiden y entran en vigor las disposiciones a que se refiere este
 México, D.F., a 6 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Angelina Carreño Mijares, Secretaria.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2016*
+
+**Artículo Único.-** Se reforman los artículos 3, en su segundo párrafo, y 35; y se adiciona una fracción XI Bis al artículo 30 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Quedan derogadas todas las disposiciones que se opongan a lo señalado en el presente Decreto.
+
+**Tercero.** Todo lo relativo a la renovación a la que hace alusión el artículo 35 de la Ley Federal para Prevenir y Eliminar la Discriminación, que se reforma con motivo del presente Decreto, se propondrá mediante acuerdo de la Asamblea Consultiva y se pondrá a consideración de la Junta de Gobierno para su aprobación.
+
+Ciudad de México, a 25 de octubre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
