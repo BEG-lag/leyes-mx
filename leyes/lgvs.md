@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2016-05-13
+last_reform_dof: 2016-12-19
 articles: 143
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_130516.doc
-archived: https://web.archive.org/web/20160806092738/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_130516.doc
-source_sha256: aefd47491cb39699e8aa13abe2ff6fc5654897d3674d7de55add2bbe68b273c9
-retrieved: 2016-08-06
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_191216.doc
+archived: https://web.archive.org/web/20170518230952/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_191216.doc
+source_sha256: 0c3ac9681c2e66b7e22b9537ffe481dcf7fc9f9e87d0cec3306b408870b18b82
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 13-05-2016
+Última reforma publicada DOF 19-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1639,15 +1639,21 @@ La Secretaría podrá solicitar a instituciones de educación superior, centros 
 
 La imposición de las multas a que se refiere el artículo 123 de la presente Ley, se determinará conforme a los siguientes criterios:
 
-I. Con el equivalente de 20 a 5000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones XII, XVII, XXI y XXIII del artículo 122 de la presente Ley, y
+I. Con el equivalente de 20 a 5000 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones XII, XVII, XXI y XXIII del artículo 122 de la presente Ley;
 
-*Fracción reformada DOF 10-01-2002*
+*Fracción reformada DOF 10-01-2002, 19-12-2016*
 
-II. Con el equivalente de 50 a 50000 veces de salario mínimo a quien cometa las infracciones señaladas en las fracciones I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXII, XXII Bis y XXIV del artículo 122 de la presente Ley.
+II. Con el equivalente de 50 a 50000 veces la Unidad de Medida y Actualización a quien cometa las infracciones señaladas en las fracciones I, II, IV, V, VI, VII, VIII, IX, X, XI, XIII, XIV, XV, XVI, XVIII, XIX, XX, XXII, XXII Bis y XXIV del artículo 122 de la presente Ley, y
 
-*Fracción reformada DOF 10-01-2002, 09-01-2015, 13-05-2016*
+*Fracción reformada DOF 10-01-2002, 09-01-2015, 13-05-2016, 19-12-2016*
 
-La imposición de las multas se realizará con base en el salario mínimo general diario vigente para el Distrito Federal al momento de cometerse la infracción.
+III. Con el equivalente de 200 a 75000 veces la Unidad de Medida y Actualización a quien cometa la infracción señalada en la fracción III del artículo 122 de la presente Ley.
+
+*Fracción adicionada DOF 19-12-2016*
+
+La imposición de las multas se realizará con base en la Unidad de Medida y Actualización al momento de cometerse la infracción.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En el caso de reincidencia, el monto de la multa podrá ser hasta por dos veces del monto originalmente impuesto.
 
@@ -2137,3 +2143,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 127 de la Ley General de Vida Silvestre.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2016*
+
+**Artículo Único.** Se reforman las fracciones I y II, el segundo párrafo y se adiciona una fracción III al artículo 127 de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de noviembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
