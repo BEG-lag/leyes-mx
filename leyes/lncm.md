@@ -3,12 +3,12 @@ title: Ley de Navegación y Comercio Marítimos
 abbreviation: LNCM
 slug: lncm
 published_dof: 2006-06-01
-last_reform_dof: 2014-01-23
-articles: 331
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-archived: https://web.archive.org/web/20140408222948/http://www.diputados.gob.mx/LeyesBiblio/doc/LNCM.doc
-source_sha256: 3c66acdf6ed6198fcc388f2f01240636d61a64e08bba6742544e9eddfd881cf8
-retrieved: 2014-04-08
+last_reform_dof: 2016-12-19
+articles: 334
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNCM_191216.doc
+archived: https://web.archive.org/web/20181105070245/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNCM_191216.doc
+source_sha256: 16280670b70ce76b389ff0112dbf95ed8a4409604895448e3bbe3cb832f78e94
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lncm.htm
 history_since: 2006-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de junio de 2006
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-2014
+Última reforma publicada DOF 19-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -147,115 +147,145 @@ X. Los usos y las costumbres marítimas internacionales.
 
 #### Artículo 7.
 
-La autoridad marítima en materia de Marina Mercante, la ejerce el Ejecutivo Federal a través de:
+La Autoridad Marítima Nacional la ejerce el Ejecutivo Federal a través de la SEMAR, para el ejercicio de la soberanía, protección y seguridad marítima, así como el mantenimiento del estado de derecho en las zonas marinas mexicanas, sin perjuicio de las atribuciones que correspondan a otras dependencias.
 
-I. La Secretaría, por sí o por conducto de las capitanías de puerto;
+En materia de marina mercante serán autoridades conforme a lo previsto en esta Ley:
 
-II. Los capitanes de las embarcaciones mercantes mexicanas; y
+I. La Secretaría y la SEMAR, en el ámbito de sus respectivas competencias;
 
-III. El cónsul mexicano en el extranjero, acreditado en el puerto o lugar en el que se halle la embarcación que requiera la intervención de la autoridad marítima mexicana, para los casos y efectos que esta Ley determine.
+II. Los capitanes de las embarcaciones mercantes mexicanas, y
+
+III. El cónsul mexicano en el extranjero, acreditado en el puerto o lugar en el que se halle la embarcación que requiera la intervención de la autoridad, para los casos y efectos que esta Ley determine.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 8.
 
 Son atribuciones de la Secretaría, sin perjuicio de las que correspondan a otras dependencias de la Administración Pública Federal:
 
-I.- Planear, formular y conducir las políticas y programas para el desarrollo del transporte por agua y de la Marina Mercante, con apego a las disposiciones establecidas en esta Ley;
+I. Planear, formular y conducir las políticas y programas para el desarrollo del transporte por agua; de la Marina Mercante, y de los puertos nacionales, con apego a las disposiciones establecidas en esta Ley y demás disposiciones jurídicas aplicables;
 
-II.- Intervenir en las negociaciones de los Tratados Internacionales en materia marítima; ser la ejecutora de los mismos en el ámbito de su competencia, y ser su intérprete en la esfera administrativa;
+II. Representar al país en las negociaciones de los Tratados Internacionales en materia marítima respecto de las atribuciones que conforme a esta Ley le corresponden; ser la ejecutora de los mismos, y ser su intérprete en la esfera administrativa;
 
-III.- Organizar, promover y regular la formación y capacitación del personal de la Marina Mercante;
+III. Llevar el Registro Público Marítimo Nacional;
 
-IV.- Integrar la información estadística de la flota mercante, el transporte y los accidentes en aguas mexicanas;
+IV. Integrar la información estadística del transporte marítimo mercante;
 
-V.- Abanderar y matricular las embarcaciones, así como los artefactos navales mexicanos y llevar el Registro Público Marítimo Nacional;
+V. Otorgar permisos y autorizaciones de navegación para prestar servicios en vías generales de comunicación por agua, así como verificar su cumplimiento y revocarlos o suspenderlos en su caso, tratándose de embarcaciones mayores;
 
-VI. Otorgar permisos y autorizaciones de navegación para prestar servicios en vías generales de comunicación por agua, así como certificados de competencia, en los términos de esta Ley; vigilar su cumplimiento y revocarlos o suspenderlos en su caso;
+VI. Organizar, regular y, en su caso, prestar servicios de control de la navegación en los recintos portuarios y zonas de fondeo;
 
-*Fracción reformada DOF 23-01-2014*
+VII. Regular y vigilar que el servicio de pilotaje se preste en forma segura y eficiente, de acuerdo con esta Ley y su Reglamento;
 
-VII.- Otorgar concesiones para la construcción, operación y explotación de vías navegables, en los términos del reglamento respectivo;
+VIII. Organizar, promover y regular la formación y capacitación del personal de la Marina Mercante, así como otorgar certificados de competencia en los términos de esta Ley y su Reglamento; vigilar su cumplimiento y revocarlos o suspenderlos en su caso;
 
-VIII.- Regular y vigilar que las vías generales de comunicación por agua y la navegación, cumplan con las condiciones de seguridad y señalamiento marítimo;
+IX. Participar con la SEMAR en la seguridad de la navegación y salvaguarda de la vida humana en el mar;
 
-IX.- Regular y vigilar la seguridad de la navegación y la vida humana en el mar, así como auxiliar a la Secretaría de Marina dentro de sus respectivos ámbitos de competencia;
+X. Establecer en coordinación con la SEMAR, las medidas de Protección Portuaria que aplicará el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
 
-X.- Organizar, regular y, en su caso, prestar servicios de ayuda a la navegación, radiocomunicación marítima y control de tránsito marítimo;
+XI. Establecer las bases de regulación de tarifas en la prestación de los servicios marítimos en el territorio nacional, incluidos los de navegación costera y de aguas interiores, cuando en opinión de la Comisión Federal de Competencia Económica no existan condiciones de competencia efectiva;
 
-XI.- Establecer y organizar un cuerpo de vigilancia, seguridad y auxilio para la navegación en aguas interiores;
+XII. Solicitar la intervención de la Secretaría de Economía, cuando presuma la existencia de prácticas comerciales internacionales violatorias de la legislación nacional en materia de comercio exterior, así como de los Tratados Internacionales;
 
-XII.- Regular y vigilar que el servicio de pilotaje se preste en forma segura y eficiente de acuerdo con esta Ley y su reglamento;
+XIII. Solicitar la intervención de la Comisión Federal de Competencia Económica, cuando presuma la existencia de prácticas violatorias a la Ley Federal de Competencia Económica, así como coadyuvar en la investigación correspondiente;
 
-XIII.- Inspeccionar y certificar en las embarcaciones mexicanas, el cumplimiento de los Tratados Internacionales, la legislación nacional, los reglamentos y las normas oficiales mexicanas en materia de seguridad en la navegación y la vida humana en el mar, así como de prevención de la contaminación marina por embarcaciones;
+XIV. Imponer sanciones por infracciones a esta Ley, a sus reglamentos, y a los Tratados Internacionales vigentes en las materias que le correspondan conforme a este ordenamiento, y
 
-XIV.- Inspeccionar a las embarcaciones extranjeras, de conformidad con los Tratados y Convenios internacionales;
+XV. Las demás que señalen otras disposiciones jurídicas aplicables.
 
-XV.- Otorgar autorización de inspectores a personas físicas, para que realicen la verificación y certificación del cumplimiento de lo que establezcan los tratados internacionales, y la legislación nacional aplicable, manteniendo la supervisión sobre dichas personas;
-
-XVI.- Establecer las bases de regulación de tarifas en la prestación de los servicios marítimos en el territorio nacional, incluidos los de navegación costera y de aguas interiores, cuando en opinión de la Comisión Federal de Competencia no existan condiciones de competencia efectiva;
-
-XVII.- Solicitar la intervención de la Secretaría de Economía, cuando presuma la existencia de prácticas comerciales internacionales violatorias de la legislación nacional en materia de comercio exterior, así como de los Tratados Internacionales;
-
-XVIII.- Realizar las investigaciones y actuaciones, así como designar peritos facultados profesionalmente en la materia en los términos del reglamento respectivo y emitir dictámenes de los accidentes e incidentes marítimos, fluviales y lacustres;
-
-XIX.- Coadyuvar en el ámbito de su competencia con la autoridad laboral, para el cumplimiento de la resolución de los conflictos marítimos de naturaleza laboral;
-
-XX.- Solicitar la intervención de la Comisión Federal de Competencia, cuando presuma la existencia de prácticas violatorias a la Ley Federal de Competencia Económica; así como coadyuvar en la investigación correspondiente;
-
-XXI.- Imponer sanciones por infracciones a esta Ley, a sus reglamentos, y a los Tratados Internacionales vigentes en las materias señaladas en esta Ley; y
-
-XXII.- Las demás que señalen otras disposiciones legales aplicables.
+*Artículo reformado DOF 23-01-2014, 19-12-2016*
 
 #### Artículo 8 Bis.
 
 Son atribuciones de la SEMAR, sin perjuicio de las que correspondan a otras dependencias de la Administración Pública Federal:
 
-I. Establecer, en coordinación con la Secretaría, la Protección Marítima y Portuaria que aplicará el CUMAR conforme a lo dispuesto en la Ley de Puertos;
+I. Abanderar y matricular las embarcaciones y los artefactos navales mexicanos;
 
-II. Dirigir, organizar y llevar a cabo la búsqueda y rescate para la salvaguarda de la vida humana en las Zonas Marinas Mexicanas, y
+II. Certificar las singladuras, expedir las libretas de mar e identidad marítima del personal embarcado de la Marina Mercante mexicana;
 
-III. Las demás que le señalen otras disposiciones jurídicas.
+III. Vigilar que las vías generales de comunicación por agua y la navegación, cumplan con las condiciones de seguridad y señalamiento marítimo;
 
-*Artículo adicionado DOF 26-12-2013*
+IV. Vigilar la seguridad de la navegación y la salvaguarda de la vida humana en el mar;
+
+V. Organizar, regular y, en su caso, prestar servicios de ayudas a la navegación y radiocomunicación marítima;
+
+VI. Inspeccionar y certificar en las embarcaciones mexicanas, el cumplimiento de los Tratados Internacionales, la legislación nacional, los reglamentos y las normas oficiales mexicanas en materia de seguridad en la navegación y la vida humana en el mar, así como de prevención de la contaminación marina por embarcaciones;
+
+VII. Inspeccionar a las embarcaciones extranjeras, de conformidad con los Tratados Internacionales;
+
+VIII. Otorgar autorización de inspectores a personas físicas, para que realicen la verificación y certificación del cumplimiento de lo que establezcan los Tratados Internacionales, y la legislación nacional aplicable, manteniendo la supervisión sobre dichas personas;
+
+IX. Establecer y organizar un servicio de vigilancia, seguridad y auxilio para la navegación en zonas marinas mexicanas;
+
+X. Realizar las investigaciones y actuaciones, así como designar peritos facultados profesionalmente en la materia en los términos del reglamento respectivo y emitir dictámenes de los accidentes e incidentes marítimos, fluviales y lacustres;
+
+XI. Coadyuvar en el ámbito de su competencia con la autoridad laboral, para el cumplimiento de la resolución de los conflictos marítimos de naturaleza laboral;
+
+XII. Imponer sanciones por infracciones a esta Ley, a sus reglamentos, y a los Tratados Internacionales vigentes en las materias que le correspondan en términos del presente artículo;
+
+XIII. Nombrar y remover a los capitanes de puerto;
+
+XIV. Establecer en coordinación con la Secretaría, la Protección Marítima que aplicará el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
+
+XV. Dirigir, organizar y llevar a cabo la búsqueda y rescate para la salvaguarda de la vida humana en el mar en las zonas marinas mexicanas, así como coordinar las labores de auxilio y salvamento en caso de accidentes o incidentes de embarcaciones y en los recintos portuarios;
+
+XVI. Integrar la información estadística de los accidentes en las zonas marinas mexicanas;
+
+XVII. Administrar los registros nacionales de la gente de mar y de embarcaciones, conforme a lo dispuesto en el reglamento respectivo;
+
+XVIII. Representar al país en las negociaciones de los Tratados Internacionales en materia marítima respecto de las atribuciones que conforme a esta Ley le corresponden; ser la ejecutora de los mismos, y ser su intérprete en la esfera administrativa, y
+
+XIX. Las demás que señalen otras disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 26-12-2013. Reformado DOF 19-12-2016*
 
 #### Artículo 9.
 
-Cada puerto habilitado tendrá una capitanía de puerto, dependiente de la Secretaría, con una jurisdicción territorial y marítima delimitada; con las siguientes atribuciones:
+Cada puerto habilitado tendrá una capitanía de puerto, que dependerá de la SEMAR, con una jurisdicción territorial y marítima delimitada, y tendrá las atribuciones siguientes:
 
-I.- Abanderar y matricular las embarcaciones y los artefactos navales, así como realizar la inscripción de actos en el Registro Público Marítimo Nacional;
+I. Autorizar arribos y despachos de las embarcaciones y artefactos navales;
 
-II.- Otorgar permisos para la prestación de servicios de transporte marítimo de pasajeros y de turismo náutico dentro de las aguas de su jurisdicción, con embarcaciones menores, de acuerdo al reglamento respectivo;
+II. Abanderar y matricular las embarcaciones y los artefactos navales mexicanos;
 
-III.- Autorizar arribos y despachos de las embarcaciones y artefactos navales;
+III. Otorgar permisos para la prestación de servicios de transporte marítimo de pasajeros y de turismo náutico dentro de las aguas de su jurisdicción, con embarcaciones menores, de acuerdo al reglamento respectivo;
 
-IV.- Vigilar que la navegación, las maniobras y los servicios portuarios a las embarcaciones se realicen en condiciones de seguridad, economía y eficiencia;
+IV. Regular y vigilar que las vías navegables reúnan las condiciones de seguridad, profundidad y señalamiento marítimo, control de tráfico marítimo y de ayudas a la navegación;
 
-V.- Supervisar que las vías navegables reúnan las condiciones de seguridad, profundidad, señalamiento marítimo y control de tráfico marítimo en su caso, y de ayudas a la navegación;
+V. Requerir los certificados e inspeccionar a cualquier embarcación, de conformidad con lo establecido en las fracciones VI y VII del artículo 8 Bis de esta Ley;
 
-VI.- Requerir los certificados e inspeccionar a cualquier embarcación, de conformidad con lo establecido en las fracciones XIII y XIV del artículo anterior;
+VI. Certificar las singladuras, expedir las libretas de mar e identidad marítima del personal embarcado de la Marina Mercante mexicana;
 
-VII.- Certificar las singladuras, expedir las libretas de mar e identidad marítima del personal embarcado de la marina mercante mexicana;
+VII. Ordenar las medidas que le sean requeridas por el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
 
-VIII.- Ordenar las maniobras que se requieran de las embarcaciones cuando se afecte la eficiencia del puerto; turnar a la Secretaría las quejas que presenten los navieros en relación con la asignación de posiciones de atraque y fondeo, para que ésta resuelva lo conducente;
+VIII. Recibir y tramitar ante las autoridades correspondientes las reclamaciones laborales de los tripulantes y los trabajadores de las embarcaciones, en el término establecido en la fracción II del artículo 35 de esta Ley, y
 
-VIII Bis. Ordenar las medidas que le sean requeridas por el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
+IX. Actuar como auxiliar del Ministerio Público, así como imponer las sanciones en los términos de esta Ley.
 
-*Fracción adicionada DOF 26-12-2013*
+*Artículo reformado DOF 26-12-2013, 19-12-2016*
 
-IX.- Coordinar las labores de auxilio y salvamento en caso de accidentes o incidentes de embarcaciones en las aguas de su jurisdicción;
+#### Artículo 9 Bis.
 
-X.- Dirigir el cuerpo de vigilancia, seguridad y auxilio para la navegación interior;
+La Secretaría, ejercerá sus funciones en los puertos por conducto de las oficinas de servicios a la Marina Mercante, las que tendrán a su cargo:
 
-XI.- Realizar las investigaciones y actuaciones de los accidentes e incidentes marítimos, portuarios, fluviales y lacustres relativos a embarcaciones que se encuentren en el ámbito de su jurisdicción, de conformidad con las disposiciones aplicables de esta Ley, y actuar como auxiliar del Ministerio Público para tales investigaciones y actuaciones;
+I. Vigilar que las maniobras y los servicios portuarios a las embarcaciones se realicen en condiciones de seguridad, economía y eficiencia;
 
-XII.- Recibir y tramitar ante las autoridades correspondientes las reclamaciones laborales de los tripulantes y los trabajadores de las embarcaciones, en el término establecido en la fracción II del Artículo 35 de esta Ley;
+II. Ordenar las maniobras que se requieran de las embarcaciones cuando se afecte la eficiencia del puerto;
 
-XIII.- Imponer las sanciones en los términos de esta Ley; y
+III. Turnar a la Secretaría las quejas que presenten los navieros en relación con la asignación de posiciones de atraque y fondeo, para que ésta resuelva lo conducente;
 
-XIV.- Las demás que las leyes le confieran.
+IV. Ordenar las medidas que le sean requeridas por el CUMAR, conforme a lo dispuesto en la Ley de Puertos;
 
-Las policías federales, estatales y municipales, auxiliarán a la capitanía de puerto cuando así lo requiera, dentro de sus respectivos ámbitos de competencia.
+V. Imponer las sanciones en los términos de esta Ley, y
 
-En uso de sus facultades, el capitán de puerto es la máxima autoridad, por lo que le estará prohibido someter sus decisiones al criterio de las administraciones portuarias.
+VI. Las demás que le confieran otras disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 19-12-2016*
+
+#### Artículo 9 Ter.
+
+Las policías federales, estatales y municipales, auxiliarán a las capitanías de puerto y a las oficinas de servicios a la Marina Mercante, cuando así lo requieran, dentro de sus respectivos ámbitos de competencia.
+
+*Artículo adicionado DOF 19-12-2016*
 
 ## TÍTULO SEGUNDO · DE LA MARINA MERCANTE
 
@@ -265,7 +295,9 @@ En uso de sus facultades, el capitán de puerto es la máxima autoridad, por lo 
 
 Son embarcaciones y artefactos navales mexicanos, los abanderados y matriculados en alguna capitanía de puerto, a solicitud de su propietario o naviero, previa verificación de las condiciones de seguridad del mismo y presentación de la dimisión de bandera del país de origen, de acuerdo con el reglamento respectivo.
 
-La embarcación o artefacto naval se inscribirá en el Registro Público Marítimo Nacional y se le expedirá un certificado de matrícula, cuyo original deberá permanecer a bordo como documento probatorio de su nacionalidad mexicana.
+La embarcación o artefacto naval se inscribirá en el Registro Nacional de Embarcaciones y se le expedirá un certificado de matrícula, cuyo original deberá permanecer a bordo como documento probatorio de su nacionalidad mexicana.
+
+*Párrafo reformado DOF 19-12-2016*
 
 Para su matriculación, las embarcaciones y artefactos navales se clasifican:
 
@@ -301,13 +333,17 @@ I. Cuando sean de su propiedad; y
 
 II. Cuando se encuentren bajo su posesión mediante contrato de arrendamiento financiero celebrado con una institución de crédito mexicana, o bien con una extranjera autorizada para actuar como tal conforme a las leyes nacionales.
 
-Autorizado el abanderamiento, la autoridad marítima hará del conocimiento de la autoridad fiscal competente, el negocio jurídico que tenga como consecuencia la propiedad o posesión de la embarcación.
+Autorizado el abanderamiento, la SEMAR hará del conocimiento de la autoridad fiscal competente, el negocio jurídico que tenga como consecuencia la propiedad o posesión de la embarcación.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En el abanderamiento y matriculación, las embarcaciones y los artefactos navales deberán cumplir con los Tratados Internacionales y con los requisitos establecidos en el reglamento respectivo.
 
 #### Artículo 12.
 
-La autoridad marítima, a solicitud del propietario o naviero, abanderará embarcaciones como mexicanas, previo cumplimiento de las normas de inspección y certificación correspondientes. La autoridad marítima deberá además expedir un pasavante de navegación mientras se tramita la matrícula mexicana, de conformidad con los requisitos que establezca el reglamento respectivo.
+La SEMAR, a solicitud del propietario o naviero, abanderará embarcaciones como mexicanas, previo cumplimiento de las normas de inspección y certificación correspondientes. La SEMAR deberá además expedir un pasavante de navegación mientras se tramita la matrícula mexicana, de conformidad con los requisitos que establezca el reglamento respectivo.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En el extranjero, la autoridad consular mexicana, a solicitud del propietario o naviero, abanderará provisionalmente embarcaciones como mexicanas y, mediante la expedición de un pasavante autorizará la navegación para un solo viaje con destino a puerto mexicano, donde tramitará la matrícula.
 
@@ -329,7 +365,9 @@ Las embarcaciones comprendidas en las fracciones II a V de este artículo, será
 
 #### Artículo 14.
 
-El certificado de matrícula de una embarcación mexicana tendrá vigencia indefinida y, será cancelado por la autoridad marítima en los siguientes casos:
+El certificado de matrícula de una embarcación mexicana tendrá vigencia indefinida y será cancelado por la SEMAR en los casos siguientes:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I.- Por no reunir las condiciones de seguridad para la navegación y prevención de la contaminación del medio marino;
 
@@ -347,7 +385,9 @@ VII.- Por resolución judicial; y
 
 VIII.- Por dimisión de bandera, hecha por el propietario o titular del certificado de matrícula.
 
-La autoridad marítima, a petición del propietario o naviero, sólo autorizará la dimisión de bandera y la cancelación de matrícula y registro de una embarcación, cuando este cubierto o garantizado el pago de los créditos laborales y fiscales; y exista constancia de libertad de gravámenes expedida por el Registro Público Marítimo Nacional, salvo pacto en contrario entre las partes.
+La SEMAR, a petición del propietario o naviero, sólo autorizará la dimisión de bandera y la cancelación de matrícula y registro de una embarcación, cuando esté cubierto o garantizado el pago de los créditos laborales y fiscales y exista constancia de libertad de gravámenes expedida por el Registro Público Marítimo Nacional, salvo pacto en contrario entre las partes.
+
+*Párrafo reformado DOF 19-12-2016*
 
 ### CAPÍTULO II · REGISTRO PÚBLICO MARÍTIMO NACIONAL
 
@@ -411,7 +451,9 @@ El requisito señalado en la fracción IV, no será exigible a quienes manifiest
 
 Se presume que el propietario o los copropietarios de la embarcación son sus armadores o navieros, salvo prueba en contrario.
 
-El naviero que asuma la operación o explotación de una embarcación que no sea de su propiedad, deberá hacer declaración de armador ante la autoridad marítima del puerto de su matrícula, de conformidad con las disposiciones reglamentarias al respecto.
+El naviero que asuma la operación o explotación de una embarcación que no sea de su propiedad, deberá hacer declaración de armador ante la Oficina de Servicios a la Marina Mercante, del puerto de su matrícula, de conformidad con las disposiciones reglamentarias al respecto.
+
+*Párrafo reformado DOF 19-12-2016*
 
 Dicha declaración se anotará al margen de su inscripción en el Registro Público Marítimo Nacional y cuando cese esa calidad, deberá solicitarse la cancelación de la anotación. Esta declaración la podrá hacer también el propietario de la embarcación.
 
@@ -435,7 +477,9 @@ Todo agente naviero estará legitimado para recibir notificaciones, aún de empl
 
 #### Artículo 23.
 
-Todo agente naviero deberá ser autorizado para actuar como tal, para lo cual acreditará los siguientes requisitos:
+Todo agente naviero deberá ser autorizado por la Secretaría para actuar como tal, para lo cual acreditará los requisitos siguientes:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I. Ser persona física de nacionalidad mexicana o persona moral constituida conforme a la legislación mexicana;
 
@@ -465,7 +509,9 @@ VII.- En general, realizar todos los actos o gestiones concernientes para su nav
 
 Para operar en puertos mexicanos todo naviero extranjero requerirá designar un agente naviero consignatario de buques en el puerto que opere.
 
-Los navieros mexicanos no están obligados a designar agentes navieros consignatarios de buques en los puertos mexicanos para atender a sus propias embarcaciones, siempre y cuando cuenten con oficinas en dicho puerto, con un representante y se haya dado aviso a la Secretaría.
+Los navieros mexicanos no están obligados a designar agentes navieros consignatarios de buques en los puertos mexicanos para atender a sus propias embarcaciones, siempre y cuando cuenten con oficinas en dicho puerto, con un representante y se haya dado aviso a la capitanía de puerto y a la Oficina de Servicios a la Marina Mercante correspondientes.
+
+*Párrafo reformado DOF 19-12-2016*
 
 ### CAPÍTULO V · TRIPULACIÓN
 
@@ -515,7 +561,9 @@ Toda embarcación mayor deberá tener un oficial de guardia que actuará en repr
 
 #### Artículo 30.
 
-Los patrones de las embarcaciones o quien dirija la operación en los artefactos navales ejercerán el mando vigilando que se mantengan el orden y la disciplina a bordo, pero no estarán investidos de la representación de las autoridades mexicanas. Cuando tengan conocimiento de la comisión u omisión de actos que supongan el incumplimiento de los ordenamientos legales en vigor, darán aviso oportuno a las autoridades correspondientes y, estarán obligados a poner en conocimiento de la autoridad marítima cualquier circunstancia que no esté de acuerdo con lo establecido en los certificados de la embarcación o artefacto naval.
+Los patrones de las embarcaciones, o quien dirija la operación en los artefactos navales, ejercerán el mando vigilando que se mantengan el orden y la disciplina a bordo, pero no estarán investidos de la representación de las autoridades mexicanas. Cuando tengan conocimiento de la comisión de actos que supongan el incumplimiento de las disposiciones jurídicas aplicables, darán aviso oportuno a las autoridades correspondientes y estarán obligados a poner en conocimiento de la SEMAR cualquier circunstancia que no esté de acuerdo con lo establecido en los certificados de la embarcación o artefacto naval.
+
+*Artículo reformado DOF 19-12-2016*
 
 ### CAPÍTULO VI · EDUCACIÓN MARÍTIMA MERCANTE
 
@@ -525,7 +573,9 @@ La Educación Náutica, es de interés público, por lo que la Secretaría organ
 
 Las instituciones educativas de estudios superiores que autorice la Secretaría y la de Educación Pública, podrán ofrecer estudios de posgrado a los oficiales de la Marina Mercante Nacional, de conformidad con lo establecido en la Ley General de Educación, para lo cual deberán contar con los bienes muebles, equipos y sistemas adecuados para la enseñanza práctica y con planes y programas de estudios que ambas Secretarías determinen.
 
-El personal que imparta la formación y capacitación deberá contar con un registro ante la Secretaría, así como cumplir con los requisitos establecidos en los tratados internacionales.
+El personal que imparta la formación y capacitación del personal de la Marina Mercante deberá contar con un registro ante la Secretaría, así como cumplir con los requisitos establecidos en los Tratados Internacionales.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 32.
 
@@ -533,7 +583,9 @@ Los planes y programas de estudio para la formación y capacitación de los dive
 
 La Secretaría, coadyuvará con la autoridad en materia de pesca, al desarrollo de planes y programas de capacitación acordes con la actividad del sector; en la integración de estos, deberán valorar las opiniones de las asociaciones sectoriales, los centros de investigación pesquera y, demás entidades vinculadas, todo ello con apego a las disposiciones aplicables.
 
-Los títulos profesionales, libretas de mar y demás documentos que establece el Convenio Internacional sobre Normas de Formación, Tripulación y Guardia para la Gente de Mar y los demás Tratados Internacionales, serán expedidos por la Secretaría de conformidad con el reglamento respectivo.
+Los documentos que establece el Convenio Internacional sobre Normas de Formación, Titulación y Guardia para la Gente de Mar y los demás Tratados Internacionales, serán expedidos por la Secretaría de conformidad con el reglamento respectivo.
+
+*Párrafo reformado DOF 19-12-2016*
 
 A quienes obtengan los títulos de Piloto Naval y de Maquinista Naval, en los términos del reglamento correspondiente, la Secretaría les expedirá conjuntamente los títulos de Ingeniero Geógrafo e Hidrógrafo, y de Ingeniero Mecánico Naval, respectivamente.
 
@@ -541,7 +593,9 @@ A quienes obtengan los títulos de Piloto Naval y de Maquinista Naval, en los t�
 
 #### Artículo 33.
 
-Lo dispuesto en este capítulo será aplicable en caso de que una embarcación con bandera extranjera se encuentre en vías navegables mexicanas y la autoridad marítima competente presuma que la tripulación ha sido abandonada o corra el peligro de perder la vida o se ponga en riesgo su integridad corporal.
+Este Capítulo será aplicable en caso de que una embarcación con bandera extranjera se encuentre en vías navegables mexicanas y cualquier autoridad presuma que la tripulación ha sido abandonada o corra el peligro de perder la vida o se ponga en riesgo su integridad corporal.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 34.
 
@@ -555,13 +609,21 @@ I. Dentro de las veinticuatro horas siguientes al arribo de la embarcación, o e
 
 II. En un plazo de tres días hábiles luego de la presentación de la protesta, la capitanía de puerto que haya conocido de la misma deberá notificar sobre el conflicto existente al cónsul del pabellón de la embarcación y a aquellos de la nacionalidad de los tripulantes, a la Secretaría del Trabajo y Previsión Social, a la Secretaría de Salud, al Instituto Nacional de Migración, a la Comisión Nacional de los Derechos Humanos, y a la Administración Portuaria, para que actúen en el ámbito de su competencia y sus funciones;
 
-III. En el mismo plazo establecido en la fracción que antecede, la capitanía de puerto deberá citar al agente naviero consignatario de la embarcación y en su caso, al propietario de la misma para que en un plazo de diez días hábiles desahoguen una audiencia en las oficinas de la capitanía de puerto, en donde plantearán a la autoridad los mecanismos para resolver la situación, los cuales deberán incluir como mínimo la sustitución y repatriación de los tripulantes, así como la gestión segura de la embarcación. Tomando en consideración los planteamientos expuestos, la capitanía de puerto establecerá un plazo que no podrá exceder de quince días hábiles para el cumplimiento de las obligaciones adquiridas. La autoridad levantará un acta de dicha audiencia y los que en ella intervengan deberán firmarla;
+III. En el mismo plazo establecido en la fracción anterior, la capitanía de puerto deberá citar al agente naviero consignatario de la embarcación y, en su caso, al propietario de la misma para que en un plazo de diez días hábiles desahoguen una audiencia en las oficinas de la capitanía de puerto, en donde plantearán a dicha autoridad los mecanismos para resolver la situación, los cuales deberán incluir como mínimo la sustitución y repatriación de los tripulantes, así como la gestión segura de la embarcación. Tomando en consideración los planteamientos expuestos, la capitanía de puerto establecerá un plazo que no podrá exceder de quince días hábiles para el cumplimiento de las obligaciones adquiridas. La capitanía de puerto levantará un acta de dicha audiencia y los que en ella intervengan deberán firmarla;
 
-IV. Durante el plazo de ejecución de las obligaciones adquiridas de acuerdo con la fracción anterior, la autoridad marítima estará facultada para solicitar las reuniones de verificación que considere necesarias;
+*Fracción reformada DOF 19-12-2016*
 
-V. En caso de incumplimiento de las obligaciones adquiridas de conformidad con la fracción III de este artículo, la autoridad marítima será la competente para coordinar las acciones tendientes a dar solución a la contingencia; y
+IV. Durante el plazo de ejecución de las obligaciones adquiridas de acuerdo con la fracción anterior, la capitanía de puerto estará facultada para solicitar las reuniones de verificación que considere necesarias;
 
-VI. Una vez que la tripulación haya sido desembarcada y esté comprobado su buen estado de salud, el Instituto Nacional de Migración tramitará la repatriación a costa del naviero o del propietario de la embarcación de modo solidario. Entre tanto, el agente naviero consignatario y en su caso el propietario de la misma embarcación de modo solidario, sufragarán la manutención integral de los tripulantes a ser repatriados. La Secretaría verificará el cumplimiento de esta obligación.
+*Fracción reformada DOF 19-12-2016*
+
+V. En caso de incumplimiento de las obligaciones adquiridas de conformidad con la fracción III de este artículo, la SEMAR será la competente para coordinar las acciones tendientes a dar solución a la contingencia, y
+
+*Fracción reformada DOF 19-12-2016*
+
+VI. Una vez que la tripulación haya sido desembarcada y esté comprobado su buen estado de salud, el Instituto Nacional de Migración tramitará la repatriación a costa del naviero o del propietario de la embarcación de modo solidario. Entre tanto, el agente naviero consignatario y, en su caso, el propietario de la misma embarcación de modo solidario, sufragarán la manutención integral de los tripulantes a ser repatriados. La SEMAR verificará el cumplimiento de esta obligación.
+
+*Fracción reformada DOF 19-12-2016*
 
 ## TITULO TERCERO · DE LA NAVEGACIÓN
 
@@ -569,13 +631,17 @@ VI. Una vez que la tripulación haya sido desembarcada y esté comprobado su bue
 
 #### Artículo 36.
 
-La navegación en zonas marinas mexicanas y el arribo a puertos mexicanos estarán abiertos, en tiempos de paz a las embarcaciones de todos los Estados, conforme al principio de reciprocidad internacional. Cuando existan razones de seguridad nacional o interés público, la Secretaría podrá negar la navegación en zonas marinas mexicanas y el arribo a puertos mexicanos.
+La navegación en zonas marinas mexicanas y el arribo a puertos mexicanos estarán abiertos, en tiempos de paz a las embarcaciones de todos los Estados, conforme al principio de reciprocidad internacional. Cuando existan razones de seguridad nacional o interés público, la SEMAR podrá negar la navegación en zonas marinas mexicanas y el arribo a puertos mexicanos.
+
+*Párrafo reformado DOF 19-12-2016*
 
 Asimismo, cualquier embarcación que navegue en zonas marinas mexicanas deberá observar la obligatoriedad de obedecer los señalamientos para detenerse o proporcionar la información que le sea solicitada por alguna unidad de la Armada de México. Lo anterior, con el fin de garantizar el cumplimiento de las normas aplicables por sí misma o en coadyuvancia con las autoridades competentes en el combate al terrorismo, contrabando, piratería en el mar, tráfico ilegal de personas, armas, estupefacientes y psicotrópicos, en los términos de la legislación de la materia. En caso de desobediencia, se impondrán las sanciones establecidas por esta Ley y por las demás disposiciones aplicables.
 
 #### Artículo 37.
 
-La autoridad marítima, por caso fortuito o fuerza mayor; o bien cuando existan razones de seguridad nacional o interés público, podrá declarar, en cualquier tiempo, provisional o permanentemente, parcial o totalmente cerrados a la navegación determinados puertos, a fin de preservar la integridad de las personas y la seguridad de las embarcaciones, así como de los bienes en general.
+La SEMAR, por caso fortuito o fuerza mayor, o bien cuando existan razones de seguridad nacional o interés público, podrá declarar, en cualquier tiempo, provisional o permanentemente, parcial o totalmente cerrados a la navegación determinados puertos, a fin de preservar la integridad de las personas y la seguridad de las embarcaciones, así como de los bienes en general.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 38.
 
@@ -587,7 +653,9 @@ II. De cabotaje.- Por mar entre puertos o puntos situados en zonas marinas mexic
 
 III. De altura.- Por mar entre puertos o puntos localizados en territorio mexicano o en las zonas marinas mexicanas y puertos o puntos situados en el extranjero, así como entre puertos o puntos extranjeros.
 
-La Secretaría, en coordinación con las demás dependencias de la Administración Pública Federal en sus respectivos ámbitos de competencia, deberá vigilar que la realización de las actividades económicas, deportivas, recreativas y científicas a desarrollarse mediante los distintos tipos de navegación, cumpla con las disposiciones internacionales, legales y reglamentarias aplicables.
+La SEMAR, en coordinación con las demás dependencias de la Administración Pública Federal en sus respectivos ámbitos de competencia, deberá vigilar que la realización de las actividades económicas, deportivas, recreativas y científicas a desarrollarse mediante los distintos tipos de navegación, cumplan con las disposiciones internacionales, legales y reglamentarias aplicables.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 39.
 
@@ -595,11 +663,17 @@ La libertad en la utilización de embarcaciones en navegación de altura, cabota
 
 A. La utilización de embarcaciones en navegación de altura de conformidad con lo dispuesto en el artículo precedente, misma que incluye el transporte y el remolque internacional estará abierta para los navieros y las embarcaciones de todos los Estados, cuando haya reciprocidad en los términos de los Tratados Internacionales.
 
-La Secretaría, previa opinión de la Comisión Federal de Competencia, que declare la ausencia de condiciones de competencia efectiva en un mercado relevante en términos de la Ley Federal de Competencia Económica estará facultada para reservar, total o parcialmente determinado transporte internacional de carga de altura o cabotaje, para que sólo esté permitido realizarse a propietarios o navieros mexicanos con embarcaciones mexicanas cuando no se cumplan con las disposiciones sobre competencia y libre concurrencia de conformidad con la legislación de la materia.
+La Secretaría, previa opinión de la Comisión Federal de Competencia Económica, que declare la ausencia de condiciones de competencia efectiva en un mercado relevante en términos de la Ley Federal de Competencia Económica estará facultada para reservar, total o parcialmente determinado transporte internacional de carga de altura o cabotaje, para que sólo esté permitido realizarse a propietarios o navieros mexicanos con embarcaciones mexicanas cuando no se cumplan con las disposiciones sobre competencia y libre concurrencia de conformidad con la legislación de la materia.
 
-La reserva total o parcial señalada en el párrafo anterior se mantendrá únicamente mientras subsista la falta de condiciones de concurrencia y competencia efectiva. Para ello, deberá mediar la opinión de la Comisión Federal de Competencia sobre la subsistencia de tales condiciones, procedimiento que dará inicio a solicitud de la Secretaría, de parte interesada o de oficio.
+*Párrafo reformado DOF 19-12-2016*
 
-B. De conformidad con el artículo 8, fracción XVI, cuando en opinión de la Comisión Federal de Competencia, haya dejado de existir el estado de falta de competencia efectiva, la regulación de tarifas establecida deberá suprimirse o modificarse en el sentido correspondiente dentro de los treinta días hábiles siguientes a la expedición de la opinión.
+La reserva total o parcial señalada en el párrafo anterior se mantendrá únicamente mientras subsista la falta de condiciones de concurrencia y competencia efectiva. Para ello, deberá mediar la opinión de la Comisión Federal de Competencia Económica sobre la subsistencia de tales condiciones, procedimiento que dará inicio a solicitud de la Secretaría, de parte interesada o de oficio.
+
+*Párrafo reformado DOF 19-12-2016*
+
+B. De conformidad con el artículo 8, fracción XI de esta Ley, cuando en opinión de la Comisión Federal de Competencia Económica, haya dejado de existir el estado de falta de competencia efectiva, la regulación de tarifas establecida deberá suprimirse o modificarse en el sentido correspondiente dentro de los treinta días hábiles siguientes a la expedición de la opinión.
+
+*Párrafo reformado DOF 19-12-2016*
 
 Asimismo, la Secretaría solicitará la opinión de la citada Comisión con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberán permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
 
@@ -639,47 +713,59 @@ Los navieros mexicanos y extranjeros, dedicados a la utilización de embarcacion
 
 I. Requerirán permiso de la Secretaría para prestar servicios de:
 
-A. Transporte de pasajeros y cruceros turísticos;
+a) Transporte de pasajeros y cruceros turísticos;
 
-B. Turismo náutico, con embarcaciones menores de recreo y deportivas mexicanas o extranjeras;
+b) Remolque, maniobra y lanchaje en puerto, excepto cuando tengan celebrado contrato con la administración portuaria, conforme lo establezca la Ley de Puertos;
 
-C. Seguridad, salvamento y auxilio a la navegación;
+c) Dragado, en los casos de embarcaciones extranjeras, y
 
-D. Remolque, maniobra y lanchaje en puerto, excepto cuando tengan celebrado contrato con la administración portuaria, conforme lo establezca la Ley de Puertos;
+d) Las embarcaciones extranjeras para prestar el servicio de cabotaje, siempre y cuando no exista una nacional que lo haga en igualdad de condiciones;
 
-E. Dragado, en los casos de embarcaciones extranjeras; y
+II. Requerirán permiso de la capitanía de puerto para prestar los servicios de:
 
-F. Las embarcaciones extranjeras para prestar el servicio de cabotaje, siempre y cuando no exista una nacional que lo haga en igualdad de condiciones.
+a) Turismo náutico, con embarcaciones menores de recreo y deportivas mexicanas o extranjeras, y
 
-II. No requerirán permiso de la Secretaría para prestar servicios de:
+b) Seguridad, salvamento y auxilio a la navegación, y
 
-A. Transporte de carga y remolque;
+III. No requerirán permiso para prestar servicios de:
 
-B. Pesca, excepto en los casos de embarcaciones extranjeras, de conformidad con lo previsto por la Ley que rige la materia y sus disposiciones reglamentarias, así como los Tratados Internacionales;
+a) Transporte de carga y remolque;
 
-C. Dragado, en los casos de embarcaciones mexicanas; y
+b) Pesca, excepto en los casos de embarcaciones extranjeras, de conformidad con lo previsto en la ley que rige la materia y sus disposiciones reglamentarias, así como los Tratados Internacionales;
 
-D. Utilización de embarcaciones especializadas en obra civil, construcción de infraestructura naval y portuaria, así como las dedicadas al auxilio en las tareas de prospección, extracción y explotación de hidrocarburos, condicionado al cumplimiento de lo establecido por la legislación en materia ambiental y de contratación administrativa.
+c) Dragado, en los casos de embarcaciones mexicanas, y
 
-El hecho que no se requiera de permiso de la Secretaría, no exime a las embarcaciones dedicadas a los servicios señalados en la fracción II de cumplir con las disposiciones que le sean aplicables. La Secretaría estará facultada a verificar el acatamiento de dichas normas.
+d) Utilización de embarcaciones especializadas en obra civil, construcción de infraestructura naval y portuaria, así como las dedicadas al auxilio en las tareas de prospección, extracción y explotación de hidrocarburos, condicionado al cumplimiento de lo establecido por la legislación en materia ambiental y de contratación administrativa.
 
-El requisito de obtención de un permiso para la prestación de servicios, de conformidad con lo dispuesto en este artículo o bien la ausencia de tal requisito, no prejuzga sobre la necesidad de contar con el permiso temporal de navegación de cabotaje o el deber de abanderamiento, de conformidad con lo dispuesto por esta Ley.
+El hecho que no se requiera de permiso, no exime a las embarcaciones dedicadas a los servicios señalados en la fracción III de este artículo de cumplir con las disposiciones que le sean aplicables.
+
+El requisito de obtención de un permiso para la prestación de servicios, de conformidad con lo dispuesto en este artículo o bien la ausencia de tal requisito, no prejuzga sobre la necesidad de contar con el permiso temporal de navegación de cabotaje o el deber de abanderamiento, de conformidad con lo dispuesto en esta Ley.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 43.
 
 El otorgamiento de permisos a que se refiere esta Ley, se ajustará a las disposiciones en materia de competencia económica, así como a las demás especificaciones técnicas y normas oficiales mexicanas aplicables.
 
-En la terminación, revocación y demás actos administrativos relacionados con los permisos regulados por esta Ley, se aplicará lo dispuesto por la Ley de Puerto.
+En la terminación, revocación y demás actos administrativos relacionados con los permisos regulados por esta Ley, se aplicará lo dispuesto en la Ley de Puertos.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 44.
 
 Los permisos materia de esta Ley, se otorgarán a todas aquellas personas que cumplan con los requisitos aplicables según lo señalado en el artículo precedente.
 
-La Secretaría deberá emitir la resolución correspondiente en un plazo que no exceda de diez días hábiles, contados a partir de aquél en que se hubiere presentado la solicitud debidamente requisitada.
+La resolución correspondiente en materia de permisos, deberá emitirse en un plazo que no exceda de diez días hábiles, contado a partir del día en que se hubiere presentado la solicitud debidamente requisitada.
 
-Cuando a criterio justificado de la Secretaría las características de lo solicitado lo ameriten, o bien cuando la información se considere insatisfactoria, ésta requerirá al solicitante de información complementaria. De no acreditarse la misma en un plazo de cinco días hábiles, la solicitud se tendrá por no formulada.
+*Párrafo reformado DOF 19-12-2016*
 
-Transcurridos cinco días hábiles luego de la presentación de la información adicional, la Secretaría estará obligada a emitir una resolución. De no hacerlo en el plazo señalado, se entenderá por otorgado el permiso correspondiente y el permisionario estará legitimado para pedir a la Secretaría una constancia que así lo acredite, la cual estará obligada a ponerla a disposición del permisionario en un plazo de cinco días hábiles contado desde el día de presentación de dicha petición de constancia.
+Cuando a criterio justificado de la Secretaría o la SEMAR, las características de lo solicitado lo ameriten, o bien cuando la información se considere insatisfactoria, éstas requerirán al solicitante de información complementaria. De no acreditarse la misma en un plazo de cinco días hábiles, la solicitud se tendrá por no formulada.
+
+*Párrafo reformado DOF 19-12-2016*
+
+Transcurridos cinco días hábiles luego de la presentación de la información adicional, la Secretaría o la SEMAR estarán obligadas, según corresponda, a emitir una resolución. De no hacerlo en el plazo señalado, se entenderá por otorgado el permiso correspondiente y el permisionario estará legitimado para pedir a la autoridad correspondiente una constancia que así lo acredite, la cual estará obligada a ponerla a disposición del permisionario en un plazo de cinco días hábiles contado desde el día de presentación de dicha petición de constancia.
+
+*Párrafo reformado DOF 19-12-2016*
 
 El incumplimiento de lo dispuesto en este artículo, dará lugar a la aplicación de las sanciones y responsabilidades que establece la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
 
@@ -697,17 +783,19 @@ II. Imprevista: la que ocurra en lugares distintos al previsto en el despacho de
 
 III. Forzosa: la que se efectúe por mandato de ley, caso fortuito o fuerza mayor en lugares distintos al previsto en el despacho de salida.
 
-Se deberán justificar ante la autoridad marítima las arribadas forzosas e imprevistas de las embarcaciones.
+Se deberán justificar ante la capitanía de puerto las arribadas forzosas e imprevistas de las embarcaciones.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 46.
 
-Salvo en el caso de las arribadas forzosas, en la autorización o rechazo de arribo a puerto de embarcaciones, la autoridad marítima requerirá la documentación que establezca el reglamento respectivo, sin que los requisitos en él señalados sean superiores a los que dispongan los Tratados Internacionales. El reglamento correspondiente establecerá un régimen simplificado para las embarcaciones menores.
+Salvo en el caso de las arribadas forzosas, en la autorización o rechazo de arribo a puerto de embarcaciones, la capitanía de puerto requerirá la documentación que establezca el reglamento respectivo, sin que los requisitos en él señalados sean superiores a los que dispongan los Tratados Internacionales. El reglamento correspondiente establecerá un régimen simplificado para las embarcaciones menores.
 
-La autoridad marítima, en su ámbito de competencia, estará obligada a verificar que en la autorización de arribo a puerto de embarcaciones se respeten las normas aplicables en materia de seguridad en la navegación y la vida humana en el mar, prevención de la contaminación marina, así como las demás que establezcan los Tratados Internacionales.
+La capitanía de puerto, en su ámbito de competencia, estará obligada a verificar que en la autorización de arribo a puerto de embarcaciones se respeten las normas aplicables en materia de seguridad en la navegación y la vida humana en el mar, prevención de la contaminación marina, así como las demás que establezcan los Tratados Internacionales.
 
-En caso de encontrarse algún incumplimiento a las normas aplicables en materia de Protección Marítima y Portuaria, la autoridad marítima dará vista al CUMAR para que intervenga en los términos que establezca la Ley de Puertos.
+En caso de encontrarse algún incumplimiento a las normas aplicables en materia de Protección Marítima y Portuaria, la capitanía de puerto dará vista al CUMAR para que intervenga en los términos que establezca la Ley de Puertos.
 
-*Párrafo adicionado DOF 26-12-2013*
+*Artículo reformado DOF 26-12-2013, 19-12-2016*
 
 #### Artículo 47.
 
@@ -717,17 +805,25 @@ Se entiende por recalada la aproximación de las embarcaciones a las costas o ri
 
 Con respeto a las disposiciones internacionales señaladas en el artículo 46 de esta Ley, para hacerse a la mar, toda embarcación requerirá de un despacho de salida del puerto, de conformidad con las siguientes normas:
 
-I. Será expedido por la autoridad marítima, previo requerimiento de la documentación que establezca el reglamento respectivo, sin que los requisitos en él señalados sean superiores a los que dispongan los Tratados Internacionales. El reglamento establecerá un régimen simplificado para las embarcaciones menores;
+I. Será expedido por la capitanía de puerto, previo requerimiento de la documentación que establezca el reglamento respectivo, sin que los requisitos en él señalados sean superiores a los que dispongan los Tratados Internacionales. Dicho reglamento establecerá un régimen simplificado para las embarcaciones menores;
+
+*Fracción reformada DOF 19-12-2016*
 
 II. Se expedirán antes de la hora de zarpe, una vez que haya finalizado la carga y las operaciones complementarias realizadas en puerto; y
 
-III. Quedarán sin efecto si no se hiciese uso de ellos, dentro de las cuarenta y ocho horas siguientes a su expedición, salvo autorización justificada que expresamente emita la autoridad marítima.
+III. Quedarán sin efecto si no se hiciese uso de ellos, dentro de las cuarenta y ocho horas siguientes a su expedición, salvo autorización justificada que expresamente emita la capitanía de puerto.
 
-No se considerará despacho de salida, la autorización otorgada por la autoridad marítima cuando por razones de fuerza mayor, las embarcaciones deban salir del puerto por razón de seguridad.
+*Fracción reformada DOF 19-12-2016*
+
+No se considerará despacho de salida, la autorización otorgada por la capitanía de puerto cuando por razones de fuerza mayor, las embarcaciones deban salir del puerto por razón de seguridad.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 49.
 
-La autoridad marítima estará facultada para negar o dejar sin efecto los despachos de salida en los siguientes supuestos:
+La capitanía de puerto estará facultada para negar o dejar sin efecto los despachos de salida en los supuestos siguientes:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I. Por resolución en materia judicial o laboral federal;
 
@@ -739,21 +835,25 @@ IV. Por la existencia justificada de un riesgo inminente en materia de seguridad
 
 V. Por falta del número, calificación o certificación de los tripulantes según el certificado de dotación mínima;
 
-VI. Por tener conocimiento de algún accidente, incidente o situación de riesgo de importancia para la seguridad de los tripulantes, sucedida a la embarcación y de conformidad con las disposiciones de esta Ley en materia de investigación de accidentes marítimos, a menos que se haya acreditado fehacientemente la compostura correspondiente a la embarcación, de acuerdo con el criterio de la autoridad marítima, cuando la reparación no sea de importancia y mediante la certificación de la casa clasificadora cuando la reparación sea mayor; y
+VI. Por tener conocimiento de algún accidente, incidente o situación de riesgo de importancia para la seguridad de los tripulantes, sucedida a la embarcación y de conformidad con las disposiciones de esta Ley en materia de investigación de accidentes marítimos, a menos que se haya acreditado fehacientemente la compostura correspondiente a la embarcación, de acuerdo con el criterio de la capitanía de puerto, cuando la reparación no sea de importancia y mediante la certificación de la casa clasificadora cuando la reparación sea mayor, y
+
+*Fracción reformada DOF 19-12-2016*
 
 VII. En el caso de las embarcaciones extranjeras, por lo dispuesto en el artículo 264 de esta Ley.
 
 #### Artículo 49 Bis.
 
-La capitanía de puerto a requerimiento del CUMAR podrá negar o dejar sin efectos el despacho de salida de cualquier embarcación como medida precautoria cuando se haya decretado un Nivel 3 de Protección Marítima y Portuaria en términos de la Ley de Puertos.
+La capitanía de puerto por sí o a requerimiento del CUMAR podrá negar o dejar sin efectos el despacho de salida de cualquier embarcación como medida precautoria en cualquiera de los niveles de Protección Marítima y Portuaria en términos de la Ley de Puertos.
 
-*Artículo adicionado DOF 26-12-2013*
+*Artículo adicionado DOF 26-12-2013. Reformado DOF 19-12-2016*
 
 #### Artículo 50.
 
 Las embarcaciones de recreo y deportivas de uso particular extranjeras registrarán su arribo únicamente ante la capitanía del primer puerto que toquen en territorio mexicano. Estas embarcaciones, mexicanas o extranjeras, sólo requerirán despacho cuando pretendan realizar navegación de altura, sin embargo, deberán registrar cada entrada y salida en alguna marina autorizada. Toda marina turística, deportiva o de recreo deberá llevar una bitácora de arribo y despacho de las embarcaciones que pertenezcan a la misma, así como de las que arriben de visita.
 
-La Secretaría estará facultada para habilitar a un delegado honorario de la capitanía de puerto, como responsable de controlar el arribo y despacho de las embarcaciones turísticas o de recreo. El delegado honorario estará facultado para negar el despacho de salida a las embarcaciones de las citadas categorías, que por causas de seguridad, en la navegación y de la vida humana en el mar de conformidad con las disposiciones internacionales, legales y reglamentarias se consideren faltas de aptitud para hacerse a la mar.
+La SEMAR estará facultada para habilitar a un delegado honorario de la capitanía de puerto, como responsable de controlar el arribo y despacho de las embarcaciones turísticas o de recreo. El delegado honorario estará facultado para negar el despacho de salida a las embarcaciones de las citadas categorías que, por causas de seguridad en la navegación y de la vida humana en el mar de conformidad con las disposiciones internacionales, legales y reglamentarias, se consideren faltas de aptitud para hacerse a la mar.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En todo caso, el despacho de embarcaciones para navegación de altura, deberá ser expedido por la capitanía de puerto respectiva.
 
@@ -761,19 +861,27 @@ En todo caso, el despacho de embarcaciones para navegación de altura, deberá s
 
 Se entiende por despacho vía la pesca, la autorización a una embarcación para que se haga a la mar con el objeto de realizar actividades pesqueras.
 
-La Secretaría estará obligada a expedir un despacho por cada embarcación pesquera. El plazo de vigencia del despacho no excederá de 180 días.
+La capitanía de puerto estará obligada a expedir un despacho por cada embarcación pesquera. El plazo de vigencia del despacho será el mismo que se establezca para la vigencia de las concesiones o permisos que emita la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación para la actividad pesquera que se haya solicitado en dicho despacho.
+
+*Párrafo reformado DOF 19-12-2016*
 
 La capitanía de puerto deberá suspender el despacho vía la pesca cuando:
 
-I. La autoridad competente tenga pruebas del incumplimiento de las normas de seguridad aplicables.
+I. La dependencia competente tenga pruebas del incumplimiento de las normas de seguridad aplicables, y
+
+*Fracción reformada DOF 19-12-2016*
 
 II. Exista orden de un órgano jurisdiccional o administrativo competente.
 
 La cancelación de la autorización, permiso o concesión de pesca, extinguirá la vigencia del despacho vía la pesca respectivo.
 
-El naviero estará obligado a dar aviso de entrada y salida, cada vez que entre o salga al puerto. Para ello, deberá presentar por escrito a la autoridad marítima la documentación que establezca el reglamento respectivo.
+El naviero estará obligado a dar aviso de entrada y salida, cada vez que entre o salga al puerto. Para ello, deberá presentar por escrito a la capitanía de puerto la documentación que establezca el reglamento respectivo.
 
-La autoridad marítima, en su ámbito de competencia, estará obligada a verificar que en la expedición del despacho vía la pesca, así como en los avisos de entrada y salida y en la información a ser presentada por el naviero, se respeten las normas aplicables en materia de seguridad en la navegación y la vida humana en el mar, prevención de la contaminación marina, así como las demás que establezcan los Tratados Internacionales.
+*Párrafo reformado DOF 19-12-2016*
+
+La capitanía de puerto, en su ámbito de competencia, estará obligada a verificar que en la expedición del despacho vía la pesca, así como en los avisos de entrada y salida y en la información a ser presentada por el naviero, se respeten las normas aplicables en materia de seguridad en la navegación y la vida humana en el mar, prevención de la contaminación marina, así como las demás que establezcan los Tratados Internacionales.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 52.
 
@@ -783,7 +891,9 @@ Los movimientos de entrada y salida de las embarcaciones en los puertos, así co
 
 El capitán de puerto estará obligado a que no se prolongue la permanencia de embarcaciones en el puerto sin causa justificada, cuando esto ponga en riesgo la vida o la integridad corporal de los tripulantes.
 
-Durante su permanencia en la zona portuaria, las embarcaciones deberán contar con el personal necesario para ejecutar cualquier movimiento que ordene la autoridad marítima, o que proceda para la seguridad del puerto y de las demás embarcaciones.
+Durante su permanencia en la zona portuaria, las embarcaciones deberán contar con el personal necesario para ejecutar cualquier movimiento que ordene la capitanía de puerto, o que proceda para la seguridad del puerto y de las demás embarcaciones.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En el supuesto de que una embarcación que no sea de turismo náutico, recreo o deportiva se encuentre fondeada más allá de la jurisdicción del puerto, el capitán de puerto ya sea de oficio o a petición de parte, aplicará las normas de esta Ley relativas al amarre y abandono.
 
@@ -813,9 +923,9 @@ En el ámbito de sus atribuciones y responsabilidad, corresponderá sólo a los 
 
 *Párrafo reformado DOF 23-01-2014*
 
-El servicio público de pilotaje o practicaje se prestará en forma continua, permanente, uniforme, regular y por turnos durante todo el año, las veinticuatro horas del día, exceptuado los periodos en que el estado del tiempo, las marejadas o corrientes y la saturación del puerto impidan prestar ininterrumpidamente el servicio de pilotaje, y cuando el servicio sea alterado por causas de interés público o cuando así lo determine la autoridad competente.
+El servicio público de pilotaje o practicaje se prestará en forma continua, permanente, uniforme, regular y por turnos durante todo el año, las veinticuatro horas del día, exceptuado los periodos en que el estado del tiempo, las marejadas o corrientes y la saturación del puerto impidan prestar ininterrumpidamente el servicio de pilotaje, y cuando el servicio sea alterado por causas de interés público o cuando así lo determine la autoridad competente. Los pilotos de puerto podrán tener las embarcaciones que juzguen necesarias para el ejercicio de sus servicios, las que utilizarán exclusivamente para el desempeño de los mismos o, en su caso, podrán escoger la embarcación que sea la más adecuada para prestar sus servicios de aquellas que se encuentren autorizadas en el puerto para el servicio de lanchaje. Los gastos que originen las embarcaciones destinadas al servicio de pilotaje serán por cuenta de los armadores, consignatarios, agentes o capitanes conforme a la tarifa que autorice la Secretaría.
 
-*Párrafo adicionado DOF 23-01-2014*
+*Párrafo adicionado DOF 23-01-2014. Reformado DOF 19-12-2016*
 
 #### Artículo 56.
 
@@ -839,7 +949,9 @@ IV. Realizar prácticas obligatorias en el puerto y zona de pilotaje donde se as
 
 *Fracción reformada DOF 23-01-2014*
 
-La Secretaría estará facultada para implementar programas de certificación continua de pilotos de puerto.
+La Secretaría estará facultada para implementar programas de certificación continua de pilotos de puerto, quienes estarán obligados a cumplirlos durante el tiempo que se mantengan activos, sujetos únicamente a mantener aprobada su capacidad física y técnica como pilotos de puerto, sin restricción de edad.
+
+*Párrafo reformado DOF 19-12-2016*
 
 El cargo de piloto de puerto será incompatible con cualquier empleo, cargo o comisión, directo o indirecto, en las empresas de navieros o agencias navieras usuarias del servicio de pilotaje, así como en sus empresas filiales o subsidiarias.
 
@@ -849,9 +961,13 @@ Además de las estipulaciones de carácter contractual existentes entre los pilo
 
 I. La presencia de un piloto de puerto a bordo de una embarcación, no exime al capitán de su responsabilidad. Para efectos de esta Ley, éste conserva la autoridad de mando, sin perjuicio de los derechos de repetición del capitán o el naviero frente al piloto;
 
-II. El capitán tendrá la obligación de atender las indicaciones del piloto de puerto si a su criterio no expone la seguridad de la embarcación o de las instalaciones portuarias. En caso contrario, deberá relevar de su cometido al piloto de puerto, quien quedará autorizado para dejar el puente de mando de la embarcación, debiendo dar ambos cuenta de lo sucedido a la autoridad marítima correspondiente para los efectos que proceda. Deberá sustituirse el piloto de puerto, si las condiciones de la maniobra lo permiten;
+II. El capitán tendrá la obligación de atender las indicaciones del piloto de puerto si a su criterio no expone la seguridad de la embarcación o de las instalaciones portuarias. En caso contrario, deberá relevar de su cometido al piloto de puerto, quien quedará autorizado para dejar el puente de mando de la embarcación, debiendo dar ambos cuenta de lo sucedido a la capitanía de puerto para los efectos que proceda. Deberá sustituirse el piloto de puerto, si las condiciones de la maniobra lo permiten;
 
-III. El piloto de puerto será responsable de los daños y perjuicios que cause a las embarcaciones e instalaciones marítimas portuarias, debido a la impericia, negligencia, descuido, temeridad, mala fe, culpa o dolo en sus indicaciones cuando se encuentre dirigiendo la maniobra. La autoridad marítima deberá realizar las investigaciones necesarias conforme a lo dispuesto en esta Ley, para determinar la responsabilidad del piloto de puerto; y
+*Fracción reformada DOF 19-12-2016*
+
+III. El piloto de puerto será responsable de los daños y perjuicios que cause a las embarcaciones e instalaciones marítimas portuarias, debido a la impericia, negligencia, descuido, temeridad, mala fe, culpa o dolo en sus indicaciones cuando se encuentre dirigiendo la maniobra. La capitanía de puerto deberá realizar las investigaciones necesarias conforme a lo dispuesto en esta Ley, para determinar la responsabilidad del piloto de puerto, y
+
+*Fracción reformada DOF 19-12-2016*
 
 IV. Los pilotos de puerto estarán eximidos de cualquier responsabilidad en caso de siniestros ocurridos a causa de caso fortuito o fuerza mayor.
 
@@ -863,7 +979,9 @@ Además de las estipulaciones de carácter contractual existentes entre los pres
 
 I. El servicio portuario de remolque maniobra es aquél que se presta para auxiliar a una embarcación en las maniobras de fondeo, entrada, salida, atraque, desatraque y enmienda, dentro de los límites del puerto, para garantizar la seguridad de la navegación interior del puerto y sus instalaciones;
 
-II. Con base en las reglas de operación de cada puerto, y en los criterios de seguridad, economía y eficiencia, la autoridad marítima determinará, las embarcaciones que requerirán del uso obligatorio de este servicio, así como el número y tipo de remolcadores a utilizar;
+II. Con base en las reglas de operación de cada puerto, y en los criterios de seguridad, economía y eficiencia, la Secretaría determinará las embarcaciones que requerirán del uso obligatorio de este servicio, así como el número y tipo de remolcadores a utilizar;
+
+*Fracción reformada DOF 19-12-2016*
 
 III. El pago por la prestación del servicio público de remolque maniobra en puerto será el que se indique en la tarifa respectiva autorizada por la Secretaría, de acuerdo con las reglas de operación de cada puerto;
 
@@ -877,17 +995,19 @@ VI. Para la prestación de este servicio se estará a lo dispuesto en la Ley de 
 
 #### Artículo 60.
 
-La Secretaría estará obligada a disponer de los recursos humanos y materiales necesarios para garantizar el funcionamiento y conocimiento público adecuados sobre el señalamiento marítimo y las ayudas a la navegación en las vías navegables.
+La SEMAR estará obligada a disponer de los recursos humanos y materiales necesarios para garantizar el funcionamiento y conocimiento público adecuados sobre el señalamiento marítimo y las ayudas a la navegación en las vías navegables.
 
-Las materias señaladas en este artículo se considerarán de interés público y podrán ser concesionadas a terceros de conformidad con la Ley de Puertos. Sin embargo, la Secretaría mantendrá su responsabilidad de conformidad con este artículo, sin que por ello se prejuzgue sobre la responsabilidad de los concesionarios.
+La SEMAR realizará las labores de señalamiento marítimo y ayudas a la navegación con el propósito de prevenir o solucionar problemas de seguridad en la misma.
 
-La Secretaría de Marina podrá realizar directamente las labores de señalamiento marítimo y ayudas a la navegación con el propósito de prevenir o solucionar problemas de seguridad en la misma.
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 61.
 
-La Secretaría determinará los puertos o vías navegables donde deban establecerse sistemas de control de tráfico marítimo de conformidad con el reglamento respectivo.
+La Secretaría determinará los puertos o vías navegables donde deban establecerse los servicios de control de la navegación de conformidad con el reglamento respectivo.
 
-La Secretaría de Marina estará facultada para realizar directamente las labores de dragado de mantenimiento en los puertos donde tenga instalaciones y facilidades, o lo considere de interés para la seguridad nacional; así como para solucionar problemas de contaminación marina y coadyuvará con las dependencias del gobierno federal para impulsar el desarrollo marítimo nacional.
+La SEMAR estará facultada para realizar directamente las labores de dragado de mantenimiento en los puertos donde tenga instalaciones y facilidades, o lo considere de interés para la seguridad nacional; así como para solucionar problemas de contaminación marina.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 62.
 
@@ -895,7 +1015,9 @@ Con apego al reglamento respectivo y a las reglas de operación de cada puerto, 
 
 #### Artículo 63.
 
-Los concesionarios de las administraciones portuarias integrales, terminales, marinas, instalaciones portuarias y vías navegables serán responsables de: construir, instalar, operar y conservar en las áreas concesionadas las señales marítimas y llevar a cabo las ayudas a la navegación, con apego a lo que establezca el reglamento respectivo, las reglas de operación de cada puerto y el título de concesión. No obstante lo anterior, la Secretaría mantendrá su responsabilidad de conformidad con este capítulo, sin perjuicio de la responsabilidad de los concesionarios.
+Los concesionarios de las administraciones portuarias integrales, terminales, marinas, instalaciones portuarias y vías navegables serán responsables de: construir, instalar, operar y conservar en las áreas concesionadas las señales marítimas y llevar a cabo las ayudas a la navegación, con apego a lo que establezca el reglamento respectivo, las reglas de operación de cada puerto y el título de concesión. No obstante lo anterior, la SEMAR mantendrá su responsabilidad de conformidad con este Capítulo, sin perjuicio de la responsabilidad de los concesionarios.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 64.
 
@@ -905,23 +1027,35 @@ Los capitanes de las embarcaciones y quienes dirijan las operaciones en los arte
 
 #### Artículo 65.
 
-El servicio de inspección es de interés público. La autoridad marítima inspeccionará y certificará que las embarcaciones y artefactos navales mexicanos cumplan con la legislación nacional y con los tratados internacionales en materia de seguridad en la navegación y de la vida humana en el mar, de prevención de la contaminación marina por embarcaciones.
+El servicio de inspección es de interés público. La SEMAR inspeccionará y certificará que las embarcaciones y artefactos navales mexicanos cumplan con la legislación nacional y con los Tratados Internacionales en materia de seguridad en la navegación y de la vida humana en el mar, así como de prevención de la contaminación marina por embarcaciones.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 66.
 
 El servicio de inspecciones, se ejercerá de conformidad con las siguientes disposiciones y las que en el reglamento respectivo se detallen:
 
-I. El servicio de inspección de embarcaciones podrá ser efectuado por personas físicas autorizadas como inspectores por la Secretaría;
+I. El servicio de inspección de embarcaciones podrá ser efectuado por personas físicas autorizadas como inspectores por la SEMAR;
 
-II. La Secretaría mantendrá la obligación intransferible de supervisión del servicio de inspección de embarcaciones;
+*Fracción reformada DOF 19-12-2016*
+
+II. La SEMAR mantendrá la obligación intransferible de supervisión del servicio de inspección de embarcaciones;
+
+*Fracción reformada DOF 19-12-2016*
 
 III. Los inspectores podrán formar parte de sociedades nacionales o extranjeras especializadas en la clasificación de embarcaciones. Su responsabilidad será personal, con independencia de la responsabilidad en que incurran las sociedades de clasificación a las que aquellos pertenezcan;
 
-IV. La Secretaría fomentará la constitución de sociedades mexicanas de clasificación, las cuales serán integradas por inspectores de nacionalidad mexicana;
+IV. La SEMAR fomentará la constitución de sociedades mexicanas de clasificación, las cuales serán integradas por inspectores de nacionalidad mexicana;
 
-V. Para ser autorizado por la Secretaría para prestar el servicio de inspección deberán cumplirse los requisitos señalados en el reglamento respectivo;
+*Fracción reformada DOF 19-12-2016*
 
-VI. La Secretaría estará facultada para implementar programas de certificación continua de inspectores, de conformidad con el reglamento respectivo; y
+V. Para ser autorizado por la SEMAR para prestar el servicio de inspección deberán cumplirse los requisitos señalados en el reglamento respectivo;
+
+*Fracción reformada DOF 19-12-2016*
+
+VI. La SEMAR estará facultada para implementar programas de certificación continua de inspectores, de conformidad con el reglamento respectivo, y
+
+*Fracción reformada DOF 19-12-2016*
 
 VII. El cargo de inspector será incompatible con cualquier empleo, comisión o figura similar directa o indirectamente en empresas navieras, agentes navieros, así como en cualquier entidad relacionada con éstas en la prestación de servicios marítimos o portuarios.
 
@@ -935,7 +1069,9 @@ Las capitanías de puerto a través de los inspectores a ellas adscritos darán 
 
 #### Artículo 69.
 
-Las capitanías de puerto llevarán una bitácora de certificaciones e inspecciones según establezca el reglamento respectivo. Según lo determine la Secretaría, la bitácora tendrá un soporte electrónico que podrá ser compartida por las demás capitanías de puerto.
+Las capitanías de puerto llevarán una bitácora de certificaciones e inspecciones según establezca el reglamento respectivo. Asimismo, cuando lo determine la SEMAR, la bitácora tendrá un soporte electrónico que podrá ser compartida a las demás capitanías de puerto.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 70.
 
@@ -955,9 +1091,11 @@ Los dispositivos y medios de salvamento e instalaciones que se dediquen a su man
 
 #### Artículo 73.
 
-Los artefactos navales requerirán de un certificado técnico de operación y navegabilidad expedido por la Secretaría cada vez que requieran ser desplazados de una zona a otra de trabajo, o bien a su lugar de desmantelamiento o desguazamiento definitivo.
+Los artefactos navales requerirán de un certificado técnico de operación y navegabilidad expedido por la SEMAR cuando requieran ser desplazados a su lugar de desmantelamiento o desguazamiento definitivo.
 
-La Secretaría determinará las medidas de prevención, control de tráfico y señalamiento marítimos durante el traslado o remolque de los artefactos navales cuando lo exijan las condiciones del mismo.
+La SEMAR determinará las medidas de prevención, control de tráfico y señalamiento marítimos durante el traslado o remolque de los artefactos navales cuando lo exijan las condiciones del mismo.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 74.
 
@@ -965,11 +1103,15 @@ La construcción, así como la reparación o modificación significativas de emb
 
 I. Los astilleros, diques, varaderos, talleres e instalaciones al servicio de la Marina Mercante deberán sujetarse a las normas oficiales mexicanas respectivas;
 
-II. El proyecto deberá previamente ser aprobado por la Secretaría y elaborado por personas físicas profesionalmente reconocidas o sociedades legalmente constituidas, con capacidad técnica demostrada;
+II. El proyecto deberá previamente ser aprobado por la SEMAR y elaborado por personas físicas profesionalmente reconocidas o sociedades legalmente constituidas, con capacidad técnica demostrada;
+
+*Fracción reformada DOF 19-12-2016*
 
 III. Durante los trabajos, la embarcación en construcción o reparación estará sujeta a las pruebas, inspecciones y verificaciones correspondientes; y
 
-IV. Al término de los trabajos, la embarcación requerirá de los certificados de seguridad marítima y de arqueo que expida la Secretaría directamente o bien un inspector autorizado por ésta.
+IV. Al término de los trabajos, la embarcación requerirá de los certificados de seguridad marítima y de arqueo que expida la SEMAR directamente o bien un inspector autorizado por ésta.
+
+*Fracción reformada DOF 19-12-2016*
 
 Se entenderá por reparación o modificación significativa de embarcaciones, aquéllas que conlleven la alteración de sus dimensiones o su capacidad de transporte, o que provoquen que cambie el tipo de la embarcación, así como las que se efectúen con la intención de prolongar la vida útil de la embarcación.
 
@@ -991,11 +1133,17 @@ A las sanciones administrativas derivadas de las infracciones a lo señalado en 
 
 La distribución de competencias de las dependencias de la Administración Pública Federal en materia de prevención y control de la contaminación marina, se basará en las siguientes normas, para lo cual dichas dependencias estarán obligadas a celebrar los convenios de coordinación necesarios que garanticen la efectiva prevención y control bajo la responsabilidad de sus titulares, quienes deberán además dar seguimiento estricto de su aplicación:
 
-A. La Secretaría, certificará e inspeccionará en el ámbito portuario que las embarcaciones cumplan con lo establecido en el presente capítulo y, reportará inmediatamente a las demás dependencias competentes cualquier contingencia en materia de contaminación marina. Deberá asimismo sancionar a los infractores en el ámbito de su competencia.
+A. La SEMAR certificará e inspeccionará en el ámbito portuario que las embarcaciones cumplan con lo establecido en el presente Capítulo y reportará inmediatamente a las demás dependencias competentes cualquier contingencia en materia de contaminación marina. Deberá asimismo sancionar a los infractores en el ámbito de su competencia;
 
-B. La Secretaría de Marina, en las zonas marinas mexicanas establecidas en la Ley Federal del Mar, vigilará el cumplimiento de lo establecido en el presente capítulo. De igual manera, verificará las posibles afectaciones por contaminación en dichas zonas y sancionará a los infractores responsables cuando sean identificados de conformidad con el reglamento respectivo. Además aplicará de acuerdo con sus ordenamientos el Plan Nacional de Contingencias para combatir y controlar derrames de hidrocarburos y otras sustancias nocivas en el mar, en coordinación con otras dependencias del gobierno federal involucradas.
+*Inciso reformado DOF 19-12-2016*
 
-C. La Secretaría de Medio Ambiente y Recursos Naturales, coordinará los programas de prevención y control de la contaminación marina, así como el Plan Nacional de Contingencias en el ámbito marítimo. Deberá asimismo sancionar a los infractores en el ámbito de su competencia.
+B. La SEMAR, en las zonas marinas mexicanas establecidas en la Ley Federal del Mar, vigilará el cumplimiento de lo establecido en el presente Capítulo. De igual manera, verificará las posibles afectaciones por contaminación en dichas zonas y sancionará a los infractores responsables cuando sean identificados de conformidad con el reglamento respectivo. Además, aplicará de acuerdo con sus ordenamientos el Plan Nacional de Contingencias para combatir y controlar derrames de hidrocarburos y otras sustancias nocivas en el mar, en coordinación con otras dependencias de la Administración Pública Federal involucradas, y
+
+*Inciso reformado DOF 19-12-2016*
+
+C. La Secretaría de Medio Ambiente y Recursos Naturales, coordinará con la SEMAR, los programas de prevención y control de la contaminación marina, así como el Plan Nacional de Contingencias en el ámbito marítimo. Deberá asimismo sancionar a los infractores en el ámbito de su competencia.
+
+*Inciso reformado DOF 19-12-2016*
 
 #### Artículo 77 BIS.
 
@@ -1075,13 +1223,19 @@ Cuando las decisiones a que se refiere este capítulo no puedan ser tomadas porq
 
 #### Artículo 87.
 
-Se entiende por amarre temporal de embarcaciones el acto por el cual la autoridad marítima autoriza o declara la estadía de una embarcación en puerto, fuera de operación comercial. Las autorizaciones y declaraciones referidas, se regularán conforme a las siguientes reglas:
+Se entiende por amarre temporal de embarcaciones el acto por el cual la capitanía de puerto autoriza o declara la estadía de una embarcación en puerto, fuera de operación comercial. Las autorizaciones y declaraciones referidas, se regularán conforme a las reglas siguientes:
 
-I. La capitanía de puerto autorizará el amarre temporal, designando el lugar y tiempo de permanencia, si no perjudica los servicios portuarios, previa opinión favorable del administrador portuario, cuando la embarcación no cuente con tripulación de servicio a bordo y previa garantía otorgada por el propietario o naviero que solicite el amarre temporal, suficiente a criterio de la autoridad marítima para cubrir los daños o perjuicios que pudieren ocasionarse durante el tiempo del amarre y el que siga al vencimiento de éste si no se pusiese en servicio la embarcación, así como la documentación laboral que acredite que están cubiertas las indemnizaciones y demás prestaciones que legalmente deba pagar el propietario o naviero a la tripulación; y
+*Párrafo reformado DOF 19-12-2016*
+
+I. La capitanía de puerto autorizará el amarre temporal, designando el lugar y tiempo de permanencia, si no perjudica los servicios portuarios, previa opinión favorable del administrador portuario, cuando la embarcación no cuente con tripulación de servicio a bordo y previa garantía otorgada por el propietario o naviero que solicite el amarre temporal, suficiente a criterio de la SEMAR para cubrir los daños o perjuicios que pudieren ocasionarse durante el tiempo del amarre y el que siga al vencimiento de éste si no se pusiese en servicio la embarcación, así como la documentación laboral que acredite que están cubiertas las indemnizaciones y demás prestaciones que legalmente deba pagar el propietario o naviero a la tripulación, y
+
+*Fracción reformada DOF 19-12-2016*
 
 II. La capitanía de puerto declarará el amarre temporal, designando el lugar y tiempo de permanencia, en el supuesto de que una embarcación que no sea de turismo náutico, recreo o deportiva permanezca en puerto durante un lapso superior a diez días hábiles desde su atraque, cuando se ponga en riesgo la seguridad de los tripulantes, de la embarcación o del puerto.
 
-En los casos de embarcaciones de pabellón extranjero, la Secretaría notificará al cónsul del país de la bandera de la embarcación para su conocimiento, así como a la autoridad migratoria para que garanticen las condiciones de la tripulación de conformidad con el Convenio sobre Repatriación de Gente de Mar, así como los demás Tratados Internacionales en la materia. En su caso, será aplicable el Capítulo VII del Título Segundo de esta Ley.
+En los casos de embarcaciones de pabellón extranjero, la SEMAR notificará al cónsul del país de la bandera de la embarcación para su conocimiento, así como a la autoridad migratoria para que garanticen las condiciones de la tripulación de conformidad con el Convenio sobre Repatriación de Gente de Mar, así como los demás Tratados Internacionales en la materia. En su caso, será aplicable el Capítulo VII del Título Segundo de esta Ley.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En caso de que el amarre ocurriere en un área de operación concesionada del puerto, el propietario o el naviero otorgará la garantía por daños y perjuicios a favor del administrador portuario.
 
@@ -1403,11 +1557,17 @@ Las tarifas de fletes para los servicios regulares en navegación de altura y lo
 
 Los fletes correspondientes a otros servicios de transporte marítimo de mercancías, serán pactados libremente por los transportistas y los usuarios del servicio.
 
-La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de transporte marítimo de mercancías cuando en opinión de la Comisión Federal de Competencia no existan condiciones de competencia efectiva.
+La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de transporte marítimo de mercancías cuando en opinión de la Comisión Federal de Competencia Económica no existan condiciones de competencia efectiva.
 
-La regulación tarifaria se suprimirá cuando la Comisión Federal de Competencia, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
+*Párrafo reformado DOF 19-12-2016*
 
-La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+La regulación tarifaria se suprimirá cuando la Comisión Federal de Competencia Económica, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
+
+*Párrafo reformado DOF 19-12-2016*
+
+La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia Económica, con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 131.
 
@@ -1483,11 +1643,13 @@ En virtud del contrato de transporte marítimo de pasajeros, el naviero o el ope
 
 #### Artículo 140.
 
-La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de transporte marítimo de pasajeros cuando en opinión de la Comisión Federal de Competencia no existan condiciones de competencia efectiva.
+La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de transporte marítimo de pasajeros cuando en opinión de la Comisión Federal de Competencia Económica no existan condiciones de competencia efectiva.
 
-La regulación tarifaria se suprimirá cuando la Comisión Federal de Competencia, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
+La regulación tarifaria se suprimirá cuando la Comisión Federal de Competencia Económica, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
 
-La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia, con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia Económica, con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 141.
 
@@ -1573,11 +1735,13 @@ Las acciones derivadas de los contratos de remolque transporte prescribirán en 
 
 #### Artículo 151.
 
-La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de remolque transporte, cuando en opinión de la Comisión Federal de Competencia no existan condiciones de competencia efectiva.
+La Secretaría estará facultada para establecer la base de regulación de tarifas en la prestación de los servicios de remolque transporte cuando en opinión de la Comisión Federal de Competencia Económica no existan condiciones de competencia efectiva.
 
-La regulación de tarifas se suprimirá cuando la Comisión Federal de Competencia, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
+La regulación de tarifas se suprimirá cuando la Comisión Federal de Competencia Económica, a solicitud de la Secretaría, de parte interesada o de oficio, opine que las condiciones que le dieron origen han dejado de existir.
 
-La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+La Secretaría estará facultada para solicitar la opinión de la Comisión Federal de Competencia Económica, con el objeto de determinar la aplicación de los lineamientos de regulación de tarifas que deberá permitir la prestación del servicio en condiciones satisfactorias de calidad y eficiencia.
+
+*Artículo reformado DOF 19-12-2016*
 
 ## TÍTULO SEXTO · DE LOS RIESGOS Y ACCIDENTES DE LA NAVEGACIÓN
 
@@ -1629,7 +1793,9 @@ Los sacrificios y gastos extraordinarios para la seguridad común de la embarcac
 
 I. Cuando se haya producido un acto de avería común, el capitán deberá asentarlo en el libro oficial de navegación, indicando la fecha, hora y lugar del suceso, las razones y motivos de sus decisiones, así como las medidas tomadas sobre estos hechos;
 
-II. Corresponde al capitán, al propietario o al naviero de la embarcación afectada, declarar la avería común ante la autoridad marítima inmediatamente después de producidos los actos o hechos causantes de esta y, en caso de controversia, la demanda se presentará ante el Juez competente. En caso de ocurrir la avería en un puerto, éste se considerará el primer puerto de arribo;
+II. Corresponde al capitán, al propietario o al naviero de la embarcación afectada, declarar la avería común ante la SEMAR inmediatamente después de producidos los actos o hechos causantes de ésta y, en caso de controversia, la demanda se presentará ante el Juez competente. En caso de ocurrir la avería en un puerto, éste se considerará el primer puerto de arribo;
+
+*Fracción reformada DOF 19-12-2016*
 
 III. Si el capitán, el propietario o el naviero no declaran la avería común, cualquier interesado en ella podrá solicitar al Juez competente que ésta se declare, petición que sólo podrá formularse dentro del plazo de seis meses, contados desde el día de la llegada al primer puerto de arribo, después del suceso que dio lugar a la avería común. Estando de acuerdo las partes en la declaración de avería común, procederán a nombrar de común acuerdo un ajustador para que realice la liquidación correspondiente;
 
@@ -1649,7 +1815,9 @@ Por operación de salvamento se entenderá toda actividad realizada con el prop�
 
 Por operación de búsqueda y rescate se entenderá toda actividad realizada con el propósito de rastrear y liberar a las personas que se encuentren en cualquier situación de peligro en el mar o en otras aguas.
 
-Cuando se lleven a cabo operaciones de búsqueda, rescate o salvamento, deberá hacerse del conocimiento de la autoridad marítima de inmediato mediante los medios electrónicos disponibles y por escrito en el primer puerto de arribo dentro de las veinticuatro horas siguientes de la llegada de éste.
+Cuando se lleven a cabo operaciones de búsqueda, rescate o salvamento, deberá hacerse del conocimiento de la SEMAR de inmediato mediante los medios electrónicos disponibles y por escrito en el primer puerto de arribo dentro de las veinticuatro horas siguientes de la llegada de éste.
+
+*Párrafo reformado DOF 19-12-2016*
 
 #### Artículo 162.
 
@@ -1659,9 +1827,9 @@ Las consecuencias por el incumplimiento de esta obligación se regirán de acuer
 
 #### Artículo 163.
 
-La organización y dirección del Servicio de Búsqueda y Rescate para la salvaguarda de la vida humana en las Zonas Marinas Mexicanas corresponderá a SEMAR, conforme a lo dispuesto por el artículo 8 Bis de esta Ley. La SEMAR determinará las estaciones de búsqueda y rescate que deban establecerse en los litorales, de conformidad con lo dispuesto por el reglamento respectivo.
+La organización y dirección del Servicio de Búsqueda y Rescate para la salvaguarda de la vida humana en las zonas marinas mexicanas corresponderá a la SEMAR, conforme a lo dispuesto en el artículo 8 Bis, fracción XV de esta Ley. La SEMAR determinará las estaciones de búsqueda y rescate que deban establecerse en los litorales, de conformidad con lo dispuesto en el reglamento respectivo.
 
-*Artículo reformado DOF 26-12-2013*
+*Artículo reformado DOF 26-12-2013, 19-12-2016*
 
 #### Artículo 164.
 
@@ -1683,17 +1851,17 @@ Las partes de una operación de salvamento estarán legitimadas para celebrar co
 
 #### Artículo 167.
 
-Cuando una embarcación, aeronave, artefacto naval, carga o cualquier otro objeto se encuentre a la deriva, en peligro de hundimiento, hundido o varado y a juicio de la autoridad marítima, pueda constituir un peligro o un obstáculo para la navegación, la operación portuaria, la pesca u otras actividades marítimas relacionadas con las vías navegables, o bien para la preservación del ambiente, conforme al Convenio de Limitación de Responsabilidad de 1976, deberá llevarse a cabo lo siguiente:
+Cuando una embarcación, aeronave, artefacto naval, carga o cualquier otro objeto se encuentre a la deriva, en peligro de hundimiento, hundido o varado y a juicio de la SEMAR, pueda constituir un peligro o un obstáculo para la navegación, la operación portuaria, la pesca u otras actividades marítimas relacionadas con las vías navegables, o bien para la preservación del ambiente, conforme al Convenio de Limitación de Responsabilidad de 1976, deberá llevarse a cabo lo siguiente:
 
-I. La autoridad marítima notificará al propietario o naviero la orden para que tome las medidas apropiadas a su costa para iniciar de inmediato su señalización, remoción, reparación, hundimiento, limpieza o la actividad que resulte necesaria, en donde no represente peligro u obstáculo alguno en los términos de este artículo;
+I. La SEMAR notificará al propietario o naviero la orden para que tome las medidas apropiadas a su costa para iniciar de inmediato su señalización, remoción, reparación, hundimiento, limpieza o la actividad que resulte necesaria, en donde no represente peligro u obstáculo alguno en los términos de este artículo;
 
-II. Previa notificación de la orden al propietario o naviero, en los supuestos en que exista una posible afectación al ambiente marino, la autoridad marítima estará obligada a obtener una opinión de la autoridad ambiental competente;
+II. Previa notificación de la orden al propietario o naviero, en los supuestos en que exista una posible afectación al ambiente marino, la SEMAR estará obligada a obtener una opinión de la autoridad ambiental competente;
 
-III. El plazo para cumplir con la orden será de tres meses contados a partir de la fecha de la notificación. De no cumplirse con tal requerimiento, la autoridad marítima estará facultada para removerlo o hundirlo, a costa del propietario o naviero, sin perjuicio de la aplicación de las sanciones administrativas conducentes. En caso de hundimiento, se deberá contar con la autorización de la SEMAR, como autoridad en materia de vertimientos, y
+III. El plazo para cumplir con la orden será de tres meses contados a partir de la fecha de la notificación. De no cumplirse con tal requerimiento, la SEMAR estará facultada para removerlo o hundirlo, a costa del propietario o naviero, sin perjuicio de la aplicación de las sanciones administrativas conducentes, y
 
-*Fracción reformada DOF 26-12-2013*
+IV. Durante el transcurso de las actividades que den cumplimiento a la orden, el naviero o el propietario deberá informar a la SEMAR sobre cualquier contingencia o posible afectación al medio marino. Esta obligación no suspenderá el plazo para el cumplimiento de la orden.
 
-IV. Durante el transcurso de las actividades que den cumplimiento a la orden, el naviero o el propietario deberá informar a la autoridad marítima sobre cualquier contingencia o posible afectación al medio marino. Esta obligación no suspenderá el plazo para el cumplimiento de la orden.
+*Artículo reformado DOF 26-12-2013, 19-12-2016*
 
 #### Artículo 168.
 
@@ -1705,9 +1873,11 @@ Toda persona que a consecuencia de una orden administrativa o de cualquier otro 
 
 #### Artículo 170.
 
-En caso de que el propietario, naviero o persona que haya adquirido el derecho para extraer, remover, reflotar o la actividad que sea pertinente, en virtud de una orden administrativa o de cualquier otro acto no concluyera la maniobra en el plazo prescrito, la Secretaría estará facultada para declarar abandonada la embarcación u objeto en cuestión, por lo que constituirán a partir de la publicación de dicha declaración, bienes del dominio de la Nación.
+En caso de que el propietario, naviero o persona que haya adquirido el derecho para extraer, remover, reflotar o la actividad que sea pertinente, en virtud de una orden administrativa o de cualquier otro acto no concluyera la maniobra en el plazo prescrito, la SEMAR estará facultada para declarar abandonada la embarcación u objeto en cuestión, por lo que constituirán a partir de la publicación de dicha declaración, bienes del dominio de la Nación.
 
-En los casos del párrafo precedente, la Secretaría estará facultada para proceder a la operación de remoción, rescate y venta de los bienes de conformidad con la legislación administrativa en la materia. Si el producto de la venta no fuere suficiente para cubrir todos los gastos de la operación, el propietario tendrá la obligación de pagar a la Secretaría la diferencia, mediante el procedimiento administrativo de ejecución.
+En los casos del párrafo precedente, la SEMAR estará facultada para proceder a la operación de remoción, rescate y venta de los bienes de conformidad con la legislación administrativa en la materia. Si el producto de la venta no fuere suficiente para cubrir todos los gastos de la operación, el propietario tendrá la obligación de pagar a la SEMAR la diferencia, mediante el procedimiento administrativo de ejecución.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 171.
 
@@ -1753,11 +1923,15 @@ El reglamento respectivo establecerá un sistema de coordinación entre las auto
 
 #### Artículo 180.
 
-La autoridad marítima estará facultada para investigar todo accidente o incidente marítimo que tenga lugar en cualquier vía navegable.
+La SEMAR estará facultada para investigar todo accidente o incidente marítimo que tenga lugar en cualquier vía navegable.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 181.
 
-El capitán o patrón de toda embarcación o en su ausencia el oficial que le siga en mando, estará obligado a levantar el acta de protesta de todo accidente o incidente marítimo; así como de cualquier otro hecho de carácter extraordinario relacionado con la navegación o con el comercio marítimo. Se entenderá por acta protesta la descripción circunstanciada de hechos, levantada ante la autoridad marítima, que refiera alguno de los accidentes o incidentes marítimos señalados en el artículo siguiente.
+El capitán o patrón de toda embarcación o en su ausencia el oficial que le siga en mando, estará obligado a levantar el acta de protesta de todo accidente o incidente marítimo; así como de cualquier otro hecho de carácter extraordinario relacionado con la navegación o con el comercio marítimo. Se entenderá por acta protesta la descripción circunstanciada de hechos, levantada ante la SEMAR, que refiera alguno de los accidentes o incidentes marítimos señalados en el artículo siguiente.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 182.
 
@@ -1777,9 +1951,11 @@ VI. El cambio obligado de ruta o puerto de destino, ocasionado por caso fortuito
 
 #### Artículo 183.
 
-En materia de abordaje, estarán legitimados para solicitar ante la autoridad marítima el levantamiento de las actas de protesta correspondientes, los capitanes, los patrones y los miembros de las tripulaciones de las embarcaciones involucradas en el mismo.
+En materia de abordaje, estarán legitimados para solicitar ante la SEMAR el levantamiento de las actas de protesta correspondientes, los capitanes, los patrones y los miembros de las tripulaciones de las embarcaciones involucradas en el mismo.
 
-Cuando la embarcación sea de pabellón extranjero, el denunciante podrá solicitar que el cónsul del país de la bandera de la embarcación, esté presente durante las diligencias que se practiquen. En caso de que el denunciante sea un tripulante y no domine el idioma español, la autoridad marítima deberá proveer gratuitamente el traductor oficial.
+Cuando la embarcación sea de pabellón extranjero, el denunciante podrá solicitar que el cónsul del país de la bandera de la embarcación, esté presente durante las diligencias que se practiquen. En caso de que el denunciante sea un tripulante y no domine el idioma español, la SEMAR deberá proveer gratuitamente el traductor oficial.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 184.
 
@@ -1797,15 +1973,21 @@ Las actuaciones que se lleven a cabo en la investigación de los accidentes mar�
 
 #### Artículo 185.
 
-Realizadas las actuaciones a que se refiere el artículo anterior, el expediente será remitido a la Secretaría, la cual deberá:
+Realizadas las actuaciones a que se refiere el artículo anterior, el expediente será remitido a la SEMAR, la cual deberá:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I. Revisar el expediente con el fin de determinar si está debidamente integrado y en su caso, disponer que se practique cualquier otra diligencia que se estime necesaria;
 
 II. Emitir dictamen, fundado y motivado en el que se establezca si se incurrió en infracción administrativa.
 
-Cuando se trate de operaciones de salvamento, el dictamen emitido por la autoridad marítima determinará también el monto probable o estimado de la remuneración, la cual deberá calcularse en los términos del Convenio Internacional sobre Salvamento Marítimo. Lo dispuesto en éste artículo no obsta para que en cualquier momento las partes involucradas en las operaciones de salvamento hagan valer sus derechos ante los tribunales competentes y en la vía en que proceda.
+Cuando se trate de operaciones de salvamento, el dictamen emitido por la SEMAR determinará también el monto probable o estimado de la remuneración, la cual deberá calcularse en los términos del Convenio Internacional sobre Salvamento Marítimo. Lo dispuesto en este artículo no obsta para que en cualquier momento las partes involucradas en las operaciones de salvamento hagan valer sus derechos ante los tribunales competentes y en la vía en que proceda.
 
-El valor del dictamen emitido por la autoridad marítima quedará a la prudente apreciación de la autoridad jurisdiccional.
+*Párrafo reformado DOF 19-12-2016*
+
+El valor del dictamen emitido por la SEMAR quedará a la prudente apreciación de la autoridad jurisdiccional, y
+
+*Párrafo reformado DOF 19-12-2016*
 
 III. Imponer en su caso, las sanciones administrativas que correspondan y de considerarlo procedente, turnar las actuaciones al Ministerio Público de la Federación, para el ejercicio de las funciones que le competan.
 
@@ -2245,7 +2427,9 @@ La relación jurídica existente entre vendedor y comprador será independiente 
 
 Salvo lo dispuesto expresamente en esta Ley, a los procesos y procedimientos de naturaleza marítima regulados en este título se les aplicarán de modo supletorio, las normas del Código de Comercio, y, en su defecto, las del Código Federal de Procedimientos Civiles.
 
-Los tribunales federales y la autoridad marítima en sus respectivos ámbitos de competencia, serán los facultados para conocer de los procesos y procedimientos regulados por esta Ley, y por lo dispuesto en los tratados internacionales, sin perjuicio de que, en los términos de las normas aplicables, las partes sometan sus diferencias a decisión arbitral. La elección de la ley aplicable será reconocida de acuerdo a lo previsto por esta Ley y en su defecto por el Código de Comercio y el Código Civil Federal, en ese orden.
+Los tribunales federales, la Secretaría y la SEMAR en sus respectivos ámbitos de competencia, serán los facultados para conocer de los procesos y procedimientos regulados por esta Ley, y por lo dispuesto en los Tratados Internacionales, sin perjuicio de que, en los términos de las normas aplicables, las partes sometan sus diferencias a decisión arbitral. La elección de la ley aplicable será reconocida de acuerdo a lo previsto por esta Ley y en su defecto por el Código de Comercio y el Código Civil Federal, en ese orden.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En la interpretación de los tratados internacionales y de las reglas internacionales referidas por esta Ley, las autoridades judiciales y administrativas deberán fundar sus resoluciones y actos administrativos tomando en consideración el carácter uniforme del derecho marítimo. De igual manera lo harán, en la interpretación de contratos o cláusulas tipo internacionalmente aceptados, las resoluciones y actos administrativos tomarán en consideración que el contrato o cláusula pactados, correspondan al contenido obligacional, tal y como se acepten en el ámbito internacional.
 
@@ -2255,9 +2439,13 @@ Salvo lo previsto expresamente en esta Ley, los plazos en ella señalados serán
 
 #### Artículo 265.
 
-Para el emplazamiento a un juicio en materia marítima, cuando el demandado tenga su domicilio en el extranjero, el mismo se efectuará mediante carta rogatoria, o bien, a través de su agente naviero en el domicilio registrado por éste ante la autoridad marítima. Sólo podrá practicarse el emplazamiento por conducto de agentes navieros que hayan reunido los requisitos establecidos en el artículo 23 de esta Ley.
+Para el emplazamiento a un juicio en materia marítima, cuando el demandado tenga su domicilio en el extranjero, el mismo se efectuará mediante carta rogatoria, o bien, a través de su agente naviero en el domicilio registrado por éste ante la Secretaría. Sólo podrá practicarse el emplazamiento por conducto de agentes navieros que hayan reunido los requisitos establecidos en el artículo 23 de esta Ley.
 
-Si el demandado tiene su domicilio dentro de la jurisdicción del Juez de Distrito que conozca del juicio, deberá contestar la demanda dentro de los nueve días hábiles siguientes a la fecha en que haya surtido efectos el emplazamiento. Si reside fuera de la jurisdicción aludida y hubiera sido emplazado a través de su agente naviero, deberá producir su contestación dentro del término de noventa días hábiles siguientes al en que el emplazamiento se haya practicado en el domicilio registrado ante la autoridad marítima por el agente.
+*Párrafo reformado DOF 19-12-2016*
+
+Si el demandado tiene su domicilio dentro de la jurisdicción del Juez de Distrito que conozca del juicio, deberá contestar la demanda dentro de los nueve días hábiles siguientes a la fecha en que haya surtido efectos el emplazamiento. Si reside fuera de la jurisdicción aludida y hubiera sido emplazado a través de su agente naviero, deberá producir su contestación dentro del término de noventa días hábiles siguientes en que el emplazamiento se haya practicado en el domicilio registrado ante la Secretaría por el agente.
+
+*Párrafo reformado DOF 19-12-2016*
 
 En los procedimientos judiciales o administrativos en que sea embargada una embarcación, antes de procederse a su avalúo y remate, deberá exhibirse el certificado de folio de inscripción y gravámenes de ésta en el Registro Público Marítimo Nacional, cuando la embarcación se encuentre matriculada en el país, y se citará a los acreedores que aparezcan en el mismo para que ejerzan los derechos que les confiere la presente Ley.
 
@@ -2393,7 +2581,9 @@ Cuando se haya producido un acto de avería común, el capitán deberá asentarl
 
 #### Artículo 281.
 
-Corresponderá al capitán, al propietario o al naviero de la embarcación afectada declarar la avería común ante la autoridad marítima y en caso de controversia, la demanda se presentará ante el Juez de Distrito con competencia en el primer puerto de arribo de la embarcación, después de producidos los actos o hechos causantes de la avería. En caso de ocurrir la avería en un puerto, éste se considerará el primer puerto de arribo.
+Corresponderá al capitán, al propietario o al naviero de la embarcación afectada declarar la avería común ante la SEMAR y, en caso de controversia, la demanda se presentará ante el Juez de Distrito con competencia en el primer puerto de arribo de la embarcación, después de producidos los actos o hechos causantes de la avería. En caso de ocurrir la avería en un puerto, éste se considerará el primer puerto de arribo.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 282.
 
@@ -2483,7 +2673,9 @@ Formulada en definitiva la liquidación, el Juez citará a las partes para oír 
 
 #### Artículo 298.
 
-Cualquier interesado podrá solicitar ante el Juez de Distrito competente, la inexistencia de la declaración de avería común declarada ante la autoridad marítima. Dicha pretensión se ventilará de conformidad con el procedimiento establecido en los artículos 287 a 291 de la presente Ley.
+Cualquier interesado podrá solicitar ante el Juez de Distrito competente, la inexistencia de la declaración de avería común declarada ante la SEMAR. Dicha pretensión se ventilará de conformidad con el procedimiento establecido en los artículos 287 a 291 de la presente Ley.
+
+*Párrafo reformado DOF 19-12-2016*
 
 El auto que admita a trámite la demanda deberá notificarse personalmente al propietario o naviero.
 
@@ -2633,11 +2825,15 @@ Concluida la audiencia final el Juez citará a las partes para oír sentencia de
 
 #### Artículo 323.
 
-Para la imposición de las sanciones previstas en esta Ley, así como la interposición del recurso administrativo procedente, la Secretaría observará lo previsto por la Ley Federal de Procedimiento Administrativo.
+Para la imposición de las sanciones previstas en esta Ley, así como la interposición del recurso administrativo procedente, la SEMAR y la Secretaría observarán lo previsto en la Ley Federal de Procedimiento Administrativo.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 324.
 
-Para los efectos de este título, por salario se entiende el salario mínimo general vigente en el Distrito Federal al momento de aplicarse la sanción. En caso de reincidencia se aplicará multa por el doble de las cantidades señaladas en este título.
+En caso de reincidencia se aplicará una multa por el doble de la cantidad que resulte conforme a este Título.
+
+*Artículo reformado DOF 19-12-2016*
 
 #### Artículo 325.
 
@@ -2645,7 +2841,9 @@ Las sanciones señaladas en este título no prejuzgarán sobre aquéllas que se 
 
 #### Artículo 326.
 
-Los capitanes de puerto en el ámbito territorial de su jurisdicción, impondrán multa de cincuenta a un mil días de salario mínimo vigente, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
+Los capitanes de puerto en el ámbito territorial de su jurisdicción, impondrán multa equivalente a la cantidad de cincuenta a un mil veces el valor de la Unidad de Medida y Actualización al momento de determinarse la sanción, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I. Los navieros, por no cumplir con los requisitos del artículo 20;
 
@@ -2655,11 +2853,15 @@ III. Los navieros por no cumplir con lo establecido en el artículo 51;
 
 IV. Las personas que cometan infracciones no previstas expresamente en este título, a los Tratados Internacionales, a los reglamentos administrativos, o a las normas oficiales mexicanas aplicables; y
 
-V. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones leves a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la autoridad marítima por sí misma o bien, en coordinación con otras dependencias.
+V. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones leves a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la SEMAR por sí misma o bien, en coordinación con otras dependencias.
+
+*Fracción reformada DOF 19-12-2016*
 
 #### Artículo 327.
 
-La Secretaría impondrá una multa de un mil a diez mil días de salario mínimo vigente, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
+La SEMAR impondrá en el ámbito de su competencia, una multa equivalente a la cantidad de un mil a diez mil veces el valor de la Unidad de Medida y Actualización al momento de determinarse la sanción, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
+
+*Párrafo reformado DOF 19-12-2016*
 
 I. Los capitanes de embarcaciones por no cumplir con lo dispuesto por el artículo 159;
 
@@ -2667,9 +2869,13 @@ II. Los patrones de embarcaciones o quien dirija la operación en los artefactos
 
 III Los capitanes o patrones de embarcaciones por:
 
-a. Hacerse a la mar, cuando por mal tiempo o previsión de éste, la autoridad marítima prohíba salir; y
+a) Hacerse a la mar, cuando por mal tiempo o previsión de éste, la capitanía de puerto prohíba salir, y
 
-b. No justificar ante la autoridad marítima las arribadas forzosas de las embarcaciones.
+*Inciso reformado DOF 19-12-2016*
+
+b) No justificar ante la capitanía de puerto las arribadas forzosas de las embarcaciones;
+
+*Inciso reformado DOF 19-12-2016*
 
 IV. Los propietarios de las embarcaciones, por no cumplir con lo establecido en el artículo 36;
 
@@ -2679,51 +2885,65 @@ a. No enarbolar la bandera en aguas mexicanas, y
 
 b. Falta del despacho de salida de puerto de origen, de embarcaciones que arriben a puerto.
 
-VI. Los concesionarios de marinas que, sin sujetarse a los requisitos establecidos en el reglamento, autoricen el arribo o despacho de embarcaciones de recreo; y los demás concesionarios por infringir lo dispuesto en esta ley y demás ordenamientos y disposiciones aplicables;
+VI. Derogada.
+
+*Fracción derogada DOF 19-12-2016*
 
 VII. Los pilotos de puerto, por infracción al artículo 58 y cuando debiendo estar en la embarcación no lo hagan;
 
-VIII. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones graves a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la autoridad marítima por sí misma o bien, en coordinación con otras dependencias, y
+VIII. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones graves a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la SEMAR por sí misma o bien, en coordinación con otras dependencias, y
 
-IX. Los agentes navieros, por infringir las disposiciones de esta ley.
+*Fracción reformada DOF 19-12-2016*
+
+IX. Derogada.
+
+*Fracción derogada DOF 19-12-2016*
 
 #### Artículo 328.
 
-La Secretaría impondrá una multa de diez mil a cincuenta mil días de salario mínimo vigente, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
+La Secretaría impondrá una multa equivalente a la cantidad de diez mil a cincuenta mil veces el valor de la Unidad de Medida y Actualización al momento de determinarse la sanción, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
 
-I. Los navieros y operadores por carecer del seguro a que se refiere el artículo 143;
+I. Los navieros y operadores por carecer del seguro a que se refiere el artículo 143 de esta Ley;
 
-II. El propietario, naviero u operador que autorice o consienta el manejo de la embarcación, cuando la tripulación no acredite su capacidad técnica o práctica;
+II. Las personas físicas o morales que actúen como agente naviero u operador, sin estar autorizados o inscritos en el Registro Público Marítimo Nacional, respectivamente;
 
-III. Los capitanes y patrones de embarcaciones por no utilizar el servicio de pilotaje o remolque cuando éste sea obligatorio;
+III. Por prestar los servicios a que se refiere el artículo 42 de esta Ley, sin permiso de la Secretaría;
 
-IV. Los propietarios de las embarcaciones o los navieros por:
+IV. Los solicitantes de permisos temporales de navegación que de cualquier manera realicen actos u omisiones con el propósito de obtener aquél de modo ilícito;
 
-a. Proceder al desguace en contravención con lo establecido por el artículo 90;
+V. Los capitanes y patrones de embarcaciones por no utilizar el servicio de pilotaje o remolque cuando éste sea obligatorio;
 
-*Inciso reformado DOF 26-05-2011*
+VI. Los propietarios de las embarcaciones o los navieros por no contar con el seguro a que se refiere el artículo 176 de esta Ley;
 
-b. No efectuar en el plazo que fije la autoridad marítima, la señalización, remoción o extracción de embarcaciones, aeronaves o artefactos navales a la deriva, hundidos o varados;
+VII. Los concesionarios de marinas que, sin sujetarse a los requisitos establecidos en el reglamento, autoricen el arribo o despacho de embarcaciones de recreo; y los demás concesionarios por infringir lo dispuesto en esta Ley y demás disposiciones jurídicas aplicables, y
 
-c. Por prestar los servicios a que se refiere el artículo 42 sin permiso de la Secretaría;
+VIII. Los agentes navieros, por infringir las disposiciones de esta Ley.
 
-*Inciso reformado DOF 26-05-2011*
+*Artículo reformado DOF 26-05-2011, 19-12-2016*
 
-d. Por no cumplir con lo dispuesto por el artículo 177; y
+#### Artículo 328 Bis.
 
-e. Por no contar con el seguro a que se refiere el artículo 176;
+La SEMAR impondrá una multa equivalente a la cantidad de diez mil a cincuenta mil veces el valor de la Unidad de Medida y Actualización al momento de determinarse la sanción, tomando en consideración el riesgo o daño causado, la reincidencia y el posterior cumplimiento de la obligación, a:
 
-V. Las personas físicas o morales que actúen como agente naviero u operador, sin estar autorizados o inscritos en el Registro Público Marítimo Nacional, respectivamente;
+I. Los propietarios de las embarcaciones o los navieros por:
 
-VI. Los capitanes o patrones de embarcaciones por no cumplir con la obligación establecida en el artículo 161;
+a) Proceder al desguace en contravención con lo establecido en el artículo 90 de la presente Ley;
 
-VII. Los concesionarios, por incumplimiento de lo establecido en el artículo 63;
+b) No efectuar en el plazo que fije la SEMAR, la señalización, remoción o extracción de embarcaciones, aeronaves o artefactos navales a la deriva, hundidos o varados;
 
-VIII. Los solicitantes de permisos temporales de navegación que de cualquier manera realicen actos u omisiones con el propósito de obtener aquél de modo ilícito;
+c) Por prestar los servicios a que se refiere el artículo 42 de esta Ley, sin permiso de la SEMAR, y
 
-IX. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones gravísimas a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la autoridad marítima por sí misma o bien, en coordinación con otras dependencias;
+d) Por no cumplir con lo dispuesto en el artículo 177 de esta Ley;
 
-X. Los agentes navieros y en su caso a los propietarios de la embarcación que incumplan con lo dispuesto por la fracción III del artículo 269.
+II. Los capitanes o patrones de embarcaciones por no cumplir con la obligación establecida en el artículo 161 de esta Ley;
+
+III. Los concesionarios, por incumplimiento de lo establecido en el artículo 63 de esta Ley;
+
+IV. Los agentes navieros y, en su caso, a los propietarios de la embarcación que incumplan con lo dispuesto en la fracción III del artículo 269 de esta Ley, y
+
+V. Los propietarios y navieros de embarcaciones nacionales o extranjeras que incurran en infracciones gravísimas a la presente Ley, cuando éstas sean conocidas mediante los mecanismos de inspección que realice la propia SEMAR o la Secretaría por sí mismas o bien, en coordinación con otras dependencias.
+
+*Artículo adicionado DOF 19-12-2016*
 
 ## TRANSITORIOS
 
@@ -2830,3 +3050,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 13 de diciembre de 2013.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiuno de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de Navegación y Comercio Marítimos y de la Ley de Puertos.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2016*
+
+**Artículo Segundo.-** Se REFORMAN los artículos 7; 8; 8 Bis; 9; 10, segundo párrafo; 11, segundo párrafo; 12, primer párrafo; 14, primer y último párrafos; 21, segundo párrafo; 23, primer párrafo; 24, último párrafo; 30; 31, último párrafo; 32, penúltimo párrafo; 33; 35, fracciones III, IV, V y VI; 36, primer párrafo; 37; 38, último párrafo; 39, incisos A, párrafos segundo y tercero, B, primer párrafo; 42; 43, último párrafo; 44, párrafos segundo, tercero y cuarto; 45, último párrafo; 46; 48, párrafos primero, fracciones I y III y segundo; 49, párrafo primero y su fracción VI; 49 Bis; 50, segundo párrafo; 51, párrafos segundo, tercero, fracción I, quinto y sexto; 53, segundo párrafo; 55, sexto párrafo; 57 penúltimo párrafo; 58, fracciones II y III; 59, fracción II; 60; 61; 63; 65; 66, fracciones I, II, IV, V y VI; 69; 73; 74, fracciones II y IV; 77, incisos A, B y C; 87, párrafos primero, fracción I y segundo; 130, párrafos tercero, cuarto y quinto; 140; 151; 159, fracción II; 161, último párrafo; 163; 167; 170; 180; 181; 183; 185, párrafo primero, fracción II, párrafos segundo y tercero; 264, segundo párrafo; 265, párrafos primero y segundo; 281; 298, primer párrafo; 323; 324; 326, párrafo primero y su fracción V; 327, párrafo primero, fracciones III, incisos a y b, y VIII, y 328; se ADICIONAN los artículos 9 Bis, 9 Ter y 328 Bis; y se DEROGAN las fracciones VI y IX del artículo 327 de la Ley de Navegación y Comercio Marítimos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Artículo Primero.-** El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.-** En tanto el Ejecutivo Federal expida las modificaciones a las disposiciones reglamentarias y administrativas que sean necesarias para ejecutar el presente Decreto, se seguirán aplicando, en lo que no se opongan, las disposiciones emitidas con anterioridad a la entrada en vigor de este ordenamiento.
+
+**Artículo Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado a la Secretaría de Marina y a la Secretaría de Comunicaciones y Transportes, según corresponda.
+
+**Artículo Cuarto.-** Los recursos humanos, financieros y materiales con que cuenta la Secretaría de Comunicaciones y Transportes para la ejecución de las funciones que por virtud de este Decreto cambian a la Secretaría de Marina, se transferirán a ésta a más tardar en la fecha de entrada en vigor del mismo.
+
+Las secretarías de Marina y de Comunicaciones y Transportes determinarán la distribución de los recursos humanos que se encuentren adscritos a las capitanías de puerto, atendiendo a las atribuciones que se les confieren conforme al presente Decreto.
+
+Los oficiales mayores de las secretarías de Comunicaciones y Transportes y de Marina serán responsables del proceso de transferencia de los recursos a que se refiere este transitorio, por lo que proveerán y acordarán lo necesario para tal efecto, sin perjuicio de las atribuciones que corresponden a otras dependencias de la Administración Pública Federal.
+
+**Artículo Quinto.-** Los derechos laborales del personal que, en virtud de lo dispuesto en el presente Decreto, pase de una dependencia a otra, se respetarán conforme a la Ley.
+
+**Artículo Sexto.-** Los asuntos que a la entrada en vigor del presente Decreto se encuentren en trámite en la Secretaría de Comunicaciones y Transportes, y se relacionan con las atribuciones que se confieren a la Secretaría de Marina por virtud de dicho ordenamiento, serán atendidos y resueltos por esta última dependencia.
+
+**Artículo Séptimo.-** Dentro del plazo de noventa días siguientes a la entrada en vigor del presente Decreto, la Secretaría de Comunicaciones y Transportes, a través de las Administraciones Portuarias Integrales, dispondrá de instalaciones y recursos materiales, para habilitar las oficinas de servicios a la Marina Mercante, en donde determine la propia Secretaría.
+
+**Artículo Octavo.-** Las menciones a la Secretaría de Comunicaciones y Transportes en otras leyes, reglamentos, decretos, acuerdos y demás disposiciones administrativas respecto de las atribuciones que se transfieren por virtud del presente ordenamiento a la Secretaría de Marina, se entenderán referidas a esta última dependencia.
+
+Ciudad de México, a 14 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Lorena Cuellar Cisneros, Secretaria.- Dip. Raúl Domínguez Rex, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
