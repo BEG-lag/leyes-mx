@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2015-12-24
+last_reform_dof: 2016-12-27
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_241215.doc
-archived: https://web.archive.org/web/20160328120405/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_241215.doc
-source_sha256: 500a922f2907af8b9d6930bdd9124cec5af121c0e7cb6b4c87cc15e00cacd334
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_271216.doc
+archived: https://web.archive.org/web/20170519002617/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_271216.doc
+source_sha256: ba129ab93f86ea6d6cf7d4ac1ceffc100f742c7c4544ff33119df5e254c8c6fa
+retrieved: 2017-05-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-11-2015
+Última reforma publicada DOF 15-11-2016
 
-Cuotas actualizadas por Acuerdo DOF 24-12-2015
+Cuotas actualizadas por Acuerdo DOF 27-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -85,13 +85,15 @@ D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 92 octanos 4.16 pesos por litro.
+a. Gasolina menor a 92 octanos 4.30 pesos por litro.
 
-b. Gasolina mayor o igual a 92 octanos 3.52 pesos por litro.
+b. Gasolina mayor o igual a 92 octanos 3.64 pesos por litro.
 
-c. Diésel 4.58 pesos por litro.
+c. Diésel 4.73 pesos por litro.
 
-2\. Combustibles no fósiles 3.52 pesos por litro.
+2\. Combustibles no fósiles 3.64 pesos por litro.
+
+Nota: Cuotas del inciso D) actualizadas por acuerdo DOF 27-12-2016
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -113,18 +115,18 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 6.29 | centavos por litro. |
-| 2\. Butano | 8.15 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 11.05 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 13.20 | centavos por litro. |
-| 5\. Diesel | 13.40 | centavos por litro. |
-| 6\. Combustóleo | 14.31 | centavos por litro. |
-| 7\. Coque de petróleo | 16.60 | pesos por tonelada. |
-| 8\. Coque de carbón | 38.93 | pesos por tonelada. |
-| 9\. Carbón mineral | 29.31 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 42.37 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 6.50 | centavos por litro. |
+| 2\. Butano | 8.42 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 11.41 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 13.64 | centavos por litro. |
+| 5\. Diesel | 13.84 | centavos por litro. |
+| 6\. Combustóleo | 14.78 | centavos por litro. |
+| 7\. Coque de petróleo | 17.15 | pesos por tonelada. |
+| 8\. Coque de carbón | 40.21 | pesos por tonelada. |
+| 9\. Carbón mineral | 30.28 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 43.77 | pesos por tonelada de carbono que contenga el combustible. |
 
-Nota: Cuotas de este inciso actualizadas por Acuerdo DOF 24-12-2015
+Nota: Cuotas del inciso H) actualizadas por acuerdo DOF 27-12-2016
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -197,11 +199,13 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 92 octanos 36.68 centavos por litro.
+I. Gasolina menor a 92 octanos 38.00 centavos por litro.
 
-II. Gasolina mayor o igual a 92 octanos 44.75 centavos por litro.
+II. Gasolina mayor o igual a 92 octanos 46.37 centavos por litro.
 
-III. Diésel 30.44 centavos por litro.
+III. Diésel 31.54 centavos por litro.
+
+Nota: Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 27-12-2016
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -2760,61 +2764,7 @@ La información mencionada deberá ser reportada en el primer Informe Trimestral
 
 II. Las referencias que otras disposiciones, ordenamientos, reglamentos o acuerdos hagan a la fracción I del artículo 2o.-A de la Ley del Impuesto Especial sobre Producción y Servicios, se entenderán referidas al artículo 2o., fracción I, inciso D) del mismo ordenamiento; en tanto que las que se hagan a la fracción II del artículo 2o.-A de la Ley del Impuesto Especial sobre Producción y Servicios, se entenderán referidas al artículo 2o.-A del mismo ordenamiento.
 
-III. Para los ejercicios fiscales de 2016 y 2017, la Secretaría de Hacienda y Crédito Público establecerá una banda con valores mínimos y máximos para los precios máximos de la gasolina menor a 92 octanos, de la gasolina mayor o igual a 92 octanos y del diésel, considerando la evolución observada y esperada de los precios de las referencias internacionales correspondientes, la estacionalidad de dichos precios, las diferencias relativas por costos de transporte entre regiones y las diversas modalidades de distribución y expendio al público, en su caso, y el tipo de cambio. La banda aplicable en el ejercicio fiscal de 2016 se deberá publicar a más tardar el 31 de diciembre de 2015 en el Diario Oficial de la Federación y la banda aplicable en el ejercicio fiscal de 2017 se deberá publicar a más tardar el 31 de diciembre de 2016.
-
-Cuando los precios máximos al público de las gasolinas y el diésel sean superiores al valor máximo de la banda o inferiores al valor mínimo de la banda, la Secretaría de Hacienda y Crédito Público podrá establecer cuotas complementarias y temporales a las establecidas en el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios.
-
-Para estos efectos, a partir del 1 de enero de 2016 y hasta el 31 de diciembre de 2017, en sustitución de lo dispuesto en el transitorio Décimo Cuarto, fracción I, inciso b) de la Ley de Hidrocarburos, la regulación sobre precios máximos al público de gasolinas y diésel que el Ejecutivo Federal debe realizar mediante acuerdo, se efectuará de conformidad con lo siguiente:
-
-La Secretaría de Hacienda y Crédito Público establecerá mensualmente los precios máximos al público de las gasolinas y el diésel con base en lo siguiente:
-
-Pmax ꞊ Preferencia + Margen + IEPS + Otros Conceptos
-
-Donde
-
-[imagen] : es el componente en pesos por litro que refleje el precio de la referencia internacional del combustible.
-
-El precio de referencia para cada uno de los combustibles automotrices que corresponda será el promedio de las cotizaciones disponibles convertidas a pesos con el promedio del tipo de cambio de venta del dólar de los Estados Unidos de América que publica el Banco de México en el Diario Oficial de la Federación, para el mismo periodo, como sigue:
-
-1\. Gasolinas: el promedio del precio de la gasolina de calidad equivalente, en la Costa del Golfo de los Estados Unidos de América, a la gasolina que se enajene en territorio nacional.
-
-2\. Diésel: el promedio del precio del diésel (fuel oil) de calidad equivalente, en la Costa del Golfo de los Estados Unidos de América, al diésel que se enajene en territorio nacional.
-
-[imagen] : corresponde al monto en pesos por litro equivalente al valor del margen de comercialización, flete, merma, transporte, ajustes de calidad y costos de manejo. Este margen no es un concepto regulatorio, ya que no se estaría regulando la tarifa de ninguna actividad de suministro, lo cual en su caso es atribución del regulador. Este margen se actualizará mensualmente de manera proporcional conforme a la inflación esperada de acuerdo con los Criterios Generales de Política Económica.
-
-A más tardar el 31 de diciembre de 2015 se publicarán en el Diario Oficial de la Federación los montos aplicables durante el ejercicio fiscal de 2016 y a más tardar el 31 de diciembre de 2016, los montos aplicables para el ejercicio fiscal de 2017.
-
-[imagen] : es el impuesto especial sobre producción y servicios aplicable a los combustibles automotrices.
-
-[imagen] : se incluirán aquellos conceptos que ya se aplican a los combustibles automotrices, incluyendo el impuesto especial sobre producción y servicios aplicable a los combustibles fósiles establecido en el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, las cuotas establecidas en el artículo 2o.-A de la Ley citada y el impuesto al valor agregado.
-
-Los precios máximos al público de las gasolinas y el diésel, se publicarán en el Diario Oficial de la Federación a más tardar el último día del mes anterior al mes en que se aplicarán dichos precios. Los precios aplicables a partir del 1 de enero de 2016, se deberán publicar a más tardar el 31 de diciembre de 2015.
-
-Cuando se den los supuestos a que se refiere el segundo párrafo de esta fracción, la determinación de las cuotas complementarias y temporales y de los precios máximos al consumidor se efectuará conforme a lo siguiente:
-
-A. Cuando los precios de las gasolinas y el diésel, calculados conforme a lo establecido en el tercer párrafo de esta fracción, sean inferiores a los valores mínimos establecidos en el primer párrafo de esta fracción, se aplicará como precio máximo al público dicho valor mínimo, y las cuotas complementarias para cada uno de los combustibles serán equivalentes al valor absoluto de la diferencia entre el precio calculado conforme a lo establecido en el tercer párrafo de esta fracción para el mes correspondiente y el valor mínimo establecido en el primer párrafo de esta fracción para el combustible correspondiente.
-
-Las cuotas complementarias se sumarán a las cuotas establecidas en el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, según corresponda, y el resultado será la cuota aplicable en términos del citado artículo, según se trate.
-
-Tratándose de la cuota aplicable a los combustibles no fósiles establecida en el artículo 2o., fracción I, inciso D), numeral 2, se sumará con la correspondiente a la gasolina mayor o igual a 92 octanos, y el resultado será la cuota aplicable en términos del citado artículo.
-
-B. Cuando los precios de las gasolinas y el diésel, calculados conforme a lo establecido en el tercer párrafo de esta fracción, sean superiores a los valores máximos establecidos en el primer párrafo de esta fracción, se aplicará como precio máximo al público dicho valor máximo, y las cuotas complementarias para cada uno de los combustibles serán equivalentes al valor absoluto de la diferencia entre el precio calculado conforme a lo establecido en el tercer párrafo de esta fracción para el mes correspondiente y el valor máximo establecido en el primer párrafo de esta fracción para el combustible correspondiente.
-
-Las cuotas complementarias se restarán de las cuotas establecidas en el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, según corresponda, y el resultado será la cuota aplicable en términos del citado artículo, según se trate.
-
-Tratándose de la cuota aplicable a los combustibles no fósiles establecida en el artículo 2o., fracción I, inciso D), numeral 2, se disminuirá con la correspondiente a la gasolina mayor o igual a 92 octanos, y el resultado será la cuota aplicable en términos del citado artículo.
-
-La disminución de la cuota a que se refiere este apartado B tiene como límite que la disminución acumulada en la recaudación alcance el 1% del PIB estimado con base en los Criterios Generales de Política Económica.
-
-Las cuotas determinadas conforme a los apartados A y B anteriores se publicarán en el Diario Oficial de la Federación.
-
-En el mes en que los precios de las gasolinas y el diésel vuelvan a quedar comprendidos entre los valores máximos y mínimos establecidos en el primer párrafo de esta fracción, la Secretaría de Hacienda y Crédito Público emitirá una declaratoria para dejar sin efectos las cuotas complementarias, misma que se publicará en el Diario Oficial de la Federación.
-
-La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial de la Federación, la memoria de cálculo que detalle las fuentes de información y la metodología que justifiquen la actualización de los precios máximos al público de las gasolinas y el diésel y, en su caso, de la aplicación de las cuotas complementarias y temporales que se establezcan, en la misma fecha en que se publiquen los precios máximos al público de las gasolinas y el diésel.
-
-Cuando proceda la emisión de cuotas complementarias y temporales, en la determinación de los precios de los combustibles citados, únicamente deberá considerarse el ajuste con base en las cuotas mencionadas y su impacto sobre la determinación del impuesto al valor agregado correspondiente, sin afectar los otros componentes de la fórmula a que se refiere el tercer párrafo de esta fracción.
-
-Durante el ejercicio fiscal de 2016, el esquema definido en esta fracción deberá prever que los precios máximos podrán aumentar o disminuir, con respecto al precio máximo vigente en octubre de 2015, como máximo en la proporción de la inflación esperada conforme a los Criterios Generales de Política Económica para 2016.
+III. Se deroga.
 
 IV. En el ejercicio fiscal de 2016 las cuotas establecidas en el Artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, se actualizarán con el factor de actualización correspondiente al período comprendido desde el mes de diciembre de 2014 hasta el mes de diciembre de 2015, mismo que se obtendrá de conformidad con lo dispuesto en el artículo 17-A del Código Fiscal de la Federación. Dicha actualización deberá disminuirse con el ajuste de 1.9%, aplicado a partir del 1 de enero de 2015. La actualización así obtenida se llevará a cabo de manera proporcional en cada uno de los meses de 2016.
 
@@ -2822,7 +2772,7 @@ La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial d
 
 Las cuotas actualizadas de conformidad con el párrafo anterior correspondientes al mes de diciembre de 2016 serán la base para realizar las actualizaciones a partir de 2017 de conformidad con el tercer párrafo del Artículo 2o.-A antes mencionado.
 
-V. La Comisión Federal de Competencia Económica, en el análisis que en su caso lleve a cabo para determinar la existencia de condiciones de competencia en los mercados de gasolinas y diésel, tomará en consideración la aplicación de lo dispuesto en la fracción III del presente artículo, y la Procuraduría Federal del Consumidor, en el ejercicio de sus atribuciones, vigilará la correcta aplicación de los precios máximos de dichos combustibles a los consumidores, conforme a lo dispuesto en la fracción citada.
+V. Se deroga.
 
 VI. Con la finalidad de que se den a conocer a más tardar el 31 de diciembre de 2015 las bandas, precios y montos a que se refiere la fracción III de este artículo quinto, dicha fracción entrará en vigor a partir del día siguiente a la publicación en el Diario Oficial de la Federación del presente Decreto. Para los fines mencionados se tomarán en consideración, cuando así proceda, los montos de las cuotas establecidas en el artículo 2o., fracción I, inciso D), numeral 1 de la Ley del Impuesto Especial sobre Producción y Servicios, mismas que entrarán en vigor el 1 de enero de 2016.
 
@@ -2849,3 +2799,154 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 **ÚNICO.-** El presente Acuerdo entrará en vigor el día de su publicación en el Diario Oficial de la Federación.
 
 México, D.F., a 23 de diciembre de 2015.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público.- El Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
+
+### DECRETO por el que se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017.
+
+*Publicado en el Diario Oficial de la Federación el 15 de noviembre de 2016*
+
+**ARTÍCULO PRIMERO.** Se expide la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017.
+
+………
+
+Transitorios de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017
+
+**Primero.** La presente Ley entrará en vigor el 1 de enero de 2017, salvo lo dispuesto en los transitorios Décimo Segundo y Décimo Cuarto, los cuales entrarán en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se aprueban las modificaciones a la Tarifa de los Impuestos Generales de Importación y de Exportación efectuadas por el Ejecutivo Federal a las que se refiere el informe que, en cumplimiento de lo dispuesto en el segundo párrafo del artículo 131 de la Constitución Política de los Estados Unidos Mexicanos, ha rendido el propio Ejecutivo Federal al Congreso de la Unión en el año 2016.
+
+**Tercero.** Para los efectos de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017, cuando de conformidad con la Ley Orgánica de la Administración Pública Federal se modifique la denominación de alguna dependencia o entidad o las existentes desaparezcan, se entenderá que los ingresos estimados para éstas en la presente Ley corresponderán a las dependencias o entidades cuyas denominaciones hayan cambiado o que absorban las facultades de aquéllas que desaparezcan, según corresponda.
+
+**Cuarto.** El gasto corriente estructural a que se refiere el artículo 2, fracción XXIV BIS de la Ley Federal de Presupuesto y Responsabilidad Hacendaria excluirá, adicionalmente a los conceptos de gasto previstos en dicha fracción, los gastos relativos a la implementación de las reformas a que se refiere el Decreto por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos en Materia de Energía, publicado en el Diario Oficial de la Federación el 20 de diciembre de 2013, así como de las leyes secundarias que derivan de dicho Decreto, publicadas en el mismo órgano de difusión oficial el 11 de agosto de 2014.
+
+**Quinto.** Durante el ejercicio fiscal de 2017 el Fondo de Compensación del Régimen de Pequeños Contribuyentes y del Régimen de Intermedios creado mediante el Quinto transitorio de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2014, publicada en el Diario Oficial de la Federación el 20 de noviembre de 2013 continuará destinándose en los términos del citado precepto.
+
+**Sexto.** El Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2017 aprobado deberá prever una asignación equivalente a la recaudación estimada para la Federación por concepto del impuesto especial sobre producción y servicios aplicable a las bebidas saborizadas, de acuerdo con lo previsto en el artículo 1o. de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017, una vez descontadas las participaciones que correspondan a las entidades federativas, para destinarse a programas de promoción, prevención, detección, tratamiento, control y combate a la desnutrición, sobrepeso, obesidad y enfermedades crónico degenerativas relativas, así como para apoyar el incremento en la cobertura de los servicios de agua potable en localidades rurales, y proveer bebederos con suministro continúo de agua potable en inmuebles escolares públicos con mayor rezago educativo, de conformidad con los artículos 7 y 11 de la Ley General de la Infraestructura Física Educativa.
+
+**Séptimo.** A partir del ejercicio fiscal 2017 las referencias que en materia de administración, determinación, liquidación, cobro, recaudación y fiscalización de las contribuciones se hacen a la Comisión Nacional del Agua en la Ley Federal de Derechos, así como en los artículos 51 de la Ley de Coordinación Fiscal y Décimo Tercero de las Disposiciones Transitorias del Decreto por el que se reforman y adicionan diversas disposiciones de la Ley de Coordinación Fiscal y de la Ley General de Contabilidad Gubernamental, publicado en el Diario Oficial de la Federación el 9 de diciembre de 2013 y las disposiciones que emanen de dichos ordenamientos se entenderán hechas también al Servicio de Administración Tributaria.
+
+**Octavo.** Para efectos de lo previsto en el artículo 107, fracción I de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Secretaría de Hacienda y Crédito Público deberá incluir en los informes trimestrales información sobre los costos recaudatorios de las medidas que representan un gasto fiscal, así como de los beneficiarios de dichos mecanismos, contenidos en los decretos que emita el Ejecutivo Federal en el ejercicio de las facultades conferidas en las fracciones II y III del artículo 39 del Código Fiscal de la Federación durante el trimestre que se reporta.
+
+**Noveno.** Para efectos de lo previsto en el artículo 107, fracción I de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la Secretaría de Hacienda y Crédito Público deberá reportar en los Informes Trimestrales la información sobre los ingresos excedentes que, en su caso, se hayan generado con respecto al calendario de ingresos derivado de la Ley de Ingresos de la Federación a que se refiere el artículo 23 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria. En este reporte se presentará la comparación de los ingresos propios de las entidades paraestatales bajo control presupuestario directo, de las empresas productivas del Estado, así como del Gobierno Federal. En el caso de éstos últimos se presentará lo correspondiente a los ingresos provenientes de las transferencias del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo.
+
+**Décimo.** Las Entidades Federativas y Municipios que cuenten con disponibilidades de recursos federales, correspondientes a ejercicios fiscales anteriores al 2016, que no hayan sido devengados conforme a los calendarios respectivos, deberán enterarlos a la Tesorería de la Federación, incluyendo los rendimientos financieros que hubieran generado.
+
+Para efectos de lo anterior, los aprovechamientos provenientes de los enteros que realicen las Entidades Federativas y Municipios en términos del presente transitorio, no se considerarán extemporáneos, por lo que no causan daño a la hacienda pública ni se cubrirán cargas financieras, siempre y cuando dichas disponibilidades hayan estado depositadas en cuentas bancarias de la Entidad Federativa y/o Municipio.
+
+**Décimo Primero.** A partir del 1 de enero de 2017 se derogan las siguientes disposiciones:
+
+I. Las fracciones III y V del artículo Quinto del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, del Código Fiscal de la Federación y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015.
+
+II. La fracción I y el último párrafo del artículo Décimo Cuarto Transitorio de la Ley de Hidrocarburos publicada en el Diario Oficial de la Federación el 11 de agosto de 2014.
+
+**Décimo Segundo.** Durante 2017 y 2018 los precios al público de las gasolinas y el diésel se determinarán de conformidad con lo siguiente:
+
+I. La Comisión Reguladora de Energía, tomando en cuenta la opinión que emita la Comisión Federal de Competencia Económica, emitirá los acuerdos o el cronograma de flexibilización para que durante los años de 2017 y 2018 los precios al público se determinen bajo condiciones de mercado. Los acuerdos o el cronograma se establecerán por regiones del país. La Comisión Reguladora de Energía podrá modificar dichos acuerdos o cronograma, con base en la evolución de las condiciones de mercado y el desarrollo de la infraestructura de suministro en el país, entre otros factores. La Comisión Reguladora de Energía deberá publicar en el Diario Oficial de la Federación los acuerdos o el cronograma actualizados. Las modificaciones únicamente podrán llevarse a cabo para adelantar el momento a partir del cual los precios al público se determinarán bajo condiciones de mercado.
+
+II. En las regiones del país, durante el tiempo en donde los precios al público de las gasolinas y el diésel no se determinen bajo condiciones de mercado conforme a lo establecido en la fracción anterior, la Secretaría de Hacienda y Crédito Público establecerá los precios máximos al público de las gasolinas y el diésel con base en lo siguiente:
+
+a) Considerará el precio de la referencia internacional de los combustibles y, en su caso, las diferencias en la calidad de los mismos, las diferencias relativas por los costos de logística, incluyendo los costos de transporte entre regiones, los costos de distribución y comercialización en los centros de consumo y las diversas modalidades de distribución y expendio al público, procurando generar las condiciones para el abasto oportuno de dichos combustibles.
+
+La Secretaría de Hacienda y Crédito Público publicará la metodología para determinar los precios máximos al público antes mencionados y el periodo de vigencia de los mismos a más tardar el 31 de diciembre de 2016.
+
+La fijación de estos precios máximos tendrá como objetivo final la liberalización de los precios en la región que corresponda. Adicionalmente, en aquellas regiones con precio máximo, se deberá aplicar la regulación asimétrica para el acceso a la infraestructura, cuando así lo haya determinado la Comisión Reguladora de Energía y sin perjuicio de que dicha regulación pueda ser aplicada en el resto del territorio nacional.
+
+b) Emitirá un acuerdo en el que se especifique la región, los combustibles y el periodo de aplicación de los precios, mismo que se publicará en el Diario Oficial de la Federación con anticipación al periodo durante el cual se aplicarán.
+
+En las regiones del país que al 1 de enero de 2017 no se apliquen los precios al público de las gasolinas y el diésel bajo condiciones de mercado, se deberán publicar los precios máximos al público de los combustibles mencionados, a más tardar el 31 de diciembre de 2016.
+
+III. Para los efectos de lo dispuesto en la fracción I de este artículo, cuando la Comisión Reguladora de Energía, previa opinión de la Comisión Federal de Competencia Económica, comunique a la Secretaría de Hacienda y Crédito Público que, en las regiones en las que se haya determinado que los precios de las gasolinas y el diésel se apliquen bajo condiciones de mercado se han presentado aumentos en los precios al público de dichos combustibles que no correspondan a la evolución de los precios internacionales de los combustibles y de los costos de suministro, dicha Secretaría podrá establecer por regiones o subregiones, precios máximos al público de conformidad con lo dispuesto en la fracción II de este artículo.
+
+Para los efectos de lo dispuesto en el párrafo anterior, la Comisión Reguladora de Energía podrá ejercer la facultad establecida en la fracción IV del artículo 26 de esta Ley.
+
+Lo establecido en este artículo tendrá vigencia hasta el 31 de diciembre de 2018.
+
+**Décimo Tercero.** Para los efectos de lo dispuesto en el artículo 25, fracción I, inciso a), de la presente Ley, los titulares de los permisos a que se refiere el artículo mencionado deberán reportar a la Comisión Reguladora de Energía el precio de enajenación de las gasolinas, diésel, turbosina y gasavión, aplicado a partir del 1 de enero de 2017. Dicha información deberá ser proporcionada a más tardar el 15 de enero de 2017.
+
+**Décimo Cuarto.** Los titulares de permisos de comercialización, distribución y expendio al público de gas licuado de petróleo y propano deberán reportar a la Comisión Reguladora de Energía el precio de enajenación de los productos mencionados aplicado a partir del 1 de diciembre de 2016, información que deberá ser proporcionada a más tardar el 15 del mismo mes y año.
+
+**Décimo Quinto.** La aplicación de lo dispuesto en el artículo 26, fracción III de esta Ley entrará en vigor a partir del 1 de enero de 2019.
+
+**Décimo Sexto.** Para efectos de lo dispuesto en el último párrafo del artículo 5o. de la Ley del Impuesto Especial sobre Producción y Servicios, la Secretaría de Hacienda y Crédito Público en un plazo máximo de 90 días contados a partir de la entrada en vigor de la presente Ley, deberá emitir las reglas de carácter general aplicables al valor de los bonos de carbono y a su entrega como medio de pago del impuesto especial sobre producción y servicios aplicable a los combustibles fósiles. Dichas reglas deberán prever que también podrán ser aceptados como medio de pago los bonos de proyectos en México, avalados por la Organización de las Naciones Unidas dentro del Protocolo de Kioto o el instrumento que lo sustituya conforme al Acuerdo de Paris.
+
+**Décimo Séptimo.** Durante el ejercicio fiscal de 2017, para efectos del supuesto previsto en el artículo 21 Bis, fracción VIII, inciso b) de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, referente al reintegro de recursos que las Entidades Federativas deben realizar al Fondo de Estabilización de los Ingresos de las Entidades Federativas, la Secretaría de Hacienda y Crédito Público compensará dicho reintegro en parcialidades contra las participaciones federales de la Entidad Federativa de que se trate, sin ninguna carga financiera adicional, dentro del término de seis meses contados a partir del día siguiente a aquél en el que se comunique a la Entidad Federativa el monto que deberá reintegrar.
+
+**Décimo Octavo.** La Secretaría de Hacienda y Crédito Público para el ejercicio fiscal de 2017, deberá reportar en los Informes Trimestrales que se presenten al Congreso de la Unión en términos del artículo 107, fracción I, de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, la evolución del precio del petróleo observado respecto del cubierto mediante la Estrategia de Coberturas Petroleras para el ejercicio fiscal 2017, así como de la subcuenta que se haya constituido como complemento en el Fondo de Estabilización de los Ingresos Presupuestarios.
+
+**Décimo Noveno.** Con el propósito de coadyuvar a la transparencia y al análisis de la política fiscal, así como de facilitar el estudio de la distribución del ingreso entre la población y del efecto de la política tributaria sobre dicha distribución, en el ejercicio fiscal 2017 la Secretaría de Hacienda y Crédito Público, a través del Servicio de Administración Tributaria, deberá hacer pública información estadística anónima de las declaraciones anuales del impuesto sobre la renta de los contribuyentes personas físicas y morales. En ningún caso, la información pública podrá contener datos sobre el nombre, denominación o razón social y clave del registro federal de contribuyentes o información que permita la identificación del contribuyente.
+
+El Servicio de Administración Tributaria determinará las características, fuentes, metodología y periodo de la información estadística a publicar, misma que dará a conocer en su página de Internet. La información estadística será actualizada cada dos años.
+
+**Vigésimo.** En el ejercicio fiscal de 2017, la Secretaría de Hacienda y Crédito Público a través del Servicio de Administración Tributaria deberá publicar por lo menos dos estudios sobre la evasión fiscal en México. En la elaboración de dichos estudios deberán participar instituciones académicas de prestigio en el país, instituciones académicas extranjeras, centros de investigación, organismos o instituciones nacionales o internacionales que se dediquen a la investigación o que sean especialistas en la materia. Por lo menos uno de los estudios contendrá el análisis de la evasión fiscal por tipo de impuesto y utilizará información del ejercicio fiscal más reciente para el que ésta se encuentre disponible. Sus resultados deberán darse a conocer a las Comisiones de Hacienda y Crédito Público de ambas Cámaras del Congreso de la Unión, a más tardar 35 días después de terminado el ejercicio fiscal de 2017.
+
+**Vigésimo Primero.** Con el fin de dar continuidad al cumplimiento de lo establecido por el Sexto Transitorio, párrafo quinto del “Decreto por el que se reforman y adicionan diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en Materia de Energía”, publicado el 20 de diciembre de 2013 en el Diario Oficial de la Federación, así como por el Décimo Segundo transitorio de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2016, y de conformidad con lo establecido en el artículo 7o. de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017, la Secretaría de Energía deberá determinar durante el ejercicio fiscal 2017 el justo valor económico de las inversiones afectadas solicitado por Petróleos Mexicanos y la Secretaría de Hacienda y Crédito Público podrá autorizar a Petróleos Mexicanos a deducir de los pagos provisionales mensuales del derecho por la utilidad compartida del ejercicio fiscal de 2017, el justo valor económico de las inversiones afectadas que no hubiera sido compensado durante el 2016 conforme a lo dispuesto en el Décimo Segundo transitorio de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2016.
+
+Para la determinación del justo valor económico al que hace referencia el párrafo anterior, la Secretaría de Energía deberá considerar todas las inversiones hechas en las áreas en exploración y campos en producción que Petróleos Mexicanos tuviera previo a la entrada en vigor del Decreto antes mencionado, que en el proceso de la Ronda Cero hubiera solicitado y que no le fueron otorgadas como asignaciones.
+
+En adición al anterior, y de acuerdo al procedimiento establecido en el presente transitorio, la contraprestación que reciba Petróleos Mexicanos durante el ejercicio fiscal 2017 deberá incluir el justo valor económico correspondiente a sus inversiones que hayan resultado afectadas con motivo de las adjudicaciones de contratos para la exploración y extracción de hidrocarburos, efectuadas por la Comisión Nacional de Hidrocarburos derivados de la licitación CNH-R01-L04/2015, realizada durante el ejercicio fiscal 2016.
+
+**Vigésimo Segundo.** Petróleos Mexicanos difundirá en su portal de Internet una versión pública de su Plan de Negocios, misma que no deberá contener información que pudiera comprometer o poner en riesgo sus estrategias comerciales.
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor conforme a lo siguiente:
+
+I. El Artículo Primero, el 1 de enero de 2017, salvo lo dispuesto en los transitorios Décimo Segundo y Décimo Cuarto de la Ley de Ingresos de la Federación para el Ejercicio Fiscal de 2017, los cuales entrarán en vigor el día siguiente al de la publicación en el Diario Oficial de la Federación del presente Decreto, y
+
+II. El Artículo Segundo, al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2016*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2017 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos D) y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0330, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2016, que fue de 121.953 puntos, y el mencionado índice correspondiente al mes de noviembre de 2015, que fue de 118.051 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2017, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 92 octanos 4.30 pesos por litro.
+
+b. Gasolina mayor o igual a 92 octanos 3.64 pesos por litro.
+
+c. Diésel 4.73 pesos por litro.
+
+2\. Combustibles no fósiles 3.64 pesos por litro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2017, son las siguientes:
+
+Combustibles Fósiles Cuota Unidad de medida
+
+|   |   |   |
+|---|---|---|
+| 1\. Propano | 6.50 | centavos por litro. |
+| 2\. Butano | 8.42 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 11.41 | centavos por litro. |
+| 4.Turbosina y otros kerosenos | 13.64 | centavos por litro. |
+| 5\. Diesel | 13.84 | centavos por litro. |
+| 6\. Combustóleo | 14.78 | centavos por litro. |
+| 7\. Coque de petróleo | 17.15 | pesos por tonelada. |
+| 8\. Coque de carbón | 40.21 | pesos por tonelada. |
+| 9\. Carbón mineral | 30.28 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 43.77 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2017, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 92 octanos 38.00 centavos por litro.
+
+Gasolina mayor o igual a 92 octanos 46.37 centavos por litro.
+
+Diésel 31.54 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2017.
+
+Ciudad de México, a 26 de diciembre de 2016.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público, el Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
