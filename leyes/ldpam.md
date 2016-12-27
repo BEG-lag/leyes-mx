@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2015-12-17
+last_reform_dof: 2016-12-27
 articles: 51
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/245_171215.doc
-archived: https://web.archive.org/web/20160328115116/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245_171215.doc
-source_sha256: 9ebf83a355db8c73dbd4643c1e2941e6faf01d151ae187644ce1f8cfc9815603
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/245_271216.doc
+archived: https://web.archive.org/web/20170518232933/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245_271216.doc
+source_sha256: 0871eb4519b1217043aeeded06e4ff49ae79faac02c5650a6baf213edceb3704
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 27-12-2016
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -219,7 +219,9 @@ El Estado promoverá la publicación y difusión de esta Ley para que la socieda
 
 #### Artículo 8o.
 
-Ninguna persona adulta mayor podrá ser socialmente marginada o discriminada en ningún espacio público o privado por razón de su edad, género, estado físico, creencia religiosa o condición social.
+Ninguna persona adulta mayor podrá ser socialmente marginada o discriminada en ningún espacio público o privado por razón de su origen étnico o nacional, el género, la edad, las discapacidades, las condiciones de salud, la religión, las opiniones, las preferencias sexuales, el estado civil o cualquier otra que atente contra la dignidad humana y tenga por objeto anular o menoscabar sus derechos y libertades.
+
+*Artículo reformado DOF 27-12-2016*
 
 #### Artículo 9o.
 
@@ -277,11 +279,17 @@ XVII. Fomentar la realización de estudios e investigaciones sociales de la prob
 
 XVIII. Promover la difusión de los derechos y valores en beneficio de las personas adultas mayores, con el propósito de sensibilizar a las familias y a la sociedad en general respecto a la problemática de este sector;
 
-XIX. Llevar a cabo programas compensatorios orientados a beneficiar a las personas adultas mayores en situación de rezago y poner a su alcance los servicios sociales y asistenciales así como la información sobre los mismos, y
+XIX. Llevar a cabo programas compensatorios orientados a beneficiar a las personas adultas mayores en situación de rezago y poner a su alcance los servicios sociales y asistenciales así como la información sobre los mismos;
 
-XX. Fomentar la creación de espacios de expresión para las personas adultas mayores.
+*Fracción reformada DOF 14-11-2016*
 
-*Fracción reformada DOF 26-01-2005*
+XX. Fomentar la creación de espacios de expresión para las personas adultas mayores, y
+
+*Fracción reformada DOF 26-01-2005, 14-11-2016*
+
+XXI. Fomentar e impulsar la creación de centros de atención geriátrica y gerontológica.
+
+*Fracción adicionada DOF 14-11-2016*
 
 ### CAPÍTULO II · DE LA CONCURRENCIA ENTRE LA FEDERACIÓN, LAS ENTIDADES FEDERATIVAS Y LOS MUNICIPIOS
 
@@ -301,9 +309,13 @@ La Federación, las entidades federativas y los municipios integrarán los instr
 
 Las autoridades competentes de la Federación, las entidades federativas y los municipios, concurrirán para:
 
-I. Determinar las políticas hacia las personas adultas mayores, así como ejecutar, dar seguimiento y evaluar sus programas y acciones, de acuerdo con lo previsto en esta Ley, y
+I. Determinar las políticas hacia las personas adultas mayores, así como ejecutar, dar seguimiento y evaluar sus programas y acciones, de acuerdo con lo previsto en esta Ley;
 
-II. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores.
+II. Desarrollar los lineamientos, mecanismos e instrumentos para la organización y funcionamiento de las instituciones de atención a las personas adultas mayores, y
+
+III. Promover la creación de centros de atención geriátrica y gerontológica.
+
+*Artículo reformado DOF 14-11-2016*
 
 ### CAPÍTULO III · DE LOS PROGRAMAS Y LAS OBLIGACIONES DE LAS INSTITUCIONES PÚBLICAS
 
@@ -337,7 +349,9 @@ I. El acceso a la educación pública en todos sus niveles y modalidades y a cua
 
 II. La formulación de programas educativos de licenciatura y posgrado en geriatría y gerontología, en todos los niveles de atención en salud, así como de atención integral a las personas adultas mayores dirigidos a personal técnico profesional. También velará porque las instituciones de educación superior e investigación científica incluyan la geriatría en sus currícula de medicina, y la gerontología en las demás carreras pertenecientes a las áreas de salud y ciencias sociales;
 
-III. En los planes y programas de estudio de todos los niveles educativos, la incorporación de contenidos sobre el proceso de envejecimiento;
+III. En los planes y programas de estudio de todos los niveles educativos, la incorporación de contenidos sobre el proceso de envejecimiento y la inducción de una cultura de respeto a los derechos humanos fundamentales de las personas adultas mayores;
+
+*Fracción reformada DOF 22-11-2016*
 
 IV. Derogada.
 
@@ -909,7 +923,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.
 
-*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2012*
+*Publicado en el Diario Oficial de la Federación el 17 de diciembre de 2015*
 
 **ARTÍCULO DÉCIMO QUINTO.-** Se REFORMAN los artículos 23, fracción III y 30, incisos i. y j., se ADICIONAN el artículo 17 Bis, y el inciso k del artículo 30, y se DEROGAN las fracciones IV, V, VI y VII del artículo 17 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
 
@@ -946,3 +960,53 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción XXI al artículo 10 y la fracción III al artículo 14 de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2016*
+
+**Artículo Único.-** Se adiciona una fracción XXI al artículo 10 y una fracción III al artículo 14 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……..
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** El Instituto Nacional de las Personas Adultas Mayores, en coordinación con la Secretaría de Salud, establecerán los criterios y mecanismos para el cumplimiento del presente Decreto.
+
+Ciudad de México, a 6 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a nueve de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción III del artículo 17 de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 22 de noviembre de 2016*
+
+**Artículo Único.-** Se reforma la fracción III del artículo 17 de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 8o. de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 27 de diciembre de 2016*
+
+**Artículo Único.** Se reforma el artículo 8o. de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 10 de noviembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintitrés de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
