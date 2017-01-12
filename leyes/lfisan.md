@@ -3,12 +3,12 @@ title: Ley Federal del Impuesto sobre Automóviles Nuevos
 abbreviation: LFISAN
 slug: lfisan
 published_dof: 1996-12-30
-last_reform_dof: 2016-01-13
+last_reform_dof: 2017-01-12
 articles: 14
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/123_130116.doc
-archived: https://web.archive.org/web/20160328112757/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123_130116.doc
-source_sha256: 84c8015222d8ecf804a9ab48ace12b5c0ba359c58538cb0b6e95ba7793c9556a
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/123_120117.doc
+archived: https://web.archive.org/web/20170518233918/http://www.diputados.gob.mx:80/LeyesBiblio/doc/123_120117.doc
+source_sha256: b6380c0a78ece6bc1706e582776977805260060e49b83df86c81bc504519e5ec
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfisan.htm
 history_since: 2006-12-27
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-12-2006
+Última reforma publicada DOF 30-11-2016
 
-Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 13-01-2016
+Cantidades actualizadas por Resolución Miscelánea Fiscal DOF 12-01-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -95,17 +95,17 @@ TARIFA
 |---|---|---|---|
 | Límite Inferior | Límite Superior | Cuota fija | Por ciento para aplicarse sobre el excedente del Límite inferior |
 | \$ | \$ | \$ | % |
-| 0.01 | 239,106.98 | 0.00 | 2 |
-| 239,106.99 | 286,928.32 | 4,782.06 | 5 |
-| 286,928.33 | 334,749.85 | 7,173.24 | 10 |
-| 334,749.86 | 430,392.38 | 11,955.37 | 15 |
-| 430,392.39 | En adelante | 26,301.72 | 17 |
+| 0.01 | 246,423.65 | 0.00 | 2 |
+| 246,423.66 | 295,708.33 | 4,928.39 | 5 |
+| 295,708.34 | 344,993.20 | 7,392.74 | 10 |
+| 344,993.21 | 443,562.39 | 12,321.20 | 15 |
+| 443,562.40 | En adelante | 27,106.55 | 17 |
 
-Cantidades de la Tabla actualizadas DOF 13-01-2016
+Cantidades de la Tabla actualizadas DOF 13-01-2016, 12-01-2017
 
-Si el precio del automóvil es superior a \$660,255.71, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$660,255.71.
+Si el precio del automóvil es superior a \$680,459.53, se reducirá del monto del impuesto determinado, la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y \$680,459.53.
 
-Cantidades del párrafo actualizadas DOF 13-01-2016
+Cantidades del párrafo actualizadas DOF 13-01-2016, 12-01-2017
 
 Las cantidades que correspondan a cada uno de los tramos de la tarifa de este artículo, así como las contenidas en el párrafo que antecede, se actualizarán en el mes de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de noviembre del penúltimo año hasta el mes de noviembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
 
@@ -161,23 +161,31 @@ No se pagará el impuesto establecido en esta Ley, en los siguientes casos:
 
 I.- En la exportación de automóviles con carácter definitivo, en los términos de la legislación aduanera.
 
-II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$222,032.19. En el precio mencionado no se considerará el impuesto al valor agregado.
+II. En la enajenación al consumidor por el fabricante, ensamblador, distribuidor autorizado o comerciante en el ramo de vehículos, cuyo precio de enajenación, incluyendo el equipo opcional, común o de lujo, sin disminuir el monto de descuentos, rebajas o bonificaciones no exceda de la cantidad de \$229,359.25. En el precio mencionado no se considerará el impuesto al valor agregado.
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008,*
 
-28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016
+17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
 
-Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$222,032.20 y hasta \$281,240.78, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
+12-01-2017
 
-*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008, 17-08-2009,*
+Tratándose de automóviles cuyo precio de enajenación se encuentre comprendido entre: \$229,359.26 y hasta \$290,521.73, la exención será del cincuenta por ciento del pago del impuesto que establece esta Ley. Lo dispuesto en este párrafo y en el anterior, también se aplicará a la importación de automóviles.
 
-28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016
+*Párrafo reformado DOF 26-12-2005. Cantidad actualizada DOF 27-12-2006, 07-11-2007, 09-01-2008, 02-07-2008, 26-12-2008,*
+
+17-08-2009, 28-12-2009, 09-12-2010, 31-12-2010, 15-07-2011, 05-01-2012, 03-01-2013, 09-01-2014, 13-01-2015, 13-01-2016,
+
+12-01-2017
 
 El precio a que se refiere el párrafo anterior, se actualizará en el mes de enero de cada año, aplicando el factor correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquel por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el articulo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación dentro de los tres primeros días de enero de cada año.
 
 III.- En la importación de vehículos en franquicia, de conformidad con el artículo 62, fracción I, de la Ley Aduanera, o con los tratados o acuerdos internacionales suscritos por México, siempre que se cumpla con los requisitos y condiciones que señale la Secretaría de Hacienda y Crédito Público mediante reglas de carácter general.
 
 *Fracción adicionada DOF 29-12-1997*
+
+IV. En la enajenación o importación definitiva de automóviles cuya propulsión sea a través de baterías eléctricas recargables, así como de automóviles eléctricos que además cuenten con motor de combustión interna o con motor accionado por hidrógeno.
+
+*Fracción adicionada DOF 30-11-2016*
 
 ## Artículo 9o.
 
@@ -736,3 +744,54 @@ B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Fed
 Atentamente.
 
 Ciudad de México a 14 de diciembre de 2015.- El Jefe del Servicio de Administración Tributaria, Aristóteles Núñez Sánchez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, del Código Fiscal de la Federación y de la Ley Federal del Impuesto sobre Automóviles Nuevos.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2016*
+
+LEY FEDERAL DEL IMPUESTO SOBRE AUTOMÓVILES NUEVOS
+
+**Artículo Séptimo.-** Se adiciona el artículo 8o., con una fracción IV de la Ley Federal del Impuesto sobre Automóviles Nuevos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2017.
+
+Ciudad de México, a 26 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Raúl Domínguez Rex, Secretario.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### ANEXO 15 de la Resolución Miscelánea Fiscal para 2017, publicada el 23 de diciembre de 2016.
+
+*Publicado en el Diario Oficial de la Federación el 12 de enero de 2017*
+
+Anexo 15 de la Resolución Miscelánea Fiscal para 2017
+
+A. Tarifa para determinar el impuesto sobre automóviles nuevos para el año 2017.
+
+TARIFA
+
+|   |   |   |   |
+|---|---|---|---|
+| Límite inferior<br>\$ | Límite superior<br>\$ | Cuota fija<br>\$ | Tasa para aplicarse sobre el excedente del límite inferior<br>% |
+| 0.01 | 246,423.65 | 0.00 | 2.0 |
+| 246,423.66 | 295,708.33 | 4,928.39 | 5.0 |
+| 295,708.34 | 344,993.20 | 7,392.74 | 10.0 |
+| 344,993.21 | 443,562.39 | 12,321.20 | 15.0 |
+| 443,562.40 | En adelante | 27,106.55 | 17.0 |
+
+Si el precio del automóvil es superior a \$680,459.53 se reducirá del monto del impuesto determinado la cantidad que resulte de aplicar el 7% sobre la diferencia entre el precio de la unidad y los \$680,459.53
+
+B. Cantidades correspondientes a la fracción II del artículo 8o. de la Ley Federal del ISAN para el año 2017.
+
+**Artículo 8o.** fracción II primer párrafo: \$229,359.25
+
+**Artículo 8o.** fracción II segundo párrafo: \$229,359.26 y hasta \$290,521.73
+
+………
+
+Atentamente.
+
+Ciudad de México, 14 de diciembre de 2016.- El Jefe del Servicio de Administración Tributaria, Osvaldo Antonio Santín Quiroz.- Rúbrica.
