@@ -3,12 +3,12 @@ title: Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores
 abbreviation: LIFNVT
 slug: lifnvt
 published_dof: 1972-04-24
-last_reform_dof: 2016-04-27
+last_reform_dof: 2017-01-24
 articles: 89
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/86_270416.doc
-archived: https://web.archive.org/web/20160519000703/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_270416.doc
-source_sha256: be3fce92e0cd995019ad3d126c0c3a6b3d62f38b9b24696fe7c383b6adb54507
-retrieved: 2016-05-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/86_240117.doc
+archived: https://web.archive.org/web/20181105065100/http://www.diputados.gob.mx:80/LeyesBiblio/doc/86_240117.doc
+source_sha256: 40614235e8878369bb5bbb63a9c31b08c23f4b1657588cd3e3f5cfc2dc55cd38
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lifnvt.htm
 history_since: 2005-06-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de abril de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-04-2016
+Última reforma publicada DOF 24-01-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -83,11 +83,15 @@ Las aportaciones de los patrones a las subcuentas de vivienda son patrimonio de 
 
 ## Artículo 6o.
 
-Los órganos del Instituto serán: la Asamblea General, el Consejo de Administración, la Comisión de Vigilancia, el Comité de Auditoría, el Director General, dos Directores Sectoriales, la Comisión de Inconformidades, el Comité de Transparencia y Acceso a la Información y las Comisiones Consultivas Regionales.
+Los órganos del Instituto serán: la Asamblea General, el Consejo de Administración, la Comisión de Vigilancia, el Comité de Auditoría, el Director General, dos Directores Sectoriales, la Comisión de Inconformidades, el Comité de Transparencia y las Comisiones Consultivas Regionales.
+
+*Párrafo reformado DOF 24-01-2017*
 
 Los integrantes de los órganos del Instituto serán responsables para con éste por el cumplimiento de las obligaciones que esta Ley les impone.
 
-Los integrantes del Consejo de Administración, de la Comisión de Vigilancia, del Comité de Auditoría, de la Comisión de Inconformidades, del Comité de Transparencia y Acceso a la Información y de las Comisiones Consultivas Regionales, que en cualquier asunto relacionado con el mismo tuvieren o conocieren de un posible conflicto de intereses personal o de alguno de los demás miembros del Órgano, deberán manifestarlo y, el que tuviere el conflicto, abstenerse de toda intervención en dicho asunto. Igualmente deberán abstenerse de promover o participar, a título personal, en la atención de solicitudes, planteamientos o recursos que cualquier tercero promueva ante el Instituto.
+Los integrantes del Consejo de Administración, de la Comisión de Vigilancia, del Comité de Auditoría, de la Comisión de Inconformidades, del Comité de Transparencia y de las Comisiones Consultivas Regionales, que en cualquier asunto relacionado con el mismo tuvieren o conocieren de un posible conflicto de intereses personal o de alguno de los demás miembros del Órgano, deberán manifestarlo y, el que tuviere el conflicto, abstenerse de toda intervención en dicho asunto. Igualmente deberán abstenerse de promover o participar, a título personal, en la atención de solicitudes, planteamientos o recursos que cualquier tercero promueva ante el Instituto.
+
+*Párrafo reformado DOF 24-01-2017*
 
 *Artículo reformado DOF 01-06-2005*
 
@@ -155,13 +159,13 @@ IX.- Aprobar el Código de Ética del Instituto y ordenar al Director General su
 
 *Fracción adicionada DOF 01-06-2005*
 
-X.- Aprobar normatividad en materia de transparencia y acceso a la información y ordenar al Director General su expedición;
+X.- Aprobar la normatividad interna del Instituto en materia de transparencia y acceso a la información pública conforme a la legislación general y federal aplicable, así como ordenar al Director General su expedición;
 
-*Fracción adicionada DOF 01-06-2005*
+*Fracción adicionada DOF 01-06-2005. Reformada DOF 24-01-2017*
 
-XI.- Designar a propuesta de la Comisión de Vigilancia a los miembros del Comité de Transparencia y Acceso a la Información y de la Comisión de Inconformidades;
+XI.- Designar a propuesta de la Comisión de Vigilancia a los miembros del Comité de Transparencia y de la Comisión de Inconformidades;
 
-*Fracción adicionada DOF 01-06-2005*
+*Fracción adicionada DOF 01-06-2005. Reformada DOF 24-01-2017*
 
 XII.- Conocer los informes que le presente el Comité de Auditoría, así como los dictámenes de la Comisión de Vigilancia sobre la situación que guarda el sistema de control interno del Instituto;
 
@@ -327,7 +331,9 @@ Los miembros de la Comisión de Vigilancia cuya remoción se haya solicitado, qu
 
 ## Artículo 18.
 
-La Comisión de Vigilancia tendrá las siguientes atribuciones y facultades:
+La Comisión de vigilancia tendrá las siguientes atribuciones y facultades:
+
+*Párrafo reformado DOF 24-01-2017*
 
 I.- Proponer a la Asamblea y al Consejo de Administración, en su caso, las medidas que juzgue convenientes para mejorar el funcionamiento del Instituto;
 
@@ -337,9 +343,13 @@ III.- Vigilar que los integrantes de los Órganos del Instituto actúen conforme
 
 IV.- Informar, una vez al año, a la Asamblea General sobre el funcionamiento de los Órganos del Instituto;
 
-V.- Proponer a la Asamblea General la designación o remoción de los miembros del Comité de Transparencia y Acceso a la Información y de la Comisión de Inconformidades;
+V.- Proponer a la Asamblea General la designación o remoción de los miembros del Comité de Transparencia y de la Comisión de Inconformidades;
 
-VI.- Vigilar la actuación del Comité de Transparencia y Acceso a la Información y de la Comisión de Inconformidades;
+*Fracción reformada DOF 24-01-2017*
+
+VI.- Vigilar la actuación del Comité de Transparencia y de la Comisión de Inconformidades;
+
+*Fracción reformada DOF 24-01-2017*
 
 VII.- En los casos que a su juicio lo amerite, convocar a Asamblea General;
 
@@ -547,7 +557,9 @@ La Comisión conocerá de las controversias que se susciten sobre el valor de la
 
 ## Artículo 25 Bis.
 
-El Comité de Transparencia y Acceso a la Información se integrará en forma tripartita, por un representante del sector de los trabajadores, uno del sector empresarial y uno del Gobierno Federal, los cuales serán designados por la Asamblea General, durarán en su cargo seis años.
+El Comité de Transparencia se integrará en forma tripartita, por un representante del sector de los trabajadores, uno del sector empresarial y uno del Gobierno Federal, los cuales serán designados por la Asamblea General, durarán en su cargo seis años.
+
+*Párrafo reformado DOF 24-01-2017*
 
 El Comité será presidido en forma rotativa, en el orden en que las representaciones que propusieron el nombramiento de sus miembros, se encuentran mencionadas en el Artículo 7o.
 
@@ -565,23 +577,33 @@ Los miembros del Comité, no podrán serlo de algún otro Órgano del Instituto 
 
 ## Artículo 25 Bis 1.
 
-Son funciones del Comité de Transparencia y Acceso a la Información:
+Son funciones del Comité de Transparencia, además de las establecidas en la Ley General y la Ley Federal en materia de Transparencia y Acceso a la Información Pública, las siguientes:
+
+*Párrafo reformado DOF 24-01-2017*
 
 I.- Proveer lo necesario para que toda persona pueda tener acceso a la información de conformidad con la normatividad vigente del Instituto y apegada a los principios y políticas generales de la materia;
 
 II.- Transparentar la gestión mediante la difusión de la información que genera el Instituto;
 
-III.- Garantizar la protección de los datos personales en posesión del Instituto;
+III.- Garantizar la protección de los datos personales en posesión del Instituto y el ejercicio de los derechos de acceso, rectificación, corrección y oposición;
 
-IV.- Favorecer la rendición de cuentas a los ciudadanos, de manera que puedan valorar el desempeño del Instituto;
+*Fracción reformada DOF 24-01-2017*
+
+IV.- Favorecer la rendición de cuentas a las personas, de manera que puedan valorar el desempeño del Instituto;
+
+*Fracción reformada DOF 24-01-2017*
 
 V.- Mejorar la organización, clasificación y manejo de los documentos;
 
 VI.- Contribuir a la democratización de la sociedad mexicana y la plena vigencia del Estado de derecho;
 
-VII.- Resolver el recurso de revisión promovido por los solicitantes en los casos de negativa de acceso a la información o por la inexistencia de los documentos solicitados, y
+VII.- (Se deroga).
 
-VIII.- Publicar un informe anual que contenga las actividades realizadas para garantizar el acceso a la información y remitir una copia del mismo al Instituto Federal de Acceso a la Información Pública.
+*Fracción derogada DOF 24-01-2017*
+
+VIII.- Publicar un informe anual que contenga las actividades realizadas para garantizar el acceso a la información y remitir una copia del mismo al Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales.
+
+*Fracción reformada DOF 24-01-2017*
 
 Las anteriores funciones se reglamentarán en la normatividad que en esta materia expida la Asamblea General.
 
@@ -605,9 +627,9 @@ IV.- Las demás de carácter consultivo que les encomiende el Director General.
 
 ## Artículo 28.
 
-En la Asamblea General cada sector contará con un voto. En el Consejo de Administración, en la Comisión de Vigilancia, en el Comité de Auditoría, en el Comité de Transparencia y Acceso a la Información y en la Comisión de Inconformidades, cada uno de sus miembros tendrá un voto.
+En la Asamblea General cada sector contará con un voto. En el Consejo de Administración, en la Comisión de Vigilancia, en el Comité de Auditoría, en el Comité de Transparencia y en la Comisión de Inconformidades, cada uno de sus miembros tendrá un voto.
 
-*Artículo reformado DOF 01-06-2005*
+*Artículo reformado DOF 01-06-2005, 24-01-2017*
 
 ## Artículo 29.
 
@@ -1964,3 +1986,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 20 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiséis de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2017*
+
+**Artículo Único.-** Se reforman los artículos 6o., párrafos primero y último; 10, fracciones X y XI; 18, fracciones V y VI; 25 Bis, párrafo primero; 25 Bis 1, párrafo primero, fracciones III, IV y VIII; 28; y se deroga la fracción VII del artículo 25 Bis 1 de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de diciembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintitrés de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
