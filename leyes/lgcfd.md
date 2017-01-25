@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2016-06-01
+last_reform_dof: 2017-01-25
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_010616.doc
-archived: https://web.archive.org/web/20161109031208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCFD_010616.doc
-source_sha256: fa12101d205391ac5c259fd2b7f23800bd12bac3884944a1a402034b8f27035d
-retrieved: 2016-11-09
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_250117.doc
+archived: https://web.archive.org/web/20170518231050/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCFD_250117.doc
+source_sha256: faf9be22ceb2c338f043b15eaa7f6774c12e21d0d009359064ff9541ac4790d8
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2016
+Última reforma publicada DOF 25-01-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -95,9 +95,17 @@ IX. La distinción entre las diversas manifestaciones o modalidades del deporte 
 
 X. El desarrollo y la práctica del deporte debe realizarse observando sus bases éticas;
 
-XI. En el desarrollo del deporte debe protegerse la dignidad, integridad, salud y seguridad de los deportistas, así como asegurarse y defenderse el desarrollo sostenible del deporte, y
+XI. En el desarrollo del deporte debe protegerse la dignidad, integridad, salud y seguridad de los deportistas, así como asegurarse y defenderse el desarrollo sostenible del deporte;
 
-XII. La existencia de una adecuada cooperación a nivel internacional es necesaria para el desarrollo equilibrado y universal de la cultura física y deporte.
+*Fracción reformada DOF 25-01-2017*
+
+XII. La existencia de una adecuada cooperación a nivel internacional es necesaria para el desarrollo equilibrado y universal de la cultura física y deporte, y
+
+*Fracción reformada DOF 25-01-2017*
+
+XIII. Fomentar actitudes solidarias, propiciar la cultura de paz, de la legalidad y la no violencia en cualquier tipo de sus manifestaciones.
+
+*Fracción adicionada DOF 25-01-2017*
 
 ##### Artículo 4.
 
@@ -629,7 +637,9 @@ XXII. Fijar criterios y verificar el cumplimiento de los mismos, con la particip
 
 Tratándose de las competiciones internacionales se considerará la opinión del COM y del COPAME, según sea el caso;
 
-XXIII. Definir los lineamientos para la lucha contra el dopaje en el deporte y la prevención de la violencia en el deporte;
+XXIII. Definir los lineamientos para la lucha contra el dopaje en el deporte, la prevención de la violencia y el fomento de la cultura de paz en el deporte;
+
+*Fracción reformada DOF 25-01-2017*
 
 XXIV. Recibir apoyos económicos, técnicos y materiales en territorio nacional o extranjero, para el desarrollo de sus objetivos, sin contravenir las disposiciones legales aplicables al caso concreto;
 
@@ -1513,9 +1523,13 @@ Será obligación de las Comisiones Nacional y Estatales, la elaboración de un 
 
 Las atribuciones de dicha Comisión Especial además de las que se establezcan en el reglamento respectivo, serán:
 
-I. Promover e impulsar acciones de prevención contra la violencia en el deporte;
+I. Promover e impulsar acciones de prevención contra la violencia y la cultura de paz en el deporte;
 
-II. Fomentar, coordinar y realizar campañas de divulgación y de sensibilización en contra de la violencia, con el fin de conseguir que el deporte sea un referente de integración y convivencia social;
+*Fracción reformada DOF 25-01-2017*
+
+II. Fomentar, coordinar y realizar campañas de divulgación y de sensibilización en contra de la violencia, así como de propiciar la cultura de paz con el fin de conseguir que el deporte sea un referente de integración y convivencia social;
+
+*Fracción reformada DOF 25-01-2017*
 
 III. Asesorar, dentro del ámbito de su competencia siempre que lo requieran, a los organizadores de aquellos eventos o espectáculos deportivos en los que razonablemente se prevea la posibilidad de actos violentos;
 
@@ -1834,3 +1848,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 29 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 25 de enero de 2017*
+
+**Artículo Único.-** Se reforman las fracciones XXIII del artículo 30; I y II del artículo 140 y se adiciona una fracción XIII al artículo 3 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de diciembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
