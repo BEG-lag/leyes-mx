@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2016-06-01
+last_reform_dof: 2017-01-27
 articles: 647
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_010616.doc
-archived: https://web.archive.org/web/20160607063010/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_010616.doc
-source_sha256: 30169e6b4d6e26bfcaf4eace6571e763281c320e32f4e646d8e5e5077fc3023a
-retrieved: 2016-06-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_270117.doc
+archived: https://web.archive.org/web/20170518225129/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_270117.doc
+source_sha256: c9b9446b3c10a141f53908851d4a71ad3a3213a5b269c4500159c3633ab96b8f
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 01-06-2016
+Última reforma publicada DOF 27-01-2017
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,17 +39,21 @@ LEY GENERAL DE SALUD
 
 #### Artículo 1o.
 
-La presente ley reglamenta el derecho a la protección de la salud que tiene toda persona en los términos del Artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, establece las bases y modalidades para el acceso a los servicios de salud y la concurrencia de la Federación y las entidades federativas en materia de salubridad general. Es de aplicación en toda la República y sus disposiciones son de orden público e interés social.
+La presente ley reglamenta el derecho a la protección de la salud que tiene toda persona en los términos del artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, establece las bases y modalidades para el acceso a los servicios de salud y la concurrencia de la Federación y las entidades federativas en materia de salubridad general. Es de aplicación en toda la República y sus disposiciones son de orden público e interés social.
 
 #### Artículo 1o. Bis.
 
 Se entiende por salud como un estado de completo bienestar físico, mental y social, y no solamente la ausencia de afecciones o enfermedades.
+
+*Artículo adicionado DOF 04-12-2013*
 
 #### Artículo 2o.
 
 El derecho a la protección de la salud, tiene las siguientes finalidades:
 
 I. El bienestar físico y mental de la persona, para contribuir al ejercicio pleno de sus capacidades;
+
+*Fracción reformada DOF 14-01-2013*
 
 II. La prolongación y mejoramiento de la calidad de la vida humana;
 
@@ -67,77 +71,147 @@ VII. El desarrollo de la enseñanza y la investigación científica y tecnológi
 
 En los términos de esta Ley, es materia de salubridad general:
 
-I. La organización, control y vigilancia de la prestación de servicios y de establecimientos de salud a los que se refiere el Artículo 34, fracciones I, III y IV, de esta Ley;
+I. La organización, control y vigilancia de la prestación de servicios y de establecimientos de salud a los que se refiere el artículo 34, fracciones I, III y IV, de esta Ley;
 
 II. La atención médica, preferentemente en beneficio de grupos vulnerables;
 
-II bis. La Protección Social en Salud.
+II bis. La Protección Social en Salud;
 
-III. La coordinación, evaluación y seguimiento de los servicios de salud a los que se refiere el Artículo 34, fracción II;
+*Fracción adicionada DOF 15-05-2003*
+
+III. La coordinación, evaluación y seguimiento de los servicios de salud a los que se refiere el artículo 34, fracción II;
 
 IV. La atención materno-infantil;
 
 IV Bis. El programa de nutrición materno-infantil en los pueblos y comunidades indígenas;
 
+*Fracción adicionada DOF 19-09-2006*
+
 IV Bis 1. La salud visual;
+
+*Fracción adicionada DOF 24-02-2005. Reenumerada (antes fracción V) DOF 10-06-2011*
 
 IV Bis 2. La salud auditiva;
 
+*Fracción adicionada DOF 24-02-2005. Reenumerada (antes fracción VI) DOF 10-06-2011*
+
+IV Bis 3. Salud bucodental;
+
+*Fracción adicionada DOF 28-11-2016*
+
 V. La planificación familiar;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción VII) DOF 10-06-2011*
 
 VI. La salud mental;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción VIII) DOF 10-06-2011*
+
 VII. La organización, coordinación y vigilancia del ejercicio de las actividades profesionales, técnicas y auxiliares para la salud;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción IX) DOF 10-06-2011*
 
 VIII. La promoción de la formación de recursos humanos para la salud;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción X) DOF 10-06-2011*
+
 IX. La coordinación de la investigación para la salud y el control de ésta en los seres humanos;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XI) DOF 10-06-2011*
 
 IX Bis. El genoma humano;
 
+*Fracción adicionada DOF 16-11-2011*
+
 X. La información relativa a las condiciones, recursos y servicios de salud en el país;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XII) DOF 10-06-2011*
 
 XI. La educación para la salud;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XIII) DOF 10-06-2011*
+
 XII. La prevención, orientación, control y vigilancia en materia de nutrición, sobrepeso, obesidad y otros trastornos de la conducta alimentaria, enfermedades respiratorias, enfermedades cardiovasculares y aquellas atribuibles al tabaquismo;
+
+*Fracción recorrida DOF 24-02-2005. Fracción reformada DOF 30-05-2008. Recorrida (antes fracción XIV) DOF 10-06-2011.*
+
+Reformada DOF 14-10-2015
 
 XIII. La prevención y el control de los efectos nocivos de los factores ambientales en la salud del hombre;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XV) DOF 10-06-2011*
+
 XIV. La salud ocupacional y el saneamiento básico;
+
+*Fracción reformada DOF 14-06-1991. Recorrida DOF 24-02-2005. Recorrida (antes fracción XVI) DOF 10-06-2011*
 
 XV. La prevención y el control de enfermedades transmisibles;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XVII) DOF 10-06-2011*
+
 XV Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e Infecciones de Transmisión Sexual;
+
+*Fracción adicionada DOF 15-12-2008. Reenumerada (antes fracción XVII Bis) DOF 10-06-2011*
 
 XVI. La prevención y el control de enfermedades no transmisibles y accidentes;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XVIII) DOF 10-06-2011*
+
 XVII. La prevención de la discapacidad y la rehabilitación de las personas con discapacidad;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XIX) DOF 10-06-2011. Reformada DOF 08-04-2013*
 
 XVIII. La asistencia social;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XX) DOF 10-06-2011*
+
 XIX. El programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo, así como la protección de la salud de terceros y de la sociedad frente al uso nocivo del alcohol;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXI) DOF 10-06-2011. Reformada DOF 20-04-2015*
 
 XX. El programa contra el tabaquismo;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXII) DOF 10-06-2011*
+
 XXI. La prevención del consumo de estupefacientes y psicotrópicos y el programa contra la farmacodependencia;
+
+*Fracción recorrida DOF 24-02-2005. Reformada DOF 20-08-2009. Recorrida (antes fracción XXIII) DOF 10-06-2011*
 
 XXII. El control sanitario de productos y servicios y de su importación y exportación;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXIV) DOF 10-06-2011*
+
 XXIII. El control sanitario del proceso, uso, mantenimiento, importación, exportación y disposición final de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, materiales quirúrgicos, de curación y productos higiénicos;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXV) DOF 10-06-2011*
 
 XXIV. El control sanitario de los establecimientos dedicados al proceso de los productos incluidos en las fracciones XXII y XXIII;
 
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXVI) DOF 10-06-2011*
+
 XXV. El control sanitario de la publicidad de las actividades, productos y servicios a que se refiere esta Ley;
+
+*Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XXVII) DOF 10-06-2011*
 
 XXVI. El control sanitario de la disposición de órganos, tejidos y sus componentes y células;
 
+*Fracción reformada DOF 14-06-1991, 07-05-1997. Recorrida DOF 24-02-2005. Reformada DOF 14-07-2008. Recorrida (antes fracción XXVIII) DOF 10-06-2011*
+
 XXVI Bis. El control sanitario de cadáveres de seres humanos;
+
+*Fracción adicionada DOF 14-07-2008. Reenumerada (antes fracción XXVIII Bis) DOF 10-06-2011*
 
 XXVII. La sanidad internacional;
 
+*Fracción recorrida DOF 24-02-2005. Reformada DOF 05-01-2009. Recorrida (antes fracción XXIX) DOF 10-06-2011*
+
 XXVII Bis. El tratamiento integral del dolor, y
 
+*Fracción adicionada DOF 05-01-2009. Reenumerada (antes fracción XXX) DOF 10-06-2011*
+
 XXVIII. Las demás materias que establezca esta Ley y otros ordenamientos legales, de conformidad con el párrafo tercero del Artículo 4o. Constitucional.
+
+*Fracción recorrida DOF 24-02-2005, 05-01-2009. Recorrida (antes fracción XXXI) DOF 10-06-2011*
 
 #### Artículo 4o.
 
@@ -149,7 +223,11 @@ II. El Consejo de Salubridad General;
 
 III. La Secretaría de Salud, y
 
+*Fracción reformada DOF 27-05-1987*
+
 IV. Los gobiernos de las entidades federativas, incluyendo el Gobierno del Distrito Federal.
+
+*Fracción reformada DOF 09-04-2012*
 
 ## TITULO SEGUNDO · Sistema Nacional de Salud
 
@@ -163,43 +241,71 @@ El Sistema Nacional de Salud está constituido por las dependencias y entidades 
 
 El Sistema Nacional de Salud tiene los siguientes objetivos:
 
+*Párrafo reformado DOF 19-09-2006, 13-01-2014*
+
 I.- Proporcionar servicios de salud a toda la población y mejorar la calidad de los mismos, atendiendo a los problemas sanitarios prioritarios y a los factores que condicionen y causen daños a la salud, con especial interés en la promoción, implementación e impulso de acciones de atención integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
+
+*Fracción reformada DOF 13-01-2014*
 
 II. Contribuir al desarrollo demográfico armónico del país;
 
 III. Colaborar al bienestar social de la población mediante servicios de asistencia social, principalmente a menores en estado de abandono, ancianos desamparados y personas con discapacidad, para fomentar su bienestar y propiciar su incorporación a una vida equilibrada en lo económico y social;
 
+*Fracción reformada DOF 08-04-2013*
+
 IV. Dar impulso al desarrollo de la familia y de la comunidad, así como a la integración social y al crecimiento físico y mental de la niñez;
 
 IV Bis. Impulsar el bienestar y el desarrollo de las familias y comunidades indígenas que propicien el desarrollo de sus potencialidades político sociales y culturales; con su participación y tomando en cuenta sus valores y organización social;
+
+*Fracción adicionada DOF 19-09-2006*
 
 V. Apoyar el mejoramiento de las condiciones sanitarias del medio ambiente que propicien el desarrollo satisfactorio de la vida;
 
 VI. Impulsar un sistema racional de administración y desarrollo de los recursos humanos para mejorar la salud;
 
+*Fracción reformada DOF 27-05-1987*
+
 VI Bis. Promover el conocimiento y desarrollo de la medicina tradicional indígena y su práctica en condiciones adecuadas;
+
+*Fracción adicionada DOF 19-09-2006*
 
 VII.- Coadyuvar a la modificación de los patrones culturales que determinen hábitos, costumbres y actitudes relacionados con la salud y con el uso de los servicios que se presten para su protección;
 
+*Fracción reformada DOF 27-05-1987, 15-01-2013*
+
 VIII. Promover un sistema de fomento sanitario que coadyuve al desarrollo de productos y servicios que no sean nocivos para la salud;
+
+*Fracción adicionada DOF 27-05-1987. Reformada DOF 15-01-2013, 14-10-2015*
 
 IX. Promover el desarrollo de los servicios de salud con base en la integración de las Tecnologías de la Información y las Comunicaciones para ampliar la cobertura y mejorar la calidad de atención a la salud;
 
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 14-10-2015*
+
 X. Proporcionar orientación a la población respecto de la importancia de la alimentación nutritiva, suficiente y de calidad y su relación con los beneficios a la salud;
+
+*Fracción adicionada DOF 14-10-2015. Reformada DOF 01-06-2016*
 
 XI. Diseñar y ejecutar políticas públicas que propicien la alimentación nutritiva, suficiente y de calidad, que contrarreste eficientemente la desnutrición, el sobrepeso, la obesidad y otros trastornos de la conducta alimentaria, y
 
+*Fracción adicionada DOF 14-10-2015. Reformada DOF 01-06-2016*
+
 XII. Acorde a las demás disposiciones legales aplicables, promover la creación de programas de atención integral para la atención de las víctimas y victimarios de acoso y violencia escolar, en coordinación con las autoridades educativas.
+
+*Fracción adicionada DOF 01-06-2016*
 
 #### Artículo 7o.
 
 La coordinación del Sistema Nacional de Salud estará a cargo de la Secretaría de Salud, correspondiéndole a ésta:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Establecer y conducir la política nacional en materia de salud, en los términos de las leyes aplicables y de conformidad con lo dispuesto por el Ejecutivo Federal;
 
 II. Coordinar los programas de servicios de salud de las dependencias y entidades de la Administración Pública Federal, así como los agrupamientos por funciones y programas afines que, en su caso, se determinen;
 
 II Bis. Promover e impulsar que las instituciones del Sistema Nacional de Salud implementen programas cuyo objeto consista en brindar atención médica integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
+
+*Fracción adicionada DOF 13-01-2014*
 
 III. Impulsar la desconcentración y descentralización de los servicios de salud;
 
@@ -215,6 +321,8 @@ VIII. Impulsar las actividades científicas y tecnológicas en el campo de la sa
 
 VIII bis.- Promover la incorporación, uso y aprovechamiento de las Tecnologías de la Información y de las Comunicaciones en los servicios de Salud;
 
+*Fracción adicionada DOF 15-01-2013*
+
 IX. Coadyuvar con las dependencias competentes a la regulación y control de la transferencia de tecnología en el área de salud;
 
 X. Promover el establecimiento de un sistema nacional de información básica en materia de salud;
@@ -226,6 +334,8 @@ XII. Coadyuvar a que la formación y distribución de los recursos humanos para 
 XIII. Promover e impulsar la participación de la comunidad en el cuidado de su salud;
 
 XIII Bis. Promover e impulsar programas y campañas de información sobre los buenos hábitos alimenticios, una buena nutrición y la activación física;
+
+*Fracción adicionada DOF 14-10-2015*
 
 XIV. Impulsar la permanente actualización de las disposiciones legales en materia de salud, y
 
@@ -241,9 +351,13 @@ Los gobiernos de las entidades federativas coadyuvarán, en el ámbito de sus re
 
 La Secretaría de Salud auxiliará, cuando lo soliciten los estados, en las acciones de descentralización a los municipios que aquéllos lleven a cabo.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 10.
 
 La Secretaria de Salud promoverá la participación, en el sistema nacional de salud, de los prestadores de servicios de salud, de los sectores público, social y privado, de sus trabajadores y de los usuarios de los mismos, así como de las autoridades o representantes de las comunidades indígenas, en los términos de las disposiciones que al efecto se expidan.
+
+*Párrafo reformado DOF 27-05-1987, 19-09-2006*
 
 Asimismo, fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
 
@@ -251,11 +365,19 @@ Asimismo, fomentará la coordinación con los proveedores de insumos para la sal
 
 La concertación de acciones entre la Secretaria de Salud y las autoridades de las comunidades indígenas, los integrantes de los sectores social y privado, se realizará mediante convenios y contratos, los cuales se ajustarán a las siguientes bases:
 
+*Párrafo reformado DOF 27-05-1987, 19-09-2006*
+
 I. Definición de las responsabilidades que asuman las partes;
+
+*Fracción reformada DOF 19-09-2006*
 
 II. Determinación de las acciones de orientación, estímulo y apoyo que llevará a cabo la Secretaría de Salud;
 
+*Fracción reformada DOF 27-05-1987*
+
 III. Especificación del carácter operativo de la concertación de acciones, con reserva de las funciones de autoridad de la Secretaría de Salud, y
+
+*Fracción reformada DOF 27-05-1987*
 
 IV. Expresión de las demás estipulaciones que de común acuerdo establezcan las partes.
 
@@ -271,9 +393,15 @@ La competencia entre la Federación y las entidades federativas en materia de sa
 
 A. Corresponde al Ejecutivo Federal, por conducto de la Secretaría de Salud:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Dictar las normas oficiales mexicanas a que quedará sujeta la prestación, en todo el territorio nacional, de servicios de salud en las materias de salubridad general y verificar su cumplimiento;
 
+*Fracción reformada DOF 07-05-1997*
+
 II. En las materias enumeradas en las fracciones I, III, XV Bis, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
+
+*Fracción reformada DOF 24-02-2005, 15-12-2008, 10-06-2011*
 
 III. Organizar y operar los servicios de salud a su cargo y, en todas las materias de salubridad general, desarrollar temporalmente acciones en las entidades federativas, cuando éstas se lo soliciten, de conformidad con los acuerdos de coordinación que se celebren al efecto;
 
@@ -287,6 +415,8 @@ VII. Coordinar el Sistema Nacional de Salud;
 
 VII bis. Regular, desarrollar, coordinar, evaluar y supervisar las acciones de protección social en salud;
 
+*Fracción adicionada DOF 15-05-2003*
+
 VIII. Realizar la evaluación general de la prestación de servicios de salud en materia de salubridad general en todo el territorio nacional;
 
 IX. Ejercer la coordinación y la vigilancia general del cumplimiento de las disposiciones de esta Ley y demás normas aplicables en materia de salubridad general, y
@@ -295,7 +425,11 @@ X. Las demás que sean necesarias para hacer efectivas las facultades anteriores
 
 B. Corresponde a los gobiernos de las entidades federativas, en materia de salubridad general, como autoridades locales y dentro de sus respectivas jurisdicciones territoriales:
 
-I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, II Bis, IV, IV Bis, IV Bis 1, IV Bis 2, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXVI Bis y XXVII Bis, del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
+*Párrafo reformado DOF 14-07-2008*
+
+I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, II Bis, IV, IV Bis, IV Bis 1, IV Bis 2, IV Bis 3, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXVI Bis y XXVII Bis, del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
+
+*Fracción reformada DOF 15-05-2003, 24-02-2005, 14-07-2008, 05-01-2009, 10-06-2011, 28-11-2016*
 
 II. Coadyuvar a la consolidación y funcionamiento del Sistema Nacional de Salud, y planear, organizar y desarrollar sistemas estatales de salud, procurando su participación programática en el primero;
 
@@ -311,13 +445,19 @@ VII. Las demás atribuciones específicas que se establezcan en esta Ley y demá
 
 C. Corresponde a la Federación y a las entidades federativas la prevención del consumo de narcóticos, atención a las adicciones y persecución de los delitos contra la salud, en los términos del artículo 474 de esta Ley.
 
+*Apartado adicionado DOF 20-08-2009*
+
 #### Artículo 14.
 
 (Se deroga).
 
+*Artículo reformado DOF 27-05-1987. Derogado DOF 07-05-1997*
+
 #### Artículo 15.
 
-El Consejo de Salubridad General es un órgano que depende directamente del Presidente de la República en los términos del Artículo 73, fracción XVI, base 1a. de la Constitución Política de los Estados Unidos Mexicanos. Está integrado por un presidente que será el Secretario de Salud, un secretario y trece vocales titulares, dos de los cuales serán los presidentes de la Academia Nacional de Medicina y de la Academia Mexicana de Cirugía, y los vocales que su propio reglamento determine. Los miembros del Consejo serán designados y removidos por el Presidente de la República, quien deberá nombrar para tales cargos, a profesionales especializados en cualquiera de las ramas sanitarias.
+El Consejo de Salubridad General es un órgano que depende directamente del Presidente de la República en los términos del artículo 73, fracción XVI, base 1a. de la Constitución Política de los Estados Unidos Mexicanos. Está integrado por un presidente que será el Secretario de Salud, un secretario y trece vocales titulares, dos de los cuales serán los presidentes de la Academia Nacional de Medicina y de la Academia Mexicana de Cirugía, y los vocales que su propio reglamento determine. Los miembros del Consejo serán designados y removidos por el Presidente de la República, quien deberá nombrar para tales cargos, a profesionales especializados en cualquiera de las ramas sanitarias.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 16.
 
@@ -343,9 +483,13 @@ VII. Rendir opiniones y formular sugerencias al Ejecutivo Federal tendientes al 
 
 VII bis. Proponer a las autoridades sanitarias el otorgamiento de reconocimientos y estímulos para las instituciones y personas que se distingan por sus méritos a favor de la salud, y
 
+*Fracción adicionada DOF 07-05-1997*
+
 VIII. Analizar las disposiciones legales en materia de salud y formular propuestas de reformas o adiciones a las mismas, y
 
 IX. Las demás que le correspondan conforme a la fracción XVI del artículo 73 de la Constitución Política de los Estados Unidos Mexicanos y esta Ley.
+
+*Fracción reformada DOF 15-05-2003*
 
 #### Artículo 17 bis.
 
@@ -357,6 +501,8 @@ I. Efectuar la evaluación de riesgos a la salud en las materias de su competenc
 
 II. Proponer al Secretario de Salud la política nacional de protección contra riesgos sanitarios así como su instrumentación en materia de: establecimientos de salud; medicamentos y otros insumos para la salud; disposición de órganos, tejidos, células de seres humanos y sus componentes; alimentos y bebidas, productos cosméticos; productos de aseo; tabaco, plaguicidas, nutrientes vegetales, sustancias tóxicas o peligrosas para la salud; productos biotecnológicos, suplementos alimenticios, materias primas y aditivos que intervengan en la elaboración de los productos anteriores; así como de prevención y control de los efectos nocivos de los factores ambientales en la salud del hombre, salud ocupacional y saneamiento básico;
 
+*Fracción reformada DOF 07-06-2011*
+
 III. Elaborar y expedir las normas oficiales mexicanas relativas a los productos, actividades, servicios y establecimientos materia de su competencia, salvo en las materias a que se refieren las fracciones I y XXVI del artículo 3o. de esta Ley;
 
 IV. Evaluar, expedir o revocar las autorizaciones que en las materias de su competencia se requieran, así como aquellos actos de autoridad que para la regulación, el control y el fomento sanitario se establecen o deriven de esta Ley, sus reglamentos, las normas oficiales mexicanas y los demás ordenamientos aplicables;
@@ -365,9 +511,13 @@ V. Expedir certificados oficiales de condición sanitaria de procesos, productos
 
 VI. Ejercer el control y vigilancia sanitarios de los productos señalados en la fracción II de este artículo, de las actividades relacionadas con los primeros, de su importación y exportación, así como de los establecimientos destinados al proceso de dichos productos y los establecimientos de salud, con independencia de las facultades que en materia de procesos y prácticas aplicables en los establecimientos dedicados al sacrificio de animales y procesamiento primario de bienes de origen animal para consumo humano, tenga la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación en términos de lo dispuesto por la Ley Federal de Sanidad Animal;
 
+*Fracción reformada DOF 07-06-2012*
+
 VII. Ejercer el control y vigilancia sanitarios de la publicidad de las actividades, productos y servicios a los que se refiere esta Ley y sus reglamentos;
 
 VIII. Ejercer el control y la vigilancia sanitarios de la disposición y trasplantes de órganos y tejidos y células de seres humanos, salvo lo dispuesto por los artículos 329, 332, 338 y 339 de esta Ley;
+
+*Fracción reformada DOF 11-06-2009*
 
 IX. Ejercer las atribuciones que esta Ley y sus reglamentos le confieren a la Secretaría de Salud en materia de sanidad internacional, con excepción de lo relativo a personas;
 
@@ -379,6 +529,8 @@ XII. Participar, en coordinación con las unidades administrativas competentes d
 
 XIII. Las demás facultades que otras disposiciones legales le confieren a la Secretaría de Salud en las materias que conforme a lo dispuesto en este artículo sean competencia de la Comisión.
 
+*Artículo adicionado DOF 30-06-2003*
+
 #### Artículo 17 bis 1.
 
 El órgano desconcentrado a que se refiere el artículo 17 bis tendrá, únicamente, autonomía administrativa, técnica y operativa y su presupuesto estará constituido por:
@@ -389,15 +541,23 @@ II. Los recursos financieros que le sean asignados, así como aquellos que, en l
 
 Los ingresos que la Comisión Federal para la Protección contra Riesgos Sanitarios obtenga por concepto de donativos nacionales e internacionales, rescate de seguros y otros ingresos de carácter excepcional podrán ser recuperados por dicha Comisión y destinados a su gasto de operación conforme a lo que establezca el Presupuesto de Egresos de la Federación para el ejercicio fiscal correspondiente.
 
+*Artículo adicionado DOF 30-06-2003*
+
 #### Artículo 17 bis 2.
 
 Al frente de la Comisión Federal para la Protección contra Riesgos Sanitarios estará un Comisionado Federal el cual será nombrado por el Presidente de la República, a propuesta del Secretario de Salud; siendo la Secretaría de Salud a quien corresponderá la supervisión de este órgano desconcentrado.
+
+*Artículo adicionado DOF 30-06-2003*
 
 #### Artículo 18.
 
 Las bases y modalidades de ejercicio coordinado de las atribuciones de la Federación y de las entidades federativas en la prestación de servicios de salubridad general, se establecerán en los acuerdos de coordinación que suscriba la Secretaría de Salud con los gobiernos de las entidades federativas, en el marco del Convenio Unico de Desarrollo.
 
 La Secretaría de Salud propondrá la celebración de acuerdos de coordinación con los gobiernos de las entidades federativas para la participación de éstos en la prestación de los servicios a que se refieren las fracciones I, III, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley.
+
+*Párrafo reformado DOF 26-05-2000*
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 19.
 
@@ -407,11 +567,13 @@ Los recursos que aporten las partes quedarán expresamente afectos a los fines d
 
 #### Artículo 20.
 
-Las estructuras administrativas a que se refiere el segundo párrafo del Artículo 19 de esta Ley, se ajustarán a las siguientes bases;
+Las estructuras administrativas a que se refiere el segundo párrafo del artículo 19 de esta Ley, se ajustarán a las siguientes bases;
 
 I. Se regirán por las disposiciones de esta Ley y demás normas aplicables, y por las previsiones de los acuerdos de coordinación que se celebren;
 
 II. Se establecerán coordinadamente entre la Federación, por conducto de la Secretaría de Salud, y los gobiernos de las entidades federativas;
+
+*Fracción reformada DOF 27-05-1987*
 
 III. Podrán tener personalidad jurídica y patrimonio propios y funciones de autoridad, en su caso, de conformidad con los instrumentos legales de creación;
 
@@ -419,9 +581,13 @@ IV. Contarán con un consejo interno, que será presidido por el titular del eje
 
 V. Los titulares de las estructuras administrativas serán designados por el Secretario de Salud, a propuesta de los ejecutivos locales, y deberán tener preferentemente experiencias en salud pública;
 
+*Fracción reformada DOF 27-05-1987*
+
 VI. Tendrán a su cargo la administración de los recursos que aporten las partes, con sujeción al régimen legal que les corresponda;
 
 VII. Promoverán y vigilarán la aplicación de principios, normas oficiales mexicanas y procedimientos uniformes;
+
+*Fracción reformada DOF 07-05-1997*
 
 VIII. Tendrán participación representantes de los usuarios, así como de los trabajadores al servicio de éstas estructuras, en los términos de las disposiciones que al efecto se expidan, y
 
@@ -437,7 +603,7 @@ II. Determinarán las funciones que corresponda desarrollar a las partes, con in
 
 III. Describirán los bienes y recursos que aporten las partes, con la especificación del régimen a que quedarán sujetos;
 
-IV. Establecerán las estructuras administrativas a que se refiere el Artículo 19, determinando sus modalidades orgánicas y funcionales;
+IV. Establecerán las estructuras administrativas a que se refiere el artículo 19, determinando sus modalidades orgánicas y funcionales;
 
 V. Desarrollarán el procedimiento para la elaboración de los proyectos de programas y presupuestos anuales y determinarán los programas de actividades que vayan a desarrollarse;
 
@@ -449,6 +615,8 @@ VIII. Indicarán las medidas legales o administrativas que las partes se obligue
 
 IX. Establecerán las normas y procedimientos de control que corresponderán a la Secretaría de Salud;
 
+*Fracción reformada DOF 27-05-1987*
+
 X. Establecerán la duración del Acuerdo y las causas de terminación anticipada del mismo;
 
 XI. Indicarán el procedimiento para la resolución de las controversias que, en su caso, se susciten con relación al cumplimiento y ejecución del acuerdo, con sujeción a las disposiciones legales aplicables, y
@@ -457,7 +625,7 @@ XII. Contendrán las demás estipulaciones que las partes consideren necesarias 
 
 #### Artículo 22.
 
-Los ingresos que se obtengan por los servicios de salubridad general que se presten en los términos de los acuerdos de coordinación a que se refieren los Artículos anteriores, se afectarán al mismo concepto, en la forma que establezca la legislación fiscal aplicable.
+Los ingresos que se obtengan por los servicios de salubridad general que se presten en los términos de los acuerdos de coordinación a que se refieren los artículos anteriores, se afectarán al mismo concepto, en la forma que establezca la legislación fiscal aplicable.
 
 ## TITULO TERCERO · Prestación de los Servicios de Salud
 
@@ -497,6 +665,8 @@ III. La atención médica integral, que comprende la atención médica integrada
 
 Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos y psíquicos de las personas, realizadas preferentemente en una sola consulta;
 
+*Fracción reformada DOF 05-01-2009, 13-01-2014*
+
 IV. La atención materno-infantil;
 
 V. La planificación familiar;
@@ -509,13 +679,21 @@ VIII. La disponibilidad de medicamentos y otros insumos esenciales para la salud
 
 IX. La promoción de un estilo de vida saludable;
 
+*Fracción reformada DOF 30-01-2012, 14-10-2015*
+
 X. La asistencia social a los grupos más vulnerables y, de éstos, de manera especial, a los pertenecientes a las comunidades indígenas, y
 
+*Fracción reformada DOF 19-09-2006, 30-01-2012*
+
 XI. La atención médica a los adultos mayores en áreas de salud geriátrica.
+
+*Fracción adicionada DOF 30-01-2012*
 
 #### Artículo 28.
 
 Para los efectos del artículo anterior, habrá un Cuadro Básico de Insumos para el primer nivel de atención médica y un Catálogo de Insumos para el segundo y tercer nivel, elaborados por el Consejo de Salubridad General a los cuales se ajustarán las instituciones públicas del Sistema Nacional de Salud, y en los que se agruparán, caracterizarán y codificarán los insumos para la salud. Para esos efectos, participarán en su elaboración: La Secretaría de Salud, las instituciones públicas de seguridad social y las demás que señale el Ejecutivo Federal.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 15-05-2003*
 
 #### Artículo 28 Bis.
 
@@ -533,19 +711,27 @@ Los profesionales que podrán prescribir medicamentos son:
 
 Los profesionales a que se refiere el presente artículo deberán contar con cédula profesional expedida por las autoridades educativas competentes. Los pasantes en servicio social, de cualquiera de las carreras antes mencionadas y los enfermeros podrán prescribir ajustándose a las especificaciones que determine la Secretaría.
 
+*Artículo adicionado DOF 05-03-2012*
+
 #### Artículo 29.
 
 Del Cuadro Básico de Insumos del Sector Salud, la Secretaría de Salud determinará la lista de medicamentos y otros insumos esenciales para la salud, y garantizará su existencia permanente y disponibilidad a la población que los requiera, en coordinación con las autoridades competentes.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 30.
 
-La Secretaría de Salud apoyará a las dependencias competentes en la vigilancia de los establecimientos de los sectores público, social y privado dedicados al expendio de medicamentos y a la provisión de insumos para su elaboración, a fin de que adecúen a lo establecido en el Artículo anterior.
+La Secretaría de Salud apoyará a las dependencias competentes en la vigilancia de los establecimientos de los sectores público, social y privado dedicados al expendio de medicamentos y a la provisión de insumos para su elaboración, a fin de que adecúen a lo establecido en el artículo anterior.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 31.
 
 La Secretaría de Economía, oyendo la opinión de la Secretaría de Salud, asegurará la adecuada distribución y comercialización y fijará los precios máximos de venta al público de los medicamentos e insumos. La Secretaría de Hacienda y Crédito Público tendrá la intervención que le corresponda en la determinación de precios, cuando tales bienes sean producidos por el sector público.
 
 La Secretaría de Salud proporcionará los elementos técnicos a la Secretaría de Economía, acerca de la importación de insumos para la salud.
+
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
 
 ### CAPITULO II · Atención Médica
 
@@ -555,6 +741,8 @@ Se entiende por atención médica el conjunto de servicios que se proporcionan a
 
 Para efectos del párrafo anterior los prestadores de servicios de salud podrán apoyarse en las Guías de Práctica Clínica y los medios electrónicos de acuerdo con las normas oficiales mexicanas que al efecto emita la Secretaría de Salud.
 
+*Artículo reformado DOF 28-05-2012, 01-06-2016*
+
 #### Artículo 33.
 
 Las actividades de atención médica son:
@@ -563,9 +751,15 @@ I. Preventivas, que incluyen las de promoción general y las de protección espe
 
 II. Curativas, que tienen como fin efectuar un diagnóstico temprano y proporcionar tratamiento oportuno;
 
+*Fracción reformada DOF 05-01-2009*
+
 III. De rehabilitación, que incluyen acciones tendientes a optimizar las capacidades y funciones de las personas con discapacidad, y
 
+*Fracción reformada DOF 05-01-2009, 08-04-2013*
+
 IV. Paliativas, que incluyen el cuidado integral para preservar la calidad de vida del paciente, a través de la prevención, tratamiento y control del dolor, y otros síntomas físicos y emocionales por parte de un equipo profesional multidisciplinario.
+
+*Fracción adicionada DOF 05-01-2009*
 
 ### CAPITULO III · Prestadores de Servicios de Salud
 
@@ -583,9 +777,13 @@ IV. Otros que se presten de conformidad con lo que establezca la autoridad sanit
 
 #### Artículo 35.
 
-Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a los residentes del país que así lo requieran, regidos por criterios de universalidad y de gratuidad en el momento de usar los servicios, fundados en las condiciones socioeconómicas de los usuarios.
+Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a los residentes del país que así lo requieran, preferentemente a favor de personas pertenecientes a grupos sociales en situación de vulnerabilidad, regidos por criterios de universalidad y de gratuidad en el momento de usar los servicios, fundados en las condiciones socioeconómicas de los usuarios.
 
-Los derechohabientes de las instituciones de seguridad social podrán acceder a los servicios a que se refiere el párrafo anterior en los términos de los convenios que al efecto se suscriban con dichas instituciones, de conformidad con las disposiciones aplicables
+*Párrafo reformado DOF 27-01-2017*
+
+Los derechohabientes de las instituciones de seguridad social podrán acceder a los servicios a que se refiere el párrafo anterior en los términos de los convenios que al efecto se suscriban con dichas instituciones, de conformidad con las disposiciones aplicables.
+
+*Artículo reformado DOF 15-05-2003*
 
 #### Artículo 36.
 
@@ -595,9 +793,13 @@ Para la determinación de las cuotas de recuperación se tomará en cuenta el co
 
 Las cuotas de recuperación se fundarán en principios de solidaridad social y guardarán relación con los ingresos de los usuarios, debiéndose eximir del cobro cuando el usuario carezca de recursos para cubrirlas, o en las zonas de menor desarrollo económico y social conforme a las disposiciones de la Secretaría de Salud.
 
+*Párrafo reformado DOF 27-05-1987*
+
 A los extranjeros que ingresen al país con el propósito predominante de hacer uso de los servicios de salud, se cobrará íntegramente el costo de los mismos, excepto en los casos de urgencias.
 
 Se eximirá del cobro de las cuotas de recuperación por concepto de atención médica y medicamentos, a todo menor a partir de su nacimiento hasta cinco años cumplidos, que no sea beneficiario o derechohabiente de alguna institución del sector salud. Para el cumplimiento de esta disposición, será requisito indispensable que la familia solicitante se encuentre en un nivel de ingreso correspondiente a los tres últimos deciles establecidos por la Secretaría de Salud.
+
+*Párrafo adicionado DOF 18-01-2005*
 
 #### Artículo 37.
 
@@ -609,7 +811,7 @@ Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que preveng
 
 #### Artículo 38.
 
-Son servicios de salud privados los que presten personas físicas o morales en las condiciones que convengan con los usuarios, y sujetas a los ordenamientos legales, civiles y mercantiles. En materia de tarifas, se aplicará lo dispuesto en el Artículo 43 de esta Ley.
+Son servicios de salud privados los que presten personas físicas o morales en las condiciones que convengan con los usuarios, y sujetas a los ordenamientos legales, civiles y mercantiles. En materia de tarifas, se aplicará lo dispuesto en el artículo 43 de esta Ley.
 
 Estos servicios pueden ser contratados directamente por los usuarios o a través de sistemas de seguros, individuales o colectivos.
 
@@ -635,13 +837,19 @@ II. En los casos de establecimientos de atención médica que lleven a cabo acti
 
 Los Comités Hospitalarios de Bioética y de Ética en la Investigación se sujetarán a la legislación vigente y a los criterios que establezca la Comisión Nacional de Bioética. Serán interdisciplinarios y deberán estar integrados por personal médico de distintas especialidades y por personas de las profesiones de psicología, enfermería, trabajo social, sociología, antropología, filosofía o derecho que cuenten con capacitación en bioética, siendo imprescindible contar con representantes del núcleo afectado o de personas usuarias de los servicios de salud, hasta el número convenido de sus miembros, guardando equilibrio de género, quienes podrán estar adscritos o no a la unidad de salud o establecimiento.
 
+*Artículo adicionado DOF 14-12-2011*
+
 #### Artículo 42.
 
 La Secretaría de Salud proporcionará a la Secretaría de Hacienda y Crédito Público las normas oficiales mexicanas de salud para los seguros personales de gastos médicos y hospitalización.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 43.
 
 Los servicios de salud de carácter social y privado, con excepción del servicio personal independiente, estarán sujetos a las tarifas que establezca la Secretaría de Economía, oyendo la opinión de la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
 
 #### Artículo 44.
 
@@ -651,9 +859,13 @@ Los establecimientos particulares para el internamiento de enfermos, prestarán 
 
 Corresponde a la Secretaría de Salud vigilar y controlar la creación y funcionamiento de todo tipo de establecimientos de servicios de salud, así como fijar las normas oficiales mexicanas a las que deberán sujetarse.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 46.
 
 La construcción, mantenimiento, operación y equipamiento de los establecimientos dedicados a la prestación de servicios de salud, en cualquiera de sus modalidades podrán aplicar las tecnologías factibles y ambientalmente adecuadas para promover mayor autosuficiencia, sustentabilidad y salud ambiental además, se sujetará a las normas oficiales mexicanas que, con fundamento en esta Ley y demás disposiciones generales aplicables, expida la Secretaría de Salud, sin perjuicio de la intervención que corresponda a otras autoridades.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 04-06-2015*
 
 #### Artículo 47.
 
@@ -661,15 +873,23 @@ Los establecimientos de servicios de salud deberán presentar aviso de funcionam
 
 El aviso a que se refiere el párrafo anterior deberá presentarse por lo menos treinta días anteriores a aquel en que se pretendan iniciar operaciones y contener los requisitos establecidos en el artículo 200 Bis de esta Ley.
 
+*Párrafo reformado DOF 03-06-2014*
+
 En la operación y funcionamiento de los establecimientos de servicios de salud se deberán satisfacer los requisitos que establezcan los reglamentos y normas oficiales mexicanas correspondientes.
+
+*Artículo reformado DOF 07-05-1997*
 
 #### Artículo 48.
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias y en coordinación con las autoridades educativas, vigilar el ejercicio de los profesionales, técnicos y auxiliares de la salud en la prestación de los servicios respectivos.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 49.
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, coadyuvarán con las autoridades educativas competentes para la promoción y fomento de la constitución de colegios, asociaciones y organizaciones de profesionales, técnicos y auxiliares de la salud, y estimularán su participación en el Sistema Nacional de Salud, como instancias éticas del ejercicio de las profesiones, promotoras de la superación permanente de sus miembros, así como consultoras de las autoridades sanitarias, cuando éstas lo requieran.
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO IV · Usuarios de los Servicios de Salud y Participación de la Comunidad
 
@@ -683,11 +903,17 @@ Los usuarios tendrán derecho a obtener prestaciones de salud oportunas y de cal
 
 Los usuarios tendrán el derecho de elegir, de manera libre y voluntaria, al médico que los atienda de entre los médicos de la unidad del primer nivel de atención que les corresponda por domicilio, en función del horario de labores y de la disponibilidad de espacios del médico elegido y con base en las reglas generales que determine cada institución. En el caso de las instituciones de seguridad social, sólo los asegurados podrán ejercer este derecho, a favor suyo y de sus beneficiarios.
 
+*Artículo reformado DOF 17-04-2009*
+
 #### Artículo 51 Bis 1.
 
 Los usuarios tendrán derecho a recibir información suficiente, clara, oportuna, y veraz, así como la orientación que sea necesaria respecto de su salud y sobre los riesgos y alternativas de los procedimientos, diagnósticos terapéuticos y quirúrgicos que se le indiquen o apliquen.
 
 Cuando se trate de la atención a los usuarios originarios de pueblos y comunidades indígenas, estos tendrán derecho a obtener información necesaria en su lengua.
+
+*Párrafo adicionado DOF 05-03-2012*
+
+*Artículo adicionado DOF 17-04-2009*
 
 #### Artículo 51 Bis 2.
 
@@ -695,9 +921,13 @@ Los usuarios tienen derecho a decidir libremente sobre la aplicación de los pro
 
 Los usuarios de los servicios públicos de salud en general, contarán con facilidades para acceder a una segunda opinión.
 
+*Artículo adicionado DOF 17-04-2009*
+
 #### Artículo 51 Bis 3.
 
 Las quejas que los usuarios presenten por la atención médica recibida, deberán ser atendidas y resueltas en forma oportuna y efectiva por los prestadores de servicios de salud o por las instancias que las instituciones de salud tengan definidas para tal fin, cuando la solución corresponda a su ámbito de competencia.
+
+*Artículo adicionado DOF 17-04-2009*
 
 #### Artículo 52.
 
@@ -707,13 +937,19 @@ Los usuarios deberán ajustarse a las reglamentaciones internas de las instituci
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, establecerán los procedimientos para regular las modalidades de acceso a los servicios públicos a la población en general y a los servicios sociales y privados.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 53 Bis.
 
 Los prestadores de servicios de salud, para efectos de identificación de usuarios de los servicios de salud, incluyendo los derechohabientes de los organismos de seguridad social, podrán implementar registros biométricos y otros medios de identificación electrónica.
 
+*Artículo adicionado DOF 10-05-2016*
+
 #### Artículo 54.
 
 Las autoridades sanitarias competentes y las propias instituciones de salud, establecerán procedimientos de orientación y asesoría a los usuarios sobre el uso de los servicios de salud que requieran, así como mecanismos para que los usuarios o solicitantes presenten sus quejas, reclamaciones y sugerencias respecto de la prestación de los servicios de salud y en relación a la falta de probidad, en su caso, de los servidores públicos. En el caso de las poblaciones o comunidades indígenas las autoridades sanitarias brindarán la asesoría y en su caso la orientación en español y en la lengua o lenguas en uso en la región o comunidad.
+
+*Artículo reformado DOF 19-09-2006*
 
 #### Artículo 55.
 
@@ -743,6 +979,8 @@ V. Formulación de sugerencias para mejorar los servicios de salud;
 
 V bis. Información a las autoridades sanitarias acerca de efectos secundarios y reacciones adversas por el uso de medicamentos y otros insumos para la salud o por el uso, desvío o disposición final de substancias tóxicas o peligrosas y sus desechos, y
 
+*Fracción adicionada DOF 07-05-1997*
+
 VI. Información a las autoridades competentes de las irregularidades o deficiencias que se adviertan en la prestación de servicios de salud, y
 
 VII. Otras actividades que coadyuven a la protección de la salud.
@@ -750,6 +988,8 @@ VII. Otras actividades que coadyuven a la protección de la salud.
 #### Artículo 59.
 
 Las dependencias y entidades del sector salud y los gobiernos de las entidades federativas, promoverán y apoyarán la constitución de grupos, asociaciones y demás instituciones que tengan por objeto participar organizadamente en los programas de promoción y mejoramiento de la salud individual o colectiva, así como en los de prevención de enfermedades y accidentes, y de prevención de la discapacidad y de rehabilitación de personas con discapacidad, así como en los cuidados paliativos.
+
+*Artículo reformado DOF 05-01-2009, 08-04-2013*
 
 #### Artículo 60.
 
@@ -761,25 +1001,49 @@ La acción popular podrá ejercitarse por cualquier persona, bastando para darle
 
 #### Artículo 61.
 
-El objeto del presente Capítulo es la protección materno–infantil y la promoción de la salud materna, que abarca el período que va del embarazo, parto, post-parto y puerperio, en razón de la condición de vulnerabilidad en que se encuentra la mujer y el producto.
+El objeto del presente Capítulo es la protección materno-infantil y la promoción de la salud materna, que abarca el período que va del embarazo, parto, post-parto y puerperio, en razón de la condición de vulnerabilidad en que se encuentra la mujer y el producto.
+
+*Párrafo adicionado DOF 07-06-2012*
 
 La atención materno-infantil tiene carácter prioritario y comprende, entre otras, las siguientes acciones:
 
+*Párrafo reformado DOF 07-06-2012*
+
 I. La atención integral de la mujer durante el embarazo, el parto y el puerperio, incluyendo la atención psicológica que requiera;
+
+*Fracción reformada DOF 07-06-2012*
 
 I Bis. La atención de la transmisión del VIH/Sida y otras Infecciones de Transmisión Sexual, en mujeres embarazadas a fin de evitar la transmisión perinatal;
 
+*Fracción adicionada DOF 15-01-2014*
+
 II. La atención del niño y la vigilancia de su crecimiento, desarrollo integral, incluyendo la promoción de la vacunación oportuna, atención prenatal, así como la prevención y detección de las condiciones y enfermedades hereditarias y congénitas, y en su caso atención, que incluya la aplicación de la prueba del tamiz ampliado, y su salud visual;
+
+*Fracción reformada DOF 24-02-2005, 25-01-2013*
 
 III. La revisión de retina y tamiz auditivo al prematuro;
 
-IV. La aplicación del tamiz oftalmológico neonatal, a la cuarta semana del nacimiento, para la detección temprana de malformaciones que puedan causar ceguera, y su tratamiento, en todos sus grados, y
+*Fracción reformada DOF 25-01-2013*
 
-V. La atención del niño y su vigilancia durante el crecimiento y desarrollo, y promoción de la integración y del bienestar familiar.
+IV. La aplicación del tamiz oftalmológico neonatal, a la cuarta semana del nacimiento, para la detección temprana de malformaciones que puedan causar ceguera, y su tratamiento, en todos sus grados;
+
+*Fracción adicionada DOF 24-02-2005. Reformada DOF 25-01-2013, 16-12-2016*
+
+V. El diagnóstico oportuno y atención temprana de la displasia en el desarrollo de la cadera, a través del examen clínico en la primera semana del nacimiento, en el primer mes de edad y a los dos, cuatro, seis, nueve y doce meses de edad; así como la toma de ultrasonido de cadera o radiografía anteposterior de pelvis, entre el primer y cuarto mes de vida, y
+
+*Fracción adicionada DOF 16-12-2016*
+
+VI. La atención del niño y su vigilancia durante el crecimiento y desarrollo, y promoción de la integración y del bienestar familiar.
+
+*Fracción adicionada DOF 24-02-2005. Reformada DOF 25-01-2013. Recorrida DOF 16-12-2016*
+
+*Artículo publicado completo DOF 16-12-2016*
 
 #### Artículo 61 Bis.
 
 Toda mujer embarazada, tiene derecho a obtener servicios de salud en los términos a que se refiere el Capítulo IV del Título Tercero de esta Ley y con estricto respeto de sus derechos humanos.
+
+*Artículo adicionado DOF 07-06-2012*
 
 #### Artículo 62.
 
@@ -797,19 +1061,39 @@ I. Procedimientos que permitan la participación activa de la familia en la prev
 
 II. Acciones de orientación y vigilancia institucional, capacitación y fomento para la lactancia materna y amamantamiento, incentivando a que la leche materna sea alimento exclusivo durante seis meses y complementario hasta avanzado el segundo año de vida y, en su caso, la ayuda alimentaria directa tendiente a mejorar el estado nutricional del grupo materno infantil, además de impulsar, la instalación de lactarios en los centros de trabajo de los sectores público y privado;
 
+*Fracción reformada DOF 31-05-2009, 07-06-2012, 02-04-2014, 19-12-2014*
+
 II Bis. Al menos un banco de leche humana por cada entidad federativa en alguno de sus establecimientos de salud que cuente con servicios neonatales;
+
+*Fracción adicionada DOF 07-06-2012. Reformada DOF 10-05-2016*
 
 III. Acciones para controlar las enfermedades prevenibles por vacunación, los procesos diarreicos y las infecciones respiratorias agudas de los menores de 5 años, y
 
+*Fracción reformada DOF 31-05-2009*
+
+III Bis. Acciones de diagnóstico y atención temprana de la displasia en el desarrollo de cadera, durante el crecimiento y desarrollo de los menores de 5 años, y
+
+*Fracción adicionada DOF 16-12-2016*
+
 IV. Acciones de capacitación para fortalecer la competencia técnica de las parteras tradicionales, para la atención del embarazo, parto y puerperio.
+
+*Fracción adicionada DOF 31-05-2009*
+
+*Artículo reformado DOF 14-06-1991*
+
+*Artículo publicado completo DOF 16-12-2016*
 
 #### Artículo 64 Bis.
 
 La Secretaría de Salud impulsará la participación de los sectores social y privado, así como de la sociedad en general, para el fortalecimiento de los servicios de salud en materia de atención materno-infantil. Para tal efecto, promoverá la creación de Redes de Apoyo a la Salud Materno-Infantil, tanto en el ámbito federal, como en las entidades federativas, con la finalidad de facilitar el acceso a las mujeres embarazadas a información relativa a la prestación de servicios de atención médica en esta materia, y en su caso, brindarles apoyo para el acceso a ellos.
 
+*Artículo adicionado DOF 07-06-2012*
+
 #### Artículo 64 Bis 1.
 
 Los servicios de salud a que hace referencia el artículo 34 de la presente Ley, prestarán atención expedita a las mujeres embarazadas que presenten una urgencia obstétrica, solicitada de manera directa o a través de la referencia de otra unidad médica, en las unidades con capacidad para la atención de urgencias obstétricas, independientemente de su derechohabiencia o afiliación a cualquier esquema de aseguramiento.
+
+*Artículo adicionado DOF 12-11-2015*
 
 #### Artículo 65.
 
@@ -821,15 +1105,21 @@ II. Las actividades recreativas, de esparcimiento y culturales destinadas a fort
 
 III. La vigilancia de actividades ocupacionales que puedan poner en peligro la salud física y mental de los menores y de las mujeres embarazadas, y
 
-IV. Acciones relacionadas con educación básica, alfabetización de adultos, accesos al agua potable y medios sanitarios de eliminación de excreta.
+IV. Acciones relacionadas con educación básica, alfabetización de adultos, acceso al agua potable y medios sanitarios de eliminación de excreta.
+
+*Fracción reformada DOF 14-06-1991. Fe de erratas a la fracción DOF 12-07-1991*
 
 #### Artículo 66.
 
 En materia de higiene escolar, corresponde a las autoridades sanitarias establecer las normas oficiales mexicanas para proteger la salud del educando y de la comunidad escolar. Las autoridades educativas y sanitarias se coordinarán para la aplicación de las mismas.
 
+*Párrafo reformado DOF 07-05-1997*
+
 La prestación de servicios de salud a los escolares se efectuará de conformidad con las bases de coordinación que se establezcan entre las autoridades sanitarias y educativas competentes.
 
 En el diseño de las Normas Oficiales Mexicanas señaladas en el primer párrafo del presente artículo, las autoridades sanitarias podrán promover mecanismos de atención a las víctimas y victimarios del acoso o violencia escolar.
+
+*Párrafo adicionado DOF 01-06-2016*
 
 ### CAPITULO VI · Servicios de Planificación Familiar
 
@@ -842,6 +1132,10 @@ Los servicios que se presten en la materia constituyen un medio para el ejercici
 Quienes practiquen esterilización sin la voluntad del paciente o ejerzan presión para que éste la admita serán sancionados conforme a las disposiciones de esta Ley, independientemente de la responsabilidad penal en que incurran.
 
 En materia de planificación familiar, las acciones de información y orientación educativa en las comunidades indígenas deberán llevarse a cabo en español y en la lengua o lenguas indígenas en uso en la región o comunidad de que se trate.
+
+*Párrafo adicionado DOF 19-09-2006*
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 68.
 
@@ -863,15 +1157,23 @@ VI. La recopilación, sistematización y actualización de la información neces
 
 La Secretaría de Salud, con base en las políticas establecidas por el Consejo Nacional de Población para la prestación de servicios de planificación familiar y de educación sexual, definirá las bases para evaluar las prácticas de métodos anticonceptivos, por lo que toca a su prevalecencia y a sus efectos sobre la salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 70.
 
 La Secretaría de Salud coordinará las actividades de las dependencias y entidades del sector salud para instrumentar y operar las acciones del programa nacional de planificación familiar que formule el Consejo Nacional de Población, de conformidad con las disposiciones de la Ley General de Población y de su Reglamento, y cuidará que se incorporen al programa sectorial.
 
 Para efectos del párrafo anterior, la Secretaría de Salud en coordinación con los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, impulsarán, entre otras, acciones en materia de educación sexual y planificación familiar dirigidas a la población adolescente.
 
+*Párrafo adicionado DOF 01-06-2016*
+
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 71.
 
 La Secretaría de Salud prestará, a través del Consejo Nacional de Población, el asesoramiento que para la elaboración de programas educativos en materia de planificación familiar y educación sexual le requiera el sistema educativo nacional.
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO VII · Salud Mental
 
@@ -883,11 +1185,17 @@ Para los efectos de esta Ley, se entiende por salud mental el estado de bienesta
 
 La atención de los trastornos mentales y del comportamiento deberá brindarse con un enfoque comunitario, de reinserción psicosocial y con estricto respeto a los derechos humanos de los usuarios de estos servicios.
 
+*Artículo reformado DOF 05-08-2011, 15-01-2013*
+
 #### Artículo 73.
 
 Para la promoción de la salud mental y la atención de las personas con trastornos mentales y del comportamiento, la Secretaría de Salud, las instituciones de salud y los gobiernos de las entidades federativas, en coordinación con las autoridades competentes en cada materia, fomentarán y apoyarán:
 
+*Párrafo reformado DOF 15-01-2013*
+
 I. El desarrollo de actividades educativas, socioculturales y recreativas con carácter permanente que contribuyan a la salud mental, preferentemente a grupos en situación de vulnerabilidad.
+
+*Fracción reformada DOF 15-01-2013, 04-11-2015*
 
 II. La difusión de las orientaciones para la promoción de la salud mental, así como el conocimiento y prevención de los trastornos mentales y del comportamiento;
 
@@ -895,17 +1203,33 @@ III. La realización de programas para la prevención y control del uso de subst
 
 IV. Las acciones y campañas de promoción de los derechos de las personas con trastornos mentales y del comportamiento, así como de sensibilización para reducir el estigma y la discriminación, a fin de favorecer el acceso oportuno de la atención;
 
+*Fracción reformada DOF 15-01-2013*
+
 V. La implementación estratégica y gradual de servicios de salud mental en establecimientos de la red del Sistema Nacional de Salud en todos sus niveles de atención, que permita abatir la brecha de atención;
+
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-06-2015*
 
 V Bis. La promoción de programas de atención, que consideren, entre otros, los hospitales de día, servicios de consulta externa, centros de día, casas de medio camino y talleres protegidos;
 
+*Fracción adicionada DOF 04-06-2015*
+
 VI. La investigación multidisciplinaria en materia de salud mental;
+
+*Fracción adicionada DOF 15-01-2013*
 
 VII. La participación de observadores externos para vigilar el pleno respeto de los derechos humanos de las personas con trastornos mentales y del comportamiento, que son atendidas en los establecimientos de la red del Sistema Nacional de Salud;
 
+*Fracción adicionada DOF 15-01-2013. Reformada DOF 04-11-2015*
+
 VIII. La detección de los grupos poblacionales en riesgo de sufrir trastornos mentales y del comportamiento, preferentemente niñas, niños y adolescentes, y
 
+*Fracción adicionada DOF 04-11-2015*
+
 IX. Las demás acciones que directa o indirectamente contribuyan a la prevención, atención y fomento de la salud mental de la población.
+
+*Fracción reformada y recorrida DOF 15-01-2013. Recorrida DOF 04-11-2015*
+
+*Artículo reformado DOF 27-05-1987, 05-08-2011*
 
 #### Artículo 74.
 
@@ -915,13 +1239,21 @@ I. La atención de personas con trastornos mentales y del comportamiento, la eva
 
 II. La organización, operación y supervisión de establecimientos dedicados al estudio, tratamiento y rehabilitación de personas con trastornos mentales y del comportamiento, y
 
+*Fracción reformada DOF 15-01-2013*
+
 III. La reintegración de la persona con trastornos mentales y del comportamiento a su familia y comunidad, mediante la creación de programas sociales y asistenciales como residencias y talleres protegidos, en coordinación con otros sectores, para la debida atención de estos pacientes.
+
+*Fracción reformada DOF 15-01-2013*
+
+*Artículo reformado DOF 05-08-2011*
 
 #### Artículo 74 Bis.
 
 La persona con trastornos mentales y del comportamiento tendrá los siguientes derechos:
 
 I. Derecho a la mejor atención disponible en materia de salud mental y acorde con sus antecedentes culturales, lo que incluye el trato sin discriminación y con respeto a la dignidad de la persona, en establecimientos de la red del Sistema Nacional de Salud;
+
+*Fracción reformada DOF 15-01-2013*
 
 II. Derecho a contar con un representante que cuide en todo momento sus intereses. Para esto, la autoridad judicial deberá cuidar que no exista conflicto de intereses por parte del representante;
 
@@ -937,9 +1269,13 @@ VII. Derecho a ser tratado y atendido en su comunidad o lo más cerca posible al
 
 VIII. Derecho a la confidencialidad de la información psiquiátrica sobre su persona.
 
+*Artículo adicionado DOF 05-08-2011*
+
 #### Artículo 75.
 
 El internamiento de personas con trastornos mentales y del comportamiento, como último recurso terapéutico, se ajustará a principios éticos, sociales, de respeto a los derechos humanos y a los requisitos que determine la Secretaría de Salud y demás disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 15-01-2013*
 
 Será involuntario el internamiento, cuando por encontrarse la persona impedida para solicitarlo por sí misma, por incapacidad transitoria o permanente, sea solicitado por un familiar, tutor, representante legal o, a falta de los anteriores, otra persona interesada, que en caso de urgencia solicite el servicio y siempre que exista la intervención de un médico calificado, que determine la existencia de un trastorno mental y del comportamiento y que debido a dicho trastorno existe un peligro grave o inmediato para sí mismo o para terceros.
 
@@ -949,23 +1285,39 @@ El internamiento involuntario será revisado por la autoridad judicial a petici�
 
 Las autoridades sanitarias deberán coordinarse con los organismos públicos de protección a los derechos humanos para que los establecimientos dedicados a la atención y tratamiento de las personas con trastornos mentales y del comportamiento sean supervisados continuamente, a fin de garantizar el respeto a los derechos de las personas internadas.
 
+*Artículo reformado DOF 27-05-1987, 05-08-2011*
+
 #### Artículo 76.
 
 La Secretaría de Salud establecerá las normas oficiales mexicanas para los establecimientos que prestan atención a las personas con trastornos mentales y del comportamiento, de la red del Sistema Nacional de Salud.
 
+*Párrafo reformado DOF 07-05-1997, 15-01-2013*
+
 A estos efectos, se establecerá la coordinación necesaria entre las autoridades sanitarias, judiciales, administrativas y otras, según corresponda.
+
+*Artículo reformado DOF 27-05-1987, 05-08-2011*
 
 #### Artículo 77.
 
 Los padres, tutores, quienes ejercen la patria potestad o quienes ostenten la representación legal de personas con trastornos mentales y del comportamiento, serán responsables de la guardia o custodia. Las autoridades educativas y cualquier persona que esté en contacto con las personas con trastornos mentales y del comportamiento, procurarán la oportuna y debida atención de los mismos.
 
+*Párrafo reformado DOF 15-01-2013*
+
 A estos efectos, podrán obtener orientación y asesoramiento en las instituciones públicas dedicadas a la atención de las personas con trastornos mentales y del comportamiento, con énfasis en niñas, niños, adolescentes y personas adultas mayores.
+
+*Párrafo reformado DOF 15-01-2013, 04-06-2015*
 
 En caso de que el diagnóstico confirme la existencia de un trastorno mental y del comportamiento, y que se requiera el internamiento del menor, deberá respetarse lo dispuesto por el artículo 75 de esta Ley y dicho internamiento deberá efectuarse en un establecimiento o área específicamente destinada a la atención de menores. De igual manera, se deberán tomar las medidas necesarias a fin de proteger los derechos que consigna la Ley para la Protección de los Derechos de Niñas, Niños y Adolescentes.
 
+*Artículo reformado DOF 05-08-2011*
+
 ## TÍTULO TERCERO BIS · De la Protección Social en Salud
 
+*Título adicionado DOF 15-05-2003*
+
 ### Capítulo I · Disposiciones Generales
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 1.
 
@@ -975,6 +1327,8 @@ La protección social en salud es un mecanismo por el cual el Estado garantizar�
 
 Las disposiciones reglamentarias establecerán los criterios necesarios para la secuencia y alcances de cada intervención que se provea en los términos de este Título.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 2.
 
 Para los efectos de este Título, se entenderá por Sistema de Protección Social en Salud a las acciones que en esta materia provean la Secretaría de Salud y los Regímenes Estatales de Protección Social en Salud entendiéndose por éstos, a las estructuras administrativas que provean dichas acciones, que dependan o sean coordinadas por la encargada de conducir la política en materia de salud en las entidades federativas.
@@ -983,9 +1337,13 @@ La Secretaría de Salud coordinará las acciones de protección social en salud,
 
 Los Regímenes Estatales de Protección Social en Salud garantizarán las acciones a que se refiere el párrafo anterior, mediante el financiamiento y la coordinación eficiente, oportuna y sistemática de la prestación de los servicios de salud a la persona del Sistema de Protección Social en Salud, los cuales deberán realizar su actividad de manera independiente de la prestación de servicios de salud.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 3.
 
 Las familias y personas que no sean derechohabientes de las instituciones de seguridad social o no cuenten con algún otro mecanismo de previsión social en salud, se incorporarán al Sistema de Protección Social en Salud que les corresponda en razón de su domicilio, con lo cual gozarán de las acciones de protección en salud a que se refiere este Título.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 4.
 
@@ -1005,6 +1363,8 @@ A las personas de dieciocho años o más se les aplicarán los mismos criterios 
 
 El núcleo familiar será representado para los efectos de este Título por cualquiera de las personas enunciadas en las fracciones I a III de este artículo.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 5.
 
 La competencia entre la Federación y las entidades federativas en la ejecución de las acciones de protección social en salud quedará distribuida conforme a lo siguiente:
@@ -1013,11 +1373,15 @@ A) Corresponde al Ejecutivo Federal, por conducto de la Secretaría de Salud:
 
 I. Desarrollar, coordinar, supervisar y establecer las bases para la regulación de los Regímenes Estatales de Protección Social en Salud, para lo cual formulará el plan estratégico de desarrollo del Sistema y aplicará, en su caso, las medidas correctivas que sean necesarias, tomando en consideración la opinión de las entidades federativas a través del Consejo Nacional de Salud;
 
+*Fracción reformada DOF 04-06-2014*
+
 II. Proveer servicios de salud de alta especialidad a través de los establecimientos públicos de carácter federal creados para el efecto;
 
 III. En su función rectora constituir, administrar y verificar el suministro puntual de la previsión presupuestal que permita atender las diferencias imprevistas en la demanda esperada de servicios a que se refiere el artículo 77 Bis 18 y el Fondo de Protección contra Gastos Catastróficos establecido en el artículo 77 Bis 29;
 
 IV. Transferir con oportunidad a las entidades federativas, los recursos que les correspondan para operar, por conducto de los Regímenes Estatales de Protección Social en Salud, las acciones del Sistema de Protección Social en Salud, en los términos del artículo 77 bis 15 y demás disposiciones aplicables del Capítulo III de este Título;
+
+*Fracción reformada DOF 04-06-2014*
 
 V. Elaborar el modelo y promover la formalización de los acuerdos de coordinación a que se refiere el artículo 77 Bis 6 de esta Ley;
 
@@ -1027,7 +1391,11 @@ VII. Diseñar y elaborar los materiales de sensibilización, difusión, promoci�
 
 VIII. Definir el marco organizacional del Sistema de Protección Social de Salud en los ámbitos federal y local;
 
+*Fracción reformada DOF 04-06-2014*
+
 IX. Diseñar, desarrollar y suministrar el instrumento para evaluar la capacidad de pago de los beneficiarios para efectos del esquema de cuotas familiares a que se refiere el artículo 77 bis 21, en las entidades federativas;
+
+*Fracción reformada DOF 04-06-2014*
 
 X. Establecer los lineamientos para la integración y administración del padrón de beneficiarios del Sistema de Protección Social en Salud y validar su correcta integración;
 
@@ -1035,23 +1403,37 @@ XI. Solicitar al Consejo de Salubridad General el cotejo del padrón de benefici
 
 XII. Establecer la forma y términos de los convenios que suscriban las entidades federativas, entre sí y con las instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios;
 
+*Fracción reformada DOF 04-06-2014*
+
 XIII. A los efectos de intercambiar información y comprobar la situación de aseguramiento, suscribir los convenios oportunos con las entidades públicas de seguridad social;
 
 XIV. Tutelar los derechos de los beneficiarios del Sistema de Protección Social en Salud;
 
 XV. Definir los requerimientos mínimos para la acreditación de los establecimientos de salud prestadores de los servicios inscritos en el Sistema de Protección Social en Salud;
 
+*Fracción reformada DOF 04-06-2014*
+
 XVI. Definir las bases para la compensación económica entre entidades federativas, instituciones y establecimientos del Sistema Nacional de Salud por concepto de prestación de servicios de salud, previa opinión de la Secretaría de Hacienda y Crédito Público.
 
 Asimismo, para el caso en que proceda una compensación económica por incumplimiento a las obligaciones de pago entre entidades federativas, destinar al Régimen Estatal de Protección Social en Salud acreedor, el monto del pago que resulte por la prestación de servicios de salud que correspondan, con cargo a los recursos que en términos del presente Título deben transferirse directamente a las entidades federativas, o entregarse a la entidad federativa cuyo Régimen Estatal de Protección Social en Salud, sea considerado deudor, y
 
+*Fracción reformada DOF 04-06-2014*
+
 XVII. Evaluar el desempeño de los Regímenes Estatales de Protección Social en Salud y coadyuvar con los órganos competentes federales y locales en el control y la fiscalización de los recursos que se les transfieran o entreguen, para llevar a cabo las acciones del Sistema de Protección Social en Salud en su respectiva jurisdicción, incluyendo aquéllos destinados al mantenimiento y desarrollo de infraestructura y equipamiento.
+
+*Fracción reformada DOF 04-06-2014*
 
 B) Corresponde a los gobiernos de las entidades federativas, dentro de sus respectivas circunscripciones territoriales:
 
+*Párrafo reformado DOF 04-06-2014*
+
 I. Proveer los servicios de salud en los términos de este Título y demás disposiciones de esta Ley, así como de los reglamentos aplicables, disponiendo de la capacidad de insumos y del suministro de medicamentos necesarios para su oferta oportuna y de calidad;
 
+*Fracción reformada DOF 04-06-2014*
+
 II. Identificar e incorporar por conducto del Régimen Estatal de Protección Social en Salud, beneficiarios al Sistema de Protección Social en Salud, para lo cual ejercerán actividades de difusión y promoción, así como las correspondientes al proceso de incorporación, incluyendo la integración, administración y actualización del padrón de beneficiarios en su entidad, conforme a los lineamientos establecidos para tal efecto por la Secretaría de Salud;
+
+*Fracción reformada DOF 04-06-2014*
 
 III. Aplicar, de manera transparente y oportuna, los recursos que sean transferidos por la Federación y las aportaciones propias, para la ejecución de las acciones del Sistema de Protección Social en Salud, en los términos de este Título, las demás disposiciones aplicables y los acuerdos de coordinación que para el efecto se celebren.
 
@@ -1060,6 +1442,8 @@ Para tal efecto, las entidades federativas estarán a lo dispuesto en la Ley Gen
 a) Una vez transferidos por la federación los recursos que corresponda entregar directamente a la entidad federativa de que se trate en los términos del artículo 77 bis 15, fracción I de esta Ley, los mismos deberán ser ministrados íntegramente, junto con los rendimientos financieros que se generen al Régimen Estatal de Protección Social en Salud, dentro de los cinco días hábiles siguientes, y
 
 b) El Régimen Estatal de Protección Social en Salud, deberá informar a la Secretaría de Salud, dentro de los tres días hábiles siguientes el monto, la fecha y el importe de los rendimientos generados que le hayan sido entregados por la tesorería de la entidad federativa.
+
+*Fracción reformada DOF 04-06-2014*
 
 IV. Programar, de los recursos a que se refiere el Capítulo III de este Título, aquellos que sean necesarios para el mantenimiento, desarrollo de infraestructura y equipamiento conforme a las prioridades que se determinen en cada entidad federativa, en congruencia con el plan maestro que se elabore a nivel nacional por la Secretaría de Salud;
 
@@ -1071,7 +1455,11 @@ VII. Adoptar esquemas de operación que mejoren la atención, modernicen la admi
 
 VIII. Recabar, custodiar y conservar por conducto del Régimen Estatal de Protección Social en Salud, la documentación justificante y comprobatoria original de las erogaciones de los recursos en numerario que le sean transferidos, en términos del presente Título, la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, y proporcionar a la Secretaría de Salud y a los órganos de fiscalización competentes, la información que les sea solicitada, incluyendo los montos y conceptos de gasto, y
 
+*Fracción reformada DOF 04-06-2014*
+
 IX. Promover la participación de los municipios en los Regímenes Estatales de Protección Social en Salud y sus aportaciones económicas mediante la suscripción de convenios, de conformidad con la legislación estatal aplicable.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 6.
 
@@ -1089,7 +1477,11 @@ IV. Los indicadores de seguimiento a la operación y los términos de la evaluac
 
 V. El perfil que los titulares de los Regímenes Estatales de Protección Social en Salud deben cubrir.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 ### Capítulo II · De los Beneficios de la Protección Social en Salud
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 7.
 
@@ -1105,15 +1497,21 @@ IV. Cubrir las cuotas familiares correspondientes, en los términos establecidos
 
 V. Cumplir con las obligaciones establecidas en este Título.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 8.
 
 Se considerarán como beneficiarios del Sistema de Protección Social en Salud a las personas a que se refieren los artículos 77 Bis 3 y 77 Bis 4 de esta Ley que satisfagan los requisitos del artículo anterior, previa solicitud de incorporación.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 9.
 
 Para incrementar la calidad de los servicios, la Secretaría de Salud establecerá los requerimientos mínimos que servirán de base para la atención de los beneficiarios del Sistema de Protección Social en Salud. Dichos requerimientos garantizarán que los prestadores de servicios cumplan con las obligaciones impuestas en este Título.
 
 La Secretaría de Salud y las entidades federativas, promoverán las acciones necesarias para que las unidades médicas de las dependencias y entidades de la administración pública, tanto federal como local, que se incorporen al Sistema de Protección Social en Salud provean como mínimo los servicios de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, de acuerdo al nivel de atención, y acrediten previamente su calidad.
+
+*Párrafo reformado DOF 04-06-2014*
 
 La acreditación de la calidad de los servicios prestados deberá considerar, al menos, los aspectos siguientes:
 
@@ -1133,6 +1531,8 @@ VII. Prescripción y surtimiento de medicamentos, y
 
 VIII. Información al usuario sobre diagnóstico y pronóstico, así como del otorgamiento de orientación terapéutica.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 10.
 
 Los Regímenes Estatales de Protección Social en Salud se ajustarán a las bases siguientes:
@@ -1147,7 +1547,11 @@ IV. Deberán rendir cuentas y proporcionar la información establecida respecto 
 
 V. Las demás que se incluyan en los acuerdos de coordinación que se celebren.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 ### Capítulo III · De las Aportaciones para el Sistema de Protección Social en Salud
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 11.
 
@@ -1157,6 +1561,8 @@ Los recursos que se transfieran por la Federación para el financiamiento del Si
 
 En los casos de incumplimiento a las obligaciones de pago por la prestación de servicios de salud a la persona, establecidas en los convenios de colaboración celebrados entre las entidades federativas, la Federación, por conducto de la Secretaría de Salud, de los recursos a los que se refiere el presente Título, correspondientes a la entidad federativa deudora, podrá destinar a la entidad federativa acreedora, el monto que representa el pago de los casos validados y no rechazados por concepto de compensación económica.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 12.
 
 El Gobierno Federal cubrirá anualmente una cuota social por cada persona afiliada al Sistema de Protección Social en Salud, la cual será equivalente al 3.92 por ciento de un salario mínimo general vigente diario para el Distrito Federal. La cantidad resultante se actualizará anualmente de conformidad con la variación anual observada en el índice Nacional de Precios al Consumidor.
@@ -1165,11 +1571,19 @@ Para los efectos de este artículo, la fecha de inicio para el cálculo de la ac
 
 La aportación a que se refiere este artículo se entregará a las entidades federativas, cuando cumplan con lo previsto en el artículo siguiente.
 
+*Párrafo reformado DOF 04-06-2014*
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 30-12-2009*
+
 #### Artículo 77 bis 13.
 
 Para sustentar el Sistema de Protección Social en Salud, el Gobierno Federal y los gobiernos de las entidades federativas efectuarán aportaciones solidarias por persona beneficiaria conforme a los siguientes criterios:
 
+*Párrafo reformado DOF 30-12-2009, 04-06-2014*
+
 I. La aportación mínima de las entidades federativas por persona será equivalente a la mitad de la cuota social que se determine con base en el artículo anterior, y
+
+*Fracción reformada DOF 30-12-2009, 04-06-2014*
 
 II. La aportación solidaria por parte del Gobierno Federal se realizará mediante la distribución del Fondo de Aportaciones para los Servicios de Salud a la Persona de conformidad con la fórmula establecida en las disposiciones reglamentarias de esta Ley. Dicha aportación deberá representar al menos una y media veces el monto de la cuota social que se fija en el artículo anterior.
 
@@ -1181,9 +1595,15 @@ Los términos bajo los cuales se hará efectiva la concurrencia del Gobierno Fed
 
 La composición y forma de entrega de los recursos correspondientes a las aportaciones a que hace referencia este artículo se determinarán en las disposiciones reglamentarias y serán incluidos en los acuerdos respectivos.
 
+*Párrafo adicionado DOF 04-06-2014*
+
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 14.
 
 Cualquier aportación adicional a la establecida en el artículo anterior de los gobiernos de las entidades federativas para las acciones de protección social en salud, tendrán que canalizarse directamente a través de las estructuras de los servicios estatales de salud.
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
 #### Artículo 77 bis 15.
 
@@ -1203,6 +1623,8 @@ La Secretaría de Salud establecerá precios de referencia a los que se deberán
 
 Cuando una persona elegible beneficiaria del Sistema de Protección Social en Salud sea atendida en cualquier establecimiento de salud del sector público de carácter federal, la Secretaría de Salud canalizará directamente a dicho establecimiento, el monto correspondiente a las intervenciones prestadas, con cargo a los recursos a transferirse al respectivo Régimen Estatal de Protección Social en Salud, de acuerdo a los lineamientos que para tal efecto emita la propia Secretaría.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 16.
 
 Los recursos en numerario o en especie de carácter federal a que se refiere el presente Título, que se transfieran o entreguen, según sea el caso, a las entidades federativas, no serán embargables, ni los gobiernos de las mismas podrán, bajo ninguna circunstancia, gravarlos, afectarlos en garantía, ni destinarlos a fines distintos a los expresamente previstos en el mismo.
@@ -1215,35 +1637,59 @@ El control y la fiscalización del manejo de los recursos a que se refiere este 
 
 Las entidades federativas llevarán la contabilidad y presentarán la información financiera respecto a los recursos a que se refiere este Título, conforme a lo dispuesto en la Ley General de Contabilidad Gubernamental.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 17.
 
 De la cuota social y de las aportaciones solidarias a que se refieren los artículos 77 Bis 12 y 77 Bis 13, la Secretaría de Salud canalizará anualmente el 8% de dichos recursos al Fondo de Protección contra Gastos Catastróficos establecido en el Capítulo VI de este Título.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 18.
 
 De la cuota social y de las aportaciones solidarias a que se refieren los artículos 77 bis 12 y 77 bis 13, la Secretaría de Salud canalizará anualmente el 3% de dichos recursos para la constitución de una previsión presupuestal, aplicando, a través de un fondo sin límite de anualidad, dos terceras partes para las necesidades de infraestructura para atención primaria y especialidades básicas preferentemente en las entidades federativas con mayor marginación social, y una tercera parte, sujeta a anualidad, para atender las diferencias imprevistas en la demanda de servicios durante cada ejercicio fiscal.
 
+*Párrafo reformado DOF 04-06-2014*
+
 Con cargo a esta previsión presupuestal, que será administrada por la Secretaría de Salud, se realizarán transferencias a las entidades federativas conforme a las reglas que fije el Ejecutivo Federal mediante disposiciones reglamentarias.
+
+*Párrafo reformado DOF 04-06-2014*
 
 En caso de que al concluir el ejercicio fiscal correspondiente, existan remanentes en la previsión presupuestal destinada a la atención de las diferencias imprevistas en la demanda de servicios, la Secretaría de Salud canalizará dichos remanentes al Fondo de Protección contra Gastos Catastróficos establecido en el Capítulo VI de este Título.
 
+*Párrafo reformado DOF 04-06-2014*
+
 Al término de cada ejercicio la Secretaría de Salud rendirá al Congreso de la Unión un informe pormenorizado sobre la utilización y aplicación de los recursos del fondo al que se refiere el presente artículo.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 19.
 
 Será causa de responsabilidad administrativa el incumplimiento en tiempo y forma de las obligaciones establecidas en el presente Título.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 ### Capítulo IV · Del Fondo de Aportaciones para los Servicios de Salud a la Comunidad
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 20.
 
 El gobierno federal establecerá un Fondo de Aportaciones para los Servicios de Salud a la Comunidad, mediante el cual se aportarán recursos que serán ejercidos, en los términos que disponga el Reglamento, por la Secretaría de Salud y las entidades federativas para llevar a cabo las acciones relativas a las funciones de rectoría y la prestación de servicios de salud a la comunidad, conforme a los objetivos estratégicos establecidos en el Plan Nacional de Desarrollo y el Programa Sectorial de Salud, y de conformidad con los acuerdos de coordinación que para el efecto se suscriban.
 
+*Párrafo reformado DOF 04-06-2014*
+
 La Secretaría de Salud determinará el monto anual de este fondo, así como la distribución del mismo con base en la fórmula establecida para tal efecto en las disposiciones reglamentarias de esta Ley. Dicha fórmula deberá tomar en cuenta la población total de cada entidad federativa y un factor de ajuste por necesidades de salud asociadas a riesgos sanitarios y a otros factores relacionados con la prestación de servicios de salud a la comunidad.
+
+*Párrafo reformado DOF 04-06-2014*
 
 La Secretaría de Salud definirá las variables que serán utilizadas en la fórmula de distribución de los recursos del fondo y proporcionará la información utilizada para el cálculo, así como de la utilización de los mismos, al Congreso de la Unión.
 
+*Artículo adicionado DOF 15-05-2003*
+
 ### Capítulo V · De las Cuotas Familiares
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 21.
 
@@ -1251,17 +1697,25 @@ Los beneficiarios del Sistema de Protección Social en Salud participarán en su
 
 Las disposiciones reglamentarias establecerán los lineamientos para los casos en que por las características socioeconómicas de los beneficiarios éstos no aportarán cuotas familiares.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 22.
 
 Las cuotas familiares se recibirán, administrarán y aplicarán conforme a las disposiciones de esta Ley y serán destinadas específicamente a los conceptos de gasto que determinen las disposiciones reglamentarias de la misma y que sean necesarios para el Sistema de Protección Social en Salud.
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
 #### Artículo 77 bis 23.
 
 Las cuotas familiares y reguladoras, que en su caso se establezcan, serán recibidas, administradas y ejercidas por los servicios estatales de salud, a través de los Regímenes Estatales de Protección Social en Salud, conforme a lo dispuesto en las disposiciones reglamentarias de esta Ley.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 24.
 
 Los Regímenes Estatales de Protección Social en Salud deberán presentar a la Secretaría de Salud, conforme a los lineamientos que la misma establezca, los informes que sean necesarios respecto del destino, manejo y comprobación del ejercicio de los recursos correspondientes a las cuotas familiares.
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
 #### Artículo 77 bis 25.
 
@@ -1269,19 +1723,29 @@ Para la determinación de las cuotas familiares se tomarán en cuenta las condic
 
 Los niveles de las cuotas familiares podrán ser revisados anualmente tomando como base la variación del Índice Nacional de Precios al Consumidor.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 26.
 
 El nivel de ingreso o la carencia de éste, no podrán ser limitantes para el acceso al Sistema de Protección Social en Salud.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 27.
 
 Bajo el principio de solidaridad social, las cuotas familiares no serán objeto de devolución bajo ninguna circunstancia, ni podrán aplicarse a años subsecuentes en el caso de suspensión temporal de los beneficios de la protección social en salud.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 28.
 
 Con el objeto de favorecer el uso responsable de los servicios de salud, el Consejo de Salubridad General podrá establecer, mediante reglas de carácter general, un esquema de cuotas reguladoras para algunos servicios en razón de la frecuencia en su uso o especialidad o para el surtimiento de medicamentos asociados. En dichas reglas deberá considerarse la posibilidad de que aquellos beneficiarios cuya condición socioeconómica así lo justifique, no cubran las cuotas a que se refiere este artículo.
 
+*Artículo adicionado DOF 15-05-2003*
+
 ### Capítulo VI · Del Fondo de Protección contra Gastos Catastróficos
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 29.
 
@@ -1289,19 +1753,31 @@ Para efectos de este Título, se considerarán gastos catastróficos a los que s
 
 Con el objetivo de apoyar el financiamiento de la atención principalmente de beneficiarios del Sistema de Protección Social en Salud que sufran enfermedades de alto costo de las que provocan gastos catastróficos, se constituirá y administrará por la Federación un fondo de reserva, sin límites de anualidad presupuestal, con reglas de operación definidas por la Secretaría de Salud.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 30.
 
 Con el objetivo de fortalecer la infraestructura médica de alta especialidad y su acceso o disponibilidad regional, la Secretaría de Salud, mediante un estudio técnico, determinará aquellas unidades médicas de las dependencias y entidades de la administración pública, tanto federal como local, que por sus características y ubicación puedan ser reconocidos como centros regionales de alta especialidad o la construcción con recursos públicos de nueva infraestructura con el mismo propósito, que provean sus servicios en las zonas que determine la propia dependencia.
+
+*Párrafo reformado DOF 04-06-2014*
 
 Para la determinación a que se refiere el párrafo anterior, la Secretaría de Salud tomará en cuenta los patrones observados de referencia y contrarreferencia, así como la información que sobre las necesidades de atención de alta especialidad le reporten de manera anual los Regímenes Estatales de Protección Social en Salud o a través de los sistemas de información básica que otorguen los servicios estatales de salud.
 
 Los centros regionales y demás prestadores públicos de servicios de salud de alta especialidad podrán recibir recursos del fondo a que se refiere este Capítulo para el fortalecimiento de su infraestructura, de conformidad con los lineamientos que establezca la Secretaría de Salud, en los que se incluirán pautas para operar un sistema de compensación y los elementos necesarios que permitan precisar la forma de sufragar las intervenciones que provean los centros regionales.
 
+*Párrafo reformado DOF 04-06-2014*
+
 Con la finalidad de racionalizar la inversión en infraestructura de instalaciones médicas de alta especialidad y garantizar la disponibilidad de recursos para la operación sustentable de los servicios, la Secretaría de Salud emitirá un plan maestro al cual se sujetarán los servicios estatales de salud y los Regímenes Estatales de Protección Social en Salud.
 
 No se considerarán elegibles para la participación en los recursos del fondo que se establezca en los términos del presente Capítulo las instalaciones médicas de alta especialidad que no cuenten con el Certificado de Necesidad que para el efecto expida la Secretaría de Salud, en congruencia con el plan maestro a que se refiere el párrafo anterior.
 
+*Párrafo reformado DOF 04-06-2014*
+
+*Artículo adicionado DOF 15-05-2003*
+
 ### Capítulo VII · De la transparencia, supervisión, control y fiscalización del manejo de los recursos del Sistema de Protección Social en Salud
+
+*Capítulo adicionado DOF 15-05-2003. Denominación del Capítulo reformada DOF 04-06-2014*
 
 #### Artículo 77 bis 31.
 
@@ -1319,45 +1795,75 @@ C) Además de lo dispuesto en esta ley y en otros ordenamientos, las entidades f
 
 La Secretaría de Salud dará a conocer al Congreso de la Unión, semestralmente de manera pormenorizada la información y las acciones que se desarrollen con base en este artículo.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 #### Artículo 77 bis 32.
 
 El control y la fiscalización del manejo de los recursos federales que sean transferidos a las entidades federativas en los términos de este Título quedará a cargo de las autoridades siguientes, en las etapas que se indican:
 
+*Párrafo reformado DOF 04-06-2014*
+
 I. Desde el inicio del proceso de presupuestación, en términos de la legislación presupuestaria federal y hasta la entrega de los recursos correspondientes a las entidades federativas, corresponderá a la Secretaría de la Función Pública;
 
+*Fracción reformada DOF 04-06-2014*
+
 II. Recibidos los recursos federales por las entidades federativas, hasta su erogación total, corresponderá a las autoridades competentes de control, supervisión y fiscalización, sean de carácter federal o local.
+
+*Párrafo reformado DOF 04-06-2014*
 
 La supervisión y vigilancia no podrán implicar limitaciones, ni restricciones, de cualquier índole, en la administración y ejercicio de dichos recursos.
 
 III. La fiscalización de las cuentas públicas de las entidades federativas, será efectuada por el Congreso Local que corresponda, por conducto de su órgano de fiscalización conforme a sus propias leyes, a fin de verificar que las dependencias y entidades del Ejecutivo Local aplicaron dichos recursos para los fines previstos en esta Ley, y
 
+*Fracción reformada DOF 04-06-2014*
+
 IV. La Auditoría Superior de la Federación, al fiscalizar la Cuenta Pública Federal, verificará que las dependencias del Ejecutivo Federal cumplieron con las disposiciones legales y administrativas federales, y por lo que hace a la ejecución de los recursos a que se refiere este Título, la misma se realizará en términos de la Ley de Fiscalización y Rendición de Cuentas de la Federación.
+
+*Fracción reformada DOF 04-06-2014*
 
 Cuando las autoridades federales o locales que en el ejercicio de sus atribuciones de control y supervisión, conozcan que los recursos federales señalados no han sido aplicados a los fines que señala la Ley, deberán hacerlo del conocimiento de la Auditoría Superior de la Federación y de la Secretaría de la Función Pública en forma inmediata y, en su caso, del Ministerio Público de la Federación.
 
+*Párrafo reformado DOF 04-06-2014*
+
 Por su parte, cuando el órgano de fiscalización de un Congreso Local detecte que los recursos federales señalados no se han destinado a los fines establecidos en esta Ley, deberá hacerlo del conocimiento inmediato de las autoridades a que se refiere el párrafo anterior.
+
+*Párrafo reformado DOF 04-06-2014*
 
 Las responsabilidades administrativas, civiles y penales que deriven de afectaciones a la Hacienda Pública Federal, a las aportaciones estatales y del núcleo familiar en que, en su caso, incurran las autoridades locales exclusivamente por motivo de la desviación de los recursos para fines distintos a los previstos en esta Ley, serán sancionadas en los términos de la legislación federal, por las autoridades federales, en tanto que en los demás casos dichas responsabilidades serán sancionadas y aplicadas por las autoridades locales con base en sus propias leyes.
 
+*Artículo adicionado DOF 15-05-2003*
+
 ### Capítulo VIII · De la Comisión Nacional de Protección Social en Salud
+
+*Capítulo adicionado DOF 15-05-2003. Denominación del Capítulo reformada DOF 04-06-2014*
 
 #### Artículo 77 bis 33.
 
 Se deroga.
 
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 04-06-2014*
+
 #### Artículo 77 bis 34.
 
 Se deroga.
+
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 04-06-2014*
 
 #### Artículo 77 bis 35.
 
 El Sistema de Protección Social en Salud contará con una Comisión Nacional, como órgano desconcentrado de la Secretaría de Salud, con la estructura y funciones que le asigne su reglamento interno. El titular de la Comisión Nacional será designado por el Presidente de la República a propuesta del Secretario de Salud, que dispondrá para la operación de la Comisión de los recursos previstos para la misma en el presupuesto de la Secretaría de Salud.
 
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+
 ### Capítulo IX · Derechos y Obligaciones de los Beneficiarios
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 36.
 
 Los beneficiarios del Sistema de Protección Social en Salud tienen derecho a recibir bajo ningún tipo de discriminación los servicios de salud, los medicamentos y los insumos esenciales requeridos para el diagnóstico y tratamiento de los padecimientos, en las unidades médicas de la administración pública, tanto federal como local, acreditados de su elección de los Regímenes Estatales de Protección Social en Salud.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 37.
 
@@ -1395,6 +1901,8 @@ XV. Presentar quejas ante los Regímenes Estatales de Protección Social en Salu
 
 XVI. Ser atendido cuando se inconforme por la atención médica recibida.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 38.
 
 Los beneficiarios del Sistema de Protección Social en Salud tendrán las siguientes obligaciones:
@@ -1421,7 +1929,11 @@ X. Hacer uso responsable de los servicios de salud, y
 
 XI. Proporcionar de manera fidedigna la información necesaria para documentar su incorporación al Sistema de Protección Social en Salud y para la definición del monto a pagar por concepto de cuota familiar.
 
+*Artículo adicionado DOF 15-05-2003*
+
 ### Capítulo X · Causas de Suspensión y Cancelación al Sistema de Protección Social en Salud
+
+*Capítulo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 39.
 
@@ -1432,6 +1944,8 @@ I. Cuando no cubra las cuotas familiar o reguladora en la forma y fechas que det
 II. Cuando el principal sostén de la familia beneficiaria se incorpore a alguna institución de seguridad social federal o estatal.
 
 La cuota familiar amparará a los beneficiarios en el caso de que suceda la suspensión y la reincorporación a los beneficios del Sistema de Protección Social en Salud en un mismo ejercicio presupuestal.
+
+*Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 40.
 
@@ -1445,9 +1959,13 @@ III. Proporcione información falsa sobre su nivel de ingreso en el estudio soci
 
 En la aplicación de este artículo la Secretaría de Salud tomará como base la Ley Federal de Procedimiento Administrativo y demás disposiciones aplicables.
 
+*Artículo adicionado DOF 15-05-2003*
+
 #### Artículo 77 bis 41.
 
 En los casos en que se materialicen los supuestos a que se refiere este Capítulo, los interesados conservarán los beneficios del Sistema de Protección Social en Salud hasta por un plazo de sesenta días naturales a partir de la fecha de la suspensión o cancelación. Habiendo transcurrido este plazo, podrán acceder a los servicios de salud disponibles en los términos y condiciones que establece esta Ley.
+
+*Artículo adicionado DOF 15-05-2003*
 
 ## TITULO CUARTO · Recursos Humanos para los Servicios de Salud
 
@@ -1457,13 +1975,13 @@ En los casos en que se materialicen los supuestos a que se refiere este Capítul
 
 El ejercicio de las profesiones, de las actividades técnicas y auxiliares y de las especialidades para la salud, estará sujeto a:
 
-I. La Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en el Distrito Federal;
+I. La Ley Reglamentaria del artículo 5o. Constitucional, relativo al ejercicio de las profesiones en el Distrito Federal;
 
 II. Las bases de coordinación que, conforme a la ley, se definan entre las autoridades educativas y las autoridades sanitarias;
 
 III. Las disposiciones de esta Ley y demás normas jurídicas aplicables, y
 
-IV. Las leyes que expidan los estados, con fundamento en los Artículos 5o. y 121, fracción V, de la Constitución Política de los Estados Unidos Mexicanos.
+IV. Las leyes que expidan los estados, con fundamento en los artículos 5o. y 121, fracción V, de la Constitución Política de los Estados Unidos Mexicanos.
 
 #### Artículo 79.
 
@@ -1471,9 +1989,13 @@ Para el ejercicio de actividades profesionales en el campo de la medicina, odont
 
 Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, optometría, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
+*Artículo reformado DOF 09-05-2007, 17-03-2015*
+
 #### Artículo 80.
 
 Para el registro de diplomas de las actividades técnicas y auxiliares, la Secretaría de Salud, a petición de las autoridades educativas competentes, emitirá la opinión técnica correspondiente.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 81.
 
@@ -1487,6 +2009,8 @@ Los Consejos de Especialidades Médicas que tengan la declaratoria de idoneidad 
 
 Para la expedición de la cédula de médico especialista las autoridades educativas competentes solicitarán la opinión del Comité Normativo Nacional de Consejos de Especialidades Médicas.
 
+*Artículo reformado DOF 27-05-1987, 12-01-2006, 01-09-2011*
+
 #### Artículo 82.
 
 Las autoridades educativas competentes proporcionarán a las autoridades sanitarias la relación de títulos, diplomas y certificados del área de la salud que hayan registrado y la de cédulas profesionales expedidas, así como la información complementaria sobre la materia que sea necesaria.
@@ -1494,6 +2018,8 @@ Las autoridades educativas competentes proporcionarán a las autoridades sanitar
 #### Artículo 83.
 
 Quienes ejerzan las actividades profesionales, técnicas y auxiliares y las especialidades médicas, deberán poner a la vista del público un anuncio que indique la institución que les expidió el Título, Diploma, número de su correspondiente cédula profesional y, en su caso, el Certificado de Especialidad vigente. Iguales menciones deberán consignarse en los documentos y papelería que utilicen en el ejercicio de tales actividades y en la publicidad que realicen al respecto.
+
+*Artículo reformado DOF 01-09-2011*
 
 ### CAPITULO II · Servicio Social de Pasantes y Profesionales
 
@@ -1519,6 +2045,8 @@ La prestación del servicio social de los pasantes de las profesiones para la sa
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, con la participación de las instituciones de educación superior, elaborarán programas de carácter social para los profesionales de la salud, en beneficio de la colectividad, de conformidad con las disposiciones legales aplicables al ejercicio profesional.
 
+*Artículo reformado DOF 27-05-1987*
+
 ### CAPITULO III · Formación, Capacitación y Actualización del Personal
 
 #### Artículo 89.
@@ -1530,6 +2058,8 @@ Las autoridades sanitarias, sin perjuicio de la competencia que sobre la materia
 #### Artículo 90.
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, sin perjuicio de las atribuciones de las autoridades educativas en la materia y en coordinación con éstas:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Promover actividades tendientes a la formación, capacitación y actualización de los recursos humanos que se requieran para la satisfacción de las necesidades del país en materia de salud;
 
@@ -1543,6 +2073,8 @@ IV. Promover la participación voluntaria de profesionales, técnicos y auxiliar
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, coadyuvarán con las autoridades e instituciones educativas, cuando éstas lo soliciten, en:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. El señalamiento de los requisitos para la apertura y funcionamiento de instituciones dedicadas a la formación de recursos humanos para la salud, en los diferentes niveles académicos y técnicos, y
 
 II. En la definición del perfil de los profesionales para la salud en sus etapas de formación.
@@ -1551,15 +2083,23 @@ II. En la definición del perfil de los profesionales para la salud en sus etapa
 
 Las Secretarías de Salud y de Educación Pública y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, impulsarán y fomentarán la formación, capacitación y actualización de los recursos humanos para los servicios de salud, de conformidad con los objetivos y prioridades del Sistema Nacional de Salud, de los sistemas estatales de salud y de los programas educativos.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 93.
 
 La Secretaría de Educación Pública, en coordinación con la Secretaría de Salud, promoverá el establecimiento de un sistema de enseñanza continua en materia de salud.
 
 De la misma manera reconocerá, respetará y promoverá el desarrollo de la medicina tradicional indígena. Los programas de prestación de la salud, de atención primaria que se desarrollan en comunidades indígenas, deberán adaptarse a su estructura social y administrativa, así como su concepción de la salud y de la relación del paciente con el médico, respetando siempre sus derechos humanos.
 
+*Párrafo adicionado DOF 19-09-2006*
+
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 94.
 
 Cada institución de salud, con base en las normas oficiales mexicanas que emita la Secretaría de Salud establecerá las bases para la utilización de sus instalaciones y servicios en la formación de recursos humanos para la salud.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
 
 #### Artículo 95.
 
@@ -1593,6 +2133,8 @@ La Secretaría de Educación Pública, en coordinación con la Secretaría de Sa
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, apoyarán y estimularán el funcionamiento de establecimientos públicos destinados a la investigación para la salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 98.
 
 En las instituciones de salud, bajo la responsabilidad de los directores o titulares respectivos y de conformidad con las disposiciones aplicables, se constituirán:
@@ -1605,9 +2147,13 @@ III. Un Comité de Bioseguridad, encargado de determinar y normar al interior de
 
 El Consejo de Salubridad General emitirá las disposiciones complementarias sobre áreas o modalidades de la investigación en las que considere que es necesario.
 
+*Artículo reformado DOF 14-12-2011*
+
 #### Artículo 99.
 
 La Secretaría de Salud, en coordinación con la Secretaría de Educación Pública, y con la colaboración del Consejo Nacional de Ciencia y Tecnología y de las instituciones de educación superior, realizará y mantendrá actualizando un inventario de la investigación en el área de salud del país.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 100.
 
@@ -1621,15 +2167,25 @@ III. Podrá efectuarse sólo cuando exista una razonable seguridad de que no exp
 
 IV. Se deberá contar con el consentimiento informado por escrito del sujeto en quien se realizará la investigación, o de su representante legal en caso de incapacidad legal de aquél, una vez enterado de los objetivos de la experimentación y de las posibles consecuencias positivas o negativas para su salud;
 
+*Fracción reformada DOF 30-01-2012*
+
 V. Sólo podrá realizarse por profesionales de la salud en instituciones médicas que actúen bajo la vigilancia de las autoridades sanitarias competentes.
 
 La realización de estudios genómicos poblacionales deberá formar parte de un proyecto de investigación;
 
+*Fracción reformada DOF 14-07-2008*
+
 VI. El profesional responsable suspenderá la investigación en cualquier momento, si sobreviene el riesgo de lesiones graves, discapacidad, muerte del sujeto en quien se realice la investigación;
+
+*Fracción reformada DOF 14-12-2011, 08-04-2013*
 
 VII. Es responsabilidad de la institución de atención a la salud proporcionar atención médica al sujeto que sufra algún daño, si estuviere relacionado directamente con la investigación, sin perjuicio de la indemnización que legalmente corresponda, y
 
+*Fracción adicionada DOF 14-12-2011*
+
 VIII. Las demás que establezca la correspondiente reglamentación.
+
+*Fracción recorrida DOF 14-12-2011*
 
 #### Artículo 101.
 
@@ -1638,6 +2194,8 @@ Quien realice investigación en seres humanos en contravención a lo dispuesto e
 #### Artículo 102.
 
 La Secretaría de Salud podrá autorizar con fines preventivos, terapéuticos, rehabilitatorios o de investigación, el empleo en seres humanos de medicamentos o materiales respecto de los cuales aún no se tenga evidencia científica suficiente de su eficacia terapéutica o se pretenda la modificación de las indicaciones terapéuticas de productos ya conocidos. Al efecto, los interesados deberán presentar la documentación siguiente:
+
+*Párrafo reformado DOF 27-05-1987, 07-05-1997*
 
 I. Solicitud por escrito;
 
@@ -1651,53 +2209,83 @@ V. Carta de aceptación de la institución donde se efectúe la investigación y
 
 Los interesados podrán presentar con su solicitud, dictamen emitido por tercero autorizado para tal efecto por la Secretaría de Salud, el cual deberá contener el informe técnico correspondiente, relativo a la seguridad y validez científica del protocolo de investigación de que se trate, de conformidad con las disposiciones aplicables, en cuyo caso, la Secretaría de Salud deberá resolver lo conducente, en un plazo máximo de treinta días hábiles, contados a partir del día siguiente al de la presentación de la solicitud y del dictamen emitido por el tercero autorizado.
 
+*Párrafo adicionado DOF 30-01-2012*
+
 Para los efectos del párrafo anterior, el Ejecutivo a través de la Secretaría, mediante disposiciones de carácter general, establecerá los requisitos, pruebas y demás requerimientos que deberán cumplir aquellas personas interesadas en ser reconocidos como terceros autorizados.
+
+*Párrafo adicionado DOF 30-01-2012*
 
 #### Artículo 102 Bis.
 
 La Secretaría de Salud podrá habilitar como terceros autorizados para lo dispuesto en este Capítulo, a instituciones destinadas a la investigación para la salud, que cumplan con los requisitos establecidos en el artículo 391 Bis de esta Ley y las demás disposiciones que establezcan las disposiciones reglamentarias.
 
+*Artículo adicionado DOF 30-01-2012*
+
 #### Artículo 103.
 
 En el tratamiento de una persona enferma, el médico podrá utilizar recursos terapéuticos o de diagnóstico bajo investigación cuando exista posibilidad fundada de salvar la vida, restablecer la salud o disminuir el sufrimiento del paciente, siempre que cuente con el consentimiento informado por escrito de éste, de su representante legal, en su caso, o del familiar más cercano en vínculo, y sin perjuicio de cumplir con los demás requisitos que determine esta ley y otras disposiciones aplicables.
 
+*Artículo reformado DOF 30-01-2012*
+
 ## TÍTULO QUINTO BIS · El Genoma Humano
 
+*Título adicionado DOF 16-11-2011*
+
 ### CAPÍTULO ÚNICO
+
+*Capítulo adicionado DOF 16-11-2011*
 
 #### Artículo 103 Bis.
 
 El genoma humano es el material genético que caracteriza a la especie humana y que contiene toda la información genética del individuo, considerándosele como la base de la unidad biológica fundamental del ser humano y su diversidad.
 
+*Artículo adicionado DOF 16-11-2011*
+
 #### Artículo 103 Bis 1.
 
 El genoma humano y el conocimiento sobre éste son patrimonio de la humanidad. El genoma individual de cada ser humano pertenece a cada individuo.
+
+*Artículo adicionado DOF 16-11-2011. Reformado DOF 04-12-2013*
 
 #### Artículo 103 Bis 2.
 
 Nadie podrá ser objeto de discriminación, conculcación de derechos, libertades o dignidad con motivo de sus caracteres genéticos.
 
+*Artículo adicionado DOF 16-11-2011*
+
 #### Artículo 103 Bis 3.
 
 Todo estudio sobre el genoma humano deberá contar con la aceptación expresa de la persona sujeta al mismo o de su representante legal en términos de la legislación aplicable.
 
+*Párrafo reformado DOF 04-12-2013*
+
 En el manejo de la información deberá salvaguardarse la confidencialidad de los datos genéticos de todo grupo o individuo, obtenidos o conservados con fines de diagnóstico y prevención, investigación, terapéuticos o cualquier otro propósito, salvo en los casos que exista orden judicial.
+
+*Artículo adicionado DOF 16-11-2011*
 
 #### Artículo 103 Bis 4.
 
 Se debe respetar el derecho de toda persona a decidir, incluso por tercera persona legalmente autorizada, que se le informe o no de los resultados de su examen genético y sus consecuencias.
 
+*Artículo adicionado DOF 16-11-2011*
+
 #### Artículo 103 Bis 5.
 
 La investigación científica, innovación, desarrollo tecnológico y aplicaciones del genoma humano, estarán orientadas a la protección de la salud, prevaleciendo el respeto a los derechos humanos, la libertad y la dignidad del individuo; quedando sujetos al marco normativo respectivo.
+
+*Artículo adicionado DOF 16-11-2011*
 
 #### Artículo 103 Bis 6.
 
 A efecto de preservar el interés público y sentido ético, en el estudio, investigación y desarrollo del genoma humano como materia de salubridad general la Secretaría de Salud establecerá aquellos casos en los que se requiera control en la materia, asegurándose de no limitar la libertad en la investigación correspondiente de conformidad con el artículo 3o. constitucional.
 
+*Artículo adicionado DOF 16-11-2011*
+
 #### Artículo 103 Bis 7.
 
 Quien infrinja los preceptos de este Capítulo, se hará acreedor a las sanciones que establezca la Ley.
+
+*Artículo adicionado DOF 16-11-2011*
 
 ## TITULO SEXTO · Información para la Salud
 
@@ -1707,9 +2295,13 @@ Quien infrinja los preceptos de este Capítulo, se hará acreedor a las sancione
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, y de conformidad con la Ley del Sistema Nacional de Información Estadística y Geográfica, captarán, producirán y procesarán la información necesaria para el proceso de planeación, programación, presupuestación y control del Sistema Nacional de Salud, así como sobre el estado y evolución de la salud pública.
 
+*Párrafo reformado DOF 27-05-1987, 09-04-2012*
+
 La información se referirá, fundamentalmente, a los siguientes aspectos:
 
 I. Estadísticas de natalidad, mortalidad, morbilidad y discapacidad;
+
+*Fracción reformada DOF 08-04-2013*
 
 II. Factores demográficos, económicos, sociales y ambientales vinculados a la salud, y
 
@@ -1719,25 +2311,37 @@ III. Recursos físicos, humanos y financieros disponibles para la protección de
 
 En coordinación con la Secretaría de Hacienda y Crédito Público y de conformidad con las bases, normas y principios que ésta fije, la Secretaría de Salud integrará la información a que se refiere el artículo anterior, para elaborar las estadísticas nacionales en salud que contribuyan a la consolidación de un sistema nacional de información en salud.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
+
 #### Artículo 106.
 
 Las dependencias y entidades de la Administración Pública Federal, los gobiernos de las entidades federativas, los municipios y las autoridades de las comunidades indígenas cuando proceda, así como las personas físicas y morales de los sectores social y privado, que generen y manejen la información a que se refiere el artículo 104 de esta ley, deberán suministrarla a la Secretaría de Salud, con la periodicidad y en los términos que ésta señale, para la elaboración de las estadísticas nacionales para la salud.
+
+*Artículo reformado DOF 27-05-1987, 19-09-2006*
 
 #### Artículo 107.
 
 Los establecimientos que presten servicios de salud, los profesionales, técnicos y auxiliares de la salud, así como los establecimientos dedicados al proceso, uso, aplicación o disposición final de los productos o que realicen las actividades a que se refieren los títulos décimo segundo y décimo cuarto de esta ley, llevarán las estadísticas que les señale la Secretaría de Salud y proporcionarán a ésta y a los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, la información correspondiente, sin perjuicio de las obligaciones de suministrar la información que les señalen otras disposiciones legales.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 108.
 
 La Secretaría de Salud orientará la capacitación, producción, procesamiento, sistematización y divulgación de la información para la salud, con sujeción a los criterios generales que establezca la Secretaría de Hacienda y Crédito Público, a los cuales deberán ajustarse las dependencias y entidades del sector público y las personas físicas y morales de los sectores social y privado.
+
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
 
 #### Artículo 109.
 
 La Secretaría de Salud proporcionará a la Secretaría de Hacienda y Crédito Público los datos que integren las estadísticas nacionales para la salud que elabore, para su incorporación al Sistema Nacional Estadístico, y formará parte de las instancias de participación y consulta que para esos fines se instituyan.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
+
 #### Artículo 109 Bis.
 
 Corresponde a la Secretaría de Salud emitir la normatividad a que deberán sujetarse los sistemas de información de registro electrónico que utilicen las instituciones del Sistema Nacional de Salud, a fin de garantizar la interoperabilidad, procesamiento, interpretación y seguridad de la información contenida en los expedientes clínicos electrónicos.
+
+*Artículo adicionado DOF 16-01-2012*
 
 ## TITULO SEPTIMO · Promoción de la Salud
 
@@ -1755,11 +2359,19 @@ I. Educación para la salud;
 
 II. Nutrición, orientación alimentaria y activación física;
 
+*Fracción reformada DOF 14-10-2015*
+
 III. Control de los efectos nocivos del ambiente en la salud, adoptando medidas y promoviendo estrategias de mitigación y de adaptación a los efectos del cambio climático;
+
+*Fracción reformada DOF 27-05-1987, 08-04-2013*
 
 IV. Salud ocupacional, y
 
+*Fracción reformada DOF 27-05-1987*
+
 V. Fomento Sanitario
+
+*Fracción adicionada DOF 27-05-1987*
 
 ### CAPITULO II · Educación para la Salud
 
@@ -1773,11 +2385,19 @@ II. Proporcionar a la población los conocimientos sobre las causas de las enfer
 
 III. Orientar y capacitar a la población preferentemente en materia de nutrición, alimentación nutritiva, suficiente y de calidad, activación física para la salud, salud mental, salud bucal, educación sexual, planificación familiar, cuidados paliativos, riesgos de automedicación, prevención de farmacodependencia, salud ocupacional, salud visual, salud auditiva, uso adecuado de los servicios de salud, prevención de accidentes, donación de órganos, tejidos y células con fines terapéuticos, prevención de la discapacidad y rehabilitación de las personas con discapacidad y detección oportuna de enfermedades, así como la prevención, diagnóstico y control de las enfermedades cardiovasculares.
 
+*Fracción reformada DOF 24-02-2005, 05-01-2009, 08-04-2013, 20-04-2015, 14-10-2015, 01-06-2016*
+
 #### Artículo 113.
 
 La Secretaría de Salud, en coordinación con la Secretaría de Educación Pública y los gobiernos de las entidades federativas, y con la colaboración de las dependencias y entidades del sector salud, formulará, propondrá y desarrollará programas de educación para la salud, entre otros, aquellos orientados a la alimentación nutritiva, suficiente y de calidad y a la activación física, procurando optimizar los recursos y alcanzar una cobertura total de la población. Así como, llevar a cabo la detección y seguimiento de peso, talla e índice de masa corporal, en los centros escolares de educación básica.
 
+*Párrafo reformado DOF 14-10-2015*
+
 Tratándose de las comunidades indígenas, los programas a los que se refiere el párrafo anterior, deberán difundirse en español y la lengua o lenguas indígenas que correspondan.
+
+*Párrafo adicionado DOF 19-09-2006*
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO III · Nutrición
 
@@ -1787,17 +2407,29 @@ Para la atención y mejoramiento de la nutrición de la población, la Secretar�
 
 La Secretaría de Salud, las entidades del sector salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, formularán y desarrollarán programas de nutrición, promoviendo la participación en los mismos de los organismos nacionales e internacionales cuyas actividades se relacionen con la nutrición, alimentos, y su disponibilidad, así como de los sectores sociales y privado.
 
+*Párrafo reformado DOF 19-06-2003*
+
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 115.
 
 La Secretaría de Salud tendrá a su cargo:
 
+*Párrafo reformado DOF 27-05-1987, 04-06-2002*
+
 I. Establecer un sistema permanente de vigilancia epidemiológica de los trastornos de la conducta alimentaria;
 
+*Fracción reformada DOF 14-10-2015*
+
 II. Normar el desarrollo de los programas y actividades de educación en materia de nutrición, prevención, tratamiento y control de la desnutrición y obesidad, encaminados a promover hábitos alimentarios adecuados, preferentemente en los grupos sociales más vulnerables.
+
+*Fracción reformada DOF 02-06-2004*
 
 III. Normar el establecimiento, operación y evaluación de servicios de nutrición en las zonas que se determinen, en función de las mayores carencias y problemas de salud;
 
 IV. Normar el valor nutritivo y características de la alimentación en establecimientos de servicios colectivos y en alimentos y bebidas no alcohólicas.
+
+*Fracción reformada DOF 19-06-2003*
 
 V. Promover investigaciones químicas, biológicas, sociales y económicas, encaminadas a conocer las condiciones de nutrición que prevalecen en la población y establecer las necesidades mínimas de nutrimentos, para el mantenimiento de las buenas condiciones de salud de la población;
 
@@ -1805,13 +2437,23 @@ VI. Recomendar las dietas y los procedimientos que conduzcan al consumo efectivo
 
 VII. Establecer las necesidades nutritivas que deban satisfacer los cuadros básicos de alimentos. Tratándose de las harinas industrializadas de trigo y de maíz, se exigirá la fortificación obligatoria de éstas, indicándose los nutrientes y las cantidades que deberán incluirse.
 
+*Fracción reformada DOF 04-06-2002*
+
 VIII. Proporcionar a la Secretaría de Economía los elementos técnicos en materia nutricional, para los efectos de la expedición de las normas oficiales mexicanas.
+
+*Fracción reformada DOF 09-04-2012*
 
 IX. Impulsar, en coordinación con las entidades federativas, la prevención y el control del sobrepeso, obesidad y otros trastornos de la conducta alimentaria y, en coordinación con la Secretaría de Educación Pública, la detección y seguimiento de peso, talla e índice de masa corporal, en los centros escolares de educación básica;
 
+*Fracción adicionada DOF 14-10-2015*
+
 X. Difundir en los entornos familiar, escolar, laboral y comunitario la alimentación nutritiva, suficiente y de calidad, y
 
+*Fracción adicionada DOF 14-10-2015*
+
 XI. Expedir, en coordinación con la Secretaría de Educación Pública, los lineamientos generales para el expendio y distribución de alimentos y bebidas preparadas y procesadas en las escuelas del Sistema Educativo Nacional, a fin de eliminar dentro de estos centros escolares el consumo y expendio de aquellos que no cumplan con los criterios nutrimentales que al efecto determine la Secretaría de Salud y, en consecuencia, no favorezcan la salud de los educandos y la pongan en riesgo.
+
+*Fracción adicionada DOF 14-10-2015*
 
 ### CAPITULO IV · Efectos del Ambiente en la Salud
 
@@ -1823,19 +2465,31 @@ Las autoridades sanitarias establecerán las normas, tomarán las medidas y real
 
 La formulación y conducción de la política de saneamiento ambiental corresponde a la Secretaría de Medio Ambiente y Recursos Naturales en coordinación con la Secretaría de Salud, en lo referente a la salud humana.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
+
 #### Artículo 118.
 
 Corresponde a la Secretaría de Salud:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Determinar los valores de concentración máxima permisible para el ser humano de contaminantes en el ambiente;
 
-II. Emitir las normas técnicas a que deberá sujetarse el tratamiento del agua para uso y consumo humano;
+II. Emitir las normas oficiales mexicanas a que deberá sujetarse el tratamiento del agua para uso y consumo humano;
+
+*Fracción reformada DOF 07-05-1997*
 
 III. Establecer criterios sanitarios para la fijación de las condiciones particulares de descarga, el tratamiento y uso de aguas residuales o en su caso, para la elaboración de normas oficiales mexicanas ecológicas en la materia;
 
+*Fracción reformada DOF 14-06-1991, 07-05-1997*
+
 III Bis. Determinar y evaluar los riesgos sanitarios a los que se encuentra expuesta la población en caso de eventos provocados por fenómenos naturales originados por cambio climático;
 
+*Fracción adicionada DOF 08-04-2013*
+
 IV. Promover y apoyar el saneamiento básico;
+
+*Fracción reformada DOF 14-06-1991*
 
 V. Asesorar en criterios de ingeniería sanitaria de obras públicas y privadas para cualquier uso;
 
@@ -1847,19 +2501,31 @@ VII. En general, ejercer actividades similares a las anteriores ante situaciones
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Desarrollar investigación permanente y sistemática de los riesgos y daños que para la salud de la población origine la contaminación del ambiente;
 
 I Bis. Formular programas para la atención y control de los efectos nocivos del ambiente en la salud que consideren, entre otros, aspectos del cambio climático;
 
+*Fracción adicionada DOF 08-04-2013*
+
 II. Vigilar y certificar la calidad del agua para uso y consumo humano, y
+
+*Fracción reformada DOF 14-06-1991*
 
 III. Vigilar la seguridad radiológica para el uso y aprovechamiento de las fuentes de radiación para uso médico sin perjuicio de la intervención que corresponda a otras autoridades competentes.
 
+*Fracción reformada DOF 14-06-1991*
+
 IV. Disponer y verificar que se cuente con información toxicológica actualizada, en la que se establezcan las medidas de respuesta al impacto en la salud originado por el uso de sustancias tóxicas o peligrosas.
+
+*Fracción adicionada DOF 07-05-1997*
 
 #### Artículo 120.
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, se coordinarán con las dependencias y entidades competentes del sector público para la prestación de los servicios a que se refiere este Capítulo.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 121.
 
@@ -1867,15 +2533,21 @@ Las personas que intervengan en el abastecimiento de agua no podrán suprimir la
 
 #### Artículo 122.
 
-Queda prohibida la descarga de aguas residuales sin el tratamiento para satisfacer los criterios sanitarios emitidos de acuerdo con la fracción III del Artículo 118, así como de residuos peligrosos que conlleven riesgos para la salud pública, a cuerpos de agua que se destinan para uso o consumo humano.
+Queda prohibida la descarga de aguas residuales sin el tratamiento para satisfacer los criterios sanitarios emitidos de acuerdo con la fracción III del artículo 118, así como de residuos peligrosos que conlleven riesgos para la salud pública, a cuerpos de agua que se destinan para uso o consumo humano.
+
+*Artículo reformado DOF 14-06-1991*
 
 #### Artículo 123.
 
 La Secretaría de Salud proporcionará a la Secretaría de Economía y, en general, a las demás autoridades competentes, los requisitos técnicos sanitarios para que el almacenamiento, distribución, uso y manejo del gas natural, del gas licuado de petróleo y otros productos industriales gaseosos que sean de alta peligrosidad, no afecten la salud de las personas, los que serán de observancia obligatoria, y en su caso, deberán incorporarse a las normas oficiales mexicanas.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
+
 #### Artículo 124.
 
 Para los efectos de esta ley se entiende por fuentes de radiación cualquier dispositivo o substancia que emita radiación ionizante en forma cuantificable. Estas fuentes pueden ser de dos clases: aquellas que contienen material radiactivo como elemento generador de la radiación y las que la generan con base en un sistema electromecánico adecuado.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 125.
 
@@ -1887,15 +2559,25 @@ La Secretaría de Salud en coordinación con las demás dependencias involucrada
 
 En el caso de las fuentes de radiación de uso médico o de diagnóstico, la Secretaría de Salud expedirá las autorizaciones en forma coordinada con la Comisión Nacional de Seguridad Nuclear y Salvaguardias.
 
+*Párrafo adicionado DOF 07-05-1997*
+
+*Artículo reformado DOF 14-06-1991*
+
 #### Artículo 126.
 
 La construcción de obras o instalaciones, así como la operación o el funcionamiento de las existentes, donde se usen fuentes de radiación para fines médicos, industriales, de investigación u otros deberán observar las normas oficiales mexicanas de seguridad radiológica que al efecto se emitan.
 
+*Párrafo reformado DOF 07-05-1997*
+
 La Secretaría de Salud y las autoridades federales, estatales y municipales en sus respectivos ámbitos de competencia, se coordinarán para evitar que se instalen o edifiquen comercios, servicios y casas habitación en las áreas aledañas en donde funcione cualquier establecimiento que implique un riesgo grave para la salud de la población.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 127.
 
 Sin perjuicio de lo que establecen la ley Federal del Trabajo y sus reglamentos, en relación con labores peligrosas e insalubres, el cuerpo humano sólo podrá ser expuesto a radiaciones dentro de los máximos permisibles que establezca la Secretaría de Salud, incluyendo sus aplicaciones para la investigación médica, de diagnóstico y terapéutica.
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO V · Salud Ocupacional
 
@@ -1903,13 +2585,17 @@ Sin perjuicio de lo que establecen la ley Federal del Trabajo y sus reglamentos,
 
 El trabajo o las actividades sean comerciales, industriales, profesionales o de otra índole, se ajustarán, por lo que a la protección de la salud se refiere, a las normas que al efecto dicten las autoridades sanitarias, de conformidad con esta Ley y demás disposiciones legales sobre salud ocupacional.
 
-Cuando dicho trabajo y actividades se realicen en centros de trabajo cuyas relaciones laborales estén sujetas al apartado "A" del Artículo 123 constitucional, las autoridades sanitarias se coordinarán con las laborales para la expedición de las normas respectivas.
+Cuando dicho trabajo y actividades se realicen en centros de trabajo cuyas relaciones laborales estén sujetas al apartado "A" del artículo 123 constitucional, las autoridades sanitarias se coordinarán con las laborales para la expedición de las normas respectivas.
 
 #### Artículo 129.
 
-Para los efectos del Artículo anterior, la Secretaría de Salud tendrá a su cargo:
+Para los efectos del artículo anterior, la Secretaría de Salud tendrá a su cargo:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Establecer los criterios para el uso y manejo de substancias, maquinaria, equipos y aparatos, con objeto de reducir los riesgos a la salud del personal ocupacionalmente expuesto, poniendo particular énfasis en el manejo de substancias radiactivas y fuentes de radiación.
+
+*Fracción reformada DOF 14-06-1991*
 
 II. Determinar los límites máximos permisibles de exposición de un trabajador a contaminantes, y coordinar y realizar estudios de toxicología al respecto, y
 
@@ -1919,13 +2605,19 @@ III. Ejercer junto con los gobiernos de las entidades federativas, el control sa
 
 La Secretaría de Salud, en coordinación con las autoridades laborales y las instituciones públicas de seguridad social, y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, promoverán desarrollarán y difundirán investigación multidisciplinaria que permita prevenir y controlar las enfermedades y accidentes ocupacionales, y estudios para adecuar los instrumentos y equipos de trabajo a las características del hombre.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 131.
 
 La Secretaría de Salud llevará a cabo programas tendientes a prevenir accidentes y enfermedades de trabajo. Tratándose del trabajo sujeto al régimen del Apartado "A" del Artículo 123 Constitucional lo hará en forma coordinada con la Secretaría del Trabajo y Previsión Social.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
+
 #### Artículo 132.
 
 Para los efectos de esta ley se consideran bajo la denominación de establecimientos, los locales y sus instalaciones, dependencias y anexos, estén cubiertos o descubiertos, sean fijos o móviles, sean de producción, transformación, almacenamiento, distribución de bienes o prestación de servicios, en los que se desarrolle una actividad ocupacional.
+
+*Artículo reformado DOF 27-05-1987*
 
 ## TITULO OCTAVO · Prevención y Control de Enfermedades y Accidentes
 
@@ -1935,7 +2627,11 @@ Para los efectos de esta ley se consideran bajo la denominación de establecimie
 
 En materia de prevención y control de enfermedades y accidentes, y sin perjuicio de lo que dispongan las leyes laborales y de seguridad social en materia de riesgos de trabajo, corresponde a la Secretaría de Salud:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Dictar las normas oficiales mexicanas para la prevención y el control de enfermedades y accidentes;
+
+*Fracción reformada DOF 07-05-1997*
 
 II. Establecer y operar el Sistema Nacional de Vigilancia Epidemiológica, de conformidad con esta Ley y las disposiciones que al efecto se expidan;
 
@@ -1949,6 +2645,8 @@ IV. Promover la colaboración de las instituciones de los sectores público, soc
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, realizarán actividades de vigilancia epidemiológica, de prevención y control de las siguientes enfermedades transmisibles:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Cólera, fiebre tifoidea, paratifoidea, shigelosis, amibiasis, hepatitis virales y otras enfermedades infecciosas del aparato digestivo;
 
 II. Influenza epidémica, otras infecciones agudas del aparato respiratorio, infecciones meningocóccicas y enfermedades causadas por estreptococos;
@@ -1959,11 +2657,15 @@ IV. Difteria, tosferina, tétanos, sarampión, poliomielitis, rubeóla y parotid
 
 V. Rabia, peste, brucelosis y otras zoonosis. En estos casos la Secretaría de Salud coordinará sus actividades con la de Agricultura y Recursos Hidráulicos;
 
+*Fracción reformada DOF 27-05-1987*
+
 VI. Fiebre amarilla, dengue y otras enfermedades virales transmitidas por artrópodos;
 
 VII. Paludismo, tifo, fiebre recurrente transmitida por piojo, otras rickettsiosis, leishamaniasis, tripanosomiasis, y oncocercosis;
 
 VIII. Sífilis, infecciones gonocóccicas, virus del papiloma humano y otras enfermedades de transmisión sexual;
+
+*Fracción reformada DOF 01-06-2016*
 
 IX. Lepra y mal del pinto;
 
@@ -1973,17 +2675,27 @@ XI. Helmintiasis intestinales y extraintestinales;
 
 XII. Toxoplasmosis;
 
+*Fracción reformada DOF 27-05-1987*
+
 XIII. Síndrome de inmunodeficiencia adquirida (SIDA), y
 
+*Fracción adicionada DOF 27-05-1987*
+
 XIV. Las demás que determinen el Consejo de Salubridad General y los tratados y convenciones internacionales en los que los Estados Unidos Mexicanos sean parte y que se hubieren celebrado con arreglo a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Fracción reformada y recorrida DOF 27-05-1987*
 
 #### Artículo 135.
 
 La Secretaría de Salud elaborará y llevará a cabo, en coordinación con las instituciones del sector salud y con los gobiernos de las entidades federativas, programas o campañas temporales o permanentes, para el control o erradicación de aquellas enfermedades transmisibles que constituyan un problema real o potencial para la salubridad general de la República.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 136.
 
-Es obligatoria la notificación a la Secretaría de Salud o a la autoridad sanitaria más cercana de las siguientes enfermedades y en los términos que a continuación se especifican:
+Es obligatoria la notificación a la Secretaría de Salud o a la autoridad sanitaria más cercana, de las siguientes enfermedades y en los términos que a continuación se especifican:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Inmediatamente, en los casos individuales de enfermedades objeto del Reglamento Sanitario Internacional fiebre amarilla, peste y cólera;
 
@@ -1995,17 +2707,19 @@ IV. En un plazo no mayor de veinticuatro horas, de los primeros casos individual
 
 Asimismo, será obligatoria la notificación inmediata a la autoridad sanitaria más cercana, de los casos en que se detecte la presencia del virus de la inmunodeficiencia humana (VIH) o de anticuerpos a dicho virus, en alguna personal.
 
+*Párrafo adicionado DOF 27-05-1987*
+
 #### Artículo 137.
 
 Las personas que ejerzan la medicina o que realicen actividades afines, están obligadas a dar aviso a las autoridades sanitarias de los casos de enfermedades transmisibles; posteriormente a su diagnóstico o sospecha diagnóstica.
 
 #### Artículo 138.
 
-Están obligados a dar aviso, en los términos del Artículo 136 de esta Ley, los jefes o encargados de laboratorios, los directores de unidades médicas, escuelas, fábricas, talleres, asilos, los jefes de oficinas, establecimientos comerciales o de cualquier otra índole y, en general, toda persona que por circunstancias ordinarias o accidentales tenga conocimiento de alguno de los casos de enfermedades a que se refiere esta Ley.
+Están obligados a dar aviso, en los términos del artículo 136 de esta Ley, los jefes o encargados de laboratorios, los directores de unidades médicas, escuelas, fábricas, talleres, asilos, los jefes de oficinas, establecimientos comerciales o de cualquier otra índole y, en general, toda persona que por circunstancias ordinarias o accidentales tenga conocimiento de alguno de los casos de enfermedades a que se refiere esta Ley.
 
 #### Artículo 139.
 
-Las medidas que se requieran para la prevención y el control de las enfermedades que enumera el Artículo 134 de esta Ley, deberán ser observadas por los particulares. El ejercicio de esta acción comprenderá una o más de las siguientes medidas, según el caso de que se trate:
+Las medidas que se requieran para la prevención y el control de las enfermedades que enumera el artículo 134 de esta Ley, deberán ser observadas por los particulares. El ejercicio de esta acción comprenderá una o más de las siguientes medidas, según el caso de que se trate:
 
 I. La confirmación de la enfermedad por los medios clínicos disponibles;
 
@@ -2023,13 +2737,19 @@ VII. La inspección de pasajeros que puedan ser portadores de gérmenes, así co
 
 VIII. Las demás que determine esta Ley, sus reglamentos y la Secretaría de Salud.
 
+*Fracción reformada DOF 27-05-1987*
+
 #### Artículo 140.
 
 Las autoridades no sanitarias cooperarán en el ejercicio de la acción para combatir las enfermedades transmisibles, estableciendo las medidas que estimen necesarias, sin contravenir las disposiciones de esta Ley, las que expida el Consejo de Salubridad General y las normas oficiales mexicanas que dicte la Secretaría de Salud.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 141.
 
 La Secretaría de Salud coordinará sus actividades con otras dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de las enfermedades transmisibles.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 142.
 
@@ -2039,21 +2759,31 @@ Los profesionales, técnicos y auxiliares de la salud, al tener conocimiento de 
 
 Los trabajadores de la salud de la Secretaría de Salud y de los gobiernos de las entidades federativas, y los de otras instituciones autorizadas por las autoridades sanitarias mencionadas, por necesidades técnicas de los programas específicos de prevención y control de enfermedades y por situaciones que pongan en peligro la salud de la población, podrán acceder al interior de todo tipo de local o casa habitación para el cumplimiento de actividades encomendadas a su responsabilidad, para cuyo fin deberán estar debidamente acreditados por alguna de las autoridades sanitarias competentes, en los términos de las disposiciones aplicables.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 144.
 
 Las vacunaciones contra la tosferina, la difteria, el tétanos, la tuberculosis, la poliomielitis y el sarampión, así como otras contra enfermedades transmisibles que en el futuro estimare necesarias la Secretaría de Salud, serán obligatorias en los términos que fije esta dependencia. La misma Secretaría determinará los sectores de población que deban ser vacunados y las condiciones en que deberán suministrarse las vacunas, conforme a los programas que al efecto establezca, las que serán de observación obligatoria para las instituciones de salud.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 145.
 
 La Secretaría de Salud establecerá las normas oficiales mexicanas para el control de las personas que se dediquen a trabajos o actividades, mediante los cuales se pueda propagar alguna de las enfermedades transmisibles a que se refiere esta Ley.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 146.
 
-Los laboratorios que manejen agentes patógenos estarán sujetos a control por parte de las autoridades sanitarias competentes, de conformidad con las normas oficiales mexicanas que expida la Secretaría de Salud, en lo relativo a las precauciones higiénicas que deban observar, para evitar la propagación de las enfermedades transmisibles al hombre. Cuando esto represente peligro para la salud animal. se oirá la opinión de las autoridades competentes en la materia.
+Los laboratorios que manejen agentes patógenos estarán sujetos a control por parte de las autoridades sanitarias competentes, de conformidad con las normas oficiales mexicanas que expida la Secretaría de Salud, en lo relativo a las precauciones higiénicas que deban observar, para evitar la propagación de las enfermedades transmisibles al hombre. Cuando esto represente peligro para la salud animal, se oirá la opinión de las autoridades competentes en la materia.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
 
 #### Artículo 147.
 
 En los lugares del territorio nacional en que cualquier enfermedad transmisible adquiera características epidémicas graves, a juicio de la Secretaría de Salud, así como en los lugares colindantes expuestos a la propagación, las autoridades civiles, militares y los particulares estarán obligados a colaborar con las autoridades sanitarias en la lucha contra dicha enfermedad.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 148.
 
@@ -2062,6 +2792,8 @@ Quedan facultadas las autoridades sanitarias competentes para utilizar como elem
 #### Artículo 149.
 
 Sólo con autorización de la Secretaría de Salud se permitirá la internación en el territorio nacional de personas que padezcan enfermedades infecciosas en periodo de transmisibilidad, que sean portadoras de agentes infecciosos o se sospeche que estén en periodo de incubación por provenir de lugares infectados.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 150.
 
@@ -2087,6 +2819,8 @@ Las autoridades sanitarias determinarán los casos en que se deba proceder a la 
 
 La Secretaría de Salud determinará la forma de disponer de los productos, subproductos, desechos y cadáveres de animales, cuando constituyan un riesgo de transmisión de enfermedades al hombre o produzcan contaminación del ambiente con riesgo para la salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 156.
 
 Se considera peligroso para la salubridad general de la República la tenencia, uso o aprovechamiento de animales de cualquier tipo, cuando sean:
@@ -2105,11 +2839,15 @@ Se prohíbe la introducción o el transporte por el territorio nacional de anima
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, se coordinarán para la promoción del uso del condón, priorizando a las poblaciones de mayor vulnerabilidad y riesgo de contraer la infección del VIH/SIDA y demás enfermedades de transmisión sexual.
 
+*Artículo adicionado DOF 15-12-2008. Reformado DOF 17-03-2015*
+
 ### CAPITULO III · Enfermedades no Transmisibles
 
 #### Artículo 158.
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, realizarán actividades de prevención y control de las enfermedades no transmisibles que las propias autoridades sanitarias determinen.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 159.
 
@@ -2125,11 +2863,17 @@ IV. La realización de estudios epidemiológicos, y
 
 V. La difusión permanente de las dietas, hábitos alimenticios y procedimientos que conduzcan al consumo efectivo de los mínimos de nutrimentos por la población general, recomendados por la propia Secretaría, y
 
+*Fracción adicionada DOF 26-12-2005*
+
 VI. Las demás que sean necesarias para la prevención, tratamiento y control de los padecimientos que se presenten en la población.
+
+*Fracción recorrida DOF 26-12-2005*
 
 #### Artículo 160.
 
 La Secretaría de Salud coordinará sus actividades con otras dependencias y entidades públicas y con los gobiernos de las entidades federativas, para la investigación, prevención y control de las enfermedades no transmisibles.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 161.
 
@@ -2157,7 +2901,9 @@ V. La atención de los padecimientos que se produzcan como consecuencia de ellos
 
 VI. La promoción de la participación y capacitación de la comunidad en la prevención y primeros auxilios de accidentes.
 
-Para la mayor eficacia de las acciones a las que se refiere este Artículo, se creará el Consejo Nacional para la Prevención de Accidentes del que formarán parte representantes de los sectores público, social y privado.
+*Fracción reformada DOF 08-04-2013*
+
+Para la mayor eficacia de las acciones a las que se refiere este artículo, se creará el Consejo Nacional para la Prevención de Accidentes del que formarán parte representantes de los sectores público, social y privado.
 
 #### Artículo 164.
 
@@ -2165,17 +2911,27 @@ La Secretaría de Salud coordinará sus actividades con la Secretaría del Traba
 
 La Secretaría de Salud deberá realizar convenios con los gobiernos de las entidades federativas para determinar los exámenes psicofísicos integrales que se practicarán como requisito previo para la emisión o revalidación de licencias de conducir, así como para establecer otras medidas de prevención de accidentes.
 
+*Artículo reformado DOF 27-05-1987, 09-05-2007*
+
 #### Artículo 165.
 
 La Secretaría de Salud dictará, en el ámbito de su competencia, y sin perjuicio de las facultades de la Secretaría del Trabajo y Previsión Social, de conformidad con las leyes que rijan los riesgos de trabajo, las normas oficiales mexicanas para la prevención de accidentes, y promoverá la coordinación con el sector público y la concertación e inducción, en su caso, con los sectores social y privado para su aplicación.
+
+Artículo reformado DOF27-05-1987, 07-05-1997
 
 #### Artículo 166.
 
 Los servicios de salud que proporcionen las instituciones de seguridad social con motivo de riesgos de trabajo, se regirán por sus propias leyes y las demás disposiciones legales aplicables y se ajustarán a las normas oficiales mexicanas en materia de salud. En este caso, las autoridades sanitarias propiciarán con dichas instituciones la coordinación de acciones en materia de higiene y prevención de accidentes.
 
+*Artículo reformado DOF 07-05-1997*
+
 ## TITULO OCTAVO BIS · De los Cuidados Paliativos a los Enfermos en Situación Terminal
 
+*Título adicionado DOF 05-01-2009*
+
 ### CAPÍTULO I · Disposiciones Comunes
+
+*Capítulo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis.
 
@@ -2192,6 +2948,8 @@ IV. Dar a conocer los límites entre el tratamiento curativo y el paliativo;
 V. Determinar los medios ordinarios y extraordinarios en los tratamientos; y
 
 VI. Establecer los límites entre la defensa de la vida del enfermo en situación terminal y la obstinación terapéutica.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 1.
 
@@ -2215,11 +2973,17 @@ VIII. Muerte natural. El proceso de fallecimiento natural de un enfermo en situa
 
 IX. Tratamiento del dolor. Todas aquellas medidas proporcionadas por profesionales de la salud, orientadas a reducir los sufrimientos físico y emocional producto de una enfermedad terminal, destinadas a mejorar la calidad de vida.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 2.
 
 Corresponde al Sistema Nacional de Salud garantizar el pleno, libre e informado ejercicio de los derechos que señalan esta Ley y demás ordenamientos aplicables, a los enfermos en situación terminal.
 
+*Artículo adicionado DOF 05-01-2009*
+
 ### CAPÍTULO II · De los Derechos de los Enfermos en Situación Terminal
+
+*Capítulo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 3.
 
@@ -2249,15 +3013,21 @@ XI. A recibir los servicios espirituales, cuando lo solicite él, su familia, re
 
 XII. Los demás que las leyes señalen.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 4.
 
 Toda persona mayor de edad, en pleno uso de sus facultades mentales, puede, en cualquier momento e independientemente de su estado de salud, expresar su voluntad por escrito ante dos testigos, de recibir o no cualquier tratamiento, en caso de que llegase a padecer una enfermedad y estar en situación terminal y no le sea posible manifestar dicha voluntad. Dicho documento podrá ser revocado en cualquier momento.
 
 Para que sea válida la disposición de voluntad referida en el párrafo anterior, deberá apegarse a lo dispuesto en la presente Ley y demás disposiciones aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 5.
 
 El paciente en situación terminal, mayor de edad y en pleno uso de sus facultades mentales, tiene derecho a la suspensión voluntaria del tratamiento curativo y como consecuencia al inicio de tratamiento estrictamente paliativo en la forma y términos previstos en esta Ley.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 6.
 
@@ -2265,31 +3035,47 @@ La suspensión voluntaria del tratamiento curativo supone la cancelación de tod
 
 En este caso, el médico especialista en el padecimiento del paciente terminal interrumpe, suspende o no inicia el tratamiento, la administración de medicamentos, el uso de instrumentos o cualquier procedimiento que contribuya a la prolongación de la vida del paciente en situación terminal dejando que su padecimiento evolucione naturalmente.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 7.
 
 El paciente en situación terminal que esté recibiendo los cuidados paliativos, podrá solicitar recibir nuevamente el tratamiento curativo, ratificando su decisión por escrito ante el personal médico correspondiente.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 8.
 
 Si el enfermo en situación terminal es menor de edad, o se encuentra incapacitado para expresar su voluntad, las decisiones derivadas de los derechos señalados en este título, serán asumidos por los padres o el tutor y a falta de estos por su representante legal, persona de su confianza mayor de edad o juez de conformidad con las disposiciones aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 9.
 
 Los cuidados paliativos se proporcionarán desde el momento en que se diagnostica el estado terminal de la enfermedad, por el médico especialista.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 10.
 
 Los familiares del enfermo en situación terminal tienen la obligación de respetar la decisión que de manera voluntaria tome el enfermo en los términos de este título.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 11.
 
 En casos de urgencia médica, y que exista incapacidad del enfermo en situación terminal para expresar su consentimiento, y en ausencia de familiares, representante legal, tutor o persona de confianza, la decisión de aplicar un procedimiento médico quirúrgico o tratamiento necesario, será tomada por el médico especialista y/o por el Comité de Bioética de la institución.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 12.
 
 Todos los documentos a que se refiere este título se regirán de acuerdo a lo que se establezca en el reglamento y demás disposiciones aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 ### CAPÍTULO III · De las Facultades y Obligaciones de las Instituciones de Salud
+
+*Capítulo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 13.
 
@@ -2307,11 +3093,17 @@ V. Fomentarán la creación de áreas especializadas que presten atención a los
 
 VI. Garantizarán la capacitación y actualización permanente de los recursos humanos para la salud, en materia de cuidados paliativos y atención a enfermos en situación terminal.
 
+*Artículo adicionado DOF 05-01-2009*
+
 ### CAPÍTULO IV · De los Derechos, Facultades y Obligaciones de los Médicos y Personal Sanitario
+
+*Capítulo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 14.
 
 Los médicos tratantes y el equipo sanitario que preste los cuidados paliativos, para el mejor desempeño de sus servicios, deberán estar debidamente capacitados humana y técnicamente, por instituciones autorizadas para ello.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 15.
 
@@ -2339,6 +3131,8 @@ X. Solicitar una segunda opinión a otro médico especialista, cuando su diagnó
 
 XI. Las demás que le señalen ésta y otras leyes.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 16.
 
 Los médicos tratantes podrán suministrar fármacos paliativos a un enfermo en situación terminal, aún cuando con ello se pierda estado de alerta o se acorte la vida del paciente, siempre y cuando se suministren dichos fármacos paliativos con el objeto de aliviar el dolor del paciente.
@@ -2347,27 +3141,41 @@ Podrán hacer uso, de ser necesario de acuerdo con lo estipulado en la presente 
 
 En ningún caso se suministrarán tales fármacos con la finalidad de acortar o terminar la vida del paciente, en tal caso se estará sujeto a las disposiciones penales aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Articulo 166 Bis 17.
 
 Los médicos tratantes, en ningún caso y por ningún motivo implementaran medios extraordinarios al enfermo en situación terminal, sin su consentimiento.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 18.
 
 Para garantizar una vida de calidad y el respeto a la dignidad del enfermo en situación terminal, el personal médico no deberá aplicar tratamientos o medidas consideradas como obstinación terapéutica ni medios extraordinarios.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 19.
 
 El personal médico que deje de proporcionar los cuidados básicos a los enfermos en situación terminal, será sancionado conforme lo establecido por las leyes aplicables.
+
+*Artículo adicionado DOF 05-01-2009*
 
 #### Artículo 166 Bis 20.
 
 El personal médico que, por decisión propia, deje de proporcionar cualquier tratamiento o cuidado sin el consentimiento del enfermo en situación terminal, o en caso que esté impedido para expresar su voluntad, el de su familia o persona de confianza, será sancionado conforme lo establecido por las leyes aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 #### Artículo 166 Bis 21.
 
 Queda prohibida, la práctica de la eutanasia, entendida como homicidio por piedad así como el suicidio asistido conforme lo señala el Código Penal Federal, bajo el amparo de esta ley. En tal caso se estará a lo que señalan las disposiciones penales aplicables.
 
+*Artículo adicionado DOF 05-01-2009*
+
 ## TITULO NOVENO · Asistencia Social, Prevención de la Discapacidad y Rehabilitación de las Personas con Discapacidad
+
+*Denominación del Título reformada DOF 08-04-2013*
 
 ### CAPITULO UNICO
 
@@ -2381,13 +3189,19 @@ Son actividades básicas de Asistencia Social:
 
 I. La atención a personas que, por sus carencias socio-económicas o por su condición de discapacidad se vean impedidas para satisfacer sus requerimientos básicos de subsistencia y desarrollo;
 
+*Fracción reformada DOF 08-04-2013*
+
 II. La atención en establecimientos especializados a menores y ancianos en estado de abandono o desamparo y personas con discapacidad sin recursos;
+
+*Fracción reformada DOF 08-04-2013*
 
 III. La promoción del bienestar del senescente y el desarrollo de acciones de preparación para la senectud;
 
 IV. El ejercicio de la tutela de los menores, en los términos de las disposiciones legales aplicables;
 
 V. La prestación de servicios de asistencia jurídica y de orientación social, especialmente a menores, ancianos y personas con discapacidad sin recursos;
+
+*Fracción reformada DOF 08-04-2013*
 
 VI. La realización de investigaciones sobre las causas y efectos de los problemas prioritarios de asistencia social;
 
@@ -2399,7 +3213,9 @@ IX. La prestación de servicios funerarios.
 
 #### Artículo 169.
 
-Para fomentar el desarrollo de programas públicos de asistencia social, la Secretaría de Salud, con la intervención que corresponda al organismo a que se refiere el Artículo 172 de esta Ley, en coordinación con las dependencias y entidades del sector salud y con los gobiernos de las entidades federativas, promoverá la canalización de recursos y apoyo técnico.
+Para fomentar el desarrollo de programas públicos de asistencia social, la Secretaría de Salud, con la intervención que corresponda al organismo a que se refiere el artículo 172 de esta Ley, en coordinación con las dependencias y entidades del sector salud y con los gobiernos de las entidades federativas, promoverá la canalización de recursos y apoyo técnico.
+
+*Párrafo reformado DOF 27-05-1987*
 
 Asimismo, procurará destinar los apoyos necesarios a los programas de asistencia social, para fomentar la ampliación de los beneficios de su actividad, dando las normas para los mismos.
 
@@ -2421,21 +3237,37 @@ El Gobierno Federal contará con un organismo que tendrá entre sus objetivos la
 
 Para los efectos de esta Ley, se entiende por discapacidad a la o las deficiencias de carácter físico, mental, intelectual o sensorial, ya sea permanente o temporal que por razón congénita o adquirida, presenta una persona, que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva, en igualdad de condiciones con los demás.
 
+*Artículo reformado DOF 08-04-2013*
+
 #### Artículo 174.
 
 La atención en materia de prevención de la discapacidad y rehabilitación de las personas con discapacidad comprende:
 
+*Párrafo reformado DOF 08-04-2013*
+
 I. La investigación de las causas de la discapacidad y de los factores que la condicionan;
+
+*Fracción reformada DOF 08-04-2013*
 
 II. La promoción de la participación de la comunidad en la prevención y control de las causas y factores condicionantes de la discapacidad;
 
+*Fracción reformada DOF 08-04-2013*
+
 III. La identificación temprana y la atención oportuna de procesos físicos, mentales y sociales que puedan causar discapacidad;
+
+*Fracción reformada DOF 08-04-2013*
 
 IV. La orientación educativa en materia de rehabilitación a la colectividad en general, y en particular a las familias que cuenten con alguna persona con discapacidad, promoviendo al efecto la solidaridad social;
 
+*Fracción reformada DOF 08-04-2013*
+
 V. La atención integral de las personas con discapacidad, incluyendo la adaptación de las prótesis, órtesis y ayudas funcionales que requieran;
 
+*Fracción reformada DOF 08-04-2013*
+
 VI. La promoción para adecuar facilidades urbanísticas y arquitectónicas a las necesidades de las personas con discapacidad, y
+
+*Fracción reformada DOF 08-04-2013*
 
 VII. La promoción de la educación y la capacitación para el trabajo, así como la promoción del empleo de las personas en proceso de rehabilitación.
 
@@ -2443,17 +3275,23 @@ VII. La promoción de la educación y la capacitación para el trabajo, así com
 
 La Secretaría de Salud establecerá las normas oficiales mexicanas de carácter nacional en materia de prevención de la discapacidad y rehabilitación de las personas con discapacidad, y coordinará, supervisará y evaluará su cumplimiento por parte de las instituciones públicas, sociales privadas que persigan estos fines.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 08-04-2013*
+
 #### Artículo 176.
 
-Los servicios de rehabilitación que proporcionen los establecimientos del sector salud estarán vinculados sistemáticamente a los de rehabilitación y asistencia social que preste el organismo a que se refiere el Artículo 172.
+Los servicios de rehabilitación que proporcionen los establecimientos del sector salud estarán vinculados sistemáticamente a los de rehabilitación y asistencia social que preste el organismo a que se refiere el artículo 172.
 
 #### Artículo 177.
 
 La Secretaría de Salud a través del organismo a que alude el Artículo 172 de esta Ley, y los gobiernos de las entidades federativas, coordinadamente y en sus respectivos ámbitos de competencia, promoverán el establecimiento de centros y servicios de rehabilitación somática, psicológica, social y ocupacional para las personas que cuenten con cualquier tipo de discapacidad, así como acciones que faciliten la disponibilidad y adaptación de prótesis, órtesis y ayudas funcionales.
 
+*Artículo reformado DOF 27-05-1987, 08-04-2013*
+
 #### Artículo 178.
 
 El Organismo del Gobierno Federal previsto en el Artículo 172, tendrá entre sus objetivos operar establecimientos de rehabilitación, realizar estudios e investigaciones en materia de discapacidad y participar en programas de rehabilitación y educación especial.
+
+*Artículo reformado DOF 08-04-2013*
 
 #### Artículo 179.
 
@@ -2463,6 +3301,8 @@ Las autoridades sanitarias y las educativas, en el ámbito de sus respectivas co
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en coordinación con otras instituciones públicas, promoverán que en los lugares en que se presten servicios públicos, se dispongan facilidades para las personas con discapacidad.
 
+*Artículo reformado DOF 27-05-1987, 08-04-2013*
+
 ## TITULO DECIMO · Acción Extraordinaria en Materia de Salubridad General
 
 ### CAPITULO UNICO
@@ -2471,19 +3311,25 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en coordin
 
 En caso de epidemia de carácter grave, peligro de invasión de enfermedades transmisibles, situaciones de emergencia o catástrofe que afecten al país, la Secretaría de Salud dictará inmediatamente las medidas indispensables para prevenir y combatir los daños a la salud, a reserva de que tales medidas sean después sancionadas por el Presidente de la República.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 182.
 
 En caso de emergencia causada por deterioro súbito del ambiente que ponga en peligro inminente a la población, la Secretaría de Salud adoptará las medidas de prevención y control indispensable para la protección de la salud; sin perjuicio de la intervención que corresponda al Consejo de Salubridad General y a la Secretaría de Medio Ambiente y Recursos Naturales.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012*
+
 #### Artículo 183.
 
-En los casos que se refieren los Artículos anteriores, el Ejecutivo Federal podrá declarar, mediante decreto, la región o regiones amenazadas que quedan sujetas, durante el tiempo necesario, a la acción extraordinaria en materia de salubridad general.
+En los casos que se refieren los artículos anteriores, el Ejecutivo Federal podrá declarar, mediante decreto, la región o regiones amenazadas que quedan sujetas, durante el tiempo necesario, a la acción extraordinaria en materia de salubridad general.
 
 Cuando hubieren desaparecido las causas que hayan originado la declaración de quedar sujeta una región a la acción extraordinaria en materia de salubridad general, el Ejecutivo Federal expedirá un decreto que declare terminada dicha acción.
 
 #### Artículo 184.
 
 La acción extraordinaria en materia de salubridad general será ejercida por la Secretaría de Salud, la que deberá integrar y mantener permanentemente capacitadas y actualizadas brigadas especiales que actuarán bajo su dirección y responsabilidad y tendrán las atribuciones siguientes:
+
+*Párrafo reformado DOF 27-05-1987, 05-01-2009*
 
 I. Encomendar a las autoridades federales, estatales y municipales, así como a los profesionales, técnicos y auxiliares de las disciplinas para la salud, el desempeño de las actividades que estime necesarias y obtener para ese fin la participación de los particulares;
 
@@ -2499,27 +3345,45 @@ V. Las demás que determine la propia Secretaría.
 
 ### CAPITULO I · Consejo Nacional Contra las Adicciones
 
+*Capítulo adicionado DOF 27-05-1987*
+
 #### Artículo 184 Bis.
 
 Se crea el Consejo Nacional Contra las Adicciones, que tendrá por objeto promover y apoyar las acciones de los sectores público, social y privado tendientes a la prevención y combate de los problemas de salud pública causados por las Adicciones que regula la presente Ley, así como proponer y evaluar los programas a que se refieren los artículos 185 y 191 de esta Ley, así como el Programa contra el Tabaquismo previsto en la Ley General para Control del Tabaco. Dicho Consejo estará integrado por el Secretario de Salud, quien lo presidirá, por los titulares de las dependencias y entidades de la Administración Pública Federal cuyas atribuciones tengan relación con el objeto del Consejo y por representantes de organizaciones sociales y privadas relacionadas con la salud. El Secretario de Salud podrá invitar, cuando lo estime conveniente, a los titulares de los gobiernos de las entidades federativas a asistir a las sesiones del Consejo.
 
+*Párrafo reformado DOF 20-04-2015*
+
 La organización y funcionamiento del Consejo se regirán por las disposiciones que expida el Ejecutivo Federal.
 
+*Artículo adicionado DOF 27-05-1987*
+
 ### CAPITULO II · Programa para la Prevención, Reducción y Tratamiento del uso nocivo del Alcohol, la Atención del Alcoholismo y la Prevención de Enfermedades derivadas del mismo
+
+*Capítulo recorrido (antes Capítulo I) DOF 27-05-1987. Denominación del Capítulo reformada DOF 20-04-2015*
 
 #### Artículo 185.
 
 La Secretaría de Salud, los gobiernos de las entidades federativas y el Consejo de Salubridad General, en el ámbito de sus respectivas competencias, se coordinarán para la ejecución del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo que comprenderá, entre otras, las siguientes acciones:
 
+*Párrafo reformado DOF 27-05-1987, 20-04-2015*
+
 I. La prevención y el tratamiento del alcoholismo y, en su caso, la rehabilitación de los alcohólicos;
 
 II. La educación sobre los efectos del alcohol en la salud y en las relaciones sociales, dirigida especialmente a menores de edad y grupos vulnerables, a través de métodos individuales, sociales o de comunicación masiva;
 
+*Fracción reformada DOF 20-04-2015*
+
 III. El fomento de actividades cívicas, deportivas y culturales que coadyuven en la lucha contra el alcoholismo, especialmente en zonas rurales y en los grupos de población considerados de alto riesgo;
+
+*Fracción reformada DOF 20-04-2015*
 
 IV. La promoción de los servicios de prevención, detección temprana, orientación, atención, derivación y tratamiento a personas y grupos con uso nocivo del alcohol; y
 
+*Fracción adicionada DOF 20-04-2015*
+
 V. El fomento de la protección de la salud considerando la educación, promoción de actitudes, factores de protección, habilidades y conductas que favorezcan estilos de vida activa y saludable en los individuos, la familia, la escuela, el trabajo y la comunidad.
+
+*Fracción adicionada DOF 20-04-2015*
 
 #### Artículo 185 Bis.
 
@@ -2537,6 +3401,8 @@ V. El consumo en personas con alguna enfermedad crónica como hipertensión, dia
 
 VI. Aquel que sea determinado por la Secretaría de Salud.
 
+*Artículo adicionado DOF 20-04-2015*
+
 #### Artículo 185 Bis 1.
 
 Las acciones que se desarrollen en la ejecución del programa para la prevención, reducción y tratamiento del uso nocivo del alcohol, la atención del alcoholismo y la prevención de enfermedades derivadas del mismo tendrán las siguientes finalidades:
@@ -2552,6 +3418,8 @@ IV. Fomentar las acciones de promoción y de educación para conservar y protege
 V. Fomentar el establecimiento de medidas para prevenir el uso nocivo del alcohol en grupos vulnerables; y
 
 VI. Establecer los lineamientos generales para el diseño y evaluación de programas y políticas públicas contra el uso nocivo del alcohol, basadas en evidencia y en experiencia aplicada.
+
+*Artículo adicionado DOF 20-04-2015*
 
 #### Artículo 185 Bis 2.
 
@@ -2569,9 +3437,13 @@ V. El establecimiento de un sistema de monitoreo interno y un programa de seguim
 
 VI. El fomento a la aplicación de intervenciones breves; de servicios de cesación y otras opciones terapéuticas que ayuden a dejar de beber alcohol en forma nociva, combinadas con consejería, grupos de ayuda mutua y apoyo terapéutico a familiares.
 
+*Artículo adicionado DOF 20-04-2015*
+
 #### Artículo 186.
 
 La Secretaría de Salud fomentará las actividades de investigación que permitan obtener la información que oriente las acciones contra el alcoholismo y el uso nocivo del alcohol, en los siguientes aspectos:
+
+*Párrafo reformado DOF 20-04-2015*
 
 I. Causas del alcoholismo y acciones para controlarlas.
 
@@ -2591,11 +3463,17 @@ II. La vulnerabilidad de los diferentes grupos de población, por género, edad 
 
 III. La vigilancia e intercambio de información y cumplimiento de normas y acuerdos entre los sectores y niveles de gobierno involucrados.
 
+*Artículo adicionado DOF 20-04-2015*
+
 #### Artículo 187.
 
 En el marco del Sistema Nacional de Salud, la Secretaría de Salud coordinará las acciones que se desarrollen contra el alcoholismo y el abuso de bebidas alcohólicas. La coordinación en la adopción de medidas, en los ámbitos federal y local, se llevará a cabo a través de los acuerdos de coordinación que celebre la Secretaría de Salud con los gobiernos de las entidades federativas.
 
+*Artículo reformado DOF 27-05-1987*
+
 ### CAPITULO II BIS · Protección de la Salud de Terceros y de la Sociedad frente al Uso Nocivo del Alcohol
+
+*Capítulo adicionado DOF 20-04-2015*
 
 #### Artículo 187 Bis.
 
@@ -2613,6 +3491,8 @@ a) Limitar los horarios para consumo del alcohol, y
 
 b) Otras que sirvan o prevengan los fines a que se refiere este artículo.
 
+*Artículo adicionado DOF 20-04-2015*
+
 #### Artículo 187 Bis 1.
 
 Para el tratamiento de enfermedades derivadas del alcoholismo, las dependencias y entidades de la administración pública en materia de salubridad general, tanto federales como locales, fomentarán la creación de centros especializados en tratamiento, atención y rehabilitación, con base en sistemas modernos de tratamiento y rehabilitación, fundamentados en el respeto a la integridad y a la libre decisión de la persona que padece alguna enfermedad derivada del alcoholismo.
@@ -2625,25 +3505,39 @@ II. Celebrar convenios de colaboración con instituciones nacionales e internaci
 
 La ubicación de los centros, se basará en estudios epidemiológicos de las enfermedades derivadas del alcoholismo en cada región del país.
 
+*Artículo adicionado DOF 20-04-2015*
+
 ### CAPITULO III · Programa Contra el Tabaquismo
+
+*Capítulo recorrido (antes Capítulo II) DOF 27-05-1987*
 
 #### Artículo 188.
 
 Se deroga.
 
+*Artículo reformado DOF 27-05-1987, 31-05-2000. Derogado DOF 30-05-2008*
+
 #### Artículo 189.
 
 Se deroga.
+
+*Artículo derogado DOF 30-05-2008*
 
 #### Artículo 190.
 
 Se deroga.
 
+*Artículo reformado DOF 27-05-1987. Derogado DOF 30-05-2008*
+
 ### CAPITULO IV · Programa Contra la Farmacodependencia
+
+*Capítulo recorrido (antes Capítulo III) DOF 27-05-1987*
 
 #### Artículo 191.
 
 La Secretaría de Salud y el Consejo de Salubridad General, en el ámbito de sus respectivas competencias, se coordinarán para la ejecución del programa contra la famacodependencia, a través de las siguientes acciones:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. La prevención y el tratamiento de la farmacodependencia y, en su caso, la rehabilitación de los farmacodependientes;
 
@@ -2652,6 +3546,8 @@ II. La educación sobre los efectos del uso de estupefacientes, substancias psic
 III. La educación e instrucción a la familia y a la comunidad sobre la forma de reconocer los síntomas de la farmacodependencia y adoptar las medidas oportunas para su prevención y tratamiento.
 
 La información que reciba la población deberá estar basada en estudios científicos y alertar de manera clara sobre los efectos y daños físicos y psicológicos del consumo de estupefacientes y psicotrópicos.
+
+*Párrafo adicionado DOF 20-08-2009*
 
 #### Artículo 192.
 
@@ -2666,6 +3562,8 @@ De conformidad con los términos establecidos por el programa nacional para la p
 I. Promover y llevar a cabo campañas permanentes de información y orientación al público, para la prevención de daños a la salud provocados por el consumo de estupefacientes y psicotrópicos; y
 
 II. Proporcionar información y brindar la atención médica y los tratamientos que se requieran a las personas que consuman estupefacientes y psicotrópicos.
+
+*Artículo reformado DOF 27-05-1987, 20-08-2009*
 
 #### Artículo 192 bis.
 
@@ -2689,6 +3587,8 @@ VIII. Investigación en materia de farmacodependencia: Tiene por objeto determin
 
 IX. Suspensión de la farmacodependencia: Proceso mediante el cual el farmacodependiente participa en la superación de su farmacodependencia con el apoyo del entorno comunitario en la identificación y solución de problemas comunes que provocaron la farmacodependencia.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 192 Ter.
 
 En materia de prevención se ofrecerá a la población un modelo de intervención temprana que considere desde la prevención y promoción de una vida saludable, hasta el tratamiento ambulatorio de calidad, de la farmacodependencia, el programa nacional fortalecerá la responsabilidad del Estado, principalmente de la Secretaría de Salud, ofreciendo una visión integral y objetiva del problema para:
@@ -2701,6 +3601,8 @@ III. Proporcionar atención integral a grupos de alto riesgo en los que se ha de
 
 IV. Realizar las acciones de prevención necesarias con base en la percepción de riesgo de consumo de sustancias en general, la sustancia psicoactiva de uso; las características de los individuos; los patrones de consumo; los problemas asociados a las drogas; así como los aspectos culturales y las tradiciones de los distintos grupos sociales.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 192 Quáter.
 
 Para el tratamiento de los farmacodependientes, las dependencias y entidades de la administración pública en materia de salubridad general, tanto federales como locales, deberán crear centros especializados en tratamiento, atención, y rehabilitación, con base en sistemas modernos de tratamiento y rehabilitación, fundamentados en el respeto a la integridad y a la libre decisión del farmacodependiente.
@@ -2710,6 +3612,8 @@ La ubicación de los centros se basará en estudios rigurosos del impacto de las
 I. Crear un padrón de instituciones y organismos públicos y privados que realicen actividades de prevención, tratamiento, atención y reinserción social en materia de farmacodependencia, que contenga las características de atención, condiciones y requisitos para acceder a los servicios que ofrecen, y
 
 II. Celebrar convenios de colaboración con instituciones nacionales e internacionales de los sectores social y privado, y con personas físicas que se dediquen a la prevención, tratamiento, atención y reinserción social en materia de farmacodependencia, con el fin de que quienes requieran de asistencia, puedan, conforme a sus necesidades, características, posibilidades económicas, acceder a los servicios que todas estas instituciones o personas físicas ofrecen.
+
+*Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 192 Quintus.
 
@@ -2731,6 +3635,8 @@ VII. En toda investigación en que el ser humano sea sujeto de estudio, deberá 
 
 En el diseño y desarrollo de este tipo de investigaciones se debe obtener el consentimiento informado y por escrito de la persona y, en su caso, del familiar más cercano en vínculo, o representante legal, según sea el caso, a quienes deberán proporcionárseles todos los elementos para decidir su participación.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 192 Sextus.
 
 El proceso de superación de la farmacodependencia debe:
@@ -2743,6 +3649,8 @@ III. Reconocer a las comunidades terapéuticas, para la rehabilitación de farma
 
 IV. Reconocer la importancia de los diversos grupos de ayuda mutua, que ofrecen servicios gratuitos en apoyo a los farmacodependientes en recuperación, con base en experiencias vivenciales compartidas entre los miembros del grupo, para lograr la abstinencia en el uso de narcóticos.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 193.
 
 Los profesionales de la salud, al prescribir medicamentos que contengan substancias que puedan producir dependencia, se atendrán a lo previsto en los Capítulos V y VI del Título Décimosegundo de esta Ley, en lo relativo a prescripción de estupefacientes y substancias psicotrópicas.
@@ -2753,6 +3661,8 @@ Cuando el centro o institución reciba reporte del no ejercicio de la acción pe
 
 Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente será obligatorio.
 
+*Artículo adicionado DOF 20-08-2009*
+
 ## TITULO DECIMO SEGUNDO · Control Sanitario de Productos y Servicios de su Importación y Exportación
 
 ### CAPITULO I · Disposiciones Comunes
@@ -2761,19 +3671,29 @@ Al tercer reporte del Ministerio Público el tratamiento del farmacodependiente 
 
 Para efectos de este título, se entiende por control sanitario, el conjunto de acciones de orientación, educación, muestreo, verificación y en su caso, aplicación de medidas de seguridad y sanciones, que ejerce la Secretaría de Salud con la participación de los productores, comercializadores y consumidores, en base a lo que establecen las normas oficiales mexicanas y otras disposiciones aplicables.
 
+*Párrafo reformado DOF 07-05-1997*
+
 El ejercicio del control sanitario será aplicable al:
 
 I. Proceso, importación y exportación de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos cosméticos, productos de aseo, tabaco, así como de las materias primas y, en su caso, aditivos que intervengan en su elaboración;
+
+*Fracción reformada DOF 07-06-2011*
 
 II. Proceso, uso, mantenimiento, importación, exportación, y disposición final de equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, materiales quirúrgicos, de curación y productos higiénicos, y
 
 III. Proceso, uso, importación, exportación, aplicación y disposición final de plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas para la salud, así como de las materias primas que intervengan en su elaboración.
 
+*Fracción reformada DOF 07-05-1997*
+
 El control sanitario del proceso, importación y exportación de medicamentos, estupefacientes y substancias psicotrópicas y las materias primas que intervengan en su elaboración, compete en forma exclusiva a la Secretaría de Salud, en función del potencial de riesgo para la salud que estos productos representan.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 194 Bis.
 
-Para los efectos de esta ley se consideran insumos para la salud: Los medicamentos, substancias psicotrópicas, estupefacientes y las materias primas y aditivos que intervengan para su elaboración; así como los equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, material quirúrgico, de curación y productos higiénicos, éstos últimos en los términos de la fracción VI del Artículo 262 de esta ley.
+Para los efectos de esta ley se consideran insumos para la salud: Los medicamentos, substancias psicotrópicas, estupefacientes y las materias primas y aditivos que intervengan para su elaboración; así como los equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, material quirúrgico, de curación y productos higiénicos, éstos últimos en los términos de la fracción VI del artículo 262 de esta ley.
+
+*Artículo adicionado DOF 14-06-1991*
 
 #### Artículo 195.
 
@@ -2781,19 +3701,29 @@ La Secretaría de Salud emitirá las normas oficiales mexicanas a que deberá su
 
 La Secretaría de Salud mantendrá permanentemente actualizada la Farmacopea de los Estados Unidos Mexicanos, para lo cual contará con un órgano técnico asesor que será la Comisión Permanente de la Farmacopea de los Estados Unidos Mexicanos. Dicho órgano asesor, mediante acuerdos de colaboración que celebre con la Secretaría de Salud, a través de la Comisión Federal para la Protección contra Riesgos Sanitarios, elaborará, publicará y difundirá la Farmacopea de los Estados Unidos Mexicanos.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 14-02-2006*
+
 #### Artículo 196.
 
 (Se deroga)
 
+*Artículo reformado DOF 27-05-1987. Derogado DOF 07-05-1997*
+
 #### Artículo 197.
 
-Para los efectos de esta Ley, se entiende por proceso el conjunto de actividades relativas a la obtención, elaboración, fabricación, preparación, conservación, mezclado, acondicionamiento, envasado, manipulación, transporte, distribución, almacenamiento y expendio o suministro al público de los productos a que se refiere el Artículo 194 de esta Ley.
+Para los efectos de esta Ley, se entiende por proceso el conjunto de actividades relativas a la obtención, elaboración, fabricación, preparación, conservación, mezclado, acondicionamiento, envasado, manipulación, transporte, distribución, almacenamiento y expendio o suministro al público de los productos a que se refiere el artículo 194 de esta Ley.
 
 La Secretaría ejercerá las facultades relacionadas con el conjunto de actividades que en el ejercicio de su desempeño desarrollan los establecimientos dedicados al sacrificio de animales y procesamiento de bienes de origen animal para consumo humano, sin perjuicio de las atribuciones que correspondan a la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación conforme a lo dispuesto por la Ley Federal de Sanidad Animal.
+
+*Párrafo adicionado DOF 07-06-2012*
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 198.
 
 Requieren autorización sanitaria los establecimientos dedicados a:
+
+*Párrafo reformado DOF 24-01-2013*
 
 I. El proceso de los medicamentos que contengan estupefacientes y psicotrópicos; vacunas; toxoides; sueros y antitoxinas de origen animal, y hemoderivados;
 
@@ -2807,13 +3737,19 @@ V. Los establecimientos en que se practiquen actos quirúrgicos u obstétricos.
 
 VI. Centros de mezcla para la preparación de mezclas parenterales nutricionales y medicamentosas.
 
+*Fracción adicionada DOF 18-12-2007*
+
 La solicitud de autorización sanitaria deberá presentarse ante la autoridad sanitaria, previamente al inicio de sus actividades.
 
 Cuando así se determine por acuerdo del Secretario, los establecimientos en que se realice el proceso de los productos a que se refiere el artículo 194 de esta ley y su transporte deberán sujetarse a las normas de funcionamiento y seguridad que al respecto se emitan.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
+
 #### Artículo 199.
 
 Corresponde a los Gobiernos de las Entidades Federativas ejercer la verificación y control sanitario de los establecimientos que expendan o suministren al público alimentos y bebidas no alcohólicas y alcohólicas, en estado natural, mezclados, preparados, adicionados o acondicionados, para su consumo dentro o fuera del mismo establecimiento, basándose en las normas oficiales mexicanas que al efecto se emitan.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 199-Bis.
 
@@ -2829,15 +3765,23 @@ IV. Adoptar las medidas de control sanitario, que en su caso, les señale la aut
 
 Se considerará responsable exclusivo del suministro de alimentos que por alguna circunstancia se encuentren en estado de descomposición y que por esta razón causen un daño a la salud, a la persona o institución que hubiere efectuado su distribución.
 
+*Artículo adicionado DOF 05-01-2001*
+
 #### Artículo 200.
 
 La Secretaría de Salud determinará, con base en los riesgos que representen para la salud, los establecimientos a que se refiere el artículo 198 de la Ley, que requieren para su funcionamiento:
+
+*Párrafo reformado DOF 07-05-1997*
 
 I. Contar, en su caso, con un responsable que reúna los requisitos que se establecen en esta ley y en los reglamentos respectivos;
 
 II. (Se deroga).
 
+*Fracción derogada DOF 07-05-1997*
+
 III. Utilizar la última edición de la Farmacopea de los Estados Unidos Mexicanos y sus suplementos, mismos que serán elaborados y actualizados por la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 200 Bis.
 
@@ -2846,6 +3790,8 @@ Deberán dar aviso de funcionamiento los establecimientos que no requieran de au
 El acuerdo a que se refiere el párrafo anterior clasificará a los establecimientos en función de la actividad que realicen y se publicará en el Diario Oficial de la Federación.
 
 El aviso a que se refiere este artículo deberá presentarse por escrito a la Secretaría de Salud o a los gobiernos de las entidades federativas, por lo menos treinta días anteriores a aquel en que se pretendan iniciar operaciones y contendrá los siguientes datos:
+
+*Párrafo reformado DOF 03-06-2014*
 
 I. Nombre y domicilio de la persona física o moral propietaria del establecimiento;
 
@@ -2859,23 +3805,35 @@ V. Clave de la actividad del establecimiento, y
 
 VI. Número de cédula profesional, en su caso, de responsable sanitario.
 
+*Artículo adicionado DOF 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 07-05-1997*
+
 #### Artículo 201.
 
 La Secretaría de Salud, determinará los tipos de establecimientos dedicados al proceso de los productos a que se refiere este Título, que deberán efectuar su control interno con base en las normas oficiales mexicanas o las disposiciones aplicables que al efecto se expidan.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 14-02-2006*
 
 #### Artículo 202.
 
 Todo cambio de propietario de un establecimiento, de razón social o denominación, de domicilio, cesión de derechos de productos, la fabricación de nuevas líneas de productos o, en su caso, la suspensión de actividades, trabajos o servicios, deberá ser comunicado a la autoridad sanitaria competente en un plazo no mayor de treinta días hábiles a partir de la fecha en que se hubiese realizado, sujetándose al cumplimiento de las disposiciones que al efecto se emitan.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
+
 #### Artículo 203.
 
 El titular de la autorización de un producto podrá permitir que éste sea elaborado en todo o en parte, por cualquier fabricante, cuando se cumpla con los requisitos establecidos al efecto en esta ley y demás disposiciones aplicables. En este caso el titular de la autorización deberá dar aviso por escrito a la Secretaría de Salud, dentro de los quince días siguientes al inicio del proceso de fabricación externa de los productos.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
 
 #### Artículo 204.
 
 Los medicamentos y otros insumos para la salud, los estupefacientes, substancias psicotrópicas y productos que los contengan, así como los plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas, para su venta o suministro deberán contar con autorización sanitaria, en los términos de esta ley y demás disposiciones aplicables.
 
 Las autoridades de seguridad pública de los tres órdenes de gobierno participarán en la prevención y combate a las actividades de posesión, comercio o suministro de estupefacientes y psicotrópicos cuando dichas actividades se realicen en lugares públicos, y actuarán conforme a sus atribuciones.
+
+*Párrafo adicionado DOF 20-08-2009*
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 205.
 
@@ -2893,6 +3851,8 @@ II. Haya sufrido tratamiento que disimule su alteración, se encubran defectos e
 
 Se considera contaminado el producto o materia prima que contenga microorganismos, hormonas, bacteriostáticos, plaguicidas, partículas radioactivas, materia extraña, así como cualquier otra substancia en cantidades que rebasen los límites permisibles establecidos por la Secretaría de Salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 208.
 
 Se considera alterado un producto o materia prima cuando, por la acción de cualquier causa, haya sufrido modificaciones en su composición intrínseca que:
@@ -2903,9 +3863,13 @@ II. Lo conviertan en nocivo para la salud, o
 
 III. Modifiquen sus características, siempre que éstas tengan repercusión en la calidad sanitaria de los mismos.
 
+*Fracción reformada DOF 07-05-1997*
+
 #### Artículo 208 Bis.
 
 Se considera falsificado un producto cuando se fabrique, envase o se venda haciendo referencia a una autorización que no existe; o se utilice una autorización otorgada legalmente a otro; o se imite al legalmente fabricado y registrado.
+
+*Artículo adicionado DOF 25-05-2006*
 
 #### Artículo 209.
 
@@ -2915,9 +3879,13 @@ Para expresar las unidades de medida y peso de los productos a que se refiere es
 
 Los productos que deben expenderse empacados o envasados llevarán etiquetas que deberán cumplir con las normas oficiales mexicanas o disposiciones aplicables, y en el caso de alimentos y bebidas no alcohólicas, éstas se emitirán a propuesta de la Secretaría de Salud, sin menoscabo de las atribuciones de otras dependencias competentes.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 19-06-2003, 14-02-2006*
+
 #### Artículo 211.
 
 (Se deroga).
+
+*Artículo reformado DOF 27-05-1987. Derogado DOF 14-06-1991*
 
 #### Artículo 212.
 
@@ -2925,15 +3893,23 @@ La naturaleza del producto, la fórmula, la composición, calidad, denominación
 
 Las etiquetas o contra etiquetas para los alimentos y bebidas no alcohólicas, deberán incluir datos de valor nutricional, que consideren el contenido energético total que aporta el producto, así como el contenido de grasas saturadas, otras grasas, azúcares totales y sodio. Dicha información será presentada en los términos que determine la Secretaría de Salud conforme a lo previsto en las disposiciones reglamentarias y demás disposiciones jurídicas aplicables, la cual deberá contener elementos comparativos con los recomendados por las autoridades sanitarias, a manera de que contribuyan a la educación nutricional de la población.
 
+*Párrafo reformado DOF 14-10-2015*
+
 En la marca o denominación de los productos, no podrán incluirse clara o veladamente indicaciones con relación a enfermedades, síndromes, signos o síntomas, ni aquellos que refieran datos anatómicos o fisiológicos.
+
+*Artículo reformado DOF 27-05-1987, 19-06-2003*
 
 #### Artículo 213.
 
 Los envases y embalajes de los productos a que se refiere este título deberán ajustarse a las especificaciones que establezcan las disposiciones aplicables.
 
+*Artículo reformado DOF 07-05-1997*
+
 #### Artículo 214.
 
 La Secretaría de Salud publicará en el Diario Oficial de la Federación las normas oficiales mexicanas que expida y, en caso necesario, las resoluciones sobre otorgamiento y revocación de autorizaciones sanitarias de medicamentos, estupefacientes, substancias psicotrópicas y productos que los contengan, equipos médicos, plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas, así como de las materias primas que se utilicen en su elaboración.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 ### CAPITULO II · Alimentos y Bebidas no Alcohólicas
 
@@ -2947,9 +3923,15 @@ II. Bebida no alcohólica: cualquier líquido, natural o transformado, que propo
 
 III. Materia prima: Substancia o producto, de cualquier origen, que se use en la elaboración de alimentos y bebidas no alcohólicas y alcohólicas, y
 
+*Fracción reformada DOF 27-05-1987*
+
 IV. Aditivo: Cualquier substancia permitida que, sin tener propiedades nutritivas, se incluya en la formulación de los productos y que actúe como estabilizante, conservador o modificador de sus características organolépticas, para favorecer ya sea su estabilidad, conservación, apariencia o aceptabilidad.
 
+*Fracción reformada DOF 27-05-1987*
+
 V. Suplementos alimenticios: Productos a base de hierbas, extractos vegetales, alimentos tradicionales, deshidratados o concentrados de frutas, adicionados o no, de vitaminas o minerales, que se puedan presentar en forma farmacéutica y cuya finalidad de uso sea incrementar la ingesta dietética total, complementarla o suplir alguno de sus componentes.
+
+*Fracción adicionada DOF 07-05-1997*
 
 #### Artículo 216.
 
@@ -2957,11 +3939,17 @@ La Secretaría de Salud, con base en la composición de los alimentos y bebidas,
 
 Los alimentos o bebidas que se pretendan expender o suministrar al público en presentaciones que sugieran al consumidor que se trate de productos o substancias con características o propiedades terapéuticas, deberán en las etiquetas de los empaques o envases incluir la siguiente leyenda: "Este producto no es un medicamento", escrito con letra fácilmente legible y en colores contrastantes.
 
+*Párrafo reformado DOF 14-06-1991*
+
+*Artículo reformado DOF 27-05-1987*
+
 ### CAPITULO III · Bebidas Alcohólicas
 
 #### Artículo 217.
 
 Para los efectos de esta Ley, se consideran bebidas alcohólicas aquellas que contengan alcohol etílico en una proporción de 2% y hasta 55% en volumen. Cualquiera otra que contenga una proporción mayor no podrá comercializarse como bebida.
+
+*Artículo reformado DOF 07-05-1997*
 
 #### Artículo 218.
 
@@ -2969,15 +3957,23 @@ Toda bebida alcohólica, deberá ostentar en los envases, la leyenda: "el abuso 
 
 La Secretaría de Salud, en su caso, publicará en el Diario Oficial de la Federación el acuerdo mediante el cual podrán establecerse otras leyendas precautorias, así como las disposiciones para su aplicación y utilización.
 
+*Párrafo adicionado DOF 07-05-1997*
+
 #### Artículo 219.
 
 (Se deroga).
+
+*Artículo derogado DOF 07-05-1997*
 
 #### Artículo 220.
 
 En ningún caso y de ninguna forma se podrán expender o suministrar bebidas alcohólicas a menores de edad.
 
 La violación a esta disposición será equiparable con el delito de Corrupción de Personas Menores de Dieciocho Años de Edad o de Personas que no tienen Capacidad para comprender el Significado del Hecho o de Personas que no tienen Capacidad para Resistirlo.
+
+*Párrafo adicionado DOF 04-12-2013*
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO IV · Medicamentos
 
@@ -2987,7 +3983,11 @@ Para los efectos de esta Ley, se entiende por:
 
 I. Medicamentos: Toda substancia o mezcla de substancias de origen natural o sintético que tenga efecto terapéutico, preventivo o rehabilitatorio, que se presente en forma farmacéutica y se identifique como tal por su actividad farmacológica, características físicas, químicas y biológicas. Cuando un producto contenga nutrimentos, será considerado como medicamento, siempre que se trate de un preparado que contenga de manera individual o asociada: vitaminas, minerales, electrólitos, aminoácidos o ácidos grasos, en concentraciones superiores a las de los alimentos naturales y además se presente en alguna forma farmacéutica definida y la indicación de uso contemple efectos terapéuticos, preventivos o rehabilitatorios.
 
+*Fracción reformada DOF 14-06-1991*
+
 II. Fármaco: Toda substancia natural, sintética o biotecnológica que tenga alguna actividad farmacológica y que se identifique por sus propiedades físicas, químicas o acciones biológicas, que no se presente en forma farmacéutica y que reúna condiciones para ser empleada como medicamento o ingrediente de un medicamento;
+
+*Fracción reformada DOF 07-05-1997*
 
 III. Materia prima: substancia de cualquier origen que se use para la elaboración de medicamentos o fármacos naturales o sintéticos;
 
@@ -3001,6 +4001,8 @@ La Secretaría de Salud sólo concederá la autorización correspondiente a los 
 
 Para el otorgamiento de registro sanitario a cualquier medicamento, se verificará previamente el cumplimiento de las buenas prácticas de fabricación y del proceso de producción del medicamento así como la certificación de sus principios activos. Las verificaciones se llevarán a cabo por la Secretaría o sus terceros autorizados o, de ser el caso, se dará reconocimiento al certificado respectivo expedido por la autoridad competente del país de origen, siempre y cuando existan acuerdos de reconocimiento en esta materia entre las autoridades competentes de ambos países.
 
+*Artículo reformado DOF 27-05-1987, 27-04-2010*
+
 #### Artículo 222 Bis.
 
 Para efectos de esta Ley, se considera medicamento biotecnológico toda sustancia que haya sido producida por biotecnología molecular, que tenga efecto terapéutico, preventivo o rehabilitatorio, que se presente en forma farmacéutica, que se identifique como tal por su actividad farmacológica y propiedades físicas, químicas y biológicas. Los medicamentos biotecnológicos innovadores podrán ser referencia para los medicamentos biotecnológicos no innovadores, a los cuales se les denominará biocomparables. La forma de identificación de estos productos será determinada en las disposiciones reglamentarias.
@@ -3013,9 +4015,13 @@ En caso de que no se hubieren emitido las disposiciones sobre los estudios neces
 
 Los medicamentos biotecnológicos deberán incluir en sus etiquetas el fabricante del biofármaco y su origen, el lugar del envasado y en su caso el importador, debiendo asignarse la misma Denominación Común Internacional que al medicamento de referencia correspondiente sin que esto implique una separación en las claves del Cuadro Básico y de los catálogos de medicamentos de las instituciones de salud asignadas para estos.
 
+*Artículo adicionado DOF 11-06-2009*
+
 #### Artículo 223.
 
 El proceso de los productos que contengan plantas medicinales queda sujeto al control sanitario a que se refiere este capítulo y a las normas oficiales mexicanas que al efecto emita la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
 
 #### Artículo 224.
 
@@ -3037,13 +4043,19 @@ II. Homeopáticos: Toda sustancia o mezcla de sustancias de origen natural o sin
 
 III. Herbolarios: Los productos elaborados con material vegetal o algún derivado de éste, cuyo ingrediente principal es la parte aérea o subterránea de una planta o extractos y tinturas, así como jugos, resinas, aceites grasos y esenciales, presentados en forma farmacéutica, cuya eficacia terapéutica y seguridad ha sido confirmada científicamente en la literatura nacional o internacional.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 224 Bis.
 
 Medicamentos huérfanos: A los medicamentos que estén destinados a la prevención, diagnóstico o tratamiento de enfermedades raras, las cuales tienen una prevalencia de no más de 5 personas por cada 10, 000 habitantes.
 
+*Artículo adicionado DOF 30-01-2012*
+
 #### Artículo 224 Bis 1.
 
 La Secretaría de Salud implementará las medidas y acciones necesarias a efecto de impulsar y fomentar la disponibilidad de los medicamentos huérfanos, haciéndolos asequibles para la población. Asimismo, la Secretaría de Salud podrá emitir recomendaciones a los Institutos Nacionales de Salud para la investigación y el desarrollo de medicamentos con potencial en su efectividad.
+
+*Artículo adicionado DOF 30-01-2012*
 
 #### Artículo 225.
 
@@ -3053,39 +4065,57 @@ En la denominación distintiva no podrá incluirse clara o veladamente la compos
 
 Las disposiciones reglamentarias determinarán la forma en la que las denominaciones señaladas deberán usarse en la prescripción, publicidad, etiquetado y en cualquier otra referencia.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
+
 #### Artículo 226.
 
 Los medicamentos, para su venta y suministro al público, se consideran:
 
 I. Medicamentos que sólo pueden adquirirse con receta o permiso especial, expedido por la Secretaría de Salud, de acuerdo a los términos señalados en el Capítulo V de este Título;
 
+*Fracción reformada DOF 27-05-1987*
+
 II. Medicamentos que requieren para su adquisición receta médica que deberá retenerse en la farmacia que la surta y ser registrada en los libros de control que al efecto se lleven, de acuerdo con los términos señalados en el capítulo VI de este título. El médico tratante podrá prescribir dos presentaciones del mismo producto como máximo, especificando su contenido. Esta prescripción tendrá vigencia de treinta días a partir de la fecha de elaboración de la misma.
+
+*Fracción reformada DOF 14-06-1991*
 
 III. Medicamentos que solamente pueden adquirirse con receta médica que se podrá surtir hasta tres veces, la cual debe sellarse y registrarse cada vez en los libros de control que al efecto se lleven. Esta prescripción se deberá retener por el establecimiento que la surta en la tercera ocasión; el médico tratante determinará, el número de presentaciones del mismo producto y contenido de las mismas que se puedan adquirir en cada ocasión.
 
 Se podrá otorgar por prescripción médica, en casos excepcionales, autorización a los pacientes para adquirir anticonvulsivos directamente en los laboratorios correspondientes, cuando se requiera en cantidad superior a la que se pueda surtir en las farmacias;
 
+*Fracción reformada DOF 14-06-1991*
+
 IV. Medicamentos que para adquirirse requieren receta médica, pero que pueden resurtirse tantas veces como lo indique el médico que prescriba;
 
 V. Medicamentos sin receta, autorizados para su venta exclusivamente en farmacias, y
+
+*Fracción reformada DOF 14-06-1991*
 
 VI. Medicamentos que para adquirirse no requieren receta médica y que pueden expenderse en otros establecimientos que no sean farmacias.
 
 No podrán venderse medicamentos u otros insumos para la salud en puestos semifijos, módulos móviles o ambulantes.
 
+*Párrafo adicionado DOF 07-05-1997*
+
 #### Artículo 227.
 
-La Secretaría de Salud determinará los medicamentos que integren cada uno de los grupos a que se refiere el Artículo anterior.
+La Secretaría de Salud determinará los medicamentos que integren cada uno de los grupos a que se refiere el artículo anterior.
 
-El proceso de los medicamentos a que se refieren las fracciones I y II del mismo Artículo quedará sujeto a lo que disponen los Capítulo V y VI de este Título.
+*Párrafo reformado DOF 27-05-1987*
+
+El proceso de los medicamentos a que se refieren las fracciones I y II del mismo artículo quedará sujeto a lo que disponen los Capítulo V y VI de este Título.
 
 #### Artículo 227 Bis.
 
-Los laboratorios y almacenes de depósito y distribución de los medicamentos a que se refieren las fracciones I y II del Artículo 226 de esta ley, sólo podrán expenderlos a los establecimientos que cuenten con licencia sanitaria que los acredite como droguerías, farmacias o boticas autorizadas para suministrar al público medicamentos que contengan estupefacientes o substancias psicotrópicas.
+Los laboratorios y almacenes de depósito y distribución de los medicamentos a que se refieren las fracciones I y II del artículo 226 de esta ley, sólo podrán expenderlos a los establecimientos que cuenten con licencia sanitaria que los acredite como droguerías, farmacias o boticas autorizadas para suministrar al público medicamentos que contengan estupefacientes o substancias psicotrópicas.
+
+*Artículo adicionado DOF 14-06-1991*
 
 #### Artículo 228.
 
 La Secretaría de Salud, en coordinación con las autoridades encargadas de la sanidad animal, establecerá las leyendas precautorias de los medicamentos de uso veterinario, cuando su uso pueda significar riesgo para la salud humana.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 229.
 
@@ -3099,6 +4129,8 @@ III. Sueros y antitoxinas de origen animal;
 
 IV. Hemoderivados;
 
+*Fracción reformada DOF 07-05-1997*
+
 V. Vacunas y preparaciones microbianas para uso oral;
 
 VI. Materiales biológicos para diagnóstico que se administran al paciente;
@@ -3109,11 +4141,17 @@ VIII. Hormonas macromoleculares y enzimas, y
 
 IX. Las demás que determine la Secretaría de Salud.
 
+*Fracción reformada DOF 27-05-1987*
+
 #### Artículo 230.
 
 Los productos de origen biológico requieren de control interno en un laboratorio de la planta productora y de control externo en laboratorios de la Secretaría de Salud.
 
 Los laboratorios que elaboren medicamentos hemoderivados deberán obtener autorización de la Secretaría para la comercialización de éstos.
+
+*Párrafo adicionado DOF 14-06-1991. Reformado DOF 07-05-1997*
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 231.
 
@@ -3121,7 +4159,7 @@ La calidad de las materias primas utilizadas en el proceso de medicamentos y pro
 
 #### Artículo 232.
 
-Los medicamentos de origen biológico de acción inmunológica ostentarán en su etiqueta, además de lo previsto en el Artículo 210 de esta Ley, las especificaciones del organismo vivo que se utilizó para su preparación y el nombre de la enfermedad a la cual se destinan, de acuerdo a la nomenclatura internacional aceptada. Excepcionalmente se podrá omitir este último dato, cuando el medicamento tenga diversidad de aplicaciones.
+Los medicamentos de origen biológico de acción inmunológica ostentarán en su etiqueta, además de lo previsto en el artículo 210 de esta Ley, las especificaciones del organismo vivo que se utilizó para su preparación y el nombre de la enfermedad a la cual se destinan, de acuerdo a la nomenclatura internacional aceptada. Excepcionalmente se podrá omitir este último dato, cuando el medicamento tenga diversidad de aplicaciones.
 
 #### Artículo 233.
 
@@ -3137,7 +4175,7 @@ ACETILDIHIDROCODEINA.
 
 ACETILMETADOL (3-acetoxi-6-dimetilamino-4,4-difenilheptano)
 
-ACETORFINA (3-0-acetiltetrahidro- 7(-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro- 7( (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3\_, 8 9-hexahidro-2( (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9(- eteno-9,9-B-iminoctanofenantreno (4(,5 bed) furano.
+ACETORFINA (3-0-acetiltetrahidro-7(-(1-hidroxi-1-etilbutil)-6, 14-endoeteno-oripavina) denominada también 3-0-acetil-tetrahidro-7( (1-hidroxi-1-metilbutil)-6, 14-endoeteno-oripavina y, 5 acetoxil-1,2,3, 3(, 8 9-hexahidro-2( (1-(R) hidroxi-1-metilbutil)3-metoxi-12-metil-3; 9(-eteno-9,9-B-iminoctanofenantreno (4(,5 bed) furano.
 
 ALFACETILMETADOL (alfa-3-acetoxi-6-dimetilamino-4, 4-difenilheptano).
 
@@ -3147,21 +4185,21 @@ ALFAMETADOL (alfa-6-dimetilamino-4,4 difenil-3-heptanol).
 
 ALFAPRODINA (alfa-1,3-dimetil-4-fenil-4-propionoxipiperidina).
 
-ALFENTANIL (monoclorhidrato de N-[1-[2-(4-etil-4,5-dihidro-5- oxo- 1H-tetrazol-1-il) etil]-4-(metoximetil)-4-piperidinil]-N fenilpropanamida).
+ALFENTANIL (monoclorhidrato de N-[1-[2-(4-etil-4,5-dihidro-5-oxo-1H-tetrazol-1-il) etil]-4-(metoximetil)-4-piperidinil]-N fenilpropanamida).
 
-ALILPRODINA (3-alil-1-metil-4-fenil-4- propionoxipiperidina).
+ALILPRODINA (3-alil-1-metil-4-fenil-4-propionoxipiperidina).
 
-ANILERIDINA (éster etílico del ácido 1-para-aminofenetil-4- fenilpiperidin-4-carboxilíco).
+ANILERIDINA (éster etílico del ácido 1-para-aminofenetil-4-fenilpiperidin-4-carboxilíco).
 
-BECITRAMIDA (1-(3-ciano-3,3-difenilpropil)-4- (2-oxo-3- propionil-1-bencimidazolinil)-piperidina).
+BECITRAMIDA (1-(3-ciano-3,3-difenilpropil)-4- (2-oxo-3-propionil-1-bencimidazolinil)-piperidina).
 
-BENCETIDINA (éster etílico del ácido 1-(2-benciloxietil)-4- fenilpiperidin-4-carboxílico).
+BENCETIDINA (éster etílico del ácido 1-(2-benciloxietil)-4-fenilpiperidin-4-carboxílico).
 
 BENCILMORFINA (3-bencilmorfina).
 
-BETACETILMETADOL (beta-3-acetoxi-6-dimetilamino-4,4- difenilheptano).
+BETACETILMETADOL (beta-3-acetoxi-6-dimetilamino-4,4-difenilheptano).
 
-BETAMEPRODINA (beta-3-etil-1-metil-4-fenil-4- propionoxipiperidina).
+BETAMEPRODINA (beta-3-etil-1-metil-4-fenil-4-propionoxipiperidina).
 
 BETAMETADOL (beta-6-dimetilamino-4,4-difenil-3-heptanol).
 
@@ -3173,7 +4211,7 @@ BUTIRATO DE DIOXAFETILO (etil 4-morfolín-2,2-difenilbutirato).
 
 CANNABIS sativa, índica y americana o mariguana, su resina, preparados y semillas.
 
-CETOBEMIDONA (4-meta-hidroxifenil-1-metil-4- propionilpiperidina) ó 1-metil-4-metahidroxifenil-4- propionilpiperidina).
+CETOBEMIDONA (4-meta-hidroxifenil-1-metil-4-propionilpiperidina) ó 1-metil-4-metahidroxifenil-4-propionilpiperidina).
 
 CLONITACENO (2-para-clorobencil-1-dietilaminoetil-5- nitrobencimidazol).
 
@@ -3189,7 +4227,7 @@ CONCENTRADO DE PAJA DE ADORMIDERA (el material que se obtiene cuando la paja de 
 
 DESOMORFINA (dihidrodeoximorfina).
 
-DEXTROMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1- pirrolidinil)-butil] morfolina) ó [+]-3-metil-2,2-difenil-4- morfolinobutirilpirrolidina).
+DEXTROMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó [+]-3-metil-2,2-difenil-4-morfolinobutirilpirrolidina).
 
 DEXTROPROPOXIFENO (( -(+)-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
 
@@ -3197,9 +4235,9 @@ DIAMPROMIDA (n-[2-(metilfenetilamino)-propil]-propionanilida).
 
 DIETILTIAMBUTENO (3-dietilamino-1,1-di-(2'-tienil)-1-buteno).
 
-DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3- difenilpropil)-4-fenilpiperidín-4-carboxílico), ó 2,2 difenil-4- carbetoxi-4-fenil) piperidin) butironitril).
+DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3-difenilpropil)-4-fenilpiperidín-4-carboxílico), ó 2,2 difenil-4-carbetoxi-4-fenil) piperidin) butironitril).
 
-DIFENOXINA (ácido 1-(3-ciano-3,3-difenilpropil)-4- fenilisonipecótico).
+DIFENOXINA (ácido 1-(3-ciano-3,3-difenilpropil)-4-fenilisonipecótico).
 
 DIHIDROCODEINA.
 
@@ -3217,23 +4255,23 @@ DROTEBANOL (3,4-dimetoxi-17-metilmorfinán-6 (,14-diol).
 
 ECGONINA sus ésteres y derivados que sean convertibles en ecgonina y cocaína.
 
-ETILMETILTIAMBUTENO (3-etilmetilano-1,1-di(2'-tienil)-1- buteno).
+ETILMETILTIAMBUTENO (3-etilmetilano-1,1-di(2'-tienil)-1-buteno).
 
 ETILMORFINA (3-etilmorfina) ó dionina.
 
-ETONITACENO (1-dietilaminoetil-2-para-etoxibencil-5- nitrobencimidazol).
+ETONITACENO (1-dietilaminoetil-2-para-etoxibencil-5-nitrobencimidazol).
 
-ETORFINA (7,8-dihidro-7 (,1 (R)-hidroxi-1-metilbutil 06-metil-6- 14-endoeteno- morfina, denominada también (tetrahidro-7 (;-(1-hidroxi- 1-metilbutil)-6,14 endoeteno-oripavina).
+ETORFINA (7,8-dihidro-7 (,1 (R)-hidroxi-1-metilbutil 06-metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7 (;-(1-hidroxi-1-metilbutil)-6,14 endoeteno-oripavina).
 
 ETOXERIDINA (éster etílico del ácido 1-[2-(2-hidroxietoxi) etil]-4-fenilpiperidín-4-carboxílico.
 
 FENADOXONA (6-morfolín-4,4-difenil-3-heptanona).
 
-FENAMPROMIDA (n-(1-metil-2-piperidinoetil)-propionanilida) ó n- [1-metil-2- (1-piperidinil)-etil] -n-fenilpropanamida.
+FENAMPROMIDA (n-(1-metil-2-piperidinoetil)-propionanilida) ó n-[1-metil-2- (1-piperidinil)-etil] -n-fenilpropanamida.
 
 FENAZOCINA (2'-hidroxi-5,9-dimetil-2-fenetil-6,7-benzomorfán).
 
-FENMETRAZINA (3-metil-2-fenilmorfolina 7-benzomorfán ó 1,2,3,4,5,6-hexahidro-8-hidroxi 6-11-dimetil-3-fenetil-2,6,-metano- 3-benzazocina).
+FENMETRAZINA (3-metil-2-fenilmorfolina 7-benzomorfán ó 1,2,3,4,5,6-hexahidro-8-hidroxi 6-11-dimetil-3-fenetil-2,6,-metano-3-benzazocina).
 
 FENOMORFAN (3-hidroxi-n-fenetilmorfinán).
 
@@ -3261,7 +4299,7 @@ LEVOFENACILMORFAN ( (-)-3-hidroxi-n-fenacilmorfinán).
 
 LEVOMETORFAN ( (-)-3-metoxi-n-metilmorfinán).
 
-LEVOMORAMIDA ((-)-4-[2-metil-4-oxo-3,3-difenil-4-(1- pirrolidinil)-butil]-morfolina), ó (-)-3-metil-2,2 difenil-4- morfolinobutirilpirrolidina).
+LEVOMORAMIDA ((-)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil]-morfolina), ó (-)-3-metil-2,2 difenil-4-morfolinobutirilpirrolidina).
 
 LEVORFANOL ( (-)-3-hidroxi-n-metilmorfinán).
 
@@ -3269,7 +4307,7 @@ METADONA (6-dimetilamino-4,4-difenil-3-heptanona).
 
 METADONA, intermediario de la (4-ciano-2-dimetilamino-4, 4- difenilbutano) ó 2-dimetilamino-4,4-difenil-4-cianobutano).
 
-METAZOCINA (2'-hidroxi-2,5,9-trimetil-6,7-benzomorfán ó 1,2,3,4,5,6, hexahidro-8-hidroxi-3,6,11,trimetil-2,6-metano-3- benzazocina).
+METAZOCINA (2'-hidroxi-2,5,9-trimetil-6,7-benzomorfán ó 1,2,3,4,5,6, hexahidro-8-hidroxi-3,6,11,trimetil-2,6-metano-3-benzazocina).
 
 METILDESORFINA (6-metil-delta-6-deoximorfina).
 
@@ -3281,7 +4319,7 @@ METOPON (5-metildihidromorfinona).
 
 MIROFINA (miristilbencilmorfina).
 
-MORAMIDA, intermediario del (ácido 2-metil-3-morfolín-1, 1- difenilpropano carboxílico) ó (ácido 1-difenil-2-metil-3-morfolín propano carboxílico).
+MORAMIDA, intermediario del (ácido 2-metil-3-morfolín-1, 1-difenilpropano carboxílico) ó (ácido 1-difenil-2-metil-3-morfolín propano carboxílico).
 
 MORFERIDINA (éster etílico del ácido 1-(2-morfolinoetil)-4- fenilpiperidín-4-carboxílico).
 
@@ -3323,11 +4361,11 @@ PETIDINA (éster etílico del ácido 1-metil-4-fenil-piperidin-4- carboxílico),
 
 PETIDINA intermediario A de la (4-ciano-1 metil-4- fenilpiperidina ó 1-metil-4-fenil-4-cianopiperidina).
 
-PETIDINA intermediario B de la (éster etílico del ácido-4- fenilpiperidín-4-carboxílico o etil 4-fenil-4-piperidín-carboxílico).
+PETIDINA intermediario B de la (éster etílico del ácido -4-fenilpiperidín-4-carboxílico o etil 4-fenil-4-piperidín-carboxílico).
 
 PETIDINA intermediario C de la (ácido 1-metil-4-fenilpiperidín- 4-carboxílico).
 
-PIMINODINA (éster etílico del ácido 4-fenil-1-(3- fenilaminopropil)-piperidín-4-carboxílico).
+PIMINODINA (éster etílico del ácido 4-fenil-1-(3-fenilaminopropil)-piperidín-4-carboxílico).
 
 PIRITRAMIDA (amida del ácido 1-(3-ciano-3,3-difenilpropil)-4-(1- piperidín) -piperidín-4-carboxílico) ó 2,2-difenil-4-1 (carbamoil-4- piperidín)butironitrilo).
 
@@ -3339,11 +4377,13 @@ PROPIRAMO (1-metil-2-piperidino-etil-n-2-piridil-propionamida)
 
 RACEMETORFAN ( (+)-3-metoxi-N-metilmorfinán).
 
-RACEMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1- pirrolidinil)-butil] morfolina) ó ((+)-3-metil-2,2-difenil-4- morfolinobutirilpirrolidina).
+*Fe de erratas a la sustancia DOF 18-02-1988*
+
+RACEMORAMIDA ((+)-4-[2-metil-4-oxo-3,3-difenil-4-(1-pirrolidinil)-butil] morfolina) ó ((+)-3-metil-2,2-difenil-4-morfolinobutirilpirrolidina).
 
 RACEMORFAN ((+)-3-hidroxi-n-metilmorfinán).
 
-SUFENTANIL (n-[4-(metoximetil)-1-[2-(2-tienil)etil]-4- piperidil] propionanilida).
+SUFENTANIL (n-[4-(metoximetil)-1-[2-(2-tienil) etil]-4- piperidil] propionanilida).
 
 TEBACON (acetildihidrocodeinona ó acetildemetilodihidrotebaína).
 
@@ -3357,6 +4397,8 @@ Los isómeros de los estupefacientes de la lista anterior, a menos que estén ex
 
 Cualquier otro producto derivado o preparado que contenga substancias señaladas en la lista anterior, sus precursores químicos y, en general, los de naturaleza análoga y cualquier otra substancia que determine la Secretaría de Salud o el Consejo de Salubridad General. Las listas correspondientes se publicarán en el Diario Oficial de la Federación.
 
+*Fe de erratas al artículo DOF 23-07-1986. Artículo reformado DOF 27-05-1987, 23-12-1987*
+
 #### Artículo 235.
 
 La siembra, cultivo, cosecha, elaboración, preparación, acondicionamiento, adquisición, posesión, comercio, transporte en cualquier forma, prescripción médica, suministro, empleo, uso, consumo y, en general, todo acto relacionado con estupefacientes o con cualquier producto que los contenga queda sujeto a:
@@ -3365,35 +4407,47 @@ I. Las disposiciones de esta Ley y sus reglamentos;
 
 II. Los tratados y convenciones internacionales en los que los Estados Unidos Mexicanos sean parte y que se hubieren celebrado con arreglo a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos;
 
+*Fracción reformada DOF 27-05-1987*
+
 III. Las disposiciones que expida el Consejo de Salubridad General;
 
 IV. Lo que establezcan otras leyes y disposiciones de carácter general relacionadas con la materia;
 
 V. (Se deroga).
 
+*Fracción reformada DOF 27-05-1987. Derogada DOF 07-05-1997*
+
 VI. Las disposiciones relacionadas que emitan otras dependencias del Ejecutivo Federal en el ámbito de sus respectivas competencias.
 
-Los actos a que se refiere este Artículo sólo podrán realizarse con fines médicos y científicos y requerirán autorización de la Secretaría de Salud.
+Los actos a que se refiere este artículo sólo podrán realizarse con fines médicos y científicos y requerirán autorización de la Secretaría de Salud.
+
+*Párrafo reformado DOF 27-05-1987*
 
 #### Artículo 236.
 
 Para el comercio o tráfico de estupefacientes en el interior del territorio nacional, la Secretaría de Salud fijará los requisitos que deberán satisfacerse y expedirá permisos especiales de adquisición o de traspaso.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 237.
 
-Queda prohibido en el territorio nacional, todo acto de los mencionados en el Artículo 235 de esta Ley, respecto de las siguientes substancias y vegetales: opio preparado, para fumar, diacetilmorfina o heroína, sus sales o preparados, cannabis sativa, índica y americana o marihuana, papaver somniferum o adormidera, papaver bactreatum y erythroxilon novogratense o coca, en cualquiera de sus formas, derivados o preparaciones.
+Queda prohibido en el territorio nacional, todo acto de los mencionados en el artículo 235 de esta Ley, respecto de las siguientes substancias y vegetales: opio preparado, para fumar, diacetilmorfina o heroína, sus sales o preparados, cannabis sativa, índica y americana o marihuana, papaver somniferum o adormidera, papaver bactreatum y erythroxilon novogratense o coca, en cualquiera de sus formas, derivados o preparaciones.
 
-Igual prohibición podrá ser establecida por la Secretaría de Salud para otras substancias señaladas en el Artículo 234 de esta Ley, cuando se considere que puedan ser sustituidas en sus usos terapéuticos por otros elementos que, a su juicio, no originen dependencia.
+Igual prohibición podrá ser establecida por la Secretaría de Salud para otras substancias señaladas en el artículo 234 de esta Ley, cuando se considere que puedan ser sustituidas en sus usos terapéuticos por otros elementos que, a su juicio, no originen dependencia.
+
+*Párrafo reformado DOF 27-05-1987*
 
 #### Artículo 238.
 
-Solamente para fines de investigación científica, la Secretaría de Salud autorizará a los organismos o instituciones que hayan presentado protocolo de investigación autorizado por aquella dependencia, la adquisición de estupefacientes a que se refiere el Artículo 237 de esta Ley. Dichos organismos e instituciones comunicarán a la Secretaría de Salud el resultado de las investigaciones efectuadas y como se utilizaron.
+Solamente para fines de investigación científica, la Secretaría de Salud autorizará a los organismos o instituciones que hayan presentado protocolo de investigación autorizado por aquella dependencia, la adquisición de estupefacientes a que se refiere el artículo 237 de esta Ley. Dichos organismos e instituciones comunicarán a la Secretaría de Salud el resultado de las investigaciones efectuadas y como se utilizaron.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 239.
 
 Cuando las autoridades competentes decomisen estupefacientes o productos que los contengan, mismos que se enlistan a continuación, deberán dar aviso a la Secretaría de Salud para que exprese su interés en alguna o algunas de estas substancias.
 
-ALFENTANIL (monoclorhidrato de N (1-(2(4-etil-4,5- dihidro-5-oxo- (H-tetrazol-1-il)etil)-4(metoximetil)-4-piperidinil) fenilpropanamida).
+ALFENTANIL (monoclorhidrato de N (1-(2(4-etil-4,5-dihidro-5-oxo-(H-tetrazol-1-il) etil)-4(metoximetil)-4-piperidinil) fenilpropanamida).
 
 BUPRENORFINA
 
@@ -3401,11 +4455,13 @@ CODEINA (3-metilmorfina) y sus sales.
 
 DEXTROPROPOXIFENO (-(+)(-4 dimetilamino-1,2-difenil-3-metil-2 butanol propionato) y sus sales.
 
-DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3- difenilpropil)4-fenilpiperidín-4-carboxilico), ó 2, 2-difenil-4- carbetoxi-4-fenil) piperidín) butironitril).
+*Fe de erratas a la sustancia DOF 12-07-1991*
+
+DIFENOXILATO (éster etílico del ácido 1-(3-ciano-3,3-difenilpropil) 4-fenilpiperidín-4-carboxilico), ó 2, 2-difenil-4-carbetoxi-4-fenil) piperidín) butironitril).
 
 DIHIDROCODEINA
 
-ETORFINA (7,8 dihidro-7((-1(R)-hidroxi-1-metilbutil)-0 metil- 6-14-endoeteno-morfina, denominada también tetrahidro-7(-(1-hidroxi -1-metilbutil)-6,14- endoeteno- oripavina).
+ETORFINA (7,8 dihidro-7((-1(R)-hidroxi-1-metilbutil)-06 metil-6-14-endoeteno-morfina, denominada también (tetrahidro-7(-(1-hidroxi -1-metilbutil)-6,14- endoeteno-oripavina).
 
 FENTANIL (1-fenetil-4-N-propionilanilinopiperidina).
 
@@ -3417,21 +4473,25 @@ METILFENIDATO (éster metílico del ácido alfafenil-2 piperidín acético).
 
 MORFINA y sus sales.
 
-OPIO en polvo
+OPIO en polvo.
 
 OXICODONA (14-hidroxidihidrocodeinona o dihidrohidroxicodeinona).
 
 PETIDINA (éster etílico del ácido 1-metil-4-fenilpiperidín-4- carboxílico), o meperidina.
 
-SUFENTANIL (N- {4-(metoximetil)-1-{2-(2-Tienil)-etil}-4- piperidil} propionanilida).
+SUFENTANIL (N-{4-(metoximetil)-1-{2-(2-Tienil)-etil}-4-piperidil} propionanilida).
 
 En caso de considerar que alguna o algunas de las substancias citadas no reúnen los requisitos sanitarios para ser utilizadas, la Secretaría de Salud, solicitará a las autoridades correspondientes procedan a su incineración.
 
 La Secretaría tendrá la facultad de adicionar a esta lista otras substancias, la que se deberá publicar en el Diario Oficial de la Federación.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
+
 #### Artículo 240.
 
 Sólo podrán prescribir estupefacientes los profesionales que a continuación se mencionan, siempre que tengan título registrado por las autoridades educativas competentes, cumplan con las condiciones que señala esta Ley y sus reglamentos y con los requisitos que determine la Secretaría de Salud:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Los médicos cirujanos;
 
@@ -3441,6 +4501,8 @@ III. Los cirujanos dentistas, para casos odontológicos.
 
 Los pasantes de medicina, durante la prestación del servicio social, podrán prescribir estupefacientes, con las limitaciones que la Secretaría de Salud determine.
 
+*Párrafo reformado DOF 27-05-1987*
+
 #### Artículo 241.
 
 La prescripción de estupefacientes se hará en recetarios especiales, que contendrán, para su control, un código de barras asignado por la Secretaría de Salud, o por las autoridades sanitarias estatales, en los siguientes términos:
@@ -3449,23 +4511,33 @@ I. Las recetas especiales serán formuladas por los profesionales autorizados en
 
 II. La cantidad máxima de unidades prescritas por día, deberá ajustarse a las indicaciones terapéuticas del producto.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 242.
 
-Las prescripciones de estupefacientes a que se refiere el Artículo anterior, sólo podrán ser surtidas por los establecimientos autorizados para tal fin.
+Las prescripciones de estupefacientes a que se refiere el artículo anterior, sólo podrán ser surtidas por los establecimientos autorizados para tal fin.
 
 Los citados establecimientos recogerán invariablemente las recetas o permisos, harán los asientos respectivos en el libro de contabilidad de estupefacientes y entregarán las recetas y permisos al personal autorizado por la Secretaría de Salud, cuando el mismo lo requiera.
 
+*Párrafo reformado DOF 27-05-1987*
+
 Únicamente se surtirán prescripciones de estupefacientes, cuando procedan de profesionales autorizados conforme al artículo 240 de esta ley y que contengan los datos completos requeridos en las recetas especiales y las dosis cumplan con las indicaciones terapéuticas aprobadas.
+
+*Párrafo reformado DOF 07-05-1997*
 
 #### Artículo 243.
 
 Los preparados que contengan acetildihidrocodeína, codeína, destropropoxifeno, dihidrocodeína, etilmorfina, folcodina, nicocodina, corcodeína y propiram, que formen parte de la composición de especialidades farmacéuticas, estarán sujetos, para los fines de su preparación, prescripción y venta o suministro al público, a los requisitos que sobre su formulación establezca la Secretaría de Salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 ### CAPITULO VI · Substancias Psicotrópicas
 
 #### Artículo 244.
 
-Para los efectos de esta Ley, se consideran substancias psicotrópicas las señaladas en el Artículo 245 de este ordenamiento y aquellas que determine específicamente el Consejo de Salubridad General o la Secretaría de Salud.
+Para los efectos de esta Ley, se consideran substancias psicotrópicas las señaladas en el artículo 245 de este ordenamiento y aquellas que determine específicamente el Consejo de Salubridad General o la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 23-12-1987*
 
 #### Artículo 245.
 
@@ -3508,6 +4580,10 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 
 Cualquier otro producto, derivado o preparado que contenga las sustancias señaladas en la relación anterior y cuando expresamente lo determine la Secretaría de Salud o el Consejo de Salubridad General, sus precursores químicos y en general los de naturaleza análoga.
 
+*Fe de erratas a la fracción DOF 18-02-1988. Sustancias de la fracción adicionadas por Listado DOF 09-07-1996. Fracción reformada*
+
+DOF 07-01-2014
+
 II.- Las que tienen algún valor terapéutico, pero constituyen un problema grave para la salud pública, y que son:
 
 AMOBARBITAL
@@ -3515,6 +4591,8 @@ AMOBARBITAL
 ANFETAMINA
 
 BUTORFANOL
+
+Sustancia adicionada por Listado DOF 24-10-1994
 
 CICLOBARBITAL
 
@@ -3539,6 +4617,8 @@ PENTOBARBITAL
 SECOBARBITAL.
 
 Y sus sales, precursores y derivados químicos.
+
+*Párrafo adicionado por Listado DOF 24-10-1994*
 
 III.- Las que tienen valor terapéutico, pero constituyen un problema para la salud pública, y que son:
 
@@ -3674,6 +4754,10 @@ MEPROBAMATO
 
 TRIHEXIFENIDILO.
 
+*Fe de erratas a la fracción DOF 18-02-1988. Sustancias de la fracción adicionadas por Listado DOF 24-10-1994, 26-07-1995.*
+
+*Fracción reformada DOF 07-01-2014*
+
 IV.- Las que tienen amplios usos terapéuticos y constituyen un problema menor para la salud pública, y son:
 
 GABOB (ACIDO GAMMA AMINO BETA HIDROXIBUTIRICO)
@@ -3691,6 +4775,8 @@ BENZOFETAMINA
 BENZQUINAMINA
 
 BIPERIDENO
+
+Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 BUSPIRONA
 
@@ -3737,6 +4823,8 @@ FENOBARBITAL
 FLUFENAZINA
 
 FLUMAZENIL
+
+Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 HALOPERIDOL
 
@@ -3788,6 +4876,8 @@ PROPILHEXEDRINA
 
 SERTRALINA
 
+Sustancia adicionada por Listado DOF 24-10-1994. Reformada (antes Certalina) por Listado DOF 26-07-1995
+
 SULPIRIDE
 
 TETRABENAZINA
@@ -3795,6 +4885,8 @@ TETRABENAZINA
 TIALBARBITAL
 
 TIOPENTAL
+
+Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 TIOPROPERAZINA
 
@@ -3804,7 +4896,11 @@ TRAMADOL
 
 TRAZODONE
 
+*Fe de erratas a la sustancia DOF 18-02-1988*
+
 TRAZOLIDONA
+
+Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 TRIFLUOPERAZINA
 
@@ -3814,11 +4910,17 @@ VINILBITAL.
 
 Y sus sales, precursores y derivados químicos.
 
+*Párrafo adicionado por Listado DOF 24-10-1994, 26-07-1995*
+
 V.- Las que carecen de valor terapéutico y se utilizan corrientemente en la industria, mismas que se determinarán en las disposiciones reglamentarias correspondientes.
+
+*Artículo reformado DOF 23-12-1987*
 
 #### Artículo 246.
 
-La Secretaría de Salud determinará cualquier otra substancia no incluida en el Artículo anterior y que deba ser considerada como psicotrópica para los efectos de esta Ley, así como los productos, derivados o preparados que la contengan. Las listas correspondientes se publicarán en el Diario Oficial de la Federación, precisando el grupo a que corresponde cada una de las substancias.
+La Secretaría de Salud determinará cualquier otra substancia no incluida en el artículo anterior y que deba ser considerada como psicotrópica para los efectos de esta Ley, así como los productos, derivados o preparados que la contengan. Las listas correspondientes se publicarán en el Diario Oficial de la Federación, precisando el grupo a que corresponde cada una de las substancias.
+
+*Artículo reformado DOF 27-05-1987, 23-12-1987*
 
 #### Artículo 247.
 
@@ -3828,43 +4930,63 @@ I. Las disposiciones de esta Ley y sus reglamentos;
 
 II. Los tratados y convenciones internacionales en los que los Estados Unidos Mexicanos sean parte y que se hubieren celebrado con arreglo a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos;
 
+*Fracción reformada DOF 27-05-1987*
+
 III. Las disposiciones que expida el Consejo de Salubridad General;
 
 IV. Lo que establezcan otras leyes y disposiciones de carácter general relacionadas con la materia;
 
 V. (Se deroga)
 
+*Fracción reformada DOF 27-05-1987. Derogada DOF 07-05-1997*
+
 VI. Las disposiciones relacionadas que emitan otras dependencias del Ejecutivo Federal en el ámbito de sus respectivas competencias.
 
-Los actos a que se refiere este Artículo sólo podrán realizarse con fines médicos y científicos, y requerirán, al igual que las substancias respectivas, autorización de la Secretaría de Salud.
+Los actos a que se refiere este artículo sólo podrán realizarse con fines médicos y científicos y requerirán, al igual que las substancias respectivas, autorización de la Secretaría de Salud.
+
+*Párrafo reformado DOF 27-05-1987*
 
 #### Artículo 248.
 
-Queda prohibido todo acto de los mencionados en el Artículo 247 de esta Ley, con relación a las substancias incluidas en la fracción I del Artículo 245.
+Queda prohibido todo acto de los mencionados en el artículo 247 de esta Ley, con relación a las substancias incluidas en la fracción I del artículo 245.
+
+*Artículo reformado DOF 27-05-1987, 23-12-1987*
 
 #### Artículo 249.
 
-Solamente para fines de investigación científica, la Secretaría de Salud podrá autorizar la adquisición de las substancias psicotrópicas a que se refiere la fracción I del Artículo 245 de esta Ley, para ser entregadas bajo control a organismos o instituciones que hayan presentado protocolo de investigación autorizado por aquella Dependencia, los que a su vez comunicarán a la citada Secretaría el resultado de las investigaciones efectuadas y cómo se utilizaron.
+Solamente para fines de investigación científica, la Secretaría de Salud podrá autorizar la adquisición de las substancias psicotrópicas a que se refiere la fracción I del artículo 245 de esta Ley, para ser entregadas bajo control a organismos o instituciones que hayan presentado protocolo de investigación autorizado por aquella Dependencia, los que a su vez comunicarán a la citada Secretaría el resultado de las investigaciones efectuadas y cómo se utilizaron.
+
+*Artículo reformado DOF 27-05-1987, 23-12-1987*
 
 #### Artículo 250.
 
-Las substancias psicotrópicas incluidas en la fracción II del Artículo 245 de esta Ley, así como las que se prevean en las disposiciones aplicables o en las listas a que se refiere el Artículo 246, cuando se trate del grupo a que se refiere la misma fracción, quedarán sujetas en lo conducente, a las disposiciones del Capítulo V de este Título.
+Las substancias psicotrópicas incluidas en la fracción II del artículo 245 de esta Ley, así como las que se prevean en las disposiciones aplicables o en las listas a que se refiere el artículo 246, cuando se trate del grupo a que se refiere la misma fracción, quedarán sujetas en lo conducente, a las disposiciones del Capítulo V de este Título.
+
+*Artículo reformado DOF 23-12-1987*
 
 #### Artículo 251.
 
-Las substancias psicotrópicas incluidas en la fracción III del Artículo 245 de esta Ley, así como las que se prevean en las disposiciones aplicables o en las listas a que se refiere el Artículo 246, cuando se trate del grupo a que se refiere la misma fracción, requerirán para su venta o suministro al público, receta médica que contenga el número de la cédula profesional del médico que la expida, la que deberá surtirse por una sola vez y retenerse en la farmacia que la surta, de acuerdo a las disposiciones de la Secretaría de Salud.
+Las substancias psicotrópicas incluidas en la fracción III del artículo 245 de esta Ley, así como las que se prevean en las disposiciones aplicables o en las listas a que se refiere el artículo 246, cuando se trate del grupo a que se refiere la misma fracción, requerirán para su venta o suministro al público, receta médica que contenga el número de la cédula profesional del médico que la expida, la que deberá surtirse por una sola vez y retenerse en la farmacia que la surta, de acuerdo a las disposiciones de la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 23-12-1987*
 
 #### Artículo 252.
 
 Las substancias psicotrópicas incluidas en la fracción IV del artículo 245 de esta ley, así como las que se prevean en las disposiciones aplicables o en las listas a que se refiere el artículo 246, cuando se trate del grupo a que se refiere la misma fracción, requerirán, para su venta o suministro al público, receta médica que contenga el número de la cédula profesional del médico que la expida, la que podrá surtirse hasta por tres veces, con una vigencia de seis meses, contados a partir de la fecha de su expedición y no requerirá ser retenida por la farmacia que la surta, las primeras dos veces.
 
+*Artículo reformado DOF 23-12-1987, 07-05-1997*
+
 #### Artículo 253.
 
 La Secretaría de Salud determinará, tomando en consideración el riesgo que representen para la salud pública por su frecuente uso indebido, cuáles de las substancias con acción psicotrópica que carezcan de valor terapéutico y se utilicen en la industria, artesanías, comercio y otras actividades, deban ser consideradas como peligrosas, y su venta estará sujeta al control de dicha dependencia.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 254.
 
 La Secretaría de Salud y los gobiernos de las entidades federativas en sus respectivos ámbitos de competencia, para evitar y prevenir el consumo de substancias inhalantes que produzcan efectos psicotrópicos en las personas, se ajustarán a lo siguiente:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Determinarán y ejercerán medios de control en el expendio de substancias inhalantes, para prevenir su consumo por parte de menores de edad e incapaces;
 
@@ -3884,19 +5006,23 @@ NALBUFINA
 
 PENTOBARBITAL
 
-SECOBARBITAL y todas las substancias de los grupos III y IV del Artículo 245 de esta ley.
+SECOBARBITAL y todas las substancias de los grupos III y IV del artículo 245 de esta ley.
 
 En caso de considerar que alguna o algunas de las substancias citadas no reúnen los requisitos sanitarios para ser utilizadas la Secretaría de Salud solicitará a las autoridades procedan a su incineración.
 
 La Secretaría de Salud tendrá la facultad de adicionar a esta lista otras substancias, lo que se deberá publicar en el Diario Oficial de la Federación.
 
+*Artículo adicionado DOF 14-06-1991*
+
 #### Artículo 255.
 
-Los medicamentos que tengan incorporadas substancias psicotrópicas que puedan causar dependencia y que no se encuentren comprendidas en el Artículo 245 de esta Ley, en las disposiciones aplicables o en las listas a que se refiere el Artículo 246, serán considerados como tales y por lo tanto quedarán igualmente sujetos a lo dispuesto en los Artículos 251 y 252, según lo determine la propia Secretaría.
+Los medicamentos que tengan incorporadas substancias psicotrópicas que puedan causar dependencia y que no se encuentren comprendidas en el artículo 245 de esta Ley, en las disposiciones aplicables o en las listas a que se refiere el artículo 246, serán considerados como tales y por lo tanto quedarán igualmente sujetos a lo dispuesto en los artículos 251 y 252, según lo determine la propia Secretaría.
+
+*Artículo reformado DOF 23-12-1987*
 
 #### Artículo 256.
 
-Los envases y empaques de las substancias psicotrópicas, para su expendio llevarán etiquetas que, además de los requisitos que determina el Artículo 210 de esta Ley, ostenten los que establezcan las disposiciones aplicables a la materia de este Capítulo.
+Los envases y empaques de las substancias psicotrópicas, para su expendio llevarán etiquetas que, además de los requisitos que determina el artículo 210 de esta Ley, ostenten los que establezcan las disposiciones aplicables a la materia de este Capítulo.
 
 ### CAPITULO VII · Establecimientos Destinados al Proceso de Medicamentos
 
@@ -3924,9 +5050,13 @@ IX. Botica: El establecimiento que se dedica a la comercialización de especiali
 
 X. Farmacia: El establecimiento que se dedica a la comercialización de especialidades farmacéuticas, incluyendo aquéllas que contengan estupefacientes y psicotrópicos, insumos para la salud en general, así como productos cosméticos, y productos de aseo;
 
+*Fracción reformada DOF 07-06-2011*
+
 XI. Establecimientos destinados al proceso de medicamentos para uso veterinario, y
 
 XII. Los demás que determine el Consejo de Salubridad General.
+
+*Artículo reformado DOF 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 07-05-1997*
 
 #### Artículo 258.
 
@@ -3934,11 +5064,15 @@ Los establecimientos a que se refieren las fracciones I, II, IV y XI, del artíc
 
 Los establecimientos a que se refieren las fracciones I, II, IV y XI, del artículo anterior y las relativas a las demás fracciones cuando se dediquen a la obtención, elaboración, fabricación, preparación, conservación, mezclado, acondicionamiento, envasado y manipulación de los productos señalados en la fracción I del artículo 198 de esta Ley, deben poseer y cumplir con lo establecido en la última edición de la Farmacopea de los Estados Unidos Mexicanos y sus suplementos oficiales para productos o actividades específicas, elaborados por la propia Secretaría. Los diversos establecimientos a los contemplados en el presente párrafo únicamente deben poseer y cumplir con lo establecido en los suplementos de la Farmacopea de los Estados Unidos Mexicanos relativos a la venta y suministro de medicamentos.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 25-06-2003, 14-02-2006*
+
 #### Artículo 259.
 
 Los establecimientos citados en el artículo 257 de esta ley deberán contar con un responsable de la identidad, pureza y seguridad de los productos.
 
 Los responsables deberán reunir los requisitos establecidos en las disposiciones aplicables y serán designados por los titulares de las licencias o propietarios de los establecimientos, quienes darán el aviso correspondiente a la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
 
 #### Artículo 260.
 
@@ -3952,9 +5086,13 @@ III. En los establecimientos señalados en las fracciones III y VIII, además de
 
 IV. En los establecimientos señalados en las fracciones IX y X, únicamente requieren dar aviso de responsable, aquellos que expendan medicamentos que contengan estupefacientes o substancias psicotrópicas, quienes podrán ser cualquiera de los profesionales enunciados en las fracciones I, II y III del presente artículo. De no ser el caso, el propietario será responsable en los términos del artículo 261 de esta Ley.
 
+*Fracción reformada DOF 13-06-2003*
+
 V. En los establecimientos señalados en la fracción XI, el responsable podrá ser, además de los profesionales indicados en la fracción I de este artículo, un médico veterinario zootecnista, y
 
 VI. En los establecimientos señalados en la fracción XII, el Consejo de Salubridad General determinará los requisitos del responsable sanitario.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 261.
 
@@ -3972,15 +5110,23 @@ II. Prótesis, órtesis y ayudas funcionales: aquellos dispositivos destinados a
 
 III. Agentes de diagnóstico: Todos los insumos incluyendo antígenos, anticuerpos, calibradores, verificadores, reactivos, equipos de reactivos, medios de cultivo y de contraste y cualquier otro similar que pueda utilizarse como auxiliar de otros procedimientos clínicos o paraclínicos.
 
+*Fracción reformada DOF 14-06-1991*
+
 IV. Insumos de uso odontológico: todas las substancias o materiales empleados para la atención de la salud dental, y
 
 V. Materiales quirúrgicos y de curación: Los dispositivos o materiales que adicionados o no de antisépticos o germicidas se utilizan en la práctica quirúrgica o en el tratamiento de las soluciones de continuidad, lesiones de la piel o sus anexos, y
 
+*Fracción reformada DOF 14-06-1991*
+
 VI. Productos higiénicos: Los materiales y substancias que se apliquen en la superficie de la piel o cavidades corporales y que tengan acción farmacológica o preventiva.
+
+*Fracción adicionada DOF 14-06-1991. Reformada DOF 07-05-1997*
 
 #### Artículo 263.
 
 En el caso de equipos médicos, prótesis, órtesis, y ayudas funcionales, deberán expresarse en la etiqueta o manual correspondiente las especificaciones de manejo y conservación, con las características que señale la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 264.
 
@@ -3988,21 +5134,25 @@ El proceso, uso y mantenimiento de equipos médicos y agentes de diagnóstico en
 
 Las etiquetas y contraetiquetas de los equipos y agentes de diagnóstico deberán ostentar, además de los requisitos establecidos en el artículo 210 de esta Ley, la leyenda: "Peligro, material radiactivo para uso exclusivo en medicina"; la indicación de los isótopos que contienen actividad, vida media de los mismos y tipo de radiaciones que emiten, así como el logotipo internacional reconocido para indicar los materiales radiactivos.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 14-02-2006*
+
 #### Artículo 265.
 
-Las etiquetas y contraetiquetas de los agentes de diagnóstico que se empleen en dispositivos o equipos médicos, además de los requisitos establecidos en el Artículo 210 de esta Ley, deberán contener la leyenda "Para uso exclusivo en laboratorios clínicos o de gabinetes.
+Las etiquetas y contraetiquetas de los agentes de diagnóstico que se empleen en dispositivos o equipos médicos, además de los requisitos establecidos en el artículo 210 de esta Ley, deberán contener la leyenda "Para uso exclusivo en laboratorios clínicos o de gabinetes.
 
 Las indicaciones sobre el uso que tengan dentro del laboratorio o gabinete, la técnica para su empleo, su forma de aplicación, en su caso, y precauciones de uso, se detallarán en un instructivo adjunto al producto.
 
 #### Artículo 266.
 
-Para el caso de reactivos biológicos que se administren a seres humanos se estará, en cuanto a su control sanitario, a lo dispuesto por los Artículos 230 y 231 de esta Ley.
+Para el caso de reactivos biológicos que se administren a seres humanos se estará, en cuanto a su control sanitario, a lo dispuesto por los artículos 230 y 231 de esta Ley.
 
-Sus etiquetas y contraetiquetas, además de los requisitos establecidos en el Artículo 210 de esta Ley, deberán expresar claramente a la vía de administración y la dosis. Las indicaciones, precauciones y forma de aplicación se detallarán en un instructivo adjunto al producto.
+Sus etiquetas y contraetiquetas, además de los requisitos establecidos en el artículo 210 de esta Ley, deberán expresar claramente a la vía de administración y la dosis. Las indicaciones, precauciones y forma de aplicación se detallarán en un instructivo adjunto al producto.
 
 #### Artículo 267.
 
 Los insumos para la salud comprendidos en el artículo 262 de esta ley no podrán venderse, suministrarse o usarse, con fecha de caducidad vencida.
+
+*Artículo reformado DOF 07-05-1997*
 
 #### Artículo 268.
 
@@ -4020,13 +5170,19 @@ Perforador: Persona que introduce algún objeto decorativo de material de implan
 
 Micropigmentador: Persona que deposita pigmentos en áreas específicas de la piel humana, bajo la epidermis, en la capa capilar de la dermis con agujas accionadas mediante un instrumento manual o electromecánico.
 
+*Artículo adicionado DOF 24-04-2006*
+
 #### Artículo 268 Bis-1.
 
 Queda prohibido realizar tatuajes, micro pigmentaciones y perforaciones a personas menores de 18 años de edad, así como aquellas que no se encuentren en pleno goce de sus facultades mentales. En el caso de las acciones antes mencionadas, sólo podrá exceptuarse lo anterior cuando los menores de 18 años estén acompañados de uno de sus padres o tutor previa acreditación de tal carácter, o cuenten con la autorización por escrito.
 
 La violación de esta disposición se sancionará en los términos previstos en el artículo 419 de esta Ley, y conllevará a la revocación definitiva de la autorización respectiva.
 
+*Artículo adicionado DOF 24-04-2006*
+
 ### CAPÍTULO IX · PRODUCTOS COSMÉTICOS
+
+*Denominación del Capítulo reformada DOF 07-06-2011*
 
 #### Artículo 269.
 
@@ -4038,6 +5194,8 @@ La secretaría dará a conocer mediante Acuerdo o listados todas aquellas sustan
 
 En la elaboración de productos cosméticos se podrán utilizar de manera inmediata aquellas sustancias que hayan sido evaluadas y aprobadas por la Secretaría, independientemente de su posterior inclusión en el Acuerdo o listados para uso general.
 
+*Artículo reformado DOF 07-06-2011*
+
 #### Artículo 270.
 
 No podrán atribuirse a los productos cosméticos acciones propias de los medicamentos, tales como curar o ser una solución definitiva de enfermedades, regular el peso o combatir la obesidad ya sea en el nombre, indicaciones, instrucciones para su empleo o publicidad.
@@ -4048,17 +5206,25 @@ Los responsables de la publicidad de productos cosméticos deberán presentar av
 
 Nombre y domicilio del fabricante, nombre y domicilio del importador y distribuidor, marca, nombre y Registro Federal de Contribuyentes del responsable del producto y de la publicidad.
 
+*Artículo reformado DOF 07-06-2011*
+
 #### Artículo 271.
 
 Los productos para adelgazar o engrosar partes del cuerpo o variar las proporciones del mismo; así como aquellos destinados a los fines a que se refiere el artículo 269 de esta Ley; que contengan hormonas, vitaminas y, en general, substancias con acción terapéutica que se les atribuya esta acción, serán considerados medicamentos y deberán sujetarse a lo previsto en el Capítulo IV de este Título.
 
+*Artículo reformado DOF 19-06-2007, 01-09-2011*
+
 #### Artículo 272.
 
-En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere este Capítulo, además de lo establecido en el Artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
+En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere este Capítulo, además de lo establecido en el artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
 
 Para la declaración de ingredientes se utilizarán las nomenclaturas técnicas internacionales que determine la normatividad aplicable.
 
+*Párrafo adicionado DOF 07-06-2011*
+
 ### CAPÍTULO IX BIS · Ejercicio especializado de la Cirugía
+
+*Capítulo adicionado DOF 01-09-2011*
 
 #### Artículo 272 Bis.
 
@@ -4072,17 +5238,25 @@ Los médicos especialistas podrán pertenecer a una agrupación médica, cuyas b
 
 El Comité Normativo Nacional de Consejos de Especialidades Médicas y los Consejos de Especialidades Médicas para la aplicación del presente artículo y lo dispuesto en el Título Cuarto de la presente Ley, se sujetarán a las disposiciones que emita la Secretaría de Salud.
 
+*Artículo adicionado DOF 01-09-2011*
+
 #### Artículo 272 Bis 1.
 
 La cirugía plástica, estética y reconstructiva relacionada con cambiar o corregir el contorno o forma de diferentes zonas o regiones de la cara y del cuerpo, deberá efectuarse en establecimientos o unidades médicas con licencia sanitaria vigente, atendidos por profesionales de la salud especializados en dichas materias, de conformidad con lo que establece el artículo 272 Bis.
+
+*Artículo adicionado DOF 01-09-2011*
 
 #### Artículo 272 Bis 2.
 
 La oferta de los servicios que se haga a través de medios informativos, ya sean impresos, electrónicos u otros, por profesionistas que ejerzan cirugía plástica, estética o reconstructiva; así como, los establecimientos o unidades médicas en que se practiquen dichas cirugías, deberán prever y contener con claridad en su publicidad los requisitos que se mencionan en los artículos 83, 272 Bis, 272 Bis 1 y en lo previsto en el Capítulo Único del Título XIII de esta Ley.
 
+*Artículo adicionado DOF 01-09-2011*
+
 #### Artículo 272 Bis 3.
 
 Las sociedades, asociaciones, colegios o federaciones de profesionistas pondrán a disposición de la Secretaría de Salud, un directorio electrónico, con acceso al público que contenga los nombres, datos de los profesionistas que lleven a cabo procedimientos médico-quirúrgicos y certificado de especialización vigente, además de proporcionar el nombre y datos de la Institución y/o Instituciones educativas, que avalen su ejercicio profesional.
+
+*Artículo adicionado DOF 01-09-2011*
 
 ### CAPITULO X · Productos de Aseo
 
@@ -4110,9 +5284,11 @@ VIII. Desodorantes y aromatizantes ambientales, y
 
 IX. Los demás de naturaleza análoga que determine la Secretaría de Salud.
 
+*Fracción reformada DOF 27-05-1987*
+
 #### Artículo 274.
 
-En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere el Artículo anterior, además de lo establecido en el Artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
+En las etiquetas de los envases y empaques en los que se presenten los productos a que se refiere el artículo anterior, además de lo establecido en el artículo 210 de esta Ley, en lo conducente, figurarán las leyendas que determinen las disposiciones aplicables.
 
 ### CAPITULO XI · Tabaco
 
@@ -4120,19 +5296,29 @@ En las etiquetas de los envases y empaques en los que se presenten los productos
 
 Se deroga.
 
+*Artículo derogado DOF 30-05-2008*
+
 #### Artículo 276.
 
 Se deroga.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 19-01-2004. Derogado DOF 30-05-2008*
 
 #### Artículo 277.
 
 Se deroga.
 
+*Artículo reformado DOF 27-05-1987, 19-01-2004, 06-06-2006. Derogado DOF 30-05-2008*
+
 #### Artículo 277 bis.
 
 Se deroga.
 
+*Artículo adicionado DOF 14-06-1991. Reformado DOF 19-01-2004. Derogado DOF 30-05-2008*
+
 ### CAPITULO XII · Plaguicidas, Nutrientes Vegetales y Substancias Tóxicas o Peligrosas
+
+*Denominación del Capítulo reformada DOF 07-05-1997*
 
 #### Artículo 278.
 
@@ -4148,45 +5334,71 @@ IV. Substancia tóxica: Aquel elemento o compuesto, o la mezcla química de ambo
 
 La Secretaría de Salud determinará, mediante listas que publicará en el Diario Oficial de la Federación, los nutrientes vegetales, así como las substancias tóxicas o peligrosas que por constituir un riesgo para la salud deben sujetarse a control sanitario.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 279.
 
 Corresponde a la Secretaría de Salud:
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Establecer, en coordinación con las dependencias del Ejecutivo Federal competentes y para fines de control sanitario, la clasificación y las características de los diferentes productos a que se refiere este Capítulo, de acuerdo al riesgo que representen directa o indirectamente para la salud humana;
 
 II. Autorizar, en su caso, los productos que podrán contener una o más de las substancias, plaguicidas o nutrientes vegetales, tomando en cuenta el empleo a que se destine el producto;
 
+*Fracción reformada DOF 07-05-1997*
+
 III. Autorizar los disolventes utilizados en los plaguicidas y nutrientes vegetales, así como los materiales empleados como vehículos, los cuales no deberán ser tóxicos por sí mismos ni incrementar la toxicidad del plaguicida o del nutriente vegetal;
+
+*Fracción reformada DOF 07-05-1997*
 
 IV. Autorizar el proceso de los plaguicidas persistentes y bioacumulables de cualquier composición química, solamente cuando no entrañen peligro para la salud humana y cuando no sea posible la sustitución adecuada de los mismos, y
 
+*Fracción reformada DOF 07-05-1997*
+
 V. Establecer, en coordinación con las dependencias competentes, las normas oficiales mexicanas en las que se especifiquen las condiciones que se deberán cumplir para fabricar, formular, envasar, etiquetar, embalar, almacenar, transportar, comercializar y aplicar plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas en cualquier fase de su ciclo de vida. A efecto de proteger la salud de la población prevalecerá la opinión de la Secretaría de Salud.
+
+*Fracción reformada DOF 14-06-1991, 07-05-1997*
 
 #### Artículo 280.
 
 La Secretaría de Salud emitirá las normas oficiales mexicanas de protección para el proceso, uso y aplicación de los plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 281.
 
 Las etiquetas de los envases de los plaguicidas, nutrientes vegetales y substancias tóxicas o peligrosas, en lo conducente, deberán ostentar, en español, claramente la leyenda sobre los peligros que implica el manejo del producto, su forma de uso, sus antídotos en caso de intoxicación y el manejo de los envases que los contengan o los hayan contenido, de conformidad con las disposiciones legales aplicables y con las normas que dicte la Secretaría de Salud.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 282.
 
 El control sanitario de las substancias a que se refiere el artículo 278, se ajustará a lo establecido en esta ley y demás disposiciones aplicables, de acuerdo con el riesgo que representen directa o indirectamente para la salud humana.
 
+*Artículo reformado DOF 07-05-1997*
+
 ### CAPITULO XII BIS · Productos Biotecnológicos
+
+*Capítulo adicionado DOF 07-05-1997*
 
 #### Artículo 282 bis.
 
 Para los efectos de esta Ley, se consideran productos biotecnológicos, aquellos alimentos, ingredientes, aditivos, materias primas, insumos para la salud, plaguicidas, sustancias tóxicas o peligrosas, y sus desechos, en cuyo proceso intervengan organismos vivos o parte de ellos, modificados por técnica tradicional o ingeniería genética.
 
+*Artículo adicionado DOF 07-05-1997*
+
 #### Artículo 282 bis 1.
 
 Se deberá notificar a la Secretaría de Salud, de todos aquellos productos biotecnológicos o de los derivados de éstos, que se destinen al uso o consumo humano.
 
+*Artículo adicionado DOF 07-05-1997*
+
 #### Artículo 282 bis 2.
 
 Las disposiciones y especificaciones relacionadas con el proceso, características y etiquetas de los productos objeto de este capítulo, se establecerán en las normas oficiales mexicanas correspondientes.
+
+*Artículo adicionado DOF 07-05-1997*
 
 ### CAPITULO XIII · Importación y Exportación
 
@@ -4194,11 +5406,15 @@ Las disposiciones y especificaciones relacionadas con el proceso, característic
 
 Corresponde a la Secretaría de Salud el control sanitario de los productos y materias primas de importación y exportación comprendidos en este Título, incluyendo la identificación, naturaleza y características de los productos respectivos.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 284.
 
 La Secretaría de Salud podrá identificar, comprobar, certificar y vigilar, en el ámbito nacional, la calidad sanitaria de los productos materia de importación.
 
 En los casos en que los productos de importación no reúnan los requisitos o características que establezca la legislación correspondiente, la Secretaría de Salud aplicará las medidas de seguridad que correspondan.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 285.
 
@@ -4208,19 +5424,27 @@ El importador de los productos a que se refiere este Título, deberá estar domi
 
 En materia de alimentos, bebidas no alcohólicas, bebidas alcohólicas, productos cosméticos, productos de aseo, así como de las materias que se utilicen en su elaboración, el Secretario de Salud, mediante acuerdo publicado en el Diario Oficial de la Federación, determinará con base en los riesgos para la salud qué productos o materias primas que requieren autorización previa de importación.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 30-05-2008, 07-06-2011*
+
 #### Artículo 286 Bis.
 
 La importación de los productos y materias primas comprendidos en este Título que no requieran de autorización sanitaria previa de importación, se sujetará a las siguientes bases:
 
 I. Podrán importarse los productos, siempre que el importador exhiba la documentación establecida en las disposiciones reglamentarias de esta Ley, incluido el certificado sanitario expedido por la autoridad sanitaria del país de origen, de acuerdo con los convenios y tratados internacionales que se celebren o de laboratorios nacionales o extranjeros acreditados por las Secretarías de Salud o de Economía, conforme a los acuerdos de coordinación que celebren estas dependencias. Asimismo, deberá dar aviso a la Secretaría del arribo y destino de los productos;
 
+*Fracción reformada DOF 09-04-2012*
+
 II. La Secretaría podrá aleatoriamente muestrear y analizar los productos importados, aún cuando cuenten con certificación sanitaria a fin de verificar el cumplimiento de las normas oficiales mexicanas o disposiciones aplicables. Cuando se encuentre que el producto muestreado no cumple con las normas o disposiciones citadas, la Secretaría podrá solicitar su acondicionamiento, y si esto no es posible, procederá en los términos de esta Ley. Además, en estos casos se revocará la autorización del laboratorio que expidió el certificado, y
 
 III. Los productos nuevos o aquellos que vayan a ser introducidos por primera vez al país, previa su internación serán muestreados y analizados en laboratorios acreditados, para verificar que cumplan con las normas oficiales mexicanas o disposiciones aplicables.
 
+*Artículo adicionado DOF 14-06-1991. Reformado DOF 07-05-1997, 14-02-2006*
+
 #### Artículo 287.
 
 La Secretaría de Salud, en apoyo a las exportaciones, podrá certificar los procesos o productos a que hace mención el artículo 194 fracción I de esta ley, o los establecimientos en los que se lleven a cabo dichos procesos, siempre y cuando éstos cumplan con las disposiciones aplicables.
+
+*Artículo reformado DOF 27-05-1987. Derogado DOF 14-06-1991. Adicionado DOF 07-05-1997*
 
 #### Artículo 288.
 
@@ -4228,13 +5452,19 @@ Para la exportación de insumos para la salud no se requerirá que el establecim
 
 No se expedirá el certificado de exportación para estupefacientes, psicotrópicos y hemoderivados.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
+
 #### Artículo 289.
 
 La importación y exportación de estupefacientes, substancias psicotrópicas y productos o preparados que los contenga, requieren autorización de la Secretaría de Salud. Dichas operaciones podrán realizarse únicamente por la aduana de puertos aéreos que determine la Secretaría de Salud en coordinación con las autoridades competentes. En ningún caso podrán efectuarse por vía postal.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 290.
 
 La Secretaría de Salud otorgará autorización para importar estupefacientes, substancias psicotrópicas, productos o preparados que los contengan, exclusivamente a;
+
+*Párrafo reformado DOF 27-05-1987*
 
 I. Las droguerías, para venderlos a farmacias o para las preparaciones oficinales que el propio establecimiento elabore, y
 
@@ -4250,35 +5480,49 @@ I. Permiso sanitario, expedido por las autoridades competentes del país de dond
 
 II. Permiso sanitario expedido por la Secretaría de Salud, autorizando la importación de los productos que se indiquen en el documento consular. Este permiso será retenido por el cónsul al certificar el documento.
 
+*Fracción reformada DOF 27-05-1987*
+
 #### Artículo 292.
 
 La Secretaría de Salud autorizará la exportación de estupefacientes, substancias psicotrópicas, productos o preparados que los contengan, cuando no haya inconveniente para ello y se satisfagan los requisitos siguientes:
 
+*Párrafo reformado DOF 27-05-1987*
+
 I. Que los interesados presenten el permiso sanitario de importación expedido por la autoridad competente del país a que se destinen, invariablemente tratándose de estupefacientes y cuando así proceda respecto de substancias psicotrópicas, y
 
-II. Que la aduana por donde se pretenda exportarlos sea de las señaladas conforme al Artículo 289 de esta Ley.
+II. Que la aduana por donde se pretenda exportarlos sea de las señaladas conforme al artículo 289 de esta Ley.
 
 La Secretaría de Salud enviará copia del permiso sanitario que expida, fechado y numerado, al puerto de salida autorizado.
 
+*Párrafo reformado DOF 27-05-1987*
+
 #### Artículo 293.
 
-Queda prohibido el transporte por el territorio nacional, con destino a otro país de las substancias señaladas en el Artículo 289 de esta Ley, así como de las que en el futuro se determinen de acuerdo con lo que establece el Artículo 246 de la misma.
+Queda prohibido el transporte por el territorio nacional, con destino a otro país de las substancias señaladas en el artículo 289 de esta Ley, así como de las que en el futuro se determinen de acuerdo con lo que establece el artículo 246 de la misma.
 
 #### Artículo 294.
 
 La Secretaría de Salud está facultada para intervenir en puertos marítimos y aéreos, en las fronteras y, en general, en cualquier punto del territorio nacional, en relación con el tráfico de estupefacientes y substancias psicotrópicas, para los efectos de identificación, control y disposición sanitarios.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 295.
 
 Sin perjuicio de las atribuciones de otras dependencias del Ejecutivo Federal, se requiere autorización sanitaria expedida por la Secretaría de Salud para la importación de los medicamentos y sus materias primas, equipos médicos, prótesis, órtesis, ayudas funcionales, agentes de diagnóstico, insumos de uso odontológico, material quirúrgico y de curación y productos higiénicos que determine el Secretario, mediante acuerdo publicado en el Diario Oficial de la Federación.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 296.
 
 (Se deroga).
 
+*Artículo reformado DOF 27-05-1987. Derogado DOF 14-06-1991*
+
 #### Artículo 297.
 
 (Se deroga).
+
+*Artículo reformado DOF 27-05-1987. Derogado DOF 14-06-1991*
 
 #### Artículo 298.
 
@@ -4288,9 +5532,13 @@ La importación de plaguicidas persistentes y bioacumulables de cualquier compos
 
 La Secretaría de Salud, mediante acuerdo que publicará en el Diario Oficial de la Federación, determinará los plaguicidas y nutrientes vegetales que no requerirán de autorización sanitaria para su importación.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 299.
 
-Cuando se autorice la importación de las substancias mencionadas en el Artículo anterior, corresponde a la Secretaría de Salud vigilar y controlar las actividades que con ellas se efectúen, en los términos de las disposiciones aplicables.
+Cuando se autorice la importación de las substancias mencionadas en el artículo anterior, corresponde a la Secretaría de Salud vigilar y controlar las actividades que con ellas se efectúen, en los términos de las disposiciones aplicables.
+
+*Artículo reformado DOF 27-05-1987*
 
 ## TITULO DECIMO TERCERO · Publicidad
 
@@ -4300,33 +5548,51 @@ Cuando se autorice la importación de las substancias mencionadas en el Artícul
 
 Con el fin de proteger la salud pública, es competencia de la Secretaría de Salud la autorización de la publicidad que se refiera a la salud, al tratamiento de las enfermedades, a la rehabilitación de las personas con discapacidad, al ejercicio de las disciplinas para la salud y a los productos y servicios a que se refiere esta Ley. Esta facultad se ejercerá sin perjuicio de las atribuciones que en esta materia confieran las leyes a las Secretarías de Gobernación, Educación Pública, Economía, Comunicaciones y Transportes y otras dependencias del Ejecutivo Federal.
 
+*Artículo reformado DOF 27-05-1987, 09-04-2012, 08-04-2013*
+
 #### Artículo 301.
 
 Será objeto de autorización por parte de la Secretaría de Salud, la publicidad que se realice sobre la existencia, calidad y características, así como para promover el uso, venta o consumo en forma directa o indirecta de los insumos para la salud, las bebidas alcohólicas, así como los productos y servicios que se determinen en el reglamento de esta Ley en materia de publicidad.
 
 Queda prohibida la publicidad de alimentos y bebidas con bajo valor nutricional y alta densidad energética, dentro de los centros escolares.
 
+*Párrafo adicionado DOF 14-10-2015*
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 30-05-2008*
+
 #### Artículo 301 bis.
 
 Las disposiciones reglamentarias determinarán los productos y servicios en los que el interesado sólo requerirá dar aviso a la Secretaría de Salud, para su difusión publicitaria.
 
+*Artículo adicionado DOF 07-05-1997*
+
 #### Artículo 302.
 
-Los gobiernos de las entidades federativas coadyuvarán con la Secretaría de Salud en las actividades a que se refiere el Artículo anterior, que se lleven a cabo en sus respectivas jurisdicciones territoriales.
+Los gobiernos de las entidades federativas coadyuvarán con la Secretaría de Salud en las actividades a que se refiere el artículo anterior, que se lleven a cabo en sus respectivas jurisdicciones territoriales.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 303.
 
 La Secretaría de Salud coordinará las acciones que, en materia de publicidad relacionada con la salud, realicen las instituciones del sector público, con la participación que corresponda a los sectores social y privado, y con la intervención que corresponda a la Secretaría de Gobernación.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 304.
 
 La clave de autorización de la publicidad otorgada por la Secretaría de Salud, en su caso, deberá aparecer en el material publicitario impreso, pero no formando parte de la leyenda precautoria.
 
+*Párrafo reformado DOF 07-05-1997*
+
 Las resoluciones sobre autorizaciones de publicidad que emita la Secretaría de Salud, no podrán ser utilizadas con fines comerciales o publicitarios.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 305.
 
 Los responsables de la publicidad, anunciantes, agencias de publicidad y medios difusores, se ajustarán a las normas de este título.
+
+*Artículo reformado DOF 07-05-1997*
 
 #### Artículo 306.
 
@@ -4334,13 +5600,19 @@ La publicidad a que se refiere esta Ley se sujetará a los siguientes requisitos
 
 I. La información contenida en el mensaje sobre calidad, origen, pureza, conservación, propiedades nutritivas y beneficios de empleo deberá ser comprobable;
 
+*Fracción reformada DOF 14-06-1991*
+
 II. El mensaje deberá tener contenido orientador y educativo;
 
-III. Los elementos que compongan el mensaje, en su caso, deberán corresponder a las características de la autorización sanitaria respectiva,
+III. Los elementos que compongan el mensaje, en su caso, deberán corresponder a las características de la autorización sanitaria respectiva;
+
+*Fracción reformada DOF 14-06-1991. Fe de erratas a la fracción DOF 12-07-1991*
 
 IV. El mensaje no deberá inducir a conductas, prácticas o hábitos nocivos para la salud física o mental que impliquen riesgo o atenten contra la seguridad o integridad física o dignidad de las personas, en particular de la mujer;
 
 V. El mensaje no deberá desvirtuar ni contravenir los principios, disposiciones y ordenamientos que en materia de prevención, tratamiento de enfermedades o rehabilitación, establezca la Secretaría de Salud, y
+
+*Fracción reformada DOF 27-05-1987*
 
 VI. El mensaje publicitario deberá estar elaborado conforme a las disposiciones legales aplicables.
 
@@ -4350,11 +5622,17 @@ Tratándose de publicidad de alimentos y bebidas no alcohólicas, ésta no deber
 
 La publicidad no deberá inducir a hábitos de alimentación nocivos, ni atribuir a los alimentos industrializados un valor superior o distinto al que tengan en realidad.
 
+*Párrafo reformado DOF 27-05-1987, 14-06-1991*
+
 La publicidad de alimentos y bebidas no alcohólicas deberá incluir en forma visual, auditiva o visual y auditiva, según sea para impresos, radio o cine y televisión, respectivamente, mensajes precautorios de la condición del producto o mensajes promotores de una alimentación equilibrada.
+
+*Párrafo adicionado DOF 14-06-1991. Reformado DOF 07-05-1997*
 
 #### Artículo 308.
 
 La publicidad de bebidas alcohólicas deberá ajustarse a los siguientes requisitos:
+
+*Párrafo reformado DOF 30-05-2008*
 
 I. Se limitará a dar información sobre las características, calidad y técnicas de elaboración de estos productos;
 
@@ -4366,41 +5644,65 @@ IV. No podrá asociar estos productos con actividades creativas, deportivas, del
 
 V. No podrá incluir, en imágenes o sonidos, la participación de niños o adolescentes ni dirigirse a ellos;
 
+*Fracción reformada DOF 27-05-1987*
+
 VI. En el mensaje, no podrán ingerirse o consumirse real o aparentemente los productos de que se trata.
 
 VII. En el mensaje no podrán participar personas menores de 25 años, y
 
-VIII. En el mensaje deberán apreciarse fácilmente, en forma visual o auditiva, según el medio publicitario que se emplee, las leyendas a que se refieren los Artículos 218 y 276 de esta Ley.
+*Fracción adicionada DOF 27-05-1987*
+
+VIII. En el mensaje deberán apreciarse fácilmente, en forma visual o auditiva, según el medio publicitario que se emplee, las leyendas a que se refieren los artículos 218 y 276 de esta Ley.
+
+*Fracción adicionada DOF 27-05-1987*
 
 La Secretaría de Salud podrá dispensar el requisito previsto en la fracción VIII del presente artículo, cuando en el propio mensaje y en igualdad de circunstancias, calidad, impacto y duración, se promueva la moderación en el consumo de bebidas alcohólicas, especialmente en la niñez, la adolescencia y la juventud, así como advierta contra los daños a la salud que ocasionan el abuso en el consumo de bebidas alcohólicas.
 
+*Párrafo adicionado DOF 27-05-1987. Reformado DOF 30-05-2008*
+
 Las disposiciones reglamentarias señalarán los requisitos a que se sujetará el otorgamiento de la dispensa a que se refiere el párrafo anterior.
+
+*Párrafo adicionado DOF 27-05-1987*
 
 #### Artículo 308 bis.
 
 Se deroga.
 
+*Artículo adicionado DOF 19-01-2004. Derogado DOF 30-05-2008*
+
 #### Artículo 309.
 
 Los horarios en los que las estaciones de radio y televisión y las salas de exhibición cinematográfica podrán transmitir o proyectar, según el caso, publicidad de bebidas alcohólicas, se ajustarán a lo que establezcan las disposiciones generales aplicables.
+
+*Artículo reformado DOF 30-05-2008*
 
 #### Artículo 309 bis.
 
 Se deroga.
 
+*Artículo adicionado DOF 19-01-2004. Derogado DOF 30-05-2008*
+
 #### Artículo 310.
 
 En materia de medicamentos, remedios herbolarios, equipos médicos, prótesis, órtesis, ayudas funcionales e insumos de uso odontológico, materiales quirúrgicos y de curación y agentes de diagnóstico, la publicidad se clasifica en:
+
+*Párrafo reformado DOF 07-05-1997*
 
 I. Publicidad dirigida a profesionales de la salud, y
 
 II. Publicidad dirigida a la población en general.
 
+*Fracción reformada DOF 07-05-1997*
+
 La publicidad dirigida a profesionales de la salud deberá circunscribirse a las bases de publicidad aprobadas por la Secretaría de Salud en la autorización de estos productos, y estará destinada exclusivamente a los profesionales, técnicos y auxiliares de las disciplinas para la salud.
+
+*Párrafo reformado DOF 27-05-1987*
 
 La publicidad a que se refiere el párrafo anterior, no requerirá autorización en los casos que lo determinen expresamente las disposiciones reglamentarias de esta Ley.
 
 La publicidad dirigida a la población en general sólo se efectuará sobre medicamentos de libre venta y remedios herbolarios, y deberá incluirse en ella en forma visual, auditiva o ambas, según el medio de que se trate, el texto: Consulte a su médico, así como otras leyendas de advertencia que determine la Secretaría de Salud.
+
+*Párrafo reformado DOF 14-06-1991, 07-05-1997*
 
 Ambas se limitarán a difundir las características generales de los productos, sus propiedades terapéuticas y modalidades de empleo, señalando en todos los casos la conveniencia de consulta médica para su uso.
 
@@ -4408,11 +5710,17 @@ Ambas se limitarán a difundir las características generales de los productos, 
 
 Sólo se autorizará la publicidad de medicamentos con base en los fines con que estos estén registrados ante la Secretaría de Salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 312.
 
 La Secretaría de Salud determinará en qué casos la publicidad de productos y servicios a que se refiere esta Ley deberá incluir, además de los ya expresados en este Capítulo, otros textos de advertencia de riesgos para la salud.
 
+*Artículo reformado DOF 27-05-1987*
+
 ## TITULO DECIMO CUARTO · Donación, Trasplantes y Pérdida de la Vida
+
+*Denominación del Título reformada DOF 07-05-1997, 26-05-2000*
 
 ### CAPITULO I · Disposiciones Comunes
 
@@ -4422,6 +5730,8 @@ Compete a la Secretaría de Salud:
 
 I. El control y la vigilancia sanitarios de la disposición y trasplantes de órganos, tejidos y células de seres humanos, en los términos establecidos por esta Ley y demás disposiciones jurídicas aplicables;
 
+*Fracción reformada DOF 20-04-2015*
+
 II. La regulación sobre cadáveres, en los términos de esta Ley;
 
 III. Establecer y dirigir las políticas en salud en materia de donación, procuración y trasplantes de órganos, tejidos y células, para lo cual se apoyará en el Centro Nacional de Trasplantes, y en el Centro Nacional de la Transfusión Sanguínea;
@@ -4429,6 +5739,10 @@ III. Establecer y dirigir las políticas en salud en materia de donación, procu
 IV. Emitir las disposiciones de carácter general que permitan la homologación de los criterios de atención médica integral en la materia, y
 
 V. Elaborar y llevar a cabo, en coordinación con las instituciones públicas del Sistema Nacional de Salud y con los gobiernos de las entidades federativas, campañas permanentes de concientización sobre la importancia de la donación de órganos, tejidos y células para fines de trasplantes, así como de sangre y sus componentes para efectos de transfusiones y otros usos terapéuticos.
+
+*Fracción reformada DOF 20-04-2015*
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000, 30-06-2003, 14-07-2008, 11-06-2009, 12-12-2011*
 
 #### Artículo 314.
 
@@ -4438,7 +5752,11 @@ I. Células germinales, a las células reproductoras masculinas y femeninas capa
 
 I Bis. Células Troncales, aquellas capaces de autoreplicarse y diferenciarse hacia diversos linajes celulares especializados;
 
+*Fracción adicionada DOF 24-01-2013. Reformada DOF 20-04-2015*
+
 II. Cadáver, el cuerpo humano en el que se haya comprobado la pérdida de la vida;
+
+*Fracción reformada DOF 07-06-2005*
 
 III. Componentes, a los órganos, los tejidos, las células y sustancias que forman el cuerpo humano, con excepción de los productos;
 
@@ -4448,7 +5766,11 @@ V. Destino final, a la conservación permanente, inhumación, incineración, des
 
 VI. Donador o disponente, al que tácita o expresamente consiente la disposición en vida o para después de su muerte, de su cuerpo, o de sus órganos, tejidos y células, conforme a lo dispuesto por esta Ley y demás disposiciones jurídicas aplicables;
 
+*Fracción reformada DOF 11-06-2009*
+
 VII. Se deroga.
+
+*Fracción derogada DOF 11-06-2009*
 
 VIII. Embrión, al producto de la concepción a partir de ésta, y hasta el término de la duodécima semana gestacional;
 
@@ -4456,51 +5778,95 @@ IX. Feto, al producto de la concepción a partir de la decimotercera semana de e
 
 X. Órgano, a la entidad morfológica compuesta por la agrupación de tejidos diferentes, que mantiene de modo autónomo su estructura, vascularización y capacidad de desarrollar funciones fisiológicas;
 
+*Fracción reformada DOF 12-12-2011*
+
 XI. Producto, a todo tejido o sustancia extruida, excretada o expelida por el cuerpo humano como resultante de procesos fisiológicos normales. Serán considerados productos, para efectos de este Título, la placenta y los anexos de la piel;
 
 XII. Receptor, a la persona que recibe para su uso terapéutico un órgano, tejido, células o productos;
 
 XII Bis. Sangre, es el tejido hemático con todos sus componentes;
 
+*Fracción adicionada DOF 20-04-2015*
+
 XII Bis 1. Plasma, el componente específico separado de las células de la sangre;
+
+*Fracción adicionada DOF 20-04-2015*
 
 XIII. Tejido, agrupación de células especializadas que realizan una o más funciones;
 
+*Fracción reformada DOF 11-06-2009, 20-04-2015*
+
 XIV. Trasplante, a la transferencia de un órgano, tejido o células de una parte del cuerpo a otra, o de un individuo a otro y que se integren al organismo;
+
+*Fracción reformada DOF 11-06-2009*
 
 XIV Bis. Transfusión, procedimiento terapéutico consistente en la aplicación de sangre o de componentes sanguíneos a un ser humano;
 
+*Fracción adicionada DOF 20-04-2015*
+
 XV. Banco de tejidos con fines de trasplante, establecimiento autorizado que tenga como finalidad primordial mantener el depósito temporal de tejidos para su preservación y suministro terapéutico;
+
+*Fracción adicionada DOF 11-06-2009*
 
 XVI. Disponente secundario, alguna de las siguientes personas; él o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme a la prelación señalada;
 
+*Fracción adicionada DOF 11-06-2009. Reformada DOF 12-12-2011*
+
 XVII. Disposición, el conjunto de actividades relativas a la obtención, extracción, análisis, conservación, preparación, suministro, utilización y destino final de órganos, tejidos, componentes de tejidos, células, productos y cadáveres de seres humanos, con fines terapéuticos, de docencia o investigación;
+
+*Fracción adicionada DOF 11-06-2009. Reformada DOF 12-12-2011*
 
 XVIII. Asignación, el proceso mediante el cual el Comité Interno de Trasplantes selecciona los receptores de órganos y tejidos, obtenidos de un donador que haya perdido la vida;
 
+*Fracción adicionada DOF 12-12-2011*
+
 XIX. Autotrasplante, trasplante que consiste en obtener un órgano o tejido del propio paciente y volverlo a implantar en él;
+
+*Fracción adicionada DOF 12-12-2011*
 
 XX. Coordinador hospitalario de donación de órganos y tejidos para trasplantes, el médico especialista o general, debidamente capacitado por la Secretaría de Salud que realiza las funciones de procuración de órganos a que se refiere esta Ley;
 
+*Fracción adicionada DOF 12-12-2011*
+
 XXI. Coordinación Institucional, la representación nombrada por cada institución de salud en el país ante la Secretaría de Salud con el fin de atender en el ámbito de su competencia, las políticas en salud en materia de donación y trasplantes de órganos, tejidos y células;
+
+*Fracción adicionada DOF 12-12-2011*
 
 XXII. Distribución, al proceso a través del cual se determina el establecimiento de salud donde serán trasplantados los órganos y tejidos, obtenidos de un donador que haya perdido la vida;
 
+*Fracción adicionada DOF 12-12-2011*
+
 XXIII. Implante, al procedimiento terapéutico consistente en la sustitución de una parte del cuerpo por material biológico nativo o procesado, o bien sintético, que podrá quedar o no integrado al organismo y sin que desempeñe alguna función que requiera la persistencia viva de lo sustituido;
+
+*Fracción adicionada DOF 12-12-2011*
 
 XXIV. Institución de salud, a la agrupación de establecimientos de salud bajo una misma estructura de mando y normativa;
 
+*Fracción adicionada DOF 12-12-2011*
+
 XXV. Preservación, a la utilización de agentes químicos y/o modificación de las condiciones del medioambiente durante la extracción, envase, traslado o trasplante de órganos, tejidos o células, con el propósito de impedir o retrasar su deterioro;
+
+*Fracción adicionada DOF 12-12-2011*
 
 XXVI. Procuración, al proceso y las actividades dirigidas a promover la obtención oportuna de órganos, tejidos y células donados para su trasplante;
 
+*Fracción adicionada DOF 12-12-2011. Reformada DOF 20-04-2015*
+
 XXVII. Trazabilidad, a la capacidad de localizar e identificar los órganos, tejidos, sus componentes y células, en cualquier momento desde la donación y, en su caso, hasta el uso terapéutico, procesamiento o destino final, y
 
+*Fracción adicionada DOF 12-12-2011. Reformada DOF 24-01-2013, 20-04-2015*
+
 XXVIII. Hemoderivados, los productos obtenidos de algunos componentes sanguíneos, especialmente el plasma, mediante procesos fisicoquímicos o biológicos, para aplicación terapéutica, diagnóstica, preventiva o en investigación.
+
+*Fracción adicionada DOF 20-04-2015*
+
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000*
 
 #### Artículo 314 Bis.
 
 Los gobiernos de las entidades federativas deberán establecer centros de trasplantes, los cuales coadyuvarán con el Centro Nacional de Trasplantes presentando sus programas de trasplantes e integrando y actualizando la información del Registro Nacional de Trasplantes, de conformidad con lo que señalen esta Ley y las demás disposiciones aplicables.
+
+*Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 314 Bis 1.
 
@@ -4508,35 +5874,59 @@ El Subsistema Nacional de Donación y Trasplantes está constituido por las depe
 
 La política en materia de donación y trasplantes deberá guiarse por la transparencia, la equidad y la eficiencia, debiendo protegerse los datos personales en términos de las disposiciones aplicables.
 
+*Artículo adicionado DOF 12-12-2011*
+
 #### Artículo 314 Bis 2.
 
 El Centro Nacional de Trasplantes tendrá a su cargo la coordinación del Subsistema Nacional de Donación y Trasplantes cuyas funciones se establecerán en la reglamentación respectiva.
+
+*Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 315.
 
 Los establecimientos de salud que requieren de licencia sanitaria son los dedicados a:
 
+*Párrafo reformado DOF 20-04-2015*
+
 I. La extracción, análisis, conservación, preparación y suministro de órganos, tejidos y células;
 
 II. Los trasplantes de órganos, tejidos y células;
 
+*Fracción reformada DOF 20-04-2015*
+
 III. Los bancos de órganos, tejidos no hemáticos y células;
+
+*Fracción reformada DOF 24-01-2013, 20-04-2015*
 
 IV. Los servicios de sangre;
 
+*Fracción reformada DOF 24-01-2013, 20-04-2015*
+
 V. La disposición de células troncales, y
+
+*Fracción adicionada DOF 24-01-2013. Reformada DOF 20-04-2015*
 
 VI. Los establecimientos de medicina regenerativa.
 
+*Fracción adicionada DOF 20-04-2015*
+
 La Secretaría de Salud otorgará la licencia a que se refiere el presente artículo a los establecimientos que cuenten con el personal, infraestructura, equipo, instrumental e insumos necesarios para la realización de los actos relativos, conforme a lo que establezcan las disposiciones de esta Ley y demás aplicables.
 
+*Párrafo reformado DOF 20-04-2015*
+
 Para el caso de los establecimientos de salud a que se refiere la fracción IV del presente artículo, la licencia sanitaria tendrá una vigencia de 5 años prorrogables por plazos iguales de conformidad con las disposiciones aplicables.
+
+*Párrafo adicionado DOF 20-04-2015*
+
+*Artículo reformado DOF 26-05-2000*
 
 #### Artículo 316.
 
 Los establecimientos a que se refiere el artículo anterior contarán con un responsable sanitario, de quien deberán dar aviso ante la Secretaría de Salud.
 
 Los establecimientos en los que se extraigan órganos, tejidos y células, deberán de contar con un Comité Interno de Coordinación para la donación de órganos y tejidos, que será presidido por el Director General o su inmediato inferior que sea médico con un alto nivel de conocimientos académicos y profesionales en la materia. Este comité será responsable de hacer la selección del establecimiento de salud que cuente con un programa de trasplante autorizado, al que enviará los órganos, tejidos o células, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 12-12-2011*
 
 A su vez, los establecimientos que realicen actos de trasplantes, deberán contar con un Comité Interno de Trasplantes que será presidido por el Director General o su inmediato inferior que cuente con un alto nivel de conocimientos médicos académicos y profesionales, y será responsable de hacer la selección de disponentes y receptores para trasplante, de conformidad con lo que establece la presente Ley y demás disposiciones jurídicas aplicables. Los establecimientos en los que se extraigan órganos y tejidos y se realicen trasplantes, únicamente deberán contar con un Comité Interno de Trasplantes.
 
@@ -4546,11 +5936,21 @@ Los establecimientos que realicen actos de disposición de sangre, componentes s
 
 Los establecimientos de atención médica que transfundan sangre y sus componentes deberán contar con un Comité de Medicina Transfusional.
 
+*Párrafo adicionado DOF 24-01-2013*
+
 Los establecimientos de atención médica que utilicen células progenitoras o troncales para regeneración de tejidos deberán contar con el Comité Interno de Trasplantes a que se refiere el artículo 316 de esta Ley.
+
+*Párrafo adicionado DOF 24-01-2013*
 
 En caso de que el establecimiento cuente con la autorización sanitaria para hacer trasplante de órganos y tejidos a que se refiere el artículo 315, fracción I de esta Ley, se deberá conformar un subcomité que deberá presentar los casos al Comité Interno de Trasplantes.
 
+*Párrafo adicionado DOF 24-01-2013*
+
 Los comités y subcomités a que se refiere este artículo se integrarán y sujetarán a las disposiciones que para tal efecto emita la Secretaría.
+
+*Párrafo adicionado DOF 24-01-2013*
+
+*Artículo reformado DOF 26-05-2000, 11-06-2009*
 
 #### Artículo 316 Bis.
 
@@ -4580,9 +5980,13 @@ IX. Representar al responsable sanitario del establecimiento en ausencia de ést
 
 X. Lo que le atribuya esta Ley y las demás disposiciones aplicables.
 
+*Artículo adicionado DOF 12-12-2011*
+
 #### Artículo 316 Bis 1.
 
 Para garantizar la disponibilidad oportuna de sangre o sus componentes, los establecimientos a los que se refieren las fracciones I y II del artículo 315 de esta Ley que no cuenten con bancos de sangre o centros de procesamiento, deberán tener convenio con algún establecimiento de banco de sangre, un centro de procesamiento o un centro de distribución de sangre y componentes sanguíneos.
+
+*Artículo adicionado DOF 12-12-2011. Reformado DOF 20-04-2015*
 
 #### Artículo 317.
 
@@ -4590,7 +5994,13 @@ Los órganos no podrán ser sacados del territorio nacional.
 
 Los permisos para que los tejidos y sus componentes, así como las células puedan salir del territorio nacional, se concederán siempre y cuando estén satisfechas las necesidades terapéuticas de éstos en el país, salvo casos de urgencia. Para la entrada o salida de sangre y sus componentes, se estará en lo dispuesto en la fracción VI del artículo 375.
 
+*Párrafo reformado DOF 20-04-2015*
+
 En el caso de plasma residual se concederán los permisos siempre que se trate de realizar su procesamiento para la obtención de hemoderivados y se garantice su retorno al territorio nacional con fines terapéuticos.
+
+*Párrafo adicionado DOF 20-04-2015*
+
+*Artículo reformado DOF 26-05-2000, 24-01-2013*
 
 #### Artículo 317 Bis.
 
@@ -4604,65 +6014,101 @@ III. Para efectos de esta Ley, se entiende por estudio genómico poblacional al 
 
 La Secretaría, en coordinación con el Instituto Nacional de Medicina Genómica en su carácter de órgano asesor del Gobierno Federal y centro nacional de referencia en la materia, llevará el registro de los permisos que se mencionan en la fracción II de este artículo.
 
+*Artículo adicionado DOF 14-07-2008*
+
 #### Artículo 317 Bis 1.
 
 El material genético a que se refiere el artículo anterior no podrá ser utilizado para finalidades distintas o incompatibles con aquellos que motivaron su obtención.
+
+*Artículo adicionado DOF 14-07-2008*
 
 #### Artículo 318.
 
 Para el control sanitario de los productos y de la disposición del embrión y de las células germinales, se estará a lo dispuesto en esta Ley, en lo que resulte aplicable, y en las demás disposiciones generales que al efecto se expidan.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 26-05-2000*
+
 #### Artículo 319.
 
 Se considerará disposición ilícita de órganos, tejidos, células y cadáveres de seres humanos, aquella que se efectúe sin estar autorizada por la Ley.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000*
+
 ### CAPITULO II · Donación
+
+*Denominación del Capítulo reformada DOF 07-05-1997. Capítulo reubicado y denominación reformada DOF 26-05-2000*
 
 #### Artículo 320.
 
 Toda persona es disponente de su cuerpo y podrá donarlo, total o parcialmente, para los fines y con los requisitos previstos en el presente Título.
 
+*Artículo reformado DOF 07-05-1997, 26-05-2000*
+
 #### Artículo 321.
 
 La donación en materia de órganos, tejidos, células y cadáveres, consiste en el consentimiento tácito o expreso de la persona para que, en vida o después de su muerte, su cuerpo o cualquiera de sus componentes se utilicen para trasplantes.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 07-05-1997, 26-05-2000*
 
 #### Artículo 321 Bis.
 
 La Secretaría de Salud promoverá que en todo establecimiento de atención obstétrica, se solicite sistemáticamente a toda mujer embarazada su consentimiento para donar de manera voluntaria y altruista la sangre placentaria para obtener de ella células troncales o progenitoras para usos terapéuticos o de investigación, por medio de una carta de consentimiento informado, garantizándole en todo momento su plena voluntad, libertad y confidencialidad, de conformidad con las demás disposiciones jurídicas aplicables.
 
+*Artículo adicionado DOF 24-01-2013*
+
 #### Artículo 322.
 
 La donación expresa podrá constar por escrito y ser amplia cuando se refiera a la disposición total del cuerpo o limitada cuando sólo se otorgue respecto de determinados componentes.
+
+*Párrafo reformado DOF 12-12-2011*
 
 En la donación expresa podrá señalarse que ésta se hace a favor de determinadas personas o instituciones. También podrá expresar el donante las circunstancias de modo, lugar y tiempo y cualquier otra que condicione la donación.
 
 Los disponentes secundarios, podrán otorgar el consentimiento a que se refieren los párrafos anteriores, cuando el donante no pueda manifestar su voluntad al respecto.
 
+*Párrafo adicionado DOF 11-06-2009*
+
 La donación expresa, cuando corresponda a mayores de edad con capacidad jurídica, no podrá ser revocada por terceros, pero el donante podrá revocar su consentimiento en cualquier momento, sin responsabilidad de su parte.
 
 En todos los casos se deberá cuidar que la donación se rija por los principios de altruismo, ausencia de ánimo de lucro y factibilidad, condiciones que se deberán manifestar en el acta elaborada para tales efectos por el comité interno respectivo. En el caso de sangre, componentes sanguíneos y células troncales se estará a lo dispuesto en las disposiciones jurídicas que al efecto emita la Secretaría de Salud.
+
+*Párrafo adicionado DOF 11-06-2009. Reformado DOF 20-04-2015*
+
+*Artículo reformado DOF 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 07-05-1997, 26-05-2000*
 
 #### Artículo 323.
 
 Se requerirá que el consentimiento expreso conste por escrito:
 
+*Párrafo reformado DOF 12-12-2011*
+
 I. Para la donación de órganos y tejidos en vida, y
 
 II. Para la donación de sangre, componentes sanguíneos y células troncales en vida.
+
+*Fracción reformada DOF 12-12-2011, 20-04-2015*
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 26-05-2000*
 
 #### Artículo 324.
 
 Habrá consentimiento tácito del donante cuando no haya manifestado su negativa a que su cuerpo o componentes sean utilizados para trasplantes, siempre y cuando se obtenga también el consentimiento de cualquiera de las siguientes personas que se encuentren presentes: el o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante. Si se encontrara presente más de una de las personas mencionadas, se aplicará la prelación señalada en este artículo.
 
+*Párrafo reformado DOF 12-12-2011*
+
 El escrito por el que la persona exprese no ser donador, podrá ser privado o público, y deberá estar firmado por éste, o bien, la negativa expresa podrá constar en alguno de los documentos públicos que para este propósito determine la Secretaría de Salud en coordinación con otras autoridades competentes.
 
 Las disposiciones reglamentarias determinarán la forma para obtener dicho consentimiento.
+
+*Artículo reformado DOF 07-05-1997, 26-05-2000*
 
 #### Artículo 325.
 
 El consentimiento tácito sólo aplicará para la donación de órganos y tejidos una vez que se confirme la pérdida de la vida del disponente.
 
 En el caso de la donación tácita, los órganos y tejidos sólo podrán extraerse cuando se requieran para fines de trasplantes.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991. Fe de erratas DOF 12-07-1991. Reformado DOF 26-05-2000*
 
 #### Artículo 326.
 
@@ -4672,15 +6118,21 @@ I. El tácito o expreso otorgado por menores de edad, incapaces o por personas q
 
 II. El expreso otorgado por una mujer embarazada sólo será admisible si el receptor estuviere en peligro de muerte, y siempre que no implique riesgo para la salud de la mujer o del producto de la concepción.
 
+*Artículo reformado DOF 26-05-2000*
+
 #### Artículo 327.
 
 Está prohibido el comercio de órganos, tejidos y células. La donación de éstos se regirá por principios de altruismo, ausencia de ánimo de lucro y confidencialidad, por lo que su obtención y utilización serán estrictamente a título gratuito.
 
 No se considerarán actos de comercio la recuperación de los costos derivados de la obtención o extracción, análisis, conservación, preparación, distribución, transportación y suministro de órganos, tejidos y células, incluyendo la sangre y sus componentes.
 
+*Artículo reformado DOF 26-05-2000, 24-01-2013, 20-04-2015*
+
 #### Artículo 328.
 
 Sólo en caso de que la pérdida de la vida del donante esté relacionada con la averiguación de un delito, o se desconozca su identidad o forma de localizar a sus parientes, se dará intervención al Ministerio Público y a la autoridad judicial, para la extracción de órganos y tejidos.
+
+*Artículo reformado DOF 27-05-1987, 26-05-2000, 12-12-2011*
 
 #### Artículo 329.
 
@@ -4690,13 +6142,21 @@ De igual forma el Centro Nacional de Trasplantes se encargará de definir el for
 
 Con base en el formato señalado en el párrafo anterior, el Centro Nacional de Trasplantes y los centros estatales de trasplantes, en el ámbito de sus respectivas competencias, expedirán el documento oficial a las personas que lo soliciten.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000, 05-11-2004, 11-06-2009, 12-12-2011*
+
 #### Artículo 329 Bis.
 
 El Centro Nacional de Trasplantes fomentará la cultura de la donación para fines de trasplantes, en coordinación con los centros estatales de trasplantes.
 
+*Párrafo reformado DOF 20-04-2015*
+
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias determinar los mecanismos para impulsar el fomento a la cultura de la donación al momento de la realización de trámites públicos o la obtención de documentos oficiales.
 
+*Artículo adicionado DOF 12-12-2011*
+
 ### CAPITULO III · Trasplante
+
+*Capítulo reubicado y denominación reformada DOF 26-05-2000*
 
 #### Artículo 330.
 
@@ -4708,9 +6168,13 @@ I. El trasplante de gónadas o tejidos gonadales, y
 
 II. El uso, para cualquier finalidad, de tejidos embrionarios o fetales producto de abortos inducidos.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 26-05-2000*
+
 #### Artículo 331.
 
 La procuración y extracción de órganos o tejidos para trasplantes se hará preferentemente de sujetos en los que se haya comprobado la pérdida de la vida.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 26-05-2000, 12-12-2011*
 
 #### Artículo 332.
 
@@ -4721,6 +6185,8 @@ No se podrán tomar órganos y tejidos para trasplantes de menores de edad vivos
 Tratándose de menores que han perdido la vida, sólo se podrán tomar sus órganos y tejidos para trasplantes con el consentimiento expreso de los representantes legales del menor.
 
 En el caso de incapaces y otras personas sujetas a interdicción no podrá disponerse de sus componentes, ni en vida ni después de su muerte.
+
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 26-05-2000*
 
 #### Artículo 333.
 
@@ -4736,6 +6202,8 @@ IV. Recibir información completa sobre los riesgos de la operación y las conse
 
 V. Haber otorgado su consentimiento en forma expresa, en términos de los artículos 322 y 323 de esta Ley, y
 
+*Fracción reformada DOF 12-12-2011*
+
 VI.- Los trasplantes se realizarán, de preferencia, entre personas que tengan parentesco por consanguinidad, civil o de afinidad. Sin embargo, cuando no exista un donador relacionado por algún tipo de parentesco, será posible realizar una donación, siempre y cuando se cumpla con los siguientes requisitos:
 
 a) Obtener resolución favorable del Comité de Trasplantes de la institución hospitalaria, donde se vaya a realizar el trasplante, previa evaluación médica, clínica y psicológica;
@@ -4744,11 +6212,21 @@ b) El interesado en donar deberá otorgar su consentimiento expreso ante Notario
 
 c) Haber cumplido todos los requisitos legales y procedimientos establecidos por la Secretaría, para comprobar que no se está lucrando con esta práctica.
 
+*Fracción reformada DOF 05-11-2004*
+
 Asimismo, para realizar trasplantes entre vivos, cuando el receptor y/o el donador sean extranjeros, deberá además de cumplir lo previsto en el presente artículo y demás disposiciones aplicables, acreditar su legal estancia en el país con la calidad migratoria específica que corresponda, y el establecimiento en el que se vaya a realizar el trasplante, deberá inscribir al paciente al Registro Nacional de Trasplantes con una antelación de al menos quince días hábiles si se trata de un trasplante entre familiares por consanguinidad, civil o de afinidad hasta el cuarto grado.
+
+*Párrafo adicionado DOF 12-12-2011*
 
 Cuando no exista el parentesco a que se refiere el párrafo anterior, el receptor del órgano deberá tener un historial clínico en el país de al menos seis meses.
 
+*Párrafo adicionado DOF 12-12-2011*
+
 Los establecimientos de salud en los que se realicen trasplantes a los que se refieren los dos párrafos anteriores deberán constatar que no existan circunstancias que hagan presumir una simulación jurídica o comercio de órganos y tejidos.
+
+*Párrafo adicionado DOF 12-12-2011*
+
+*Artículo reformado DOF 27-05-1987, 26-05-2000*
 
 #### Artículo 334.
 
@@ -4756,21 +6234,33 @@ Para realizar trasplantes de donantes que hayan perdido la vida, deberá cumplir
 
 I. Comprobar, previamente a la extracción de los órganos y tejidos y por un médico distinto a los que intervendrán en el trasplante o en la extracción de los órganos o tejidos, la pérdida de la vida del donante, en los términos que se precisan en este título;
 
+*Fracción reformada DOF 12-12-2011*
+
 II. Existir consentimiento expreso del disponente, que conste por escrito o no constar la revocación del tácito para la donación de sus órganos y tejidos;
+
+*Fracción reformada DOF 12-12-2011*
 
 II Bis. Proporcionar información completa, amplia, veraz y oportuna al o la cónyuge, el concubinario, la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante de la persona fallecida, conforme a la prelación señalada, de los procedimientos que se llevarán a cabo, y
 
+*Fracción adicionada DOF 12-12-2011*
+
 III. Asegurarse que no exista riesgo sanitario.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 26-05-2000*
 
 #### Artículo 335.
 
 Los profesionales de las disciplinas para la salud que intervengan en la extracción de órganos y tejidos o en trasplantes deberán contar con el entrenamiento especializado respectivo, conforme lo determinen las disposiciones reglamentarias aplicables, y estar inscritos en el Registro Nacional de Trasplantes.
+
+*Artículo reformado DOF 26-05-2000*
 
 #### Artículo 335 Bis.
 
 Los coordinadores hospitalarios de la donación de órganos y tejidos para trasplantes en turno notificarán al Ministerio Público, de manera inmediata la identificación de un donante fallecido, en los casos en que la causa de la pérdida de la vida se presuma vinculada con la comisión de un delito.
 
 Todas las autoridades involucradas, así como el personal sanitario deberán actuar con la debida diligencia y oportunidad que amerita el caso.
+
+*Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 335 Bis 1.
 
@@ -4782,11 +6272,15 @@ II. Recabar y entregar los documentos y constancias necesarias que para tal fin 
 
 III. Las demás que establezcan las disposiciones reglamentarias.
 
+*Artículo adicionado DOF 12-12-2011*
+
 #### Artículo 336.
 
 Para la asignación de órganos y tejidos de donador no vivo, se tomará en cuenta la gravedad del receptor, la oportunidad del trasplante, los beneficios esperados, la compatibilidad con el receptor y los demás criterios médicos aceptados, así como la ubicación hospitalaria e institucional del donador.
 
 Cuando no exista urgencia o razón médica para asignar preferentemente un órgano o tejido, ésta se sujetará estrictamente a las bases de datos hospitalarias, institucionales, estatales y nacional que se integrarán con los datos de los pacientes registrados en el Centro Nacional de Trasplantes.
+
+*Artículo reformado DOF 26-05-2000, 11-06-2009*
 
 #### Artículo 337.
 
@@ -4796,11 +6290,17 @@ El traslado, la preservación, conservación, manejo, etiquetado, claves de iden
 
 El traslado de órganos, tejidos y células adecuadamente etiquetados e identificados, podrá realizarse en cualquier medio de transporte por personal debidamente acreditado bajo la responsabilidad del establecimiento autorizado para realizar trasplantes o para la disposición de órganos, tejidos y células.
 
+*Párrafo adicionado DOF 11-06-2009*
+
+*Artículo reformado DOF 26-05-2000*
+
 #### Artículo 338.
 
 El Centro Nacional de Trasplantes tendrá a su cargo el Registro Nacional de Trasplantes, el cual integrará y mantendrá actualizada la siguiente información:
 
 I. El registro de establecimientos autorizados a que se refieren las fracciones I, II y III del artículo 315 de esta Ley;
+
+*Fracción reformada DOF 20-04-2015*
 
 II. Los cirujanos de trasplantes responsables de la extracción y trasplantes, y los coordinadores hospitalarios de la donación;
 
@@ -4808,19 +6308,31 @@ III. Los datos de las donaciones de las personas fallecidas;
 
 IV. Los datos de los trasplantes con excepción de los autotrasplantes y los relativos a células troncales;
 
+*Fracción reformada DOF 24-01-2013, 20-04-2015*
+
 V. Los datos de los receptores considerados candidatos a recibir el trasplante de un órgano o tejido, integrados en bases de datos hospitalarias, institucionales, estatales y nacional, y
 
 VI. Los casos de muerte encefálica en los que se haya concretado la donación, así como los órganos y tejidos que fueron trasplantados en su caso.
 
 En los términos que precisen las disposiciones reglamentarias, los establecimientos de salud referidos en las fracciones I, II y III del artículo 315 de esta Ley, a través del responsable sanitario en coordinación con los Comités Internos señalados en el artículo 316 del mismo ordenamiento, deberán proporcionar la información relativa a las fracciones II, III, IV y V de este artículo.
 
+*Párrafo reformado DOF 20-04-2015*
+
 El registro de los trasplantes de células troncales estará a cargo del Centro Nacional de la Transfusión Sanguínea.
+
+*Párrafo adicionado DOF 24-01-2013. Reformado DOF 20-04-2015*
+
+*Artículo reformado DOF 26-05-2000, 11-06-2009, 12-12-2011*
 
 #### Artículo 339.
 
 La distribución y asignación en el territorio nacional de órganos, tejidos y células, con excepción de las progenitoras o troncales, de donador con pérdida de la vida para trasplante, deberá sujetarse a los criterios previstos en la presente Ley y los emitidos por la Secretaría de Salud, mediante disposiciones de carácter general que deberán publicarse en el Diario Oficial de la Federación.
 
+*Párrafo reformado DOF 24-01-2013*
+
 La asignación y la distribución en el territorio nacional de órganos, tejidos y células, con excepción de las troncales, se realizará por los comités internos de trasplantes y por los comités internos de coordinación para la donación de órganos y tejidos, de conformidad con lo previsto en la presente Ley.
+
+*Párrafo reformado DOF 24-01-2013, 20-04-2015*
 
 La coordinación para la asignación y distribución de órganos y tejidos de donador con pérdida de la vida para trasplante estará a cargo del Centro Nacional de Trasplantes, por conducto del Registro Nacional de Trasplantes, el cual se podrá apoyar en los Centros Estatales de Trasplantes, conforme a lo previsto en la presente Ley y en las disposiciones reglamentarias que al efecto se emitan.
 
@@ -4830,11 +6342,17 @@ El Centro Nacional de Trasplantes dará aviso a la Comisión Federal para la Pro
 
 El Centro Nacional de Trasplantes impulsará, junto con las Organizaciones de la Sociedad Civil, las acciones que permitan la trazabilidad de los órganos y tejidos donados para trasplante, misma que estará a cargo de cada establecimiento de salud en el desarrollo de sus actividades de disposición y de trasplante de órganos y tejidos, conforme a las disposiciones de carácter general que establezca la Secretaría de Salud.
 
+*Artículo reformado DOF 26-05-2000, 11-06-2009, 12-12-2011*
+
 ### CAPÍTULO III BIS · Disposición de sangre, componentes sanguíneos, hemoderivados y células troncales de seres humanos.
+
+*Capítulo adicionado DOF 20-04-2015*
 
 #### Artículo 340.
 
 El control sanitario de la disposición de sangre lo ejercerá la Secretaría de Salud a través de la Comisión Federal para la Protección contra Riesgos Sanitarios.
+
+*Artículo reformado DOF 27-05-1987, 26-05-2000, 30-06-2003*
 
 #### Artículo 341.
 
@@ -4864,15 +6382,21 @@ C) Los establecimientos de medicina regenerativa.
 
 Los establecimientos que lleven a cabo la transfusión sanguínea, serán los responsables de la seguridad transfusional.
 
+*Artículo reformado DOF 26-05-2000, 20-04-2015*
+
 #### Artículo 341 Bis.
 
 La Secretaría de Salud y los gobiernos de las entidades federativas, en sus respectivos ámbitos de competencia, deberán impulsar la donación de sangre, componentes sanguíneos y células troncales, para coadyuvar en el tratamiento o curación de los pacientes que las requieran; asimismo, la Secretaría de Salud fijará las bases y modalidades a las que se sujetará el Sistema Nacional de Salud al respecto.
 
 La Secretaría de Salud emitirá las disposiciones que regulen tanto la infraestructura con que deberán contar los bancos de sangre que lleven a cabo actos de disposición y distribución de células troncales, como la obtención, procesamiento y distribución de dichas células.
 
+*Artículo adicionado DOF 11-06-2009. Reformado DOF 19-03-2014, 20-04-2015*
+
 #### Artículo 342.
 
 Cualquier órgano o tejido que haya sido extraído, desprendido o seccionado por intervención quirúrgica, accidente o hecho ilícito y que sanitariamente constituya un deshecho, deberá ser manejado en condiciones higiénicas y su destino final se hará conforme a las disposiciones generales aplicables, salvo que se requiera para fines terapéuticos, de docencia o de investigación, en cuyo caso los establecimientos de salud podrán disponer de ellos o remitirlos a instituciones docentes autorizadas por la Secretaría de Salud, en los términos de esta Ley y demás disposiciones generales aplicables.
+
+*Artículo reformado DOF 26-05-2000*
 
 #### Artículo 342 Bis.
 
@@ -4884,6 +6408,8 @@ Los establecimientos para la atención de la salud en los cuales se obtenga la d
 
 Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los mecanismos de aprovechamiento, procesamiento o utilización, bajo condiciones que garanticen calidad, seguridad y eficacia.
 
+*Artículo adicionado DOF 12-12-2011*
+
 #### Artículo 342 Bis 1.
 
 El plasma residual podrá destinarse a procedimientos de fraccionamiento para obtener hemoderivados. Tanto los establecimientos de salud que suministren el plasma residual, como los establecimientos que lo reciban para elaborar hemoderivados, deberán estar autorizados conforme a los artículos 198 fracción I y 315 de esta Ley. Asimismo, se sujetarán a las disposiciones que dicte la Secretaría de Salud.
@@ -4892,15 +6418,27 @@ Las disposiciones que emita la Secretaría de Salud contemplarán, al menos, los
 
 Para dotar de transparencia a los procesos y la valoración de donantes, la obtención de sangre y sus componentes, su análisis, procesamiento, conservación, transporte, control sanitario y uso terapéutico, se sujetarán a las disposiciones emitidas por la Secretaría de Salud.
 
+*Párrafo adicionado DOF 20-04-2015*
+
 La distribución de sangre y sus componentes deberá ser equitativa y dar prioridad a las instituciones públicas del Sistema Nacional de Salud.
 
+*Párrafo adicionado DOF 20-04-2015*
+
 Se deberán realizar las pruebas necesarias que determine la Secretaría de Salud de acuerdo con los estándares internacionales de calidad y seguridad sanguínea a efecto de disminuir el riesgo de transmisión de enfermedades por transfusión.
+
+*Párrafo adicionado DOF 20-04-2015*
+
+*Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 342 Bis 2.
 
 La Secretaría de Salud establecerá las disposiciones aplicables para regular la disposición y procesamiento de los tejidos y el plasma residual referidos en los artículos 342 Bis y 342 Bis 1 de esta Ley, a fin de garantizar la trazabilidad en cuanto a origen y destino de los mismos. Asimismo, establecerá los mecanismos para promover la accesibilidad a los hemoderivados del plasma residual y de los insumos para la salud a que se refiere el artículo 342 Bis, en condiciones de equidad y seguridad en beneficio para la salud pública.
 
 Las disposiciones que emita la Secretaría de Salud para garantizar la trazabilidad en cuanto a origen y destino de los tejidos y el plasma residual, así como las relativas a la farmacovigilancia y control sanitarios de los mismos, tomarán en cuenta la experiencia en la materia, de agencias reguladoras nacionales e internacionales y a la evidencia científica y tecnológica.
+
+*Párrafo adicionado DOF 20-04-2015*
+
+*Artículo adicionado DOF 12-12-2011*
 
 #### Artículo 342 Bis 3.
 
@@ -4918,7 +6456,11 @@ V. El registro único de unidades de células troncales que se tengan en existen
 
 VI. Los demás que prevean las disposiciones reglamentarias.
 
+*Artículo adicionado DOF 20-04-2015*
+
 ### CAPITULO IV · Pérdida de la Vida
+
+*Capítulo adicionado DOF 26-05-2000*
 
 #### Artículo 343.
 
@@ -4934,6 +6476,8 @@ III. Ausencia de los reflejos del tallo cerebral, manifestado por arreflexia pup
 
 Se deberá descartar que dichos signos sean producto de intoxicación aguda por narcóticos, sedantes, barbitúricos o sustancias neurotrópicas.
 
+*Artículo reformado DOF 27-05-1987, 26-05-2000, 11-06-2009*
+
 #### Artículo 344.
 
 Los signos clínicos de la muerte encefálica deberán corroborarse por cualquiera de las siguientes pruebas:
@@ -4942,15 +6486,23 @@ I. Electroencefalograma que demuestre ausencia total de actividad eléctrica, co
 
 II. Cualquier otro estudio de gabinete que demuestre en forma documental la ausencia permanente de flujo encefálico arterial.
 
+*Artículo reformado DOF 27-05-1987, 26-05-2000, 11-06-2009*
+
 #### Artículo 345.
 
 No existirá impedimento alguno para que a solicitud y con la autorización de las siguientes personas: el o la cónyuge, el concubinario o la concubina, los descendientes, los ascendientes, los hermanos, el adoptado o el adoptante; conforme al orden expresado; se prescinda de los medios artificiales cuando se presente la muerte encefálica comprobada y se manifiesten los demás signos de muerte a que se refiere el artículo 343.
 
+*Artículo reformado DOF 26-05-2000, 11-06-2009*
+
 ### CAPITULO V · Cadáveres
+
+*Capítulo adicionado DOF 26-05-2000*
 
 #### Artículo 346.
 
 Los cadáveres no pueden ser objeto de propiedad y siempre serán tratados con respeto, dignidad y consideración.
+
+*Artículo reformado DOF 27-05-1987, 26-05-2000*
 
 #### Artículo 347.
 
@@ -4962,6 +6514,8 @@ II. De personas desconocidas.
 
 Los cadáveres no reclamados dentro de las setenta y dos horas posteriores a la pérdida de la vida y aquellos de los que se ignore su identidad serán considerados como de personas desconocidas.
 
+*Artículo reformado DOF 26-05-2000*
+
 #### Artículo 348.
 
 La inhumación o incineración de cadáveres sólo podrá realizarse con la autorización del oficial del Registro Civil que corresponda, quien exigirá la presentación del certificado de defunción.
@@ -4970,19 +6524,27 @@ Los cadáveres deberán inhumarse, incinerarse o embalsamarse dentro de las cuar
 
 La inhumación e incineración de cadáveres sólo podrá realizarse en lugares permitidos por las autoridades sanitarias competentes.
 
+*Artículo reformado DOF 26-05-2000*
+
 #### Artículo 349.
 
 El depósito y manejo de cadáveres deberán efectuarse en establecimientos que reúnan las condiciones sanitarias que fije la Secretaría de Salud.
 
 La propia Secretaría determinará las técnicas y procedimientos que deberán aplicarse para la conservación de cadáveres.
 
+*Artículo reformado DOF 14-06-1991, 26-05-2000*
+
 #### Artículo 350.
 
 Las autoridades sanitarias competentes ejercerán el control sanitario de las personas que se dediquen a la prestación de servicios funerarios. Asimismo, verificarán que los locales en que se presten los servicios reúnan las condiciones sanitarias exigibles en los términos de los reglamentos correspondientes.
 
+*Artículo reformado DOF 26-05-2000*
+
 #### Artículo 350 bis.
 
 La Secretaría de Salud determinará el tiempo mínimo que han de permanecer los restos en las fosas. Mientras el plazo señalado no concluya, sólo podrán efectuarse las exhumaciones que aprueben las autoridades sanitarias y las ordenadas por las judiciales o por el Ministerio Público, previo el cumplimiento de los requisitos sanitarios correspondientes.
+
+*Artículo adicionado DOF 26-05-2000*
 
 #### Artículo 350 bis 1.
 
@@ -4990,9 +6552,13 @@ La internación y salida de cadáveres del territorio nacional sólo podrán rea
 
 En el caso del traslado de cadáveres entre entidades federativas se requerirá dar aviso a la autoridad sanitaria competente del lugar en donde se haya expedido el certificado de defunción.
 
+*Artículo adicionado DOF 26-05-2000*
+
 #### Artículo 350 bis 2.
 
 Para la práctica de necropsias en cadáveres de seres humanos se requiere consentimiento del cónyuge, concubinario, concubina, ascendientes, descendientes o de los hermanos, salvo que exista orden por escrito del disponente, o en el caso de la probable comisión de un delito, la orden de la autoridad judicial o el Ministerio Público.
+
+*Artículo adicionado DOF 26-05-2000*
 
 #### Artículo 350 Bis 3.
 
@@ -5000,15 +6566,21 @@ Para la utilización de cadáveres o parte de ellos de personas conocidas, con f
 
 Tratándose de cadáveres de personas desconocidas, las instituciones educativas podrán obtenerlos del Ministerio Público o de establecimientos de prestación de servicios de atención médica o de asistencia social. Para tales efectos, las instituciones educativas deberán dar aviso a la autoridad sanitaria competente, en los términos de esta Ley y demás disposiciones aplicables.
 
+*Artículo adicionado DOF 26-05-2000. Reformado DOF 14-07-2008*
+
 #### Artículo 350 bis 4.
 
 Las instituciones educativas que obtengan cadáveres de personas desconocidas serán depositarias de ellos durante diez días, con objeto de dar oportunidad al cónyuge, concubinario, concubina o familiares para reclamarlos. En este lapso los cadáveres permanecerán en las instituciones y únicamente recibirán el tratamiento para su conservación y el manejo sanitario que señalen las disposiciones respectivas.
 
 Una vez concluido el plazo correspondiente sin reclamación, las instituciones educativas podrán utilizar el cadáver.
 
+*Artículo adicionado DOF 26-05-2000*
+
 #### Artículo 350 bis 5.
 
 Los cadáveres de personas desconocidas, los no reclamados y los que se hayan destinado para docencia e investigación, serán inhumados o incinerados.
+
+*Artículo adicionado DOF 26-05-2000*
 
 #### Artículo 350 BIS-6.
 
@@ -5016,9 +6588,13 @@ Sólo podrá darse destino final a un feto previa expedición del certificado de
 
 En el caso de que el cadáver del feto no sea reclamado dentro del término que señala el artículo 348 de esta ley, deberá dársele destino final. Salvo aquellos que sean destinados para el apoyo de la docencia e investigación por la autoridad de Salud conforme a esta ley y a las demás disposiciones aplicables, quien procederá directamente o por medio de las instituciones autorizadas que lo soliciten mismas que deberán cumplir con los requisitos que señalen las disposiciones legales aplicables.
 
+*Artículo adicionado DOF 26-05-2000. Reformado DOF 07-06-2005*
+
 #### Artículo 350 Bis 7.
 
 Los establecimientos en los que se realicen actos relacionados con cadáveres de seres humanos deberán presentar el aviso correspondiente a la autoridad sanitaria de la entidad federativa competente en los términos de esta Ley y demás disposiciones generales aplicables, y contarán con un responsable sanitario que también deberá presentar aviso.
+
+*Artículo adicionado DOF 26-05-2000. Reformado DOF 12-12-2011*
 
 ## TITULO DECIMO QUINTO · Sanidad Internacional
 
@@ -5028,37 +6604,55 @@ Los establecimientos en los que se realicen actos relacionados con cadáveres de
 
 Los servicios de sanidad internacional se regirán por las disposiciones de esta Ley, sus reglamentos y las normas oficiales mexicanas que emita la Secretaría de Salud, así como por los tratados y convenciones internacionales en los que los Estado Unidos Mexicanos sean parte y que se hubieren celebrado con arreglo a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 352.
 
 La Secretaría de Salud operará los servicios de sanidad internacional, tanto los de carácter migratorio como los relacionados con los puertos marítimos de altura, los aeropuertos, las poblaciones fronterizas y los demás lugares legalmente autorizados para el tránsito internacional de personas y carga.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 353.
 
 Las actividades de sanidad internacional apoyarán a los sistemas nacionales de vigilancia epidemiológica y de regulación, control y fomento sanitarios.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 354.
 
 Compete a la Secretaría de Salud adoptar las medidas que procedan para la vigilancia sanitaria de personas, animales, objetos o substancias que ingresen al territorio nacional y que, a su juicio constituyan un riesgo para la salud de la población, sin perjuicio de la intervención que corresponda a otras autoridades competentes.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 355.
 
-La Secretaría de Salud formulará la lista de los puertos aéreos y marítimos, así como de las poblaciones fronterizas abiertas al tránsito internacional, donde se llevará a cabo la vigilancia sanitaria a que se refieren los Artículos anteriores, y la dará a conocer a las demás naciones por los conductos correspondientes. Asimismo, les informará sobre las restricciones que se impongan al paso, por motivos de salud, de personas, animales, Artículos o substancias.
+La Secretaría de Salud formulará la lista de los puertos aéreos y marítimos, así como de las poblaciones fronterizas abiertas al tránsito internacional, donde se llevará a cabo la vigilancia sanitaria a que se refieren los artículos anteriores, y la dará a conocer a las demás naciones por los conductos correspondientes. Asimismo, les informará sobre las restricciones que se impongan al paso, por motivos de salud, de personas, animales, artículos o substancias.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 356.
 
 Cuando las circunstancias lo exijan, se establecerán estaciones de aislamiento y vigilancia sanitarios en los lugares que determine la Secretaría de Salud y, en caso de emergencia sanitaria, la propia Secretaría podrá habilitar cualquier edificio como estación para ese objeto.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 357.
 
 La Secretaría de Salud podrá restringir la salida de todo tipo de vehículos, personas, animales, objetos o substancias que representen un riesgo para la salud de la población del lugar de su destino, de acuerdo con lo previsto en las disposiciones que regulen los servicios de sanidad internacional.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 358.
 
 Cuando en las localidades donde residan cónsules mexicanos aparezcan casos de enfermedades sujetas a reglamentación internacional, o de cualquier otra enfermedad que represente un grave riesgo para la salud nacional, aquéllos deberán comunicarlo inmediatamente a las Secretarías de Salud, Gobernación y Relaciones Exteriores.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 359.
 
 La Secretaría de Salud notificará a la Organización Mundial de la Salud de todas medidas que haya adoptado, de modo temporal o permanente, en materia de sanidad internacional. Asimismo, informará a esta misma organización y con la oportunidad debida, sobre cualquier caso que sea de interés en la vigilancia epidemiológica de las enfermedades que se citan en el Reglamento Sanitario Internacional, las que puedan originar epidemias o cualesquiera otras que considere de importancia notificar.
+
+*Artículo reformado DOF 27-05-1987*
 
 ### CAPITULO II · Sanidad en Materia de Migración
 
@@ -5076,9 +6670,11 @@ No podrán internarse al territorio nacional, hasta en tanto cumplan con los req
 
 La Secretaría de Salud determinará qué otras enfermedades transmisibles quedarán sujetas a lo establecido en el párrafo anterior.
 
+*Párrafo reformado DOF 27-05-1987*
+
 #### Artículo 362.
 
-Las personas comprendidas en lo dispuesto en el Artículo anterior, quedarán bajo vigilancia y aislamiento en los lugares que la autoridad sanitaria determine, o en los que señale el interesado, si fueran aceptados por la autoridad, en tanto se decida, mediante el examen médico pertinente, si es aceptada o no su internación más allá del sitio de confinamiento, y se le preste, en su caso, la atención médica correspondiente.
+Las personas comprendidas en lo dispuesto en el artículo anterior, quedarán bajo vigilancia y aislamiento en los lugares que la autoridad sanitaria determine, o en los que señale el interesado, si fueran aceptados por la autoridad, en tanto se decida, mediante el examen médico pertinente, si es aceptada o no su internación más allá del sitio de confinamiento, y se le preste, en su caso, la atención médica correspondiente.
 
 ### CAPITULO III · Sanidad Marítima, Aérea y Terrestre
 
@@ -5096,13 +6692,19 @@ Las embarcaciones mexicanas se someterán a desinfección y desratización peri�
 
 Dichas medidas correrán por cuenta de los propietarios de dichas embarcaciones y aeronaves, correspondiendo a la Secretaría de Salud vigilar su correcta aplicación y determinar la naturaleza y características de los insecticidas, desinfectantes y raticidas que deban usarse y la forma de aplicarlos, a fin de lograr la eficacia deseada y evitar daños a la salud humana.
 
+*Párrafo reformado DOF 27-05-1987*
+
 #### Artículo 366.
 
 La Secretaría de Salud determinará el tipo de servicio médico, medicamentos, material y equipo indispensable que deberán tener las embarcaciones y aeronaves mexicanas para la atención de pasajeros.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 367.
 
-Las embarcaciones y aeronaves procedentes del extranjero con destino al territorio nacional, así como las que partan del territorio nacional al extranjero, deberán estar provistas de la documentación sanitaria exigida por los tratados y convenciones internacionales a que se refiere el Artículo 351 de esta Ley y demás disposiciones generales aplicables.
+Las embarcaciones y aeronaves procedentes del extranjero con destino al territorio nacional, así como las que partan del territorio nacional al extranjero, deberán estar provistas de la documentación sanitaria exigida por los tratados y convenciones internacionales a que se refiere el artículo 351 de esta Ley y demás disposiciones generales aplicables.
+
+*Artículo reformado DOF 27-05-1987*
 
 ## TITULO DECIMO SEXTO · Autorizaciones y Certificados
 
@@ -5118,29 +6720,43 @@ Las autorizaciones sanitarias tendrán el carácter de licencias, permisos, regi
 
 Las autorizaciones sanitarias serán otorgadas por la Secretaría de Salud o por los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, en los términos de esta Ley y demás disposiciones aplicables.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 370.
 
 Las autorizaciones sanitarias serán otorgadas por tiempo indeterminado, con las excepciones que establezca esta Ley. En caso de incumplimiento de lo establecido en esta ley, sus reglamentos, normas oficiales mexicanas, las demás disposiciones generales que emita la Secretaría de Salud, o de las aplicables de la Farmacopea de los Estados Unidos Mexicanos, las autorizaciones serán revocadas.
+
+Artículo reformado DOF14-06-1991, 07-05-1997, 14-02-2006
 
 #### Artículo 371.
 
 Las autoridades sanitarias competentes expedirán las autorizaciones respectivas cuando el solicitante hubiere satisfecho los requisitos que señalen las normas aplicables y cubierto, en su caso, los derechos que establezca la legislación fiscal.
 
+*Reforma DOF 14-06-1991: Derogó del artículo el entonces párrafo segundo*
+
 #### Artículo 372.
 
 Las autorizaciones sanitarias expedidas por la Secretaría por tiempo determinado, podrán prorrogarse de conformidad con las disposiciones generales aplicables.
+
+*Párrafo reformado DOF 14-06-1991*
 
 La solicitud correspondiente deberá presentarse a las autoridades sanitarias con antelación al vencimiento de la autorización.
 
 Sólo procederá la prórroga cuando se sigan cumpliendo los requisitos que señalen esta Ley y demás disposiciones aplicables y previo pago de los derechos correspondientes.
 
+*Reforma DOF 14-06-1991: Derogó del artículo el entonces párrafo cuarto*
+
 #### Artículo 373.
 
 Requieren de licencia sanitaria los establecimientos a que se refieren los artículos 198, 319, 329 y 330 de esta Ley; cuando cambien de ubicación, requerirán de nueva licencia sanitaria.
 
+*Artículo reformado DOF 14-06-1991, 07-05-1997*
+
 #### Artículo 374.
 
 Los obligados a tener licencia sanitaria deberán exhibirla en lugar visible del establecimiento.
+
+*Artículo reformado DOF 14-06-1991*
 
 #### Artículo 375.
 
@@ -5148,25 +6764,43 @@ Requieren de permiso:
 
 I. (Se deroga).
 
+*Fracción reformada DOF 27-05-1987, 14-06-1991. Derogada DOF 07-05-1997*
+
 II. Los responsables de la operación y funcionamiento de fuentes de radiación de uso médico, sus auxiliares técnicos y los asesores especializados en seguridad radiológica, sin perjuicio de los requisitos que exijan otras autoridades competentes;
 
-III. La posesión, comercio, importación, distribución, transporte y utilización de fuentes de radiación y materiales radiactivos, de uso módico, así como la eliminación, desmantelamiento de los mismos y la disposición de sus desechos;
+*Fracción reformada DOF 14-06-1991, 07-05-1997*
 
-IV. Los libros de control de estupefacientes o substancias psicotrópicas, así como los actos a que se refiere el Artículo 241 de esta Ley;
+III. La posesión, comercio, importación, distribución, transporte y utilización de fuentes de radiación y materiales radiactivos, de uso médico, así como la eliminación, desmantelamiento de los mismos y la disposición de sus desechos;
+
+*Fracción reformada DOF 14-06-1991*
+
+IV. Los libros de control de estupefacientes o substancias psicotrópicas, así como los actos a que se refiere el artículo 241 de esta Ley;
 
 V. La internación de cadáveres de seres humanos en el territorio nacional y su traslado al extranjero, y el embalsamamiento;
 
+*Fracción reformada DOF 26-05-2000*
+
 VI. La internación en el territorio nacional o la salida de él, de tejidos de seres humanos, incluyendo la sangre, componentes sanguíneos y células progenitoras hematopoyéticas y hemoderivados;
+
+*Fracción reformada DOF 27-05-1987, 07-05-1997, 26-05-2000*
 
 VII. La publicidad relativa a los productos y servicios comprendidos en esta Ley;
 
 VIII. La importación de los productos y materias primas comprendidos en el Título Décimo Segundo de esta Ley, en los casos que se establezcan en la misma y otras disposiciones aplicables y en los que determine la Secretaría de Salud;
 
+*Fracción reformada DOF 27-05-1987*
+
 IX. La importación y exportación de estupefacientes, substancias psicotrópicas y productos o preparados que las contengan, y
 
 X. Las modificaciones a las instalaciones de establecimientos que manejan substancias tóxicas o peligrosas determinadas como de alto riesgo para la salud, cuando impliquen nuevos sistemas de seguridad.
 
-Los permisos a que se refiere este Artículo sólo podrán ser expedidos por la Secretaría de Salud, con excepción de los casos previstos en las fracciones II y V en lo relativo al embalsamamiento.
+*Fracción reformada DOF 14-06-1991, 07-05-1997*
+
+Los permisos a que se refiere este artículo sólo podrán ser expedidos por la Secretaría de Salud, con excepción de los casos previstos en las fracciones II y V en lo relativo al embalsamamiento.
+
+*Párrafo reformado DOF 27-05-1987*
+
+*Reforma DOF 14-06-1991: Derogó del artículo el entonces párrafo tercero*
 
 #### Artículo 376.
 
@@ -5176,13 +6810,19 @@ El registro sólo podrá ser otorgado por la Secretaría de Salud, éste tendrá
 
 Para los efectos a que se refieren los párrafos anteriores, el Ejecutivo a través de la Secretaría, mediante disposiciones de carácter general, establecerá los requisitos, pruebas y demás requerimientos que deberán cumplir los medicamentos, insumos para la salud y demás productos y substancias que se mencionan en dichos párrafos.
 
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 24-02-2005*
+
 #### Artículo 376 Bis.
 
-El registro sanitario a que se refiere el Artículo anterior se sujetará a los siguientes requisitos:
+El registro sanitario a que se refiere el artículo anterior se sujetará a los siguientes requisitos:
 
 I. En el caso de medicamentos, estupefacientes y psicotrópicos, la clave de registro será única, no pudiendo aplicarse la misma a dos productos que se diferencien ya sea en su denominación genérica o distintiva o en su formulación. Por otra parte, el titular de un registro, no podrá serlo de dos registros que ostenten el mismo principio activo, forma farmacéutica o formulación, salvo cuando uno de éstos se destine al mercado de genéricos. En los casos de fusión de establecimientos se podrán mantener, en forma temporal, dos registros, y
 
-II. En el caso de los productos que cita la fracción II del Artículo 194, podrá aceptarse un mismo número de registro para líneas de producción del mismo fabricante, a juicio de la Secretaría.
+*Fracción reformada DOF 07-05-1997*
+
+II. En el caso de los productos que cita la fracción II del artículo 194, podrá aceptarse un mismo número de registro para líneas de producción del mismo fabricante, a juicio de la Secretaría.
+
+*Artículo adicionado DOF 14-06-1991*
 
 #### Artículo 377.
 
@@ -5214,9 +6854,13 @@ V. Por reiterada renuncia a acatar las órdenes que dicte la autoridad sanitaria
 
 VI. Porque el producto objeto de la autorización no se ajuste o deje de reunir las especificaciones o requisitos que fijen esta Ley, las normas oficiales mexicanas y demás disposiciones generales aplicables;
 
+*Fracción reformada DOF 07-05-1997*
+
 VII. Cuando resulten falsos los datos o documentos proporcionados por el interesado, que hubieren servido de base a la autoridad sanitaria, para otorgar la autorización;
 
 VII bis. Cuando resulten falsos los dictámenes proporcionados por terceros autorizados;
+
+*Fracción adicionada DOF 07-05-1997*
 
 VIII. Cuando los productos ya no posean los atributos o características conforme a los cuales fueron autorizados o pierdan sus propiedades preventivas, terapéuticas o rehabilitatorias;
 
@@ -5224,9 +6868,11 @@ IX. Cuando el interesado no se ajuste a los términos, condiciones y requisitos 
 
 X. Cuando las personas, objetos o productos dejen de reunir las condiciones o requisitos bajo los cuales se hayan otorgado las autorizaciones;
 
+*Fracción reformada DOF 14-06-1991*
+
 XI. Cuando lo solicite el interesado, y
 
-XII. En los demás casos que determine la autoridad sanitaria, sujetándose a lo que establece el Artículo 428 de esta Ley.
+XII. En los demás casos que determine la autoridad sanitaria, sujetándose a lo que establece el artículo 428 de esta Ley.
 
 #### Artículo 381.
 
@@ -5234,7 +6880,7 @@ Cuando la revocación de una autorización se funde en los riesgos o daños que 
 
 #### Artículo 382.
 
-En los casos a que se refiere el Artículo 380 de esta Ley, con excepción del previsto en la fracción XI, la autoridad sanitaria citará al interesado a una audiencia para que éste ofrezca pruebas y alegue lo que a su derecho convenga.
+En los casos a que se refiere el artículo 380 de esta Ley, con excepción del previsto en la fracción XI, la autoridad sanitaria citará al interesado a una audiencia para que éste ofrezca pruebas y alegue lo que a su derecho convenga.
 
 En el citatorio, que se entregará personalmente al interesado, se le hará saber la causa que motive el procedimiento, el lugar, día y hora de celebración de la audiencia, el derecho que tiene para ofrecer pruebas y alegar lo que a su interés convenga, así como el apercibimiento de que si no comparece sin justa causa, la resolución se dictará tomando en cuenta sólo las constancias del expediente.
 
@@ -5242,13 +6888,17 @@ La audiencia se celebrará dentro de un plazo no menor de cinco días hábiles, 
 
 En los casos en que las autoridades sanitarias fundadamente no puedan realizar la notificación en forma personal, ésta se practicará tratándose de la Secretaría de Salud, a través del Diario Oficial de la Federación, y tratándose de las Entidades Federativas, a través de las gacetas o periódicos oficiales.
 
+*Párrafo reformado DOF 27-05-1987, 14-06-1991*
+
 #### Artículo 383.
 
-En la substanciación del procedimiento de la revocación de autorizaciones, se observará lo dispuesto por los Artículos 442 y 450 de esta Ley.
+En la substanciación del procedimiento de la revocación de autorizaciones, se observará lo dispuesto por los artículos 442 y 450 de esta Ley.
 
 #### Artículo 384.
 
 La audiencia se celebrará el día y hora señalados, con o sin la asistencia del interesado. En este último caso, se deberá dar cuenta con la copia del citatorio que se hubiere girado al interesado y con la constancia que acredite que le fue efectivamente entregado o con el ejemplar, en su caso, del Diario Oficial de la Federación o de las gacetas o periódicos oficiales en que hubiere aparecido publicado el citatorio.
+
+*Artículo reformado DOF 14-06-1991*
 
 #### Artículo 385.
 
@@ -5276,13 +6926,19 @@ I. Prenupciales;
 
 I Bis. De nacimiento;
 
+*Fracción adicionada DOF 24-04-2013*
+
 II. De defunción;
 
 III. De muerte fetal, y
 
 IV. De exportación a que se refieren los artículos 287 y 288 de esta ley, y
 
+*Fracción adicionada DOF 14-06-1991. Reformada DOF 07-05-1997*
+
 V. Los demás que se determinen en esta ley y sus reglamentos.
+
+*Fracción reformada y recorrida DOF 14-06-1991*
 
 #### Artículo 389 Bis.
 
@@ -5290,9 +6946,13 @@ El certificado de nacimiento se expedirá para cada nacido vivo una vez comproba
 
 El certificado de nacimiento será expedido por profesionales de la medicina o personas autorizadas para ello por la autoridad sanitaria competente.
 
+*Artículo adicionado DOF 24-04-2013*
+
 #### Artículo 389 Bis 1.
 
 El certificado de nacimiento será requerido por las autoridades del Registro Civil a quienes pretendan declarar el nacimiento de una persona, con las excepciones que establezcan las disposiciones generales aplicables.
+
+*Artículo adicionado DOF 24-04-2013*
 
 #### Artículo 390.
 
@@ -5316,15 +6976,23 @@ IV. Los terceros autorizados serán responsables solidarios con los titulares de
 
 V. La Secretaría de Salud podrá reconocer centros de investigación y organizaciones nacionales e internacionales del área de la salud, que podrán fungir como terceros autorizados para los efectos de este artículo.
 
+*Artículo adicionado DOF 07-05-1997*
+
 #### Artículo 392.
 
 Los certificados a que se refiere este título, se extenderán en los modelos aprobados por la Secretaría de Salud y de conformidad con las normas oficiales mexicanas que la misma emita. Dichos modelos serán publicados en el Diario Oficial de la Federación.
+
+*Párrafo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 Las autoridades judiciales o administrativas sólo admitirán como válidos los certificados que se ajusten a lo dispuesto en el párrafo anterior.
 
 La Secretaría de Salud, los gobiernos de las entidades federativas y los Servicios Estatales de Salud, en el ámbito de sus respectivas competencias y de conformidad con la normatividad que se expida para tal efecto, llevarán a cabo acciones necesarias para la implementación de los certificados a que se refiere este Título, incluyendo las relacionadas con la captura, generación e intercambio de la información relacionada con la expedición de dichos certificados y de acuerdo a lo dispuesto por el Título Sexto.
 
+*Párrafo adicionado DOF 24-04-2013*
+
 La distribución primaria de los certificados de nacimiento, defunción y muerte fetal a que hace mención el artículo 389 de esta Ley estará a cargo de la Secretaría de Salud.
+
+*Párrafo adicionado DOF 24-04-2013*
 
 ## TITULO DECIMO SEPTIMO · Vigilancia Sanitaria
 
@@ -5334,7 +7002,11 @@ La distribución primaria de los certificados de nacimiento, defunción y muerte
 
 Corresponde a la Secretaría de Salud y a los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias, la vigilancia del cumplimiento de esta Ley y demás disposiciones que se dicten con base en ella.
 
+*Párrafo reformado DOF 27-05-1987*
+
 La participación de las autoridades municipales y de las autoridades de las comunidades indígenas, estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+
+*Párrafo reformado DOF 19-09-2006*
 
 #### Artículo 394.
 
@@ -5350,7 +7022,11 @@ La vigilancia sanitaria se llevará a cabo a través de las siguientes diligenci
 
 I. Visitas de verificación a cargo del personal expresamente autorizado por la autoridad sanitaria competente para llevar a cabo la verificación física del cumplimiento de la ley y demás disposiciones aplicables, y
 
-II. Tratándose de publicidad de las actividades, productos y servicios a que se refiere esta Ley, a través de las visitas a que se refiere la fracción anterior o de informes de verificación que reúnan los requisitos señalados por el Artículo siguiente.
+*Fracción reformada DOF 14-06-1991*
+
+II. Tratándose de publicidad de las actividades, productos y servicios a que se refiere esta Ley, a través de las visitas a que se refiere la fracción anterior o de informes de verificación que reúnan los requisitos señalados por el artículo siguiente.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 396 Bis.
 
@@ -5366,13 +7042,19 @@ IV. Las irregularidades sanitarias detectadas y las violaciones a esta Ley y dem
 
 En el supuesto de que el medio de comunicación social verificado sea la prensa u otra publicación, el informe de verificación deberá integrarse invariablemente con una copia de la parte relativa que contenga la publicidad anómala, donde se aprecie, además, del texto o mensaje publicitario, la denominación del periódico o publicación y su fecha.
 
+*Artículo adicionado DOF 27-05-1987*
+
 #### Artículo 397.
 
-Las autoridades sanitarias podrán encomendar a sus verificadores, además, actividades de orientación, educación y aplicación, en su caso, de las medidas de seguridad a que se refieren las fracciones VII y X del Artículo 404 de esta Ley.
+Las autoridades sanitarias podrán encomendar a sus verificadores, además, actividades de orientación, educación y aplicación, en su caso, de las medidas de seguridad a que se refieren las fracciones VII y X del artículo 404 de esta Ley.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 398.
 
 Las verificaciones podrán ser ordinarias y extraordinarias. Las primeras se efectuarán en días y horas hábiles y las segundas en cualquier tiempo.
+
+*Párrafo reformado DOF 14-06-1991*
 
 Para los efectos de esta Ley, tratándose de establecimientos industriales, comerciales o de servicios, se considerarán horas hábiles las de su funcionamiento habitual.
 
@@ -5380,23 +7062,31 @@ Para los efectos de esta Ley, tratándose de establecimientos industriales, come
 
 Los verificadores, para practicar visitas, deberán estar provistos de órdenes escritas, con firma autógrafa expedidas por las autoridades sanitarias competentes, en las que se deberá precisar el lugar o zona que ha de verificarse, el objeto de la visita, el alcance que debe tener y las disposiciones legales que la fundamenten.
 
+*Artículo reformado DOF 14-06-1991*
+
 #### Artículo 400.
 
 Los verificadores en el ejercicio de sus funciones tendrán libre acceso a los edificios, establecimientos comerciales, industriales, de servicio y, en general a todos los lugares a que hace referencia esta ley.
 
 Los propietarios, responsables, encargados u ocupantes de establecimientos o conductores de los transportes objeto de verificación, estarán obligados a permitir el acceso y a dar facilidades e informes a los verificadores para el desarrollo de su labor.
 
+*Artículo reformado DOF 14-06-1991*
+
 #### Artículo 401.
 
 En la diligencia de verificación sanitaria se deberán observar las siguientes reglas:
 
-I. Al iniciar la visita al verificador deberá exhibir la credencial vigente, expedida por la Autoridad sanitaria competente, que lo acredite legalmente para desempeñar dicha función, así como la orden expresa a que se refiere el Artículo 399 de esta ley, de la que deberá dejar copia al propietario, responsable, encargado u ocupante del establecimiento. Esta circunstancia se deberá anotar en el acta correspondiente;
+I. Al iniciar la visita el verificador deberá exhibir la credencial vigente, expedida por la autoridad sanitaria competente, que lo acredite legalmente para desempeñar dicha función, así como la orden expresa a que se refiere el artículo 399 de esta ley, de la que deberá dejar copia al propietario, responsable, encargado u ocupante del establecimiento. Esta circunstancia se deberá anotar en el acta correspondiente;
+
+*Fe de erratas a la fracción DOF 12-07-1991*
 
 II. Al inicio de la visita, se deberá requerir al propietario, responsable, encargado u ocupante del establecimiento, o conductor del transporte, que proponga a dos testigos que deberán permanecer durante el desarrollo de la visita. Ante la negativa o ausencia del visitado, los designará la autoridad que practique la verificación. Estas circunstancias, el nombre, domicilio y firma de los testigos, se hará constar en el acta;
 
 III. En el acta que se levante con motivo de la verificación, se harán constar las circunstancias de la diligencia, las deficiencias o anomalías sanitarias observadas, el número y tipo de muestras tomadas o en su caso las medidas de seguridad que se ejecuten, y
 
 IV. Al concluir la verificación, se dará oportunidad al propietario, responsable, encargado u ocupante del establecimiento o conductor del transporte, de manifestar lo que a su derecho convenga, asentando su dicho en el acta respectiva y recabando su firma en el propio documento, del que se le entregará una copia. La negativa a firmar el acta o a recibir copia de la misma o de la orden de visita, se deberá hacer constar en el referido documento y no afectará su validez, ni la de la diligencia practicada.
+
+*Artículo reformado DOF 14-06-1991*
 
 #### Artículo 401 Bis.
 
@@ -5408,19 +7098,29 @@ II. La toma de muestras podrá realizarse en cualquiera de las etapas del proces
 
 III. Se obtendrán tres muestras del producto. Una de ellas se dejará en poder de la persona con quien se entienda la diligencia para su análisis particular; otra muestra quedará en poder de la misma persona a disposición de la autoridad sanitaria y tendrá el carácter de muestra testigo; la última será enviada por la autoridad sanitaria al laboratorio autorizado y habilitado por ésta, para su análisis oficial;
 
+*Fracción reformada DOF 07-05-1997*
+
 IV. El resultado del análisis oficial se notificará al interesado o titular de la autorización sanitaria de que se trate, en forma personal o por correo certificado con acuse de recibo, telefax, o por cualquier otro medio por el que se pueda comprobar fehacientemente la recepción de los mismos, dentro de los treinta días hábiles siguientes a la fecha de la toma de muestras;
 
-V. En caso de desacuerdo con el resultado que se haya notificado, el interesado lo podrá impugnar dentro de un plazo de quince días hábiles a partir de la notificación del análisis oficial. Transcurrido este plazo sin que se haya impugnado el resultado del análisis oficial, éste quedará firme y la autoridad sanitaria procederá conforme a la fracción VII de este Artículo, según corresponda;
+*Fracción reformada DOF 07-05-1997*
+
+V. En caso de desacuerdo con el resultado que se haya notificado, el interesado lo podrá impugnar dentro de un plazo de quince días hábiles a partir de la notificación del análisis oficial. Transcurrido este plazo sin que se haya impugnado el resultado del análisis oficial, éste quedará firme y la autoridad sanitaria procederá conforme a la fracción VII de este artículo, según corresponda;
 
 VI. Con la impugnación a que se refiere la fracción anterior, el interesado deberá acompañar el original del análisis particular que se hubiere practicado a la muestra que haya sido dejada en poder de la persona con quien se entendió la diligencia de muestreo, así como en su caso, la muestra testigo. Sin el cumplimiento de este requisito no se dará trámite a la impugnación y el resultado del análisis oficial quedará firme;
 
 VII. La impugnación presentada en los términos de las fracciones anteriores dará lugar a que el interesado, a su cuenta y cargo, solicite a la autoridad sanitaria, el análisis de la muestra testigo en un laboratorio que la misma señale; en el caso de insumos médicos el análisis se deberá realizar en un laboratorio autorizado como laboratorio de control analítico auxiliar de la regulación sanitaria. El resultado del análisis de la muestra testigo será el que en definitiva acredite si el producto en cuestión reúne o no los requisitos y especificaciones sanitarios exigidos, y
 
+*Fracción reformada DOF 07-05-1997*
+
 VIII. El resultado de los análisis de la muestra testigo, se notificará al interesado o titular de la autorización sanitaria de que se trate, en forma personal o por correo certificado con acuse de recibo, telefax, o por cualquier otro medio por el que se pueda comprobar fehacientemente la recepción de los mismos y, en caso de que el producto reúna los requisitos y especificaciones requeridos, la autoridad sanitaria procederá a otorgar la autorización que se haya solicitado, o a ordenar el levantamiento de la medida de seguridad que se hubiera ejecutado, según corresponda.
+
+*Fracción reformada DOF 07-05-1997*
 
 Si el resultado a que se refiere la fracción anterior comprueba que el producto no satisface los requisitos y especificaciones sanitarios, la autoridad sanitaria procederá a dictar y ejecutar las medidas de seguridad sanitarias que procedan o a confirmar las que se hubieren ejecutado, a imponer las sanciones que correspondan y a negar o revocar, en su caso, la autorización de que se trate.
 
 Si la diligencia se practica en un establecimiento que no sea donde se fabrica o produce el producto o no sea el establecimiento del titular del registro, el verificado está obligado a enviar, en condiciones adecuadas de conservación, dentro del término de tres días hábiles siguientes a la toma de muestras, copia del acta de verificación que consigne el muestreo realizado, así como las muestras que quedaron en poder de la persona con quien se entendió la diligencia, a efecto de que tenga la oportunidad de realizar los análisis particulares y, en su caso, impugnar el resultado del análisis oficial, dentro de los quince días hábiles siguientes a la notificación de resultados.
+
+*Párrafo reformado DOF 07-05-1997*
 
 En este caso, el titular podrá inconformarse, solicitando sea realizado el análisis de la muestra testigo.
 
@@ -5428,15 +7128,21 @@ El depositario de la muestra será testigo responsable solidario con el titular,
 
 El procedimiento de muestreo no impide que la Secretaría dicte y ejecute las medidas de seguridad sanitarias que procedan, en cuyo caso se asentará en el acta de verificación las que se hubieren ejecutado y los productos que comprenda.
 
+*Artículo adicionado DOF 14-06-1991*
+
 #### Artículo 401 Bis-1.
 
-En el caso de toma de muestras de productos perecederos deberá conservarse en condiciones óptimas para evitar su descomposición, su análisis deberá iniciarse dentro de las cuarenta y ocho horas siguientes a la hora en que se recogieron. El resultado del análisis se notificará en forma personal al interesado dentro de los quince días hábiles siguientes contados a partir de la fecha en que se hizo la verificación. El particular podrá impugnar el resultado del análisis en un plazo de tres días contados a partir de la notificación, en cuyo caso se procederá en los términos de las fracciones VI y VII del Artículo anterior.
+En el caso de toma de muestras de productos perecederos deberá conservarse en condiciones óptimas para evitar su descomposición, su análisis deberá iniciarse dentro de las cuarenta y ocho horas siguientes a la hora en que se recogieron. El resultado del análisis se notificará en forma personal al interesado dentro de los quince días hábiles siguientes contados a partir de la fecha en que se hizo la verificación. El particular podrá impugnar el resultado del análisis en un plazo de tres días contados a partir de la notificación, en cuyo caso se procederá en los términos de las fracciones VI y VII del artículo anterior.
 
 Transcurrido este plazo, sin que se haya impugnado el resultado del análisis oficial, éste quedará firme.
+
+*Artículo adicionado DOF 14-06-1991*
 
 #### Artículo 401 Bis-2.
 
 En el caso de los productos recogidos en procedimientos de muestreo o verificación, sólo los laboratorios autorizados o habilitados por la Secretaría para tal efecto podrán determinar por medio de los análisis practicados, si tales productos reúnen o no sus especificaciones.
+
+*Artículo adicionado DOF 14-06-1991*
 
 ## TITULO DECIMO OCTAVO · Medidas de Seguridad, Sanciones y Delitos
 
@@ -5446,11 +7152,17 @@ En el caso de los productos recogidos en procedimientos de muestreo o verificaci
 
 Se consideran medidas de seguridad las disposiciones que dicte la autoridad sanitaria competente, de conformidad con los preceptos de esta Ley y demás disposiciones aplicables, para proteger la salud de la población. Las medidas de seguridad se aplicarán sin perjuicio de las sanciones que, en su caso, correspondieren.
 
+*Artículo reformado DOF 27-05-1987*
+
 #### Artículo 403.
 
 Son competentes para ordenar o ejecutar medidas de seguridad, la Secretaría de Salud y los gobiernos de las entidades federativas, en el ámbito de sus respectivas competencias.
 
+*Párrafo reformado DOF 27-05-1987*
+
 La participación de los municipios y de las autoridades de las comunidades indígenas estará determinada por los convenios que celebren con los gobiernos de las respectivas entidades federativas y por lo que dispongan los ordenamientos locales.
+
+*Párrafo reformado DOF 19-09-2006*
 
 #### Artículo 404.
 
@@ -5484,6 +7196,8 @@ XIII. Las demás de índole sanitaria que determinen las autoridades sanitarias 
 
 Son de inmediata ejecución las medidas de seguridad señaladas en el presente artículo.
 
+*Párrafo adicionado DOF 27-05-1987*
+
 #### Artículo 405.
 
 Se entiende por aislamiento la separación de personas infectadas, durante el periodo de transmisibilidad, en lugares y condiciones que eviten el peligro de contagio.
@@ -5504,7 +7218,7 @@ La observación personal consiste en la estrecha supervisión sanitaria de los p
 
 Las autoridades sanitarias competentes ordenarán la vacunación de personas expuestas a contraer enfermedades transmisibles, en los siguientes casos:
 
-I. Cuando no hayan sido vacunadas, en cumplimiento a lo establecido en el Artículo 144 de esta Ley;
+I. Cuando no hayan sido vacunadas, en cumplimiento a lo establecido en el artículo 144 de esta Ley;
 
 II. En caso de epidemia grave;
 
@@ -5536,25 +7250,41 @@ Durante la suspensión se podrá permitir el acceso de las personas que tengan e
 
 La suspensión de mensajes publicitarios en materia de salud, procederá cuando éstos se difundan por cualquier medio de comunicación social contraviniendo lo dispuesto en esta ley y demás ordenamientos aplicables o cuando la Secretaría de Salud determine que el contenido de los mensajes afecta o induce a actos que pueden afectar la salud pública.
 
+*Párrafo reformado DOF 27-05-1987, 07-05-1997*
+
 En estos casos, los responsables de la publicidad procederán a suspender el mensaje, dentro de las veinticuatro horas siguientes a la notificación de la medida de seguridad, si se trata de emisiones de radio, cine, televisión, de publicaciones diarias o de anuncios en la vía pública. En caso de publicaciones periódicas, la suspensión surtirá efectos a partir del siguiente ejemplar en el que apareció el mensaje.
 
 #### Artículo 414.
 
 El aseguramiento de objetos, productos o substancias, tendrá lugar cuando se presuma que pueden ser nocivos para la salud de las personas o carezcan de los requisitos esenciales que se establezcan en esta ley. La autoridad sanitaria competente podrá retenerlos o dejarlos en depósito hasta en tanto se determine, previo dictamen de laboratorio acreditado, cuál será su destino.
 
+*Párrafo reformado DOF 14-06-1991*
+
 Si el dictamen indicara que el bien asegurado no es nocivo pero carece de los requisitos esenciales establecidos en esta Ley y demás disposiciones generales aplicables, la autoridad sanitaria concederá al interesado un plazo hasta de treinta días para que tramite el cumplimiento de los requisitos omitidos. Si dentro de este plazo el interesado no realizara el trámite indicado o no gestionara la recuperación acreditando el cumplimiento de lo ordenado por la autoridad sanitaria, se entenderá que la materia del aseguramiento causa abandono y quedará a disposición de la autoridad sanitaria para su aprovechamiento lícito.
+
+*Párrafo reformado DOF 27-05-1987*
 
 Si del dictamen resultara que el bien asegurado es nocivo, la autoridad sanitaria, dentro del plazo establecido en el anterior párrafo y previa la observancia de la garantía de audiencia, podrá determinar que el interesado y bajo la vigilancia de aquella someta el bien asegurado a un tratamiento que haga posible su legal aprovechamiento, de ser posible, en cuyo caso y previo el dictamen de la autoridad sanitaria, el interesado podrá disponer de los bienes que haya sometido a tratamiento para destinarlos a los fines que la propia autoridad le señale.
 
+*Párrafo reformado DOF 27-05-1987*
+
 Los productos perecederos asegurados que se descompongan en poder de la autoridad sanitaria, así como los objetos, productos o substancias que se encuentren en evidente estado de descomposición, adulteración o contaminación que no los hagan aptos para su consumo, serán destruidos de inmediato por la autoridad sanitaria, la que levantará un acta circunstanciada de la destrucción.
 
+*Párrafo adicionado DOF 27-05-1987*
+
 Los productos perecederos que no se reclamen por los interesados dentro de las veinticuatro horas de que hayan sido asegurados, quedarán a disposición de la autoridad sanitaria la que los entregará para su aprovechamiento, de preferencia, a instituciones de asistencia social públicas o privadas.
+
+*Párrafo adicionado DOF 27-05-1987*
 
 #### Artículo 414 Bis.
 
 Será procedente la acción de aseguramiento prevista en el artículo 414 como medida de seguridad, para el caso de que se comercialicen remedios herbolarios, suplementos alimenticios o productos cosméticos que indebidamente hubieren sido publicitados o promovidos como medicamentos o a los cuales se les hubiera atribuido cualidades o efectos terapéuticos, presentándolos como una solución definitiva en el tratamiento preventivo o rehabilitatorio de un determinado padecimiento, no siendo medicamentos y sin que los mismos cuenten con registro sanitario para ser considerados como tales.
 
+*Párrafo reformado DOF 07-06-2011*
+
 En caso de que se actualice el supuesto previsto en el párrafo anterior, la medida de seguridad se aplicará respecto de los productos que tenga almacenados el fabricante, así como de los que se encuentren en poder de distribuidores, comercializadores o comerciantes para efectos de su venta al público.
+
+*Artículo adicionado DOF 28-06-2005*
 
 #### Artículo 415.
 
@@ -5578,6 +7308,8 @@ III. Clausura temporal o definitiva, que podrá ser parcial o total, y
 
 IV. Arresto hasta por treinta y seis horas.
 
+*Artículo reformado DOF 14-06-1991*
+
 #### Artículo 418.
 
 Al imponer una sanción, la autoridad sanitaria fundará y motivará la resolución, tomando en cuenta:
@@ -5592,29 +7324,43 @@ IV. La calidad de reincidente del infractor.
 
 V. El beneficio obtenido por el infractor como resultado de la infracción.
 
+*Fracción adicionada DOF 07-05-1997*
+
 #### Artículo 419.
 
 Se sancionará con multa hasta dos mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 55, 56, 83, 103, 107, 137, 138, 139, 161, 200 bis, 202, 263, 268 bis 1, 282 bis 1, 346, 350 bis 6, 391 y 392 de esta Ley.
+
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 24-04-2006, 18-01-2007*
 
 #### Artículo 420.
 
 Se sancionará con multa de dos mil hasta seis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 75, 121, 142, 147, 153, 198, 200, 204, 241, 259, 260, 265, 267, 304, 307, 341, 348, segundo y tercer párrafo, 349, 350 bis, 350 bis 2, 350 bis 3 y 373 de esta Ley.
 
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 28-06-2005, 18-01-2007*
+
 #### Artículo 421.
 
 Se sancionará con una multa equivalente de seis mil hasta doce mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 67, 101, 125, 127, 149, 193, 210, 212, 213, 218, 220, 230, 232, 233, 237, 238, 240, 242, 243, 247, 248, 251, 252, 255, 256, 258, 266, 306, 308, 309, 315, 317, 330, 331, 332, 334, 335, 336, 338, último párrafo, 342, 348, primer párrafo, 350 bis 1, 365, 367, 375, 376, 400, 411 y 413 de esta Ley.
+
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 19-01-2004, 28-06-2005, 18-01-2007, 30-05-2008*
 
 #### Artículo 421 bis.
 
 Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 100, 122, 126, 146, 166 Bis 19, 166 Bis 20, 205, 235, 254, 264, 281, 289, 293, 298, 325, 327 y 333 de esta Ley.
 
+*Artículo adicionado DOF 18-01-2007. Reformado DOF 05-01-2009*
+
 #### Artículo 421 Ter.
 
 Se sancionará con multa equivalente de doce mil hasta dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate e inhabilitación de siete a diez años, en el desempeño de empleo, profesión o cargo público, a quien infrinja las disposiciones contenidas en el Capítulo Único del Título Quinto Bis de esta Ley, o la cancelación de Cédula con Efectos de Patente, la concesión o autorización respectiva según sea el caso. Lo anterior, sin afectar el derecho del o los afectados, de presentar denuncia por el delito o delitos de que se trate.
 
+*Artículo adicionado DOF 16-11-2011*
+
 #### Artículo 422.
 
 Las infracciones no previstas en este Capítulo serán sancionadas con multa equivalente hasta por dieciséis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, atendiendo las reglas de calificación que se establecen en el artículo 418 de esta Ley.
+
+*Artículo reformado DOF 07-05-1997, 18-01-2007*
 
 #### Artículo 423.
 
@@ -5630,6 +7376,8 @@ Procederá la clausura temporal o definitiva, parcial o total según la gravedad
 
 I. Cuando los establecimientos a que se refiere el artículo 373 de esta ley, carezcan de la correspondiente licencia sanitaria;
 
+*Fracción reformada DOF 07-05-1997*
+
 II. Cuando el peligro para la salud de las personas se origine por la violación reiterada de los preceptos de esta Ley y de las disposiciones que de ella emanen, constituyendo rebeldía a cumplir los requerimientos y disposiciones de la autoridad sanitaria;
 
 III. Cuando después de la reapertura de un establecimiento local, fábrica, construcción o edificio, por motivo de suspensión de trabajos o actividades, o clausura temporal, las actividades que en él se realicen sigan constituyendo un peligro para la salud.
@@ -5643,6 +7391,8 @@ VI. Cuando en un establecimiento se vendan o suministren substancias psicotrópi
 VII. Cuando se compruebe que las actividades que se realicen en un establecimiento violan la disposiciones sanitarias, constituyendo un peligro grave para la salud.
 
 VIII. Por reincidencia en tercera ocasión.
+
+*Fracción adicionada DOF 07-05-1997*
 
 #### Artículo 426.
 
@@ -5666,7 +7416,7 @@ Impuesto al arresto, se comunicará la resolución a la autoridad correspondient
 
 Para los efectos de esta Ley, el ejercicio de las facultades discrecionales por parte de la autoridad sanitaria competente, se sujetará a los siguientes criterios:
 
-I. Se fundará y motivará en los términos de los Artículos 14 y 16 de la Constitución Política de los Estados Unidos Mexicanos;
+I. Se fundará y motivará en los términos de los artículos 14 y 16 de la Constitución Política de los Estados Unidos Mexicanos;
 
 II. Se tomarán en cuenta las necesidades sociales y nacionales y, en general, los derechos e intereses de la sociedad;
 
@@ -5704,7 +7454,9 @@ XI. Buena fe.
 
 #### Artículo 430.
 
-Las autoridades sanitarias con base en los resultados de la visita o del informe de verificación a que se refiere el Artículo 396 Bis de esta ley podrán dictar las medidas para corregir las irregularidades que se hubieren encontrado notificándolas al interesado y dándole un plazo adecuado para su realización.
+Las autoridades sanitarias con base en los resultados de la visita o del informe de verificación a que se refiere el artículo 396 Bis de esta ley podrán dictar las medidas para corregir las irregularidades que se hubieren encontrado notificándolas al interesado y dándole un plazo adecuado para su realización.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 431.
 
@@ -5712,7 +7464,9 @@ Las autoridades sanitarias competentes harán uso de las medidas legales necesar
 
 #### Artículo 432.
 
-Derivado de las irregularidades sanitarias que reporte el acta o informe de verificación a que se refiere el Artículo 396 Bis de esta ley, la autoridad sanitaria competente citará al interesado personalmente o por correo certificado con acuse de recibo, para que dentro de un plazo no menor de cinco ni mayor de treinta días comparezca a manifestar lo que a su derecho convenga y ofrezca las pruebas que estime procedentes en relación con los hechos asentados en el acta o informe de verificación según el caso. Tratándose del informe de verificación la autoridad sanitaria deberá acompañar al citatorio invariablemente copia de aquel.
+Derivado de las irregularidades sanitarias que reporte el acta o informe de verificación a que se refiere el artículo 396 Bis de esta ley, la autoridad sanitaria competente citará al interesado personalmente o por correo certificado con acuse de recibo, para que dentro de un plazo no menor de cinco ni mayor de treinta días comparezca a manifestar lo que a su derecho convenga y ofrezca las pruebas que estime procedentes en relación con los hechos asentados en el acta o informe de verificación según el caso. Tratándose del informe de verificación la autoridad sanitaria deberá acompañar al citatorio invariablemente copia de aquel.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991*
 
 #### Artículo 433.
 
@@ -5724,15 +7478,19 @@ Una vez oído al presunto infractor o a su representante legal y desahogadas las
 
 #### Artículo 435.
 
-En caso de que el presunto infractor no compareciera dentro del plazo fijado por el Artículo 432 se procederá a dictar, en rebeldía, la resolución definitiva y a notificarla personalmente o por correo certificado con acuse de recibo.
+En caso de que el presunto infractor no compareciera dentro del plazo fijado por el artículo 432 se procederá a dictar, en rebeldía, la resolución definitiva y a notificarla personalmente o por correo certificado con acuse de recibo.
 
 #### Artículo 436.
 
 En los casos de suspensión de trabajos o de servicios, o de clausura temporal o definitiva, parcial o total, el personal comisionado para su ejecución procederá a levantar acta detallada de la diligencia, siguiendo para ello los lineamientos generales establecidos para las verificaciones.
 
+*Artículo reformado DOF 14-06-1991*
+
 #### Artículo 437.
 
 Cuando del contenido de un acta de verificación se desprenda la posible comisión de uno o varios delitos, la autoridad sanitaria formulará la denuncia correspondiente ante el Ministerio Público, sin perjuicio de la aplicación de la sanción administrativa que proceda.
+
+*Artículo reformado DOF 14-06-1991*
 
 ### CAPITULO IV · Recurso de Inconformidad
 
@@ -5762,7 +7520,9 @@ III. Original de la resolución impugnada, en su caso.
 
 #### Artículo 442.
 
-En la tramitación del recurso sólo se admitirán las pruebas que se ofrezcan en los términos del Artículo 444 de esta Ley, sin que en ningún caso sea admisible la confesional.
+En la tramitación del recurso sólo se admitirán las pruebas que se ofrezcan en los términos del artículo 444 de esta Ley, sin que en ningún caso sea admisible la confesional.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 443.
 
@@ -5782,11 +7542,17 @@ En el caso de que el recurso fuere admitido, la unidad respectiva, sin resolver 
 
 Tratándose de actos o resoluciones provenientes de la Secretaría de Salud, su titular resolverá los recursos que se interpongan y al efecto podrá confirmar, modificar o revocar el acto o resolución que se haya combatido.
 
+*Párrafo reformado DOF 27-05-1987*
+
 #### Artículo 446.
 
-El Titular de la Secretaría de Salud, en uso de las facultades que le confiere la Ley Orgánica de la Administración Pública Federal, podrá delegar la atribución consignada en el Artículo anterior, sólo en los casos en que los actos o resoluciones recurridos no hayan sido emitidos directamente por él.
+El Titular de la Secretaría de Salud, en uso de las facultades que le confiere la Ley Orgánica de la Administración Pública Federal, podrá delegar la atribución consignada en el artículo anterior, sólo en los casos en que los actos o resoluciones recurridos no hayan sido emitidos directamente por él.
 
 El acuerdo de delegación correspondiente deberá publicarse en el Diario Oficial de la Federación. Cuando dicha delegación recaiga en servidores públicos de la Secretaría de Salud que operen en las Entidades Federativas, se gestionará que el acuerdo correspondiente se publique en las gacetas o periódicos oficiales de las mismas.
+
+*Párrafo reformado DOF 14-06-1991*
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 447.
 
@@ -5836,9 +7602,13 @@ Los interesados podrán hacer valer la prescripción, por vía de excepción. La
 
 Al que sin autorización de las autoridades sanitarias competentes o contraviniendo los términos en que ésta haya sido concedida, importe, posea, aísle, cultive, transporte, almacene o en general realice actos con agentes patógenos o sus vectores, cuando éstos sean de alta peligrosidad para la salud de las personas, de acuerdo con las normas oficiales mexicanas emitidas por la Secretaría de Salud, se le aplicará de uno a ocho años de prisión y multa equivalente de cien a dos mil días de salario mínimo general vigente en la zona económica de que se trate.
 
+*Artículo reformado DOF 27-05-1987, 07-05-1997*
+
 #### Artículo 456.
 
-Al que sin autorización de la Secretaría de Salud o contraviniendo los términos en que ésta haya sido concedida, elabore, introduzca a territorio nacional, transporte, distribuya, comercie, almacene, posea, deseche o en general, realice actos con las substancias tóxicas o peligrosas a que se refiere el Artículo 278 de esta Ley, con inminente riesgo a la salud de las personas, se le impondrá de uno a ocho años de prisión y multa equivalente de cien a dos mil días de salario mínimo general vigente en la zona económica de que se trate.
+Al que sin autorización de la Secretaría de Salud o contraviniendo los términos en que ésta haya sido concedida, elabore, introduzca a territorio nacional, transporte, distribuya, comercie, almacene, posea, deseche o en general, realice actos con las substancias tóxicas o peligrosas a que se refiere el artículo 278 de esta Ley, con inminente riesgo a la salud de las personas, se le impondrá de uno a ocho años de prisión y multa equivalente de cien a dos mil días de salario mínimo general vigente en la zona económica de que se trate.
+
+*Artículo reformado DOF 27-05-1987*
 
 #### Artículo 457.
 
@@ -5852,11 +7622,15 @@ A quien sin la autorización correspondiente, utilice fuentes de radiaciones que
 
 Al que por cualquier medio pretenda sacar o saque del territorio nacional sangre humana, sin permiso de la Secretaría de Salud, se le impondrá prisión de uno a diez años y multa por el equivalente de cien a quinientos días de salario mínimo general vigente en la zona económica de que se trate.
 
+*Párrafo reformado DOF 27-05-1987*
+
 Si el responsable es un profesional, técnico auxiliar de las disciplinas para la salud, a la pena anterior se añadirá suspensión en el ejercicio de su profesión u oficio hasta por cuatro años.
 
 #### Artículo 460.
 
 Al que saque o pretenda sacar del territorio nacional derivados de la sangre humana sin permiso de la Secretaría de Salud, se le impondrá prisión de uno a cinco años y multa por el equivalente de diez a ciento veinticinco días de salario mínimo general vigente en la zona económica de que se trate.
+
+*Párrafo reformado DOF 27-05-1987*
 
 Si el responsable es un profesional, técnico o auxiliar de las disciplinas para la salud, a la pena anterior se añadirá suspensión en el ejercicio de su profesión u oficio hasta por cuatro años.
 
@@ -5866,6 +7640,8 @@ Al que introduzca o pretenda introducir en el territorio nacional sangre humana 
 
 Si la introducción de sangre humana o de cualquiera de sus componentes a que se refiere el párrafo anterior produce algún contagio en la población se impondrán de seis a diecisiete años de prisión y multa por el equivalente de ocho mil a diecisiete mil días de salario mínimo vigente en la zona económica de que se trate.
 
+*Artículo adicionado DOF 20-04-2015*
+
 #### Artículo 461.
 
 Al que traslade o realice actos tendientes a trasladar fuera del territorio nacional, órganos, tejidos y sus componentes de seres humanos vivos o de cadáveres, sin permiso de la Secretaría de Salud, se le impondrá prisión de cuatro a quince años y multa por el equivalente de trescientos a setecientos días de salario mínimo general vigente en la zona económica de que se trate.
@@ -5873,6 +7649,8 @@ Al que traslade o realice actos tendientes a trasladar fuera del territorio naci
 Igual sanción se aplicará al que traslade o realice actos tendientes a trasladar fuera del territorio nacional tejidos de seres humanos que puedan ser fuente de material genético (ácido desoxirribonucleico) para estudios genómicos poblacionales en contravención de los artículos 317 Bis y 317 Bis 1 de esta Ley.
 
 Si el responsable es un profesional, técnico o auxiliar de las disciplinas para la salud, a la pena anterior se añadirá suspensión en el ejercicio de su profesión u oficio hasta por siete años.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 05-11-2004, 14-07-2008*
 
 #### Artículo 462.
 
@@ -5888,23 +7666,37 @@ IV. A los que promuevan, favorezcan, faciliten o publiciten la obtención o la p
 
 V. Al receptor del órgano que consienta la realización del trasplante conociendo su origen ilícito;
 
+*Fracción reformada DOF 20-04-2015*
+
 VI. Al que trasplante un órgano o tejido cuando el receptor y/o donador sean extranjeros, sin seguir el procedimiento establecido para tal efecto, y
+
+*Fracción reformada DOF 20-04-2015*
 
 VII. Aquella persona que con intención cause infección de receptores por agentes transmisibles por transfusión de sangre y sus componentes.
 
+*Fracción adicionada DOF 20-04-2015*
+
 En el caso de las fracciones III, IV, V y VI se aplicarán al responsable, además de otras penas, de cinco a diez años de prisión. Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además suspensión de cinco a ocho años en el ejercicio profesional, técnico o auxiliar y hasta seis años más, en caso de reincidencia.
+
+*Artículo reformado DOF 27-05-1987, 14-06-1991, 26-05-2000, 05-11-2004, 12-12-2011*
 
 #### Artículo 462 Bis.
 
 Al responsable o empleado de un establecimiento donde ocurra un deceso o de locales destinados al depósito de cadáveres, que permita alguno de los actos a que se refieren las fracciones I, II, III, IV y V del artículo anterior o no procure impedirlos por los medios lícitos que tenga a su alcance, se le impondrá de cuatro a nueve años de prisión y multa por el equivalente de diez mil a quince mil días de salario mínimo general vigente en la zona económica de que se trate.
 
+*Párrafo reformado DOF 12-12-2011*
+
 Si intervinieran profesionales, técnicos o auxiliares de las disciplinas para la salud, se les aplicará, además, suspensión de dos a cuatro años en el ejercicio profesional, técnico o auxiliar y hasta cinco años más en caso de reincidencia.
 
 Se impondrá la sanción a que se refiere el presente artículo, al responsable del establecimiento de la salud que no inscriba en el Registro Nacional de Trasplantes al receptor y/o donador extranjero al que se refiere la parte final del artículo 333 de esta Ley.
 
+*Párrafo adicionado DOF 12-12-2011*
+
+*Artículo adicionado DOF 27-05-1987. Reformado DOF 26-05-2000, 05-11-2004*
+
 #### Artículo 463.
 
-Al que introduzca al territorio nacional, transporte o comercie con animales vivos o sus cadáveres, que padezcan o hayan padecido una enfermedad transmisible al hombre en los términos del Artículo 157 de esta Ley, teniendo conocimiento de este hecho, se le sancionará con prisión de uno a ocho años y multa equivalente de cien a mil días de salario mínimo general vigente en la zona económica de que se trate.
+Al que introduzca al territorio nacional, transporte o comercie con animales vivos o sus cadáveres, que padezcan o hayan padecido una enfermedad transmisible al hombre en los términos del artículo 157 de esta Ley, teniendo conocimiento de este hecho, se le sancionará con prisión de uno a ocho años y multa equivalente de cien a mil días de salario mínimo general vigente en la zona económica de que se trate.
 
 #### Artículo 464.
 
@@ -5920,11 +7712,15 @@ III. Cuando se trate de bebidas alcohólicas contaminadas, conforme a lo dispues
 
 Las mismas penas se aplicarán a quien, a sabiendas, por sí o a través de otro, expenda, venda o de cualquier forma distribuya bebidas alcohólicas adulteradas, contaminadas o alteradas.
 
+*Artículo reformado DOF 25-05-2006, 14-01-2013*
+
 #### Artículo 464-Bis.
 
 Al que por sí o por interpósita persona, teniendo conocimiento o a sabiendas de ello, autorice u ordene, por razón de su cargo en las instituciones alimentarias a que se refiere el artículo 199-Bis de este ordenamiento, la distribución de alimentos en descomposición o mal estado que ponga en peligro la salud de otro, se le impondrá la pena de seis meses a dos años de prisión o pena pecuniaria de 500 a 5 mil días de salario mínimo general vigente en el Distrito Federal o la zona económica de que se trate.
 
 Cuando la conducta descrita en el párrafo anterior sea producto de negligencia, se impondrá hasta la mitad de la pena señalada.
+
+*Artículo adicionado DOF 05-01-2001*
 
 #### Artículo 464 Ter.
 
@@ -5932,13 +7728,25 @@ En materia de medicamentos se aplicarán las penas que a continuación se mencio
 
 I.- A quien adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de medicamentos, fármacos, materias primas o aditivos, de sus envases finales para uso o consumo humanos o los fabrique sin los registros, licencias o autorizaciones que señala esta Ley, se le aplicará una pena de tres a quince años de prisión y multa de cincuenta mil a cien mil días de salario mínimo general vigente en la zona económica de que se trate;
 
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-07-2010 (con relación al DOF 25-05-2006, en la parte que establecía “multa penal fija”). Reformada DOF 27-04-2010*
+
 II.- A quien falsifique o adultere o permita la adulteración o falsificación de material para envase o empaque de medicamentos, etiquetado, sus leyendas, la información que contenga o sus números o claves de identificación, se le aplicará una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate;
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-07-2010 (con relación al DOF 25-05-2006, en la parte que establecía “multa penal fija”). Reformada DOF 27-04-2010, 17-03-2015*
 
 III.- A quien venda u ofrezca en venta, comercie, distribuya o transporte medicamentos, fármacos, materias primas o aditivos falsificados, alterados, contaminados o adulterados, ya sea en establecimientos o en cualquier otro lugar, o bien venda u ofrezca en venta, comercie, distribuya o transporte materiales para envase o empaque de medicamentos, fármacos, materias primas o aditivos, sus leyendas, información que contenga números o claves de identificación, que se encuentran falsificados, alterados o adulterados, le será impuesta una pena de uno a nueve años de prisión y multa de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate, y
 
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 16-07-2010 (con relación al DOF 25-05-2006, en la parte que establecía “multa penal fija”). Reformada DOF 27-04-2010, 17-03-2015*
+
+> Nota: La declaratoria de invalidez DOF 16-07-2010 se emitió con relación a las fracciones I, II y III del Artículo 464 Ter original, publicado en el DOF 25-05-2006, en la parte que establecían “multas penales fijas”. Las reformas DOF 27-04-2010 y DOF 17-03-2015 dejaron sin efecto dicha declaratoria por lo que se refiere al texto vigente de las fracciones I, II y III de este artículo.
+
 IV. A quien venda, ofrezca en venta o comercie muestras médicas, le será impuesta una pena de uno a nueve años de prisión y multa equivalente de veinte mil a cincuenta mil días de salario mínimo general vigente en la zona económica de que se trate.
 
+*Fracción adicionada DOF 17-03-2015*
+
 Para los efectos del presente artículo, se entenderá por medicamento, fármaco, materia prima, aditivo y material, lo preceptuado en las fracciones I, II, III, IV y V del artículo 221 de esta Ley; y se entenderá por adulteración, contaminación, alteración y falsificación, lo previsto en los artículos 206, 207, 208 y 208 bis de esta Ley.
+
+*Artículo adicionado DOF 25-05-2006*
 
 #### Artículo 465.
 
@@ -5960,7 +7768,9 @@ Al que induzca o propicie que menores de edad o incapaces consuman, mediante cua
 
 Al que venda o suministre a menores de edad o incapaces, mediante cualquier forma, substancias que se encuentren comprendidas dentro de los supuestos a que se refieren las fracciones [IV] y V del artículo 245 de esta Ley, se aplicará de 7 a 15 años de prisión.
 
-*Nota: Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015 (En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)*
+*Artículo adicionado DOF 04-12-2013. Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 23-03-2015*
+
+(En la porción normativa que remite a la fracción IV del artículo 245 de la propia Ley)
 
 #### Artículo 468.
 
@@ -5978,6 +7788,8 @@ Se impondrá pena de cuatro a siete años de prisión, y multa de mil a quinient
 
 La pena prevista en el presente artículo es sin perjuicio de las sanciones administrativas u otras penas que puedan determinarse conforme a lo dispuesto en la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos, así como en la Ley General de Contabilidad Gubernamental y demás disposiciones jurídicas aplicables.
 
+*Artículo adicionado DOF 04-06-2014*
+
 #### Artículo 470.
 
 Siempre que en la comisión de cualquiera de los delitos previstos en este capítulo, participe un servidor público que preste sus servicios en establecimientos de salud de cualquier dependencia o entidad pública y actúe en ejercicio o con motivo de sus funciones, además de las penas a que se haga acreedor por dicha comisión y sin perjuicio de lo dispuesto en otras leyes, se le destituirá del cargo, empleo o comisión y se le inhabilitará para ocupar otro similar hasta por un tanto igual a la pena de prisión impuesta, a juicio de la autoridad judicial.
@@ -5993,6 +7805,8 @@ Las penas previstas en este Capítulo se aplicarán independientemente de las qu
 A las personas morales involucradas en la comisión de cualquiera de los delitos previstos en este Capítulo, se les aplicará, a juicio de la autoridad, lo dispuesto en materia de suspensión o disolución en el Código Penal.
 
 ### CAPÍTULO VII · Delitos Contra la Salud en su modalidad de Narcomenudeo
+
+*Capítulo adicionado DOF 20-08-2009*
 
 #### Artículo 473.
 
@@ -6013,6 +7827,8 @@ VI. Posesión: la tenencia material de narcóticos o cuando éstos están dentro
 VII. Suministro: la transmisión material de forma directa o indirecta, por cualquier concepto, de la tenencia de narcóticos, y
 
 VIII. Tabla: la relación de narcóticos y la orientación de dosis máximas de consumo personal e inmediato prevista en el artículo 479 de esta Ley.
+
+*Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 474.
 
@@ -6050,6 +7866,8 @@ Cuando el Ministerio Público de la Federación conozca de los delitos previstos
 
 Si de las constancias del procedimiento se advierte la incompetencia de las autoridades del fuero común, remitirá el expediente al Ministerio Público de la Federación o al juez federal que corresponda, dependiendo de la etapa procesal en que se encuentre, a fin de que se continúe el procedimiento, para lo cual las diligencias desahogadas hasta ese momento por la autoridad considerada incompetente gozarán de plena validez.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 475.
 
 Se impondrá prisión de cuatro a ocho años y de doscientos a cuatrocientos días multa, a quien sin autorización comercie o suministre, aún gratuitamente, narcóticos previstos en la tabla, en cantidad inferior a la que resulte de multiplicar por mil el monto de las previstas en dicha tabla.
@@ -6064,9 +7882,13 @@ II. Se cometan en centros educativos, asistenciales, policiales o de reclusión,
 
 III. La conducta sea realizada por profesionistas, técnicos, auxiliares o personal relacionado con las disciplinas de la salud en cualesquiera de sus ramas y se valgan de esta situación para cometerlos. En este caso se impondrá, además, suspensión e inhabilitación de derechos o funciones para el ejercicio profesional u oficio hasta por cinco años. En caso de reincidencia podrá imponerse, además, suspensión definitiva para el ejercicio profesional, a juicio de la autoridad judicial.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 476.
 
 Se impondrá de tres a seis años de prisión y de ochenta a trescientos días multa, al que posea algún narcótico de los señalados en la tabla, en cantidad inferior a la que resulte de multiplicar por mil las cantidades previstas en dicha tabla, sin la autorización correspondiente a que se refiere esta Ley, siempre y cuando esa posesión sea con la finalidad de comerciarlos o suministrarlos, aún gratuitamente.
+
+*Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 477.
 
@@ -6074,11 +7896,15 @@ Se aplicará pena de diez meses a tres años de prisión y hasta ochenta días m
 
 No se procederá penalmente por este delito en contra de quien posea medicamentos que contengan alguno de los narcóticos previstos en la tabla, cuya venta al público se encuentre supeditada a requisitos especiales de adquisición, cuando por su naturaleza y cantidad dichos medicamentos sean los necesarios para el tratamiento de la persona que los posea o de otras personas sujetas a la custodia o asistencia de quien los tiene en su poder.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 478.
 
 El Ministerio Público no ejercerá acción penal por el delito previsto en el artículo anterior, en contra de quien sea farmacodependiente o consumidor y posea alguno de los narcóticos señalados en la tabla, en igual o inferior cantidad a la prevista en la misma, para su estricto consumo personal y fuera de los lugares señalados en la fracción II del artículo 475 de esta Ley. La autoridad ministerial informará al consumidor la ubicación de las instituciones o centros para el tratamiento médico o de orientación para la prevención de la farmacodependencia.
 
 El Ministerio Público hará reporte del no ejercicio de la acción penal a la autoridad sanitaria de la entidad federativa donde se adopte la resolución con el propósito de que ésta promueva la correspondiente orientación médica o de prevención. La información recibida por la autoridad sanitaria no deberá hacerse pública pero podrá usarse, sin señalar identidades, para fines estadísticos.
+
+*Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 479.
 
@@ -6098,9 +7924,13 @@ Para los efectos de este capítulo se entiende que el narcótico está destinado
 | MDMA, dl-34-metilendioxi-n-dimetilfeniletilamina | 40 mg. | Una unidad con peso no mayor a 200 mg. |
 | Metanfetamina | 40 mg. | Una unidad con peso no mayor a 200 mg. |
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 480.
 
 Los procedimientos penales y, en su caso, la ejecución de las sanciones por delitos a que se refiere este capítulo, se regirán por las disposiciones locales respectivas, salvo en los casos del destino y destrucción de narcóticos y la clasificación de los delitos como graves para fines del otorgamiento de la libertad provisional bajo caución, en los cuales se observarán las disposiciones del Código Federal de Procedimientos Penales.
+
+*Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 481.
 
@@ -6110,11 +7940,15 @@ En todo centro de reclusión se prestarán servicios de rehabilitación al farma
 
 Para el otorgamiento de la condena condicional o del beneficio de la libertad preparatoria, cuando procedan, no se considerará como antecedente de mala conducta el relativo a que se le haya considerado farmacodependiente, pero sí se exigirá en todo caso que el sentenciado se someta al tratamiento médico correspondiente para su rehabilitación, bajo vigilancia de la autoridad ejecutora.
 
+*Artículo adicionado DOF 20-08-2009*
+
 #### Artículo 482.
 
 Cuando el Ministerio Público tenga conocimiento que el propietario, poseedor, arrendatario o usufructuario de un establecimiento de cualquier naturaleza lo empleare para realizar cualquiera de las conductas sancionadas en el presente capítulo o que permitiere su realización por terceros, informará a la autoridad administrativa competente para que, en ejercicio de sus atribuciones, realice la clausura del establecimiento, sin perjuicio de las sanciones que resulten por la aplicación de los ordenamientos correspondientes.
 
 Lo mismo se observará respecto de los delitos de comercio, suministro y posesión de narcóticos previstos en los artículos 194, fracción I, 195 y 195 bis del Código Penal Federal.
+
+*Artículo adicionado DOF 20-08-2009*
 
 ## TRANSITORIOS
 
@@ -6138,7 +7972,11 @@ México, D. F., a 26 de diciembre de 1983.- Luz Lajous, D. P.- Raúl Salinas Loz
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos ochenta y tres.- Miguel de la Madrid Hurtado.- Rúbrica.- El Secretario de Salubridad y Asistencia, Guillermo Soberón Acevedo.- Rúbrica.- El Secretario de Relaciones Exteriores, Bernardo Sepúlveda Amor.- Rúbrica.- El Secretario de la Defensa Nacional, Juan Arévalo Gardoqui.- Rúbrica.- El Secretario de Marina, Miguel Angel Gómez Ortega.- Rúbrica.- El Secretario de Hacienda y Crédito Público, Jesús Silva Herzog Flores.- Rúbrica.- El Secretario de Programación y Presupuesto, Carlos Salinas de Gortari.- Rúbrica.- El Secretario de Comercio y Fomento Industrial, Héctor Hernández Cervantes.- Rúbrica.- El Secretario de Comunicaciones y Transportes, Rodolfo Félix Valdés.- Rúbrica.- El Secretario de Desarrollo Urbano y Ecológico, Marcelo Javelly Girard.- Rúbrica.- El Secretario de Educación Pública, Jesús Reyes Heroles.- Rúbrica.- El Secretario del Trabajo y Previsión Social, Arsenio Farell Cubillas.- Rúbrica.- El Jefe del Departamento del Distrito Federal, Ramón Aguirre Velázquez.- Rúbrica.- El Secretario de Gobernación, Manuel Bartlett Díaz.- Rúbrica.
 
+*Fe de erratas al párrafo DOF 06-09-1984*
+
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+A partir de 1994
 
 ### LISTADO por el que se adicionan las sustancias psicotrópicas que se mencionan, a los grupos II, III y IV del artículo 245 de la Ley General de Salud.
 
@@ -8255,3 +10093,55 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I, Apartado B del artículo 13 y se adiciona una fracción IV Bis 3 al artículo 3o. de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 28 de noviembre de 2016*
+
+**Artículo Único.-** Se reforma la fracción I, Apartado B del artículo 13 y se adiciona una fracción IV Bis 3 al artículo 3o. de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 11 de octubre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 61 y 64 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2016*
+
+**Artículo Único.** Se adiciona una fracción V, recorriéndose dicha fracción vigente, para pasar a ser la fracción VI del artículo 61; así como la fracción III Bis del artículo 64 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las acciones que deban realizar los gobiernos Federal y de las entidades federativas para dar cumplimiento a lo dispuesto por el presente Decreto, deberán sujetarse a la disponibilidad presupuestaria que se apruebe para dichos fines en sus respectivos presupuestos de egresos
+
+Ciudad de México, a 27 de octubre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 35 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2017*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 35 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial
+
+de la Federación.
+
+Ciudad de México, a 14 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
