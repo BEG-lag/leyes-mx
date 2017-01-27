@@ -3,12 +3,12 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2014-12-29
+last_reform_dof: 2017-01-27
 articles: 255
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/12_291214.doc
-archived: https://web.archive.org/web/20150316022311/http://www.diputados.gob.mx/LeyesBiblio/doc/12_291214.doc
-source_sha256: cbd1d62e1625d429859f78442ffe0739f43dbf1f841e2ccbc7ded286e526361c
-retrieved: 2015-03-16
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/12_270117.doc
+archived: https://web.archive.org/web/20170519000622/http://www.diputados.gob.mx:80/LeyesBiblio/doc/12_270117.doc
+source_sha256: 403362659efa4dbc58eb5bb3d52ca9d59620e5fa7dd49b3a235dff896665a811
+retrieved: 2017-05-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 09-12-2013
 
-Cantidades y multas actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 29-12-2014
+Cantidades actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 27-01-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -4321,9 +4321,13 @@ III. Transmitir información relacionada con la transportación de la mercancía
 
 Con independencia de las demás sanciones que procedan, se aplicarán las siguientes multas a quienes cometan las infracciones relacionadas con la obligación de transmitir la información referente al valor de la mercancía y los demás datos relativos a su comercialización, así como los relativos a su transportación a que se refiere el artículo 184-A de la Ley:
 
-I. Multa de \$18,000.00 a \$30,000.00 a la señalada en las fracciones I y II.
+I. Multa de \$20,510.00 a \$34,190.00 a la señalada en las fracciones I y II.
 
-II. Multa de \$1,420.00 a \$2,030.00 a la señalada en la fracción III.
+Multa de la fracción actualizada DOF 27-01-2017
+
+II. Multa de \$1,620.00 a \$2,310.00 a la señalada en la fracción III.
+
+Multa de la fracción actualizada DOF 27-01-2017
 
 *Artículo adicionado DOF 09-12-2013*
 
@@ -4333,11 +4337,13 @@ Se aplicarán las siguientes multas a quienes cometan las infracciones relaciona
 
 *Párrafo reformado DOF 30-12-2002*
 
-I. Multa de \$2,930.00 a \$4,400.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+I. Multa de \$3,340.00 a \$5,010.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
 
 Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
 
-10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013
+10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013.
+
+Multa actualizada DOF 27-01-2017
 
 II. Multa de \$1,600.00 a \$2,280.00 a la señalada en la fracción III, por cada documento.
 
@@ -4367,11 +4373,13 @@ V. Multa de \$3,430.00 a \$5,710.00 a la señalada en la fracción VI.
 
 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011, 29-12-2014
 
-VI. Multa de \$3,050.00 a \$5,080.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado.
+VI. Multa de \$3,480.00 a \$5,790.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado.
 
 *Fracción reformada DOF 31-12-1998. Multa actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007,*
 
-09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013
+09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada
+
+DOF 27-01-2017
 
 VII. Multa equivalente de 20% al 40% de la cantidad que exceda al equivalente en la moneda o monedas de que se trate a diez mil dólares de los Estados Unidos de América, a las infracciones establecidas en las fracciones VIII, XV y XVI.
 
@@ -4411,11 +4419,11 @@ XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a 
 
 *Fracción adicionada DOF 31-12-1998*
 
-XIV. Multa de \$14,650.00 a \$21,980.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
+XIV. Multa de \$16,700.00 a \$25,050.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
 
 *Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008,*
 
-12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013
+12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017
 
 ##### ARTICULO 185-A.
 
@@ -4527,11 +4535,11 @@ III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensato
 
 *Fracción reformada DOF 31-12-1998*
 
-IV. Multa de \$16,380.00 a \$24,570.00 a las señaladas en la fracción IX.
+IV. Multa de \$18,670.00 a \$28,000.00 a las señaladas en la fracción IX.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013
+01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017
 
 V. Multa de \$11,050.00 a \$14,730.00 a las señaladas en las fracciones Xll y Xlll.
 
@@ -5404,3 +5412,35 @@ Multas y cantidades actualizadas que establece la Ley Aduanera y su Reglamento, 
 Atentamente,
 
 México, D.F., a 26 de diciembre de 2014.- El Jefe del Servicio de Administración Tributaria, Aristóteles Núñez Sánchez.- Rúbrica.
+
+### REGLAS Generales de Comercio Exterior para 2017 y sus anexos 1-A, 2 y 10.
+
+*Publicadas en el Diario Oficial de la Federación el 27 de enero de 2017*
+
+ANEXO 2 DE LAS REGLAS DE CARACTER GENERAL EN MATERIA DE COMERCIO EXTERIOR PARA 2014
+
+Multas y cantidades actualizadas que establece la Ley Aduanera y su Reglamento, vigentes a partir del 1 de enero de 2015
+
+I. Conforme a las fracciones IV y V de la regla 1.1.6., se dan a conocer las cantidades actualizadas establecidas en el artículo que se precisa en dicha regla.
+
+**Artículo 184-B.**
+
+I. Multa de \$20,510.00 a \$34,190.00 a la señalada en las fracciones I y II.
+
+II. Multa de \$1,620.00 a \$2,310.00 a la señalada en la fracción III.
+
+**Artículo 185.**
+
+I. Multa de \$3,340.00 a \$5,010.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+
+VI. Multa de \$3,480.00 a \$5,790.00, en el caso señalado en la fracción VII, por cada pedimento o por cada aviso consolidado.
+
+XIV. Multa de \$16,700.00 a \$25,050.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
+
+**Artículo 187.**
+
+IV. Multa de \$18,670.00 a \$28,000.00 a las señaladas en la fracción IX.
+
+Atentamente,
+
+Ciudad de México, a 19 de enero de 2017.- El Jefe del Servicio de Administración Tributaria, Osvaldo Antonio Santín Quiroz.- Rúbrica.
