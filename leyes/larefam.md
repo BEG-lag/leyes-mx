@@ -3,12 +3,12 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2011-08-05
-articles: 77
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
-archived: https://web.archive.org/web/20130626041352/http://www.diputados.gob.mx/LeyesBiblio/doc/22.doc
-source_sha256: a887eeeb23074f0c515a947cf708de7b67b8984092620802bd602028bb0fb02e
-retrieved: 2013-06-26
+last_reform_dof: 2017-01-27
+articles: 78
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/22_270117.doc
+archived: https://web.archive.org/web/20181105064245/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_270117.doc
+source_sha256: df7aa24add82bc7a723f21c36c5c6d2d1f91c917983475a8984ccadbb546ef1c
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-08-2011
+Última reforma publicada DOF 27-01-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -645,11 +645,21 @@ VIII. De Retiro;
 
 IX. De Servicios Distinguidos;
 
-X. De la Legión de Honor, y
+X. De la Legión de Honor;
 
-XI. Mérito Deportivo.
+*Fracción reformada DOF 27-01-2017*
 
-Las condecoraciones a que se refieren las fracciones III, IV, V y VI podrán otorgarse a personas que no pertenezcan a las Fuerzas Armadas.
+XI. Mérito Deportivo, y
+
+*Fracción reformada DOF 27-01-2017*
+
+XII. Distinción Militar.
+
+*Fracción adicionada DOF 27-01-2017*
+
+Las condecoraciones a que se refieren las fracciones II, III, IV, V, VI, IX y XII podrán otorgarse a personas que no pertenezcan a las Fuerzas Armadas.
+
+*Párrafo reformado DOF 27-01-2017*
 
 #### ARTÍCULO 54.
 
@@ -657,7 +667,23 @@ La Condecoración al Valor Heroico tiene por objeto premiar a los militares que,
 
 #### ARTÍCULO 55.
 
-La Condecoración al Mérito Militar se otorgará por disposición del Presidente de la República a los militares mexicanos o extranjeros para premiar actos de relevancia excepcional en beneficio de las Fuerzas Armadas del País y a propuesta del Secretario.
+La Condecoración al Mérito Militar se otorgará por disposición del Presidente de la República, a propuesta del Secretario, a militares o civiles, nacionales o extranjeros, y tiene por objeto:
+
+I. Premiar a militares mexicanos, por los actos de relevancia excepcional que realicen en beneficio de las Fuerzas Armadas del País, y
+
+II. Reconocer a militares extranjeros, así como a civiles, nacionales o extranjeros, por sus actividades o acciones que contribuyan al desarrollo o representen un beneficio al Ejército y Fuerza Aérea.
+
+Esta condecoración será de cuatro grados:
+
+I. Orden, que se otorgará a Mandos Supremos y Altos Mandos o sus equivalentes;
+
+II. Banda, que se otorgará a militares nacionales;
+
+III. Placa, que se otorgará a militares extranjeros, y
+
+IV. Venera, que se otorgará a civiles nacionales o extranjeros.
+
+*Artículo reformado DOF 27-01-2017*
 
 #### ARTÍCULO 56.
 
@@ -727,7 +753,13 @@ Esta condecoración es independiente de la Condecoración de Perseverancia, por 
 
 #### ARTÍCULO 63.
 
-La Condecoración de Servicios Distinguidos se concederá a propuesta de los mandos superiores y por acuerdo del Secretario, a los militares que en el transcurso de su carrera militar, además, de perenne entrega y lealtad a la institución, demuestren sobrado celo, esmero y dedicación en el cumplimiento de su deber.
+La Condecoración de Servicios Distinguidos se concederá por acuerdo del Secretario en los supuestos siguientes:
+
+I. A los militares que en el transcurso de su carrera militar, además de perenne entrega y lealtad a la institución, demuestren sobrado celo, esmero y dedicación en el cumplimiento de su deber. Los mandos superiores formularán la propuesta correspondiente, y
+
+II. A militares extranjeros, así como a civiles nacionales o extranjeros, para reconocer sus actividades o hechos que sean de interés relevante para el Ejército y Fuerza Aérea.
+
+*Artículo reformado DOF 27-01-2017*
 
 #### ARTÍCULO 64.
 
@@ -738,6 +770,12 @@ La Condecoración de la Legión de Honor se otorgará a los militares que cumpla
 La Condecoración al Mérito Deportivo se concederá a los miembros del Ejército y Fuerza Aérea que se distingan en cualesquiera de las ramas del deporte, compitiendo en representación de las Fuerzas Armadas.
 
 Esta Condecoración será de cuatro clases: Primera, Segunda, Tercera y Cuarta, en términos de la reglamentación de esta Ley.
+
+#### ARTÍCULO 65 Bis.
+
+La Condecoración a la Distinción Militar se otorgará a los militares o civiles, nacionales o extranjeros por disposición del Secretario. Tiene como objeto corresponder a las atenciones o muestras de cortesía de otras naciones, así como para reconocer los actos o hechos que hagan patente el intercambio de experiencias y conocimientos con la institución militar.
+
+*Artículo adicionado DOF 27-01-2017*
 
 #### ARTÍCULO 66.
 
@@ -751,7 +789,11 @@ Los Diplomas serán autorizados por el Presidente de la República en los casos 
 
 #### ARTÍCULO 68.
 
-Para premiar los hechos heroicos o excepcionalmente meritorios de las Corporaciones del Ejército o Fuerza Aérea, se concederán a sus banderas o estandartes las Condecoraciones al Valor Heroico o al Mérito Militar, por acuerdo del Presidente de la República a propuesta del Secretario.
+Para premiar los hechos heroicos o excepcionalmente meritorios de las Corporaciones del Ejército o Fuerza Aérea, se concederán a sus banderas o estandartes las Condecoraciones al Valor Heroico o al Mérito Militar en Grado de Orden, por acuerdo del Presidente de la República a propuesta del Secretario.
+
+La Condecoración al Mérito Militar de Grado de Orden también podrá otorgarse a las banderas o estandartes de corporaciones u organismos, nacionales o internacionales, por hechos excepcionalmente meritorios en beneficio del Ejército y Fuerza Aérea.
+
+*Artículo reformado DOF 27-01-2017*
 
 #### ARTÍCULO 69.
 
@@ -888,3 +930,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de marzo de 2011.- Dip. Jorge Carlos Ramirez Marin, Presidente.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria de Jesus Aguirre Maldonado, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de julio de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 27 de enero de 2017*
+
+**Artículo Único.** Se reforman los artículos 53, segundo párrafo; 55, 63 y 68; y se adicionan una fracción XII al artículo 53 y un artículo 65 Bis a la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las erogaciones que se causen por la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto de la Secretaría de la Defensa Nacional.
+
+**Tercero.** A partir de la fecha en que entre en vigor el presente Decreto, se derogan las disposiciones jurídicas que se opongan al mismo.
+
+**Cuarto.** El Ejecutivo Federal deberá reformar el Reglamento de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, a partir de la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 15 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Raúl Domínguez Rex, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
