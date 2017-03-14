@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2014-12-22
+last_reform_dof: 2017-03-14
 articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_221214.doc
-archived: https://web.archive.org/web/20150315101639/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_221214.doc
-source_sha256: c982de58df596f3cba644d511b286910e622a05323d5c641ea3b7f22ccecf87f
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_140317.doc
+archived: https://web.archive.org/web/20170519004914/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_140317.doc
+source_sha256: 5796cacbf8a421a4f4f8416ac1d1c75971d15320617b8ab12d2f3e0626939b08
+retrieved: 2017-05-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-2014
+Últimas reformas publicadas DOF 14-03-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -225,7 +225,9 @@ III. Solicita y obtiene licencia;
 
 IV. Deja de asistir a diez sesiones consecutivas del Pleno sin licencia o causa justificada;
 
-V. Desempeña comisión o empleo de la Federación, de los Estados, del Distrito Federal y sus delegaciones, de los municipios o de cualquier otro ente público, por los cuales se disfruta remuneración, sin la licencia correspondiente; y
+V. Desempeña comisión o empleo de la Federación, de los Estados, de los Municipios, de la Ciudad de México, de las Alcaldías, o de cualquier otro ente público, por los cuales se disfruta remuneración, sin la licencia correspondiente; y
+
+*Fracción reformada DOF 14-03-2017*
 
 VI. Opta por el ejercicio de otro cargo de elección popular en los términos del artículo 125 de la Constitución.
 
@@ -531,7 +533,9 @@ VII. La remoción es aprobada por al menos las dos terceras partes de los miembr
 
 ##### Artículo 46.
 
-1\. El Senado tiene su sede en el Distrito Federal, misma que puede trasladarse a otro lugar conforme a lo dispuesto por los artículos 44 y 68 de la Constitución.
+1\. El Senado tiene su sede en la Ciudad de México, misma que puede trasladarse a otro lugar conforme a lo dispuesto por los artículos 44 y 68 de la Constitución.
+
+*Numeral reformado DOF 14-03-2017*
 
 2\. El Recinto se constituye con los inmuebles en los que funciona el Senado e incluye al salón de sesiones, que es el lugar destinado al trabajo del Pleno.
 
@@ -603,7 +607,9 @@ I. Las acusaciones que se hagan contra los servidores públicos considerados en 
 
 II. Los asuntos que por su gravedad o trascendencia plantean al Pleno conjuntamente la Mesa y los grupos parlamentarios en materia de faltas a la disciplina parlamentaria por parte de los senadores;
 
-III. Los asuntos que con carácter de reservados en términos de ley dirijan el Ejecutivo Federal, el Poder Judicial Federal, la Cámara de Diputados del Congreso de la Unión, los Gobernadores y las legislaturas de los estados, así como el Jefe de Gobierno y la Asamblea Legislativa del Distrito Federal; y
+III. Los asuntos que con carácter de reservados en términos de ley dirijan el Ejecutivo Federal, el Poder Judicial Federal, la Cámara de Diputados del Congreso de la Unión, los Gobernadores, el Jefe de Gobierno de la Ciudad de México y las legislaturas de las entidades federativas, y
+
+*Fracción reformada DOF 14-03-2017*
 
 IV. Aquellos otros asuntos que a juicio de la Mesa deben tener el carácter de reservados conforme a las normas legales aplicables.
 
@@ -797,7 +803,9 @@ VI. Comparecencias de servidores públicos y desahogo de preguntas o interpelaci
 
 VII. Proyectos de ley o decreto que remite la Cámara de Diputados;
 
-VIII. Iniciativas de ley o decreto que presentan el Presidente de la República, los diputados y senadores al Congreso de la Unión, las legislaturas de los estados y la Asamblea Legislativa del Distrito Federal;
+VIII. Iniciativas de ley o decreto que presentan el Presidente de la República, los diputados y senadores al Congreso de la Unión y las legislaturas de las entidades federativas;
+
+*Fracción reformada DOF 14-03-2017*
 
 IX. Proposiciones de acuerdos o de resoluciones económicas sobre el régimen interior del Senado que presentan sus órganos de Gobierno;
 
@@ -1835,7 +1843,9 @@ VII. Nombre y firma del o los autores y, en su caso, el grupo parlamentario del 
 
 ##### Artículo 173.
 
-1\. Las iniciativas suscritas por el Presidente de la República, los diputados federales, las legislaturas de los estados y la Asamblea Legislativa del Distrito Federal, se publican en la Gaceta, se da cuenta al Pleno en la sesión inmediata a su recepción y se turnan a comisiones.
+1\. Las iniciativas suscritas por el Presidente de la República, los diputados federales y las legislaturas de las entidades federativas, se publican en la Gaceta, se da cuenta al Pleno en la sesión inmediata a su recepción y se turnan a comisiones.
+
+*Artículo reformado DOF 14-03-2017*
 
 ### CAPITULO TERCERO · DEL TURNO A COMISIONES
 
@@ -2251,7 +2261,9 @@ IV. Comisión o comisiones a las que se turnó la iniciativa, proyecto o proposi
 
 2\. Respecto de las iniciativas y proyectos pendientes de dictamen la Mesa procede, en su caso una vez que se integren las comisiones, en los siguientes términos:
 
-I. Las iniciativas presentadas por el Presidente de la República, los diputados federales, las legislaturas locales y la Asamblea Legislativa del Distrito Federal, así como los proyectos de la Cámara de Diputados, continúan su trámite en las comisiones que en cada caso corresponda;
+I. Las iniciativas presentadas por el Presidente de la República, los diputados federales, las legislaturas de las entidades federativas, así como los proyectos de la Cámara de Diputados, continúan su trámite en las comisiones que en cada caso corresponda;
+
+*Fracción reformada DOF 14-03-2017*
 
 II. Las iniciativas de senadores de las que se disponga dictamen debidamente formulado sin haberse sometido aún al Pleno, también culminan su trámite legislativo;
 
@@ -2389,7 +2401,9 @@ VII. Fungir como jurado de sentencia en los procedimientos de juicio político;
 
 VIII. Realizar las designaciones y conocer de las renuncias y licencias que le competen en términos de la Constitución y las leyes;
 
-IX. Nombrar y remover, en su caso, al Jefe de Gobierno del Distrito Federal;
+IX. Derogada
+
+*Fracción derogada DOF 14-03-2017*
 
 X. Autorizar convenios amistosos y resolver, en su caso, los conflictos sobre límites entre entidades federativas; y
 
@@ -2633,41 +2647,33 @@ III. En los casos en que una comisión del Senado es la competente para presenta
 
 ##### Artículo 260.
 
-1\. Corresponde al Senado remover al Jefe de Gobierno del Distrito Federal, así como designar, a propuesta del Presidente de la República, a quien lo sustituya para concluir el período para el que fue electo, en ambos casos en términos de lo dispuesto por los artículos 76, fracción IX, y 122, Apartado F, de la Constitución, y los relativos del Estatuto de Gobierno del Distrito Federal.
+Derogado
 
-2\. La remoción del Jefe de Gobierno procede si incurre en alguna de las causas graves establecidas en la Constitución y el Estatuto de Gobierno.
+*Artículo derogado DOF 14-03-2017*
 
 ##### Artículo 261.
 
-1\. Al recibirse una comunicación en los términos del artículo 28 del Estatuto de Gobierno del Distrito Federal, el Presidente, una vez que verifica el cumplimiento de los requisitos de ley, la hace del conocimiento del Pleno para que, en su caso, la mitad de los integrantes del Senado presente la respectiva solicitud de remoción.
+Derogado
 
-2\. Si la mitad de los senadores no presenta la solicitud de remoción, el Presidente lo notifica a quienes hayan hecho del conocimiento del Senado la presunta existencia de las causas graves a que se refiere el artículo 28 del Estatuto de Gobierno del Distrito Federal.
-
-3\. Si la mitad de los senadores presenta la solicitud de remoción, el Presidente de la Mesa la turna a las comisiones competentes y se tiene por iniciado el procedimiento.
+*Artículo derogado DOF 14-03-2017*
 
 ##### Artículo 262.
 
-1\. En el desarrollo del procedimiento de remoción se está a lo previsto por el Estatuto de Gobierno del Distrito Federal; en lo no previsto, se aplica lo dispuesto por este Reglamento.
+Derogado
 
-2\. Son secretas las reuniones de la comisión o comisiones que conozcan de la solicitud a que se refiere esta Sección.
+*Artículo derogado DOF 14-03-2017*
 
 ##### Artículo 263.
 
-1\. Al recibir la Mesa el dictamen respectivo ordena su publicación en la Gaceta, cuando menos veinticuatro horas previas a la sesión en la que el Pleno lo discute y vota.
+Derogado
 
-2\. De así solicitarlo el Jefe de Gobierno, puede acudir ante el Pleno para argumentar en su defensa; la participación se ajusta a los términos acordados previamente por la Mesa Directiva en consulta con la Junta de Coordinación Política.
-
-3\. En su caso, la remoción del Jefe de Gobierno del Distrito Federal es acordada por el Pleno con el voto de la mayoría absoluta de los integrantes del Senado.
-
-4\. El acuerdo de remoción se publica en la Gaceta y en el Diario Oficial de la Federación para los efectos procedentes.
+*Artículo derogado DOF 14-03-2017*
 
 ##### Artículo 264.
 
-1\. Recibida la propuesta que presenta el Presidente de la República para designar al Jefe de Gobierno del Distrito Federal que concluya el período para el que fue electo el removido, el Presidente de la Mesa informa al Pleno y la turna a las comisiones competentes.
+Derogado
 
-2\. Las comisiones dictaminan sobre la propuesta en un plazo no mayor a cinco días hábiles.
-
-3\. De no aprobar el Senado la propuesta hecha por el Presidente de la República se le notifica de inmediato a efecto de que formule una nueva.
+*Artículo derogado DOF 14-03-2017*
 
 #### SECCION NOVENA · DE LA AUTORIZACION DE CONVENIOS Y DE SOLUCION DE CONFLICTOS SOBRE LIMITES ENTRE ENTIDADES FEDERATIVAS
 
@@ -2881,7 +2887,9 @@ V. La participación, previa invitación de las autoridades extranjeras competen
 
 ##### Artículo 282.
 
-1\. Conforme a la Ley, corresponde a la Mesa Directiva y a su Presidente la conducción de la diplomacia parlamentaria. En apoyo a dicha actividad y a las relaciones internacionales del Senado, se cuenta con la Coordinación General de Asuntos Internacionales y Relaciones Parlamentarias
+1\. Conforme a la Ley, corresponde a la Mesa Directiva y a su Presidente la conducción de la diplomacia parlamentaria. En apoyo a dicha actividad y a las relaciones internacionales del Senado, se cuenta con el Centro de Estudios Internacionales Gilberto Bosques.
+
+*Numeral reformado DOF 14-03-2017*
 
 2\. La Mesa coordina los apoyos técnicos y administrativos que requieren el Senado y sus diversos órganos para desarrollar las acciones en los ámbitos de la diplomacia parlamentaria y de las relaciones internacionales.
 
@@ -3129,7 +3137,9 @@ V. Las comunicaciones de particulares dirigidas al Senado;
 
 VI. Los proyectos de ley o decreto remitidos por la Cámara de Diputados;
 
-VII. Las iniciativas de ley o decreto que presentan ante el Senado o la Comisión Permanente, el Presidente de la República, los senadores, los diputados federales, las legislaturas de los estados y la Asamblea Legislativa del Distrito Federal;
+VII. Las iniciativas de ley o decreto que presentan ante el Senado o la Comisión Permanente, el Presidente de la República, los senadores, los diputados federales y las legislaturas de las entidades federativas;
+
+*Fracción reformada DOF 14-03-2017*
 
 VIII. Las proposiciones de acuerdo o de resoluciones económicas sobre el régimen interior del Senado que presentan sus órganos de gobierno;
 
@@ -3372,3 +3382,31 @@ SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- México, D.F., a 11 de
 **Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 México, D.F., a 15 de diciembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Rúbrica.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 14 de marzo de 2017*
+
+**ARTÍCULO ÚNICO.-** Se reforman los artículos 15, numeral 1, fracción V; 46, numeral 1; 54, numeral 1, fracción III; 72, numeral 1, fracción VIII; 173, numeral 1; 219, numeral 2; fracción I; y 306, numeral 3, fracción VII; y se derogan la fracción IX del numeral 1 del artículo 230 y los artículos 260, 261, 262, 263 y 264, del Reglamento del Senado de la República, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 2 de marzo de 2017.- Sen. Pablo Escudero Morales, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 282 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 14 de marzo de 2017*
+
+**ARTÍCULO ÚNICO.-** Se reforma el párrafo 1, del artículo 282 del Reglamento del Senado de la República, para quedar en los siguientes términos:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 2 de marzo de 2017.- Sen. Pablo Escudero Morales, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
