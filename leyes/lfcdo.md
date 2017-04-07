@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2016-06-16
+last_reform_dof: 2017-04-07
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_160616.doc
-archived: https://web.archive.org/web/20160717221610/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101_160616.doc
-source_sha256: 138637b8f5518f9e0cfee45b7523da954532ef013c45a5fb3b9735712f81fd4e
-retrieved: 2016-07-17
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_070417.doc
+archived: https://web.archive.org/web/20181105061913/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101_070417.doc
+source_sha256: b6f2951341ddb8cb060480d542f9e4eff872b4c49859a5d203016557f0e10983
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-06-2016
+Última reforma publicada DOF 07-04-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -82,6 +82,10 @@ VIII. Contrabando y su equiparable, previstos en los artículos 102 y 105, cuand
 IX. Los previstos en las fracciones I y II del artículo 8; así como las fracciones I, II y III del artículo 9, estas últimas en relación con el inciso d), y el último párrafo de dicho artículo, todas de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos.
 
 *Fracción adicionada DOF 12-01-2016. Reformada y recorrida DOF 16-06-2016*
+
+X. Contra el Ambiente previsto en la fracción IV del artículo 420 del Código Penal Federal.
+
+*Fracción adicionada DOF 07-04-2017*
 
 Los delitos a que se refieren las fracciones previstas en el presente artículo que sean cometidos por algún miembro de la delincuencia organizada, serán investigados, procesados y sancionados conforme a las disposiciones de esta Ley.
 
@@ -954,3 +958,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 420 del Código Penal Federal y se adiciona el artículo 2o. de la Ley Federal contra la Delincuencia Organizada.
+
+*Publicado en el Diario Oficial de la Federación el 7 de abril de 2017*
+
+**Artículo Segundo.** Se adiciona una fracción X al artículo 2o. de la Ley Federal Contra la Delincuencia Organizada, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de febrero de 2017.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de abril de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
