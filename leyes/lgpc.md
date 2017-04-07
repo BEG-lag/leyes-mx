@@ -3,12 +3,12 @@ title: Ley General de Protección Civil
 abbreviation: LGPC
 slug: lgpc
 published_dof: 2012-06-06
-last_reform_dof: 2014-06-03
+last_reform_dof: 2017-04-07
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_030614.doc
-archived: https://web.archive.org/web/20140701175402/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_030614.doc
-source_sha256: 34b50e11e0849233e468a5204510d4d86b3c0e3fd02329b82f6e5778c1f15932
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_070417.doc
+archived: https://web.archive.org/web/20170518225235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPC_070417.doc
+source_sha256: c8a4cb548a7e464afda06255a39b521888a94771fd9c03c204285626b445a5be
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 03-06-2014
+Última reforma publicada DOF 07-04-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -263,7 +263,9 @@ Las políticas públicas en materia de protección civil, se ceñirán al Plan N
 
 I. La identificación y análisis de riesgos como sustento para la implementación de medidas de prevención y mitigación;
 
-II. Promoción de una cultura de responsabilidad social dirigida a la protección civil con énfasis en la prevención y autoprotección respecto de los riesgos y peligros que representan los agentes perturbadores y su vulnerabilidad;
+II. Promoción, desde la niñez, de una cultura de responsabilidad social dirigida a la protección civil con énfasis en la prevención y autoprotección respecto de los riesgos y peligros que representan los agentes perturbadores y su vulnerabilidad;
+
+*Fracción reformada DOF 07-04-2017*
 
 III. Obligación del Estado en sus tres órdenes de gobierno, para reducir los riesgos sobre los agentes afectables y llevar a cabo las acciones necesarias para la identificación y el reconocimiento de la vulnerabilidad de las zonas bajo su jurisdicción;
 
@@ -271,9 +273,17 @@ IV. El fomento de la participación social para crear comunidades resilientes, y
 
 V. Incorporación de la gestión integral del riesgo, como aspecto fundamental en la planeación y programación del desarrollo y ordenamiento del país para revertir el proceso de generación de riesgos;
 
-VI. El establecimiento de un sistema de certificación de competencias, que garantice un perfil adecuado en el personal responsable de la protección civil en los tres órdenes de gobierno, y
+VI. El establecimiento de un sistema de certificación de competencias, que garantice un perfil adecuado en el personal responsable de la protección civil en los tres órdenes de gobierno;
 
-VII. El conocimiento y la adaptación al cambio climático, y en general a las consecuencias y efectos del calentamiento global provocados por el ser humano y la aplicación de las tecnologías.
+*Fracción reformada DOF 07-04-2017*
+
+VII. El conocimiento y la adaptación al cambio climático, y en general a las consecuencias y afectos del calentamiento global provocados por el ser humano y la aplicación de las tecnologías, y
+
+*Fracción reformada DOF 07-04-2017*
+
+VIII. La atención prioritaria para la población vulnerable.
+
+*Fracción adicionada DOF 07-04-2017*
 
 ### Artículo 5.
 
@@ -1088,3 +1098,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 28 de abril de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II y se adiciona una fracción VIII al artículo 4 de la Ley General de Protección Civil.
+
+*Publicado en el Diario Oficial de la Federación el 7 de abril de 2017*
+
+**Artículo Único.-** Se reforma la fracción II y se adiciona una fracción VIII al artículo 4 de la Ley General de Protección Civil, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de febrero de 2017.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de abril de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
