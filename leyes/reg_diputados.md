@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2016-05-13
+last_reform_dof: 2017-04-14
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130516.doc
-archived: https://web.archive.org/web/20160606055249/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130516.doc
-source_sha256: 791056813536987c9eeff663782e6c4eb388f527ae4ab428c2b2e53a843a905d
-retrieved: 2016-06-06
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_140417.doc
+archived: https://web.archive.org/web/20170518233325/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_140417.doc
+source_sha256: 01e25831c4a153d4ad37b43475caea686cf9dff1841a733e99e13b923f54934b
+retrieved: 2017-05-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 13-05-2016
+Última reforma publicada DOF 14-04-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -243,13 +243,19 @@ XVII. Ser elegida o elegido para participar en los Grupos de Amistad, reuniones 
 
 *Fracción recorrida DOF 20-04-2011*
 
-XVIII. Obtener apoyo institucional para mantener un vínculo con sus representados, y
+XVIII. Obtener apoyo institucional para mantener un vínculo con sus representados;
 
-*Fracción recorrida DOF 20-04-2011*
+*Fracción recorrida DOF 20-04-2011. Reformada DOF 18-10-2016*
 
-XIX. Las demás previstas en este Reglamento.
+XIX. Ejercer sus derechos lingüísticos, quienes pertenezcan a una comunidad indígena, participando en tribuna y demás espacios legislativos en su lengua materna, facilitándoles la traducción simultánea, así como los servicios de interpretación u otros medios adecuados.
 
-*Fracción recorrida DOF 20-04-2011*
+Para hacer uso de esta prerrogativa, la diputada o el diputado lo harán saber previamente por escrito y con al menos cuarenta y ocho horas antes a la Mesa Directiva, con la finalidad de que se ordene habilitar a un intérprete que traduzca la exposición del legislador de que se trate, y
+
+*Fracción adicionada DOF 18-10-2016*
+
+XX. Las demás previstas en este Reglamento.
+
+*Fracción recorrida DOF 20-04-2011, 18-10-2016*
 
 #### Sección Segunda · Prerrogativas de Diputados y Diputadas
 
@@ -287,7 +293,9 @@ VI. Informar de los asuntos en los que tengan intereses o puedan obtener benefic
 
 VII. Abstenerse de realizar actos que sean incompatibles con la función que desempeñan, así como ostentarse con el carácter de legislador en toda clase de asuntos o negocios privados;
 
-VIII. Guardar reserva de todo lo que se trate y resuelva en las sesiones secretas, así como de la información a la que tenga acceso y que, conforme a lo dispuesto por las leyes respectivas, sea reservada o confidencial;
+VIII. Guardar reserva de toda la información a la que tenga acceso y que conforme a lo dispuesto por las leyes respectivas, sea reservada o confidencial;
+
+*Fracción reformada DOF 28-12-2016*
 
 IX. Tratar con respeto y profesionalismo al personal que preste sus servicios a la Cámara, en apego a las condiciones de trabajo;
 
@@ -303,7 +311,9 @@ XIII. Renunciar a obtener, por la realización de actividades inherentes a su ca
 
 a) Sí, su cónyuge, concubina o concubino;
 
-b) Parientes consanguíneos o por afinidad hasta el cuarto grado;
+b) Parientes consanguíneos, civiles o por afinidad hasta el cuarto grado;
+
+*Inciso reformado DOF 28-12-2016*
 
 c) Terceros con los que tenga relaciones profesionales, laborales, de negocios, o
 
@@ -545,9 +555,9 @@ V. Para ocupar un cargo dentro de su partido político.
 
 ##### Artículo 33.
 
-1\. En el Salón de Sesiones habrá un lugar denominado galerías, destinado al público que concurra a presenciar las Sesiones del Pleno de la Cámara; se abrirán antes de comenzar cada una de ellas, y sólo se cerrarán en el momento que las sesiones se levanten, cuando haya sesiones secretas o sea necesario cerrarlas para restaurar el orden.
+1\. En el Salón de Sesiones habrá un lugar denominado galerías, destinado al público que concurra a presenciar las Sesiones del Pleno de la Cámara; se abrirán antes de comenzar cada una de ellas, y sólo se cerrarán en el momento que las sesiones se levanten, o sea necesario cerrarlas para restaurar el orden.
 
-*Numeral reformado DOF 20-04-2011*
+*Numeral reformado DOF 20-04-2011, 28-12-2016*
 
 2\. El Presidente valorará la conveniencia de abrir nuevamente las galerías una vez restaurado el orden, si estima que las garantías de seguridad de los diputados y diputadas son las adecuadas.
 
@@ -567,9 +577,9 @@ V. Para ocupar un cargo dentro de su partido político.
 
 ##### Artículo 35.
 
-1\. Las Sesiones de la Cámara tendrán el carácter de ordinarias, extraordinarias, solemnes o permanentes; todas las sesiones serán públicas, salvo las que de manera excepcional, sean consideradas como secretas, conforme al artículo 40 de este Reglamento.
+1\. Las Sesiones de la Cámara tendrán el carácter de ordinarias, extraordinarias, solemnes o permanentes; todas las sesiones serán públicas.
 
-*Artículo reformado DOF 20-04-2011*
+*Artículo reformado DOF 20-04-2011, 28-12-2016*
 
 #### Sección Segunda · Sesiones Ordinarias
 
@@ -641,31 +651,33 @@ IV. Realizar actos protocolarios o diplomáticos.
 
 #### Sección Sexta · Sesiones Secretas
 
+Se Deroga
+
+*Sección derogada DOF 28-12-2016*
+
 ##### Artículo 40.
 
-1\. En las sesiones secretas sólo se podrán tratar los asuntos que:
+Se deroga.
 
-I. Sean dirigidos a la Cámara con carácter de reservado, de acuerdo con las normas legales aplicables,
-
-II. El Pleno califique con ese carácter por razones de seguridad nacional u orden público, y
-
-III. Los que por mandato de ley debieran tratarse de esa manera.
+*Artículo derogado DOF 28-12-2016*
 
 ##### Artículo 41.
 
-1\. El personal de apoyo estará obligado a respetar la confidencialidad de los documentos electrónicos, fílmicos, de audio y escritos, correspondientes a los asuntos tratados con carácter de reservado, en términos de las leyes aplicables. El desacato a esta disposición dará lugar a las sanciones que correspondan.
+Se deroga.
+
+*Artículo derogado DOF 28-12-2016*
 
 ##### Artículo 42.
 
-1\. En las sesiones secretas sólo deberán estar presentes los diputados, diputadas y el personal de apoyo que el Presidente considere indispensable.
+Se deroga.
+
+*Artículo derogado DOF 28-12-2016*
 
 ##### Artículo 43.
 
-1\. Los documentos electrónicos, fílmicos, videográficos de audio y escritos de las sesiones secretas serán mantenidos bajo reserva por el Presidente.
+Se deroga.
 
-*Numeral reformado DOF 20-04-2011*
-
-2\. La Cámara, a través de la Mesa Directiva, podrá hacer públicos los documentos reservados, de conformidad con lo que establecen la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental y el Reglamento de Transparencia, Acceso a la Información Pública y Protección de Datos Personales de la Cámara de Diputados.
+*Artículo reformado DOF 20-04-2011. Derogado DOF 28-12-2016*
 
 ### CAPITULO II · De las Asistencias, Declaración de Quórum, Inasistencias, Permisos y Justificaciones
 
@@ -673,7 +685,9 @@ III. Los que por mandato de ley debieran tratarse de esa manera.
 
 1\. Será facultad del Presidente que se realicen los avisos necesarios para procurar la presencia de todos los diputados y diputadas integrantes de la Cámara, en la apertura de las sesiones y en las votaciones nominales.
 
-2\. El Presidente requerirá la presencia de los diputados y diputadas que no asistan a las sesiones y les comunicará de las sanciones por no acudir.
+2\. El Presidente requerirá la presencia de los diputados y diputadas que no asistan a las sesiones y les comunicará de las sanciones por no acudir injustificadamente.
+
+*Numeral reformado DOF 28-12-2016*
 
 ##### Artículo 45.
 
@@ -711,7 +725,9 @@ III. Los que por mandato de ley debieran tratarse de esa manera.
 
 I. No registre su asistencia al inicio.
 
-II. No vote o manifieste su abstención en al menos, la mitad de los proyectos de ley o decreto que se discutan en la Sesión, salvo que exista justificación.
+II. En caso de votación nominal no vote o no manifieste su abstención en al menos, un tercio de los proyectos de ley o decreto que se discutan en la Sesión, salvo que exista justificación.
+
+*Fracción reformada DOF 28-12-2016*
 
 *Artículo reformado DOF 20-04-2011*
 
@@ -783,7 +799,9 @@ IV. Los nombres de las diputadas y de los diputados que no hayan participado en,
 
 ##### Artículo 56.
 
-1\. Cuando haya transcurrido el plazo previsto, la Secretaría emitirá un reporte en el que se especifiquen los nombres de diputados y diputadas que justificaron sus inasistencias, así como de quienes no lo hicieron; el cual turnará al Presidente, para su publicación y difusión en la Gaceta, en Internet y en la bitácora de asistencias a las sesiones, de acuerdo con el siguiente formato:
+1\. Cuando haya transcurrido el plazo previsto, la Secretaría emitirá un reporte en el que se especifiquen los nombres de diputados y diputadas que justificaron sus inasistencias, así como de quienes no lo hicieron; el cual turnará al Presidente, para su publicación y difusión en la Gaceta, en Internet, a través de la página de Internet oficial y de las cuentas en redes sociales activadas por la Cámara y en la bitácora de asistencias a las sesiones, de acuerdo con el siguiente formato:
+
+*Numeral reformado DOF 28-12-2016*
 
 I. Nombre de cada diputada y diputado,
 
@@ -791,13 +809,15 @@ II. Asistencias, permisos, inasistencias justificadas e injustificadas;
 
 III. Fecha de actualización, y
 
-IV. Los nombres de las diputadas y de los diputados que no hayan participado en cuando menos, la mitad de las votaciones que se hayan realizado.
+IV. Los nombres de las diputadas y de los diputados que no hayan participado en cuando menos, un tercio de las votaciones que se hayan realizado.
+
+*Fracción reformada DOF 28-12-2016*
 
 ##### Artículo 57.
 
-1\. La Secretaría formulará dentro de los veinte días siguientes al cierre del periodo de que se trate, un informe final de las inasistencias sin justificar, que deberá remitir al Presidente y a los coordinadores de los grupos, a efecto de que se publique en los medios de información de la Cámara y se determine la sanción correspondiente, en términos del artículo 64 de la Constitución.
+1\. La Secretaría formulará dentro de los veinte días siguientes al cierre del periodo de que se trate, un informe final de las inasistencias sin justificar, que deberá remitir al Presidente y a los coordinadores de los grupos, a efecto de que se publique en los medios de información de la Cámara, a través de la página de Internet oficial y de las cuentas en redes sociales activadas por la Cámara; y se determine la sanción correspondiente en términos del artículo 64 de la Constitución.
 
-*Artículo reformado DOF 20-04-2011*
+*Artículo reformado DOF 20-04-2011, 28-12-2016*
 
 ##### Artículo 58.
 
@@ -1045,23 +1065,45 @@ I. Encabezado o título de la propuesta;
 
 II. Planteamiento del problema que la iniciativa pretenda resolver;
 
-III. Argumentos que la sustenten;
+III. Problemática desde la perspectiva de género, en su caso;
 
-IV. Fundamento legal;
+*Fracción adicionada DOF 22-03-2017*
 
-V. Denominación del proyecto de ley o decreto;
+IV. Argumentos que la sustenten;
 
-VI. Ordenamientos a modificar;
+*Fracción recorrida DOF 22-03-2017*
 
-VII. Texto normativo propuesto;
+V. Fundamento legal;
 
-VIII. Artículos transitorios;
+*Fracción recorrida DOF 22-03-2017*
 
-IX. Lugar;
+VI. Denominación del proyecto de ley o decreto;
 
-X. Fecha, y
+*Fracción recorrida DOF 22-03-2017*
 
-XI. Nombre y rúbrica del iniciador.
+VII. Ordenamientos a modificar;
+
+*Fracción recorrida DOF 22-03-2017*
+
+VIII. Texto normativo propuesto;
+
+*Fracción recorrida DOF 22-03-2017*
+
+IX. Artículos transitorios;
+
+*Fracción recorrida DOF 22-03-2017*
+
+X. Lugar;
+
+*Fracción recorrida DOF 22-03-2017*
+
+XI. Fecha, y
+
+*Fracción recorrida DOF 22-03-2017*
+
+XII. Nombre y rúbrica del iniciador.
+
+*Fracción recorrida DOF 22-03-2017*
 
 #### Sección Tercera · Proposiciones
 
@@ -1177,21 +1219,39 @@ II. Nombre de la comisión o comisiones que lo presentan;
 
 III. Fundamento legal para emitir dictamen;
 
-IV. Antecedentes del procedimiento;
+IV. Contenido del asunto o asuntos, destacando los elementos más importantes, entre ellos el planteamiento del problema, así como la perspectiva de género, en su caso;
 
-V. Nombre del iniciador;
+*Fracción adicionada DOF 22-03-2017*
 
-VI. Contenido del asunto o asuntos, destacando los elementos más importantes, entre ellos el planteamiento del problema;
+V. Antecedentes del procedimiento;
 
-VII. Proceso de análisis, señalando las actividades realizadas, como entrevistas, comparecencias, audiencias públicas o foros, con el fin de tener mayores elementos para dictaminar;
+*Fracción recorrida DOF 22-03-2017*
 
-VIII. En su caso, valoración de impacto presupuestal, regulatorio u otro;
+VI. Nombre del iniciador;
 
-IX. Análisis y valoración de los argumentos del autor que sustentan el asunto o asuntos;
+*Fracción recorrida DOF 22-03-2017*
 
-X. Análisis y valoración de los textos normativos propuestos, en su caso, explicando si se aprueban, modifican o desechan;
+VII. Contenido del asunto o asuntos, destacando los elementos más importantes, entre ellos el planteamiento del problema;
 
-XI. En caso de dictamen positivo:
+*Fracción recorrida DOF 22-03-2017*
+
+VIII. Proceso de análisis, señalando las actividades realizadas, como entrevistas, comparecencias, audiencias públicas o foros, con el fin de tener mayores elementos para dictaminar;
+
+*Fracción recorrida DOF 22-03-2017*
+
+IX. En su caso, valoración de impacto presupuestal, regulatorio u otro;
+
+*Fracción recorrida DOF 22-03-2017*
+
+X. Análisis y valoración de los argumentos del autor que sustentan el asunto o asuntos;
+
+*Fracción recorrida DOF 22-03-2017*
+
+XI. Análisis y valoración de los textos normativos propuestos, en su caso, explicando si se aprueban, modifican o desechan;
+
+*Fracción recorrida DOF 22-03-2017*
+
+XII. En caso de dictamen positivo:
 
 a) El proyecto de decreto;
 
@@ -1201,13 +1261,19 @@ c) El texto normativo que se somete a la consideración del Pleno, y
 
 d) Los artículos transitorios.
 
-XII. En caso de dictamen negativo, el proyecto de acuerdo respectivo,
+*Fracción recorrida DOF 22-03-2017*
 
-XIII. En ambos casos el voto aprobatorio de la mayoría absoluta de las diputadas y de los diputados de la comisión o comisiones que dictaminan, que debe constar mediante firma autógrafa, y
+XIII. En caso de dictamen negativo, el proyecto de acuerdo respectivo,
 
-*Fracción reformada DOF 20-04-2011*
+*Fracción recorrida DOF 22-03-2017*
 
-XIV. Lugar y fecha de la Reunión de la comisión en que se aprueba.
+XIV. En ambos casos el voto aprobatorio de la mayoría absoluta de las diputadas y de los diputados de la comisión o comisiones que dictaminan, que debe constar mediante firma autógrafa, y
+
+*Fracción reformada DOF 20-04-2011. Recorrida DOF 22-03-2017*
+
+XV. Lugar y fecha de la Reunión de la comisión en que se aprueba.
+
+*Fracción recorrida DOF 22-03-2017*
 
 2\. Deberá además, acompañarse de la lista de asistencia de la Reunión en que se aprobó, a efecto de verificar el quórum.
 
@@ -1913,7 +1979,9 @@ III. Por cédula.
 
 2\. En caso de que no sea posible contar con el Sistema Electrónico, la votación se hará de la siguiente manera:
 
-I. La Secretaría dará lectura a todos los diputados y diputadas, los cuales al escuchar su nombre deberán expresar el sentido de su voto a favor, en contra o en abstención;
+I. La Secretaría dará lectura a la lista nominal, y los diputados y diputadas al escuchar su nombre deberán expresar el sentido de su voto a favor, en contra o en abstención;
+
+*Fracción reformada DOF 28-12-2016*
 
 II. Un Secretario será responsable del registro de los que aprueben, otro de los que rechacen y uno más de los que manifiesten su abstención;
 
@@ -2093,7 +2161,9 @@ I. Presidir y conducir las reuniones;
 
 II. Convocar a las reuniones ordinarias de la comisión o comité, con una anticipación mínima de cuarenta y ocho horas y a reuniones extraordinarias con veinticuatro horas de anticipación, salvo urgencia determinada por la Junta Directiva por mayoría;
 
-III. Elaborar y suscribir las convocatorias a Reunión, conforme al orden del día aprobado por la Junta Directiva;
+III. Elaborar y suscribir las convocatorias a Reunión, conforme al orden del día aprobado por la Junta Directiva y cuando corresponda para dictámenes, se extenderá la Convocatoria al diputado o diputada iniciante;
+
+*Fracción reformada DOF 14-11-2016*
 
 IV. Abrir, prorrogar, suspender, declarar en Reunión permanente y levantar las reuniones de la comisión o comité;
 
@@ -2259,7 +2329,9 @@ II. Determinar el calendario de las reuniones.
 
 ##### Artículo 155.
 
-1\. La convocatoria a Reunión de comisión o comité deberá publicarse en la Gaceta, con al menos, cuarenta y ocho horas de anticipación y enviarse a cada diputado o diputada integrante, salvo en caso de Reunión extraordinaria.
+1\. La convocatoria a Reunión de comisión o comité deberá publicarse en la Gaceta, con al menos cuarenta y ocho horas de anticipación y enviarse a cada diputado o diputada integrante, así como a los diputados iniciantes de las iniciativas y proposiciones cuyo dictamen se vaya a discutir, salvo en caso de Reunión extraordinaria.
+
+*Artículo reformado DOF 14-11-2016*
 
 ##### Artículo 156.
 
@@ -2761,7 +2833,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 1\. Las comisiones podrán acordar el tiempo de las intervenciones de los diputados y diputadas, en la discusión de un asunto. El Presidente de la Junta Directiva o quien modere la discusión procurará que las mismas se den en un marco de equilibrio y que los oradores se conduzcan con moderación, prudencia y respeto.
 
-2\. Tratándose de predictámenes, el diputado o diputada que lo presente, en nombre de la Subcomisión, podrá hacer una intervención inicial.
+2\. Tratándose de predictámenes, el diputado o diputada que lo presente, en nombre de la Subcomisión, podrá hacer una intervención inicial y, cuando así corresponda, el diputado o diputada iniciante, tendrá derecho de voz con la finalidad de ampliar la información. Si éste no asistiere continuará el proceso.
+
+*Numeral reformado DOF 14-11-2016*
 
 3\. Cuando hayan tomado la palabra todos los oradores, el Presidente de la comisión preguntará si el asunto está suficientemente discutido. Si la respuesta fuera negativa, se continuará la discusión. Si la respuesta es positiva, se procederá a la votación.
 
@@ -2797,7 +2871,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 1\. La lista de asistencia a las reuniones de comisión se verificará al inicio y al final de la misma. Los diputados y diputadas deberán firmar en ambos casos para constancia.
 
-2\. Si un diputado o diputada no participa en la mayoría de las votaciones nominales que se presenten en una Reunión, se computará como inasistencia, aún cuando haya registrado su asistencia al inicio y al término de la misma.
+2\. Si un diputado o diputada no participa en una tercera parte de las votaciones nominales que se presenten en una Reunión, se computará como inasistencia, aún cuando haya registrado su asistencia al inicio y al término de la misma.
+
+*Numeral reformado DOF 28-12-2016*
 
 ##### Artículo 193.
 
@@ -3305,7 +3381,9 @@ XVI. Significado de las siglas y abreviaturas incluidas.
 
 ##### Artículo 238.
 
-1\. La versión estenográfica de los asuntos que se hayan tratado en sesiones secretas no se publicarán.
+Se deroga.
+
+*Artículo derogado DOF 28-12-2016*
 
 #### Sección Tercera · Gaceta Parlamentaria
 
@@ -3413,7 +3491,9 @@ XXIX. Todos aquellos asuntos o labores de la Cámara que el Presidente considere
 
 ##### Artículo 242.
 
-1\. Los servicios de información en Internet de la Cámara son el medio por el que se da a conocer su estructura, composición, información legislativa, actividades y otros temas de interés general.
+1\. Los servicios de información en Internet de la Cámara son el medio por el que se da a conocer su estructura, composición, información legislativa, actividades y otros temas de interés general, así como las cuentas oficiales en las principales redes sociales, mismas que deberán encontrarse continuamente actualizadas y vigentes.
+
+*Artículo reformado DOF 28-12-2016*
 
 ##### Artículo 243.
 
@@ -3429,7 +3509,9 @@ XXIX. Todos aquellos asuntos o labores de la Cámara que el Presidente considere
 
 1\. La Cámara cuenta con un órgano de comunicación social profesional e institucional, encargado de informar sobre los acontecimientos que se produzcan en la misma, así como de atender y dar servicios a los informadores acreditados.
 
-2\. La Coordinación de Comunicación Social es el órgano de enlace con los medios de comunicación.
+2\. La Coordinación de Comunicación Social es el órgano de enlace con los medios de comunicación y de difusión por Internet, así como en las cuentas oficiales en las principales redes sociales.
+
+*Numeral reformado DOF 28-12-2016*
 
 ##### Artículo 246.
 
@@ -3443,7 +3525,9 @@ XXIX. Todos aquellos asuntos o labores de la Cámara que el Presidente considere
 
 I. Facilitar a los informadores acreditados ante la Cámara, y en general a todos los medios, la información que se genere en la misma;
 
-II. Informar sobre las iniciativas de ley o decreto, las propuestas que no constituyan iniciativas y que se reciban por la Cámara, así como sobre los proyectos de dictamen que sean discutidos y resueltos por el Pleno;
+II. Informar y divulgar utilizando las nuevas tecnologías de comunicación, página de Internet y redes sociales sobre las iniciativas de ley o decreto, las propuestas que no constituyan iniciativas y que se reciban por la Cámara, así como sobre los proyectos de dictamen que sean discutidos y resueltos por el Pleno;
+
+*Fracción reformada DOF 28-12-2016*
 
 III. Apoyar el trabajo de los informadores, a través de las versiones estenográficas, la Gaceta y el Diario de los Debates;
 
@@ -3657,7 +3741,19 @@ III. Relación de las principales comisiones o áreas de interés en las que pre
 
 1\. La diplomacia parlamentaria es la actividad desarrollada por la Cámara, por sí o como parte del Congreso de la Unión; que realizan las diputadas y los diputados con sus contrapartes del mundo en el ámbito de las relaciones internacionales. Es un instrumento que se desarrolla mediante el diálogo, el debate, la negociación, el estudio, la confrontación y la conciliación de posiciones y el acuerdo para adoptar resoluciones, declaraciones, posicionamientos, lineamientos de acciones o políticas de manera conjunta o en coordinación, con el apoyo o respaldo de otras instancias gubernamentales.
 
-2\. El objetivo de la diplomacia parlamentaria es coadyuvar en la promoción, defensa y fortalecimiento del interés nacional en el exterior.
+2\. Son objetivos de la diplomacia parlamentaria de manera enunciativa más no limitativa:
+
+a) Coadyuvar en la promoción, defensa y fortalecimiento del interés nacional en el exterior.
+
+b) Contribuir con la función legislativa de las Diputadas y de los Diputados, direccionando toda aquella información temática que pueda resultar de utilidad para el trabajo de las comisiones de dictamen legislativo o para el Pleno de la propia Cámara.
+
+c) Intercambiar información y experiencias exitosas con otros parlamentos del mundo, tendientes a mejorar el funcionamiento de la Cámara.
+
+d) Promover la cooperación entre parlamentos, de manera que incida de forma positiva en los procesos de formación de las Diputadas y de los Diputados y de sus equipos de trabajo.
+
+e) Obtener mayores elementos de juicio para cumplir con el control evaluatorio en los términos que señala la Constitución.
+
+*Numeral reformado DOF 14-04-2017*
 
 ##### Artículo 270.
 
@@ -3669,37 +3765,51 @@ II. Organismos parlamentarios internacionales;
 
 III. Instancias supranacionales, multilaterales mundiales y regionales de carácter parlamentario, y
 
-IV. Organizaciones políticas, sociales, gubernamentales y no gubernamentales del ámbito internacional.
+IV. Organizaciones políticas, sociales, académicas, gubernamentales y no gubernamentales del ámbito internacional.
+
+*Fracción reformada DOF 14-04-2017*
 
 ##### Artículo 271.
 
-1\. La representación protocolaria de la Cámara en el ámbito de la diplomacia parlamentaria, corresponde al Presidente, de acuerdo al numeral 2 del artículo 22 de la Ley. En su caso, las representaciones protocolarias de la Cámara podrán ser asumidas por uno de los vicepresidentes, quien será designado para tal efecto por el Presidente.
+1\. La representación protocolaria de la Cámara en el ámbito de la diplomacia parlamentaria, corresponde al Presidente, de acuerdo al numeral 2 del artículo 22 de la Ley. En su caso, las representaciones protocolarias de la Cámara podrán ser delegadas por el propio Presidente hacia uno de los Vicepresidentes, o hacia los Secretarios de la Mesa Directiva.
+
+*Artículo reformado DOF 14-04-2017*
 
 ##### Artículo 272.
 
-1\. Las expresiones de la diplomacia parlamentaria son:
+1\. Se considerarán expresiones de la diplomacia parlamentaria de manera enunciativa más no limitativa las siguientes:
 
-I. Las que desempeñe el Presidente o, en su caso, alguno de los vicepresidentes en representación de la Cámara en el ámbito internacional;
+I. Las que desempeñe el Presidente, como las visitas oficiales de carácter bilateral para dinamizar relaciones parlamentarias al más alto nivel, en eventos organizados por sus pares, como las reuniones mundiales o regionales de Presidentes de Parlamentos, que se verifican periódicamente;
 
-II. Las que desempeñe la Comisión de Relaciones Exteriores;
+II. Las declaraciones institucionales, tendientes a que la Cámara se pronuncie manifestando su apoyo o desaprobación frente algún acontecimiento en específico;
 
-III. Las que desempeñan las delegaciones permanentes de diputados y diputadas ante organismos parlamentarios multilaterales mundiales, regionales, temáticos y bilaterales;
+III. Las que desempeñe la Comisión de Relaciones Exteriores, que de manera enunciativa más no limitativa, se refieren las que se lleven a cabo dentro de los encuentros de representantes parlamentarios afines, así como en delegaciones permanentes de diputados y diputadas ante instancias multilaterales mundiales, regionales y bilaterales parlamentarias;
 
-IV. Las que consuetudinariamente se han puesto en práctica por las delegaciones de diputados y diputadas en reuniones interparlamentarias, y
+IV. Las que consuetudinariamente se han puesto en práctica por las delegaciones de diputados y diputadas en reuniones interparlamentarias temáticas, de acuerdo con el grado de especialidad con el que cuentan dentro de su labor legislativa;
 
-V. Las que llevan a cabo los Grupos de Amistad.
+V. Las que llevan a cabo los Grupos de Amistad, y
+
+VI. Las que se determinen, por su importancia en términos de la agenda legislativa internacional.
+
+*Artículo reformado DOF 14-04-2017*
 
 ##### Artículo 273.
 
-1\. Para desarrollar las labores de auxilio y apoyo de la diplomacia parlamentaria habrá un área técnica administrativa especializada en asuntos internacionales y relaciones parlamentarias.
+1\. Para desarrollar las labores de diplomacia parlamentaria habrá un área técnica de alta calidad, denominada de Asuntos Internacionales y Relaciones Parlamentarias, especializada en apoyar profesionalmente de manera objetiva e imparcial a las diputadas y los diputados en la logística y preparación de los instrumentos tendientes a optimizar la actividad, tales como, diseñar el plan de trabajo, apoyar en las actividades previas, en la redacción de declaraciones, resolutivos, acuerdos, conclusiones temáticas, recomendaciones administrativas, informes y demás documentos y acciones que resulten necesarias para la consecución de los objetivos propuestos.
+
+*Artículo reformado DOF 14-04-2017*
 
 ##### Artículo 274.
 
-1\. La Junta propondrá al Pleno la integración de las delegaciones permanentes ante instancias multilaterales y bilaterales parlamentarias, con criterio de proporcionalidad atendiendo la integración plural de la Cámara, dando preferencia a los diputados y diputadas que tengan mayor experiencia en el tema.
+1\. La Junta propondrá al Pleno la integración de las delegaciones permanentes ante instancias multilaterales y bilaterales parlamentarias, con criterio de proporcionalidad, atendiendo la integración plural de la Cámara, dando preferencia a los diputados y diputadas que tengan mayor experiencia en el tema, atendiendo a su nivel de especialización de acuerdo con las comisiones de dictamen legislativo a las cuales pertenecen.
+
+*Numeral reformado DOF 14-04-2017*
 
 2\. La Junta establecerá las bases de coordinación necesaria con los órganos competentes de la Cámara de Senadores para desahogar conjuntamente las actividades del Congreso de la Unión.
 
-3\. El Pleno, a propuesta de la Junta, aprobará la agenda internacional de la Cámara para cada año de ejercicio legislativo.
+3\. El Pleno, a propuesta de la Junta, aprobará la agenda internacional de la Cámara para cada año de ejercicio legislativo, misma que será turnada a la Comisión de Relaciones Exteriores, así como a las comisiones temáticas que tengan que ver con su desarrollo, misma que deberá ser distribuida entre todos sus integrantes.
+
+*Numeral reformado DOF 14-04-2017*
 
 4\. La Junta coordinará en conjunto con los órganos competentes de la Cámara de Senadores, el desahogo de la Agenda Internacional de la Cámara, como parte del Congreso de la Unión.
 
@@ -3715,23 +3825,37 @@ V. Las que llevan a cabo los Grupos de Amistad.
 
 1\. Los grupos propondrán ante la Junta a los diputados y diputadas que integrarán los Grupos de Amistad y las delegaciones que participen en actividades de diplomacia parlamentaria.
 
-2\. La Junta hará la propuesta de integración atendiendo a la pluralidad y proporcionalidad que conforma la Cámara y la presentará al Pleno para su aprobación.
+2\. La Junta hará la propuesta de integración atendiendo a la pluralidad, especialización en las temáticas, comisiones a las que pertenecen las Diputadas y los Diputados, así como la proporcionalidad que conforma la Cámara y la presentará al Pleno para su aprobación.
+
+*Numeral reformado DOF 14-04-2017*
 
 ##### Artículo 277.
 
-1\. Los integrantes de las delegaciones y Grupos de Amistad que hayan desarrollado alguna actividad de diplomacia parlamentaria en lo individual, tendrán la responsabilidad de rendir un informe de actividades y asistencia a los eventos correspondientes, dentro de los veinte días posteriores a la conclusión de la actividad, que contendrá:
+1\. Los integrantes de las delegaciones permanentes ante instancias multilaterales y bilaterales parlamentarias, de otras delegaciones y de Grupos de Amistad que hayan desarrollado alguna actividad de diplomacia parlamentaria en lo individual, tendrán la responsabilidad de enviar un informe de actividades y asistencia a los eventos correspondientes, dentro de los veinte días posteriores a la conclusión de la actividad, con las siguientes características:
 
-*Párrafo reformado DOF 20-04-2011*
+I. Detallar los objetivos generales y específicos;
 
-I. Objetivos y resultados de la actividad,
+II. Introducción;
 
-II. Evaluación de la actividad, de sus resultados y, en su caso, del seguimiento de actividades relacionadas previas, y
+III. Actividades preparatorias del evento;
 
-III. Anexo con declaraciones, resolutivos y acuerdos.
+IV. Desarrollo del programa, señalando a cuáles actividades se asistió;
+
+V. Conclusiones temáticas que deberán redactarse direccionando las apreciaciones a las áreas vinculadas a la función legislativa que pudieran estar relacionadas, como las comisiones de dictamen legislativo, los centros de estudio, entre otras que se consideren pertinentes;
+
+VI. Recomendaciones administrativas, que deberán incluir las áreas de oportunidad para mejorar el funcionamiento de la Cámara;
+
+VII. Evaluación personal de los resultados, y
+
+VIII. Anexo con declaraciones, resolutivos, acuerdos, imágenes, resúmenes, datos de contacto de los responsables de dar continuidad a los temas de los distintos países a los cuales se acude o cualquier otro que pudiera resultar de utilidad.
+
+*Artículo reformado DOF 20-04-2011, 14-04-2017*
 
 ##### Artículo 278.
 
-1\. Los informes a que hace referencia el artículo anterior serán dirigidos a la Junta y se publicarán en la Gaceta.
+1\. Los informes a que hace referencia el artículo anterior serán dirigidos a la Junta, misma que de acuerdo con las conclusiones y recomendaciones, lo turnará al área legislativa o administrativa que resulte idónea para su aprovechamiento. Paralelamente deberán ser publicados en la Gaceta.
+
+*Artículo reformado DOF 14-04-2017*
 
 ##### Artículo 279.
 
@@ -3739,9 +3863,9 @@ III. Anexo con declaraciones, resolutivos y acuerdos.
 
 ##### Artículo 280.
 
-1\. Las delegaciones y Grupos de Amistad, por conducto de su Presidente, presentarán un informe general de las actividades, al término de la Legislatura, para que su sucesor dé continuidad a los acuerdos a que hayan llegado.
+1\. Las delegaciones y Grupos de Amistad, por conducto de su Presidente, presentarán un informe general de las actividades, al término de la Legislatura, para que los diputados y las diputadas de la Legislatura entrante que tengan bajo su responsabilidad la continuidad de los trabajos, conozcan a detalle las actividades desarrolladas, así como los acuerdos suscritos.
 
-*Artículo reformado DOF 20-04-2011*
+*Artículo reformado DOF 20-04-2011, 14-04-2017*
 
 ##### Artículo 281.
 
@@ -4102,3 +4226,79 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Segundo.** La Comisión de Régimen, Reglamentos y Prácticas Parlamentarias, emitirá en los sesenta días siguientes a la aprobación del presente Decreto, el Reglamento que regula la entrega de esta condecoración.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Rúbrica.- Dip. Ramón Bañales Arambula, Secretario.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XIX, recorriéndose en su orden la actual, al artículo 6 del Reglamento de la Cámara de Diputados, en materia de derechos lingüísticos de las diputadas y los diputados.
+
+*Publicado en el Diario Oficial de la Federación el 18 de octubre de 2016*
+
+**Artículo Único.-** Se adiciona una fracción XIX, recorriéndose en su orden la actual, al artículo 6 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Una vez aprobado el presente Decreto la Cámara de Diputados tendrá sesenta días para integrar un grupo de traductores e intérpretes indígenas para garantizar el derecho lingüístico de las diputadas y los diputados.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 13 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Rúbrica.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 150, 155 y 189 del Reglamento de la Cámara de Diputados, en materia de convocatoria a Comisión a diputadas y diputados promoventes.
+
+*Publicado en el Diario Oficial de la Federación el 14 de noviembre de 2016*
+
+**Artículo Único.-** Se reforman los artículos 150, numeral 1, fracción III; 155, numeral 1 y 189, numeral 2 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de noviembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Rúbrica.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2016*
+
+**Artículo Único.-** Se reforman los artículos 8, fracción VIII y el inciso b) de la fracción XIII; 33, numeral 1; 35, numeral 1; 44, numeral 2; 47, fracción III; 56, numeral 1, y la fracción IV; 57, numeral 1; 138, numeral 2, fracción I; 192, numeral 2; 242, numeral 1; 245, numeral 2; 247, numeral 1, fracción II y se deroga la Sección Sexta del Capítulo I del Título Tercero, que comprende los artículos 40, 41, 42 y 43 y el artículo 238 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de diciembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Rúbrica.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 78 y 85 del Reglamento de la Cámara de Diputados, en materia de Perspectiva de Género.
+
+*Publicado en el Diario Oficial de la Federación el 22 de marzo de 2017*
+
+**Artículo Único.** Se adiciona una fracción III, recorriéndose en su orden las subsecuentes, al numeral 1 del artículo 78; y una fracción IV, recorriéndose en su orden las subsecuentes, al numeral 1 del artículo 85 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 14 de marzo de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Rúbrica.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Reglamento de la Cámara de Diputados, en materia de diplomacia parlamentaria.
+
+*Publicado en el Diario Oficial de la Federación el 14 de abril de 2017*
+
+**Artículo Único.-** Se reforman los artículos 269, numeral 2; 270, fracción IV; 271, numeral 1; 272; 273, numeral 1; 274, numerales 1 y 3; 276, numeral 2; 277; 278, numeral 1 y 280, numeral 1 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Para los efectos de la modificación a las funciones de la Unidad de Asuntos Internacionales y Relaciones Parlamentarias, la Cámara de Diputados, realizará las adecuaciones necesarias a su normatividad secundaria interna en los siguientes treinta días, a partir de la publicación del presente Decreto.
+
+**Tercero.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 5 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
