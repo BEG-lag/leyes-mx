@@ -3,21 +3,23 @@ title: Ley para Impulsar el Incremento Sostenido de la Productividad y la Compet
 abbreviation: LIISPCEN
 slug: liispcen
 published_dof: 2015-05-06
-last_reform_dof: null
+last_reform_dof: 2017-05-17
 articles: 21
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN.doc
-archived: https://web.archive.org/web/20160328121227/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIISPCEN.doc
-source_sha256: ffc40275cd309cf15d5e48b2dc7089a26767c1a1780ceab3ddf8917414e25407
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LIISPCEN_170517.doc
+archived: https://web.archive.org/web/20181105070208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LIISPCEN_170517.doc
+source_sha256: 2450b5c158c645518dd9a1de0bea5ed4155632048cbb7cce2d05e41465b4cd7b
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liispcen.htm
 history_since: 2015-05-06
 ---
 
 # LEY PARA IMPULSAR EL INCREMENTO SOSTENIDO DE LA PRODUCTIVIDAD Y LA COMPETITIVIDAD DE LA ECONOMÍA NACIONAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 2015
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 2015
+Última reforma publicada DOF 17-05-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +45,9 @@ La presente Ley es de orden público y tiene por objeto reglamentar lo dispuesto
 
 ### Artículo 2.
 
-El Ejecutivo Federal implementará los elementos a que se refiere el artículo anterior a través de la formulación e instrumentación de una política nacional de fomento económico, en concertación con los sectores privado y social, así como en coordinación con las entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales del Distrito Federal y, en su caso, con los órganos autónomos, en el ámbito de sus respectivas competencias.
+El Ejecutivo Federal implementará los elementos a que se refiere el artículo anterior a través de la formulación e instrumentación de una política nacional de fomento económico, en concertación con los sectores privado y social, así como en coordinación con las entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales de la Ciudad de México y, en su caso, con los órganos autónomos, en el ámbito de sus respectivas competencias.
+
+*Artículo reformado DOF 17-05-2017*
 
 ### Artículo 3.
 
@@ -75,7 +79,9 @@ XII. Fomentar el incremento sostenido de la productividad y la competitividad co
 
 XIII. Evaluar y dar seguimiento a la evolución del crecimiento de la productividad y la competitividad a nivel sectorial, regional y nacional, y
 
-XIV. Establecer los mecanismos institucionales y de coordinación, para acordar compromisos e indicadores de desempeño, por parte de las dependencias y entidades, órganos autónomos, entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales del Distrito Federal, y los representantes de los emprendedores, los trabajadores y las instituciones educativas y de investigación en las que se realice investigación aplicada a la planta productiva, con el fin de materializar y cumplir con los objetivos, estrategias, metas y acciones que se adopten en el marco del Comité Nacional de Productividad.
+XIV. Establecer los mecanismos institucionales y de coordinación, para acordar compromisos e indicadores de desempeño, por parte de las dependencias y entidades, órganos autónomos, entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales de la Ciudad de México, y los representantes de los emprendedores, los trabajadores y las instituciones educativas y de investigación en las que se realice investigación aplicada a la planta productiva, con el fin de materializar y cumplir con los objetivos, estrategias, metas y acciones que se adopten en el marco del Comité Nacional de Productividad.
+
+*Fracción reformada DOF 17-05-2017*
 
 ### Artículo 4.
 
@@ -203,7 +209,9 @@ V. Identificar sectores económicos y regiones específicas del territorio nacio
 
 VI. Proponer mecanismos para la coordinación de acciones y esfuerzos de los sectores público, privado y social en materia de información, inversiones, producción y demás factores que promuevan el cambio estructural de la economía nacional;
 
-VII. Proponer esquemas de coordinación y suscribir convenios con las dependencias y entidades; entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales del Distrito Federal; órganos autónomos, y las Comisiones Estatales de Productividad, respecto al diseño, ejecución y evaluación de políticas, programas, reglas de operación, proyectos y cambios regulatorios, necesarios para potenciar la productividad y competitividad de la economía nacional o de un sector o región específicos;
+VII. Proponer esquemas de coordinación y suscribir convenios con las dependencias y entidades; entidades federativas, con la participación que corresponda a sus municipios y demarcaciones territoriales de la Ciudad de México; órganos autónomos, y las Comisiones Estatales de Productividad, respecto al diseño, ejecución y evaluación de políticas, programas, reglas de operación, proyectos y cambios regulatorios, necesarios para potenciar la productividad y competitividad de la economía nacional o de un sector o región específicos;
+
+*Fracción reformada DOF 17-05-2017*
 
 VIII. Proponer a las dependencias y entidades mecanismos de colaboración para lograr una articulación eficaz entre ellas y del Ejecutivo Federal con los sectores público, social y privado, para efecto del estudio, discusión, propuestas y directrices en la formulación de políticas, programas, reglas de operación, proyectos y regulación dirigidos a impulsar el incremento de la productividad y competitividad de la economía nacional o de un sector o región específicos;
 
@@ -273,7 +281,9 @@ I. Las dependencias y entidades, de conformidad con sus atribuciones y funciones
 
 II. Los órganos autónomos, según lo dispuesto en los convenios de coordinación que se suscriban para tal efecto, de conformidad con el artículo 11, fracción VII, de esta Ley;
 
-III. Los gobiernos de las entidades federativas, los municipios y demarcaciones territoriales del Distrito Federal, así como las Comisiones Estatales de Productividad, según lo dispuesto en los convenios de coordinación que se suscriban para tal efecto, de conformidad con el artículo 11, fracción VII, de esta Ley, y
+III. Los gobiernos de las entidades federativas, los municipios y demarcaciones territoriales de la Ciudad de México, así como las Comisiones Estatales de Productividad, según lo dispuesto en los convenios de coordinación que se suscriban para tal efecto, de conformidad con el artículo 11, fracción VII, de esta Ley, y
+
+*Fracción reformada DOF 17-05-2017*
 
 IV. Los integrantes de los sectores social y privado.
 
@@ -368,3 +378,21 @@ La Secretaría contará con un plazo de seis meses contados a partir de la entra
 México, D.F., a 19 de marzo de 2015.- Dip. Julio César Moreno Rivera, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a seis de mayo de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 2, 3, 11 y 14 de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional.
+
+*Publicado en el Diario Oficial de la Federación el 17 de mayo de 2017*
+
+**Artículo Único.-** Se reforman los artículos 2; 3, fracción XIV; 11, fracción VII, y 14, fracción III de la Ley para Impulsar el Incremento Sostenido de la Productividad y la Competitividad de la Economía Nacional, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de marzo de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los dieciséis días del mes de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
