@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2016-12-01
+last_reform_dof: 2017-05-19
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_011216.doc
-archived: https://web.archive.org/web/20170518231608/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_011216.doc
-source_sha256: 4e42511f8380a6bbaa05e4ff97c953535e613a76cde55cde61ebecf6d8d4e908
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_190517.doc
+archived: https://web.archive.org/web/20190711031607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_190517.doc
+source_sha256: 9ee2ca44f723041fde8bb024f292e9ea9afcf5b279da3614ae076cac010bdb0c
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-12-2016
+Última reforma publicada DOF 19-05-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -45,7 +45,9 @@ La Ley es de observancia general en toda la República y sus disposiciones son d
 
 ### Artículo 2.
 
-La autoridad encargada de la aplicación de esta Ley es la Secretaría de Economía quien, en el ámbito de su competencia, celebrará convenios para establecer los procedimientos de coordinación en materia de apoyo a la micro, pequeña y mediana empresa, entre las Autoridades Federales, Estatales, del Distrito Federal y Municipales, para propiciar la planeación del desarrollo integral de cada Entidad Federativa, del Distrito Federal y de los Municipios, en congruencia con la planeación nacional.
+La autoridad encargada de la aplicación de esta Ley es la Secretaría de Economía quien, en el ámbito de su competencia, celebrará convenios para establecer los procedimientos de coordinación en materia de apoyo a la micro, pequeña y mediana empresa, entre las Autoridades Federales, Estatales, Municipales y las demarcaciones territoriales de la Ciudad de México, para propiciar la planeación del desarrollo integral de cada Entidad Federativa, de los Municipios y las demarcaciones territoriales de la Ciudad de México, en congruencia con la planeación nacional.
+
+*Párrafo reformado DOF 19-05-2017*
 
 La Secretaría de Economía en el ámbito de su competencia, podrá convenir con particulares para concertar las acciones necesarias para la coordinación en materia de apoyos a la micro, pequeña y mediana empresa.
 
@@ -77,11 +79,15 @@ Se incluyen productores agrícolas, ganaderos, forestales, pescadores, acuiculto
 
 IV. Competitividad: La calidad del ambiente económico e institucional para el desarrollo sostenible y sustentable de las actividades privadas y el aumento de la productividad; y a nivel empresa, la capacidad para mantener y fortalecer su rentabilidad y participación de las MIPYMES en los mercados, con base en ventajas asociadas a sus productos o servicios, así como a las condiciones en que los ofrecen;
 
-V. Sector Público: Dependencias y entidades de la Administración Pública Federal, Estatal y Municipal, así como del Distrito Federal;
+V. Sector Público: Dependencia y entidades de la Administración Pública Federal, Estatal, Municipal y las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-05-2017*
 
 VI. Sectores: Los sectores privado, social y del conocimiento;
 
-VII. Organizaciones Empresariales: Las Cámaras Empresariales y sus Confederaciones en su carácter de organismos de interés público; así como las asociaciones, instituciones y agrupamientos que representen a las MIPYMES como interlocutores ante la Federación, las Entidades Federativas, el Distrito Federal y los Municipios;
+VII. Organizaciones Empresariales: Las Cámaras Empresariales y sus Confederaciones en su carácter de organismos de interés público; así como las asociaciones, instituciones y agrupamientos que representen a las MIPYMES como interlocutores ante la Federación, las Entidades Federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-05-2017*
 
 VIII. Cadenas Productivas: Sistemas productivos que integran conjuntos de empresas que añaden valor agregado a productos o servicios a través de las fases del proceso económico;
 
@@ -91,7 +97,9 @@ X. Consultoría: Servicio empresarial que consiste en la transferencia de conoci
 
 XI. Capacitación: Servicio empresarial que consiste en la impartición de cursos, talleres y metodologías, con la finalidad de mejorar las capacidades y habilidades de los recursos humanos de las empresas que reciben la atención;
 
-XII. Programas: Esquemas para la ejecución de acciones y participación de la Federación, las Entidades Federativas, del Distrito Federal y de los Municipios;
+XII. Programas: Esquemas para la ejecución de acciones y participación de la Federación, las Entidades Federativas, los Municipios y las demarcaciones territoriales de la ciudad de México;
+
+*Fracción reformada DOF 19-05-2017*
 
 XIII. Actividades de Fomento: Acciones económicas, jurídicas, sociales, comerciales, de Capacitación o tecnológicas, que contribuyen al desarrollo y competitividad de las MIPYMES, que establezca el Reglamento de esta Ley;
 
@@ -99,9 +107,9 @@ XIV. Sistema: El Sistema Nacional para el Desarrollo de la Competitividad de la 
 
 XV. Consejo: El Consejo Nacional para la Competitividad de la Micro, Pequeña y Mediana Empresa;
 
-XVI. Consejo Estatal: El Consejo que en cada Entidad Federativa o en el Distrito Federal se establezca para la Competitividad de la Micro, Pequeña y Mediana Empresa;
+XVI. Consejo Estatal: El Consejo que en cada Entidad Federativa se establezca para la Competitividad de la Micro, Pequeña y Mediana Empresa, y
 
-*Fracción reformada DOF 01-12-2016*
+*Fracción reformada DOF 01-12-2016, 19-05-2017*
 
 XVII. Reglamento: El Reglamento de esta Ley, y
 
@@ -119,7 +127,9 @@ I. Establecer:
 
 a) Las bases para la planeación y ejecución de las actividades encaminadas al desarrollo de las MIPYMES en el marco de esta Ley;
 
-b) Las bases para la participación de la Federación, de las Entidades Federativas, del Distrito Federal, de los Municipios y de los Sectores para el desarrollo de las MIPYMES;
+b). Las bases para la participación de la Federación, de las Entidades Federativas, de los Municipios y las demarcaciones territoriales de la Ciudad de México y de los Sectores para el desarrollo de las MIPYMES;
+
+*Inciso reformado DOF 19-05-2017*
 
 c) Los instrumentos para la evaluación y actualización de las políticas, Programas, instrumentos y Actividades de Fomento para la productividad y competitividad de las MIPYMES, que proporcionen la información necesaria para la toma de decisiones en materia de apoyo empresarial, y
 
@@ -163,7 +173,9 @@ La Secretaría diseñará, fomentará y promoverá la creación de instrumentos 
 
 ### Artículo 8.
 
-Los esquemas a que se refiere el artículo anterior, podrán ser acordados con los Organismos Empresariales, los Gobiernos de las Entidades Federativas, del Distrito Federal y de los Municipios, así como con entidades financieras.
+Los esquemas a que se refiere el artículo anterior, podrán ser acordados con los Organismos Empresariales, los Gobiernos de las Entidades Federativas, de los Municipios y las demarcaciones territoriales de la Ciudad de México, así como con entidades financieras.
+
+*Artículo reformado DOF 19-05-2017*
 
 ### Artículo 9.
 
@@ -189,9 +201,13 @@ V. Perspectiva de género.
 
 La planeación y ejecución de las políticas y acciones de fomento para la competitividad de las MIPYMES debe atender los siguientes criterios:
 
-I. Propiciar la participación y toma de decisiones de las Entidades Federativas, del Distrito Federal y de los Municipios, en un marco de federalismo económico;
+I. Propiciar la participación y toma de decisiones de las Entidades Federativas, de los Municipios y las demarcaciones territoriales de la Ciudad de México, en un marco de federalismo económico;
 
-II. Procurar esquemas de apoyo a las MIPYMES a través de la concurrencia de recursos de la Federación, de las Entidades Federativas, del Distrito Federal y de los Municipios, así como de los Sectores;
+*Fracción reformada DOF 19-05-2017*
+
+II. Procurar esquemas de apoyo a las MIPYMES a través de la concurrencia de recursos de la Federación, de las Entidades Federativas, de los Municipios y las demarcaciones territoriales de la Ciudad de México, así como de los Sectores.
+
+*Fracción reformada DOF 19-05-2017*
 
 III. Enfocar los esfuerzos de acuerdo con las necesidades, el potencial y las vocaciones regionales, estatales y municipales, atendiendo la perspectiva de género e impulsando en todo momento la igualdad entre mujeres y hombres;
 
@@ -207,9 +223,13 @@ VII. Propiciar nuevos instrumentos de apoyo a las MIPYMES considerando las tende
 
 VIII. Contar con mecanismos de medición de avances para evaluar el impacto de las políticas de apoyo a las MIPYMES, y
 
-IX. Promover que las dependencias y entidades de la Administración Pública Federal y sus delegaciones en las Entidades Federativas y en el Distrito Federal realicen la planeación de sus adquisiciones de bienes, contratación de servicios y realización de obra pública para destinarlas a las MIPYMES de manera gradual, hasta alcanzar un mínimo del 35%, conforme a la normativa aplicable.
+IX. Promover que las dependencias y entidades de la Administración Pública Federal y sus delegaciones en las Entidades Federativas realicen la planeación de sus adquisiciones de bienes, contratación de servicios y realización de obra pública para destinarlas a las MIPYMES de manera gradual, hasta alcanzar un mínimo del 35%, conforme a la normativa aplicable.
 
-Con el objeto de lograr la coordinación efectiva de los programas de fomento a las MIPYMES y lograr una mayor efectividad en la aplicación de los recursos, en las Entidades Federativas donde exista el Consejo Estatal todos los convenios serán firmados por el gobierno estatal o del Distrito Federal, en donde no existan, la Secretaría podrá firmar los convenios de manera directa con los Municipios y los Sectores.
+*Fracción reformada DOF 19-05-2017*
+
+Con el objeto de lograr la coordinación efectiva de los Programas de fomento a las MIPYMES y lograr una mayor efectividad en la aplicación de los recursos, en las Entidades Federativas donde exista el Consejo Estatal, todos los convenios serán firmados por el gobierno estatal o de la Ciudad de México, en donde no existan, la Secretaría podrá firmar los convenios de manera directa con los Municipios, las demarcaciones territoriales de la Ciudad de México y los Sectores.
+
+*Párrafo reformado DOF 19-05-2017*
 
 ### Artículo 11.
 
@@ -243,9 +263,13 @@ I. La Secretaría promoverá ante las instancias competentes que los programas y
 
 II. Impulsar un entorno favorable para la creación, desarrollo y crecimiento con calidad de las MIPYMES;
 
-III. Promover con las Entidades Federativas, el Distrito Federal y con los Municipios, la celebración de convenios para coordinar las acciones e instrumentos de apoyo a las MIPYMES de conformidad con los objetivos de la presente Ley;
+III. Promover con las Entidades Federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, la celebración de convenios para coordinar las acciones e instrumentos de apoyo a las MIPYMES de conformidad con los objetivos de la presente Ley;
 
-IV. Evaluar de manera conjunta con las Entidades Federativas, el Distrito Federal y con los Municipios, los resultados de los convenios a que se refiere el inciso anterior para formular nuevas acciones. Lo anterior, sin perjuicio de las facultades de las autoridades competentes en la materia;
+*Fracción reformada DOF 19-05-2017*
+
+IV. Evaluar de manera conjunta con las Entidades Federativas, con los Municipios y las demarcaciones territoriales de la Ciudad de México, los resultados de los convenios a que se refiere la fracción anterior para formular nuevas acciones. Lo anterior, sin perjuicio de las facultades de las autoridades competentes en la materia;
+
+*Fracción reformada DOF 19-05-2017*
 
 V. Evaluar anualmente el desempeño de la Competitividad nacional en relación al entorno internacional;
 
@@ -263,11 +287,15 @@ Para tal efecto, las dependencias y entidades de la Administración Pública Fed
 
 ### Artículo 13.
 
-La Secretaría promoverá la participación de las Entidades Federativas, del Distrito Federal y de los Municipios, a través de los convenios que celebre para la consecución de los objetivos de la presente Ley, de acuerdo a lo siguiente:
+La Secretaría promoverá la participación de las Entidades Federativas, de los Municipios y las demarcaciones territoriales de la Ciudad de México, a través de los convenios que celebre para la consecución de los objetivos de la presente Ley, de acuerdo a lo siguiente:
+
+*Párrafo reformado DOF 19-05-2017*
 
 I. Un entorno favorable para la creación, desarrollo y crecimiento con calidad de las MIPYMES considerando las necesidades, el potencial y vocación de cada región;
 
-II. La celebración de acuerdos con las dependencias y entidades de la Administración Pública Federal, las Entidades Federativas, el Distrito Federal, los Municipios o grupos de Municipios, para una promoción coordinada de las acciones de fomento para la competitividad de las MIPYMES, que desarrollen las propuestas regionales y la concurrencia de Programas y proyectos;
+II. La celebración de acuerdos con las dependencias y entidades de la Administración Pública Federal, las Entidades Federativas, los Municipios o grupos de Municipios y las demarcaciones territoriales de la Ciudad de México o grupos de las demarcaciones territoriales de la Ciudad de México, para una promoción coordinada de las acciones de fomento para la competitividad de las MIPYMES, que desarrollen las propuestas regionales y la concurrencia de Programas y proyectos;
+
+*Fracción reformada DOF 19-05-2017*
 
 III. Participar en el desarrollo de un sistema general de información y consulta para la planeación sobre los sectores productivos y Cadenas Productivas;
 
@@ -407,7 +435,9 @@ El presidente, a través del secretario técnico, convocará a las sesiones ordi
 
 ### Artículo 21.
 
-El domicilio del Consejo será en el Distrito Federal y sesionará en las instalaciones de la Secretaría, siempre que éste no acuerde una sede alterna.
+El domicilio del Consejo será en la Ciudad de México y sesionará en las instalaciones de la Secretaría, siempre que éste no acuerde una sede alterna.
+
+*Artículo reformado DOF 19-05-2017*
 
 ### Artículo 22.
 
@@ -439,25 +469,35 @@ XI. Instituir los premios nacionales que reconozcan la competitividad de las MIP
 
 ### Artículo 23.
 
-En cada Entidad Federativa y en el Distrito Federal se podrá conformar un Consejo Estatal para la Competitividad de la Micro, Pequeña y Mediana Empresa, que estudiará y propondrá en el ámbito regional, estatal y municipal, medidas de apoyo para el desarrollo de la competitividad de las MIPYMES a través del análisis de las propuestas surgidas del sector público y de los Sectores.
+En cada Entidad Federativa se podrá conformar un Consejo Estatal para la Competitividad de la Micro, Pequeña y Mediana Empresa, que estudiará y propondrá en el ámbito regional, estatal, municipal y de las demarcaciones territoriales de la Ciudad de México, medidas de apoyo para el desarrollo de la competitividad de las MIPYMES a través del análisis de las propuestas surgidas del sector público y de los Sectores.
+
+*Párrafo reformado DOF 19-05-2017*
 
 El Consejo Estatal estará sujeto a los lineamientos que emita el Consejo.
 
 ### Artículo 24.
 
-El Consejo Estatal será presidido por el secretario de desarrollo económico o su equivalente en cada Entidad Federativa o Distrito Federal, quien informará periódicamente al Consejo los resultados obtenidos en el desarrollo de sus actividades.
+El Consejo Estatal será presidido por el secretario de desarrollo económico o su equivalente en cada Entidad Federativa, quien informará periódicamente al Consejo los resultados obtenidos en el desarrollo de sus actividades.
+
+*Párrafo reformado DOF 19-05-2017*
 
 Para que sesione válidamente, el Consejo Estatal deberá contar con la asistencia de por lo menos la mitad más uno de sus miembros y siempre que se cuente con la asistencia del secretario técnico del Consejo Estatal, o su suplente. Dicho Consejo se reunirá trimestralmente de manera ordinaria, de acuerdo con el calendario que se apruebe en la primera sesión ordinaria del ejercicio, pudiendo celebrar las reuniones extraordinarias que se requieran.
 
-El Consejo Estatal contará con un secretario técnico, que será el delegado de la Secretaría en el Distrito Federal o en la Entidad Federativa de que se trate, quien tendrá la función de dar seguimiento a los acuerdos que de él emanen, así como apoyar al secretario técnico del Consejo para coordinar acciones con el Consejo Estatal.
+El Consejo Estatal contará con un secretario técnico, que será el delegado de la Secretaría en la Entidad Federativa de que se trate, quien tendrá la función de dar seguimiento a los acuerdos que de él emanen, así como apoyar al secretario técnico del Consejo para coordinar acciones con el Consejo Estatal.
 
-Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el caso del Gobierno Estatal o del Distrito Federal, deberá tener al menos un nivel jerárquico inferior inmediato al del propietario.
+*Párrafo reformado DOF 19-05-2017*
+
+Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el caso del Gobierno de las Entidades Federativas, deberá tener al menos un nivel jerárquico inferior inmediato al del propietario.
+
+*Párrafo reformado DOF 19-05-2017*
 
 ### Artículo 25.
 
 El Consejo Estatal deberá integrarse por un número no mayor al establecido para el Consejo, debiendo estar representados cada uno de los Sectores y delegados en la Entidad Federativa de las dependencias y entidades de la Administración Pública Federal que tengan Programas para las MIPYMES.
 
-El Consejo Estatal podrá invitar a participar en las sesiones, con voz pero sin voto, a las distintas dependencias, entidades, Municipios, y en el caso del Distrito Federal a sus delegaciones, así como también a especialistas en los temas a discusión.
+El Consejo Estatal podrá invitar a participar en las sesiones, con voz pero sin voto, a las distintas dependencias, entidades, Municipios y a las demarcaciones territoriales de la Ciudad de México, así como también a especialistas en los temas a discusión.
+
+*Párrafo reformado DOF 19-05-2017*
 
 ### Artículo 26.
 
@@ -467,7 +507,9 @@ I. Evaluar y proponer medidas de apoyo para promover la competitividad de las Ca
 
 II. Promover mecanismos para el cumplimiento de los objetivos de esta Ley, y
 
-III. Discutir y analizar las propuestas que realicen los Municipios, y en el caso del Distrito Federal sus delegaciones, y los Sectores para el desarrollo y cumplimiento de los objetivos de esta Ley.
+III. Discutir y analizar las propuestas que realicen los Municipios, las demarcaciones territoriales de la Ciudad de México y los Sectores para el desarrollo y cumplimiento de los objetivos de esta Ley.
+
+*Fracción reformada DOF 19-05-2017*
 
 ## Transitorios
 
@@ -576,3 +618,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 18 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 19 de mayo de 2017*
+
+**Artículo Único.-** Se reforman los artículos 2, párrafo primero; 3, fracciones V, VII, XII y XVI; 4, fracción I, inciso b); 8; 10, fracciones I, II, IX y último párrafo; 12, fracciones III y IV; 13, párrafo primero y fracción II; 21; 23; 24, párrafos primero, tercero y cuarto; 25, párrafo segundo; y 26, fracción III, de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal y las Secretarías del ramo competentes, deberán realizar las adecuaciones normativas al Reglamento de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+Ciudad de México, a 6 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
