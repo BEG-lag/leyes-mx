@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2016-04-21
+last_reform_dof: 2017-05-19
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_210416.doc
-archived: https://web.archive.org/web/20160429195542/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_210416.doc
-source_sha256: bdfe8ceb6cf4b72b28fbbadedb5aac5e86cec4f59eb0684ac5a599ecdffc374d
-retrieved: 2016-04-29
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_190517.doc
+archived: https://web.archive.org/web/20170622023816/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_190517.doc
+source_sha256: 277ce5c0df609e59c3dc9b14c37edf60dfdda76430febf67338c6975d4a749ef
+retrieved: 2017-06-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada 21-04-2016
+Última reforma publicada 19-05-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -655,7 +655,9 @@ I. VISITANTE SIN PERMISO PARA REALIZAR ACTIVIDADES REMUNERADAS. Autoriza al extr
 
 II. VISITANTE CON PERMISO PARA REALIZAR ACTIVIDADES REMUNERADAS. Autoriza al extranjero que cuente con una oferta de empleo, con una invitación por parte de alguna autoridad o institución académica, artística, deportiva o cultural por la cual perciba una remuneración en el país, o venga a desempeñar una actividad remunerada por temporada estacional en virtud de acuerdos interinstitucionales celebrados con entidades extranjeras, para permanecer en territorio nacional por un tiempo ininterrumpido no mayor a ciento ochenta días, contados a partir de la fecha de entrada.
 
-III. VISITANTE REGIONAL. Autoriza al extranjero nacional o residente de los países vecinos para ingresar a las regiones fronterizas con derecho a entrar y salir de las mismas cuantas veces lo deseen, sin que su permanencia exceda de tres días y sin permiso para recibir remuneración en el país.
+III. VISITANTE REGIONAL. Autoriza al extranjero nacional o residente de los países vecinos para ingresar a las regiones fronterizas con derecho a entrar y salir de las mismas cuantas veces lo deseen, sin que su permanencia exceda de siete días y sin permiso para recibir remuneración en el país.
+
+*Párrafo reformado DOF 19-05-2017*
 
 Mediante disposiciones de carácter administrativo, la Secretaría establecerá la vigencia de las autorizaciones y los municipios y entidades federativas que conforman las regiones fronterizas, para efectos del otorgamiento de la condición de estancia de visitante regional.
 
@@ -1730,3 +1732,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 16 de marzo de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciocho de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción III del artículo 52 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 19 de mayo de 2017*
+
+**Artículo Único.-** Se reforma la fracción III del artículo 52 de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
