@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2017-04-14
+last_reform_dof: 2017-05-19
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_140417.doc
-archived: https://web.archive.org/web/20170518233325/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_140417.doc
-source_sha256: 01e25831c4a153d4ad37b43475caea686cf9dff1841a733e99e13b923f54934b
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_190517.doc
+archived: https://web.archive.org/web/20170622063519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_190517.doc
+source_sha256: 9e28e06a97dbb59cbecf126e4745daa1f1aa2c858c863e899ec70e01f1ff2bcf
+retrieved: 2017-06-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-04-2017
+Última reforma publicada DOF 19-05-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -77,7 +77,13 @@ XVI. Secretaría de la Junta Directiva: El Secretario o secretarios de la comisi
 
 XVII. Sistema Electrónico: El Sistema de Registro de Asistencia, Votación y Audio Automatizado, y
 
-XVIII. Vicepresidente: El Vicepresidente de la Mesa Directiva de la Cámara de Diputados.
+XVIII. Sitio Electrónico de la Cámara: Página Oficial de la Cámara de Diputados, y
+
+*Fracción adicionada DOF 19-05-2017*
+
+XIX. Vicepresidente: El Vicepresidente de la Mesa Directiva de la Cámaras (sic DOF 19-05-2017) de Diputados.
+
+*Fracción reformada y recorrida DOF 19-05-2017*
 
 ##### Artículo 3.
 
@@ -973,7 +979,7 @@ III. Conocimiento y atención.
 
 3\. La ampliación del turno será el envío a más comisiones, en razón de la correspondencia por cuanto a la materia.
 
-##### Articulo 72.
+##### Artículo 72.
 
 1\. La declinatoria de competencia será la solicitud de modificación de turno hecha por una comisión, que presentará el Presidente de la Junta Directiva, a través de escrito dirigido al Presidente para no conocer un asunto determinado, cuando considere que no corresponde a su materia.
 
@@ -2207,9 +2213,13 @@ XVI. Ordenar el envío de la documentación pertinente a la Gaceta para su publi
 
 *Fracción recorrida DOF 20-04-2011*
 
-XVII. Exhortar a los diputados y diputadas integrantes que no asistan a las reuniones de la comisión o comité para que participen en las subsecuentes reuniones. Asimismo, comunicar a la Junta los casos en que se acumulen tres faltas consecutivas, sin causa justificada, para conocimiento de los coordinadores de los grupos y los efectos que correspondan.
+XVII. Ordenar el envío de los dictámenes aprobados a la Secretaría de Servicios Parlamentarios para su publicación en el sitio electrónico de la Cámara y,
 
-*Fracción reformada y recorrida DOF 20-04-2011*
+*Fracción adicionada DOF 19-05-2017*
+
+XVIII. Exhortar a los diputados y diputadas integrantes que no asistan a las reuniones de la comisión o comité para que participen en las subsecuentes reuniones. Asimismo, comunicar a la Junta los casos en que se acumulen tres faltas consecutivas, sin causa justificada, para conocimiento de los coordinadores de los grupos y los efectos que correspondan.
+
+*Fracción reformada y recorrida DOF 20-04-2011. Recorrida DOF 19-05-2017*
 
 2\. Los presidentes de las Juntas Directivas serán responsables de los expedientes que pasen a su estudio y dictamen.
 
@@ -2742,6 +2752,10 @@ I. Los aprobados en sentido positivo, se remitirán a la Mesa Directiva para que
 II. El aprobado en sentido negativo, se enviará a la Mesa Directiva para su archivo como asunto total y definitivamente concluido.
 
 3\. En el caso de los dictámenes que resuelvan proposiciones, la comisión estará obligada a informar al proponente su determinación.
+
+4\. En todos los casos, los dictámenes aprobados en las comisiones serán enviados a la Secretaría de Servicios Parlamentarios para efectos de la publicación de su encabezado en la Gaceta y en el sitio electrónico de la Cámara; dicha publicación no tendrá carácter de declaratoria de publicidad.
+
+*Numeral adicionado DOF 19-05-2017*
 
 ##### Artículo 181.
 
@@ -3492,6 +3506,10 @@ XXIX. Todos aquellos asuntos o labores de la Cámara que el Presidente considere
 ##### Artículo 242.
 
 1\. Los servicios de información en Internet de la Cámara son el medio por el que se da a conocer su estructura, composición, información legislativa, actividades y otros temas de interés general, así como las cuentas oficiales en las principales redes sociales, mismas que deberán encontrarse continuamente actualizadas y vigentes.
+
+2\. El sitio electrónico de la Cámara deberá difundir la información sistematizada de los dictámenes que hayan sido objeto de Declaratoria de Publicidad, así como las minutas que le sean turnadas a la Cámara.
+
+*Numeral adicionado DOF 19-05-2017*
 
 *Artículo reformado DOF 28-12-2016*
 
@@ -4302,3 +4320,17 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Tercero.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 5 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adicionan los artículos 2, 150, 180 y 242 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 19 de mayo de 2017*
+
+**Artículo Único.-** Se adicionan la fracción XVIII, recorriéndose en su orden la actual, al numeral 1 del artículo 2; la fracción XVII, recorriéndose en su orden la actual, al numeral 1 del artículo 150; un numeral 4 al artículo 180; y un numeral 2 al artículo 242 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
