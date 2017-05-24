@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2015-01-27
+last_reform_dof: 2017-05-24
 articles: 231
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_270115.doc
-archived: https://web.archive.org/web/20150316022756/http://www.diputados.gob.mx/LeyesBiblio/doc/84_270115.doc
-source_sha256: a5f00f545e78cce7abdc2c09c17a7602c8502ddb28ffe4ea28c113f36fed8eb6
-retrieved: 2015-03-16
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_240517.doc
+archived: https://web.archive.org/web/20190212205443/http://www.diputados.gob.mx/LeyesBiblio/doc/84_240517.doc
+source_sha256: 751150998c2f5efe95b2aef390aaf1d26e53b4af483c7cad76ec4a6e16ffc3a3
+retrieved: 2019-02-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-01-2015
+Última reforma publicada DOF 24-05-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1424,6 +1424,10 @@ II. Tener depósitos al fondo de por lo menos 6 años a su favor, excepción hec
 III. Antecedentes militares;
 
 IV. En el caso de cónyuges militares que sean beneficiarios de esta Ley, se podrán otorgar individual o mancomunadamente;
+
+También podrán mancomunarse los créditos de cónyuges que no pertenezcan a las Fuerzas Armadas y que por su actividad laboral sean beneficiarios de créditos del Fondo de la Vivienda del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, de la Comisión Nacional de Vivienda o de cualquier otra institución de seguridad social que otorgue esta prestación a cónyuges o concubinos de militares para adquirir vivienda; así como para la adquisición, construcción, reparación, ampliación o mejoramiento de sus habitaciones o al pago de los pasivos que tengan por los conceptos anteriores;
+
+*Párrafo adicionado DOF 24-05-2017*
 
 V. Se podrán otorgar créditos por segunda ocasión sólo que exista disponibilidad en el fondo y no existan solicitudes de militares que no hayan tenido este beneficio, y
 
@@ -3058,3 +3062,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona el artículo 108 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 24 de mayo e 2017*
+
+**Artículo Único.** Se adiciona un párrafo segundo a la fracción IV del artículo 108 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro del término de 45 días posteriores a la entrada en vigor del presente Decreto, el Ejecutivo Federal y la Secretaría del ramo competente, deberán realizar las adecuaciones normativas al Reglamento de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas.
+
+Ciudad de México, a 4 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecinueve de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
