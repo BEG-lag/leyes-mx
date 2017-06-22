@@ -3,12 +3,12 @@ title: Ley del Servicio Militar
 abbreviation: LSM
 slug: lsm
 published_dof: 1940-09-11
-last_reform_dof: 1998-01-23
+last_reform_dof: 2017-06-22
 articles: 65
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/97.doc
-archived: https://web.archive.org/web/20130626004153/http://www.diputados.gob.mx/LeyesBiblio/doc/97.doc
-source_sha256: 233f34773fb8e4e7dd9487418bf5182537625661847b5378a96ebae7fcc4602d
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/97_220617.doc
+archived: https://web.archive.org/web/20181105065131/http://www.diputados.gob.mx:80/LeyesBiblio/doc/97_220617.doc
+source_sha256: 003223a4db031b6d150793c8d36d380b341ae22f9dce8edce60a587959c5e4a7
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de septiembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-01-1998
+Última reforma publicada DOF 22-06-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,11 +43,11 @@ A los extranjeros que deban prestar servicios militares en México, se les aplic
 
 *Artículo reformado DOF 25-11-1942*
 
-## ARTICULO 2º.
+## ARTICULO 2°.
 
-Los establecimientos educativos de la Federación, los del Distrito Federal y Territorios Federales, los particulares incorporados y los de los Estados cuando estén sujetos al régimen de la coordinación federal, impartirán instrucción militar conforme a los reglamentos y disposiciones que, coordinados con la Secretaría de Educación Pública, expida la Secretaría de la Defensa Nacional, la cual tendrá a su cargo este servicio y designará a los instructores. En todo caso se cuidará de que la instrucción de este tipo que se imparta a las niñas, tienda a capacitarlas para labores propias de su sexo y conexas con el servicio militar.
+Se deroga.
 
-Los maestros y catedráticos, así como los miembros del personal administrativo de dichos establecimientos, para los efectos de esta ley y dentro de las obligaciones propias de la Reserva a que pertenezcan, tendrán el carácter de auxiliares de los instructores nombrados para sus respectivas Escuelas.
+*Artículo derogado DOF 22-06-2017*
 
 ## ARTICULO 3º.
 
@@ -470,3 +470,19 @@ En cumplimiento de lo dispuesto en la fracción I del artículo 89 de la Constit
 México, D.F., a 12 de diciembre de 1997.- Sen. Heladio Ramírez López, Presidente.- Dip. Luis Meneses Murillo, Presidente.- Sen. José Antonio Valdivia, Secretario.- Dip. Jaime Castro López, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los treinta días del mes de diciembre de mil novecientos noventa y siete.- Ernesto Zedillo Ponce de León.- Rúbrica.- El Secretario de Gobernación, Emilio Chuayffet Chemor.- Rúbrica.
+
+### DECRETO por el que se deroga el artículo 2o. de la Ley del Servicio Militar.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2017*
+
+**Artículo Único.-** Se deroga el artículo 2° de la Ley del Servicio Militar, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
