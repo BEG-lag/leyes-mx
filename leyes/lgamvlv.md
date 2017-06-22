@@ -3,12 +3,12 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2015-12-17
+last_reform_dof: 2017-06-22
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_171215.doc
-archived: https://web.archive.org/web/20160328120607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_171215.doc
-source_sha256: 9620527fb262431e09e2ea7bf003b653e7f5752e5c975476724bcbbcfef6e109
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_220617.doc
+archived: https://web.archive.org/web/20170708215215/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_220617.doc
+source_sha256: 4df5b4013d1c116af571db1ae3c6d4fef44462aa37fabcd631c8b1e4c183adf2
+retrieved: 2017-07-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 22-06-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -441,13 +441,17 @@ X. El Consejo Nacional para Prevenir la Discriminación;
 
 *Fracción recorrida DOF 18-05-2012, 04-06-2015*
 
-XI. El Sistema Nacional para el Desarrollo Integral de la Familia, y
+XI. El Sistema Nacional para el Desarrollo Integral de la Familia;
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015*
+*Fracción recorrida DOF 18-05-2012, 04-06-2015. Reformada DOF 22-06-2017*
 
-XII. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+XII. La Comisión Nacional para el Desarrollo de los Pueblos Indígenas, y
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015*
+*Fracción adicionada DOF 22-06-2017*
+
+XIII. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+
+*Fracción recorrida DOF 18-05-2012, 04-06-2015, 22-06-2017*
 
 ##### ARTÍCULO 37.
 
@@ -887,7 +891,9 @@ VIII. Impulsar programas locales para el adelanto y desarrollo de las mujeres y 
 
 IX. Proveer de los recursos presupuestarios, humanos y materiales, en coordinación con las autoridades que integran los sistemas locales, a los programas estatales y el Programa;
 
-X. Impulsar la creación de refugios para las víctimas conforme al modelo de atención diseñado por el Sistema;
+X. Impulsar y apoyar la creación, operación o fortalecimiento de los refugios para las víctimas conforme al modelo de atención diseñado por el Sistema;
+
+*Fracción reformada DOF 19-06-2017*
 
 XI. Promover programas de información a la población en la materia;
 
@@ -949,7 +955,9 @@ V. Apoyar la creación de programas de reeducación integral para los agresores;
 
 VI. Promover programas educativos sobre la igualdad y la equidad entre los géneros para eliminar la violencia contra las mujeres;
 
-VII. Apoyar la creación de refugios seguros para las víctimas;
+VII. Apoyar la creación, operación o el fortalecimiento de refugios para las víctimas, sus hijas e hijos de acuerdo con las condiciones establecidas en el Capítulo V de la presente Ley;
+
+*Fracción reformada DOF 19-06-2017*
 
 VIII. Participar y coadyuvar en la prevención, atención y erradicación de la violencia contra las mujeres;
 
@@ -1266,3 +1274,35 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 19 de junio de 2017*
+
+**Artículo Único.-** Se reforman las fracciones X del artículo 49 y VII del artículo 50 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan una fracción XIX al artículo 2, una fracción V al artículo 6, de la Ley de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas; y una fracción XII al artículo 36 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2017*
+
+**Artículo Segundo.** Se adiciona una fracción XII, recorriéndose la subsecuente al artículo 36 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
