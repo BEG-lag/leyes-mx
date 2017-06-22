@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2017-01-27
-articles: 647
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_270117.doc
-archived: https://web.archive.org/web/20170518225129/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_270117.doc
-source_sha256: c9b9446b3c10a141f53908851d4a71ad3a3213a5b269c4500159c3633ab96b8f
-retrieved: 2017-05-18
+last_reform_dof: 2017-06-22
+articles: 666
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_220617.doc
+archived: https://web.archive.org/web/20170708213631/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_220617.doc
+source_sha256: 6f9227af9776ec9cf2629ae2a0f7095307583da7f399cc27dc0841dd8fd19ac4
+retrieved: 2017-07-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-01-2017
+Última reforma publicada DOF 22-06-2017
+
+> Nota de vigencia: Las adiciones de una fracción XVI Bis al artículo 3o.; una fracción X Bis al artículo 7o.; y un artículo 161 Bis, publicadas en el DOF 22-06-2017, entrarán en vigor el 19 de diciembre de 2017.
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -156,6 +158,10 @@ XV Bis. El Programa Nacional de Prevención, Atención y Control del VIH/SIDA e 
 XVI. La prevención y el control de enfermedades no transmisibles y accidentes;
 
 *Fracción recorrida DOF 24-02-2005. Recorrida (antes fracción XVIII) DOF 10-06-2011*
+
+XVI Bis. El diseño, la organización, coordinación y vigilancia del Registro Nacional de Cáncer.
+
+*Fracción adicionada DOF 22-06-2017*
 
 XVII. La prevención de la discapacidad y la rehabilitación de las personas con discapacidad;
 
@@ -326,6 +332,10 @@ VIII bis.- Promover la incorporación, uso y aprovechamiento de las Tecnologías
 IX. Coadyuvar con las dependencias competentes a la regulación y control de la transferencia de tecnología en el área de salud;
 
 X. Promover el establecimiento de un sistema nacional de información básica en materia de salud;
+
+X Bis. Establecer, promover y coordinar el Registro Nacional de Cáncer.
+
+*Fracción adicionada DOF 22-06-2017*
 
 XI. Apoyar la coordinación entre las instituciones de salud y las educativas, para formar y capacitar recursos humanos para la salud;
 
@@ -2763,9 +2773,9 @@ Los trabajadores de la salud de la Secretaría de Salud y de los gobiernos de la
 
 #### Artículo 144.
 
-Las vacunaciones contra la tosferina, la difteria, el tétanos, la tuberculosis, la poliomielitis y el sarampión, así como otras contra enfermedades transmisibles que en el futuro estimare necesarias la Secretaría de Salud, serán obligatorias en los términos que fije esta dependencia. La misma Secretaría determinará los sectores de población que deban ser vacunados y las condiciones en que deberán suministrarse las vacunas, conforme a los programas que al efecto establezca, las que serán de observación obligatoria para las instituciones de salud.
+La vacunación contra enfermedades transmisibles, prevenibles por ese medio de inmunización, que estime necesaria la Secretaría de Salud, será obligatoria en los términos que fije dicha dependencia y de acuerdo con lo previsto en la presente Ley.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 19-06-2017*
 
 #### Artículo 145.
 
@@ -2841,6 +2851,128 @@ La Secretaría de Salud y los gobiernos de las entidades federativas, en el ámb
 
 *Artículo adicionado DOF 15-12-2008. Reformado DOF 17-03-2015*
 
+### CAPÍTULO II BIS · Vacunación
+
+*Capítulo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 1.
+
+Toda persona residente en el territorio nacional tiene derecho a recibir de manera universal y gratuita en cualquiera de las dependencias y entidades de la Administración Pública, tanto federal como local, del Sistema Nacional de Salud, las vacunas contenidas en el Programa de Vacunación Universal, de conformidad con esta Ley, independientemente del régimen de seguridad social o protección social al que pertenezca.
+
+Las personas que ejerzan la patria potestad, tutela, guarda o, en términos generales, sean responsables de menores o incapaces, estarán obligados a tomar todas las medidas necesarias para que éstos reciban las vacunas contenidas en el Programa de Vacunación Universal.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 2.
+
+Las dependencias y entidades de la Administración Pública, tanto federal como local, que forman parte del Sistema Nacional de Salud, deberán instrumentar mecanismos necesarios para garantizar la vacunación de las personas que forman parte de los grupos de población cautiva.
+
+Para efectos de esta Ley, por grupo de población cautiva se entiende al conjunto de personas que se encuentran bajo custodia en instituciones del Estado cuyo servicio es de cuidado, capacitación, control o que comparten de manera, tanto temporal como permanente, un área geográfica específica.
+
+Los responsables de las instituciones a que se refiere este artículo darán todas las facilidades y colaborarán en el desarrollo de las actividades de vacunación y control de las enfermedades prevenibles por vacunación.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 3.
+
+Las dependencias y entidades de la Administración Pública, tanto federal como local, y las personas físicas o morales de los sectores social y privado que constituyen el Sistema Nacional de Salud, en el ámbito de sus respectivas competencias, y de acuerdo con los lineamientos que al respecto establezca la Secretaría de Salud, deberán llevar a cabo campañas de comunicación permanentes, con el fin de informar a la población en general sobre los beneficios de las vacunas y el riesgo que representa tanto para la persona, como para la comunidad la falta de inmunización oportuna.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 4.
+
+Para efectos de este Capítulo, corresponde a la Secretaría de Salud:
+
+I. Definir, con la opinión del Consejo Nacional de Vacunación, los criterios y procedimientos para lograr el control, la eliminación o la erradicación de enfermedades prevenibles por vacunación;
+
+II. Emitir normas oficiales mexicanas relativas a la prestación de los servicios de vacunación, aplicación, manejo y conservación de las vacunas que se apliquen en territorio nacional;
+
+III. Dirigir el Programa de Vacunación Universal y coordinar las campañas y operativos de vacunación, tanto ordinarios como extraordinarios;
+
+IV. Implementar y coordinar el sistema de información en materia de vacunación y definir los lineamientos para su operación;
+
+V. Vigilar y evaluar las actividades de vacunación en todo el territorio nacional y aplicar las medidas necesarias para su adecuado desarrollo, y
+
+VI. Las demás que le señalen esta Ley y otras disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 5.
+
+En el Programa de Vacunación Universal se integrarán aquellas vacunas que determine la Secretaría de Salud, con la opinión del Consejo Nacional de Vacunación.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 6.
+
+Las dependencias y entidades de la Administración Pública, tanto federal como local, deberán participar con recursos humanos, materiales y financieros suficientes para la atención de los operativos y campañas de vacunación, tanto ordinarias como extraordinarias, cuando alguna de las autoridades sanitarias del país así lo requiera.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 7.
+
+El Consejo se regirá por las disposiciones contenidas en esta Ley, su reglamento interno y demás normativa aplicable, basando su actuación en la evidencia científica, así como en los criterios de racionalidad y objetividad.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 8.
+
+Las vacunas deberán ser aplicadas por personal de salud capacitado para tal efecto.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 9.
+
+La Cartilla Nacional de Vacunación es un documento gratuito, único, individual e intransferible, a través del cual se lleva el registro y el control de las vacunas que sean aplicadas a las personas.
+
+La Secretaría de Salud determinará las características y el formato único de la Cartilla Nacional de Vacunación, misma que deberá ser utilizada en todos los establecimientos de salud de los sectores público, social y privado, en todo el territorio nacional.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 10.
+
+Los establecimientos y el personal de salud de los sectores público, social y privado deberán registrar y notificar a la Secretaría de Salud la presencia de casos de enfermedades prevenibles por vacunación y eventos supuestamente atribuibles a dicha inmunización, de conformidad con lo que señale esta Ley y demás disposiciones aplicables.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 11.
+
+Todas las vacunas e insumos para su aplicación en seres humanos, que se utilicen en el país deberán ser de la mayor calidad disponible y cumplir con los requisitos sanitarios necesarios establecidos en esta Ley y las demás disposiciones jurídicas aplicables, a efecto de salvaguardar la seguridad en la administración de las vacunas.
+
+Los procedimientos para la autorización del registro, importación y liberación de vacunas serán considerados como prioritarios en razón de su importancia para la salud pública y la seguridad nacional. En casos de emergencia, dichos procedimientos se atenderán de manera inmediata.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 12.
+
+El Estado mexicano procurará el abasto y la distribución oportuna y gratuita, así como la disponibilidad de los insumos necesarios para las acciones de vacunación.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 13.
+
+Con base en lo establecido en el artículo anterior, la Cámara de Diputados asignará en cada ejercicio fiscal, los recursos presupuestarios suficientes para ese fin.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 14.
+
+La operación del Programa de Vacunación Universal en el ámbito local, corresponde a los gobiernos de las entidades federativas, quienes deberán contar con los recursos físicos, materiales y humanos necesarios.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 15.
+
+La Secretaría de Salud supervisará el cumplimiento de los indicadores de desempeño del Programa de Vacunación Universal que servirán como elemento para la vigilancia del uso eficiente de los recursos que se destinen a las acciones de inmunización.
+
+*Artículo adicionado DOF 19-06-2017*
+
+#### Artículo 157 Bis 16.
+
+La Secretaría de Salud promoverá la investigación, desarrollo y producción de vacunas en el territorio nacional, en coordinación con las instancias competentes.
+
+*Artículo adicionado DOF 19-06-2017*
+
 ### CAPITULO III · Enfermedades no Transmisibles
 
 #### Artículo 158.
@@ -2878,6 +3010,32 @@ La Secretaría de Salud coordinará sus actividades con otras dependencias y ent
 #### Artículo 161.
 
 Los profesionales, técnicos y auxiliares de la salud deberán rendir los informes que la autoridad sanitaria requiera acerca de las enfermedades no transmisibles, en los términos de los reglamentos que al efecto se expidan.
+
+### CAPÍTULO III BIS · Del Registro Nacional de Cáncer
+
+*Capítulo adicionado DOF 22-06-2017*
+
+#### Artículo 161 Bis.
+
+El Registro Nacional de Cáncer tendrá una base poblacional, se integrará de la información proveniente del Sistema Nacional de Información Básica en Materia de Salud y contará con la siguiente información:
+
+I. Información del paciente, que se agrupa en los siguientes rubros:
+
+a) Datos relacionados con la identidad, historial ocupacional y laboral, observando las disposiciones relativas a la protección de datos personales de los pacientes.
+
+b) Información demográfica.
+
+II. Información del tumor: Incluye la fecha de diagnóstico de cáncer; la localización anatómica; de ser el caso, la lateralidad; la incidencia y el estado de la enfermedad; la histología del tumor primario y su comportamiento.
+
+III. Información respecto al tratamiento que se ha aplicado al paciente y el seguimiento que se ha dado al mismo de parte de los médicos. Además, se incluirá información de curación y supervivencia.
+
+IV. La fuente de información utilizada para cada modalidad de diagnóstico y de tratamiento.
+
+V. Toda aquella información adicional que determine la Secretaría.
+
+La Secretaría integrará la información demográfica del Registro Nacional de Cáncer de todo el territorio nacional dividido en regiones norte, centro y sur.
+
+*Artículo adicionado DOF 22-06-2017*
 
 ### CAPITULO IV · Accidentes
 
@@ -4423,6 +4581,12 @@ Los actos a que se refiere este artículo sólo podrán realizarse con fines mé
 
 *Párrafo reformado DOF 27-05-1987*
 
+#### Artículo 235 Bis.
+
+La Secretaría de Salud deberá diseñar y ejecutar políticas públicas que regulen el uso medicinal de los derivados farmacológicos de la cannabis sativa, índica y americana o marihuana, entre los que se encuentra el tetrahidrocannabinol, sus isómeros y variantes estereoquímicas, así como normar la investigación y producción nacional de los mismos.
+
+*Artículo adicionado DOF 19-06-2017*
+
 #### Artículo 236.
 
 Para el comercio o tráfico de estupefacientes en el interior del territorio nacional, la Secretaría de Salud fijará los requisitos que deberán satisfacerse y expedirá permisos especiales de adquisición o de traspaso.
@@ -4431,7 +4595,9 @@ Para el comercio o tráfico de estupefacientes en el interior del territorio nac
 
 #### Artículo 237.
 
-Queda prohibido en el territorio nacional, todo acto de los mencionados en el artículo 235 de esta Ley, respecto de las siguientes substancias y vegetales: opio preparado, para fumar, diacetilmorfina o heroína, sus sales o preparados, cannabis sativa, índica y americana o marihuana, papaver somniferum o adormidera, papaver bactreatum y erythroxilon novogratense o coca, en cualquiera de sus formas, derivados o preparaciones.
+Queda prohibido en el territorio nacional, todo acto de los mencionados en el Artículo 235 de esta Ley, respecto de las siguientes substancias y vegetales: opio preparado, para fumar, diacetilmorfina o heroína, sus sales o preparados, papaver somniferum o adormidera, papaver bactreatum y erythroxilon novogratense o coca, en cualquiera de sus formas, derivados o preparaciones.
+
+*Párrafo reformado DOF 19-06-2017*
 
 Igual prohibición podrá ser establecida por la Secretaría de Salud para otras substancias señaladas en el artículo 234 de esta Ley, cuando se considere que puedan ser sustituidas en sus usos terapéuticos por otros elementos que, a su juicio, no originen dependencia.
 
@@ -4547,9 +4713,10 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 
 |   |   |   |
 |---|---|---|
-| Denominación<br>Común Internacional | Otras Denominaciones<br>Comunes o Vulgares | Denominación<br>Química |
+| Denominación Común Internacional | Otras Denominaciones Comunes o Vulgares | Denominación Química |
 |  |  |  |
-| CATINONA<br>MEFEDRONA | NO TIENE<br>4- METILMETCATITONA | (-)-(-aminopropiofenona.<br>2-methylamino-1ptolylpropan-1-one |
+| CATINONA | NO TIENE | (-)-(-aminopropiofenona. |
+| MEFEDRONA | 4- METILMETCATITONA | 2-methylamino-1ptolylpropan-1-one |
 | NO TIENE | DET | n,n-dietiltriptamina |
 | NO TIENE | DMA | dl-2,5-dimetoxi-(-metilfeniletilamina. |
 | NO TIENE | DMHP | 3-(1,2-dimetilhetil)-1-hidroxi-7,8,9,10-tetrahidro-6,6,9-trimetil-6H dibenzo (b,d) pirano. |
@@ -4569,7 +4736,6 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 | PSILOCIBINA | HONGOS ALUCINANTES DE CUALQUIER VARIEDAD BOTANICA, EN ESPECIAL LAS ESPECIES PSILOCYBE MEXICANA, STOPHARIA CUBENSIS Y CONOCYBE, Y SUS PRINCIPIOS ACTIVOS. | fosfato dihidrogenado de 3-(2-dimetil-aminoetil)-indol-4-ilo. |
 | NO TIENE | STP, DOM | 2-amino-1-(2,5 dimetoxi-4-metil) fenilpropano. |
 | TENOCICLIDINA | TCP | 1-[1-(2-tienil) ciclohexil]-piperi-dina. |
-| NO TIENE | THC | Tetrahidrocannabinol, los si-guientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas. |
 | CANABINOIDES<br>SINTÉTICOS | K2 |  |
 | NO TIENE | TMA | dl-3,4,5-trimetoxi--metilfeniletilamina. |
 | PIPERAZINA TFMPP | NO TIENE | 1,3- trifluoromethylphenylpiperazina |
@@ -4578,11 +4744,11 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 | SAFROL |  |  |
 | CIANURO DE BENCILO |  |  |
 
+*Párrafo con Tabla reformado DOF 19-06-2017*
+
 Cualquier otro producto, derivado o preparado que contenga las sustancias señaladas en la relación anterior y cuando expresamente lo determine la Secretaría de Salud o el Consejo de Salubridad General, sus precursores químicos y en general los de naturaleza análoga.
 
-*Fe de erratas a la fracción DOF 18-02-1988. Sustancias de la fracción adicionadas por Listado DOF 09-07-1996. Fracción reformada*
-
-DOF 07-01-2014
+*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 09-07-1996. Fracción reformada DOF 07-01-2014*
 
 II.- Las que tienen algún valor terapéutico, pero constituyen un problema grave para la salud pública, y que son:
 
@@ -4591,8 +4757,6 @@ AMOBARBITAL
 ANFETAMINA
 
 BUTORFANOL
-
-Sustancia adicionada por Listado DOF 24-10-1994
 
 CICLOBARBITAL
 
@@ -4616,9 +4780,11 @@ PENTOBARBITAL
 
 SECOBARBITAL.
 
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones mayores al 1%, los siguientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas.
+
 Y sus sales, precursores y derivados químicos.
 
-*Párrafo adicionado por Listado DOF 24-10-1994*
+*Fracción reformada por Listado DOF 24-10-1994. Fracción reformada DOF 19-06-2017*
 
 III.- Las que tienen valor terapéutico, pero constituyen un problema para la salud pública, y que son:
 
@@ -4754,9 +4920,7 @@ MEPROBAMATO
 
 TRIHEXIFENIDILO.
 
-*Fe de erratas a la fracción DOF 18-02-1988. Sustancias de la fracción adicionadas por Listado DOF 24-10-1994, 26-07-1995.*
-
-*Fracción reformada DOF 07-01-2014*
+*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Fracción reformada DOF 07-01-2014*
 
 IV.- Las que tienen amplios usos terapéuticos y constituyen un problema menor para la salud pública, y son:
 
@@ -4775,8 +4939,6 @@ BENZOFETAMINA
 BENZQUINAMINA
 
 BIPERIDENO
-
-Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 BUSPIRONA
 
@@ -4798,7 +4960,9 @@ CARBIDOPA
 
 CARBROMAL
 
-CLORIMIPRAMINA CLORHIDRATO
+CLORIMIPRAMINA
+
+CLORHIDRATO (sic DOF 19-06-2017)
 
 CLOROMEZANONA
 
@@ -4823,8 +4987,6 @@ FENOBARBITAL
 FLUFENAZINA
 
 FLUMAZENIL
-
-Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 HALOPERIDOL
 
@@ -4854,9 +5016,7 @@ METILPARAFINOL
 
 METIPRILONA
 
-NALOXONA
-
-NOR-PSEUDOEFEDRINA (+) CATINA
+NALOXONA NOR-PSEUDOEFEDRINA (+) CATINA (sic DOF 19-06-2017)
 
 NORTRIPTILINA
 
@@ -4876,17 +5036,15 @@ PROPILHEXEDRINA
 
 SERTRALINA
 
-Sustancia adicionada por Listado DOF 24-10-1994. Reformada (antes Certalina) por Listado DOF 26-07-1995
-
 SULPIRIDE
 
 TETRABENAZINA
 
+TETRAHIDROCANNABINOL, las que sean o contengan en concentraciones iguales o menores al 1%, los siguientes isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas.
+
 TIALBARBITAL
 
 TIOPENTAL
-
-Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 TIOPROPERAZINA
 
@@ -4896,11 +5054,7 @@ TRAMADOL
 
 TRAZODONE
 
-*Fe de erratas a la sustancia DOF 18-02-1988*
-
 TRAZOLIDONA
-
-Sustancia adicionada por Listado DOF 24-10-1994, 26-07-1995
 
 TRIFLUOPERAZINA
 
@@ -4910,9 +5064,13 @@ VINILBITAL.
 
 Y sus sales, precursores y derivados químicos.
 
-*Párrafo adicionado por Listado DOF 24-10-1994, 26-07-1995*
+*Fe de erratas a la fracción DOF 18-02-1988. Reformada por Listado DOF 24-10-1994, 26-07-1995. Fracción reformada DOF 19-06-2017*
 
 V.- Las que carecen de valor terapéutico y se utilizan corrientemente en la industria, mismas que se determinarán en las disposiciones reglamentarias correspondientes.
+
+Los productos que contengan derivados de la cannabis en concentraciones del 1% o menores de THC y que tengan amplios usos industriales, podrán comercializarse, exportarse e importarse cumpliendo los requisitos establecidos en la regulación sanitaria.
+
+*Párrafo adicionado DOF 19-06-2017*
 
 *Artículo reformado DOF 23-12-1987*
 
@@ -5462,9 +5620,9 @@ La importación y exportación de estupefacientes, substancias psicotrópicas y 
 
 #### Artículo 290.
 
-La Secretaría de Salud otorgará autorización para importar estupefacientes, substancias psicotrópicas, productos o preparados que los contengan, exclusivamente a;
+La Secretaría de Salud otorgará autorización para importar estupefacientes, substancias psicotrópicas, productos o preparados que los contengan, incluyendo los derivados farmacológicos de la cannabis sativa, índica y americana o marihuana, entre los que se encuentra el tetrahidrocannabinol, sus isómeros y variantes estereoquímicas, exclusivamente a:
 
-*Párrafo reformado DOF 27-05-1987*
+*Párrafo reformado DOF 27-05-1987, 19-06-2017*
 
 I. Las droguerías, para venderlos a farmacias o para las preparaciones oficinales que el propio establecimiento elabore, y
 
@@ -7216,15 +7374,33 @@ La observación personal consiste en la estrecha supervisión sanitaria de los p
 
 #### Artículo 408.
 
-Las autoridades sanitarias competentes ordenarán la vacunación de personas expuestas a contraer enfermedades transmisibles, en los siguientes casos:
+Las autoridades sanitarias competentes ordenarán la vacunación de personas como medida de seguridad, en los siguientes casos:
+
+*Párrafo reformado DOF 19-06-2017*
 
 I. Cuando no hayan sido vacunadas, en cumplimiento a lo establecido en el artículo 144 de esta Ley;
 
 II. En caso de epidemia grave;
 
-III. Si existiere peligro de invasión de dichos padecimientos en el territorio nacional, y
+III. Si existiere peligro de invasión de dichos padecimientos en el territorio nacional;
 
-IV. Cuando así se requiera de acuerdo con las disposiciones internacionales aplicables.
+*Fracción reformada DOF 19-06-2017*
+
+IV. Cuando así se requiera de acuerdo con las disposiciones internacionales aplicables;
+
+*Fracción reformada DOF 19-06-2017*
+
+V. Ante el riesgo de emergencia o aparición de nuevas enfermedades trasmisibles o agentes infecciosos en territorio nacional, o de alguna que se considere controlada, eliminada o erradicada, y
+
+*Fracción adicionada DOF 19-06-2017*
+
+VI. Ante un desastre natural que por sus características incremente el riesgo de aparición de enfermedades prevenibles por vacunación.
+
+*Fracción adicionada DOF 19-06-2017*
+
+Las acciones de inmunización extraordinaria, serán obligatorias para todos los individuos en el territorio nacional.
+
+*Párrafo adicionado DOF 19-06-2017*
 
 #### Artículo 409.
 
@@ -7334,9 +7510,9 @@ Se sancionará con multa hasta dos mil veces el salario mínimo general diario v
 
 #### Artículo 420.
 
-Se sancionará con multa de dos mil hasta seis mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 75, 121, 142, 147, 153, 198, 200, 204, 241, 259, 260, 265, 267, 304, 307, 341, 348, segundo y tercer párrafo, 349, 350 bis, 350 bis 2, 350 bis 3 y 373 de esta Ley.
+Se sancionará con multa de dos mil hasta seis mil veces la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 75, 121, 142, 147, 153, 157 Bis 10, 198, 200, 204, 241, 259, 260, 265, 267, 304, 307, 341, 348, segundo y tercer párrafo, 349, 350 Bis, 350 Bis 2, 350 Bis 3 y 373 de esta Ley.
 
-*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 28-06-2005, 18-01-2007*
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 28-06-2005, 18-01-2007, 19-06-2017*
 
 #### Artículo 421.
 
@@ -7693,6 +7869,16 @@ Se impondrá la sanción a que se refiere el presente artículo, al responsable 
 *Párrafo adicionado DOF 12-12-2011*
 
 *Artículo adicionado DOF 27-05-1987. Reformado DOF 26-05-2000, 05-11-2004*
+
+#### Artículo 462 Bis 1.
+
+Se aplicará de uno a nueve años de prisión y una multa de cien a mil veces la Unidad de Medida y Actualización, al que por sí o por interpósita persona:
+
+I. Cobre en una institución pública de salud la aplicación de una vacuna incluida en el Programa de Vacunación Universal o destinada a acciones ordinarias o extraordinarias de vacunación, y
+
+II. A sabiendas de ello, venda las vacunas que sean propiedad de las instituciones públicas del Sistema Nacional de Salud.
+
+*Artículo adicionado DOF 19-06-2017*
 
 #### Artículo 463.
 
@@ -10145,3 +10331,73 @@ de la Federación.
 Ciudad de México, a 14 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud y del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación el 19 de junio de 2017*
+
+**Artículo Primero.-** Se reforman los artículos 237, párrafo primero; 245, fracciones I, II y IV; 290, párrafo primero; y se adicionan el artículo 235 Bis y un segundo párrafo a la fracción V del artículo 245 de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** A partir de la entrada en vigor del presente Decreto, la Secretaría de Salud reforzará los programas y acciones a que hace referencia el Capítulo IV, del Título Décimo Primero de la Ley General de Salud, con énfasis en la prevención, tratamiento, rehabilitación, reinserción social y control del consumo de cannabis sativa, índica y americana o marihuana y sus derivados, por parte de niñas, niños y adolescentes, así como el tratamiento de las personas con adicción a dichos narcóticos.
+
+**Tercero.-** El Consejo de Salubridad General, a partir de los resultados de la investigación nacional, deberá conocer el valor terapéutico o medicinal que lleve a la producción de los fármacos que se deriven de la cannabis sativa, índica y americana o marihuana y sus derivados, para garantizar la salud de los pacientes.
+
+**Cuarto.-** La Secretaría de Salud tendrá 180 días a partir de la entrada en vigor del presente Decreto, para armonizar los reglamentos y normatividad en el uso terapéutico del TETRAHIDROCANNABINOL de los siguiente isómeros: ∆6a (10a), ∆6a (7), ∆7, ∆8, ∆9, ∆10, ∆9 (11) y sus variantes estereoquímicas.
+
+Ciudad de México, a 28 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Raúl Domínguez Rex, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de vacunación.
+
+*Publicado en el Diario Oficial de la Federación el 19 de junio de 2017*
+
+**Artículo Único.-** Se reforma el artículo 144; primer párrafo y fracciones III y IV del artículo 408; el artículo 420; y se adicionan las fracciones V y VI y último párrafo del artículo 408; un Capítulo II Bis, al Título Octavo, que comprende los artículos 157 Bis 1 a 157 Bis 16 y un artículo 462 Bis 1 de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se abroga el Decreto por el que se reforma el Consejo Nacional de Vacunación, publicado en el Diario Oficial de la Federación el 5 de julio de 2001.
+
+**Tercero.** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Cuarto.** La Secretaría de Salud contará con un plazo de noventa días hábiles para convocar e instalar el Consejo Nacional de Vacunación de conformidad con el presente Decreto. El Consejo Nacional de Vacunación tendrá un plazo de noventa días hábiles para emitir su Reglamento Interno, contados a partir de la fecha en que se celebre su sesión de instalación.
+
+**Quinto.** El Consejo de Salubridad General publicará en el Diario Oficial de la Federación los acuerdos que permitan instrumentar las acciones necesarias para enfrentar circunstancias epidemiológicas extraordinarias. Asimismo, la Secretaría de Salud y las demás dependencias y entidades de la Administración Pública que forman parte del Sistema Nacional de Salud, considerarán en sus respectivos proyectos de presupuesto la incorporación de las nuevas vacunas al Programa de Vacunación Universal conforme a la disponibilidad presupuestaria, en los términos previstos en el presente Decreto.
+
+**Sexto.** La Secretaría de Salud contará con un plazo máximo de hasta 360 días para emitir las disposiciones a que se refiere el presente Decreto.
+
+Ciudad de México, a 28 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2017*
+
+**Artículo Único.-** Se adicionan una fracción XVI Bis al artículo 3o.; una fracción X Bis al artículo 7o.; y un capítulo III Bis al Título Octavo denominado “Del Registro Nacional de Cáncer” que comprende el artículo 161 Bis de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los ciento ochenta días de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Secretaría emitirá el Reglamento del Registro Nacional de Cáncer en los sesenta días posteriores al inicio de vigencia del presente Decreto.
+
+**Tercero.** La Secretaría realizará las modificaciones a la Norma Oficial Mexicana y demás disposiciones administrativas relativas al Sistema Nacional de Información Básica en Materia de Salud que permitan la recopilación, integración y disposición de la información necesaria para la operación del Registro Nacional de Cáncer con base poblacional, garantizando la protección de datos personales de los pacientes de conformidad con la normatividad aplicable.
+
+**Cuarto.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado de la Secretaría de Salud para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 25 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
