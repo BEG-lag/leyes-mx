@@ -3,12 +3,12 @@ title: Ley de Vivienda
 abbreviation: LViv
 slug: lviv
 published_dof: 2006-06-27
-last_reform_dof: 2015-04-20
+last_reform_dof: 2017-06-23
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_200415.doc
-archived: https://web.archive.org/web/20160328121324/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_200415.doc
-source_sha256: 0f98c3b09cd6eda91418c1f85ddb1280c1b73eeb08265b00890725b8ffe98880
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LViv_230617.doc
+archived: https://web.archive.org/web/20181105071826/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LViv_230617.doc
+source_sha256: c8e8fdfc9b562be14fe660f01e234397a7c58b4220ee4b8e9075ea011354a8ef
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lviv.htm
 history_since: 2006-06-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-04-2015
+Últimas reformas publicadas DOF 23-06-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -575,7 +575,9 @@ La Comisión Intersecretarial será la instancia de carácter permanente del Eje
 
 #### ARTÍCULO 33.
 
-La Comisión Intersecretarial será presidida por el Titular del Ejecutivo Federal o por quien éste designe y estará integrada por los titulares de las siguientes secretarías de estado:
+La Comisión Intersecretarial será presidida por el Titular del Ejecutivo Federal, a través del Titular de la Secretaría de Desarrollo Agrario, Territorial y Urbano o por quien éste designe y estará integrada por los titulares de las siguientes secretarías de estado:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. Desarrollo Social;
 
@@ -975,7 +977,9 @@ Las dependencias y entidades de la Administración Pública Federal apoyarán de
 
 #### ARTÍCULO 81.
 
-El Gobierno Federal fomentará la utilización de insumos básicos para la construcción de vivienda, que cumplan con las normas oficiales mexicanas y las normas mexicanas.
+El Gobierno Federal fomentará en los tres órdenes de gobierno, en el ámbito de sus respectivas competencias, la utilización de insumos básicos para la construcción de vivienda, que cumplan con las normas oficiales mexicanas y las normas mexicanas, para que los mismos aseguren la calidad y sustentabilidad de la vivienda.
+
+*Artículo reformado DOF 23-06-2017*
 
 #### ARTÍCULO 82.
 
@@ -1182,3 +1186,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 10 de marzo de 2015.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Tomás Torres Mercado, Vicepresidente en funciones de Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Francisca Elena Corrales Corrales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a quince de abril de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 33 de la Ley de Vivienda.
+
+*Publicado en el Diario Oficial de la Federación el 23 de junio de 2017*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 33 de la Ley de Vivienda, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 81 de la Ley de Vivienda.
+
+*Publicado en el Diario Oficial de la Federación el 23 de junio de 2017*
+
+**Artículo Único.** Se reforma el artículo 81 de la Ley de Vivienda, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
