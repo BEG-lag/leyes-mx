@@ -3,12 +3,12 @@ title: Ley General de Protección Civil
 abbreviation: LGPC
 slug: lgpc
 published_dof: 2012-06-06
-last_reform_dof: 2017-04-07
+last_reform_dof: 2017-06-23
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_070417.doc
-archived: https://web.archive.org/web/20170518225235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPC_070417.doc
-source_sha256: c8a4cb548a7e464afda06255a39b521888a94771fd9c03c204285626b445a5be
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_230617.doc
+archived: https://web.archive.org/web/20170708220443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPC_230617.doc
+source_sha256: b891bb3a25fb3db5fff58e77d0dc8f9b508efc1e86be02938c0750881bd63cc7
+retrieved: 2017-07-08
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-04-2017
+Última reforma publicada DOF 23-06-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -133,9 +133,9 @@ XXXI. Identificación de Riesgos: Reconocer y valorar las pérdidas o daños pro
 
 *Fracción recorrida DOF 03-06-2014*
 
-XXXII. Infraestructura Estratégica: Aquella que es indispensable para la provisión de bienes y servicios públicos, y cuya destrucción o inhabilitación es una amenaza en contra de la seguridad nacional;
+XXXII. Infraestructura Estratégica: Aquella que es indispensable para la provisión de bienes y servicios públicos, y cuya destrucción o inhabilitación es una amenaza en contra de la seguridad nacional y ocasionaría una afectación a la población, sus bienes o entorno. La unidad mínima de dicha Infraestructura Estratégica es la Instalación vital;
 
-*Fracción recorrida DOF 03-06-2014*
+*Fracción recorrida DOF 03-06-2014. Reformada DOF 23-06-2017*
 
 XXXIII. Instrumentos Financieros de Gestión de Riesgos: Son aquellos programas y mecanismos de financiamiento y cofinanciamiento con el que cuenta el gobierno federal para apoyar a las instancias públicas federales y entidades federativas, en la ejecución de proyectos y acciones derivadas de la gestión integral de riesgos, para la prevención y atención de situaciones de emergencia y/o desastre de origen natural;
 
@@ -675,6 +675,10 @@ Los Programas Especiales de Protección Civil son el instrumento de planeación 
 
 El Programa Interno de Protección Civil se lleva a cabo en cada uno de los inmuebles para mitigar los riesgos previamente identificados y estar en condiciones de atender la eventualidad de alguna emergencia o desastre.
 
+Las instituciones o los particulares, de acuerdo a su presupuesto autorizado o posibilidad económica, podrán incorporar las innovaciones tecnológicas, digitales o virtuales, en la elaboración y difusión del Programa Interno de Protección Civil, así como para su vinculación con los Atlas de Riesgos.
+
+*Párrafo adicionado DOF 23-06-2017*
+
 Para la implementación del Programa Interno de Protección Civil cada instancia a la que se refiere el artículo siguiente, deberá crear una estructura organizacional específica denominada Unidad Interna de Protección Civil que elabore, actualice, opere y vigile este instrumento en forma centralizada y en cada uno de sus inmuebles.
 
 Para el caso de las unidades hospitalarias, en la elaboración del programa interno se deberán tomar en consideración los lineamientos establecidos en el Programa Hospital Seguro.
@@ -748,6 +752,10 @@ La normatividad correspondiente precisará y detallará todos los rubros que ata
 La Escuela Nacional de Protección Civil es una instancia dependiente de la Coordinación Nacional por conducto del CENAPRED, orientada a la formación sistemática e institucionalizada de capital humano, a través de la capacitación, actualización y especialización de materias teóricas y prácticas.
 
 Tendrá como función la acreditación y certificación de las capacidades de personas físicas y morales que ofrezcan y comercialicen servicios de asesoría y capacitación en los temas relacionados con protección civil, sin perjuicio de que existan otras instancias de acreditación y certificación dentro del sistema educativo nacional.
+
+La Escuela Nacional de Protección Civil fijará las competencias y conocimientos necesarios para la acreditación de la capacitación formal de protección civil que ofrezcan o comercialicen personas físicas y morales. Dicha capacitación será temática o en grado ascendente una ruta de capacitación de acuerdo a lo establecido por el Sistema Educativo Nacional en materia de acumulación de créditos y en el marco cualificaciones.
+
+*Párrafo adicionado DOF 23-06-2017*
 
 ### Artículo 50.
 
@@ -973,6 +981,10 @@ El Gobierno Federal, con la participación de las entidades federativas y el gob
 
 El Gobierno Federal, con la participación de las entidades federativas y el Gobierno del Distrito Federal, promoverá la creación de las bases que permitan la identificación y registro en los Atlas Nacional, Estatales y Municipales de Riesgos de las zonas en el país con riesgo para la población, el patrimonio público y privado, que posibilite a las autoridades competentes regular la edificación de asentamientos.
 
+Las entidades de la federación promoverán en el ámbito de su competencia, que el Atlas Nacional de Riesgos sea de fácil acceso a la población, procurando que su elaboración siga las directrices del CENAPRED.
+
+*Párrafo adicionado DOF 23-06-2017*
+
 ### Artículo 84.
 
 Se consideran como delito grave la construcción, edificación, realización de obras de infraestructura y los asentamientos humanos que se lleven a cabo en una zona determinada sin elaborar un análisis de riesgos y, en su caso, definir las medidas para su reducción, tomando en consideración la normatividad aplicable y los Atlas municipales, estatales y el Nacional y no cuenten con la autorización de la autoridad correspondiente.
@@ -1114,3 +1126,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 21 de febrero de 2017.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de abril de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Protección Civil, en Materia Innovación Tecnológica.
+
+*Publicado en el Diario Oficial de la Federación el 23 de junio de 2017*
+
+**Artículo Único.-** Se reforma el artículo 2, fracción XXXII y se adicionan los artículos 39, con un segundo párrafo, recorriéndose los subsecuentes en su orden; 49, con un tercer párrafo y 83, con un segundo párrafo a la Ley General de Protección Civil, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
