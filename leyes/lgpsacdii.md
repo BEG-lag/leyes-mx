@@ -3,12 +3,12 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: 2016-04-07
+last_reform_dof: 2017-06-23
 articles: 75
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_070416.doc
-archived: https://web.archive.org/web/20160430032302/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_070416.doc
-source_sha256: 50933859abc48115007ff072abd2f4e2d31bf5e1fded9e39d4ff92205811041d
-retrieved: 2016-04-30
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_230617.doc
+archived: https://web.archive.org/web/20170709032944/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_230617.doc
+source_sha256: dc6a6a9622cab88a03e35c1d2e2108dd0b38702f31608ae7f58dbcc86337fc41
+retrieved: 2017-07-09
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-04-2016
+Última reforma publicada DOF 23-06-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,11 +41,15 @@ LEY GENERAL DE PRESTACIÓN DE SERVICIOS PARA LA ATENCIÓN, CUIDADO Y DESARROLLO 
 
 ### Artículo 1.
 
-La presente Ley es de orden público, interés social y observancia general en el territorio nacional y tiene por objeto establecer la concurrencia entre la Federación, los Estados, los Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, así como la participación de los sectores privado y social, en materia de prestación de servicios para la atención, cuidado y desarrollo integral infantil, garantizando el acceso de niñas y niños a dichos servicios en condiciones de igualdad, calidad, calidez, seguridad y protección adecuadas, que promuevan el ejercicio pleno de sus derechos.
+La presente Ley es de orden público, interés social y observancia general en el territorio nacional y tiene por objeto establecer la concurrencia entre la Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales, así como la participación de los sectores privado y social, en materia de prestación de servicios para la atención, cuidado y desarrollo integral infantil, garantizando el acceso de niñas y niños a dichos servicios en condiciones de igualdad, calidad, calidez, seguridad y protección adecuadas, que promuevan el ejercicio pleno de sus derechos.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 2.
 
-La aplicación de esta Ley corresponde al Ejecutivo Federal por conducto de sus dependencias y entidades, a los Poderes Ejecutivos de los Estados, del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales y de los Municipios, así como a los Poderes Federales Legislativo y Judicial y órganos constitucionales autónomos, en el ámbito de sus respectivas competencias.
+La aplicación de esta Ley corresponde al Ejecutivo Federal por conducto de sus dependencias y entidades, a los Poderes Ejecutivos de los Estados, de la Ciudad de México y las alcaldías de sus demarcaciones territoriales y de los Municipios, así como a los Poderes Federales Legislativo y Judicial y órganos constitucionales autónomos, en el ámbito de sus respectivas competencias.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 3.
 
@@ -53,7 +57,9 @@ Las dependencias, entidades y demás organismos de seguridad social que presten 
 
 ### Artículo 4.
 
-Las disposiciones relativas a la prestación de servicios para la atención, cuidado y desarrollo integral infantil que se emitan por parte de la Federación, los Estados, los Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias, deberán ajustarse a la presente Ley.
+Las disposiciones relativas a la prestación de servicios para la atención, cuidado y desarrollo integral infantil que se emitan por parte de la Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias, deberán ajustarse a la presente Ley.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 5.
 
@@ -113,7 +119,9 @@ Son sujetos de los servicios para la atención, cuidado y desarrollo integral in
 
 ### Artículo 11.
 
-El Ejecutivo Federal por conducto de sus dependencias y entidades, los Poderes Ejecutivos de los Estados, del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales y los Municipios garantizarán, en el ámbito de sus competencias, que la prestación de los servicios para la atención, cuidado y desarrollo integral infantil se oriente a lograr la observancia y ejercicio de los siguientes derechos de niñas y niños:
+El Ejecutivo Federal por conducto de sus dependencias y entidades, los Poderes Ejecutivos de los Estados, de la Ciudad de México y las alcaldías de sus demarcaciones territoriales y los Municipios garantizarán, en el ámbito de sus competencias, que la prestación de los servicios para la atención, cuidado y desarrollo integral infantil se oriente a lograr la observancia y ejercicio de los siguientes derechos de niñas y niños:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. A un entorno seguro, afectivo y libre de violencia;
 
@@ -169,7 +177,9 @@ La rectoría de los servicios para la atención, cuidado y desarrollo integral i
 
 ### Artículo 15.
 
-La prestación de los servicios para la atención, cuidado y desarrollo integral infantil cuando esté a cargo de las dependencias y entidades federales, estatales, del Distrito Federal o de los municipios, podrán otorgarla por sí mismos o a través de las personas del sector social o privado que cuenten con los requisitos y la autorización correspondientes. Se deberá garantizar el efectivo cumplimiento de los derechos laborales y de las prestaciones de seguridad social que deriven de éstos, en materia de atención, cuidado y desarrollo integral infantil.
+La prestación de los servicios para la atención, cuidado y desarrollo integral infantil cuando esté a cargo de las dependencias y entidades federales, estatales, de la Ciudad de México o de los Municipios, podrán otorgarla por sí mismos o a través de las personas del sector social o privado que cuenten con los requisitos y la autorización correspondientes. Se deberá garantizar el efectivo cumplimiento de los derechos laborales y de las prestaciones de seguridad social que deriven de éstos, en materia de atención, cuidado y desarrollo integral infantil.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 16.
 
@@ -231,7 +241,9 @@ IV. Verificar, en su ámbito de competencia, que la prestación de los servicios
 
 V. Determinar los indicadores que permitan evaluar la aplicación del Programa Nacional de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil a que se refiere la fracción I de este artículo;
 
-VI. Asesorar a los gobiernos locales, municipales o, en su caso, al Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales que lo soliciten, en la elaboración y ejecución de sus respectivos programas;
+VI. Asesorar a los gobiernos locales, municipales o, en su caso, a la Ciudad de México y las alcaldías de sus demarcaciones territoriales que lo soliciten, en la elaboración y ejecución de sus respectivos programas;
+
+*Fracción reformada DOF 23-06-2017*
 
 VII. Celebrar convenios de coordinación en la materia con los demás órdenes de gobierno, para alcanzar los fines de la presente Ley;
 
@@ -245,7 +257,9 @@ XI. Las demás que le señale esta Ley y otras disposiciones jurídicas.
 
 ### Artículo 22.
 
-Corresponde a los Titulares de los Poderes Ejecutivos de los Estados y del Distrito Federal, de conformidad con lo dispuesto en esta Ley y la legislación local en la materia, las siguientes atribuciones:
+Corresponde a los titulares de los Poderes Ejecutivos de los Estados y de la Ciudad de México, de conformidad con lo dispuesto en esta Ley y la legislación local en la materia, las siguientes atribuciones:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. Formular, conducir y evaluar la política de la entidad en materia de prestación de servicios para la atención, cuidado y desarrollo integral infantil, en congruencia con la política nacional en la materia;
 
@@ -259,7 +273,9 @@ V. Verificar, en su ámbito de competencia, que la prestación de los servicios 
 
 VI. Determinar los indicadores que permitan evaluar la aplicación del programa de la entidad a que se refiere la fracción II de este artículo;
 
-VII. Asesorar a los gobiernos municipales o, en su caso, a los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal que lo soliciten, en la elaboración, ejecución o evaluación de sus respectivos programas;
+VII. Asesorar a los gobiernos municipales o, en su caso, a las alcaldías de las demarcaciones territoriales de la Ciudad de México que lo soliciten, en la elaboración, ejecución o evaluación de sus respectivos programas;
+
+*Fracción reformada DOF 23-06-2017*
 
 VIII. Celebrar convenios de coordinación en la materia con los demás órdenes de gobierno, para alcanzar los fines de la presente Ley;
 
@@ -279,7 +295,9 @@ XV. Las demás que les señalen esta Ley y otras disposiciones jurídicas.
 
 ### Artículo 23.
 
-Corresponde a los Municipios y a los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, en el ámbito de su competencia y de conformidad con lo dispuesto en esta Ley y las leyes estatales en la materia, las siguientes atribuciones:
+Corresponde a los municipios y a las alcaldías de las demarcaciones territoriales de la Ciudad de México, en el ámbito de su competencia y de conformidad con lo dispuesto en esta Ley y las leyes estatales en la materia, las siguientes atribuciones:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. Formular, conducir y evaluar la política municipal en materia de prestación de servicios para la atención, cuidado y desarrollo integral infantil, en congruencia con la política estatal y federal en la materia;
 
@@ -299,7 +317,9 @@ VIII. Fomentar, realizar y difundir estudios e investigaciones en la materia;
 
 IX. Vigilar el cumplimiento de esta Ley y demás disposiciones aplicables en su ámbito de competencia que se relacionen y deriven de la misma, por parte de los prestadores de servicios para la atención, cuidado y desarrollo integral infantil;
 
-X. Decretar las medidas precautorias necesarias a los Centros de Atención autorizados por el municipio y la Demarcación Territorial del Distrito Federal correspondiente en cualquier modalidad o tipo;
+X. Decretar las medidas precautorias necesarias a los Centros de Atención autorizados por el municipio y la demarcación territorial de la Ciudad de México correspondiente en cualquier modalidad o tipo;
+
+*Fracción reformada DOF 23-06-2017*
 
 XI. Imponer las sanciones, en el ámbito de su competencia, a las que se refieren la presente Ley y las legislaciones municipales que de ella deriven, respecto de los prestadores de servicios para la atención, cuidado y desarrollo integral infantil, en cualquiera de sus Modalidades y Tipos;
 
@@ -373,7 +393,9 @@ El Consejo tendrá las siguientes atribuciones:
 
 I. Formular, conducir y evaluar la política nacional en materia de prestación de servicios para la atención, cuidado y desarrollo integral infantil; que permita la conjunción de esfuerzos de los distintos órdenes de gobierno y de los sectores público, privado y social en la promoción de condiciones favorables al cuidado y desarrollo integral de niñas y niños;
 
-II. Impulsar la coordinación interinstitucional a nivel federal, local, municipal y en su caso, del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, así como la concertación de acciones entre los sectores público, social y privado;
+II. Impulsar la coordinación interinstitucional a nivel federal, local, municipal y en su caso, de la Ciudad de México y las alcaldías de sus demarcaciones territoriales, así como la concertación de acciones entre los sectores público, social y privado;
+
+*Fracción reformada DOF 23-06-2017*
 
 III. Promover los mecanismos de corresponsabilidad y solidaridad entre la sociedad civil y las diferentes dependencias y entidades que integran el Consejo;
 
@@ -439,7 +461,9 @@ El Registro Nacional deberá orientarse por los principios de máxima publicidad
 
 ### Artículo 36.
 
-Las autoridades federales, estatales, municipales y, en su caso, la que se determine respecto del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, competente para emitir la autorización a que se refiere el Capítulo IX de esta Ley, procederá a inscribirlos en el registro nacional o estatal, según corresponda. Dichos registros deberán actualizarse cada seis meses.
+Las autoridades federales, estatales, municipales y, en su caso, la que se determine respecto de la Ciudad de México y las alcaldías de sus demarcaciones territoriales, competente para emitir la autorización a que se refiere el capítulo IX de esta Ley, procederá a inscribirlos en el registro nacional o estatal, según corresponda. Dichos registros deberán actualizarse cada seis meses.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 37.
 
@@ -467,11 +491,15 @@ VI. Capacidad instalada y, en su caso, ocupada.
 
 Los Centros de Atención pueden presentar alguna de las siguientes modalidades:
 
-I. Pública: Aquélla financiada y administrada, ya sea por la Federación, los Estados, los Municipios, el Distrito Federal o sus órganos político-administrativos, o bien por sus instituciones;
+I. Pública: Aquella financiada y administrada, ya sea por la Federación, los Estados, los Municipios, de la Ciudad de México y las alcaldías, o bien por sus instituciones;
+
+*Fracción reformada DOF 23-06-2017*
 
 II. Privada: Aquélla cuya creación, financiamiento, operación y administración sólo corresponde a particulares, y
 
-III. Mixta: Aquélla en que la Federación o los Estados o los Municipios o el Distrito Federal y sus órganos político-administrativos de sus demarcaciones territoriales o en su conjunto, participan en el financiamiento, instalación o administración con instituciones sociales o privadas.
+III. Mixta: Aquélla en que la Federación o los Estados o los Municipios o la Ciudad de México y las alcaldías de sus demarcaciones territoriales o en su conjunto, participan en el financiamiento, instalación o administración con instituciones sociales o privadas.
+
+*Fracción reformada DOF 23-06-2017*
 
 ### Artículo 40.
 
@@ -495,9 +523,9 @@ Los Centros de Atención deberán contar con un Programa Interno de Protección 
 
 ### Artículo 42.
 
-Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, de gas, equipos portátiles y fijos contra incendios, de intercomunicación y especiales, de acuerdo con los reglamentos establecidos por la Federación, las entidades federativas y el Distrito Federal, observando en todo momento la clasificación de riesgos establecidos en las Normas Oficiales Mexicanas para tal efecto. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros.
+Los Centros de Atención deberán contar con instalaciones hidráulicas, eléctricas, de gas, equipos portátiles y fijos contra incendios, de intercomunicación y especiales, de acuerdo con los reglamentos establecidos por la Federación, las entidades federativas y la Ciudad de México, observando en todo momento la clasificación de riesgos establecidos en las Normas Oficiales Mexicanas para tal efecto. Ningún establecimiento que por su naturaleza ponga en riesgo la integridad física y emocional de niñas y niños y demás personas que concurran a los Centros de Atención, podrá estar ubicado a una distancia menor a cincuenta metros.
 
-*Artículo reformado DOF 07-04-2016*
+*Artículo reformado DOF 07-04-2016, 23-06-2017*
 
 ### Artículo 43.
 
@@ -559,7 +587,9 @@ XIV. Las demás que ordene el Reglamento de la Ley que emita el Ejecutivo Federa
 
 ### Artículo 50.
 
-La Federación, los Estados, Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias y conforme lo determine el Reglamento, otorgarán las autorizaciones respectivas a los Centros de Atención cuando los interesados cumplan las disposiciones que señala esta Ley y los requisitos siguientes:
+La Federación, los Estados, Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias y conforme lo determine el Reglamento, otorgarán las autorizaciones respectivas a los Centros de Atención cuando los interesados cumplan las disposiciones que señala esta Ley y los requisitos siguientes:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. Presentar la solicitud en la que al menos se indique: la población por atender, los servicios que se proponen ofrecer, los horarios de funcionamiento, el nombre y datos generales del o los responsables, el personal con que se contará y su ubicación;
 
@@ -625,7 +655,9 @@ Los prestadores de servicios para la atención, cuidado y desarrollo integral in
 
 ### Artículo 56.
 
-La Federación, los Estados, Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales determinarán conforme a la Modalidad y Tipo de atención, las competencias, capacitación y aptitudes con las que deberá contar el personal que pretenda laborar en los Centros de Atención. De igual forma, determinará los tipos de exámenes a los que deberá someterse dicho personal, a fin de garantizar la salud, la educación, la seguridad y la integridad física y psicológica de niñas y niños.
+La Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales determinarán conforme a la Modalidad y Tipo de atención, las competencias, capacitación y aptitudes con las que deberá contar el personal que pretenda laborar en los Centros de Atención. De igual forma, determinará los tipos de exámenes a los que deberá someterse dicho personal, a fin de garantizar la salud, la educación, la seguridad y la integridad física y psicológica de niñas y niños.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 57.
 
@@ -633,7 +665,9 @@ El personal que labore en los Centros de Atención garantizará un ambiente de r
 
 ### Artículo 58.
 
-La Federación, los Estados, los Municipios, el Distrito Federal y sus órganos político-administrativos implementarán acciones dirigidas a certificar y capacitar permanentemente al personal que labora en los Centros de Atención.
+La Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías implementarán acciones dirigidas a certificar y capacitar permanentemente al personal que labora en los Centros de Atención.
+
+*Artículo reformado DOF 23-06-2017*
 
 ## Capítulo XI · De la Participación de los Sectores Social y Privado
 
@@ -643,13 +677,17 @@ A través de las políticas públicas relacionadas con la prestación de servici
 
 ### Artículo 60.
 
-La Federación, los Estados, los Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales promoverán las acciones desarrolladas por los particulares en la consecución del objeto de la presente Ley.
+La Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales promoverán las acciones desarrolladas por los particulares en la consecución del objeto de la presente Ley.
+
+*Artículo reformado DOF 23-06-2017*
 
 ## Capítulo XII · De la Inspección y Vigilancia
 
 ### Artículo 61.
 
-La Federación, los Estados, los Municipios, el Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias y conforme lo determine el Reglamento, deberán efectuar, cuando menos cada seis meses, visitas de verificación administrativa a los Centros de Atención de conformidad con la Ley Federal de Procedimiento Administrativo en el ámbito federal y con las legislaciones locales correspondientes en la esfera de competencia de las Entidades Federativas.
+La Federación, los Estados, los Municipios, la Ciudad de México y las alcaldías de sus demarcaciones territoriales, en el ámbito de sus respectivas competencias y conforme lo determine el Reglamento, deberán efectuar, cando menos cada seis meses, visitas de verificación administrativa a los Centros de Atención de conformidad con la Ley Federal de Procedimiento Administrativo en el ámbito federal y con las legislaciones locales correspondientes en la esfera de competencia de las Entidades Federativas.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 62.
 
@@ -661,11 +699,15 @@ II. Informar a la autoridad responsable de la detección oportuna de cualquier r
 
 ### Artículo 63.
 
-El Consejo, en coordinación con los gobiernos de las entidades federativas, del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales y, en su caso, los municipios, implementarán el Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación del funcionamiento, el cual tendrá los siguientes objetivos:
+El Consejo, en coordinación con los gobiernos de las entidades federativas, de la Ciudad de México y las alcaldías de sus demarcaciones territoriales y, en su caso, los municipios, implementarán el Programa Integral de Supervisión, Acompañamiento, Monitoreo y Evaluación del funcionamiento, el cual tendrá los siguientes objetivos:
+
+*Párrafo reformado DOF 23-06-2017*
 
 I. Garantizar el mejoramiento progresivo y el fortalecimiento de los servicios para la atención, cuidado y desarrollo integral infantil;
 
-II. Establecer, en el marco de la coordinación entre dependencias y entidades federales, con las autoridades competentes de los gobiernos de las entidades federativas, del Distrito Federal y los órganos político-administrativos de sus demarcaciones territoriales y, en su caso, de los municipios, los mecanismos de colaboración técnico operativa para lograr una vigilancia efectiva del cumplimiento de la presente Ley y de la normatividad que regula los servicios;
+II. Establecer, en el marco de la coordinación entre dependencias y entidades federales, con las autoridades competentes de los gobiernos de las entidades federativas, de la Ciudad de México y las alcaldías de sus demarcaciones territoriales y, en su caso, de los municipios, los mecanismos de colaboración técnico operativa para lograr una vigilancia efectiva del cumplimiento de la presente Ley y de la normatividad que regula los servicios;
+
+*Fracción reformada DOF 23-06-2017*
 
 III. Evitar la discrecionalidad y la corrupción en la asignación de autorizaciones para prestar servicios para la atención, cuidado y desarrollo integral infantil; y
 
@@ -761,7 +803,9 @@ Las violaciones a los preceptos de esta Ley, sus reglamentos y disposiciones que
 
 ### Artículo 74.
 
-En caso de que las violaciones a los preceptos de esta Ley, sus reglamentos y disposiciones que de ella emanen, se realicen por servidores públicos de las entidades federativas, de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal o de los municipios, serán sancionados en los términos de las leyes estatales vigentes, sin perjuicio de las penas que correspondan cuando sean constitutivas de delitos.
+En caso de que las violaciones a los preceptos de esta Ley, sus reglamentos y disposiciones que de ella emanen, se realicen por servidores públicos de las entidades federativas, de las alcaldías de las demarcaciones territoriales de la Ciudad de México o de los municipios, serán sancionados en los términos de las leyes estatales vigentes, sin perjuicio de las penas que correspondan cuando sean constitutivas de delitos.
+
+*Artículo reformado DOF 23-06-2017*
 
 ### Artículo 75.
 
@@ -854,3 +898,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 10 de marzo de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Luis Humberto Fernández Fuentes, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes y de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.
+
+*Publicado en el Diario Oficial de la Federación el 23 de junio de 2017*
+
+**Artículo Segundo.** Se reforman los artículos 1; 2; 4; 11, primer párrafo; 15; 21, fracción VI; 22, primer párrafo; 23, primer párrafo y fracción X; 31, fracción II; 36; 39, fracciones I y III; 42; 50, primer párrafo; 56; 58; 60; 61; 63, primer párrafo y fracción II, y 74 de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La entrada en vigor del término alcaldía en la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil surtirá efectos de acuerdo a lo establecido en los artículos Tercero y Cuarto Transitorios del Decreto por el que se declaran reformadas y derogadas diversas disposiciones de la Constitución Política de los Estados Unidos Mexicanos, en materia de la reforma política de la Ciudad de México.
+
+Ciudad de México, a 26 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
