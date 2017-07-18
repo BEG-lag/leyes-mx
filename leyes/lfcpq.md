@@ -3,12 +3,12 @@ title: Ley Federal para el Control de Precursores Químicos, Productos Químicos
 abbreviation: LFCPQ
 slug: lfcpq
 published_dof: 1997-12-26
-last_reform_dof: 2012-04-09
+last_reform_dof: 2017-07-18
 articles: 23
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/126.doc
-archived: https://web.archive.org/web/20130626030131/http://www.diputados.gob.mx/LeyesBiblio/doc/126.doc
-source_sha256: 1a716850dcd1e5f36f24b40b11080a93cf17bf80d19d07ec749f60cc22621693
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/126_180717.doc
+archived: https://web.archive.org/web/20181105062856/http://www.diputados.gob.mx:80/LeyesBiblio/doc/126_180717.doc
+source_sha256: 2832ef11c1016de229115a32639098234fedc9369145ca38b4ffb177feaf33f9
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm
 history_since: 1997-12-26
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 TEXTO VIGENTE
 
 Última reforma publicada DOF 09-04-2012
+
+Último Acuerdo que modifica el Listado de Substancias de la Ley DOF 18-07-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -339,6 +341,138 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
+### ACUERDO por el que se establecen medidas de control y vigilancia para el uso de ácido fenilacético, sus sales y derivados; metilamina; ácido yodhídrico y fósforo rojo.
+
+*Publicado en el Diario Oficial de la Federación el 23 de noviembre de 2009*
+
+**PRIMERO.** Se adiciona al listado de la clasificación a que se refiere la fracción I del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, la substancia denominada ácido fenilacético, así como sus sales y derivados, suprimiéndose del listado de la fracción II del referido artículo 4.
+
+**SEGUNDO.** Se adiciona al listado de la clasificación a que se refiere la fracción I del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, la substancia denominada metilamina.
+
+**TERCERO.** Se adiciona al listado de la clasificación a que se refiere la fracción II del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos a las substancias denominadas ácido yodhídrico y fósforo rojo.
+
+**CUARTO.** A partir de la entrada en vigor del presente acuerdo, se considerarán a las substancias denominadas ácido fenilacético, sus sales y derivados y a la metilamina como substancias psicotrópicas, en términos de la fracción II del artículo 245 de la Ley General de Salud, quedando por tanto sujetas a los requerimientos que deben satisfacerse para su fabricación, importación, exportación y adquisición en plaza.
+
+**QUINTO.** La vigilancia de la aplicación del presente Acuerdo se sujeta a lo dispuesto en los artículos 18 y 19 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos.
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** Las personas físicas y morales que cuenten con inventarios de cualquiera de las substancias mencionadas en el presente Acuerdo, deberán reportarlos a la Comisión Federal para la Protección contra Riesgos Sanitarios en un plazo no mayor a 10 días naturales, contados a partir de la entrada en vigor del presente Acuerdo.
+
+**TERCERO.** Las personas físicas y morales que cuenten con aviso de importación o exportación de ácido fenilacético y permiso de importación de substancias tóxicas para metilamina, deberán sustituirlo por el permiso sanitario correspondiente en un plazo que no exceda de 15 días hábiles contados a partir de la entrada en vigor del presente Acuerdo, además de dar cumplimiento a los requisitos establecidos en las disposiciones jurídicas aplicables.
+
+México, Distrito Federal, a los trece días del mes de agosto de dos mil nueve.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Angel Córdova Villalobos.- Rúbrica.- El Secretario del Consejo de Salubridad General, Enrique Juan Diego Ruelas Barajas.- Rúbrica.
+
+### ACUERDO por el que se adiciona el diverso que establece medidas de control y vigilancia para el uso de ácido fenilacético, sus sales y derivados; metilamina; ácido yodhídrico y fósforo rojo.
+
+*Publicado en el Diario Oficial de la Federación el 23 de diciembre de 2010*
+
+**UNICO.-** Se adiciona un segundo párrafo al numeral Cuarto del Acuerdo por el que se establecen medidas de control y vigilancia para el uso de ácido fenilacético, sus sales y derivados; metilamina; ácido yodhídrico y fósforo rojo, en el cual se contemplan como sustancias psicotrópicas al ácido fenilacético, sus sales y derivados, y a la metilamina, para quedar como sigue:
+
+**CUARTO.-** ...
+
+Para los efectos del párrafo anterior, se consideran sales y derivados del ácido fenilacético los siguientes:
+
+SALES DEL ACIDO FENILACETICO
+
+Fenil acetato de potasio
+
+Fenil acetato de sodio
+
+DERIVADOS DEL ACIDO FENILACETICO
+
+Feniletanol (Alcohol feniletílico)
+
+Fenilacetaldehído
+
+Fenil acetato de alilo
+
+Fenil acetato de amilo (Pentilo)
+
+Fenil acetato de p-anisilo
+
+Fenil acetato de bencilo
+
+Fenil acetato de butilo
+
+Fenil acetato de metil butilo (isopentilo)
+
+Fenil acetato de ciclohexilo
+
+Fenil acetato de cinamilo
+
+Fenil acetato de citronelilo
+
+Fenil acetato de etilo
+
+Fenil acetato de eugenilo
+
+Fenil acetato de feniletilo
+
+Fenil acetato de fenilpropilo
+
+Fenil acetato de geranilo (trans-3, 7-dimetil-2,6-octadienilo)
+
+Fenil acetato de guayacilo
+
+Fenil acetato de hexilo
+
+Fenil acetato de isoamilo
+
+Fenil acetato de isobutilo
+
+Fenil acetato de isoeugenilo
+
+Fenil acetato de isopropilo
+
+Fenil acetato de linalilo
+
+Fenil acetato de L-mentilo
+
+Fenil acetato de metilo
+
+Fenil acetato de nerilo
+
+Fenil acetato de octilo
+
+Fenil acetato de paracresilo (P-tolilo)
+
+Fenil acetato de propilo
+
+Fenil acetato de rodinilo
+
+Fenil acetato de santalilo
+
+Fenil acetato de trans-2-hexenilo
+
+Fenil acetato de furfurilo
+
+Fenil acetato de heptilo
+
+Fenil acetato de nonilo
+
+Fenil acetato de tert-butilo
+
+Fenil acetato tetrahidrofurilo
+
+Fenil acetato de 3-hexenilo
+
+Cloruro de fenilacetilo
+
+Fluoruro de fenilacetilo
+
+Bromuro de fenilacetilo
+
+2 Fenil acetamida
+
+**TRANSITORIO**
+
+**PRIMERO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Dado en la Ciudad de México, Distrito Federal, a 20 de diciembre de 2010.- El Presidente del Consejo de Salubridad General, José Angel Córdova Villalobos.- Rúbrica.- El Secretario del Consejo de Salubridad General, Enrique Juan Diego Ruelas Barajas.- Rúbrica.
+
 ### DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.
 
 *Publicado en el Diario Oficial de la Federación el 9 de abril de 2012*
@@ -356,3 +490,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 21 de febrero de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a treinta de marzo de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### ACUERDO por el que se adicionan las substancias nitroetano, nitrometano, benzaldehído y cloruro de bencilo, al listado de la clasificación a que se refiere la fracción I del artículo 4, de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos; y se consideran substancias psicotrópicas comprendidas en el artículo 245, fracción V, de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 28 de octubre de 2015*
+
+**PRIMERO.** Se adicionan al listado de substancias controladas a que se refiere la fracción I, del artículo 4, de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, las substancias denominadas Nitroetano, Nitrometano, Benzaldehído y Cloruro de Bencilo.
+
+**SEGUNDO.** Para los efectos de lo establecido en el artículo 245, fracción V, de la Ley General de Salud, las substancias denominadas Nitroetano, Nitrometano, Benzaldehído y Cloruro de Bencilo, se consideran psicotrópicas, que carecen de valor terapéutico y se utilizan corrientemente en la industria.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Acuerdo entrará en vigor a los 90 días naturales siguientes al día de su publicación en el Diario Oficial de la Federación.
+
+Así lo aprobaron los CC. Integrantes del Consejo de Salubridad General, que estuvieron presentes durante su 1ª Sesión Extraordinaria 2015, celebrada el día 1 de octubre de 2015.
+
+México, Distrito Federal, a 7 de octubre de 2015.- La Secretaria de Salud y Presidenta del Consejo de Salubridad General, María de las Mercedes Martha Juan López.- Rúbrica.- El Secretario del Consejo de Salubridad General, Leobardo Carlos Ruíz Pérez.- Rúbrica.
+
+### ACUERDO por el que se adicionan las substancias N-fenetil-4-piperidona (NPP) y 4-anilino-N-fenetilpiperidina (ANPP), al listado de la clasificación a que se refiere la fracción I, del artículo 4, de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos; y se consideran estupefacientes comprendidos en el artículo 234, de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 18 de julio de 2017*
+
+**PRIMERO.** Se adicionan al listado de substancias controladas a que se refiere la fracción I, del artículo 4, de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, las substancias denominadas N-fenetil-4-piperidona (NPP) y 4-anilino-N-fenetilpiperidina (ANPP).
+
+**SEGUNDO.** Para los efectos de lo establecido en los artículos 234 y 235 de la Ley General de Salud, las substancias denominadas N-fenetil-4-piperidona (NPP) y 4-anilino-N-fenetilpiperidina (ANPP), se consideran estupefacientes.
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 19 de junio de 2017.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Ramón Narro Robles.- Rúbrica.- El Secretario del Consejo de Salubridad General, Jesús Ancer Rodríguez.- Rúbrica.
