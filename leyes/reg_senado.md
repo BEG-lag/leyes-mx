@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2017-03-14
+last_reform_dof: 2017-10-09
 articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_140317.doc
-archived: https://web.archive.org/web/20170519004914/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_140317.doc
-source_sha256: 5796cacbf8a421a4f4f8416ac1d1c75971d15320617b8ab12d2f3e0626939b08
-retrieved: 2017-05-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_091017.doc
+archived: https://web.archive.org/web/20171025042533/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_091017.doc
+source_sha256: 0f497930e3514a65bbe2a654d6b3851ab1884a80acba9949480f852213864626
+retrieved: 2017-10-25
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 14-03-2017
+Última reforma publicada DOF 09-10-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -1749,7 +1749,9 @@ II. Los proyectos que recibe el Senado en su condición de Cámara revisora por 
 
 III. Las iniciativas del Presidente de la República para obtener permiso a fin de ausentarse del territorio nacional por más de siete días; y
 
-IV. Las solicitudes de autorización para prestar servicios oficiales a gobiernos de otros países, aceptar o usar condecoraciones extranjeras o admitir títulos o funciones del gobierno de otro país.
+IV. (Se deroga).
+
+*Fracción derogada DOF 09-10-2017*
 
 2\. Cuando se presenta al Senado alguna iniciativa que conforme al artículo 72 de la Constitución debe discutirse primero en la Cámara de Diputados, el Presidente la remite a la colegisladora y da cuenta de ello al Pleno y a su autor.
 
@@ -1781,11 +1783,9 @@ IV. Las solicitudes de autorización para prestar servicios oficiales a gobierno
 
 ##### Artículo 167.
 
-1\. Las solicitudes se refieren a las autorizaciones requeridas por los ciudadanos mexicanos conforme al artículo 37, Apartado C, fracciones II, III y IV, de la Constitución, para prestar servicios oficiales a gobiernos de otros países, aceptar o usar condecoraciones extranjeras o admitir títulos o funciones del gobierno de otro país.
+(Se deroga)
 
-2\. Las solicitudes a que se refiere el párrafo anterior deben contener, al menos, los datos curriculares y el domicilio del promovente, así como anexar los documentos que acreditan la ciudadanía mexicana y la información relativa a la causa que motiva la petición.
-
-3\. El trámite de dichas solicitudes en el Senado está, en lo conducente, a lo dispuesto en el presente Reglamento.
+*Artículo derogado DOF 09-10-2017*
 
 ##### Artículo 168.
 
@@ -2423,11 +2423,9 @@ IV. Conocer y analizar los informes que en términos de ley deben presentar los 
 
 V. Desahogar las comparecencias que correspondan.
 
-2\. Conforme a los artículos 37 y 88 de la Constitución, en lo que concierne al Senado se ejercen con procedimientos especiales las facultades compartidas con la Cámara de Diputados relativas a:
+2\. Conforme al artículo 88 de la Constitución, en lo que concierne al Senado se ejerce como procedimiento especial la facultad relativa a las solicitudes de permisos del Titular del Ejecutivo Federal para ausentarse del territorio nacional por más de siete días.
 
-I. Solicitudes de permisos del Titular del Ejecutivo Federal para ausentarse del territorio nacional por más de siete días; y
-
-II. Peticiones de particulares para prestar servicios oficiales a un gobierno extranjero, aceptar o usar condecoraciones extranjeras, y admitir del gobierno de otro país títulos o funciones.
+*Numeral reformado DOF 09-10-2017*
 
 ### CAPITULO SEGUNDO · DE LAS FACULTADES EXCLUSIVAS DEL SENADO
 
@@ -3410,3 +3408,19 @@ Ciudad de México, a 2 de marzo de 2017.- Sen. Pablo Escudero Morales, President
 **Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 2 de marzo de 2017.- Sen. Pablo Escudero Morales, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
+
+### DECRETO aprobado por la Cámara de Senadores del Congreso de la Unión, por el que se reforman y derogan disposiciones del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 9 de octubre de 2017*
+
+**Artículo Único.-** Se reforma el numeral 2, del artículo 231, y se derogan la fracción IV del artículo 163 y el artículo 167 del Reglamento del Senado de la República, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 28 de septiembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbrica.
