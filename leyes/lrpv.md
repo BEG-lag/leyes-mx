@@ -3,12 +3,12 @@ title: Ley del Registro Público Vehicular
 abbreviation: LRPV
 slug: lrpv
 published_dof: 2004-09-01
-last_reform_dof: 2012-06-05
+last_reform_dof: 2017-11-30
 articles: 27
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/269.doc
-archived: https://web.archive.org/web/20130626001724/http://www.diputados.gob.mx/LeyesBiblio/doc/269.doc
-source_sha256: 689afb21ee2ce0780ec1baa71d3f0f65f5a7d53e6debcbb29c6c6f33f558ce17
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/269_301117.doc
+archived: https://web.archive.org/web/20181105064523/http://www.diputados.gob.mx:80/LeyesBiblio/doc/269_301117.doc
+source_sha256: 6f0f72b9d8c06bf9f79e7b7ac26e728d22abba35c898770195d096de64c899d3
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpv.htm
 history_since: 2004-09-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1º de septiembre 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-06-2012
+Última reforma publicada DOF 30-11-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,9 +61,13 @@ IV.- Distribuidoras: Las personas físicas o morales que se dediquen a la venta 
 
 V.- Ensambladoras: Las personas físicas o morales que se dediquen a la fabricación, ensamblaje o importación para comercializar vehículos nuevos;
 
-VI.- Entidades Federativas: Los Estados de la República y el Distrito Federal;
+VI.- Entidades Federativas: Los Estados de la República y la Ciudad de México;
 
-VII.- Procuradurías: La Procuraduría General de la República y las Procuradurías Generales de Justicia de los Estados y del Gobierno del Distrito Federal;
+*Fracción reformada DOF 30-11-2017*
+
+VII.- Procuradurías: La Procuraduría General de la República y las Procuradurías Generales de Justicia de los Estados y del Gobierno de la Ciudad de México;
+
+*Fracción reformada DOF 30-11-2017*
 
 VIII.- Registro: El Registro Público Vehicular;
 
@@ -324,3 +328,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 24 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Herón Escobar García, Secretario.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley de Caminos, Puentes y Autotransporte Federal, de la Ley del Registro Público Vehicular y de la Ley Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2017*
+
+**Artículo Segundo.-** Se reforman las fracciones VI y VII del artículo 2 de la Ley del Registro Público Vehicular, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
