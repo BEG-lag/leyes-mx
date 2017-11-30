@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2014-11-06
+last_reform_dof: 2017-11-30
 articles: 213
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc
-archived: https://web.archive.org/web/20150315111103/http://www.diputados.gob.mx/LeyesBiblio/doc/169_061114.doc
-source_sha256: 8722763184063e6eed7198f5457f7adb127bd1062ae482a81798b912d7730c37
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_301117.doc
+archived: https://web.archive.org/web/20180107064851/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_301117.doc
+source_sha256: c4345a4d353fc03f1aa7fa5790fd257ae39dcd58b951be459b7f8e2326fac6b7
+retrieved: 2018-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-11-2014
+Última reforma publicada DOF 30-11-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -907,7 +907,9 @@ B. Auxiliar a la Policía Judicial Militar.
 
 ##### ARTICULO 110.
 
-El Cuerpo de Policía Militar se integra con Unidades, las que se constituyen con mando, órganos de mando, Unidades de Policía Militar y los Servicios que sean necesarios y comprende: Escuadras, Pelotones, Secciones, Compañías y Batallones. Cuando sea necesario, se organizarán Brigadas; el personal de tropa de este Cuerpo es de la Clase de Servicio.
+El Cuerpo de Policía Militar se integra con Unidades, las que se constituyen con mando, órganos de mando, Unidades de Policía Militar y los Servicios que sean necesarios y comprende: Escuadras, Pelotones, Secciones, Compañías y Batallones. Cuando sea necesario, se organizarán Brigadas; el personal de este Cuerpo es de la Clase de Servicio.
+
+*Artículo reformado DOF 30-11-2017*
 
 ##### ARTICULO 111.
 
@@ -917,7 +919,9 @@ En todas las situaciones, las tropas del Cuerpo de Policía Militar, encuadradas
 
 ##### ARTICULO 112.
 
-El Comandante del Cuerpo de Policía Militar será un General procedente de Arma.
+El Comandante del Cuerpo de Policía Militar será un General de Policía Militar.
+
+*Artículo reformado DOF 30-11-2017*
 
 Cuerpo de Música Militar
 
@@ -1603,7 +1607,9 @@ Los escalafones del Ejército y Fuerza Aérea comprenderán al personal de Gener
 
 ##### ARTICULO 191.
 
-Los escalafones y los grados que comprenden las Armas y Cuerpos Especiales del Ejército son lo siguientes:
+Los escalafones y los grados que comprenden las Armas y Cuerpos Especiales del Ejército son los siguientes:
+
+*Párrafo reformado DOF 30-11-2017*
 
 I. De Plana Mayor, que incluye Generales de División, de Brigada y Brigadieres.
 
@@ -1637,9 +1643,9 @@ De Soldado a General de División.
 
 VII. Del Cuerpo Especial de Policía Militar.
 
-De Soldado a Sargento Primero; y
+De Soldado a General de Brigada; y
 
-*Fe de erratas al párrafo DOF 13-02-1987*
+*Fe de erratas a la fracción DOF 13-02-1987. Reformada DOF 30-11-2017*
 
 VIII. Del Cuerpo Especial de Música Militar.
 
@@ -2146,3 +2152,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 16 de octubre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de noviembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 110, 112 y 191, de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2017*
+
+**Artículo Único.-** Se reforman los artículos 110, 112 y 191, fracción VII de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Para los efectos de lo previsto en el artículo 191, fracción VII, en tanto no exista un General de Policía Militar, se podrá nombrar como Comandante del Cuerpo de Policía Militar al General que designe la Secretaría de la Defensa Nacional.
+
+**Tercero.** Se derogan las disposiciones que se opongan al presente Decreto.
+
+**Cuarto.** Las erogaciones que deriven de la aplicación de este Decreto serán realizadas mediante movimientos compensados y no se requerirán recursos adicionales, por lo que la Secretaría de la Defensa Nacional deberá sujetarse a su presupuesto aprobado para el presente ejercicio fiscal y no incrementar su presupuesto regularizable.
+
+Ciudad de México, a 17 de octubre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
