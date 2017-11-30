@@ -3,12 +3,12 @@ title: Ley Reglamentaria del Servicio Ferroviario
 abbreviation: LRSF
 slug: lrsf
 published_dof: 1995-05-12
-last_reform_dof: 2016-06-08
+last_reform_dof: 2017-11-30
 articles: 69
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_080616.doc
-archived: https://web.archive.org/web/20160626145856/http://www.diputados.gob.mx:80/LeyesBiblio/doc/209_080616.doc
-source_sha256: 99777afda4c561dcbaf3c2733934455452b66bb25018791e0961e5de726a3506
-retrieved: 2016-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_301117.doc
+archived: https://web.archive.org/web/20180107070738/http://www.diputados.gob.mx:80/LeyesBiblio/doc/209_301117.doc
+source_sha256: 7f819f63a0990eef68cc29bcc9e6e53c6936db0583cc4abb243ab11022ee4943
+retrieved: 2018-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsf.htm
 history_since: 1995-05-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-06-2016
+Última reforma publicada DOF 30-11-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -159,7 +159,9 @@ V. Integrar el registro de las concesiones y permisos que se otorguen conforme a
 
 VI. Interpretar esta Ley para efectos administrativos;
 
-VII. Emitir recomendaciones a las dependencias y entidades de la administración pública federal, estatal, municipal y del Distrito Federal competentes y a los concesionarios para que en el ámbito de sus facultades promuevan medidas de Seguridad Pública para la adecuada operación del servicio público ferroviario;
+VII. Emitir recomendaciones a las dependencias y entidades de la administración pública federal, estatal, municipal y de la Ciudad de México competentes y a los concesionarios para que en el ámbito de sus facultades promuevan medidas de Seguridad Pública para la adecuada operación del servicio público ferroviario;
+
+*Fracción reformada DOF 30-11-2017*
 
 VIII. Promover la expansión y el uso de la red ferroviaria;
 
@@ -942,3 +944,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a tres de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley de Caminos, Puentes y Autotransporte Federal, de la Ley del Registro Público Vehicular y de la Ley Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2017*
+
+**Artículo Tercero.-** Se reforma la fracción VII del artículo 6 Bis de la Ley Reglamentaria del Servicio Ferroviario, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
