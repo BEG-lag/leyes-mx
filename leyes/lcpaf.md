@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2016-10-10
+last_reform_dof: 2017-11-30
 articles: 92
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_101016.doc
-archived: https://web.archive.org/web/20170224060746/http://www.diputados.gob.mx/LeyesBiblio/doc/27_101016.doc
-source_sha256: fa0b7a5e7970e97c32f79db43ea764e03342b3f86ddcba170ffc5151a7b65a50
-retrieved: 2017-02-24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_301117.doc
+archived: https://web.archive.org/web/20180107064912/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_301117.doc
+source_sha256: c959925292e50bcc46dbc189a08c02f17a6592dc7be27a0747487c9e3583f519
+retrieved: 2018-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-10-2016
+Última reforma publicada DOF 30-11-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -743,7 +743,9 @@ Los concesionarios y permisionarios deberán otorgar esta garantía en los térm
 
 #### Artículo 63.
 
-Las personas físicas y morales autorizadas por los gobiernos de los estados y del Distrito Federal para operar autotransporte público de pasajeros, y que utilicen tramos de las vías de jurisdicción federal, garantizarán su responsabilidad, en los términos de este capítulo, por los daños que puedan sufrir los pasajeros que transporten, sin perjuicio de que satisfagan los requisitos y condiciones para operar en carreteras de jurisdicción federal.
+Las personas físicas y morales autorizadas por los gobiernos de las entidades federativas para operar autotransporte público de pasajeros, y que utilicen tramos de las vías de jurisdicción federal, garantizarán su responsabilidad, en los términos de este capítulo, por los daños que puedan sufrir los pasajeros que transporten, sin perjuicio de que satisfagan los requisitos y condiciones para operar en carreteras de jurisdicción federal.
+
+*Artículo reformado DOF 30-11-2017*
 
 #### Artículo 63 Bis.
 
@@ -925,7 +927,9 @@ La Secretaría de Seguridad Pública a través de la Policía Federal Preventiva
 
 I. Cuando se encuentren prestando el servicio de autotransporte federal, sus servicios auxiliares y transporte privado en los caminos y puentes, sin contar con el permiso correspondiente;
 
-II. Cuando contando con concesiones o permisos estatales, municipales o del Distrito Federal, se encuentren prestando el servicio de autotransporte federal, sus servicios auxiliares y transporte privado en los caminos y puentes, fuera de los tramos autorizados por la Secretaría;
+II. Cuando contando con concesiones o permisos estatales, municipales o de la Ciudad de México, se encuentren prestando el servicio de autotransporte federal, sus servicios auxiliares y transporte privado en los caminos y puentes, fuera de los tramos autorizados por la Secretaría;
+
+*Fracción reformada DOF 30-11-2017*
 
 III. Cuando excedan el tiempo autorizado para circular o transitar con motivo de su importación temporal y se encuentren prestando el servicio de autotransporte federal, sus servicios auxiliares y transporte privado en los caminos y puentes, debiendo dar vista a las autoridades correspondientes;
 
@@ -1228,3 +1232,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de septiembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de octubre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley de Caminos, Puentes y Autotransporte Federal, de la Ley del Registro Público Vehicular y de la Ley Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2017*
+
+**Artículo Primero.-** Se reforman los artículos 63 y 74 Ter, fracción II de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 17 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
