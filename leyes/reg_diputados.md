@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2017-05-19
+last_reform_dof: 2017-12-19
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_190517.doc
-archived: https://web.archive.org/web/20170622063519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_190517.doc
-source_sha256: 9e28e06a97dbb59cbecf126e4745daa1f1aa2c858c863e899ec70e01f1ff2bcf
-retrieved: 2017-06-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_191217.doc
+archived: https://web.archive.org/web/20180107121513/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_191217.doc
+source_sha256: 5513c1da84835613e13e2f9be125f2fba128b369c236e0002b41206039ae989a
+retrieved: 2018-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-05-2017
+Última reforma publicada DOF 19-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -1649,7 +1649,9 @@ VI. Cuando hayan intervenido un orador en contra y uno a favor, el Presidente pr
 
 1\. La discusión de los dictámenes con proyectos de ley o decreto en lo particular, implica la reserva de artículos determinados para su análisis.
 
-2\. Las reservas son propuestas de modificación, adición o eliminación de uno o varios artículos incluidos en el proyecto.
+2\. Las reservas son propuestas de modificación, adición o eliminación de uno o varios artículos al proyecto.
+
+*Numeral reformado DOF 19-12-2017*
 
 3\. Las reservas tendrán que presentarse por escrito antes del inicio de la discusión del dictamen y se registrarán ante la Secretaría, salvo que se discuta un dictamen como resultado de la modificación al orden del día, en cuyo caso, las reservas se presentarán en el transcurso de la discusión en lo particular.
 
@@ -4334,3 +4336,17 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 27 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Rúbrica.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 109 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2017*
+
+**Artículo Único.-** Se reforma el artículo 109 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México a 12 de diciembre de 2017.- Dip. Martha Hilda González Calderón, Vicepresidenta.- Rúbrica.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbrica.
