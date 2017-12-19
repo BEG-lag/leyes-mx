@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2017-10-09
+last_reform_dof: 2017-12-19
 articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_091017.doc
-archived: https://web.archive.org/web/20171025042533/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_091017.doc
-source_sha256: 0f497930e3514a65bbe2a654d6b3851ab1884a80acba9949480f852213864626
-retrieved: 2017-10-25
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_191217.doc
+archived: https://web.archive.org/web/20180107121519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_191217.doc
+source_sha256: 3f08831e5e3f87ee9755e19cf749dd89e4c6ffda28c2121390241043bc452231
+retrieved: 2018-01-07
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-10-2017
+Últimas reformas publicadas DOF 19-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -47,6 +47,8 @@ Constitución: La Constitución Política de los Estados Unidos Mexicanos;
 
 Gaceta: La Gaceta del Senado;
 
+Iniciativa preferente: Es la que presenta el Ejecutivo Federal en términos de lo señalado por el tercer párrafo del artículo 71 de la Constitución Política de los Estados Unidos Mexicanos;
+
 Junta: La Junta de Coordinación Política;
 
 Ley: La Ley Orgánica del Congreso General de los Estados Unidos Mexicanos;
@@ -68,6 +70,8 @@ Senado: La Cámara de Senadores del Congreso General de los Estados Unidos Mexic
 Senador: Senadora o Senador en funciones;
 
 Sistema Electrónico: El Sistema Automatizado de Registro de Asistencia, Votación y Audio.
+
+*Artículo reformado DOF 19-12-2017*
 
 ##### Artículo 3.
 
@@ -1799,9 +1803,13 @@ I. Encabezado o título, con el señalamiento preciso del o de los ordenamientos
 
 II. Fundamento legal;
 
-III. Exposición de motivos, con las razones que la sustentan y la descripción del proyecto;
+III. Exposición de motivos, con las razones que la sustentan, el alcance y competencia constitucional para legislar sobre la materia, así como la descripción del proyecto;
 
-IV. Texto normativo que se propone de nuevos ordenamientos o de adiciones o reformas a los ya existentes;
+*Fracción reformada DOF 19-12-2017*
+
+IV. Texto normativo que se propone de nuevos ordenamientos o de adiciones o reformas a los ya existentes; señalando su denominación, naturaleza y ámbito de aplicación;
+
+*Fracción reformada DOF 19-12-2017*
 
 V. Régimen transitorio y, en su caso, el señalamiento de la legislación a derogar o abrogar;
 
@@ -1809,7 +1817,11 @@ VI. Lugar y fecha de formulación; y
 
 VII. Nombre y firma del o los autores y, en su caso, el grupo parlamentario del cual forman parte.
 
-2\. En el caso de textos normativos de nuevos ordenamientos, a que se refiere la fracción IV del párrafo anterior, los senadores desarrollan el articulado correspondiente en forma lógica y ordenada, procurando estructurarlo en libros; los libros en títulos; los títulos en capítulos; los capítulos en secciones; las secciones en artículos; los artículos en fracciones y las fracciones en incisos. La división en libros sólo procede cuando se trata de textos muy extensos.
+2\. En el caso de textos normativos de nuevos ordenamientos, a que se refiere la fracción IV del numeral anterior, los senadores deberán desarrollar el articulado correspondiente en forma lógica y ordenada, distinguiendo los artículos en lo particular que tengan un fin general o federal de validez y aplicación; se procurará que el texto normativo se estructure en libros; los libros en títulos; los títulos en capítulos; los capítulos en secciones; las secciones en artículos; los artículos en fracciones y las fracciones en incisos. En el artículo primero de cada ordenamiento se establecerá su alcance y competencia constitucional. La división en libros sólo procede cuando se trata de textos muy extensos.
+
+Conforme a lo anterior, los senadores harán coincidir la denominación, con la naturaleza, objeto, fin, ámbitos de validez y aplicación del texto normativo del nuevo ordenamiento. Para ello se establece que llevarán la denominación de General, aquellos que inciden válidamente y que son de competencia concurrente en todos los órdenes gobierno y como Federal aquellos que serán aplicados a todas las personas en el territorio nacional por autoridades federales, en ambos casos de acuerdo a lo establecido en la Constitución.
+
+*Numeral reformado DOF 19-12-2017*
 
 3\. En el caso de solicitud de permiso del Presidente de la República para salir del territorio nacional por más de siete días, la iniciativa correspondiente debe contener objeto, duración e itinerario del viaje, además de los elementos aplicables referidos en el párrafo 1 de este artículo.
 
@@ -1903,6 +1915,10 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 3\. Un dictamen no se supedita a la emisión de una opinión.
 
+4\. En el caso de la iniciativa preferente, la Comisión deberá remitir su opinión a la dictaminadora, en un plazo máximo de diez días naturales, de lo contrario se entenderá su declinación.
+
+*Numeral adicionado DOF 19-12-2017*
+
 ##### Artículo 181.
 
 1\. La rectificación de turno modifica el trámite dado a una iniciativa o proyecto al retirarlos de una comisión para asignarlos a otra u otras, en atención a una correspondencia más idónea.
@@ -1919,7 +1935,9 @@ II. La Secretaría hace constar por escrito el trámite y lo cumple a más tarda
 
 ##### Artículo 182.
 
-1\. Los dictámenes legislativos son los documentos formulados en comisiones, por los cuales se propone al Pleno una decisión sobre las iniciativas o proyectos turnados por el Presidente.
+1\. Los dictámenes legislativos son los documentos formulados en comisiones, por los cuales se propone al Pleno una decisión sobre las iniciativas o proyectos turnados por el Presidente que cumplen con lo dispuesto en el artículo 169 de este Reglamento.
+
+*Numeral reformado DOF 19-12-2017*
 
 2\. Al emitir dictamen las comisiones proponen aprobar, modificar o desechar, parcial o totalmente, iniciativas o proyectos.
 
@@ -1991,7 +2009,9 @@ V. Objeto y descripción de la iniciativa o proyecto;
 
 VI. Método de trabajo, análisis, discusión y valoración de las propuestas;
 
-VII. Consideraciones de orden general y específico que motivan el sentido del dictamen y, de ser procedentes, las modificaciones realizadas;
+VII. Consideraciones de orden general y específico que motivan el sentido del dictamen, comprendiendo su denominación, naturaleza y ámbito de aplicación y, de ser procedentes, las modificaciones realizadas;
+
+*Fracción reformada DOF 19-12-2017*
 
 VIII. En su caso, texto normativo y régimen transitorio del ordenamiento de que se trata;
 
@@ -3424,3 +3444,31 @@ Ciudad de México, a 2 de marzo de 2017.- Sen. Pablo Escudero Morales, President
 **SEGUNDO.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
 
 SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 28 de septiembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2017*
+
+**ARTÍCULO ÚNICO.-** Se reforma el artículo 2 y se adiciona el numeral 4 al artículo 180 del Reglamento del Senado de la República, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 169, 182 y 190 del Reglamento del Senado en materia de denominación y naturaleza de las normas que emanan del Poder Legislativo.
+
+*Publicado en el Diario Oficial de la Federación el 19 de diciembre de 2017*
+
+**ÚNICO.-** Se reforman los artículos 169, 182 y 190 del Reglamento del Senado, para quedar como sigue:
+
+………
+
+**ARTÍCULO TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 7 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
