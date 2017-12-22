@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2012-01-12
+last_reform_dof: 2017-12-22
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-archived: https://web.archive.org/web/20130626042234/http://www.diputados.gob.mx/LeyesBiblio/doc/235.doc
-source_sha256: ca9f97c46dcd7e857caebed43e0b456c663e0f8c837221cfcd08809c81541b9e
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_221217.doc
+archived: https://web.archive.org/web/20180127234108/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_221217.doc
+source_sha256: bc57ab32a6ce2b85bdc4488b63dba964f637664a6763af5f57918980efbbba44
+retrieved: 2018-01-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-01-2012
+Última reforma publicada DOF 22-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -96,6 +96,10 @@ XVIII. Estado. Los Poderes de la Unión, de las entidades federativas y de los m
 XIX. Estímulos Fiscales. Los incentivos otorgados por el Estado a través de beneficios preferentes en el ejercicio de la tributación;
 
 *Fracción recorrida DOF 27-01-2011*
+
+XIX Bis. Figuras Asociativas. Los ejidos, comunidades y las organizaciones y asociaciones de carácter nacional, estatal, regional, distrital, municipal o comunitario de productores del medio rural, pequeñas unidades de producción y, en su caso, las ramas de producción, que se constituyan o estén constituidas, de conformidad con las leyes vigentes y las demás disposiciones aplicables;
+
+*Fracción adicionada DOF 22-12-2017*
 
 XX. Marginalidad. La definida de acuerdo con los criterios dictados por el Instituto Nacional de Estadística, Geografía e Informática;
 
@@ -1539,7 +1543,9 @@ La Secretaría en coordinación con las dependencias y entidades de los gobierno
 
 #### Artículo 143.
 
-El Gobierno Federal, mediante mecanismos de coordinación, con los gobiernos de las entidades federativas y de los municipios, promoverá y fomentará el desarrollo del capital social en el medio rural a partir del impulso a la asociación y la organización económica y social de los productores y demás agentes de la sociedad rural, quienes tendrán el derecho de asociarse libre, voluntaria y democráticamente, procurando la promoción y articulación de las cadenas de producción-consumo para lograr una vinculación eficiente y equitativa entre los agentes del desarrollo rural sustentable. Lo anterior, dando prioridad a los sectores de población más débiles económica y socialmente y a sus organizaciones, a través de:
+El Gobierno Federal, mediante mecanismos de coordinación, con los gobiernos de las entidades federativas y de los municipios, promoverá y fomentará el desarrollo del capital social en el medio rural a partir del impulso a la asociación y la organización económica y social de los productores y demás agentes de la sociedad rural, quienes tendrán el derecho de asociarse libre, voluntaria y democráticamente, debiendo, las organizaciones que, en su caso, se integren conforme a lo anterior, ser representativas, transparentes y rendir cuentas, con el objetivo de procurar la promoción y articulación de las cadenas de producción-consumo para lograr una vinculación eficiente y equitativa entre los agentes del desarrollo rural sustentable. Lo anterior, dando prioridad a los sectores de población más débiles económica y socialmente y a sus organizaciones, a través de:
+
+*Párrafo reformado DOF 22-12-2017*
 
 I. Habilitación de las organizaciones de la sociedad rural para la capacitación y difusión de los programas oficiales y otros instrumentos de política para el campo;
 
@@ -1579,7 +1585,9 @@ IX. El fortalecimiento de las unidades productivas familiares y grupos de trabaj
 
 #### Artículo 145.
 
-Se reconocen como formas legales de organización económica y social, las reguladas por la Ley Agraria; las que se regulan en las leyes federales, estatales y del Distrito Federal vigentes, cualquiera que sea su materia.
+Se reconocen como formas legales de organización económica y social, las reguladas por esta Ley, por la Ley Agraria, por la Ley de Organizaciones Ganaderas y por la Ley de Asociaciones Agrícolas; así como las que se regulan en las leyes federales y de las entidades federativas vigentes, cualquiera que sea su materia.
+
+*Artículo reformado DOF 22-12-2017*
 
 #### Artículo 146.
 
@@ -1949,6 +1957,10 @@ II. Su contribución a compensar los desequilibrios regionales e internacionales
 
 III. Precisión en cuanto a su naturaleza generalizada o diferenciada por tipo de productor, ubicación geográfica y nivel socioeconómico del beneficiario;
 
+Para efecto de lo anterior, en las Reglas de Operación de los programas de SAGARPA que integran el Programa Especial Concurrente destinados a la producción de alimentos, se establecerán los apoyos que se asignarán para impulsar preferentemente a los pequeños productores, con el objeto de fomentar el equilibrio entre las regiones y la competitividad del sector;
+
+*Párrafo adicionado DOF 22-12-2017*
+
 IV. Atención preferente a la demanda, considerando la inducción necesaria para impulsar el cambio propuesto en el marco de la planeación nacional del desarrollo;
 
 V. La concurrencia de recursos federales, estatales y municipales y de los propios beneficiarios, a fin de asegurar la corresponsabilidad entre el Estado y la sociedad y multiplicar el efecto del gasto público;
@@ -2152,3 +2164,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 6 de diciembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Laura Arizmendi Campos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan los artículos 3o., 143, 145 y 191 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2017*
+
+**Artículo Único.-** Se reforman los artículos 143, primer párrafo y 145; se adiciona una fracción XIX Bis al artículo 3o., y un segundo párrafo a la fracción III del artículo 191 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 9 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
