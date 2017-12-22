@@ -3,12 +3,12 @@ title: Ley General de Protección Civil
 abbreviation: LGPC
 slug: lgpc
 published_dof: 2012-06-06
-last_reform_dof: 2017-06-23
+last_reform_dof: 2017-12-22
 articles: 94
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_230617.doc
-archived: https://web.archive.org/web/20170708220443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPC_230617.doc
-source_sha256: b891bb3a25fb3db5fff58e77d0dc8f9b508efc1e86be02938c0750881bd63cc7
-retrieved: 2017-07-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPC_221217.doc
+archived: https://web.archive.org/web/20180127234428/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPC_221217.doc
+source_sha256: 9b1419c27a4d1b5d6e86065d1dfcaa83ddd3afa60ae6bc7cf34f44e9809c6080
+retrieved: 2018-01-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-06-2017
+Última reforma publicada DOF 22-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -477,9 +477,17 @@ XXVII. Intercambiar con otros países y con organismos internacionales, conocimi
 
 XXVIII. Promover que los gobiernos de las entidades federativas y de los municipios o delegaciones, según corresponda, elaboren y mantengan actualizados sus respectivos programas de protección civil y formen parte de sus planes de desarrollo;
 
-XXIX. Proponer, en coordinación con la Secretaría de Hacienda y Crédito Público, los modelos de contratación de seguros e instrumentos financieros de gestión de riesgos, que garanticen a la Federación las mejores condiciones en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes, y
+XXIX. Proponer, en coordinación con la Secretaría de Hacienda y Crédito Público, los modelos de contratación de seguros e instrumentos financieros de gestión de riesgos, que garanticen a la Federación las mejores condiciones en cuanto a precio, calidad, financiamiento, oportunidad y demás circunstancias pertinentes;
 
-XXX. Las demás que señalen los ordenamientos aplicables o que le atribuyan el Presidente o el Consejo Nacional dentro de la esfera de sus facultades.
+*Fracción reformada DOF 22-12-2017*
+
+XXX. Coadyuvar con los gobiernos de las entidades federativas, así como con los de municipios y delegaciones, según corresponda, en la elaboración y actualización de protocolos de actuación para la atención de niñas, niños y adolescentes, personas con discapacidad y personas adultas mayores, en sus programas de protección civil, y
+
+*Fracción adicionada DOF 22-12-2017*
+
+XXXI. Las demás que señalen los ordenamientos aplicables o que le atribuyan el Presidente o el Consejo Nacional dentro de la esfera de sus facultades.
+
+*Fracción recorrida DOF 22-12-2017*
 
 ### Artículo 20.
 
@@ -1142,3 +1150,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XXX al artículo 19 de la Ley General de Protección Civil.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2017*
+
+**Artículo Único.-** Se adiciona una fracción XXX, recorriéndose la actual XXX para quedar como XXXI, al artículo 19 de la Ley General de Protección Civil, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 31 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
