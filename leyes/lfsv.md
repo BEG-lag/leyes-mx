@@ -3,12 +3,12 @@ title: Ley Federal de Sanidad Vegetal
 abbreviation: LFSV
 slug: lfsv
 published_dof: 1994-01-05
-last_reform_dof: 2011-11-16
-articles: 96
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
-archived: https://web.archive.org/web/20150315084427/http://www.diputados.gob.mx/LeyesBiblio/doc/117.doc
-source_sha256: cd3bfc59112e0dc8747bd10bd04e08f689558a43147112c5dc730566cc3907c2
-retrieved: 2015-03-15
+last_reform_dof: 2017-12-26
+articles: 97
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/117_261217.doc
+archived: https://web.archive.org/web/20210422165224/http://www.diputados.gob.mx/LeyesBiblio/doc/117_261217.doc
+source_sha256: 5cbd8bd39d06a01ee73cd60ed00cde27a4241d9c36e9e5f1f29f0c2167dd30cb
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsv.htm
 history_since: 1994-01-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de enero de 1994
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-11-2011
+Última reforma publicada DOF 26-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -963,6 +963,12 @@ La Secretaría podrá coordinarse con la Secretaría de Salud para el control de
 
 *Artículo adicionado DOF 26-07-2007*
 
+#### Artículo 47-K.
+
+La Secretaría y la Secretaría de Medio Ambiente y Recursos Naturales promoverán, dentro de sus respectivos ámbitos de competencia y de conformidad con las disposiciones aplicables, la reducción de riesgos de contaminación durante la producción primaria de vegetales, mediante la recolección de envases vacíos que contuvieron plaguicidas, con la finalidad de fortalecer las BPA´s, proteger los recursos naturales, prevenir riesgos de daño en la salud animal, humana y al medio ambiente.
+
+*Artículo adicionado DOF 26-12-2017*
+
 ## TITULO TERCERO · DE LA APROBACIÓN, CERTIFICACIÓN Y VERIFICACIÓN E INSPECCION
 
 ### CAPITULO I · DE LA APROBACION
@@ -1448,3 +1454,21 @@ EL CIUDADANO LICENCIADO JOSE JAVIER AGUILAR DOMINGUEZ, SECRETARIO GENERAL DE ACU
 México, D.F., a 4 de octubre de 2011.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Adrián Rivera Pérez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil once.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 47-K a la Ley Federal de Sanidad Vegetal.
+
+*Publicado en el Diario Oficial de la Federación el 26 de diciembre de 2017*
+
+**Artículo Único.-** Se adiciona un artículo 47-K a la Ley Federal de Sanidad Vegetal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado a las Dependencias involucradas para el Ejercicio Fiscal que corresponda.
+
+Ciudad de México, a 14 de noviembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
