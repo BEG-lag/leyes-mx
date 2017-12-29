@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2016-12-27
+last_reform_dof: 2017-12-29
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_271216.doc
-archived: https://web.archive.org/web/20170519002617/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_271216.doc
-source_sha256: ba129ab93f86ea6d6cf7d4ac1ceffc100f742c7c4544ff33119df5e254c8c6fa
-retrieved: 2017-05-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_291217.doc
+archived: https://web.archive.org/web/20181105065051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_291217.doc
+source_sha256: 9b937efcb2b0c42b7ab98a58de5bb68139ee210c1cb7352571672d4fc368584d
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 15-11-2016
 
-Cuotas actualizadas por Acuerdo DOF 27-12-2016
+Cuotas actualizadas por Acuerdos DOF 29-12-2017
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -85,15 +85,15 @@ D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 92 octanos 4.30 pesos por litro.
+a. Gasolina menor a 92 octanos 4.59 pesos por litro.
 
-b. Gasolina mayor o igual a 92 octanos 3.64 pesos por litro.
+b. Gasolina mayor o igual a 92 octanos 3.88 pesos por litro.
 
-c. Diésel 4.73 pesos por litro.
+c. Diésel 5.04 pesos por litro.
 
-2\. Combustibles no fósiles 3.64 pesos por litro.
+2\. Combustibles no fósiles 3.88 pesos por litro.
 
-Nota: Cuotas del inciso D) actualizadas por acuerdo DOF 27-12-2016
+Nota: Cuotas del inciso D) actualizadas por acuerdo DOF 29-12-2017
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -105,7 +105,9 @@ F) Bebidas energetizantes, así como concentrados, polvos y jarabes para prepara
 
 G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
 
-La cuota aplicable será de \$1.00 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+La cuota aplicable será de \$1.17 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+
+Nota: Cuota del inciso G) actualizada por acuerdo DOF 29-12-2017
 
 Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
 
@@ -115,18 +117,18 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 6.50 | centavos por litro. |
-| 2\. Butano | 8.42 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 11.41 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 13.64 | centavos por litro. |
-| 5\. Diesel | 13.84 | centavos por litro. |
-| 6\. Combustóleo | 14.78 | centavos por litro. |
-| 7\. Coque de petróleo | 17.15 | pesos por tonelada. |
-| 8\. Coque de carbón | 40.21 | pesos por tonelada. |
-| 9\. Carbón mineral | 30.28 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 43.77 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 6.93 | centavos por litro. |
+| 2\. Butano | 8.98 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 12.17 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 14.54 | centavos por litro. |
+| 5\. Diesel | 14.76 | centavos por litro. |
+| 6\. Combustóleo | 15.76 | centavos por litro. |
+| 7\. Coque de petróleo | 18.29 | pesos por tonelada. |
+| 8\. Coque de carbón | 42.88 | pesos por tonelada. |
+| 9\. Carbón mineral | 32.29 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 46.67 | pesos por tonelada de carbono que contenga el combustible. |
 
-Nota: Cuotas del inciso H) actualizadas por acuerdo DOF 27-12-2016
+Nota: Cuotas del inciso H) actualizadas por acuerdo DOF 29-12-2017
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
@@ -199,13 +201,13 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 92 octanos 38.00 centavos por litro.
+I. Gasolina menor a 92 octanos 40.52 centavos por litro.
 
-II. Gasolina mayor o igual a 92 octanos 46.37 centavos por litro.
+II. Gasolina mayor o igual a 92 octanos 49.44 centavos por litro.
 
-III. Diésel 31.54 centavos por litro.
+III. Diésel 33.63 centavos por litro.
 
-Nota: Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 27-12-2016
+Nota: Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 29-12-2017
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -992,9 +994,11 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 ## TITULO II · De las Bebidas Alcohólicas
 
-(Se deroga).
+(Se deroga)
 
 ### CAPITULO I · Disposiciones Generales
+
+(Se deroga)
 
 #### Artículo 26-A.
 
@@ -1022,6 +1026,8 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 ### CAPITULO II · De la Producción o Envasamiento
 
+(Se deroga)
+
 #### Artículo 26-G.
 
 (Se deroga).
@@ -1036,6 +1042,8 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 ### CAPITULO III · De la Importación
 
+(Se deroga)
+
 #### Artículo 26-J.
 
 (Se deroga).
@@ -1045,6 +1053,8 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 (Se deroga).
 
 ### CAPITULO IV · De la Exportación
+
+(Se deroga)
 
 #### Artículo 26-L.
 
@@ -1056,11 +1066,15 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 
 ### CAPITULO V · De las Obligaciones de los Contribuyentes
 
+(Se deroga)
+
 #### Artículo 26-M.
 
 (Se deroga).
 
 ### CAPITULO VI · De las Facultades de las Autoridades
+
+(Se deroga)
 
 #### Artículo 26-N.
 
@@ -1075,6 +1089,8 @@ Las autoridades fiscales podrán requerir a los contribuyentes la información o
 (Se deroga).
 
 ### CAPITULO VII · De las Definiciones
+
+(Se deroga)
 
 #### Artículo 26-P.
 
@@ -2950,3 +2966,68 @@ Diésel 31.54 centavos por litro.
 **ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2017.
 
 Ciudad de México, a 26 de diciembre de 2016.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público, el Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios.
+
+*Publicado en el Diario Oficial de la Federación el 29 de diciembre de 2017*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2018 a las cuotas a que se refieren los artículos 2o., fracción I, incisos D) y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0663, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2017, que fue de 130.044 puntos, y el mencionado índice correspondiente al mes de noviembre de 2016, que fue de 121.953 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2018, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 92 octanos 4.59 pesos por litro.
+
+b. Gasolina mayor o igual a 92 octanos 3.88 pesos por litro.
+
+c. Diésel 5.04 pesos por litro.
+
+2\. Combustibles no fósiles 3.88 pesos por litro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2018, son las siguientes:
+
+Combustibles Fósiles Cuota Unidad de medida
+
+|   |   |   |
+|---|---|---|
+| 1\. Propano | 6.93 | centavos por litro. |
+| 2\. Butano | 8.98 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 12.17 | centavos por litro. |
+| 4.Turbosina y otros kerosenos | 14.54 | centavos por litro. |
+| 5\. Diesel | 14.76 | centavos por litro. |
+| 6\. Combustóleo | 15.76 | centavos por litro. |
+| 7\. Coque de petróleo | 18.29 | pesos por tonelada. |
+| 8\. Coque de carbón | 42.88 | pesos por tonelada. |
+| 9\. Carbón mineral | 32.29 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 46.67 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2018, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 92 octanos 40.52 centavos por litro.
+
+Gasolina mayor o igual a 92 octanos 49.44 centavos por litro.
+
+Diésel 33.63 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2018.
+
+Ciudad de México, a 13 de diciembre de 2017.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público y del C. Subsecretario de Hacienda y Crédito Público.- El Subsecretario de Ingresos, Miguel Messmacher Linartas.- Rúbrica.
+
+### ANEXOS 1, 3, 5, 6, 7, 8, 11, 17, 18, 23, 25, 25 Bis, 27, 28 y 29 de la Resolución Miscelánea Fiscal para 2018, publicada el 22 de diciembre de 2017.
+
+*Publicados en el Diario Oficial de la Federación el 29 de diciembre de 2017*
+
+Modificación al Anexo 5 de la Resolución Miscelánea Fiscal para 2017
+
+D. Regla 5.1.12. de la Resolución Miscelánea Fiscal para 2018.
+
+Conforme a la regla 5.1.12 se da a conocer la cuota a la que se refiere el artículo 2, fracción I, inciso G), cuarto párrafo de la Ley del IEPS que estará vigente a partir del 1 de enero de 2018, que es de \$1.17 por litro.
+
+Atentamente,
+
+Ciudad de México, 15 de diciembre de 2017.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria vigente, firma el Administrador General Jurídico, Jaime Eusebio Flores Carrasco.- Rúbrica.
