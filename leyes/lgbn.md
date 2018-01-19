@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2016-06-01
+last_reform_dof: 2018-01-19
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_010616.doc
-archived: https://web.archive.org/web/20160607055012/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267_010616.doc
-source_sha256: e4e1580e1039e9dd2085ca91637be0564fa157b33381ca83d81201b35d5a4402
-retrieved: 2016-06-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_190118.doc
+archived: https://web.archive.org/web/20181105064516/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267_190118.doc
+source_sha256: 9b00f00156ebf079a18be2ab33e574b51e9d634758b9ae7263621d2ba9556bb2
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2016
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -73,7 +73,9 @@ III.- Entidades: las entidades paraestatales que con tal carácter determina la 
 
 IV.- Federación: el orden de gobierno que en los términos de esta Ley ejerce sus facultades en materia de bienes nacionales, a través de los poderes Legislativo, Ejecutivo o Judicial;
 
-V.- Instituciones públicas: los órganos de los Poderes Legislativo y Judicial de la Federación, del Distrito Federal y de los Estados; las dependencias y entidades de las administraciones públicas Federal, del Gobierno del Distrito Federal, estatales y municipales; la Procuraduría General de la República; las unidades administrativas de la Presidencia de la República, y las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de los Estados;
+V.- Instituciones públicas: los órganos de los Poderes Legislativo y Judicial de la Federación y de las entidades federativas; las dependencias y entidades de las administraciones públicas Federal, de las entidades federativas y municipales; la Procuraduría General de la República; las unidades administrativas de la Presidencia de la República, y las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de las entidades federativas;
+
+*Fracción reformada DOF 19-01-2018*
 
 VI.- Instituciones destinatarias: las instituciones públicas que tienen destinados a su servicio inmuebles federales;
 
@@ -389,7 +391,9 @@ IX.- Presentar y ratificar denuncias y querellas en el orden penal relativas a l
 
 X.- Prestar asesoría a las dependencias y entidades que lo soliciten, en la materia inmobiliaria propia de su competencia;
 
-XI.- Suscribir bases de colaboración y convenios con las demás dependencias y con las entidades; convenios de colaboración con los Poderes Legislativo y Judicial de la Federación y con los órganos de carácter federal con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos; acuerdos de coordinación con los gobiernos del Distrito Federal, de los estados y de los municipios, y convenios de concertación con personas físicas o morales de los sectores privado y social, a fin de conjuntar recursos y esfuerzos para la eficaz realización de las acciones que en materia inmobiliaria están a su cargo;
+XI.- Suscribir bases de colaboración y convenios con las demás dependencias y con las entidades; convenios de colaboración con los Poderes Legislativo y Judicial de la Federación y con los órganos de carácter federal con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos; acuerdos de coordinación con los gobiernos de las entidades federativas y de los municipios, y convenios de concertación con personas físicas o morales de los sectores privado y social, a fin de conjuntar recursos y esfuerzos para la eficaz realización de las acciones que en materia inmobiliaria están a su cargo;
+
+*Fracción reformada DOF 19-01-2018*
 
 XII.- Dictar las disposiciones necesarias para el cumplimiento de esta Ley, y
 
@@ -437,7 +441,9 @@ XVII.- Emitir los criterios para determinar los valores aplicables a cada tipo d
 
 XVIII.- Emitir las normas técnicas relativas a la imagen institucional, señalización, distribución de espacios e instalaciones, tipo de acabados y en general para el óptimo aprovechamiento, funcionalidad y racionalidad de los inmuebles federales utilizados como oficinas administrativas, atendiendo a los distintos tipos de edificios y su ubicación geográfica;
 
-XIX.- Planear y ejecutar las obras de construcción, reconstrucción, rehabilitación, conservación y demolición de los inmuebles federales compartidos por varias instituciones públicas y utilizados como oficinas administrativas, y las demás que realice en dichos bienes el Gobierno Federal por sí o en cooperación con otros países, con los gobiernos de los estados, los municipios y del Distrito Federal, así como con entidades o con los particulares;
+XIX.- Planear y ejecutar las obras de construcción, reconstrucción, rehabilitación, conservación y demolición de los inmuebles federales compartidos por varias instituciones públicas y utilizados como oficinas administrativas, y las demás que realice en dichos bienes el Gobierno Federal por sí o en cooperación con otros países, con los gobiernos de las entidades federativas y los municipios, así como con entidades o con los particulares;
+
+*Fracción reformada DOF 19-01-2018*
 
 XX.- Aprobar los proyectos de obras de construcción, reconstrucción, reparación, adaptación, ampliación o demolición de los inmuebles federales utilizados para fines religiosos, con excepción de los determinados por ley o decreto como monumentos históricos o artísticos;
 
@@ -661,7 +667,9 @@ El Registro Público de la Propiedad Federal permitirá a las personas que lo so
 
 En el Registro Público de la Propiedad correspondiente al lugar de ubicación de los inmuebles de que se trate, a solicitud de la Secretaría, deberán inscribirse los documentos a que se refiere el artículo 42, fracciones I a V, VII a XII, XV a XX, XXII y XXVI de esta Ley, así como los documentos en que consten los actos por los que se cancelen las inscripciones correspondientes, en términos de lo previsto por el artículo 44 de la presente Ley.
 
-La Secretaría en los acuerdos de coordinación que celebre de manera general o especial con los gobiernos de los estados y del Distrito Federal, instrumentará los mecanismos de comunicación entre el Registro Público de la Propiedad Federal a su cargo y los registros públicos de la propiedad de las entidades federativas para que agilicen la inscripción y la expedición de constancias respecto de los actos jurídicos a que se refiere el párrafo anterior.
+La Secretaría en los acuerdos de coordinación que celebre de manera general o especial con los gobiernos de las entidades federativas, instrumentará los mecanismos de comunicación entre el Registro Público de la Propiedad Federal a su cargo y los registros públicos de la propiedad de las entidades federativas para que agilicen la inscripción y la expedición de constancias respecto de los actos jurídicos a que se refiere el párrafo anterior.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ### CAPÍTULO II · DE LOS INMUEBLES DE LA ADMINISTRACIÓN PÚBLICA FEDERAL CENTRALIZADA
 
@@ -849,7 +857,9 @@ II.- Los destinados al servicio de los Poderes Legislativo y Judicial de la Fede
 
 III.- Los destinados al servicio de las dependencias y entidades;
 
-IV.- Los destinados al servicio de los gobiernos de los estados, del Distrito Federal y de los municipios o de sus respectivas entidades paraestatales;
+IV.- Los destinados al servicio de los gobiernos de las entidades federativas y de los municipios o de sus respectivas entidades paraestatales;
+
+*Fracción reformada DOF 19-01-2018*
 
 V.- Los destinados al servicio de la Procuraduría General de la República, de las unidades administrativas de la Presidencia de la República, y de las instituciones de carácter federal o local con autonomía derivada de la Constitución Política de los Estados Unidos Mexicanos o de las Constituciones de los Estados;
 
@@ -1163,7 +1173,9 @@ X.- Autorizar el traslado temporal de los bienes muebles considerados como monum
 
 ##### ARTÍCULO 82.
 
-Los gobiernos de los estados y del Distrito Federal, en auxilio de la Secretaría de Gobernación y de la Secretaría, podrán en los términos de los convenios de colaboración o coordinación que celebren, ejercer las siguientes facultades en relación con los inmuebles federales utilizados para fines religiosos y sus anexidades, con excepción de aquellos considerados como monumentos históricos o artísticos conforme a la ley de la materia o la declaratoria correspondiente:
+Los gobiernos de las entidades federativas, en auxilio de la Secretaría de Gobernación y de la Secretaría, podrán en los términos de los convenios de colaboración o coordinación que celebren, ejercer las siguientes facultades en relación con los inmuebles federales utilizados para fines religiosos y sus anexidades, con excepción de aquellos considerados como monumentos históricos o artísticos conforme a la ley de la materia o la declaratoria correspondiente:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I.- Vigilar su conservación y preservación, así como la de los muebles ubicados en dichos inmuebles que se consideren inmovilizados o guarden conexión con el uso o destino religioso;
 
@@ -1227,7 +1239,9 @@ Los inmuebles federales que no sean útiles para destinarlos al servicio públic
 
 I.- Enajenación a título oneroso;
 
-II.- Permuta con las entidades; los gobiernos de los estados, del Distrito Federal y de los municipios o con sus respectivas entidades paraestatales, o con los particulares, respecto de inmuebles que por su ubicación, características y aptitudes satisfagan necesidades de las partes;
+II.- Permuta con las entidades; los gobiernos de las entidades federativas y de los municipios o con sus respectivas entidades paraestatales, o con los particulares, respecto de inmuebles que por su ubicación, características y aptitudes satisfagan necesidades de las partes;
+
+*Fracción reformada DOF 19-01-2018*
 
 III.- Enajenación a título oneroso o gratuito, de conformidad con los criterios que determine la Secretaría, atendiendo la opinión de la Secretaría de Desarrollo Social, a favor de instituciones públicas que tengan a su cargo resolver problemas de habitación popular para atender necesidades colectivas;
 
@@ -1245,7 +1259,9 @@ VIII. Indemnización como pago en especie por las expropiaciones y afectaciones;
 
 IX.- Enajenación al último propietario del inmueble que se hubiere adquirido por vías de derecho público, cuando vaya a ser vendido;
 
-X.- Donación a favor de los gobiernos de los estados, del Distrito Federal y de los municipios, o de sus respectivas entidades paraestatales, a fin de que utilicen los inmuebles en servicios públicos locales, fines educativos o de asistencia social; para obtener fondos a efecto de aplicarlos en el financiamiento, amortización o construcción de obras públicas, o para promover acciones de interés general o de beneficio colectivo;
+X.- Donación a favor de los gobiernos de las entidades federativas y de los municipios, o de sus respectivas entidades paraestatales, a fin de que utilicen los inmuebles en servicios públicos locales, fines educativos o de asistencia social; para obtener fondos a efecto de aplicarlos en el financiamiento, amortización o construcción de obras públicas, o para promover acciones de interés general o de beneficio colectivo;
+
+*Fracción reformada DOF 19-01-2018*
 
 XI.- Enajenación a título oneroso a favor de personas de derecho privado que requieran disponer de dichos inmuebles para la creación, fomento o conservación de una empresa que beneficie a la colectividad, o para la realización de programas de vivienda y desarrollo urbano;
 
@@ -1319,7 +1335,9 @@ En los contratos respectivos deberá estipularse que la falta de pago de tres me
 
 ##### ARTÍCULO 91.
 
-En los casos en que el Gobierno Federal descentralice funciones o servicios a favor de los gobiernos de los estados, del Distrito Federal o de los municipios, y determine la transmisión del dominio de los inmuebles federales utilizados en la prestación de dichas funciones o servicios, la Secretaría procederá a celebrar los contratos de donación o, en su caso, de cesión gratuita de derechos posesorios.
+En los casos en que el Gobierno Federal descentralice funciones o servicios a favor de los gobiernos de las entidades federativas o de los municipios, y determine la transmisión del dominio de los inmuebles federales utilizados en la prestación de dichas funciones o servicios, la Secretaría procederá a celebrar los contratos de donación o, en su caso, de cesión gratuita de derechos posesorios.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 92.
 
@@ -1379,7 +1397,9 @@ No se requerirá intervención de notario en los casos siguientes:
 
 I.- Donaciones a favor de la Federación;
 
-II.- Donaciones de la Federación a favor de los gobiernos de los estados, del Distrito Federal y de los municipios, y de sus respectivas entidades;
+II.- Donaciones de la Federación a favor de los gobiernos de las entidades federativas y de los municipios, y de sus respectivas entidades;
+
+*Fracción reformada DOF 19-01-2018*
 
 III.- Adquisiciones y enajenaciones a título gratuito u oneroso que realice la Federación con las entidades;
 
@@ -1389,7 +1409,9 @@ V.- Transmisiones de propiedad a favor de la Federación de los inmuebles que hu
 
 VI.- Adjudicaciones a favor de la Federación en los casos previstos por el artículo 57 de esta Ley;
 
-VII.- Donaciones que realicen los gobiernos de los estados, del Distrito Federal o de los municipios, o sus respectivas entidades paraestatales, a favor de entidades, para la realización de las actividades propias de su objeto;
+VII.- Donaciones que realicen los gobiernos de las entidades federativas o de los municipios, o sus respectivas entidades paraestatales, a favor de entidades, para la realización de las actividades propias de su objeto;
+
+*Fracción reformada DOF 19-01-2018*
 
 VIII.- Enajenaciones de inmuebles federales a favor de personas de escasos recursos, para satisfacer necesidades habitacionales, cuando el valor de cada inmueble no exceda de la suma que resulte de multiplicar por diez el salario mínimo general elevado al año que corresponda al Distrito Federal;
 
@@ -1467,7 +1489,9 @@ IV.- La conservación y mantenimiento de los locales interiores del inmueble que
 
 Para los efectos previstos en las fracciones I y III de este artículo, tratándose de las dependencias, la Procuraduría General de la República, las unidades administrativas de la Presidencia de la República y las entidades, éstas podrán tramitar las adecuaciones presupuestarias respectivas para que, en su caso, la Secretaría realice tales acciones, conforme al convenio que al efecto suscriban con sujeción a las disposiciones aplicables.
 
-En el caso de que sean ocupantes los Poderes Legislativo y Judicial de la Federación, las dependencias y entidades de las administraciones públicas del Distrito Federal, estatales y municipales o las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de los Estados, para los efectos previstos en las fracciones I y III del presente artículo, dichas instituciones participarán con los recursos necesarios en relación directa con el espacio que ocupen de manera exclusiva en el inmueble de que se trate.
+En el caso de que sean ocupantes los Poderes Legislativo y Judicial de la Federación, las dependencias y entidades de las administraciones públicas de las entidades federativas y municipales o las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de los Estados, para los efectos previstos en las fracciones I y III del presente artículo, dichas instituciones participarán con los recursos necesarios en relación directa con el espacio que ocupen de manera exclusiva en el inmueble de que se trate.
+
+*Párrafo reformado DOF 19-01-2018*
 
 #### Sección Octava · De la Recuperación de Inmuebles por la Vía Administrativa
 
@@ -1721,7 +1745,9 @@ Para efectos de la subasta se considerará postura legal la que cubra las dos te
 
 Las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, podrán vender bienes muebles sin sujetarse a licitación pública, mediante invitación a cuando menos tres personas o adjudicación directa, previa autorización de la Secretaría, cuando se presenten condiciones o circunstancias extraordinarias o imprevisibles o situaciones de emergencia, o no existan por lo menos tres posibles interesados capacitados legalmente para presentar ofertas. En estos casos, la selección del procedimiento de enajenación se hará en función de obtener las mejores condiciones para el Gobierno Federal, en cuanto a precio, oportunidad y demás circunstancias pertinentes.
 
-También podrán las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, vender bienes sin sujetarse a licitación pública, cuando el valor de éstos en su conjunto no exceda del equivalente a mil días de salario mínimo general vigente en el Distrito Federal.
+También podrán las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, vender bienes sin sujetarse a licitación pública, cuando el valor de éstos en su conjunto no exceda del equivalente a mil días de salario mínimo general vigente en la Ciudad de México.
+
+*Párrafo reformado DOF 19-01-2018*
 
 El monto de la enajenación no podrá ser inferior a los valores mínimos de los bienes que, en su caso, determine la Secretaría con base en el avalúo que para tal efecto practique o mediante el procedimiento que con ese objeto establezca. La Secretaría emitirá, conforme a las disposiciones aplicables, los instrumentos administrativos que contengan los referidos valores.
 
@@ -1731,7 +1757,9 @@ Lo dispuesto en los dos párrafos anteriores respecto al valor mínimo de venta 
 
 ##### ARTÍCULO 133.
 
-Las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, con aprobación expresa de su Oficial Mayor o equivalente, o del Comité de Bienes Muebles, en su caso, podrán donar bienes muebles de propiedad federal que estén a su servicio, cuando ya no les sean útiles, a los Estados, Distrito Federal, municipios, instituciones de salud, beneficencia o asistencia, educativas o culturales, a quienes atiendan la prestación de servicios sociales por encargo de las propias dependencias, a beneficiarios de algún servicio asistencial público, a las comunidades agrarias y ejidos y a entidades que los necesiten para sus fines, siempre que el valor de los bienes objeto de la donación, conforme al último párrafo de este artículo, no exceda del equivalente a diez mil días de salario mínimo general vigente en el Distrito Federal. Dicha donación se realizará conforme al procedimiento establecido en este Capítulo.
+Las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, con aprobación expresa de su Oficial Mayor o equivalente, o del Comité de Bienes Muebles, en su caso, podrán donar bienes muebles de propiedad federal que estén a su servicio, cuando ya no les sean útiles, a las entidades federativas, municipios, instituciones de salud, beneficencia o asistencia, educativas o culturales, a quienes atiendan la prestación de servicios sociales por encargo de las propias dependencias, a beneficiarios de algún servicio asistencial público, a las comunidades agrarias y ejidos y a entidades que los necesiten para sus fines, siempre que el valor de los bienes objeto de la donación, conforme al último párrafo de este artículo, no exceda del equivalente a diez mil Unidades de Medida y Actualización. Dicha donación se realizará conforme al procedimiento establecido en este Capítulo.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Si el valor de los bienes excede de la cantidad mencionada, se requerirá de la previa autorización de la Secretaría.
 
@@ -1753,7 +1781,9 @@ Los actos de disposición final que respecto de los bienes muebles a su servicio
 
 ##### ARTÍCULO 137.
 
-Las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, podrán otorgar bienes muebles en comodato a entidades, a los gobiernos del Distrito Federal, de los estados y de los municipios, así como a instituciones de educación superior y asociaciones que no persigan fines de lucro, siempre y cuando con ello se contribuya al cumplimiento de programas del Gobierno Federal, lo que deberá ser objeto de acreditación y seguimiento por parte de la institución de que se trate.
+Las dependencias, la Procuraduría General de la República y las unidades administrativas de la Presidencia de la República, podrán otorgar bienes muebles en comodato a entidades, a los gobiernos de las entidades federativas y de los municipios, así como a instituciones de educación superior y asociaciones que no persigan fines de lucro, siempre y cuando con ello se contribuya al cumplimiento de programas del Gobierno Federal, lo que deberá ser objeto de acreditación y seguimiento por parte de la institución de que se trate.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 138.
 
@@ -1819,7 +1849,9 @@ Previamente a la celebración de los actos jurídicos a que se refiere el presen
 
 I.- El valor de los inmuebles respecto de los que la Federación pretenda adquirir derechos de propiedad, posesión o cualquier otro derecho real, mediante contratos de compraventa, permuta, arrendamiento financiero o cualquier otro de derecho común cuando se requiera el avalúo;
 
-II.- El valor de los inmuebles respecto de los que la Federación pretenda transmitir derechos de propiedad, posesión o cualquier otro derecho real, mediante contratos de compraventa, permuta, aportación, afectación o cualquier otro autorizado por esta Ley, salvo los casos de donaciones a título gratuito de inmuebles a favor de los gobiernos de los estados, del Distrito Federal y de los municipios, así como de sus respectivas entidades paraestatales;
+II.- El valor de los inmuebles respecto de los que la Federación pretenda transmitir derechos de propiedad, posesión o cualquier otro derecho real, mediante contratos de compraventa, permuta, aportación, afectación o cualquier otro autorizado por esta Ley, salvo los casos de donaciones a título gratuito de inmuebles a favor de los gobiernos de las entidades federativas y de los municipios, así como de sus respectivas entidades paraestatales;
+
+*Fracción reformada DOF 19-01-2018*
 
 III.- El valor del patrimonio de las unidades económicas agropecuarias, industriales, comerciales o de servicios que por cualquier concepto adquiera, o enajene la Federación;
 
@@ -1827,7 +1859,9 @@ IV.- El valor de los terrenos ganados al mar, a los vasos de los lagos, lagunas,
 
 V.- El valor comercial de los terrenos nacionales con potencial turístico, urbano, industrial o de otra índole no agropecuaria, para su enajenación;
 
-VI.- El valor de los inmuebles donados por la Federación a los gobiernos de los estados, del Distrito Federal y de los municipios, o a sus respectivas entidades paraestatales, cuando aquéllos se vayan a enajenar a título oneroso, salvo el caso de que la enajenación tenga por objeto la regularización de la tenencia de la tierra a favor de sus poseedores;
+VI.- El valor de los inmuebles donados por la Federación a los gobiernos de las entidades federativas y de los municipios, o a sus respectivas entidades paraestatales, cuando aquéllos se vayan a enajenar a título oneroso, salvo el caso de que la enajenación tenga por objeto la regularización de la tenencia de la tierra a favor de sus poseedores;
+
+*Fracción reformada DOF 19-01-2018*
 
 VII.- El monto de la indemnización por la expropiación, ocupación temporal o limitación de derechos de dominio sobre bienes inmuebles, muebles, acciones, partes sociales o derechos que decrete el Ejecutivo Federal, tratándose tanto de propiedades privadas como de inmuebles sujetos al régimen ejidal o comunal;
 
@@ -1849,7 +1883,9 @@ XV.- El monto de la indemnización por concepto de reparación de los daños y p
 
 XVI.- El valor de los bienes o monto de las contraprestaciones por su uso, aprovechamiento o explotación, cuando la Secretaría sea designada como perito en las diligencias judiciales que versen sobre bienes nacionales;
 
-XVII.- El valor de los inmuebles o el monto de la renta cuando los pretendan adquirir o tomar en arrendamiento los gobiernos de los estados, del Distrito Federal y de los municipios con cargo a recursos federales, con excepción de las participaciones en impuestos federales, y
+XVII.- El valor de los inmuebles o el monto de la renta cuando los pretendan adquirir o tomar en arrendamiento los gobiernos de las entidades federativas y de los municipios con cargo a recursos federales, con excepción de las participaciones en impuestos federales, y
+
+*Fracción reformada DOF 19-01-2018*
 
 XVIII.- Los demás valores que las leyes, reglamentos y demás disposiciones aplicables señalen que deben ser determinados por la Secretaría.
 
@@ -2122,3 +2158,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en Lázaro Cárdenas, Michoacán, a treinta y uno de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Vigésimo Primero.-** Se reforman los artículos 2, fracción V; 28, fracción XI; 29, fracción XIX; 48, párrafo segundo; 59, fracción IV; 82, párrafo primero; 84, fracciones II y X; 91; 99, fracciones II y VII; 106, párrafo tercero; 132, párrafo cuarto; 133, párrafo primero; 137, y 143, fracciones II, VI y XVII de la Ley General de Bienes Nacionales para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
