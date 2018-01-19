@@ -3,12 +3,12 @@ title: Ley de Fomento para la Lectura y el Libro
 abbreviation: LFLL
 slug: lfll
 published_dof: 2008-07-24
-last_reform_dof: 2015-12-17
+last_reform_dof: 2018-01-19
 articles: 27
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_171215.doc
-archived: https://web.archive.org/web/20160328120516/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFLL_171215.doc
-source_sha256: 81ea32b9786fa3dd57b8535f6c297f05c4cbe8c94e4e8876d2719a702d5d4f3f
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFLL_190118.doc
+archived: https://web.archive.org/web/20181105065511/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFLL_190118.doc
+source_sha256: 13c0229af4959c3715f55e8629c36859b1c631da32d6c9da1c3578b32fd78357
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfll.htm
 history_since: 2008-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,7 +89,9 @@ Vendedores de libros al menudeo: Aquellas personas, físicas o morales, que come
 
 El fomento a la lectura y el libro se establece en esta Ley en el marco de las garantías constitucionales de libertad de escribir, editar y publicar libros sobre cualquier materia, propiciando el acceso a la lectura y el libro a toda la población.
 
-Ninguna autoridad federal, estatal, municipal o del Distrito Federal podrá prohibir, restringir ni obstaculizar la creación, edición, producción, distribución, promoción o difusión de libros y de las publicaciones periódicas.
+Ninguna autoridad federal, de las entidades federativas, municipal o demarcación territorial de la Ciudad de México podrá prohibir, restringir ni obstaculizar la creación, edición, producción, distribución, promoción o difusión de libros y de las publicaciones periódicas.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ### Artículo 4.
 
@@ -127,7 +129,9 @@ B. La Secretaría de Educación Pública;
 
 C. El Consejo Nacional de Fomento para el Libro y la Lectura, y
 
-D. Los Gobiernos estatales, municipales y del Distrito Federal.
+D. Los Gobiernos de las entidades federativas, municipales y demarcaciones territoriales de la Ciudad de México.
+
+*Inciso reformado DOF 19-01-2018*
 
 ### Artículo 6.
 
@@ -189,7 +193,9 @@ III. Estimular y facilitar la participación de la sociedad civil en el desarrol
 
 IV. Garantizar la existencia de materiales escritos que respondan a los distintos intereses de los usuarios de la red nacional de bibliotecas públicas y los programas dirigidos a fomentar la lectura en la población abierta, tales como salas de lectura;
 
-V. Coadyuvar con instancias a nivel federal, estatal, municipal y del Distrito Federal, así como con miembros de la iniciativa privada en acciones que garanticen el acceso de la población abierta a los libros a través de diferentes medios gratuitos o pagados, como bibliotecas, salas de lectura o librerías, y
+V. Coadyuvar con instancias a nivel federal, de las entidades federativas, municipales y demarcaciones territoriales de la Ciudad de México, así como con miembros de la iniciativa privada en acciones que garanticen el acceso de la población abierta a los libros a través de diferentes medios gratuitos o pagados, como bibliotecas, salas de lectura o librerías, y
+
+*Fracción reformada DOF 19-01-2018*
 
 VI. Generar programas de desarrollo profesional de fomento a la lectura para la población abierta y para los bibliotecarios de la red nacional de bibliotecas públicas.
 
@@ -261,7 +267,9 @@ XV. El Presidente de la Comisión Bicamaral del Sistemas de Bibliotecas del Cong
 
 *Fracción adicionada DOF 02-04-2015*
 
-Por acuerdo del Consejo se podrá convocar para participar con carácter de invitado no permanente a los titulares de las Secretarías, Consejos e Institutos de Cultura de las entidades federativas y el Distrito Federal, o a cualquier persona o institución pública o privada que se considere necesario para el cumplimiento pleno de sus funciones.
+Por acuerdo del Consejo se podrá convocar para participar con carácter de invitado no permanente a los titulares de las Secretarías, Consejos e Institutos de Cultura de las entidades federativas o a cualquier persona o institución pública o privada que se considere necesario para el cumplimiento pleno de sus funciones.
+
+*Párrafo reformado DOF 19-01-2018*
 
 La pertenencia y participación en este Consejo, es a título honorario.
 
@@ -436,3 +444,21 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Vigésimo Tercero.-** Se reforman los artículos 3, párrafo segundo; 5, apartado D; 11, fracción V; 14, párrafo segundo de la Ley de Fomento para la Lectura y el Libro, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+……..
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
