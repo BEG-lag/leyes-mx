@@ -3,12 +3,12 @@ title: Ley General de Sociedades Cooperativas
 abbreviation: LGSC
 slug: lgsc
 published_dof: 1994-08-03
-last_reform_dof: 2009-08-13
+last_reform_dof: 2018-01-19
 articles: 122
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/143.doc
-archived: https://web.archive.org/web/20130626025928/http://www.diputados.gob.mx/LeyesBiblio/doc/143.doc
-source_sha256: 4eae32b37a7297b54c81ec2d6e31b2de8b2aa932c8c1713faeb16c429cc099dd
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/143_190118.doc
+archived: https://web.archive.org/web/20181105062958/http://www.diputados.gob.mx:80/LeyesBiblio/doc/143_190118.doc
+source_sha256: 44d5461f1d14f2f0a57b02456b9cfad4b0310881004444b44c95cb8980f6fd57
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsc.htm
 history_since: 2001-06-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de agosto de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-08-2009
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -131,7 +131,9 @@ V. Se integrarán con un mínimo de cinco Socios, con excepción de aquellas a q
 
 ##### Artículo 12.
 
-La constitución de las sociedades cooperativas deberá realizarse en asamblea general que celebren los interesados, y en la que se levantara una acta que contendrá:
+La constitución de las sociedades cooperativas deberá realizarse en asamblea general que celebren los interesados, y en la que se levantará un acta que contendrá:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Datos generales de los fundadores;
 
@@ -139,7 +141,9 @@ II. Nombre de las personas que hayan resultado electas para integrar por primera
 
 III. Las bases constitutivas.
 
-Los socios deberán acreditar su identidad y ratificar su voluntad de constituir la sociedad cooperativa y de ser suyas las firmas o las huellas digitales que obran en el acta constitutiva, ante notario público, corredor público, juez de distrito, juez de primera instancia en la misma materia del fuero común, presidente municipal, secretario, delegado municipal o titular de los órganos político-administrativos del Distrito Federal, del lugar en donde la sociedad cooperativa tenga su domicilio.
+Los socios deberán acreditar su identidad y ratificar su voluntad de constituir la sociedad cooperativa y de ser suyas las firmas o las huellas digitales que obran en el acta constitutiva, ante notario público, corredor público, juez de distrito, juez de primera instancia en la misma materia del fuero común, presidente municipal, secretario, delegado municipal o titular de los órganos político-administrativos de la Ciudad de México, del lugar en donde la sociedad cooperativa tenga su domicilio.
+
+*Párrafo reformado DOF 19-01-2018*
 
 *Artículo reformado DOF 27-11-2007*
 
@@ -273,9 +277,9 @@ Son sociedades cooperativas ordinarias, las que para funcionar requieren únicam
 
 ##### Artículo 32.
 
-Son sociedades cooperativas de participación estatal, las que se asocien con autoridades federales, estatales, municipales o los órganos político-administrativos del Distrito Federal, para la explotación de unidades productoras o de servicios públicos, dados en administración, o para financiar proyectos de desarrollo económico a niveles local, regional o nacional.
+Son sociedades cooperativas de participación estatal, las que se asocien con autoridades federales, de las entidades federativas, municipales o los órganos político-administrativos de la Ciudad de México, para la explotación de unidades productoras o de servicios públicos, dados en administración, o para financiar proyectos de desarrollo económico a niveles local, regional o nacional.
 
-*Artículo reformado DOF 27-11-2007*
+*Artículo reformado DOF 27-11-2007, 19-01-2018*
 
 ##### Artículo 33.
 
@@ -471,7 +475,9 @@ VI. No haber celebrado con la Cooperativa, directa o indirectamente, contratos d
 
 VII. No desempeñar un cargo público de elección popular o de dirigencia partidista;
 
-VIII. No estar inhabilitado para ejercer cualquier cargo, comisión o empleo en el servicio público federal, estatal o municipal, o en el sistema financiero Mexicano;
+VIII. No estar inhabilitado para ejercer cualquier cargo, comisión o empleo en el servicio público federal, de las entidades federativas o municipal, o en el sistema financiero mexicano;
+
+*Fracción reformada DOF 19-01-2018*
 
 IX. No tener parentesco por consanguinidad hasta el primer grado, afinidad hasta el segundo grado, o civil con el director o gerente general, o con alguno de los miembros del Consejo de Administración o de vigilancia de la Cooperativa, y
 
@@ -1111,9 +1117,9 @@ Las sociedades cooperativas, uniones, federaciones y confederaciones, podrán ef
 
 ##### Artículo 89.
 
-Los organismos cooperativos deberán colaborar en los planes económico-sociales que realicen los gobiernos federal, estatal, municipal o los órganos político-administrativos del Distrito Federal y que beneficien o impulsen de manera directa el desarrollo cooperativo.
+Los organismos cooperativos deberán colaborar en los planes económico-sociales que realicen los gobiernos federal, de las entidades federativas, municipal o demarcaciones territoriales de la Ciudad de México y que beneficien o impulsen de manera directa el desarrollo cooperativo.
 
-*Artículo reformado DOF 27-11-2007*
+*Artículo reformado DOF 27-11-2007, 19-01-2018*
 
 ## Título IV
 
@@ -1121,9 +1127,9 @@ Los organismos cooperativos deberán colaborar en los planes económico-sociales
 
 ##### Artículo 90.
 
-Los órganos federal, estatal, municipal y órganos político-administrativos del Distrito Federal, apoyarán a las escuelas, institutos y organismos especializados en educación cooperativa que establezca el movimiento cooperativo nacional. Asimismo, apoyarán, la labor que en este sentido realicen las universidades o instituciones de educación superior en el país.
+Los órganos federal, de las entidades federativas, municipal y las demarcaciones territoriales de la Ciudad de México, apoyarán a las escuelas, institutos y organismos especializados en educación cooperativa que establezca el movimiento cooperativo nacional. Asimismo, apoyarán, la labor que en este sentido realicen las universidades o instituciones de educación superior en el país.
 
-*Artículo reformado DOF 27-11-2007*
+*Artículo reformado DOF 27-11-2007, 19-01-2018*
 
 ##### Artículo 91.
 
@@ -1131,15 +1137,15 @@ Todos los actos relativos a la constitución y registro de las sociedades cooper
 
 ##### Artículo 92.
 
-En los programas económicos o financieros de los gobiernos, federal, estatal, municipal y los órganos político-administrativos del Distrito Federal, que incidan en la actividad cooperativa mexicana, se deberá tomar en cuenta la opinión, según sea el caso, de las federaciones, uniones, confederaciones nacionales y del consejo superior del cooperativismo.
+En los programas económicos o financieros de los gobiernos, federal, de las entidades federativas, municipal y las demarcaciones territoriales de la Ciudad de México, que incidan en la actividad cooperativa mexicana, se deberá tomar en cuenta la opinión, según sea el caso, de las federaciones, uniones, confederaciones nacionales y del consejo superior del cooperativismo.
 
-*Artículo reformado DOF 27-11-2007*
+*Artículo reformado DOF 27-11-2007, 19-01-2018*
 
 ##### Artículo 93.
 
-Los gobiernos federal, estatal, municipal y los órganos político-administrativos del Distrito Federal, apoyarán, en el ámbito territorial a su cargo y en la medida de sus posibilidades, al desarrollo del cooperativismo.
+Los gobiernos federal, de las entidades federativas, municipal y las demarcaciones territoriales de la Ciudad de México, apoyarán, en el ámbito territorial a su cargo y en la medida de sus posibilidades, al desarrollo del cooperativismo.
 
-*Artículo reformado DOF 27-11-2007*
+*Artículo reformado DOF 27-11-2007, 19-01-2018*
 
 ##### Artículo 94.
 
@@ -1278,3 +1284,21 @@ TRANSITORIOS DEL DECRETO
 México, D.F., a 30 de abril de 2009.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. César Horacio Duarte Jáquez, Presidente.- Sen. Adrian Rivera Perez, Secretario.- Dip. Margarita Arenas Guzman, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de agosto de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Vigésimo.-** Se reforman los artículos 12, párrafos primero y segundo; 32; 43 Bis, fracción VIII; 89; 90; 92 y 93 de la Ley General de Sociedades Cooperativas, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
