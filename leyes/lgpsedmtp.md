@@ -3,12 +3,12 @@ title: Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia d
 abbreviation: LGPSEDMTP
 slug: lgpsedmtp
 published_dof: 2012-06-14
-last_reform_dof: 2014-03-19
+last_reform_dof: 2018-01-19
 articles: 126
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-archived: https://web.archive.org/web/20140408224959/http://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP.doc
-source_sha256: a962363cff700cebaf0d18b20bbe282164f566581060aff951f098c281d742cf
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSEDMTP_190118.doc
+archived: https://web.archive.org/web/20181105070054/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSEDMTP_190118.doc
+source_sha256: bc4bedfb1ba11591a0481bc1353bbf66dc928252d8338340afba9188db5cb137
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsedmtp.htm
 history_since: 2012-06-14
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de junio de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-03-2014
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,7 +51,9 @@ La presente Ley es reglamentaria del artículo 73, fracción XXI, párrafo prime
 
 Esta Ley tiene por objeto:
 
-I. Establecer competencias y formas de coordinación para la prevención, investigación, persecución y sanción de los delitos en materia de trata de personas entre los Gobiernos Federal, Estatales, del Distrito Federal y Municipales;
+I. Establecer competencias y formas de coordinación para la prevención, investigación, persecución y sanción de los delitos en materia de trata de personas entre los Gobiernos Federal, de las entidades federativas y Municipales;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Establecer los tipos penales en materia de trata de personas y sus sanciones;
 
@@ -169,13 +171,19 @@ V. Que sean cometidos por la delincuencia organizada, en los términos de la Ley
 
 Para tal efecto la autoridad local deberá coadyuvar en todo momento con la autoridad federal en la integración de la investigación por delincuencia organizada.
 
-El Distrito Federal y los estados serán competentes para investigar, procesar y sancionar los delitos establecidos en esta ley cuando no se den los supuestos previstos anteriormente.
+Las entidades federativas serán competentes para investigar, procesar y sancionar los delitos establecidos en esta ley cuando no se den los supuestos previstos anteriormente.
 
-La ejecución de las penas por los delitos previstos en esta Ley se regirán conforme a los ordenamientos aplicables en la Federación, el Distrito Federal y los Estados, en lo que no se oponga a la presente Ley.
+*Párrafo reformado DOF 19-01-2018*
+
+La ejecución de las penas por los delitos previstos en esta Ley se regirá conforme a los ordenamientos aplicables en la Federación y las entidades federativas, en lo que no se oponga a la presente Ley.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ##### Artículo 6o.
 
-La Federación, los estados, los municipios y el Distrito Federal y sus demarcaciones territoriales, estarán obligados a coordinarse, en el ámbito de sus competencias, y en función de las facultades exclusivas y concurrentes previstas en esta Ley, con el objeto de generar prevención general, especial y social, en los términos y reglas establecidas en la Ley General del Sistema Nacional de Seguridad Pública y la presente Ley.
+La Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, estarán obligados a coordinarse, en el ámbito de sus competencias, y en función de las facultades exclusivas y concurrentes previstas en esta Ley, con el objeto de generar prevención general, especial y social, en los términos y reglas establecidas en la Ley General del Sistema Nacional de Seguridad Pública y la presente Ley.
+
+*Artículo reformado DOF 19-01-2018*
 
 ### TÍTULO SEGUNDO · DE LOS DELITOS EN MATERIA DE TRATA DE PERSONAS
 
@@ -185,7 +193,9 @@ La Federación, los estados, los municipios y el Distrito Federal y sus demarcac
 
 Para dar cumplimiento a esta Ley, en materia de investigación, procesamiento y sanción, se deberá observar y atender lo siguiente:
 
-I. El Ministerio Público y los Poderes Judiciales de la Federación, de los estados y del Distrito Federal, garantizarán en todo momento los derechos de las víctimas, con el fin de brindar asistencia, protección, seguridad y acceso a la justicia.
+I. El Ministerio Público y los Poderes Judiciales de la Federación, de las entidades federativas, garantizarán en todo momento los derechos de las víctimas, con el fin de brindar asistencia, protección, seguridad y acceso a la justicia.
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Los imputados por la comisión de las conductas delictivas previstas en esta Ley estarán sujetos a prisión preventiva durante el proceso, excepto las previstas en los artículos 32, 33 y 34 de esta Ley.
 
@@ -201,7 +211,9 @@ Las policías, Ministerio Público y autoridades jurisdiccionales harán una con
 
 ##### Artículo 9o.
 
-En todo lo no previsto en materia de investigación, procedimientos y sanciones de los delitos materia de esta Ley, las autoridades federales, estatales y del Distrito Federal, aplicarán supletoriamente las disposiciones del Código Penal Federal, del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, del Código Fiscal de la Federación, de la Ley Federal de Extinción de Dominio y de la Ley General del Sistema Nacional de Seguridad Pública.
+En todo lo no previsto en materia de investigación, procedimientos y sanciones de los delitos materia de esta Ley, las autoridades federales y de las entidades federativas, aplicarán supletoriamente las disposiciones del Código Penal Federal, del Código Federal de Procedimientos Penales, de la Ley Federal contra la Delincuencia Organizada, del Código Fiscal de la Federación, de la Ley Federal de Extinción de Dominio y de la Ley General del Sistema Nacional de Seguridad Pública.
+
+*Artículo reformado DOF 19-01-2018*
 
 #### CAPÍTULO II · De los delitos en materia de trata de personas
 
@@ -349,7 +361,9 @@ No se considerará que hay trabajo o servicio forzado, ni explotación laboral, 
 
 I. Se exija en virtud de las leyes sobre el servicio militar obligatorio;
 
-II. Forme parte de las obligaciones cívicas normales de los ciudadanos hacia la Federación, el Distrito Federal o sus demarcaciones territoriales, los estados o municipios;
+II. Forme parte de las obligaciones cívicas normales de los ciudadanos hacia la Federación, las entidades federativas, los municipios y los órganos político administrativos de las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-01-2018*
 
 III. Se exija a una persona en virtud de una condena pronunciada por sentencia judicial, o en los términos del Artículo 21 Constitucional como trabajo a favor de la comunidad, a condición de que este trabajo o servicio se realice bajo la vigilancia y control de las autoridades públicas, y que dicha persona no sea cedida o puesta a disposición de particulares, compañías o personas jurídicas de carácter privado;
 
@@ -489,7 +503,9 @@ La pena se incrementará hasta en dos terceras partes, cuando el responsable del
 
 ##### Artículo 44.
 
-Los bienes que sean instrumento, objeto o producto de los delitos previstos en esta Ley, y que sean decomisados como resultado del ejercicio de la extinción de dominio, formarán parte del patrimonio del Fondo, así como de aquellos Fondos de Protección y Asistencia a las Víctimas de los estados y el Distrito Federal.
+Los bienes que sean instrumento, objeto o producto de los delitos previstos en esta Ley, y que sean decomisados como resultado del ejercicio de la extinción de dominio, formarán parte del patrimonio del Fondo, así como de aquellos Fondos de Protección y Asistencia a las Víctimas de las entidades federativas.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Al imponer las consecuencias jurídicas accesorias previstas en este artículo, el Juez, oficiosamente, tomará las medidas pertinentes para dejar a salvo los derechos de los trabajadores y terceros, así como aquellos otros derechos que sean exigibles frente a otras personas, derivados de actos celebrados con la persona sancionada. Toda omisión de la autoridad judicial será sancionada en los términos de las leyes aplicables.
 
@@ -497,7 +513,9 @@ Al imponer las consecuencias jurídicas accesorias previstas en este artículo, 
 
 Cuando un miembro o representante de una persona moral cometa algún delito de los previstos en esta Ley, con los medios que para tal objeto la misma persona moral le proporcione, de modo que el delito resulte cometido en su nombre, bajo el amparo o en beneficio de aquélla, el Juzgador impondrá en la sentencia, previo el procedimiento correspondiente y con intervención del representante legal, las consecuencias jurídicas accesorias correspondientes, con base a la Ley de Extinción de Dominio aplicable, además del decomiso de los fondos y bienes ilícitos producidos por los delitos previstos en esta Ley, sin excepción alguna.
 
-El Ministerio Público Federal o de los estados y el Distrito Federal podrá tomar medidas para embargar de manera precautoria los productos y bienes del delito.
+El Ministerio Público Federal o de las entidades federativas podrá tomar medidas para embargar de manera precautoria los productos y bienes del delito.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ##### Artículo 46.
 
@@ -583,7 +601,9 @@ II. Proporcionar los tratamientos médicos y psicológicos para la recuperación
 
 ##### Artículo 52.
 
-Cuando la reparación del daño no sea cubierta total o parcialmente por el sentenciado, la Federación, el Distrito Federal y los Estados, según corresponda, cubrirán dicha reparación con los recursos de sus respectivos fondos, en los términos establecidos por el artículo 81 de esta Ley.
+Cuando la reparación del daño no sea cubierta total o parcialmente por el sentenciado, la Federación y las entidades federativas, según corresponda, cubrirán dicha reparación con los recursos de sus respectivos fondos, en los términos establecidos por el artículo 81 de esta Ley.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Los derechos de la autoridad para exigir al sentenciado la reparación del daño, quedarán a salvo para hacerlos efectivos.
 
@@ -709,7 +729,9 @@ Tendrá la calidad de testigo toda persona que de forma directa o indirecta, a t
 
 ##### Artículo 62.
 
-Las autoridades responsables de atender a las víctimas del delito en los ámbitos federal, de los estados, municipales, del Distrito Federal y de sus Demarcaciones Territoriales, en sus respectivos ámbitos de competencia, adoptarán medidas tendientes a proteger y asistir debidamente a víctimas, ofendidos y testigos, para lo cual deberán:
+Las autoridades responsables de atender a las víctimas del delito en los ámbitos federal, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en sus respectivos ámbitos de competencia, adoptarán medidas tendientes a proteger y asistir debidamente a víctimas, ofendidos y testigos, para lo cual deberán:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Establecer mecanismos adecuados para identificar a las víctimas y posibles víctimas;
 
@@ -899,11 +921,15 @@ Tampoco se interpretará en perjuicio de cualquier acuerdo o arreglo bilateral o
 
 ##### Artículo 81.
 
-Los ejecutivos Federal, de los estados y del Distrito Federal establecerán, en el ámbito de sus respectivas competencias, un fondo para la protección y asistencia a las víctimas de los delitos previstos en la presente Ley.
+Los ejecutivos Federal, de las entidades federativas establecerán, en el ámbito de sus respectivas competencias, un fondo para la protección y asistencia a las víctimas de los delitos previstos en la presente Ley.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Los Fondos se constituirán en los términos y porcentajes que establezca el Reglamento respectivo y se integrarán de la siguiente manera:
 
-I. Recursos previstos para dicho fin en los presupuestos de egresos de la Federación, de los estados y del Distrito Federal;
+I. Recursos previstos para dicho fin en los presupuestos de egresos de la Federación y de las entidades federativas;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Recursos obtenidos por la enajenación de bienes decomisados en procesos penales que correspondan a los delitos materia de la presente Ley;
 
@@ -919,9 +945,13 @@ VII. Las donaciones o aportaciones hechas a su favor por terceros.
 
 El Fondo Federal para la Atención de Víctimas de los delitos previstos en esta Ley será administrado por la instancia y en los términos que disponga el Reglamento, siguiendo criterios de transparencia, oportunidad, eficiencia y racionalidad que serán plasmados en el Reglamento correspondiente, el cual determinará los criterios de asignación de recursos.
 
-Los recursos que integren el Fondo así como los que destine la Federación a los Fondos de Protección y Asistencia a las Víctimas de los estados y el Distrito Federal, serán fiscalizados por la Auditoría Superior de la Federación.
+Los recursos que integren el Fondo así como los que destine la Federación a los Fondos de Protección y Asistencia a las Víctimas de las entidades federativas, serán fiscalizados por la Auditoría Superior de la Federación.
 
-Asimismo, las instancias encargadas de la revisión de la cuenta pública en los ámbitos de sus respetivas competencias, fiscalizarán los Fondos de Protección y Asistencia a las Víctimas de los Estados y el Distrito Federal, en los términos de la legislación local aplicable.
+*Párrafo reformado DOF 19-01-2018*
+
+Asimismo, las instancias encargadas de la revisión de la cuenta pública en los ámbitos de sus respetivas competencias, fiscalizarán los Fondos de Protección y Asistencia a las Víctimas de las entidades federativas, en los términos de la legislación local aplicable.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Los recursos del Fondo, así como los correspondientes a los fondos de las entidades federativas, provenientes de las fracciones II, III, IV, V y VII del presente artículo, podrán utilizarse para el pago de la reparación del daño a la víctima, en los términos de las legislaciones Federal y locales en materia de extinción de dominio, en caso de que los recursos del sentenciado sean insuficientes para cubrir el monto determinado por el juzgador.
 
@@ -1077,7 +1107,9 @@ V. Desarrollar campañas de prevención y educación, así como programas de des
 
 VI. Impulsar, promover y suscribir convenios de colaboración interinstitucional y suscribir acuerdos de coordinación:
 
-a) Con los gobiernos de las entidades federativas y el Distrito Federal, en materia de diseño y operación de programas de asistencia inmediata a las víctimas de trata interna y demás delitos previstos en esta Ley en materia de seguridad, tránsito o destino, con el propósito de atenderlas o asistirlas en su regreso a su lugar de origen, así como para la detección de víctimas y posibles víctimas y para implementar medidas que impidan la operación de lugares que promuevan el delito de trata de personas, que afecten especialmente a mujeres, niñas, niños y adolescentes;
+a) Con los gobiernos de las entidades federativas en materia de diseño y operación de programas de asistencia inmediata a las víctimas de trata interna y demás delitos previstos en esta Ley en materia de seguridad, tránsito o destino, con el propósito de atenderlas o asistirlas en su regreso a su lugar de origen, así como para la detección de víctimas y posibles víctimas y para implementar medidas que impidan la operación de lugares que promuevan el delito de trata de personas, que afecten especialmente a mujeres, niñas, niños y adolescentes;
+
+*Inciso reformado DOF 19-01-2018*
 
 b) Interinstitucionales entre dependencias del gobierno federal, en materia de seguridad, internación, tránsito o destino de las víctimas extranjeras o mexicanas en el extranjero, con el propósito de protegerlas, orientarlas, asistirlas en su regreso a su lugar de origen o en su repatriación voluntaria; así como para prevenir los delitos objeto de esta Ley en todo el territorio nacional y perseguir y sancionar a quienes intervengan en su comisión.
 
@@ -1257,7 +1289,9 @@ Tales indicadores serán de dominio público y se difundirán por los medios dis
 
 ##### Artículo 97.
 
-Las autoridades federales, estatales, municipales y del Distrito Federal responsables de prevenir, perseguir y sancionar el delito de trata de personas y demás delitos objeto de esta Ley, así como las responsables de prestar asistencia y protección a las víctimas, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Programa Nacional, así como de los estados, municipios y del Distrito Federal, con el fin de formular recomendaciones y convenir acciones para apoyar la lucha por la erradicación de este fenómeno social en todas sus manifestaciones y modalidades.
+Las autoridades federales, de las entidades federativas y municipales responsables de prevenir, perseguir y sancionar el delito de trata de personas y demás delitos objeto de esta Ley, así como las responsables de prestar asistencia y protección a las víctimas, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Programa Nacional, así como de las entidades federativas y municipios, con el fin de formular recomendaciones y convenir acciones para apoyar la lucha por la erradicación de este fenómeno social en todas sus manifestaciones y modalidades.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Estas reuniones serán presididas por la Secretaría y convocadas por la Comisión Intersecretarial.
 
@@ -1291,11 +1325,15 @@ La Secretaría de Seguridad Pública, adoptará las medidas adecuadas para garan
 
 ##### Artículo 104.
 
-La Secretaría de Seguridad Pública y autoridades estatales, municipales y del Distrito Federal, dentro del ámbito de sus competencias, supervisarán negocios que puedan ser propicios para la comisión del delito previsto en esta Ley, realizando inspecciones en agencias de modelaje o artísticas, salas de masajes, bares, cantinas, hoteles, cines, servicio de Internet, baños públicos u otros.
+La Secretaría de Seguridad Pública y autoridades de las entidades federativas y municipales, dentro del ámbito de sus competencias, supervisarán negocios que puedan ser propicios para la comisión del delito previsto en esta Ley, realizando inspecciones en agencias de modelaje o artísticas, salas de masajes, bares, cantinas, hoteles, cines, servicio de Internet, baños públicos u otros.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Para autorizar la operación de los negocios que presten servicio de Internet, deberán contar con filtros parentales y defensa contra intromisiones no deseadas.
 
-Las Autoridades Municipales y de las Demarcaciones Territoriales del Distrito Federal, de conformidad con sus atribuciones y facultades, deberán adoptar las medidas necesarias para la inspección de las agencias de colocación, a fin de impedir que las personas que buscan trabajo, en especial las mujeres, niñas, niños y adolescentes se expongan al peligro de la trata de personas y demás delitos previstos en esta Ley.
+Las Autoridades Municipales y de las Demarcaciones Territoriales de la Ciudad de México, de conformidad con sus atribuciones y facultades, deberán adoptar las medidas necesarias para la inspección de las agencias de colocación, a fin de impedir que las personas que buscan trabajo, en especial las mujeres, niñas, niños y adolescentes se expongan al peligro de la trata de personas y demás delitos previstos en esta Ley.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ##### Artículo 105.
 
@@ -1335,19 +1373,25 @@ X. Realizarán las demás actividades que permitan ampliar la calidad y la cober
 
 ##### Artículo 108.
 
-El Gobierno Federal y los gobiernos de los estados y del Distrito Federal, en el marco de la Ley General de Desarrollo Social, llevarán a cabo programas de desarrollo local que deberán incluir acciones de asistencia, ayudas alimenticias, campañas de salud, educación, vivienda y demás medidas tendientes a contrarrestar las condiciones sociales que inciden en aumentar el riesgo de victimización de los delitos previstos en esta Ley.
+El Gobierno Federal y los gobiernos de las entidades federativas, en el marco de la Ley General de Desarrollo Social, llevarán a cabo programas de desarrollo local que deberán incluir acciones de asistencia, ayudas alimenticias, campañas de salud, educación, vivienda y demás medidas tendientes a contrarrestar las condiciones sociales que inciden en aumentar el riesgo de victimización de los delitos previstos en esta Ley.
+
+*Artículo reformado DOF 19-01-2018*
 
 #### CAPÍTULO III · De la Evaluación de los Programas de Prevención
 
 ##### Artículo 109.
 
-Las autoridades federales, estatales y del Distrito Federal, en los ámbitos de sus respectivas competencias, en términos de las disposiciones aplicables, estarán obligadas a generar indicadores sobre la aplicación y resultados de los programas para prevenir los delitos en materia de trata de personas, con la finalidad de que los avances puedan ser sujetos a evaluación.
+Las autoridades federales y de las entidades federativas, en los ámbitos de sus respectivas competencias, en términos de las disposiciones aplicables, estarán obligadas a generar indicadores sobre la aplicación y resultados de los programas para prevenir los delitos en materia de trata de personas, con la finalidad de que los avances puedan ser sujetos a evaluación.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Tales indicadores serán de dominio público y se difundirán por los medios disponibles.
 
 ##### Artículo 110.
 
-Las autoridades federales, estatales, municipales y del Distrito Federal, responsables de prevenir, perseguir y sancionar el delito de trata de personas y de prestar asistencia y protección a las víctimas, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Programa, formular recomendaciones y convenir acciones para apoyar la lucha por la erradicación de este fenómeno social en todas sus manifestaciones y modalidades.
+Las autoridades federales, de las entidades federativas y municipales, responsables de prevenir, perseguir y sancionar el delito de trata de personas y de prestar asistencia y protección a las víctimas, se reunirán periódicamente con el propósito de analizar e intercambiar opiniones sobre el desarrollo del Programa, formular recomendaciones y convenir acciones para apoyar la lucha por la erradicación de este fenómeno social en todas sus manifestaciones y modalidades.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Estas reuniones serán presididas por la Secretaría y convocadas por la Comisión Intersecretarial.
 
@@ -1361,7 +1405,9 @@ El Estado apoyará la implementación de programas en las regiones que muestren 
 
 Las autoridades de los distintos órdenes de gobierno, tomando en cuenta las necesidades particulares de cada región o localidad que en las evaluaciones de los programas muestren rezagos en la atención de estos delitos, llevarán a cabo actividades complementarias a las de prevención señaladas en el artículo 72 de esta Ley, para combatir los rezagos detectados en los ámbitos de sus respectivas competencias.
 
-### TÍTULO TERCERO · FACULTADES Y COMPETENCIAS DE LAS AUTORIDADES DE LOS TRES ÓRDENES DE GOBIERNO
+### TÍTULO TERCERO · FACULTADES Y COMPETENCIAS DE LAS AUTORIDADES DE LOS DISTINTOS ÓRDENES DE GOBIERNO
+
+*Denominación del Título reformada DOF 19-01-2018*
 
 #### CAPÍTULO I · Del Gobierno Federal
 
@@ -1371,17 +1417,25 @@ Además de las competencias para investigar, perseguir y sancionar los delitos o
 
 I. Determinar para toda la República la Política de Estado para prevenir, investigar, perseguir y sancionar los delitos previstos en esta Ley, así como para la asistencia y protección de las víctimas, los ofendidos y testigos, a cuyo efecto considerará la opinión de las autoridades de los tres poderes y los tres órdenes de gobierno, así como de los diversos sectores sociales involucrados;
 
-II. Desarrollar mecanismos de coordinación entre la federación, los estados, los municipios, el Distrito Federal y sus demarcaciones territoriales, con la finalidad de erradicar los delitos previstos en esta Ley;
+II. Desarrollar mecanismos de coordinación entre la federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, con la finalidad de erradicar los delitos previstos en esta Ley;
 
-III. Impulsar acuerdos de coordinación entre dependencias del Gobierno Federal y los estados y el Distrito Federal que permitan prestar asistencia y protección integral a las víctimas, ofendidos y testigos;
+*Fracción reformada DOF 19-01-2018*
+
+III. Impulsar acuerdos de coordinación entre dependencias del Gobierno Federal y las entidades federativas que permitan prestar asistencia y protección integral a las víctimas, ofendidos y testigos;
+
+*Fracción reformada DOF 19-01-2018*
 
 IV. Regular un sistema nacional de formación, actualización, capacitación y profesionalización de los servidores públicos que participen en los procesos de prevención y sanción de los delitos previstos en esta Ley y de la asistencia y protección de las víctimas y posibles víctimas, ofendidos y testigos de dichos delitos;
 
-V. Promover en coordinación con los Gobiernos Federal, de las entidades federativas y del Distrito Federal cursos de capacitación a las personas que atienden a las víctimas, posibles víctimas, ofendidos y testigos de los delitos objeto de esta Ley;
+V. Promover en coordinación con los Gobiernos Federal y de las entidades federativas cursos de capacitación a las personas que atienden a las víctimas, posibles víctimas, ofendidos y testigos de los delitos objeto de esta Ley;
+
+*Fracción reformada DOF 19-01-2018*
 
 VI. Crear, regular y operar un sistema nacional de vigilancia y observación de los delitos objeto de esta Ley, que permita evaluar los avances y resultados de las acciones del Estado y la sociedad en su combate y prevención;
 
-VII. Fijar los lineamientos generales de las evaluaciones a las que se someterán las acciones y programas desarrollados por el Gobierno Federal, las entidades federativas, los municipios, el Distrito Federal y sus demarcaciones territoriales y la sociedad;
+VII. Fijar los lineamientos generales de las evaluaciones a las que se someterán las acciones y programas desarrollados por el Gobierno Federal, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México y la sociedad;
+
+*Fracción reformada DOF 19-01-2018*
 
 VIII. Apoyar la creación de refugios, albergues y casas de medio camino para las víctimas, ofendidos y testigos de los delitos que esta Ley define como del fuero federal, o apoyar a las organizaciones de la sociedad civil, para la creación y operación de los mismos, hasta la total recuperación de las víctimas, ofendidos y testigos de los delitos previstos en esta Ley;
 
@@ -1389,7 +1443,9 @@ IX. En función de los resultados de la observación y evaluación de la evoluci
 
 X. Fijar los protocolos únicos para el uso de procedimientos y recursos para el rescate, asistencia y protección de las víctimas y posibles víctimas;
 
-XI. Fijar los requisitos mínimos de los programas y planes que formulen las autoridades federales, de las entidades federativas, los municipios, el Distrito Federal y sus demarcaciones territoriales;
+XI. Fijar los requisitos mínimos de los programas y planes que formulen las autoridades federales, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-01-2018*
 
 XII. Fijar requisitos mínimos de los proyectos y programas que formulen las organizaciones de la sociedad civil involucradas en el combate a los delitos previstos en esta Ley y la atención y protección a las víctimas, cuyas actividades cuenten con apoyos oficiales;
 
@@ -1409,11 +1465,15 @@ XIX. Proteger y asistir a las víctimas, ofendidos y testigos de los delitos que
 
 XX. Las demás que establezcan esta Ley y otras disposiciones aplicables.
 
-#### CAPÍTULO II · De las Autoridades Estatales, Municipales y del Distrito Federal
+#### CAPÍTULO II · De las Autoridades de las Entidades Federativas y Municipales
+
+*Denominación del Capítulo reformada DOF 19-01-2018*
 
 ##### Artículo 114.
 
-Corresponden de manera exclusiva a las autoridades de los estados y el Distrito Federal, en sus respectivos ámbitos de competencia, las atribuciones siguientes:
+Corresponden de manera exclusiva a las autoridades de las entidades federativas, en sus respectivos ámbitos de competencia, las atribuciones siguientes:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. En concordancia con el Programa Nacional, formular políticas e instrumentar programas estatales para prevenir, sancionar y erradicar los delitos previstos en esta Ley, así como para la protección, atención, rehabilitación y recuperación del proyecto de vida de las víctimas y posibles víctimas, ofendidos y testigos de los mismos;
 
@@ -1437,7 +1497,9 @@ X. Las demás aplicables a la materia, que les confiera esta Ley u otros ordenam
 
 ##### Artículo 115.
 
-Corresponde a los municipios y a las demarcaciones territoriales del Distrito Federal en el ámbito de sus respectivas facultades y competencias, de conformidad con esta Ley, la legislación aplicable en la materia y las políticas y programas federales, estatales y del Distrito Federal:
+Corresponde a los municipios y a las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas facultades y competencias, de conformidad con esta Ley, la legislación aplicable en la materia y las políticas y programas federales y de las entidades federativas:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Instrumentar políticas y acciones para prevenir y erradicar la esclavitud, la trata de personas o demás delitos previstos en esta Ley;
 
@@ -1451,7 +1513,9 @@ V. Las demás aplicables sobre la materia y las que les confiera esta Ley y otro
 
 ##### Artículo 116.
 
-Adicionalmente a las atribuciones exclusivas de los gobiernos Federal, de las entidades federativas, municipios y del Distrito Federal y sus demarcaciones territoriales, les corresponde de manera concurrente las atribuciones siguientes:
+Adicionalmente a las atribuciones exclusivas de los gobiernos Federal, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, les corresponde de manera concurrente las atribuciones siguientes:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Editar y producir materiales de difusión para la prevención de los delitos previstos en esta Ley en todas sus formas y modalidades;
 
@@ -1481,7 +1545,9 @@ b) Sistematizar y ejecutar los métodos de análisis de información estratégic
 
 c) Las demás que con tal carácter establezcan esta Ley y otras disposiciones aplicables.
 
-VII. El gobierno de cada entidad federativa, el Distrito Federal, los ayuntamientos y las jefaturas delegacionales podrán celebrar convenios para coordinar o unificar sus actividades en la materia de esta Ley, para cumplir de mejor manera las responsabilidades a su cargo.
+VII. El gobierno de cada entidad federativa, los ayuntamientos y las alcaldías de la Ciudad de México podrán celebrar convenios para coordinar o unificar sus actividades en la materia de esta Ley, para cumplir de mejor manera las responsabilidades a su cargo.
+
+*Fracción reformada DOF 19-01-2018*
 
 #### CAPÍTULO III · De la Reglamentación del Programa
 
@@ -1559,21 +1625,29 @@ IV. Retiro voluntario del Programa.
 
 ##### Artículo 123.
 
-El Gobierno Federal y los gobiernos de los estados y del Distrito Federal, con sujeción a las disposiciones de sus respectivas leyes de ingresos y decretos de egresos que resulten aplicables, concurrirán en el financiamiento de la prevención, sanción y erradicación de los delitos previstos en esta Ley y de los servicios para la asistencia y protección a las víctimas y ofendidos.
+El Gobierno Federal y los gobiernos de las entidades federativas, con sujeción a las disposiciones de sus respectivas leyes de ingresos y decretos de egresos que resulten aplicables, concurrirán en el financiamiento de la prevención, sanción y erradicación de los delitos previstos en esta Ley y de los servicios para la asistencia y protección a las víctimas y ofendidos.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Los recursos federales recibidos para ese fin por cada entidad federativa, no serán transferibles y deberán aplicarse exclusivamente en la prestación de servicios y demás actividades previstas en esta Ley en la propia entidad.
 
-Los gobiernos de las entidades federativas y el Distrito Federal prestarán todas las facilidades y colaboración para que, en su caso, la Auditoría Superior de la Federación verifique la correcta aplicación de dichos recursos.
+Los gobiernos de las entidades federativas prestarán todas las facilidades y colaboración para que, en su caso, la Auditoría Superior de la Federación verifique la correcta aplicación de dichos recursos.
+
+*Párrafo reformado DOF 19-01-2018*
 
 En el evento de que tales recursos se utilicen para fines distintos, se estará a lo previsto en la legislación aplicable sobre las responsabilidades administrativas, civiles y penales que procedan.
 
 ##### Artículo 124.
 
-Los gobiernos de los estados y del Distrito Federal, de conformidad con las disposiciones aplicables, proveerán lo conducente para que cada ayuntamiento y demarcación territorial reciba recursos para el cumplimiento de las responsabilidades que estén a su cargo.
+Los gobiernos de las entidades federativas, de conformidad con las disposiciones aplicables, proveerán lo conducente para que cada ayuntamiento y demarcación territorial reciba recursos para el cumplimiento de las responsabilidades que estén a su cargo.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 125.
 
-Para dar cumplimiento a lo dispuesto en los artículos anteriores, el Gobierno Federal, los gobiernos de los estados y el del Distrito Federal, tomarán en cuenta el carácter prioritario de la prevención, combate y sanción de los delitos previstos en esta Ley, y de la protección y asistencia a las víctimas de este delito, para la seguridad nacional.
+Para dar cumplimiento a lo dispuesto en los artículos anteriores, el Gobierno Federal y los gobiernos de las entidades federativas, tomarán en cuenta el carácter prioritario de la prevención, combate y sanción de los delitos previstos en esta Ley, y de la protección y asistencia a las víctimas de este delito, para la seguridad nacional.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 126.
 
@@ -1650,3 +1724,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 11 de febrero de 2014.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a doce de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Cuarto.-** Se reforma la denominación del Título Tercero y el nombre del Capítulo II de ese mismo Título y se reforman los artículos 2o., fracción I; 5o., párrafos tercero y cuarto, 6o; 7o., fracción I; 9o; 23, fracción II; 44, primer párrafo; 45, segundo párrafo; 52, primer párrafo; 62, primer párrafo; 81, primer párrafo, segundo párrafo en su fracción I y los párrafos cuarto y quinto; 88, fracción VI, inciso a); 97, primer párrafo; 104, primer y tercer párrafos; 108; 109, primer párrafo; 110, primer párrafo; 113, fracciones II, III, V, VII y XI; 114, primer párrafo; 115, primer párrafo; 116, primer párrafo y fracción VII; 123, primer y tercer párrafos; 124 y 125 de la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+……….
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
