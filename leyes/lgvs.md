@@ -3,12 +3,12 @@ title: Ley General de Vida Silvestre
 abbreviation: LGVS
 slug: lgvs
 published_dof: 2000-07-03
-last_reform_dof: 2016-12-19
+last_reform_dof: 2018-01-19
 articles: 143
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_191216.doc
-archived: https://web.archive.org/web/20170518230952/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_191216.doc
-source_sha256: 0c3ac9681c2e66b7e22b9537ffe481dcf7fc9f9e87d0cec3306b408870b18b82
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/146_190118.doc
+archived: https://web.archive.org/web/20181105063013/http://www.diputados.gob.mx:80/LeyesBiblio/doc/146_190118.doc
+source_sha256: 2f06cc1c425d21ff369b0e86b92cfa272ab58844a50161920cf4f0a216e6d230
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgvs.htm
 history_since: 2006-06-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 3 de julio de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-12-2016
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -267,19 +267,25 @@ IX. Los criterios para que las sanciones no sólo cumplan una función represiva
 
 ##### Artículo 6o.
 
-El diseño y la aplicación de la política nacional en materia de vida silvestre y su hábitat corresponderá, en sus respectivos ámbitos de competencia, a los Municipios, a los gobiernos de los Estados y del Distrito Federal, así como al Gobierno Federal.
+El diseño y la aplicación de la política nacional en materia de vida silvestre y su hábitat corresponderá, en sus respectivos ámbitos de competencia, a las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, así como al Gobierno Federal.
+
+*Artículo reformado DOF 19-01-2018*
 
 ## TÍTULO III · DE LAS AUTORIDADES
 
 ##### Artículo 7o.
 
-La concurrencia de los Municipios, de los gobiernos de los Estados y del Distrito Federal y del Gobierno Federal, en materia de vida silvestre, se establece para:
+La concurrencia de las entidades federativas, los Municipios, las demarcaciones territoriales de la Ciudad de México y del Gobierno Federal, en materia de vida silvestre, se establece para:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Garantizar la unidad de propósitos y la congruencia en la acción de los distintos órdenes de gobierno, relativa a la ejecución de los lineamientos de la política nacional en materia de vida silvestre;
 
 II. Desarrollar las facultades de la federación para coordinar la definición, regulación, y supervisión de las acciones de conservación y de aprovechamiento sustentable de la biodiversidad que compone la vida silvestre y su hábitat;
 
-III. Reconocer a los gobiernos estatales y del Distrito Federal, atribuciones para ejecutar dentro de su territorio las acciones relativas al cumplimiento de los lineamientos de la política nacional en materia de vida silvestre y su hábitat;
+III. Reconocer a los gobiernos de las entidades federativas, atribuciones para ejecutar dentro de su territorio las acciones relativas al cumplimiento de los lineamientos de la política nacional en materia de vida silvestre y su hábitat;
+
+*Fracción reformada DOF 19-01-2018*
 
 IV. Especificar aquellas atribuciones que corresponde ejercer de manera exclusiva a los poderes de las Entidades Federativas y a la Federación en materia de vida silvestre, y
 
@@ -287,7 +293,9 @@ V. Establecer los mecanismos de coordinación necesarios para establecer la adec
 
 ##### Artículo 8o.
 
-Los Municipios, los gobiernos de los Estados y del Distrito Federal, así como el Gobierno Federal ejercerán sus atribuciones en materia de conservación y aprovechamiento sustentable de la vida silvestre, de conformidad con lo previsto en los siguientes artículos.
+Los gobiernos de las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México, así como el Gobierno Federal ejercerán sus atribuciones en materia de conservación y aprovechamiento sustentable de la vida silvestre, de conformidad con lo previsto en los siguientes artículos.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 9o.
 
@@ -339,11 +347,15 @@ Las atribuciones que esta Ley otorga al Ejecutivo Federal serán ejercidas a tra
 
 Para los procedimientos administrativos previstos en esta Ley, se estará a lo dispuesto en la Ley Federal del Procedimiento Administrativo.
 
-Las atribuciones establecidas en las fracciones VIII, XI, XII, XIV, XVI, XIX, XX y XXI serán transferibles a los Estados y al Distrito Federal, en los términos y a través del procedimiento establecido en la presente Ley.
+Las atribuciones establecidas en las fracciones VIII, XI, XII, XIV, XVI, XIX, XX Y XXI serán transferibles a las entidades federativas, en los términos y a través del procedimiento establecido en la presente Ley.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ##### Artículo 10.
 
-Corresponde a los Estados y al Distrito Federal, de conformidad con lo dispuesto en esta Ley y en las demás disposiciones aplicables, ejercer las siguientes facultades:
+Corresponde a las entidades federativas, de conformidad con lo dispuesto en esta Ley y en las demás disposiciones aplicables, ejercer las siguientes facultades:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. La formulación y conducción de la política estatal sobre la conservación y aprovechamiento sustentable de la vida silvestre la que, en todo caso, deberá ser congruente con los lineamientos de la política nacional en la materia.
 
@@ -355,21 +367,31 @@ IV. La compilación de la información sobre los usos y formas de aprovechamient
 
 V. El apoyo, asesoría técnica y capacitación a las comunidades rurales para el desarrollo de actividades de conservación y aprovechamiento sustentable de la vida silvestre, la elaboración de planes de manejo, el desarrollo de estudios de poblaciones y la solicitud de autorizaciones.
 
-VI. La conducción de la política estatal de información y difusión en materia de vida silvestre; la integración, seguimiento y actualización del Sistema Estatal de Información sobre la Vida Silvestre en compatibilidad e interrelación con el Subsistema Nacional de Información sobre la Vida Silvestre, en el ámbito de su jurisdicción territorial.
+VI. La conducción de la política de información y difusión en materia de vida silvestre de la entidad federativa; la integración, seguimiento y actualización del Sistema Local de Información sobre la Vida Silvestre en compatibilidad e interrelación con el Subsistema Nacional de Información sobre la Vida Silvestre, en el ámbito de su jurisdicción territorial.
+
+*Fracción reformada DOF 19-01-2018*
 
 VII. La creación y administración del registro estatal de las organizaciones relacionadas con la conservación y aprovechamiento sustentable de la vida silvestre.
 
-VIII. La creación y administración del registro estatal de los prestadores de servicios vinculados a la transformación, tratamiento, preparación, aprovechamiento y comercialización de ejemplares, partes y derivados de la vida silvestre, así como la supervisión de sus actividades.
+VIII. La creación y administración del registro de la entidad federativa de los prestadores de servicios vinculados a la transformación, tratamiento, preparación, aprovechamiento y comercialización de ejemplares, partes y derivados de la vida silvestre, así como la supervisión de sus actividades.
 
-IX. La creación y administración del padrón estatal de mascotas de especies silvestres y aves de presa.
+*Fracción reformada DOF 19-01-2018*
 
-X. La coordinación de la participación social en las actividades que incumben a las autoridades estatales.
+IX. La creación y administración del padrón de la entidad federativa de mascotas de especies silvestres y aves de presa.
+
+*Fracción reformada DOF 19-01-2018*
+
+X. La coordinación de la participación social en las actividades que incumben a las autoridades de las entidades federativas.
+
+*Fracción reformada DOF 19-01-2018*
 
 XI. La emisión de recomendaciones a las autoridades competentes en materia de vida silvestre, con el propósito de promover el cumplimiento de la legislación en materia de conservación y aprovechamiento sustentable.
 
 ##### Artículo 11.
 
-La Federación, por conducto de la Secretaría, podrá suscribir convenios o acuerdos de coordinación, con el objeto de que los gobiernos del Distrito Federal o de los Estados, con la participación, en su caso, de sus Municipios, asuman las siguientes facultades, en el ámbito de su jurisdicción territorial:
+La Federación, por conducto de la Secretaría, podrá suscribir convenios o acuerdos de coordinación, con el objeto de que los gobiernos de las entidades federativas, con la participación, en su caso, de sus Municipios o demarcaciones territoriales de la Ciudad de México, asuman las siguientes facultades, en el ámbito de su jurisdicción territorial:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Autorizar, registrar y supervisar técnicamente el establecimiento de Unidades de Manejo para la Conservación de Vida Silvestre;
 
@@ -385,7 +407,9 @@ VI. Promover el establecimiento de las condiciones para el manejo y destino de e
 
 VII. Llevar a cabo la inspección y vigilancia del cumplimiento de esta Ley y de las normas que de ella se deriven, así como imponer las medidas de seguridad y las sanciones administrativas establecidas en la propia Ley;
 
-VIII. Promover el establecimiento de las condiciones necesarias para el desarrollo de mercados estatales para la vida silvestre, basados en criterios de sustentabilidad, así como aplicar los instrumentos de política ambiental para estimular el logro de los objetivos de conservación y aprovechamiento sustentable de la misma;
+VIII. Promover el establecimiento de las condiciones necesarias para el desarrollo de mercados locales para la vida silvestre, basados en criterios de sustentabilidad, así como aplicar los instrumentos de política ambiental para estimular el logro de los objetivos de conservación y aprovechamiento sustentable de la misma;
+
+*Fracción reformada DOF 19-01-2018*
 
 IX. Otorgar, suspender, modificar y revocar las autorizaciones, certificaciones, registros y demás actos administrativos vinculados al aprovechamiento y liberación de ejemplares de las especies y poblaciones silvestres, al ejercicio de la caza deportiva y para la prestación de servicios de este tipo de aprovechamiento, así como para la colecta científica, de conformidad con las normas y demás disposiciones legales aplicables, o
 
@@ -393,7 +417,9 @@ X. Promover el desarrollo de proyectos, estudios y actividades encaminados a la 
 
 Dichas facultades serán ejercidas conforme a lo dispuesto en esta Ley y demás disposiciones federales aplicables, así como en aquellas que de las mismas deriven.
 
-En contra de los actos que emitan los gobiernos del Distrito Federal o de los Estados y, en su caso, de sus Municipios, en ejercicio de las facultades que asuman de conformidad con este precepto respecto de los particulares, procederán los recursos y medios de defensa establecidos en el Capítulo V del Título Sexto de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
+En contra de los actos que emitan los gobiernos de las entidades federativas, o en su caso de los Municipios y las demarcaciones territoriales de la Ciudad de México, en ejercicio de las facultades que asuman de conformidad con este precepto respecto de los particulares, procederán los recursos y medios de defensa establecidos en el Capítulo V del Título Sexto de la Ley General del Equilibrio Ecológico y la Protección al Ambiente.
+
+*Párrafo reformado DOF 19-01-2018*
 
 *Artículo reformado DOF 10-01-2002*
 
@@ -405,7 +431,9 @@ La celebración de los convenios o acuerdos de coordinación a que se refiere el
 
 ##### Artículo 13.
 
-Los Municipios, además de las atribuciones vinculadas a esta materia que les confiere el artículo 115 constitucional, ejercerán las que les otorguen las leyes estatales en el ámbito de sus competencias, así como aquellas que les sean transferidas por las Entidades Federativas, mediante acuerdos o convenios.
+Los Municipios y las demarcaciones territoriales de la Ciudad de México, además de las atribuciones vinculadas a esta materia que les confieren los artículos 115 y 122 constitucionales, ejercerán las que les otorguen las leyes de las entidades federativas en el ámbito de sus competencias, así como aquellas que les sean transferidas por las Entidades Federativas, mediante acuerdos o convenios.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 14.
 
@@ -425,7 +453,9 @@ La Secretaría contará con un Consejo Técnico Consultivo Nacional para la Cons
 
 La Secretaría podrá constituir otros órganos técnicos consultivos relacionados con la vida silvestre y su hábitat, con el objeto de que la apoyen tanto en la formulación como en la aplicación de las medidas que sean necesarias para su conservación y aprovechamiento sustentable.
 
-Los órganos técnicos consultivos a los que se refiere este artículo estarán integrados por representantes de la Secretaría; de otras dependencias y entidades de la Administración Pública Federal, así como de representantes de los gobiernos de los Municipios, de los Estados y del Distrito Federal involucrados en cada caso; de instituciones académicas y centros de investigación; de agrupaciones de productores y empresarios; de organizaciones no gubernamentales y de otros organismos de carácter social y privado, así como por personas físicas de conocimiento probado en la materia, de conformidad con lo establecido en el reglamento.
+Los órganos técnicos consultivos a los que se refiere este artículo estarán integrados por representantes de la Secretaría; de otras dependencias y entidades de la Administración Pública Federal, así como de representantes de los gobiernos de las entidades federativas, los Municipios y las demarcaciones territoriales de la Ciudad de México involucradas en cada caso; de instituciones académicas y centros de investigación; de agrupaciones de productores y empresarios; de organizaciones no gubernamentales y de otros organismos de carácter social y privado, así como por personas físicas de conocimiento probado en la materia, de conformidad con lo establecido en el reglamento.
+
+*Párrafo reformado DOF 19-01-2018*
 
 La organización y funcionamiento de los órganos técnicos consultivos se sujetará a los acuerdos que para ese efecto expida la Secretaría, en los que se procurará una representación equilibrada y proporcional de todos los sectores y se prestará una especial atención a la participación de las comunidades rurales y productores involucrados.
 
@@ -537,7 +567,9 @@ El establecimiento de confinamientos sólo se podrá realizar de conformidad con
 
 ##### Artículo 29.
 
-Los Municipios, las Entidades Federativas y la Federación, adoptarán las medidas de trato digno y respetuoso para evitar o disminuir la tensión, sufrimiento, traumatismo y dolor que se pudiera ocasionar a los ejemplares de fauna silvestre durante su aprovechamiento, traslado, exhibición, cuarentena, entrenamiento, comercialización y sacrificio.
+Las entidades federativas, los Municipios, las demarcaciones territoriales de la Ciudad de México y la Federación, adoptarán las medidas de trato digno y respetuoso para evitar o disminuir la tensión, sufrimiento, traumatismo y dolor que se pudiera ocasionar a los ejemplares de fauna silvestre durante su aprovechamiento, traslado, exhibición, cuarentena, entrenamiento, comercialización y sacrificio.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 30.
 
@@ -1265,7 +1297,9 @@ Cuando los predios sean propiedad federal, la Secretaría podrá otorgar la auto
 
 Al otorgar las autorizaciones para llevar a cabo el aprovechamiento en predios de propiedad municipal, estatal o federal, se tendrán en consideración los beneficios que se pueden derivar de ellas para las comunidades rurales.
 
-Los ingresos que obtengan los municipios, las entidades federativas y la Federación del aprovechamiento extractivo de vida silvestre en predios de su propiedad, o en aquellos en los que cuenten con el consentimiento del propietario o poseedor legítimo, los destinarán, de acuerdo a las disposiciones aplicables, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
+Los ingresos que obtengan las entidades federativas, los Municipios, las demarcaciones territoriales de la Ciudad de México y la Federación del aprovechamiento extractivo de vida silvestre en predios de su propiedad, o en aquellos en los que cuenten con el consentimiento del propietario o poseedor legítimo, los destinarán, de acuerdo a las disposiciones aplicables, al desarrollo de programas, proyectos y actividades vinculados con la restauración, conservación y recuperación de especies y poblaciones, así como a la difusión, capacitación y vigilancia.
+
+*Párrafo reformado DOF 19-01-2018*
 
 ##### Artículo 90.
 
@@ -2159,3 +2193,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de noviembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Décimo Cuarto.-** Se reforman los artículos 6o.; 7o., primer párrafo y fracción III; 8o.; 9o., párrafo cuarto; 10, primer párrafo y fracciones VI, VIII, IX y X; 11, primer párrafo, fracción VIII y el párrafo tercero; 13; 16, párrafo tercero; 29 y 89, párrafo quinto de la Ley General de Vida Silvestre, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
