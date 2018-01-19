@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2016-06-01
+last_reform_dof: 2018-01-19
 articles: 116
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_010616.doc
-archived: https://web.archive.org/web/20160607053522/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_010616.doc
-source_sha256: 6e8c337bd75f0016a32d1b408b37446c59398161d937d82a79529ab86d55f701
-retrieved: 2016-06-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_190118.doc
+archived: https://web.archive.org/web/20180304173727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_190118.doc
+source_sha256: 2425cd5af1ab0ee1c21bd7d3f8e20b4660f9973d9c1e5dd652725d9c4fb93636
+retrieved: 2018-03-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-06-2016
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -147,7 +147,9 @@ En todo lo no previsto en la presente Ley, se aplicarán las disposiciones conte
 
 ##### Artículo 5o.
 
-La federación, las entidades federativas, el Distrito Federal y los municipios ejercerán sus atribuciones para la mitigación y adaptación al cambio climático, de conformidad con la distribución de competencias prevista en esta ley y en los demás ordenamientos legales aplicables.
+La federación, las entidades federativas y los municipios ejercerán sus atribuciones para la mitigación y adaptación al cambio climático, de conformidad con la distribución de competencias prevista en esta ley y en los demás ordenamientos legales aplicables.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 6o.
 
@@ -257,7 +259,9 @@ XXVIII. Las demás que esta ley y otras leyes le atribuyan a la Federación.
 
 Corresponde a las entidades federativas las siguientes atribuciones:
 
-I. Formular, conducir y evaluar la política estatal en materia de cambio climático en concordancia con la política nacional;
+I. Formular, conducir y evaluar la política de la entidad federativa en materia de cambio climático en concordancia con la política nacional;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Formular, regular, dirigir e instrumentar acciones de mitigación y adaptación al cambio climático, de acuerdo con la Estrategia Nacional y el Programa en las materias siguientes:
 
@@ -361,7 +365,9 @@ Los municipios, con acuerdo de sus ayuntamientos podrán coordinarse y/o asociar
 
 ##### Artículo 10.
 
-La federación y las entidades federativas, con la participación en su caso de sus Municipios, podrán suscribir convenios de coordinación o concertación con la sociedad en materia de cambio climático que, entre otros elementos incluirán las acciones, lugar, metas y aportaciones financieras que corresponda realizar a cada parte.
+La federación y las entidades federativas, con la participación en su caso de sus Municipios y demarcaciones territoriales de la Ciudad de México, podrán suscribir convenios de coordinación o concertación con la sociedad en materia de cambio climático que, entre otros elementos incluirán las acciones, lugar, metas y aportaciones financieras que corresponda realizar a cada parte.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 11.
 
@@ -369,7 +375,9 @@ Las Entidades Federativas y los Municipios expedirán las disposiciones legales 
 
 ##### Artículo 12.
 
-Corresponde al gobierno del Distrito Federal ejercer las facultades y obligaciones que este ordenamiento confiere a las entidades federativas y a los municipios en lo que resulte aplicable.
+Corresponde al gobierno de la Ciudad de México ejercer las facultades y obligaciones que este ordenamiento confiere a las entidades federativas y a los municipios en lo que resulte aplicable.
+
+*Artículo reformado DOF 19-01-2018*
 
 ## TÍTULO TERCERO · INSTITUTO NACIONAL DE ECOLOGÍA Y CAMBIO CLIMÁTICO
 
@@ -1429,7 +1437,9 @@ Las disposiciones reglamentarias de la presente Ley establecerán los requisitos
 
 ##### Artículo 91.
 
-La Federación, los Estados y el Distrito Federal, en el ámbito de sus respectivas competencias, diseñarán, desarrollarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política nacional en materia de cambio climático.
+La Federación y las entidades federativas, en el ámbito de sus respectivas competencias, diseñarán, desarrollarán y aplicarán instrumentos económicos que incentiven el cumplimiento de los objetivos de la política nacional en materia de cambio climático.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### Artículo 92.
 
@@ -1814,3 +1824,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de abril de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Luis Humberto Fernández Fuentes, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Décimo Sexto.-** Se reforman los artículos 5o.; 8o., fracción I; 10; 12 y 91 de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+……..
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
