@@ -3,12 +3,12 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2014-05-23
+last_reform_dof: 2018-01-19
 articles: 115
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/149.doc
-archived: https://web.archive.org/web/20140701183014/http://www.diputados.gob.mx/LeyesBiblio/doc/149.doc
-source_sha256: 6c7f4ed514866321c37b50de5e3888456fa63ad352060e7617000c621e79a8e7
-retrieved: 2014-07-01
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/149_190118.doc
+archived: https://web.archive.org/web/20181105063024/http://www.diputados.gob.mx:80/LeyesBiblio/doc/149_190118.doc
+source_sha256: f95d23eae1a84eb4762bbe904e2d5323e76f72be1bd051c1e6c58e67946ed5e1
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-05-2014
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -101,7 +101,9 @@ f) El recurso de revisión en contra de las resoluciones y sentencias emitidas e
 
 ##### Artículo 5.
 
-1\. Las autoridades federales, estatales, municipales y del Distrito Federal, así como los ciudadanos, partidos políticos, candidatos, organizaciones y agrupaciones políticas o de ciudadanos, y todas aquellas personas físicas o morales, que con motivo del trámite, sustanciación y resolución de los medios de impugnación a que se refiere el párrafo 2 del artículo 3, no cumplan las disposiciones de esta ley o desacaten las resoluciones que dicte el Tribunal Electoral, serán sancionados en los términos del presente ordenamiento.
+1\. Las autoridades federales, de las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, así como los ciudadanos, partidos políticos, candidatos, organizaciones y agrupaciones políticas o de ciudadanos, y todas aquellas personas físicas o morales, que con motivo del trámite, sustanciación y resolución de los medios de impugnación a que se refiere el párrafo 2 del artículo 3, no cumplan las disposiciones de esta ley o desacaten las resoluciones que dicte el Tribunal Electoral, serán sancionados en los términos del presente ordenamiento.
+
+*Artículo reformado DOF 19-01-2018*
 
 ### TITULO SEGUNDO · De las reglas comunes aplicables a los medios de impugnación
 
@@ -1145,7 +1147,9 @@ c) Modificar la asignación de diputados o senadores electos por el principio de
 
 1\. Las sentencias recaídas a los recursos de reconsideración serán notificadas:
 
-a) Al partido político o candidato que interpuso el recurso y a los terceros interesados, a más tardar dentro de los dos días siguientes al en que se dictó la sentencia, personalmente siempre y cuando hayan señalado domicilio ubicado en el Distrito Federal o en la ciudad sede de la Sala cuya sentencia fue impugnada. En cualquier otro caso, la notificación se hará por estrados;
+a) Al partido político o candidato que interpuso el recurso y a los terceros interesados, a más tardar dentro de los dos días siguientes al en que se dictó la sentencia, personalmente siempre y cuando hayan señalado domicilio ubicado en la Ciudad de México o en la ciudad sede de la Sala cuya sentencia fue impugnada. En cualquier otro caso, la notificación se hará por estrados;
+
+*Inciso reformado DOF 19-01-2018*
 
 b) Al Consejo General del Instituto Federal Electoral, por oficio acompañado de copia certificada de la sentencia a más tardar al día siguiente al en que se dictó; y
 
@@ -1341,25 +1345,37 @@ b) En los procesos electorales de las entidades federativas, el candidato agravi
 
 a) La Sala Superior, en única instancia:
 
-I. En los casos señalados en el inciso d) del párrafo 1 del artículo 80 de esta ley, en relación con las elecciones de Presidente Constitucional de los Estados Unidos Mexicanos, Gobernadores, Jefe de Gobierno del Distrito Federal y en las elecciones federales de diputados y senadores por el principio de representación proporcional;
+I. En los casos señalados en el inciso d) del párrafo 1 del artículo 80 de esta ley, en relación con las elecciones de Presidente Constitucional de los Estados Unidos Mexicanos, Gobernadores, Jefe de Gobierno de la Ciudad de México y en las elecciones federales de diputados y senadores por el principio de representación proporcional;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. En los casos señalados en los incisos e) y g) del párrafo 1 del artículo 80 de esta ley;
 
-III. En el caso señalado en el inciso f) del párrafo 1 del artículo 80 de esta ley, cuando se trate de la violación de los derechos político-electorales por determinaciones emitidas por los partidos políticos en la elección de candidatos a los cargos de Presidente de los Estados Unidos Mexicanos, Gobernadores, Jefe de Gobierno del Distrito Federal, diputados federales y senadores de representación proporcional, y dirigentes de los órganos nacionales de dichos institutos, así como en los conflictos internos de los partidos políticos cuyo conocimiento no corresponda a las Salas Regionales, y
+III. En el caso señalado en el inciso f) del párrafo 1 del artículo 80 de esta ley, cuando se trate de la violación de los derechos político-electorales por determinaciones emitidas por los partidos políticos en la elección de candidatos a los cargos de Presidente de los Estados Unidos Mexicanos, Gobernadores, Jefe de Gobierno de la Ciudad de México, diputados federales y senadores de representación proporcional, y dirigentes de los órganos nacionales de dichos institutos, así como en los conflictos internos de los partidos políticos cuyo conocimiento no corresponda a las Salas Regionales, y
 
-IV. En el supuesto previsto en el inciso b) del párrafo 1 del artículo 82 de esta ley cuando se refiere a la elección de Gobernadores o Jefe de Gobierno del Distrito Federal.
+*Fracción reformada DOF 19-01-2018*
+
+IV. En el supuesto previsto en el inciso b) del párrafo 1 del artículo 82 de esta ley cuando se refiere a la elección de Gobernadores o Jefe de Gobierno de la Ciudad de México.
+
+*Fracción reformada DOF 19-01-2018*
 
 b) La Sala Regional del Tribunal Electoral que ejerza jurisdicción en el ámbito territorial en que se haya cometido la violación reclamada, en única instancia:
 
 I. En los supuestos previstos en los incisos a) al c) del párrafo 1 del artículo 80, cuando sean promovidos con motivo de procesos electorales federales o de las entidades federativas.
 
-II. En los casos señalados en el inciso d) del párrafo 1 del artículo 80 de esta ley, en las elecciones federales de diputados y senadores por el principio de mayoría relativa, y en las elecciones de autoridades municipales, diputados locales, así como a la Asamblea Legislativa del Distrito Federal y titulares de los órganos político-administrativos en las demarcaciones del Distrito Federal;
+II. En los casos señalados en el inciso d) del párrafo 1 del artículo 80 de esta ley, en las elecciones federales de diputados y senadores por el principio de mayoría relativa, y en las elecciones de autoridades municipales, diputados locales y titulares de los órganos político-administrativos en las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-01-2018*
 
 III. La violación al derecho de ser votado en las elecciones de los servidores públicos municipales diversos a los electos para integrar el ayuntamiento;
 
-IV. La violación de los derechos político-electorales por determinaciones emitidas por los partidos políticos en la elección de candidatos a los cargos de diputados federales y senadores por el principio de mayoría relativa, diputados a la Asamblea Legislativa del Distrito Federal, en las elecciones de autoridades municipales, diputados locales, y de los titulares de los órganos político-administrativos en las demarcaciones del Distrito Federal; y dirigentes de los órganos de dichos institutos distintos a los nacionales, y
+IV. La violación de los derechos político-electorales por determinaciones emitidas por los partidos políticos en la elección de candidatos a los cargos de diputados federales y senadores por el principio de mayoría relativa, diputados a la Legislatura de la Ciudad de México, en las elecciones de autoridades municipales, diputados locales, y de los titulares de los órganos político-administrativos en las demarcaciones territoriales de la Ciudad de México; y dirigentes de los órganos de dichos institutos distintos a los nacionales, y
 
-V. En el supuesto previsto en el inciso b) del párrafo 1 del artículo 82 de esta ley cuando se refiere a las elecciones de autoridades municipales, diputados locales, diputados a la Asamblea Legislativa del Distrito Federal y titulares de los órganos político-administrativos en las demarcaciones del Distrito Federal.
+*Fracción reformada DOF 19-01-2018*
+
+V. En el supuesto previsto en el inciso b) del párrafo 1 del artículo 82 de esta ley cuando se refiere a las elecciones de autoridades municipales, diputados locales y titulares de los órganos político-administrativos en las demarcaciones territoriales de la Ciudad de México.
+
+*Fracción reformada DOF 19-01-2018*
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -1375,7 +1391,9 @@ b) Revocar o modificar el acto o resolución impugnado y restituir al promovente
 
 2\. Las sentencias recaídas a los juicios para la protección de los derechos político–electorales de los ciudadanos serán notificadas:
 
-a) Al actor que promovió el juicio, y en su caso, a los terceros interesados, a más tardar dentro de los dos días siguientes al en que se dictó la sentencia, personalmente siempre y cuando haya señalado domicilio ubicado en el Distrito Federal o en la ciudad sede de la Sala competente. En cualquier otro caso, la notificación se hará por correo certificado, por telegrama o por estrados; y
+a) Al actor que promovió el juicio, y en su caso, a los terceros interesados, a más tardar dentro de los dos días siguientes al en que se dictó la sentencia, personalmente siempre y cuando haya señalado domicilio ubicado en la Ciudad de México o en la ciudad sede de la Sala competente. En cualquier otro caso, la notificación se hará por correo certificado, por telegrama o por estrados; y
+
+*Inciso reformado DOF 19-01-2018*
 
 b) A la autoridad u órgano partidista responsable, a más tardar dentro de los dos días siguientes al en que se dictó la sentencia, por oficio acompañado de la copia certificada de la sentencia.
 
@@ -1415,9 +1433,13 @@ f) Que se hayan agotado en tiempo y forma todas las instancias previas estableci
 
 1\. Son competentes para resolver el juicio de revisión constitucional electoral:
 
-a) La Sala Superior del Tribunal Electoral, en única instancia, en los términos previstos en el artículo anterior de esta ley, tratándose de actos o resoluciones relativos a las elecciones de Gobernador y de Jefe de Gobierno del Distrito Federal, y
+a) La Sala Superior del Tribunal Electoral, en única instancia, en los términos previstos en el artículo anterior de esta ley, tratándose de actos o resoluciones relativos a las elecciones de Gobernador y de Jefe de Gobierno de la Ciudad de México, y
 
-b) La Sala Regional del Tribunal Electoral que ejerza jurisdicción en el ámbito territorial en que se haya cometido la violación reclamada, en única instancia, cuando se trate de actos o resoluciones relativos a las elecciones de autoridades municipales, diputados locales, así como a la Asamblea Legislativa y titulares de los órganos político-administrativos en las demarcaciones del Distrito Federal.
+*Inciso reformado DOF 19-01-2018*
+
+b) La Sala Regional del Tribunal Electoral que ejerza jurisdicción en el ámbito territorial en que se haya cometido la violación reclamada, en única instancia, cuando se trate de actos o resoluciones relativos a las elecciones de autoridades municipales, diputados locales y titulares de los órganos político-administrativos en las demarcaciones territoriales de la Ciudad de México.
+
+*Inciso reformado DOF 19-01-2018*
 
 *Artículo reformado DOF 01-07-2008*
 
@@ -1473,9 +1495,9 @@ b) Revocar o modificar el acto o resolución impugnado y, consecuentemente, prov
 
 2\. Las sentencias recaídas a los juicios de revisión constitucional electoral serán notificadas:
 
-a) Al actor que promovió el juicio y, en su caso, a los terceros interesados, a más tardar al día siguiente al que se dictó la sentencia, personalmente siempre y cuando haya señalado domicilio ubicado en el Distrito Federal o en la ciudad donde tenga su sede la Sala Regional respectiva, según que la sentencia haya sido dictada por la Sala Superior o por alguna de las Salas Regionales. En cualquier otro caso, la notificación se hará por correo certificado, y
+a) Al actor que promovió el juicio y, en su caso, a los terceros interesados, a más tardar al día siguiente al que se dictó la sentencia, personalmente siempre y cuando haya señalado domicilio ubicado en la Ciudad de México o en la ciudad donde tenga su sede la Sala Regional respectiva, según que la sentencia haya sido dictada por la Sala Superior o por alguna de las Salas Regionales. En cualquier otro caso, la notificación se hará por correo certificado, y
 
-*Inciso reformado DOF 01-07-2008*
+*Inciso reformado DOF 01-07-2008, 19-01-2018*
 
 b) A la autoridad responsable, por oficio acompañado de copia certificada de la sentencia, a más tardar al día siguiente al en que se dictó la sentencia.
 
@@ -1760,3 +1782,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de mayo de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. José González Morfín, Presidente.- Sen. Lilia Guadalupe Merodio Reza, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Sexto.-** Se reforman los artículos 5, párrafo 1; 70, párrafo 1, inciso a); 83, párrafo 1, inciso a), fracciones I, III y IV e inciso b), fracciones II, IV y V; 84, párrafo 2, inciso a); 87, párrafo 1, incisos a) y b) y 93, párrafo 2, inciso a) de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
