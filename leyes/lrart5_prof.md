@@ -3,23 +3,22 @@ title: Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio
 abbreviation: LRART5 PROF
 slug: lrart5_prof
 published_dof: 1945-05-26
-last_reform_dof: 2010-08-19
+last_reform_dof: 2018-01-19
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/208.doc
-archived: https://web.archive.org/web/20130626055603/http://www.diputados.gob.mx/LeyesBiblio/doc/208.doc
-source_sha256: bb6dd58fddcfe4a58a255e52d6e2f1959087894200087fd0364d57f867a6ac85
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/208_190118.doc
+source_sha256: 907be66c7a09909e5bf775d0c7f90348d14a5eae18ac09e37f6c1ff0eaa9afa1
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart5_prof.htm
 history_since: 1993-12-22
 ---
 
-# LEY REGLAMENTARIA DEL ARTÍCULO 5o. CONSTITUCIONAL, RELATIVO AL EJERCICIO DE LAS PROFESIONES EN EL DISTRITO FEDERAL
+# LEY REGLAMENTARIA DEL ARTÍCULO 5o. CONSTITUCIONAL, RELATIVO AL EJERCICIO DE LAS PROFESIONES EN LA CIUDAD DE MÉXICO
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 1945
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-08-2010
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -31,9 +30,9 @@ D E C R E T O:
 
 "El Congreso de los Estados Unidos Mexicanos, decreta:
 
-Ley Reglamentaria del Artículo 5o. Constitucional, relativo al ejercicio de las profesiones en el Distrito Federal.
+LEY REGLAMENTARIA DEL ARTÍCULO 5o. CONSTITUCIONAL, RELATIVO AL EJERCICIO DE LAS PROFESIONES EN LA CIUDAD DE MÉXICO
 
-*Denominación de la Ley reformada DOF 23-12-1974*
+*Denominación de la Ley reformada DOF 23-12-1974, 19-01-2018*
 
 ## CAPITULO I · DISPOSICIONES GENERALES
 
@@ -71,9 +70,9 @@ En caso de conflicto entre los intereses individuales de los profesionistas y lo
 
 #### ARTICULO 7o.
 
-Las disposiciones de esta ley regirán en el Distrito Federal en asuntos de orden común, y en toda la República en asuntos de orden federal.
+Las disposiciones de esta ley regirán en la Ciudad de México en asuntos de orden común, y en toda la República en asuntos de orden federal.
 
-*Artículo reformado DOF 23-12-1974*
+*Artículo reformado DOF 23-12-1974, 19-01-2018*
 
 ## CAPITULO II · Condiciones que deben llenarse para obtener un título profesional
 
@@ -91,9 +90,9 @@ Para que pueda registrarse un título profesional expedido por institución que 
 
 ## CAPITULO III · Instituciones autorizadas que deben expedir los títulos profesionales
 
-### SECCION I · Títulos expedidos en el Distrito Federal.
+### SECCION I · Títulos expedidos en la Ciudad de México
 
-*Denominación de la Sección reformada DOF 23-12-1974*
+*Denominación de la Sección reformada DOF 23-12-1974, 19-01-2018*
 
 #### ARTICULO 10.
 
@@ -105,7 +104,9 @@ Las instituciones que impartan educación profesional deberán cumplir los requi
 
 Sólo las instituciones a que se refiere el artículo anterior están autorizadas para expedir títulos profesionales de acuerdo con sus respectivos ordenamientos.
 
-### SECCION II · Títulos profesionales expedidos por las autoridades de un Estado con sujeción a sus leyes
+### SECCION II · Títulos profesionales expedidos por las autoridades de una entidad federativa con sujeción a sus leyes
+
+*Denominación de la Sección reformada DOF 19-01-2018*
 
 #### ARTICULO 12.
 
@@ -113,13 +114,15 @@ Los títulos profesionales expedidos por las autoridades de un Estado, serán re
 
 #### ARTICULO 13.
 
-El Ejecutivo Federal, por conducto de la Secretaría de Educación Pública, podrá celebrar convenios de coordinación con los gobiernos de los estados para la unificación del registro profesional, de acuerdo con las siguientes bases:
+El Ejecutivo Federal, por conducto de la Secretaría de Educación Pública, podrá celebrar convenios de coordinación con los gobiernos de las entidades federativas para la unificación del registro profesional, de acuerdo con las siguientes bases:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I.- Instituir un solo servicio para el registro de títulos profesionales;
 
-II.- Reconocer para el ejercicio profesional en los Estados, la cédula expedida por la Secretaría de Educación Pública y, consecuentemente, reconocer para el ejercicio profesional en el Distrito Federal las cédulas expedidas por los Estados.
+II.- Reconocer para el ejercicio profesional en las entidades federativas, la cédula expedida por la Secretaría de Educación Pública y, consecuentemente, reconocer para el ejercicio profesional en la Ciudad de México las cédulas expedidas por los Estados.
 
-*Fracción reformada DOF 23-12-1974*
+*Fracción reformada DOF 23-12-1974, 19-01-2018*
 
 III.- Establecer los requisitos necesarios para el reconocimiento de los títulos profesionales, así como los de forma y contenido que los mismos deberán satisfacer;
 
@@ -131,13 +134,17 @@ V.- Las demás que tiendan al debido cumplimiento del objeto del convenio.
 
 #### ARTICULO 14.
 
-Por ningún concepto se registrarán títulos ni se revalidarán estudios de aquellos Estados que no tengan los planteles profesionales correspondientes.
+Por ningún concepto se registrarán títulos ni se revalidarán estudios de aquellas entidades federativas que no tengan los planteles profesionales correspondientes.
+
+*Artículo reformado DOF 19-01-2018*
 
 ### SECCION III · Registro de títulos expedidos en el extranjero
 
 #### ARTICULO 15.
 
-Los extranjeros podrán ejercer en el Distrito Federal las profesiones que son objeto de esta Ley, con sujeción a lo previsto en los tratados internacionales de que México sea parte.
+Los extranjeros podrán ejercer en la Ciudad de México las profesiones que son objeto de esta Ley, con sujeción a lo previsto en los tratados internacionales de que México sea parte.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Cuando no hubiere tratado en la materia, el ejercicio profesional de los extranjeros estará sujeto a la reciprocidad en el lugar de residencia del solicitante y al cumplimiento de los demás requisitos establecidos por las leyes mexicanas.
 
@@ -231,11 +238,11 @@ XV.- Las demás que le fijen las leyes y reglamentos.
 
 Se entiende por ejercicio profesional, para los efectos de esta Ley, la realización habitual a título oneroso o gratuito de todo acto o la prestación de cualquier servicio propio de cada profesión, aunque sólo se trate de simple consulta o la ostentación del carácter del profesionista por medio de tarjetas, anuncios, placas, insignias o de cualquier otro modo. No se reputará ejercicio profesional cualquier acto realizado en los casos graves con propósito de auxilio inmediato.
 
-#### Artículo 25.
+#### ARTICULO 25.
 
-Para ejercer en el Distrito Federal cualquiera de las profesiones a que se refieren los Artículos 2o. y 3o., se requiere:
+Para ejercer en la Ciudad de México cualquiera de las profesiones a que se refieren los Artículos 2o. y 3o., se requiere:
 
-*Párrafo reformado DOF 23-12-1974, 22-12-1993*
+*Párrafo reformado DOF 23-12-1974, 22-12-1993, 19-01-2018*
 
 I.- Estar en pleno goce y ejercicio de los derechos civiles.
 
@@ -343,9 +350,9 @@ Para los efectos a que se contrae la fracción VII del artículo 23 de esta Ley,
 
 #### ARTICULO 44.
 
-Todos los profesionales de una misma rama podrán constituir en el Distrito Federal uno o varios colegios, sin que excedan de cinco por cada rama profesional, gobernados por un Consejo compuesto por un presidente, un vicepresidente, dos secretarios propietarios y dos suplentes, un tesorero y un subtesorero, que durarán dos años en el ejercicio de su encargo.
+Todos los profesionales de una misma rama podrán constituir en la Ciudad de México uno o varios colegios, sin que excedan de cinco por cada rama profesional, gobernados por un Consejo compuesto por un presidente, un vicepresidente, dos secretarios propietarios y dos suplentes, un tesorero y un subtesorero, que durarán dos años en el ejercicio de su encargo.
 
-*Artículo reformado DOF 23-12-1974*
+*Artículo reformado DOF 23-12-1974, 19-01-2018*
 
 #### ARTICULO 45.
 
@@ -742,3 +749,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 29 de abril de 2010.- Dip. Francisco Javier Ramírez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vázquez Aguilar, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de agosto de dos mil diez.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, José Francisco Blake Mora.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Primero.-** Se reforma la denominación de la Ley y el de las secciones I y II del Capítulo III, y se reforman los artículos 7o.; 13, primer párrafo y fracción II; 14; 15; 25, primer párrafo; y 44 de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+……..
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
