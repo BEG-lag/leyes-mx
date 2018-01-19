@@ -3,12 +3,12 @@ title: Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro
 abbreviation: LGPSDMS
 slug: lgpsdms
 published_dof: 2010-11-30
-last_reform_dof: 2016-06-17
+last_reform_dof: 2018-01-19
 articles: 48
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS_170616.doc
-archived: https://web.archive.org/web/20160717221625/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSDMS_170616.doc
-source_sha256: 38a424c7fbf08084fd6df7bd646c4045118b4a8b7d0ff76e442b9b337c16bed4
-retrieved: 2016-07-17
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSDMS_190118.doc
+archived: https://web.archive.org/web/20181105070049/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSDMS_190118.doc
+source_sha256: c981c59af2d525c322d96f346c7ffb1384ba95324880c43157684aaf667fb370
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsdms.htm
 history_since: 2011-02-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada 17-06-2016
+Última reforma publicada 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -315,7 +315,9 @@ VII. Observar las demás obligaciones establecidas en otros ordenamientos.
 
 ### Artículo 22.
 
-La Federación, los estados, los municipios y el Distrito Federal y sus órganos políticos administrativos estarán obligados a remitir al Centro Nacional de Prevención del Delito y Participación Ciudadana, conforme a los acuerdos que se generen en el marco del Sistema Nacional de Seguridad Pública, su programa de prevención de delitos a que se refiere esta Ley. Además, deberán mantener actualizado un registro con información en materia de secuestros en su demarcación.
+La Federación, las entidades federativas, los municipios y los órganos políticos administrativos de las demarcaciones territoriales de la Ciudad de México, estarán obligados a remitir al Centro Nacional de Prevención del Delito y Participación Ciudadana, conforme a los acuerdos que se generen en el marco del Sistema Nacional de Seguridad Pública, su programa de prevención de delitos a que se refiere esta Ley. Además, deberán mantener actualizado un registro con información en materia de secuestros en su demarcación.
+
+*Artículo reformado DOF 19-01-2018*
 
 ## Capítulo IV · Ámbito de Aplicación
 
@@ -567,7 +569,9 @@ Los recursos que lo integren serán fiscalizados anualmente por la Auditoría Su
 
 ### Artículo 40.
 
-Conforme a lo dispuesto por el artículo 73, fracción XXI de la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional de Seguridad Pública y las disposiciones de esta Ley, las instituciones de Seguridad Pública de los tres órdenes de gobierno y las Procuradurías de Justicia de la Federación, de los Estados y del Distrito Federal, en el ámbito de su competencia y de acuerdo a los lineamientos que establezca el Consejo Nacional de Seguridad Pública, deberán coordinarse para:
+Conforme a lo dispuesto por el artículo 73, fracción XXI de la Constitución Política de los Estados Unidos Mexicanos, la Ley General del Sistema Nacional de Seguridad Pública y las disposiciones de esta Ley, las instituciones de Seguridad Pública de los distintos órdenes de gobierno y las Procuradurías de Justicia de la Federación, de las entidades federativas, en el ámbito de su competencia y de acuerdo a los lineamientos que establezca el Consejo Nacional de Seguridad Pública, deberán coordinarse para:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Cumplir con los objetivos y fines de esta Ley;
 
@@ -800,3 +804,21 @@ Asimismo, dentro de los 30 días siguientes a la fecha de creación de las autor
 Ciudad de México, a 15 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Tercero.-** Se reforman los artículos 22 y 40 de la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
