@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2017-06-19
+last_reform_dof: 2018-01-19
 articles: 165
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_190617.doc
-archived: https://web.archive.org/web/20170708215220/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_190617.doc
-source_sha256: 5aed2563de1fb4fbe5515c7870853aae07639c5fe18f5af5f36c0fb4b99d7e57
-retrieved: 2017-07-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_190118.doc
+archived: https://web.archive.org/web/20180304174503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_190118.doc
+source_sha256: cc02a87407234327c8eb95bfc0f9f1596630e9dca981da1e7e8510c3a925c992
+retrieved: 2018-03-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-06-2017
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,9 @@ LEY GENERAL DE PESCA Y ACUACULTURA SUSTENTABLES.
 
 ##### ARTÍCULO 1o.
 
-La presente Ley es de orden público e interés social, reglamentaria del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y tiene por objeto regular, fomentar y administrar el aprovechamiento de los recursos pesqueros y acuícolas en el territorio nacional y las zonas sobre las que la nación ejerce su soberanía y jurisdicción; del 73 fracción XXIX-L para establecer las bases para el ejercicio de las atribuciones que en la materia corresponden a la federación, las entidades federativas y los municipios, bajo el principio de concurrencia y con la participación de los productores pesqueros, así como de las demás disposiciones previstas en la propia Constitución que tienen como fin propiciar el desarrollo integral y sustentable de la pesca y la acuacultura.
+La presente Ley es de orden público e interés social, reglamentaria del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos y tiene por objeto regular, fomentar y administrar el aprovechamiento de los recursos pesqueros y acuícolas en el territorio nacional y las zonas sobre las que la nación ejerce su soberanía y jurisdicción; del 73 fracción XXIX-L para establecer las bases para el ejercicio de las atribuciones que en la materia corresponden a la federación, las entidades federativas, los municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, bajo el principio de concurrencia y con la participación de los productores pesqueros, así como de las demás disposiciones previstas en la propia Constitución que tienen como fin propiciar el desarrollo integral y sustentable de la pesca y la acuacultura.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 2o.
 
@@ -211,7 +213,9 @@ En todo lo no previsto en la presente Ley, se aplicarán las disposiciones conte
 
 ##### ARTÍCULO 6o.
 
-La Federación, las Entidades Federativas, el Distrito Federal y los Municipios ejercerán sus atribuciones en materia de pesca y acuacultura sustentables de conformidad con la distribución de competencias prevista en esta Ley y en otros ordenamientos legales.
+La Federación, las Entidades Federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, ejercerán sus atribuciones en materia de pesca y acuacultura sustentables de conformidad con la distribución de competencias prevista en esta Ley y en otros ordenamientos legales.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 7o.
 
@@ -343,7 +347,9 @@ IV. Las demás que establezcan otras disposiciones y que se relacionen directame
 
 ##### ARTÍCULO 11.
 
-Para la consecución de los objetivos de la presente Ley, la Secretaría podrá celebrar convenios o acuerdos de coordinación con los gobiernos de las entidades federativas, con el objeto de que éstas, con la participación, en su caso, de sus municipios, asuman las siguientes funciones:
+Para la consecución de los objetivos de la presente Ley, la Secretaría podrá celebrar convenios o acuerdos de coordinación con los gobiernos de las entidades federativas, con el objeto de que éstas, con la participación, en su caso, de sus municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, asuman las siguientes funciones:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. La administración de los permisos para la realización de pesca deportivo-recreativa;
 
@@ -359,7 +365,9 @@ VI. La inspección y vigilancia del cumplimiento de esta Ley y demás disposicio
 
 ##### ARTÍCULO 12.
 
-Los convenios y acuerdos de coordinación que suscriba la Federación, por conducto de la Secretaría, con los gobiernos de las entidades federativas, con la participación, en su caso, de sus municipios y el Distrito Federal deberán sujetarse a lo siguiente:
+Los convenios y acuerdos de coordinación que suscriba la Federación, por conducto de la Secretaría, con los gobiernos de las entidades federativas, con la participación, en su caso, de sus municipios y las demarcaciones territoriales de la Ciudad de México deberán sujetarse a lo siguiente:
+
+*Párrafo reformado DOF 19-01-2018*
 
 I. Establecer su objeto con precisión, las materias y facultades que se asumirán, que deberán ser acordes con la política nacional de pesca y acuacultura sustentables;
 
@@ -379,7 +387,11 @@ Los convenios y acuerdos de coordinación, así como sus modificaciones, deberá
 
 Corresponden a los gobiernos de las Entidades Federativas, en el ámbito de su competencia de conformidad con lo dispuesto en esta Ley y lo que establezcan las leyes locales en la materia, las siguientes facultades:
 
-I. Diseñar y aplicar la política, los instrumentos y los programas para la pesca y la acuacultura estatal, en concordancia con la Política Nacional de Pesca y Acuacultura Sustentables, vinculándolos con los programas nacionales, sectoriales y regionales, así como con su respectivo Plan Estatal de Desarrollo;
+*Párrafo reformado DOF 19-01-2018*
+
+I. Diseñar y aplicar la política, los instrumentos y los programas para la pesca y la acuacultura estatal, en concordancia con la Política Nacional de Pesca y Acuacultura Sustentables, vinculándolos con los programas nacionales, sectoriales y regionales, así como con su respectivo Plan de Desarrollo de la entidad federativa;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Formular y ejercer la política local de inspección y vigilancia pesquera y acuícola en el marco del Convenio específico signado con la Secretaría en estas materias y participar de conformidad con los acuerdos y convenios que se celebren con la Federación en las acciones de prevención y combate a la pesca ilegal, así como en la formulación y evaluación del Programa Integral de Inspección y Vigilancia para el Combate a la Pesca Ilegal;
 
@@ -387,11 +399,17 @@ III. Celebrar convenios o acuerdos de coordinación y colaboración con el gobie
 
 IV. Participar con las dependencias competentes de la Administración Pública Federal en la elaboración de planes de manejo y de normas oficiales de conformidad con la Ley Federal sobre Metrología y Normalización y otras disposiciones aplicables;
 
-V. Integrar el Consejo Estatal de Pesca y Acuacultura para promover la participación activa de las comunidades y los productores en la administración y manejo de los recursos pesqueros y acuícolas y participar en la operación del Fondo Mexicano para el Desarrollo Pesquero y Acuícola;
+V. Integrar el Consejo de Pesca y Acuacultura de la entidad federativa para promover la participación activa de las comunidades y los productores en la administración y manejo de los recursos pesqueros y acuícolas y participar en la operación del Fondo Mexicano para el Desarrollo Pesquero y Acuícola;
 
-VI. Establecer, operar y mantener actualizado el Sistema Estatal de Información Pesquera y Acuícola y participar en la integración del Sistema Nacional de Información Pesquera y Acuícola, de conformidad con las disposiciones legales aplicables, así como integrar y operar el sistema estadístico pesquero y acuícola estatal y proporcionar la información estadística local a las autoridades federales competentes para actualizar la Carta Nacional Pesquera y la Carta Nacional Acuícola;
+*Fracción reformada DOF 19-01-2018*
 
-VII. Establecer, operar y mantener actualizado el Registro Estatal de Pesca y Acuacultura con carácter público y participar en la integración del Registro Nacional de Pesca y Acuacultura, de conformidad con las disposiciones legales aplicables;
+VI. Establecer, operar y mantener actualizado el Sistema de la entidad federativa de Información Pesquera y Acuícola y participar en la integración del Sistema Nacional de Información Pesquera y Acuícola, de conformidad con las disposiciones legales aplicables, así como integrar y operar el sistema estadístico pesquero y acuícola estatal y proporcionar la información estadística local a las autoridades federales competentes para actualizar la Carta Nacional Pesquera y la Carta Nacional Acuícola;
+
+*Fracción reformada DOF 19-01-2018*
+
+VII. Establecer, operar y mantener actualizado el Registro de la entidad federativa de Pesca y Acuacultura con carácter público y participar en la integración del Registro Nacional de Pesca y Acuacultura, de conformidad con las disposiciones legales aplicables;
+
+*Fracción reformada DOF 19-01-2018*
 
 VIII. Promover y apoyar la construcción, mejora y equipamiento de embarcaciones y artes de pesca, así como la creación y operación de esquemas de financiamiento adecuados para el desarrollo integral de la actividad pesquera y acuícola;
 
@@ -427,9 +445,9 @@ XVI. El ejercicio de las funciones que les transfiera la Federación, conforme a
 
 *Fracción reformada DOF 23-01-2014*
 
-XVII. Coordinarse con la Federación, sus Municipios y con otras Entidades Federativas en materia de pesca y acuacultura sustentables, para la implementación de acciones para la mitigación y adaptación al cambio climático, y
+XVII. Coordinarse con la Federación, con otras Entidades Federativas, con sus Municipios o, en su caso, con las demarcaciones territoriales de la Ciudad de México en materia de pesca y acuacultura sustentables, para la implementación de acciones para la mitigación y adaptación al cambio climático, y
 
-*Fracción adicionada DOF 23-01-2014*
+*Fracción adicionada DOF 23-01-2014. Reformada DOF 19-01-2018*
 
 XVIII. Las demás que no estén otorgadas expresamente a la Federación.
 
@@ -437,19 +455,29 @@ XVIII. Las demás que no estén otorgadas expresamente a la Federación.
 
 ##### ARTÍCULO 14.
 
-Corresponden a los Municipios en el ámbito de su competencia y de conformidad con lo dispuesto en esta Ley y lo que establezcan las leyes locales en la materia, las siguientes facultades:
+Corresponden a los Municipios en el ámbito de su competencia y, en su caso, a las demarcaciones territoriales de la Ciudad de México, y de conformidad con lo dispuesto en esta Ley y lo que establezcan las leyes locales en la materia, las siguientes facultades:
 
-I. Diseñar y aplicar la política y los programas municipales para la pesca y la acuacultura, vinculándolos con los programas nacionales, estatales y regionales;
+*Párrafo reformado DOF 19-01-2018*
 
-II. Participar en la integración del Sistema Estatal de Información Pesquera y Acuícola y del Registro Estatal de Pesca y Acuacultura;
+I. Diseñar y aplicar la política y los programas locales para la pesca y la acuacultura, vinculándolos con los programas nacionales, de las entidades federativas y regionales;
+
+*Fracción reformada DOF 19-01-2018*
+
+II. Participar en la integración del Sistema de Información Pesquera y Acuícola y del Registro de Pesca y Acuacultura, ambos de la entidad federativa;
+
+*Fracción reformada DOF 19-01-2018*
 
 III. Promover mecanismos de participación pública en el manejo y conservación de los recursos pesqueros y acuícolas;
 
-IV. Proponer a través del Consejo Estatal de Pesca y Acuacultura, métodos y medidas para la conservación de los recursos pesqueros y la repoblación de las áreas de pesca;
+IV. Proponer a través del Consejo de Pesca y Acuacultura de la entidad federativa, métodos y medidas para la conservación de los recursos pesqueros y la repoblación de las áreas de pesca;
+
+*Fracción reformada DOF 19-01-2018*
 
 V. Participar en la formulación de los programas de ordenamiento pesquero y acuícola;
 
-VI. En coordinación con el gobierno estatal, participar en las acciones de sanidad acuícola, en los términos de esta Ley y de la legislación local;
+VI. En coordinación con el gobierno de la entidad federativa, participar en las acciones de sanidad acuícola, en los términos de esta Ley y de la legislación local;
+
+*Fracción reformada DOF 19-01-2018*
 
 VII. Promover y fomentar la actividad acuícola, en armonía con la preservación del ambiente y la conservación de la biodiversidad; y
 
@@ -457,9 +485,11 @@ VIII. Participar, de conformidad con los acuerdos y convenios que se celebren co
 
 ##### ARTÍCULO 15.
 
-Los Congresos de los Estados, con arreglo a sus respectivas Constituciones y la Asamblea Legislativa del Distrito Federal, expedirán las disposiciones legales que sean necesarias para regular las materias de su competencia previstas en esta Ley. Los ayuntamientos, por su parte, dictarán los bandos de policía y buen gobierno, los reglamentos, circulares y disposiciones administrativas que correspondan, para que en sus respectivas circunscripciones, se cumplan las previsiones del presente ordenamiento.
+Las legislaturas de las entidades federativas, con arreglo a sus respectivas Constituciones, expedirán las disposiciones legales que sean necesarias para regular las materias de su competencia previstas en esta Ley. Los ayuntamientos, por su parte, dictarán los bandos de policía y buen gobierno, los reglamentos, circulares y disposiciones administrativas que correspondan, para que, en sus respectivas circunscripciones, se cumplan las previsiones del presente ordenamiento y, en su caso, las demarcaciones territoriales de la Ciudad de México.
 
-En el ejercicio de sus atribuciones, los Estados, el Distrito Federal y los Municipios, observarán las disposiciones de esta Ley y las que de ella se deriven.
+En el ejercicio de sus atribuciones, las entidades federativas, los municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, observarán las disposiciones de esta Ley y las que de ella se deriven.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 16.
 
@@ -671,7 +701,9 @@ La existencia del fondo no limita la creación de diversos fondos privados o soc
 
 El Fondo Mexicano para el Desarrollo Pesquero y Acuícola se podrá integrar con:
 
-I. Las aportaciones que efectúen los gobiernos federal, estatales, del Distrito Federal y municipales;
+I. Las aportaciones que efectúen los gobiernos federal, de las entidades federativas y municipales;
+
+*Fracción reformada DOF 19-01-2018*
 
 II. Créditos y apoyos de organismos nacionales e internacionales;
 
@@ -727,7 +759,9 @@ VI. Dar asesoramiento científico y técnico a los pescadores y acuicultores, qu
 
 VII. Apoyar, desarrollar y promover la transferencia de los resultados de la investigación y de la tecnología generada por el Instituto de forma accesible a los productores pesqueros y acuícolas;
 
-VIII. Formular estudios y propuestas para el ordenamiento de la actividad pesquera y acuícola en coordinación con centros de investigación, universidades, autoridades federales, de los gobiernos de las entidades federativas y del Distrito Federal;
+VIII. Formular estudios y propuestas para el ordenamiento de la actividad pesquera y acuícola en coordinación con centros de investigación, universidades, autoridades federales y de los gobiernos de las entidades federativas;
+
+*Fracción reformada DOF 19-01-2018*
 
 IX. Coadyuvar en la realización de análisis de riesgo sobre la introducción, establecimiento y diseminación de plagas y enfermedades acuícolas;
 
@@ -1233,7 +1267,9 @@ La Secretaría, regulará el crecimiento ordenado de la acuacultura, atendiendo 
 
 ##### ARTÍCULO 80.
 
-El Programa Nacional de Acuacultura, como parte del Programa Nacional de Pesca y Acuacultura se sujetará a las previsiones del Plan Nacional de Desarrollo y contemplará la concurrencia que en materia de acuacultura lleven a cabo la Federación, las Entidades Federativas, el Distrito Federal y los Municipios, de acuerdo a la distribución de competencias establecidas en esta Ley.
+El Programa Nacional de Acuacultura, como parte del Programa Nacional de Pesca y Acuacultura se sujetará a las previsiones del Plan Nacional de Desarrollo y contemplará la concurrencia que en materia de acuacultura lleven a cabo la Federación, las Entidades Federativas, los Municipios y, en su caso, las demarcaciones territoriales de la Ciudad de México, de acuerdo a la distribución de competencias establecidas en esta Ley.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 81.
 
@@ -2304,3 +2340,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 28 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Décimo Séptimo.-** Se reforman los artículos 1o.; 6o.; 11, primer párrafo; 12, primer párrafo; 13, primer párrafo y sus fracciones I, V, VI, VII y XVII; 14, primer párrafo y las fracciones I, II, IV y VI; 15; 27, fracción I; 29, párrafo segundo, fracción VIII y 80 de la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** En tanto entra en vigor la Constitución Política de la Ciudad de México, las disposiciones a las que este Decreto hace referencia a las Legislaturas de las Entidades Federativas se entenderán conferidas a la Asamblea Legislativa del Distrito Federal para el caso de la Ciudad de México.
+
+……..
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
