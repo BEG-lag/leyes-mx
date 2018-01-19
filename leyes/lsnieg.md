@@ -3,12 +3,12 @@ title: Ley del Sistema Nacional de Información Estadística y Geográfica
 abbreviation: LSNIEG
 slug: lsnieg
 published_dof: 2008-04-16
-last_reform_dof: 2017-01-27
+last_reform_dof: 2018-01-19
 articles: 130
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_270117.doc
-archived: https://web.archive.org/web/20170221212848/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_270117.doc
-source_sha256: cfd410ded22201a7b9e7cfa58cebebe98382bff867a6911efdda17774c3f85b6
-retrieved: 2017-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_190118.doc
+archived: https://web.archive.org/web/20180205015947/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_190118.doc
+source_sha256: 70a6e14f6c76af6ef1424716127c5a49ee164cd3e73cede0898ca1c6bab1a6fd
+retrieved: 2018-02-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsnieg.htm
 history_since: 2008-04-16
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 16 de abril de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-01-2017
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -87,7 +87,9 @@ a) Las dependencias y entidades de la Administración Pública Federal, incluyen
 
 b) Los poderes Legislativo y Judicial de la Federación;
 
-c) Las entidades federativas y los municipios;
+c) Las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México;
+
+*Inciso reformado DOF 19-01-2018*
 
 d) Los organismos constitucionales autónomos, y
 
@@ -129,7 +131,9 @@ III. El Instituto.
 
 ##### ARTÍCULO 6.
 
-La Información de Interés Nacional será oficial y de uso obligatorio para la Federación, los estados, el Distrito Federal y los municipios.
+La Información de Interés Nacional será oficial y de uso obligatorio para la Federación, las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Sin perjuicio de lo señalado en el párrafo anterior, las Unidades podrán producir y dar a conocer información pública oficial adicional a la Información de Interés Nacional.
 
@@ -221,7 +225,9 @@ Las entidades federativas que integren el Consejo Consultivo Nacional serán ele
 
 a) GRUPO SUR - SURESTE: Campeche, Chiapas, Oaxaca, Quintana Roo, Tabasco, Veracruz y Yucatán.
 
-b) GRUPO CENTRO: Distrito Federal y Estado de México.
+b) GRUPO CENTRO: Ciudad de México y Estado de México.
+
+*Inciso reformado DOF 19-01-2018*
 
 c) GRUPO CENTRO - NORTE: Aguascalientes, Colima, Durango, Guanajuato, Jalisco, Nayarit, San Luis Potosí y Zacatecas.
 
@@ -335,7 +341,9 @@ III. Los registros administrativos que permitan obtener Información en la mater
 
 ##### ARTÍCULO 26.
 
-El Subsistema Nacional de Información Geográfica y del Medio Ambiente, en su componente geográfico, generará como mínimo los siguientes grupos de datos: marco de referencia geodésico; límites costeros, internacionales, estatales y municipales; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, así como nombres geográficos. A este componente también se le denominará Infraestructura de Datos Espaciales de México.
+El Subsistema Nacional de Información Geográfica y del Medio Ambiente, en su componente geográfico, generará como mínimo los siguientes grupos de datos: marco de referencia geodésico; límites costeros, internacionales, de las entidades federativas, municipales y las demarcaciones territoriales de la Ciudad de México; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, así como nombres geográficos. A este componente también se le denominará Infraestructura de Datos Espaciales de México.
+
+*Artículo reformado DOF 19-01-2018*
 
 ##### ARTÍCULO 27.
 
@@ -559,7 +567,9 @@ Los propietarios, poseedores o usufructuarios de predios ubicados en el territor
 
 ##### ARTÍCULO 46.
 
-Las Unidades estarán obligadas a respetar la confidencialidad y reserva de los datos que para fines estadísticos proporcionen los Informantes del Sistema. Los servidores públicos de la Federación, de las entidades federativas y de los municipios, tendrán la obligación de proporcionar la información básica que hubieren obtenido en el ejercicio de sus funciones y sirva para generar Información de Interés Nacional, que les solicite el Instituto en los términos de la presente Ley. Lo anterior, con excepción de los secretos bancario, fiduciario y bursátil, no será violatorio de la confidencialidad o reserva que se establezca en otras disposiciones.
+Las Unidades estarán obligadas a respetar la confidencialidad y reserva de los datos que para fines estadísticos proporcionen los Informantes del Sistema. Los servidores públicos de la Federación, de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, tendrán la obligación de proporcionar la información básica que hubieren obtenido en el ejercicio de sus funciones y sirva para generar Información de Interés Nacional, que les solicite el Instituto en los términos de la presente Ley. Lo anterior, con excepción de los secretos bancario, fiduciario y bursátil, no será violatorio de la confidencialidad o reserva que se establezca en otras disposiciones.
+
+*Párrafo reformado DOF 19-01-2018*
 
 El registro o recolección de los datos que, en cumplimiento de esta Ley, deban proporcionar los Informantes del Sistema, no prejuzga sobre los derechos de propiedad intelectual, industrial o de otro tipo que se originen en los trabajos de investigación científica de carácter estadístico, geográfico o de otra materia, que los mencionados Informantes del Sistema realicen y que son regulados por la legislación respectiva.
 
@@ -709,7 +719,9 @@ I. Los poderes Ejecutivo, Legislativo y Judicial de la Federación y de las enti
 
 II. Los organismos constitucionales autónomos;
 
-III. Las autoridades municipales;
+III. Las autoridades municipales y de las demarcaciones territoriales de la Ciudad de México;
+
+*Fracción reformada DOF 19-01-2018*
 
 IV. Las Unidades del Estado;
 
@@ -729,11 +741,13 @@ II. El Ejecutivo Federal en caso de que se requiera Información para prevenir y
 
 Previo cumplimiento de las formalidades legales y administrativas correspondientes y del acuerdo favorable de su Junta de Gobierno, el Instituto podrá brindar el apoyo que le soliciten:
 
-I. Los poderes Legislativo y Judicial federales y legislativos de las entidades federativas, en la definición de límites estatales y municipales, así como asesorar y apoyar a esos poderes
+I. Los poderes Legislativo y Judicial federales y legislativos de las entidades federativas, en la definición de límites de las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, así como asesorar y apoyar a esos poderes en la identificación física de tales límites;
 
-en la identificación física de tales límites;
+*Fracción reformada DOF 19-01-2018*
 
-II. El Congreso de la Unión, los gobiernos de los estados, el Distrito Federal, así como las autoridades competentes para el levantamiento geodésico y para realizar el registro de los límites territoriales, conforme a las disposiciones aplicables, y
+II. El Congreso de la Unión, los gobiernos de las entidades federativas, así como las autoridades competentes para el levantamiento geodésico y para realizar el registro de los límites territoriales, conforme a las disposiciones aplicables, y
+
+*Fracción reformada DOF 19-01-2018*
 
 III. Las autoridades locales, para la organización de los catastros de los municipios y para la realización del levantamiento geodésico de los límites aceptados o reconocidos de los estados.
 
@@ -881,9 +895,9 @@ En aquellos casos en los que se deba recabar la opinión previa de los órganos 
 
 Además de los temas señalados en las fracciones I a III del artículo 59 del presente ordenamiento, sólo podrá considerarse Información de Interés Nacional para efectos de esta Ley, la que satisfaga los cuatro criterios siguientes:
 
-I. Se trate de los siguientes temas, grupos de datos o indicadores: población y dinámica demográfica; salud; educación; empleo; distribución de ingreso y pobreza; seguridad pública e impartición de justicia; gobierno; vivienda; sistema de cuentas nacionales; información financiera; precios; trabajo; ciencia y tecnología; telecomunicaciones y radiodifusión; atmósfera; biodiversidad; agua; suelo; flora; fauna; residuos peligrosos y residuos sólidos; marco de referencia geodésico; límites costeros, internacionales, estatales y municipales; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, y nombres geográficos, o bien se trate de temas que sean aprobados por unanimidad por el Consejo Consultivo Nacional, incluyendo aquéllos que deban conocer los Subsistemas a que se refiere el último párrafo del artículo 17 de este ordenamiento;
+I. Se trate de los siguientes temas, grupos de datos o indicadores: población y dinámica demográfica; salud; educación; empleo; distribución de ingreso y pobreza; seguridad pública e impartición de justicia; gobierno; vivienda; sistema de cuentas nacionales; información financiera; precios; trabajo; ciencia y tecnología; telecomunicaciones y radiodifusión; atmósfera; biodiversidad; agua; suelo; flora; fauna; residuos peligrosos y residuos sólidos; marco de referencia geodésico; límites costeros, internacionales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, y nombres geográficos, o bien se trate de temas que sean aprobados por unanimidad por el Consejo Consultivo Nacional, incluyendo aquéllos que deban conocer los Subsistemas a que se refiere el último párrafo del artículo 17 de este ordenamiento;
 
-*Fracción reformada DOF 14-07-2014*
+*Fracción reformada DOF 14-07-2014, 19-01-2018*
 
 II. Resulte necesaria para sustentar el diseño y la evaluación de las políticas públicas de alcance nacional;
 
@@ -1818,3 +1832,21 @@ Lo anterior, con excepción de aquellos titulares de los órganos internos de co
 Ciudad de México, a 15 de diciembre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Segundo.-** Se reforman los artículos 2, primer párrafo, fracción XV, inciso c); 6, primer párrafo; 14, primer párrafo, fracción VI, segundo párrafo, inciso b); 26; 46, primer párrafo; 63, primer párrafo, fracción III; 65, primer párrafo, fracciones I y II; y 78, primer párrafo, fracción I de la Ley del Sistema Nacional de Información Estadística y Geográfica, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
