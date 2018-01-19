@@ -3,12 +3,12 @@ title: Ley General en Materia de Delitos Electorales
 abbreviation: LGMDE
 slug: lgmde
 published_dof: 2014-05-23
-last_reform_dof: 2014-06-27
+last_reform_dof: 2018-01-19
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_270614.doc
-archived: https://web.archive.org/web/20140721060334/http://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_270614.doc
-source_sha256: 5d83c38fad125cb2b0d7312387e49398643895e8c3dd3326464a4f317a1e49d5
-retrieved: 2014-07-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_190118.doc
+archived: https://web.archive.org/web/20181105070003/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGMDE_190118.doc
+source_sha256: c5549f9d525c4902c250719fa06221a5eafdd5f3dbfc3f30673b066811cdf132
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmde.htm
 history_since: 2014-06-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-06-2014
+Última reforma publicada DOF 19-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -61,7 +61,9 @@ III. Código Penal: Código Penal Federal;
 
 IV. Consulta Popular: Los mecanismos de participación mediante los cuales los ciudadanos ejercen su derecho reconocido por el artículo 35, fracción VIII de la Constitución;
 
-V. Servidor Público: La persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en la Administración Pública Federal o local centralizada, organismos descentralizados federales o locales, empresas de participación estatal mayoritaria federales o locales, organizaciones y sociedades asimiladas a éstas, fideicomisos públicos federales o locales, en las legislaturas federal o locales y en la Asamblea Legislativa del Distrito Federal, en los poderes judiciales federal o locales o Tribunal Superior de Justicia del Distrito Federal, o que manejen recursos económicos federales o locales, así como en los organismos a los que la Constitución, las constituciones locales o el Estatuto de Gobierno del Distrito Federal otorguen autonomía.
+V. Servidor Público: La persona que desempeñe un empleo, cargo o comisión de cualquier naturaleza en la Administración Pública Federal o local centralizada, organismos descentralizados federales o locales, empresas de participación estatal mayoritaria federales o locales, organizaciones y sociedades asimiladas a éstas, fideicomisos públicos federales o locales, en las legislaturas federal o locales, en los poderes judiciales federal o locales, o que manejen recursos económicos federales o locales, así como en los organismos a los que la Constitución o las constituciones de las entidades federativas otorguen autonomía.
+
+*Párrafo reformado DOF 19-01-2018*
 
 También se entenderá como servidores públicos a los funcionarios o empleados de la administración pública municipal y delegacional;
 
@@ -93,7 +95,9 @@ El Ministerio Público, en todos los casos, procederá de oficio con el inicio d
 
 #### Artículo 5.
 
-Tratándose de servidores públicos que cometan cualquiera de los delitos previstos en esta Ley, se les impondrá, además de la sanción correspondiente en el tipo penal de que se trate, la inhabilitación para ocupar un empleo, cargo o comisión en el servicio público federal, local, municipal o de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, de dos a seis años y, en su caso, la destitución del cargo.
+Tratándose de servidores públicos que cometan cualquiera de los delitos previstos en esta Ley, se les impondrá, además de la sanción correspondiente en el tipo penal de que se trate, la inhabilitación para ocupar un empleo, cargo o comisión en el servicio público federal, de las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, de dos a seis años y, en su caso, la destitución del cargo.
+
+*Artículo reformado DOF 19-01-2018*
 
 #### Artículo 6.
 
@@ -408,3 +412,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de junio de 2014.- Dip. José González Morfín, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiséis de junio de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Quinto.-** Se reforman los artículos 3, primer párrafo, fracción V y 5 de la Ley General en Materia de Delitos Electorales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
