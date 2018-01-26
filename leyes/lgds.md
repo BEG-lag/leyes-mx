@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2016-06-01
+last_reform_dof: 2018-01-26
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/264_010616.doc
-archived: https://web.archive.org/web/20160607053512/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264_010616.doc
-source_sha256: fe31a2b9821f7911656edf9e3f1748b072cf0b44f497bc4f6e9811937f000c9c
-retrieved: 2016-06-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/264_260118.doc
+archived: https://web.archive.org/web/20180205020603/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264_260118.doc
+source_sha256: 2adb4a1c72be84b848b3ae7c8885c0541e32bccd383fc14763c27a9b23c11f22
+retrieved: 2018-02-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 01-06-2016
+Últimas reformas publicadas DOF 26-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -181,9 +181,17 @@ I. Propiciar las condiciones que aseguren el disfrute de los derechos sociales, 
 
 II. Promover un desarrollo económico con sentido social que propicie y conserve el empleo, eleve el nivel de ingreso y mejore su distribución;
 
-III. Fortalecer el desarrollo regional equilibrado, y
+III. Fortalecer el desarrollo regional equilibrado;
 
-IV. Garantizar formas de participación social en la formulación, ejecución, instrumentación, evaluación y control de los programas de desarrollo social.
+*Fracción reformada DOF 26-01-2018*
+
+IV. Garantizar formas de participación social en la formulación, ejecución, instrumentación, evaluación y control de los programas de desarrollo social, y
+
+*Fracción reformada DOF 26-01-2018*
+
+V. Promover el desarrollo sostenible y sustentable en el ejercicio de los derechos sociales.
+
+*Fracción adicionada DOF 26-01-2018*
 
 ### Capítulo II · De la Planeación y la Programación
 
@@ -403,7 +411,9 @@ La Secretaría coordinará la correspondencia entre el Programa Nacional de Desa
 
 #### Artículo 40.
 
-En el ámbito de sus atribuciones y en congruencia con las disposiciones de esta Ley las legislaturas de los estados, la Asamblea Legislativa del Distrito Federal y los municipios emitirán normas en materia de desarrollo social, tomando en cuenta sus particularidades.
+En el ámbito de sus atribuciones y en congruencia con las disposiciones de esta Ley las legislaturas de las entidades federativas y los municipios emitirán normas en materia de desarrollo social, tomando en cuenta sus particularidades.
+
+*Artículo reformado DOF 26-01-2018*
 
 #### Artículo 41.
 
@@ -852,3 +862,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 12 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción V al artículo 11 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2018*
+
+**Artículo Único.-** Se adiciona una fracción V al artículo 11 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal, a más tardar a los noventa días naturales siguientes a la entrada en vigor del presente Decreto, deberá realizar las modificaciones a las disposiciones reglamentarias correspondientes.
+
+Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Marco Antonio Aguilar Yunes, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 40 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2018*
+
+**Artículo Único.-** Se reforma el artículo 40 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
