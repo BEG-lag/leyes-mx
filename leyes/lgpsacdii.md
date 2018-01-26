@@ -3,12 +3,12 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: 2017-06-23
+last_reform_dof: 2018-01-26
 articles: 75
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_230617.doc
-archived: https://web.archive.org/web/20170709032944/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_230617.doc
-source_sha256: dc6a6a9622cab88a03e35c1d2e2108dd0b38702f31608ae7f58dbcc86337fc41
-retrieved: 2017-07-09
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_260118.doc
+archived: https://web.archive.org/web/20180205015932/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_260118.doc
+source_sha256: 4c9f107e659c856bdbabf53fee1ea3e7180dc91ca6b1d0818e6ab15efe1528c8
+retrieved: 2018-02-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-06-2017
+Última reforma publicada DOF 26-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -163,7 +163,13 @@ VIII. Apoyo al desarrollo biológico, cognoscitivo, psicomotriz, y socio-afectiv
 
 IX. Enseñanza del lenguaje y comunicación;
 
-X. Información y apoyo a los padres, tutores o quienes tengan la responsabilidad del cuidado o crianza, para fortalecer la comprensión de sus funciones en la educación de niñas y niños.
+X. Información y apoyo a los padres, tutores o quienes tengan la responsabilidad del cuidado o crianza, para fortalecer la comprensión de sus funciones en la educación de niñas y niños, y
+
+*Fracción reformada DOF 26-01-2018*
+
+XI. Implementar mecanismos de participación de los padres de familia o de quien ejerza la tutela de niñas y niños, respecto de su educación y atención.
+
+*Fracción adicionada DOF 26-01-2018*
 
 ### Artículo 13.
 
@@ -207,9 +213,17 @@ IV. Contribuir al mejoramiento progresivo y al fortalecimiento de los servicios 
 
 V. Promover pautas de convivencia familiar y comunitaria fundadas en el respeto, protección y ejercicio de los derechos de niñas y niños;
 
-VI. Fomentar la equidad de género, y
+VI. Fomentar la equidad de género;
 
-VII. Garantizar criterios cuantitativos y cualitativos de los servicios, de conformidad con las prioridades que defina el Consejo, y de los requerimientos y características de los modelos de atención.
+*Fracción reformada DOF 26-01-2018*
+
+VII. Garantizar criterios cuantitativos y cualitativos de los servicios, de conformidad con las prioridades que defina el Consejo, y de los requerimientos y características de los modelos de atención, y
+
+*Fracción reformada DOF 26-01-2018*
+
+VIII. Implementar mecanismos de participación de padres de familia y de quienes ejercen la tutela de niñas y niños, para el diseño, implementación, monitoreo y evaluación de los servicios que presten los Centros de Atención.
+
+*Fracción adicionada DOF 26-01-2018*
 
 ### Artículo 20.
 
@@ -916,3 +930,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.
+
+*Publicado en el Diario Oficial de la Federación el 26 de enero de 2018*
+
+**Artículo Único.-** Se adicionan los artículos 12, con una fracción XI y 19, con una fracción VIII de la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
