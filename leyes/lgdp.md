@@ -3,12 +3,11 @@ title: Ley Federal de Deuda Pública
 abbreviation: LGDP
 slug: lgdp
 published_dof: 1976-12-31
-last_reform_dof: 2016-04-27
+last_reform_dof: 2018-01-30
 articles: 32
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/136_270416.doc
-archived: https://web.archive.org/web/20160519040115/http://www.diputados.gob.mx:80/LeyesBiblio/doc/136_270416.doc
-source_sha256: 04bddb538c69c08ba83bf904ac13c037cbaf0d7a9f3fc212b00b1e360efbc247
-retrieved: 2016-05-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/136_300118.doc
+source_sha256: bfab8a32a6262ad5e2aa0c0df27e8742a8c80719cb4fa4a233ecca0f46d62548
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdp.htm
 history_since: 1995-12-21
 ---
@@ -21,7 +20,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-04-2016
+Última reforma publicada DOF 30-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -505,7 +504,7 @@ Las nuevas leyes federales o reformas a las mismas, a que se refiere el último 
 
 **NOVENO.-** Los Ingresos excedentes derivados de Ingresos de libre disposición a que hace referencia el artículo 14, fracción I de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
 
-En lo correspondiente al último párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, adicionalmente podrán destinarse a Gasto corriente hasta el ejercicio fiscal 2018 los Ingresos excedentes derivados de Ingresos de libre disposición, siempre y cuando la Entidad Federativa se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
+*Reforma DOF 30-01-2018: Derogó del artículo el entonces párrafo segundo*
 
 **DÉCIMO.-** Las disposiciones relacionadas con el equilibrio presupuestario y la responsabilidad hacendaria de los Municipios a que se refiere el Capítulo II del Título Segundo de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, entrarán en vigor para efectos del ejercicio fiscal 2018, con las salvedades previstas en los transitorios Décimo Primero y los que apliquen de acuerdo al artículo 21 de dicha Ley.
 
@@ -546,3 +545,31 @@ Las referencias al Registro de Obligaciones y Empréstitos de Entidades y Munici
 Ciudad de México, a 17 de marzo de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ramón Bañales Arambula, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintisiete de abril de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+
+*Publicado en el Diario Oficial de la Federación el 30 de enero de 2018*
+
+**Artículo Segundo.-** Se deroga el párrafo segundo del transitorio Noveno del “Decreto por el que se expide la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, y se reforman, adicionan y derogan diversas disposiciones de las leyes de Coordinación Fiscal, General de Deuda Pública y General de Contabilidad Gubernamental”, publicado en el Diario Oficial de la Federación el 27 de abril de 2016, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los Entes Públicos con Financiamientos u Obligaciones contraídos con anterioridad a la entrada en operación del Registro Público Único, deberán solicitar su inscripción ante dicho Registro para lo cual contarán con un plazo de seis meses contado a partir de la publicación de este Decreto, para lo cual los Entes Públicos deberán acreditar que se cumplieron los requisitos aplicables de la normatividad vigente en el momento de su contratación.
+
+**Tercero.-** La Secretaría de Hacienda y Crédito Público, publicará en su página oficial de Internet la medición inicial del Sistema de Alertas para Municipios a más tardar el último día hábil de julio de 2018, con base en la información de su Cuenta Pública 2017. Esta medición determinará el Techo de Financiamiento Neto al cual podrán acceder durante el ejercicio fiscal 2019.
+
+En el caso de los Entes Públicos distintos a la administración pública centralizada de las Entidades Federativas y los Municipios, la Secretaría publicará en su página oficial de Internet la medición inicial del Sistema de Alertas a más tardar el último día hábil de agosto de 2019, con base en la información de su Cuenta Pública 2018. Esta medición determinará el Techo de Financiamiento Neto al cual podrán acceder durante el ejercicio fiscal 2020.
+
+**Cuarto.-** En lo correspondiente al segundo párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, adicionalmente podrán destinarse a Gasto corriente hasta el ejercicio fiscal 2018 los Ingresos excedentes derivados de Ingresos de libre disposición, siempre y cuando la Entidad Federativa se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
+
+El tercer párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, entrará en vigor a partir del ejercicio fiscal 2019.
+
+Para efectos del cuarto párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, sólo se considerarán los Ingresos de libre disposición destinados a un fin específico en términos de las leyes que a la fecha de la entrada en vigor del presente Decreto se encuentren vigentes.
+
+Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
