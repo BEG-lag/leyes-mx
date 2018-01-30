@@ -3,12 +3,12 @@ title: Ley General de Contabilidad Gubernamental
 abbreviation: LGCG
 slug: lgcg
 published_dof: 2008-12-31
-last_reform_dof: 2016-07-18
+last_reform_dof: 2018-01-30
 articles: 87
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_180716.doc
-archived: https://web.archive.org/web/20160806131850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_180716.doc
-source_sha256: 9868f854863de0dc460df2ff7e75fd14666865d478f89fc5ee2caa24b5c90076
-retrieved: 2016-08-06
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCG_300118.doc
+archived: https://web.archive.org/web/20181105065916/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCG_300118.doc
+source_sha256: 04caf245c00f6a5eaae1f988c08aaa7b1d1558f0acd7ad18958831d333eab768
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcg.htm
 history_since: 2008-12-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-07-2016
+Última reforma publicada DOF 30-01-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,7 +47,9 @@ La presente Ley es de orden público y tiene como objeto establecer los criterio
 
 La presente Ley es de observancia obligatoria para los poderes Ejecutivo, Legislativo y Judicial de la Federación, los estados y el Distrito Federal; los ayuntamientos de los municipios; los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal; las entidades de la administración pública paraestatal, ya sean federales, estatales o municipales y los órganos autónomos federales y estatales.
 
-Los gobiernos estatales deberán coordinarse con los municipales para que éstos armonicen su contabilidad con base en las disposiciones de esta Ley. El Gobierno del Distrito Federal deberá coordinarse con los órganos político-administrativos de sus demarcaciones territoriales. Las entidades federativas deberán respetar los derechos de los municipios con población indígena, entre los cuales se encuentran el derecho a decidir las formas internas de convivencia política y el derecho a elegir, conforme a sus normas y, en su caso, costumbres, a las autoridades o representantes para el ejercicio de sus propias formas de gobierno interno.
+Los gobiernos estatales deberán coordinarse con los municipales para que éstos armonicen su contabilidad con base en las disposiciones de esta Ley. El Gobierno de la Ciudad de México deberá coordinarse con los órganos político-administrativos de sus demarcaciones territoriales. Las entidades federativas deberán respetar los derechos de los municipios con población indígena, entre los cuales se encuentran el derecho a decidir las formas internas de convivencia política y el derecho a elegir, conforme a sus normas y, en su caso, costumbres, a las autoridades o representantes para el ejercicio de sus propias formas de gobierno interno.
+
+*Párrafo reformado DOF 19-01-2018*
 
 #### Artículo 2.
 
@@ -79,9 +81,13 @@ VII. Cuentas contables: las cuentas necesarias para el registro contable de las 
 
 VIII. Cuentas presupuestarias: las cuentas que conforman los clasificadores de ingresos y gastos públicos;
 
-IX. Cuenta pública: el documento a que se refiere el artículo 74, fracción VI de la Constitución Política de los Estados Unidos Mexicanos; así como el informe que en términos del artículo 122 de la Constitución Política de los Estados Unidos Mexicanos rinde el Distrito Federal y los informes correlativos que, conforme a las constituciones locales, rinden los estados y los municipios;
+IX. Cuenta pública: el documento a que se refiere el artículo 74, fracción VI de la Constitución Política de los Estados Unidos Mexicanos; así como el informe que, conforme a las constituciones locales, rinden las entidades federativas y los municipios;
 
-X. Deuda pública: las obligaciones de pasivo, directas o contingentes, derivadas de financiamientos a cargo de los gobiernos federal, estatales, del Distrito Federal o municipales, en términos de las disposiciones legales aplicables, sin perjuicio de que dichas obligaciones tengan como propósito operaciones de canje o refinanciamiento;
+*Fracción reformada DOF 19-01-2018*
+
+X. Deuda pública: las obligaciones de pasivo, directas o contingentes, derivadas de financiamientos a cargo de los gobiernos federal, de las entidades federativas o municipales, en términos de las disposiciones legales aplicables, sin perjuicio de que dichas obligaciones tengan como propósito operaciones de canje o refinanciamiento;
+
+*Fracción reformada DOF 19-01-2018*
 
 XI. Endeudamiento neto: la diferencia entre el uso del financiamiento y las amortizaciones efectuadas de las obligaciones constitutivas de deuda pública, durante el período que se informa;
 
@@ -173,7 +179,9 @@ c) Un gobernador de alguna entidad federativa integrante de los grupos cinco y s
 
 d) Un gobernador de alguna entidad federativa integrante de los grupos seis y ocho;
 
-VII. Dos representantes de los ayuntamientos de los municipios o de los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal elegidos por los otros miembros del consejo, quienes deberán ser servidores públicos con atribuciones en materia de contabilidad gubernamental del ayuntamiento u órgano político-administrativo que corresponda, y
+VII. Dos representantes de los ayuntamientos de los municipios o de los órganos político-administrativos de las demarcaciones territoriales de la Ciudad de México elegidos por los otros miembros del consejo, quienes deberán ser servidores públicos con atribuciones en materia de contabilidad gubernamental del ayuntamiento u órgano político-administrativo de las demarcaciones territoriales de la Ciudad de México que corresponda, y
+
+*Fracción reformada DOF 19-01-2018*
 
 VIII. Un secretario técnico, quien tendrá derecho a voz, pero no a voto.
 
@@ -181,7 +189,9 @@ Las sesiones del consejo se desarrollarán procurando invitar al Titular de la A
 
 *Párrafo adicionado DOF 12-11-2012*
 
-Los cuatro gobernadores de las entidades federativas, así como el representante de los municipios y demarcaciones territoriales del Distrito Federal durarán en su encargo 2 años. Los gobernadores ocuparán sus puestos en el consejo y serán sustituidos, en el orden alfabético de las entidades federativas que integren los respectivos grupos.
+Los cuatro titulares del Ejecutivo de las entidades federativas, así como el representante de los municipios y demarcaciones territoriales de la Ciudad de México durarán en su encargo 2 años. Los gobernadores ocuparán sus puestos en el consejo y serán sustituidos, en el orden alfabético de las entidades federativas que integren los respectivos grupos.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Los miembros del consejo podrán ser suplidos por servidores públicos que ocupen el puesto inmediato inferior al del respectivo miembro. Los gobernadores podrán ser suplidos únicamente por los respectivos secretarios de finanzas o equivalentes.
 
@@ -505,7 +515,9 @@ Para el registro de las operaciones presupuestarias y contables, los entes públ
 
 I. En el caso de la administración pública federal, la unidad administrativa competente en materia de contabilidad gubernamental de la Secretaría de Hacienda, y
 
-II. En el caso de la administración centralizada de las entidades federativas, municipios, demarcaciones territoriales del Distrito Federal y sus respectivas entidades paraestatales, la unidad administrativa competente en materia de contabilidad gubernamental que corresponda en cada caso.
+II. En el caso de la administración centralizada de las entidades federativas, municipios, demarcaciones territoriales de la Ciudad de México y sus respectivas entidades paraestatales, la unidad administrativa competente en materia de contabilidad gubernamental que corresponda en cada caso.
+
+*Fracción reformada DOF 19-01-2018*
 
 #### Artículo 38.
 
@@ -637,9 +649,9 @@ III. Intereses de la deuda.
 
 #### Artículo 48.
 
-En lo relativo a los ayuntamientos de los municipios o los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal y las entidades de la Administración Pública Paraestatal municipal, los sistemas deberán producir, como mínimo, la información contable y presupuestaria a que se refiere el artículo 46, fracciones I, incisos a), b), c), d), e), g) y h), y II, incisos a) y b) de la presente Ley.
+En lo relativo a los ayuntamientos de los municipios o los órganos político-administrativos de las demarcaciones territoriales de la Ciudad de México y las entidades de la Administración Pública Paraestatal municipal, los sistemas deberán producir, como mínimo, la información contable y presupuestaria a que se refiere el artículo 46, fracciones I, incisos a), b), c), d), e), g) y h), y II, incisos a) y b) de la presente Ley.
 
-*Artículo reformado DOF 30-12-2015*
+*Artículo reformado DOF 30-12-2015, 19-01-2018*
 
 #### Artículo 49.
 
@@ -839,7 +851,9 @@ Los entes públicos publicarán en Internet la información sobre los montos pag
 
 La presentación de la información financiera del Gobierno Federal se sujetará a lo dispuesto en esta Ley y las leyes Federal de Presupuesto y Responsabilidad Hacendaria y de Fiscalización y Rendición de Cuentas de la Federación.
 
-Las entidades federativas, los municipios y las demarcaciones territoriales del Distrito Federal se sujetarán en la presentación de la información financiera, a esta Ley y a las disposiciones jurídicas aplicables. Por lo que se refiere a los recursos federales transferidos a dichos órdenes de gobierno, observarán las disposiciones específicas de las leyes citadas en el párrafo anterior y de la Ley de Coordinación Fiscal, así como las disposiciones del presente Capítulo.
+Las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México se sujetarán en la presentación de la información financiera, a esta Ley y a las disposiciones jurídicas aplicables. Por lo que se refiere a los recursos federales transferidos a dichos órdenes de gobierno, observarán las disposiciones específicas de las leyes citadas en el párrafo anterior y de la Ley de Coordinación Fiscal, así como las disposiciones del presente Capítulo.
+
+*Párrafo reformado DOF 19-01-2018*
 
 En los programas en que concurran recursos federales, de las entidades federativas y en su caso, municipios y demarcaciones territoriales del Distrito Federal, se harán las anotaciones respectivas identificando el monto correspondiente a cada orden de gobierno.
 
@@ -1023,9 +1037,9 @@ La Secretaría de Desarrollo Social del Gobierno Federal remitirá trimestralmen
 
 #### Artículo 76.
 
-Los municipios, las demarcaciones territoriales del Distrito Federal y en su caso, las entidades federativas, previo convenio de colaboración administrativa, difundirán en Internet la información relativa al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales del Distrito Federal, especificando cada uno de los destinos señalados para dicho Fondo en la Ley de Coordinación Fiscal.
+Los municipios, las demarcaciones territoriales de la Ciudad de México y en su caso, las entidades federativas, previo convenio de colaboración administrativa, difundirán en Internet la información relativa al Fondo de Aportaciones para el Fortalecimiento de los Municipios y de las Demarcaciones Territoriales de la Ciudad de México, especificando cada uno de los destinos señalados para dicho Fondo en la Ley de Coordinación Fiscal.
 
-*Artículo adicionado DOF 12-11-2012*
+*Artículo adicionado DOF 12-11-2012. Reformado DOF 19-01-2018*
 
 #### Artículo 77.
 
@@ -1087,9 +1101,9 @@ Los entes públicos deberán publicar en sus páginas de Internet a más tardar 
 
 Los entes públicos deberán publicar a más tardar a los 30 días posteriores a la conclusión de las evaluaciones, los resultados de las mismas e informar sobre las personas que realizaron dichas evaluaciones.
 
-La Secretaría de Hacienda y el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en el ámbito de su competencia y de conformidad con el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, enviarán al Consejo los criterios de evaluación de los recursos federales ministrados a las entidades federativas, los municipios y los órganos político-administrativos de las demarcaciones territoriales del Distrito Federal, así como los lineamientos de evaluación que permitan homologar y estandarizar tanto las evaluaciones como los indicadores para que dicho Consejo, en el ámbito de sus atribuciones, proceda a determinar los formatos para la difusión de los resultados de las evaluaciones, conforme a lo establecido en el artículo 56 de esta Ley.
+La Secretaría de Hacienda y el Consejo Nacional de Evaluación de la Política de Desarrollo Social, en el ámbito de su competencia y de conformidad con el artículo 110 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, enviarán al Consejo los criterios de evaluación de los recursos federales ministrados a las entidades federativas, los municipios y los órganos político-administrativos de las demarcaciones territoriales de la Ciudad de México, así como los lineamientos de evaluación que permitan homologar y estandarizar tanto las evaluaciones como los indicadores para que dicho Consejo, en el ámbito de sus atribuciones, proceda a determinar los formatos para la difusión de los resultados de las evaluaciones, conforme a lo establecido en el artículo 56 de esta Ley.
 
-*Párrafo reformado DOF 30-12-2015*
+*Párrafo reformado DOF 30-12-2015, 19-01-2018*
 
 *Artículo adicionado DOF 12-11-2012*
 
@@ -1101,7 +1115,9 @@ La Secretaría de Hacienda, con el apoyo técnico del Consejo Nacional de Evalua
 
 *Párrafo reformado DOF 30-12-2015*
 
-En ese mismo plazo, la Secretaría de Hacienda entregará a la Cámara de Diputados del Congreso de la Unión, un informe del avance alcanzado por las entidades federativas, los municipios y las demarcaciones territoriales del Distrito Federal, en la implantación y operación del Presupuesto Basado en Resultados y del Sistema de Evaluación del Desempeño, en lo que corresponde a los recursos federales transferidos y, en su caso, las medidas que se aplicarán coordinadamente entre estos órdenes de gobierno para el logro de los objetivos definidos en las disposiciones aplicables.
+En ese mismo plazo, la Secretaría de Hacienda entregará a la Cámara de Diputados del Congreso de la Unión, un informe del avance alcanzado por las entidades federativas, los municipios y las demarcaciones territoriales de la Ciudad de México, en la implantación y operación del Presupuesto Basado en Resultados y del Sistema de Evaluación del Desempeño, en lo que corresponde a los recursos federales transferidos y, en su caso, las medidas que se aplicarán coordinadamente entre estos órdenes de gobierno para el logro de los objetivos definidos en las disposiciones aplicables.
+
+*Párrafo reformado DOF 19-01-2018*
 
 El consejo establecerá las normas, metodologías, clasificadores y los formatos con la estructura y contenido de la información para armonizar la elaboración y presentación de la información a que se refiere este artículo. Asimismo, tratándose de programas sociales, el Consejo desarrollará lo anterior a partir de los indicadores que prevé la Ley General de Desarrollo Social y en coordinación con el Consejo Nacional de Evaluación de la Política de Desarrollo Social.
 
@@ -1109,21 +1125,21 @@ El consejo establecerá las normas, metodologías, clasificadores y los formatos
 
 #### Artículo 81.
 
-La información respecto al ejercicio y destino del gasto federalizado, así como respecto al reintegro de los recursos federales no devengados por las entidades federativas, municipios y demarcaciones territoriales del Distrito Federal, para efectos de los informes trimestrales y la cuenta pública, deberá presentarse en los formatos aprobados por el consejo.
+La información respecto al ejercicio y destino del gasto federalizado, así como respecto al reintegro de los recursos federales no devengados por las entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, para efectos de los informes trimestrales y la cuenta pública, deberá presentarse en los formatos aprobados por el consejo.
 
-*Artículo adicionado DOF 12-11-2012*
+*Artículo adicionado DOF 12-11-2012. Reformado DOF 19-01-2018*
 
 #### Artículo 82.
 
-La Auditoría Superior de la Federación y los órganos de fiscalización superior locales serán responsables de vigilar la calidad de la información que proporcionen las entidades federativas, municipios y demarcaciones territoriales del Distrito Federal, respecto al ejercicio y destino de los recursos públicos federales que por cualquier concepto les hayan sido ministrados.
+La Auditoría Superior de la Federación y los órganos de fiscalización superior locales serán responsables de vigilar la calidad de la información que proporcionen las entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México, respecto al ejercicio y destino de los recursos públicos federales que por cualquier concepto les hayan sido ministrados.
 
-*Artículo adicionado DOF 12-11-2012*
+*Artículo adicionado DOF 12-11-2012. Reformado DOF 19-01-2018*
 
 #### Artículo 83.
 
-La Auditoría Superior de la Federación deberá difundir la información de su programa anual de auditorías, relativa a las auditorías que serán realizadas respecto del gasto público federal transferido a las entidades federativas, municipios y demarcaciones territoriales del Distrito Federal.
+La Auditoría Superior de la Federación deberá difundir la información de su programa anual de auditorías, relativa a las auditorías que serán realizadas respecto del gasto público federal transferido a las entidades federativas, municipios y demarcaciones territoriales de la Ciudad de México.
 
-*Artículo adicionado DOF 12-11-2012*
+*Artículo adicionado DOF 12-11-2012. Reformado DOF 19-01-2018*
 
 ## TÍTULO SEXTO · De las Sanciones
 
@@ -1133,7 +1149,9 @@ La Auditoría Superior de la Federación deberá difundir la información de su 
 
 #### Artículo 84.
 
-Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente Ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos; las leyes equivalentes de las entidades federativas, y las demás disposiciones aplicables en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos; de las constituciones de los estados y del Estatuto de Gobierno del Distrito Federal.
+Los actos u omisiones que impliquen el incumplimiento a los preceptos establecidos en la presente Ley y demás disposiciones aplicables en la materia, serán sancionados de conformidad con lo previsto en la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos; las leyes equivalentes de las entidades federativas, y las demás disposiciones aplicables en términos del Título Cuarto de la Constitución Política de los Estados Unidos Mexicanos y de las constituciones de las entidades federativas.
+
+*Párrafo reformado DOF 19-01-2018*
 
 Las responsabilidades administrativas se fincarán, a quienes directamente hayan ejecutado los actos o incurran en las omisiones que las originaron y, subsidiariamente, a los que, por la naturaleza de sus funciones, hayan omitido la revisión o autorizado tales actos por causas que impliquen dolo, culpa, mala fe o negligencia por parte de los mismos.
 
@@ -1434,7 +1452,7 @@ Las nuevas leyes federales o reformas a las mismas, a que se refiere el último 
 
 **NOVENO.-** Los Ingresos excedentes derivados de Ingresos de libre disposición a que hace referencia el artículo 14, fracción I de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, podrán destinarse a reducir el Balance presupuestario de recursos disponibles negativo de ejercicios anteriores, a partir de la entrada en vigor de esta Ley y hasta el ejercicio fiscal 2022.
 
-En lo correspondiente al último párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, adicionalmente podrán destinarse a Gasto corriente hasta el ejercicio fiscal 2018 los Ingresos excedentes derivados de Ingresos de libre disposición, siempre y cuando la Entidad Federativa se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
+*Reforma DOF 30-01-2018: Derogó del artículo el entonces párrafo segundo*
 
 **DÉCIMO.-** Las disposiciones relacionadas con el equilibrio presupuestario y la responsabilidad hacendaria de los Municipios a que se refiere el Capítulo II del Título Segundo de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, entrarán en vigor para efectos del ejercicio fiscal 2018, con las salvedades previstas en los transitorios Décimo Primero y los que apliquen de acuerdo al artículo 21 de dicha Ley.
 
@@ -1505,3 +1523,49 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de junio de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciocho de julio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Décimo Primero.-** Se reforman los artículos 1, tercer párrafo; 4, fracciones IX y X; 8, fracción VII y el tercer párrafo; 37, fracción II; 48; 68, párrafo segundo; 76; 79, tercer párrafo; 80, tercer párrafo; 81; 82; 83 y 84, primer párrafo de la Ley General de Contabilidad Gubernamental, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios.
+
+*Publicado en el Diario Oficial de la Federación el 30 de enero de 2018*
+
+**Artículo Segundo.-** Se deroga el párrafo segundo del transitorio Noveno del “Decreto por el que se expide la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, y se reforman, adicionan y derogan diversas disposiciones de las leyes de Coordinación Fiscal, General de Deuda Pública y General de Contabilidad Gubernamental”, publicado en el Diario Oficial de la Federación el 27 de abril de 2016, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los Entes Públicos con Financiamientos u Obligaciones contraídos con anterioridad a la entrada en operación del Registro Público Único, deberán solicitar su inscripción ante dicho Registro para lo cual contarán con un plazo de seis meses contado a partir de la publicación de este Decreto, para lo cual los Entes Públicos deberán acreditar que se cumplieron los requisitos aplicables de la normatividad vigente en el momento de su contratación.
+
+**Tercero.-** La Secretaría de Hacienda y Crédito Público, publicará en su página oficial de Internet la medición inicial del Sistema de Alertas para Municipios a más tardar el último día hábil de julio de 2018, con base en la información de su Cuenta Pública 2017. Esta medición determinará el Techo de Financiamiento Neto al cual podrán acceder durante el ejercicio fiscal 2019.
+
+En el caso de los Entes Públicos distintos a la administración pública centralizada de las Entidades Federativas y los Municipios, la Secretaría publicará en su página oficial de Internet la medición inicial del Sistema de Alertas a más tardar el último día hábil de agosto de 2019, con base en la información de su Cuenta Pública 2018. Esta medición determinará el Techo de Financiamiento Neto al cual podrán acceder durante el ejercicio fiscal 2020.
+
+**Cuarto.-** En lo correspondiente al segundo párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, adicionalmente podrán destinarse a Gasto corriente hasta el ejercicio fiscal 2018 los Ingresos excedentes derivados de Ingresos de libre disposición, siempre y cuando la Entidad Federativa se clasifique en un nivel de endeudamiento sostenible de acuerdo al Sistema de Alertas.
+
+El tercer párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, entrará en vigor a partir del ejercicio fiscal 2019.
+
+Para efectos del cuarto párrafo del artículo 14 de la Ley de Disciplina Financiera de las Entidades Federativas y los Municipios, sólo se considerarán los Ingresos de libre disposición destinados a un fin específico en términos de las leyes que a la fecha de la entrada en vigor del presente Decreto se encuentren vigentes.
+
+Ciudad de México, a 13 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
