@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2017-12-19
+last_reform_dof: 2018-02-15
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_191217.doc
-archived: https://web.archive.org/web/20180107121513/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_191217.doc
-source_sha256: 5513c1da84835613e13e2f9be125f2fba128b369c236e0002b41206039ae989a
-retrieved: 2018-01-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150218.doc
+archived: https://web.archive.org/web/20180304174645/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150218.doc
+source_sha256: 1f50217cc2c432f54febb7f01f81eb1f2c57aecfacc53b10793b5f13579d5034
+retrieved: 2018-03-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-12-2017
+Última reforma publicada DOF 15-02-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -1549,9 +1549,9 @@ III. Si hubiera voto particular, su autor o uno de sus autores podrán exponer l
 
 *Fracción reformada DOF 20-04-2011*
 
-IV. Un integrante de cada Grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrán disponer de hasta cinco minutos para exponer su postura. El orador no podrá ser interrumpido por moción de cuestionamiento;
+IV. Un integrante de cada grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrá disponer de hasta cinco minutos para exponer su postura. En caso de que el dictamen a discusión haya sido aprobado de forma unánime por la Comisión dictaminadora, la Mesa Directiva, previo acuerdo con la Junta de Coordinación Política, podrá instruir que se elija un solo orador que exponga la postura integral del dictamen con Proyecto de Ley o de Decreto que se sujeta a discusión en lo general. Lo anterior, sin detrimento de que algún diputado o diputada quiera hacer uso de la palabra respecto al dictamen con Proyecto de Ley o de Decreto sujeto a discusión en lo general;
 
-*Fracción reformada DOF 20-04-2011, 18-12-2015*
+*Fracción reformada DOF 20-04-2011, 18-12-2015, 15-02-2018*
 
 V. A continuación, el Presidente formulará una lista de oradores en contra y otra a favor;
 
@@ -1599,9 +1599,9 @@ I. Se discutirán y votarán en lo general y después en lo particular;
 
 II. Serán leídos por un Secretario de la Mesa Directiva;
 
-III. Un integrante de cada grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrán disponer de hasta tres minutos para exponer su postura.
+III. Un integrante de cada grupo, en orden creciente, de acuerdo a su representatividad en la Cámara, y un diputado o diputada independiente propuesto entre ellos podrán disponer de hasta tres minutos para exponer su postura; la Mesa Directiva, previo acuerdo con la Junta de Coordinación Política, podrá instruir que se elija un solo orador para exponer una postura integral de la iniciativa o minuta que por vencimiento de plazo hayan pasado al Pleno en sus términos, cuando estas se sujeten a su discusión en lo general. Lo anterior, sin detrimento de que algún diputado o diputada quiera hacer uso de la palabra respecto a la iniciativa o minuta a discusión;
 
-*Fracción reformada DOF 18-12-2015*
+*Fracción reformada DOF 18-12-2015, 15-02-2018*
 
 IV. A continuación, el Presidente formulará una lista de oradores en contra y otra a favor;
 
@@ -4350,3 +4350,17 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México a 12 de diciembre de 2017.- Dip. Martha Hilda González Calderón, Vicepresidenta.- Rúbrica.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman la fracción IV del artículo 104 y la fracción III del artículo 105 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 15 de febrero de 2018*
+
+**Artículo Único.-** Se reforman la fracción IV del artículo 104 y la fracción III del artículo 105 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 8 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Marco Antonio Aguilar Yunes, Secretario.- Rúbrica.
