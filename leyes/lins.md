@@ -3,12 +3,12 @@ title: Ley de los Institutos Nacionales de Salud
 abbreviation: LINS
 slug: lins
 published_dof: 2000-05-26
-last_reform_dof: 2015-01-27
+last_reform_dof: 2018-02-16
 articles: 59
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/51_270115.doc
-archived: https://web.archive.org/web/20150316000039/http://www.diputados.gob.mx/LeyesBiblio/doc/51_270115.doc
-source_sha256: 1e373053c22f6d0afc2c9ecccc66abd5b43cf7da8dd6dde7c085e07a9d5591df
-retrieved: 2015-03-16
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/51_160218.doc
+archived: https://web.archive.org/web/20181105064712/http://www.diputados.gob.mx:80/LeyesBiblio/doc/51_160218.doc
+source_sha256: a85874fb27851c2c6587b7fd7dd971213152ea88777ee3ed7ce6092a3005f74d
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lins.htm
 history_since: 2006-06-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-01-2015
+Última reforma publicada DOF 16-02-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,7 +127,9 @@ A los Institutos Nacionales de Salud les corresponderá:
 
 I. Realizar estudios e investigaciones clínicas, epidemiológicas, experimentales, de desarrollo tecnológico y básicas, en las áreas biomédicas y sociomédicas en el campo de sus especialidades, para la comprensión, prevención, diagnóstico y tratamiento de las enfermedades, y rehabilitación de los afectados, así como para promover medidas de salud;
 
-II. Publicar los resultados de las investigaciones y trabajos que realice, así como difundir información técnica y científica sobre los avances que en materia de salud registre;
+II. Publicar los resultados de las investigaciones y trabajos que realice, integrándolos al Repositorio Nacional de Acceso Abierto a Recursos de Información Científica, Tecnológica y de Innovación, de Calidad e Interés Social y Cultural, de conformidad con lo estipulado en la Ley de Ciencia y Tecnología.
+
+*Fracción reformada DOF 16-02-2018*
 
 III. Promover y realizar reuniones de intercambio científico, de carácter nacional e internacional, y celebrar convenios de coordinación, intercambio o cooperación con instituciones afines;
 
@@ -802,3 +804,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 10 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. Lucero Saldaña Pérez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 6 de la Ley de los Institutos Nacionales de Salud.
+
+*Publicado en el Diario Oficial de la Federación 16 de febrero de 2018*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 6 de la Ley de los Institutos Nacionales de Salud, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único:** El presente Decreto iniciará su vigencia al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
