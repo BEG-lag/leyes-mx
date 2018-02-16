@@ -3,12 +3,12 @@ title: Ley Federal de Sanidad Animal
 abbreviation: LFSA
 slug: lfsa
 published_dof: 2007-07-25
-last_reform_dof: 2012-06-07
+last_reform_dof: 2018-02-16
 articles: 176
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
-archived: https://web.archive.org/web/20130626005129/http://www.diputados.gob.mx/LeyesBiblio/doc/LFSA.doc
-source_sha256: aee03257bb2fb8f08b77e13cb025672d47f96fb386057be0fa672cf13cf66dfc
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFSA_160218.doc
+archived: https://web.archive.org/web/20181105065614/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFSA_160218.doc
+source_sha256: 18181334e3d7014eda4a4fc49ac95724ab38fb49d9927ee09571267e009b280b
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfsa.htm
 history_since: 2007-07-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-06-2012
+Última reforma publicada DOF 16-02-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1257,7 +1257,9 @@ Las disposiciones de sanidad animal y las relativas a las buenas prácticas pecu
 
 #### Artículo 106.
 
-Los propietarios, el administrador único, los responsables de la administración o poseedores de los establecimientos a los que hace referencia el artículo anterior, y los médicos veterinarios responsables autorizados en su caso, serán responsables del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias que por el tipo de establecimiento les sean aplicables. Asimismo dichas personas estarán obligadas a proporcionar las facilidades necesarias a la Secretaría cuando ejerza sus atribuciones de inspección del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias de los bienes de origen animal.
+Los propietarios, el administrador único, los responsables de la administración o poseedores de los establecimientos a los que hace referencia el artículo anterior, y los médicos veterinarios responsables autorizados o un médico veterinario oficial en su caso, serán responsables del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias que por el tipo de establecimiento les sean aplicables. Asimismo dichas personas estarán obligadas a proporcionar las facilidades necesarias a la Secretaría cuando ejerza sus atribuciones de inspección del cumplimiento de las disposiciones de sanidad animal y de buenas prácticas pecuarias de los bienes de origen animal.
+
+*Párrafo reformado DOF 16-02-2018*
 
 Dichas personas estarán obligadas a establecer las medidas de control necesarias e informar inmediata y expresamente a la Secretaría, en el supuesto de que detecten o tengan la sospecha de una enfermedad o plaga de notificación obligatoria, enfermedad o plaga exótica o una posible fuente de contaminación de los bienes de origen animal.
 
@@ -1285,7 +1287,9 @@ La certificación TIF tendrá validez y surtirá sus efectos en toda la Repúbli
 
 La Secretaría promoverá que los centros de sacrificio de animales y establecimientos de procesamiento de bienes de origen animal obtengan el carácter de Tipo Inspección Federal una vez que se cumpla con lo dispuesto en esta Ley y su Reglamento.
 
-Los establecimientos TIF de sacrificio de animales y de procesamiento de bienes de origen animal, deberán tener a su servicio durante las horas laborables, cuando menos un médico veterinario responsable autorizado para fines de control de bienestar animal, de vigilancia epidemiológica, otras medidas zoosanitarias y de buenas prácticas pecuarias.
+Los establecimientos TIF de sacrificio de animales y de procesamiento de bienes de origen animal, deberán tener a su servicio durante las horas laborables, cuando menos un médico veterinario oficial o médico veterinario responsable autorizado para fines de control de bienestar animal, de vigilancia epidemiológica, otras medidas zoosanitarias y de buenas prácticas pecuarias.
+
+*Párrafo reformado DOF 16-02-2018*
 
 Asimismo, la Secretaría autorizará la instalación y funcionamiento de las plantas de rendimiento o beneficio, en las cuales también ejercerá la inspección, verificación y vigilancia por personal oficial, unidad de verificación u organismo de certificación.
 
@@ -2014,3 +2018,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 26 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Laura Arizmendi Campos, Secretaria.- Sen. Martha Leticia Sosa Govea, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cinco de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 106, primer párrafo y 108, segundo párrafo de la Ley Federal de Sanidad Animal.
+
+*Publicado en el Diario Oficial de la Federación el 16 de febrero de 2018*
+
+**Artículo Único.-** Se reforman los artículos 106, primer párrafo y 108, segundo párrafo de la Ley Federal de Sanidad Animal, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
