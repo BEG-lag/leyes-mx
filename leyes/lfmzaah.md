@@ -3,12 +3,12 @@ title: Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Histó
 abbreviation: LFMZAAH
 slug: lfmzaah
 published_dof: 1972-05-06
-last_reform_dof: 2015-01-28
+last_reform_dof: 2018-02-16
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/131_280115.doc
-archived: https://web.archive.org/web/20150315081005/http://www.diputados.gob.mx/LeyesBiblio/doc/131_280115.doc
-source_sha256: f617591c94277af991f9abb95e292e1f966ef8519af5ee3c11574d8bda373587
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/131_160218.doc
+archived: https://web.archive.org/web/20190711020754/http://www.diputados.gob.mx:80/LeyesBiblio/doc/131_160218.doc
+source_sha256: 157fe50c8a5bd52d96f18cbc26cc7053412dbf86baa9d444df24b7abc29118c0
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfmzaah.htm
 history_since: 1986-01-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de mayo de 1972
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 28-01-2015
+Última reforma publicada DOF 16-02-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,9 @@ El objeto de esta ley es de interés social y nacional y sus disposiciones de or
 
 Es de utilidad pública, la investigación, protección, conservación, restauración y recuperación de los monumentos arqueológicos, artísticos e históricos y de las zonas de monumentos.
 
-La Secretaría de Educación Pública, el Instituto Nacional de Antropología e Historia, el Instituto Nacional de Bellas Artes y los demás institutos culturales del país, en coordinación con las autoridades estatales, municipales y los particulares, realizarán campañas permanentes para fomentar el conocimiento y respeto a los monumentos arqueológicos, históricos y artísticos.
+La Secretaría de Cultura, el Instituto Nacional de Antropología e Historia, el Instituto Nacional de Bellas Artes y los demás institutos culturales del país, en coordinación con las autoridades estatales, municipales y los particulares, realizarán campañas permanentes para fomentar el conocimiento y respeto a los monumentos arqueológicos, históricos y artísticos.
+
+*Párrafo reformado DOF 16-02-2018*
 
 El Instituto Nacional de Antropología e Historia y el Instituto Nacional de Bellas Artes y Literatura, de acuerdo con lo que establezca el reglamento de esta Ley, organizarán o autorizarán asociaciones civiles, juntas vecinales, y uniones de campesinos como órganos auxiliares para impedir el saqueo arqueológico y preservar el patrimonio cultural de la Nación. Además se establecerán museos regionales.
 
@@ -53,7 +55,9 @@ La aplicación de esta Ley corresponde a:
 
 I.- El Presidente de la República;
 
-II.- El Secretario de Educación Pública;
+II.- El Secretario de Cultura;
+
+*Fracción reformada DOF 16-02-2018*
 
 III.- El Secretario del Patrimonio Nacional;
 
@@ -65,17 +69,17 @@ VI.- Las demás autoridades y dependencias federales, en los casos de su compete
 
 ### ARTICULO 4o.
 
-Las autoridades de los estados y municipios tendrán, en la aplicación de esta ley, la intervención que la misma y su reglamento señalen.
+Las autoridades de las entidades federativas y los municipios tendrán, en la aplicación de esta ley, la intervención que la misma y su reglamento señalen.
 
-*Artículo reformado DOF 23-12-1974*
+*Artículo reformado DOF 23-12-1974, 19-01-2018*
 
 ### ARTICULO 5o.
 
 Son monumentos arqueológicos, artísticos, históricos y zonas de monumentos los determinados expresamente en esta Ley y los que sean declarados como tales, de oficio o a petición de parte.
 
-El Presidente de la República, o en su caso el Secretario de Educación Pública, previo procedimiento establecido en los artículos 5o. Bis y 5o. Ter de la presente Ley, expedirá o revocará la declaratoria correspondiente, que será publicada en el Diario Oficial de la Federación.
+El Presidente de la República, o en su caso el Secretario de Cultura, previo procedimiento establecido en los artículos 5o. Bis y 5o. Ter de la presente Ley, expedirá o revocará la declaratoria correspondiente, que será publicada en el Diario Oficial de la Federación.
 
-*Párrafo reformado DOF 13-06-2014*
+*Párrafo reformado DOF 13-06-2014, 16-02-2018*
 
 ### ARTICULO 5o. BIS.
 
@@ -99,7 +103,9 @@ f) Los hechos y razones por las que considera que el bien o zona de que se trate
 
 La expedición de las declaratorias a las que se refiere la presente Ley se sujetará al siguiente procedimiento:
 
-I. Se iniciará de oficio o a petición de parte, de conformidad con el acuerdo que al respecto emita el Presidente de la República o el Secretario de Educación Pública, por conducto del titular del Instituto competente, según corresponda, y será tramitado ante este último.
+I. Se iniciará de oficio o a petición de parte, de conformidad con el acuerdo que al respecto emita el Presidente de la República o el Secretario de Cultura, por conducto del titular del Instituto competente, según corresponda, y será tramitado ante este último.
+
+*Párrafo reformado DOF 16-02-2018*
 
 Tratándose de declaratorias seguidas a petición de parte, el Instituto competente revisará si la solicitud respectiva reúne los requisitos señalados en el artículo que antecede, en cuyo caso se admitirá a trámite. En caso contrario, dentro de un plazo de diez días hábiles siguientes a la presentación de la solicitud, el Instituto competente prevendrá por una sola vez al promovente para que subsane las omisiones dentro del término de cinco días hábiles contados a partir de que haya surtido efectos la notificación. Transcurrido el término sin que la prevención haya sido desahogada, el trámite será desechado.
 
@@ -109,15 +115,21 @@ Tratándose de declaratorias de monumentos artísticos o de zonas de monumentos 
 
 III. Los interesados tendrán un término de quince días hábiles a partir de la notificación o de la última de las publicaciones a que se refiere la fracción anterior, para manifestar ante el Instituto competente lo que a su derecho convenga y presentar las pruebas y alegatos que estimen pertinentes.
 
-IV. Manifestado por los interesados lo que a su derecho convenga y presentadas las pruebas y alegatos o transcurrido el término para ello, el titular del Instituto competente enviará al Secretario de Educación Pública el expediente respectivo, junto con su opinión sobre la procedencia de la declaratoria, dentro de en un plazo de treinta días hábiles.
+IV. Manifestado por los interesados lo que a su derecho convenga y presentadas las pruebas y alegatos o transcurrido el término para ello, el titular del Instituto competente enviará al Secretario de Cultura el expediente respectivo, junto con su opinión sobre la procedencia de la declaratoria, dentro de un plazo de treinta días hábiles.
 
-V. Recibido el expediente por el Secretario de Educación Pública, si se tratara de una declaratoria que le corresponda expedir, tendrá un plazo de ciento veinte días hábiles para hacerlo o para emitir resolución en contrario, por conducto del titular del Instituto competente, la cual será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+*Fracción reformada DOF 16-02-2018*
 
-Si se tratara de una declaratoria que corresponda expedir al Presidente de la República, el Secretario de Educación Pública enviará a aquél el expediente dentro de un plazo de noventa días hábiles. El Presidente de la República expedirá la declaratoria o emitirá resolución en contrario por conducto del titular del Instituto competente, dentro de un plazo de ciento veinte días hábiles. Dicha resolución será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+V. Recibido el expediente por el Secretario de Cultura, si se tratara de una declaratoria que le corresponda expedir, tendrá un plazo de ciento veinte días hábiles para hacerlo o para emitir resolución en contrario, por conducto del titular del Instituto competente, la cual será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+
+Si se tratara de una declaratoria que corresponda expedir al Presidente de la República, el Secretario de Cultura enviará a aquél el expediente dentro de un plazo de noventa días hábiles. El Presidente de la República expedirá la declaratoria o emitirá resolución en contrario por conducto del titular del Instituto competente, dentro de un plazo de ciento veinte días hábiles. Dicha resolución será notificada a los interesados dentro de un plazo de diez días hábiles contados a partir de la fecha de su emisión.
+
+*Fracción reformada DOF 16-02-2018*
 
 VI. Las resoluciones a que se refiere la fracción anterior únicamente podrán ser impugnadas en términos de lo dispuesto por el artículo 83 de la Ley Federal de Procedimiento Administrativo.
 
-VII. Durante la tramitación del procedimiento, el Presidente de la República o el Secretario de Educación Pública, según corresponda, por conducto del titular del Instituto competente, podrá dictar las medidas precautorias para preservar y conservar el bien de que se trate, en términos de esta Ley, la Ley Federal de Procedimiento Administrativo y el Código Federal de Procedimientos Civiles.
+VII. Durante la tramitación del procedimiento, el Presidente de la República o el Secretario de Cultura, según corresponda, por conducto del titular del Instituto competente, podrá dictar las medidas precautorias para preservar y conservar el bien de que se trate, en términos de esta Ley, la Ley Federal de Procedimiento Administrativo y el Código Federal de Procedimientos Civiles.
+
+*Fracción reformada DOF 16-02-2018*
 
 El presente procedimiento no será aplicable en el caso previsto en el artículo 34 Bis de esta Ley.
 
@@ -139,9 +151,9 @@ Los propietarios de bienes inmuebles colindantes a un monumento, que pretendan r
 
 ### ARTICULO 7o.
 
-Las autoridades de los Estados, Distrito Federal y Municipios cuando decidan restaurar y conservar los monumentos arqueológicos e históricos lo harán siempre, previo permiso y bajo la dirección del Instituto Nacional de Antropología e Historia.
+Las autoridades de las entidades federativas y Municipios cuando decidan restaurar y conservar los monumentos arqueológicos e históricos lo harán siempre, previo permiso y bajo la dirección del Instituto Nacional de Antropología e Historia.
 
-*Párrafo reformado DOF 28-01-2015*
+*Párrafo reformado DOF 28-01-2015, 19-01-2018*
 
 Asimismo dichas autoridades cuando resuelvan construir o acondicionar edificios para que el Instituto Nacional de Antropología e Historia exhiba los monumentos arqueológicos e históricos de esa región, podrán solicitarle el permiso correspondiente, siendo requisito el que estas construcciones tengan las seguridades y los dispositivos de control que fija el Reglamento.
 
@@ -149,9 +161,9 @@ El Instituto Nacional de Antropología e Historia podrá recibir aportaciones de
 
 ### ARTICULO 8o.
 
-Las autoridades de los Estados, Distrito Federal y Municipios podrán colaborar con el Instituto Nacional de Bellas Artes y Literatura para la conservación y exhibición de los monumentos artísticos en los términos que fije dicho instituto.
+Las autoridades de las entidades federativas y Municipios podrán colaborar con el Instituto Nacional de Bellas Artes y Literatura para la conservación y exhibición de los monumentos artísticos en los términos que fije dicho instituto.
 
-*Artículo reformado DOF 28-01-2015*
+*Artículo reformado DOF 28-01-2015, 19-01-2018*
 
 ### ARTICULO 9o.
 
@@ -163,11 +175,11 @@ El Instituto competente procederá a efectuar las obras de conservación y resta
 
 ### ARTICULO 11.
 
-Los propietarios de bienes inmuebles declarados monumentos históricos o artísticos que los mantengan conservados y en su caso los restauren, en los términos de esta ley, podrán solicitar la exención de impuestos prediales correspondientes, en la jurisdicción del Distrito Federal, con base en el dictamen técnico que expida en instituto competente, de conformidad con el reglamento.
+Los propietarios de bienes inmuebles declarados monumentos históricos o artísticos que los mantengan conservados y en su caso los restauren, en los términos de esta ley, podrán solicitar la exención de impuestos prediales correspondientes, con base en el dictamen técnico que expida el instituto competente, de conformidad con el reglamento.
 
-*Párrafo reformado DOF 23-12-1974*
+Los Institutos promoverán ante los Gobiernos de las entidades federativas la conveniencia de que se exima del impuesto predial, a los bienes inmuebles declarados monumentos, que no se exploten con fines de lucro.
 
-Los Institutos promoverán ante los Gobiernos de los Estados la conveniencia de que se exima del impuesto predial, a los bienes inmuebles declarados monumentos, que no se exploten con fines de lucro.
+*Artículo reformado DOF 23-12-1974, 19-01-2018*
 
 ### ARTICULO 12.
 
@@ -187,9 +199,9 @@ Los propietarios de bienes muebles declarados monumentos históricos o artístic
 
 ### ARTICULO 14.
 
-El destino o cambio de destino de inmuebles de propiedad federal declarados monumentos arqueológicos, históricos o artísticos, deberá hacerse por decreto que expedirá el Ejecutivo Federal, por conducto de la Secretaría de Educación Pública.
+El destino o cambio de destino de inmuebles de propiedad federal declarados monumentos arqueológicos, históricos o artísticos, deberá hacerse por decreto que expedirá el Ejecutivo Federal, por conducto de la Secretaría de Cultura.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 16-02-2018*
 
 ### ARTICULO 15.
 
@@ -209,15 +221,13 @@ Para la reproducción de monumentos arqueológicos, históricos o artísticos, c
 
 ### ARTICULO 18.
 
-(Se deroga el primer párrafo).
+El Gobierno Federal, los Organismos Descentralizados y el Gobierno de la Ciudad de México, cuando realicen obras, estarán obligados, con cargo a las mismas, a utilizar los servicios de antropólogos titulados, que asesoren y dirijan los rescates de arqueología bajo la dirección del Instituto Nacional de Antropología e Historia y asimismo entreguen las piezas y estudios correspondientes a este Instituto.
 
-*Párrafo derogado DOF 31-12-1981*
-
-El Gobierno Federal, los Organismos Descentralizados y el Gobierno del Distrito Federal, cuando realicen obras, estarán obligados, con cargo a las mismas, a utilizar los servicios de antropólogos titulados, que asesoren y dirijan los rescates de arqueología bajo la dirección del Instituto Nacional de Antropología e Historia y asimismo entreguen las piezas y estudios correspondientes a este Instituto.
-
-*Párrafo reformado DOF 09-04-2012*
+*Párrafo reformado DOF 09-04-2012, 19-01-2018*
 
 Los productos que se recauden por los conceptos anteriores y otros análogos, formarán parte de los fondos propios de los institutos respectivos. La Secretaría de Hacienda y Crédito Público cuidará que dichos Institutos tengan oportunamente las asignaciones presupuestales suficientes para el debido cumplimiento de sus funciones y responsabilidades.
+
+*Reforma DOF 31-12-1981: Derogó del artículo el entonces párrafo primero*
 
 ### ARTICULO 19.
 
@@ -225,15 +235,15 @@ A falta de disposición expresa en esta Ley, se aplicarán supletoriamente:
 
 I.- Los tratados internacionales y las leyes federales; y
 
-II.- Los códigos civil y penal vigentes para el Distrito Federal en materia común y para toda la República en materia federal.
+II.- Los códigos civil y penal vigentes.
 
-*Fracción reformada DOF 23-12-1974*
+*Fracción reformada DOF 23-12-1974, 19-01-2018*
 
 ### ARTICULO 20.
 
-Para vigilar el cumplimiento de esta Ley, la Secretaría de Educación Pública y los Institutos competentes, podrán efectuar visitas de inspección, en los términos del Reglamento respectivo.
+Para vigilar el cumplimiento de esta Ley, la Secretaría de Cultura y los Institutos competentes, podrán efectuar visitas de inspección, en los términos del Reglamento respectivo.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 16-02-2018*
 
 ## CAPITULO II · Del Registro
 
@@ -243,7 +253,9 @@ Se crea el Registro Público de Monumentos y Zonas Arqueológicos e Históricos,
 
 ### ARTICULO 22.
 
-Los Institutos respectivos harán el registro de los monumentos pertenecientes a la Federación, Estados y Municipios y los organismos descentralizados, empresas de participación estatal y las personas físicas o morales privadas, deberán inscribir ante el Registro que corresponda, los monumentos de su propiedad.
+Los Institutos respectivos harán el registro de los monumentos pertenecientes a la Federación, entidades federativas, Municipios y los organismos descentralizados, empresas de participación estatal y las personas físicas o morales privadas, deberán inscribir ante el Registro que corresponda, los monumentos de su propiedad.
+
+*Párrafo reformado DOF 19-01-2018*
 
 La declaratoria de que un bien inmueble es monumento, deberá inscribirse, además, en el Registro Público de la Propiedad de su jurisdicción, en un plazo de quince días contados a partir de su publicación en el Diario Oficial de la Federación.
 
@@ -355,11 +367,15 @@ La Comisión sólo podrá funcionar cuando esté presente el Director General de
 
 *Artículo reformado DOF 26-11-1984*
 
-### ARTICULO 34 Bis.
+### ARTICULO 34 BIS.
 
-Cuando exista el riesgo de que se realicen actos de efectos irreparables sobre bienes muebles o inmuebles con valor estético relevante, conforme al artículo 33 de esta Ley, la Secretaría de Educación Pública, por conducto del Instituto Nacional de Bellas Artes y Literatura, sin necesidad de la opinión a que se refiere el artículo 34 podrá dictar una declaratoria provisional de monumento artístico o de zona de monumentos artísticos, debidamente fundada y motivada de acuerdo con la misma Ley, que tendrá efectos por un plazo de 90 días naturales a partir de la notificación de que esa declaratoria se haga a quien corresponda, en la que se mandará suspender el acto y ejecutar las medidas de preservación que resulten del caso.
+Cuando exista el riesgo de que se realicen actos de efectos irreparables sobre bienes muebles o inmuebles con valor estético relevante, conforme al artículo 33 de esta Ley, la Secretaría de Cultura, por conducto del Instituto Nacional de Bellas Artes y Literatura, sin necesidad de la opinión a que se refiere el artículo 34 podrá dictar una declaratoria provisional de monumento artístico o de zona de monumentos artísticos, debidamente fundada y motivada de acuerdo con la misma Ley, que tendrá efectos por un plazo de 90 días naturales a partir de la notificación de que esa declaratoria se haga a quien corresponda, en la que se mandará suspender el acto y ejecutar las medidas de preservación que resulten del caso.
 
-Los interesados podrán presentar ante el Instituto Nacional de Bellas Artes y Literatura objeciones fundadas, dentro del término de 15 días contados a partir de la notificación de la declaratoria, que se harán del conocimiento de la Comisión de Zonas y Monumentos Artísticos y de la Secretaría de Educación Pública para que ésta resuelva.
+*Párrafo reformado DOF 16-02-2018*
+
+Los interesados podrán presentar ante el Instituto Nacional de Bellas Artes y Literatura objeciones fundadas, dentro del término de 15 días contados a partir de la notificación de la declaratoria, que se harán del conocimiento de la Comisión de Zonas y Monumentos Artísticos y de la Secretaría de Cultura para que ésta resuelva.
+
+*Párrafo reformado DOF 16-02-2018*
 
 Dentro del plazo de noventa días que se prevé en este artículo, se dictará, en su caso, un acuerdo de inicio de Procedimiento y se seguirá lo previsto en el artículo 5o. Ter de la presente Ley. En caso contrario, la suspensión quedará automáticamente sin efectos.
 
@@ -377,7 +393,9 @@ Por determinación de esta Ley son monumentos históricos:
 
 I.- Los inmuebles construidos en los siglos XVI al XIX, destinados a templos y sus anexos; arzobispados, obispados y casas curales; seminarios, conventos o cualesquiera otros dedicados a la administración, divulgación, enseñanza o práctica de un culto religioso; así como a la educación y a la enseñanza, a fines asistenciales o benéficos; al servicio y ornato públicos y al uso de las autoridades civiles y militares. Los muebles que se encuentren o se hayan encontrado en dichos inmuebles y las obras civiles relevantes de carácter privado realizadas de los siglos XVI al XIX inclusive.
 
-II.- Los documentos y expedientes que pertenezcan o hayan pertenecido a las oficinas y archivos de la Federación, de los Estados o de los Municipios y de las casas curiales.
+II.- Los documentos y expedientes que pertenezcan o hayan pertenecido a las oficinas y archivos de la Federación, de las entidades federativas o de los Municipios y de las casas curiales.
+
+*Fracción reformada DOF 19-01-2018*
 
 III.- Los documentos originales manuscritos relacionados con la historia de México y los libros, folletos y otros impresos en México o en el extranjero, durante los siglos XVI al XIX que por su rareza e importancia para la historia mexicana, merezcan ser conservados en el país.
 
@@ -427,7 +445,9 @@ El Instituto Nacional de Bellas Artes y Literatura es competente en materia de m
 
 ### ARTICULO 46.
 
-En caso de duda sobre la competencia de los Institutos para conocer un asunto determinado, el Secretario de Educación Pública resolverá a cual corresponde el despacho del mismo.
+En caso de duda sobre la competencia de los Institutos para conocer un asunto determinado, el Secretario de Cultura resolverá a cual corresponde el despacho del mismo.
+
+*Párrafo reformado DOF 16-02-2018*
 
 Para los efectos de competencia, el carácter arqueológico de un bien tiene prioridad sobre el carácter histórico, y éste a su vez sobre el carácter artístico.
 
@@ -682,3 +702,45 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de diciembre de 2014.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Javier Orozco Gómez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de enero de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Reglamentaria del Artículo 5o. Constitucional relativo al ejercicio de las profesiones en el Distrito Federal, la Ley del Sistema Nacional de Información Estadística y Geográfica, la Ley General para Prevenir y Sancionar los Delitos en Materia de Secuestro, Reglamentaria de la fracción XXI del Artículo 73 de la Constitución Política de los Estados Unidos Mexicanos, la Ley General para Prevenir, Sancionar y Erradicar los Delitos en Materia de Trata de Personas y para la Protección y Asistencia a las Víctimas de estos Delitos, la Ley General en Materia de Delitos Electorales, la Ley General del Sistema de Medios de Impugnación en Materia Electoral, la Ley General de Educación, la Ley General del Servicio Profesional Docente, la Ley General de la Infraestructura Física Educativa, la Ley General de Bibliotecas, la Ley General de Contabilidad Gubernamental, la Ley General del Equilibrio Ecológico y la Protección al Ambiente, la Ley General de Desarrollo Forestal Sustentable, la Ley General de Vida Silvestre, la Ley General para la Prevención y Gestión Integral de los Residuos, la Ley General de Cambio Climático, la Ley General de Pesca y Acuacultura Sustentables, la Ley General de Bienes Nacionales, la Ley General de Protección Civil, la Ley General de Cultura Física y Deporte, la Ley General de Sociedades Cooperativas, la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, la Ley de Fomento para la Lectura y el Libro, y la Ley Federal de Archivos, en Materia de Reconocimiento de la Ciudad de México como entidad federativa, sustitución del nombre de Distrito Federal y definición, en su caso, de las facultades concurrentes para las demarcaciones territoriales.
+
+*Publicado en el Diario Oficial de la Federación el 19 de enero de 2018*
+
+**Artículo Vigésimo Segundo.-** Se reforman los artículos 4o.; 7o., párrafo primero; 8o.; 11; 18, párrafo segundo; 19, fracción II; 22, párrafo primero; y 36, fracción II de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+………
+
+Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos.
+
+*Publicado en el Diario Oficial de la Federación el 16 de febrero de 2018*
+
+**Artículo Único.-** Se reforman los artículos 2o., segundo párrafo; 3o. fracción II; 5o., segundo párrafo; 5o. TER fracciones I, primer párrafo, IV, V y VII; 14, 20, 34 Bis, primer y segundo párrafos y 46, primer párrafo de la Ley Federal sobre Monumentos y Zonas Arqueológicos, Artísticos e Históricos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los treinta días de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los procedimientos y trámites en los que intervenga la Secretaría de Educación Pública relacionados con el presente ordenamiento, deberán enviarse a la Secretaría de Cultura para su seguimiento.
+
+**Tercero.** Las declaratorias de monumentos que hayan sido expedidas al amparo de la presente ley antes de la reforma, así como sus inscripciones, subsisten en sus términos y se aplicará lo señalado en el artículo Transitorio Segundo.
+
+**Cuarto.** El Ejecutivo Federal a través de la Secretaría de Cultura deberá proceder a actualizar el reglamento de la presente Ley y publicarlo en el Diario Oficial de la Federación dentro de los treinta días siguientes a la publicación del presente Decreto.
+
+**Quinto.** Cada uno de los Institutos deberá realizar la actualización de los trámites relacionados con la presente reforma ante la Comisión Federal de Mejora Regulatoria, dentro de los cinco días siguientes a la publicación del presente Decreto.
+
+Ciudad de México, a 12 de diciembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
