@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2016-06-17
-articles: 489
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_170616.doc
-archived: https://web.archive.org/web/20160716233143/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_170616.doc
-source_sha256: e3b52af21fae168dcdcd1e86f0681b653411105705a859b8c662240fe3600688
-retrieved: 2016-07-16
+last_reform_dof: 2018-03-09
+articles: 491
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_090318.doc
+archived: https://web.archive.org/web/20180324200016/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_090318.doc
+source_sha256: dee5fe69be92b537ea99c432878e4577012738d1808a138eb5136f422e6aa022
+retrieved: 2018-03-24
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-06-2016
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2267,7 +2267,9 @@ Será responsabilidad de la institución que solicite la transferencia de recurs
 
 Si el titular de la operación pasiva cuya terminación se solicite objeta dicha terminación o la transferencia de recursos efectuada por no haber otorgado la autorización respectiva, la institución solicitante estará obligada a entregar los recursos de que se trate a la institución original, en los términos y plazos que establezca la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros, mediante disposiciones de carácter general. Lo anterior con independencia del pago de los daños y perjuicios que le haya ocasionado al cliente y de las sanciones aplicables en términos de esta y, en su caso, otras leyes.
 
-Las solicitudes, autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes, siempre y cuando pueda comprobarse fehacientemente el acto jurídico de que se trate.
+Las solicitudes, autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología, siempre y cuando pueda comprobarse fehacientemente el acto jurídico de que se trate. Lo dispuesto en éste párrafo será sin perjuicio de que las Entidades cumplan con la normatividad en la materia a que estén sujetas conforme a sus leyes especiales.
+
+*Párrafo reformado DOF 09-03-2018*
 
 Lo dispuesto por este artículo se sujetará a las disposiciones de carácter general que emita la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros.
 
@@ -2345,7 +2347,9 @@ La Comisión Nacional Bancaria y de Valores mediante disposiciones de carácter 
 
 ##### Artículo 52.
 
-Las instituciones de crédito podrán pactar la celebración de sus operaciones y la prestación de servicios con el público mediante el uso de equipos, medios electrónicos, ópticos o de cualquier otra tecnología, sistemas automatizados de procesamiento de datos y redes de telecomunicaciones, ya sean privados o públicos, y establecerán en los contratos respectivos las bases para determinar lo siguiente:
+Las instituciones de crédito podrán permitir el uso de la firma electrónica avanzada o cualquier otra forma de autenticación para pactar la celebración de sus operaciones y la prestación de servicios con el público mediante el uso de equipos, medios electrónicos, ópticos o de cualquier otra tecnología, sistemas automatizados de procesamiento de datos y redes de telecomunicaciones, ya sean privados o públicos, y establecerán en los contratos respectivos las bases para determinar lo siguiente:
+
+*Párrafo reformado DOF 09-03-2018*
 
 I. Las operaciones y servicios cuya prestación se pacte;
 
@@ -2365,7 +2369,9 @@ En los casos señalados en los cuatro párrafos anteriores, las instituciones de
 
 El uso de los medios de identificación que se establezcan conforme a lo previsto por este artículo, en sustitución de la firma autógrafa, producirá los mismos efectos que las leyes otorgan a los documentos correspondientes y, en consecuencia, tendrán el mismo valor probatorio.
 
-La instalación y el uso de los equipos y medios señalados en el primer párrafo de este artículo se sujetarán a las reglas de carácter general que emita la Comisión Nacional Bancaria y de Valores, sin perjuicio de las facultades con que cuenta el Banco de México para regular las operaciones que efectúen las instituciones de crédito relacionadas con los sistemas de pagos y las de transferencias de fondos en términos de su ley.
+La instalación y el uso de los equipos, medios y formas de autenticación señalados en el primer párrafo de este artículo se sujetarán a las reglas de carácter general que emita la Comisión Nacional Bancaria y de Valores, sin perjuicio de las facultades con que cuenta el Banco de México para regular las operaciones que efectúen las instituciones de crédito relacionadas con los sistemas de pagos y las de transferencias de fondos en términos de su ley.
+
+*Párrafo reformado DOF 09-03-2018*
 
 Las instituciones de crédito podrán intercambiar información en términos de las disposiciones de carácter general a que se refiere el artículo 115 de esta Ley, con el fin de fortalecer las medidas para prevenir y detectar actos, omisiones u operaciones que pudieran favorecer, prestar ayuda, auxilio o cooperación de cualquier especie para la comisión de los delitos en contra de su clientela o de la propia institución.
 
@@ -2511,7 +2517,9 @@ Previo a la prestación de los servicios de domiciliación a que se refiere este
 
 En cualquier momento, el depositante podrá solicitar la cancelación de la domiciliación a la institución de crédito que le lleve la cuenta, sin importar quién conserve la autorización de los cargos correspondientes. La citada cancelación surtirá efectos en el plazo que establezca el Banco de México en las disposiciones de carácter general a que se refiere el presente artículo, el cual no podrá exceder de los diez días hábiles bancarios siguientes a aquél en que la institución de crédito la reciba, por lo que a partir de dicha fecha deberá rechazar cualquier nuevo cargo en favor del proveedor.
 
-Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes.
+Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología, de conformidad con lo que, al efecto, establezca la Comisión Nacional Bancaria y de Valores en disposiciones de carácter general.
+
+*Párrafo reformado DOF 09-03-2018*
 
 *Artículo reformado DOF 04-06-2001, 01-02-2008*
 
@@ -2769,7 +2777,9 @@ El titular de la cuenta que desee objetar algún pago deberá seguir el procedim
 
 En cualquier momento el cliente podrá solicitar a la institución de crédito la cancelación de la autorización a que se refiere el presente artículo, independientemente de quién la conserve. La citada cancelación surtirá efectos en el plazo que establezca el Banco de México en las disposiciones de carácter general a que se refiere el párrafo anterior, el cual no podrá exceder de los diez días hábiles bancarios siguientes a aquél en que la institución de crédito la reciba, por lo que, a partir de dicha fecha, deberá rechazar cualquier nuevo cargo a favor del proveedor.
 
-Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología que previamente convengan las partes.
+Las autorizaciones, instrucciones y comunicaciones a que se refiere este artículo podrán llevarse a cabo por escrito con firma autógrafa o a través de medios electrónicos, ópticos o de cualquier otra tecnología, de conformidad con lo que, al efecto, establezca el Banco de México en disposiciones de carácter general.
+
+*Párrafo reformado DOF 09-03-2018*
 
 *Artículo adicionado DOF 01-02-2008*
 
@@ -3496,6 +3506,10 @@ b) Sus activos no podrán ser superiores a 350,000 UDIS, y
 c) Se abstendrán de promover la captación de recursos a persona indeterminada o mediante medios masivos de comunicación.
 
 *Fracción adicionada DOF 13-08-2009*
+
+VII. Las instituciones de tecnología financiera, así como los usuarios de las instituciones de financiamiento colectivo en las operaciones que realicen en dichas instituciones a que se refiere la Ley para Regular las Instituciones de Tecnología Financiera.
+
+*Fracción adicionada DOF 09-03-2018*
 
 Los emisores a que se refiere la fracción II, que utilicen los recursos provenientes de la colocación para otorgar crédito, deberán ajustarse a las disposiciones de carácter general que, en su caso, expida la Comisión Nacional Bancaria y de Valores en materia de información financiera, administrativa, económica, contable y legal, que deberán dar a conocer al público en los términos de la Ley del Mercado de Valores.
 
@@ -4362,6 +4376,20 @@ II. Altere o modifique el mecanismo de funcionamiento de los equipos o medios el
 La pena que corresponda podrá aumentarse hasta en una mitad más, si quien realice cualquiera de las conductas señaladas en los artículos 112 Bis, 112 Ter y 112 Quáter tiene el carácter de consejero, funcionario, empleado o prestador de servicios de cualquier institución de crédito, o las realice dentro de los dos años siguientes de haberse separado de alguno de dichos cargos, o sea propietario o empleado de cualquier entidad mercantil que a cambio de bienes o servicios reciba como contraprestación el pago a través de cualquiera de los instrumentos mencionados en el artículo 112 Bis.
 
 *Artículo adicionado DOF 26-06-2008*
+
+##### Artículo 112 Sextus.
+
+Se sancionará con prisión de tres a nueve años y multa de treinta mil a trescientas mil Unidades de Medida y Actualización, a quien valiéndose de cualquier medio físico, documental, electrónico, óptico, magnético, sonoro, audiovisual o de cualquier otra clase de tecnología, suplante la identidad, representación o personalidad de una autoridad financiera o de alguna de sus áreas o de alguno de los sujetos a que se refiere el artículo 3 de esta Ley, o de un servidor público, directivo, consejero, empleado, funcionario, o dependiente de éstas, en los términos establecidos por el artículo 116 Bis 1 de la presente Ley.
+
+*Artículo adicionado DOF 09-03-2018*
+
+##### Artículo 112 Séptimus.
+
+Se sancionará con prisión de tres a nueve años y multa de treinta mil a trescientas mil Unidades de Medida y Actualización, a quien utilice u obtenga, por sí o a través de interpósita persona, cualquier servicio o producto financiero proporcionado por alguno de los sujetos a que se refiere el artículo 3 de esta Ley o por una autoridad financiera o alguna de sus áreas, bajo una identidad falsa o suplantada.
+
+Las mismas penas se impondrán a quién para realizar alguna de las conductas a que se refiere el párrafo anterior, otorgue su consentimiento para llevar a cabo la suplantación de identidad.
+
+*Artículo adicionado DOF 09-03-2018*
 
 ##### Artículo 113.
 
@@ -8869,3 +8897,19 @@ Asimismo, dentro de los 30 días siguientes a la fecha de creación de las autor
 Ciudad de México, a 15 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Verónica Delgadillo García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO SEGUNDO.-** Se reforman el artículo 48 Bis 5, sexto párrafo; 52, primer y octavo párrafo; 57, octavo párrafo y 72 Bis, quinto párrafo, y se adicionan los artículos 103, fracción VII; 112 Sextus y 112 Séptimus de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
