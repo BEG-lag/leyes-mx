@@ -3,12 +3,12 @@ title: Ley de Protección y Defensa al Usuario de Servicios Financieros
 abbreviation: LPDUSF
 slug: lpdusf
 published_dof: 1999-01-18
-last_reform_dof: 2014-01-10
+last_reform_dof: 2018-03-09
 articles: 129
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-archived: https://web.archive.org/web/20140408225742/http://www.diputados.gob.mx/LeyesBiblio/doc/64.doc
-source_sha256: f79063847f2d43d85532a027b4094dcf15cb86055868a242c606f92f26380db2
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/64_090318.doc
+archived: https://web.archive.org/web/20181105064756/http://www.diputados.gob.mx:80/LeyesBiblio/doc/64_090318.doc
+source_sha256: 00dac045cccc2dfc19ec7d925ef7753ca186491b8441e60757d5458ee14efaa2
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpdusf.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de enero de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,9 +55,9 @@ II. Comisión Nacional, a la Comisión Nacional para la Protección y Defensa de
 
 III. Comisiones Nacionales, a la Comisión Nacional Bancaria y de Valores, a la Comisión Nacional de Seguros y Fianzas, y a la Comisión Nacional del Sistema de Ahorro para el Retiro;
 
-IV. Institución Financiera, en singular o plural, a las sociedades controladoras, instituciones de crédito, sociedades financieras de objeto múltiple, sociedades de información crediticia, casas de bolsa, especialistas bursátiles, fondos de inversión, almacenes generales de depósito, uniones de crédito, casas de cambio, instituciones de seguros, sociedades mutualistas de seguros, instituciones de fianzas, administradoras de fondos para el retiro, PENSIONISSSTE, empresas operadoras de la base de datos nacional del sistema de ahorro para el retiro, Instituto del Fondo Nacional para el Consumo de los Trabajadores, sociedades cooperativas de ahorro y préstamo, sociedades financieras populares, sociedades financieras comunitarias, y cualquiera otra sociedad que requiera de la autorización de la Secretaría de Hacienda y Crédito Público o de cualesquiera de las Comisiones Nacionales para constituirse y funcionar como tales y ofrecer un producto o servicio financiero a los Usuarios.
+IV. Institución Financiera, en singular o plural, a las sociedades controladoras, instituciones de crédito, sociedades financieras de objeto múltiple, sociedades de información crediticia, casas de bolsa, fondos de inversión, almacenes generales de depósito, uniones de crédito, casas de cambio, instituciones de seguros, sociedades mutualistas de seguros, instituciones de fianzas, administradoras de fondos para el retiro, PENSIONISSSTE, empresas operadoras de la base de datos nacional del sistema de ahorro para el retiro, Instituto del Fondo Nacional para el Consumo de los Trabajadores, sociedades cooperativas de ahorro y préstamo, sociedades financieras populares, sociedades financieras comunitarias, las instituciones de tecnología financiera, y cualquiera otra sociedad que requiera de la autorización de la Secretaría de Hacienda y Crédito Público o de cualesquiera de las Comisiones Nacionales para constituirse y funcionar como tales y ofrecer un producto o servicio financiero a los Usuarios;
 
-*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009, 10-01-2014*
+*Fracción reformada DOF 05-01-2000, 12-05-2005, 25-06-2009, 10-01-2014, 09-03-2018*
 
 V. Junta, a la Junta de Gobierno de la Comisión Nacional;
 
@@ -729,6 +729,10 @@ La presentación de reclamaciones ante la Unidad Especializada suspenderá la pr
 
 Las Instituciones Financieras deberán informar mediante avisos colocados en lugares visibles en todas sus sucursales la ubicación, horario de atención y responsable o responsables de la Unidad Especializada. Los Usuarios podrán a su elección presentar su consulta o reclamación ante la Unidad Especializada de la Institución Financiera de que se trate o ante la Comisión Nacional.
 
+En el caso de que las Instituciones Financieras no tengan sucursales u oficinas de atención al público no les serán aplicables las obligaciones previstas en la fracción II del párrafo primero y el párrafo tercero de este artículo. Dichas Instituciones Financieras solamente deberán señalar los datos de contacto de su Unidad Especializada en un lugar visible y de fácil acceso al público general en el medio electrónico que utilicen para ofrecer sus servicios.
+
+*Párrafo adicionado DOF 09-03-2018*
+
 Las Unidades Especializadas serán supervisadas por la Comisión Nacional.
 
 *Párrafo adicionado DOF 10-01-2014*
@@ -1191,7 +1195,7 @@ Sin perjuicio de lo anterior, la parte afectada podrá solicitar a la Comisión 
 
 *Capítulo adicionado DOF 10-01-2014*
 
-#### ARTÍCULO 84 Bis.
+#### Artículo 84 Bis.
 
 La Comisión Nacional tendrá a su cargo la organización, funcionamiento y promoción del Sistema Arbitral en Materia Financiera.
 
@@ -1201,7 +1205,7 @@ La Comisión Nacional, emitirá los lineamientos necesarios para que opere el Si
 
 *Artículo adicionado DOF 10-01-2014*
 
-#### ARTÍCULO 84 Ter.
+#### Artículo 84 Ter.
 
 Las ofertas públicas del Sistema Arbitral en Materia Financiera que emitan las Instituciones Financieras para la solución de controversias futuras originadas por operaciones o servicios contratados con los Usuarios, se inscribirán en el Registro de Ofertas Públicas del Sistema Arbitral, que tendrá a su cargo la Comisión Nacional.
 
@@ -1916,3 +1920,19 @@ IX. La Cámara de Diputados procurará destinar recursos en el presupuesto de la
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO SÉPTIMO.-** Se reforma el artículo 2o., fracción IV, y se adiciona un párrafo cuarto al artículo 50 Bis, recorriéndose el párrafo subsecuente de la Ley de Protección y Defensa al Usuario de Servicios Financieros, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
