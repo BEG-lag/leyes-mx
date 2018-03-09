@@ -3,12 +3,12 @@ title: Ley del Mercado de Valores
 abbreviation: LMV
 slug: lmv
 published_dof: 2005-12-30
-last_reform_dof: 2014-01-10
-articles: 451
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
-archived: https://web.archive.org/web/20150316022233/http://www.diputados.gob.mx/LeyesBiblio/doc/LMV.doc
-source_sha256: 4229833d82c9cb95dc42ab6688825e8c9c7a12f0f279f26d4d2ff05bb8bb9417
-retrieved: 2015-03-16
+last_reform_dof: 2018-03-09
+articles: 452
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090318.doc
+archived: https://web.archive.org/web/20181105070235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090318.doc
+source_sha256: cf3a9a6f3cab7b61cca96dc665dadddfb542b34d7128b8503f1d029657ce6916
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
 history_since: 2005-12-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,7 +41,9 @@ La presente Ley es de orden público y observancia general en los Estados Unidos
 
 I. La inscripción y la actualización, suspensión y cancelación de la inscripción de valores en el Registro Nacional de Valores y la organización de éste.
 
-II. La oferta e intermediación de valores.
+II. La oferta e intermediación de valores, salvo tratándose de títulos ofrecidos a través de las instituciones de tecnología financiera.
+
+*Fracción reformada DOF 09-03-2018*
 
 III. Las sociedades anónimas que coloquen acciones en el mercado de valores bursátil y extrabursátil a que esta Ley se refiere; así como el régimen especial que deberán observar en relación con las personas morales que las citadas sociedades controlen o en las que tengan una influencia significativa o con aquéllas que las controlen.
 
@@ -49,7 +51,9 @@ IV. Las obligaciones de las personas morales que emitan valores, así como de la
 
 V. La organización y funcionamiento de las casas de bolsa, bolsas de valores, instituciones para el depósito de valores, contrapartes centrales de valores, proveedores de precios, instituciones calificadoras de valores y sociedades que administran sistemas para facilitar operaciones con valores.
 
-VI. El desarrollo de sistemas de negociación de valores que permitan la realización de operaciones con éstos.
+VI. El desarrollo de sistemas de negociación de valores que permitan la realización de operaciones con estos, salvo tratándose de los sistemas ofrecidos a través de las instituciones de tecnología financiera.
+
+*Fracción reformada DOF 09-03-2018*
 
 VII. La responsabilidad en que incurrirán las personas que realicen u omitan realizar los actos o hechos que esta Ley sanciona.
 
@@ -3681,6 +3685,14 @@ Los interesados podrán oponerse a esta cancelación dentro del citado plazo de 
 
 *Artículo adicionado DOF 10-01-2014*
 
+##### Artículo 227 Bis 1.
+
+La Comisión podrá incluir en las disposiciones generales aplicables a los asesores en inversiones, reglas especiales para los servicios automatizados de asesoría y gestión de inversión.
+
+Los asesores en inversiones, además de las obligaciones a que estén sujetos, deberán cumplir, en lo conducente, con lo dispuesto en los artículos 130, 190 Bis y 190 Bis 1 de esta Ley, conforme a lo previsto en dichos artículos.
+
+*Artículo adicionado DOF 09-03-2018*
+
 ## Título VIII · De los organismos autorregulatorios
 
 ##### Artículo 228.
@@ -6620,3 +6632,19 @@ VIII. La Comisión Nacional Bancaria y de Valores en un plazo no mayor a 180 dí
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO TERCERO.-** Se reforma el artículo 1, fracciones II y VI, y se adiciona el artículo 277 Bis 1 de la Ley del Mercado de Valores, para quedar como sigue:
+
+……….
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
