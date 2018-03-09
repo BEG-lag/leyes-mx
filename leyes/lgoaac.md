@@ -3,12 +3,12 @@ title: Ley General de Organizaciones y Actividades Auxiliares del Crédito
 abbreviation: LGOAAC
 slug: lgoaac
 published_dof: 1985-01-14
-last_reform_dof: 2014-01-10
+last_reform_dof: 2018-03-09
 articles: 264
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/139.doc
-archived: https://web.archive.org/web/20170519000628/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139.doc
-source_sha256: 8a66764f99ec9b407faeda777dddee3c15b668349b8d9b2ecb38fa851180c16c
-retrieved: 2017-05-19
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/139_090318.doc
+archived: https://web.archive.org/web/20181105062939/http://www.diputados.gob.mx:80/LeyesBiblio/doc/139_090318.doc
+source_sha256: 783eb70462ef0326232ffe93c8382f663c6d5773326dbd237572d798e533666b
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgoaac.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de enero de 198
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -1637,9 +1637,9 @@ La Comisión Nacional Bancaria y de Valores no está obligada a llevar a cabo vi
 
 La inspección a las organizaciones auxiliares del crédito y casas de cambio se efectuará a través de visitas, que tendrán por objeto revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, sistemas de control y, en general, todo lo que pueda afectar la posición financiera y legal que conste o deba constar en los registros, a fin de que se ajusten al cumplimiento de lo previsto en esta Ley, las disposiciones de carácter general que de ella deriven y a las sanas prácticas de la materia.
 
-Por su parte, en las visitas de inspección y en el ejercicio de facultades de vigilancia que realice la Comisión Nacional Bancaria y de Valores a los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas, podrá revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, y, en general, todo lo que deba constar en los libros, registros, sistemas y documentos para verificar el cumplimiento de los preceptos a que se refiere el artículo 95 Bis de esta Ley y las disposiciones de carácter general que de éste deriven.
+La Comisión Nacional Bancaria y de Valores, en las visitas de inspección y en el ejercicio de facultades de vigilancia que realice a los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas, podrá revisar, verificar, comprobar y evaluar los recursos, obligaciones y patrimonio, así como las operaciones, funcionamiento, y en general, todo lo que deba constar en los libros, registros, sistemas y documentos para verificar el cumplimiento de los preceptos a que se refiere el artículo 95 Bis de esta Ley y las disposiciones de carácter general que de este deriven. Para el ejercicio de las funciones de vigilancia, la Comisión Nacional Bancaria y de Valores podrá emitir disposiciones de carácter general para determinar la información que periódicamente deban remitir los centros cambiarios, transmisores de dinero y sociedades financieras de objeto múltiple no reguladas.
 
-*Párrafo reformado DOF 10-01-2014*
+*Párrafo reformado DOF 10-01-2014, 09-03-2018*
 
 Las visitas a que se refiere este artículo podrán ser ordinarias, especiales y de investigación. Las primeras se llevarán a cabo de conformidad con el programa anual de la Comisión Nacional Bancaria y de Valores. Las segundas se practicarán siempre que sea necesario a juicio del Presidente de la citada Comisión, para examinar y, en su caso, corregir situaciones especiales operativas, y las de investigación que tendrán por objeto aclarar una situación específica.
 
@@ -1987,13 +1987,25 @@ Lo dispuesto en este artículo no resultará aplicable a las casas de cambio y e
 
 #### Artículo 81-A Bis.
 
-Para efectos de lo previsto en la presente Ley y en las disposiciones que de ésta emanen, se entenderá por transmisor de dinero, exclusivamente a las sociedades anónimas y sociedades de responsabilidad limitada organizadas de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles que, entre otras actividades, y de manera habitual y a cambio del pago de una contraprestación, comisión, beneficio o ganancia, recibe en el territorio nacional derechos o recursos en moneda nacional o divisas, directamente en sus oficinas o por cable, facsímil, servicios de mensajería, medios electrónicos, transferencia electrónica de fondos o por cualquier vía, para que de acuerdo a las instrucciones del remisor, los transfiera al extranjero, a otro lugar dentro del territorio nacional o para entregarlos en el lugar en el que sean recibidos, al beneficiario designado. Adicionalmente, podrán actuar como Transmisores de Dinero, las dependencias y entidades de la Administración Pública Federal que conforme a las disposiciones que las regulan, lleven a cabo las operaciones de transmisión de derechos o recursos en moneda nacional o divisas.
+Para efectos de lo previsto en la presente Ley y en las disposiciones que de ella emanen, se entenderá por transmisor de dinero exclusivamente a la sociedad anónima y sociedad de responsabilidad limitada organizada de conformidad con lo dispuesto en la Ley General de Sociedades Mercantiles que, entre otras actividades, y de manera habitual y a cambio del pago de una contraprestación, comisión, beneficio o ganancia, recibe en el territorio nacional derechos o recursos en moneda nacional o extranjera, directamente en sus oficinas o por cable, facsímil, servicios de mensajería, medios electrónicos, transferencia electrónica de fondos o por cualquier vía, con el único objeto de que, de acuerdo con las instrucciones del remisor, los transfiera al extranjero, a otro lugar dentro del territorio nacional o para entregarlos, en una sola exhibición, en el lugar en el que sean recibidos, al beneficiario designado. Asimismo, podrán actuar como transmisores de dinero, las dependencias y entidades de la Administración Pública Federal que conforme a las disposiciones que las regulan, lleven a cabo las operaciones de transmisión de derechos o recursos en moneda nacional o extranjera.
 
-*Párrafo reformado DOF 10-01-2014*
+*Párrafo reformado DOF 10-01-2014, 09-03-2018*
 
 Al efecto, únicamente las sociedades anónimas y las sociedades de responsabilidad limitada que cuenten con un registro vigente como transmisor de dinero ante la Comisión Nacional Bancaria y de Valores podrán realizar las operaciones señaladas en el párrafo anterior, las cuales se considerarán como transmisión de fondos.
 
 *Párrafo reformado DOF 10-01-2014*
+
+Las operaciones a que se refiere este artículo no podrán ser realizadas por agentes relacionados ni por terceros contratados por estos, sin la intervención de los transmisores de dinero. Se entenderá por agente relacionado la persona física que, en términos de las disposiciones a que se refiere este artículo, por virtud de una relación contractual con un transmisor de dinero, recibe de este derechos o recursos en moneda nacional o divisas para entregarlos al beneficiario.
+
+*Párrafo adicionado DOF 09-03-2018*
+
+Los transmisores de dinero serán responsables del cumplimiento a las obligaciones establecidas en el artículo 95 Bis de esta Ley, así como de aquellas que deriven de las disposiciones de carácter general a que se refiere dicho artículo, respecto de aquellas operaciones que se celebren a través de los agentes relacionados y respecto de los terceros que este contrate.
+
+*Párrafo adicionado DOF 09-03-2018*
+
+En el caso de que los transmisores de dinero pretendan emitir fondos de pago electrónico o instrumentos de pago que almacenen fondos de pago electrónico, deberán constituirse como una institución de fondos de pago electrónico, en términos de las disposiciones establecidas en la Ley para Regular las Instituciones de Tecnología Financiera.
+
+*Párrafo adicionado DOF 09-03-2018*
 
 Lo dispuesto en este artículo no resultará aplicable a las entidades financieras que, conforme a las leyes que las rijan, puedan celebrar las operaciones a que se refiere el primer párrafo del presente artículo.
 
@@ -4232,3 +4244,19 @@ XIV. Las disposiciones de carácter general a que se refieren los artículos 86 
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO CUARTO.-** Se reforman los artículos 57, párrafo sexto y 81-A Bis, párrafo primero, y se adiciona al artículo 81-A Bis, los párrafos tercero, cuarto y quinto, recorriéndose los subsecuentes en su orden de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
