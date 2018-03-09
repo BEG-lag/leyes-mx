@@ -3,21 +3,23 @@ title: Ley Federal para la Prevención e Identificación de Operaciones con Recu
 abbreviation: LFPIORPI
 slug: lfpiorpi
 published_dof: 2012-10-17
-last_reform_dof: null
+last_reform_dof: 2018-03-09
 articles: 65
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI.doc
-archived: https://web.archive.org/web/20160328120536/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPIORPI.doc
-source_sha256: 9852f6ed69491c6061d75e29d7fd65c4d97f5b46d7c829777c0d8269c931e612
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPIORPI_090318.doc
+archived: https://web.archive.org/web/20191113055443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPIORPI_090318.doc
+source_sha256: ee3687f9c9f7a227c8b6df3a0d4e31159052d6ec578e1058a53f6505d324ec5e
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpiorpi.htm
 history_since: 2012-10-17
 ---
 
 # LEY FEDERAL PARA LA PREVENCIÓN E IDENTIFICACIÓN DE OPERACIONES CON RECURSOS DE PROCEDENCIA ILÍCITA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 17 de octubre de 2012
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 17 de octubre de 2012
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -71,7 +73,9 @@ IV. Delitos de Operaciones con Recursos de Procedencia Ilícita, a los tipificad
 
 V. Entidades Colegiadas, a las personas morales reconocidas por la legislación mexicana, que cumplan con los requisitos del artículo 27 de esta Ley;
 
-VI. Entidades Financieras, aquellas reguladas por los artículos 115 de la Ley de Instituciones de Crédito; 87-D, 95 y 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito; 129 de la Ley de Uniones de Crédito; 124 de la Ley de Ahorro y Crédito Popular; 71 y 72 de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; 212 de la Ley del Mercado de Valores; 91 de la Ley de Sociedades de Inversión; 108 Bis de la Ley de los Sistemas de Ahorro para el Retiro; 140 de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, y 112 de la Ley Federal de Instituciones de Fianzas;
+VI. Entidades Financieras, aquellas reguladas en los artículos 115 de la Ley de Instituciones de Crédito; 87-D, 95 y 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito; 129 de la Ley de Uniones de Crédito; 124 de la Ley de Ahorro y Crédito Popular; 71 y 72 de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; 212 de la Ley del Mercado de Valores; 91 de la Ley de Fondos de Inversión; 108 Bis de la Ley de los Sistemas de Ahorro para el Retiro; 492 Ley de Instituciones de Seguros y de Fianzas y 58 de la Ley para Regular las Instituciones de Tecnología Financiera;
+
+*Fracción reformada DOF 09-03-2018*
 
 VII. Fedatarios Públicos, a los notarios o corredores públicos, así como a los servidores públicos a quienes las Leyes les confieran la facultad de dar fe pública en el ejercicio de sus atribuciones establecidas en las disposiciones jurídicas correspondientes, que intervengan en la realización de Actividades Vulnerables;
 
@@ -221,7 +225,9 @@ Para los efectos de esta Sección, los actos, operaciones y servicios que realiz
 
 Las Entidades Financieras, respecto de las Actividades Vulnerables en las que participan, tienen de conformidad con esta Ley y con las leyes que especialmente las regulan, las siguientes obligaciones:
 
-I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran ubicarse en los supuestos previstos en el Capítulo II del Título Vigésimo Tercero del Código Penal Federal, así como para identificar a sus clientes y usuarios; de conformidad con lo establecido por los artículos 115 de la Ley de Instituciones de Crédito; 87-D, 95 y 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito; 129 de la Ley de Uniones de Crédito; 124 de la Ley de Ahorro y Crédito Popular; 71 y 72 de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; 212 de la Ley del Mercado de Valores; 91 de la Ley de Sociedades de Inversión; 108 Bis de la Ley de los Sistemas de Ahorro para el Retiro; 140 de la Ley General de Instituciones y Sociedades Mutualistas de Seguros, y 112 de la Ley Federal de Instituciones de Fianzas;
+I. Establecer medidas y procedimientos para prevenir y detectar actos, omisiones u operaciones que pudieran ubicarse en los supuestos previstos en el Capítulo II del Título Vigésimo Tercero del Código Penal Federal, así como para identificar a sus clientes y usuarios; de conformidad con lo establecido en los artículos 115 de la Ley de Instituciones de Crédito; 87-D, 95 y 95 Bis de la Ley General de Organizaciones y Actividades Auxiliares del Crédito; 129 de la Ley de Uniones de Crédito; 124 de la Ley de Ahorro y Crédito Popular; 71 y 72 de la Ley para Regular las Actividades de las Sociedades Cooperativas de Ahorro y Préstamo; 212 de la Ley del Mercado de Valores; 91 de la Ley de Fondos de Inversión; 108 Bis de la Ley de los Sistemas de Ahorro para el Retiro; 492 de la Ley de Instituciones de Seguros y de Fianzas y 58 de la Ley para Regular las Instituciones de Tecnología Financiera;
+
+*Fracción reformada DOF 09-03-2018*
 
 II. Presentar ante la Secretaría los reportes sobre actos, operaciones y servicios que realicen con sus clientes y lleven a cabo miembros del consejo administrativo, apoderados, directivos y empleados de la propia entidad que pudieren ubicarse en lo previsto en la fracción I de este artículo o que, en su caso, pudiesen contravenir o vulnerar la adecuada aplicación de las disposiciones señaladas;
 
@@ -356,6 +362,14 @@ Las actividades anteriores serán objeto de Aviso en todos los casos antes seña
 XV. La constitución de derechos personales de uso o goce de bienes inmuebles por un valor mensual superior al equivalente a un mil seiscientas cinco veces el salario mínimo vigente en el Distrito Federal, al día en que se realice el pago o se cumpla la obligación.
 
 Serán objeto de Aviso ante la Secretaría las actividades anteriores, cuando el monto del acto u operación mensual sea igual o superior al equivalente a tres mil doscientas diez veces el salario mínimo vigente en el Distrito Federal.
+
+XVI. El ofrecimiento habitual y profesional de intercambio de activos virtuales por parte de sujetos distintos a las Entidades Financieras, que se lleven a cabo a través de plataformas electrónicas, digitales o similares, que administren u operen, facilitando o realizando operaciones de compra o venta de dichos activos propiedad de sus clientes o bien, provean medios para custodiar, almacenar, o transferir activos virtuales distintos a los reconocidos por el Banco de México en términos de la Ley para Regular las Instituciones de Tecnología Financiera. Se entenderá como activo virtual toda representación de valor registrada electrónicamente y utilizada entre el público como medio de pago para todo tipo de actos jurídicos y cuya transferencia únicamente puede llevarse a cabo a través de medios electrónicos. En ningún caso se entenderá como activo virtual la moneda de curso legal en territorio nacional, las divisas ni cualquier otro activo denominado en moneda de curso legal o divisas.
+
+Serán objeto de Aviso ante la Secretaría cuando el monto de la operación de compra o venta que realice cada cliente de quien realice la actividad vulnerable a que se refiere esta fracción sea por una cantidad igual o superior al equivalente a seiscientas cuarenta y cinco Unidades de Medida y Actualización.
+
+En el evento de que el Banco de México reconozca en términos de la Ley para Regular las Instituciones de Tecnología Financiera activos virtuales, las personas que provean los medios a que se refiere esta fracción, deberán obtener las autorizaciones correspondientes en los plazos que señale dicho Banco de México en las disposiciones respectivas.
+
+*Fracción adicionada DOF 09-03-2018*
 
 Los actos u operaciones que se realicen por montos inferiores a los señalados en las fracciones anteriores no darán lugar a obligación alguna. No obstante, si una persona realiza actos u operaciones por una suma acumulada en un periodo de seis meses que supere los montos establecidos en cada supuesto para la formulación de Avisos, podrá ser considerada como operación sujeta a la obligación de presentar los mismos para los efectos de esta Ley.
 
@@ -758,3 +772,25 @@ La presentación de los Avisos en términos de las Secciones Segunda y Tercera d
 México, D.F., a 11 de octubre de 2012.- Dip. Jesus Murillo Karam, Presidente.- Sen. Ernesto Javier Cordero Arroyo, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. Iris Vianey Mendoza Mendoza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de octubre de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO DÉCIMO.-** Se reforman los artículos 3, fracción VI y 15, fracción I, y se adiciona la fracción XVI al artículo 17 de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita, para quedar como sigue:
+
+………
+
+DISPOSICIÓN TRANSITORIA
+
+**ÚNICO.-** La adición de la fracción XVI del artículo 17 de esta Ley, entrará en vigor a los dieciocho meses siguientes a la entrada en vigor del presente Decreto.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
