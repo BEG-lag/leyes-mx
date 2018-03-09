@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2018-01-26
-articles: 154
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_260118.doc
-archived: https://web.archive.org/web/20180205020618/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_260118.doc
-source_sha256: d43bbe5e4011f4d0357d539a9a3b47b0af20bc6c5c08e1021247d5e83fd629d8
-retrieved: 2018-02-05
+last_reform_dof: 2018-03-09
+articles: 155
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_090318.doc
+archived: https://web.archive.org/web/20180324200051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_090318.doc
+source_sha256: 2fd584c3a27d56490ec0aab4d54f974bcb029125b84fcbc2f2ec91eed1cd60e8
+retrieved: 2018-03-24
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2018
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -928,6 +928,16 @@ De conformidad con lo establecido en la Ley Federal de Telecomunicaciones y Radi
 ##### Artículo 69.
 
 Las autoridades competentes vigilarán que se clasifiquen las películas, programas de radio y televisión en términos de lo dispuesto en la Ley Federal de Telecomunicaciones y Radiodifusión, así como videos, videojuegos y los impresos.
+
+##### Artículo 69 Bis.
+
+La Secretaría de Gobernación expedirá los lineamientos que establezcan criterios de clasificación de los videojuegos que se distribuyan, comercialicen o arrienden, por cualquier medio, y vigilará su cumplimiento.
+
+Los distribuidores de videojuegos deberán imprimir o adherir en la portada de los videojuegos y en su publicidad la clasificación que corresponda, de acuerdo con los lineamientos a los que refiere el párrafo anterior. Los comercializadores de videojuegos deberán abstenerse de publicitar, exhibir, vender o arrendar videojuegos cuya clasificación no sea visible en los términos que señalen los lineamientos.
+
+Los comercializadores y arrendadores de videojuegos están obligados a exigir a las personas que pretendan adquirir o arrendar videojuegos clasificados como exclusivos para adultos, que acrediten su mayoría de edad, sin lo cual no podrá realizarse la venta o renta.
+
+*Artículo adicionado DOF 09-03-2018*
 
 ##### Artículo 70.
 
@@ -2017,6 +2027,10 @@ VI. Respecto de los concesionarios de radio y televisión y de quien dirija medi
 
 VII. Respecto de los concesionarios de radio y televisión y de quien dirija medios impresos, la difusión de imágenes o voz de niñas, niños o adolescentes, en contravención a lo dispuesto en el artículo 80 de esta Ley;
 
+VII Bis. Respecto de los distribuidores, comercializadores y arrendadores de videojuegos, la distribución, publicitación, exhibición, venta y arrendamiento de videojuegos, en contravención a lo dispuesto en el artículo 69 Bis de esta Ley;
+
+*Fracción adicionada DOF 09-03-2018*
+
 VIII. Respecto de profesionales en trabajo social o psicología que intervengan en procedimientos de adopción que no cuenten con la autorización del Sistema Nacional DIF a que se refiere el artículo 31 de esta Ley, en los casos competencia de dicho Sistema, y
 
 IX. Las demás contravenciones a lo dispuesto en esta Ley, competencia del orden federal.
@@ -2025,7 +2039,9 @@ IX. Las demás contravenciones a lo dispuesto en esta Ley, competencia del orden
 
 A quienes incurran en las infracciones previstas en las fracciones I, II y VIII del artículo anterior, se les impondrá multa de hasta mil quinientos días de salario mínimo general vigente en el Distrito Federal al momento de realizarse la conducta sancionada.
 
-Las infracciones previstas en las fracciones III, IV, V, VI y VII del artículo anterior, serán sancionadas con multa de tres mil y hasta treinta mil días de salario mínimo general vigente en el Distrito Federal al momento de realizarse la conducta.
+Las infracciones previstas en las fracciones III, IV, V, VI, VII y VII Bis del artículo anterior, serán sancionadas con multa de tres mil y hasta treinta mil días de salario mínimo general vigente en el Distrito Federal al momento de realizarse la conducta.
+
+*Fracción reformada DOF 09-03-2018*
 
 En los casos de las infracciones previstas en las fracciones III, V, VI y VII del artículo anterior, se impondrá una multa adicional de mil quinientos y hasta siete mil días de salario mínimo general vigente en el Distrito Federal, por cada día que se difunda o se encuentren disponibles en medios electrónicos de los que tenga control el concesionario o medio impreso que se trate, la información, datos, imágenes o audios.
 
@@ -2059,7 +2075,9 @@ I. La dependencia o entidad de la Administración Pública Federal que resulte c
 
 II. Tratándose de servidores públicos, así como empleados o trabajadores de establecimientos sujetos al control, administración o coordinación del Poder Judicial de la Federación; las Cámaras de Diputados o de Senadores del Congreso de la Unión; órganos con autonomía constitucional, o del Tribunal Federal de Justicia Fiscal y Administrativa o de tribunales del trabajo o agrarios, las sanciones serán impuestas por los órganos que establezcan sus respectivos ordenamientos legales;
 
-III. La Secretaría de Gobernación, en los supuestos previstos en las fracciones III, IV, V, VI y VII, del artículo 148 de esta Ley, y
+III. La Secretaría de Gobernación, en los supuestos previstos en las fracciones III, IV, V, VI, VII y VII Bis, del artículo 148 de esta Ley, y
+
+*Fracción reformada DOF 09-03-2018*
 
 IV. El Sistema Nacional DIF, en los casos de la fracción VIII del artículo 148 de esta Ley.
 
@@ -2152,3 +2170,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal y de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**Artículo Segundo.-** Se reforman los artículos 149, segundo párrafo, y 151, fracción III; y se adicionan el artículo 69 Bis, y una fracción VII Bis al artículo 148, de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como siguen:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, en un plazo de ciento ochenta días a partir de la entrada en vigor del presente Decreto, realizará las modificaciones reglamentarias necesarias para la observancia de lo dispuesto en el presente Decreto.
+
+**Tercero.** La Secretaría de Gobernación, en un plazo de ciento ochenta días a partir de la entrada en vigor de las modificaciones reglamentarias que refiere el artículo transitorio anterior, deberá expedir los lineamientos previstos en el artículo 69 Bis de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+**Cuarto.** Durante los periodos referidos en los artículos segundo y tercero transitorios del presente Decreto, los distribuidores, comercializadores y arrendadores de videojuegos deberán tomar las medidas necesarias para que los videojuegos clasificados como exclusivos para adultos, de conformidad con los criterios de clasificación internacionales, no sean vendidos o arrendados a personas que no acrediten su mayoría de edad en términos de lo dispuesto en el artículo 69 Bis de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+Ciudad de México, a 14 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
