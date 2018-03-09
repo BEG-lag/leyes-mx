@@ -3,12 +3,12 @@ title: Ley para Regular las Sociedades de Información Crediticia
 abbreviation: LRSIC
 slug: lrsic
 published_dof: 2002-01-15
-last_reform_dof: 2014-01-10
+last_reform_dof: 2018-03-09
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/237.doc
-archived: https://web.archive.org/web/20150315082334/http://www.diputados.gob.mx/LeyesBiblio/doc/237.doc
-source_sha256: 7bcc2fbbcd3e68cb0c1f5ee56a757fe3835984af260c661399b26c6017e9239b
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/237_090318.doc
+archived: https://web.archive.org/web/20181105064306/http://www.diputados.gob.mx:80/LeyesBiblio/doc/237_090318.doc
+source_sha256: 138092a8085818c65a74b1cc610b8b32c15f42a234163db592ba32e4d2f18d28
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsic.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -63,9 +63,9 @@ IV. Empresa Comercial, la persona moral u organismo público distintos de las En
 
 *Fracción reformada DOF 23-01-2004, 01-02-2008*
 
-V. Entidad Financiera, aquélla autorizada para operar en territorio nacional y que las leyes reconozcan como tal, incluyendo a aquellas a que se refiere el artículo 7o. de la Ley para Regular las Agrupaciones Financieras; la banca de desarrollo; los organismos públicos cuya actividad principal sea el otorgamiento de créditos; así como los fideicomisos de fomento económico constituidos por el Gobierno Federal; las uniones de crédito; las sociedades de ahorro y préstamo, y las entidades de ahorro y crédito popular, con excepción de las Sofomes E.N.R.. Continuarán considerándose Entidades Financieras las personas mencionadas, no obstante que se encuentren en proceso de disolución, liquidación o extinción, según corresponda.
+V. Entidad Financiera, aquella autorizada para operar en territorio nacional y que las leyes reconozcan como tal, incluyendo a aquellas a que se refiere el artículo 12 de la Ley para Regular las Agrupaciones Financieras; la banca de desarrollo; los organismos públicos cuya actividad principal sea el otorgamiento de créditos, así como los fideicomisos de fomento económico constituidos por el Gobierno Federal; las uniones de crédito; las sociedades cooperativas de ahorro y préstamo, las sociedades financieras comunitarias, las instituciones de tecnología financiera y, con excepción de las SOFOM E.N.R. continuarán considerándose Entidades Financieras las personas mencionadas, no obstante que se encuentren en proceso de disolución, liquidación o extinción, según corresponda;
 
-*Fracción reformada DOF 23-01-2004, 01-02-2008*
+*Fracción reformada DOF 23-01-2004, 01-02-2008, 09-03-2018*
 
 VI. Condusef, la Comisión Nacional para la Protección y Defensa de los Usuarios de Servicios Financieros;
 
@@ -551,7 +551,9 @@ La obligación de atender las reclamaciones que los Clientes presenten a las Soc
 
 ##### Artículo 28.
 
-Las Sociedades sólo podrán proporcionar información a un Usuario, cuando éste cuente con la autorización expresa del Cliente, mediante su firma autógrafa, en donde conste de manera fehaciente que tiene pleno conocimiento de la naturaleza y alcance de la información que la Sociedad proporcionará al Usuario que así la solicite, del uso que dicho Usuario hará de tal información y del hecho de que éste podrá realizar consultas periódicas de su historial crediticio, durante el tiempo que mantenga relación jurídica con el Cliente.
+Las Sociedades solo podrán proporcionar información a un Usuario, cuando este cuente con la autorización expresa del Cliente, mediante su firma, en donde conste de manera fehaciente que tiene pleno conocimiento de la naturaleza y alcance de la información que la Sociedad proporcionará al Usuario que así la solicite, del uso que dicho Usuario hará de tal información y del hecho de que este podrá realizar consultas periódicas de su historial crediticio, durante el tiempo que mantenga relación jurídica con el Cliente. La firma a que se refiere este párrafo podrá ser recabada de manera autógrafa o por medios electrónicos, en este último caso, siempre que cumpla con los términos y condiciones establecidos por el Banco de México.
+
+*Párrafo reformado DOF 09-03-2018*
 
 Las Sociedades podrán proporcionar información a los Usuarios que adquieran o administren cartera de crédito, utilizando para ello la autorización que el Cliente haya dado conforme al presente artículo al Usuario que otorgó el crédito respectivo originalmente.
 
@@ -1626,3 +1628,19 @@ IV. La obligación de contar con la certificación a que se refiere el artículo
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO SEXTO.-** Se reforman los artículos 2o., fracción V, y 28, párrafo primero de la Ley para Regular las Sociedades de Información Crediticia, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
