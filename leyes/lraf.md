@@ -3,21 +3,23 @@ title: Ley para Regular las Agrupaciones Financieras
 abbreviation: LRAF
 slug: lraf
 published_dof: 2014-01-10
-last_reform_dof: null
+last_reform_dof: 2018-03-09
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
-archived: https://web.archive.org/web/20140408230722/http://www.diputados.gob.mx/LeyesBiblio/doc/LRAF.doc
-source_sha256: 1a5873256ac27f98e843c528a12d3eea1a20dadbd5d3c74ab7845e24e2dbbea3
-retrieved: 2014-04-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRAF_090318.doc
+archived: https://web.archive.org/web/20181105070356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRAF_090318.doc
+source_sha256: ec156fed92b8b9db417c72b093126a6ebdb0e32760dd303c17fe7005be103f68
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lraf.htm
 history_since: 2014-01-10
 ---
 
 # LEY PARA REGULAR LAS AGRUPACIONES FINANCIERAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 10 de enero de 2014
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 10 de enero de 2014
+Última reforma publicada DOF 09-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -49,7 +51,9 @@ Las autoridades financieras, cada una en la esfera de su respectiva competencia,
 
 ##### Artículo 3o.
 
-Las entidades financieras no deberán utilizar denominaciones iguales o semejantes a las de otras entidades financieras, actuar de manera conjunta, ofrecer servicios complementarios ni, en general, ostentarse en forma alguna como integrantes de Grupos Financieros, salvo cuando se trate de integrantes de Grupos Financieros que se encuentren organizados y funcionen conforme a las disposiciones de la presente Ley.
+Las entidades financieras no deberán utilizar denominaciones iguales o semejantes a las de otras entidades financieras, actuar de manera conjunta, ofrecer servicios complementarios ni, en general, ostentarse en forma alguna como integrantes de Grupos Financieros, salvo cuando se trate de integrantes de Grupos Financieros que se encuentren organizados y funcionen conforme a las disposiciones de la presente Ley. Las instituciones reguladas en la Ley para Regular las Instituciones de Tecnología Financiera no podrán utilizar denominaciones iguales o semejantes a las de otras entidades financieras, aún y cuando sean integrantes de Grupos Financieros.
+
+*Párrafo reformado DOF 09-03-2018*
 
 Sin perjuicio de lo dispuesto en el primer párrafo, las entidades financieras y sus subsidiarias podrán utilizar denominaciones iguales o semejantes, actuar de manera conjunta y ofrecer servicios complementarios, sólo cuando así lo prevean las leyes especiales que las rijan y con sujeción a las disposiciones contenidas en dichos ordenamientos.
 
@@ -187,7 +191,9 @@ La autorización a que se refiere el presente artículo se otorgará sin perjuic
 
 ##### Artículo 12.
 
-Los Grupos Financieros a que se refiere la presente Ley estarán compuestos por una Sociedad Controladora y por algunas de las entidades financieras siguientes que sean consideradas integrantes del Grupo Financiero: almacenes generales de depósito, casas de cambio, instituciones de fianzas, instituciones de seguros, casas de bolsa, instituciones de banca múltiple, sociedades operadoras de fondos de inversión, distribuidoras de acciones de fondos de inversión, administradoras de fondos para el retiro, sociedades financieras de objeto múltiple y sociedades financieras populares.
+Los Grupos Financieros a que se refiere la presente Ley estarán compuestos por una Sociedad Controladora y por algunas de las entidades financieras siguientes que sean consideradas integrantes del Grupo Financiero: almacenes generales de depósito, casas de cambio, instituciones de fianzas, instituciones de seguros, casas de bolsa, instituciones de banca múltiple, sociedades operadoras de fondos de inversión, distribuidoras de acciones de fondos de inversión, administradoras de fondos para el retiro, sociedades financieras de objeto múltiple, sociedades financieras populares, instituciones de tecnología financiera y las demás entidades financieras susceptibles de ser integrantes de Grupos Financieros en términos de las reglas que emita la Secretaría.
+
+*Párrafo reformado DOF 09-03-2018*
 
 El Grupo Financiero deberá formarse con cuando menos dos de las entidades financieras señaladas en el párrafo anterior, que podrán ser del mismo tipo. Como excepción a lo anterior, un Grupo Financiero no podrá formarse solamente con dos sociedades financieras de objeto múltiple.
 
@@ -2574,3 +2580,21 @@ VII. Las infracciones y delitos cometidos antes de la entrada en vigor de esta L
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se expide la Ley para Regular las Instituciones de Tecnología Financiera y se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito, de la Ley del Mercado de Valores, de la Ley General de Organizaciones y Actividades Auxiliares del Crédito, de la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, de la Ley para Regular las Sociedades de Información Crediticia, de la Ley de Protección y Defensa al Usuario de Servicios Financieros, de la Ley para Regular las Agrupaciones Financieras, de la Ley de la Comisión Nacional Bancaria y de Valores y, de la Ley Federal para la Prevención e Identificación de Operaciones con Recursos de Procedencia Ilícita.
+
+*Publicado en el Diario Oficial de la Federación el 9 de marzo de 2018*
+
+**ARTÍCULO OCTAVO.-** Se reforman los artículos 3o., párrafo primero, y 12, párrafo primero de la Ley para Regular las Agrupaciones Financieras, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación, salvo que en las Disposiciones Transitorias de este Decreto se disponga lo contrario.
+
+Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
