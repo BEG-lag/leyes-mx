@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2018-02-15
+last_reform_dof: 2018-03-13
 articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_150218.doc
-archived: https://web.archive.org/web/20180304174645/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_150218.doc
-source_sha256: 1f50217cc2c432f54febb7f01f81eb1f2c57aecfacc53b10793b5f13579d5034
-retrieved: 2018-03-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130318.doc
+archived: https://web.archive.org/web/20180324171033/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130318.doc
+source_sha256: 3d1742ca9b247c0fcc040866f44aa2fe30133a6c07d9936709e5d045c4410455
+retrieved: 2018-03-24
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-02-2018
+Última reforma publicada DOF 13-03-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -3677,6 +3677,10 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 
 *Numeral adicionado DOF 13-05-2016*
 
+4\. La Cámara otorgará anualmente la medalla "Sor Juana Inés de la Cruz", para reconocer y premiar a las mujeres que hayan incidido y destacado en la lucha social, cultural, política, científica y económica a favor de los derechos humanos de las mujeres y de la igualdad de género, de conformidad con lo que establece el Decreto de su creación, así como el Reglamento que regule su entrega.
+
+*Numeral adicionado DOF 13-03-2018*
+
 ##### Artículo 262.
 
 1\. La Cámara podrá realizar inscripciones dentro del Recinto, en los espacios adecuados para tal fin, conforme a los Criterios para las Inscripciones de Honor en el Recinto de la Cámara de Diputados que emita la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias. Para ello, deberá presentarse iniciativa en los términos de este Reglamento.
@@ -4364,3 +4368,19 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 8 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Marco Antonio Aguilar Yunes, Secretario.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 4 al artículo 261 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 13 de marzo de 2018*
+
+**Artículo Único.-** Se adiciona un numeral 4 al artículo 261 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor a partir del día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Cámara de Diputados contará con un plazo de noventa días contados a partir de la entrada en vigor del presente Decreto para expedir el Reglamento respectivo.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 8 de marzo de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbrica.
