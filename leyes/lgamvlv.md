@@ -3,12 +3,12 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2017-06-22
+last_reform_dof: 2018-04-13
 articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_220617.doc
-archived: https://web.archive.org/web/20170708215215/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_220617.doc
-source_sha256: 4df5b4013d1c116af571db1ae3c6d4fef44462aa37fabcd631c8b1e4c183adf2
-retrieved: 2017-07-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130418.doc
+archived: https://web.archive.org/web/20181105065644/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_130418.doc
+source_sha256: dcd0a966a5b85d026de9458c00bef36011835c592911d047d3fc427464b6b2cd
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-06-2017
+Última reforma publicada DOF 13-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -165,9 +165,9 @@ Puede consistir en un solo evento dañino o en una serie de eventos cuya suma pr
 
 ##### ARTÍCULO 11.
 
-Constituye violencia laboral: la negativa ilegal a contratar a la Víctima o a respetar su permanencia o condiciones generales de trabajo; la descalificación del trabajo realizado, las amenazas, la intimidación, las humillaciones, la explotación, el impedimento a las mujeres de llevar a cabo el período de lactancia previsto en la ley y todo tipo de discriminación por condición de género.
+Constituye violencia laboral: la negativa ilegal a contratar a la Víctima o a respetar su permanencia o condiciones generales de trabajo; la descalificación del trabajo realizado, las amenazas, la intimidación, las humillaciones, las conductas referidas en la Ley Federal del Trabajo, la explotación, el impedimento a las mujeres de llevar a cabo el período de lactancia previsto en la ley y todo tipo de discriminación por condición de género.
 
-*Artículo reformado DOF 02-04-2014*
+*Artículo reformado DOF 02-04-2014, 13-04-2018*
 
 ##### ARTÍCULO 12.
 
@@ -1306,3 +1306,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 11 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2018*
+
+**Artículo Único.-** Se reforma el artículo 11 de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
