@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2017-12-22
+last_reform_dof: 2018-04-13
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_221217.doc
-archived: https://web.archive.org/web/20180127234449/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_221217.doc
-source_sha256: fcf5466f7cf8ab06fcdbe754e162f1341472161b9542e80d9672e8b8b9b0c72f
-retrieved: 2018-01-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_130418.doc
+archived: https://web.archive.org/web/20181105070131/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_130418.doc
+source_sha256: 7d000437767bceb0daa754229ae404007efb74cf2b2d93e6d01b90a95e566c84
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-2017
+Última reforma publicada DOF 13-04-2018
 
 > Nota: Los efectos de la declaratoria de invalidez del artículo 39, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
 
@@ -887,7 +887,9 @@ Corresponde a la Secretaría promover la competitividad de la actividad turísti
 
 I. La formulación de políticas públicas, modelos y acciones que incrementen la calidad y competitividad en la materia;
 
-II. La profesionalización de quienes laboran en empresas turísticas o prestan servicios en la actividad;
+II. La profesionalización de quienes laboran en empresas turísticas o prestan servicios en la actividad, orientados a las características de las líneas de producto y la demanda, la certificación en competencias laborales y fortalecimiento de la especialización del capital humano;
+
+*Fracción reformada DOF 13-04-2018*
 
 III. La modernización de las empresas turísticas;
 
@@ -1270,3 +1272,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 7 de noviembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción II del artículo 63 de la Ley General de Turismo.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2018*
+
+**Artículo Único.-** Se reforma la fracción II del artículo 63 de la Ley General de Turismo, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 20 de febrero de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Marco Antonio Aguilar Yunes, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
