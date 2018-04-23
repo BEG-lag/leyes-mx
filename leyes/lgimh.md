@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2016-03-24
+last_reform_dof: 2018-04-23
 articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_240316.doc
-archived: https://web.archive.org/web/20160430031708/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_240316.doc
-source_sha256: c56f2cd7a2397781d38edadf2dc815393a4807eee32d40848dc8115467892e9d
-retrieved: 2016-04-30
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_230418.doc
+archived: https://web.archive.org/web/20180614054809/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_230418.doc
+source_sha256: efbc1db4fa23399c2c07a266d25007e5100206639cf309e666a9131444c0e211
+retrieved: 2018-06-14
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-03-2016
+Última reforma publicada DOF 23-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,7 +127,9 @@ III. Impulsar la vinculación interinstitucional en el marco del Sistema;
 
 IV. Coordinar las tareas en materia de igualdad mediante acciones especificas y, en su caso, afirmativas que contribuyan a una estrategia nacional, y
 
-V. Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones y en la vida social, cultural y civil.
+V.- Proponer iniciativas y políticas de cooperación para el desarrollo de mecanismos de participación igualitaria de mujeres y hombres, en los ámbitos de la economía, toma de decisiones y en la vida social, deportiva, cultural y civil.
+
+*Fracción reformada DOF 23-04-2018*
 
 #### Artículo 10.
 
@@ -247,13 +249,17 @@ X. En el sistema educativo, la inclusión entre sus fines de la formación en el
 
 *Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014*
 
-XI. Incluir en la formulación, desarrollo y evaluación de políticas, estrategias y programas de salud, los mecanismos para dar atención a las necesidades de mujeres y hombres en materia de salud, y
+XI. Incluir en la formulación, desarrollo y evaluación de políticas, estrategias y programas de salud, los mecanismos para dar atención a las necesidades de mujeres y hombres en materia de salud;
 
-*Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 05-12-2014, 23-04-2018*
 
-XII. Promover que en las prácticas de comunicación social de las dependencias de la Administración Pública Federal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente.
+XII. Promover que en las prácticas de comunicación social de las dependencias de la Administración Pública Federal, así como en los medios masivos de comunicación electrónicos e impresos, se eliminen el uso de estereotipos sexistas y discriminatorios e incorporen un lenguaje incluyente, y
 
-*Fracción adicionada DOF 05-12-2014*
+*Fracción adicionada DOF 05-12-2014. Reformada DOF 23-04-2018*
+
+XIII. Fomentar el desarrollo, participación y reconocimiento de las mujeres en las diferentes disciplinas deportivas, así como en la vida deportiva.
+
+*Fracción adicionada DOF 23-04-2018*
 
 ### CAPÍTULO SEGUNDO · DE LOS INSTRUMENTOS DE POLÍTICA EN MATERIA DE IGUALDAD ENTRE MUJERES Y HOMBRES
 
@@ -734,3 +740,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de febrero de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ramón Bañales Arambula, Secretario.- Sen. César Octavio Pedroza Gaitán, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintidós de marzo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción V del artículo 9 y se adiciona una fracción XIII al artículo 17 de la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 23 de abril de 2018*
+
+**Artículo Único.-** Se reforma la fracción V del artículo 9 y se adiciona una fracción XIII al artículo 17 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 8 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
