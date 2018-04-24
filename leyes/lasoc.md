@@ -3,12 +3,12 @@ title: Ley de Asistencia Social
 abbreviation: LASoc
 slug: lasoc
 published_dof: 2004-09-02
-last_reform_dof: 2014-12-19
+last_reform_dof: 2018-04-24
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc
-archived: https://web.archive.org/web/20150315073020/http://www.diputados.gob.mx/LeyesBiblio/doc/270_191214.doc
-source_sha256: 3b037de1c71d0f9817aa2b04adb5992d492ad932c479b1bb983bfa3f9634f50a
-retrieved: 2015-03-15
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/270_240418.doc
+archived: https://web.archive.org/web/20190711023504/http://www.diputados.gob.mx:80/LeyesBiblio/doc/270_240418.doc
+source_sha256: 76dba20d4da4930e6a57fe392032abb92f747d6181467398bdb930f84128c6a0
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lasoc.htm
 history_since: 2004-09-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de septiembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-12-2014
+Última reforma publicada DOF 24-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -55,7 +55,9 @@ La asistencia social comprende acciones de promoción, previsión, prevención, 
 
 ### Artículo 4.
 
-Tienen derecho a la asistencia social los individuos y familias que por sus condiciones físicas, mentales, jurídicas, o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar.
+Tienen derecho a la asistencia social los individuos y familias que por sus condiciones físicas, mentales, jurídicas, económicas o sociales, requieran de servicios especializados para su protección y su plena integración al bienestar.
+
+*Párrafo reformado DOF 24-04-2018*
 
 Con base en lo anterior, son sujetos de la asistencia social, preferentemente:
 
@@ -832,3 +834,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 19 de noviembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Xavier Azuara Zúñiga, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 4 de la Ley de Asistencia Social.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 4 de la Ley de Asistencia Social, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas aquellas disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
