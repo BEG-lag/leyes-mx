@@ -3,21 +3,22 @@ title: Ley de Sociedades de Solidaridad Social
 abbreviation: LSSS
 slug: lsss
 published_dof: 1976-05-27
-last_reform_dof: null
+last_reform_dof: 2018-04-24
 articles: 43
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/71.doc
-archived: https://web.archive.org/web/20130626021809/http://www.diputados.gob.mx/LeyesBiblio/doc/71.doc
-source_sha256: bd366c1eb3b2af2a6048f683ea8dd7b184f99662e676d209b71bc8929fa4dab6
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/71_240418.doc
+source_sha256: 143f408492dc57f8ee231597fc3f7706892f83dbc184096b8d35661438ad83df
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsss.htm
 history_since: 1976-05-27
 ---
 
 # LEY DE SOCIEDADES DE SOLIDARIDAD SOCIAL
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 1976
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 27 de mayo de 1976
+Última reforma publicada DOF 24-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,7 +48,9 @@ I.- La creación de fuentes de trabajo.
 
 II.- La práctica de medidas que tiendan a la conservación y mejoramiento de la ecología.
 
-III.- La explotación racional de los recursos naturales.
+III.- La explotación sustentable de los recursos naturales.
+
+*Fracción reformada DOF 24-04-2018*
 
 IV.- La producción, industrialización y comercialización de bienes y servicios que sean necesarios.
 
@@ -59,7 +62,9 @@ La denominación de la sociedad se formará libremente, pero será distinta de l
 
 ### ARTICULO 4o.
 
-Para la constitución de la sociedad se requiere un mínimo de quince socios.
+Para la constitución de la sociedad se requiere un mínimo de cinco socios.
+
+*Artículo reformado DOF 24-04-2018*
 
 ### ARTICULO 5o.
 
@@ -95,7 +100,9 @@ XI.- Las demás estipulaciones que se consideren necesarias para la realización
 
 ### ARTICULO 7o.
 
-Para el funcionamiento de la sociedad se requerirá autorización previa del Ejecutivo Federal, a través de la Secretaría de la Reforma Agraria, cuando se trate de las industrias rurales y de la Secretaría de Trabajo y Previsión Social en los demás casos.
+Para el funcionamiento de la sociedad se requerirá autorización previa del Ejecutivo Federal, a través de la Secretaría de Desarrollo Agrario, Territorial y Urbano, cuando se trate de las industrias rurales y de la Secretaría del Trabajo y Previsión Social en los demás casos.
+
+*Párrafo reformado DOF 24-04-2018*
 
 Dicha autorización sólo procederá si las bases constitutivas no contravienen lo dispuesto en la presente ley.
 
@@ -239,7 +246,9 @@ Las convocatorias a las asambleas generales, deberán expedirse por el Comité E
 
 Las convocatorias se expedirán en el término previsto en las bases constitutivas y cuando el comité ejecutivo lo considere conveniente. También deberán expedirse cuando el veinticinco por ciento de los socios lo requiera a dicho comité.
 
-La Secretaría de la Reforma Agraria o la Secretaría del Trabajo y Previsión Social, en su caso, podrá convocar a asamblea general cuando lo considere necesario para regular el funcionamiento de la sociedad o cuando no hubiesen expedido la convocatoria el comité ejecutivo o el financiero y de vigilancia, en los casos previstos en el párrafo anterior.
+La Secretaría de Desarrollo Agrario, Territorial y Urbano o la Secretaría del Trabajo y Previsión Social, en su caso, podrá convocar a asamblea general cuando lo considere necesario para regular el funcionamiento de la sociedad o cuando no hubiesen expedido la convocatoria el comité ejecutivo o el financiero y de vigilancia, en los casos previstos en el párrafo anterior.
+
+*Párrafo reformado DOF 24-04-2018*
 
 ### ARTICULO 21.
 
@@ -327,7 +336,9 @@ La Comisión de Educación se compondrá de tres miembros, que serán designados
 
 La Comisión de Educación, tendrá los siguientes objetivos:
 
-I.- Procurar la educación para la totalidad de los socios, tomando como base los principios que consagra el Artículo 3o. de la Constitución General de la República y la Ley Nacional de Educación para Adultos.
+I.- Procurar la educación para la totalidad de los socios, tomando como base los principios que consagra el Artículo 3o. de la Constitución General de la República y la Ley General de Educación.
+
+*Fracción reformada DOF 24-04-2018*
 
 II.- La formación de los socios con sentido de la solidaridad social, de la conducta responsable y con espíritu de disciplina e iniciativa.
 
@@ -381,7 +392,9 @@ En caso de pérdidas y previo acuerdo de la asamblea general o de representantes
 
 ### ARTICULO 34.
 
-La Secretaría de la Reforma Agraria y la Secretaría de Trabajo y Previsión Social, tendrán, además de las facultades que deriven de otros artículos de la presente ley, las siguientes:
+La Secretaría de Desarrollo Agrario, Territorial y Urbano y la Secretaría del Trabajo y Previsión Social, tendrán, además de las facultades que deriven de otros artículos de la presente ley, las siguientes:
+
+*Párrafo reformado DOF 24-04-2018*
 
 I.- Obtener del comité ejecutivo o del financiero y de vigilancia toda clase de informes y datos relativos al funcionamiento de la sociedad o de sus actividades;
 
@@ -411,9 +424,19 @@ Cuando las sociedades de Solidaridad Social sean autosuficientes, deberán incor
 
 ### ARTICULO 36.
 
-El Ejecutivo Federal, a través de sus dependencias y mediante disposiciones de carácter concreto para cada sociedad, podrá otorgar, discrecionalmente, los estímulos, franquicias o subsidios necesarios para su eficaz funcionamiento, los cuales podrán ser revocados o cancelados cuando las causas que los motivaron desaparezcan, a juicio fundado de los otorgantes.
+El Ejecutivo Federal, a través de sus dependencias y mediante disposiciones de carácter concreto para cada sociedad, podrá otorgar, discrecionalmente, los estímulos, franquicias o subsidios necesarios para su eficaz funcionamiento, dichos apoyos, podrán ser revocados o cancelados cuando las causas que los motivaron desaparezcan, a juicio fundado de los otorgantes.
+
+*Párrafo reformado DOF 24-04-2018*
 
 Las autoridades federales y los organismos creados por la Federación para la promoción y fomento de la industrialización, transformación y comercialización, deberán asesorar gratuitamente a las sociedades de solidaridad social, cuando sean requeridos para ello.
+
+En caso, de recibir estímulos, franquicias o subsidios las sociedades deben sujetarse a las disposiciones jurídicas y administrativas aplicables en la materia, así como informar sobre su uso y resultados derivados de los mismos a la Secretaría de Desarrollo Agrario, Territorial y Urbano, la cual llevará para estos fines un registro de las sociedades constituidas y de aquellas que reciban estímulos, franquicias o subsidios públicos para el fomento de sus actividades, garantizando así la transparencia y rendición de cuentas sobre acciones y recursos públicos.
+
+*Párrafo adicionado DOF 24-04-2018*
+
+Para dichos fines la Secretaría de Desarrollo Agrario, Territorial y Urbano se allegará del Registro Agrario Nacional.
+
+*Párrafo adicionado DOF 24-04-2018*
 
 ### ARTICULO 37.
 
@@ -437,7 +460,9 @@ II.- Formular un inventario de los activos y pasivos de la sociedad;
 
 III.- Cobrar lo que se deba a la sociedad y pagar lo que ésta adeude;
 
-IV.- Formular el balance final de liquidación, que deberá someterse a la aprobación de la Secretaría de la Reforma Agraria o de la Secretaría de Trabajo y Previsión Social en sus respectivos casos.
+IV.- Formular el balance final de liquidación, que deberá someterse a la aprobación de la Secretaría de Desarrollo Agrario, Territorial y Urbano o de la Secretaría del Trabajo y Previsión Social en sus respectivos casos;
+
+*Fracción reformada DOF 24-04-2018*
 
 V.- Inscribir de inmediato en el registro nacional de la Secretaría que corresponda que la sociedad de solidaridad social entra en período de liquidación;
 
@@ -474,3 +499,21 @@ Las Asambleas de las Federaciones Estatales y de la Confederación Nacional de S
 México, D. F., 26 de mayo de 1976.- Manuel Ramos Gurrión, D.P.- Enrique González Pedrero, S.P.- Rogelio García González, D.S.- José Castillo Hernández, S. S.- Rúbricas".
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los veintiséis días del mes de mayo de mil novecientos setenta y seis.- Luis Echeverría Alvarez.- Rúbrica.- El Secretario del Trabajo y Previsión Social, Carlos Gálvez Betancourt.- Rúbrica.- El Secretario de la Reforma Agraria, Félix Barra García.- Rúbrica.- El Secretario de Gobernación, Mario Moya Palencia.- Rúbrica.- El Secretario de Hacienda y Crédito Público, Mario Ramón Beteta.- Rúbrica.- El Secretario de Industria y Comercio, José Campillo Sáinz.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Sociedades de Solidaridad Social.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+**Artículo Único.-** Se reforman los artículos 2o., fracción III; 4o.; 7o., primer párrafo; 20, tercer párrafo; 28, fracción I; 34, primer párrafo; 36, primer párrafo y 39, fracción IV, y se adicionan un tercer y cuarto párrafos al artículo 36 de la Ley de Sociedades de Solidaridad Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
