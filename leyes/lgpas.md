@@ -3,12 +3,12 @@ title: Ley General de Pesca y Acuacultura Sustentables
 abbreviation: LGPAS
 slug: lgpas
 published_dof: 2007-07-24
-last_reform_dof: 2018-01-19
-articles: 165
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_190118.doc
-archived: https://web.archive.org/web/20180304174503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_190118.doc
-source_sha256: cc02a87407234327c8eb95bfc0f9f1596630e9dca981da1e7e8510c3a925c992
-retrieved: 2018-03-04
+last_reform_dof: 2018-04-24
+articles: 167
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPAS_240418.doc
+archived: https://web.archive.org/web/20181105070019/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPAS_240418.doc
+source_sha256: 4899b52a74cb2df4f3e42c659056358401844f3b40cbe506086eee3ab7890d18
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpas.htm
 history_since: 2007-07-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de julio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 24-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -309,13 +309,17 @@ XXXIX. Determinar las infracciones e imponer las sanciones administrativas que c
 
 *Fracción reformada DOF 23-01-2014*
 
-XL. Promover, regular, dirigir e implementar la ejecución de acciones de mitigación y adaptación al cambio climático en materia de pesca y acuacultura sustentables, en concordancia con la Política Nacional de Pesca y Acuacultura Sustentables, y
+XL. Promover, regular, dirigir e implementar la ejecución de acciones de mitigación y adaptación al cambio climático en materia de pesca y acuacultura sustentables, en concordancia con la Política Nacional de Pesca y Acuacultura Sustentables;
 
-*Fracción adicionada DOF 23-01-2014*
+*Fracción adicionada DOF 23-01-2014. Reformada DOF 24-04-2018*
 
-XLI. Las demás que expresamente le atribuya esta ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
+XLI. Otorgar el Premio a la Pesca y Acuacultura Sustentables, y
 
-*Fracción reformada y recorrida DOF 23-01-2014*
+*Fracción adicionada DOF 24-04-2018*
+
+XLII. Las demás que expresamente le atribuya esta ley, sus disposiciones reglamentarias, las normas oficiales, así como las demás disposiciones aplicables.
+
+*Fracción reformada y recorrida DOF 23-01-2014. Recorrida DOF 24-04-2018*
 
 ##### ARTÍCULO 9o.
 
@@ -2131,6 +2135,28 @@ El recurso de revisión se interpondrá directamente ante la unidad administrati
 
 Por lo que se refiere a los demás trámites relativos a la tramitación, sustanciación y resolución del recurso de revisión a que se refiere el artículo anterior, se estará a lo dispuesto en el Título Sexto de la Ley Federal de Procedimiento Administrativo.
 
+## TÍTULO DÉCIMO QUINTO · DEL PREMIO A LA PESCA Y ACUACULTURA SUSTENTABLES
+
+*Título adicionado DOF 24-04-2018*
+
+### CAPÍTULO ÚNICO
+
+*Capítulo adicionado DOF 24-04-2018*
+
+##### ARTÍCULO 151.
+
+Se instituye el Premio a la Pesca y Acuacultura Sustentables, con objeto de reconocer y premiar anualmente a personas físicas y morales que se dediquen a estas actividades conforme a lo establecido en la presente Ley, y cuyo esfuerzo destaque en la realización de acciones trascendentes, de innovación, impacto, mejora o buenas prácticas desarrolladas en la pesca o acuacultura sustentables, incluyendo el ordenamiento, conservación, protección, aprovechamiento y restauración de la diversidad de los ecosistemas acuáticos pesqueros y acuícolas, así como la generación e intercambio de conocimiento y comercialización de productos sustentables.
+
+La Secretaría, por conducto de la Comisión Nacional de Acuacultura y Pesca, organizará el premio, en coordinación y colaboración con el Instituto Nacional de Pesca y Acuacultura, con las comisiones en esta materia de ambas Cámaras del H. Congreso de la Unión, así como con las demás instancias públicas y privadas que estime pertinente.
+
+*Artículo adicionado DOF 24-04-2018*
+
+##### ARTÍCULO 152.
+
+El procedimiento para la selección de los acreedores al premio, así como las demás prevenciones que sean necesarias, se establecerá por acuerdo que emita la Secretaría.
+
+*Artículo adicionado DOF 24-04-2018*
+
 ## TRANSITORIOS
 
 **ARTÍCULO PRIMERO.-** Esta Ley entrará en vigor a los noventa días siguientes al de su publicación en el Diario Oficial de la Federación.
@@ -2360,3 +2386,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley General de Pesca y Acuacultura Sustentables.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+**Artículo Único.-** Se adiciona una fracción XLI, recorriéndose la actual XLI para quedar como XLII al artículo 8o. y un TÍTULO DÉCIMO QUINTO denominado “DEL PREMIO A LA PESCA Y ACUACULTURA SUSTENTABLES”, con un Capítulo Único que contiene los artículos 151 y 152, a la Ley General de Pesca y Acuacultura Sustentables, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto autorizado a la Secretaría y a las dependencias y entidades que, en su caso, resulten competentes, para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
