@@ -3,12 +3,12 @@ title: Ley Reglamentaria del Servicio Ferroviario
 abbreviation: LRSF
 slug: lrsf
 published_dof: 1995-05-12
-last_reform_dof: 2017-11-30
+last_reform_dof: 2018-04-24
 articles: 69
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_301117.doc
-archived: https://web.archive.org/web/20180107070738/http://www.diputados.gob.mx:80/LeyesBiblio/doc/209_301117.doc
-source_sha256: 7f819f63a0990eef68cc29bcc9e6e53c6936db0583cc4abb243ab11022ee4943
-retrieved: 2018-01-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/209_240418.doc
+archived: https://web.archive.org/web/20181105064107/http://www.diputados.gob.mx:80/LeyesBiblio/doc/209_240418.doc
+source_sha256: 2126c1749f1f97c2545f18418bcedf53d4d892a50634425d3e5cdb592b2e2938
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrsf.htm
 history_since: 1995-05-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 1995
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2017
+Última reforma publicada DOF 24-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -691,11 +691,17 @@ En el caso de las terminales de carga y de los servicios de transbordo y transva
 
 Los concesionarios y permisionarios fijarán libremente las tarifas, en términos que permitan la prestación de los servicios en condiciones satisfactorias de calidad, eficiencia, competitividad, seguridad y permanencia.
 
-Los concesionarios registrarán previamente ante la Agencia, para su puesta en vigor, las tarifas máximas aplicables a la prestación del servicio público de transporte ferroviario y a la prestación de los servicios diversos, atendiendo a las características específicas de cada servicio, debiendo publicarlas en medios electrónicos. Se exceptúan de lo anterior, aquellas tarifas que sean pactadas mutuamente entre concesionarios y usuarios, las cuales deberán estar disponibles en todo momento a petición de la Agencia.
+Los concesionarios y permisionarios registrarán previamente ante la Agencia, para su puesta en vigor, las tarifas máximas aplicables a la prestación del servicio público de transporte ferroviario, servicios auxiliares y a la prestación de los servicios diversos, atendiendo a las características específicas de cada servicio, debiendo publicarlas en medios electrónicos. Se exceptúan de lo anterior, aquellas tarifas que sean pactadas mutuamente entre concesionarios y usuarios, las cuales deberán estar disponibles en todo momento a petición de la Agencia.
 
-Para el caso de los servicios diversos, además de las tarifas aplicables a los mismos y cualquier otro cargo, los concesionarios deberán registrar ante la Agencia el catálogo de dichos servicios y cargos, y sus reglas de aplicación, pudiendo la Agencia, en cualquier momento, solicitar información adicional respecto de la determinación de dichas tarifas.
+*Párrafo reformado DOF 24-04-2018*
 
-Cualquier modificación a las tarifas máximas de servicios diversos y cargos deberá ser registrada ante la Agencia antes de su aplicación, debiendo el concesionario acompañar la justificación correspondiente. La Agencia podrá emitir recomendaciones respecto de los incrementos propuestos. Asimismo, la Agencia podrá, en cualquier momento, en caso de estimarlo conveniente, solicitar la opinión de la Comisión Federal de Competencia Económica para que proceda en términos de sus facultades.
+Para el caso de los servicios diversos, además de las tarifas aplicables a los mismos y cualquier otro cargo, los concesionarios y permisionarios deberán registrar ante la Agencia el catálogo de dichos servicios y cargos, y sus reglas de aplicación, pudiendo la Agencia, en cualquier momento, solicitar información adicional respecto de la determinación de dichas tarifas.
+
+*Párrafo reformado DOF 24-04-2018*
+
+Cualquier modificación a las tarifas máximas de servicios diversos y cargos deberá ser registrada ante la Agencia antes de su aplicación, debiendo el concesionario o permisionario acompañar la justificación correspondiente. La Agencia podrá emitir recomendaciones respecto de los incrementos propuestos. Asimismo, la Agencia podrá, en cualquier momento, en caso de estimarlo conveniente, solicitar la opinión de la Comisión Federal de Competencia Económica para que proceda en términos de sus facultades.
+
+*Párrafo reformado DOF 24-04-2018*
 
 *Artículo reformado DOF 26-01-2015*
 
@@ -962,3 +968,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 46 de la Ley Reglamentaria del Servicio Ferroviario.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+**Artículo único.-** Se reforman los párrafos segundo, tercero y cuarto del artículo 46 de la Ley Reglamentaria del Servicio Ferroviario, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
