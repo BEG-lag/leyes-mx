@@ -3,12 +3,12 @@ title: Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de
 abbreviation: LFFAOSC
 slug: lffaosc
 published_dof: 2004-02-09
-last_reform_dof: 2012-04-25
+last_reform_dof: 2018-04-24
 articles: 32
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-archived: https://web.archive.org/web/20130626020621/http://www.diputados.gob.mx/LeyesBiblio/doc/266.doc
-source_sha256: e7c4b64d0235aeb85625b917f9f64997e4994ecde75d91596ff8ef480ce0a6c0
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/266_240418.doc
+archived: https://web.archive.org/web/20181105064509/http://www.diputados.gob.mx:80/LeyesBiblio/doc/266_240418.doc
+source_sha256: 2f0094cd6f7cd130aa8a8d48c667cdf1a2a2c93d3b0c8a3a6c923204fe23bf6b
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lffaosc.htm
 history_since: 2004-02-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-04-2012
+Última reforma publicada DOF 24-04-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -93,7 +93,9 @@ Para efectos de esta ley, las actividades de las organizaciones de la sociedad c
 
 *Párrafo reformado DOF 28-01-2011, 16-06-2011*
 
-I. Asistencia social, conforme a lo establecido en la Ley Sobre el Sistema Nacional de Asistencia Social y en la Ley General de Salud;
+I. Asistencia social, conforme a lo establecido en la Ley de Asistencia Social y en la Ley General de Salud;
+
+*Fracción reformada DOF 24-04-2018*
 
 II. Apoyo a la alimentación popular;
 
@@ -287,7 +289,9 @@ VIII. Otorgamiento de los incentivos fiscales previstos en las leyes de la mater
 
 La Comisión, en coordinación con las dependencias y entidades de la administración pública federal, deberá elaborar y publicar un Informe Anual de las acciones de fomento y de los apoyos y estímulos otorgados a favor de organizaciones de la sociedad civil que se acojan a esta ley.
 
-El informe respectivo, consolidado por la Secretaría de Hacienda y Crédito Público, se incluirá como un apartado específico del Informe Anual que rinde el Ejecutivo al Congreso de la Unión y de la Cuenta Pública, con base en las leyes de Presupuesto, Contabilidad y Gasto Público, de Transparencia y Acceso a la Información, de Fiscalización Superior de la Federación y demás leyes aplicables.
+El informe respectivo, consolidado por la Secretaría de Hacienda y Crédito Público, se incluirá como un apartado específico del Informe Anual que rinde el Ejecutivo al Congreso de la Unión y el de la Cuenta Pública, con base en las leyes de Federal de Presupuesto y Responsabilidad Hacendaria, Federal de Transparencia y Acceso a la Información Pública, de Fiscalización y Rendición de Cuentas de la Federación y demás leyes aplicables.
+
+*Párrafo reformado DOF 24-04-2018*
 
 ## CAPÍTULO CUARTO · Del Registro Federal de las Organizaciones de la Sociedad Civil y del Sistema de Información
 
@@ -377,7 +381,9 @@ En el Registro se concentrará toda la información que forme parte o se derive 
 
 Todas las dependencias y entidades, así como las organizaciones inscritas, tendrán acceso a la información existente en el Registro, con el fin de estar enteradas del estado que guardan los procedimientos del mismo.
 
-Aquellas personas que deseen allegarse de información establecida en el Registro, deberán seguir el procedimiento a que se refiere el Capítulo III del Título Segundo de la Ley Federal de Transparencia y Acceso a la Información Pública Gubernamental.
+Aquellas personas que deseen allegarse de información establecida en el Registro, deberán seguir el procedimiento a que se refiere el Capítulo I del Título Quinto de la Ley Federal de Transparencia y Acceso a la Información Pública.
+
+*Párrafo reformado DOF 24-04-2018*
 
 ### Artículo 25.
 
@@ -471,7 +477,9 @@ Cuando una organización de la sociedad civil con registro vigente cometa alguna
 
 I. Apercibimiento: en el caso de que la organización haya incurrido por primera vez en alguna de las conductas que constituyen infracciones conforme a lo dispuesto por el artículo anterior, se le apercibirá para que, en un plazo no mayor a treinta días hábiles, contados a partir de la notificación respectiva, subsane la irregularidad;
 
-II. Multa: en caso de no cumplir con el apercibimiento en el término a que se refiere la fracción anterior o en los casos de incumplimiento de los supuestos a que se refieren las infracciones VII, VIII, IX, X, XI, XII y XIII del artículo 30 de esta ley; se multará hasta por el equivalente a trescientos días de salario mínimo general vigente en el Distrito Federal;
+II. Multa: en caso de no cumplir con el apercibimiento en el término a que se refiere la fracción anterior o en los casos de incumplimiento de los supuestos a que se refieren las infracciones VII, VIII, IX, X, XI, XII y XIII del artículo 30 de esta ley; se multará hasta por el equivalente a trescientas unidades de medida y actualización vigente;
+
+*Fracción reformada DOF 24-04-2018*
 
 III. Suspensión: por un año de su inscripción en el Registro, contado a partir de la notificación, en el caso de reincidencia con respecto a la violación de una obligación establecida por esta ley, que hubiere dado origen ya a una multa a la organización, y
 
@@ -570,3 +578,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de marzo de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Cora Cecilia Pinedo Alonso, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diecinueve de abril de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 5, 14, 24 y 31 de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil.
+
+*Publicado en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+**Artículo Único.-** Se reforman los artículos 5, fracción I; 14, segundo párrafo; 24, segundo párrafo; 31, fracción II, de la Ley Federal de Fomento a las Actividades Realizadas por Organizaciones de la Sociedad Civil, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal, a más tardar a los noventa días naturales siguientes a la entrada en vigor del presente Decreto, deberá realizar las modificaciones a las disposiciones reglamentarias correspondientes.
+
+Ciudad de México, a 22 de febrero de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
