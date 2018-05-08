@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2018-03-13
-articles: 285
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_130318.doc
-archived: https://web.archive.org/web/20180324171033/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_130318.doc
-source_sha256: 3d1742ca9b247c0fcc040866f44aa2fe30133a6c07d9936709e5d045c4410455
-retrieved: 2018-03-24
+last_reform_dof: 2018-05-08
+articles: 291
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080518.doc
+archived: https://web.archive.org/web/20181105071831/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_080518.doc
+source_sha256: 064d310044643710cd90fe9ec761897fe412f2c38b55de2e1f0ad8e23e16aebb
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-03-2018
+Últimas reformas publicadas DOF 08-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -327,7 +327,9 @@ d) Socios o empresas de las que el diputado o diputada formen o hayan formado pa
 
 XIV. Adecuar todas sus conductas a los ordenamientos respectivos y evitar que los recursos económicos, humanos, materiales y telemáticos, de que disponga para el ejercicio de su cargo, se destinen a otros fines;
 
-XV. Mantener un vínculo permanente con sus representados, a través de una oficina de enlace legislativo en el distrito o circunscripción para el que haya sido electo;
+XV. Mantener un vínculo permanente con sus representados, a través de una oficina física y/o virtual de enlace legislativo en el distrito o circunscripción para el que haya sido electo.
+
+*Fracción reformada DOF 08-05-2018*
 
 XVI. Presentar un Informe anual sobre el desempeño de sus labores, ante los ciudadanos de su distrito o circunscripción, del cual deberá enviar una copia a la Conferencia, para su publicación en la Gaceta;
 
@@ -717,13 +719,13 @@ Se deroga.
 
 1\. La Cámara abrirá con validez sus sesiones, cuando esté integrado el quórum, de acuerdo a lo que dispone el artículo 63 de la Constitución.
 
-2\. Durante la Sesión, el quórum sólo se verificará mediante las votaciones nominales.
+2\. Si durante la presentación y desahogo de un dictamen, algún legislador solicita la verificación del quórum, el Presidente procederá a comprobarlo de inmediato.
 
-*Numeral reformado DOF 20-04-2011*
+*Numeral reformado DOF 20-04-2011, 03-05-2018*
 
-3\. Una vez iniciada la Sesión, esta sólo se suspenderá si se comprueba la falta de quórum en alguna votación nominal. En este caso, el Presidente declarará un receso hasta por quince minutos. Si al término del mismo se verificara que no existe quórum, levantará la Sesión.
+3\. Si se comprueba la falta de quórum, el Presidente declarará un receso hasta por quince minutos. Si al término del mismo se verificara que no existe quórum, levantará la Sesión.
 
-*Numeral reformado DOF 20-04-2011*
+*Numeral reformado DOF 20-04-2011, 03-05-2018*
 
 ##### Artículo 47.
 
@@ -743,7 +745,9 @@ II. En caso de votación nominal no vote o no manifieste su abstención en al me
 
 I. Enfermedad u otros motivos de salud,
 
-II. Gestación y maternidad, y
+II. Gestación, maternidad, y paternidad, y
+
+*Fracción reformada DOF 08-05-2018*
 
 III. El cumplimiento de encomiendas autorizadas por el Pleno, la Junta, la Mesa Directiva, el Coordinador o alguna comisión a la que pertenezca.
 
@@ -753,7 +757,9 @@ III. El cumplimiento de encomiendas autorizadas por el Pleno, la Junta, la Mesa 
 
 ##### Artículo 49.
 
-1\. La justificación de inasistencia por enfermedad, motivos de salud, gestación y maternidad deberá tramitarse ante la Mesa Directiva, con una constancia médica avalada por los servicios médicos de la Cámara.
+1\. La justificación de inasistencia por enfermedad, motivos de salud, gestación y maternidad o paternidad deberá tramitarse ante la Mesa Directiva, con una constancia médica avalada por los servicios médicos de la Cámara.
+
+*Artículo reformado DOF 08-05-2018*
 
 ##### Artículo 50.
 
@@ -2713,7 +2719,11 @@ III. Podrá obtener reportes en materia regulatoria, social y de opinión públi
 
 ##### Artículo 177.
 
-1\. En el proceso legislativo de dictamen, la comisión deberá convocar al diputado o diputada federal iniciante, a efecto de ampliar la información acerca de su propuesta. Si éste no asistiere continuará el proceso de dictamen.
+1\. A partir del momento en que una comisión o comisiones reciban una iniciativa y hasta antes de que se emita el dictamen correspondiente, la diputada o diputado iniciante, podrán ejercer el derecho de remitir por escrito información complementaria y adicional que se encuentre directamente relacionada con el objeto de la iniciativa presentada, y que haya surgido con posterioridad a su admisión por la Mesa Directiva.
+
+Con independencia de lo previsto en el párrafo anterior, en el proceso legislativo de dictamen, la comisión deberá convocar a la diputada o diputado iniciante, a efecto de ampliar la información acerca de su propuesta. Si éste no asistiere continuará el proceso de dictamen.
+
+*Numeral reformado DOF 08-05-2018*
 
 2\. La comisión por mayoría absoluta podrá acordar la realización de audiencias públicas o reuniones, en las que consulte:
 
@@ -2727,9 +2737,9 @@ IV. A las cámaras, consejos y organizaciones sociales conocedoras del tema que 
 
 V. Las opiniones de los ciudadanos.
 
-3\. El Presidente de la Junta Directiva deberá circular la propuesta de dictamen entre sus integrantes, con cinco días de anticipación a la Reunión en que se discuta y se vote. Tratándose de una iniciativa preferente se deberá circular con un mínimo de veinticuatro horas previas a su discusión y votación.
+3\. El Presidente de la Junta Directiva deberá circular vía electrónica la propuesta de dictamen entre sus integrantes, con cinco días de anticipación a la reunión en que se discuta y se vote. Tratándose de una iniciativa preferente se deberá circular con un mínimo de veinticuatro horas previas a su discusión y votación.
 
-*Numeral reformado DOF 20-04-2011, 31-12-2012*
+*Numeral reformado DOF 20-04-2011, 31-12-2012, 08-05-2018*
 
 4\. Cuando la mayoría simple de la comisión acuerde que un proyecto es urgente, podrá constituirse en Reunión permanente, en los términos de este ordenamiento; para lo cual, se harán constar en el acta correspondiente los motivos y razonamientos, así como el programa específico para discutir y votar el dictamen.
 
@@ -2923,7 +2933,9 @@ IV. Los demás asuntos que no ameriten dictamen.
 
 I. Enfermedad u otros motivos de salud;
 
-II. Gestación y maternidad;
+II. Gestación, maternidad, y paternidad;
+
+*Fracción reformada DOF 08-05-2018*
 
 III. La asistencia a Reunión de otra comisión de la que sea integrante o cuando no sea integrante, pero se discuta un asunto del que sea autor;
 
@@ -3929,6 +3941,86 @@ VII. Extender invitaciones, en acuerdo con el Presidente y la Junta, para recibi
 
 1\. Para ingresar al Servicio de Carrera se deberán cumplir los requisitos que establece el Estatuto, independientemente del régimen jurídico contractual de los trabajadores de la Cámara.
 
+### Capítulo VI · Del Sistema de Evaluación de Diputados
+
+*Capítulo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Bis.
+
+1\. La Cámara de Diputados contará con un Sistema de Evaluación de Diputados que tendrá como objeto, valorar el desempeño del trabajo legislativo de todas las diputadas y los diputados integrantes de la legislatura.
+
+*Artículo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Ter.
+
+1\. El Sistema de Evaluación de Diputados se deberá difundir permanentemente en el sitio electrónico de la Cámara y las conclusiones de las evaluaciones serán actualizadas al término de cada periodo de sesiones.
+
+*Artículo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Quáter.
+
+1\. La evaluación del desempeño de los trabajos legislativos se deberá realizar mediante elementos de evaluación que contengan y ponderen todas las actividades y encomiendas que desarrollan los legisladores en el ejercicio de su cargo, de conformidad con los derechos, prerrogativas, facultades, atribuciones y obligaciones previstas en la Constitución Política de los Estados Unidos Mexicanos, la Ley Orgánica del Congreso General de los Estados Unidos Mexicanos, en este Reglamento y demás disposiciones aplicables.
+
+*Artículo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Quinquies.
+
+1\. El Sistema de Evaluación de Diputados se implementará a través de un Consejo Coordinador que fungirá como órgano colegiado institucional y de participación ciudadana de carácter consultivo, informativo y de colaboración en materia de evaluación legislativa de los diputados y sus decisiones se aprobarán por consenso.
+
+*Artículo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Sexies.
+
+1\. El Consejo Coordinador del Sistema de Evaluación de Diputados se integra de la siguiente forma:
+
+I. El presidente de la Mesa Directiva de la Cámara de Diputados, quien será el presidente del Consejo;
+
+II. Un representante de cada grupo parlamentario y un representante de los diputados independientes;
+
+III. El Secretario General;
+
+IV. El Secretario de Servicios Parlamentarios, quien fungirá como Secretario Técnico;
+
+V. El titular de la Unidad de Transparencia;
+
+VI. El titular del Centro de Estudios de Derecho e Investigaciones Parlamentarias;
+
+VII. El titular del Centro de Estudios Sociales y de Opinión Pública;
+
+VIII. Hasta cinco representantes de instituciones de educación superior;
+
+IX. Hasta cinco representantes de organizaciones de la sociedad civil, y
+
+X. Hasta cinco representantes de organizaciones del sector productivo.
+
+2\. Los integrantes del Consejo a que se refiere la fracción II, deberán ser designados por acuerdo de la Junta de Coordinación Política.
+
+3\. La Conferencia para la Dirección y Programación de los Trabajos Legislativos acordará por consenso la elección de los integrantes del Consejo a que se refieren las fracciones VIII, IX y X, los cuales tendrán una participación honorífica por un periodo de un año con posibilidad de ser ratificados para periodos subsecuentes.
+
+4\. A excepción del Presidente y del Secretario Técnico, los integrantes del Consejo podrán designar a un suplente que cubra su representación en las reuniones a las que no pueda asistir.
+
+5\. Se podrá invitar a las reuniones del Consejo Coordinador a personas expertas en materia de evaluaciones, a un representante de la Auditoría Superior de la Federación, a representantes de instituciones publicas, representantes de instituciones educativas y de investigación, a representantes de organismos internacionales y a representantes de diversos sectores de la sociedad, cuando se traten asuntos relacionados con sus especialidades o cuya experiencia profesional sea útil para que participen emitiendo opiniones, aportando información o colaborando con acciones que le competen al Consejo.
+
+*Artículo adicionado DOF 08-05-2018*
+
+##### Artículo 284 Septies.
+
+1\. El Sistema de Evaluación de Diputados se normará por criterios que para tales efectos expida el Consejo Coordinador del Sistema, mismos que deberán contener por lo menos lo siguiente:
+
+I. Los principios rectores del Sistema de Evaluación de Diputados;
+
+II. El catálogo de los elementos cualitativos y cuantitativos, así como los componentes, parámetros e indicadores que se considerarán para realizar la evaluación;
+
+III. El método de la evaluación;
+
+IV. Los plazos y la periodicidad para realizar cada etapa de las evaluaciones y su difusión;
+
+V. Los medios de difusión de los resultados de las evaluaciones, y
+
+VI. Los lineamientos y directrices que se seguirán para mejorar el desempeño de la Cámara de Diputados.
+
+*Artículo adicionado DOF 08-05-2018*
+
 ## TITULO NOVENO · De las Reformas al Reglamento
 
 ##### Artículo 285.
@@ -4384,3 +4476,91 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Segundo.-** La Cámara de Diputados contará con un plazo de noventa días contados a partir de la entrada en vigor del presente Decreto para expedir el Reglamento respectivo.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 8 de marzo de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los numerales 2 y 3 del artículo 46 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 3 de mayo de 2018*
+
+**Artículo Único.** Se reforman los numerales 2 y 3 del artículo 46 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN. Ciudad de México a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un Capítulo VI al Título Octavo del Reglamento de la Cámara de Diputados, en materia del Sistema de Evaluación.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2018*
+
+**Artículo Único.-** Se adiciona un Capítulo VI, denominado “Del Sistema de Evaluación de Diputados”, al Título Octavo, que comprende los artículos 284 Bis; 284 Ter; 284 Quáter; 284 Quinquies; 284 Sexies y 284 Septies, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La instalación del Consejo Coordinador del Sistema de Evaluación de Diputados deberá realizarse en un plazo no mayor a dos meses, contados a partir de la aprobación del presente Decreto.
+
+**Tercero.** El Consejo Coordinador del Sistema de Evaluación de Diputados deberá expedir los criterios a que se refiere el artículo 284 Septies en un plazo no mayor a sesenta días contados a partir de su instalación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el numeral 1 del artículo 177 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el numeral 1 del artículo 177 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el numeral 3 del artículo 177 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el numeral 3 del artículo 177 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Verónica Bermúdez Torres, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 8, numeral 1, fracción XV del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el artículo 8, numeral 1, fracción XV del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 8 de mayo de 2018*
+
+**Artículo Único.-** Se reforman la fracción II del numeral 1 del artículo 48; el numeral 1 del artículo 49 y la fracción II del numeral 1 del artículo 195 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbrica.
