@@ -3,12 +3,12 @@ title: Ley Nacional de Ejecución Penal
 abbreviation: LNEP
 slug: lnep
 published_dof: 2016-06-16
-last_reform_dof: null
+last_reform_dof: 2018-05-09
 articles: 207
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
-archived: https://web.archive.org/web/20170224060938/http://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
-source_sha256: db36964d0b7b0905d03124242c68c10553343fd696b6a4f4bdef0309c4c038ac
-retrieved: 2017-02-24
+archived: https://web.archive.org/web/20240405093559/https://www.diputados.gob.mx/LeyesBiblio/doc/LNEP.doc
+source_sha256: 1b0c02d1bf87f9183458b21f6c50559b92042072e3d46fc9d17b29f0020619ca
+retrieved: 2024-04-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnep.htm
 history_since: 2016-06-16
 ---
@@ -19,9 +19,7 @@ TEXTO VIGENTE
 
 Nueva Ley publicada en el Diario Oficial de la Federación el 16 de junio de 2016
 
-> Notas de vigencia:
-> Las fracciones III y X y el párrafo séptimo del artículo 10; los artículos 26 y 27; fracción II del artículo 28; fracción VII del artículo 108; los artículos 146, 147, 148, 149, 150 y 151 de esta Ley, publicados en el DOF 16-06-2016, entrarán en vigor de conformidad con lo que establece el párrafo primero del Artículo Segundo Transitorio de la misma Ley Nacional de Ejecución Penal.
-> Los artículos 31, 32, 33, 34, 35, 36, 59, 60, 61, 75, 77, 78, 80, 82, 83, 86, 91, 92, 93, 94, 95, 96, 97, 98, 99, 128, 136, 145, 153, 165, 166, 169, 170, 171, 172, 173, 174, 175, 176, 177, 178, 179, 180, 181, 182, 183, 184, 185, 186, 187, 188, 189, 192, 193, 194, 195, 200, 201, 202, 203, 204, 205, 206 y 207 de esta Ley, publicados en el DOF 16-06-2016, entrarán en vigor de conformidad con lo que establece el párrafo segundo del Artículo Segundo Transitorio de la misma Ley Nacional de Ejecución Penal.
+Declaración de invalidez de artículos por Sentencia de la SCJN DOF 09-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2083,7 +2081,9 @@ Esta obligación quedará a cargo de las autoridades encargadas de llevar a cabo
 
 Reducción de obligaciones en el régimen de supervisión
 
-Las personas sentenciadas que se encuentren en los supuestos de libertad condicional podrán solicitar la reducción de obligaciones en el régimen de supervisión, siempre y cuando se hubieren dedicado de forma exclusiva a actividades productivas, educativas, culturales o deportivas no remuneradas. En el caso de las actividades culturales y deportivas, el sentenciado deberá acreditar participar en la difusión, promoción, representación, y en su caso, competencias en dichas actividades. En el caso de actividades educativas, se deberá acreditar la obtención de grados académicos.
+Las personas sentenciadas que se encuentren en los supuestos de libertad condicional podrán solicitar la reducción de obligaciones en el régimen de supervisión, siempre y cuando se hubieren dedicado [de forma exclusiva] a actividades productivas, educativas, culturales o deportivas no remuneradas. En el caso de las actividades culturales y deportivas, el sentenciado deberá acreditar participar en la difusión, promoción, representación, y en su caso, competencias en dichas actividades. En el caso de actividades educativas, se deberá acreditar la obtención de grados académicos.
+
+*Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 09-05-2018 (En la porción normativa que indica “de forma exclusiva”)*
 
 ##### Artículo 140.
 
@@ -2938,3 +2938,51 @@ Para tal efecto, la autoridad jurisdiccional requerirá a la Autoridad Penitenci
 Ciudad de México, a 14 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Juan Manuel Celis Aguirre, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 61/2016, así como los Votos Particular del Ministro Arturo Zaldívar Lelo de Larrea y Concurrente del Ministro Javier Laynez Potisek.
+
+*Publicada en el Diario Oficial de la Federación el 9 de mayo de 2018*
+
+ACCIÓN DE INCONSTITUCIONALIDAD 61/2016
+
+PROMOVENTE: COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
+
+MINISTRO PONENTE: ARTURO ZALDÍVAR LELO DE LARREA
+
+SECRETARIAS: ANA MARIA IBARRA OLGUÍN
+
+FABIANA ESTRADA TENA
+
+COLABORADOR: RICARDO LATAPIE ALDANA
+
+Ciudad de México. Acuerdo del Tribunal Pleno de la Suprema Corte de Justicia de la Nación, correspondiente al cuatro de abril de dos mil diecisiete.
+
+………
+
+Por lo expuesto y fundado, se resuelve:
+
+**PRIMERO.** Es procedente y parcialmente fundada la acción de inconstitucionalidad 61/2016.
+
+**SEGUNDO.** Se desestima la acción de inconstitucionalidad respecto de la impugnación de los artículos 137, párrafo segundo, en la porción normativa “Excepcionalmente, cuando las condiciones económicas y familiares del beneficiario lo permitan, éste cubrirá a la Autoridad Penitenciaria el costo del dispositivo”, y 144, fracción I, en las porciones normativas “de doce años de edad” y de “discapacidad”, de la Ley Nacional de Ejecución Penal, publicada en el Diario Oficial de la federación el dieciséis de junio de dos mil dieciséis.
+
+**TERCERO.** Se reconoce la validez de los artículos 36, párrafo tercero y 141, fracción VII, de la Ley Nacional de Ejecución Penal, publicada en el Diario Oficial de la Federación el dieciséis de junio de dos mil dieciséis.
+
+**CUARTO.** Se declara la invalidez del artículo 139 en la porción normativa “de forma exclusiva” de la Ley Nacional de Ejecución Penal, publicada en el Diario Oficial de la Federación el dieciséis de junio de dos mil dieciséis, en los términos precisados en el considerando quinto de esta sentencia.
+
+**QUINTO.** La declaración de invalidez decretada en este fallo surtirá sus efectos a partir de la notificación de los puntos resolutivos de esta sentencia al Congreso de la Unión, para los efectos precisados en su considerando sexto.
+
+**SEXTO.** Publíquese esta resolución en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación.
+
+Notifíquese; haciéndolo por medio de oficio a las partes y, en su oportunidad, archívese el expediente.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+………
+
+Firman el señor Ministro Presidente y el señor Ministro Ponente, con el Secretario General de Acuerdos que autoriza y da fe.
+
+El Presidente, Ministro Luis María Aguilar Morales.- Rúbrica.- El Ponente, Ministro Arturo Zaldívar Lelo de Larrea.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
+
+LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de veintisiete fojas útiles, concuerda fiel y exactamente con el original de la sentencia del cuatro de abril de dos mil diecisiete, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 61/2016. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a dieciocho de abril de dos mil dieciocho.- Rúbrica.
