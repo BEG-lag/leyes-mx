@@ -3,21 +3,22 @@ title: Ley Federal de Producción, Certificación y Comercio de Semillas
 abbreviation: LFPCCS
 slug: lfpccs
 published_dof: 2007-06-15
-last_reform_dof: null
+last_reform_dof: 2018-05-11
 articles: 42
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc
-archived: https://web.archive.org/web/20130626034119/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS.doc
-source_sha256: 160a26d3f7ccddc3d542d2bc9442fb2f68c4aeaf79ebb13848c33a20fdb8b2bc
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPCCS_110518.doc
+source_sha256: a5d0eee42c58c31b4e5ab0f8b4c00a42dc7b5fda3ec3d3b4dfe273fe5dc4c68d
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpccs.htm
 history_since: 2007-06-15
 ---
 
 # LEY FEDERAL DE PRODUCCIÓN, CERTIFICACIÓN Y COMERCIO DE SEMILLAS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 15 de junio de 2007
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 15 de junio de 2007
+Última reforma publicada DOF 11-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -143,7 +144,9 @@ IX. Promover la producción de semillas, dando prioridad a la de los cultivos co
 
 X. Promover y aceptar donativos, aportaciones, asignaciones y demás recursos para el Fondo de Apoyos e Incentivos al Sistema Nacional de Semillas;
 
-XI. Promover y apoyar la conformación y consolidación de organizaciones, asociaciones y empresas productoras y distribuidoras de semillas;
+XI. Promover y apoyar la conformación y consolidación de organizaciones, asociaciones y empresas nacionales productoras y distribuidoras de semillas;
+
+*Fracción reformada DOF 11-05-2018*
 
 XII. Promover y coordinar el establecimiento y operación del Sistema Nacional de Semillas y administrar el Fondo de Apoyos e Incentivos al Sistema Nacional de Semillas;
 
@@ -335,7 +338,9 @@ Las prioridades para la investigación que se establezcan en el Programa Naciona
 
 Para la utilización de los recursos provenientes del Fondo, de acuerdo a lo establecido en el párrafo anterior, será necesaria la presentación de proyectos específicos sujetos a un proceso de selección y evaluación conforme a los términos de referencia y reglas de operación que establezca la Secretaría.
 
-En los programas para el desarrollo de la investigación, capacitación, extensión y vinculación en materia de semillas, se incluirá, entre otros aspectos, la formación de recursos humanos, la creación y fortalecimiento de la capacidad nacional en materia de semillas, la generación de nuevas y mejores variedades vegetales acordes a las demandas del mercado y los requerimientos agronómicos, el aprovechamiento de variedades de uso común sobresalientes, así como al desarrollo de métodos de análisis, conservación, calificación y tecnología de semillas.
+En los programas para el desarrollo de la investigación, capacitación, extensión y vinculación en materia de semillas, se incluirá, entre otros aspectos, la formación de recursos humanos y redes de conocimiento para la generación de empresas semilleras nacionales con apoyo de Instituciones de Enseñanza Superior y Tecnológica y Centros de Investigación, la creación y fortalecimiento de la capacidad nacional en materia de semillas, la generación de nuevas y mejores variedades vegetales acordes a las demandas del mercado y los requerimientos agronómicos, el aprovechamiento de variedades de uso común sobresalientes, así como al desarrollo de métodos de análisis, conservación, calificación y tecnología de semillas.
+
+*Párrafo reformado DOF 11-05-2018*
 
 ### Artículo 19.
 
@@ -594,3 +599,21 @@ e) Los bienes que formen parte de la liquidación, serán enajenados prioritaria
 México, D.F., a 26 de abril de 2007.- Dip. Maria Elena Alvarez Bernal, Vicepresidenta.- Sen. Manlio Fabio Beltrones Rivera, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los doce días del mes de junio de dos mil siete.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Francisco Javier Ramírez Acuña.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 4 y 18 de la Ley Federal de Producción, Certificación y Comercio de Semillas.
+
+*Publicado en el Diario Oficial de la Federación el 11 de mayo de 2018*
+
+**Artículo Único.-** Se reforman la fracción XI del artículo 4 y el cuarto párrafo del artículo 18 de la Ley Federal de Producción, Certificación y Comercio de Semillas, para quedar como sigue:
+
+……..
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de marzo de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
