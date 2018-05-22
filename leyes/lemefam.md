@@ -3,21 +3,23 @@ title: Ley de Educación Militar del Ejército, Fuerza Aérea y Guardia Nacional
 abbreviation: LEMEFAM
 slug: lemefam
 published_dof: 2005-12-23
-last_reform_dof: null
+last_reform_dof: 2018-05-22
 articles: 51
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc
-archived: https://web.archive.org/web/20130626011443/http://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM.doc
-source_sha256: c109e43d7683de9785288d958a8d55ae51ef9401dddfd6ff01f3ce55ff35607e
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LEMEFAM_220518.doc
+archived: https://web.archive.org/web/20181105065409/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LEMEFAM_220518.doc
+source_sha256: 44b4f95a62d641dbaa0815a2fae64c44d0a094801f55d1cda25f35d895326c92
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lemefam.htm
 history_since: 2005-12-23
 ---
 
 # LEY DE EDUCACIÓN MILITAR DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 23 de diciembre de 2005
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 23 de diciembre de 2005
+Última reforma publicada DOF 22-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,7 +39,9 @@ LEY DE EDUCACIÓN MILITAR DEL EJÉRCITO Y FUERZA AÉREA MEXICANOS
 
 #### Artículo 1.
 
-La presente Ley tiene por objeto regular la Educación que imparte la Secretaría de la Defensa Nacional, orientada al conocimiento y aplicación de la ciencia y el arte militar, así como otras afines a las necesidades del Ejército y Fuerza Aérea Mexicanos.
+La presente Ley tiene por objeto regular la Educación que imparte la Secretaría de la Defensa Nacional, orientada al conocimiento y aplicación de la ciencia y el arte militar, así como otras afines a las necesidades del Ejército y Fuerza Aérea Mexicanos, aplicable en igualdad de oportunidades y de trato entre mujeres y hombres.
+
+*Párrafo reformado DOF 22-05-2018*
 
 La aplicación de esta Ley corresponde a la Secretaría de la Defensa Nacional, por conducto de la Dirección General de Educación y Rectoría de la Universidad del Ejército y Fuerza Aérea.
 
@@ -235,7 +239,9 @@ La evaluación del proceso educativo estará dirigida a diagnosticar el cumplimi
 
 #### Artículo 28.
 
-El proceso de admisión a las Instituciones de Educación Militar se señalará en el reglamento respectivo de esta Ley.
+El proceso de admisión a las Instituciones de Educación Militar se señalará en el reglamento respectivo de esta Ley, en el que se deberá promover la igualdad de oportunidades entre mujeres y hombres.
+
+*Artículo reformado DOF 22-05-2018*
 
 #### Artículo 29.
 
@@ -360,3 +366,21 @@ Los nacionales civiles o extranjeros que realicen estudios en el Sistema Educati
 México, D.F., a 10 de noviembre de 2005.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Yolanda E. González Hernández, Secretaria.- Dip. Patricia Garduño Morales, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los dieciséis días del mes de diciembre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 1 y 28 de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 22 de mayo de 2018*
+
+**Artículo Único.-** Se reforman los artículos 1, párrafo primero y 28 de la Ley de Educación Militar del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 5 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
