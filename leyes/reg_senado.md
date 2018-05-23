@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2017-12-19
+last_reform_dof: 2018-05-23
 articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_191217.doc
-archived: https://web.archive.org/web/20180107121519/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_191217.doc
-source_sha256: 3f08831e5e3f87ee9755e19cf749dd89e4c6ffda28c2121390241043bc452231
-retrieved: 2018-01-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_230518.doc
+archived: https://web.archive.org/web/20181105071836/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_230518.doc
+source_sha256: a9b12a30a7f094653b9f7e3038d48fd8484fba8e188ba874a260c44da9ea1f4d
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 19-12-2017
+Últimas reformas publicadas DOF 23-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -835,7 +835,9 @@ XVI. Efemérides.
 
 1\. La solicitud para incluir un asunto en el Orden del Día se remite al Presidente, con la indicación del grupo parlamentario, senador o senadores que lo promueven, observando los siguientes requisitos:
 
-I. Se presenta por escrito a más tardar a las 20:00 horas del día anterior a la sesión; y
+I. Se presenta por escrito a más tardar a las 18:00 horas del día anterior a la sesión, y
+
+*Fracción reformada DOF 06-04-2018*
 
 II. Se acompaña con el correspondiente archivo electrónico y una versión impresa firmada por el autor o autores.
 
@@ -1341,6 +1343,14 @@ IV. Concluidas las intervenciones se consulta al Pleno si es de aprobarse o no l
 
 2\. Los integrantes de las juntas directivas deben formar parte de distintos grupos parlamentarios, en atención a los criterios de pluralidad, equidad de género, proporcionalidad, experiencia e idoneidad.
 
+3\. Una vez instalada, si por cualquier circunstancia hubiere cambios en su conformación, ninguna comisión podrá permanecer sin presidente por más de treinta días hábiles.
+
+4\. Cuando en el transcurso de la Legislatura una comisión quede sin presidente, el grupo parlamentario al que pertenecía el presidente anterior, notificará dentro de los quince días hábiles siguientes a la vacante, a la Mesa, señalando la propuesta de quien lo sustituya.
+
+5\. De no recibir el aviso a que hace referencia el párrafo anterior a los treinta días de la vacante, la Mesa hará un exhorto al grupo parlamentario correspondiente, y de transcurrir quince días hábiles más, hará un exhorto mediante publicación en la Gaceta Parlamentaria. De no atenderse este exhorto, la Mesa aceptará propuestas de otros grupos parlamentarios y las someterá a consideración del pleno.
+
+*Artículo reformado DOF 23-05-2018*
+
 ##### Artículo 129.
 
 1\. La Junta Directiva tiene las atribuciones siguientes:
@@ -1511,7 +1521,9 @@ III. Revisar y evaluar, en lo que corresponde, el informe sobre el estado que gu
 
 ##### Artículo 139.
 
-1\. Las reuniones de las comisiones son ordinarias y extraordinarias. Para las primeras se emite convocatoria al menos con cuarenta y ocho horas previas a su realización, mediante la publicación respectiva en la Gaceta y el envío directo a cada integrante.
+1\. Las reuniones de las comisiones son ordinarias y extraordinarias. Para las primeras se emite convocatoria con una anticipación mínima de setenta y dos horas, mediante la publicación en la Gaceta, y el envío directo a cada integrante.
+
+*Numeral reformado DOF 23-05-2018*
 
 2\. Durante los recesos del Senado, las reuniones ordinarias se convocan cuando menos con cinco días de anticipación.
 
@@ -1640,6 +1652,22 @@ V. Concluida la discusión de un proyecto de dictamen o resolución, se procede 
 2\. Si resulta empate por segunda vez, se trata el asunto en una reunión posterior, previo acuerdo de la comisión.
 
 3\. Si el empate persiste en la segunda reunión de la comisión, se informa de ello a la Mesa para justificar el retraso en la presentación del dictamen o para los efectos conducentes.
+
+4\. Las Presidencias de las Comisiones Unidas deberán, atendiendo a lo establecido en el numeral 3 del artículo 178, elaborar el proyecto de dictamen, considerando las opiniones, argumentos o estudios que presenten los integrantes de las mismas.
+
+*Numeral adicionado DOF 23-05-2018*
+
+5\. El dictamen de Comisiones Unidas deberá estar firmado por todos los senadores integrantes presentes. Los que lo hayan rechazado podrán adherir al dictamen sus votos particulares.
+
+*Numeral adicionado DOF 23-05-2018*
+
+6\. El dictamen que aprueben las Comisiones Unidas deberá ser uno sólo, aprobado por el voto mayoritario de los senadores presentes de cada una de las comisiones.
+
+*Numeral adicionado DOF 23-05-2018*
+
+7\. En caso de empate en Comisiones Unidas, se someterá el dictamen a una segunda ronda de votación; si después de esta persiste el empate, se enviará a la Mesa Directiva a efecto de que someta el dictamen al pleno.
+
+*Numeral adicionado DOF 23-05-2018*
 
 ##### Artículo 152.
 
@@ -2221,11 +2249,15 @@ VIII. Lugar y fecha de su emisión.
 
 1\. Las iniciativas y proyectos turnados a comisiones son dictaminados dentro de un plazo no mayor a treinta días hábiles contados a partir del siguiente al de la recepción del turno, con las salvedades que establece este Reglamento.
 
-2\. Cuando la trascendencia o la complejidad de una iniciativa o proyecto lo hagan conveniente, la Mesa puede disponer un plazo mayor al señalado en el párrafo anterior.
+2\. Cuando la trascendencia o la complejidad de una iniciativa o proyecto lo hagan conveniente, la Mesa podrá otorgar un plazo mayor al señalado en el párrafo anterior.
 
-3\. De igual forma, dentro de los diez días hábiles posteriores a la recepción del turno, las comisiones dictaminadoras pueden pedir al Presidente, mediante escrito fundado y motivado, la ampliación de los plazos señalados en este artículo hasta por la mitad del tiempo que les haya correspondido. La Mesa resuelve lo conducente e informa al Pleno en la siguiente sesión.
+3\. Dentro del mismo plazo mencionado en el numeral 1 de este artículo, las comisiones dictaminadoras pueden pedir al Presidente, mediante escrito fundado y motivado, la ampliación de los plazos señalados en este artículo hasta por sesenta días hábiles, siendo posible sólo una prórroga otorgada. La Mesa deberá resolver lo conducente en plazo no mayor a cinco días hábiles a partir de la recepción del escrito e informar al Pleno en la siguiente sesión.
 
-4\. Para efectos del cómputo de los plazos para dictaminar, los días hábiles incluyen los recesos legislativos, en los términos de este Reglamento.
+4\. Para efectos del cómputo de los plazos mencionados, los días hábiles incluyen los recesos legislativos, en los términos de este Reglamento.
+
+5\. El plazo máximo para dictaminar tratándose de lo previsto por el párrafo 2 del presente artículo, no podrá exceder de trescientos sesenta y cinco días naturales, a partir de la fecha en que fue turnada a la comisión coordinadora respectiva.
+
+*Artículo reformado DOF 13-04-2018*
 
 ##### Artículo 213.
 
@@ -2233,11 +2265,13 @@ VIII. Lugar y fecha de su emisión.
 
 ##### Artículo 214.
 
-1\. Transcurridos veinte días hábiles del plazo para dictaminar, el Presidente emite directamente excitativa a las comisiones que corresponda, en los términos del artículo 67, párrafo 1, inciso g), de la Ley. De haberse establecido un plazo mayor, la excitativa se hará cuando transcurran las dos terceras partes del mismo.
+1\. Si transcurre el plazo para dictaminar mencionado en los numerales 1, 2 y 3 del artículo 212, sin que se emita dictamen, el Presidente de la Mesa Directiva, dentro de los siguientes diez días hábiles, deberá emitir excitativa a la comisión que corresponda, para que presente su dictamen en un último plazo de veinte días hábiles.
 
-2\. Si transcurre el plazo y, en su caso, la prórroga, sin que se emita dictamen, los senadores pueden solicitar al Presidente se excite nuevamente a las comisiones a hacerlo; el Presidente establece un nuevo plazo de diez días hábiles para dar cumplimiento a la excitativa.
+2\. Lo anterior, sin menoscabo de que cualquier senador podrá solicitar al Presidente de la Mesa Directiva que emita la excitativa correspondiente, conforme a los plazos mencionados.
 
-3\. En los casos de iniciativas presentadas por otros sujetos con derecho a ello o de los proyectos enviados por la Cámara de Diputados, las excitativas pueden ser solicitadas por el senador que así lo estima pertinente.
+3\. En los casos de iniciativas presentadas por otros sujetos con derecho a ello o de los proyectos enviados por la Cámara de Diputados, las excitativas pueden ser solicitadas por el senador que así lo estime pertinente.
+
+*Artículo reformado DOF 13-04-2018*
 
 ##### Artículo 215.
 
@@ -2263,11 +2297,21 @@ IV. Comisión o comisiones a las que se turnó la iniciativa, proyecto o proposi
 
 ##### Artículo 217.
 
-1\. Vencidos los plazos y prórrogas sin que se presente dictamen ni exista causa justificada para ello, a solicitud del o los proponentes, el Presidente por única vez reasigna el turno dirigiéndolo a la comisión o comisiones dictaminadoras que resulten pertinentes. El plazo para dictaminar no es mayor a treinta días hábiles, sin posibilidad de prórroga.
+1\. Vencidos los plazos y prórrogas sin que se presente dictamen ni exista causa justificada para ello se tendrá por precluida la facultad de la comisión para hacerlo.
 
-2\. En los casos de las iniciativas, proyectos o proposiciones presentados por los otros sujetos legitimados para ello, distintos a los senadores, el Presidente procede en los términos señalados en el párrafo anterior.
+2\. Una vez precluido el derecho de la comisión coordinadora para presentar su dictamen, el Presidente de la Mesa Directiva comunicará por escrito a la comisión que resulte pertinente para que proceda a la elaboración del dictamen en el plazo improrrogable de veinte días hábiles.
 
-3\. Cuando las comisiones a las que se reasignó el turno no presentan dictamen en el plazo establecido, el Presidente les retira inmediatamente el asunto y en sus términos lo somete directamente al Pleno, a más tardar en alguna de las dos sesiones ordinarias siguientes. En la tramitación de estos asuntos ante el Pleno se observan las reglas aplicables a los dictámenes, previstas en la Ley y este Reglamento.
+3\. Si transcurrido dicho plazo no se emitiera dictamen el Presidente de la Mesa Directiva instruirá la publicación de la iniciativa o proyecto en la Gaceta Parlamentaria con el señalamiento de que dicha iniciativa o proyecto no han sido dictaminados.
+
+4\. En los casos de las iniciativas o proyectos presentados por los otros sujetos legitimados para ello, distintos a los senadores, el Presidente procederá en los términos señalados en el párrafo anterior.
+
+5\. En el caso de las iniciativas a que se refiere la fracción IV del artículo 71 de la Constitución la Mesa Directiva resolverá lo conducente.
+
+6\. A partir de la publicación en la Gaceta Parlamentaria de la iniciativa o proyecto no dictaminados, la Mesa Directiva dentro de las tres sesiones ordinarias siguientes, deberá incluir dicha iniciativa o proyecto en el Orden del día, en los términos que fueron presentados y someterlos a discusión y votación del Pleno en la sesión que corresponda a la inclusión del Orden del día de dichos asuntos
+
+7\. En la tramitación de estos asuntos ante el Pleno se observarán las reglas aplicables a los dictámenes, previstas en la Constitución, en la Ley y este Reglamento.
+
+*Artículo reformado DOF 13-04-2018*
 
 ##### Artículo 218.
 
@@ -2425,7 +2469,9 @@ IX. Derogada
 
 *Fracción derogada DOF 14-03-2017*
 
-X. Autorizar convenios amistosos y resolver, en su caso, los conflictos sobre límites entre entidades federativas; y
+X. Autorizar los convenios amistosos que, sobre sus respectivos límites celebren las entidades federativas; y
+
+*Fracción reformada DOF 23-05-2018*
 
 XI. Realizar las demás funciones y actividades que le atribuyan de manera exclusiva la Constitución y las leyes.
 
@@ -2693,15 +2739,21 @@ Derogado
 
 *Artículo derogado DOF 14-03-2017*
 
-#### SECCION NOVENA · DE LA AUTORIZACION DE CONVENIOS Y DE SOLUCION DE CONFLICTOS SOBRE LIMITES ENTRE ENTIDADES FEDERATIVAS
+#### SECCION NOVENA · DE LA AUTORIZACIÓN DE CONVENIOS AMISTOSOS SOBRE LÍMITES ENTRE ENTIDADES FEDERATIVAS
+
+*Denominación de la Sección reformada DOF 23-05-2018*
 
 ##### Artículo 265.
 
-1\. La intervención del Senado en materia de límites entre entidades federativas está a lo dispuesto en los artículos 46 y 76, fracciones X y XI, de la Constitución, la ley reglamentaria correspondiente y este Reglamento.
+1\. La intervención del Senado en materia de límites entre entidades federativas está a lo dispuesto en los artículos 46 y 76, fracción X, de la Constitución, la ley reglamentaria correspondiente y este Reglamento.
+
+*Numeral reformado DOF 23-05-2018*
 
 2\. Los convenios amistosos que presentan las entidades federativas para su aprobación por el Senado, son turnados por el Presidente de la Mesa a la comisión competente.
 
-3\. A falta de acuerdo, el Senado resuelve en forma definitiva los conflictos de límites entre entidades federativas que así lo solicitan.
+3\. (Se deroga)
+
+*Numeral derogado DOF 23-05-2018*
 
 #### SECCIÓN DÉCIMA · DE LAS COMPARECENCIAS DE AUTORIDADES O SERVIDORES PÚBLICOS A SOLICITUD DE LA COMISIÓN NACIONAL DE LOS DERECHOS HUMANOS
 
@@ -3209,7 +3261,7 @@ III. Los informes o documentos que remitan los senadores a título personal se p
 
 ##### Artículo 309.
 
-1\. De conformidad con el artículo 133 de la Ley, el Senado tiene un órgano oficial denominado “Diario de los Debates”, donde consta la siguiente información de las sesiones del Pleno:
+1\. De conformidad con el artículo 142 de la Ley, el Senado tiene un órgano oficial denominado “Diario de los Debates”, donde consta la siguiente información de las sesiones del Pleno:
 
 I. Lugar, fecha y hora del inicio y término de cada sesión;
 
@@ -3217,27 +3269,31 @@ II. Carácter de la sesión;
 
 III. Declaratoria de quórum;
 
-IV. Orden del Día;
+IV. Sumario;
 
-V. Nombre del Presidente y de quienes presidan la sesión durante su desarrollo;
+V. Orden del Día;
 
-VI. Copia fiel del acta de la sesión anterior;
+VI. Nombre del Presidente y de quienes presidan la sesión durante su desarrollo;
 
-VII. Transcripción de los debates en el orden en que se realizan;
+VII. Copia fiel del acta de la sesión anterior;
 
-VIII. Intervenciones de los senadores en tribuna y desde los escaños;
+VIII. Transcripción de los debates en el orden en que se realizan;
 
-IX. Textos leídos;
+IX. Intervenciones de los senadores en tribuna y desde los escaños;
 
-X. Textos no leídos cuya inserción ordenan el Presidente o el Pleno;
+X. Textos leídos;
 
-XI. Documentos a los que se dé turno;
+XI. Textos no leídos cuya inserción ordenan el Presidente o el Pleno;
 
-XII. Propuestas y resoluciones aprobadas;
+XII. Documentos a los que se dé turno;
 
-XIII. Dictámenes y votos particulares; y
+XIII. Propuestas y resoluciones aprobadas;
 
-XIV. Resultado de las votaciones.
+XIV. Dictámenes y votos particulares; y
+
+XV. Resultado de las votaciones.
+
+*Numeral reformado DOF 23-05-2018*
 
 2\. El Diario de los Debates se publica dentro de los cinco días hábiles posteriores al término de la sesión, en medio impreso y en la página electrónica del Senado en Internet.
 
@@ -3472,3 +3528,105 @@ Ciudad de México, a 7 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presi
 **ÚNICO.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 7 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 73 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 6 de abril de 2018*
+
+**ARTÍCULO ÚNICO.-** Se reforma la fracción I del numeral 1 del artículo 73 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 212, 214 y 217 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2018*
+
+**Artículo Único.** Se reforman los artículos 212, 214 y 217 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**TRANSITORIOS**
+
+**Artículo Primero.** El presente Decreto entrará en vigor a los noventa días siguientes de su publicación en el Diario Oficial de la Federación.
+
+**Artículo Segundo.** Se derogan todas aquellas disposiciones que contravengan el presente Decreto.
+
+Ciudad de México, a 3 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 230, 265 y la denominación de la Sección Novena del Capítulo Segundo del Título Octavo, del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2018*
+
+**Artículo Único.-** Se reforman los artículos 230, fracción X; 265, párrafo 1, y el nombre de la Sección Novena del Capítulo Segundo del Título Octavo, con la denominación: “DE LA AUTORIZACIÓN DE CONVENIOS AMISTOSOS SOBRE LÍMITES ENTRE ENTIDADES FEDERATIVAS”; y se deroga el párrafo 3 del artículo 265, todos del Reglamento del Senado de la República, para quedar como sigue
+
+……..
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se adicionan los numerales 4, 5, 6 y 7 al artículo 151 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2018*
+
+SE ADICIONAN LOS NUMERALES 4, 5, 6 Y 7 AL ARTICULO 151 DEL REGLAMENTO DEL SENADO DE LA REPUBLICA.
+
+**ARTICULO TRANSITORIO**
+
+**ÚNICO:** El presente Decreto entrará en vigor a los ciento veinte días siguientes de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 139 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2018*
+
+**ARTÍCULO ÚNICO.-** Se REFORMA el artículo 139 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**ARTICULO TRANSITORIO**
+
+**ÚNICO:** El presente Decreto entrará en vigor a los ciento veinte días siguientes de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 128 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el artículo 128 del Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Decreto entrará en vigor a los ciento veinte días siguientes de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 309 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 23 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el párrafo 1 del artículo 309 y se adiciona una nueva fracción IV al mismo párrafo, recorriéndose en su orden las subsecuentes, todos del Reglamento del Senado de la República, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**PRIMERO.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
