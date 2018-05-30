@@ -3,12 +3,12 @@ title: Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitució
 abbreviation: LRART6 MDR
 slug: lrart6_mdr
 published_dof: 2015-11-04
-last_reform_dof: null
+last_reform_dof: 2018-05-30
 articles: 42
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_041115.doc
-archived: https://web.archive.org/web/20160328121302/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt6_MDR_041115.doc
-source_sha256: c73027b3a41a624c54bd8d4acd79780293c973d9c601efac435cb7484f2e7214
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRArt6_MDR_300518.doc
+archived: https://web.archive.org/web/20181105070407/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRArt6_MDR_300518.doc
+source_sha256: 5d4459230fded6c7c33401473668492ef261927876e0b0b51cc5f9e6cadc3e81
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrart6_mdr.htm
 history_since: 2015-11-04
 ---
@@ -17,7 +17,7 @@ history_since: 2015-11-04
 
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 4 de noviembre de 2015
+Última reforma publicada DOF 30-05-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,13 +57,17 @@ IV. Productor independiente: La persona, física o moral, que genere y sea respo
 
 Toda persona podrá ejercer el derecho de réplica respecto de la información inexacta o falsa que emita cualquier sujeto obligado previsto en esta Ley y que le cause un agravio.
 
-Cuando la persona física afectada se encuentre imposibilitada para ejercer por sí misma el derecho o hubiere fallecido, lo podrá hacer el cónyuge, concubino, conviviente o parientes consanguíneos en línea directa ascendente o descendente hasta el segundo grado. En caso de que exista más de una persona legitimada para hacer valer el derecho de réplica, el primero en presentar la solicitud será el que ejercerá dicho derecho. En materia electoral, el derecho de réplica sólo podrá ser ejercida por el afectado.
+Cuando la persona física afectada se encuentre imposibilitada para ejercer por sí misma el derecho o hubiere fallecido, lo podrá hacer el cónyuge, concubino, conviviente o parientes consanguíneos en línea directa ascendente o descendente hasta el segundo grado. En caso de que exista más de una persona legitimada para hacer valer el derecho de réplica, el primero en presentar la solicitud será el que ejercerá dicho derecho. [En materia electoral, el derecho de réplica sólo podrá ser ejercida por el afectado.]
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018 (En la porción normativa que indica “En materia electoral, el derecho de réplica sólo podrá ser ejercida por el afectado”)*
 
 Las personas morales ejercerán el derecho de réplica a través de su representante legal.
 
 Cuando el derecho de réplica se ejerza ante los sujetos obligados operados o administrados por pueblos o comunidades indígenas, el procedimiento se seguirá de conformidad con las condiciones que determinen sus propias formas de organización, en tanto no contravengan los principios que establece la Constitución, esta Ley y las demás aplicables.
 
-Los partidos políticos, los precandidatos y los candidatos a puestos de elección popular, debidamente registrados ante las instancias electorales correspondientes, podrán ejercer el derecho de réplica respecto de la información inexacta o falsa que difundan los medios de comunicación en términos de lo dispuesto por esta Ley. Tratándose de los sujetos a que hace referencia este párrafo y en los periodos que la Constitución y la legislación electoral prevean para las precampañas y campañas electorales todos los días se considerarán hábiles.
+Los partidos políticos, los precandidatos y los candidatos a puestos de elección popular, debidamente registrados ante las instancias electorales correspondientes, podrán ejercer el derecho de réplica respecto de la información inexacta o falsa que difundan los medios de comunicación en términos de lo dispuesto por esta Ley. Tratándose de los sujetos a que hace referencia este párrafo y en los periodos que la Constitución y la legislación electoral prevean [para las precampañas y campañas electorales] todos los días se considerarán hábiles.
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018 (En la porción normativa que indica “para las precampañas y campañas electorales”)*
 
 ### Artículo 4.
 
@@ -107,7 +111,9 @@ Los promoventes con capacidad de ejercicio podrán actuar por sí o por medio de
 
 Tratándose de transmisiones en vivo por parte de los prestadores de servicios de radiodifusión o que presten servicios de televisión y audio restringidos, si el formato del programa lo permitiera y a juicio del medio de comunicación es procedente la solicitud presentada por la persona legitimada para ejercer el derecho de réplica, ésta realizará la rectificación o respuesta pertinente durante la misma transmisión, en la extensión y términos previstos en esta Ley.
 
-Cuando no se actualice el supuesto previsto en el párrafo anterior, la persona que desee ejercer el derecho de réplica deberá presentar ante el sujeto obligado, en un plazo no mayor a cinco días hábiles, contados a partir del siguiente al de la publicación o transmisión de la información que se desea rectificar o responder, un escrito que contenga lo siguiente:
+Cuando no se actualice el supuesto previsto en el párrafo anterior, la persona que desee ejercer el derecho de réplica deberá presentar ante el sujeto obligado, en un plazo no mayor a quince días hábiles, contados a partir del siguiente al de la publicación o transmisión de la información que se desea rectificar o responder, un escrito que contenga lo siguiente:
+
+*Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018. Reformado DOF 30-05-2018*
 
 I. Nombre del peticionario;
 
@@ -167,9 +173,13 @@ II. Cuando no se ejerza en los plazos y términos previstos en esta Ley;
 
 III. Cuando no se limite a la aclaración de los datos o información que aludan a la persona, que sea inexacta o falsa y cuya difusión le ocasione un agravio;
 
-IV. Cuando sea ofensiva o contraria a las leyes;
+IV. [Cuando sea ofensiva o contraria a las leyes;]
 
-V. Cuando la persona no tenga interés jurídico en la información controvertida, en los términos previstos en esta Ley;
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018*
+
+V. [Cuando la persona no tenga interés jurídico en la información controvertida, en los términos previstos en esta Ley;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018*
 
 VI. Cuando la información previamente haya sido aclarada, siempre y cuando se le otorgue la misma relevancia que a la que le dio origen;
 
@@ -229,7 +239,9 @@ V. Pretensión que se deduzca en el procedimiento judicial en materia del derech
 
 VI. Relación sucinta de los hechos que fundamenten su petición;
 
-VII. Las pruebas que acrediten la existencia de la información que hubiera sido difundida por un medio de comunicación, agencia de noticias o productor independiente en los términos previstos por esta Ley; las que demuestren la falsedad o inexactitud de la información publicada; o las que demuestren el perjuicio que dicha información le hubiera ocasionado;
+VII. Las pruebas que acrediten la existencia de la información que hubiera sido difundida por un medio de comunicación, agencia de noticias o productor independiente en los términos previstos por esta Ley; las que demuestren la falsedad o inexactitud de la información publicada; [o las que demuestren el perjuicio que dicha información le hubiera ocasionado;]
+
+*Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 24-04-2018 (En la porción normativa que indica “o las que demuestren el perjuicio que dicha información le hubiera ocasionado;”)*
 
 VIII. Las consideraciones de derecho que estimare pertinentes y necesarias, en su caso, y
 
@@ -356,3 +368,73 @@ Corresponde a la Secretaría de Hacienda y Crédito Público la ejecución de la
 México, D.F., a 13 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Juan Manuel Celis Aguirre, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintinueve de octubre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### SENTENCIA dictada por el Tribunal Pleno de la Suprema Corte de Justicia de la Nación en la Acción de Inconstitucionalidad 122/2015 y sus acumuladas 124/2015 y 125/2015, así como el Voto Particular formulado por el Ministro José Fernando Franco González Salas.
+
+*Publicada en el Diario Oficial de la Federación el 24 de abril de 2018*
+
+ACCIÓN DE INCONSTITUCIONALIDAD 122/2015 Y SUS ACUMULADAS 124/2015 Y 125/2015
+
+PROMOVENTES: PARTIDO DE LA REVOLUCIÓN DEMOCRATICA, MORENA Y COMISIÓN NACIONAL DE DERECHOS HUMANOS
+
+PONENTE: MINISTRO JAVIER LAYNEZ POTISEK
+
+SECRETARIO: JOSÉ OMAR HERNÁNDEZ SALGADO
+
+COLABORARON: PAULA XIMENA MÉNDEZ AZUELA Y
+
+JOSÉ VLADIMIR DUARTE YAJIMOVICH
+
+Ciudad de México. El Tribunal Pleno de la Suprema Corte de Justicia de la Nación, en la sesión correspondiente al primero de febrero de dos mil dieciocho, emite la siguiente
+
+SENTENCIA
+
+Mediante la que se resuelven los autos relativos a la Acción de Inconstitucionalidad 122/2015 y sus acumuladas 124/2015 y 125/2015, promovidas por el Partido de la Revolución Democrática (PRD), Morena y la Comisión Nacional de Derechos Humanos (CNDH).
+
+……….
+
+SE RESUELVE
+
+**PRIMERO.** Son procedentes y parcialmente fundadas las presentes acciones de inconstitucionalidad acumuladas.
+
+**SEGUNDO.** Se desestima en la acción de inconstitucionalidad 122/2015, respecto de la impugnación de los artículos 19, fracciones VII y VIII, y 35 de la Ley Reglamentaria del artículo 6°, párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica.
+
+**TERCERO.** Se reconoce la validez de los artículos 2, fracción II, en la porción normativa “que sean inexactos o falsos, cuya divulgación le cause un agravio ya sea político, económico, en su honor, vida privada y/o imagen”; 3, párrafos primero, en la porción normativa “información inexacta o falsa que emita cualquier sujeto obligado previsto en esta Ley y que le cause un agravio”, segundo, en la porción normativa “En caso de que exista más de una persona legitimada para hacer valer el derecho de réplica, el primero en presentar la solicitud será el que ejercerá dicho derecho”, y último, en las porciones normativas “Los partidos políticos, los precandidatos y los candidatos a puestos de elección popular, debidamente registrados ante las instancias electorales correspondientes, podrán ejercer el derecho de réplica respecto de la información inexacta o falsa que difundan los medios de comunicación en términos de lo dispuesto por esta Ley. Tratándose de los sujetos a que hace referencia este párrafo y en los periodos que la Constitución y la legislación electoral prevean” y “todos los días se considerarán hábiles”; 4, párrafos primero, en la porción normativa “y cualquier otro emisor de información responsable del contenido original”, y segundo, en la porción normativa “y cualquier otro emisor de información, responsables del contenido original”; 7; 10, párrafo primero; 16; 17, en la porción normativa “información falsa o inexacta a sus suscriptores, en agravio de una persona”; 18; 19, fracciones I, II, III, en la porción normativa “Cuando no se limite a la aclaración de los datos o información que aludan a la persona, que sea inexacta o falsa”, y VI; 21, párrafo tercero, en la porción normativa “información falsa o inexacta”; 25, fracción VII, en la porción normativa “Las pruebas que acrediten la existencia de la información que hubiera sido difundida por un medio de comunicación, agencia de noticias o productor independiente en los términos previstos por esta Ley; las que demuestren la falsedad o inexactitud de la información publicada”; 26, fracción II; 27, en la porción normativa “a su costa”; 36, párrafo segundo; 37, en la porción normativa “inexacta o falsa”, 38; 39 y 40 de la Ley Reglamentaria del artículo 6°, párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica, así como del artículo 53, fracción IX, de la Ley Orgánica del Poder Judicial de la Federación, en términos del apartado VI de esta ejecutoria.
+
+**CUARTO.** Se reconoce la validez de los artículos 3, párrafo último, en la porción normativa “Los partidos políticos, los precandidatos y los candidatos a puestos de elección popular”; 10, párrafo segundo —con la salvedad indicada en el resolutivo quinto de esta sentencia—; 19, fracción III, en la porción normativa “y cuya difusión le ocasione un agravio”, y 37, en la porción normativa “partido político, precandidato o candidato a un cargo de elección popular”, de la Ley Reglamentaria del artículo 6°, párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica, conforme a las interpretaciones establecidas en el apartado VI, subtemas 2.6.3., 3.2. y 3.3. de la presente ejecutoria.
+
+**QUINTO.** Se declara la invalidez de los artículos 3, párrafos segundo, en la porción normativa: “En materia electoral, el derecho de réplica sólo podrá ser ejercida por el afectado”, y último, en la porción normativa: “para las precampañas y campañas electorales”; 10, párrafo segundo, en la porción normativa: “en un plazo no mayor a cinco días hábiles, contados a partir del siguiente al de la publicación o transmisión de la información que se desea rectificar o responder”; 19, fracciones, IV y V; 25, fracción VII, en la porción normativa: “o las que demuestren el perjuicio que dicha información le hubiera ocasionado;” de la Ley Reglamentaria del artículo 6°, párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica, en los términos del apartado VI de esta resolución.
+
+**SEXTO.** Las declaraciones de invalidez decretadas en este fallo surtirán efectos a partir del día siguiente al de la publicación de esta sentencia en el Diario Oficial de la Federación, salvo la relativa al artículo 10, párrafo segundo, en la porción normativa “en un plazo no mayor a cinco días hábiles, contados a partir del siguiente al de la publicación o transmisión de la información que se desea rectificar o responder”, misma que surtirá sus efectos a los noventa días naturales siguientes a dicha publicación, plazo dentro del cual el Congreso de la Unión deberá legislar para subsanar el vicio advertido, en los términos precisados en el último apartado de esta sentencia.
+
+**SÉPTIMO.** Publíquese esta sentencia en el Diario Oficial de la Federación y en el Semanario Judicial de la Federación y su Gaceta.
+
+Así lo resolvió el Pleno de la Suprema Corte de Justicia de la Nación:
+
+……….
+
+El señor Ministro Presidente Aguilar Morales declaró que el asunto se resolvió en los términos precisados, dejando a salvo el derecho de los señores Ministros de formular los votos que consideren pertinentes. Doy fe.
+
+Firman los señores Ministros Presidente y el Ponente con el Secretario General de Acuerdos que da fe.
+
+El Presidente de la Suprema Corte de Justicia de la Nación, Ministro Luis María Aguilar Morales.- Rúbrica.- El Ponente, Ministro Javier Laynez Potisek.- Rúbrica.- El Secretario General de Acuerdos, Rafael Coello Cetina.- Rúbrica.
+
+EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de sesenta y cuatro fojas útiles, concuerda fiel y exactamente con el original de la sentencia del primero de febrero de dos mil dieciocho, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 122/2015 y sus acumuladas 124/2015 y 125/2015. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- Ciudad de México, a veintiuno de marzo de dos mil dieciocho.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 10 de la Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica.
+
+*Publicado en el Diario Oficial de la Federación el 30 de mayo de 2018*
+
+**Artículo Único.-** Se reforma el segundo párrafo del artículo 10 de la Ley Reglamentaria del artículo 6o., párrafo primero, de la Constitución Política de los Estados Unidos Mexicanos, en materia del Derecho de Réplica, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 24 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Verónica Bermúdez Torres, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
