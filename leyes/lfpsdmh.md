@@ -3,21 +3,23 @@ title: Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de
 abbreviation: LFPSDMH
 slug: lfpsdmh
 published_dof: 2016-01-12
-last_reform_dof: null
-articles: 23
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc
-archived: https://web.archive.org/web/20170224055512/http://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH.doc
-source_sha256: c33a07bd476765c33ad2014b382cab4abee31d53616621d9f3f67795e58ef512
-retrieved: 2017-02-24
+last_reform_dof: 2018-06-01
+articles: 24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LFPSDMH_010618.doc
+archived: https://web.archive.org/web/20181105065552/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LFPSDMH_010618.doc
+source_sha256: 241f5e350bde907582ba77f4168f3541dcada3a6dabe0a58167b5ec42b9b9e64
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfpsdmh.htm
 history_since: 2016-01-12
 ---
 
 # LEY FEDERAL PARA PREVENIR Y SANCIONAR LOS DELITOS COMETIDOS EN MATERIA DE HIDROCARBUROS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 12 de enero de 2016
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 12 de enero de 2016
+Última reforma publicada DOF 01-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -39,7 +41,9 @@ LEY FEDERAL PARA PREVENIR Y SANCIONAR LOS DELITOS COMETIDOS EN MATERIA DE HIDROC
 
 ### Artículo 1.
 
-La presente Ley es de orden público y de aplicación en todo el territorio nacional en Materia de Fuero Federal; tiene por objeto establecer los delitos en particular y sanciones que serán aplicables en materia de hidrocarburos, petrolíferos o petroquímicos y demás activos.
+La presente Ley es de orden público y de aplicación en todo el territorio nacional en Materia de Fuero Federal; tiene por objeto establecer los delitos en particular y sanciones que serán aplicables en materia de hidrocarburos, petrolíferos o petroquímicos y demás activos, así como establecer las medidas necesarias para prevenir la comisión de los mismos o suspender sus efectos.
+
+*Artículo reformado DOF 01-06-2018*
 
 ### Artículo 2.
 
@@ -99,7 +103,9 @@ El Ministerio Público de la Federación y el Poder Judicial de la Federación, 
 
 ### Artículo 8.
 
-Se sancionará con pena de 15 a 25 años de prisión y multa de 15,000 a 25,000 días de salario mínimo vigente en el lugar de los hechos a quien:
+Se sancionará con pena de 20 a 30 años de prisión y multa de 20,000 a 25,000 veces el valor de la Unidad de Medida y Actualización vigente a quien:
+
+*Párrafo reformado DOF 18-05-2018*
 
 I. Sustraiga hidrocarburos, petrolíferos o petroquímicos, de ductos, vehículos, equipos, instalaciones o activos, sin derecho y sin consentimiento de asignatarios, contratistas, permisionarios, distribuidores o de quien pueda disponer de ellos con arreglo a la ley.
 
@@ -117,17 +123,27 @@ III. Altere o adultere hidrocarburos, petrolíferos o petroquímicos sin derecho
 
 Las conductas descritas en el presente artículo se sancionarán de la siguiente manera:
 
-a) Cuando la cantidad sea menor o equivalente a 300 litros, se impondrá de 2 a 4 años de prisión y multa de 2,000 a 4,000 días de salario mínimo vigente en el lugar de los hechos.
+a) Cuando la cantidad sea menor o equivalente a 300 litros, se impondrá de 4 a 6 años de prisión y multa de 4,000 a 6,000 veces el valor de la Unidad de Medida y Actualización vigente.
 
-b) Cuando la cantidad sea mayor a 300 litros pero menor o equivalente a 1,000 litros, se impondrá de 4 a 8 años de prisión y multa de 4,000 a 8,000 días de salario mínimo vigente en el lugar de los hechos.
+*Inciso reformado DOF 18-05-2018*
 
-c) Cuando la cantidad sea mayor a 1,000 litros pero menor a 2,000 litros, se impondrá de 8 a 12 años de prisión y multa de 8,000 a 12,000 días de salario mínimo vigente en el lugar de los hechos.
+b) Cuando la cantidad sea mayor a 300 litros pero menor o equivalente a 1,000 litros, se impondrá de 6 a 10 años de prisión y multa de 6,000 a 10,000 veces el valor de la Unidad de Medida y Actualización vigente.
 
-d) Cuando la cantidad sea igual o mayor a 2,000 litros, con pena de 10 a 15 años de prisión y multa de 10,000 a 15,000 días de salario mínimo vigente en el lugar de los hechos.
+*Inciso reformado DOF 18-05-2018*
+
+c) Cuando la cantidad sea mayor a 1,000 litros pero menor a 2,000 litros, se impondrá de 10 a 12 años de prisión y multa de 10,000 a 14,000 veces el valor de la Unidad de Medida y Actualización vigente.
+
+*Inciso reformado DOF 18-05-2018*
+
+d) Cuando la cantidad sea igual o mayor a 2,000 litros, con pena de 12 a 17 años de prisión y multa de 12,000 a 17,000 veces el valor de la Unidad de Medida y Actualización vigente.
+
+*Inciso reformado DOF 18-05-2018*
 
 Para los efectos de los supuestos señalados en la fracción III incisos a), b) y c) del presente artículo deberá mediar querella del órgano regulador o parte agraviada.
 
-En caso de no poder cuantificarse el volumen de los hidrocarburos, petrolíferos o petroquímicos, objeto de las conductas descritas en las fracciones I, II y III, se impondrá de 10 a 15 años de prisión y multa de 10,000 a 15,000 días de salario mínimo vigente en el lugar de los hechos, siempre que se acredite que por las condiciones en que se encuentra contenido dicho volumen, se presuma que se trata de cantidades mayores a los 2,000 litros.
+En caso de no poder cuantificarse el volumen de los hidrocarburos, petrolíferos o petroquímicos, objeto de las conductas descritas en las fracciones I, II y III, se impondrá de 12 a 17 años de prisión y multa de 12,000 a 17,000 veces el valor de la Unidad de Medida y Actualización vigente, siempre que se acredite que por las condiciones en que se encuentra contenido dicho volumen, se presuma que se trata de cantidades mayores a los 2,000 litros.
+
+*Párrafo reformado DOF 18-05-2018*
 
 ### Artículo 10.
 
@@ -141,41 +157,57 @@ b) Utilice información o datos obtenidos ilícitamente sobre el funcionamiento 
 
 ### Artículo 11.
 
-Se sancionará de 5 a 10 años de prisión y multa de 5,000 a 10,000 días de salario mínimo vigente en el lugar de los hechos, al que invada las áreas de exclusión a bordo de una embarcación y que utilice bandera o matrícula apócrifa simulando su propiedad a favor de algún asignatario, contratista, permisionario, distribuidor o naviero.
+Se sancionará de 10 a 15 años de prisión y multa de 7,000 a 12,000 veces el valor de la Unidad de Medida y Actualización vigente, al que invada las áreas de exclusión a bordo de una embarcación y que utilice bandera o matrícula apócrifa simulando su propiedad a favor de algún asignatario, contratista, permisionario, distribuidor o naviero.
+
+*Artículo reformado DOF 18-05-2018*
 
 ### Artículo 12.
 
 Al que sustraiga sin derecho y sin consentimiento de la persona que puede disponer de ellos con arreglo a la ley, bienes muebles afectos y característicos para la operación de la industria petrolera, susceptibles de ser utilizados en cualquiera de las conductas tipificadas por esta Ley, propiedad de asignatarios, contratistas, permisionarios o distribuidores, se le aplicará la pena siguiente:
 
-I. Hasta 3 años de prisión y multa hasta de 150 días de salario mínimo vigente en el lugar de los hechos, cuando el valor de lo robado no exceda de cien veces el salario.
+I. Hasta 5 años de prisión y multa hasta de 200 veces el valor de la Unidad de Medida y Actualización vigente, cuando el valor de lo robado no exceda de cien veces el valor de la Unidad de Medida y Actualización vigente.
 
-II. De 3 a 6 años de prisión y multa de 150 hasta 270 días de salario mínimo vigente en el lugar de los hechos, cuando exceda de cien veces el salario, pero no de quinientas.
+*Fracción reformada DOF 18-05-2018*
 
-III. De 6 a 15 años de prisión y multa de 270 hasta 750 días de salario mínimo vigente en el lugar de los hechos, cuando exceda de quinientas veces el salario.
+II. De 5 a 8 años de prisión y multa de 200 hasta 320 veces el valor de la Unidad de Medida y Actualización vigente, cuando exceda de cien veces el valor de la Unidad de Medida y Actualización vigente, pero no de quinientas.
+
+*Fracción reformada DOF 18-05-2018*
+
+III. De 8 a 17 años de prisión y multa de 320 hasta 800 veces el valor de la Unidad de Medida y Actualización vigente, cuando exceda de quinientas veces el mismo.
+
+*Fracción reformada DOF 18-05-2018*
 
 Si se ejecutare con violencia, se aplicarán las reglas de la acumulación.
 
 ### Artículo 13.
 
-Se sancionará de 1 a 5 años de prisión y multa de 4,000 a 7,000 días de salario mínimo vigente en el lugar de los hechos, a cualquier servidor público que en el ejercicio de sus funciones o con motivo de ellas, tenga conocimiento de la probable comisión de algún delito materia de esta Ley y no lo denuncie ante la autoridad competente.
+Se sancionará de 3 a 7 años de prisión y multa de 6,000 a 9,000 veces el valor de la Unidad de Medida y Actualización vigente, a cualquier servidor público que en el ejercicio de sus funciones o con motivo de ellas, tenga conocimiento de la probable comisión de algún delito materia de esta Ley y no lo denuncie ante la autoridad competente.
+
+*Párrafo reformado DOF 18-05-2018*
 
 Lo anterior, independientemente de las sanciones aplicables conforme a la Ley Federal de Responsabilidades Administrativas de los Servidores Públicos.
 
 ### Artículo 14.
 
-Se sancionará de 6 a 10 años de prisión y multa de 6,000 a 10,000 días de salario mínimo vigente en el lugar de los hechos, al que comercialice o transporte hidrocarburos, petrolíferos o petroquímicos, cuando no contengan los marcadores o las demás especificaciones que para estos productos establezca la autoridad competente, determinados en la documentación que así lo prevea.
+Se sancionará de 8 a 12 años de prisión y multa de 8,000 a 12,000 veces el valor de la Unidad de Medida y Actualización vigente, al que comercialice o transporte hidrocarburos, petrolíferos o petroquímicos, cuando no contengan los marcadores o las demás especificaciones que para estos productos establezca la autoridad competente, determinados en la documentación que así lo prevea.
+
+*Párrafo reformado DOF 18-05-2018*
 
 La misma pena se impondrá a quien sin derecho y sin consentimiento de asignatarios, contratistas, permisionarios, distribuidores o de quien pueda disponer de ellos con arreglo a la ley, sustraiga, altere, modifique o destruya los marcadores a que se refiere el párrafo anterior.
 
 ### Artículo 15.
 
-Se impondrá de 4 a 6 años de prisión y multa de 4,000 a 6,000 días de salario mínimo vigente en el lugar de los hechos, al arrendatario, propietario o poseedor o a quien se ostente como tal, de algún predio donde exista una derivación clandestina o toma clandestina y tenga conocimiento de esta situación y no lo denuncie a las autoridades correspondientes.
+Se impondrá de 6 a 8 años de prisión y multa de 6,000 a 8,000 veces el valor de la Unidad de Medida y Actualización vigente, al arrendatario, propietario o poseedor o a quien se ostente como tal, de algún predio donde exista una derivación clandestina o toma clandestina y tenga conocimiento de esta situación y no lo denuncie a las autoridades correspondientes.
 
-Se impondrá de 7 a 14 años de prisión y multa de 7,000 a 14,000 días de salario mínimo vigente a quien, con conocimiento de que se lleve a cabo algún delito objeto de la presente Ley, facilite, colabore o consienta que lo realice en su propiedad o no lo denuncie a las autoridades correspondientes.
+Se impondrá de 9 a 16 años de prisión y multa de 9,000 a 16,000 veces el valor de la Unidad de Medida y Actualización vigente, a quien con conocimiento de que se lleve a cabo algún delito objeto de la presente Ley, facilite, colabore o consienta que lo realice en su propiedad o no lo denuncie a las autoridades correspondientes.
+
+*Artículo reformado DOF 18-05-2018*
 
 ### Artículo 16.
 
-Se impondrá de 3 a 6 años de prisión y multa de 3,000 a 6,000 días de salario mínimo vigente en el lugar de los hechos, a quien:
+Se impondrá de 5 a 8 años de prisión y multa de 5,000 a 8,000 veces el valor de la Unidad de Medida y Actualización vigente, a quien:
+
+*Párrafo reformado DOF 18-05-2018*
 
 I. Enajene o suministre gasolinas o diésel con conocimiento de que está entregando una cantidad inferior desde 1.5 por ciento a la cantidad que aparezca registrada por los instrumentos de medición que se emplean para su enajenación o suministro.
 
@@ -187,7 +219,9 @@ Para los efectos de los supuestos señalados en este artículo deberá mediar qu
 
 ### Artículo 17.
 
-Se impondrá pena de 10 a 18 años de prisión y multa de 10,000 a 18,000 días de salario mínimo vigente en el lugar de los hechos, a quien:
+Se impondrá pena de 12 a 20 años de prisión y multa de 12,000 a 20,000 veces el valor de la Unidad de Medida y Actualización vigente, a quien:
+
+*Párrafo reformado DOF 18-05-2018*
 
 I. Altere los sistemas de medición en posesión o al servicio de los asignatarios, contratistas, permisionarios o distribuidores, con conocimiento que producirá un daño o afectación a la normal operación de los mismos.
 
@@ -199,11 +233,15 @@ III. Realice cualquier sustracción o alteración de ductos, equipos, instalacio
 
 ### Artículo 18.
 
-Se impondrá pena de 15 a 25 años de prisión y multa de 15,000 a 25,000 días de salario mínimo vigente en el lugar de los hechos, a quien directa o indirectamente reciba, recaude o aporte fondos económicos o recursos de cualquier naturaleza, a sabiendas que serán utilizados para cometer alguna conducta tipificada en esta Ley.
+Se impondrá pena de 17 a 25 años de prisión y multa de 17,000 a 27,000 veces el valor de la Unidad de Medida y Actualización vigente, a quien directa o indirectamente reciba, recaude o aporte fondos económicos o recursos de cualquier naturaleza, a sabiendas que serán utilizados para cometer alguna conducta tipificada en esta Ley.
+
+*Artículo reformado DOF 18-05-2018*
 
 ### Artículo 19.
 
-Se sancionará de 8 a 12 años de prisión y multa de 8,000 a 12,000 días de salario mínimo vigente en el lugar de los hechos, a quien obligue o intimide mediante coerción, amenaza o cualquier tipo de violencia, a quien preste sus servicios o realice cualquier actividad para asignatarios, contratistas, permisionarios, distribuidores u órganos reguladores, con el propósito de llevar a cabo cualquier conducta tipificada en esta Ley.
+Se sancionará de 10 a 14 años de prisión y multa de 10,000 a 14,000 veces el valor de la Unidad de Medida y Actualización vigente, a quien obligue o intimide mediante coerción, amenaza o cualquier tipo de violencia, a quien preste sus servicios o realice cualquier actividad para asignatarios, contratistas, permisionarios, distribuidores u órganos reguladores, con el propósito de llevar a cabo cualquier conducta tipificada en esta Ley.
+
+*Artículo reformado DOF 18-05-2018*
 
 ### Artículo 20.
 
@@ -239,6 +277,18 @@ VI. Celebrar Convenios de Colaboración Generales y Específicos para cumplir co
 
 VII. Las demás acciones conducentes en términos de las disposiciones aplicables en el marco del Sistema Nacional de Seguridad Pública.
 
+### Artículo 22 Bis.
+
+Cuando la Comisión Reguladora de Energía en el ámbito de sus atribuciones y con motivo de la supervisión, vigilancia y verificación de las actividades reguladas, previstas en la Ley de los Órganos Reguladores Coordinados en Materia Energética, en la Ley de Hidrocarburos, así como en las disposiciones reglamentarias y regulatorias que al efecto se expidan, advierta que una persona realiza actividades reguladas sin permiso o no acredite la adquisición lícita de los Hidrocarburos, Petrolíferos o Petroquímicos, podrá imponer las siguientes medidas de prevención consistentes en:
+
+I. Clausurar temporal, total o parcialmente, inhabilitar o inmovilizar equipos, instalaciones, vehículos o sistemas, según corresponda, y
+
+II. Ordenar la suspensión temporal del suministro, del servicio o de la actividad.
+
+La imposición de medidas de prevención se realizará de manera independiente a los procedimientos de sanción que puedan iniciarse conforme a las leyes aplicables.
+
+*Artículo adicionado DOF 01-06-2018*
+
 ### Artículo 23.
 
 La información o datos sobre el funcionamiento de las operaciones, instalaciones, actividades, movimientos del personal o vehículos de asignatarios, contratistas o permisionarios que se vinculen con las actividades previstas en el párrafo séptimo del artículo 27 de la Constitución Política de los Estados Unidos Mexicanos, será considerada información de Seguridad Nacional en términos de la Ley en la materia. Lo anterior, sin perjuicio de las obligaciones establecidas en la legislación aplicable en materia de transparencia y acceso a la información pública.
@@ -266,3 +316,47 @@ III. La autoridad ejecutora al aplicar alguna modalidad de beneficio para el sen
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a once de enero de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman los artículos 8; 9; 11; 12; 13; 14; 15; 16; 17; 18 y 19 de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos.
+
+*Publicado en el Diario Oficial de la Federación el 18 de mayo de 2018*
+
+**Artículo Único.** Se reforman los artículos 8, primer párrafo; 9, segundo párrafo, incisos a), b), c) y d) y cuarto párrafo; 11; 12, fracciones I, II y III; 13, primer párrafo; 14, primer párrafo; 15; 16, primer párrafo; 17, primer párrafo; 18 y 19 de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 5 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Verónica Bermúdez Torres, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a quince de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Código Fiscal de la Federación, de la Ley Aduanera, del Código Penal Federal y de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos.
+
+*Publicado en el Diario Oficial de la Federación el 1 de junio de 2018*
+
+**ARTÍCULO CUARTO.-** Se reforma el artículo 1, y se adiciona el artículo 22 Bis de la Ley Federal para prevenir y sancionar los Delitos Cometidos en Materia de Hidrocarburos, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación, con las salvedades previstas en los siguientes transitorios.
+
+**Segundo.** Las reformas a los artículos 28, fracción I; 81, fracción XXV; 82, fracción XXV; la derogación del artículo 111, fracción VII, y la adición del artículo 111 Bis, del Código Fiscal de la Federación, entrarán en vigor a los 30 días de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+**Tercero.** Las obligaciones derivadas de la reforma al artículo 28, fracción I, apartado B del Código Fiscal de la Federación, deberán cumplirse una vez que surtan efectos las autorizaciones que emita el Servicio de Administración Tributaria en términos de dicho precepto. Para tales efectos, el Servicio de Administración Tributaria dará a conocer en su página de Internet el momento en que surtan efectos las autorizaciones referidas. Las reglas de carácter general a que se refiere la citada disposición, deberán emitirse a más tardar 90 días de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+Para efectos de la emisión de las reglas relativas a los controles volumétricos y los dictámenes emitidos por los laboratorios de prueba o ensayo a que se refiere el artículo 28, fracción I, apartado B, segundo párrafo del Código Fiscal de la Federación, el Servicio de Administración Tributaria deberá coordinarse con la Comisión Reguladora de Energía.
+
+**Cuarto.** A partir de la entrada en vigor del presente Decreto, quedan sin efecto las disposiciones que contravengan las modificaciones al artículo 108 de la Ley Aduanera.
+
+**Quinto.** Para efectos de lo dispuesto en el artículo 22 de la Ley del Impuesto sobre la Renta vigente o de los artículos correlativos en las leyes vigentes con anterioridad a dicha ley, los contribuyentes que estuvieron a lo dispuesto en la fracción VIII del artículo segundo de las disposiciones transitorias del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto Especial sobre Producción y Servicios, del Código Fiscal de la Federación y de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, publicado en el Diario Oficial de la Federación el 18 de noviembre de 2015, deberán considerar en la determinación del costo comprobado de adquisición de acciones que se enajenan, el monto de las pérdidas fiscales que hayan considerado en la determinación del crédito a que se refiere la citada fracción VIII.
+
+Ciudad de México, a 17 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Mariana Arámbula Meléndez, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a quince de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
