@@ -3,12 +3,12 @@ title: Ley General para la Igualdad Sustantiva entre Mujeres y Hombres
 abbreviation: LGIMH
 slug: lgimh
 published_dof: 2006-08-02
-last_reform_dof: 2018-04-23
+last_reform_dof: 2018-06-14
 articles: 49
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_230418.doc
-archived: https://web.archive.org/web/20180614054809/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_230418.doc
-source_sha256: efbc1db4fa23399c2c07a266d25007e5100206639cf309e666a9131444c0e211
-retrieved: 2018-06-14
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIMH_140618.doc
+archived: https://web.archive.org/web/20181105065949/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIMH_140618.doc
+source_sha256: e7380879807717205a2a92f7e490c98bdb30c09d01fe466d62939de699872d88
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgimh.htm
 history_since: 2006-08-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 2 de agosto de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 23-04-2018
+Última reforma publicada DOF 14-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -381,13 +381,17 @@ II. Desarrollo de acciones para fomentar la integración de políticas públicas
 
 *Fracción reformada DOF 14-11-2013*
 
-III. Impulsar liderazgos igualitarios, y
+III. Impulsar liderazgos igualitarios;
 
-*Fracción reformada DOF 14-11-2013*
+*Fracción reformada DOF 14-11-2013, 14-06-2018*
 
-IV. Establecimiento de medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres.
+IV. Establecimiento de medidas para fortalecer el acceso de las mujeres al empleo y la aplicación efectiva del principio de igualdad de trato y no discriminación en las condiciones de trabajo entre mujeres y hombres, y
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 14-06-2018*
+
+V. Promover la igualdad de oportunidades entre mujeres y hombres en el uso y aprovechamiento de los derechos reales de propiedad, así como el uso, goce y disfrute de la tierra, su participación en el desarrollo rural y en sus beneficios.
+
+*Fracción adicionada DOF 14-06-2018*
 
 #### Artículo 34.
 
@@ -425,13 +429,19 @@ b) La integración de la plantilla laboral cuando ésta se componga de al menos 
 
 c) La aplicación de procesos igualitarios en la selección del personal, contemplando desde la publicación de sus vacantes hasta el ingreso del personal.
 
-d) Las demás consideraciones en materia de salubridad, protección y prevención de la desigualdad en el ámbito laboral, y
+d) Las demás consideraciones en materia de salubridad, protección y prevención de la desigualdad en el ámbito laboral;
+
+*Inciso reformado DOF 14-06-2018*
 
 *Fracción reformada DOF 14-11-2013, 10-11-2014*
 
-XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación.
+XII. Promover condiciones de trabajo que eviten el acoso sexual y su prevención por medio de la elaboración y difusión de códigos de buenas prácticas, campañas informativas o acciones de formación, y
 
-*Fracción adicionada DOF 14-11-2013*
+*Fracción adicionada DOF 14-11-2013. Reformada DOF 14-06-2018*
+
+XIII. Promover la participación de mujeres rurales en programas sectoriales en materia agraria.
+
+*Fracción adicionada DOF 14-06-2018*
 
 ### CAPÍTULO TERCERO · DE LA PARTICIPACIÓN Y REPRESENTACIÓN POLÍTICA EQUILIBRADA DE LAS MUJERES Y LOS HOMBRES
 
@@ -756,3 +766,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley General para la Igualdad entre Mujeres y Hombres.
+
+*Publicado en el Diario Oficial de la Federación el 14 de junio de 2018*
+
+**Artículo Único.** Se adicionan una fracción V al artículo 33 y una fracción XIII al artículo 34 de la Ley General para la Igualdad entre Mujeres y Hombres, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
