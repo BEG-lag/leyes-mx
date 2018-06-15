@@ -3,12 +3,12 @@ title: Ley General para el Control del Tabaco
 abbreviation: LGCT
 slug: lgct
 published_dof: 2008-05-30
-last_reform_dof: 2010-01-06
-articles: 55
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc
-archived: https://web.archive.org/web/20130626020738/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCT.doc
-source_sha256: e2331a88805e993a2b534a66b6e87baf5d00707f00946c9115c5ee38d6cfd3f7
-retrieved: 2013-06-26
+last_reform_dof: 2018-06-15
+articles: 57
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCT_150618.doc
+archived: https://web.archive.org/web/20181105065927/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCT_150618.doc
+source_sha256: ba3af979be1772c5544b93ff20bf7455445cbcc7a5df1e21161d2192fbae32fb
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgct.htm
 history_since: 2008-05-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2008
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-01-2010
+Última reforma publicada DOF 15-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -529,6 +529,28 @@ Los verificadores estarán sujetos a la Ley Federal de Responsabilidades Adminis
 
 En todo lo relativo a los procedimientos para la aplicación de medidas de seguridad y sanciones, los recursos de inconformidad y prescripción, se aplicará lo establecido en las disposiciones de la Ley General de Salud.
 
+## Título Octavo · De los Delitos
+
+*Título adicionado DOF 15-06-2018*
+
+### Capítulo Único
+
+*Capítulo adicionado DOF 15-06-2018*
+
+#### Artículo 56.
+
+A quien por sí o a través de otra persona a sabiendas de ello, adultere, falsifique, contamine, altere o permita la adulteración, falsificación, contaminación o alteración de cualquier producto del tabaco en los términos que se define en la presente Ley y en la Ley General de Salud, se le aplicará una pena de uno a nueve años de prisión y multa equivalente de cien a mil veces el valor diario de la Unidad de Medida y Actualización.
+
+La misma pena se aplicará a quien por sí o a través de otra persona mezcle productos de tabaco adulterados, falsificados, contaminados o alterados con otros que no lo sean, a través de la cadena de suministro.
+
+*Artículo adicionado DOF 15-06-2018*
+
+#### Artículo 57.
+
+A quien, por sí o a través de otra persona, introduzca al país, exporte, almacene, transporte, expenda, venda o de cualquier forma distribuya productos de tabaco de los que hace mención esta Ley, adulterados, falsificados, contaminados, alterados o mezclados en términos del último párrafo del artículo anterior, se le aplicará una pena de uno a nueve años de prisión y multa equivalente de cien a mil veces el valor diario de la Unidad de Medida y Actualización.
+
+*Artículo adicionado DOF 15-06-2018*
+
 ## TRANSITORIOS
 
 **PRIMERO.** La presente Ley entrará en vigor 90 días después de su publicación en el Diario Oficial de la Federación.
@@ -580,3 +602,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 8 de diciembre de 2009.- Dip. Francisco Javier Ramirez Acuña, Presidente.- Sen. Carlos Navarrete Ruiz, Presidente.- Dip. Jaime Arturo Vazquez Aguilar, Secretario.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinticuatro de diciembre de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona un Título Octavo, denominado “De los Delitos”, Capítulo Único, que comprende los artículos 56 y 57 a la Ley General para el Control del Tabaco.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2018*
+
+**Artículo Único.-** Se adiciona un Título Octavo, denominado “De los Delitos”, Capítulo Único, que comprende los artículos 56 y 57 a la Ley General para el Control del Tabaco, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 24 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
