@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2017-12-22
+last_reform_dof: 2018-06-20
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_221217.doc
-archived: https://web.archive.org/web/20180127234108/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_221217.doc
-source_sha256: bc57ab32a6ce2b85bdc4488b63dba964f637664a6763af5f57918980efbbba44
-retrieved: 2018-01-27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_200618.doc
+archived: https://web.archive.org/web/20181105064301/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_200618.doc
+source_sha256: a4cc720cda90f11e4d31f63ef1db65937c776e674f8c5f4944f046368d63e853
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-2017
+Última reforma publicada DOF 20-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -343,9 +343,9 @@ La Comisión Intersecretarial será responsable de atender, difundir, coordinar 
 
 #### Artículo 21.
 
-La Comisión Intersecretarial estará integrada por los titulares de la siguientes dependencias del Ejecutivo Federal: a) Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación cuyo titular la presidirá; b) Secretaría de Economía; c) Secretaría de Medio Ambiente y Recursos Naturales; d) Secretaría de Hacienda y Crédito Público; e) Secretaría de Comunicaciones y Transportes; f) Secretaría de Salud; g) Secretaría de Desarrollo Social; h) Secretaría de la Reforma Agraria; i) Secretaría de Educación Pública; j) Secretaría de Energía; y las dependencias y entidades del Poder Ejecutivo que se consideren necesarias, de acuerdo con los temas de que se trate.
+La Comisión Intersecretarial estará integrada por los titulares de las siguientes dependencias del Ejecutivo Federal: a) Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación cuyo titular la presidirá; b) Secretaría de Economía; c) Secretaría de Medio Ambiente y Recursos Naturales; d) Secretaría de Hacienda y Crédito Público; e) Secretaría de Comunicaciones y Transportes; f) Secretaría de Salud; g) Secretaría de Desarrollo Social; h) Secretaría de Desarrollo Agrario, Territorial y Urbano; i) Secretaría de Educación Pública; j) Secretaría de Energía; y las dependencias y entidades del Poder Ejecutivo que se consideren necesarias, de acuerdo con los temas de que se trate.
 
-*Párrafo reformado DOF 02-02-2007*
+*Párrafo reformado DOF 02-02-2007, 20-06-2018*
 
 Cada uno de los integrantes de la Comisión tendrá un suplente que, en el caso de las dependencias, será el subsecretario que tenga mayor relación con los asuntos del desarrollo rural.
 
@@ -813,7 +813,9 @@ El Sistema Nacional de Capacitación y Asistencia Técnica Rural Integral, estab
 
 El Servicio Nacional de Capacitación y Asistencia Técnica Rural Integral estará dirigido por un consejo interno conformado por:
 
-I. Los titulares de las secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; Medio Ambiente y Recursos Naturales; Educación Pública; Trabajo y Previsión Social; Desarrollo Social y Reforma Agraria;
+I. Los titulares de las Secretarías de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; Medio Ambiente y Recursos Naturales; Educación Pública; Trabajo y Previsión Social; Desarrollo Social y Desarrollo Agrario, Territorial y Urbano;
+
+*Fracción reformada DOF 20-06-2018*
 
 II. Los organismos del sector agrario;
 
@@ -2180,3 +2182,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 9 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el inciso h) del párrafo primero del artículo 21 y la fracción I del artículo 48 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 20 de junio de 2018*
+
+**Artículo Único.-** Se reforman el inciso h) del párrafo primero del artículo 21 y la fracción I del artículo 48 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
