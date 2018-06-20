@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2018-03-09
-articles: 155
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_090318.doc
-archived: https://web.archive.org/web/20180324200051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_090318.doc
-source_sha256: 2fd584c3a27d56490ec0aab4d54f974bcb029125b84fcbc2f2ec91eed1cd60e8
-retrieved: 2018-03-24
+last_reform_dof: 2018-06-20
+articles: 158
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_200618.doc
+archived: https://web.archive.org/web/20181105065938/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_200618.doc
+source_sha256: fca029e697a6e3d2e7c4dc3bae256d99e27be30e21458f3c05d414b90b6c9564
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 20-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -259,7 +259,9 @@ XVIII. Derecho a la seguridad jurídica y al debido proceso;
 
 XIX. Derechos de niñas, niños y adolescentes migrantes, y
 
-XX. Derecho de acceso a las tecnologías de la información y comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet, en términos de lo previsto en la Ley Federal de Telecomunicaciones y Radiodifusión. Para tales efectos, el Estado establecerá condiciones de competencia efectiva en la prestación de dichos servicios.
+XX. Derecho de acceso a las Tecnologías de la Información y Comunicación.
+
+*Fracción reformada DOF 20-06-2018*
 
 Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, adoptarán las medidas necesarias para garantizar estos derechos a todas las niñas, niños y adolescentes sin discriminación de ningún tipo o condición.
 
@@ -1200,6 +1202,28 @@ Para garantizar de forma prioritaria la asistencia social y protección consular
 ##### Artículo 101.
 
 En ningún caso una situación migratoria irregular de niña, niño o adolescente, preconfigurará por sí misma la comisión de un delito, ni se prejuzgará la comisión de ilícitos por el hecho de encontrarse en condición migratoria irregular.
+
+### Capítulo Vigésimo · Derecho de Acceso a las Tecnologías de la Información y Comunicación
+
+*Capítulo adicionado DOF 20-06-2018*
+
+##### Artículo 101 Bis.
+
+Niñas, niños y adolescentes gozan del derecho de acceso universal a las Tecnologías de la Información y Comunicación, así como a los servicios de radiodifusión y telecomunicaciones, incluido el de banda ancha e Internet establecidos en la Constitución Política de los Estados Unidos Mexicanos y en la Ley Federal de Telecomunicaciones y Radiodifusión.
+
+*Artículo adicionado DOF 20-06-2018*
+
+##### Artículo 101 Bis 1.
+
+El Estado garantizará a niñas, niños y adolescentes su integración a la sociedad de la información y el conocimiento, acorde a los fines establecidos en el artículo 3o. constitucional, mediante una política de inclusión digital universal en condiciones de equidad, asequibilidad, disponibilidad, accesibilidad y calidad.
+
+*Artículo adicionado DOF 20-06-2018*
+
+##### Artículo 101 Bis 2.
+
+Niñas, niños y adolescentes tienen derecho al acceso y uso seguro del Internet como medio efectivo para ejercer los derechos a la información, comunicación, educación, salud, esparcimiento, no discriminación, entre otros, de conformidad con el principio de interdependencia, en términos de las disposiciones aplicables.
+
+*Artículo adicionado DOF 20-06-2018*
 
 ## TÍTULO TERCERO · De las Obligaciones
 
@@ -2192,3 +2216,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de diciembre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de febrero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 13, fracción XX, se adiciona el Capítulo Vigésimo al Título Segundo y los artículos 101 Bis, 101 Bis 1 y 101 Bis 2 a la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 20 de junio de 2018*
+
+**Artículo Único.-** Se reforma la fracción XX del artículo 13; se adiciona un Capítulo Vigésimo denominado “Derecho de Acceso a las Tecnologías de la Información y Comunicación” al Título Segundo que comprende los artículos 101 Bis, 101 Bis 1 y 101 Bis 2 a la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación, sin perjuicio de lo dispuesto en el transitorio siguiente.
+
+**Segundo.** Los plazos para el cumplimiento efectivo de las obligaciones referidas en el presente Decreto serán los establecidos en el "Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión", publicado en el Diario Oficial de la Federación el 14 de julio de 2014.
+
+Ciudad de México, a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
