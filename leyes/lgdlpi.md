@@ -3,12 +3,12 @@ title: Ley General de Derechos Lingüísticos de los Pueblos Indígenas
 abbreviation: LGDLPI
 slug: lgdlpi
 published_dof: 2003-03-13
-last_reform_dof: 2015-12-17
+last_reform_dof: 2018-06-20
 articles: 25
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/257_171215.doc
-archived: https://web.archive.org/web/20160328115135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_171215.doc
-source_sha256: 1c6d82c6b68faca856d25d5d7dac54d51a8beab839bd78bc8441da320801dc9b
-retrieved: 2016-03-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/257_200618.doc
+archived: https://web.archive.org/web/20181105064430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/257_200618.doc
+source_sha256: 38b3508628c1f3de5b5b60e4e1cc289b4c3f3f1a8ad54709f573dd73a0bb79d3
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdlpi.htm
 history_since: 2003-03-13
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 13 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 20-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -127,7 +127,9 @@ V. Supervisar que en la educación pública y privada se fomente o implemente la
 
 VI. Garantizar que los profesores que atiendan la educación básica bilingüe en comunidades indígenas hablen y escriban la lengua del lugar y conozcan la cultura del pueblo indígena de que se trate;
 
-VII. Impulsar políticas de investigación, difusión, estudios y documentación sobre las lenguas indígenas nacionales y sus expresiones literarias;
+VII. Impulsar políticas de investigación, difusión, estudios y documentación sobre las lenguas indígenas nacionales y sus expresiones literarias, así como, promover su enseñanza;
+
+*Fracción reformada DOF 20-06-2018*
 
 VIII. Crear bibliotecas, hemerotecas, centros culturales u otras instituciones depositarias que conserven los materiales lingüísticos en lenguas indígenas nacionales;
 
@@ -428,3 +430,19 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción VII del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas.
+
+*Publicado en el Diario Oficial de la Federación el 20 de junio de 2018*
+
+**Artículo Único.-** Se reforma la fracción VII del artículo 13 de la Ley General de Derechos Lingüísticos de los Pueblos Indígenas, para quedar como sigue:
+
+………..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
