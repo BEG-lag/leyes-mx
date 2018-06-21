@@ -3,12 +3,12 @@ title: Código de Justicia Militar
 abbreviation: CJM
 slug: cjm
 published_dof: 1933-08-31
-last_reform_dof: 2016-05-16
+last_reform_dof: 2018-06-21
 articles: 949
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/4_160516.doc
-archived: https://web.archive.org/web/20160606055136/http://www.diputados.gob.mx:80/LeyesBiblio/doc/4_160516.doc
-source_sha256: 1941f8439b75534378e53165a3fcbdc140f99c05c9c3029cf65a242ce035c0dc
-retrieved: 2016-06-06
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/4_210618.doc
+archived: https://web.archive.org/web/20181105064702/http://www.diputados.gob.mx:80/LeyesBiblio/doc/4_210618.doc
+source_sha256: aa0770ae6726a84f77ee0129622da9d185cbf31085a90d923c965b37abf3a540
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cjm.htm
 history_since: 2005-06-29
 ---
@@ -19,7 +19,7 @@ Nuevo Código publicado en el Diario Oficial de la Federación el 31 de agosto d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 16-05-2016
+Última reforma publicada DOF 21-06-2018
 
 Al margen un sello que dice: Poder Ejecutivo Federal.- Estados Unidos Mexicanos.- México.- Secretaría de Gobernación.
 
@@ -2565,15 +2565,21 @@ Se impondrá pena de treinta a sesenta años de prisión, a todo comandante de n
 
 ##### Artículo 211.
 
-No se considerará como acto de piratería, el uso del derecho de presas marítimas que puedan hacer, en alta mar o en aguas territoriales de México, los buques nacionales de guerra o con patente de corso, capturando al enemigo sus barcos mercantes, tomando prisionera a la tripulación y confiscando el barco y la mercancía de a bordo para ser adjudicados según la sentencia que dicten los tribunales de presas.
+No se considerará como acto de piratería, el uso del derecho de presas marítimas que puedan hacer, en alta mar o en aguas territoriales de México, los buques nacionales de guerra, capturando al enemigo sus barcos mercantes, tomando prisionera a la tripulación y confiscando el barco y la mercancía de a bordo para ser adjudicados según la sentencia que dicten los tribunales de presas.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### Artículo 212.
 
-Se impondrá la pena de cinco años de prisión, al comandante de un barco armado en corso al servicio de México, que hiciere presas marítimas después de haber fenecido el plazo de la patente o que violare cualquiera otra de las condiciones de ella.
+Se deroga
+
+*Artículo derogado DOF 21-06-2018*
 
 ##### Artículo 213.
 
-Se impondrá la pena de diez años de prisión, a los miembros de la tripulación de un buque de guerra mexicano, o armado en corso bajo la bandera nacional, que utilicen su embarcación y elementos para cometer violencias y robos en las costas o en otras embarcaciones.
+Se impondrá la pena de diez años de prisión, a los miembros de la tripulación de un buque de guerra mexicano, que utilicen su embarcación y elementos para cometer violencias y robos en las costas o en otras embarcaciones.
+
+*Párrafo reformado DOF 21-06-2018*
 
 Si al apresar una embarcación cometieren innecesariamente homicidios, lesiones graves u otras violencias, o dejaren a las personas sin medios de salvarse, se les impondrá pena de treinta a sesenta años de prisión.
 
@@ -2593,7 +2599,9 @@ Será castigado con cinco años de prisión el que sin estar autorizado exija el
 
 Será castigado con cinco años de prisión:
 
-I.- El que sin estar autorizado reclute tropas en la República o tripule y arme barcos en corso para el servicio de una potencia extranjera, cualquiera que sea el objeto que se proponga o a la nación que intente hostilizar;
+I.- El que sin estar autorizado reclute tropas en la República para el servicio de una potencia extranjera, cualquiera que sea el objeto que se proponga o a la nación que intente hostilizar;
+
+*Fracción reformada DOF 21-06-2018*
 
 II.- el comandante de un buque y el piloto de una aeronave, que durante una guerra en que no intervenga México, transporte contrabando de guerra para cualquiera de los beligerantes; así como el que ejecutare cualquier acto no especificado en este capítulo, que comprometa la neutralidad del país o infrinja las disposiciones publicadas por el gobierno para mantenerla, y
 
@@ -7972,3 +7980,19 @@ En tanto se crean las Unidades Administrativas de supervisión de medidas cautel
 Ciudad de México, a 28 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Luis H. Fernández Fuentes, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones del Código de Justicia Militar, del Código Militar de Procedimientos Penales, del Código Penal Federal y de la Ley para Conservar la Neutralidad del País.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Primero.-** Se reforman los artículos 211, 213, primer párrafo y 216, fracción I; y se deroga el artículo 212 del Código de Justicia Militar, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
