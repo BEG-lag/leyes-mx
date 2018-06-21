@@ -3,21 +3,22 @@ title: Ley para Conservar la Neutralidad del País
 abbreviation: LCNP
 slug: lcnp
 published_dof: 1939-11-10
-last_reform_dof: null
+last_reform_dof: 2018-06-21
 articles: 4
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/176.doc
-archived: https://web.archive.org/web/20130626020310/http://www.diputados.gob.mx/LeyesBiblio/doc/176.doc
-source_sha256: f612fecc6e6141d70adeb8d9b8e9be68507a47639b6626cf4dd0a7d0ba888157
-retrieved: 2013-06-26
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/176_210618.doc
+source_sha256: e9e0e09ffee03321b3548410ef20f7d680b285365b26868a61f6c37dbf7bd332
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcnp.htm
 history_since: 1939-11-10
 ---
 
 # LEY PARA CONSERVAR LA NEUTRALIDAD DEL PAÍS
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 10 de noviembre de 1939
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 10 de noviembre de 1939
+Última reforma publicada DOF 21-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,7 +38,9 @@ No serán admitidos ni podrán permanecer en puertos, fondeaderos o aguas territ
 
 ## ARTICULO SEGUNDO.
 
-No será admitido ni podrá permanecer en puertos, fondeaderos o aguas territoriales mexicanos, ningún barco destinado o armado para guerra de corzo.
+Se deroga.
+
+*Artículo derogado DOF 21-06-2018*
 
 ## ARTICULO TERCERO.
 
@@ -50,3 +53,21 @@ No se permitirá que los aeroplanos que se encuentren a bordo de los barcos beli
 Miguel Moreno, D. P.- Guillermo Flores Muñoz, S. P.- José Zavala Ruiz, D. S.- Mauro Angulo, S. S.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido la presente Ley en la residencia del Poder Ejecutivo Federal, en la ciudad de México, D. F., a los cinco días del mes de octubre de mil novecientos treinta y nueve.- Lázaro Cárdenas.- Rúbrica.- El Secretario de Estado y del Despacho de Relaciones Exteriores, Eduardo Hay.- Rúbrica.- Al C. Lic. Ignacio García Téllez, Secretario de Gobernación.- Presente.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y derogan diversas disposiciones del Código de Justicia Militar, del Código Militar de Procedimientos Penales, del Código Penal Federal y de la Ley para Conservar la Neutralidad del País.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Cuarto.-** Se deroga el Artículo Segundo de la Ley para Conservar la Neutralidad del País, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
