@@ -3,21 +3,23 @@ title: Código Militar de Procedimientos Penales
 abbreviation: CMPP
 slug: cmpp
 published_dof: 2016-05-16
-last_reform_dof: null
+last_reform_dof: 2018-06-21
 articles: 452
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP.doc
-archived: https://web.archive.org/web/20161022153539/http://www.diputados.gob.mx:80/LeyesBiblio/doc/CMPP.doc
-source_sha256: cac9959e229a37e1c3999d8245d298401b13cd1778304a75cec822bbb553b20f
-retrieved: 2016-10-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/CMPP_210618.doc
+archived: https://web.archive.org/web/20191113022430/http://www.diputados.gob.mx:80/LeyesBiblio/doc/CMPP_210618.doc
+source_sha256: 5e4e61668d38f83ef269376a791bdb4cd7cf9275cdb454ee2c2a3472563ae3ec
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/cmpp.htm
 history_since: 2016-05-16
 ---
 
 # CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES
 
+Nuevo Código publicado en el Diario Oficial de la Federación el 16 de mayo de 2016
+
 TEXTO VIGENTE
 
-Nuevo Código publicado en el Diario Oficial de la Federación el 16 de mayo de 2016
+Última reforma publicada DOF 21-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -32,8 +34,6 @@ DECRETO
 SE REFORMAN, ADICIONAN Y DEROGAN DIVERSAS DISPOSICIONES DEL CÓDIGO DE JUSTICIA MILITAR Y SE EXPIDE EL CÓDIGO MILITAR DE PROCEDIMIENTOS PENALES.
 
 ARTÍCULO PRIMERO. ………
-
-Disposiciones transitorias
 
 ARTÍCULO SEGUNDO. ………
 
@@ -2059,7 +2059,9 @@ II. Conspiración para cometer traición a la patria prevista en el artículo 20
 
 III. Espionaje previsto en el artículo 206.
 
-IV. Delitos contra el derecho de gentes previsto en los artículos 208, 209, 210, 212, 213 y 215.
+IV. Delitos contra el derecho de gentes previsto en los artículos 208, 209, 210, 213 y 215.
+
+*Fracción reformada DOF 21-06-2018*
 
 V. Violación de neutralidad o de inmunidad diplomática previsto en el artículo 216.
 
@@ -5110,3 +5112,21 @@ En tanto se crean las Unidades Administrativas de supervisión de medidas cautel
 Ciudad de México, a 28 de abril de 2016.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Luis H. Fernández Fuentes, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de mayo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y derogan diversas disposiciones del Código de Justicia Militar, del Código Militar de Procedimientos Penales, del Código Penal Federal y de la Ley para Conservar la Neutralidad del País.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Segundo.-** Se reforma la fracción IV del artículo 164 del Código Militar de Procedimientos Penales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
