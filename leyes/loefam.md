@@ -3,12 +3,12 @@ title: Ley Orgánica del Ejército y Fuerza Aérea Mexicanos
 abbreviation: LOEFAM
 slug: loefam
 published_dof: 1986-12-26
-last_reform_dof: 2017-11-30
+last_reform_dof: 2018-06-21
 articles: 213
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_301117.doc
-archived: https://web.archive.org/web/20180107064851/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_301117.doc
-source_sha256: c4345a4d353fc03f1aa7fa5790fd257ae39dcd58b951be459b7f8e2326fac6b7
-retrieved: 2018-01-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/169_210618.doc
+archived: https://web.archive.org/web/20181105063850/http://www.diputados.gob.mx:80/LeyesBiblio/doc/169_210618.doc
+source_sha256: c8fecbb79f3ca52016f82e12d337d7932d10e529b8fdbb712d57319b53139157
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/loefam.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 26 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2017
+Última reforma publicada DOF 21-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -139,7 +139,9 @@ Son facultades del Mando Supremo:
 
 I. Nombrar al Secretario de la Defensa Nacional;
 
-II. Nombrar al Subsecretario; al Oficial Mayor; al Inspector y Contralor General del Ejército y Fuerza Aérea; al Jefe del Estado Mayor de la Defensa Nacional; al Procurador General de Justicia Militar y al Presidente así como a los Magistrados del Supremo Tribunal Militar;
+II. Nombrar al Subsecretario; al Oficial Mayor; al Inspector y Contralor General del Ejército y Fuerza Aérea; al Jefe del Estado Mayor de la Defensa Nacional; al Fiscal General de Justicia Militar y al Presidente así como a los Magistrados del Tribunal Superior Militar;
+
+*Fracción reformada DOF 21-06-2018*
 
 III. Nombrar al Jefe del Estado Mayor Presidencial;
 
@@ -233,25 +235,33 @@ El Fuero de Guerra es competente para conocer de los delitos y las faltas contra
 
 ##### ARTICULO 27.
 
-Los Organos del Fuero de Guerra conocerán de los delitos en los términos que establece el Código de Justicia Militar.
+Los Órganos del Fuero de Guerra conocerán de los delitos en los términos que establecen el Código de Justicia Militar y el Código Militar de Procedimientos Penales.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### ARTICULO 28.
 
-Los Organos del Fuero de Guerra son:
+Los Órganos del Fuero de Guerra son:
 
-I. Supremo Tribunal Militar;
+I. Tribunal Superior Militar;
 
-II. Procuraduría General de Justicia Militar; y
+II. Fiscalía General de Justicia Militar; y
 
-III. Cuerpo de Defensores de Oficio.
+III. Defensoría de Oficio Militar.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### ARTICULO 29.
 
-La organización y funcionamiento del Supremo Tribunal Militar, Procuraduría General de Justicia Militar y Cuerpo de Defensores de Oficio, quedan establecidos en el Código de Justicia Militar.
+La organización y funcionamiento del Tribunal Superior Militar, Fiscalía General de Justicia Militar y Defensoría de Oficio Militar, quedan establecidos en el Código de Justicia Militar.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### ARTICULO 30.
 
-Los cargos que desempeña el personal que integra las Dependencias del Supremo Tribunal Militar, son incompatibles con cualquier otro en el Ejército y Fuerza Aérea, en la Secretaría de la Defensa Nacional y en Dependencias de los Gobiernos: Federal, Estatales y Municipales.
+Los cargos que desempeña el personal que integra las Dependencias del Tribunal Superior Militar, son incompatibles con cualquier otro en el Ejército y Fuerza Aérea, en la Secretaría de la Defensa Nacional y en Dependencias de los Gobiernos: Federal, Estatales y Municipales.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### ARTICULO 31.
 
@@ -731,9 +741,13 @@ Servicio de Justicia
 
 ##### ARTICULO 92.
 
-El servicio de Justicia tendrá a su cargo la procuración y la administración de la justicia por los delitos del fuero de guerra y vigilar el cumplimiento de las penas impuestas por las Dependencias encargadas de administrar la justicia; el asesoramiento a la Secretaría de la Defensa Nacional en asuntos técnico jurídicos; y además realizará las actividades siguientes:
+El Servicio de Justicia tendrá a su cargo la procuración y la administración de la justicia por los delitos del fuero de guerra y vigilar la ejecución de las penas impuestas por las Dependencias encargadas de administrar la justicia; el asesoramiento a la Secretaría de la Defensa Nacional en asuntos técnico jurídicos; y además realizará las actividades siguientes:
 
-I. Llevar a cabo la administración del personal del Servicio;
+*Párrafo reformado DOF 21-06-2018*
+
+I. Llevar a cabo la administración del personal del Servicio de Justicia;
+
+*Fracción reformada DOF 21-06-2018*
 
 II. Organizar, dirigir y supervisar el funcionamiento de las Prisiones Militares, Unidades disciplinarias y otras Dependencias e Instalaciones similares;
 
@@ -903,7 +917,9 @@ VI. Cuando reciba órdenes de las autoridades militares competentes:
 
 A. Proteger a las personas y a la propiedad pública y prevenir el pillaje y el saqueo en los casos de emergencia;
 
-B. Auxiliar a la Policía Judicial Militar.
+B. Auxiliar a la Policía Ministerial Militar.
+
+*Inciso reformado DOF 21-06-2018*
 
 ##### ARTICULO 110.
 
@@ -1205,7 +1221,9 @@ El personal que obtenga la jerarquía de Sargento, como resultado de haber termi
 
 ##### ARTICULO 144.
 
-Los Cabos en las Unidades del Ejército y Fuerza Aérea, serán seleccionados de entre los Soldados y propuestos al Secretario de la Defensa Nacional por los Comandantes de las mismas, en los términos establecidos en la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Nacionales, para cubrir las vacantes existentes en sus planillas orgánicas.
+Los Cabos en las Unidades del Ejército y Fuerza Aérea, serán seleccionados de entre los Soldados y propuestos al Secretario de la Defensa Nacional por los Comandantes de las mismas, en los términos establecidos en la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para cubrir las vacantes existentes en sus planillas orgánicas.
+
+*Artículo reformado DOF 21-06-2018*
 
 ##### ARTICULO 145.
 
@@ -1451,7 +1469,9 @@ I. Desempeñar cargos de elección popular;
 
 II. Cuando el Presidente de la República, los nombre para el desempeño de una actividad ajena al Servicio Militar; y
 
-III. Desempeñar actividades o empleos civiles en Dependencias del Ejecutivo de la Unión, de los Gobiernos de los Estados, del Departamento del Distrito Federal, de los Municipios, en organismos descentralizados o empresas de participación Estatal y otras Dependencias Públicas, siempre que esas actividades o empleos requieran separarse temporalmente del servicio de las Armas para estar en aptitud legal de desempeñarlos.
+III. Desempeñar actividades o empleos civiles en Dependencias del Ejecutivo Federal, de los Gobiernos de las Entidades Federativas, de los Municipios, en organismos descentralizados o empresas de participación Estatal y otras Dependencias Públicas, siempre que esas actividades o empleos requieran separarse temporalmente del servicio de las Armas para estar en aptitud legal de desempeñarlos.
+
+*Fracción reformada DOF 21-06-2018*
 
 Es facultad del Presidente de la República y en su caso del Secretario del Ramo, conceder o negar esta licencia, y en caso de ser concedida, será para el desempeño específico del empleo o comisión señalados en la solicitud y por el término que se haya establecido al autorizarla.
 
@@ -1937,7 +1957,9 @@ Los militares auxiliares no tendrán escalafones; para su control, cada una de l
 
 El personal a que se refieren los artículos 191, 192, 193 y 195, sólo podrá ascender a jerarquía superior a la establecida como grado máximo para cada especialidad, en los siguientes casos:
 
-I. Cuando previa la preparación técnica o profesional acreditada legalmente, se obtenga el cambio de escalafón y se satisfagan los demás requisitos que exige la Ley de Ascensos y Recompensas; y
+I. Cuando previa la preparación técnica o profesional acreditada legalmente, se obtenga el cambio de escalafón y se satisfagan los demás requisitos que exige la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, y
+
+*Fracción reformada DOF 21-06-2018*
 
 II. Para efectos de retiro, cuando proceda de acuerdo con la Ley de la Materia.
 
@@ -1991,7 +2013,9 @@ El Gobierno Federal proporcionará los medios al personal del Ejército y Fuerza
 
 ##### ARTICULO 207.
 
-La Secretaría de la Defensa Nacional hará con oportunidad las previsiones de gasto público que habrá de realizarse para el sostenimiento del Ejército y Fuerza Aérea, a fin de que puedan cumplir con las misiones generales que tienen encomendadas, dichas previsiones deberán incluir también los recursos económicos para cubrir los conceptos señalados en el Artículo anterior, debiendo observarse las normas contenidas en la Ley y Reglamento del Presupuesto, Contabilidad y Gasto Público o los Ordenamientos que los substituyan.
+La Secretaría de la Defensa Nacional hará con oportunidad las previsiones de gasto público que habrá de realizarse para el sostenimiento del Ejército y Fuerza Aérea, a fin de que puedan cumplir con las misiones generales que tienen encomendadas, dichas previsiones deberán incluir también los recursos económicos para cubrir los conceptos señalados en el Artículo anterior, debiendo observarse las normas contenidas en la Ley Federal de Presupuesto y Responsabilidad Hacendaria, así como el reglamento de ésta, o los Ordenamientos que los substituyan.
+
+*Artículo reformado DOF 21-06-2018*
 
 ### CAPITULO III · RECURSOS ANIMALES
 
@@ -2009,7 +2033,9 @@ Los recursos animales son los necesarios para el Ejército y Fuerza Aérea en el
 
 ##### ARTICULO 209.
 
-Los edificios e instalaciones del Ejército y Fuerza Aérea son de carácter permanente o transitorio y comprenden bienes muebles, construcciones, terrenos, Campos Militares, Bases Aéreas y Aeródromos, destinados al alojamiento y operación de las Unidades y el establecimiento de Dependencias, Cuarteles, Oficinas, Almacenes, Parques, Talleres, Prisiones y Juzgados Militares, Hospitales, Escuelas, Criaderos de Ganado, Polígonos de Tiro, así como los destinados al adiestramiento, experimentación, pruebas y Unidades Habitacionales y demás necesarios para sus fines.
+Los edificios e instalaciones del Ejército y Fuerza Aérea son de carácter permanente o transitorio y comprenden bienes muebles, construcciones, terrenos, Campos Militares, Bases Aéreas y Aeródromos, destinados al alojamiento y operación de las Unidades y el establecimiento de Dependencias, Cuarteles, Oficinas, Almacenes, Parques, Talleres, Prisiones y Juzgados Militares de Control, Hospitales, Escuelas, Criaderos de Ganado, Polígonos de Tiro, así como los destinados al adiestramiento, experimentación, pruebas y Unidades Habitacionales y demás necesarios para sus fines.
+
+*Artículo reformado DOF 21-06-2018*
 
 ## TRANSITORIOS
 
@@ -2174,3 +2200,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de octubre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Único.-** Se reforman los artículos 14, fracción II; 27; 28; 29; 30; 92, primer párrafo y fracción I; 109, fracción VI, inciso B; 144; 174, fracción III; 199, fracción I; 207 y 209 de la Ley Orgánica del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**ÚNICO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
