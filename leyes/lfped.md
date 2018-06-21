@@ -3,12 +3,12 @@ title: Ley Federal para Prevenir y Eliminar la Discriminación
 abbreviation: LFPED
 slug: lfped
 published_dof: 2003-06-11
-last_reform_dof: 2016-12-01
+last_reform_dof: 2018-06-21
 articles: 112
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/262_011216.doc
-archived: https://web.archive.org/web/20170518225910/http://www.diputados.gob.mx:80/LeyesBiblio/doc/262_011216.doc
-source_sha256: f0ba588bb993b3df312ac19c6bd87be37b03cee329fab17bcb89c0b3e7e7062f
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/262_210618.doc
+archived: https://web.archive.org/web/20181105064452/http://www.diputados.gob.mx:80/LeyesBiblio/doc/262_210618.doc
+source_sha256: d61604f073ea1178eff3f6b0e45ae0b5a185059f2946ae187939ec8c0e04fd35
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfped.htm
 history_since: 2003-06-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-12-2016
+Última reforma publicada DOF 21-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -511,9 +511,9 @@ XXVIII. Elaborar guías de acción pública con la finalidad de aportar elemento
 
 *Fracción adicionada DOF 20-03-2014*
 
-XXIX. Promover el derecho a la no discriminación mediante campañas de difusión y divulgación;
+XXIX. Promover el derecho a la no discriminación mediante campañas de difusión y divulgación. Adicionalmente, se promoverá la prevención y erradicación del discurso de odio, en coordinación con las instituciones públicas, el sector privado y las organizaciones de la sociedad civil;
 
-*Fracción adicionada DOF 20-03-2014*
+*Fracción adicionada DOF 20-03-2014. Reformada DOF 21-06-2018*
 
 XXX. Promover una cultura de denuncia de prácticas discriminatorias;
 
@@ -523,9 +523,9 @@ XXXI. Difundir las obligaciones asumidas por el Estado mexicano en los instrumen
 
 *Fracción adicionada DOF 20-03-2014*
 
-XXXII. Elaborar, difundir y promover que en los medios de comunicación se incorporen contenidos orientados a prevenir y eliminar las prácticas discriminatorias;
+XXXII. Elaborar, difundir y promover que en los medios de comunicación se incorporen contenidos orientados a prevenir y eliminar las prácticas discriminatorias y el discurso de odio;
 
-*Fracción adicionada DOF 20-03-2014*
+*Fracción adicionada DOF 20-03-2014. Reformada DOF 21-06-2018*
 
 XXXIII. Promover el uso no sexista del lenguaje e introducir formas de comunicación incluyentes en el ámbito público y privado;
 
@@ -1638,3 +1638,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de octubre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 20 de la Ley Federal para Prevenir y Eliminar la Discriminación.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Único.** Se reforman las fracciones XXIX y XXXII del artículo 20 de la Ley Federal para Prevenir y Eliminar la Discriminación, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Quedan derogadas todas las disposiciones que se opongan a lo señalado en el presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
