@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2016-03-24
-articles: 256
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_240316.doc
-archived: https://web.archive.org/web/20160430034208/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_240316.doc
-source_sha256: ca1a1a6e88cca03dcd094f4dab1700a29636fefec6c9431ed8b7068fcd31475b
-retrieved: 2016-04-30
+last_reform_dof: 2018-06-22
+articles: 257
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_220618.doc
+archived: https://web.archive.org/web/20181105070229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_220618.doc
+source_sha256: 0f7c9dfdec258d3e8eab3fcf4121445572afd435f93f0a9e62580547e9780066
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-03-2016
+Última reforma publicada DOF 22-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -591,6 +591,10 @@ Estos porcentajes incluyen gastos específicos de administración del seguro de 
 
 El Trabajador dado de baja por cese, renuncia, terminación de la obra o del tiempo para los cuales haya sido designado, así como el que disfrute de licencia sin goce de sueldo, pero que haya prestado servicios ininterrumpidos inmediatamente antes de la separación, durante un mínimo de seis meses, conservará en los dos meses siguientes a la misma, el derecho a recibir los beneficios del seguro de salud establecidos en el Capítulo anterior. Del mismo derecho disfrutarán, en lo que proceda, sus Familiares Derechohabientes.
 
+Cuando el trabajador tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en términos de la legislación especial en la materia, los beneficiarios conservarán el derecho a recibir los beneficios del seguro de salud establecidos en el Capítulo anterior.
+
+*Párrafo adicionado DOF 22-06-2018*
+
 ### CAPÍTULO IV · DE LAS PENSIONES
 
 ##### Artículo 44.
@@ -653,7 +657,9 @@ Se establece el seguro de riesgos del trabajo en favor de los Trabajadores y, co
 
 Para los efectos de esta Ley, serán reputados como riesgos del trabajo los accidentes y enfermedades a que están expuestos los Trabajadores en el ejercicio o con motivo del trabajo.
 
-Se considerarán accidentes del trabajo, toda lesión orgánica o perturbación funcional, inmediata o posterior, o la muerte producida repentinamente en el ejercicio o con motivo del trabajo, cualesquiera que sean el lugar y el tiempo en que se preste, así como aquéllos que ocurran al Trabajador al trasladarse directamente de su domicilio o de la estancia de bienestar infantil de sus hijos, al lugar en que desempeñe su trabajo o viceversa.
+Se considerarán accidentes del trabajo: toda lesión orgánica o perturbación funcional, inmediata o posterior, la muerte o la desaparición derivada de un acto delincuencial, producida repentinamente en el ejercicio o con motivo del trabajo, cualesquiera que sea el lugar y el tiempo en que se preste, así como aquéllos que ocurran al Trabajador al trasladarse directamente de su domicilio o de la estancia de bienestar infantil de sus hijos, al lugar en que desempeñe su trabajo o viceversa.
+
+*Párrafo reformado DOF 22-06-2018*
 
 Asimismo, se consideran riesgos del trabajo las enfermedades señaladas por las leyes del trabajo.
 
@@ -663,9 +669,17 @@ I. Incapacidad temporal, que es la pérdida de facultades o aptitudes que imposi
 
 II. Incapacidad parcial, que es la disminución de las facultades o aptitudes de una persona para trabajar;
 
-III. Incapacidad total, que es la pérdida de facultades o aptitudes de una persona que la imposibilita para desempeñar cualquier trabajo por el resto de la vida, y
+III. Incapacidad total, que es la pérdida de facultades o aptitudes de una persona que la imposibilita para desempeñar cualquier trabajo por el resto de la vida;
 
-IV. Muerte.
+*Fracción reformada DOF 22-06-2018*
+
+IV. Muerte, y
+
+*Fracción reformada DOF 22-06-2018*
+
+V. Desaparición derivada de un acto delincuencial.
+
+*Fracción adicionada DOF 22-06-2018*
 
 ##### Artículo 57.
 
@@ -777,13 +791,21 @@ El Instituto notificará la revocación de la Pensión por escrito a la Asegurad
 
 Si el Trabajador no fuere restituido a su empleo o no se le asignara otro en los términos del párrafo segundo de este artículo por causa imputable a la Dependencia o Entidad en que hubiere prestado sus servicios, seguirá percibiendo el importe de la Pensión con cargo al presupuesto de ésta. Lo anterior, sin perjuicio de la responsabilidad en que incurra el Titular de la Dependencia o Entidad, el cual deberá restituir los montos erogados por concepto del pago de la Pensión.
 
+En caso de desaparición por actos delincuenciales y la persona sea localizada con vida, podrá recuperar sus derechos laborales.
+
+*Párrafo adicionado DOF 22-06-2018*
+
 ##### Artículo 67.
 
-Cuando el Trabajador fallezca a consecuencia de un riesgo del trabajo, los familiares señalados en la sección de Pensión por causa de muerte del seguro de invalidez y vida en el orden que establece, gozarán de una Pensión equivalente al cien por ciento del Sueldo Básico que hubiese percibido el Trabajador en el momento de ocurrir el fallecimiento y la misma gratificación anual que le hubiere correspondido al Trabajador como Pensionado por riesgos del trabajo. En este caso, el Instituto cubrirá el Monto Constitutivo a la Aseguradora, con cargo al cual se pagará la Pensión a los Familiares Derechohabientes.
+Cuando el Trabajador fallezca a consecuencia de un riesgo del trabajo o en caso de desaparición derivada de un acto delincuencial, los familiares señalados en la sección de Pensión por causa de muerte del seguro de invalidez y vida en el orden que establece, gozarán de una Pensión equivalente al cien por ciento del Sueldo Básico que hubiese percibido el Trabajador en el momento de ocurrir el fallecimiento o la desaparición y la misma gratificación anual que le hubiere correspondido al Trabajador como Pensionado por riesgos del trabajo. En este caso, el Instituto cubrirá el Monto Constitutivo a la Aseguradora, con cargo al cual se pagará la Pensión a los Familiares Derechohabientes.
+
+*Párrafo reformado DOF 22-06-2018*
 
 Los Familiares Derechohabientes elegirán la Aseguradora con la que deseen contratar su Seguro de Pensión con los recursos relativos al Monto Constitutivo de la Pensión a que se refiere el párrafo anterior.
 
-Por lo que se refiere a los recursos de la Cuenta Individual del Trabajador fallecido, sus Familiares Derechohabientes podrán optar por:
+Por lo que se refiere a los recursos de la Cuenta Individual del Trabajador fallecido, o desaparecido por actos delincuenciales, sus Familiares Derechohabientes podrán optar por:
+
+*Párrafo reformado DOF 22-06-2018*
 
 I. Retirarlos en una sola exhibición, o
 
@@ -892,6 +914,12 @@ En caso de fallecimiento del Trabajador, si los beneficiarios a que se refiere e
 El Trabajador, deberá designar beneficiarios sustitutos de los indicados en el párrafo anterior, única y exclusivamente para el caso de que faltaren los beneficiarios legales. El Trabajador podrá en cualquier tiempo cambiar esta última designación. Dicha designación deberá realizarla en el PENSIONISSSTE o en la Administradora que le opere su Cuenta Individual.
 
 A falta de los beneficiarios legales y sustitutos, dicha entrega se hará en el orden de prelación previsto en el artículo 501 de la Ley Federal del Trabajo. Cualquier conflicto deberá ser resuelto ante el Tribunal Federal de Conciliación y Arbitraje.
+
+##### Artículo 78 Bis.
+
+Cuando el trabajador tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia en términos de la legislación especial en la materia, los recursos de su cuenta individual serán puestos a disposición de sus beneficiarios, en los términos en que la resolución de la Declaración Especial de Ausencia establezca.
+
+*Artículo adicionado DOF 22-06-2018*
 
 ##### Artículo 79.
 
@@ -3244,3 +3272,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 16 de febrero de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. César Octavio Pedroza Gaitán, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintidós de marzo de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas, y se reforman diversas disposiciones de la Ley Federal del Trabajo; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley General de Títulos y Operaciones de Crédito; de la Ley de Instituciones de Crédito y de la Ley Agraria.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**ARTÍCULO QUINTO.-** Se reforman los artículos 56, párrafo segundo; 67, segundo y tercer párrafos y se adicionan los artículos 43, con un segundo párrafo; 56, con una fracción V; 66, con un quinto párrafo y 78 Bis, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El titular del Ejecutivo Federal, los gobernadores de los estados, así como el Jefe de Gobierno de la Ciudad de México, en el ámbito de sus respectivas competencias, contarán con un plazo de seis meses para adecuar los ordenamientos jurídicos y reglamentarios que correspondan, a efecto de cumplir y armonizarlos con las disposiciones contenidas en el presente Decreto.
+
+**TERCERO.** Las autoridades del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y demás instituciones de Seguridad Social, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la expedición del presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
