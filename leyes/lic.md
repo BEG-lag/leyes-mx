@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2018-03-09
+last_reform_dof: 2018-06-22
 articles: 491
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_090318.doc
-archived: https://web.archive.org/web/20180324200016/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_090318.doc
-source_sha256: dee5fe69be92b537ea99c432878e4577012738d1808a138eb5136f422e6aa022
-retrieved: 2018-03-24
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_220618.doc
+archived: https://web.archive.org/web/20180820090752/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_220618.doc
+source_sha256: 3436bce7007b47ec94d7429a8020c79ad85e2ef84b0e3c003a854cd9e86eeffc
+retrieved: 2018-08-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 22-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2490,6 +2490,10 @@ En la elaboración de dichos estudios deberán participar al menos dos instituci
 El titular de las operaciones a que se refieren las fracciones I y II del artículo 46 de esta Ley, así como de depósitos bancarios en administración de títulos o valores a cargo de instituciones de crédito, deberá designar beneficiarios y podrá en cualquier tiempo sustituirlos, así como modificar, en su caso, la proporción correspondiente a cada uno de ellos.
 
 En caso de fallecimiento del titular, la institución de crédito entregará el importe correspondiente a quienes el propio titular hubiese designado, expresamente y por escrito, como beneficiarios, en la proporción estipulada para cada uno de ellos.
+
+En caso de que el titular tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en los términos de la legislación especial en la materia, la institución de crédito entregará el importe a los beneficiarios, en los términos establecidos en la resolución de la Declaración Especial de Ausencia correspondiente.
+
+*Párrafo adicionado DOF 22-06-2018*
 
 Si no existieren beneficiarios, el importe deberá entregarse en los términos previstos en la legislación común.
 
@@ -8913,3 +8917,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas, y se reforman diversas disposiciones de la Ley Federal del Trabajo; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley General de Títulos y Operaciones de Crédito; de la Ley de Instituciones de Crédito y de la Ley Agraria.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**ARTÍCULO SÉPTIMO.-** Se adiciona un tercer párrafo, recorriéndose en su orden el actual tercero para quedar como cuarto párrafo al artículo 56 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El titular del Ejecutivo Federal, los gobernadores de los estados, así como el Jefe de Gobierno de la Ciudad de México, en el ámbito de sus respectivas competencias, contarán con un plazo de seis meses para adecuar los ordenamientos jurídicos y reglamentarios que correspondan, a efecto de cumplir y armonizarlos con las disposiciones contenidas en el presente Decreto.
+
+**TERCERO.** Las autoridades del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y demás instituciones de Seguridad Social, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la expedición del presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
