@@ -3,12 +3,12 @@ title: Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del
 abbreviation: LFTSE
 slug: lftse
 published_dof: 1963-12-28
-last_reform_dof: 2014-04-02
+last_reform_dof: 2018-06-22
 articles: 175
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/111.doc
-archived: https://web.archive.org/web/20170518232838/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111.doc
-source_sha256: bab39136c150c175f1063cbb42e5c7130434e1aeb22b29a07752a2f18287537b
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/111_220618.doc
+archived: https://web.archive.org/web/20181105062002/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111_220618.doc
+source_sha256: f828820b9d7fe55de404f968fe1547a9692bb11a4be38eacf9ed4ddb605f94b3
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lftse.htm
 history_since: 2006-05-03
 ---
@@ -19,7 +19,7 @@ Nueva Ley Publicada en el Diario Oficial de la Federación el 28 de diciembre de
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 02-04-2014
+Ultima reforma publicada DOF 22-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -991,11 +991,15 @@ Las fracciones I y II de este artículo sólo son aplicables a personas excluida
 
 La prescripción no puede comenzar ni correr:
 
-I.- Contra los incapacitados mentales, sino cuando se haya discernido su tutela conforme a la Ley;
+I.- Contra las personas que cuenten con algún tipo de discapacidad mental, sino cuando se haya discernido su tutela conforme a la ley;
 
-II.- Contra los trabajadores incorporados al servicio militar en tiempo de guerra y que por alguno de los conceptos contenidos en esta Ley se hayan hecho acreedores a indemnización, y
+II.- Contra los trabajadores incorporados al servicio militar en tiempo de guerra y que por alguno de los conceptos contenidos en esta Ley se hayan hecho acreedores a indemnización;
 
-III.- Durante el tiempo que el trabajador se encuentre privado de su libertad, siempre que haya sido absuelto por sentencia ejecutoriada.
+III.- Durante el tiempo que el trabajador se encuentre privado de su libertad, siempre que haya sido absuelto por sentencia ejecutoriada, y
+
+IV.- Contra el trabajador que tenga la calidad de desaparecido y cuente con Declaración Especial de Ausencia, en términos de la legislación especial en la materia.
+
+*Artículo reformado DOF 22-06-2018*
 
 #### Artículo 116.
 
@@ -1544,3 +1548,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 20 de febrero de 2014.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Ricardo Anaya Cortés, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Magdalena del Socorro Núñez Monreal, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintiocho de marzo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas, y se reforman diversas disposiciones de la Ley Federal del Trabajo; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley General de Títulos y Operaciones de Crédito; de la Ley de Instituciones de Crédito y de la Ley Agraria.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**ARTÍCULO TERCERO.** Se reforman las fracciones I y se adiciona una fracción IV al artículo 115 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del Artículo 123 Constitucional, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El titular del Ejecutivo Federal, los gobernadores de los estados, así como el Jefe de Gobierno de la Ciudad de México, en el ámbito de sus respectivas competencias, contarán con un plazo de seis meses para adecuar los ordenamientos jurídicos y reglamentarios que correspondan, a efecto de cumplir y armonizarlos con las disposiciones contenidas en el presente Decreto.
+
+**TERCERO.** Las autoridades del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y demás instituciones de Seguridad Social, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la expedición del presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
