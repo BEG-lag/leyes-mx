@@ -3,12 +3,12 @@ title: Ley de Instituciones de Seguros y de Fianzas
 abbreviation: LISF
 slug: lisf
 published_dof: 2013-04-04
-last_reform_dof: 2014-01-10
+last_reform_dof: 2018-06-22
 articles: 510
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF.doc
-archived: https://web.archive.org/web/20160221054441/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF.doc
-source_sha256: 01a62aa93067caefc023e48841d0886960d44cba4ec15d42528f03861c50b340
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISF_220618.doc
+archived: https://web.archive.org/web/20190711024351/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISF_220618.doc
+source_sha256: c69d7211e0ce05d4d43cacec4ad207d811e90b2b6283383a0876cd5da09df4e1
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lisf.htm
 history_since: 2013-04-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de abril de 2013
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 10-01-2014
+Ultima reforma publicada DOF 22-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -374,6 +374,10 @@ II. Para los seguros de pensiones derivados de las leyes de seguridad social, el
 III. Para el ramo de accidentes personales, los contratos de seguro que tengan como base la lesión o incapacidad que afecte la integridad personal, salud o vigor vital del asegurado, como consecuencia de un evento externo, violento, súbito y fortuito;
 
 IV. Para el ramo de gastos médicos, los contratos de seguro que tengan por objeto cubrir los gastos médicos, hospitalarios y demás que sean necesarios para la recuperación de la salud o vigor vital del asegurado, cuando se hayan afectado por causa de un accidente o enfermedad. Las Instituciones de Seguros y Sociedades Mutualistas autorizadas para operar este ramo, podrán ofrecer como beneficio adicional dentro de sus pólizas, la cobertura de servicios de medicina preventiva, sólo con carácter indemnizatorio;
+
+Igualmente, las Instituciones de Seguros y Sociedades Mutualistas autorizadas para operar este ramo, para el caso de riesgos que puedan afectar la persona del asegurado generándole una discapacidad ofrecerán como cobertura dentro de un producto o beneficio adicional, que ampare el pago de gastos derivados de la atención médica, programas de rehabilitación, terapias rehabilitadoras y los servicios médicos adicionales que requieran los asegurados que sean necesarios para la atención de dicha discapacidad, de acuerdo con las sumas aseguradas y coberturas contratadas, esto mediante el procedimiento de selección de riesgo correspondiente y diseño del producto o beneficio adicional que se ofrezca al mercado para la cobertura de riesgos futuros, que preserve las condiciones técnicas y financieras del seguro y la sustentabilidad de las mutualidades de las que formen parte.
+
+*Párrafo adicionado DOF 22-06-2018*
 
 V. Para el ramo de salud, los contratos de seguro que tengan como objeto la prestación de servicios dirigidos a prevenir enfermedades o restaurar la salud, a través de acciones que se realicen en beneficio del asegurado;
 
@@ -7142,3 +7146,25 @@ IV. La obligación de contar con la certificación a que se refiere el artículo
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Seguros y de Fianzas y la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**Artículo Primero.-** Se adiciona un segundo párrafo a la fracción IV del artículo 27 de la Ley de Instituciones de Seguros y de Fianzas, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal elaborará a través del o de los institutos que él mismo designe para este fin, dentro de los 365 días naturales siguientes a la entrada en vigor del presente Decreto, un estudio sobre la probabilidad de ocurrencia de riesgos que puedan afectar las personas del asegurado generándole una discapacidad, así como los costos asociados a su atención.
+
+**Tercero.-** El estudio mencionado en el artículo anterior será con cargo al presupuesto del Instituto o Dependencia que el Ejecutivo Federal designe para su realización.
+
+**Cuarto.-** Las Instituciones de Seguros y Sociedades Mutualistas autorizadas tendrán un plazo de 180 días naturales contados a partir del vencimiento del plazo establecido en el Artículo Transitorio Segundo, para presentar a registro ante la Comisión Nacional de Seguros y Fianzas la o las coberturas de que se trata.
+
+Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
