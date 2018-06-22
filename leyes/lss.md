@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2015-11-12
-articles: 371
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_121115.doc
-archived: https://web.archive.org/web/20160221053727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92_121115.doc
-source_sha256: be654a0d2291ab7f858e3bdd7795d76f2295a30d8f21fd47653765accf4cdb6e
-retrieved: 2016-02-21
+last_reform_dof: 2018-06-22
+articles: 373
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_220618.doc
+archived: https://web.archive.org/web/20190212234321/http://www.diputados.gob.mx/LeyesBiblio/doc/92_220618.doc
+source_sha256: 0f8f7b5c4bb272c4ec64a032bad0a4fc6ebf879539f13e52f2d9731788e4338a
+retrieved: 2019-02-12
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-11-2015
+Última reforma publicada DOF 22-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1340,6 +1340,12 @@ Los trabajadores que se encuentren en estado de huelga, recibirán las prestacio
 
 *Artículo reformado DOF 20-12-2001*
 
+##### Artículo 109 Bis.
+
+Cuando el trabajador tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en términos de la legislación especial en la materia, los beneficiarios conservarán el derecho a recibir la asistencia médica y de maternidad, quirúrgica, farmacéutica y hospitalaria que sea necesaria.
+
+*Artículo adicionado DOF 22-06-2018*
+
 #### SECCION SEXTA · DE LA MEDICINA PREVENTIVA
 
 ##### Artículo 110.
@@ -2074,6 +2080,12 @@ En caso de fallecimiento del trabajador, si los beneficiarios legales ya no tien
 El trabajador asegurado, deberá designar beneficiarios sustitutos de los indicados en el párrafo anterior, única y exclusivamente para el caso de que faltaren los beneficiarios legales. El trabajador podrá en cualquier tiempo cambiar esta última designación. Dicha designación deberá realizarla en la Administradora de Fondos para el Retiro que le opere su cuenta individual.
 
 A falta de los beneficiarios legales y sustitutos, dicha entrega se hará en el orden de prelación previsto en el artículo 501 de la Ley Federal del Trabajo. Cualquier conflicto deberá ser resuelto ante la Junta Federal de Conciliación y Arbitraje.
+
+##### Artículo 193 Bis.
+
+Cuando el trabajador tenga la calidad de persona desaparecida y cuente con Declaración Especial de Ausencia, en términos de la legislación especial en la materia, los recursos de su cuenta individual serán puestos a disposición de sus beneficiarios, en los términos en que se establezcan en resolución que se haya emitido para ese fin.
+
+*Artículo adicionado DOF 22-06-2018*
 
 ##### Artículo 194.
 
@@ -4508,3 +4520,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Federal de Declaración Especial de Ausencia para Personas Desaparecidas, y se reforman diversas disposiciones de la Ley Federal del Trabajo; de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del Apartado B) del artículo 123 Constitucional; de la Ley del Seguro Social; de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado; de la Ley General de Títulos y Operaciones de Crédito; de la Ley de Instituciones de Crédito y de la Ley Agraria.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**ARTÍCULO CUARTO.-** Se adicionan los artículos 109 Bis y 193 Bis de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**TRANSITORIOS**
+
+**PRIMERO.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**SEGUNDO.** El titular del Ejecutivo Federal, los gobernadores de los estados, así como el Jefe de Gobierno de la Ciudad de México, en el ámbito de sus respectivas competencias, contarán con un plazo de seis meses para adecuar los ordenamientos jurídicos y reglamentarios que correspondan, a efecto de cumplir y armonizarlos con las disposiciones contenidas en el presente Decreto.
+
+**TERCERO.** Las autoridades del Instituto Mexicano del Seguro Social, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y demás instituciones de Seguridad Social, deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes seis meses, contados a partir de la expedición del presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
