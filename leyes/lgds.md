@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Social
 abbreviation: LGDS
 slug: lgds
 published_dof: 2004-01-20
-last_reform_dof: 2018-01-26
+last_reform_dof: 2018-06-25
 articles: 85
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/264_260118.doc
-archived: https://web.archive.org/web/20180205020603/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264_260118.doc
-source_sha256: 2adb4a1c72be84b848b3ae7c8885c0541e32bccd383fc14763c27a9b23c11f22
-retrieved: 2018-02-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/264_250618.doc
+archived: https://web.archive.org/web/20181105064503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/264_250618.doc
+source_sha256: 00b634b95b2d439e9110cfe1121d7aa2a96c739f3b6a6d430b940275868df57e
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgds.htm
 history_since: 2004-01-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 26-01-2018
+Últimas reformas publicadas DOF 25-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -89,13 +89,17 @@ VIII. Libre determinación y autonomía de los pueblos indígenas y sus comunida
 
 *Fracción reformada DOF 01-06-2012*
 
-IX. Transparencia: La información relativa al desarrollo social es pública en los términos de las leyes en la materia. Las autoridades del país garantizarán que la información gubernamental sea objetiva, oportuna, sistemática y veraz, y
+IX. Transparencia: La información relativa al desarrollo social es pública en los términos de las leyes en la materia. Las autoridades del país garantizarán que la información gubernamental sea objetiva, oportuna, sistemática y veraz;
 
-*Fracción reformada DOF 01-06-2012*
+*Fracción reformada DOF 01-06-2012, 22-06-2018*
 
-X. Perspectiva de género: una visión científica, analítica y política sobre las mujeres y los hombres que se propone eliminar las causas de la opresión de género, como la desigualdad, la injusticia y la jerarquización de las personas basada en el género; que se plantea la equidad de género en el diseño y ejecución de las políticas públicas de desarrollo social.
+X. Perspectiva de género: Una visión científica, analítica y política sobre las mujeres y los hombres que se propone eliminar las causas de la opresión de género, como la desigualdad, la injusticia y la jerarquización de las personas basada en el género; que se plantea la equidad de género en el diseño y ejecución de las políticas públicas de desarrollo social, y
 
-*Fracción adicionada DOF 01-06-2012*
+*Fracción adicionada DOF 01-06-2012. Reformada DOF 22-06-2018*
+
+XI. Interés superior de la niñez: De conformidad con lo establecido en la Constitución Política de los Estados Unidos Mexicanos, la Ley General de los Derechos de Niñas, Niños y Adolescentes y en los tratados internacionales aplicables de los que el Estado Mexicano sea parte.
+
+*Fracción adicionada DOF 22-06-2018*
 
 #### Artículo 4.
 
@@ -131,9 +135,9 @@ X. Padrón: Relación oficial de beneficiarios que incluye a las personas atendi
 
 #### Artículo 6.
 
-Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos.
+Son derechos para el desarrollo social la educación, la salud, la alimentación nutritiva y de calidad, la vivienda digna y decorosa, el disfrute de un medio ambiente sano, el trabajo y la seguridad social y los relativos a la no discriminación en los términos de la Constitución Política de los Estados Unidos Mexicanos.
 
-*Artículo reformado DOF 01-06-2016*
+*Artículo reformado DOF 01-06-2016, 22-06-2018*
 
 #### Artículo 7.
 
@@ -255,7 +259,9 @@ V. Los programas y acciones públicas para asegurar la alimentación nutritiva y
 
 VI. Los programas de abasto social de productos básicos;
 
-VII. Los programas de vivienda;
+VII. Los programas de vivienda, los instrumentos y apoyos para que toda familia pueda disfrutar de una vivienda digna y decorosa;
+
+*Fracción reformada DOF 22-06-2018*
 
 VIII. Los programas y fondos públicos destinados a la generación y conservación del empleo, a las actividades productivas sociales y a las empresas del sector social de la economía, y
 
@@ -361,9 +367,13 @@ III. Acceso a los servicios de salud;
 
 IV. Acceso a la seguridad social;
 
-V. Calidad y espacios de la vivienda;
+V. Calidad y espacios de la vivienda digna y decorosa;
 
-VI. Acceso a los servicios básicos en la vivienda;
+*Fracción reformada DOF 22-06-2018*
+
+VI. Acceso a los servicios básicos en la vivienda digna y decorosa;
+
+*Fracción reformada DOF 22-06-2018*
 
 VII. Acceso a la alimentación nutritiva y de calidad;
 
@@ -551,7 +561,9 @@ XIII. Las demás que le señale esta Ley.
 
 #### Artículo 51.
 
-La Comisión Intersecretarial será el instrumento de coordinación de las acciones del Ejecutivo Federal para garantizar la integralidad en el diseño y ejecución de la Política Nacional de Desarrollo Social. Estará integrada por los titulares de las secretarías de Desarrollo Social, quien lo presidirá; Gobernación; Hacienda y Crédito Público; Educación Pública; Salud; Medio Ambiente y Recursos Naturales; Energía; Economía; Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; Comunicaciones y Transportes; la Función Pública; Trabajo y Previsión Social; Reforma Agraria y Turismo. Podrán ser invitados a participar, con derecho a voz, los titulares de otras dependencias y entidades de la Administración Pública Federal. El Subsecretario que designe el Titular de la Secretaría será el Secretario Técnico. La Comisión Intersecretarial sesionará cuando menos una vez por bimestre.
+La Comisión Intersecretarial será el instrumento de coordinación de las acciones del Ejecutivo Federal para garantizar la integralidad en el diseño y ejecución de la Política Nacional de Desarrollo Social. Estará integrada por los titulares de las secretarías de Desarrollo Social, quien lo presidirá; Gobernación; Hacienda y Crédito Público; Educación Pública; Salud; Medio Ambiente y Recursos Naturales; Energía; Economía; Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; Comunicaciones y Transportes; la Función Pública; Trabajo y Previsión Social; Desarrollo Agrario, Territorial y Urbano, y Turismo. Podrán ser invitados a participar, con derecho a voz los titulares de otras dependencias y entidades de la Administración Pública Federal. El subsecretario que designe el Titular de la Secretaría será el Secretario Técnico. La Comisión Intersecretarial sesionará cuando menos una vez por bimestre.
+
+*Artículo reformado DOF 25-06-2018*
 
 #### Artículo 52.
 
@@ -670,6 +682,10 @@ II. Los actos, hechos u omisiones denunciados;
 III. Los datos que permitan identificar a la presunta autoridad infractora, y
 
 IV. Las pruebas que en su caso ofrezca el denunciante.
+
+La denuncia popular podrá ser anónima, y se sujetará únicamente a lo dispuesto en la legislación aplicable en materia de responsabilidades administrativas.
+
+*Párrafo adicionado DOF 25-06-2018*
 
 ### Capítulo VIII · De la Contraloría Social
 
@@ -896,3 +912,67 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 6, 19 y 36 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**Artículo Único.-** Se reforman los artículos 6; 19, fracción VII; y 36, fracciones V y VI de la Ley General de Desarrollo Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XI al artículo 3 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**Artículo Único.** Se adiciona una fracción XI al artículo 3 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 51 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se reforma el artículo 51 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 68 de la Ley General de Desarrollo Social.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al artículo 68 de la Ley General de Desarrollo Social, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
