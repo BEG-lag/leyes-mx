@@ -3,12 +3,12 @@ title: Ley General de Prestación de Servicios para la Atención, Cuidado y Desa
 abbreviation: LGPSACDII
 slug: lgpsacdii
 published_dof: 2011-10-24
-last_reform_dof: 2018-01-26
-articles: 75
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_260118.doc
-archived: https://web.archive.org/web/20180205015932/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_260118.doc
-source_sha256: 4c9f107e659c856bdbabf53fee1ea3e7180dc91ca6b1d0818e6ab15efe1528c8
-retrieved: 2018-02-05
+last_reform_dof: 2018-06-25
+articles: 76
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSACDII_250618.doc
+archived: https://web.archive.org/web/20181105070045/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSACDII_250618.doc
+source_sha256: f3bbf53371640aacbb1914bbb95ed2d1e41ca6ecd1fd4285c36964265f78838f
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsacdii.htm
 history_since: 2011-10-24
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-01-2018
+Última reforma publicada DOF 25-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -597,6 +597,12 @@ XIII. En caso de aparatos de calefacción, éstos deberán estar fijos, y
 
 XIV. Las demás que ordene el Reglamento de la Ley que emita el Ejecutivo Federal, las disposiciones correspondientes a la Ley Federal sobre Metrología y Normalización y las Normas Oficiales Mexicanas aplicables.
 
+### Artículo 49 Bis.
+
+Los Centros de Atención podrán hacer uso de equipos o sistemas tecnológicos para la captación o grabación de imágenes o sonidos como una medida de seguridad adicional para prevenir cualquier riesgo o emergencia que se presente en las instalaciones, salvaguardando la integridad de los menores en términos de las disposiciones legales aplicables.
+
+*Artículo adicionado DOF 25-06-2018*
+
 ## Capítulo IX · De las Autorizaciones
 
 ### Artículo 50.
@@ -946,3 +952,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 49 Bis a la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.** Se adiciona un artículo 49 Bis a la Ley General de Prestación de Servicios para la Atención, Cuidado y Desarrollo Integral Infantil, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
