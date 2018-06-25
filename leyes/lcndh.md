@@ -3,12 +3,12 @@ title: Ley de la Comisión Nacional de los Derechos Humanos
 abbreviation: LCNDH
 slug: lcndh
 published_dof: 1992-06-29
-last_reform_dof: 2017-06-26
-articles: 84
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/47_260617.doc
-archived: https://web.archive.org/web/20170709032743/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47_260617.doc
-source_sha256: 56017dafacbf6e817c0aafbe9432801f72efb9528453bf318a243694a14b523b
-retrieved: 2017-07-09
+last_reform_dof: 2018-06-25
+articles: 86
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/47_250618.doc
+archived: https://web.archive.org/web/20181105064657/http://www.diputados.gob.mx:80/LeyesBiblio/doc/47_250618.doc
+source_sha256: 5ec0f785ddcf3ba2232a844fb5a86ce3f06848106d5e769c51254648b0e32344
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcndh.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de junio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-06-2017
+Últimas reformas publicadas DOF 25-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -191,9 +191,57 @@ VII. Tener preferentemente título de licenciado en derecho.
 
 El Presidente de la Comisión Nacional de los Derechos Humanos, será elegido por el voto de las dos terceras partes de los miembros presentes de la Cámara de Senadores o, en sus recesos, por la Comisión Permanente del Congreso de la Unión, con la misma votación calificada. Para tales efectos, la comisión correspondiente de la Cámara de Senadores procederá a realizar una amplia auscultación entre las organizaciones sociales representativas de los distintos sectores de la sociedad, así como entre los organismos públicos y privados promotores o defensores de los derechos humanos.
 
-Con base en dicha auscultación, la comisión correspondiente de la Cámara de Senadores propondrá al pleno de la misma, una terna de candidatos de la cual se elegirá a quien ocupe el cargo o, en su caso, la ratificación del titular.
+Con base en dicha auscultación, la comisión o comisiones correspondientes de la Cámara de Senadores propondrá al pleno de la misma o ante la Comisión Permanente del Congreso de la Unión, una terna de candidatos de la cual se elegirá a quien ocupe el cargo o, en su caso, la ratificación del titular.
+
+*Párrafo reformado DOF 25-06-2018*
 
 *Artículo reformado DOF 26-11-2001*
+
+#### Artículo 10 Bis.
+
+Para efectos de lo dispuesto en el artículo anterior, la comisión o comisiones correspondientes de la Cámara de Senadores deberán:
+
+I.- Emitir la convocatoria para la elección del Presidente de la Comisión Nacional de los Derechos Humanos.
+
+La convocatoria se emitirá treinta días hábiles antes de la fecha en que haya de concluir el cargo que se renovará.
+
+Dicha convocatoria deberá publicarse en la Gaceta del Senado, así como en el Diario Oficial de la Federación, en ambos casos incluyendo sus versiones electrónicas. De igual forma, deberá difundirse a través de su publicación en al menos tres de los periódicos de mayor circulación nacional;
+
+II.- Señalar en la convocatoria:
+
+a) Los requisitos que habrán de cumplir quienes deseen participar en la elección para ocupar el cargo de Presidente de la Comisión Nacional de los Derechos Humanos, de conformidad con las disposiciones jurídicas aplicables.
+
+b) El procedimiento mediante el que se desahogará la elección del Presidente.
+
+c) El periodo en el que se recibirán las propuestas de candidatos.
+
+d) La fecha en la que se dará a conocer la lista de candidatos que hayan cumplido con los requisitos de elegibilidad para ocupar el cargo vacante.
+
+e) La fecha, hora y duración de las comparecencias de los candidatos ante la comisión o comisiones correspondientes.
+
+f) El formato a que se sujetarán las comparecencias de candidatos.
+
+g) La fecha en la que se publicarán los resultados del procedimiento;
+
+III.- Difundir la lista de candidatos que cumplieron con los requisitos de elegibilidad para ocupar el cargo de Presidente de la Comisión Nacional. Para tal efecto, la lista deberá publicarse en los medios en que se haya difundido la convocatoria, a más tardar dentro de los tres días siguientes de haberse ésta cerrado;
+
+IV.- Evaluar a los candidatos para lo cual programará las comparecencias de los mismos y, una vez concluidas, determinará a quienes habrán de integrar la terna para ocupar el cargo correspondiente.
+
+Las comparecencias de los candidatos serán públicas y deberán transmitirse en vivo por el Canal del Congreso, y
+
+V.- Proponer ante el pleno del Senado o ante la Comisión Permanente, una vez desahogado el procedimiento a que se refieren las fracciones que anteceden, una terna de candidatos a ocupar el cargo de Presidente de la Comisión Nacional.
+
+*Artículo adicionado DOF 25-06-2018*
+
+#### Artículo 10 Ter.
+
+El pleno del Senado o, en su caso, los integrantes de la Comisión Permanente deberán elegir al Presidente de la Comisión Nacional a más tardar diez días hábiles antes de que concluya el periodo del Presidente saliente.
+
+Si no se reuniera la votación requerida para designar al Presidente, la comisión o comisiones correspondientes deberán presentar una nueva terna, tantas veces como sea necesario para alcanzar la votación requerida.
+
+La persona que sea elegida para desempeñar el cargo correspondiente deberá rendir protesta ante el Senado o la Comisión Permanente.
+
+*Artículo adicionado DOF 25-06-2018*
 
 #### Artículo 11.
 
@@ -295,7 +343,9 @@ Quienes en su calidad de integrantes del Consejo Consultivo deseen ser ratificad
 
 #### Artículo 18.
 
-Los miembros del Consejo Consultivo serán elegidos por el voto de las dos terceras partes de los miembros presentes de la Cámara de Senadores o, en sus recesos, por la Comisión Permanente del Congreso de la Unión con la misma votación calificada.
+Para la elección de los miembros del Consejo Consultivo se aplicará lo previsto en los artículos 10 Bis y 10 Ter de esta ley y serán elegidos por el voto de las dos terceras partes de los miembros presentes de la Cámara de Senadores o, en sus recesos, por la Comisión Permanente del Congreso de la Unión con la misma votación calificada.
+
+*Párrafo reformado DOF 25-06-2018*
 
 La comisión correspondiente de la Cámara de Senadores, previa auscultación a los sectores sociales, propondrá a los candidatos para ocupar el cargo o, en su caso, la ratificación de los consejeros.
 
@@ -379,7 +429,13 @@ I.- Ser ciudadano mexicano en pleno ejercicio de sus derechos;
 
 II.- Ser mayor de treinta años de edad, el día de su nombramiento;
 
-III.- Tener título de Licenciado en Derecho expedido legalmente, y tener tres años de ejercicio profesional cuando menos; y
+III.- Tener título de Licenciado en Derecho expedido legalmente, y tener tres años de ejercicio profesional cuando menos;
+
+*Fracción reformada DOF 25-06-2018*
+
+III Bis.- Contar con experiencia mínima de tres años en materia de derechos humanos, y
+
+*Fracción adicionada DOF 25-06-2018*
 
 IV.- Ser de reconocida buena fama.
 
@@ -1186,3 +1242,35 @@ Asimismo, de conformidad con el artículo 79 de la Ley General de Víctimas, ser
 Ciudad de México, a 26 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción III Bis al artículo 23 de la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se adiciona una fracción III Bis al artículo 23 de la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman el segundo párrafo del artículo 10 y el primer párrafo del artículo 18 y se adicionan los artículos 10 Bis y 10 Ter a la Ley de la Comisión Nacional de los Derechos Humanos.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.** Se reforman el segundo párrafo del artículo 10 y el primer párrafo del artículo 18 y se adicionan los artículos 10 Bis y 10 Ter a la Ley de la Comisión Nacional de los Derechos Humanos, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
