@@ -3,12 +3,12 @@ title: Ley del Sistema Nacional de Información Estadística y Geográfica
 abbreviation: LSNIEG
 slug: lsnieg
 published_dof: 2008-04-16
-last_reform_dof: 2018-01-19
-articles: 130
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_190118.doc
-archived: https://web.archive.org/web/20180205015947/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_190118.doc
-source_sha256: 70a6e14f6c76af6ef1424716127c5a49ee164cd3e73cede0898ca1c6bab1a6fd
-retrieved: 2018-02-05
+last_reform_dof: 2018-06-25
+articles: 134
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSNIEG_250618.doc
+archived: https://web.archive.org/web/20181105070432/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSNIEG_250618.doc
+source_sha256: a75a5729ff13cdc75b0d57ab74b262ec960fc8fd364d98a6d8186fba37ace90f
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsnieg.htm
 history_since: 2008-04-16
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 16 de abril de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 25-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,7 +57,9 @@ I. Actividades Estadísticas y Geográficas o Actividades: las relativas al dise
 
 II. Consejo: al Consejo Consultivo Nacional.
 
-III. Información Estadística: al conjunto de resultados cuantitativos o datos que se obtienen de las Actividades Estadísticas y Geográficas en materia estadística, tomando como base los datos primarios obtenidos de los Informantes del Sistema sobre hechos que son relevantes para el conocimiento de los fenómenos económicos, demográficos y sociales, así como sus relaciones con el medio ambiente y el espacio territorial.
+III. Información Estadística: al conjunto de resultados cuantitativos o datos que se obtienen de las Actividades Estadísticas y Geográficas en materia estadística, tomando como base los datos primarios obtenidos de los Informantes del Sistema sobre hechos que son relevantes para el conocimiento de los fenómenos económicos, gobierno, seguridad pública e impartición de justicia; demográficos y sociales, así como sus relaciones con el medio ambiente y el espacio territorial.
+
+*Fracción reformada DOF 25-06-2018*
 
 IV. Información Geográfica: al conjunto organizado de datos espaciales georreferenciados, que mediante símbolos y códigos genera el conocimiento acerca de las condiciones físico-ambientales, de los recursos naturales y de las obras de naturaleza antrópica del territorio nacional.
 
@@ -193,7 +195,9 @@ I. Será elaborado cada seis años en congruencia con el Programa Estratégico d
 
 II. Definirá el conjunto de actividades y proyectos a ser ejecutados durante cada sexenio presidencial por las Unidades del Estado, en congruencia con lo establecido en el Programa Estratégico del Sistema Nacional de Información Estadística y Geográfica y en el Plan Nacional de Desarrollo en lo relativo a las materias de Información correspondientes a los Subsistemas, y
 
-III. Se orientará a producir la información tendiente al mejor conocimiento del territorio y de la realidad económica, social y del medio ambiente del país.
+III. Se orientará a producir la información tendiente al mejor conocimiento del territorio y de la realidad económica, gobierno, seguridad pública e impartición de justicia. Así como, social y del medio ambiente del país.
+
+*Fracción reformada DOF 25-06-2018*
 
 ##### ARTÍCULO 12.
 
@@ -277,11 +281,21 @@ El Sistema contará con los siguientes Subsistemas Nacionales de Información:
 
 I. Demográfica y Social;
 
-II. Económica, y
+II.- Económica;
 
-III. Geográfica y del Medio Ambiente.
+*Fracción reformada DOF 25-06-2018*
 
-Cada Subsistema tendrá como objetivo producir, integrar y difundir Información demográfica y social; económica y financiera, y geográfica y del medio ambiente, según corresponda.
+III.- Geográfica y del Medio Ambiente, y
+
+*Fracción reformada DOF 25-06-2018*
+
+IV.- Gobierno, Seguridad Pública e Impartición de Justicia.
+
+*Fracción adicionada DOF 25-06-2018*
+
+Cada Subsistema tendrá como objetivo producir, integrar y difundir Información Demográfica y Social; Económica y Financiera, Geográfica y del Medio Ambiente, y de Gobierno, Seguridad Pública e Impartición de Justicia, según corresponda.
+
+*Párrafo reformado DOF 25-06-2018*
 
 El Instituto deberá emitir las disposiciones generales para regular el funcionamiento de los Subsistemas Nacionales de Información.
 
@@ -293,7 +307,9 @@ En el acuerdo de creación de un Subsistema conforme al último párrafo del art
 
 ##### ARTÍCULO 19.
 
-Formarán parte de los Subsistemas: los Comités Ejecutivos de Información Demográfica y Social, de Información Económica, y de Información Geográfica y del Medio Ambiente; los Comités Técnicos Especializados que se constituyan en términos de lo dispuesto en esta Ley, así como las Unidades del Estado.
+Formarán parte de los Subsistemas: los Comités Ejecutivos de Información Demográfica y Social, de Información Económica, de Información Geográfica, del Medio Ambiente, y de Información de Gobierno, Seguridad Pública e Impartición de Justicia; los Comités Técnicos Especializados que se constituyan en términos de lo dispuesto en esta Ley, así como las Unidades del Estado.
+
+*Artículo reformado DOF 25-06-2018*
 
 #### SECCIÓN I · Del Subsistema Nacional de Información Demográfica y Social
 
@@ -303,7 +319,9 @@ El Subsistema Nacional de Información Demográfica y Social, contará con una i
 
 ##### ARTÍCULO 21.
 
-El Subsistema Nacional de Información Demográfica y Social deberá generar un conjunto de indicadores clave, que atenderán como mínimo los temas siguientes: población y dinámica demográfica, salud, educación, empleo, distribución de ingreso y pobreza, seguridad pública e impartición de justicia, gobierno y vivienda.
+El Subsistema Nacional de Información Demográfica y Social deberá generar un conjunto de indicadores clave, que atenderán como mínimo los temas siguientes: población y dinámica demográfica, salud, educación, empleo, vivienda, distribución de ingreso y pobreza.
+
+*Artículo reformado DOF 25-06-2018*
 
 ##### ARTÍCULO 22.
 
@@ -361,19 +379,69 @@ II. Un sistema integrado de inventarios y encuestas sobre recursos naturales y m
 
 III. Los registros administrativos que permitan obtener Información en la materia.
 
+#### SECCIÓN IV · (sic DOF 25-06-2018)
+
+Del Subsistema Nacional de Gobierno, Seguridad Pública e Impartición de Justicia
+
+*Sección adicionada DOF 25-06-2018*
+
+##### ARTÍCULO 28 BIS.
+
+El Subsistema tendrá como objetivo institucionalizar y operar un esquema coordinado para la producción, integración, conservación y difusión de información estadística y geográfica de interés nacional, de calidad, pertinente, veraz y oportuna que permita conocer la situación que guardan la gestión y el desempeño de las instituciones públicas que conforman el Estado y sus respectivos poderes en las funciones de gobierno, seguridad pública e impartición de justicia, para apoyar los procesos de diseño, implementación, monitoreo y evaluación de las políticas públicas en estas materias.
+
+*Artículo adicionado DOF 25-06-2018*
+
+##### ARTÍCULO 28 TER.
+
+El Subsistema contará con una infraestructura de información que integre, como mínimo, un marco geoestadístico, un inventario nacional de registros administrativos, un registro de Unidades del Estado y un inventario de proyectos y productos estadísticos que permitan apoyar la obtención de información oficial respecto a la gestión y desempeño de las instituciones públicas que conforman al Estado y sus respectivos poderes, en las funciones de gobierno, de seguridad pública y de impartición de justicia, según corresponda.
+
+*Artículo adicionado DOF 25-06-2018*
+
+##### ARTÍCULO 28 QUÁTER.
+
+El Subsistema Nacional de Gobierno, Seguridad Pública e Impartición de Justicia deberá producir, integrar, administrar, conservar y difundir la información e indicadores clave sobre la gestión y desempeño de las instituciones públicas que conforman al Estado y sus poderes, relacionados, como mínimo, con las funciones de gobierno, seguridad pública e impartición de justicia.
+
+*Artículo adicionado DOF 25-06-2018*
+
+##### ARTÍCULO 28 QUINTUS.
+
+El Instituto producirá e integrará, con la colaboración de las Unidades del Estado, la información e indicadores a partir de los datos que se obtengan, entre otras fuentes, de:
+
+I. Los Censos Nacionales de Gobierno o de los esquemas alternativos que pudieran adoptarse en el futuro para sustituirlos total o parcialmente.
+
+II. Un registro de Unidades de Estado.
+
+III. Un sistema integrado de encuestas nacionales relacionado con los temas propios de este Subsistema.
+
+IV. Los registros administrativos que permitan obtener información en los temas correspondientes.
+
+La información a la que se refiere esta sección y que pudiera comprometer a la seguridad nacional o a la seguridad pública, será restringida en términos de lo dispuesto en la Ley de Seguridad Nacional y de la fracción IV del artículo 77 de la presente Ley.
+
+*Artículo adicionado DOF 25-06-2018*
+
 #### SECCIÓN IV · De los Comités de los Subsistemas
 
 ##### ARTÍCULO 29.
 
-Cada Subsistema contará con un Comité Ejecutivo que se integrará por un vicepresidente de la Junta de Gobierno, quien lo presidirá, así como por al menos los coordinadores de las Unidades que a continuación se señalan para cada Subsistema Nacional de Información:
+Cada Subsistema contará con un Comité Ejecutivo que se integrará por un Vicepresidente de la Junta de Gobierno, designado por el Presidente del Instituto, quien lo presidirá, y por los coordinadores de las Secretarías que a continuación se señalan para cada Subsistema Nacional de Información:
 
-I. Demográfica y Social: Los coordinadores de las secretarías de Gobernación; de Seguridad Pública; de Desarrollo Social; de Educación Pública; de Salud, y del Trabajo y Previsión Social, así como del Poder Judicial;
+*Párrafo reformado DOF 25-06-2018*
+
+I.- Demográfica y Social: Los coordinadores de las secretarías de Gobernación; de Desarrollo Social; de Educación Pública; de Salud, y del Trabajo y Previsión Social, así como de la Comisión Nacional de Seguridad, y del Poder Judicial;
+
+*Fracción reformada DOF 25-06-2018*
 
 II. Económica: Los coordinadores de las secretarías de Hacienda y Crédito Público, de Economía, del Banco de México y del Instituto Federal de Telecomunicaciones;
 
 *Fracción reformada DOF 14-07-2014*
 
-III. Geográfica y del Medio Ambiente: Los coordinadores de las secretarías de la Defensa Nacional; de Marina; del Medio Ambiente y Recursos Naturales; de Energía, y de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación.
+III.- Geográfica y del Medio Ambiente: Los coordinadores de las secretarías de la Defensa Nacional; de Marina; del Medio Ambiente y Recursos Naturales; de Energía, y de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+
+*Fracción reformada DOF 25-06-2018*
+
+IV.- Gobierno, Seguridad Pública e Impartición de Justicia: Los coordinadores de las secretarías de Gobernación; de la Función Pública; de Hacienda y Crédito Público; de la Defensa Nacional y de Marina; de la Comisión Nacional de Seguridad; de la Procuraduría General de la República; por el representante del Poder Judicial de la Federación y del Secretariado Ejecutivo del Sistema Nacional de Seguridad Pública, así como por los representantes del grupo de entidades federativas a que se refiere esta Ley, a través de las instituciones responsables de la información y temas relacionados con la gestión de las instituciones públicas en los temas de gobierno, seguridad pública e impartición de justicia.
+
+*Fracción adicionada DOF 25-06-2018*
 
 Por acuerdo de la mayoría de los miembros de cada Comité Ejecutivo, se podrá invitar a participar como miembro del mismo a representantes de otras Unidades o determinarse la necesidad de reducir el número de miembros.
 
@@ -895,9 +963,9 @@ En aquellos casos en los que se deba recabar la opinión previa de los órganos 
 
 Además de los temas señalados en las fracciones I a III del artículo 59 del presente ordenamiento, sólo podrá considerarse Información de Interés Nacional para efectos de esta Ley, la que satisfaga los cuatro criterios siguientes:
 
-I. Se trate de los siguientes temas, grupos de datos o indicadores: población y dinámica demográfica; salud; educación; empleo; distribución de ingreso y pobreza; seguridad pública e impartición de justicia; gobierno; vivienda; sistema de cuentas nacionales; información financiera; precios; trabajo; ciencia y tecnología; telecomunicaciones y radiodifusión; atmósfera; biodiversidad; agua; suelo; flora; fauna; residuos peligrosos y residuos sólidos; marco de referencia geodésico; límites costeros, internacionales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, y nombres geográficos, o bien se trate de temas que sean aprobados por unanimidad por el Consejo Consultivo Nacional, incluyendo aquéllos que deban conocer los Subsistemas a que se refiere el último párrafo del artículo 17 de este ordenamiento;
+I. Se trate de los siguientes temas, grupos de datos o indicadores: población y dinámica demográfica; salud; educación; empleo; distribución de ingreso y pobreza; de gobierno, seguridad pública e impartición de justicia; vivienda; sistema de cuentas nacionales; información financiera; precios; trabajo; ciencia y tecnología; telecomunicaciones y radiodifusión; atmósfera; biodiversidad; agua; suelo; flora; fauna; residuos peligrosos y residuos sólidos; marco de referencia geodésico; límites costeros, internacionales, estatales y municipales; datos de relieve continental, insular y submarino; datos catastrales, topográficos, de recursos naturales y clima, y nombres geográficos, o bien se trate de temas que sean aprobados por unanimidad por el Consejo Consultivo Nacional, incluyendo aquéllos que deban conocer los Subsistemas a que se refiere el último párrafo del artículo 17 de este ordenamiento;
 
-*Fracción reformada DOF 14-07-2014, 19-01-2018*
+*Fracción reformada DOF 14-07-2014, 19-01-2018, 25-06-2018*
 
 II. Resulte necesaria para sustentar el diseño y la evaluación de las políticas públicas de alcance nacional;
 
@@ -911,7 +979,9 @@ Sin perjuicio de lo anterior, también podrá ser considerada como Información 
 
 Los miembros de la Junta de Gobierno tendrán la responsabilidad de procurar que las relaciones del Instituto con las Unidades del Estado y otros sectores relevantes para el trabajo del propio Instituto, se desarrollen en forma apropiada para conseguir los objetivos del Instituto y del Sistema.
 
-Al efecto, estas tareas se dividirán en los cuatro sectores siguientes: de información demográfica y social; de información económica y financiera; de información geográfica y del medio ambiente; y de relaciones con los sectores académico, privado e internacional.
+Al efecto, estas tareas se dividirán en los cinco sectores siguientes: de información demográfica y social; de información económica y financiera; de información geográfica y del medio ambiente; de gobierno, seguridad pública e impartición de justicia y de relaciones con los sectores académico, privado e internacional.
+
+*Párrafo reformado DOF 25-06-2018*
 
 #### SECCIÓN IV · De las Atribuciones del Presidente del Instituto
 
@@ -1559,6 +1629,10 @@ Los concesionarios de radiodifusión y de televisión o audio restringidos no po
 
 Tratándose de concesiones de espectro radioeléctrico, no podrán modificarse en cuanto al plazo de la concesión, la cobertura autorizada y la cantidad de Megahertz concesionados, ni modificar las condiciones de hacer o no hacer previstas en el título de concesión de origen y que hubieren sido determinantes para el otorgamiento de la concesión.
 
+Las solicitudes de prórroga de concesiones de radiodifusión sonora presentadas con anterioridad a la fecha de terminación de la vigencia original establecida en los títulos correspondientes se resolverán en términos de lo dispuesto en el artículo 114 de la Ley Federal de Telecomunicaciones y Radiodifusión, sin que resulte aplicable el plazo previsto para la solicitud de prórroga de que se trate.
+
+*Párrafo adicionado DOF 15-06-2018*
+
 **OCTAVO.** Salvo lo dispuesto en los artículos Décimo y Décimo Primero Transitorios del presente Decreto, los actuales concesionarios podrán obtener autorización del Instituto Federal de Telecomunicaciones para prestar servicios adicionales a los que son objeto de su concesión o para transitar a la concesión única, siempre que se encuentren en cumplimiento de las obligaciones previstas en las leyes y en sus títulos de concesión. Los concesionarios que cuentan con concesiones de espectro radioeléctrico deberán pagar las contraprestaciones correspondientes en términos de la Ley Federal de Telecomunicaciones y Radiodifusión.
 
 Los concesionarios que cuenten con varios títulos de concesión, además de poder transitar a la concesión única podrán consolidar sus títulos en una sola concesión.
@@ -1850,3 +1924,43 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un tercer párrafo al Artículo Séptimo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el Diario Oficial de la Federación el 14 de julio de 2014.
+
+*Publicado en el Diario Oficial de la Federación el 15 de junio de 2018*
+
+**Artículo Único.-** Se adiciona un tercer párrafo al Artículo Séptimo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el Diario Oficial de la Federación el 14 de julio de 2014, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Lo dispuesto en el tercer párrafo del Artículo Séptimo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el Diario Oficial de la Federación el 14 de julio de 2014, que se adiciona, será aplicable únicamente a las solicitudes de prórroga presentadas con anterioridad a la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Mariana Arámbula Meléndez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley del Sistema Nacional de Información Estadística y Geográfica, en materia de Subsistemas Nacionales de Información.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se reforman los artículos 2, fracción III; 11, fracción III; 17, párrafo segundo; 19; 21; 29, párrafo primero y su fracción I; 78, fracción I y 79, párrafo segundo; y se adicionan una Sección IV denominada “Del Subsistema Nacional de Gobierno, Seguridad Pública e Impartición de Justicia”; y los artículos 17, con una fracción IV; y 29, con una fracción IV, a la Ley del Sistema Nacional de Información Estadística y Geográfica, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El subsistema a que se refiere el presente Decreto tendrá por suyas las actividades ya realizadas por el subsistema creado mediante Acuerdo 4ª/X/2008 de la Junta de Gobierno del Instituto Nacional de Estadística y Geografía, dando continuidad a las actividades subsecuentes.
+
+**Tercero.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto para el Instituto Nacional de Estadística y Geografía, se cubrirán con cargo a su presupuesto aprobado para el presente ejercicio fiscal y los subsecuentes.
+
+**Cuarto.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
+
+Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
