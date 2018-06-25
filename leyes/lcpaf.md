@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2017-11-30
+last_reform_dof: 2018-06-25
 articles: 92
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_301117.doc
-archived: https://web.archive.org/web/20180107064912/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_301117.doc
-source_sha256: c959925292e50bcc46dbc189a08c02f17a6592dc7be27a0747487c9e3583f519
-retrieved: 2018-01-07
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_250618.doc
+archived: https://web.archive.org/web/20181105064541/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_250618.doc
+source_sha256: 3bc9d4818a9f8a6a56de70d4b1a7002627010e2a28f4f04e137ea7b698f3eb70
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2017
+Última reforma publicada DOF 25-06-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -161,9 +161,9 @@ Las concesiones se otorgarán hasta por un plazo de treinta años, las cuales po
 
 La Secretaría contestará en definitiva las solicitudes de prórroga a que se refiere el párrafo anterior, dentro de un plazo de 60 días naturales contado a partir de la fecha de presentación de la misma debidamente requisitada y establecerá las nuevas condiciones de la concesión, para lo cual deberá tomar en cuenta la inversión, los costos futuros de ampliación y mejoramiento y las demás proyecciones financieras y operativas que considere la rentabilidad de la concesión.
 
-Las concesiones que se otorguen para construir, conservar y mantener los caminos y puentes federales, podrán solicitar en sus características de construcción que se emplee caucho reciclado proveniente de neumáticos usados.
+Para otorgar las concesiones a las que el presente artículo se refiere, la Secretaría podrá requerir la utilización de materiales reciclados, así como el uso de energías renovables, y en general, toda clase de medidas sustentables y que contribuyan con la protección al medio ambiente.
 
-*Párrafo adicionado DOF 04-06-2014*
+*Párrafo adicionado DOF 04-06-2014. Reformado DOF 25-06-2018*
 
 #### Artículo 6o. Bis.
 
@@ -662,6 +662,10 @@ V. Paquetería y mensajería.
 Para la prestación del servicio de autotransporte de pasajeros, los permisionarios deberán contar con terminales de origen y destino conforme a los reglamentos respectivos, para el ascenso y descenso de pasajeros; sin perjuicio de obtener, en su caso, la autorización de uso del suelo por parte de las autoridades estatales y municipales.
 
 La operación y explotación de terminales de pasajeros, se llevará a cabo conforme a los términos establecidos en el Reglamento correspondiente.
+
+Las terminales de origen y destino de pasajeros deberán contar, al menos, con instalaciones para el ascenso, espera y descenso de pasajeros, así como con instalaciones sanitarias de uso gratuito para los pasajeros, de conformidad con el reglamento correspondiente.
+
+*Párrafo adicionado DOF 24-05-2018*
 
 ### CAPITULO III · TERMINALES INTERIORES DE CARGA
 
@@ -1250,3 +1254,37 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 17 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintinueve de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un tercer párrafo al artículo 53 de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 24 de mayo de 2018*
+
+**Artículo Único.-** Se adiciona un tercer párrafo al artículo 53 de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal deberá adecuar sus normas reglamentarias y disposiciones administrativas de la materia de conformidad con el presente Decreto, en un plazo no mayor a noventa días naturales a la entrada en vigor del presente Decreto.
+
+Ciudad de México, a 10 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a once de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo quinto del artículo 6o. de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se reforma el párrafo quinto del artículo 6o. de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+………..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
