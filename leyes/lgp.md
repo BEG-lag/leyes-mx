@@ -3,12 +3,12 @@ title: Ley General de Población
 abbreviation: LGP
 slug: lgp
 published_dof: 1974-01-07
-last_reform_dof: 2015-12-01
+last_reform_dof: 2018-07-12
 articles: 159
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/140_011215.doc
-archived: https://web.archive.org/web/20170518225123/http://www.diputados.gob.mx:80/LeyesBiblio/doc/140_011215.doc
-source_sha256: 67bc4b37643fa773e0a4f15884112f73106597b224740d818f8ad9216feee731
-retrieved: 2017-05-18
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/140_120718.doc
+archived: https://web.archive.org/web/20181105062947/http://www.diputados.gob.mx:80/LeyesBiblio/doc/140_120718.doc
+source_sha256: 538a92239cbeb1dc841bfcec7afcea19d1dbfd55e1d2eaf5d37bb46940d1fda1
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgp.htm
 history_since: 1999-01-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de enero de 1974
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 01-12-2015
+Última reforma publicada DOF 12-07-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -701,7 +701,9 @@ Las autoridades locales contribuirán a la integración del Registro Nacional de
 
 I. Adoptar la normatividad a que se refiere el artículo anterior;
 
-II. Recabar la información relativa a los nacimientos y defunciones de las personas a fin de integrar y mantener permanentemente actualizado el Registro Nacional de Población, y
+II. Recabar la información relativa a los nacimientos, discapacidad y defunciones de las personas a fin de integrar y mantener permanentemente actualizado el Registro Nacional de Población, y
+
+*Fracción reformada DOF 12-07-2018*
 
 III. Incluir en el acta correspondiente la Clave Unica de Registro de Población al registrar el nacimiento de las personas.
 
@@ -1396,3 +1398,27 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 4 de noviembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad, de la Ley General de Salud y de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 12 de julio de 2018*
+
+**Artículo Tercero.-** Se reforma la fracción II del artículo 93 de la Ley General de Población, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Sector Salud deberá, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, publicar e implementar la Norma Oficial Mexicana en materia de Certificación de la Discapacidad. Esta NOM deberá elaborarse de acuerdo con los tratados internacionales de los que México forma parte y adoptar la Clasificación Internacional del Funcionamiento, la Discapacidad y la Salud.
+
+**Tercero.-** El Sector Salud deberá adecuar, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, las NOM sobre información en salud y atención a la discapacidad a fin de incluir la certificación de la discapacidad, la reglamentación para su elaboración y las adecuaciones reglamentarias que resulten necesarias en el certificado de nacimiento.
+
+**Cuarto.-** La Secretaría de Gobernación y las autoridades competentes deberán, en un plazo no mayor a 180 días a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, instalar el Registro Nacional de Personas con Discapacidad y llevar a cabo los ajustes técnicos que permitan la impresión del comprobante de la Clave Única de Registro de Población con o sin la información del Certificado de Discapacidad, según los fines que al interesado convengan.
+
+**Quinto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a las dependencias y entidades involucradas para el ejercicio fiscal respectivo y subsecuentes.
+
+Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
