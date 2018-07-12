@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2017-11-09
+last_reform_dof: 2018-07-12
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_091117.doc
-archived: https://web.archive.org/web/20171208141228/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_091117.doc
-source_sha256: 735dac587e871dc94589b17a8f5f214e6c0fb042a65a0cc56418db767d78db46
-retrieved: 2017-12-08
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_120718.doc
+archived: https://web.archive.org/web/20181105070240/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_120718.doc
+source_sha256: 68585287b6dcc2cceac956c05cb1ffd42d48b0f30d422a0e8915f201ce1d9cf4
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada 09-11-2017
+Última reforma publicada 12-07-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -139,9 +139,9 @@ XXVII. Servicio Profesional de Carrera Migratoria: al mecanismo que garantiza la
 
 *Fracción adicionada DOF 07-06-2013*
 
-XXVIII. Situación migratoria: a la hipótesis en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
+XXVIII. Situación migratoria: a la hipótesis jurídica en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
 
-*Fracción recorrida DOF 07-06-2013*
+*Fracción recorrida DOF 07-06-2013. Reformada DOF 12-07-2018*
 
 XXIX. Tarjeta de residencia: al documento que expide el Instituto con el que los extranjeros acreditan su situación migratoria regular de residencia temporal o permanente;
 
@@ -415,7 +415,9 @@ IV. Las demás que señale esta Ley, su Reglamento y demás disposiciones juríd
 
 Corresponde al Instituto Nacional de las Mujeres:
 
-I. Realizar acciones interinstitucionales, de manera coordinada con el Instituto, que permitan atender la problemática de las mujeres migrantes, y avanzar en el cumplimiento de los tratados y convenios internacionales de los cuales sea parte el Estado Mexicano;
+I. Realizar acciones interinstitucionales, de manera coordinada con el Instituto, que permitan atender la problemática, así como la prevención de la violencia contra las mujeres migrantes, y avanzar en el cumplimiento de los tratados y convenios internacionales de los cuales sea parte el Estado Mexicano.
+
+*Fracción reformada DOF 25-06-2018*
 
 II. Promover acciones dirigidas a mejorar la condición social de la población femenina migrante y la erradicación de todas las formas de discriminación en su contra;
 
@@ -1151,7 +1153,9 @@ El personal de seguridad, vigilancia y custodia que realice sus funciones en los
 
 #### Artículo 111.
 
-El Instituto resolverá la situación regular de los extranjeros presentados en un plazo no mayor de 15 días hábiles, contados a partir de su presentación.
+El Instituto resolverá la situación migratoria de los extranjeros presentados en un plazo no mayor de 15 días hábiles, contados a partir de su presentación.
+
+*Párrafo reformado DOF 12-07-2018*
 
 El alojamiento en las estaciones migratorias únicamente podrá exceder de los 15 días hábiles a que se refiere el párrafo anterior cuando se actualicen cualquiera de los siguientes supuestos:
 
@@ -1766,3 +1770,35 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de septiembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Alejandra Noemi Reynoso Sánchez, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de noviembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción I del artículo 30 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 25 de junio de 2018*
+
+**Artículo Único.-** Se reforma la fracción I del artículo 30 de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 3 y 111 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 12 de julio de 2018*
+
+**Artículo Único.-** Se reforma la fracción XXVIII del artículo 3 y el primer párrafo del artículo 111 de la Ley de Migración, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
