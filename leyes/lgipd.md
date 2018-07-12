@@ -3,12 +3,12 @@ title: Ley General para la Inclusión de las Personas con Discapacidad
 abbreviation: LGIPD
 slug: lgipd
 published_dof: 2011-05-30
-last_reform_dof: 2015-12-17
+last_reform_dof: 2018-07-12
 articles: 60
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_171215.doc
-archived: https://web.archive.org/web/20160221051859/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPD_171215.doc
-source_sha256: 2ad51c856d5f16321b4eb8433fad8a1c7c86b232cad8d1cd7bb769959d2692b8
-retrieved: 2016-02-21
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGIPD_120718.doc
+archived: https://web.archive.org/web/20191113060225/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGIPD_120718.doc
+source_sha256: 95e2c4a97b83476c0127af846e69e4934eba15f1d2eb1fdf050cef4a90b0e8bd
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgipd.htm
 history_since: 2011-05-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Últimas reformas publicadas DOF 12-07-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -69,45 +69,109 @@ VII. Consejo. Consejo Nacional para el Desarrollo y la Inclusión de las Persona
 
 VIII. Convención. Convención sobre los Derechos de las Personas con Discapacidad;
 
-IX. Discriminación por motivos de discapacidad. Se entenderá cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de ajustes razonables;
+IX. Discapacidad. Es la consecuencia de la presencia de una deficiencia o limitación en una persona, que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
-X. Diseño universal. Se entenderá el diseño de productos, entornos, programas y servicios que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesiten;
+*Fracción adicionada DOF 22-06-2018*
 
-XI. Educación Especial. La educación especial está destinada a individuos con discapacidades transitorias o definitivas, así como a aquellos con aptitudes sobresalientes. Atenderá a los educandos de manera adecuada a sus propias condiciones, con equidad social incluyente y con perspectiva de género;
+X. Discapacidad Física. Es la secuela o malformación que deriva de una afección en el sistema neuromuscular a nivel central o periférico, dando como resultado alteraciones en el control del movimiento y la postura, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
-XII. Educación Inclusiva. Es la educación que propicia la integración de personas con discapacidad a los planteles de educación básica regular, mediante la aplicación de métodos, técnicas y materiales específicos;
+*Fracción adicionada DOF 22-06-2018*
 
-XIII. Estenografía Proyectada. Es el oficio y la técnica de transcribir un monólogo o un diálogo oral de manera simultánea a su desenvolvimiento y, a la vez, proyectar el texto resultante por medios electrónicos visuales;
+XI. Discapacidad Mental. A la alteración o deficiencia en el sistema neuronal de una persona, que aunado a una sucesión de hechos que no puede manejar, detona un cambio en su comportamiento que dificulta su pleno desarrollo y convivencia social, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
-XIV. Estimulación Temprana. Atención brindada a niños y niñas de entre 0 y 6 años para potenciar y desarrollar al máximo sus posibilidades físicas, intelectuales, sensoriales y afectivas, mediante programas sistemáticos y secuenciados que abarquen todas las áreas del desarrollo humano, sin forzar el curso natural de su maduración;
+*Fracción adicionada DOF 22-06-2018*
 
-XV. Igualdad de Oportunidades. Proceso de adecuaciones, ajustes, mejoras o adopción de acciones afirmativas necesarias en el entorno jurídico, social, cultural y de bienes y servicios, que faciliten a las personas con discapacidad su inclusión, integración, convivencia y participación, en igualdad de oportunidades con el resto de la población;
+XII. Discapacidad Intelectual. Se caracteriza por limitaciones significativas tanto en la estructura del pensamiento razonado, como en la conducta adaptativa de la persona, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás;
 
-XVI. Lenguaje. Se entenderá tanto el lenguaje oral como la lengua de señas y otras formas de comunicación no verbal;
+*Fracción adicionada DOF 22-06-2018*
 
-XVII. Lengua de Señas Mexicana. Lengua de una comunidad de sordos, que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística, forma parte del patrimonio lingüístico de dicha comunidad y es tan rica y compleja en gramática y vocabulario como cualquier lengua oral;
+XIII. Discapacidad Sensorial. Es la deficiencia estructural o funcional de los órganos de la visión, audición, tacto, olfato y gusto, así como de las estructuras y funciones asociadas a cada uno de ellos, y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva en la sociedad, en igualdad de condiciones con los demás.
 
-XVIII. Ley. Ley General para la Inclusión de las Personas con Discapacidad;
+*Fracción adicionada DOF 22-06-2018*
 
-XIX. Organizaciones. Todas aquellas organizaciones sociales constituidas legalmente para el cuidado, atención o salvaguarda de los derechos de las personas con discapacidad o que busquen apoyar y facilitar su participación en las decisiones relacionadas con el diseño, aplicación y evaluación de programas para su desarrollo e integración social;
+XIV. Discriminación por motivos de discapacidad. Se entenderá cualquier distinción, exclusión o restricción por motivos de discapacidad que tenga el propósito o el efecto de obstaculizar, menoscabar o dejar sin efecto el reconocimiento, goce o ejercicio, en igualdad de condiciones, de todos los derechos humanos y libertades fundamentales en los ámbitos político, económico, social, cultural, civil o de otro tipo. Incluye todas las formas de discriminación, entre ellas, la denegación de ajustes razonables;
 
-XX. Perro guía o animal de servicio. Son aquellos que han sido certificados para el acompañamiento, conducción y auxilio de personas con discapacidad;
+*Fracción recorrida DOF 22-06-2018*
 
-XXI. Persona con Discapacidad. Toda persona que por razón congénita o adquirida presenta una o más deficiencias de carácter físico, mental, intelectual o sensorial, ya sea permanente o temporal y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva, en igualdad de condiciones con los demás;
+XV. Diseño universal. Se entenderá el diseño de productos, entornos, programas y servicios que puedan utilizar todas las personas, en la mayor medida posible, sin necesidad de adaptación ni diseño especializado. El diseño universal no excluirá las ayudas técnicas para grupos particulares de personas con discapacidad cuando se necesiten;
 
-XXII. Política Pública. Todos aquellos planes, programas o acciones que la autoridad desarrolle para asegurar los derechos establecidos en la presente Ley;
+*Fracción recorrida DOF 22-06-2018*
 
-XXIII. Prevención. La adopción de medidas encaminadas a impedir que se produzcan deficiencias físicas, intelectuales, mentales y sensoriales;
+XVI. Educación Especial. La educación especial está destinada a individuos con discapacidades transitorias o definitivas, así como a aquellos con aptitudes sobresalientes. Atenderá a los educandos de manera adecuada a sus propias condiciones, con equidad social incluyente y con perspectiva de género;
 
-XXIV. Programa. El Programa Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad;
+*Fracción recorrida DOF 22-06-2018*
 
-XXV. Rehabilitación. Proceso de duración limitada y con un objetivo definido, de orden médico, social y educativo entre otros, encaminado a facilitar que una persona con discapacidad alcance un nivel físico, mental, sensorial óptimo, que permita compensar la pérdida de una función, así como proporcionarle una mejor integración social;
+XVII. Educación Inclusiva. Es la educación que propicia la integración de personas con discapacidad a los planteles de educación básica regular, mediante la aplicación de métodos, técnicas y materiales específicos;
 
-XXVI. Sistema. Sistema Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad;
+*Fracción recorrida DOF 22-06-2018*
 
-XXVII. Sistema de Escritura Braille. Sistema para la comunicación representado mediante signos en relieve, leídos en forma táctil por las personas ciegas, y
+XVIII. Estenografía Proyectada. Es el oficio y la técnica de transcribir un monólogo o un diálogo oral de manera simultánea a su desenvolvimiento y, a la vez, proyectar el texto resultante por medios electrónicos visuales;
 
-XXVIII. Transversalidad. Es el proceso mediante el cual se instrumentan las políticas, programas y acciones, desarrollados por las dependencias y entidades de la administración pública, que proveen bienes y servicios a la población con discapacidad con un propósito común, y basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo.
+*Fracción recorrida DOF 22-06-2018*
+
+XIX. Estimulación Temprana. Atención brindada a niños y niñas de entre 0 y 6 años para potenciar y desarrollar al máximo sus posibilidades físicas, intelectuales, sensoriales y afectivas, mediante programas sistemáticos y secuenciados que abarquen todas las áreas del desarrollo humano, sin forzar el curso natural de su maduración;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XX. Igualdad de Oportunidades. Proceso de adecuaciones, ajustes, mejoras o adopción de acciones afirmativas necesarias en el entorno jurídico, social, cultural y de bienes y servicios, que faciliten a las personas con discapacidad su inclusión, integración, convivencia y participación, en igualdad de oportunidades con el resto de la población;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XXI. Lenguaje. Se entenderá tanto el lenguaje oral como la lengua de señas y otras formas de comunicación no verbal;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XXII. Lengua de Señas Mexicana. Lengua de una comunidad de sordos, que consiste en una serie de signos gestuales articulados con las manos y acompañados de expresiones faciales, mirada intencional y movimiento corporal, dotados de función lingüística, forma parte del patrimonio lingüístico de dicha comunidad y es tan rica y compleja en gramática y vocabulario como cualquier lengua oral;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XXIII. Ley. Ley General para la Inclusión de las Personas con Discapacidad;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XXIV. Organizaciones. Todas aquellas organizaciones sociales constituidas legalmente para el cuidado, atención o salvaguarda de los derechos de las personas con discapacidad o que busquen apoyar y facilitar su participación en las decisiones relacionadas con el diseño, aplicación y evaluación de programas para su desarrollo e integración social;
+
+*Fracción recorrida DOF 22-06-2018*
+
+XXV (sic DOF 12-07-2018). Registro Nacional de Población con Discapacidad. Porción del Registro Nacional de Población que solicitó y obtuvo la Certificación del Estado con Reconocimiento Nacional que refiere el artículo 10 de la Ley;
+
+*Fracción adicionada DOF 12-07-2018*
+
+XXVI. Perro guía o animal de servicio. Son aquellos que han sido certificados para el acompañamiento, conducción y auxilio de personas con discapacidad;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXVII. Persona con Discapacidad. Toda persona que por razón congénita o adquirida presenta una o más deficiencias de carácter físico, mental, intelectual o sensorial, ya sea permanente o temporal y que al interactuar con las barreras que le impone el entorno social, pueda impedir su inclusión plena y efectiva, en igualdad de condiciones con los demás;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXVIII. Política Pública. Todos aquellos planes, programas o acciones que la autoridad desarrolle para asegurar los derechos establecidos en la presente Ley;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXIX. Prevención. La adopción de medidas encaminadas a impedir que se produzcan deficiencias físicas, intelectuales, mentales y sensoriales;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXX. Programa. El Programa Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXXI. Rehabilitación. Proceso de duración limitada y con un objetivo definido, de orden médico, social y educativo entre otros, encaminado a facilitar que una persona con discapacidad alcance un nivel físico, mental, sensorial óptimo, que permita compensar la pérdida de una función, así como proporcionarle una mejor integración social;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXXII. Sistema. Sistema Nacional para el Desarrollo y la Inclusión de las Personas con Discapacidad;
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXXIII. Sistema de Escritura Braille. Sistema para la comunicación representado mediante signos en relieve, leídos en forma táctil por las personas ciegas, y
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
+
+XXXIV. Transversalidad. Es el proceso mediante el cual se instrumentan las políticas, programas y acciones, desarrollados por las dependencias y entidades de la administración pública, que proveen bienes y servicios a la población con discapacidad con un propósito común, y basados en un esquema de acción y coordinación de esfuerzos y recursos en tres dimensiones: vertical, horizontal y de fondo.
+
+*Fracción recorrida DOF 22-06-2018, 12-07-2018*
 
 #### Artículo 3.
 
@@ -115,7 +179,9 @@ La observancia de esta Ley corresponde a las dependencias, entidades paraestatal
 
 #### Artículo 4.
 
-Las personas con discapacidad gozarán de todos los derechos que establece el orden jurídico mexicano, sin distinción de origen étnico, nacional, género, edad, condición social, económica o de salud, religión, opiniones, estado civil, preferencias sexuales, embarazo, identidad política, lengua, situación migratoria o cualquier otra característica propia de la condición humana o que atente contra su dignidad. Las medidas contra la discriminación tienen como finalidad prevenir o corregir que una persona con discapacidad sea tratada de una manera directa o indirecta menos favorable que otra que no lo sea, en una situación comparable.
+Las personas con discapacidad gozarán de todos los derechos que establece el orden jurídico mexicano, sin distinción de origen étnico, nacional, género, edad, o un trastorno de talla, condición social, económica o de salud, religión, opiniones, estado civil, preferencias sexuales, embarazo, identidad política, lengua, situación migratoria o cualquier otro motivo u otra característica propia de la condición humana o que atente contra su dignidad. Las medidas contra la discriminación tienen como finalidad prevenir o corregir que una persona con discapacidad sea tratada de una manera directa o indirecta menos favorable que otra que no lo sea, en una situación comparable.
+
+*Párrafo reformado DOF 12-07-2018*
 
 Las medidas contra la discriminación consisten en la prohibición de conductas que tengan como objetivo o consecuencia atentar contra la dignidad de una persona, crear un entorno intimidatorio, hostil, degradante u ofensivo, debido a la discapacidad que ésta posee.
 
@@ -375,11 +441,17 @@ IV. Todas las demás que tengan como objeto mejorar las condiciones sociales y p
 
 #### Artículo 22.
 
-El Instituto Nacional de Estadística y Geografía a través de la legislación aplicable, garantizará que el Censo Nacional de Población incluya lineamientos para la recopilación de información y estadística de la población con discapacidad, la cuál será de orden público y tendrá como finalidad la formulación de planes, programas y políticas. Además, desarrollará instrumentos estadísticos que proporcionen información e indicadores cualitativos y cuantitativos sobre todos los aspectos relacionados con la discapacidad.
+El Instituto Nacional de Estadística y Geografía a través de la legislación aplicable, garantizará que la información de registros administrativos de la Administración Pública, el Censo Nacional de Población y las Encuestas Nacionales incluyan lineamientos para la recopilación de información y estadística de la población con discapacidad, la cual será de orden público y deberá presentarse desagregada a todos los niveles de gobierno y tendrá como finalidad la formulación de planes, programas y políticas. También, desarrollará instrumentos estadísticos que proporcionen información e indicadores cualitativos y cuantitativos sobre todos los aspectos relacionados con la discapacidad.
+
+*Artículo reformado DOF 12-07-2018*
 
 #### Artículo 23.
 
 El Consejo en coordinación con el Instituto Nacional de Estadística y Geografía, desarrollarán el Sistema Nacional de Información en Discapacidad, que tendrá como objetivo proporcionar información de servicios públicos, privados o sociales, y todo tipo de información relacionada, a la población con discapacidad, la cual podrá ser consultada por medios electrónicos o impresos, a través de módulos de consulta dispuestos en instalaciones públicas.
+
+La información estadística del Registro Nacional de Población con Discapacidad, deberá formar parte del Sistema Nacional de Información en Discapacidad y mantenerse actualizada a través de los registros administrativos de certificación de discapacidad del Sector Salud.
+
+*Artículo reformado DOF 12-07-2018*
 
 ### Capítulo VIII · Deporte, Recreación, Cultura y Turismo
 
@@ -850,3 +922,65 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Seguros y de Fianzas y la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 22 de junio de 2018*
+
+**Artículo Segundo.-** Se adicionan las fracciones IX, X, XI, XII y XIII, recorriéndose las subsecuentes en su orden, al artículo 2 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Ejecutivo Federal elaborará a través del o de los institutos que él mismo designe para este fin, dentro de los 365 días naturales siguientes a la entrada en vigor del presente Decreto, un estudio sobre la probabilidad de ocurrencia de riesgos que puedan afectar las personas del asegurado generándole una discapacidad, así como los costos asociados a su atención.
+
+**Tercero.-** El estudio mencionado en el artículo anterior será con cargo al presupuesto del Instituto o Dependencia que el Ejecutivo Federal designe para su realización.
+
+**Cuarto.-** Las Instituciones de Seguros y Sociedades Mutualistas autorizadas tendrán un plazo de 180 días naturales contados a partir del vencimiento del plazo establecido en el Artículo Transitorio Segundo, para presentar a registro ante la Comisión Nacional de Seguros y Fianzas la o las coberturas de que se trata.
+
+Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad, de la Ley General de Salud y de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 12 de julio de 2018*
+
+**Artículo Segundo.-** Se adiciona la fracción XXV y se recorren las subsecuentes al artículo 2, y se reforman los artículos 22 y 23 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Sector Salud deberá, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, publicar e implementar la Norma Oficial Mexicana en materia de Certificación de la Discapacidad. Esta NOM deberá elaborarse de acuerdo con los tratados internacionales de los que México forma parte y adoptar la Clasificación Internacional del Funcionamiento, la Discapacidad y la Salud.
+
+**Tercero.-** El Sector Salud deberá adecuar, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, las NOM sobre información en salud y atención a la discapacidad a fin de incluir la certificación de la discapacidad, la reglamentación para su elaboración y las adecuaciones reglamentarias que resulten necesarias en el certificado de nacimiento.
+
+**Cuarto.-** La Secretaría de Gobernación y las autoridades competentes deberán, en un plazo no mayor a 180 días a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, instalar el Registro Nacional de Personas con Discapacidad y llevar a cabo los ajustes técnicos que permitan la impresión del comprobante de la Clave Única de Registro de Población con o sin la información del Certificado de Discapacidad, según los fines que al interesado convengan.
+
+**Quinto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a las dependencias y entidades involucradas para el ejercicio fiscal respectivo y subsecuentes.
+
+Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo primero del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad.
+
+*Publicado en el Diario Oficial de la Federación el 12 de julio de 2018*
+
+**Artículo Único.-** Se reforma el párrafo primero del artículo 4 de la Ley General para la Inclusión de las Personas con Discapacidad, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
