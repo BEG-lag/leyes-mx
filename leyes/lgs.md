@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2017-12-08
-articles: 666
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_081217.doc
-archived: https://web.archive.org/web/20180107064846/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_081217.doc
-source_sha256: 5b634137db94fe5e1daeb2c7f9f4042245d8d14881dd95f478089792e940ac25
-retrieved: 2018-01-07
+last_reform_dof: 2018-07-12
+articles: 669
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_120718.doc
+archived: https://web.archive.org/web/20180820090232/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_120718.doc
+source_sha256: bf1cea045d8d12e26740b95f2e42ae10ac6f6863d943a4cfa5bba63a2b940d14
+retrieved: 2018-08-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-12-2017
+Última reforma publicada DOF 12-07-2018
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -368,6 +368,16 @@ La Secretaria de Salud promoverá la participación, en el sistema nacional de s
 *Párrafo reformado DOF 27-05-1987, 19-09-2006*
 
 Asimismo, fomentará la coordinación con los proveedores de insumos para la salud, a fin de racionalizar y procurar la disponibilidad de estos últimos.
+
+#### Artículo 10 Bis.
+
+El Personal médico y de enfermería que forme parte del Sistema Nacional de Salud, podrán ejercer la objeción de conciencia y excusarse de participar en la prestación de servicios que establece esta Ley.
+
+Cuando se ponga en riesgo la vida del paciente o se trate de una urgencia médica, no podrá invocarse la objeción de conciencia, en caso contrario se incurrirá en la causal de responsabilidad profesional.
+
+El ejercicio de la objeción de conciencia no derivará en ningún tipo de discriminación laboral.
+
+*Artículo adicionado DOF 11-05-2018*
 
 #### Artículo 11.
 
@@ -3891,7 +3901,9 @@ III. La aplicación de plaguicidas;
 
 IV. La utilización de fuentes de radiación para fines médicos o de diagnóstico, y
 
-V. Los establecimientos en que se practiquen actos quirúrgicos u obstétricos.
+V. Los establecimientos en que se practiquen actos quirúrgicos u obstétricos y los que presten servicios de hemodiálisis.
+
+*Fracción reformada DOF 21-06-2018*
 
 VI. Centros de mezcla para la preparación de mezclas parenterales nutricionales y medicamentosas.
 
@@ -7108,6 +7120,10 @@ I Bis. De nacimiento;
 
 *Fracción adicionada DOF 24-04-2013*
 
+I Ter. De discapacidad;
+
+*Fracción adicionada DOF 12-07-2018*
+
 II. De defunción;
 
 III. De muerte fetal, y
@@ -7133,6 +7149,20 @@ El certificado de nacimiento será expedido por profesionales de la medicina o p
 El certificado de nacimiento será requerido por las autoridades del Registro Civil a quienes pretendan declarar el nacimiento de una persona, con las excepciones que establezcan las disposiciones generales aplicables.
 
 *Artículo adicionado DOF 24-04-2013*
+
+#### Artículo 389 Bis 2.
+
+El certificado de discapacidad será expedido conforme a la legislación vigente y acorde con los tratados internacionales de los que México sea parte, por profesionales de la medicina o persona autorizada por la autoridad sanitaria. El certificado de discapacidad deberá incluir la Clave Única de Registro de Población del beneficiario.
+
+*Artículo adicionado DOF 12-07-2018*
+
+#### Artículo 389 Bis 3.
+
+El responsable de emitir el certificado de discapacidad deberá notificarlo al Sistema Nacional de Información en Salud para los fines del Registro Nacional de Población con Discapacidad y del artículo 104 de esta Ley.
+
+Los menores de edad con discapacidad y los neonatos en los que se identifique una discapacidad congénita o genética, al momento del nacimiento o como resultado del Tamiz neonatal, deberán ser incluidos en el Registro de Menores de Edad, incluyendo la correspondiente certificación de discapacidad para garantizar el interés superior de la niñez.
+
+*Artículo adicionado DOF 12-07-2018*
 
 #### Artículo 390.
 
@@ -10557,3 +10587,65 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de octubre de 2017.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a siete de diciembre de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 10 Bis a la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 11de mayo de 2018*
+
+**Artículo Único.-** Se adiciona un artículo 10 Bis a la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Secretaría tendrá un plazo de 90 días naturales posteriores a la publicación de este Decreto para emitir las disposiciones y lineamientos necesarios para el ejercicio de este derecho en los casos que establece la Ley.
+
+**Tercero.-** El Congreso de la Unión y las Legislaturas de las entidades federativas, en el ámbito de sus respectivas competencias, realizarán las modificaciones legislativas conforme a lo dispuesto en el presente Decreto, dentro de los 180 días naturales siguientes a su entrada en vigor.
+
+**Cuarto.-** Las acciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con los recursos financieros, humanos y materiales con los que actualmente cuente la Secretaría de Salud.
+
+Ciudad de México, a 22 de marzo de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Verónica Bermúdez Torres, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a nueve de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción V del artículo 198 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 21 de junio de 2018*
+
+**Artículo Único.-** Se reforma la fracción V del artículo 198 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Inclusión de las Personas con Discapacidad, de la Ley General de Salud y de la Ley General de Población.
+
+*Publicado en el Diario Oficial de la Federación el 12 de julio de 2018*
+
+**Artículo Primero.-** Se adiciona la fracción I Ter al artículo 389 y se adicionan los artículos 389 Bis 2 y 389 Bis 3 de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Sector Salud deberá, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, publicar e implementar la Norma Oficial Mexicana en materia de Certificación de la Discapacidad. Esta NOM deberá elaborarse de acuerdo con los tratados internacionales de los que México forma parte y adoptar la Clasificación Internacional del Funcionamiento, la Discapacidad y la Salud.
+
+**Tercero.-** El Sector Salud deberá adecuar, en un plazo no mayor a un año, a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, las NOM sobre información en salud y atención a la discapacidad a fin de incluir la certificación de la discapacidad, la reglamentación para su elaboración y las adecuaciones reglamentarias que resulten necesarias en el certificado de nacimiento.
+
+**Cuarto.-** La Secretaría de Gobernación y las autoridades competentes deberán, en un plazo no mayor a 180 días a partir de la publicación del presente Decreto en el Diario Oficial de la Federación, instalar el Registro Nacional de Personas con Discapacidad y llevar a cabo los ajustes técnicos que permitan la impresión del comprobante de la Clave Única de Registro de Población con o sin la información del Certificado de Discapacidad, según los fines que al interesado convengan.
+
+**Quinto.-** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a las dependencias y entidades involucradas para el ejercicio fiscal respectivo y subsecuentes.
+
+Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
