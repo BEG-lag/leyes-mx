@@ -3,12 +3,12 @@ title: Ley General de Cambio Climático
 abbreviation: LGCC
 slug: lgcc
 published_dof: 2012-06-06
-last_reform_dof: 2018-01-19
+last_reform_dof: 2018-07-13
 articles: 116
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_190118.doc
-archived: https://web.archive.org/web/20180304173727/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_190118.doc
-source_sha256: 2425cd5af1ab0ee1c21bd7d3f8e20b4660f9973d9c1e5dd652725d9c4fb93636
-retrieved: 2018-03-04
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCC_130718.doc
+archived: https://web.archive.org/web/20181105065659/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCC_130718.doc
+source_sha256: 61af18b4a82290760d2fbbebe4aaa7a49535bff908e37dd56a23b5b1ee1ca988
+retrieved: 2018-11-05
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcc.htm
 history_since: 2012-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 6 de junio de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 13-07-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,11 +47,15 @@ La presente ley es de orden público, interés general y observancia en todo el 
 
 ##### Artículo 2o.
 
-Esta ley tiene por objeto:
+Esta Ley tiene por objeto:
+
+*Párrafo reformado DOF 13-07-2018*
 
 I. Garantizar el derecho a un medio ambiente sano y establecer la concurrencia de facultades de la federación, las entidades federativas y los municipios en la elaboración y aplicación de políticas públicas para la adaptación al cambio climático y la mitigación de emisiones de gases y compuestos de efecto invernadero;
 
-II. Regular las emisiones de gases y compuestos de efecto invernadero para lograr la estabilización de sus concentraciones en la atmósfera a un nivel que impida interferencias antropógenas peligrosas en el sistema climático considerando en su caso, lo previsto por el artículo 2o. de la Convención Marco de las Naciones Unidas sobre el Cambio Climático y demás disposiciones derivadas de la misma;
+II. Regular las emisiones de gases y compuestos de efecto invernadero para que México contribuya a lograr la estabilización de sus concentraciones en la atmósfera a un nivel que impida interferencias antropógenas peligrosas en el sistema climático considerando, en su caso, lo previsto por el artículo 2o. de la Convención Marco de las Naciones Unidas sobre el Cambio Climático y demás disposiciones derivadas de la misma;
+
+*Fracción reformada DOF 13-07-2018*
 
 III. Regular las acciones para la mitigación y adaptación al cambio climático;
 
@@ -59,83 +63,189 @@ IV. Reducir la vulnerabilidad de la población y los ecosistemas del país frent
 
 V. Fomentar la educación, investigación, desarrollo y transferencia de tecnología e innovación y difusión en materia de adaptación y mitigación al cambio climático;
 
-VI. Establecer las bases para la concertación con la sociedad, y
+VI. Establecer las bases para la concertación con la sociedad;
 
-VII. Promover la transición hacia una economía competitiva, sustentable y de bajas emisiones de carbono.
+*Fracción reformada DOF 13-07-2018*
+
+VII. Promover la transición hacia una economía competitiva, sustentable, de bajas emisiones de carbono y resiliente a los fenómenos hidrometeorológicos extremos asociados al cambio climático, y
+
+*Fracción reformada DOF 13-07-2018*
+
+VIII. Establecer las bases para que México contribuya al cumplimiento del Acuerdo de París, que tiene entre sus objetivos mantener el aumento de la temperatura media mundial por debajo de 2 °C, con respecto a los niveles preindustriales, y proseguir con los esfuerzos para limitar ese aumento de la temperatura a 1.5 °C, con respecto a los niveles preindustriales, reconociendo que ello reduciría considerablemente los riesgos y los efectos del cambio climático.
+
+*Fracción adicionada DOF 13-07-2018*
 
 ##### Artículo 3o.
 
 Para efectos de esta Ley se entenderá por:
 
-I. Adaptación: Medidas y ajustes en sistemas humanos o naturales, como respuesta a estímulos climáticos, proyectados o reales, o sus efectos, que pueden moderar el daño, o aprovechar sus aspectos beneficiosos.
+I. Acuerdo de París: Convenio adoptado mediante la decisión 1/CP.21 durante el 21er período de sesiones de la Conferencia de las Partes de la Convención Marco de las Naciones Unidas sobre el Cambio Climático.
 
-II. Atlas de riesgo: Documento dinámico cuyas evaluaciones de riesgo en asentamientos humanos, regiones o zonas geográficas vulnerables, consideran los actuales y futuros escenarios climáticos.
+*Fracción adicionada DOF 13-07-2018*
 
-*Fracción reformada DOF 16-10-2014*
+II. Adaptación: Medidas y ajustes en sistemas humanos o naturales, como respuesta a estímulos climáticos, proyectados o reales, o sus efectos, que pueden moderar el daño, o aprovechar sus aspectos beneficiosos.
 
-III. Cambio climático: Variación del clima atribuido directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables.
+*Fracción recorrida DOF 13-07-2018*
 
-IV. Comisión: Comisión Intersecretarial de Cambio Climático.
+III. Atlas de riesgo: Documento dinámico cuyas evaluaciones de riesgo en asentamientos humanos, regiones o zonas geográficas vulnerables, consideran los actuales y futuros escenarios climáticos.
 
-V. Compuestos de efecto invernadero: Gases de efecto invernadero, sus precursores y partículas que absorben y emiten radiación infrarroja en la atmósfera;
+*Fracción reformada DOF 16-10-2014. Recorrida DOF 13-07-2018*
 
-VI. Comunicación Nacional: Informe nacional elaborado periódicamente en cumplimiento de los compromisos establecidos por la Convención Marco de las Naciones Unidas sobre el Cambio Climático.
+IV. Cambio climático: Variación del clima atribuido directa o indirectamente a la actividad humana, que altera la composición de la atmósfera global y se suma a la variabilidad natural del clima observada durante períodos comparables.
 
-VII. Consejo: Consejo de Cambio Climático.
+*Fracción recorrida DOF 13-07-2018*
 
-VIII. Convención: Convención Marco de las Naciones Unidas sobre el Cambio Climático.
+V. Comisión: Comisión Intersecretarial de Cambio Climático.
 
-IX. Corredores Biológicos: Ruta geográfica que permite el intercambio y migración de las especies de flora y fauna silvestre dentro de uno o más ecosistemas, cuya función es mantener la conectividad de los procesos biológicos para evitar el aislamiento de las poblaciones.
+*Fracción recorrida DOF 13-07-2018*
 
-X. Degradación: Reducción del contenido de carbono en la vegetación natural, ecosistemas o suelos, debido a la intervención humana, con relación a la misma vegetación ecosistemas o suelos, si no hubiera existido dicha intervención.
+VI. Compuestos de efecto invernadero: Gases de efecto invernadero, sus precursores y partículas que absorben y emiten radiación infrarroja en la atmósfera;
 
-XI. Emisiones: Liberación a la atmósfera de gases de efecto invernadero y/o sus precursores y aerosoles en la atmósfera, incluyendo en su caso compuestos de efecto invernadero, en una zona y un periodo de tiempo específicos.
+*Fracción recorrida DOF 13-07-2018*
 
-XII. Emisiones de línea base: Estimación de las emisiones, absorción o captura de gases o compuestos de efecto invernadero, asociadas a un escenario de línea base.
+VII. Comunicación Nacional: Informe nacional elaborado periódicamente en cumplimiento de los compromisos establecidos por la Convención Marco de las Naciones Unidas sobre el Cambio Climático.
 
-XIII. Escenario de línea base: Descripción hipotética de lo que podría ocurrir con las variables que determinan las emisiones, absorciones o capturas de gases y compuestos de efecto invernadero.
+*Fracción recorrida DOF 13-07-2018*
 
-XIV. Estrategia Nacional: Estrategia Nacional de Cambio Climático.
+VIII. Consejo: Consejo de Cambio Climático.
 
-XV. Fomento de capacidad: Proceso de desarrollo de técnicas y capacidades institucionales, para que puedan participar en todos los aspectos de la adaptación, mitigación e investigación sobre el cambio climático.
+*Fracción recorrida DOF 13-07-2018*
 
-XVI. Fondo: Fondo para el Cambio Climático.
+IX. Contaminantes climáticos de vida corta: Llamados también forzadores climáticos de vida corta, son aquellos compuestos de efecto invernadero, gases, aerosoles o partículas de carbono negro, cuya vida media en la atmósfera después de ser emitidos se estima en semanas o hasta décadas, en un rango siempre inferior a la vida media del bióxido de carbono, estimada ésta última en 100 o más años.
 
-XVII. Fuentes emisoras: Todo proceso, actividad, servicio o mecanismo que libere un gas o compuesto de efecto invernadero a la atmósfera.
+*Fracción adicionada DOF 13-07-2018*
 
-XVIII. Gases de efecto invernadero: Aquellos componentes gaseosos de la atmósfera, tanto naturales como antropógenos, que absorben y emiten radiación infrarroja.
+X. Contribuciones determinadas a nivel nacional: conjunto de objetivos y metas, asumidas por México, en el marco del Acuerdo de París, en materia de mitigación y adaptación al cambio climático para cumplir los objetivos a largo plazo de la Convención Marco de las Naciones Unidas para el Cambio Climático.
 
-XIX. INECC: Instituto Nacional de Ecología y Cambio Climático.
+*Fracción adicionada DOF 13-07-2018*
 
-XX. Inventario: Documento que contiene la estimación de las emisiones antropógenas por las fuentes y de la absorción por los sumideros.
+XI. Convención: Convención Marco de las Naciones Unidas sobre el Cambio Climático.
 
-XXI. Ley: Ley General de Cambio Climático.
+*Fracción recorrida DOF 13-07-2018*
 
-XXII. Mecanismo para un desarrollo limpio: Mecanismo establecido en el artículo 12 del Protocolo de Kioto.
+XII. Carbono negro: material particulado producido por la combustión incompleta de combustibles fósiles o de biomasa, y que contribuye al calentamiento global como contaminante climático de vida corta.
 
-XXIII. Mitigación: Aplicación de políticas y acciones destinadas a reducir las emisiones de las fuentes, o mejorar los sumideros de gases y compuestos de efecto invernadero.
+*Fracción adicionada DOF 13-07-2018*
 
-XXIV. Programa: Programa Especial de Cambio Climático.
+XIII. Corredores Biológicos: Ruta geográfica que permite el intercambio y migración de las especies de flora y fauna silvestre dentro de uno o más ecosistemas, cuya función es mantener la conectividad de los procesos biológicos para evitar el aislamiento de las poblaciones.
 
-XXV. Protocolo de Kioto: Protocolo de Kioto de la Convención Marco de las Naciones Unidas sobre el Cambio Climático.
+*Fracción recorrida DOF 13-07-2018*
 
-XXVI. Reducciones certificadas de emisiones: Reducciones de emisiones expresadas en toneladas de bióxido de carbono equivalentes y logradas por actividades o proyectos, que fueron certificadas por alguna entidad autorizada para dichos efectos.
+XIV. CORSIA: Esquema de reducción y compensación de emisiones de gases de efecto invernadero para la aviación internacional de la Organización de la Aviación Civil Internacional.
 
-XXVII. Registro: Registro Nacional de Emisiones.
+*Fracción adicionada DOF 13-07-2018*
 
-XXVIII. Resiliencia: Capacidad de los sistemas naturales o sociales para recuperarse o soportar los efectos derivados del cambio climático.
+XV. Degradación: Reducción del contenido de carbono en la vegetación natural, ecosistemas o suelos, debido a la intervención humana, con relación a la misma vegetación ecosistemas o suelos, si no hubiera existido dicha intervención.
 
-XXIX. Resistencia: Capacidad de los sistemas naturales o sociales para persistir ante los efectos derivados del cambio climático.
+*Fracción recorrida DOF 13-07-2018*
 
-XXX. Riesgo: Probabilidad de que se produzca un daño en las personas, en uno o varios ecosistemas, originado por un fenómeno natural o antropógeno.
+XVI. Emisiones: Liberación a la atmósfera de gases de efecto invernadero y/o sus precursores y aerosoles en la atmósfera, incluyendo en su caso compuestos de efecto invernadero, en una zona y un periodo de tiempo específicos.
 
-XXXI. Secretaría: Secretaría de Medio Ambiente y Recursos Naturales.
+*Fracción recorrida DOF 13-07-2018*
 
-XXXII. Sumidero: Cualquier proceso, actividad o mecanismo que retira de la atmósfera un gas de efecto invernadero y o sus precursores y aerosoles en la atmósfera incluyendo en su caso, compuestos de efecto invernadero.
+XVII. Emisiones de línea base: Estimación de las emisiones, absorción o captura de gases o compuestos de efecto invernadero, asociadas a un escenario de línea base.
 
-XXXIII. Toneladas de bióxido de carbono equivalentes: Unidad de medida de los gases de efecto invernadero, expresada en toneladas de bióxido de carbono, que tendrían el efecto invernadero equivalente.
+*Fracción recorrida DOF 13-07-2018*
 
-XXXIV. Vulnerabilidad: Nivel a que un sistema es susceptible, o no es capaz de soportar los efectos adversos del Cambio Climático, incluida la variabilidad climática y los fenómenos extremos. La vulnerabilidad está en función del carácter, magnitud y velocidad de la variación climática a la que se encuentra expuesto un sistema, su sensibilidad, y su capacidad de adaptación.
+XVIII. Escenario de línea base: Descripción hipotética de lo que podría ocurrir con las variables que determinan las emisiones, absorciones o capturas de gases y compuestos de efecto invernadero.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XIX. Estrategia Nacional: Estrategia Nacional de Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XX. Fomento de capacidad: Proceso de desarrollo de técnicas y capacidades institucionales, para que puedan participar en todos los aspectos de la adaptación, mitigación e investigación sobre el cambio climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXI. Fondo: Fondo para el Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXII. Fuentes emisoras: Todo proceso, actividad, servicio o mecanismo que libere un gas o compuesto de efecto invernadero a la atmósfera.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXIII. Gases de efecto invernadero: Aquellos componentes gaseosos de la atmósfera, tanto naturales como antropógenos, que absorben y emiten radiación infrarroja.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXIV. INECC: Instituto Nacional de Ecología y Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXV. Inventario: Documento que contiene la estimación de las emisiones antropógenas por las fuentes y de la absorción por los sumideros.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXVI. Ley: Ley General de Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXVII. Mecanismo para un desarrollo limpio: Mecanismo establecido en el artículo 12 del Protocolo de Kioto.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXVIII. Mitigación: Aplicación de políticas y acciones destinadas a reducir las emisiones de las fuentes, o mejorar los sumideros de gases y compuestos de efecto invernadero.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXIX. Panel Intergubernamental de Expertos sobre Cambio Climático (IPCC): Órgano internacional encargado de evaluar los conocimientos científicos relativos al cambio climático.
+
+*Fracción adicionada DOF 13-07-2018*
+
+XXX. Programa: Programa Especial de Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXI. Política Nacional de Adaptación: Proceso de identificación de necesidades de adaptación al mediano y largo plazo, y de desarrollo e implementación de estrategias, programas y acciones para atenderlas.
+
+*Fracción adicionada DOF 13-07-2018*
+
+XXXII. Protocolo de Kioto: Protocolo de Kioto de la Convención Marco de las Naciones Unidas sobre el Cambio Climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXIII. Reducciones certificadas de emisiones: Reducciones de emisiones expresadas en toneladas de bióxido de carbono equivalentes y logradas por actividades o proyectos, que fueron certificadas por alguna entidad autorizada para dichos efectos.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXIV. Registro: Registro Nacional de Emisiones.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXV. Resiliencia: Capacidad de los sistemas naturales o sociales para recuperarse o soportar los efectos derivados del cambio climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXVI. Resistencia: Capacidad de los sistemas naturales o sociales para persistir ante los efectos derivados del cambio climático.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXVII. Riesgo: Probabilidad de que se produzca un daño en las personas, en uno o varios ecosistemas, originado por un fenómeno natural o antropógeno.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXVIII. Secretaría: Secretaría de Medio Ambiente y Recursos Naturales.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XXXIX. Sistemas de alerta temprana: Conjunto de instrumentos de medición y monitoreo terrestre, marino, aéreo y espacial, que organizados armónicamente con el Sistema Nacional de Protección Civil pueden advertir a la población, de manera expedita y a través de medios electrónicos de telecomunicación, sobre su situación de vulnerabilidad y riesgo ante fenómenos hidrometeorológicos extremos relacionados con el cambio climático.
+
+*Fracción adicionada DOF 13-07-2018*
+
+XL. Sumidero: Cualquier proceso, actividad o mecanismo que retira de la atmósfera un gas de efecto invernadero y o sus precursores y aerosoles en la atmósfera incluyendo en su caso, compuestos de efecto invernadero.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XLI. Toneladas de bióxido de carbono equivalentes: Unidad de medida de los gases de efecto invernadero, expresada en toneladas de bióxido de carbono, que tendrían el efecto invernadero equivalente.
+
+*Fracción recorrida DOF 13-07-2018*
+
+XLII. Vulnerabilidad: Nivel a que un sistema es susceptible, o no es capaz de soportar los efectos adversos del Cambio Climático, incluida la variabilidad climática y los fenómenos extremos. La vulnerabilidad está en función del carácter, magnitud y velocidad de la variación climática a la que se encuentra expuesto un sistema, su sensibilidad, y su capacidad de adaptación.
+
+*Fracción recorrida DOF 13-07-2018*
 
 ##### Artículo 4o.
 
@@ -163,9 +273,13 @@ I. Formular y conducir la política nacional en materia de cambio climático;
 
 II. Elaborar, coordinar y aplicar los instrumentos de política previstos por esta Ley;
 
-III. Formular, conducir y publicar, con la participación de la sociedad, la Estrategia Nacional y el Programa, así como llevar a cabo su instrumentación, seguimiento y evaluación;
+III. Formular, conducir y publicar, con la participación de la sociedad, la Estrategia Nacional, el Programa, y las contribuciones determinadas a nivel nacional, así como llevar a cabo su instrumentación, seguimiento y evaluación;
 
-IV. Elaborar, actualizar y publicar el atlas nacional de riesgo, y emitir los criterios para la elaboración de los atlas de riesgo estatales;
+*Fracción reformada DOF 13-07-2018*
+
+IV. Elaborar, actualizar, publicar y aplicar el atlas nacional de riesgo y la Política Nacional de Adaptación, y emitir los criterios para la elaboración de los atlas de riesgo estatales;
+
+*Fracción reformada DOF 13-07-2018*
 
 V. Establecer procedimientos para realizar consultas públicas a la sociedad en general, los sectores público y privado, con el fin de formular la Estrategia Nacional y el Programa;
 
@@ -393,7 +507,9 @@ El INECC tendrá su domicilio en la Ciudad de México, pudiendo establecer deleg
 
 ##### Artículo 15.
 
-El INECC tiene por objeto:
+El Instituto Nacional de Ecología y Cambio Climático (INECC) tiene por objeto:
+
+*Párrafo reformado DOF 13-07-2018*
 
 I. Coordinar y realizar estudios y proyectos de investigación científica o tecnológica con instituciones académicas, de investigación, públicas o privadas, nacionales o extranjeras en materia de cambio climático, protección al ambiente y preservación y restauración del equilibrio ecológico;
 
@@ -403,7 +519,9 @@ III. Promover y difundir criterios, metodologías y tecnologías para la conserv
 
 IV. Coadyuvar en la preparación de recursos humanos calificados, a fin de atender la problemática nacional con respecto al medio ambiente y el cambio climático;
 
-V. Realizar análisis de prospectiva sectorial, y colaborar en la elaboración de estrategias, planes, programas, instrumentos y acciones relacionadas con el desarrollo sustentable, el medio ambiente y el cambio climático, incluyendo la estimación de los costos futuros asociados al cambio climático, y los beneficios derivados de las acciones para enfrentarlo;
+V. Realizar análisis de prospectiva sectorial, y colaborar en la elaboración de estrategias, planes, programas, instrumentos, contribuciones determinadas a nivel nacional y acciones relacionadas con el desarrollo sustentable, el medio ambiente y el cambio climático, incluyendo la estimación de los costos futuros asociados al cambio climático, y los beneficios derivados de las acciones para enfrentarlo;
+
+*Fracción reformada DOF 13-07-2018*
 
 VI. Evaluar el cumplimiento de los objetivos de adaptación y mitigación previstos en esta Ley, así como las metas y acciones contenidas en la Estrategia Nacional, el Programa y los programas de las entidades federativas a que se refiere este ordenamiento, y
 
@@ -613,9 +731,21 @@ IX. El uso de instrumentos económicos en la mitigación, adaptación y reducci�
 
 X. Transparencia, acceso a la información y a la justicia, considerando que los distintos órdenes de gobierno deben facilitar y fomentar la concientización de la población, poniendo a su disposición la información relativa al cambio climático y proporcionando acceso efectivo a los procedimientos judiciales y administrativos pertinentes atendiendo a las disposiciones jurídicas aplicables;
 
-XI. Conservación de los ecosistemas y su biodiversidad, dando prioridad a los humedales, manglares, arrecifes, dunas, zonas y lagunas costeras, que brindan servicios ambientales, fundamental para reducir la vulnerabilidad, y
+XI. Conservación de los ecosistemas y su biodiversidad, dando prioridad a los humedales, manglares, arrecifes, dunas, zonas y lagunas costeras, que brindan servicios ambientales, fundamental para reducir la vulnerabilidad;
 
-XII. Compromiso con la economía y el desarrollo económico nacional, para lograr la sustentabilidad sin vulnerar su competitividad frente a los mercados internacionales.
+*Fracción reformada DOF 13-07-2018*
+
+XII. Compromiso con la economía y el desarrollo económico nacional, para lograr la sustentabilidad sin vulnerar su competitividad frente a los mercados internacionales, y
+
+*Fracción reformada DOF 13-07-2018*
+
+XIII. Progresividad, las metas para el cumplimiento de esta Ley deberán presentar una progresión y gradualidad a lo largo del tiempo, teniendo en cuenta el principio de responsabilidades comunes pero diferenciadas y sus capacidades respectivas, a la luz de las diferentes circunstancias nacionales, y en el contexto del desarrollo sostenible y de los esfuerzos por erradicar la pobreza; asimismo, se deberá considerar la necesidad de recibir apoyos de los países desarrollados para lograr la aplicación efectiva de las medidas que se requieran para su cumplimiento; sin que represente un retroceso respecto a metas anteriores, considerando, la mejor información científica disponible y los avances tecnológicos, todo ello en el contexto del desarrollo sostenible.
+
+*Fracción adicionada DOF 13-07-2018*
+
+Al adoptar medidas para hacer frente al cambio climático, se deberán respetar irrestrictamente los derechos humanos, el derecho a la salud, los derechos de los pueblos indígenas, las comunidades locales, los migrantes, los niños, las personas con discapacidad y las personas en situaciones de vulnerabilidad y el derecho al desarrollo, así como la igualdad de género, el empoderamiento de la mujer y la equidad intergeneracional.
+
+*Párrafo adicionado DOF 13-07-2018*
 
 ### CAPÍTULO II · ADAPTACIÓN
 
@@ -637,7 +767,13 @@ VI. Facilitar y fomentar la seguridad alimentaria, la productividad agrícola, g
 
 ##### Artículo 28.
 
-La federación, las entidades federativas y los municipios, en el ámbito de sus competencias, deberán ejecutar acciones para la adaptación en la elaboración de las políticas, la Estrategia Nacional, el Programa y los programas en los siguientes ámbitos:
+La federación deberá de elaborar una Política Nacional de Adaptación en el marco del Sistema Nacional de Cambio Climático.
+
+*Párrafo reformado DOF 13-07-2018*
+
+La federación, las entidades federativas y los municipios, en el ámbito de sus competencias, deberán ejecutar acciones para la adaptación en la elaboración de las políticas, la Estrategia Nacional, el Programa Especial de Cambio Climático, la Política Nacional de Adaptación y los programas en los siguientes ámbitos:
+
+*Párrafo adicionado DOF 13-07-2018*
 
 I. Gestión integral del riesgo;
 
@@ -761,7 +897,13 @@ XXIII. Realizar diagnósticos de vulnerabilidad en el sector energético y desar
 
 La política nacional de mitigación de Cambio Climático deberá incluir, a través de los instrumentos de planeación, política y los instrumentos económicos previstos en la presente ley, un diagnóstico, planificación, medición, monitoreo, reporte, verificación y evaluación de las emisiones nacionales.
 
-Esta política deberá establecer planes, programas, acciones, instrumentos económicos, de política y regulatorios para el logro gradual de metas de reducción de emisiones específicas, por sectores y actividades tomando como referencia los escenarios de línea base y líneas de base por sector que se establezcan en los instrumentos previstos por la presente ley, y considerando los tratados internacionales suscritos por el Estado Mexicano en materia de cambio climático.
+Esta política deberá establecer planes, programas, acciones, instrumentos económicos, de política y regulatorios para el logro gradual de metas de reducción de emisiones específicas, por sectores y tomando como referencia los escenarios de línea base y líneas de base por sector que se establezcan en los instrumentos previstos por la presente Ley, considerando las contribuciones determinadas a nivel nacional para el cumplimiento de los objetivos del Acuerdo de París, el acceso a recursos financieros, la transferencia de tecnología y el desarrollo de capacidades, así como cualquier otro tratado internacional suscrito por el Estado mexicano en materia de cambio climático.
+
+*Párrafo reformado DOF 13-07-2018*
+
+La política debe cuidar que la línea base a comprometer por México no limite el crecimiento económico del país, y en la elaboración de dicha línea deben participar los sectores productivos, en coordinación con los organismos nacionales que intervengan en la política económica.
+
+*Párrafo adicionado DOF 13-07-2018*
 
 ##### Artículo 32.
 
@@ -921,7 +1063,9 @@ La Secretaría promoverá de manera coordinada con la Secretaría de Hacienda y 
 
 ##### Artículo 37.
 
-Para los efectos de esta Ley serán reconocidos los programas y demás instrumentos de mitigación que se han desarrollado a partir del Protocolo de Kioto y cualquier otro que se encuentre debidamente certificado por alguna organización con reconocimiento internacional.
+Para los efectos de esta Ley serán reconocidos los programas y demás instrumentos de mitigación que se han desarrollado a partir del Protocolo de Kioto, la Convención, el Acuerdo de París y cualquier otro que se encuentre debidamente certificado por alguna organización con reconocimiento internacional.
+
+*Párrafo reformado DOF 13-07-2018*
 
 Las disposiciones reglamentarias de la presente Ley establecerán los requisitos que deberán cumplirse para el reconocimiento y registro de los programas e instrumentos referidos en el presente artículo.
 
@@ -993,11 +1137,15 @@ II. Formular e instrumentar políticas nacionales para la mitigación y adaptaci
 
 III. Desarrollar los criterios de transversalidad e integralidad de las políticas públicas para enfrentar al cambio climático para que los apliquen las dependencias y entidades de la administración pública federal centralizada y paraestatal;
 
-IV. Aprobar la Estrategia Nacional;
+IV. Aprobar la estrategia nacional y las contribuciones determinadas a nivel nacional;
+
+*Fracción reformada DOF 13-07-2018*
 
 V. Participar en la elaboración e instrumentación del Programa;
 
-VI. Participar con el INEGI para determinar la información que se incorpore en el Sistema de Información sobre el Cambio Climático;
+VI. Participar en la elaboración e instrumentación del Programa Especial de Cambio Climático y la Política Nacional de Adaptación;
+
+*Fracción reformada DOF 13-07-2018*
 
 VII. Proponer y apoyar estudios y proyectos de innovación, investigación, desarrollo y transferencia de tecnología, vinculados a la problemática nacional de cambio climático, así como difundir sus resultados;
 
@@ -1021,9 +1169,17 @@ XV. Promover el establecimiento, conforme a la legislación respectiva, de recon
 
 XVI. Solicitar recomendaciones al consejo sobre las políticas, estrategias, acciones y metas para atender los efectos del cambio climático, con el deber de fundamentar y motivar la decisión que adopte sobre aquellas;
 
-XVII. Emitir su reglamento interno, y
+XVII. Emitir su reglamento interno;
 
-XVIII. Las demás que le confiera la presente ley, sus Reglamentos y otras disposiciones jurídicas que de ella deriven.
+*Fracción reformada DOF 13-07-2018*
+
+XVIII. Revisar e informar, con el apoyo de la Secretaría y la opinión del Consejo, sobre el avance de la Estrategia Nacional y las contribuciones determinadas a nivel nacional, y
+
+*Fracción reformada DOF 13-07-2018*
+
+XIX. Las demás que le confiera la presente Ley, sus Reglamentos y otras disposiciones jurídicas que de ella deriven.
+
+*Fracción adicionada DOF 13-07-2018*
 
 ##### Artículo 48.
 
@@ -1121,7 +1277,9 @@ II. Recomendar a la Comisión realizar estudios y adoptar políticas, acciones y
 
 III. Promover la participación social, informada y responsable, a través de las consultas públicas que determine en coordinación con la Comisión;
 
-IV. Dar seguimiento a las políticas, acciones y metas previstas en la presente Ley, evaluaciones de la Estrategia Nacional, el Programa y los programas estatales; así como formular propuestas a la Comisión, a la Coordinación de Evaluación del INECC y a los miembros del Sistema Nacional de Cambio Climático;
+IV. Dar seguimiento a las políticas, acciones y metas previstas en la presente Ley, evaluaciones de la Estrategia Nacional, el Programa y los programas estatales, las contribuciones determinadas a nivel nacional; así como formular propuestas a la Comisión, a la Coordinación de Evaluación del INECC y a los miembros del Sistema Nacional de Cambio Climático;
+
+*Fracción reformada DOF 13-07-2018*
 
 V. Integrar grupos de trabajo especializados que coadyuven a las atribuciones de la Comisión y las funciones del Consejo;
 
@@ -1139,15 +1297,23 @@ I. La Estrategia Nacional;
 
 II. El Programa, y
 
-III. Los programas de las Entidades Federativas.
+III. La Política Nacional de Adaptación;
+
+*Fracción adicionada DOF 13-07-2018*
+
+IV. Las contribuciones determinadas a nivel nacional, y
+
+*Fracción adicionada DOF 13-07-2018*
+
+V. Los programas de las Entidades Federativas.
+
+*Fracción recorrida DOF 13-07-2018*
 
 ##### Artículo 59.
 
 La planeación de la política nacional en materia de Cambio Climático comprenderá dos vertientes:
 
-I. La proyección de los periodos constitucionales que correspondan a las administraciones federales
-
-y estatales, y
+I. La proyección de los periodos constitucionales que correspondan a las administraciones federales y estatales, y
 
 II. La proyección en mediano y largo plazos que tendrán previsiones a diez, veinte y cuarenta años, conforme se determine en la Estrategia Nacional.
 
@@ -1175,19 +1341,23 @@ Los escenarios de línea base, las proyecciones de emisiones y las metas de la E
 
 ##### Artículo 63.
 
-La Comisión podrá proponer y aprobar ajustes o modificaciones a los escenarios, trayectorias, acciones o metas comprendidas en la Estrategia Nacional cuando:
+La Comisión propondrá y aprobará los ajustes o modificaciones a los escenarios, trayectorias, acciones o metas comprometidos en la Estrategia Nacional, en las contribuciones nacionalmente determinadas que progresiva y periódicamente deberán presentarse a la Convención Marco de las Naciones Unidas para el Cambio Climático en cumplimiento al Acuerdo de París. Igualmente lo podrá hacer cuando las evaluaciones elaboradas por la Coordinación de Evaluación así lo requieran y se desarrollen nuevos conocimientos científicos o de tecnologías relevantes.
 
-I. Se adopten nuevos compromisos internacionales en la materia;
+La contribución nacionalmente determinada constituye el instrumento rector de los compromisos asumidos por el país ante el Acuerdo de París, en concordancia con lo establecido por la Estrategia Nacional de Cambio Climático.
 
-II. Se desarrollen nuevos conocimientos científicos o de tecnologías relevantes;
+La Secretaría elaborará la contribución nacionalmente determinada con la participación del INECC y la opinión del Consejo y será aprobada por la Comisión y publicada en el Diario Oficial de la Federación.
 
-III. Lo requieran las políticas en materia de medio ambiente, recursos naturales, economía, energía, transporte sustentable, salud y seguridad alimentaria, y
+En la elaboración de la contribución nacionalmente determinada se promoverá la participación y consulta del sector social y privado, con el propósito de que la población exprese sus opiniones para su elaboración, actualización y ejecución, en los términos previstos por la Ley de Planeación y demás disposiciones aplicables.
 
-IV. Se deriven de los resultados de las evaluaciones elaborados por la Coordinación de Evaluación.
+La Secretaría con la participación de la Comisión deberá revisar la contribución nacionalmente determinada según lo establecido por el Acuerdo de París o las decisiones que emanen de dicho acuerdo.
+
+*Artículo reformado DOF 13-07-2018*
 
 ##### Artículo 64.
 
-La Estrategia Nacional deberá reflejar los objetivos de las políticas de mitigación y adaptación al cambio climático establecidas en la presente Ley y contendrá entre otros elementos, los siguientes:
+La estrategia nacional deberá reflejar los objetivos y ambición de las políticas de mitigación y adaptación al cambio climático establecidas en la presente Ley y contendrá entre otros elementos, los siguientes:
+
+*Párrafo reformado DOF 13-07-2018*
 
 I. Diagnóstico y evaluación de las acciones y medidas implementadas en el país, así como su desempeño en el contexto internacional;
 
@@ -1207,7 +1377,9 @@ VIII. Emisiones de línea base;
 
 IX. Trayectoria objetivo de emisiones;
 
-X. Acciones y metas de adaptación y mitigación;
+X. Acciones y metas de adaptación y mitigación teniendo como año meta 2050, con metas intermedias de corto y mediano plazo, diferenciadas por fuente emisora y o sector emisor y con una hoja de ruta para asegurar su cumplimiento. Las metas establecidas en la estrategia constituyen porcentajes mínimos.
+
+*Fracción reformada DOF 13-07-2018*
 
 XI. Requerimientos nacionales de investigación, transferencia de tecnología, estudios, capacitación y difusión;
 
@@ -1287,7 +1459,9 @@ La Estrategia Nacional, el Programa y los programas de las Entidades Federativas
 
 ##### Artículo 74.
 
-El Inventario deberá ser elaborado por el INECC, de acuerdo con los lineamientos y metodologías establecidos por la Convención, la Conferencia de las Partes y el Grupo Intergubernamental de Cambio Climático.
+El inventario deberá ser elaborado por el INECC, de acuerdo con los lineamientos y metodologías establecidos por el Acuerdo de París, la Convención, la Conferencia de las Partes y el Grupo Intergubernamental de Cambio Climático.
+
+*Párrafo reformado DOF 13-07-2018*
 
 El INECC elaborará los contenidos del Inventario de acuerdo con los siguientes plazos:
 
@@ -1401,7 +1575,9 @@ El Fondo se sujetará a los procedimientos de control, auditoría, transparencia
 
 ##### Artículo 87.
 
-La Secretaría, deberá integrar el Registro de emisiones generadas por las fuentes fijas y móviles de emisiones que se identifiquen como sujetas a reporte.
+La Secretaría, deberá integrar y hacer público de forma agregada el Registro de emisiones generadas por las fuentes fijas y móviles de emisiones que se identifiquen como sujetas a reporte.
+
+*Párrafo reformado DOF 13-07-2018*
 
 Las disposiciones reglamentarias de la presente Ley identificarán las fuentes que deberán reportar en el Registro por sector, subsector y actividad, asimismo establecerán los siguientes elementos para la integración del Registro:
 
@@ -1465,11 +1641,17 @@ III. En general, aquellas actividades relacionadas con la adaptación al cambio 
 
 ##### Artículo 94.
 
-La Secretaría, con la participación de la Comisión y el Consejo podrá establecer un sistema voluntario de comercio de emisiones con el objetivo de promover reducciones de emisiones que puedan llevarse a cabo con el menor costo posible, de forma medible, reportable y verificable.
+La Secretaría, con la participación y consenso de la Comisión, el Consejo y la representación de los sectores participantes, establecerá de forma progresiva y gradual un sistema de comercio de emisiones con el objetivo de promover reducciones de emisiones que puedan llevarse a cabo con el menor costo posible, de forma medible, reportable y verificable, sin vulnerar la competitividad de los sectores participantes frente a los mercados internacionales.
+
+La Secretaría elaborará y publicará las reducciones alcanzadas en toneladas de CO2e y el porcentaje que representa en relación a las emisiones nacionales, así como el costo de implementación.
+
+*Artículo reformado DOF 13-07-2018*
 
 ##### Artículo 95.
 
-Los interesados en participar de manera voluntaria en el comercio de emisiones podrán llevar a cabo operaciones y transacciones que se vinculen con el comercio de emisiones de otros países, o que puedan ser utilizadas en mercados de carbono internacionales en los términos previstos por las disposiciones jurídicas que resulten aplicables.
+Los participantes del sistema de comercio de emisiones podrán llevar a cabo operaciones y transacciones que se vinculen con el comercio de emisiones de otros países, o que puedan ser utilizadas en mercados de carbono internacionales en los términos previstos por las disposiciones jurídicas que resulten aplicables.
+
+*Artículo reformado DOF 13-07-2018*
 
 ### CAPÍTULO X · NORMAS OFICIALES MEXICANAS
 
@@ -1487,7 +1669,9 @@ El cumplimiento de las normas oficiales mexicanas deberá ser evaluado por los o
 
 ##### Artículo 98.
 
-La política nacional de Cambio Climático estará sujeta a evaluación periódica y sistemática a través de la Coordinación de Evaluación, para proponer, en su caso, su modificación, adición, o reorientación total o parcialmente.
+La política nacional de Cambio Climático estará sujeta a evaluación periódica y sistemática a través de la Coordinación de Evaluación, tomando en consideración los Informes de Evaluación del IPCC, así como las evaluaciones periódicas establecidas dentro del Acuerdo de París, para proponer en su caso, su modificación, adición, o reorientación total o parcialmente.
+
+*Párrafo reformado DOF 13-07-2018*
 
 Con base en los resultados de las evaluaciones, la Coordinación de Evaluación podrá emitir sugerencias y recomendaciones al Ejecutivo Federal, a los gobiernos de las Entidades Federativas y a los Municipios y deberá hacerlas del conocimiento público.
 
@@ -1644,6 +1828,18 @@ Los servidores públicos encargados de la aplicación y vigilancia del cumplimie
 **Artículo Primero.** La presente Ley entrará en vigor noventa días hábiles después de su publicación en el Diario Oficial de la Federación.
 
 **Artículo Segundo.** El país asume el objetivo indicativo o meta aspiracional de reducir al año 2020 un treinta por ciento de emisiones con respecto a la línea de base; así como un cincuenta por ciento de reducción de emisiones al 2050 en relación con las emitidas en el año 2000. Las metas mencionadas podrán alcanzarse si se establece un régimen internacional que disponga de mecanismos de apoyo financiero y tecnológico por parte de países desarrollados hacia países en desarrollo entre los que se incluye los Estados Unidos Mexicanos. Estas metas se revisarán cuando se publique la siguiente Estrategia Nacional.
+
+Asimismo, el país se compromete a reducir de manera no condicionada un veintidós por ciento sus emisiones de gases de efecto invernadero y un cincuenta y uno por ciento sus emisiones de carbono negro al año 2030 con respecto a la línea base. Este compromiso, asumido como Contribución determinada a nivel nacional, implica alcanzar un máximo de las emisiones nacionales al año 2026; y desacoplar las emisiones de gases de efecto invernadero del crecimiento económico, la intensidad de emisiones por unidad de producto interno bruto se reducirá en alrededor de cuarenta por ciento entre 2013 y 2030.
+
+*Párrafo adicionado DOF 13-07-2018*
+
+La reducción del veintidós por ciento de las emisiones de gases de efecto invernadero se conseguirá a través del compromiso de los diferentes sectores participantes, de acuerdo con las metas siguientes: transporte -18 por ciento; generación eléctrica -31 por ciento; residencial y comercial -18 por ciento; petróleo y gas -14 por ciento; industria -5 por ciento; agricultura y ganadería -8 por ciento y residuos -28 por ciento.
+
+*Párrafo adicionado DOF 13-07-2018*
+
+Las metas de reducción de emisiones de gases de efecto invernadero y de carbono negro al 2030 se podrán incrementar hasta un treinta y seis por ciento y setenta por ciento respectivamente, de manera condicionada sujeta a la adopción de un acuerdo global que incluya temas tales como un precio al carbono internacional, ajustes a aranceles por contenido de carbono, cooperación técnica, acceso a recursos financieros de bajo costo y a transferencia de tecnología, todo ello a una escala equivalente con el reto del cambio climático global.
+
+*Párrafo adicionado DOF 13-07-2018*
 
 **Artículo Tercero.** Las dependencias y entidades de la administración pública federal centralizada y paraestatal, las Entidades Federativas y los Municipios deberán de implementar las acciones necesarias en Mitigación y Adaptación, de acuerdo a sus atribuciones y competencias para alcanzar las siguientes metas aspiracionales y plazos indicativos:
 
@@ -1842,3 +2038,33 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Cambio Climático.
+
+*Publicado en el Diario Oficial de la Federación el 13 de julio de 2018*
+
+**Artículo Único.-** Se reforman los artículos 2o., fracciones II y VII; 7o., fracciones III y IV; 15, fracción V; 28, primer párrafo; 31, segundo párrafo; 37, primer párrafo; 47, fracciones IV y VI; 57, fracción IV; 63, primer párrafo; 64, primer párrafo y fracción X; 74, primer párrafo; 87, primer párrafo; 94, primer párrafo; 95; y 98, primer párrafo; se adicionan al artículo 2o. una fracción VIII; al artículo 3o. las fracciones I, IX, X, XII, XIV, XXIX, XXXI y XXXIX, recorriéndose las subsecuentes en su orden; al artículo 26 una fracción XIII y un último párrafo; al artículo 28 un segundo párrafo; al artículo 31 un tercer párrafo; al artículo 47 una fracción XIX; al artículo 58 las fracciones III y IV, recorriéndose la actual III para quedar como V; al artículo 63, los párrafos segundo, tercero, cuarto y quinto; al artículo 94 un segundo párrafo; un segundo, tercero y cuarto párrafos al artículo Segundo Transitorio del Decreto por el que se expide la Ley General de Cambio Climático, publicado en el Diario Oficial de la Federación el 6 de junio de 2012; de la Ley General de Cambio Climático, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Previo a la implementación del sistema de comercio de emisiones señalado en el Artículo 94, se establecerán las bases preliminares para un programa de prueba sin efectos económicos para los sectores participantes, mismo que tendrá una vigencia de treinta y seis meses.
+
+Las bases preliminares del sistema de comercio de emisiones o cualquier otra disposición necesaria para su establecimiento se publicarán en el Diario Oficial de la Federación en un plazo máximo de diez meses a partir de la entrada en vigor del presente Decreto.
+
+Las bases preliminares del sistema de comercio de emisiones se adecuarán durante el programa de prueba de acuerdo a la efectividad y resultados observados durante dicho programa de prueba.
+
+Las bases del sistema deberán reconocer a los sectores participantes las acciones de mitigación contempladas en el artículo 37 de la presente Ley. Asimismo, el sistema de comercio de emisiones deberá reconocer las reducciones de emisiones que se consigan mediante el uso de certificados de energía limpia.
+
+Además, las bases del sistema de comercio de emisiones deberán considerar los sistemas de otros países que representen el menor costo para la implementación de dicho sistema.
+
+En dichas bases se deberán considerar las circunstancias de competitividad de la industria nacional en el contexto global, particularmente en aquellos sectores cuya actividad económica se encuentra expuesta a la competencia internacional, cuidando no se afecte su competitividad. Igualmente, las bases del sistema de comercio de emisiones deberán de tomar en cuenta las experiencias internacionales y regionales en materia de intercambio de créditos, bonos u otros instrumentos mercadeables de reducción de gases de efecto invernadero, como lo son CORSIA, el mercado de carbono regional entre California y Quebec, el Mecanismo de Desarrollo Limpio de la Convención o el Sistema de Comercio de Emisiones de la Unión Europea.
+
+**Tercero.-** En un plazo máximo de 180 días a partir de la entrada en vigor del presente Decreto, la Secretaría, en coordinación con la Secretaría de Gobernación, el Sistema Nacional de Protección Civil, el Centro Nacional de Prevención de Desastres y el Servicio Meteorológico Nacional, establecerá un sistema de alerta temprana ante la ocurrencia de fenómenos hidrometeorológicos extremos, incluyendo huracanes, lluvias atípicas, olas de calor, olas de frío y sus efectos como inundaciones, deslaves, marea alta, u otros que generan vulnerabilidad en la población, en la infraestructura estratégica y en las actividades productivas del país.
+
+Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
