@@ -1,0 +1,56 @@
+{
+  "slug": "reg_lgs_mpsam",
+  "title": "Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica",
+  "abbreviation": "RLGS MPSAM",
+  "published_dof": "1986-05-14",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/regla.htm",
+  "original": {
+    "dof_date": "1986-05-14",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_orig_14may86.doc"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO que adiciona el capítulo IV Bis y deroga la fracción VIII del artículo 135 del Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2009-12-04",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref01_04dic09.doc"
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2013-11-01",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref02_01nov13.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se adicionan diversas disposiciones al Reglamento de la Ley General de Salud en materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2014-01-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref03_24ene14.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se adicionan diversas disposiciones al Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2014-03-24",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref04_24mar14.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se adicionan diversas disposiciones al Reglamento de la Ley General de Salud en Materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2016-12-19",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref05_19dic16.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones del Reglamento de la Ley General de Salud en materia de Prestación de Servicios de Atención Médica.",
+      "dof_date": "2018-07-17",
+      "pdf_url": null,
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/regley/Reg_LGS_MPSAM_ref06_17jul18.doc"
+    }
+  ]
+}
