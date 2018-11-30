@@ -3,12 +3,12 @@ title: Ley sobre el Escudo, la Bandera y el Himno Nacionales
 abbreviation: LEBHN
 slug: lebhn
 published_dof: 1984-02-08
-last_reform_dof: 2018-05-11
+last_reform_dof: 2018-11-30
 articles: 70
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_110518.doc
-archived: https://web.archive.org/web/20181105064223/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213_110518.doc
-source_sha256: dd358fce3b7ed8fb4cbedaab41e5d2092e77f15d21260bf5f63076b8cbf9307a
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/213_301118.doc
+archived: https://web.archive.org/web/20181220173122/http://www.diputados.gob.mx:80/LeyesBiblio/doc/213_301118.doc
+source_sha256: 0019b90af3f7db763e7ec6a96f6fbdd2a38a435392ef8f69c43726150d0350b6
+retrieved: 2018-12-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lebhn.htm
 history_since: 2007-10-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada 11-05-2018
+Última reforma publicada 30-11-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -489,9 +489,9 @@ Los accesorios en que se reproduzcan la Bandera o el Himno Nacionales para efect
 
 ### ARTÍCULO 34.
 
-La banda presidencial constituye una forma de presentación de la Bandera Nacional y es emblema del Poder Ejecutivo Federal, por lo que sólo podrá ser portada por el Presidente de la República, y tendrá los colores de la Bandera Nacional en franjas de igual anchura colocadas longitudinalmente, correspondiendo el color rojo a la franja superior. Llevará el Escudo Nacional sobre los tres colores, bordado en hilo dorado, a la altura del pecho del portador, y los extremos de la banda rematarán con un fleco dorado.
+La Banda Presidencial constituye una forma de presentación de la Bandera Nacional y es emblema del Poder Ejecutivo Federal, por lo que sólo podrá ser portada por el Presidente de la República, y tendrá los colores de la Bandera Nacional en franjas de igual anchura colocadas longitudinalmente, correspondiendo el color verde a la franja superior. Llevará el Escudo Nacional sobre los tres colores, bordado en hilo dorado, a la altura del pecho del portador, y los extremos de la Banda rematarán con un fleco dorado.
 
-*Artículo reformado DOF 23-06-2010*
+*Artículo reformado DOF 23-06-2010, 30-11-2018*
 
 ### ARTÍCULO 35.
 
@@ -1224,3 +1224,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 3 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de mayo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 34 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales.
+
+*Publicado en el Diario Oficial de la Federación el 30 de noviembre de 2018*
+
+**Artículo Único.** Se reforma el artículo 34 de la Ley sobre el Escudo, la Bandera y el Himno Nacionales, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de noviembre de 2018.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
