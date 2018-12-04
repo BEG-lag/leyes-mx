@@ -1,0 +1,56 @@
+{
+  "slug": "lsat",
+  "title": "Ley del Servicio de Administración Tributaria",
+  "abbreviation": "LSAT",
+  "published_dof": "1995-12-15",
+  "ref_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm",
+  "original": {
+    "dof_date": "1995-12-15",
+    "url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_orig_15dic95.pdf"
+  },
+  "errata": [],
+  "decrees": [
+    {
+      "number": 1,
+      "title": "DECRETO por el que se expide la Ley de la Policía Federal Preventiva y se reforman diversas disposiciones de otros ordenamientos legales.",
+      "dof_date": "1999-01-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref01_04ene99.pdf",
+      "doc_url": null
+    },
+    {
+      "number": 2,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones contenidas en la Ley del Servicio de Administración Tributaria.",
+      "dof_date": "2003-06-12",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref02_12jun03.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref02_12jun03.doc"
+    },
+    {
+      "number": 3,
+      "title": "DECRETO por el que se reforman y adicionan diversas disposiciones del Código Fiscal de la Federación y de la Ley del Servicio de Administración Tributaria.",
+      "dof_date": "2009-05-06",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref03_06may09.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref03_06may09.doc"
+    },
+    {
+      "number": 4,
+      "title": "DECRETO por el que se reforman diversas Leyes Federales, con el objeto de actualizar todos aquellos artículos que hacen referencia a las Secretarías de Estado cuya denominación fue modificada y al Gobierno del Distrito Federal en lo conducente; así como eliminar la mención de los departamentos administrativos que ya no tienen vigencia.",
+      "dof_date": "2012-04-09",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref04_09abr12.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref04_09abr12.doc"
+    },
+    {
+      "number": 5,
+      "title": "DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, así como de otras leyes para crear la Secretaría de Cultura.",
+      "dof_date": "2015-12-17",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref05_17dic15.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref05_17dic15.doc"
+    },
+    {
+      "number": 6,
+      "title": "DECRETO por el que se reforma el artículo 13 de la Ley del Servicio de Administración Tributaria.",
+      "dof_date": "2018-12-04",
+      "pdf_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref06_04dic18.pdf",
+      "doc_url": "https://www.diputados.gob.mx/LeyesBiblio/ref/lsat/LSAT_ref06_04dic18.doc"
+    }
+  ]
+}
