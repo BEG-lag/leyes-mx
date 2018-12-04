@@ -3,12 +3,11 @@ title: Ley del Servicio de Administración Tributaria
 abbreviation: LSAT
 slug: lsat
 published_dof: 1995-12-15
-last_reform_dof: 2015-12-17
+last_reform_dof: 2018-12-04
 articles: 41
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/93_171215.doc
-archived: https://web.archive.org/web/20181105065121/http://www.diputados.gob.mx:80/LeyesBiblio/doc/93_171215.doc
-source_sha256: 5cdad5c57ff607c2de1947adae14928f47da91b5a6fdd4a4a21dac32efc4d566
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/93_041218.doc
+source_sha256: 3d054c6468e65d0243e998a37246da179ac02e85930131b6219a937e0a4f9dff
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsat.htm
 history_since: 2003-06-12
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 04-12-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -299,17 +298,17 @@ El Jefe del Servicio de Administración Tributaria será nombrado por el Preside
 
 I. Ser ciudadano mexicano;
 
-II. Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera conocimientos y experiencia en las materias fiscal y aduanera;
+II. Poseer al día de la designación, título profesional en las áreas de derecho, administración, economía, contaduría o materias afines, con una antigüedad mínima de diez años, expedido por autoridad o institución legalmente facultada para ello; así como contar con experiencia probada y estudios en materia fiscal, aduanera, financiera o alguna otra materia relacionada;
 
-*Fracción reformada DOF 12-06-2003*
+*Fracción reformada DOF 12-06-2003, 04-12-2018*
 
 III. No haber sido sentenciado por delitos dolosos que hayan ameritado pena privativa de la libertad por más de un año, o inhabilitado para ejercer el comercio o para desempeñar un empleo, cargo o comisión en el servicio público, y
 
 *Fracción reformada DOF 12-06-2003*
 
-IV. No desempeñar durante el periodo de su encargo ninguna otra comisión o empleo dentro de la Federación, Estados, Distrito Federal, Municipios, organismos descentralizados, empresas de participación estatal o de algún particular, excepto los cargos o empleos de carácter docente y los honoríficos; así como también estará impedido para ejercer su profesión, salvo en causa propia.
+IV. No desempeñar durante el periodo de su encargo ninguna otra comisión o empleo dentro de la Federación, Entidades Federativas, Municipios, alcaldías de la Ciudad de México, órganos autónomos constitucionales, organismos descentralizados, empresas productivas del Estado, empresas de participación estatal o de algún particular, excepto los cargos o empleos de carácter docente y los honoríficos; así como también estará impedido para ejercer su profesión, salvo en causa propia.
 
-*Fracción adicionada DOF 12-06-2003*
+*Fracción adicionada DOF 12-06-2003. Reformada DOF 04-12-2018*
 
 #### Artículo 13-A.
 
@@ -840,3 +839,19 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 13 de la Ley del Servicio de Administración Tributaria.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2018*
+
+**Artículo Único.-** Se reforman las fracciones II y IV del artículo 13 de la Ley del Servicio de Administración Tributaria, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de noviembre de 2018.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Héctor René Cruz Aparicio, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los cuatro días del mes de diciembre de dos mil dieciocho.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
