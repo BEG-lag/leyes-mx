@@ -3,12 +3,12 @@ title: Ley Federal para el Control de Precursores Químicos, Productos Químicos
 abbreviation: LFCPQ
 slug: lfcpq
 published_dof: 1997-12-26
-last_reform_dof: 2017-07-18
+last_reform_dof: 2018-12-24
 articles: 23
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/126_180717.doc
-archived: https://web.archive.org/web/20181105062856/http://www.diputados.gob.mx:80/LeyesBiblio/doc/126_180717.doc
-source_sha256: 2832ef11c1016de229115a32639098234fedc9369145ca38b4ffb177feaf33f9
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/126_241218.doc
+archived: https://web.archive.org/web/20191113033136/http://www.diputados.gob.mx:80/LeyesBiblio/doc/126_241218.doc
+source_sha256: 0af17e9e7dff085485f78ac080ba1528ff4dea9030eb1c65c270fc9219e90e3d
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcpq.htm
 history_since: 1997-12-26
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 09-04-2012
 
-Último Acuerdo que modifica el Listado de Substancias de la Ley DOF 18-07-2017
+Listado de Sustancias del artículo 4 de esta Ley modificado por Acuerdo DOF 24-12-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -123,6 +123,42 @@ l) Safrol, y
 
 m) Seudoefedrina.
 
+\- Ácido fenilacético, así como sus sales y derivados.
+
+Sustancia adicionada por Acuerdo DOF 23-11-2009
+
+\- Metilamina.
+
+Sustancia adicionada por Acuerdo DOF 23-11-2009
+
+\- Nitroetano.
+
+Sustancia adicionada por Acuerdo DOF 28-10-2015
+
+\- Nitrometano.
+
+Sustancia adicionada por Acuerdo DOF 28-10-2015
+
+\- Benzaldehído.
+
+Sustancia adicionada por Acuerdo DOF 28-10-2015
+
+\- Cloruro de Bencilo.
+
+Sustancia adicionada por Acuerdo DOF 28-10-2015
+
+\- N-fenetil-4-piperidona (NPP).
+
+Sustancia adicionada por Acuerdo DOF 18-07-2017
+
+\- 4-anilino-N-fenetilpiperidina (ANPP).
+
+Sustancia adicionada por Acuerdo DOF 18-07-2017
+
+\- Alfa-Fenilacetoacetonitrilo (APAAN).
+
+Sustancia adicionada por Acuerdo DOF 24-12-2018
+
 También quedan incluidos en esta categoría, en caso de que su existencia sea posible, las sales y los isómeros ópticos de las substancias enlistadas en la presente fracción, y
 
 II. Productos Químicos Esenciales:
@@ -133,7 +169,9 @@ b) Ácido antranílico;
 
 c) Ácido clorhídrico;
 
-d) Ácido fenilacético;
+d) (Se suprime);
+
+Sustancia suprimida por Acuerdo DOF 23-11-2009
 
 e) Ácido sulfúrico;
 
@@ -148,6 +186,14 @@ i) Permanganato potásico;
 j) Piperidina, y
 
 k) Tolueno.
+
+\- Ácido yodhídrico.
+
+Sustancia adicionada por Acuerdo DOF 23-11-2009
+
+\- Fósforo rojo.
+
+Sustancia adicionada por Acuerdo DOF 23-11-2009
 
 También quedan incluidos en esta categoría, en caso de que su existencia sea posible, las sales de las substancias enlistadas en la presente fracción, con excepción de las sales de los ácidos clorhídrico y sulfúrico.
 
@@ -353,6 +399,102 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **CUARTO.** A partir de la entrada en vigor del presente acuerdo, se considerarán a las substancias denominadas ácido fenilacético, sus sales y derivados y a la metilamina como substancias psicotrópicas, en términos de la fracción II del artículo 245 de la Ley General de Salud, quedando por tanto sujetas a los requerimientos que deben satisfacerse para su fabricación, importación, exportación y adquisición en plaza.
 
+Para los efectos del párrafo anterior, se consideran sales y derivados del ácido fenilacético los siguientes:
+
+SALES DEL ACIDO FENILACETICO
+
+Fenil acetato de potasio
+
+Fenil acetato de sodio
+
+DERIVADOS DEL ACIDO FENILACETICO
+
+Feniletanol (Alcohol feniletílico)
+
+Fenilacetaldehído
+
+Fenil acetato de alilo
+
+Fenil acetato de amilo (Pentilo)
+
+Fenil acetato de p-anisilo
+
+Fenil acetato de bencilo
+
+Fenil acetato de butilo
+
+Fenil acetato de metil butilo (isopentilo)
+
+Fenil acetato de ciclohexilo
+
+Fenil acetato de cinamilo
+
+Fenil acetato de citronelilo
+
+Fenil acetato de etilo
+
+Fenil acetato de eugenilo
+
+Fenil acetato de feniletilo
+
+Fenil acetato de fenilpropilo
+
+Fenil acetato de geranilo (trans-3, 7-dimetil-2,6-octadienilo)
+
+Fenil acetato de guayacilo
+
+Fenil acetato de hexilo
+
+Fenil acetato de isoamilo
+
+Fenil acetato de isobutilo
+
+Fenil acetato de isoeugenilo
+
+Fenil acetato de isopropilo
+
+Fenil acetato de linalilo
+
+Fenil acetato de L-mentilo
+
+Fenil acetato de metilo
+
+Fenil acetato de nerilo
+
+Fenil acetato de octilo
+
+Fenil acetato de paracresilo (P-tolilo)
+
+Fenil acetato de propilo
+
+Fenil acetato de rodinilo
+
+Fenil acetato de santalilo
+
+Fenil acetato de trans-2-hexenilo
+
+Fenil acetato de furfurilo
+
+Fenil acetato de heptilo
+
+Fenil acetato de nonilo
+
+Fenil acetato de tert-butilo
+
+Fenil acetato tetrahidrofurilo
+
+Fenil acetato de 3-hexenilo
+
+Cloruro de fenilacetilo
+
+Fluoruro de fenilacetilo
+
+Bromuro de fenilacetilo
+
+2 Fenil acetamida
+
+*Párrafo con sustancias adicionado por Acuerdo DOF 23-12-2010*
+
 **QUINTO.** La vigilancia de la aplicación del presente Acuerdo se sujeta a lo dispuesto en los artículos 18 y 19 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos.
 
 **TRANSITORIOS**
@@ -520,3 +662,15 @@ México, Distrito Federal, a 7 de octubre de 2015.- La Secretaria de Salud y Pre
 **ÚNICO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 19 de junio de 2017.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Ramón Narro Robles.- Rúbrica.- El Secretario del Consejo de Salubridad General, Jesús Ancer Rodríguez.- Rúbrica.
+
+### ACUERDO por el que se adiciona la substancia alfa-Fenilacetoacetonitrilo (APAAN), a la fracción I del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, y a la fracción I del artículo 245 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2018*
+
+**PRIMERO.** Se adiciona a la fracción I, del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, la substancia denominada alfa-Fenilacetoacetonitrilo (APAAN).
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de noviembre de 2018.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Ramón Narro Robles.- Rúbrica.- El Secretario del Consejo de Salubridad General, Jesús Ancer Rodríguez.- Rúbrica.
