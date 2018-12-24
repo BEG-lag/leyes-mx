@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2018-07-12
+last_reform_dof: 2018-12-24
 articles: 669
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_120718.doc
-archived: https://web.archive.org/web/20180820090232/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_120718.doc
-source_sha256: bf1cea045d8d12e26740b95f2e42ae10ac6f6863d943a4cfa5bba63a2b940d14
-retrieved: 2018-08-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_241218.doc
+archived: https://web.archive.org/web/20190711030825/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_241218.doc
+source_sha256: 4ef472e276ca7f7d8ca9bf83b8d6cfd01d336aeb4610f88345481a32aeafa535
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 TEXTO VIGENTE
 
 Última reforma publicada DOF 12-07-2018
+
+Modificación del listado de Sustancias de la Ley por acuerdo DOF 24-12-2018
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -4755,6 +4757,7 @@ I. Las que tienen valor terapéutico escaso o nulo y que, por ser susceptibles d
 | ISOSAFROL |  |  |
 | SAFROL |  |  |
 | CIANURO DE BENCILO |  |  |
+| alfa-Fenilacetoacetonitrilo (APAAN) |  | Sustancia adicionada por Acuerdo DOF 24-12-2018 |
 
 *Párrafo con Tabla reformado DOF 19-06-2017*
 
@@ -10649,3 +10652,15 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### ACUERDO por el que se adiciona la substancia alfa-Fenilacetoacetonitrilo (APAAN), a la fracción I del artículo 4 de la Ley Federal para el Control de Precursores Químicos, Productos Químicos Esenciales y Máquinas para Elaborar Cápsulas, Tabletas y/o Comprimidos, y a la fracción I del artículo 245 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2018*
+
+**SEGUNDO.** Se adiciona a la fracción I, del artículo 245 de la Ley General de Salud, la substancia denominada alfa-Fenilacetoacetonitrilo (APAAN).
+
+**TRANSITORIO**
+
+**ÚNICO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 13 de noviembre de 2018.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Ramón Narro Robles.- Rúbrica.- El Secretario del Consejo de Salubridad General, Jesús Ancer Rodríguez.- Rúbrica.
