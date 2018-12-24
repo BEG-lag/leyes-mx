@@ -3,12 +3,12 @@ title: Ley Aduanera
 abbreviation: LAdua
 slug: ladua
 published_dof: 1995-12-15
-last_reform_dof: 2018-06-25
+last_reform_dof: 2018-12-24
 articles: 270
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/12_250618.doc
-archived: https://web.archive.org/web/20181105062907/http://www.diputados.gob.mx:80/LeyesBiblio/doc/12_250618.doc
-source_sha256: f6dc9dd33ddbe5d234335f20eaed82c5bd3d13dd74dba8931e26f5296a2058fc
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/12_241218.doc
+archived: https://web.archive.org/web/20190203100312/http://www.diputados.gob.mx:80/LeyesBiblio/doc/12_241218.doc
+source_sha256: 6ab0cbcd96addd5deb2dd152e51bbbf11d66da3ea36c8e94bac9fe01b5dfe6dc
+retrieved: 2019-02-03
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ladua.htm
 history_since: 2006-04-10
 ---
@@ -20,6 +20,8 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 15 de diciembre de
 TEXTO VIGENTE
 
 Última reforma publicada DOF 25-06-2018
+
+Cantidades actualizadas por Reglas de Carácter General en Materia de Comercio Exterior DOF 24-12-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -4955,13 +4957,13 @@ III. Transmitir información relacionada con la transportación de la mercancía
 
 Con independencia de las demás sanciones que procedan, se aplicarán las siguientes multas a quienes cometan las infracciones relacionadas con la obligación de transmitir la información referente al valor de la mercancía y los demás datos relativos a su comercialización, así como los relativos a su transportación a que se refiere el artículo 184-A de la Ley:
 
-I. Multa de \$20,510.00 a \$34,190.00 a la señalada en las fracciones I y II.
+I. Multa de \$22,900.00 a \$38,180.00 a la señalada en las fracciones I y II.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018
 
-II. Multa de \$1,620.00 a \$2,310.00 a la señalada en la fracción III.
+II. Multa de \$1,810.00 a \$2,580.00 a la señalada en la fracción III.
 
-Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017
+Multa de la fracción actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018
 
 *Artículo adicionado DOF 09-12-2013*
 
@@ -4971,13 +4973,13 @@ Se aplicarán las siguientes multas a quienes cometan las infracciones relaciona
 
 *Párrafo reformado DOF 30-12-2002*
 
-I. Multa de \$3,340.00 a \$5,010.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
+I. Multa de \$3,730.00 a \$5,590.00, en caso de omisión a las mencionadas en las fracciones I y II. Las multas se reducirán al 50% cuando la presentación sea extemporánea.
 
 Multa de la fracción actualizada DOF 01-03-2002. Reformada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005,
 
 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013.
 
-Multa actualizada DOF 27-01-2017, 22-12-2017
+Multa actualizada DOF 27-01-2017, 22-12-2017, 24-12-2018
 
 II. Multa de \$1,800.00 a \$2,570.00 a la señalada en la fracción III, por cada documento.
 
@@ -5053,11 +5055,13 @@ XIII. Multa equivalente del 2% al 10% del valor comercial de las mercancías, a 
 
 *Fracción adicionada DOF 31-12-1998*
 
-XIV. Multa de \$16,700.00 a \$25,050.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
+XIV. Multa de \$18,650.00 a \$27,970.00, a la señalada en la fracción XVII, en caso de no presentar el aviso dentro del plazo establecido.
 
 *Fracción adicionada DOF 30-12-2002. Multa actualizada DOF 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008,*
 
-12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017, 22-12-2017
+12-05-2009, 01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017, 22-12-2017,
+
+24-12-2018
 
 ##### ARTICULO 185-A.
 
@@ -5173,11 +5177,13 @@ III. Multa equivalente del 70% al 100% de las contribuciones y cuotas compensato
 
 *Fracción reformada DOF 31-12-1998*
 
-IV. Multa de \$18,670.00 a \$28,000.00 a las señaladas en la fracción IX.
+IV. Multa de \$20,850.00 a \$31,260.00 a las señaladas en la fracción IX.
 
 Multa de la fracción actualizada DOF 01-03-2002, 28-04-2003, 04-04-2005, 10-04-2006, 09-05-2007, 09-05-2008, 12-05-2009,
 
-01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017, 22-12-2017
+01-07-2010, 03-08-2011, 27-12-2011. Fracción reformada DOF 09-12-2013. Multa actualizada DOF 27-01-2017, 22-12-2017,
+
+24-12-2018
 
 V. Multa de \$12,440.00 a \$16,580.00 a las señaladas en las fracciones Xll y Xlll.
 
@@ -6166,3 +6172,17 @@ Dado en la Sala de Comisiones de la H. Cámara de Senadores, a los 25 días del 
 Ciudad de México, a 25 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### CUARTA Resolución de Modificaciones a las Reglas Generales de Comercio Exterior para 2018, y su anexo 2.
+
+*Publicada en el Diario Oficial de la Federación el 24 de diciembre de 2018*
+
+ANEXO 2 DE LAS REGLAS GENERALES DE COMERCIO EXTERIOR PARA 2018
+
+I. Conforme a las fracciones VI y VII de la regla 1.1.7., se dan a conocer las cantidades actualizadas establecidas en los artículos que se precisan en dicha regla.
+
+> Nota: Se actualizan las cantidades establecidas en los artículos 184-B, fracciones I y II; 185 fracciones I y XIV; y 187 fracción IV, de la Ley Aduanera.
+
+Atentamente,
+
+Ciudad de México, a 18 de diciembre de 2018.- La Jefa del Servicio de Administración Tributaria, Ana Margarita Ríos Farjat.- Rúbrica.
