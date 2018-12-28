@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2017-12-29
-articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_291217.doc
-archived: https://web.archive.org/web/20181105065051/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_291217.doc
-source_sha256: 9b937efcb2b0c42b7ab98a58de5bb68139ee210c1cb7352571672d4fc368584d
-retrieved: 2018-11-05
+last_reform_dof: 2018-12-28
+articles: 67
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_281218.doc
+archived: https://web.archive.org/web/20191113053735/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_281218.doc
+source_sha256: 475a2787f908aea59b94d86f311bedfa5a632a512aca1860de47834d5286dba5
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -21,7 +21,7 @@ TEXTO VIGENTE
 
 Última reforma publicada DOF 15-11-2016
 
-Cuotas actualizadas por Acuerdos DOF 29-12-2017
+Cuotas actualizadas por Acuerdo DOF 28-12-2018
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -37,6 +37,8 @@ LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
 
 ## TITULO I
 
+*Título adicionado DOF 31-12-1999. Denominación del Título suprimida DOF 01-01-2002*
+
 ### CAPITULO I · Disposiciones Generales
 
 #### Artículo 1o.
@@ -45,17 +47,27 @@ Están obligadas al pago del impuesto establecido en esta Ley, las personas fís
 
 I. La enajenación en territorio nacional o, en su caso, la importación de los bienes señalados en esta Ley. Para efectos de la presente Ley se considera importación la introducción al país de bienes.
 
+*Fracción reformada DOF 11-12-2013*
+
 II. La prestación de los servicios señalados en esta Ley.
 
 El impuesto se calculará aplicando a los valores a que se refiere este ordenamiento, la tasa que para cada bien o servicio establece el artículo 2o. del mismo o, en su caso, la cuota establecida en esta Ley.
+
+*Párrafo reformado DOF 23-12-2005*
 
 La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados o cualquier otra persona, aunque conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos, deberán aceptar la traslación del impuesto especial sobre producción y servicios y, en su caso, pagarlo y trasladarlo, de acuerdo con los preceptos de esta Ley.
 
 El impuesto a que hace referencia esta Ley no se considera violatorio de precios o tarifas, incluyendo los oficiales.
 
+*Párrafo adicionado DOF 30-12-2002*
+
+*Artículo reformado DOF 31-12-1982, 31-12-1999, 01-01-2002*
+
 #### Artículo 2o.
 
 Al valor de los actos o actividades que a continuación se señalan, se aplicarán las tasas y cuotas siguientes:
+
+*Párrafo reformado DOF 27-11-2009*
 
 I. En la enajenación o, en su caso, en la importación de los siguientes bienes:
 
@@ -63,78 +75,106 @@ A) Bebidas con contenido alcohólico y cerveza:
 
 1\. Con una graduación alcohólica de hasta 14° G.L. 26.5%
 
+*Numeral reformado DOF 31-12-2003, 11-12-2013*
+
 2\. Con una graduación alcohólica de más de 14° y hasta 20°G.L. 30%
+
+*Numeral reformado DOF 31-12-2003*
 
 3\. Con una graduación alcohólica de más de 20°G.L 53%
 
+*Numeral reformado DOF 31-12-2003, 11-12-2013*
+
 B) Alcohol, alcohol desnaturalizado y mieles incristalizables. 50%
+
+*Inciso reformado DOF 31-12-2003*
 
 C) Tabacos labrados:
 
 1\. Cigarros. 160%
 
+*Numeral reformado DOF 27-12-2006*
+
 2\. Puros y otros tabacos labrados. 160%
+
+*Numeral reformado DOF 27-12-2006*
 
 3\. Puros y otros tabacos labrados hechos enteramente a mano. 30.4%
 
+*Numeral adicionado DOF 27-12-2006*
+
 Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.35 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
 
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010*
+
 Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados.
+
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013*
 
 D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 92 octanos 4.59 pesos por litro.
+a. Gasolina menor a 92 octanos 4.81 pesos por litro.
 
-b. Gasolina mayor o igual a 92 octanos 3.88 pesos por litro.
+b. Gasolina mayor o igual a 92 octanos 4.06 pesos por litro.
 
-c. Diésel 5.04 pesos por litro.
+c. Diésel 5.28 pesos por litro.
 
-2\. Combustibles no fósiles 3.88 pesos por litro.
+2\. Combustibles no fósiles 4.06 pesos por litro.
 
-Nota: Cuotas del inciso D) actualizadas por acuerdo DOF 29-12-2017
+Cuotas del inciso D) actualizadas por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
 Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
 
+*Inciso reformado DOF 18-11-2015*
+
 E) (Se deroga).
 
+*Inciso derogado DOF 18-11-2015*
+
 F) Bebidas energetizantes, así como concentrados, polvos y jarabes para preparar bebidas energetizantes 25%
+
+*Inciso derogado DOF 30-12-2002. Adicionado DOF 19-11-2010*
 
 G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
 
 La cuota aplicable será de \$1.17 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
 
-Nota: Cuota del inciso G) actualizada por acuerdo DOF 29-12-2017
+Cuota del inciso G) actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017
 
 Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
 
 La cuota a que se refiere este inciso se actualizará conforme a lo dispuesto por el sexto y séptimo párrafos del artículo 17-A del Código Fiscal de la Federación.
 
+*Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
+
 H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 6.93 | centavos por litro. |
-| 2\. Butano | 8.98 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 12.17 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 14.54 | centavos por litro. |
-| 5\. Diesel | 14.76 | centavos por litro. |
-| 6\. Combustóleo | 15.76 | centavos por litro. |
-| 7\. Coque de petróleo | 18.29 | pesos por tonelada. |
-| 8\. Coque de carbón | 42.88 | pesos por tonelada. |
-| 9\. Carbón mineral | 32.29 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 46.67 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 7.26 | centavos por litro. |
+| 2\. Butano | 9.40 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 12.74 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 15.22 | centavos por litro. |
+| 5\. Diesel | 15.46 | centavos por litro. |
+| 6\. Combustóleo | 16.50 | centavos por litro. |
+| 7\. Coque de petróleo | 19.15 | pesos por tonelada. |
+| 8\. Coque de carbón | 44.90 | pesos por tonelada. |
+| 9\. Carbón mineral | 33.81 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 48.87 | pesos por tonelada de carbono que contenga el combustible. |
 
-Nota: Cuotas del inciso H) actualizadas por acuerdo DOF 29-12-2017
+Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
 Cuando los bienes a que se refiere este inciso estén mezclados, la cuota se calculará conforme a la cantidad que en la mezcla tenga cada combustible.
 
 Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
+
+*Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
 
 I) Plaguicidas. La tasa se aplicará conforme a la categoría de peligro de toxicidad aguda, en la forma siguiente:
 
@@ -150,7 +190,7 @@ Tabla 1. Categorías de peligro de toxicidad aguda
 
 |   |   |   |   |   |   |
 |---|---|---|---|---|---|
-| Vía de<br>exposición | Categoría<br>1 | Categoría<br>2 | Categoría<br>3 | Categoría<br>4 | Categoría<br>5 |
+| Vía de exposición | Categoría<br>1 | Categoría<br>2 | Categoría<br>3 | Categoría<br>4 | Categoría<br>5 |
 | Oral (mg/kg) | 5 | 50 | 300 | 2000 | 5000 |
 | Dérmica (mg/kg) | 50 | 200 | 1000 | 2000 | \- |
 | Inhalatoria<br>Gases (ppmV) | 100 | 500 | 2500 | 5000 |  |
@@ -158,6 +198,8 @@ Tabla 1. Categorías de peligro de toxicidad aguda
 | Inhalatoria<br>Polvos y nieblas (mg/l) | 0,05 | 0,5 | 1 | 5 |  |
 
 La aplicación de la tabla se sujetará a lo dispuesto a la Norma Oficial Mexicana “NOM-232-SSA1-2009, Plaguicidas: que establece los requisitos del envase, embalaje y etiquetado de productos grado técnico y para uso agrícola, forestal, pecuario, jardinería, urbano, industrial y doméstico”, publicada en el Diario Oficial de la Federación el 13 de abril de 2010, emitida por la autoridad competente.
+
+*Inciso adicionado DOF 11-12-2013*
 
 J) Alimentos no básicos que se listan a continuación, con una densidad calórica de 275 kilocalorías o mayor por cada 100 gramos 8%
 
@@ -183,13 +225,21 @@ Cuando los alimentos mencionados cumplan con las disposiciones relativas a las e
 
 El Servicio de Administración Tributaria, mediante reglas de carácter general, dará a conocer los alimentos de consumo básico, considerando su importancia en la alimentación de la población, que no quedan comprendidos en este inciso.
 
+*Inciso adicionado DOF 11-12-2013*
+
 II. En la prestación de los siguientes servicios:
 
 A) Comisión, mediación, agencia, representación, correduría, consignación y distribución, con motivo de la enajenación de los bienes señalados en los incisos A), B), C), F), I) y J) de la fracción I de este artículo. En estos casos, la tasa aplicable será la que le corresponda a la enajenación en territorio nacional del bien de que se trate en los términos que para tal efecto dispone esta Ley. No se pagará el impuesto cuando los servicios a que se refiere este inciso, sean con motivo de las enajenaciones de bienes por los que no se esté obligado al pago de este impuesto en los términos del artículo 8o. de la propia Ley.
 
+*Inciso reformado DOF 27-12-2006, 19-11-2010, 11-12-2013*
+
 B) Realización de juegos con apuestas y sorteos, independientemente del nombre con el que se les designe, que requieran permiso de conformidad con lo dispuesto en la Ley Federal de Juegos y Sorteos y su Reglamento, los que realicen los organismos descentralizados, así como la realización de juegos o concursos en los que el premio se obtenga por la destreza del participante en el uso de máquinas, que en el desarrollo de aquéllos utilicen imágenes visuales electrónicas como números, símbolos, figuras u otras similares, que se efectúen en el territorio nacional. Quedan comprendidos en los juegos con apuestas, aquéllos en los que sólo se reciban, capten, crucen o exploten apuestas. Asimismo, quedan comprendidos en los sorteos, los concursos en los que se ofrezcan premios y en alguna etapa de su desarrollo intervenga directa o indirectamente el azar. 30%
 
+*Inciso derogado DOF 31-12-2003. Adicionado DOF 01-10-2007. Reformado DOF 27-11-2009*
+
 C) Los que se proporcionen en territorio nacional a través de una o más redes públicas de telecomunicaciones. 3%
+
+*Inciso adicionado DOF 27-11-2009*
 
 III. En la exportación definitiva que realicen las empresas residentes en el país en los términos de la Ley Aduanera, de los bienes a que se refiere la fracción I, inciso J) de este artículo, siempre que sean fabricantes o productoras de dichos bienes y hayan utilizado insumos gravados de conformidad con el inciso J) citado, por los que hayan pagado el impuesto en la importación o les hayan trasladado el gravamen en la adquisición de los mismos 0%
 
@@ -197,17 +247,21 @@ Para los efectos de esta fracción, la tasa se aplicará al valor de la enajenac
 
 Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos efectos legales que los actos o actividades por los que se deba pagar el impuesto conforme a esta Ley y los productores que exporten serán considerados como contribuyentes del impuesto que establece esta Ley por los bienes a que se refiere esta fracción.
 
+*Fracción adicionada DOF 18-11-2015*
+
+*Artículo reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 31-12-1987, 28-12-1989, 26-12-1990. 20-12-1991, 20-07-1992, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002*
+
 #### Artículo 2o.-A.
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 92 octanos 40.52 centavos por litro.
+I. Gasolina menor a 92 octanos 42.43 centavos por litro.
 
-II. Gasolina mayor o igual a 92 octanos 49.44 centavos por litro.
+II. Gasolina mayor o igual a 92 octanos 51.77 centavos por litro.
 
-III. Diésel 33.63 centavos por litro.
+III. Diésel 35.21 centavos por litro.
 
-Nota: Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 29-12-2017
+Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
@@ -223,9 +277,13 @@ Para los efectos de lo dispuesto en este artículo, en sustitución de las decla
 
 La Secretaría de Hacienda y Crédito Público hará la distribución que corresponda a las entidades federativas durante los primeros diez días hábiles del mes inmediato posterior al mes en que los contribuyentes hayan realizado el pago.
 
+*Artículo adicionado DOF 03-12-1993. Reformado DOF 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1999, 21-12-2007. Artículo parcialmente declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008. Reformado DOF 11-12-2013. Cuotas actualizadas por acuerdo DOF 01-01-2015. Reformado DOF 18-11-2015*
+
 #### Artículo 2o.-B.
 
 (Se deroga).
+
+*Artículo adicionado DOF 03-12-1993. Reformado DOF 21-12-2007, 11-12-2013. Derogado DOF 18-11-2015*
 
 #### Artículo 2o.-C.
 
@@ -236,6 +294,8 @@ Los fabricantes, productores, envasadores o importadores de cerveza, podrán dis
 Para los efectos del párrafo anterior, cuando se enajene o importe cerveza en envases reutilizados, la capacidad total de los envases deberá considerarse en litros.
 
 Si los litros correspondientes a exportaciones de los envases reutilizados en el mes son mayores que el total de los litros de cerveza importados en el mismo mes, la diferencia se considerará en los siguientes meses, hasta agotarse, como importaciones realizadas en envases reutilizados.
+
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 23-12-2005*
 
 #### Artículo 2o.-D.
 
@@ -273,6 +333,8 @@ d: Es la cuota expresada en pesos por tonelada de carbono, señalada en el artí
 e: Es la cuota expresada en centavos de peso por litro.
 
 III. El resultado que se obtenga conforme a la metodología señalada, se aplicará a los litros de combustible fósil para el cual se calcula la cuota conforme a lo dispuesto en esta Ley.
+
+*Artículo adicionado DOF 29-12-1997. Derogado DOF 29-05-1998. Adicionado DOF 18-11-2015*
 
 #### Artículo 2o.-E.
 
@@ -340,6 +402,8 @@ Descripción técnica. Es un subproducto que se obtiene en las plantas catalíti
 
 Usos. Se utiliza mayormente para producir polipropileno (plásticos); acrilonitrilo (fibras sintéticas, caucho y resinas termoplásticas); óxido de propileno, intermedio para la obtención del propilenglicol, polipropoxidados y otros productos; derivados oxo, butiraldehído y n-butanol; cumeno, intermedio para la obtención de fenol y acetona; alcohol isopropílico, disolvente intermedio para la obtención de acetona; entre otras aplicaciones.
 
+*Artículo adicionado DOF 18-11-2015*
+
 #### Artículo 3o.
 
 Para los efectos de esta Ley se entiende por:
@@ -356,11 +420,19 @@ III. Bebidas alcohólicas a granel, las que se encuentren envasadas en recipient
 
 IV. Marbete, el signo distintivo de control fiscal y sanitario, que se adhiere a los envases que contengan bebidas alcohólicas con capacidad que no exceda de 5,000 mililitros.
 
+*Fracción reformada DOF 01-12-2004, 23-12-2005*
+
 V. Precinto, el signo distintivo de control fiscal y sanitario, que se adhiere a los recipientes que contengan bebidas alcohólicas con capacidad que exceda a 5,000 mililitros.
+
+*Fracción reformada DOF 01-12-2004*
 
 VI. Alcohol, la solución acuosa de etanol con las impurezas que la acompañan, con graduación mayor de 55°G.L., a una temperatura de 15°C. No queda comprendido el etanol para uso automotriz.
 
+*Fracción reformada DOF 18-11-2015*
+
 VII. Alcohol desnaturalizado, la solución acuosa de etanol con las impurezas que la acompañan, con una graduación mayor de 55°G.L., a una temperatura de 15°C, con la adición de las sustancias desnaturalizantes autorizadas por la Secretaría de Salud. No queda comprendido el etanol para uso automotriz.
+
+*Fracción reformada DOF 18-11-2015*
 
 VIII. Tabacos labrados:
 
@@ -380,17 +452,25 @@ a) Combustibles fósiles:
 
 b) Combustibles no fósiles, combustibles o componentes de combustibles que no se obtienen o derivan de un proceso de destilación de petróleo crudo o del procesamiento de gas natural y que cumplen con especificaciones para ser usados, directamente o mediante mezclas, en motores de combustión interna.
 
+*Fracción reformada DOF 11-12-2013, 18-11-2015*
+
 X. Etanol para uso automotriz, alcohol con contenido de agua menor o igual a 0.5% y que cumpla con las especificaciones para ser usado en motores de combustión interna.
+
+*Fracción reformada DOF 11-12-2013, 18-11-2015*
 
 XI. Envases reutilizados, aquellos que ya fueron usados para envasar y comercializar cerveza, recolectados y sometidos a un proceso que permite recuperar sus características sanitarias originales para que sean utilizados nuevamente para envasar y comercializar el mismo tipo de producto, sin que este proceso en ningún caso implique que el envase está sujeto a procesos industriales de transformación.
 
 Tratándose de los importadores, se considerarán como envases reutilizados los que hayan recolectado y exporten al extranjero amparados con el documento aduanal correspondiente, siempre que se trate de envases que cumplan con las características a que se refiere el párrafo anterior.
+
+*Fracción derogada DOF 30-12-2002. Adicionada DOF 23-12-2005*
 
 XII. Contraprestación, el precio pactado, adicionado con las cantidades que además se carguen o cobren al adquirente del bien o al prestatario del servicio por intereses normales o moratorios, penas convencionales o cualquier otro concepto distinto de impuestos. A falta de precio pactado o cuando éste se determine en cantidad "cero" se estará al valor que los bienes o servicios tengan en el mercado, o en su defecto al de avalúo.
 
 También forman parte de la contraprestación los anticipos o depósitos que reciba el enajenante o el prestador del servicio antes de entregar el bien o prestar el servicio, cualquiera que sea el nombre que se dé a dichos anticipos o depósitos.
 
 Cuando con motivo de la enajenación de bienes sujetos al pago de este impuesto se convenga además del precio por dicha enajenación el pago de cantidades adicionales al mismo por concepto de publicidad o cualquier otro, que en su defecto se hubieran tenido que realizar por parte del enajenante, dichas erogaciones formarán parte del valor o precio pactado.
+
+*Párrafo reformado DOF 31-12-2003, 18-11-2015*
 
 Tratándose de enajenaciones se considerará que forma parte de la contraprestación, además de lo señalado en los párrafos anteriores, las cantidades que se carguen o cobren al adquirente del bien por concepto de envases y empaques, no retornables, necesarios para contener los bienes que se enajenan.
 
@@ -400,23 +480,41 @@ En las permutas y pagos en especie, el impuesto especial sobre producción y ser
 
 XIII. Mieles incristalizables, el producto residual de la fabricación de azúcar, cuando referido a 85° brix a 20° centígrados, los azúcares fermentables expresados en glucosa no excedan del 61%.
 
+*Fracción reformada DOF 30-12-2002, 31-12-2003*
+
 XIV. Red pública de telecomunicaciones, la red de telecomunicaciones a través de la cual se explotan comercialmente servicios de telecomunicaciones. La red no comprende los equipos terminales de telecomunicaciones de los usuarios ni las redes de telecomunicaciones que se encuentren más allá del punto de conexión terminal.
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 31-12-2003. Adicionada DOF 27-11-2009*
 
 XV. Red de telecomunicaciones, el sistema integrado por medios de transmisión, tales como canales o circuitos que utilicen bandas de frecuencias del espectro radioeléctrico, enlaces satelitales, cableados, redes de transmisión eléctrica o cualquier otro medio de transmisión, así como, en su caso, centrales, dispositivos de conmutación o cualquier equipo necesario.
 
+*Fracción reformada DOF 30-12-2002, 31-12-2003. Derogada DOF 27-12-2006. Adicionada DOF 27-11-2009*
+
 XVI. Equipo terminal de telecomunicaciones, comprende todo el equipo de telecomunicaciones de los usuarios que se conecte más allá del punto de conexión terminal de una red pública con el propósito de tener acceso a uno o más servicios de telecomunicaciones.
+
+*Fracción reformada DOF 30-12-2002. Derogada DOF 27-12-2006. Adicionada DOF 27-11-2009*
 
 XVII. Bebidas energetizantes, las bebidas no alcohólicas adicionadas con la mezcla de cafeína en cantidades superiores a 20 miligramos por cada cien mililitros de producto y taurina o glucoronolactona o tiamina y/o cualquier otra sustancia que produzca efectos estimulantes similares.
 
 Se consideran concentrados, polvos y jarabes para preparar bebidas energetizantes, aquéllos que por dilución permiten obtener bebidas energetizantes con las características señaladas en el párrafo anterior.
 
+*Fracción adicionada DOF 19-11-2010*
+
 XVIII. Bebidas saborizadas, las bebidas no alcohólicas elaboradas por la disolución en agua de cualquier tipo de azúcares y que pueden incluir ingredientes adicionales tales como saborizantes, naturales, artificiales o sintéticos, adicionados o no, de jugo, pulpa o néctar, de frutas o de verduras o de legumbres, de sus concentrados o extractos y otros aditivos para alimentos, y que pueden estar o no carbonatadas.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XIX. Concentrados, polvos y jarabes, esencias o extractos de sabores, que permitan obtener bebidas saborizadas, a los productos con o sin edulcorantes o saboreadores, naturales, artificiales o sintéticos, adicionados o no, de jugo, pulpa o néctar, de frutas, de verduras o legumbres y otros aditivos para alimentos.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XX. Azúcares, a los monosacáridos, disacáridos y polisacáridos, siempre que en este último caso se utilicen como edulcorantes con aporte calórico.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXI. Suero oral, la preparación en agua que exclusivamente contenga todas y cada una de las siguientes substancias: glucosa anhidra, cloruro de potasio, cloruro de sodio y citrato trisódico.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXII. Combustibles fósiles:
 
@@ -428,11 +526,15 @@ c) Butano, también conocido como n-butano, hidrocarburo saturado, parafínico o
 
 d) Gasolina, el producto definido conforme a lo dispuesto en la fracción IX, inciso a), numeral 1 de este artículo.
 
+*Inciso reformado DOF 18-11-2015*
+
 e) Gasavión, alquilado o gasolina de alto octanaje, de alta volatilidad y estabilidad y de un bajo punto de congelación, con contenido de tetraetilo de plomo utilizado en aeronaves equipadas con motores de combustión interna.
 
 f) Turbosina y kerosenos, combustibles líquidos e incoloros insolubles en agua, que se obtienen del proceso de refinación del petróleo crudo al fraccionarse típicamente a temperaturas entre los 157° y los 233° Celsius, utilizados principalmente como combustibles para aviones de retropropulsión, en los motores a reacción y de turbina de gas.
 
 g) Diésel, el producto definido conforme a lo dispuesto en la fracción IX, inciso a), numeral 2 de este artículo.
+
+*Inciso reformado DOF 18-11-2015*
 
 h) Combustóleo, también llamado fuel oil, combustible más pesado de los que se puede destilar a presión atmosférica, es una fracción del petróleo que se obtiene como residuo de la destilación fraccionada a temperaturas típicamente por encima de los 426° Celsius, está compuesto por moléculas con más de 20 átomos de carbono, y su color es negro, se usa como combustible para plantas de energía eléctrica, calderas y hornos.
 
@@ -444,33 +546,67 @@ k) Carbón Mineral, roca sedimentaria utilizada como combustible sólido, compue
 
 l) Otros combustibles fósiles, cualquier otro derivado del petróleo, carbón mineral o gas natural que se destinen a un proceso de combustión y que no estén listados en los incisos anteriores.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXIII. Plaguicida, cualquier substancia o mezcla de substancias que se destina a controlar cualquier plaga, incluidos los vectores que transmiten las enfermedades humanas y de animales, las especies no deseadas que causen perjuicio o que interfieran con la producción agropecuaria y forestal, así como las substancias defoliantes y las desecantes.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXIV. Bonos de carbono, son un instrumento económico contemplado en el Protocolo de Kioto y avalados por la Organización de las Naciones Unidas dentro de la Convención Marco de las Naciones Unidas sobre el Cambio Climático y cada bono de carbono equivale a una tonelada de bióxido de carbono equivalente (ton CO2 eq.), que ha sido dejada de emitir a la atmósfera.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXV. Densidad calórica, a la cantidad de energía, expresada en kilocalorías por cada 100 gramos de alimento, que se obtiene al multiplicar las kilocalorías que contiene el alimento por cien y el resultado dividirlo entre los gramos de la porción de que se trate.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXVI. Botanas, los productos elaborados a base de harinas, semillas, tubérculos, cereales, granos y frutas sanos y limpios que pueden estar fritos, horneados y explotados o tostados y adicionados de sal, otros ingredientes y aditivos para alimentos, así como las semillas para botanas, que son la parte del fruto comestible de las plantas o árboles, limpia, sana, con o sin cáscara o cutícula, frita, tostada u horneada, adicionada o no de otros ingredientes o aditivos para alimentos.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXVII. Productos de confitería, los dulces y confites. Quedan comprendidos los caramelos, el dulce imitación de mazapán, gelatina o grenetina, gelatina preparada o jaletina, malvavisco, mazapán, peladilla, turrón, entre otros.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXVIII. Chocolate, al producto obtenido por la mezcla homogénea de cantidades variables de pasta de cacao, o manteca de cacao, o cocoa con azúcares u otros edulcorantes, ingredientes opcionales y aditivos para alimentos, cualquiera que sea su presentación.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXIX. Derivados del cacao, la manteca de cacao, pasta o licor de cacao, torta de cacao, entre otros.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXX. Flan, dulce que se hace con yemas de huevo, leche y azúcar, y se cuaja a baño María, dentro de un molde generalmente bañado de azúcar tostada. Suele llevar también harina, y con frecuencia se le añade algún otro ingrediente, como café, naranja, vainilla, entre otros.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXXI. Pudin, dulce que se prepara con bizcocho o pan deshecho en leche y con azúcar y frutas secas.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXXII. Dulces de frutas y de hortalizas, a los productos tales como ates, jaleas o mermeladas, obtenidos por la cocción de pulpas o jugos de frutas u hortalizas con edulcorantes, adicionados o no de aditivos para alimentos. Comprende las frutas y hortalizas cristalizadas o congeladas.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXXIII. Crema de cacahuate o avellanas, la pasta elaborada de cacahuates o avellanas, tostados y molidos, generalmente salada o endulzada.
+
+*Fracción adicionada DOF 11-12-2013*
 
 XXXIV. Dulces de leche, comprende, entre otros, la cajeta, el jamoncillo y natillas.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXXV. Alimentos preparados a base de cereales, comprende todo tipo de alimento preparado a base de cereales, ya sea en hojuelas, aglomerados o anillos de cereal, pudiendo o no estar añadidos con frutas o saborizantes.
 
+*Fracción adicionada DOF 11-12-2013*
+
 XXXVI. Helados, al alimento elaborado mediante la congelación, con agitación de una mezcla pasteurizada compuesta por una combinación de ingredientes lácteos, que puede contener grasas vegetales permitidas, frutas, huevo, sus derivados y aditivos para alimentos.
+
+*Fracción adicionada DOF 11-12-2013*
+
+*Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 28-12-1989, 26-12-1990, 20-12-1991,*
+
+20-07-1992, 03-12-1993, 28-12-1994, 29-12-1997, 29-05-1998, 31-12-1998, 31-12-1999, 01-01-2002
 
 #### Artículo 4o.
 
@@ -478,13 +614,21 @@ Los contribuyentes a que se refiere esta Ley, pagarán el impuesto a su cargo, s
 
 Únicamente procederá el acreditamiento del impuesto trasladado al contribuyente por la adquisición de los bienes a que se refieren los incisos A), D), F), G), I) y J) de la fracción I del artículo 2o. de esta Ley, así como el pagado por el propio contribuyente en la importación de los bienes a que se refieren los incisos A), C), D), F), G), H), I) y J) de dicha fracción, siempre que sea acreditable en los términos de la citada Ley.
 
+*Párrafo reformado DOF 30-12-2002, 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+
 El acreditamiento consiste en restar el impuesto acreditable, de la cantidad que resulte de aplicar a los valores o unidades de medida señalados en esta Ley, las tasas o cuotas que correspondan, según sea el caso. Se entiende por impuesto acreditable, un monto equivalente al del impuesto especial sobre producción y servicios efectivamente trasladado al contribuyente o el propio impuesto que él hubiese pagado con motivo de la importación, exclusivamente en los supuestos a que se refiere el segundo párrafo de este artículo, en el mes al que corresponda.
+
+*Párrafo reformado DOF 30-12-2002, 23-12-2005, 27-12-2006, 27-11-2009, 19-11-2010, 11-12-2013, 18-11-2015*
 
 Para que sea acreditable el impuesto especial sobre producción y servicios en términos de los párrafos que anteceden, deberán reunirse los siguientes requisitos:
 
 I. Que se trate de contribuyentes que causen el impuesto en relación con el que se pretende acreditar, en los términos de esta Ley y que corresponda a bienes o servicios por los que se deba pagar el impuesto o a los que se les aplique la tasa del 0%.
 
+*Fracción reformada DOF 18-11-2015*
+
 II. Que los bienes se enajenen sin haber modificado su estado, forma o composición, salvo que se trate de bebidas alcohólicas a granel o de sus concentrados; de concentrados, polvos, jarabes, esencias o extractos de sabores, que sean utilizados para preparar bebidas saborizadas, así como de los bienes a que se refiere el artículo 2o., fracción I, incisos D), H), I) y J) de esta Ley. Tratándose de la exportación de bienes a que se refiere el artículo 2o., fracción III de esta Ley, no será exigible el requisito previsto en esta fracción.
+
+*Fracción reformada DOF 30-12-2002, 11-12-2013, 18-11-2015*
 
 III. Que el impuesto haya sido trasladado expresamente al contribuyente y conste por separado en los comprobantes a que se refiere la fracción II del artículo 19 de esta Ley.
 
@@ -494,23 +638,35 @@ V. Que el impuesto que le haya sido trasladado al contribuyente y que éste pret
 
 No procederá el acreditamiento a que se refiere este artículo, cuando quien lo pretenda realizar no sea contribuyente del impuesto por la enajenación del bien, por la prestación del servicio o por la exportación de bienes a que se refiere el artículo 2o., fracción III de esta Ley, por el que se le trasladó el citado impuesto o por el que se pagó en la importación. En ningún caso procederá el acreditamiento respecto de los actos o actividades que se encuentren exentos de este impuesto.
 
+*Párrafo reformado DOF 18-11-2015*
+
 Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe efectuar de un monto equivalente al impuesto establecido en esta Ley. No se considerará acreditable el impuesto que se traslade sin tener esta obligación.
 
 Cuando el contribuyente no acredite el impuesto que le fue trasladado en los términos de este artículo contra el impuesto que le corresponda pagar en el mes de que se trate o en los dos meses siguientes, pudiendo haberlo hecho, perderá el derecho a hacerlo en los meses siguientes hasta por la cantidad en que pudo haberlo acreditado.
 
 El derecho al acreditamiento es personal para los contribuyentes de este impuesto y no podrá ser transmitido por acto entre vivos, excepto tratándose de fusión de sociedades mercantiles.
 
+*Reforma DOF 28-04-2010: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 31-12-2003)*
+
+*Artículo reformado DOF 31-12-1982, 30-12-1983, 28-12-1989, 26-12-1990, 20-12-1991, 03-12-1993, 28-12-1994, 15-12-1995, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002*
+
 #### Artículo 4o.-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 03-12-1993. Reformado DOF 28-12-1994, 15-12-1995, 10-05-1996. Derogado DOF 31-12-1998*
 
 #### Artículo 4o.-B.
 
 (Se deroga).
 
+*Artículo adicionado DOF 28-12-1994. Derogado DOF 31-12-1998*
+
 #### Artículo 4o.-C.
 
 (Se deroga).
+
+*Artículo adicionado DOF 28-12-1994. Reformado DOF 15-12-1995, 30-12-1996. Derogado DOF 31-12-1998*
 
 #### Artículo 5o.
 
@@ -518,23 +674,39 @@ El impuesto se calculará mensualmente y se pagará a más tardar el día 17 del
 
 El pago mensual será la diferencia que resulte de restar a la cantidad que se obtenga de aplicar la tasa que corresponda en los términos del artículo 2o. de esta Ley a las contraprestaciones efectivamente percibidas en el mes de que se trate, por la enajenación de bienes o la prestación de servicios gravados por esta Ley, el impuesto pagado en el mismo mes por la importación de dichos bienes, así como el impuesto que resulte acreditable en el mes de que se trate de conformidad con el artículo 4o. de esta Ley. Tratándose de la cuota a que se refieren los párrafos segundo y tercero del inciso C), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota que corresponda a los cigarros enajenados en el mes, o la que se obtenga de aplicar esa cuota al resultado de dividir el peso total de los otros tabacos labrados enajenados en el mes, entre 0.75, disminuidas dichas cantidades, en su caso, con el impuesto pagado en el mismo mes al aplicar la cuota correspondiente con motivo de la importación de los cigarros u otros tabacos labrados, en los términos del segundo párrafo del artículo 4o. de esta Ley. En el caso de la cuota a que se refiere el inciso G), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar la cuota a los litros de bebidas saborizadas enajenadas en el mes o al total de litros que se puedan obtener por los concentrados, polvos, jarabes, esencias o extractos de sabores enajenados en el mes, según corresponda, disminuida con el impuesto pagado en el mismo mes con motivo de la importación de dichos bienes o el trasladado en la adquisición de los bienes citados. Tratándose de los bienes a que se refieren los incisos D) y H), de la fracción I, del artículo 2o. de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a las unidades de medida de dichos bienes, enajenados en el mes, disminuida con el impuesto pagado en el mismo mes al aplicar las cuotas correspondientes con motivo de la importación de esos bienes y, en el caso de los bienes a que se refiere el inciso D) antes citado, el impuesto trasladado en la adquisición de bienes de la misma clase, en términos del segundo párrafo del artículo 4o. de esta Ley. Tratándose de los bienes a que se refiere el artículo 2o.-A de esta Ley, el pago mensual será la cantidad que se obtenga de aplicar las cuotas que correspondan a los litros de combustible enajenados.
 
+*Párrafo reformado DOF 27-11-2009, 11-12-2013, 18-11-2015*
+
 Tratándose de fabricantes, productores o envasadores de cerveza, en lugar de considerar la cantidad que se obtenga de aplicar la tasa que corresponda en los términos del artículo 2o. de esta Ley a las contraprestaciones efectivamente percibidas en el mes de que se trate, por la enajenación de cerveza, se considerarán las cantidades que resulten de aplicar el artículo 2o.-C de esta Ley.
+
+*Párrafo adicionado DOF 23-12-2005*
 
 Cuando en la declaración de pago mensual resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el impuesto a su cargo que le corresponda en los pagos mensuales siguientes hasta agotarlo.
 
 Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el mes de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o por llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación.
 
+*Párrafo adicionado DOF 18-11-2015*
+
 Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el mes de que se trate o en los dos siguientes o contra otros impuestos de conformidad con el párrafo anterior, pudiendo haberlo hecho, perderá el derecho a hacerlo en los meses siguientes hasta por la cantidad en que pudo haberlo compensado.
+
+*Párrafo reformado DOF 18-11-2015*
 
 Las disposiciones que establece el Código Fiscal de la Federación en materia de devolución de saldos a favor y de compensación, se aplicarán en lo que no se oponga a lo previsto en el presente artículo.
 
 Tratándose del impuesto a que se refiere el inciso H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes podrán optar por pagar el impuesto mediante la entrega de los bonos de carbono a que se refiere la fracción XXIV del artículo 3o. del mismo ordenamiento, cuando sean procedentes de proyectos desarrollados en México y avalados por la Organización de las Naciones Unidas dentro de la Convención Marco de las Naciones Unidas sobre el Cambio Climático. El valor de dichos bonos será el que corresponda a su valor de mercado en el momento en que se pague el impuesto. La entrega de dichos bonos y la determinación de su valor se realizará de conformidad con las reglas de carácter general que al efecto expida la Secretaría de Hacienda y Crédito Público.
 
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 30-04-1986, 26-12-1990, 20-12-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 01-01-2002*
+
 #### Artículo 5o.-A.
 
 Los fabricantes, productores, envasadores o importadores, que a través de comisionistas, mediadores, agentes, representantes, corredores, consignatarios o distribuidores, enajenen los bienes a que se refieren los incisos A), B), C), F), I) y J) de la fracción I, del artículo 2o. de esta Ley, estarán obligados a retener el impuesto sobre la contraprestación que a éstos correspondan y enterarlo mediante declaración que presentarán ante las oficinas autorizadas, de conformidad con lo dispuesto en el primer párrafo del artículo 5o. de esta Ley. Cuando las contraprestaciones se incluyan en el valor de la enajenación por las que se pague este impuesto, no se efectuará la retención y no se considerarán contribuyentes de este impuesto por dichas actividades.
 
+*Párrafo reformado DOF 30-12-2002, 27-12-2006, 19-11-2010, 11-12-2013*
+
 Los contribuyentes que únicamente realicen las actividades a que se refiere el párrafo anterior y que por dichas actividades les sea retenido el impuesto sobre las contraprestaciones que les correspondan en los términos del citado párrafo, no tendrán obligación de presentar declaraciones de pago mensual.
+
+*Artículo adicionado DOF 30-12-1983. Reformado DOF 31-12-1984, 31-12-1985, 30-04-1986, 28-12-1994, 30-12-1996, 31-12-2000, 01-01-2002*
 
 #### Artículo 5o.-B.
 
@@ -542,9 +714,13 @@ Las personas que realicen las actividades a que se refiere el artículo 2o., fra
 
 Los contribuyentes también podrán disminuir del impuesto correspondiente a las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, en el mes de que se trate, el monto del pago efectivamente realizado por concepto de los impuestos que las entidades federativas tengan establecidos sobre los juegos con apuestas y sorteos, sin que en ningún caso esta disminución exceda de la quinta parte del impuesto que establece esta Ley a dichas actividades. La disminución prevista en este párrafo se podrá realizar en la declaración de pago siguiente al mes en que se haya efectuado el entero de los impuestos establecidos por las entidades federativas.
 
+*Artículo adicionado DOF 01-10-2007*
+
 #### Artículo 5o.-C.
 
 Para los efectos de esta Ley, se considera que se cobran efectivamente las contraprestaciones correspondientes a los actos o actividades gravadas, cuando se realicen los supuestos que para tal efecto se establecen en la Ley del Impuesto al Valor Agregado.
+
+*Artículo adicionado DOF 27-11-2009*
 
 #### Artículo 5o.-D.
 
@@ -560,11 +736,19 @@ Cuando en la declaración de pago bimestral resulte saldo a favor, el contribuye
 
 Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el bimestre de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o por llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación.
 
+*Párrafo adicionado DOF 18-11-2015*
+
 Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el bimestre de que se trate, o en los dos siguientes o contra otros impuestos de conformidad con el párrafo anterior, pudiendo haberlo hecho, perderá el derecho a hacerlo en los bimestres siguientes hasta por la cantidad en que pudo haberlo compensado.
+
+*Párrafo reformado DOF 18-11-2015*
 
 Los contribuyentes a que se refiere este artículo, deberán cumplir la obligación prevista en la fracción III del artículo 112 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 19 de esta Ley. Asimismo, podrán conservar y expedir comprobantes fiscales de conformidad con lo establecido en las fracciones II y IV del citado artículo 112.
 
 Asimismo, los contribuyentes a que se refiere el presente artículo, no estarán obligados a presentar las declaraciones informativas previstas en este ordenamiento, siempre que presenten la información de las operaciones con sus proveedores en el bimestre inmediato anterior, de conformidad con la fracción VIII del artículo 112 de la Ley del Impuesto sobre la Renta. Lo dispuesto en este párrafo, no será aplicable a las obligaciones establecidas en las fracciones IX, XII y XV del artículo 19 de la presente Ley. La información a que se refieren las fracciones IX y XV citadas se presentarán en forma bimestral conjuntamente con la declaración de pago.
+
+*Párrafo reformado DOF 18-11-2015*
+
+*Artículo adicionado DOF 11-12-2013*
 
 #### Artículo 6o.
 
@@ -574,9 +758,13 @@ Cuando el monto del impuesto causado por el contribuyente en el mes de que se tr
 
 El contribuyente que en un mes reciba el descuento, la bonificación o devuelva los bienes que le hubieran sido enajenados, respecto de los cuales le hubiera sido trasladado expresamente y por separado el impuesto establecido en esta Ley, disminuirá del impuesto acreditable del mes de que se trate, el impuesto correspondiente al descuento, a la bonificación o a la devolución, hasta por el monto del impuesto acreditable de dicho mes. Cuando el monto del impuesto acreditable resulte inferior al monto del impuesto que se deba disminuir en los términos de este párrafo, el contribuyente pagará la diferencia que resulte entre dichos montos al presentar la declaración de pago del mes al que corresponda el descuento, la bonificación o la devolución.
 
+*Artículo reformado DOF 20-07-1992, 31-12-1998, 31-12-1999, 01-01-2002*
+
 #### Artículo 6o.-A.
 
 (Se deroga).
+
+*Artículo adicionado DOF 28-12-1994. Derogado DOF 31-12-1998*
 
 ### CAPITULO II · De la Enajenación
 
@@ -590,9 +778,23 @@ Igualmente, se considera enajenación de los bienes a que hace referencia el inc
 
 También se considera enajenación el autoconsumo de los bienes que realicen los contribuyentes del impuesto a que se refieren los incisos D) y H), de la fracción I, del artículo 2o. de esta Ley.
 
+*Párrafo adicionado DOF 11-12-2013. Reformado DOF 18-11-2015*
+
 No se considera enajenación la transmisión de propiedad que se realice por causa de muerte o donación, siempre que la donación sea deducible para los fines del impuesto sobre la renta.
 
+*Párrafo reformado DOF 31-12-2003*
+
 Tampoco se considera enajenación las ventas de bebidas alcohólicas cuando éstas se realicen al público en general, en botellas abiertas o por copeo, para su consumo en el mismo lugar o establecimiento en el que se enajenen.
+
+*Párrafo adicionado DOF 31-12-2003*
+
+*Reforma DOF 31-12-2003: Derogó del artículo el entonces párrafo cuarto*
+
+*Reforma DOF 11-12-2013: Derogó del artículo el entonces párrafo quinto (antes adicionado DOF 21-12-2007)*
+
+*Reforma DOF 18-11-2015: Derogó del artículo el entonces párrafo cuarto*
+
+*Artículo reformado DOF 31-12-1981, 31-12-1982, 28-12-1989, 20-12-1991, 31-12-1999, 01-01-2002*
 
 #### Artículo 8o.
 
@@ -602,29 +804,49 @@ I. Por las enajenaciones siguientes:
 
 a) (Se deroga).
 
+*Inciso reformado DOF 30-12-2002. Derogado DOF 31-12-2003. Adicionado DOF 21-12-2007. Derogado DOF 11-12-2013*
+
 b) Aguamiel y productos derivados de su fermentación.
 
 c) Las que realicen personas diferentes de los fabricantes, productores o importadores, de los bienes a que se refieren los incisos C), D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley. En estos casos, las personas distintas de los fabricantes, productores o importadores, no se consideran contribuyentes de este impuesto por dichas enajenaciones.
 
+*Inciso reformado DOF 31-12-2003, 11-12-2013, 18-11-2015*
+
 d) Las de cerveza, bebidas refrescantes, puros y otros tabacos labrados, así como las de los bienes a que se refiere el inciso F) de la fracción I del artículo 2o. de esta Ley, que se efectúen al público en general, salvo que el enajenante sea fabricante, productor, envasador, distribuidor o importador de los bienes que enajene. No gozarán del beneficio establecido en este inciso, las enajenaciones de los citados bienes efectuadas por comerciantes que obtengan la mayor parte del importe de sus ingresos de enajenaciones a personas que no forman parte del público en general. No se consideran enajenaciones efectuadas con el público en general cuando por las mismas se expidan comprobantes que cumplan con los requisitos a que se refiere el artículo 29-A del Código Fiscal de la Federación.
+
+*Inciso reformado DOF 27-12-2006, 19-11-2010*
 
 e) Alcohol, alcohol desnaturalizado y mieles incristalizables, siempre que por su enajenación se cumpla con las obligaciones establecidas en el artículo 19, fracciones I, II, primer párrafo, VI, VIII, X, XII y XIV de esta Ley y las demás obligaciones que establezcan las disposiciones fiscales.
 
+*Inciso reformado DOF 30-12-2002. Derogado DOF 31-12-2003. Adicionado DOF 28-04-2010*
+
 f) Las de bebidas saborizadas en restaurantes, bares y otros lugares en donde se proporcionen servicios de alimentos y bebidas, bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales.
+
+*Inciso derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
 
 g) (Se deroga).
 
+*Inciso adicionado DOF 30-12-2002. Derogado DOF 11-12-2013*
+
 h) Plaguicidas que conforme a la categoría de peligro de toxicidad aguda correspondan a la categoría 5.
 
+*Inciso adicionado DOF 11-12-2013*
+
 i) Petróleo crudo y gas natural.
+
+*Inciso adicionado DOF 11-12-2013*
 
 II. Por la exportación de los bienes a que se refiere esta Ley. En estos casos, los exportadores estarán a lo dispuesto en la fracción XI del artículo 19 de la misma.
 
 Lo dispuesto en esta fracción no será aplicable a las exportaciones que se realicen de conformidad con lo dispuesto en el artículo 2o., fracción III de esta Ley.
 
+*Párrafo adicionado DOF 18-11-2015*
+
 III. Por las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, en los siguientes supuestos:
 
 a) Cuando se lleven a cabo por personas morales sin fines de lucro autorizadas para recibir donativos deducibles para los efectos de la Ley del Impuesto sobre la Renta, a que se refiere el artículo 79, fracciones VI, X y XVII de dicha Ley, siempre que destinen la totalidad de sus ingresos, una vez descontados los premios efectivamente pagados, a los fines para los cuales fueron constituidas.
+
+*Inciso reformado DOF 11-12-2013*
 
 b) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad sin sujetarse a pago, a la adquisición de un bien o a la contratación de un servicio.
 
@@ -635,6 +857,8 @@ c) Tratándose de sorteos, cuando todos los participantes obtengan dicha calidad
 2\. El monto total de los premios ofrecidos en un año de calendario no exceda el 3% de los ingresos obtenidos en el año inmediato anterior.
 
 Quienes realicen sorteos en el ejercicio de inicio de actividades, podrán estimar sus ingresos en dicho ejercicio para los efectos de lo dispuesto en este inciso. En el supuesto de que el monto de los premios ofrecidos exceda el por ciento a que se refiere el párrafo anterior, se pagará el impuesto que corresponda de conformidad con lo dispuesto en esta Ley con la actualización y los recargos respectivos.
+
+*Fracción adicionada DOF 01-10-2007*
 
 IV. Por los servicios de telecomunicaciones siguientes:
 
@@ -652,21 +876,35 @@ d) De acceso a Internet, a través de una red fija o móvil, consistente en todo
 
 Cuando los servicios a que se refiere el párrafo anterior se ofrezcan de manera conjunta con otros servicios que se presten a través de una red pública de telecomunicaciones, la exención a que se refiere este inciso será procedente siempre que en el comprobante fiscal respectivo, se determine la contraprestación correspondiente al servicio de acceso a Internet de manera separada a los demás servicios de telecomunicaciones que se presten a través de una red pública y que dicha contraprestación se determine de acuerdo con los precios y montos de las contraprestaciones que se hubieran cobrado de no haberse proporcionado el servicio en forma conjunta con otros servicios de telecomunicaciones gravados por esta Ley. En este caso los servicios de Internet exentos no podrán exceder del 30% del total de las contraprestaciones antes referidas que se facturen en forma conjunta.
 
+*Párrafo reformado DOF 11-12-2013*
+
+*Fracción adicionada DOF 27-11-2009*
+
+*Artículo reformado DOF 31-12-1981, 31-12-1982, 30-12-1983, 31-12-1985, 31-12-1987, 31-12-1988, 28-12-1989, 26-12-1990, 20-12-1991, 20-07-1992, 03-12-1993, 30-12-1996, 31-12-1998, 31-12-1999, 31-12-2000, 01-01-2002*
+
 #### Artículo 8o.-B.
 
 (Se deroga).
+
+*Artículo adicionado DOF 26-12-1990. Reformado DOF 20-12-1991, 30-12-1996, 29-12-1997. Derogado DOF 31-12-1998*
 
 #### Artículo 9o.
 
 Para los efectos de esta Ley, se entiende que la enajenación se efectúa en territorio nacional, si en él se encuentra el bien al efectuarse el envío al adquirente, o cuando no habiendo envío, se realiza en el país la entrega material del bien por el enajenante.
 
+*Artículo reformado DOF 31-12-1999, 01-01-2002*
+
 #### Artículo 10.
 
 En la enajenación de los bienes a que se refiere esta Ley, el impuesto se causa en el momento en el que se cobren las contraprestaciones y sobre el monto de lo cobrado. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. Por las enajenaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, el impuesto se calculará por los litros que hayan sido pagados con el monto de las contraprestaciones efectivamente percibidas. Tratándose de la cuota por enajenación de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros efectivamente cobrados y, en el caso de otros tabacos labrados, la cantidad de gramos efectivamente cobrados. Por las enajenaciones de los bienes a que se refieren los incisos D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley, el impuesto se causa en el momento en que se cobren las contraprestaciones.
 
+*Párrafo reformado DOF 18-11-2015*
+
 En el caso de faltante de bienes en los inventarios, consumo o autoconsumo, se considera que se efectúa la enajenación en el momento en el que el contribuyente o las autoridades fiscales conozcan que se realizaron los hechos mencionados, lo que ocurra primero.
 
 Tratándose de donaciones por las que se deba pagar el impuesto, en el momento en que se haga la entrega del bien donado o se extienda el comprobante que transfiera la propiedad, lo que ocurra primero.
+
+*Artículo reformado DOF 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013*
 
 #### Artículo 11.
 
@@ -678,49 +916,83 @@ El impuesto a que se refiere el párrafo anterior, no se pagará por las enajena
 
 Por las enajenaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados. Tratándose de la cuota por enajenaciones de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros enajenados y, en el caso de otros tabacos labrados, la cantidad de gramos enajenados. Por las enajenaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados de bebidas saborizadas con azúcares añadidos; tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas con azúcares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener, del total de productos enajenados. Por las enajenaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades, según corresponda. Por las enajenaciones de los bienes a que se refiere el artículo 2o.-A de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida, según corresponda.
 
+*Artículo reformado DOF 30-12-1983, 31-12-1987, 20-12-1991, 20-07-1992, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 30-12-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
+
 ### CAPITULO III · De la Importación de Bienes
 
 #### Artículo 12.
 
 Para los efectos de esta Ley, en la importación de bienes el impuesto se causa:
 
+*Párrafo reformado DOF 31-12-1999, 01-01-2002*
+
 I.- En el momento en que el importador presente el pedimento para su trámite en los términos de la legislación aduanera.
+
+*Fracción reformada DOF 28-12-1989*
 
 II.- En caso de importación temporal al convertirse en definitiva.
 
 III. En el caso de bienes que hayan sido introducidos ilegalmente al país, cuando dicha internación sea descubierta o las citadas mercancías sean embargadas, por las autoridades.
 
+*Fracción adicionada DOF 01-01-2002*
+
 #### Artículo 13.
 
 No se pagará el impuesto establecido en esta Ley, en las importaciones siguientes:
+
+*Párrafo reformado DOF 31-12-1999, 01-01-2002*
 
 I.- Las que en los términos de la legislación aduanera no lleguen a consumarse, sean temporales, tengan el carácter de retorno de bienes exportados temporalmente o sean objeto de tránsito o transbordo.
 
 No será aplicable la exención a que se refiere esta fracción tratándose de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico.
 
+*Párrafo adicionado DOF 30-12-2002. Reformado DOF 11-12-2013*
+
 II.- Las efectuadas por pasajeros en los términos de la legislación aduanera y por las misiones diplomáticas acreditadas en México, con los controles y limitaciones que mediante disposiciones de carácter general, en su caso, establezca la Secretaría de Hacienda y Crédito Público.
 
 III.- Las de aguamiel y productos derivados de su fermentación.
 
+*Fracción reformada DOF 31-12-1982, 26-12-1990, 28-12-1994, 31-12-1998, 01-01-2002, 31-12-2003*
+
 IV. (Se deroga).
+
+*Fracción reformada DOF 31-12-1981. Derogada DOF 31-12-1982. Adicionada DOF 31-12-1985. Reformada DOF 28-12-1989. Derogada DOF 26-12-1990. Adicionada DOF 01-01-2002. Derogada DOF 11-12-2013*
 
 V. Alcohol, alcohol desnaturalizado y mieles incristalizables, siempre que por su importación se cumpla con las obligaciones establecidas en el artículo 19, fracciones I, VI, VIII, XI, XIV y XIX de esta Ley y las demás obligaciones que establezcan las disposiciones fiscales.
 
+*Fracción derogada DOF 31-12-1982. Adicionada DOF 01-12-2004. Derogada DOF 27-12-2006. Adicionada DOF 28-04-2010*
+
 VI. Las importaciones definitivas de los bienes por los que se haya pagado el impuesto a que se refiere esta Ley al destinarse a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico o de mercancías que incluyan los bienes por los que se pagó el impuesto, siempre que la importación definitiva la realicen quienes hayan destinado los bienes a los regímenes mencionados. No será aplicable lo dispuesto en esta fracción cuando el impuesto se haya pagado aplicando el crédito fiscal previsto en el artículo 15-A de esta Ley.
+
+*Fracción derogada DOF 31-12-1982. Adicionada DOF 11-12-2013*
 
 VII. Las de bebidas saborizadas que cuenten con registro sanitario como medicamentos emitido por la autoridad sanitaria, la leche en cualquier presentación, incluyendo la que esté mezclada con grasa vegetal y los sueros orales.
 
+*Fracción adicionada DOF 11-12-2013*
+
 VIII. Las de plaguicidas que de conformidad con la categoría de peligro de toxicidad aguda corresponda a la categoría 5.
 
+*Fracción adicionada DOF 11-12-2013*
+
 IX. Las de petróleo crudo y gas natural.
+
+*Fracción adicionada DOF 11-12-2013*
 
 #### Artículo 14.
 
 Para calcular el impuesto tratándose de importación de bienes, se considerará el valor que se utilice para los fines del impuesto general de importación, adicionado con el monto de las contribuciones y aprovechamientos que se tengan que pagar con motivo de la importación, a excepción del impuesto al valor agregado.
 
+*Párrafo reformado DOF 03-12-1993*
+
 Tratándose de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, para calcular el impuesto especial sobre producción y servicios se considerará el valor en aduana a que se refiere la Ley Aduanera, adicionado del monto de las demás contribuciones y aprovechamientos que se tuvieran que pagar en caso de que se tratara de una importación definitiva, a excepción del impuesto al valor agregado.
 
+*Párrafo adicionado DOF 11-12-2013*
+
 Por las importaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros importados afectos a la citada cuota. En las importaciones de cigarros u otros tabacos labrados en las que el impuesto se pague aplicando la cuota a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros importados y, en el caso de otros tabacos labrados, la cantidad de gramos importados. Tratándose de las importaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto por el total de litros importados de bebidas saborizadas o por el total de litros que se puedan obtener, de conformidad con las especificaciones del fabricante, por el total de concentrados, polvos, jarabes, esencias o extractos de sabores. Tratándose de las importaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades importadas, según corresponda.
+
+*Párrafo reformado DOF 26-12-1990, 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
+
+*Reforma DOF 31-12-1999: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 31-12-1998)*
 
 #### Artículo 15.
 
@@ -728,9 +1000,13 @@ Tratándose de la importación de bienes, el pago del impuesto establecido en es
 
 En el caso de bienes que se destinen a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, el pago se hará a más tardar en el momento en que se presente el pedimento respectivo para su trámite. Cuando se retornen al extranjero los bienes, los contribuyentes podrán solicitar la devolución del impuesto especial sobre producción y servicios que hayan pagado cuando destinaron los bienes a dichos regímenes, así como el que, en su caso, les hayan trasladado siempre que dicho impuesto no haya sido acreditado en los términos de esta Ley.
 
+*Párrafo adicionado DOF 11-12-2013*
+
 Cuando se trate de bienes por los que no se esté obligado al pago del impuesto general de importación, los contribuyentes efectuarán el pago del impuesto especial sobre producción y servicios, mediante declaración que presentarán en la aduana correspondiente.
 
 No podrán retirarse mercancías de la aduana o recinto fiscal o fiscalizado, sin que previamente quede hecho el pago que corresponda conforme a esta Ley.
+
+*Artículo reformado DOF 26-12-1990, 20-12-1991, 30-12-1996, 31-12-1998, 31-12-1999, 01-01-2002*
 
 #### Artículo 15-A.
 
@@ -744,15 +1020,21 @@ El crédito fiscal a que se refiere este artículo no se considerará como ingre
 
 Las personas a que se refiere este artículo que no ejerzan la opción de certificarse, podrán no pagar el impuesto especial sobre producción y servicios por la introducción de los bienes a los regímenes aduaneros antes mencionados, siempre que garanticen el interés fiscal mediante fianza otorgada por institución autorizada, de conformidad con las reglas de carácter general que al efecto emita el Servicio de Administración Tributaria.
 
+*Artículo adicionado DOF 11-12-2013*
+
 #### Artículo 16.
 
 Cuando en forma ocasional se importe un bien por el que deba pagarse el impuesto establecido en esta Ley, el pago se hará en los términos del artículo 15 de esta Ley.
+
+*Artículo reformado DOF 31-12-1998, 31-12-1999, 01-01-2002, 18-11-2015*
 
 ### CAPITULO IV · De la Prestación de Servicios
 
 #### Artículo 17.
 
 Para calcular el impuesto en la prestación de servicios, se considerará como valor la contraprestación. En este caso, el impuesto se causa en el momento en que se cobren efectivamente las contraprestaciones y sobre el monto de cada una de ellas. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. El impuesto se pagará de conformidad con el artículo 5o. de esta Ley.
+
+*Artículo reformado DOF 31-12-1982, 28-12-1989, 26-12-1990, 31-12-1998, 01-01-2002*
 
 #### Artículo 18.
 
@@ -770,9 +1052,13 @@ II. Las cantidades efectivamente devueltas a los participantes, siempre que las 
 
 Cuando el monto de los conceptos mencionados en las fracciones anteriores sea superior a los valores de las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley, correspondientes al mes de que se trate, la diferencia se podrá disminuir en los meses siguientes hasta agotarse.
 
+*Artículo reformado DOF 01-01-2002, 30-12-2002. Derogado DOF 31-12-2003. Adicionado DOF 01-10-2007*
+
 #### Artículo 18-A.
 
 Para los efectos de esta ley, se considera que se prestan los servicios en territorio nacional, a través de una o más redes públicas de telecomunicaciones a que se refiere el artículo 2o., fracción II, inciso C), de esta Ley, cuando éstos se lleven a cabo en el mismo, total o parcialmente.
+
+*Artículo adicionado DOF 27-11-2009*
 
 ### CAPITULO V · De las Obligaciones de los Contribuyentes
 
@@ -782,15 +1068,27 @@ Los contribuyentes a que se refiere esta Ley tienen, además de las obligaciones
 
 I. Llevar contabilidad de conformidad con el Código Fiscal de la Federación, su Reglamento y el Reglamento de esta Ley, y efectuar conforme a este último la separación de las operaciones, desglosadas por tasas. Asimismo, se deberán identificar las operaciones en las que se pague el impuesto mediante la aplicación de las cuotas previstas en los artículos 2o., fracción I, incisos C), segundo y tercer párrafos, D), G) y H); 2o.-A y 2o.-C de esta Ley.
 
+*Fracción reformada DOF 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
+
 II. Expedir comprobantes fiscales, sin el traslado en forma expresa y por separado del impuesto establecido en esta Ley, salvo tratándose de la enajenación de los bienes a que se refieren los incisos A), D), F), G), I) y J) de la fracción I del artículo 2o. de esta Ley, siempre que el adquirente sea a su vez contribuyente de este impuesto por dichos bienes y así lo solicite.
+
+*Párrafo reformado DOF 30-12-2002, 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
 
 Los comerciantes que en el ejercicio inmediato anterior a aquél al que corresponda, hubieran efectuado el 90% del importe de sus enajenaciones con el público en general, en el comprobante fiscal que expidan no trasladarán expresamente y por separado el impuesto establecido en esta Ley, salvo que el adquirente sea contribuyente de este impuesto por el bien o servicio de que se trate y solicite la expedición del comprobante fiscal con el impuesto trasladado expresamente y por separado. En todos los casos, se deberán ofrecer los bienes gravados por esta Ley, incluyendo el impuesto en el precio.
 
+*Párrafo reformado DOF 11-12-2013*
+
 Los contribuyentes que enajenen los bienes a que se refieren los incisos A), F), G) y J) de la fracción I del artículo 2o. de esta Ley, que trasladen en forma expresa y por separado el impuesto establecido en la misma, deberán proporcionar al Servicio de Administración Tributaria en forma trimestral, en los meses de abril, julio, octubre y enero, del año que corresponda, la relación de las personas a las que en el trimestre anterior al que se declara les hubiere trasladado el impuesto especial sobre producción y servicios en forma expresa y por separado en los términos de esta fracción, así como el monto del impuesto trasladado en dichas operaciones y la información y documentación que mediante reglas de carácter general señale el Servicio de Administración Tributaria.
+
+*Párrafo reformado DOF 30-12-2002, 27-12-2006, 19-11-2010, 11-12-2013*
 
 Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligación a que se refiere el párrafo anterior en los meses de enero y julio de cada año.
 
+*Párrafo adicionado DOF 31-12-2003*
+
 Tratándose de la enajenación de tabacos labrados, en los comprobantes fiscales que se expidan se deberá especificar el peso total de tabaco contenido en los tabacos labrados enajenados o, en su caso, la cantidad de cigarros enajenados.
+
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013*
 
 III. Presentar las declaraciones e informes previstos en esta Ley, en los términos que al efecto se establezcan en el Código Fiscal de la Federación. Si un contribuyente tuviera varios establecimientos, presentará por todos ellos una sola declaración de pago ante las oficinas autorizadas correspondientes al domicilio fiscal del contribuyente.
 
@@ -800,31 +1098,55 @@ Asimismo, se deberá informar a las autoridades fiscales cuando exista alguna mo
 
 V. Los contribuyentes deberán adherir marbetes a los envases que contengan bebidas alcohólicas, inmediatamente después de su envasamiento. Tratándose de bebidas alcohólicas a granel, se deberán adherir precintos a los recipientes que las contengan, cuando las mismas se encuentren en tránsito o transporte. No será aplicable lo dispuesto en este párrafo tratándose de bebidas alcohólicas envasadas que se destinen a la exportación, siempre que se cumplan con las reglas de carácter general que al efecto se señalen en el Reglamento de esta Ley.
 
+*Párrafo reformado DOF 23-12-2005*
+
 Quienes importen bebidas alcohólicas y estén obligados al pago del impuesto en términos de esta Ley, deberán colocar los marbetes o precintos a que se refiere esta fracción previamente a la internación en territorio nacional de los productos o, en su defecto, tratándose de marbetes, en la aduana, almacén general de depósito o recinto fiscal o fiscalizado, autorizados por la Secretaría de Hacienda y Crédito Público. No podrán retirarse los productos de los lugares antes indicados sin que se haya cumplido con la obligación señalada.
+
+*Párrafo reformado DOF 23-12-2005*
 
 El marbete para bebidas alcohólicas podrá colocarse en el cuello de la botella, abarcando la tapa y parte del propio envase. En los casos en que por la forma de la tapa no sea posible adherir el marbete en el cuello de la botella, éste podrá colocarse en la etiqueta frontal del envase, abarcando parte de la etiqueta y parte del propio envase, previa autorización de la autoridad fiscal.
 
 Para los casos de vinos de mesa de hasta 14° GL podrán adherir el marbete en el cuello de la botella o en la etiqueta frontal del envase, abarcando parte de la etiqueta y del propio envase.
 
+*Reforma DOF 23-12-2005: Derogó de la fracción el entonces párrafo quinto*
+
+*Fracción reformada DOF 31-12-2003, 01-12-2004*
+
 VI. Proporcionar a las autoridades fiscales durante el mes de marzo de cada año, la información que corresponda de los bienes que produjeron, enajenaron o importaron en el año inmediato anterior, respecto de su consumo por entidad federativa e impuesto correspondiente, así como de los servicios prestados por establecimiento en cada entidad federativa. Para los efectos de esta fracción, se considera que los bienes se consumen en el lugar en el que se hace la entrega material del producto, de acuerdo con el comprobante fiscal.
+
+*Fracción reformada DOF 11-12-2013*
 
 VII. Realizar, tratándose de los contribuyentes que presten los servicios a que se refiere el inciso A) de la fracción II del artículo 2o. de esta Ley, la separación en su contabilidad y registros, de las operaciones que lleven a cabo por cuenta propia de las que efectúen por cuenta ajena.
 
 VIII. Los contribuyentes de los bienes a que se refieren los incisos A), B), C), D), F), G), H), I) y J) de la fracción I del artículo 2o. de esta Ley, obligados al pago del impuesto especial sobre producción y servicios a que se refiere la misma, deberán proporcionar al Servicio de Administración Tributaria, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, la información sobre sus 50 principales clientes y proveedores del trimestre inmediato anterior al de su declaración, respecto de dichos bienes. Tratándose de contribuyentes que enajenen o importen vinos de mesa, deberán cumplir con esta obligación de manera semestral, en los meses de enero y julio de cada año.
 
+*Párrafo reformado DOF 30-12-2002, 31-12-2003, 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+
 Los contribuyentes que tengan uno o varios establecimientos ubicados en una entidad federativa diferente al de la matriz, deberán presentar la información a que se refiere el párrafo anterior por las operaciones que correspondan a dichos establecimientos para su consumo final.
 
 La información a que se refiere esta fracción y la fracción VI de este artículo, será la base para la determinación de las participaciones a que se refiere esta Ley y los artículos 3o. y 3o.-A de la Ley de Coordinación Fiscal, en materia del impuesto especial sobre producción y servicios.
 
+*Párrafo reformado DOF 30-12-2002*
+
 IX. Los productores e importadores de tabacos labrados, deberán informar a la Secretaría de Hacienda y Crédito Público, conjuntamente con su declaración del mes, el precio de enajenación de cada producto y el valor y volumen de los mismos; así como especificar el peso total de tabacos labrados enajenados o, en su caso, la cantidad total de cigarros enajenados. Esta información se deberá proporcionar por cada una de las marcas que produzca o importe el contribuyente.
+
+*Fracción reformada DOF 27-11-2009*
 
 X. Los fabricantes, productores o envasadores, de alcohol, alcohol desnaturalizado y mieles incristalizables, de bebidas con contenido alcohólico, cerveza, tabacos labrados, combustibles automotrices, bebidas energetizantes, concentrados, polvos y jarabes para preparar bebidas energetizantes, bebidas saborizadas con azúcares añadidos, así como de concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas con azúcares añadidos, así como combustibles fósiles y plaguicidas, deberán llevar un control físico del volumen fabricado, producido o envasado, según corresponda, así como reportar trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, la lectura mensual de los registros de cada uno de los dispositivos que se utilicen para llevar el citado control, en el trimestre inmediato anterior al de su declaración.
 
+*Párrafo reformado DOF 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+
 La obligación a que se refiere esta fracción no será aplicable a los productores de vinos de mesa.
+
+*Fracción reformada DOF 30-12-2002, 31-12-2003*
 
 XI. Los importadores o exportadores de los bienes a que se refieren los incisos A), B), C), D), F), G), H) e I) de la fracción I del artículo 2o. de esta Ley, deberán estar inscritos en el padrón de importadores y exportadores sectorial, según sea el caso, a cargo de la Secretaría de Hacienda y Crédito Público.
 
+*Fracción reformada DOF 31-12-2003, 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+
 XII. Los fabricantes, productores y envasadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán reportar en el mes de enero de cada año, al Servicio de Administración Tributaria, las características de los equipos que utilizarán para la producción, destilación, envasamiento y almacenaje de dichos bienes, así como de los contenedores para el almacenaje de dichos bienes cuando no se trate de equipo.
+
+*Párrafo reformado DOF 30-12-2002, 31-12-2003, 28-06-2006*
 
 Asimismo, deberán reportar a dicha dependencia la fecha de inicio del proceso de producción, destilación o envasamiento, con quince días de anticipación al mismo, acompañando la información sobre las existencias de producto en ese momento. Igualmente, deberán reportar la fecha en que finalice el proceso, dentro de los quince días siguientes a la conclusión del mismo, acompañando la información sobre el volumen fabricado, producido o envasado.
 
@@ -832,13 +1154,25 @@ En el caso de que se adquieran o se incorporen nuevos equipos de destilación o 
 
 XIII. Los contribuyentes de los bienes a que se refieren los incisos A), D), F) y H) de la fracción I del artículo 2o. de esta Ley, obligados al pago del impuesto especial sobre producción y servicios, deberán proporcionar al Servicio de Administración Tributaria, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, el precio de enajenación de cada producto, valor y volumen de los mismos, efectuado en el trimestre inmediato anterior.
 
+*Párrafo reformado DOF 27-12-2006, 19-11-2010, 11-12-2013, 18-11-2015*
+
 Los contribuyentes que enajenen vinos de mesa, deberán cumplir con la obligación a que se refiere esta fracción en los meses de enero y julio de cada año.
 
+*Párrafo adicionado DOF 01-12-2004*
+
+*Fracción reformada DOF 30-12-2002*
+
 XIV. Los fabricantes, productores, envasadores e importadores, de alcohol, alcohol desnaturalizado, mieles incristalizables y de bebidas alcohólicas, deberán estar inscritos en el Padrón de Contribuyentes de Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público. Asimismo, los fabricantes, productores, envasadores e importadores, de bebidas alcohólicas, deberán cumplir con esta obligación para poder solicitar marbetes y precintos, según se trate, debiendo cumplir con las disposiciones del Reglamento de esta Ley y disposiciones de carácter general que para tal efecto se emitan.
+
+*Fracción reformada DOF 31-12-2003, 28-06-2006*
 
 XV. Los productores, envasadores e importadores de bebidas alcohólicas estarán obligados a presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe de los números de folio de marbetes y precintos, según corresponda, obtenidos, utilizados, destruidos, e inutilizados durante el trimestre inmediato anterior.
 
 Los contribuyentes a que se refiere esta fracción o terceros con ellos relacionados, deberán proporcionar a las autoridades fiscales, con motivo de la solicitud de marbetes o precintos que realicen, la información o documentación que sea necesaria para constatar el uso adecuado de los marbetes o precintos que les hayan sido entregados.
+
+*Párrafo adicionado DOF 01-10-2007*
+
+*Fracción reformada DOF 01-12-2004, 23-12-2005, 28-06-2006*
 
 XVI. Los productores o envasadores de los bienes a que se refiere el numeral 3 del inciso A) de la fracción I del artículo 2o. de esta Ley, estarán obligados a llevar un control volumétrico de producción y presentar a la Secretaría de Hacienda y Crédito Público, trimestralmente, en los meses de abril, julio, octubre y enero, del año que corresponda, un informe que contenga el número de litros producidos de conformidad con el citado control, del trimestre inmediato anterior a la fecha en que se informa.
 
@@ -848,9 +1182,13 @@ XVIII. Los contribuyentes a que hace referencia esta Ley, que enajenen al públi
 
 XIX. Los importadores de los bienes a que se refiere el inciso B) de la fracción I del artículo 2o. de esta Ley, que no elaboren bebidas alcohólicas, deberán estar inscritos en el Padrón de Importadores de Alcohol, Alcohol Desnaturalizado y Mieles Incristalizables que no Elaboran Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público.
 
+*Fracción reformada DOF 31-12-2003*
+
 XX. Los fabricantes, productores o envasadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán presentar a las autoridades fiscales, a través de los medios, formatos electrónicos y plazos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general, un informe en el que manifiesten el total de litros de cerveza enajenados y la capacidad en litros del total de los envases reutilizados de cerveza enajenados, en cada uno de los meses del ejercicio inmediato anterior.
 
 Los importadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán presentar a las autoridades fiscales, a través de los medios, formatos electrónicos y plazos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general, un informe en el que manifiesten el total de litros de cerveza importados en cada uno de los meses del ejercicio inmediato anterior, así como la capacidad en litros del total de los envases de cerveza exportados en cada uno de los meses del citado ejercicio inmediato anterior.
+
+*Fracción adicionada DOF 23-12-2005*
 
 XXI. Los fabricantes, productores o envasadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, estarán obligados a llevar un registro del total de litros de cerveza enajenados y de la capacidad en litros del total de los envases reutilizados de cerveza enajenados, en cada mes. Los importadores de cerveza que apliquen la disminución antes mencionada estarán obligados a llevar un registro del total de litros de cerveza importados en cada mes y de la capacidad en litros del total de envases de cerveza exportados en cada mes.
 
@@ -859,6 +1197,8 @@ Los registros a que se refiere el párrafo anterior deberán contener clasificac
 Los importadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán llevar una cuenta de control que adicionarán con las exportaciones de envases de cerveza recolectados y se disminuirá con las importaciones de cerveza por las que se haya aplicado el citado monto. La referida cuenta de control deberá estar clasificada por las distintas presentaciones de los envases, señalando su capacidad medida en litros.
 
 Cuando los contribuyentes no cumplan con los registros establecidos en esta fracción, dichos registros sean falsos o no se cuente con la documentación soporte de los mismos, no se tendrá derecho a la disminución prevista en el artículo 2o.-C de esta Ley.
+
+*Fracción adicionada DOF 23-12-2005*
 
 XXII. Los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán imprimir un código de seguridad en cada una de las cajetillas de cigarros para su venta en México, así como registrar, almacenar y proporcionar al Servicio de Administración Tributaria la información que se genere derivada de los mecanismos o sistemas de impresión del referido código.
 
@@ -884,13 +1224,23 @@ Los contribuyentes a que se refiere esta fracción deberán poner a disposición
 
 Cuando los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, incumplan con alguna de las obligaciones establecidas en esta Ley, o bien, cuando no atiendan lo señalado en las reglas de carácter general que al efecto establezca el Servicio de Administración Tributaria, dicho órgano desconcentrado impondrá las sanciones que procedan, conforme al Código Fiscal de la Federación.
 
+*Fracción adicionada DOF 27-11-2009. Reformada DOF 11-12-2013*
+
 XXIII. Los importadores de concentrados, polvos, jarabes, esencias o extractos de sabores, para los efectos de pagar el impuesto en la importación, deberán manifestar bajo protesta de decir verdad, el número de litros de bebidas saborizadas con azucares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener. Las especificaciones no podrán ser menores a las que el importador manifieste en la enajenación que de dichos bienes haga en el mercado nacional.
+
+*Fracción adicionada DOF 11-12-2013*
+
+*Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 30-12-1983, 31-12-1987, 28-12-1989, 26-12-1990,*
+
+20-12-1991, 20-07-1992, 03-12-1993, 28-12-1994, 10-05-1996, 30-12-1996, 29-12-1997, 29-05-1998, 31-12-1998, 31-12-1999, 31-12-2000, 01-01-2002
 
 #### Artículo 19-A.
 
 Cuando el Servicio de Administración Tributaria detecte cajetillas de cigarros que no cumplan con la impresión del código de seguridad a que se refiere el artículo 19, fracción XXII, las mismas serán aseguradas y pasarán a propiedad del fisco federal, a efecto de que se proceda a su destrucción.
 
 Para los efectos de este artículo, el Servicio de Administración Tributaria podrá realizar en todo momento verificaciones en el domicilio fiscal, establecimientos, sucursales, locales, puestos fijos o semifijos en la vía pública, lugares en donde se almacenen mercancías y, en general, cualquier local o establecimiento que utilicen para el desempeño de sus actividades quienes vendan, enajenen o distribuyan en México las cajetillas de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, que deban contener impreso el código de seguridad a que se refiere el artículo 19, fracción XXII de esta Ley, observando para ello el procedimiento que se establece en el artículo 49 del Código Fiscal de la Federación.
+
+*Artículo adicionado DOF 11-12-2013*
 
 #### Artículo 20.
 
@@ -906,13 +1256,21 @@ II. Llevar un sistema de cómputo mediante el cual se proporcione al Servicio de
 
 El incumplimiento de cualquiera de las obligaciones establecidas en este artículo será sancionado con la clausura del establecimiento o establecimientos que tenga el contribuyente en donde realice las actividades de juegos con apuestas y sorteos y cuyas operaciones deben ser registradas en los sistemas de cómputo a que se refiere el presente artículo.
 
+*Párrafo reformado DOF 11-12-2013*
+
 No procederá la aplicación de la sanción establecida en el párrafo anterior cuando el incumplimiento se deba a fallas en los sistemas de cómputo cuyas causas no sean imputables a los contribuyentes y siempre que éstos presenten un aviso al Servicio de Administración Tributaria en el plazo y los términos que a través de reglas de carácter general emita dicho órgano desconcentrado.
 
 Las obligaciones establecidas en este artículo no son exigibles a las personas que de conformidad con lo dispuesto por el artículo 8o., fracción III de esta Ley están exentas del pago del impuesto por las actividades mencionadas en el primer párrafo de este artículo, ni a los contribuyentes a que se refiere el artículo 29 de esta Ley.
 
 Las autoridades fiscales para efectos de determinar el incumplimiento e imponer la sanción que se establece en el segundo párrafo de este artículo, deberán practicar las visitas domiciliarias a que se refieren los artículos 42, fracción V y 49 del Código Fiscal de la Federación, sujetándose al procedimiento previsto en esta última disposición.
 
+*Párrafo adicionado DOF 11-12-2013*
+
 La clausura del establecimiento o establecimientos, que en su caso se decrete, se levantará una vez que el contribuyente acredite ante las autoridades fiscales haber subsanado la infracción cometida.
+
+*Párrafo adicionado DOF 11-12-2013*
+
+*Artículo derogado DOF 31-12-1982. Adicionado DOF 31-12-1998. Derogado DOF 31-12-1999. Adicionado DOF 27-11-2009*
 
 #### Artículo 21.
 
@@ -920,11 +1278,15 @@ Los contribuyentes del impuesto a que se refiere el artículo 2o., fracción I, 
 
 Las declaraciones a que se refiere el párrafo anterior deberán proporcionarse en los términos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general.
 
+*Artículo reformado DOF 31-12-1982, 30-12-1983, 28-12-1989, 20-12-1991, 28-12-1994, 01-01-2002, 18-11-2015*
+
 ### CAPITULO VI · De las Facultades de las Autoridades
 
 #### Artículo 22.
 
 Al importe de la determinación presuntiva del valor de los actos o actividades por los que se deba pagar el impuesto en los términos de esta Ley, se aplicará la tasa del impuesto que corresponda conforme a la misma, y el resultado se reducirá con las cantidades acreditables que se comprueben.
+
+*Fe de erratas al artículo DOF 17-04-1981. Reformado DOF 31-12-1981, 31-12-1982, 31-12-1999, 31-12-2000, 01-01-2002*
 
 #### Artículo 23.
 
@@ -932,19 +1294,29 @@ Cuando el contribuyente omita registrar adquisiciones de materia prima, se presu
 
 Cuando el contribuyente omita registrar empaques, envases o sus accesorios, u omita informar sobre el control, extravío, pérdida, destrucción o deterioro de marbetes o precintos, se presumirá, salvo prueba en contrario, que dichos faltantes se utilizaron para el envasado o empaquetado de productos por los que se está obligado al pago del impuesto establecido en esta Ley, que estos productos fueron enajenados y efectivamente cobrados en el mes en que se adquirieron los empaques, envases, accesorios, marbetes o precintos, y que el impuesto respectivo no fue declarado.
 
+*Párrafo reformado DOF 01-12-2004*
+
 Cuando existan diferencias entre el control físico del volumen envasado y el control volumétrico de producción utilizado, las autoridades fiscales considerarán que dichas diferencias corresponden al número de litros producidos o envasados y enajenados en el mes en que se presentaron las diferencias y que el impuesto respectivo no fue declarado.
 
 Para los efectos de este artículo, se considerará como valor, el precio promedio en que dichos bienes se enajenaron en los tres meses inmediatos anteriores al en que se efectúe el pago.
+
+*Artículo reformado DOF 31-12-1999, 01-01-2002*
 
 #### Artículo 23-Bis.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-2000. Derogado DOF 01-01-2002*
+
 #### Artículo 23-A.
 
 Las autoridades fiscales podrán determinar presuntivamente el número de litros producidos, destilados o envasados, cuando los contribuyentes de alcohol, alcohol desnaturalizado y mieles incristalizables, no den cumplimiento a lo establecido en el último párrafo de la fracción XII del artículo 19 de esta Ley. Para estos efectos, las autoridades fiscales podrán considerar que los equipos de destilación o envasamiento adquiridos, incorporados, modificados o enajenados por los contribuyentes, fueron utilizados para producir, destilar o envasar, a su máxima capacidad, los bienes citados y que los litros que así se determinen, disminuidos de aquéllos reportados por los contribuyentes en los términos del segundo párrafo de la fracción XII del artículo antes citado, fueron enajenados y efectivamente cobrados en el periodo por el cual se realiza la determinación.
 
+*Párrafo reformado DOF 31-12-2003*
+
 El impuesto que resulte de la determinación presuntiva a que se refiere el párrafo anterior, se adicionará al impuesto determinado a cargo del contribuyente con motivo del incumplimiento a lo dispuesto por el artículo 8o. de esta Ley, en relación con el artículo 19 de la misma.
+
+*Artículo adicionado DOF 01-01-2002*
 
 #### Artículo 23-B.
 
@@ -952,153 +1324,183 @@ Se presume que las bebidas alcohólicas que no tengan adherido el marbete o prec
 
 Lo dispuesto en el párrafo anterior no será aplicable respecto de las bebidas alcohólicas destinadas a la exportación por las que no se esté obligado al pago de este impuesto, que se encuentren en tránsito hacia la aduana correspondiente, siempre que dichos bienes lleven adheridos etiquetas o contraetiquetas que contengan los datos de identificación del importador en el extranjero.
 
+*Artículo adicionado DOF 01-01-2002. Reformado DOF 01-12-2004, 23-12-2005*
+
 #### Artículo 24.
 
 Las autoridades fiscales podrán determinar presuntivamente el precio en que los contribuyentes enajenaron los productos a que se refiere esta Ley, utilizando, indistintamente, cualquiera de los métodos establecidos en el Código Fiscal de la Federación o los que a continuación se señalan:
+
+*Párrafo reformado DOF 31-12-1999, 01-01-2002*
 
 I.- Los precios corrientes en el mercado interior o exterior y en defecto de éstos el de avalúo que practiquen u ordenen practicar las autoridades fiscales.
 
 II.- El costo de los bienes incrementado con el por ciento de utilidad bruta con que opere el contribuyente. Dicho por ciento se obtendrá de los datos contenidos en la declaración presentada para efectos del impuesto sobre la renta en el ejercicio de que se trate o de la última que se hubiere presentado y se determinará dividiendo la utilidad bruta declarada entre el costo declarado. A falta de declaración se entenderá que la utilidad bruta es de 50%.
 
+*Fe de erratas a la fracción DOF 17-04-1981*
+
 III.- El precio en que una persona enajene bienes adquiridos del contribuyente o de intermediarios, disminuido con el coeficiente que para determinar la utilidad fiscal les correspondería, conforme a la Ley del Impuesto sobre la Renta.
+
+*Fracción reformada DOF 31-12-1981*
 
 IV.- Tratándose de productos sujetos a precio máximo al público, el que resulte de restarle, el margen máximo autorizado al comercio y el impuesto correspondiente.
 
+V.- (Se deroga).
+
+*Fracción adicionada DOF 31-12-1998. Derogada DOF 31-12-1999*
+
 Si de la aplicación de cualesquiera de los métodos antes mencionados se determina que el contribuyente enajenó sus productos a precios superiores a los declarados, las autoridades fiscales podrán considerar que la producción del último año se enajenó a ese precio.
+
+*Párrafo reformado DOF 01-01-2002*
+
+*Reforma DOF 31-12-1981: Derogó del artículo el entonces párrafo segundo*
 
 #### Artículo 25.
 
 Las autoridades fiscales podrán determinar presuntivamente que se enajenaron los bienes que el contribuyente declara como mermas en los procesos de producción o envasamiento, cuando éstas excedan de los siguientes porcientos:
 
+*Párrafo reformado DOF 28-12-1994*
+
 I.- (Se deroga).
 
-II.- 12. 3%, en cerveza.
+*Fracción derogada DOF 26-12-1990*
+
+II.- 12.3%, en cerveza.
 
 III.- 5%, en las bebidas alcohólicas que se añejen en barricas que se encuentren en lugares cubiertos, 10% cuando dichas barricas se encuentren en lugares descubiertos y 1.5% cuando el añejamiento se realice por otros sistemas; y 1% por su envasamiento.
 
+*Fracción reformada DOF 31-12-1998, 31-12-1999, 01-01-2002*
+
 IV.- (Se deroga).
+
+*Fracción derogada DOF 28-12-1989. Adicionada DOF 26-12-1990. Derogada DOF 31-12-1998*
 
 Para determinar el valor en que se enajenaron los bienes, se considerará que éstos se enajenaron al precio más alto en que el contribuyente venda dichos productos.
 
 Los porcientos a que se refieren las fracciones anteriores, únicamente son aplicables a los fabricantes, productores o envasadores de los bienes a que se refiere este artículo, según sea el caso.
 
+*Párrafo reformado DOF 31-12-1982, 28-12-1989, 30-12-1996*
+
 #### Artículo 26.
 
 Cuando el contribuyente sea omiso en presentar por más de tres veces en un mismo ejercicio las declaraciones a que se refiere el artículo 19 de esta Ley, tenga adeudos fiscales a su cargo, salvo que los contribuyentes celebren convenio con las autoridades fiscales para cubrir a plazos, ya sea mediante pago diferido o en parcialidades o los hayan impugnado mediante cualquier medio de defensa, no se compruebe el uso de los marbetes o precintos entregados previamente, o se compruebe el uso incorrecto de los mismos, así como cuando no exista relación entre el volumen producido, envasado o comercializado y la solicitud respectiva, las autoridades fiscales podrán no proporcionar los marbetes o precintos a que se refiere esta Ley.
+
+*Artículo reformado DOF 31-12-1982, 30-12-1983, 28-12-1989, 20-12-1991, 01-01-2002, 28-06-2006*
+
+> Nota: Por Decreto DOF 01-01-2002, se derogó el Título II con los Capítulos I al VII y los artículos 26-A al 26-P que lo integraban y, mediante el mismo Decreto, se reformó la denominación del entonces Título III para quedar como actual Capítulo VII “De las Participaciones a las Entidades Federativas”. En consecuencia, se suprimieron las referencias al derogado Título II “De las Bebidas Alcohólicas” y a sus Capítulos I “Disposiciones Generales”, II “De la Producción o Envasamiento”, III “De la Importación”, IV “De la Exportación”, V “De las Obligaciones de los Contribuyentes”, VI “De las Facultades de las Autoridades” y VII “De las Definiciones” (Título II con sus Capítulos I al VII antes adicionado por DOF 31-12-1999).
 
 #### Artículo 26-A.
 
 Las autoridades fiscales podrán requerir a los contribuyentes la información o documentación que sea necesaria para constatar el uso adecuado de los marbetes o precintos que les hayan sido entregados, para lo cual se les otorgará un plazo de 10 días, apercibiéndoles que, de no hacerlo en ese plazo, se les tendrá por desistidos de la solicitud de marbetes o precintos que, en su caso, hubieren formulado.
 
-> Nota: Por decreto publicado en el Diario Oficial de la Federación el 1º de enero de 2002, se derogó el Título II denominado “De las Bebidas Alcohólicas” con sus artículos 26-A; 26-B; 26-C; 26-D; 26-E; 26-F; 26-G; 26-H; 26-I; 26-J; 26-K; 26-L; 26-LL; 26-M; 26-N; 26-Ñ; 26-O y 26-P.
-
-## TITULO II · De las Bebidas Alcohólicas
-
-(Se deroga)
-
-### CAPITULO I · Disposiciones Generales
-
-(Se deroga)
-
-#### Artículo 26-A.
-
-(Se deroga).
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002. Adicionado DOF 01-10-2007*
 
 #### Artículo 26-B.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
+
 #### Artículo 26-C.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 #### Artículo 26-D.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
+
 #### Artículo 26-E.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 #### Artículo 26-F.
 
 (Se deroga).
 
-### CAPITULO II · De la Producción o Envasamiento
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 #### Artículo 26-G.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
+
 #### Artículo 26-H.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 #### Artículo 26-I.
 
 (Se deroga).
 
-### CAPITULO III · De la Importación
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 #### Artículo 26-J.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
+
 #### Artículo 26-K.
 
 (Se deroga).
 
-### CAPITULO IV · De la Exportación
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 #### Artículo 26-L.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
+
 #### Artículo 26-LL.
 
 (Se deroga).
 
-### CAPITULO V · De las Obligaciones de los Contribuyentes
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 #### Artículo 26-M.
 
 (Se deroga).
 
-### CAPITULO VI · De las Facultades de las Autoridades
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Reformado DOF 31-12-2000. Derogado DOF 01-01-2002*
 
 #### Artículo 26-N.
 
 (Se deroga).
 
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
+
 #### Artículo 26-Ñ.
 
 (Se deroga).
+
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 #### Artículo 26-O.
 
 (Se deroga).
 
-### CAPITULO VII · De las Definiciones
-
-(Se deroga)
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 #### Artículo 26-P.
 
 (Se deroga).
 
-> Nota: Por decreto publicado en el Diario Oficial de la Federación el 1º de enero de 2002, se reformó la denominación de Título III “De las Participaciones a las Entidades Federativas” para quedar como Capítulo VII “De las Participaciones a las Entidades Federativas”
+*Artículo adicionado DOF 31-12-1999. Derogado DOF 01-01-2002*
 
 ### CAPITULO VII · De las Participaciones a las Entidades Federativas
+
+*Denominación del Capítulo reformada DOF 31-12-1999 (queda como “Título III”). Denominación reformada DOF 01-01-2002*
+
+(antes Título III “De las Participaciones a las Entidades Federativas”)
 
 #### Artículo 27.
 
@@ -1106,9 +1508,9 @@ Los Estados adheridos al Sistema Nacional de Coordinación Fiscal no mantendrán
 
 I. Los actos o actividades por los que deba pagarse el impuesto que esta Ley establece o sobre las prestaciones o contraprestaciones que deriven de los mismos, ni sobre la producción, introducción, distribución o almacenamiento de bienes cuando por su enajenación deba pagarse dicho impuesto. [Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.]
 
-*Nota: Fracción I declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
+*Fracción reformada DOF 21-12-2007. Fracción declarada inválida por sentencia de la SCJN a Acción de Inconstitucionalidad DOF 11-07-2008*
 
-(En la porción normativa que señala “…Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.”)
+(En la porción normativa que señala “Se exceptúan de lo anterior los impuestos locales a la venta o consumo final de los bienes objeto del impuesto previsto en esta Ley, que en términos de lo establecido en el artículo 10-C de la Ley de Coordinación Fiscal establezcan las entidades federativas adheridas al Sistema Nacional de Coordinación Fiscal.”)
 
 II.- Los actos de organización de los contribuyentes del impuesto establecido en esta Ley.
 
@@ -1118,17 +1520,19 @@ El Distrito Federal no establecerá ni mantendrá en vigor los gravámenes a que
 
 La prohibición a que se refiere el presente artículo no será aplicable respecto de los impuestos locales o municipales que establezcan las entidades federativas a las actividades a que se refiere el artículo 2o., fracción II, inciso B) de esta Ley. No se incluirá en la recaudación federal participable a que se refiere la Ley de Coordinación Fiscal, el impuesto especial sobre producción y servicios correspondiente a las actividades mencionadas.
 
+*Párrafo adicionado DOF 01-10-2007*
+
 #### Artículo 28.
 
 Los Estados que no se adhieran al Sistema Nacional de Coordinación Fiscal participarán de la recaudación atribuible a sus respectivos territorios, conforme a las siguientes bases:
 
 I.- Del importe recaudado sobre cerveza:
 
-a).- 2. 8% a las entidades que la produzcan.
+a).- 2.8% a las entidades que la produzcan.
 
-b).- 36. 6% a las entidades donde se consuma.
+b).- 36.6% a las entidades donde se consuma.
 
-c).- 7. 9% a los municipios de las entidades donde se consuma.
+c).- 7.9% a los municipios de las entidades donde se consuma.
 
 II.- Del importe recaudado sobre gasolina:
 
@@ -1151,6 +1555,8 @@ Los Estados que no se adhieran al Sistema Nacional de Coordinación Fiscal, podr
 #### Artículo 29.
 
 (Se deroga).
+
+*Artículo adicionado DOF 01-10-2007. Derogado DOF 11-12-2013*
 
 ## TRANSITORIOS
 
@@ -1202,13 +1608,15 @@ Para los efectos de la aplicación de la tasa del 18%, del valor de la cerveza e
 
 Los contribuyentes obligados al pago del impuesto establecido en esta Ley, por la enajenación e importación de brandies que contengan más del 90% de aguardiente de uva, durante el año de 1981 aplicarán en vez de la tasa del 40% establecida en el inciso G, fracción I del artículo 2o. de esta Ley, la tasa del 37%.
 
-Artículo Decimoprimero.- En tanto se expida el reglamento, los importadores que introduzcan al país bebidas alcohólicas en recipientes mayores, requerirán autorización de la Secretaría de Hacienda y Crédito Público, para cumplir con los requisitos de información y control que señala la fracción V del artículo 13 de esta Ley.
+**Artículo Décimo Primero.-** En tanto se expida el reglamento, los importadores que introduzcan al país bebidas alcohólicas en recipientes mayores, requerirán autorización de la Secretaría de Hacienda y Crédito Público, para cumplir con los requisitos de información y control que señala la fracción V del artículo 13 de esta Ley.
 
 Los importadores, para adherir los marbetes a los envases menores en sus almacenes, bodegas o depósitos dentro de los quince días siguientes al día en que se retiren los bienes de la aduana, en tanto se expida el reglamento, requerirán autorización de la Secretaría de Hacienda y Crédito Público la cual no será necesaria cuando se esté gozando de autorización concedida para este efecto en los términos de la Ley Federal del Impuesto a las Industrias del Azúcar, Alcohol, Aguardiente y Envasamiento de Bebidas Alcohólicas.
 
 Artículo Decimosegundo.- Durante 1981, los contribuyentes del impuesto establecido en esta Ley, por la enajenación de bienes, calcularán el impuesto aplicando la tasa correspondiente en los términos del artículo 2o. de esta Ley, al valor de enajenación señalado en el artículo 11 de este ordenamiento o sobre el precio máximo en que enajenaron sus productos durante los dos últimos meses de 1980, el que sea mayor.
 
 Artículo Decimotercero.- En tanto el precio al público en el Distrito Federal, incluyendo impuesto de la gasolina NOVA no exceda de \$2. 80, los contribuyentes de toda la República obligados al pago del impuesto por este concepto, en vez de efectuar pagos provisionales semanales, los harán quincenalmente, a más tardar los días 20 y 5o. de cada mes, o al siguiente día hábil, si aquéllos no lo fueran, respecto de las ventas realizadas en la quincena anterior, mediante declaración que presentarán en las oficinas autorizadas.
+
+*Fe de erratas al párrafo DOF 17-04-1981*
 
 Mientras los pagos provisionales sean quincenales, las autoridades fiscales podrán presumir, salvo prueba en contrario, que los volúmenes de gasolina informados por Petróleos Mexicanos en los términos del artículo 21 de esta Ley, fueron adquiridos; y que el mismo volumen de gasolina, descontando la merma de 0. 74%; fue enajenado por el contribuyente, por partes iguales en cada una de las quincenas comprendidas en el informe.
 
@@ -1256,15 +1664,15 @@ de Contribuyentes".
 
 Tratándose de contribuyentes menores que realicen actos o actividades a los que se les aplique la tasa del 0%, la Secretaría de Hacienda y Crédito Público mediante reglas de carácter general, establecerá los casos en que podrán acreditar el impuesto que resulte de aplicar las tasas de dicha Ley al monto de las contraprestaciones por las que se deba pagar el impuesto al valor agregado, el monto trasladado a dichos contribuyentes en documentación que reúna los requisitos fiscales, así como la forma en que deberán cumplir con las obligaciones señaladas en los artículos 35 y 36 de la misma Ley.
 
-"ARTICULO NOVENO.- Se derogan las disposiciones contenidas en leyes diversas al Código Aduanero de los Estados Unidos Mexicanos, que establezcan en favor de las entidades de la Administración Pública Paraestatal exenciones en los impuestos a la importación o exportación".
+**ARTICULO NOVENO.-** Se derogan las disposiciones contenidas en leyes diversas al Código Aduanero de los Estados Unidos Mexicanos, que establezcan en favor de las entidades de la Administración Pública Paraestatal exenciones en los impuestos a la importación o exportación.
 
-"ARTICULO DECIMO.- Los porcentajes de participación sobre el impuesto adicional del 1% sobre el impuesto general de exportación de petróleo crudo, gas natural y sus derivados, a que se refiere el artículo 2o. A de la Ley de Coordinación Fiscal, se sustituirán, durante los años de 1981 y 1982, por lo siguientes:
+**ARTICULO DECIMO.-** Los porcentajes de participación sobre el impuesto adicional del 1% sobre el impuesto general de exportación de petróleo crudo, gas natural y sus derivados, a que se refiere el artículo 2o. A de la Ley de Coordinación Fiscal, se sustituirán, durante los años de 1981 y 1982, por lo siguientes:
 
 I.- Durante 1981 el porcentaje a que se refiere la fracción I del artículo citado, será el 50% y el mencionado en la fracción II del mismo precepto será de 50%.
 
 II.- Durante 1982, el porcentaje a que se refiere la fracción I será de 30% y el mencionado en la fracción II, será de 70%.
 
-Las participaciones señaladas en el párrafo inicial y en la fracción I del artículo 2o.-A de la Ley de Coordinación Fiscal, no se pagarán a los Municipios que no se hagan cargo de los servicios prestados por las Juntas Federales de Mejoras Materiales. Cuando se hagan cargo parcialmente, dichas participaciones les corresponderán proporcionalmente".
+Las participaciones señaladas en el párrafo inicial y en la fracción I del artículo 2o.-A de la Ley de Coordinación Fiscal, no se pagarán a los Municipios que no se hagan cargo de los servicios prestados por las Juntas Federales de Mejoras Materiales. Cuando se hagan cargo parcialmente, dichas participaciones les corresponderán proporcionalmente.
 
 **ARTICULO DECIMO PRIMERO.-** Los contribuyentes que durante 1981 realicen actividades agropecuarias como ejidatarios, comuneros, colonos o pequeños propietarios en superficies equivalentes a 20 hectáreas de riego teórico en los términos de la Ley Federal de Reforma Agraria, podrán tener derecho a la devolución del Impuesto al Valor Agregado aun cuando no lleven los libros de contabilidad que señale el Reglamento de Ley de la materia. El trámite de devolución deberá ajustarse a los requisitos que señale la Secretaría de Hacienda y Crédito Público en reglas de carácter general.
 
@@ -1272,41 +1680,227 @@ México, D. F., a 28 de diciembre de 1980.- José Murat, D. P.- Graciliano Alpuc
 
 En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Constitución Política de los Estados Unidos Mexicanos y para su debida publicación y observancia, expido el presente Decreto en la residencia del Poder Ejecutivo Federal, en la ciudad de México, Distrito Federal, a los veintiocho días del mes de diciembre de mil novecientos ochenta.- José López Portillo.- Rúbrica.- El Secretario de Hacienda y Crédito Público, David Ibarra Muñoz.- Rúbrica.- El Secretario de Gobernación, Enrique Olivares Santana.- Rúbrica.
 
-### FE DE ERRATAS de la Ley del Impuesto Especial Sobre Producción y Servicios, publicada en la Tercera Sección del 30 de diciembre de 1980.
+### FE de Erratas de la Ley del Impuesto Especial Sobre Producción y Servicios, publicada en la Tercera Sección del 30 de diciembre de 1980.
 
 *Publicada en el Diario Oficial de la Federación el 17 de abril de 1981*
 
-DISPOSICION CON VIGENCIA DURANTE EL AÑO DE 1985, DOF 31 DE DICIEMBRE DE 1984
+Página 47, segunda columna, artículo 3o., fracción VII, renglón 3.
 
-**Artículo Décimo Tercero.-** Durante el año de 1985 se aplicarán en materia del Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
+Dice:
+
+de peras frescas, adicionadas en su caso con sacarosa.
+
+Debe decir:
+
+de pera frescas, adicionadas en su caso con sacarosa.
+
+Página 50, primera columna, artículo 19, fracción VII, renglón 2.
+
+Dice:
+
+dos en la fracción III del artículo 8o. de esta Ley,
+
+Debe decir:
+
+dos en la fracción IV del artículo 8o. de esta Ley,
+
+Página 50, segunda columna, artículo 22, segundo párrafo, último renglón.
+
+Dice:
+
+cará la tasa del impuesto que corresponda a esta Ley.
+
+Debe decir:
+
+cará la tasa del impuesto que corresponda conforme a esta Ley.
+
+Página 50, segunda columna, artículo 24, fracción II, renglón 7.
+
+Dice:
+
+se determinará dividiendo la utilidad bruta entre el
+
+Debe decir:
+
+se determinará dividiendo la utilidad bruta declarada entre el
+
+Página 53, primera columna, ARTICULO DECIMOTERCERO, renglón 9.
+
+Dice:
+
+ventas realizadas en la quincena anterior mediante de-
+
+Debe decir:
+
+ventas realizadas en la quincena anterior, mediante de-
+
+### Ley que reforma, adiciona y deroga diversas disposiciones en Materia Fiscal.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1981*
+
+**ARTICULO OCTAVO.-** Se REFORMAN los artículos 2o. fracción I, en sus incisos E), F), G) y H) subinciso 2, 3o. fracción III pasando el texto de la actual fracción III a ser la IV, y las fracciones IV a XI a ser las fracción V a XII reformándose asimismo las fracciones V, VI, y XI así recorridas, 5o. en sus párrafos primero y segundo, 7o., 8o. fracciones I y II, 13 fracción IV, 19 fracciones I, II, III y VII, 22 y 24 fracción III de la Ley del Impuesto Especial sobre Producción y Servicios; se ADICIONAN los artículos 3o. con las fracciones XIII y XIV, 5o. con dos párrafos finales y 8o. con un párrafo a dicha Ley y de (sic DOF 31-12-1981) DEROGA el penúltimo párrafo actual del artículo 5o. y el penúltimo párrafo del artículo 24, de y a la propia Ley, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**ARTICULO PRIMERO.-** La presente Ley entrará en vigor el día 1o. de enero de 1982.
+
+ARTICULOS SEGUNDO A QUINTO.- ………
+
+**ARTICULO SEXTO.-** Las reformas a los artículos 5o. párrafos primero y segundo, 7o., 19 fracción I y 22 de la Ley del Impuesto Especial sobre Producción y Servicios, surtirán efectos a partir del 1o. de enero de 1983.
+
+*Artículo reformado DOF 30-09-1982, 31-12-1982*
+
+**ARTICULO SEPTIMO.-** El plazo para abrogar las leyes a que se refiere el Artículo Tercero Transitorio de la Ley del Impuesto Especial sobre Producción y Servicios, se prorroga hasta el 30 de junio de 1982, fecha hasta la que se continuarán aplicando los artículos de las leyes señaladas en ese precepto, así como los reglamentos de dichas leyes en lo relativo a los preceptos que quedan vigentes hasta la fecha de abrogación de las leyes mencionadas.
+
+ARTICULOS OCTAVO A TRIGESIMO OCTAVO.- ………
+
+### Decreto por el que se reforma el artículo primero transitorio del Código Fiscal de la Federación, y correlativos de otros ordenamientos.
+
+*Publicado en el Diario Oficial de la Federación el 30 de septiembre de 1982*
+
+**ARTICULO SEGUNDO.-** Los Artículos Transitorios SEXTO relativo a la Ley del Impuesto Especial sobre Producción y Servicios, DECIMOCTAVO referente a la Ley del Impuesto al Valor Agregado, VIGESIMO QUINTO concerniente a la Ley del Impuesto sobre la Renta y TRIGESIMO OCTAVO respecto de la Ley Orgánica del Tribunal Fiscal de la Federación, de la ley que reforma, adiciona y deroga diversas disposiciones en materia fiscal, de 30 de diciembre de 1981, se reforman para surtir sus efectos en toda la Republica a partir del 1o. de abril de 1983.
+
+**TRANSITORIO**
+
+**ARTICULO UNICO.-** El presente Decreto entrará en vigor el 1o. de octubre de 1982.
+
+### Ley que establece, reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1982*
+
+**ARTICULO NOVENO.-** Se REFORMAN los artículos 1o. fracción I, 2o. fracción I y sus incisos C) e I), 3o. fracciones V, VI y X, 4o., 5o., 7o. primer y segundo párrafos, 8o. fracciones III y IV, 13 fracción III, 19 fracciones II y VII, 21, 22, 25 último párrafo y 26 de la Ley del Impuesto Especial sobre Producción y Servicios; se ADICIONAN los artículos 1o. con un párrafo final, 2o. fracción II con un inciso C) y con una fracción III y 17 con una fracción III y se DEROGAN los artículos 8o. fracción VI y párrafo final; 13 fracciones VI, V y VI y 20 de y a la propia ley, para quedar como sigue:
+
+………
+
+ARTICULO DECIMONOVENO.- Los artículos Transitorios SEXTO relativo a la Ley del Impuesto Especial sobre Producción y Servicios, DECIMOCTAVO referente a la Ley del Impuesto al Valor Agregado, VIGESIMO QUINTO concerniente a la Ley del Impuesto sobre la Renta y TRIGESIMO OCTAVO respecto de la Ley Orgánica del Tribunal Fiscal de la Federación, de la ley que reforma, adiciona y deroga diversas disposiciones en materia fiscal, de 30 de diciembre de 1981, se reforman para surtir sus efectos en toda la republica a partir del 1o. de enero de 1983.
+
+**TRANSITORIOS**
+
+**ARTICULO PRIMERO.-** La presente Ley entrará en vigor en toda la Republica el día 1o. de enero de 1983.
+
+ARTICULOS SEGUNDO A TRIGESIMO.- ………
+
+**ARTICULO TRIGESIMO PRIMERO.-** Las reformas propuestas a los artículos 5o. primer y segundo párrafos, 7o., 19 fracción I y 22 de la Ley del Impuesto Especial sobre Producción y Servicios, que por disposición del ARTICULO SEXTO TRANSITORIO de la Ley que Reforma, Adiciona y Deroga Diversas Disposiciones en Materia Fiscal de 30 de diciembre de 1981, publicada en el Diario Oficial de la Federación de 31 del mismo mes y año, entrarían en vigor el 1o. de octubre de 1982 y posteriormente por Decreto de 29 de septiembre de 1982 publicado en el Diario Oficial de la Federación de 30 del mismo mes y año se pospuso su entrada en vigor, no surtirán efectos a excepción del los artículos 7o. último párrafo y 19 fracción I, en virtud de que en la presente Ley se reforman nuevamente.
+
+ARTICULOS TRIGESIMO SEGUNDO A CUADRAGESIMO SEGUNDO.- ……….
+
+### Ley que reforma, adiciona y deroga diversas disposiciones fiscales y que modifica Decreto de carácter mercantil.
+
+*Publicada en el Diario Oficial de la Federación el 30 de diciembre de 1983*
+
+**ARTICULO OCTAVO.-** Se REFORMAN los artículos 4o. fracción III y el párrafo siguiente a ella, 8º fracción IV, 19 fracción II, y 21 y 26 de la Ley del Impuesto Especial Sobre Producción y Servicios; se ADICIONAN los artículos 4o. con un párrafo inmediato a la fracción II, 5o.-A y 8o. con la fracción VI y se DEROGAN el articulo 19 fracciones IV y V de y a la propia Ley, para quedar como sigue:
+
+*Fe de erratas al párrafo DOF 28-03-1984*
+
+………..
+
+**TRANSITORIOS**
+
+**ARTICULO PRIMERO.-** La presente Ley entrará en vigor el día 1o. de enero de 1984.
+
+ARTICULOS SEGUNDO A DECIMO QUINTO.- ……….
+
+PRODUCCIÓN Y SERVICIOS
+
+**ARTICULO DECIMO SEXTO.-** A partir del 1o. de julio de 1984 se deroga el último párrafo del artículo 11 de la Ley del Impuesto Especial sobre Producción y Servicios.
+
+ARTICULOS DECIMO SEPTIMO A TRIGESIMO CUARTO.- ……….
+
+### Fe de erratas de la Ley que reforma, adiciona y deroga diversas disposiciones fiscales y que modifica decreto de carácter mercantil, publicada el 30 de diciembre de 1983, Segunda Sección.
+
+*Publicada en el Diario Oficial de la Federación el 28 de marzo de 1984*
+
+………..
+
+En la página 64, segunda columna, ARTICULO OCTAVO, tercer renglón, dice:
+
+ella, 8º fracción IV, 19 fracciones II y 21 y 26 de
+
+Debe decir:
+
+ella, 8º fracción IV, 19 fracción II, y 21 y 26 de
+
+………..
+
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1984*
+
+**ARTICULO DECIMO SEGUNDO.-** Se REFORMA el artículo 5o.-A párrafos segundo y tercero de la Ley del Impuesto Especial Sobre Producción y Servicios, para quedar como sigue:
+
+………
+
+Disposiciones con Vigencia durante el año de 1985
+
+**ARTICULO DECIMO TERCERO.-** Durante el año de 1985 se aplicarán en materia del Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
 
 I.- Lo dispuesto en el segundo párrafo del artículo 5o. A de la Ley no será aplicable a los contribuyentes que produzcan, envasen o importen cerveza, o los concentrados, polvos, jarabes o esencias, o extractos de sabores a que se refiere el inciso c), de la fracción I, del artículo 2o. de la Ley.
 
-II.- Para los efectos de la tasa establecida en el artículo 2o.fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que el 1o. de enero de 1985, tengan un precio máximo al público que no exceda de \$30. 00 por cajetilla de 20 cigarros.
+*Fe de erratas a la fracción DOF 04-03-1985*
 
-DISPOSICION CON VIGENCIA DURANTE LOS AÑOS DE 1985 Y 1986
+II.- Para los efectos de la tasa establecida en el artículo 2o.fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que el 1o. de enero de 1985, tengan un precio máximo al público que no exceda de \$30.00 por cajetilla de 20 cigarros.
 
-**Décimo Cuarto.-** Durante los años de 1985 y 1986 los productores o envasadores de agua mineral natural o con sabor que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 50% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1985, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquélla en que esté ubicada la fábrica. Durante el ejercicio fiscal de 1986 las retenciones a que se refiere este párrafo serán del 75%.
+Disposición con Vigencia durante los años de 1985 y 1986
 
-Los contribuyentes a los que se les retenga el impuesto de conformidad con lo señalado en el párrafo anterior, deberán presentar declaración de pago provisional en la que acreditarán el impuesto que les debió haber retenido en los términos del segundo párrafo del artículo 5o. - A de la Ley.
+**ARTICULO DECIMO CUARTO.-** Durante los años de 1985 y 1986 los productores o envasadores de agua mineral natural o con sabor que de conformidad con el artículo 5o.-A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 50% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1985, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquélla en que esté ubicada la fábrica. Durante el ejercicio fiscal de 1986 las retenciones a que se refiere este párrafo serán del 75%.
 
-DISPOSICION CON VIGENCIA DURANTE EL AÑO DE 1986, DOF 31 DE DICIEMBRE DE 1985
+Los contribuyentes a los que se les retenga el impuesto de conformidad con lo señalado en el párrafo anterior, deberán presentar declaración de pago provisional en la que acreditarán el impuesto que les debió haber retenido en los términos del segundo párrafo del artículo 5o-A de la Ley.
 
-**Artículo Décimo Segundo.-** Durante el año de 1986, se aplicarán en materia del Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
+*Fe de erratas al párrafo DOF 04-03-1985*
 
-I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios estén obligados a retener ese impuesto, continuarán aplicando las disposiciones que estuvieron vigentes para 1985.
+**TRANSITORIO**
+
+**ARTICULO UNICO.-** La presente Ley entrara en vigor el día 1o. de enero de 1985, excepto lo establecido por los Artículos Décimo y Décimo Primero que comenzarán a regir a partir del día 1o. de enero de 1986; Decimo Segundo que entrará en vigor el 1o. de julio de 1985; Vigésimo, en lo relativo a las adiciones y reformas a la Sección Cuarta, Capítulo VIII, Título I de la Ley Federal de Derechos, que regirán a partir del día 1o. de febrero de 1985; y Vigésimo Tercero que entrará en vigor el 1o. de agosto de 1985.
+
+### Fe de erratas de la Ley que Establece, Reforma, Adiciona y Deroga diversas disposiciones fiscales, publicada el 31 de diciembre de 1984.
+
+*Publicada en el Diario Oficial de la Federación el 4 de marzo de 1985*
+
+……….
+
+En la página 22, segunda columna, artículo décimo tercero, fracción I, quinto renglón dice:
+
+esencias, o estractos de sabores a que se refiere
+
+Debe decir:
+
+esencias, o extractos de sabores a que se refiere
+
+En la página 23, primera columna, segundo párrafo del artículo décimo cuarto, tercer renglón dice:
+
+párrafo anterior, deberán presentar declaracion
+
+Debe decir:
+
+párrafo anterior, deberán presentar declaración
+
+………..
+
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1985*
+
+**ARTICULO DECIMO PRIMERO.-** Se REFORMAN los artículos 2o., fracción I, inciso F); 5o., cuarto párrafo; y 5o. A, último párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, se ADICIONAN los artículos 3o., con una fracción XV; 8o., con una fracción VII; y 13 con una fracción IV, y se DEROGA el segundo párrafo del artículo 5o.A de y a la Ley del Impuesto Especial Sobre Producción y Servicios.
+
+Disposiciones con vigencia durante el año de 1986
+
+ARTICULO DECIMOSEGUNDO.- Durante el año de 1986, se aplicarán en materia del Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
+
+I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.-A de la Ley del Impuesto Especial sobre Producción y Servicios estén obligados a retener ese impuesto, continuarán aplicando las disposiciones que estuvieron vigentes para 1985.
 
 II.- Los productores o importadores de cigarros para calcular el impuesto por la enajenación de esos bienes, considerarán como valor el precio de venta al detallista de los mismos. Este impuesto no se pagará por las enajenaciones subsecuentes.
 
-III.- Para los efectos del Artículo Decimotercero, fracción IV, inciso b), de esta Ley, son cigarros populares sin filtros los que el 1o. de enero de 1986, tengan un precio máximo al público que no exceda de \$70. 00 por cajetilla de cigarros.
+III.- Para los efectos del Artículo Decimotercero, fracción IV, inciso b), de esta Ley, son cigarros populares sin filtros los que el 1o. de enero de 1986, tengan un precio máximo al público que no exceda de \$70.00 por cajetilla de cigarros.
 
-IV.- No se pagará el impuesto especial sobre producción y servicios por las enajenaciones de alcohol que realice Azúcar, S.A. de C.V., a los productores que lo utilicen como insumo para la elaboración de bebidas alcohólicas, siempre que se encuentren registrados ante esa entidad.
+IV.- No se pagará el impuesto especial sobre producción y servicios por las enajenaciones de alcohol que realice Azúcar, S. A. de C. V., a los productores que lo utilicen como insumo para la elaboración de bebidas alcohólicas, siempre que se encuentren registrados ante esa entidad.
 
-Asimismo, Azúcar, S.A. de C.V., presentará declaración informativa anual dentro de los tres meses siguientes al cierre de su ejercicio.
+Asimismo, Azúcar, S. A. de C. V., presentará declaración informativa anual dentro de los tres meses siguientes al cierre de su ejercicio.
 
-DISPOSICION CON VIGENCIA DURANTE LOS AÑOS DE 1986 Y 1987
+Disposiciones con vigencia durante los años de 1986 y 1987
 
-**Artículo Décimo Tercero.-** Durante los años de 1986 y 1987, se aplicarán en materia del impuesto especial sobre producción y servicios las siguientes disposiciones:
+ARTICULO DECIMOTERCERO.- Durante los años de 1986 y 1987, se aplicarán en materia del impuesto especial sobre producción y servicios las siguientes disposiciones:
 
 A.- En la enajenación o importación de los bienes que a continuación se indican, se aplicarán las tasas siguientes:
 
@@ -1328,73 +1922,111 @@ B.- Durante los años de 1986 y 1987, los productores o importadores de los bien
 
 C.- La tasa contenida en la fracción V del apartado A de este artículo, entrará en vigor a partir del día 1o. de febrero de 1986.
 
-DISPOSICION CON VIGENCIA DURANTE LOS AÑOS DE 1986 A 1990
+Disposiciones con vigencia durante los años de 1986 a 1990
 
-**Artículo Décimo Cuarto.-** Durante los años de 1986 a 1990 en materia del impuesto especial sobre producción y servicios en la prestación de los servicios telefónicos que a continuación se indican, se aplicarán las siguientes tasas:
+**ARTICULO DECIMO CUARTO.-** (Se deroga)
 
-I.- Servicios locales:
+*Artículo reformado DOF 31-12-1987. Derogado DOF 28-12-1989*
 
-a).- Abonados residenciales y de telefonía rural 60%
+**TRANSITORIO**
 
-b).- En casos distintos a los residenciales y de telefonía rural 72%
+**ARTICULO UNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1986.
 
-II.- Servicios de larga distancia nacional que son aquellos que comercialmente se cobran como tales:
+### FE de erratas a la Ley que establece, reforma, adiciona y deroga diversas disposiciones fiscales, publicada en la segunda sección el 31 de diciembre de 1985.
 
-a).- Abonados residenciales y de telefonía rural 32%
+*Publicada en el Diario Oficial de la Federación el 24 de enero de 1986*
 
-b).- En casos distintos a los residenciales y de telefonía rural 42%
+### DECRETO por el que se reforma, adiciona y deroga diversas disposiciones fiscales.
 
-Durante los años de aplicación de esta disposición, el Gobierno Federal realizará aportaciones de capital en la empresa de participación estatal mayoritaria Teléfonos de México, S.A., en una cantidad equivalente al 20% de la recaudación estimada en estos conceptos por la Ley de Ingresos de la Federación.
+*Publicado en el Diario Oficial de la Federación el 30 de abril de 1986*
 
-III.- Durante los años de 1986 a 1990, quienes proporcionen los servicios telefónicos a que se refieren las dos fracciones anteriores les serán aplicables las demás disposiciones que prevé la Ley del Impuesto Especial Sobre Producción y Servicios.
+**ARTICULO SEPTIMO.-** Se REFORMAN los artículos 5o., segundo párrafo, 5o.-A, primer párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
 
-DISPOSICION CON VIGENCIA DURANTE EL AÑO DE 1987, DOF 31 DE DICIEMBRE DE 1986
+………
 
-**Artículo Noveno.-** Durante el año de 1987, se aplicarán en materia del Impuesto Especial sobre Producción y servicios, las siguientes disposiciones:
+**TRANSITORIOS**
 
-I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios estén obligados a retener ese impuesto, continuarán aplicando las disposiciones que estuvieron vigentes para 1985.
+**ARTICULO PRIMERO.-** La presente Ley entrará en vigor el día 1o. de mayo de 1986.
+
+**ARTICULO SEGUNDO.-** ………
+
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1986*
+
+Impuesto Especial Sobre Producción y Servicios
+
+Disposiciones con vigencia durante el año de 1987.
+
+**ARTICULO NOVENO.-** Durante el año de 1987, se aplicarán en materia del Impuesto Especial sobre Producción y servicios, las siguientes disposiciones:
+
+I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.-A de la Ley del Impuesto Especial sobre Producción y Servicios estén obligados a retener ese impuesto, continuarán aplicando las disposiciones que estuvieron vigentes para 1985.
 
 II.- Los productores o importadores de cigarros para calcular el impuesto por la enajenación de esos bienes, considerarán como valor el precio de venta al detallista de los mismos. Este impuesto no se pagará por las enajenaciones subsecuentes.
 
-III.- Para los efectos del Artículo Décimotercero, fracción IV, inciso b), de la Ley que Establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, vigente a partir del 1o. de enero de 1986, son cigarros populares sin filtro los que el 1o. de enero de 1987, tengan un precio máximo al público que no exceda de \$110. 00 por cajetilla de cigarros.
+III.- Para los efectos del Artículo Décimotercero, fracción IV, inciso b), de la Ley que Establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, vigente a partir del 1o. de enero de 1986, son cigarros populares sin filtro los que el 1o. de enero de 1987, tengan un precio máximo al público que no exceda de \$110.00 por cajetilla de cigarros.
 
 IV.- No se pagará el Impuesto Especial sobre Producción y Servicios por la enajenación del alcohol que realice Azúcar, S.A. de C.V., a los productores que lo utilicen como insumo para la elaboración de bebidas alcohólicas, siempre que se encuentren registrados ante esa entidad.
 
 Asimismo, Azúcar, S.A. de C.V., presentará declaración informativa anual dentro de los tres meses siguientes al cierre de su ejercicio.
 
-DISPOSICION TRANSITORIA 31 de Diciembre de 1987
+**TRANSITORIO**
 
-**Artículo Décimo Octavo.-** Para la aplicación de la Ley del Impuesto Especial sobre Producción y Servicios, se estará a las siguientes disposiciones transitorias:
+**ARTICULO UNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1987.
+
+### LEY que reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1987*
+
+ARTICULO DECIMOSEPTIMO.- Se ADICIONAN a la Ley del Impuesto Especial sobre Producción y Servicios los artículos 2o., fracción II; inciso B), subinciso b) con un numeral 3; 8o., con una fracción VIII; 11, con un segundo párrafo, pasando el actual segundo a ser tercero, y 19, con una fracción IV, para quedar como sigue:
+
+……..
+
+Disposición Transitoria
+
+ARTICULO DECIMOCTAVO.- Para la aplicación de la Ley del Impuesto Especial sobre Producción y Servicios, se estará a las siguientes disposiciones transitorias:
 
 I.- Lo dispuesto en el ARTICULO DECIMO TERCERO de la Ley que Establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, publicada en el Diario Oficial de la Federación el día 31 de diciembre de 1985, se seguirá aplicando a los actos o actividades que se realicen durante el año de 1988.
 
 II.- Se deroga el párrafo siguiente a la fracción II de la Disposición de vigencia anual Décima Cuarta de la Ley que Establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1985, aplicable a la Ley del Impuesto Especial sobre Producción y Servicios.
 
-DISPOSICION DE VIGENCIA ANUAL
+Disposición de vigencia anual.
 
-**Artículo Décimo Noveno.-** Durante el año de 1988, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
+ARTICULO DECIMONOVENO.- Durante el año de 1988, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
 
 I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o. A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 50% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1988, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquélla en que esté ubicada la fábrica.
 
 Los contribuyentes a los que se les retenga el impuesto de conformidad con lo señalado en el párrafo anterior, deberán presentar declaración de pago provisional en la que acreditarán el impuesto que les debió haber sido retenido en los términos del segundo párrafo del artículo 5o.A, de la Ley.
 
-II.- Para los efectos del artículo 2o., fracción I, inciso H), su subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1988, tengan un precio máximo al público que no exceda de \$310. 00 por cajetilla.
+II.- Para los efectos del artículo 2o., fracción I, inciso H), su subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1988, tengan un precio máximo al público que no exceda de \$310.00 por cajetilla.
 
-DISPOSICION TRANSITORIA 31 de Diciembre de 1988
+**TRANSITORIO**
 
-**Artículo Décimo Quinto.-** La reforma a la fracción IV del artículo 8o. de la Ley del Impuesto Especial sobre Producción y Servicios, será aplicable a la enajenación de aguas envasadas y refrescos hasta el 1o. de enero de 1990.
+**ARTICULO UNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1988.
 
-DISPOSICION CON VIGENCIA DURANTE 1989
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales.
 
-**Artículo Décimo Sexto.-** Durante el año de 1989, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
+*Publicada en el Diario Oficial de la Federación el 31 de diciembre de 1988*
 
-I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 50% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1989, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquélla en que esté ubicada la fábrica.
+ARTICULO DECIMOCUARTO.- Se REFORMA el artículo 8o. fracción IV, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+………
+
+Disposición Transitoria
+
+ARTICULO DECIMOQUINTO.- La reforma a la fracción IV del artículo 8o. de la Ley del Impuesto Especial sobre Producción y Servicios, será aplicable a la enajenación de aguas envasadas y refrescos hasta el 1o. de enero de 1990.
+
+Disposición con vigencia durante 1989
+
+ARTICULO DECIMOSEXTO.- Durante el año de 1989, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
+
+I.- Los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.-A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 50% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1989, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquélla en que esté ubicada la fábrica.
 
 Los contribuyentes a que se refiere esta fracción, efectuarán la retención del impuesto que corresponda a sus adquirentes sobre el margen de comercialización generalmente aceptado conforme a los precios de mercado del bien de que se trate al realizarse la enajenación y enterarlo mediante declaración en las oficinas autorizadas, a más tardar el día 7 del mes siguiente a aquél en que se efectuó la retención. En los casos en que no se conozca el margen de comercialización, el retenedor considerará que dicho margen es del 35%.
 
 Los contribuyentes a los que se les retenga el impuesto, de conformidad con lo señalado en esta fracción, deberán presentar declaración de pago provisional en la que acreditarán el impuesto que les debió haber sido retenido en los términos de la Ley del Impuesto Especial sobre Producción y Servicios.
 
-II.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1989, tengan un precio máximo al público que no exceda de \$20. 00 por cigarro.
+II.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1989, tengan un precio máximo al público que no exceda de \$20.00 por cigarro.
 
 III.- Cuando en un lugar o región del país se establezca un sobre precio al precio de la gasolina, no se estará obligado al pago del impuesto especial sobre producción y servicios por dicho sobreprecio en la enajenación de este producto.
 
@@ -1414,19 +2046,59 @@ a).- Cigarros 160%
 
 b).- Cigarros populares sin filtro elaborados con tabacos obscuros con tamaño máximo de 77 milímetros de longitud, cuyo precio máximo al público al 1o. de enero de cada año, no exceda de la cantidad que establezca el Congreso de la Unión, así como puros y otros tabacos labrados 25%
 
-5.- Gasolina que contenga tetra-etilo de plomo y su octanaje no exceda de 82 octanos o la de mayor octanaje que no contenga tetraetilo de plomo, así como el diesel y el gas L.P. utilizado como carburante de vehículos automotores 122%
+5.- Gasolina que contenga tetraetilo de plomo y su octanaje no exceda de 82 octanos o la de mayor octanaje que no contenga tetraetilo de plomo, así como el diesel y el gas L.P. utilizado como carburante de vehículos automotores 122%
 
-B).- A los productores o importadores de los bienes señalados en el apartado anterior, le serán aplicables las demás disposiciones que prevé la Ley del Impuesto Especial sobre Producción y Servicios.
+*Fe de erratas al numeral DOF 17-01-1989*
 
-DISPOSICION TRANSITORIA 28 de Diciembre de 1989
+B.- A los productores o importadores de los bienes señalados en el apartado anterior, le serán aplicables las demás disposiciones que prevé la Ley del Impuesto Especial de Producción y Servicios.
 
-**Artículo Vigésimo.-** Se deroga lo dispuesto por el ARTICULO DECIMO CUARTO de la Ley que establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1985, aplicable a la Ley del Impuesto Especial sobre Producción y Servicios.
+*Fe de erratas al apartado DOF 17-01-1989*
+
+**TRANSITORIO**
+
+**ARTICULO UNICO.-** La presente Ley entrará en vigor el día 1o. de enero de 1989.
+
+### FE de erratas a la Ley que establece, reforma, adiciona y deroga diversas disposiciones fiscales, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1988.
+
+*Publicada en el Diario Oficial de la Federación el 17 de enero de 1989*
+
+………
+
+En la página 36, Artículo DECIMOSEXTO Frac. IV, A, 5 primer renglón, dice:
+
+5.- Gasolina que contenga tetra-etilo de plomo y su octanaje no ex-
+
+Debe decir:
+
+5.- Gasolina que contenga tetraetilo de plomo y su octanaje no ex-
+
+En la página 36, artículo DECIMOSEXTO IV, B, primer renglón, dice:
+
+B).- A los productores o importadores de los bienes señalados en el apartado ante-
+
+Debe decir:
+
+B.- A los productores o importadores de los bienes señalados en el apartado ante-
+
+………
+
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales y que adiciona la Ley General de Sociedades Mercantiles.
+
+*Publicada en el Diario Oficial de la Federación el 28 de diciembre de 1989*
+
+**ARTICULO DECIMO NOVENO.-** Se REFORMAN los artículos 2o., fracción I, inciso I); 4o., fracción II, segundo párrafo; 7o., primer párrafo; 8o., fracciones I, IV y VII; 12, fracción I; 13, fracción IV; 19, fracciones II, tercer párrafo y IV; 21; 25, último párrafo y 26 de la Ley del Impuesto Especial sobre Producción y Servicios; Se ADICIONAN los artículos 3o., con una fracción XVI; 19, fracción VI, con un segundo párrafo a dicha Ley; y se DEROGAN los artículos 2o., fracción II, apartado B) con sus incisos a) y b); 3o., fracciones III, VI y XII; 8o., fracciones III, V y VIII; 17, fracción II y 25, fracción IV de y a la propia Ley, para quedar como sigue:
+
+……….
+
+Disposición Transitoria
+
+**ARTICULO VIGESIMO.-** Se deroga lo dispuesto por el ARTICULO DECIMO CUARTO de la Ley que establece, Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales, publicada en el Diario Oficial de la Federación el 31 de diciembre de 1985, aplicable a la Ley del Impuesto Especial sobre Producción y Servicios.
 
 DISPOSICION CON VIGENCIA DURANTE EL AÑO DE 1990
 
-**Artículo Vigésimo Primero.-** Durante el año de 1990, se aplicarán en materia de Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
+**ARTICULO VIGESIMO PRIMERO.-** Durante el año de 1990, se aplicarán en materia de Impuesto Especial sobre Producción y Servicios, las siguientes disposiciones:
 
-I.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1990 tengan un precio máximo al público que no exceda de 21. 50 por cigarro.
+I.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1990 tengan un precio máximo al público que no exceda de 21.50 por cigarro.
 
 II.- Cuando en un lugar o región del país se establezca un sobreprecio de la gasolina, no se estará obligado al pago del impuesto especial sobre producción y servicios por dicho sobreprecio en la enajenación.
 
@@ -1436,29 +2108,45 @@ IV.- Lo dispuesto en el ARTICULO DECIMO SEXTO, fracción IV de la Ley que Establ
 
 DISPOSICION CON VIGENCIA DURANTE LOS AÑOS DE 1990 A 1992
 
-**Artículo Vigésimo Segundo.-** Durante los años de 1990 a 1992, los fabricantes de cigarros cuyo volumen total de producción sea inferior a 40. 000,000 de cajetillas anuales, que utilicen exclusivamente tabacos producidos en el país en todas sus marcas y que el origen de éstas sea también nacional, y que en virtud de la derogación de la fracción V del artículo 8o. de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados al pago de ese impuesto por las enajenaciones de sus productos que realicen, lo harán por el 25% del mismo durante el año de 1990, por el 50% en 1991, y por el 75% en el año de 1992.
+**ARTICULO VIGESIMO SEGUNDO.-** Durante los años de 1990 a 1992, los fabricantes de cigarros cuyo volumen total de producción sea inferior a 40.000,000 de cajetillas anuales, que utilicen exclusivamente tabacos producidos en el país en todas sus marcas y que el origen de éstas sea también nacional, y que en virtud de la derogación de la fracción V del artículo 8o. de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados al pago de ese impuesto por las enajenaciones de sus productos que realicen, lo harán por el 25% del mismo durante el año de 1990, por el 50% en 1991, y por el 75% en el año de 1992.
+
+Artículo que se deja sin efecto DOF 20-07-1992
 
 DISPOSICION CON VIGENCIA DURANTE LOS AÑOS 1990 A 1993
 
-**Artículo Vigésimo Tercero.-** Durante los años de 1990 a 1993, los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 60. 0% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1990, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquella en que esté ubicada la fábrica. Durante el ejercicio fiscal de 1991, las retenciones a que se refiere este párrafo serán del 70%, para el año de 1992 será del 80%, para 1993 será del 90% y en 1994 el 100%.
+**ARTICULO VIGESIMO TERCERO.-** Durante los años de 1990 a 1993, los productores o envasadores de agua mineral natural o con sabor, que de conformidad con el artículo 5o.A de la Ley del Impuesto Especial sobre Producción y Servicios, estén obligados a retener ese impuesto, lo harán sobre el 60.0% del impuesto que corresponde a los adquirentes de esos bienes durante el ejercicio fiscal de 1990, siempre que los adquirentes de esos bienes se encuentren en población distinta a aquella en que esté ubicada la fábrica. Durante el ejercicio fiscal de 1991, las retenciones a que se refiere este párrafo serán del 70%, para el año de 1992 será del 80%, para 1993 será del 90% y en 1994 el 100%.
 
 Los contribuyentes a que se refiere el párrafo anterior efectuarán la retención del impuesto que corresponda a sus adquirentes, sobre el margen de comercialización generalmente aceptado conforme a los precios del mercado del bien de que se trate al realizarse la enajenación y enterarlo mediante declaración en las oficinas autorizadas, a más tardar el día 12 del mes siguiente a aquél en que se efectuó la retención. En los casos en que no se conozca el margen de comercialización, el retenedor considerará que dicho margen es del 35%.
 
 Los contribuyentes a los que se les retenga el impuesto, de conformidad con lo señalado en este artículo, deberán presentar declaraciones de pago provisional en la que acreditarán el impuesto que les debió haber sido retenido en los términos de la Ley del Impuesto Especial sobre Producción y Servicios.
 
-DISPOSICION TRANSITORIA 26 de Diciembre de 1990
+**TRANSITORIOS**
 
-**Artículo Décimo Sexto.-** Para efectos de lo indicado por el artículo anterior, se estará a lo dispuesto por las siguientes disposiciones transitorias:
+**ARTICULO PRIMERO.-** La presente Ley entrará en vigor el día 1o. de enero de 1990.
+
+ARTICULOS SEGUNDO A QUINTO.- ……….
+
+### LEY que establece, reforma, adiciona y deroga diversas disposiciones fiscales y que reforma otras leyes federales.
+
+*Publicada en el Diario Oficial de la Federación el 26 de diciembre de 1990*
+
+**ARTICULO DECIMO SEXTO.-** Se REFORMAN los artículos 2o., fracción III; 3o., fracciones XV y XVI; 4o., fracción II; 5o., segundo párrafo; 13, fracción III; 14, segundo párrafo; 17 y 19, fracción IV; de la Ley del Impuesto Especial sobre Producción y Servicios; se ADICIONAN los artículos 2o., con un párrafo final; 8o.-B; 15, con un último párrafo y 25, con una fracción IV; a dicha Ley y se DEROGAN los artículos 2o., fracción I, apartados A), B) y C), fracción II, apartado A); 3o., fracciones I, II y XIV; 8o., fracciones I y IV; 13, fracción IV; y 25, fracción I de la propia Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+………..
+
+**DISPOSICIONES TRANSITORIAS**
+
+**ARTICULO DECIMO SEPTIMO.-** Para efectos de lo indicado por el artículo anterior, se estará a lo dispuesto por las siguientes disposiciones transitorias:
 
 I.- Se deroga a partir del 1o. de enero de 1992, la fracción IV del artículo 8o. de la Ley del Impuesto Especial sobre Producción y Servicios.
 
 II.- La reforma a la fracción IV del artículo 19 de la Ley del Impuesto Especial sobre Producción y Servicios, entrará en vigor a partir del 1o. de marzo de 1991.
 
-DISPOSICION DE VIGENCIA ANUAL 1991
+DISPOSICIONES DE VIGENCIA ANUAL
 
-**Artículo Décimo Octavo.-** Durante el año de 1991, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
+**ARTICULO DECIMO OCTAVO.-** Durante el año de 1991, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
 
-I.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1991 tengan un precio máximo al público que no exceda de \$30. 00 por cigarro.
+I.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1991 tengan un precio máximo al público que no exceda de \$30.00 por cigarro.
 
 II.- Tratándose de la importación de petrolíferos, el valor que se tomará como base para determinar el pago del impuesto especial sobre producción y servicios será el precio que Petróleos Mexicanos utilice como base de los petrolíferos producidos en México.
 
@@ -1466,9 +2154,25 @@ III.- Lo dispuesto en el ARTICULO DECIMO SEXTO, fracción IV de la Ley que Estab
 
 IV.- Cuando en un lugar o región del país se establezca un sobreprecio al precio de la gasolina, no se estará obligado al pago del impuesto especial sobre producción y servicios por dicho sobreprecio en la enajenación.
 
-DISPOSICION DE VIGENCIA ANUAL 20 de Diciembre de 1991
+**TRANSITORIOS**
 
-**Artículo Décimo Primero.-** Durante el año de 1992, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
+**PRIMERO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1991, excepción hecha de lo dispuesto por el Articulo Vigésimo Quinto que iniciará su vigencia al día siguiente de la publicación de esta Ley en el Diario Oficial de la Federación.
+
+SEGUNDO A OCTAVO.- .........
+
+### LEY que reforma, adiciona y deroga diversas disposiciones fiscales.
+
+*Publicada en el Diario Oficial de la Federación el 20 de diciembre de 1991*
+
+IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS
+
+**ARTICULO DECIMO.-** Se REFORMAN los artículos 2o., fracción I incisos D), E), F) e I) y la fracción III; 3o., fracciones III, XIV y XVI; 5o., segundo párrafo; 7o., último párrafo; 8o., fracción IV; 8o.-B, primer párrafo; 19, fracciones II, tercer párrafo, IV y V; 21, y 26, de la Ley del Impuesto Especial sobre Producción y Servicios; se ADICIONAN los artículos 2o., fracción I, con un inciso j); 3o., con una fracción XVII; 4o., con una fracción IV; 11, con un segundo párrafo, pasando los actuales segundo y tercero a ser tercero y cuarto párrafos, respectivamente; 15, con un segundo párrafo, pasando los actuales segundo y tercero a ser tercero y cuarto párrafos, respectivamente; y 19, con las fracciones VIII y IX, y se DEROGAN los artículos 2o., último párrafo; 3o., fracciones VII, VIII y IX; 8o., fracción VII; 15, último párrafo, de y a la propia Ley, para quedar como sigue:
+
+……..
+
+DISPOSICIONES DE VIGENCIA ANUAL
+
+**ARTICULO DECIMO PRIMERO.-** Durante el año de 1992, se aplicarán en materia del impuesto especial sobre producción y servicios, las siguientes disposiciones:
 
 I.- Para los efectos del artículo 2o.; fracción I, inciso H), subinciso 2, de la Ley del Impuesto Especial sobre Producción y Servicios, son cigarros populares sin filtro los que al 1o. de enero de 1992 tengan un precio máximo al público que no exceda de \$45. 00 por cigarro.
 
@@ -1480,21 +2184,43 @@ IV.- La reforma a las fracciones IV y V del artículo 19 de la Ley del Impuesto 
 
 V.- Para los efectos del artículo 2o., fracción I, inciso H), subinciso 1 de la Ley del Impuesto Especial sobre Producción y Servicios, durante 1992, los contribuyente podrán optar por determinar la tasa del impuesto a que el mismo se refiere, en la fecha en que se autoricen aumentos de precios al público de los cigarros, y semestralmente cuando no se dé esto último, conforme a lo siguiente:
 
-a).- Multiplicarán la tasa vigente al momento de efectuar el cálculo por el resultado de multiplicar el crecimiento experimentado por la producción industrial nacional entre el mes de diciembre de 1991 y el mes en el cual se efectúa el cálculo, adicionado de la unidad, por el factor de actualización correspondiente al mismo periodo. El resultado así obtenido se multiplicará por el factor que permita mantener la carga fiscal.
+a).- Multiplicarán la tasa vigente al momento de efectuar el cálculo por el resultado de multiplicar la tasa del crecimiento experimentado por la producción industrial nacional en el periodo comprendido entre el mes de diciembre del año inmediato anterior y el mes en el cual se efectúa el cálculo, adicionado de la unidad, por el factor de actualización correspondiente a dicho periodo. El resultado así obtenido se multiplicará por el factor de ajuste que permita mantener la carga fiscal.
 
-El factor de carga fiscal a que se refiere el párrafo anterior, se obtendrá restando a la recaudación por este concepto de 1991 manifestada en la Cuenta Pública de la Federación multiplicada por el crecimiento industrial a que se refiere el párrafo anterior adicionado de la unidad y por el factor de actualización correspondiente al mismo periodo de recaudación enterada por la industria desde el mes de enero hasta el mes inmediato anterior a aquél en que se efectúa el cálculo, y dividiendo el resultado entre el valor de las ventas correspondientes al periodo que va desde el mes en que se efectúa el cálculo y hasta el final del mes de diciembre referidos al año inmediato anterior, multiplicado por la tasa vigente en el mes que se efectúa el cálculo.
+*Inciso reformado DOF 20-07-1992*
 
-b).- El producto del inciso anterior se dividirá entre el resultado de multiplicar el crecimiento de la industria tabacalera entre el mes de diciembre y el del mes en que se efectúa el cálculo adicionado de la unidad, por el crecimiento del precio al público de los cigarros en el mismo periodo adicionado de la unidad. El resultado será la tasa vigente a partir del mes siguiente a aquél en que se efectúa el cálculo.
+b).- El producto del inciso anterior se dividirá entre el resultado de multiplicar la tasa de crecimiento de la industria tabacalera entre el mes de diciembre y el del mes en que se efectúa el cálculo adicionada de la unidad, por la tasa de crecimiento del precio al público de los cigarros en el mismo periodo adicionada de la unidad.
+
+*Inciso reformado DOF 20-07-1992*
+
+c).- El factor de ajuste a que se refiere el inciso a), se obtendrá restando a la recaudación obtenida por la venta de cigarros con filtro en el año inmediato anterior manifestada en la Cuenta Pública de la Federación multiplicada por el crecimiento de la producción nacional estimado para el año adicionado de la unidad y por el factor de actualización estimado para dicho periodo, la recaudación enterada por la industria desde el mes de enero hasta el mes inmediato anterior a aquél en que se efectúa el cálculo, y dividiendo el resultado de dicha resta entre el valor de las ventas estimadas para el periodo que va desde el mes en que se efectúa el cálculo y hasta el final del mes de diciembre, tomando como referencia el volumen vendido en el año inmediato anterior, y el último precio autorizado al mes del cálculo, multiplicado por la tasa que se deriva de dividir el resultado del inciso a) sin considerar dentro de éste la multiplicación por el factor de ajuste a que se refiere dicho inciso entre el valor que se deriva del inciso b).
+
+*Inciso adicionado DOF 20-07-1992*
+
+d).- La tasa a que se refiere este precepto se aplicará a partir del mes siguiente a aquél en que se efectúa el cálculo y en ningún caso será inferior a 75%.
+
+*Inciso adicionado DOF 20-07-1992*
 
 La Secretaría de Hacienda y Crédito Público realizará las operaciones aritméticas previstas en este artículo para calcular la tasa aplicable y la publicará en el Diario Oficial de la Federación.
 
-Para efectos de esta fracción la tasa del impuesto aplicable a cigarros, al 1o. de enero de 1992, será de 135. 87%.
+Para efectos de esta fracción la tasa del impuesto aplicable a cigarros, al 1o. de enero de 1992, será de 135.87%.
 
 Los contribuyentes que ejerzan la opción establecida en esta fracción deberán pagar el impuesto con base en la misma a lo largo de todo el ejercicio y darán aviso a la Secretaría de Hacienda y Crédito Público en el que manifiesten que han ejercido esta opción a más tardar el 15 de enero de 1992.
 
-DISPOSICION TRANSITORIA, DOF 20 DE JULIO DE 1992
+**TRANSITORIO**
 
-**Artículo Décimo Quinto.-** Para los efectos de lo dispuesto en el Artículo anterior, se aplicarán las siguientes disposiciones transitorias:
+**UNICO.-** La presente Ley entrará en vigor a partir del 1o. de enero de 1992.
+
+### LEY que armoniza diversas disposiciones con el Acuerdo General de Aranceles y Comercio, los Tratados para evitar la doble tributación y para simplificación fiscal.
+
+*Publicada en el Diario Oficial de la Federación el 20 de julio de 1992*
+
+**ARTICULO DECIMO CUARTO.-** Se REFORMAN los artículos 2o., fracción I, incisos D) y F); 5o., segundo párrafo; 6o.; 8o., fracción IV, primer párrafo; 11, tercer párrafo; y 19, fracción II, tercer párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios; y se DEROGA el artículo 3o., fracción XIV, de y a la propia Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+..........
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**ARTICULO DECIMO QUINTO.-** Para los efectos de lo dispuesto en el Artículo anterior, se aplicarán las siguientes disposiciones transitorias:
 
 I.- Los fabricantes de cigarros cuyo volumen total de producción sea inferior a 40,000,000 de cajetillas anuales, que utilicen exclusivamente tabacos producidos en el país en todas sus marcas y que el origen de éstas se también nacional, pagarán durante 1993 el 50% y durante 1994 el 75% del IMPUESTO ESPECIAL SOBRE PRODUCCION Y SERVICIOS correspondiente a las enajenaciones que realicen de sus productos.
 
@@ -1502,7 +2228,7 @@ II.- Se deja sin efectos lo dispuesto por el ARTICULO VIGESIMO SEGUNDO de las DI
 
 III.- Se reforman los incisos a), b) y se adicionan los incisos c) y d) a la fracción V del ARTICULO DECIMO PRIMERO de las DISPOSICIONES DE VIGENCIA ANUAL de la Ley que Reforma, Adiciona y Deroga Diversas Disposiciones Fiscales para 1992, publicada en el Diario Oficial de la Federación el 20 de diciembre de 1991, para quedar como sigue:
 
-V.- ............................................................
+V.- ..........
 
 a).- Multiplicarán la tasa vigente al momento de efectuar el cálculo por el resultado de multiplicar la tasa del crecimiento experimentado por la producción industrial nacional en el periodo comprendido entre el mes de diciembre del año inmediato anterior y el mes en el cual se efectúa el cálculo, adicionado de la unidad, por el factor de actualización correspondiente a dicho periodo. El resultado así obtenido se multiplicará por el factor de ajuste que permita mantener la carga fiscal.
 
@@ -1514,11 +2240,15 @@ d).- La tasa a que se refiere este precepto se aplicará a partir del mes siguie
 
 La Secretaría de Hacienda y Crédito Público realizará las operaciones aritméticas previstas en este artículo para calcular la tasa aplicable y la publicará en el Diario Oficial de la Federación.
 
-................................................................
+..........
 
-IV.- Lo dispuesto en el artículo 2o., fracción I, inciso D), de la Ley del Impuesto Especial sobre Producción y Servicios se aplicará a la tasa del 23. 5% durante el año de 1993; del 22% durante el año de 1994 y del 20. 5% durante el año de 1995.
+IV.- Lo dispuesto en el artículo 2o., fracción I, inciso D), de la Ley del Impuesto Especial sobre Producción y Servicios se aplicará a la tasa del 23.5% durante el año de 1993; del 22% durante el año de 1994 y del 20.5% durante el año de 1995.
 
 V.- Lo dispuesto en el artículo 2o., fracción I, inciso D), de la Ley del Impuesto Especial sobre Producción y Servicios entrará en vigor el 1o. de enero de 1996.
+
+**TRANSITORIO**
+
+**ARTICULO UNICO.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la federación.
 
 ### Ley que establece las reducciones impositivas acordadas en el Pacto para la Estabilidad, la Competitividad y el Empleo.
 
@@ -2302,6 +3032,8 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 **ARTÍCULO TERCERO.** (Se deroga).
 
+*Artículo derogado DOF 23-12-2005*
+
 **ARTÍCULO CUARTO.** Los envases que contengan bebidas alcohólicas que se produzcan o importen a partir del 1o. de enero de 2006, deberán contener el marbete o precinto, según corresponda, a que hace referencia el artículo segundo transitorio del presente Decreto.
 
 México, D.F., a 13 de noviembre de 2004.- Sen. Diego Fernández de Cevallos Ramos, Presidente.- Dip. Manlio Fabio Beltrones Rivera, Presidente.- Sen. Lucero Saldaña Pérez, Secretaria.- Dip. Antonio Morales de la Peña, Secretario.- Rúbricas."
@@ -2462,6 +3194,8 @@ II. Las cuotas mencionadas en la fracción anterior, se incrementarán mensualme
 
 III. (Se deroga).
 
+*Fracción reformada DOF 12-12-2011. Derogada DOF 11-12-2013*
+
 **TRANSITORIO**
 
 **ÚNICO.-** El presente Decreto entrará en vigor el 1 de enero de 2008, salvo por lo que respecta a los artículos Segundo, fracción III y Sexto del mismo, los cuales iniciarán su vigencia a los quince días siguientes a la fecha de publicación de este Decreto en el Diario Oficial de la Federación.
@@ -2559,6 +3293,8 @@ Se exceptúa del tratamiento establecido en el párrafo anterior a las operacion
 Se exceptúa del tratamiento establecido en el párrafo anterior a las operaciones que se lleven a cabo entre contribuyentes que sean partes relacionadas de conformidad con lo dispuesto por el artículo 215 de la Ley del Impuesto sobre la Renta, sean o no residentes en México.
 
 **Cuarto.-** (Se deroga)
+
+*Artículo derogado DOF 19-11-2010*
 
 **Quinto.-** Para los efectos de lo dispuesto en el artículo 2o., fracción II, inciso C) de la Ley del Impuesto Especial sobre Producción y Servicios, los servicios a que se refiere dicho inciso que se hayan proporcionado con anterioridad al 1 de enero de 2010, no estarán afectos al pago del impuesto establecido en dicha disposición, aun cuando el pago de los mismos se realice en la fecha mencionada o con posterioridad.
 
@@ -2782,6 +3518,8 @@ II. Las referencias que otras disposiciones, ordenamientos, reglamentos o acuerd
 
 III. Se deroga.
 
+*Fracción derogada DOF 15-11-2016*
+
 IV. En el ejercicio fiscal de 2016 las cuotas establecidas en el Artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, se actualizarán con el factor de actualización correspondiente al período comprendido desde el mes de diciembre de 2014 hasta el mes de diciembre de 2015, mismo que se obtendrá de conformidad con lo dispuesto en el artículo 17-A del Código Fiscal de la Federación. Dicha actualización deberá disminuirse con el ajuste de 1.9%, aplicado a partir del 1 de enero de 2015. La actualización así obtenida se llevará a cabo de manera proporcional en cada uno de los meses de 2016.
 
 La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial de la Federación el 1 de enero de 2016, las cuotas aplicables en cada uno de los meses de dicho año.
@@ -2789,6 +3527,8 @@ La Secretaría de Hacienda y Crédito Público publicará en el Diario Oficial d
 Las cuotas actualizadas de conformidad con el párrafo anterior correspondientes al mes de diciembre de 2016 serán la base para realizar las actualizaciones a partir de 2017 de conformidad con el tercer párrafo del Artículo 2o.-A antes mencionado.
 
 V. Se deroga.
+
+*Fracción derogada DOF 15-11-2016*
 
 VI. Con la finalidad de que se den a conocer a más tardar el 31 de diciembre de 2015 las bandas, precios y montos a que se refiere la fracción III de este artículo quinto, dicha fracción entrará en vigor a partir del día siguiente a la publicación en el Diario Oficial de la Federación del presente Decreto. Para los fines mencionados se tomarán en consideración, cuando así proceda, los montos de las cuotas establecidas en el artículo 2o., fracción I, inciso D), numeral 1 de la Ley del Impuesto Especial sobre Producción y Servicios, mismas que entrarán en vigor el 1 de enero de 2016.
 
@@ -3031,3 +3771,61 @@ Conforme a la regla 5.1.12 se da a conocer la cuota a la que se refiere el artí
 Atentamente,
 
 Ciudad de México, 15 de diciembre de 2017.- En suplencia por ausencia del Jefe del Servicio de Administración Tributaria, con fundamento en el artículo 4, primer párrafo del Reglamento Interior del Servicio de Administración Tributaria vigente, firma el Administrador General Jurídico, Jaime Eusebio Flores Carrasco.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios.
+
+*Publicado en el Diario Oficial de la Federación el 28 de diciembre de 2018*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2019 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos D) y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0471, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2018, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2018 que fue de 102.303 puntos, y el mencionado índice correspondiente al mes de noviembre de 2017, publicado en el Diario Oficial de la Federación el 21 de septiembre de 2018 que fue de 97.695173988822 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2019, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 92 octanos 4.81 pesos por litro.
+
+b. Gasolina mayor o igual a 92 octanos 4.06 pesos por litro.
+
+c. Diésel 5.28 pesos por litro.
+
+2\. Combustibles no fósiles 4.06 pesos por litro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2019, son las siguientes:
+
+Combustibles Fósiles Cuota Unidad de medida
+
+1\. Propano 7.26 centavos por litro.
+
+2\. Butano 9.40 centavos por litro.
+
+3\. Gasolinas y gasavión 12.74 centavos por litro.
+
+4\. Turbosina y otros kerosenos 15.22 centavos por litro.
+
+5\. Diésel 15.46 centavos por litro.
+
+6\. Combustóleo 16.50 centavos por litro.
+
+7\. Coque de petróleo 19.15 pesos por tonelada.
+
+8\. Coque de carbón 44.90 pesos por tonelada.
+
+9\. Carbón mineral 33.81 pesos por tonelada.
+
+10\. Otros combustibles fósiles 48.87 pesos por tonelada de carbono que contenga el combustible.
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y el diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2019, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 92 octanos 42.43 centavos por litro.
+
+Gasolina mayor o igual a 92 octanos 51.77 centavos por litro.
+
+Diésel 35.21 centavos por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2019
+
+Ciudad de México, a 21 de diciembre de 2018.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Arturo Herrera Gutiérrez.- Rúbrica.
