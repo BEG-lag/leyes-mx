@@ -3,12 +3,12 @@ title: Ley del Mercado de Valores
 abbreviation: LMV
 slug: lmv
 published_dof: 2005-12-30
-last_reform_dof: 2018-03-09
+last_reform_dof: 2019-01-09
 articles: 452
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090318.doc
-archived: https://web.archive.org/web/20181105070235/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090318.doc
-source_sha256: cf3a9a6f3cab7b61cca96dc665dadddfb542b34d7128b8503f1d029657ce6916
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMV_090119.doc
+archived: https://web.archive.org/web/20190711032814/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMV_090119.doc
+source_sha256: 48c823ad8e834e57fb8dbcc7091d945c9679e5dfeadb1d15e34477add64accbb
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmv.htm
 history_since: 2005-12-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-03-2018
+Última reforma publicada DOF 09-01-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -3161,9 +3161,13 @@ Las casas de bolsa responderán frente a sus clientes de los actos realizados po
 
 ##### Artículo 199.
 
-Las operaciones que las casas de bolsa celebren con su clientela inversionista y por cuenta de la misma, se regirán por las previsiones contenidas en los contratos de intermediación bursátil que al efecto celebren por escrito, salvo que, como consecuencia de lo dispuesto en ésta u otras leyes, se establezca una forma de contratación distinta.
+Las operaciones que las casas de bolsa celebren con su clientela inversionista y por cuenta de la misma, se regirán por las previsiones contenidas en los contratos de intermediación bursátil, que al efecto podrán ser celebrados por escrito, mediante firma autógrafa, o bien mediante firma electrónica avanzada de sus clientes, otorgada conforme al mecanismo de certificación previsto por el Código Fiscal de la Federación ante el Servicio de Administración Tributaria y conforme a lo establecido en el Código de Comercio, salvo que, como consecuencia de lo dispuesto en esta u otras leyes, se establezca una forma de contratación distinta.
 
 Por medio del contrato de intermediación bursátil, el cliente conferirá un mandato para que, por su cuenta, la casa de bolsa realice las operaciones autorizadas por esta Ley, a nombre de la misma casa de bolsa, salvo que, por la propia naturaleza de la operación, deba convenirse a nombre y representación del cliente, sin que en ambos casos sea necesario que el poder correspondiente se otorgue en escritura pública.
+
+Los clientes que suscriban contratos de intermediación bursátil celebrados mediante firma electrónica avanzada producirán los mismos derechos y obligaciones que los celebrados mediante firma autógrafa y sujetos a la normatividad administrativa aplicable.
+
+*Artículo reformado DOF 09-01-2019*
 
 ##### Artículo 200.
 
@@ -6648,3 +6652,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 1 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en el municipio de Acapulco de Juárez, estado de Guerrero, a ocho de marzo de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 199 de la Ley del Mercado de Valores.
+
+*Publicado en el Diario Oficial de la Federación el 9 de enero de 2019*
+
+**Artículo Único.** Se reforma el primer párrafo y se adiciona un tercer párrafo al artículo 199 de la Ley del Mercado de Valores, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a partir del 1 de enero de 2019.
+
+**Segundo.** Para los efectos de lo dispuesto por el Código Fiscal de la Federación, el Servicio de Administración Tributaria dispondrá de ciento ochenta días a partir de la entrada en vigor del presente Decreto, para emitir las disposiciones de carácter general.
+
+**Tercero.** El Servicio de Administración Tributaria, la Comisión Nacional Bancaría y de Valores y las Entidades Financieras deberán realizar las adecuaciones correspondientes a su normatividad interna durante los siguientes ciento ochenta días, contados a partir de la expedición del presente Decreto.
+
+**Cuarto.** Se derogan las disposiciones que se opongan a lo dispuesto por el presente Decreto.
+
+Ciudad de México, a 28 de noviembre de 2018.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a los cuatro días del mes de diciembre de dos mil dieciocho.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
