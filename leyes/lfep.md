@@ -3,12 +3,12 @@ title: Ley Federal de las Entidades Paraestatales
 abbreviation: LFEP
 slug: lfep
 published_dof: 1986-05-14
-last_reform_dof: 2018-06-15
+last_reform_dof: 2019-03-01
 articles: 68
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/110_150618.doc
-archived: https://web.archive.org/web/20181105061959/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110_150618.doc
-source_sha256: ce302a358d327a67347bb162db1628cc9fd529871489d54c7acefe26346271b8
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/110_010319.doc
+archived: https://web.archive.org/web/20190711030017/http://www.diputados.gob.mx:80/LeyesBiblio/doc/110_010319.doc
+source_sha256: 198375f68f66e87be6273e597193beb6c15841af379842e99513a42c8cbf1a01
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfep.htm
 history_since: 2006-06-02
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 14 de mayo de 1986
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-06-2018
+Última reforma publicada DOF 01-03-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -145,11 +145,17 @@ III. El objeto del organismo conforme a lo señalado en el artículo 14 de esta 
 
 IV. Las aportaciones y fuentes de recursos para integrar su patrimonio así como aquellas que se determinen para su incremento;
 
-V. La manera de integrar el Organo de Gobierno y de designar al Director General así como a los servidores públicos en las dos jerarquías inferiores a éste;
+V. La manera de integrar el Órgano de Gobierno y de designar a la persona Titular de la Dirección General, así como al personal adscrito al servicio público en las dos jerarquías inferiores a ésta;
 
-VI. Las facultades y obligaciones del Organo de Gobierno señalando cuáles de dichas facultades son indelegables;
+*Fracción reformada DOF 01-03-2019*
 
-VII. Las facultades y obligaciones del Director General, quien tendrá la representación legal del Organismo;
+VI. Las facultades y obligaciones del Órgano de Gobierno señalando cuáles de dichas facultades son indelegables;
+
+*Fracción reformada DOF 01-03-2019*
+
+VII. Las facultades y obligaciones de la persona Titular de la Dirección General, quien tendrá la representación legal del Organismo;
+
+*Fracción reformada DOF 01-03-2019*
 
 VIII. Sus Organos de Vigilancia así como sus facultades; y
 
@@ -169,49 +175,69 @@ Cuando algún organismo descentralizado creado por el Ejecutivo deje de cumplir 
 
 #### ARTICULO 17.
 
-La administración de los organismos descentralizados estará a cargo de un Organo de Gobierno que podrá ser una Junta de Gobierno o su equivalente y un Director General.
+La administración de los organismos descentralizados estará a cargo de un Órgano de Gobierno que podrá ser una Junta de Gobierno o su equivalente y una Dirección General.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 18.
 
-El Organo de Gobierno estará integrado por no menos de cinco ni más de quince miembros propietarios y de sus respectivos suplentes. Será presidido por el Titular de la Coordinadora de Sector o por la persona que éste designe.
+El Órgano de Gobierno estará compuesto por no menos de cinco ni más de quince personas integrantes propietarias y de sus respectivas suplentes. Será presidido por la persona Titular de la Coordinadora de Sector o por la persona que la persona Titular designe.
 
-El cargo de miembro del Organo de Gobierno será estrictamente personal y no podrá desempeñarse por medio de representantes.
+El cargo de integrante de Órgano de Gobierno será estrictamente personal y no podrá desempeñarse por medio de representantes.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 19.
 
-En ningún caso podrán ser miembros del Organo de Gobierno:
+En ningún caso podrán ser integrantes del Órgano de Gobierno:
 
-I. El Director General del Organismo de que se trate. Se exceptúan de esta prohibición aquellos casos de los organismos a que se refiere el artículo 5o. de esta Ley;
+*Párrafo reformado DOF 01-03-2019*
 
-II. Los cónyuges y las personas que tengan parentesco por consanguinidad o afinidad hasta el cuarto grado o civil con cualquiera de los miembros del Organo de Gobierno o con el Director General;
+I. La persona Titular de la Dirección General del Organismo de que se trate. Se exceptúan de esta prohibición aquellos casos de los organismos a que se refiere el artículo 5o. de esta Ley;
+
+*Fracción reformada DOF 01-03-2019*
+
+II. Los cónyuges y las personas que tengan parentesco por consanguinidad o afinidad hasta el cuarto grado o civil con cualquiera de quienes integren el Órgano de Gobierno o con la Directora o Director General;
+
+*Fracción reformada DOF 01-03-2019*
 
 III. Las personas que tengan litigios pendientes con el organismo de que se trate;
 
 IV. Las personas sentenciadas por delitos patrimoniales, las inhabilitadas para ejercer el comercio o para desempeñar un empleo, cargo o comisión en el servicio público; y
 
-V. Los diputados y senadores al H. Congreso de la Unión en los términos del artículo 62 Constitucional.
+V. Las diputadas y los diputados y las senadoras y los senadores al H. Congreso de la Unión en los términos del artículo 62 Constitucional.
+
+*Fracción reformada DOF 01-03-2019*
 
 #### ARTICULO 20.
 
-El Organo de Gobierno se reunirá con la periodicidad que se señale en el Estatuto orgánico sin que pueda ser menor de 4 veces al año.
+El Órgano de Gobierno se reunirá con la periodicidad que se señale en el Estatuto orgánico sin que pueda ser menor de 4 veces al año.
 
-El propio Organo de Gobierno sesionará válidamente con la asistencia de por lo menos la mitad más uno de sus miembros y siempre que la mayoría de los asistentes sean representantes de la Administración Pública Federal. Las resoluciones se tomarán por mayoría de los miembros presentes teniendo el Presidente voto de calidad para el caso de empate.
+El propio Órgano de Gobierno sesionará válidamente con la asistencia de por lo menos la mitad más una de las personas que lo integren y siempre que la mayoría de quienes asisten sean representantes de la Administración Pública Federal. Las resoluciones se tomarán por mayoría de las personas integrantes presentes teniendo la Presidenta o el Presidente voto de calidad para el caso de empate.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 21.
 
-El Director General será designado por el Presidente de la República, o a indicación de éste a través del Coordinador de Sector por el Organo de Gobierno, debiendo recaer tal nombramiento en persona que reúna los siguientes requisitos:
+La persona Titular de la Dirección General será designada por la Presidenta o el Presidente de la República, o a su indicación a través de la Coordinadora o Coordinador de Sector por el Órgano de Gobierno, debiendo recaer tal nombramiento en persona que reúna los siguientes requisitos:
 
-I.- Ser ciudadano mexicano por nacimiento que no adquiera otra nacionalidad y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
+*Párrafo reformado DOF 01-03-2019*
 
-*Fracción reformada DOF 23-01-1998*
+I. Ser ciudadana o ciudadano mexicano y estar en pleno goce y ejercicio de sus derechos civiles y políticos;
 
-II. Haber desempeñado cargos de alto nivel decisorio, cuyo ejercicio requiera conocimientos y experiencia en materia administrativa; y
+*Fracción reformada DOF 23-01-1998, 01-03-2019*
+
+II. Haber desempeñado cargos de alto nivel decisorio en forma destacada en actividades profesionales, de servicio público, administrativo o sustancialmente relacionadas con materias afines a las de competencia de cada entidad paraestatal, y
+
+*Fracción reformada DOF 01-03-2019*
 
 III. No encontrarse en alguno de los impedimentos que para ser miembro del Organo de Gobierno señalan las fracciones II, III, IV y V del artículo 19 de esta Ley.
 
 #### ARTICULO 22.
 
-Los directores generales de los organismos descentralizados, en lo tocante a su representación legal, sin perjuicio de las facultades que se les otorguen en otras leyes, ordenamientos o estatutos, estarán facultados expresamente para:
+Las directoras y los directores generales de los organismos descentralizados, en lo tocante a su representación legal, sin perjuicio de las facultades que se les otorguen en otras leyes, ordenamientos o estatutos, estarán facultados expresamente para:
+
+*Párrafo reformado DOF 01-03-2019*
 
 I. Celebrar y otorgar toda clase de actos y documentos inherentes a su objeto;
 
@@ -229,11 +255,15 @@ VII. Otorgar poderes generales y especiales con las facultades que les competan,
 
 VIII. Sustituir y revocar poderes generales o especiales.
 
-Los directores generales ejercerán las facultades a que se refieren las fracciones II, III, VI y VII bajo su responsabilidad y dentro de las limitaciones que señale el estatuto orgánico que autorice el Organo o Junta de Gobierno.
+Las directoras y los directores generales ejercerán las facultades a que se refieren las fracciones II, III, VI y VII bajo su responsabilidad y dentro de las limitaciones que señale el Estatuto orgánico que autorice el Órgano o Junta de Gobierno.
+
+*Párrafo reformado DOF 01-03-2019*
 
 #### ARTICULO 23.
 
-Para acreditar la personalidad y facultades según el caso, de los miembros del Organo de Gobierno, del Secretario y Prosecretario de éste, del Director General y de los apoderados generales de los organismos descentralizados, bastará con exhibir una certificación de la inscripción de su nombramiento o mandato en el Registro Público de Organismos Descentralizados.
+Para acreditar la personalidad y facultades según el caso, de quienes integren el Órgano de Gobierno, de la Secretaria o del Secretario y Prosecretaria o Prosecretario, de la Directora o Director General y de las apoderadas o apoderados generales de los organismos descentralizados, bastará con exhibir una certificación de la inscripción de su nombramiento o mandato en el Registro Público de Organismos Descentralizados.
+
+*Artículo reformado DOF 01-03-2019*
 
 ### SECCION B · Registro Público de Organismos Descentralizados
 
@@ -243,7 +273,9 @@ Los organismos descentralizados deberán inscribirse en el Registro Público res
 
 *Párrafo reformado DOF 24-07-1992*
 
-Los directores generales o quienes realicen funciones similares en los organismos descentralizados, que no solicitaren la inscripción aludida dentro de los treinta días siguientes a la fecha de su constitución o de sus modificaciones o reformas, serán responsables en los términos de la Ley Federal de Responsabilidades de los Servidores Públicos.
+Las personas titulares de las direcciones generales o quienes realicen funciones similares en los organismos descentralizados, que no solicitaren la inscripción aludida dentro de los treinta días siguientes a la fecha de su constitución o de sus modificaciones o reformas, serán responsables en los términos de la Ley Federal de Responsabilidades de los Servidores Públicos.
+
+*Párrafo reformado DOF 01-03-2019*
 
 #### ARTICULO 25.
 
@@ -251,9 +283,13 @@ En el Registro Público de Organismos Descentralizados deberán inscribirse:
 
 I. El Estatuto Orgánico y sus reformas o modificaciones;
 
-II. Los nombramientos de los integrantes del Organo de Gobierno así como sus remociones;
+II. Los nombramientos de quienes integren el Órgano de Gobierno, así como sus remociones;
 
-III. Los nombramientos y sustituciones del Director General y en su caso de los Subdirectores y otros funcionarios que lleven la firma de la entidad;
+*Fracción reformada DOF 01-03-2019*
+
+III. Los nombramientos y sustituciones de la Directora o Director General y en su caso de las Subdirectoras y los Subdirectores y otras funcionarias o funcionarios que lleven la firma de la entidad;
+
+*Fracción reformada DOF 01-03-2019*
 
 IV. Los poderes generales y sus revocaciones;
 
@@ -313,7 +349,9 @@ Los integrantes de dicho Organo de Gobierno que representen la participación de
 
 El Consejo de Administración o su equivalente se reunirá con la periodicidad que se señale en los estatutos de la empresa, sin que pueda ser menor de 4 veces al año.
 
-El propio Consejo, será presidido por el Titular de la Coordinadora de Sector o por la persona a quien éste designe, deberá sesionar válidamente con la asistencia de por lo menos la mitad más uno de sus miembros y siempre que la mayoría de los asistentes sean representantes de la participación del Gobierno Federal o de las entidades respectivas. Las resoluciones se tomarán por mayoría de los miembros presentes, teniendo el Presidente voto de calidad para el caso de empate.
+El propio Consejo será presidido por la persona Titular de la Coordinadora de Sector o por la persona a quien éste designe, deberá sesionar válidamente con la asistencia de por lo menos la mitad más una de las personas que lo integren y siempre que la mayoría de quienes asistan sean representantes de la participación del Gobierno Federal o de las entidades respectivas. Las resoluciones se tomarán por mayoría de las personas que lo integren presentes, teniendo quien lo presida voto de calidad para el caso de empate.
+
+*Párrafo reformado DOF 01-03-2019*
 
 #### ARTICULO 36.
 
@@ -321,7 +359,9 @@ Los consejos de administración o sus equivalentes de las empresas de participac
 
 #### ARTICULO 37.
 
-Los directores generales o sus equivalentes de las empresas de participación estatal mayoritaria, sin perjuicio de las facultades y obligaciones que se les atribuyan en los estatutos de la empresa y legislación del caso, tendrán las que se mencionan en el artículo 59 de este ordenamiento.
+Las personas Titulares de las Direcciones Generales o sus equivalentes de las empresas de participación estatal mayoritaria, sin perjuicio de las facultades y obligaciones que se les atribuyan en los estatutos de la empresa y legislación del caso, tendrán las que se mencionan en el artículo 59 de este ordenamiento.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 38.
 
@@ -341,7 +381,9 @@ La dependencia Coordinadora del Sector al que corresponda la empresa, en lo que 
 
 Los fideicomisos públicos que se establezcan por la Administración Pública Federal, que se organicen de manera análoga a los organismos descentralizados o empresas de participación estatal mayoritaria, que tengan como propósito auxiliar al Ejecutivo mediante la realización de actividades prioritarias, serán los que se consideren entidades paraestatales conforme a lo dispuesto en la Ley Orgánica de la Administración Pública Federal y quedarán sujetos a las disposiciones de esta Ley.
 
-Los Comités Técnicos y los directores generales de los fideicomisos públicos citados en primer término se ajustarán en cuanto a su integración, facultades y funcionamiento a las disposiciones que en el Capítulo V de esta Ley se establecen para los órganos de gobierno y para los directores generales, en cuanto sea compatible a su naturaleza.
+Los Comités Técnicos y las directoras o directores generales de los fideicomisos públicos citados en primer término se ajustarán en cuanto a su integración, facultades y funcionamiento a las disposiciones que en el Capítulo V de esta Ley se establecen para los órganos de gobierno y para personas Titulares de las Direcciones Generales, en cuanto sea compatible a su naturaleza.
+
+*Párrafo reformado DOF 01-03-2019*
 
 #### ARTICULO 41.
 
@@ -351,11 +393,15 @@ El Ejecutivo Federal a través de la Secretaría de Hacienda y Crédito Público
 
 #### ARTICULO 42.
 
-Las instituciones fiduciarias, a través del Delegado Fiduciario General, dentro de los seis meses siguientes a la constitución o modificación de los fideicomisos deberán someter a la consideración de la dependencia encargada de la coordinación del sector al que pertenezcan, los proyectos de estructura administrativa o las modificaciones que se requieran.
+Las instituciones fiduciarias, a través de la Delegada o Delegado Fiduciario General, dentro de los seis meses siguientes a la Constitución o modificación de los fideicomisos deberán someter a la consideración de la dependencia encargada de la coordinación del sector al que pertenezcan, los proyectos de estructura administrativa o las modificaciones que se requieran.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 43.
 
-Cuando, por virtud de la naturaleza, especialización u otras circunstancias de los fideicomisos, la institución fiduciaria requiera informes y controles especiales, de común acuerdo con la Coordinadora de Sector, instruirán al Delegado Fiduciario para:
+Cuando, por virtud de la naturaleza, especialización u otras circunstancias de los fideicomisos, la institución fiduciaria requiera informes y controles especiales, de común acuerdo con la Coordinadora de Sector, instruirán a la Delegada o Delegado Fiduciario para:
+
+*Párrafo reformado DOF 01-03-2019*
 
 I. Someter a la previa consideración de la institución que desempeñe el cargo de fiduciaria, los actos, contratos y convenios de los que resulten derechos y obligaciones para el fideicomiso o para la propia institución;
 
@@ -429,7 +475,9 @@ Los programas financieros de la entidad paraestatal deberán formularse conforme
 
 #### ARTICULO 54.
 
-El Director de la entidad paraestatal someterá el programa financiero para su autorización al Organo de Gobierno respectivo con la salvedad a que se refiere la fracción II del artículo 58 de esta Ley; una vez aprobado remitirá a la Secretaría de Hacienda y Crédito Público la parte correspondiente a la suscripción de créditos externos para su autorización y registro en los términos de la Ley correspondiente.
+La Directora o Director de la entidad paraestatal someterá el programa financiero para su autorización al Órgano de Gobierno respectivo con la salvedad a que se refiere la fracción II del artículo 58 de esta Ley; una vez aprobado remitirá a la Secretaría de Hacienda y Crédito Público la parte correspondiente a la suscripción de créditos externos para su autorización y registro en los términos de la Ley correspondiente.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 55.
 
@@ -445,7 +493,9 @@ Los Coordinadores de Sector promoverán el establecimiento de comités mixtos de
 
 El Organo de Gobierno para el logro de los objetivos y metas de sus programas, ejercerá sus facultades con base en las políticas, lineamientos y prioridades que conforme a lo dispuesto por esta Ley establezca el Ejecutivo Federal.
 
-El Organo de Gobierno podrá acordar la realización de todas las operaciones inherentes al objeto de la entidad con sujeción a las disposiciones de esta Ley y salvo aquellas facultades a que se contrae el artículo 58 de este ordenamiento, podrá delegar discrecionalmente sus facultades en el Director General.
+El Órgano de Gobierno podrá acordar la realización de todas las operaciones inherentes al objeto de la entidad con sujeción a las disposiciones de esta Ley y salvo aquellas facultades a que se contrae el artículo 58 de este ordenamiento, podrá delegar discrecionalmente sus facultades en la persona Titular de la Dirección General.
+
+*Párrafo reformado DOF 01-03-2019*
 
 #### ARTICULO 58.
 
@@ -461,11 +511,15 @@ III. Fijar y ajustar los precios de bienes y servicios que produzca o preste la 
 
 IV. Aprobar la concertación de los préstamos para el financiamiento de la entidad paraestatal con créditos internos y externos, así como observar los lineamientos que dicten las autoridades competentes en materia de manejo de disponibilidades financieras. Respecto a los créditos externos se estará a lo que se dispone en el artículo 54 de esta Ley;
 
-V. Expedir las normas o bases generales con arreglo a las cuales, cuando fuere necesario, el Director General pueda disponer de los activos fijos de la entidad que no correspondan a las operaciones propias del objeto de la misma;
+V. Expedir las normas o bases generales con arreglo a las cuales, cuando fuere necesario, la Directora o Director General, pueda disponer de los activos fijos de la entidad que no correspondan a las operaciones propias del objeto de la misma;
+
+*Fracción reformada DOF 01-03-2019*
 
 VI. Aprobar anualmente previo informe de los comisarios, y dictamen de los auditores externos, los estados financieros de la entidad paraestatal y autorizar la publicación de los mismos;
 
-VII. Aprobar de acuerdo con las leyes aplicables y el reglamento de esta Ley, las políticas, bases y programas generales que regulen los convenios, contratos, pedidos o acuerdos que deba celebrar la entidad paraestatal con terceros en obras públicas, adquisiciones, arrendamientos y prestación de servicios relacionados con bienes muebles. El Director General de la Entidad y en su caso los servidores públicos que deban intervenir de conformidad a las normas orgánicas de la misma realizarán tales actos bajo su responsabilidad con sujeción a las directrices fijadas por el Organo de Gobierno.
+VII. Aprobar de acuerdo con las leyes aplicables y el reglamento de esta Ley, las políticas, bases y programas generales que regulen los convenios, contratos, pedidos o acuerdos que deba celebrar la entidad paraestatal con terceros en obras públicas, adquisiciones, arrendamientos y prestación de servicios relacionados con bienes muebles. La Directora o Director General de la Entidad y en su caso el personal del servicio público que deba intervenir de conformidad a las normas orgánicas de la misma realizarán tales actos bajo su responsabilidad con sujeción a las directrices fijadas por el Órgano de Gobierno;
+
+*Fracción reformada DOF 01-03-2019*
 
 VIII. Aprobar la estructura básica de la organización de la entidad paraestatal, y las modificaciones que procedan a la misma. Aprobar asimismo y en su caso el estatuto orgánico tratándose de organismos descentralizados;
 
@@ -475,9 +529,13 @@ IX.- Proponer al Ejecutivo Federal, por conducto de la Secretaría de Hacienda y
 
 X. Autorizar la creación de comités de apoyo;
 
-XI. Nombrar y remover a propuesta del Director General, a los servidores públicos de la entidad paraestatal que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquél, aprobar la fijación de sus sueldos y prestaciones, y a los demás que señalen los estatutos y concederles licencias;
+XI. Nombrar y remover a propuesta de la persona Titular de la Dirección General, al personal del servicio público de la entidad paraestatal que ocupen cargos con las dos jerarquías administrativas inferiores a la de aquella, aprobar la fijación de sus sueldos y prestaciones, y a los demás que señalen los estatutos y concederles licencias;
 
-XII. Nombrar y remover a propuesta de su Presidente, entre personas ajenas a la entidad, al Secretario quien podrá ser miembro o no del mismo; así como designar o remover a propuesta del Director General de la entidad al Prosecretario del citado Organo de Gobierno, quien podrá ser o no miembro de dicho órgano o de la entidad;
+*Fracción reformada DOF 01-03-2019*
+
+XII. Nombrar y remover a propuesta de su Presidenta o Presidente entre personas ajenas a la entidad, al Secretario o Secretaria quien podrá ser integrante o no del mismo; así como designar o remover a propuesta de la persona Titular de la Dirección General de la entidad al Prosecretario o Prosecretaria del citado Órgano de Gobierno, quien podrá ser o no integrante de dicho órgano o de la entidad;
+
+*Fracción reformada DOF 01-03-2019*
 
 XIII.- Aprobar la constitución de reservas y aplicación de las utilidades de las empresas de participación estatal mayoritaria. En los casos de los excedentes económicos de los organismos descentralizados, proponer la constitución de reservas y su aplicación para su determinación por el Ejecutivo Federal a través de la Secretaría de Hacienda y Crédito Público;
 
@@ -485,7 +543,9 @@ XIII.- Aprobar la constitución de reservas y aplicación de las utilidades de l
 
 XIV. Establecer, con sujeción a las disposiciones legales relativas, sin intervención de cualquiera otra dependencia, las normas y bases para la adquisición, arrendamiento y enajenación de inmuebles que la entidad paraestatal requiera para la prestación de sus servicios, con excepción de aquellos inmuebles de organismos descentralizados que la Ley General de Bienes Nacionales considere como del dominio público de la Federación. El Reglamento de la presente Ley establecerá los procedimientos respectivos;
 
-XV. Analizar y aprobar en su caso, los informes periódicos que rinda el Director General con la intervención que corresponda a los Comisarios;
+XV. Analizar y aprobar, en su caso, los informes periódicos que rinda la persona Titular de la Dirección General con la intervención que corresponda a las Comisarias o a los Comisarios;
+
+*Fracción reformada DOF 01-03-2019*
 
 XVI. Acordar con sujeción a las disposiciones legales relativas los donativos o pagos extraordinarios y verificar que los mismos se apliquen precisamente a los fines señalados, en las instrucciones de la coordinadora del sector correspondiente; y
 
@@ -495,11 +555,15 @@ XVII.- Aprobar las normas y bases para cancelar adeudos a cargo de terceros y a 
 
 #### ARTICULO 59.
 
-Serán facultades y obligaciones de los directores generales de las entidades, las siguientes:
+Serán facultades y obligaciones de las personas Titulares de las Direcciones Generales de las entidades, las siguientes:
+
+*Párrafo reformado DOF 01-03-2019*
 
 I. Administrar y representar legalmente a la entidad paraestatal;
 
-II. Formular los programas institucionales de corto, mediano y largo plazo, así como los presupuestos de la entidad y presentarlos para su aprobación al Organo de Gobierno. Si dentro de los plazos correspondientes el Director General no diere cumplimiento a esta obligación, sin perjuicio de su correspondiente responsabilidad, el Organo de Gobierno procederá al desarrollo e integración de tales requisitos;
+II. Formular los programas institucionales de corto, mediano y largo plazo, así como los presupuestos de la entidad y presentarlos para su aprobación al Órgano de Gobierno. Si dentro de los plazos correspondientes la Directora o Director General no diere cumplimiento a esta obligación, sin perjuicio de su correspondiente responsabilidad, el Órgano de Gobierno procederá al desarrollo e integración de tales requisitos;
+
+*Fracción reformada DOF 01-03-2019*
 
 III. Formular los programas de organización;
 
@@ -529,11 +593,11 @@ XIV. Las que señalen las otras Leyes, Reglamentos, Decretos, Acuerdos y demás 
 
 #### ARTICULO 60.
 
-El órgano de Vigilancia de los organismos descentralizados estará integrado por un Comisario Público Propietario y un Suplente, designados por la Secretaría de la Función Pública.
+El órgano de Vigilancia de los organismos descentralizados estará integrado por una Comisaria o Comisario Público Propietario y su Suplente, designados por la Secretaría de la Función Pública.
 
-Los Comisarios Públicos evaluarán el desempeño general y por funciones del organismo, realizarán estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que la Secretaría de la Función Pública les asigne específicamente conforme a la Ley. Para el cumplimiento de las funciones citadas el Órgano de Gobierno y el Director General deberán proporcionar la información que soliciten los Comisarios Públicos.
+Las Comisarias o Comisarios Públicos evaluarán el desempeño general y por funciones del organismo, realizarán estudios sobre la eficiencia con la que se ejerzan los desembolsos en los rubros de gasto corriente y de inversión, así como en lo referente a los ingresos y, en general, solicitarán la información y efectuarán los actos que requiera el adecuado cumplimiento de sus funciones, sin perjuicio de las tareas que la Secretaría de la Función Pública les asigne específicamente conforme a la Ley. Para el cumplimiento de las funciones citadas el Órgano de Gobierno y la Directora o Director General, deberán proporcionar la información que soliciten las Comisarias o los Comisarios Públicos.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 01-03-2019*
 
 #### ARTICULO 61.
 
@@ -541,7 +605,9 @@ La responsabilidad del control al interior de los organismos descentralizados se
 
 I. Los órganos de gobierno controlarán la forma en que los objetivos sean alcanzados y la manera en que las estrategias básicas sean conducidas; deberán atender los informes que en materia de control y auditoría les sean turnados y vigilarán la implantación de las medidas correctivas a que hubiere lugar;
 
-II. Los Directores Generales definirán las políticas de instrumentación de los sistemas de control que fueren necesarios; tomarán las acciones correspondientes para corregir las deficiencias que se detectaren y presentarán al Organo de Gobierno informes periódicos sobre el cumplimiento de los objetivos del sistema de control, su funcionamiento y programas de mejoramiento; y
+II. Las Directoras y los Directores Generales definirán las políticas de instrumentación de los sistemas de control que fueren necesarios; tomarán las acciones correspondientes para corregir las deficiencias que se detectaren y presentarán al Órgano de Gobierno informes periódicos sobre el cumplimiento de los objetivos del sistema de control, su funcionamiento y programas de mejoramiento, y
+
+*Fracción reformada DOF 01-03-2019*
 
 III. Los demás servidores públicos del organismo responderán dentro del ámbito de sus competencias correspondientes sobre el funcionamiento adecuado del sistema que controle las operaciones a su cargo.
 
@@ -551,23 +617,23 @@ Los órganos de control interno serán parte integrante de la estructura de las 
 
 *Párrafo reformado DOF 24-12-1996, 09-04-2012*
 
-I.- Recibirán quejas, investigarán y, en su caso, por conducto del titular del órgano de control interno o del área de responsabilidades, determinarán la responsabilidad administrativa de los servidores públicos de la entidad e impondrán las sanciones aplicables en los términos previstos en la ley de la materia, así como dictarán las resoluciones en los recursos de revocación que interpongan los servidores públicos de la entidad respecto de la imposición de sanciones administrativas.
+I. Recibirán quejas, investigarán y, en su caso, por conducto de la persona titular del órgano de control interno o del área de responsabilidades, determinarán la responsabilidad administrativa del personal adscrito al servicio público de la entidad e impondrán las sanciones aplicables en los términos previstos en la ley de la materia, así como dictarán las resoluciones en los recursos de revocación que interponga el personal del servicio público de la entidad respecto de la imposición de sanciones administrativas.
 
 Dichos órganos realizarán la defensa jurídica de las resoluciones que emitan ante los diversos Tribunales Federales, representando al titular de la Secretaría de la Función Pública;
 
-*Párrafo reformado DOF 09-04-2012*
-
-*Fracción reformada DOF 24-12-1996*
+*Fracción reformada DOF 24-12-1996, 09-04-2012, 01-03-2019*
 
 II. Realizarán sus actividades de acuerdo a reglas y bases que les permitan cumplir su cometido con autosuficiencia y autonomía; y
 
-III. Examinarán y evaluarán los sistemas, mecanismos y procedimientos de control; efectuarán revisiones y auditorías, vigilarán que el manejo y aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentarán al Director General, al Organo de Gobierno y a las demás instancias internas de decisión, los informes resultantes de las auditorías, exámenes y evaluaciones realizados.
+III. Examinarán y evaluarán los sistemas, mecanismos y procedimientos de control; efectuarán revisiones y auditorías; vigilarán que el manejo y aplicación de los recursos públicos se efectúe conforme a las disposiciones aplicables; presentarán a la persona Titular de la Dirección General, al Órgano de Gobierno y a las demás instancias internas de decisión, los informes resultantes de las auditorías, exámenes y evaluaciones realizados.
+
+*Fracción reformada DOF 01-03-2019*
 
 #### ARTICULO 63.
 
-Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contarán con los Comisarios Públicos que designa la Secretaría de la Función Pública en los términos de los precedentes artículos de esta Ley.
+Las empresas de participación estatal mayoritaria, sin perjuicio de lo establecido en sus estatutos y en los términos de la legislación civil o mercantil aplicable, para su vigilancia, control y evaluación, incorporarán los órganos de control interno y contarán con las Comisarias y los Comisarios Públicos que designa la Secretaría de la Función Pública en los términos de los precedentes artículos de esta Ley.
 
-*Párrafo reformado DOF 09-04-2012*
+*Párrafo reformado DOF 09-04-2012, 01-03-2019*
 
 Los fideicomisos públicos a que se refiere el artículo 40 de esta Ley, se ajustarán en lo que les sea compatible a las disposiciones anteriores.
 
@@ -583,13 +649,15 @@ La Secretaría de la Función Pública podrá realizar visitas y auditorías a l
 
 #### ARTICULO 66.
 
-En aquellos casos en los que el Organo de Gobierno, Consejo de Administración o el Director General no dieren cumplimiento a las obligaciones legales que les atribuyen en este ordenamiento, el Ejecutivo Federal por conducto de las dependencias competentes así como de la Coordinadora de Sector que corresponda, actuará de acuerdo a lo preceptuado en las leyes respectivas, a fin de subsanar las deficiencias y omisiones para la estricta observancia de las disposiciones de esta Ley u otras leyes. Lo anterior sin perjuicio de que se adopten otras medidas y se finquen las responsabilidades a que hubiere lugar.
+En aquellos casos en los que el Órgano de Gobierno, Consejo de Administración, o la Dirección General no dieren cumplimiento a las obligaciones legales que les atribuyen en este ordenamiento, el Ejecutivo Federal por conducto de las dependencias competentes así como de la Coordinadora de Sector que corresponda, actuará de acuerdo a lo preceptuado en las leyes respectivas, a fin de subsanar las deficiencias y omisiones para la estricta observancia de las disposiciones de esta Ley u otras leyes. Lo anterior sin perjuicio de que se adopten otras medidas y se finquen las responsabilidades a que hubiere lugar.
+
+*Artículo reformado DOF 01-03-2019*
 
 #### ARTICULO 67.
 
-En aquellas empresas en las que participa la Administración Pública Federal con la suscripción del 25% al 50% del capital, diversas a las señaladas en el artículo 29 de esta Ley, se vigilarán las inversiones de la Federación o en su caso del Distrito Federal, a través del Comisario que se designe por la Secretaría de la Función Pública y el ejercicio de los derechos respectivos se hará por conducto de la dependencia correspondiente en los términos del artículo 33 de esta Ley.
+En aquellas empresas en las que participa la Administración Pública Federal con la suscripción del 25% al 50% del capital, diversas a las señaladas en el artículo 29 de esta Ley, se vigilarán las inversiones de la Federación o en su caso de la Ciudad de México, a través de la Comisaria o Comisario que se designe por la Secretaría de la Función Pública y el ejercicio de los derechos respectivos se hará por conducto de la dependencia correspondiente en los términos del artículo 33 de esta Ley.
 
-*Artículo reformado DOF 09-04-2012*
+*Artículo reformado DOF 09-04-2012, 01-03-2019*
 
 #### ARTICULO 68.
 
@@ -1118,3 +1186,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Mariana Arámbula Meléndez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley Federal de las Entidades Paraestatales.
+
+*Publicado en el Diario Oficial de la Federación el 1 de marzo de 2019*
+
+**Artículo Único.-** Se reforman los artículos 15, fracciones V, VI y VII; 17; 18; 19, párrafo primero y las fracciones I, II y V; 20; 21, párrafo primero y fracciones I y II; 22, párrafos primero y último; 23; 24, párrafo segundo; 25, fracciones II y III; 35, párrafo segundo; 37; 40, párrafo segundo; 42; 43, párrafo primero; 54; 57, párrafo segundo; 58, fracciones V, VII, XI, XII y XV; 59, párrafo primero y fracción II; 60; 61, fracción II; 62, fracción I y III; 63, párrafo primero; 66 y 67 de la Ley Federal de las Entidades Paraestatales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente a su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas aquellas disposiciones legales, estatutarias o administrativas que se opongan al presente Decreto.
+
+Ciudad de México, a 7 de febrero de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Héctor René Cruz Aparicio, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de febrero de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
