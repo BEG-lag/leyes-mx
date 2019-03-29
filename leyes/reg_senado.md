@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2018-05-23
+last_reform_dof: 2019-03-29
 articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_230518.doc
-archived: https://web.archive.org/web/20181105071836/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_230518.doc
-source_sha256: a9b12a30a7f094653b9f7e3038d48fd8484fba8e188ba874a260c44da9ea1f4d
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_290319.doc
+archived: https://web.archive.org/web/20190711024531/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_290319.doc
+source_sha256: b3985f7f5a35294effbd57b4b6349272153feeb9d6a161bd43b33e004b4e3c55
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 23-05-2018
+Última reforma publicada DOF 29-03-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -1301,13 +1301,23 @@ IV. Concluidas las intervenciones se consulta al Pleno si es de aprobarse o no l
 
 ##### Artículo 123.
 
-1\. Las comisiones ordinarias no tienen menos de tres ni más de quince integrantes.
+1\. Las comisiones ordinarias estarán conformadas por no menos de tres ni más de quince integrantes.
+
+*Numeral reformado DOF 29-03-2019*
 
 2\. Para efectos del número de comisiones ordinarias en las que participa cada senador, no se considera la pertenencia a comisiones especiales, bicamarales y comités.
 
 3\. La Junta, en la medida de lo posible, da preferencia en la selección de comisiones a los grupos parlamentarios cuyo número de integrantes les impide participar en todas las de carácter ordinario.
 
 4\. Los senadores que no integran grupo parlamentario son considerados, cuando sea factible, para formar parte en las comisiones ordinarias de su interés. Para ello lo solicitan oportunamente por escrito a la Junta.
+
+5\. Se podrá incrementar el número de miembros de las comisiones ordinarias, tomando en cuenta lo dispuesto en el numeral 2 del artículo 104 de la Ley y del numeral 3 de este artículo, siempre que haya Acuerdo de la mayoría de los integrantes de la Junta y sea aprobado por el Pleno.
+
+*Numeral adicionado DOF 29-03-2019*
+
+6\. Ningún senador pertenecerá a más de cinco comisiones ordinarias, salvo Acuerdo de la Junta.
+
+*Numeral adicionado DOF 29-03-2019*
 
 ##### Artículo 124.
 
@@ -3630,3 +3640,17 @@ Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presiden
 **SEGUNDO.-** Se derogan todas las disposiciones que contravengan el presente Decreto.
 
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Rúbrica.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 123 del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 29 de marzo de 2019*
+
+**ARTÍCULO ÚNICO.** Se reforma el numeral 1, y se adicionan los numerales 5 y 6 al artículo 123 del Reglamento del Senado de la República, para quedar como sigue:
+
+………
+
+**TRANSITORIO**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de marzo de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Rúbrica.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbrica.
