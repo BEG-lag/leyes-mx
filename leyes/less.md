@@ -3,12 +3,12 @@ title: Ley de la Economía Social y Solidaria
 abbreviation: LESS
 slug: less
 published_dof: 2012-05-23
-last_reform_dof: 2015-12-30
+last_reform_dof: 2019-04-12
 articles: 58
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_301215.doc
-archived: https://web.archive.org/web/20181105065414/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_301215.doc
-source_sha256: e170be239149227676691fdd88f762031af0c1d5052d717317f061ca1db31478
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LESS_120419.doc
+archived: https://web.archive.org/web/20190711024115/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LESS_120419.doc
+source_sha256: f002935c83773918f8ea0d415417a8d302fa4f90104ec0e2c44ec2921b93a11e
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/less.htm
 history_since: 2012-05-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2012
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-12-2015
+Última reforma publicada DOF 12-04-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -165,7 +165,9 @@ Los Organismos del Sector podrán acogerse y disfrutar de los apoyos y estímulo
 
 Son fines del Sector Social de la Economía:
 
-I. Promover el desarrollo integral del ser humano;
+I. Promover los valores de los Derechos Humanos, de la inclusión social y en general, el desarrollo integral del ser humano;
+
+*Fracción reformada DOF 12-04-2019*
 
 II. Contribuir al desarrollo socioeconómico del país, participando en la producción, distribución y consumo de bienes y servicios socialmente necesarios;
 
@@ -233,13 +235,17 @@ XI. Transparencia;
 
 *Fracción reformada DOF 11-06-2013*
 
-XII. Confianza, y
+XII. Confianza;
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 12-04-2019*
 
-XIII. Autogestión.
+XIII. Autogestión, e
 
-*Fracción adicionada DOF 11-06-2013*
+*Fracción adicionada DOF 11-06-2013. Reformada DOF 12-04-2019*
+
+XIV. Inclusión Social.
+
+*Fracción adicionada DOF 12-04-2019*
 
 #### Artículo 11.
 
@@ -944,3 +950,19 @@ Con la finalidad de verificar el cumplimiento de las políticas públicas de fom
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Ernestina Godoy Ramos, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintitrés de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía.
+
+*Publicado en el Diario Oficial de la Federación el 12 de abril de 2019*
+
+**Artículo Único.-** Se reforma la fracción I del artículo 8o., y se adiciona una fracción XIV al artículo 10 de la Ley de la Economía Social y Solidaria, Reglamentaria del Párrafo Octavo del Artículo 25 de la Constitución Política de los Estados Unidos Mexicanos, en lo referente al sector social de la economía, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 26 de febrero de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Lizeth Sánchez García, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
