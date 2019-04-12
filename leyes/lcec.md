@@ -3,12 +3,11 @@ title: Ley de Cámaras Empresariales y sus Confederaciones
 abbreviation: LCEC
 slug: lcec
 published_dof: 2005-01-20
-last_reform_dof: 2009-06-09
+last_reform_dof: 2019-04-12
 articles: 45
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC.doc
-archived: https://web.archive.org/web/20181105065237/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LCEC.doc
-source_sha256: d4e310012945e63206c989ed01768c3bc68503ce54d0801fb80dee2324d8fcd8
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LCEC_120419.doc
+source_sha256: e4e889b29b2961dfb766e4ff28587e52c1b4a0a412bc4502d168dc53c0f8914a
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcec.htm
 history_since: 2005-01-20
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-06-2009
+Última reforma publicada DOF 12-04-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -163,9 +162,17 @@ XI. Participar con el gobierno en el diseño y divulgación de las estrategias d
 
 XII. Promover, orientar e impartir capacitación sobre la realización de toda clase de trámites administrativos obligatorios ante toda clase de autoridades administrativas con las que se pueda tener ingerencia por virtud de la actividad empresarial y comercial que desempeñan sus afiliados, con la finalidad de generar una cultura social de responsabilidad y observancia de la legislación que regulan sus actividades como sector productivo;
 
-XIII. Defender los intereses particulares de las empresas afiliadas a solicitud expresa de éstas, y
+XIII. Defender los intereses particulares de las empresas afiliadas a solicitud expresa de éstas;
 
-XIV. Llevar a cabo las demás actividades que se deriven de su naturaleza, de sus Estatutos y las que les señalen otros ordenamientos legales.
+*Fracción reformada DOF 12-04-2019*
+
+XIV. Promover entre sus afiliados principios éticos que prevengan acciones de corrupción con las dependencias de los tres niveles de gobierno y demás dependencias del sector público, y
+
+*Fracción adicionada DOF 12-04-2019*
+
+XV. Llevar a cabo las demás actividades que se deriven de su naturaleza, de sus Estatutos y las que les señalen otros ordenamientos legales.
+
+*Fracción recorrida DOF 12-04-2019*
 
 #### Artículo 8.
 
@@ -822,3 +829,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 30 de abril de 2009.- Dip. Cesar Horacio Duarte Jaquez, Presidente.- Sen. Gustavo Enrique Madero Muñoz, Presidente.- Dip. Maria Eugenia Jimenez Valenzuela, Secretaria.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a cuatro de junio de dos mil nueve.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Lic. Fernando Francisco Gómez Mont Urueta.- Rúbrica.
+
+### DECRETO por el que se adiciona la fracción XIV al artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones.
+
+*Publicado en el Diario Oficial de la Federación el 12 de abril de 2019*
+
+**Artículo Único.-** Se adiciona la fracción XIV, recorriéndose la actual XIV para pasar a ser XV, al artículo 7 de la Ley de Cámaras Empresariales y sus Confederaciones, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de febrero de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Mariana Dunyaska García Rojas, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
