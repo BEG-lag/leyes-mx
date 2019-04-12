@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2018-06-20
+last_reform_dof: 2019-04-12
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_200618.doc
-archived: https://web.archive.org/web/20181105064301/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_200618.doc
-source_sha256: a4cc720cda90f11e4d31f63ef1db65937c776e674f8c5f4944f046368d63e853
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_120419.doc
+archived: https://web.archive.org/web/20190711031547/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_120419.doc
+source_sha256: 182cb92960904d2b39bb10f0b38e8335495281f0e16e1b358f81aad812836273
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-06-2018
+Última reforma publicada DOF 12-04-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1315,7 +1315,9 @@ En concordancia con las atribuciones conferidas en la Ley Orgánica de la Admini
 
 La política de financiamiento para el desarrollo rural sustentable se orientará a establecer un sistema financiero múltiple en sus modalidades, instrumentos, instituciones y agentes, que permita a los productores de todos los estratos y a sus organizaciones económicas y empresas sociales disponer de recursos financieros adaptados, suficientes, oportunos y accesibles para desarrollar exitosamente sus actividades económicas.
 
-Tendrán preferencia los pequeños productores y agentes económicos con bajos ingresos, las zonas del país con menor desarrollo económico y social, los proyectos productivos rentables o los que sean altamente generadores de empleo, así como la integración y fortalecimiento de la banca social. Serán reconocidas como parte de la banca social, todas aquellas instituciones financieras no públicas que, sin fines de lucro, busquen satisfacer las necesidades de servicios financieros de los agentes de la sociedad rural, en los términos de la legislación aplicable.
+Tendrán preferencia los pequeños productores y agentes económicos con bajos ingresos, las zonas del país con menor desarrollo económico y social, los proyectos productivos rentables o los que sean altamente generadores de empleo, los que empleen tecnologías de mitigación y adaptación a los efectos del cambio climático, así como la integración y fortalecimiento de la banca social. Serán reconocidas como parte de la banca social, todas aquellas instituciones financieras no públicas, que sin fines de lucro, busquen satisfacer las necesidades de servicios financieros de los agentes de la sociedad rural, en los términos de la legislación aplicable.
+
+*Párrafo reformado DOF 12-04-2019*
 
 La Comisión Intersecretarial, con la participación del Consejo Mexicano, promoverá la integración del Sistema Nacional de Financiamiento Rural con la banca de desarrollo y la banca privada y social, las cuales desarrollarán sus actividades de manera concertada y coordinada.
 
@@ -2198,3 +2200,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 19 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el segundo párrafo del artículo 116 de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 12 de abril de 2019*
+
+**Artículo Único.** Se reforma el segundo párrafo del artículo 116 de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 5 de marzo de 2019.- Sen. Marti Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vazquez Alatorre, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
