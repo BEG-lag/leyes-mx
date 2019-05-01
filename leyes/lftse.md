@@ -3,12 +3,12 @@ title: Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del
 abbreviation: LFTSE
 slug: lftse
 published_dof: 1963-12-28
-last_reform_dof: 2018-06-22
+last_reform_dof: 2019-05-01
 articles: 175
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/111_220618.doc
-archived: https://web.archive.org/web/20181105062002/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111_220618.doc
-source_sha256: f828820b9d7fe55de404f968fe1547a9692bb11a4be38eacf9ed4ddb605f94b3
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/111_010519.doc
+archived: https://web.archive.org/web/20190711030024/http://www.diputados.gob.mx:80/LeyesBiblio/doc/111_010519.doc
+source_sha256: 2c8abdee76169557f3d2fb2a73c5745a0b10f72969f5e51af8d99de0f3b20ec0
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lftse.htm
 history_since: 2006-05-03
 ---
@@ -19,7 +19,7 @@ Nueva Ley Publicada en el Diario Oficial de la Federación el 28 de diciembre de
 
 TEXTO VIGENTE
 
-Ultima reforma publicada DOF 22-06-2018
+Ultima reforma publicada DOF 01-05-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -687,11 +687,21 @@ Los sindicatos son las asociaciones de trabajadores que laboran en una misma dep
 
 #### Artículo 68.
 
-En cada dependencia sólo habrá un sindicato. En caso de que concurran varios grupos de trabajadores que pretendan ese derecho, el Tribunal Federal de Conciliación y Arbitraje otorgará el reconocimiento al mayoritario.
+Se deroga.
+
+*Artículo derogado DOF 01-05-2019*
 
 #### Artículo 69.
 
-Todos los trabajadores tienen derecho a formar parte del sindicato correspondiente, pero una vez que soliciten y obtengan su ingreso, no podrán dejar de formar parte de él, salvo que fueren expulsados.
+Todos los trabajadores tienen derecho a formar parte de un sindicato y a constituir sindicatos, sin necesidad de autorización previa.
+
+El trabajador ejercerá en todo momento de su libertad de adhesión o separación en un sindicato.
+
+Asimismo, a nadie se le puede obligar a formar parte de un sindicato, a no formar parte de él o a permanecer en el mismo.
+
+La elección de las directivas sindicales se hará mediante voto personal, libre, directo y secreto de los afiliados, previa convocatoria que se emitirá con una anticipación no menor a quince días y que se difundirá entre todos los miembros del sindicato. El sindicato deberá notificar la convocatoria al Tribunal Federal de Conciliación y Arbitraje con la misma anticipación, el cual podrá verificar el procedimiento de elección por conducto de los servidores públicos o fedatarios que designe para tal efecto. Las elecciones que no cumplan estos requisitos serán nulas.
+
+*Artículo reformado DOF 01-05-2019*
 
 #### Artículo 70.
 
@@ -699,7 +709,9 @@ Los trabajadores de confianza no podrán formar parte de los sindicatos. Cuando 
 
 #### Artículo 71.
 
-Para que se constituya un sindicato, se requiere que lo formen veinte trabajadores o más, y que no exista dentro de la dependencia otra agrupación sindical que cuente con mayor número de miembros.
+Para que se constituya un sindicato, se requiere que lo formen veinte trabajadores de una misma dependencia.
+
+*Artículo reformado DOF 01-05-2019*
 
 #### Artículo 72.
 
@@ -717,7 +729,9 @@ El Tribunal Federal de Conciliación y Arbitraje, al recibir la solicitud de reg
 
 #### Artículo 73.
 
-El registro de un sindicato se cancelará por disolución del mismo o cuando se registre diversa agrupación sindical que fuere mayoritaria. La solicitud de cancelación podrá hacerse por persona interesada y el Tribunal, en los casos de conflicto entre dos organizaciones que pretendan ser mayoritarias, ordenará desde luego el recuento correspondiente y resolverá de plano.
+El registro de un sindicato se cancelará por la disolución del mismo. La solicitud de cancelación podrá hacerse por persona interesada y el Tribunal.
+
+*Artículo reformado DOF 01-05-2019*
 
 #### Artículo 74.
 
@@ -745,7 +759,9 @@ IV.- Patrocinar y representar a sus miembros ante las autoridades y ante el Trib
 
 #### Artículo 78.
 
-Los sindicatos podrán adherirse a la Federación de Sindicatos de Trabajadores al Servicio del Estado, única central reconocida por el Estado.
+Los sindicatos podrán adherirse a las Federaciones de Sindicatos de Trabajadores, de acuerdo con sus normas internas.
+
+*Artículo reformado DOF 01-05-2019*
 
 #### Artículo 79.
 
@@ -753,13 +769,17 @@ Queda prohibido a los sindicatos:
 
 I.- Hacer propaganda de carácter religioso;
 
-II.- Ejercer la función de comerciantes, con fines de lucro.
+II. Ejercer la función de comerciante, con fines de lucro;
+
+*Fracción reformada DOF 01-05-2019*
 
 III.- Usar la violencia con los trabajadores libres para obligarlos a que se sindicalicen;
 
 IV.- Fomentar actos delictuosos contra personas o propiedades, y
 
-V.- Adherirse a organizaciones o centrales obreras o campesinas.
+V. Se deroga.
+
+*Fracción derogada DOF 01-05-2019*
 
 #### Artículo 80.
 
@@ -783,9 +803,11 @@ En los casos de violación a lo dispuesto en el Artículo 79, el Tribunal Federa
 
 #### Artículo 84.
 
-La Federación de Sindicatos de Trabajadores al Servicio del Estado se regirá por sus estatutos y, en lo conducente, por las disposiciones relativas a los sindicatos que señala esta Ley.
+Las Federaciones de Sindicatos se regirán por sus estatutos y, en lo conducente, por las disposiciones relativas a los sindicatos que señala esta Ley.
 
 En ningún caso podrá decretarse la expulsión de un sindicato del seno de la Federación.
+
+*Artículo reformado DOF 01-05-2019*
 
 #### Artículo 85.
 
@@ -1568,3 +1590,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del apartado B) del Artículo 123 Constitucional.
+
+*Publicado en el Diario Oficial de la Federación el 1 de mayo de 2019*
+
+**Artículo Único.-** Se reforma el párrafo primero del artículo 69; los artículos 71; 73; 78 y 84; se adicionan un párrafo segundo, tercero y cuarto al artículo 69; se deroga el artículo 68 y la fracción V del artículo 79 de la Ley Federal de los Trabajadores al Servicio del Estado, Reglamentaria del apartado B) del Artículo 123 Constitucional, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Ma. Sara Rocha Medina, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
