@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas
 abbreviation: LISSFAM
 slug: lissfam
 published_dof: 2003-07-09
-last_reform_dof: 2017-05-24
+last_reform_dof: 2019-05-07
 articles: 231
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_240517.doc
-archived: https://web.archive.org/web/20190212205443/http://www.diputados.gob.mx/LeyesBiblio/doc/84_240517.doc
-source_sha256: 751150998c2f5efe95b2aef390aaf1d26e53b4af483c7cad76ec4a6e16ffc3a3
-retrieved: 2019-02-12
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/84_070519.doc
+archived: https://web.archive.org/web/20190711031902/http://www.diputados.gob.mx:80/LeyesBiblio/doc/84_070519.doc
+source_sha256: 3edffed588defd5ae30107eb9bd5478ea3548113d356f8473c5fd8bd7728b438
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissfam.htm
 history_since: 2006-05-08
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de julio de 2003
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 24-05-2017
+Última reforma publicada DOF 07-05-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1757,6 +1757,14 @@ El personal militar femenino y la esposa o la concubina en su caso, del individu
 
 El personal militar femenino tendrá derecho a disfrutar de un mes de licencia anterior a la fecha probable del parto, que se fijará de acuerdo con la consulta prenatal, y de dos meses posteriores al mismo para la atención del infante. En ambos casos con goce de haberes.
 
+A solicitud expresa del personal militar femenino, previa autorización escrita del médico responsable de la paciente y tomando en cuenta la naturaleza del trabajo que desempeñe, se podrá transferir hasta medio mes de licencia anterior a la fecha probable del parto para después del mismo.
+
+*Párrafo adicionado DOF 07-05-2019*
+
+La licencia posterior al parto aumentará dos meses adicionales, en caso de que los hijos hayan nacido con cualquier tipo de discapacidad o requieran atención médica hospitalaria, previa presentación del certificado o dictamen correspondiente expedido por médicos militares o navales especialistas en servicio activo.
+
+*Párrafo adicionado DOF 07-05-2019*
+
 #### Artículo 153.
 
 Los familiares de un militar en activo o en situación de retiro comprendidos en el artículo 142 de esta Ley y los pensionistas, tendrán derecho a que se les proporcione gratuitamente el servicio médico.
@@ -3065,7 +3073,7 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 
 ### DECRETO por el que se adiciona el artículo 108 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
 
-*Publicado en el Diario Oficial de la Federación el 24 de mayo e 2017*
+*Publicado en el Diario Oficial de la Federación el 24 de mayo de 2017*
 
 **Artículo Único.** Se adiciona un párrafo segundo a la fracción IV del artículo 108 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
 
@@ -3080,3 +3088,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 4 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecinueve de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan dos párrafos al artículo 152 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas.
+
+*Publicado en el Diario Oficial de la Federación el 7 de mayo de 2019*
+
+**Artículo Único.-** Se adicionan dos párrafos al artículo 152 de la Ley del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 28 de marzo de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
