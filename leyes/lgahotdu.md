@@ -3,21 +3,23 @@ title: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrol
 abbreviation: LGAHOTDU
 slug: lgahotdu
 published_dof: 2016-11-28
-last_reform_dof: null
+last_reform_dof: 2019-05-14
 articles: 119
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_281116.doc
-archived: https://web.archive.org/web/20190120032139/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_281116.doc
-source_sha256: 517a2c828ac13b3a4f3cfd3061f5c86ba31be296d47a9877a99cf1603966751d
-retrieved: 2019-01-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_140519.doc
+archived: https://web.archive.org/web/20190711024211/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_140519.doc
+source_sha256: 94f185b412c7ce3261b5a9dd84860e417c1197b119483f55e70caf2fb61b5eaa
+retrieved: 2019-07-11
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm
 history_since: 2016-11-28
 ---
 
 # LEY GENERAL DE ASENTAMIENTOS HUMANOS, ORDENAMIENTO TERRITORIAL Y DESARROLLO URBANO
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 28 de noviembre de 2016
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 28 de noviembre de 2016
+Última reforma publicada DOF 14-05-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -219,7 +221,9 @@ Las atribuciones en materia de ordenamiento territorial, asentamientos humanos, 
 
 #### Artículo 8.
 
-Corresponden a la Federación, a través de la Secretaría, las atribuciones siguientes:
+Corresponden a la federación, a través de la Secretaría las atribuciones siguientes:
+
+*Párrafo reformado DOF 14-05-2019*
 
 I. Formular y conducir la política nacional de asentamientos humanos, así como el ordenamiento territorial, en coordinación con otras dependencias de la Administración Pública Federal;
 
@@ -237,7 +241,9 @@ VII. Elaborar, apoyar y ejecutar programas que tengan por objeto satisfacer las 
 
 VIII. Planear, diseñar, promover y evaluar mecanismos de financiamiento para el Desarrollo Regional, urbano, y rural, con la participación que corresponda a las dependencias y entidades de la Administración Pública Federal, de los gobiernos de las entidades federativas, de los municipios que sean competentes, y las Demarcaciones Territoriales, así como a las instituciones de crédito y de los diversos grupos sociales;
 
-IX. Promover la construcción de obras de infraestructura y equipamiento para el Desarrollo Regional, urbano, y rural, en coordinación con los gobiernos estatales, municipales y las Demarcaciones Territoriales, y con la participación de los sectores social y privado, impulsando el acceso de todos y todas a los servicios, beneficios y prosperidad que ofrecen las ciudades;
+IX. Promover y ejecutar la construcción de obras de infraestructura y equipamiento para el Desarrollo Regional, urbano y rural, en coordinación con los gobiernos estatales, municipales y las Demarcaciones Territoriales, y con la participación de los sectores social y privado, impulsando el acceso de todos y todas a los servicios, beneficios y prosperidad que ofrecen las ciudades;
+
+*Fracción reformada DOF 14-05-2019*
 
 X. Formular y ejecutar el programa nacional de ordenamiento territorial y desarrollo urbano, así como promover, controlar y evaluar su cumplimiento;
 
@@ -1660,3 +1666,21 @@ Asimismo, las entidades federativas deberán realizar las previsiones y adecuaci
 Ciudad de México, a 13 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticinco de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la fracción XX del artículo 41 de la Ley Orgánica de la Administración Pública Federal y la fracción IX del artículo 8 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.
+
+*Publicado en el Diario Oficial de la Federación el 14 de mayo de 2019*
+
+**Artículo Segundo.-** Se reforma la fracción IX del artículo 8 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 30 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de mayo de dos mil diecinueve.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
