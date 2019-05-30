@@ -3,12 +3,17 @@ title: Ley de Seguridad Interior
 abbreviation: LSINT
 slug: lsint
 published_dof: 2017-12-21
-last_reform_dof: null
+last_reform_dof: 2019-05-30
+last_decree_dof: null
+status: invalidada
+status_since: 2018-11-15
+status_note: Declaración de invalidez total de esta Ley por Sentencia de la SCJN, notificada al Congreso de la Unión para efectos jurídicos 15-11-2018 y publicada DOF 30-05-2019
 articles: 34
 source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSInt_300519.doc
 source_sha256: 10723fe5f7acdc70a2699282a607394335c9d5f3d68592845c9e68bcb3e85bfa
-retrieved: 2026-12-18
+retrieved: 2026-12-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsint.htm
+history_since: 2017-12-21
 ---
 
 # LEY DE SEGURIDAD INTERIOR
