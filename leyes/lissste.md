@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2018-06-22
-articles: 257
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_220618.doc
-archived: https://web.archive.org/web/20181105070229/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_220618.doc
-source_sha256: 0f7c9dfdec258d3e8eab3fcf4121445572afd435f93f0a9e62580547e9780066
-retrieved: 2018-11-05
+last_reform_dof: 2019-06-04
+articles: 258
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_040619.doc
+archived: https://web.archive.org/web/20190710185609/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_040619.doc
+source_sha256: c8317a2605a77f8ecf8de864a6a3864bca699d450ed704aaf46a27f27d8d34e8
+retrieved: 2019-07-10
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-06-2018
+Última reforma publicada DOF 04-06-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -510,6 +510,30 @@ La licencia será continua o discontinua, una sola vez cada año contado a parti
 Si al concluir el periodo de cincuenta y dos semanas previsto en el párrafo tercero del presente artículo el Trabajador sigue enfermo, el Instituto prorrogará su tratamiento hasta por cincuenta y dos semanas más, previo dictamen médico. De estas últimas el Instituto sólo cubrirá el subsidio a que se refiere el párrafo anterior hasta por veintiséis semanas.
 
 A más tardar, al concluir el segundo periodo de cincuenta y dos semanas, el Instituto deberá dictaminar sobre la procedencia de la invalidez del Trabajador, que lo hiciere sujeto de una Pensión en los términos de la presente Ley. Si al declararse esta invalidez el Trabajador no reúne los requisitos para tener derecho a una Pensión por invalidez, podrá optar por retirar en una sola exhibición, el saldo de su Cuenta Individual, en el momento que lo desee.
+
+##### Artículo 37 Bis.
+
+Para los casos de madres o padres trabajadores asegurados, cuyos hijos de hasta dieciséis años hayan sido diagnosticados por el Instituto con cáncer de cualquier tipo, podrán gozar de una licencia por cuidados médicos de los hijos para ausentarse de sus labores en caso de que el niño, niña o adolescente diagnosticado requiera de descanso médico en los periodos críticos de tratamiento o de hospitalización durante el tratamiento médico, de acuerdo a la prescripción del médico tratante, incluyendo, en su caso, el tratamiento destinado al alivio del dolor y los cuidados paliativos por cáncer avanzado.
+
+El Instituto podrá expedir a alguno de los padres trabajadores asegurados, que se situé en el supuesto previsto en el párrafo que antecede, una constancia que acredite el padecimiento oncológico y la duración del tratamiento respectivo, a fin de que el patrón o patrones de éstos tengan conocimiento de tal licencia.
+
+La licencia expedida por el Instituto al padre o madre trabajador asegurado, tendrá una vigencia de uno y hasta veintiocho días. Podrán expedirse tantas licencias como sean necesarias durante un periodo máximo de tres años sin que excedan trescientos sesenta y cuatro días de licencia, mismos que no necesariamente deberán ser continuos.
+
+Los padres o madres trabajadoras asegurados ubicados en el supuesto establecido en los párrafos que anteceden y que hayan cubierto por lo menos treinta cotizaciones semanales en el periodo de doce meses anteriores a la fecha del diagnóstico por los servicios médicos institucionales, y en caso de no cumplir con este periodo, tener al menos registrada cincuenta y dos semanas de cotización inmediatas previas al inicio de la licencia, gozarán de un subsidio equivalente al sesenta por ciento del último salario diario de cotización registrado por el patrón.
+
+La licencia a que se refiere el presente artículo, únicamente podrá otorgarse a petición de parte, ya sea al padre o madre que tenga a su cargo el ejercicio de la patria potestad, la guarda y custodia del menor. En ningún caso se podrá otorgar dicha licencia a ambos padres trabajadores del menor diagnosticado.
+
+Las licencias otorgadas a padres o madres trabajadores previstas en el presente artículo, cesarán:
+
+I. Cuando el menor no requiera de hospitalización o de reposo médico en los periodos críticos del tratamiento;
+
+II. Por ocurrir el fallecimiento del menor;
+
+III. Cuando el menor cumpla dieciséis años;
+
+IV. Cuando el ascendiente que goza de la licencia, sea contratado por un nuevo patrón.
+
+*Artículo adicionado DOF 04-06-2019*
 
 ##### Artículo 38.
 
@@ -3292,3 +3316,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones de la Ley del Seguro Social, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado y de la Ley Federal del Trabajo.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2019*
+
+**Artículo Segundo.-** Se adiciona un artículo 37 Bis a la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Los recursos para el ejercicio 2019 se obtendrán de los apartados precisados en el presente Decreto y posteriormente los recursos que se requieran deberán ser garantizados, etiquetados y provisionados con anterioridad por la Secretaría de Hacienda y Crédito Público en los Presupuestos de Egresos de la Federación de los ejercicios que correspondan, y en el entendido de que la implementación de tal programa no impactará de forma alguna las cuotas obrero-patronales recabadas por los Institutos de Seguridad Social del Gobierno Federal.
+
+Ciudad de México, a 29 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
