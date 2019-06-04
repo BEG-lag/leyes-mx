@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2018-06-22
+last_reform_dof: 2019-06-04
 articles: 491
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_220618.doc
-archived: https://web.archive.org/web/20180820090752/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_220618.doc
-source_sha256: 3436bce7007b47ec94d7429a8020c79ad85e2ef84b0e3c003a854cd9e86eeffc
-retrieved: 2018-08-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_040619.doc
+archived: https://web.archive.org/web/20200113113713/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_040619.doc
+source_sha256: c912c5a175c3274feca5a6dc27b04540e09b98fd853b633e7aa3aa9a7ecd5813
+retrieved: 2020-01-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-06-2018
+Última reforma publicada DOF 04-06-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1357,7 +1357,9 @@ Las utilidades sólo podrán repartirse después de aprobado el balance general,
 
 ##### Artículo 40.
 
-La administración de las instituciones de banca de desarrollo estará encomendada a un consejo directivo y a un director general, en los términos de sus propias leyes orgánicas.
+La administración de las instituciones de banca de desarrollo estará encomendada a un consejo directivo, cuyos consejeros independientes deberán integrarse de forma paritaria, y a una dirección general, en los términos de sus propias leyes orgánicas.
+
+*Párrafo reformado DOF 04-06-2019*
 
 El consejo directivo deberá contar con un comité de auditoría, que tendrá carácter consultivo. La Comisión Nacional Bancaria y de Valores establecerá, mediante disposiciones de carácter general, las atribuciones que, como mínimo, deberá ejercer dicho comité de auditoría, así como la forma en que el propio comité deberá quedar integrado, la periodicidad de sus sesiones y la oportunidad y suficiencia de la información que deba considerar.
 
@@ -1592,6 +1594,10 @@ A efecto de que los innovadores y creadores a quienes les presten servicios las 
 ##### Artículo 44 Bis 4.
 
 Las instituciones de banca de desarrollo deberán promover la igualdad entre hombres y mujeres y fomentar la inclusión financiera de niños y jóvenes, adoptando una perspectiva de género en sus productos y servicios.
+
+Las instituciones de banca de desarrollo, los fideicomisos públicos constituidos por el Gobierno Federal para el fomento económico que realicen actividades financieras, y la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero, deberán procurar y priorizar, dentro de los recursos destinados a la oferta de productos y servicios financieros, programas y proyectos que atiendan las necesidades específicas de las mujeres en materia de ahorro, inversión, crédito y mecanismos de protección.
+
+*Párrafo adicionado DOF 04-06-2019*
 
 *Artículo adicionado DOF 10-01-2014*
 
@@ -8937,3 +8943,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Ernestina Godoy Ramos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 40 y se adiciona un segundo párrafo al artículo 44 Bis 4 de la Ley de Instituciones de Crédito.
+
+*Publicado en el Diario Oficial de la Federación el 4 de junio de 2019*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 40 y se adiciona un segundo párrafo al artículo 44 Bis 4 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** A partir de la entrada en vigor del presente Decreto, las instituciones de banca de desarrollo deberán dar cumplimiento a la integración paritaria de sus consejeros independientes de manera progresiva. De forma que, en tanto no se alcance la paridad, cuando sea necesario nombrar un nuevo miembro de consejo directivo, se deberá elegir a una persona del género que tiene menor representación.
+
+**Tercero.-** Los sujetos obligados deberán cumplir con las obligaciones a que se refiere el artículo 44 Bis 4 a partir del siguiente año fiscal.
+
+Ciudad de México, a 30 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Lizeth Sánchez García, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
