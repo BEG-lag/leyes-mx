@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2018-06-20
-articles: 158
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_200618.doc
-archived: https://web.archive.org/web/20181105065938/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_200618.doc
-source_sha256: fca029e697a6e3d2e7c4dc3bae256d99e27be30e21458f3c05d414b90b6c9564
-retrieved: 2018-11-05
+last_reform_dof: 2019-06-04
+articles: 174
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_040619.doc
+archived: https://web.archive.org/web/20190710185553/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_040619.doc
+source_sha256: 43101e55319d492a335d4353fb34b2ba54813293a1db7c7c76c19968cf989e18
+retrieved: 2019-07-10
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 20-06-2018
+Última reforma publicada DOF 04-06-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -43,7 +43,9 @@ LEY GENERAL DE LOS DERECHOS DE NIÑAS, NIÑOS Y ADOLESCENTES
 
 La presente Ley es de orden público, interés social y observancia general en el territorio nacional, y tiene por objeto:
 
-I. Reconocer a niñas, niños y adolescentes como titulares de derechos, de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad; en los términos que establece el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos;
+I. Reconocer a niñas, niños y adolescentes como titulares de derechos, con capacidad de goce de los mismos, de conformidad con los principios de universalidad, interdependencia, indivisibilidad y progresividad; en los términos que establece el artículo 1o. de la Constitución Política de los Estados Unidos Mexicanos;
+
+*Fracción reformada DOF 03-06-2019*
 
 II. Garantizar el pleno ejercicio, respeto, protección y promoción de los derechos humanos de niñas, niños y adolescentes conforme a lo establecido en la Constitución Política de los Estados Unidos Mexicanos y en los tratados internacionales de los que el Estado mexicano forma parte;
 
@@ -65,7 +67,9 @@ II. Promover la participación, tomar en cuenta la opinión y considerar los asp
 
 III. Establecer mecanismos transparentes de seguimiento y evaluación de la implementación de políticas, programas gubernamentales, legislación y compromisos derivados de tratados internacionales en la materia.
 
-El interés superior de la niñez deberá ser considerado de manera primordial en la toma de decisiones sobre una cuestión debatida que involucre niñas, niños y adolescentes. Cuando se presenten diferentes interpretaciones, se elegirá la que satisfaga de manera más efectiva este principio rector.
+El interés superior de la niñez deberá ser considerado de manera primordial en la toma de decisiones sobre una cuestión debatida que involucre niñas, niños y adolescentes. Cuando se presenten diferentes interpretaciones, se atenderá a lo establecido en la Constitución y en los tratados internacionales de que México forma parte.
+
+*Párrafo reformado DOF 03-06-2019*
 
 Cuando se tome una decisión que afecte a niñas, niños o adolescentes, en lo individual o colectivo, se deberán evaluar y ponderar las posibles repercusiones a fin de salvaguardar su interés superior y sus garantías procesales.
 
@@ -149,7 +153,9 @@ XXIX. Tratados Internacionales: Los tratados internacionales vigentes en materia
 
 ##### Artículo 5.
 
-Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad.
+Son niñas y niños los menores de doce años, y adolescentes las personas de entre doce años cumplidos y menos de dieciocho años de edad. Para efectos de los tratados internacionales y la mayoría de edad, son niños los menores de dieciocho años de edad.
+
+*Párrafo reformado DOF 03-06-2019*
 
 Cuando exista la duda de si se trata de una persona mayor de dieciocho años de edad, se presumirá que es adolescente. Cuando exista la duda de si se trata de una persona mayor o menor de doce años, se presumirá que es niña o niño.
 
@@ -181,9 +187,17 @@ XI. La autonomía progresiva;
 
 XII. El principio pro persona;
 
-XIII. El acceso a una vida libre de violencia, y
+XIII. El acceso a una vida libre de violencia;
 
-XIV. La accesibilidad.
+*Fracción reformada DOF 03-06-2019*
+
+XIV. La accesibilidad, y
+
+*Fracción reformada DOF 03-06-2019*
+
+XV. El derecho al adecuado desarrollo evolutivo de la personalidad.
+
+*Fracción adicionada DOF 03-06-2019*
 
 ##### Artículo 7.
 
@@ -221,7 +235,9 @@ Es obligación de toda persona que tenga conocimiento de casos de niñas, niños
 
 Para efectos de la presente Ley son derechos de niñas, niños y adolescentes, de manera enunciativa más no limitativa, los siguientes:
 
-I. Derecho a la vida, a la supervivencia y al desarrollo;
+I. Derecho a la vida, a la paz, a la supervivencia y al desarrollo;
+
+*Fracción reformada DOF 04-06-2019*
 
 II. Derecho de prioridad;
 
@@ -267,7 +283,9 @@ Las autoridades federales, de las entidades federativas, municipales y de las de
 
 *Párrafo reformado DOF 23-06-2017*
 
-### Capítulo Primero · Del Derecho a la Vida, a la Supervivencia y al Desarrollo
+### Capítulo Primero · Del Derecho a la Vida, a la Paz, a la Supervivencia y al Desarrollo
+
+*Denominación del Capítulo reformada DOF 04-06-2019*
 
 ##### Artículo 14.
 
@@ -283,7 +301,9 @@ Niñas, niños y adolescentes deberán disfrutar de una vida plena en condicione
 
 ##### Artículo 16.
 
-Niñas, niños y adolescentes tienen derecho a no ser privados de la vida bajo ninguna circunstancia, ni ser utilizados en conflictos armados o violentos.
+Niñas, niños y adolescentes tienen derecho a la paz, a no ser privados de la vida en ninguna circunstancia, ni ser utilizados en conflictos armados o violentos.
+
+*Artículo reformado DOF 04-06-2019*
 
 ### Capítulo Segundo · Del Derecho de Prioridad
 
@@ -345,9 +365,9 @@ Niñas, niños y adolescentes no podrán ser separados de las personas que ejerz
 
 Los casos en que las personas que ejerzan la patria potestad, por extrema pobreza o por necesidad de ganarse el sustento lejos del lugar de residencia, tengan dificultades para atender a niñas, niños y adolescentes de manera permanente, no serán considerados como supuestos de exposición o estado de abandono, siempre que los mantengan al cuidado de otras personas, libres de violencia y provean su subsistencia.
 
-Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, están obligadas a establecer políticas de fortalecimiento familiar para evitar la separación de niñas, niños y adolescentes de quienes ejerzan la patria potestad, tutela o guarda y custodia.
+Las autoridades federales, de las entidades federativas y municipales, en el ámbito de sus respectivas competencias, establecerán políticas de fortalecimiento familiar para evitar la separación de niñas, niños y adolescentes de su entorno familiar y para que, en su caso, sean atendidos a través de las medidas especiales de protección que dispone el artículo 26.
 
-*Párrafo reformado DOF 23-06-2017*
+*Párrafo reformado DOF 23-06-2017, 03-06-2019*
 
 ##### Artículo 23.
 
@@ -379,11 +399,17 @@ Cuando una niña, niño o adolescente sea trasladado o retenido ilícitamente en
 
 ##### Artículo 26.
 
-El Sistema Nacional DIF o los Sistemas de las Entidades, deberán otorgar medidas especiales de protección de niñas, niños y adolescentes que hayan sido separados de su familia de origen por resolución judicial.
+El Sistema Nacional DIF o los Sistemas de las Entidades, en coordinación con las Procuradurías de Protección, deberán otorgar medidas especiales de protección de niñas, niños y adolescentes que se encuentren en desamparo familiar.
 
-Las autoridades competentes garantizarán que reciban todos los cuidados que se requieran por su situación de desamparo familiar. En estos casos, de conformidad con la legislación civil aplicable, el Sistema Nacional DIF o los Sistemas de las Entidades, según sea el caso, se asegurarán de que niñas, niños y adolescentes:
+*Párrafo reformado DOF 03-06-2019*
 
-I. Sean ubicados con su familia extensa o ampliada para su cuidado, siempre que ello sea posible y no sea contrario a su interés superior;
+Las autoridades competentes garantizarán que reciban todos los cuidados que se requieran por su situación de desamparo familiar. En estos casos, el Sistema Nacional DIF o los Sistemas de las Entidades, así como las autoridades involucradas, según sea el caso, se asegurarán de que niñas, niños y adolescentes:
+
+*Párrafo reformado DOF 03-06-2019*
+
+I. Sean ubicados con su familia de origen, extensa o ampliada para su cuidado, siempre que ello sea posible y no sea contrario a su interés superior, y tengan con prontitud resuelta su situación jurídica para acceder a un proceso de adopción expedito, ágil, simple y guiado por su interés superior, aplicándose dicho proceso incluso cuando los adoptantes sean miembros de la familia de origen, siempre que ello sea posible y no sea contrario a su interés superior;
+
+*Fracción reformada DOF 03-06-2019*
 
 II. Sean recibidos por una familia de acogida como medida de protección, de carácter temporal, en los casos en los cuales ni los progenitores, ni la familia extensa de niñas, niños y adolescentes pudieran hacerse cargo;
 
@@ -393,11 +419,37 @@ IV. En el Sistema Nacional DIF, así como los Sistemas de las Entidades y Sistem
 
 V. Sean colocados, dadas las características específicas de cada caso, en acogimiento residencial brindado por centros de asistencia social el menor tiempo posible.
 
-Esta medida especial de protección tendrá carácter subsidiario, priorizando las opciones de cuidado en un entorno familiar.
+Estas medidas especiales de protección tendrán carácter subsidiario, priorizando las opciones de cuidado en un entorno familiar definitivo.
 
-La autoridad competente deberá tener en consideración el interés superior de la niñez para determinar la opción que sea más adecuada y, de ser el caso, restituirle su derecho a vivir en familia.
+*Párrafo reformado DOF 03-06-2019*
 
-El Sistema Nacional DIF y los Sistemas de las Entidades en todo momento serán responsables del seguimiento de la situación en la que se encuentren niñas, niños y adolescentes una vez que haya concluido el acogimiento.
+Los sistemas DIF y las Procuradurías de Protección deberán mantener estrecha comunicación entre sí, intercambiando información, a efecto de garantizar adecuadamente el interés superior de la niñez y el desarrollo evolutivo de formación de su personalidad, así como materializar su derecho a vivir en familia.
+
+*Párrafo reformado DOF 03-06-2019*
+
+Las autoridades administrativas y jurisdiccionales a nivel nacional y estatal, en el ámbito de sus respectivas competencias, dispondrán lo conducente a efecto de que niñas, niños y adolescentes vean restituido su derecho a vivir en familia y su derecho a recibir formación y protección de quien ejerce la patria potestad, la tutela, guardia o custodia, interpretando de manera sistemática y funcional la normatividad correspondiente, conforme al principio del interés superior de la niñez.
+
+*Párrafo reformado DOF 03-06-2019*
+
+Los certificados de idoneidad podrán ser expedidos, previa valoración técnica, por el Sistema Nacional DIF, los Sistemas de las Entidades o las Procuradurías de Protección, y serán válidos para iniciar el proceso de adopción en cualquier entidad federativa, independientemente de dónde hayan sido expedidos.
+
+*Párrafo adicionado DOF 03-06-2019*
+
+El proceso administrativo y jurisdiccional de adopción podrá realizarse en cualquier entidad federativa, con independencia de la ubicación física de la niña, niño o adolescente susceptible de ser adoptado.
+
+*Párrafo adicionado DOF 03-06-2019*
+
+Las autoridades competentes deberán tener en consideración el interés superior de la niñez al determinar la opción que sea más adecuada para restituirle su derecho a vivir en familia.
+
+*Párrafo adicionado DOF 03-06-2019*
+
+El Sistema Nacional DIF y los Sistemas de las Entidades, en coordinación con las Procuradurías de Protección, serán responsables del seguimiento de la situación en la que se encuentren niñas, niños y adolescentes una vez que haya concluido el acogimiento y, en su caso, la adopción.
+
+*Párrafo adicionado DOF 03-06-2019*
+
+Entre las medidas de seguimiento deberán estar los reportes realizados por los profesionales de trabajo social donde se aprecie la convivencia familiar y el desarrollo cotidiano de niñas, niños y adolescentes, en su entorno, con una periodicidad de seis meses durante tres años contados a partir de que la sentencia judicial de adopción quede firme, pudiendo ampliar el plazo excepcionalmente en caso de ser necesario, con base en el interés superior de la niñez. La intervención que represente el seguimiento será lo menos invasiva posible a efecto de no afectar el entorno familiar.
+
+*Párrafo adicionado DOF 03-06-2019*
 
 ##### Artículo 27.
 
@@ -427,19 +479,27 @@ Los procedimientos de adopción se desahogarán de conformidad con la legislaci�
 
 ##### Artículo 29.
 
-Corresponde al Sistema Nacional DIF, así como a los Sistemas de las Entidades y los Sistemas Municipales, en el ámbito de sus respectivas competencias:
+Corresponde al Sistema Nacional DIF, así como a los Sistemas de las Entidades y los Sistemas Municipales, en coordinación con las Procuradurías de Protección, en el ámbito de sus respectivas competencias:
+
+*Párrafo reformado DOF 03-06-2019*
 
 I. Prestar servicios de asesoría y asistencia jurídica a las personas que deseen asumir el carácter de familia de acogimiento pre-adoptivo de niñas, niños o adolescentes, así como su capacitación;
 
 II. Realizar evaluaciones sobre la idoneidad de las condiciones de quienes pretendan adoptar, y emitir los dictámenes correspondientes, así como formular las recomendaciones pertinentes al órgano jurisdiccional, y
 
-III. Contar con un sistema de información que permita registrar a las niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción, así como el listado de las personas solicitantes de adopción, adopciones concluidas e informar de manera trimestral a la Procuraduría de Protección Federal.
+III. Contar con un sistema de información y registro, permanentemente actualizado, que incluya niñas, niños y adolescentes cuya situación jurídica o familiar permita que sean susceptibles de adopción, solicitantes de adopción y aquellos que cuenten con certificado de idoneidad, adopciones concluidas desagregadas en nacionales e internacionales, así como niñas, niños y adolescentes adoptados, informando de cada actualización a la Procuraduría de Protección Federal. También se llevará un registro de las familias de acogida y de las niñas, niños y adolescentes acogidos por éstas.
+
+*Fracción reformada DOF 03-06-2019*
 
 ##### Artículo 30.
 
-En materia de adopciones, las leyes federales y de las entidades federativas deberán contener disposiciones mínimas que abarquen lo siguiente:
+En materia de adopción, todas las autoridades deberán observar lo siguiente:
 
-I. Prever que niñas, niños y adolescentes sean adoptados en pleno respeto de sus derechos, de conformidad con el principio de interés superior de la niñez;
+*Párrafo reformado DOF 03-06-2019*
+
+I. Garantizar que niñas, niños y adolescentes sean adoptados con pleno respeto de sus derechos, de conformidad con el principio de interés superior de la niñez, y no mediando intereses particulares o colectivos que se contrapongan al mismo;
+
+*Fracción reformada DOF 03-06-2019*
 
 II. Asegurar que se escuche y tome en cuenta la opinión de niñas, niños y adolescentes de acuerdo con su edad, desarrollo evolutivo, cognoscitivo y grado de madurez, en términos de la presente Ley;
 
@@ -447,13 +507,179 @@ III. Garantizar que se asesore jurídicamente, tanto a quienes consientan la ado
 
 IV. Disponer las acciones necesarias para verificar que la adopción no sea motivada por beneficios económicos para quienes participen en ella, y
 
-V. Las autoridades federales, de las entidades federativas, municipales y de las demarcaciones territoriales de la Ciudad de México, en el ámbito de sus respectivas competencias, velarán porque en los procesos de adopción se respeten las normas que los rijan.
+V. Garantizar que en los procesos de adopción se respeten las normas que los rijan de conformidad con lo dispuesto en esta ley;
 
-*Fracción reformada DOF 23-06-2017*
+*Fracción reformada DOF 23-06-2017, 03-06-2019*
+
+VI. Establecer medidas de protección a fin de evitar presiones indebidas y coacción a las familias de origen para renunciar a la niña, el niño o el adolescente, y
+
+*Fracción adicionada DOF 03-06-2019*
+
+VII. Las entidades federativas, a través de su respectivo poder judicial, garantizarán que los procedimientos de adopción se lleven de conformidad con esta ley.
+
+*Fracción adicionada DOF 03-06-2019*
+
+##### Artículo 30 Bis.
+
+Toda persona que encontrare una niña, niño o adolescente en estado de indefensión o que hubiere sido puesto en situación de desamparo familiar, deberá presentarlo ante las Procuradurías de Protección, ante el Sistema Nacional DIF o ante los Sistemas de las Entidades, con las prendas, valores o cualesquiera otros objetos encontrados en su persona, y declarará el día, lugar y circunstancias en que lo hubiere hallado.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 1.
+
+Los centros de asistencia social que reciban niñas, niños y adolescentes en situación de indefensión o desamparo familiar sólo podrán recibir niñas, niños y adolescentes por disposición de la Procuraduría de Protección correspondiente o de autoridad competente.
+
+Niñas, niños y adolescentes acogidos en Centros de Asistencia Social, serán considerados expósitos o abandonados una vez que hayan transcurrido sesenta días naturales sin que se reclamen derechos sobre ellos o se tenga información que permita conocer su origen, salvo que la Procuraduría de Protección correspondiente no cuente con los elementos suficientes que den certeza sobre la situación de expósito o abandonado de los menores de edad. En este caso, se podrá extender el plazo hasta por sesenta días naturales más.
+
+El lapso inicial a que hace referencia el párrafo anterior, correrá a partir de la fecha en que la niña, niño o adolescente haya sido acogido en un Centro de Asistencia Social y concluirá cuando el Sistema Nacional DIF, los Sistemas de las Entidades o las Procuradurías de Protección, según corresponda, levanten la certificación de haber realizado todas las investigaciones necesarias para conocer su origen, la cual deberá publicarse en los estrados de la dependencia y en los medios públicos con que se cuente. Se considera expósito al menor de edad que es colocado en una situación de desamparo por quienes conforme a la ley estén obligados a su custodia, protección y cuidado y no pueda determinarse su origen. Cuando la situación de desamparo se refiera a un menor de edad cuyo origen se conoce, se considerará abandonado.
+
+Durante el término referido se investigará el origen de niñas, niños y adolescentes y se realizarán las acciones conducentes que les permitan reintegrarse al núcleo de su familia de origen o extensa, siempre que dicha reintegración no represente un riesgo al interés superior de la niñez. Lo anterior, en coordinación con los centros de asistencia social y con el auxilio de cualquier autoridad que se considere necesaria, sin exponer, exhibir o poner en riesgo a la niña, niño o adolescente.
+
+Una vez transcurrido dicho término sin obtener información respecto del origen de niñas, niños o adolescentes, o no habiendo logrado su reintegración al seno familiar, la Procuraduría de Protección correspondiente levantará un acta circunstanciada publicando la certificación referida en el presente artículo y a partir de ese momento las niñas, niños o adolescentes serán susceptibles de adopción.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 2.
+
+Para los fines de esta ley se prohíbe:
+
+I. La promesa de adopción durante el proceso de gestación;
+
+II. La adopción privada, entendida como el acto mediante el cual quienes ejercen la patria potestad, tutela o guarda y custodia, o sus representantes legales, pacten dar en adopción de manera directa a niñas, niños o adolescentes, sin que intervengan las autoridades competentes de conformidad con esta ley;
+
+III. Que la adopción se realice para fines de venta, sustracción, retención u ocultación ilícita, tráfico, trata de personas, explotación, trabajo infantil o cualquier ilícito. Si se presentare cualquiera de los supuestos referidos una vez concluida judicialmente la adopción, la Procuraduría de Protección competente presentará denuncia ante el Ministerio Público y tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes;
+
+IV. El contacto de los padres biológicos que entregaron en adopción a una niña, un niño o un adolescente, con el adoptante, el adoptado o con cualquier persona involucrada en la adopción; con excepción de los casos en que los adoptantes sean familiares biológicos, de la familia extensa o cuando el adoptado desee conocer sus antecedentes familiares y sea mayor de edad. Niñas, niños y adolescentes que deseen conocer sus antecedentes familiares deberán contar con el consentimiento de los adoptantes, y siempre que ello atienda al interés superior de la niñez;
+
+V. La inducción a través de cualquier forma de compensación o pago para influenciar o favorecer la decisión de otorgar a la niña, el niño o el adolescente en adopción;
+
+VI. La obtención directa o indirecta de beneficios indebidos, materiales o de cualquier índole, por la familia de origen o extensa del adoptado, o por cualquier persona, así como por funcionarios o trabajadores de instituciones públicas o privadas y autoridades involucradas en el proceso de adopción;
+
+VII. La obtención de lucro o beneficio personal ilícito como resultado de la adopción;
+
+VIII. El matrimonio entre el adoptante y el adoptado o sus descendientes, así como el matrimonio entre el adoptado con los familiares del adoptante o sus descendientes;
+
+IX. Ser adoptado por más de una persona, salvo en caso de que los adoptantes sean cónyuges o concubinos, en cuyo caso se requerirá el consentimiento de ambos;
+
+X. La adopción por discriminación, entendida como aquella donde se considera al niño como valor supletorio o reivindicatorio, y
+
+XI. Toda adopción contraria a las disposiciones constitucionales, tratados internacionales ratificados por el Estado mexicano o al interés superior de la niñez y su adecuado desarrollo evolutivo.
+
+Las autoridades vigilarán el desarrollo del proceso de adaptación a través del seguimiento que realice la Procuraduría de Protección o el sistema DIF competente, mediante los reportes subsecuentes, respetando el derecho de la familia a vivir conforme a sus estándares, costumbres y valores.
+
+Las autoridades podrán suspender el proceso de adopción cuando tengan razones para creer que la adopción se realiza en contravención de lo establecido por la presente ley. En caso de que el proceso de adopción haya concluido judicialmente, la Procuraduría de Protección o el sistema DIF correspondiente tomará las medidas necesarias para asegurar el bienestar integral de niñas, niños y adolescentes en los términos que disponga la ley para los hijos consanguíneos.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 3.
+
+Pueden ser adoptados niñas, niños y adolescentes que:
+
+I. No tengan quien ejerza sobre ellas o ellos la patria potestad;
+
+II. Sean expósitos o abandonados;
+
+III. Se encuentren en alguno de los supuestos anteriores y acogidos en Centros de Asistencia Social o bajo la tutela del Sistema Nacional DIF, de los Sistemas de las Entidades o de las Procuradurías de Protección, y
+
+IV. Estando bajo patria potestad o tutela, quien la ejerce manifieste por escrito su consentimiento ante el Sistema Nacional DIF, los Sistemas de las Entidades o ante la Procuraduría de Protección correspondiente.
+
+En todo caso se deberá contar con el informe de adoptabilidad.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 4.
+
+Los solicitantes deberán acudir a las Procuradurías de Protección, al Sistema Nacional DIF o a los Sistemas de las Entidades para realizar sus trámites de adopción, atendiendo a lo previsto en la reglamentación correspondiente.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 5.
+
+Una vez reunidos los requisitos e integrado el expediente, la autoridad competente emitirá su opinión respecto a la expedición del certificado de idoneidad en un término que no excederá de cuarenta y cinco días naturales, salvo que no tenga certeza respecto de la documentación que integra el expediente o que no cuente con suficientes elementos, caso en el que se podrá ampliar el plazo hasta por treinta días naturales más.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 6.
+
+El juez familiar, o en su caso el juez especializado en la materia, dispondrá de 90 días hábiles improrrogables para emitir la sentencia sobre resolución de la patria potestad de menores de edad, en los juicios respectivos. Dicho término será contado a partir del día siguiente de la presentación de la demanda.
+
+Respecto a las resoluciones de adopción, el juez contará con 15 días hábiles improrrogables, contados a partir del día siguiente de la entrega, por parte de la autoridad administrativa, del expediente de adopción completo. Dicha autoridad administrativa contará con cinco días hábiles para la entrega de tal expediente al juzgado de la materia, una vez cumplimentado lo referido en el artículo 30 Bis 5 de la presente Ley.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 7.
+
+En igualdad de circunstancias se dará preferencia en la adopción a solicitantes mexicanos sobre extranjeros. Asimismo, se dará preferencia a las adopciones nacionales sobre las internacionales.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 8.
+
+Los Centros de Asistencia Social públicos y privados que tengan bajo su custodia adolescentes que cumplan la mayoría de edad deberán garantizarles los servicios de atención que les permitan una óptima inclusión al entorno social.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 9.
+
+Para que la adopción pueda tener lugar deberán consentirla, por escrito y ante el juez que conozca del procedimiento, la Procuraduría de Protección correspondiente, el solicitante y, en su caso, el adolescente sujeto de adopción.
+
+Para el caso de que los solicitantes sean cónyuges o concubinos, ambos deberán consentir la adopción ante el juez.
+
+En el caso de adolescentes con discapacidad, será necesario su consentimiento, siempre y cuando fuese posible la expresión indubitable de su voluntad.
+
+Si la Procuraduría de Protección competente no consiente la adopción, deberá expresar la causa, misma que el juez calificará tomando en cuenta el interés superior de la niñez.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 10.
+
+Las Procuradurías de Protección y los sistemas DIF, en el ámbito de sus respectivas competencias, crearán los mecanismos necesarios para que los adoptantes cuenten con un procedimiento único, que permita que el trámite de adopción sea rápido, eficaz y transparente.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 11.
+
+En su ámbito de competencia, el Sistema Nacional DIF, en coordinación con la Procuraduría Federal de Protección, dispondrá lo necesario a efecto de homologar los requisitos y procedimientos administrativos de adopción a nivel nacional y estatal.
+
+En ningún caso se solicitará certificado médico de infertilidad como requisito para adoptar.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 12.
+
+A fin de acompañar la adaptación de niñas, niños y adolescentes a su nueva familia y entorno, así como conocer la evolución de su desarrollo, los sistemas DIF, en coordinación con la Procuraduría de Protección que corresponda, realizarán su seguimiento al menos cada seis meses durante los tres años posteriores a la adopción.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 13.
+
+En caso de que el adoptante sea extranjero con residencia permanente en el territorio nacional, las autoridades competentes incluirán, como requisito del certificado de idoneidad, la comprobación de la situación migratoria regular en el territorio nacional.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 14.
+
+La adopción en todo caso será plena e irrevocable.
+
+*Artículo adicionado DOF 03-06-2019*
+
+##### Artículo 30 Bis 15.
+
+El Sistema Nacional DIF y la Procuraduría de Protección Federal celebrarán los convenios de colaboración que se consideren necesarios para garantizar el derecho a vivir en familia con sus pares locales o con las autoridades que se requiera.
+
+*Artículo adicionado DOF 03-06-2019*
 
 ##### Artículo 31.
 
 Tratándose de adopción internacional, la legislación aplicable deberá disponer lo necesario para asegurar que los derechos de niñas, niños y adolescentes que sean adoptados sean garantizados en todo momento y se ajusten el interés superior de la niñez, así como garantizar que esta adopción no sea realizada para fines de venta, sustracción, retención u ocultación ilícita, tráfico, trata de personas, explotación, las peores formas de trabajo infantil o cualquier ilícito en contra de los mismos.
+
+Con el fin de salvaguardar el interés superior de la niñez, previo a que la adopción internacional pueda tener lugar, las autoridades competentes deberán determinar si la niña, el niño o el adolescente son susceptibles de adopción.
+
+*Párrafo adicionado DOF 03-06-2019*
+
+Las autoridades competentes deberán establecer medidas de prevención y protección para evitar adopciones ilegales. Para tal efecto, podrán requerir la colaboración de la autoridad central del país de que se trate, a fin de obtener información o supervisar las medidas preventivas que se hayan dictado, en términos del tratado internacional en la materia.
+
+*Párrafo adicionado DOF 03-06-2019*
 
 En los procedimientos judiciales de adopción internacional deberá requerirse el informe de adoptabilidad por parte del Sistema Nacional DIF o de los Sistemas de las Entidades y, una vez que el órgano jurisdiccional competente otorgue la adopción, previa solicitud de los adoptantes, la Secretaría de Relaciones Exteriores expedirá la certificación correspondiente, de conformidad con los tratados internacionales.
 
@@ -462,6 +688,10 @@ El Estado dará seguimiento a la convivencia y proceso de adaptación conforme a
 Las personas que ejerzan profesiones en el trabajo social y psicología de las instituciones públicas y privadas que intervengan en procedimientos de adopción internacional, en términos de lo dispuesto en los tratados internacionales, deberán contar con la autorización y registro del Sistema Nacional DIF y los Sistemas de las entidades en el ámbito de su competencia.
 
 La adopción internacional de una niña, niño o adolescente de nacionalidad mexicana procederá cuando se haya constatado por las autoridades correspondientes que ésta responde al interés superior de la niñez, después de haber examinado adecuadamente las posibilidades de asignación de la niña, niño o adolescente para adopción nacional.
+
+Las autoridades competentes tienen la obligación de conservar cualquier información que dispongan relativa a niñas, niños y adolescentes que hayan sido adoptados internacionalmente, así como de sus orígenes.
+
+*Párrafo adicionado DOF 03-06-2019*
 
 ##### Artículo 32.
 
@@ -1387,7 +1617,9 @@ Son obligaciones de los titulares o responsables legales de los centros de asist
 
 I. Garantizar el cumplimiento de los requisitos establecidos por esta Ley y demás disposiciones aplicables para formar parte del Registro Nacional de Centros de Asistencia Social del Sistema Nacional DIF;
 
-II. Llevar un registro de niñas, niños y adolescentes bajo su custodia con la información de la situación jurídica en la que se encuentren, y remitirlo semestralmente a la Procuraduría de Protección de la entidad federativa;
+II. Llevar un registro de niñas, niños y adolescentes bajo su custodia con la información de la situación jurídica en la que se encuentren, el cual actualizarán de manera permanente e informarán de inmediato a la Procuraduría de Protección de la entidad federativa de que se trate, que a su vez remitirá dicha información a la Procuraduría de Protección Federal y al Sistema DIF de la entidad correspondiente;
+
+*Fracción reformada DOF 03-06-2019*
 
 III. Asegurar que las instalaciones tengan en lugar visible, la constancia de registro de incorporación al Registro Nacional de Centros de Asistencia Social;
 
@@ -2234,3 +2466,51 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 24 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 3 de junio de 2019*
+
+**Único.-** Se reforman la fracción I del artículo 1, el párrafo segundo del artículo 2, el párrafo primero del artículo 5, el párrafo cuarto del artículo 22, los párrafos primero, segundo, tercero, cuarto y quinto y la fracción I del artículo 26, el párrafo primero y la fracción III del artículo 29, el párrafo primero y las fracciones I y V del artículo 30, y la fracción II del artículo 111; y se adicionan una fracción XV al artículo 6o., los párrafos sexto a décimo del artículo 26, las fracciones VI y VII al artículo 30, los artículos 30 Bis, 30 Bis 1, 30 Bis 2, 30 Bis 3, 30 Bis 4, 30 Bis 5, 30 Bis 6, 30 Bis 7, 30 Bis 8, 30 Bis 9, 30 Bis 10, 30 Bis 11, 30 Bis 12, 30 Bis 13, 30 Bis 14, 30 Bis 15, los párrafos segundo y tercero, recorriéndose en su orden los actuales párrafos segundo, tercero, cuarto y quinto para ser los párrafos cuarto, quinto, sexto y séptimo, y un párrafo octavo al artículo 31 de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+…….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** El Poder Legislativo de cada entidad federativa realizará las adecuaciones normativas conforme a lo dispuesto en el presente Decreto, dentro de los ciento ochenta días siguientes a su entrada en vigor. No obstante, los procesos administrativos y judiciales de adopción se ajustarán al presente Decreto a partir de su entrada en vigor.
+
+Los procesos administrativos y judiciales de adopción que se encuentren en trámite a la fecha de entrada en vigor del presente Decreto, se seguirán conforme a la normatividad aplicable al momento de su inicio, pero se podrá aplicar lo dispuesto en este Decreto en todo aquello que beneficie al interés superior de la niñez.
+
+En caso de las entidades federativas que a la fecha de entrada en vigor del presente Decreto contemplen dentro de su legislación la adopción simple, dicha figura seguirá vigente hasta en tanto las legislaturas de los Estados determinen lo contrario.
+
+**Tercero.-** El Poder Ejecutivo Federal y los Poderes Ejecutivos de las entidades de la República realizarán las adecuaciones reglamentarias correspondientes y expedirán un reglamento especial en materia de adopción en un plazo que no excederá de ciento ochenta días contados a partir de la entrada en vigor del presente Decreto.
+
+**Cuarto.-** Como una acción afirmativa, en términos de lo dispuesto en la fracción I del artículo 4 de esta Ley, así como en las fracciones XIV y XX del mismo artículo, el Sistema Nacional DIF convocará a los sistemas de las entidades a una reunión que tendrá como único objetivo actualizar el registro de niñas, niños y adolescentes que actualmente sean susceptibles de adopción, solicitantes de adopción en proceso, así como los que hayan obtenido certificado de idoneidad.
+
+Lo anterior, a fin de que cada uno de los sistemas DIF realice lo conducente a efecto de que niñas, niños y adolescentes comiencen su respectivo proceso de adopción o de acogimiento preadoptivo en la entidad federativa que más favorezca su interés superior y se reduzca al máximo su estancia en centros de asistencia social o en familias de acogida.
+
+**Quinto.-** Niñas, niños y adolescentes que actualmente se encuentren acogidos en instituciones públicas o privadas, respecto de los cuales el sistema DIF de que se trate, o la procuraduría de protección correspondiente, pueda dar constancia de su condición de expósito o abandonado conforme a lo dispuesto en el artículo 30 Bis 1, serán sujetos de adopción a partir de la entrada en vigor de este Decreto.
+
+**Sexto.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+Ciudad de México, a 23 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 4 de junio de 2019*
+
+**Artículo Único.-** Se reforman los artículos 13, fracción I, y 16, y el título del Capítulo Primero, “Del Derecho a la Vida, a la Supervivencia y al Desarrollo” para ser “Del Derecho a la Vida, a la Paz, a la Supervivencia y al Desarrollo”, de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 25 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
