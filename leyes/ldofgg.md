@@ -3,12 +3,11 @@ title: Ley del Diario Oficial de la Federación y Gacetas Gubernamentales
 abbreviation: LDOFGG
 slug: ldofgg
 published_dof: 1986-12-24
-last_reform_dof: 2012-06-05
+last_reform_dof: 2019-06-10
 articles: 20
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/75.doc
-archived: https://web.archive.org/web/20181105065039/http://www.diputados.gob.mx:80/LeyesBiblio/doc/75.doc
-source_sha256: 7c8419083a1336f5ec1db800e85486c3b3303fc7e594c6505c418ed69acc9953
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/75_100619.doc
+source_sha256: 6ad68f63deb454822fcbb46cea5dfe4e4ff5106c2c8bdacb5280e7e2140319c3
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldofgg.htm
 history_since: 1986-12-24
 ---
@@ -19,7 +18,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 24 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 05-06-2012
+Última reforma publicada DOF 31-05-2019
+
+Fe de erratas DOF 10-06-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -37,17 +38,23 @@ LEY DEL DIARIO OFICIAL DE LA FEDERACION Y GACETAS GUBERNAMENTALES
 
 ### ARTICULO 1o.
 
-La presente ley tiene por objeto reglamentar la publicación del Diario Oficial de la Federación y establecer las bases generales para la creación de las gacetas gubernamentales sectoriales.
+La presente ley tiene por objeto reglamentar la publicación del Diario Oficial de la Federación para favorecer su máxima publicidad, accesibilidad y disponibilidad; así como establecer las bases generales para la creación de las gacetas gubernamentales sectoriales.
+
+*Artículo reformado DOF 31-05-2019*
 
 ### ARTICULO 2o.
 
-El Diario Oficial de la Federación es el órgano del Gobierno Constitucional de los Estados Unidos Mexicanos, de carácter permanente e interés público, cuya función consiste en publicar en el territorio nacional, las leyes, decretos, reglamentos, acuerdos, circulares, órdenes y demás actos, expedidos por los Poderes de la Federación en sus respectivos ámbitos de competencia, a fin de que éstos sean aplicados y observados debidamente.
+El Diario Oficial de la Federación es el órgano del Gobierno Constitucional de los Estados Unidos Mexicanos, de carácter permanente e interés público, cuya función consiste en publicar en el territorio nacional, las leyes, decretos, reglamentos, acuerdos, circulares, órdenes y demás actos, expedidos por los Poderes de la Federación y los Órganos Constitucionales Autónomos, en sus respectivos ámbitos de competencia, a fin de que éstos sean aplicados y observados debidamente.
+
+*Artículo reformado DOF 31-05-2019*
 
 ### ARTICULO 3o.
 
 Serán materia de publicación en el Diario Oficial de la Federación:
 
-I.- Las leyes y decretos expedidos por el Congreso de la Unión;
+I.- Las leyes y decretos expedidos por el Congreso de la Unión, así como cualquier otro acto o resolución relativos a la actividad parlamentaria que sean de interés general;
+
+*Fracción reformada DOF 31-05-2019*
 
 II.- Los decretos, reglamentos, acuerdos y órdenes del Ejecutivo Federal que sean de interés general;
 
@@ -55,31 +62,41 @@ III.- Los acuerdos, circulares y órdenes de las Dependencias del Ejecutivo Fede
 
 IV.- Los Tratados celebrados por el Gobierno de los Estados Unidos Mexicanos;
 
-V.- Los acuerdos de interés general emitidos por el Pleno de la Suprema Corte de Justicia de la Nación;
+V.- Los acuerdos y resoluciones de interés general emitidos por el Pleno de la Suprema Corte de Justicia de la Nación, el Consejo de la Judicatura Federal y el Tribunal Electoral del Poder Judicial de la Federación;
 
-VI.- Los actos y resoluciones que la Constitución y las leyes ordenen que se publiquen en el Periódico Oficial;
+*Fracción reformada DOF 31-05-2019*
 
-*Fracción reformada DOF 05-06-2012*
+VI.- Las disposiciones jurídicas que la Constitución y las leyes ordenen que se publiquen en el Periódico Oficial;
 
-VII.- Aquellos actos o resoluciones que por propia importancia así lo determine el Presidente de la República, y
+*Fracción reformada DOF 05-06-2012, 31-05-2019*
 
-*Fracción reformada DOF 05-06-2012*
+VII.- Los acuerdos y resoluciones de carácter general que emitan los Órganos Constitucionales Autónomos que sean de interés general;
 
-VIII.- Las fe de erratas que la autoridad estime necesarias.
+*Fracción adicionada DOF 31-05-2019*
 
-*Fracción adicionada DOF 05-06-2012*
+VIII.- Aquellos actos o resoluciones que por propia importancia así lo determine el Presidente de la República, y
+
+*Fracción reformada DOF 05-06-2012. Recorrida DOF 31-05-2019*
+
+IX.- Las fe de erratas que la autoridad estime necesarias.
+
+*Fracción adicionada DOF 05-06-2012. Recorrida DOF 31-05-2019*
 
 ### ARTICULO 4o.
 
-Es obligación del Ejecutivo Federal publicar en el Diario Oficial de la Federación, los ordenamientos y disposiciones a que se refiere el artículo anterior, así como asegurar su adecuada distribución y divulgación, en condiciones de accesibilidad y simplificación en su consulta.
+Es obligación del Ejecutivo Federal publicar en el Diario Oficial de la Federación, los ordenamientos y disposiciones a que se refiere el artículo anterior, así como asegurar su adecuada divulgación, en condiciones de accesibilidad, inclusión, asequibilidad, adaptabilidad, universalidad, interoperabilidad y simplificación en su consulta.
 
-*Artículo reformado DOF 05-06-2012*
+*Artículo reformado DOF 05-06-2012, 31-05-2019*
 
 ### ARTICULO 5o.
 
-El Diario Oficial de la Federación se editará en forma impresa y electrónica, en la Ciudad de México, Distrito Federal, y será distribuido en todo el territorio nacional. Ambas ediciones tendrán carácter oficial e idénticas características y contenido.
+El Diario Oficial de la Federación se publicará en forma electrónica y su edición tendrá carácter oficial.
 
-*Artículo reformado DOF 05-06-2012*
+Además de la edición electrónica, se imprimirá un ejemplar, con idénticas características y contenido, para efectos de evidencia documental física, así como para garantizar la publicación del Diario Oficial de la Federación en los casos en que resulte imposible por causas de fuerza mayor, acceder a su edición electrónica. El ejemplar impreso quedará en custodia en la hemeroteca del propio organismo.
+
+Adicionalmente se expedirán 6 copias certificadas que serán remitidas a las siguientes instituciones: la hemeroteca de la Universidad Nacional Autónoma de México, en el Archivo General de la Nación, en la Presidencia de la Mesa Directiva de la Cámara de Diputados, en la Presidencia de la Mesa Directiva del Senado de la República, en la Presidencia de la Suprema Corte de Justicia de la Nación y en la oficina de la Presidencia de la República. En caso de solicitarlo, los órganos con autonomía constitucional podrán así mismo contar con una copia certificada del ejemplar impreso del Diario Oficial de la Federación.
+
+*Artículo reformado DOF 05-06-2012, 31-05-2019*
 
 ### ARTICULO 6o.
 
@@ -87,9 +104,17 @@ El Diario Oficial de la Federación deberá contener por lo menos los siguientes
 
 I. El nombre Diario Oficial de la Federación, y la leyenda “Órgano del Gobierno Constitucional de los Estados Unidos Mexicanos”;
 
-II. Fecha y número de publicación; y
+II.- Fecha y número de publicación;
 
-III. Índice de Contenido.
+*Fracción reformada DOF 31-05-2019*
+
+III.- Índice de Contenido, y
+
+*Fracción reformada DOF 31-05-2019*
+
+IV.- Firma de la autoridad responsable, ya sea electrónica en el caso de la versión digital y rúbrica en el ejemplar impreso de cada edición.
+
+*Fracción adicionada DOF 31-05-2019*
 
 *Artículo reformado DOF 05-06-2012*
 
@@ -103,47 +128,55 @@ El Diario Oficial de la Federación podrá ser publicado todos los días del añ
 
 Corresponde a la autoridad competente:
 
-I. Difundir el Diario Oficial de la Federación, en forma electrónica a través de su dirección electrónica, el mismo día que se publique su edición impresa, salvo que ello resulte imposible por causas de fuerza mayor;
+I.- Difundir la edición electrónica del Diario Oficial de la Federación, el mismo día de su edición, salvo que ello resulte imposible por causas de fuerza mayor;
+
+*Fracción reformada DOF 31-05-2019. Fe de erratas DOF 10-06-2019*
 
 II. Garantizar la autenticidad, integridad e inalterabilidad del Diario Oficial de la Federación que se publique en su dirección electrónica, a través de la firma electrónica avanzada;
 
-III. Custodiar y conservar la edición electrónica del Diario Oficial de la Federación;
+III.- Custodiar, conservar y preservar la edición electrónica e impresa del Diario Oficial de la Federación;
+
+*Fracción reformada DOF 31-05-2019*
 
 IV. Velar por la accesibilidad de la edición electrónica, en los términos que determine la autoridad; y
 
-V. Incorporar el desarrollo y la innovación tecnológica a los procesos de producción y distribución.
+V.- Incorporar el desarrollo y la innovación tecnológica a los procesos de edición y difusión del Diario Oficial de la Federación.
+
+*Fracción reformada DOF 31-05-2019*
 
 *Artículo adicionado DOF 05-06-2012*
 
 ### ARTICULO 8o.
 
-El Diario Oficial de la Federación será distribuido gratuitamente en sus formatos impreso o electrónico a los tres Poderes de la Unión. Los Gobernadores de los Estados y el Jefe de Gobierno del Distrito Federal, los demás Poderes Estatales, Órganos Político-Administrativos del Distrito Federal y Ayuntamientos contarán con acceso universal y gratuito al Diario Oficial de la Federación para estar en posibilidad de cumplir y hacer cumplir las leyes federales.
+El acceso a la edición electrónica del Diario Oficial de la Federación será gratuito.
 
-*Artículo reformado DOF 05-06-2012*
+La autoridad competente determinará las condiciones de acceso a la edición electrónica del Diario Oficial de la Federación y señalará los domicilios de las oficinas en las Entidades Federativas en las que se brindarán facilidades para la consulta del Diario Oficial de la Federación a las personas que no tengan posibilidad de acceder a tecnologías de la información y comunicación.
+
+*Artículo reformado DOF 05-06-2012, 31-05-2019*
 
 ### ARTICULO 9o.
 
-La autoridad competente establecerá un sistema adecuado y eficaz para la consulta y distribución oportuna del Diario Oficial de la Federación en las legaciones y embajadas de los Estados Unidos Mexicanos en el extranjero.
+La autoridad competente podrá expedir copias certificadas de la edición impresa del Diario Oficial de la Federación. El costo de las mismas será el que se determine en la legislación aplicable.
 
-*Artículo reformado DOF 05-06-2012*
+*Artículo reformado DOF 05-06-2012, 31-05-2019*
 
 ### ARTICULO 10.
 
-El Diario Oficial de la Federación será editado y distribuido en cantidad suficiente que garantice la satisfacción de la demanda en todo el territorio nacional.
+La autoridad competente deberá adoptar las medidas de índole técnico-administrativas, ambientales y tecnológicas, para la adecuada custodia y preservación de las ediciones del Diario Oficial de la Federación y documentos de archivo, tanto en su formato electrónico como impreso.
 
-### ARTICULO 10. Bis.
+*Artículo reformado DOF 31-05-2019*
 
-La dirección electrónica del Diario Oficial de la Federación estará disponible a través de las redes de telecomunicación.
+### ARTICULO 10 Bis.
 
-La autoridad competente determinará las condiciones de acceso a la edición electrónica del Diario Oficial de la Federación.
+Se deroga.
 
-*Artículo adicionado DOF 05-06-2012*
+*Artículo adicionado DOF 05-06-2012. Derogado DOF 31-05-2019*
 
 ### ARTICULO 11.
 
-La autoridad competente podrá fijar el precio de venta por ejemplar en sus formatos impreso y electrónico, para distribuidores y para la venta al público. Asimismo, establecerá las modalidades para el suministro a los distribuidores.
+Se deroga.
 
-*Artículo reformado DOF 05-06-2012*
+*Artículo reformado DOF 05-06-2012. Derogado DOF 31-05-2019*
 
 ### ARTICULO 12.
 
@@ -208,3 +241,37 @@ En cumplimiento de lo dispuesto por la fracción I del artículo 89 de la Consti
 México, D.F., a 24 de abril de 2012.- Dip. Guadalupe Acosta Naranjo, Presidente.- Sen. José González Morfín, Presidente.- Dip. Guadalupe Perez Dominguez, Secretaria.- Sen. Renán Cleominio Zoreda Novelo, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a primero de junio de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales.
+
+*Publicado en el Diario Oficial de la Federación el 31 de mayo de 2019*
+
+**Artículo Único.** Se reforman los artículos 1o.; 2o.; 3o., fracciones I, V y VI; 4o.; 5o.; 7o. Bis, fracciones I, III y V; 8o.; 9o. y 10; se adicionan una fracción VII al artículo 3o., pasando las actuales VII y VIII a ser VIII y IX, y una fracción IV al artículo 6o.; y se derogan los artículos 10 Bis y 11, de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1o. de julio de 2019.
+
+**Segundo.** La autoridad competente continuará con la venta de ejemplares del Diario Oficial de la Federación que tenga en existencia para tal fin al inicio de vigencia del presente ordenamiento.
+
+**Tercero.** Se derogan todas aquellas disposiciones que se opongan a las contenidas en el presente Decreto.
+
+**Cuarto.** La Secretaría de Gobernación realizará las acciones necesarias para que la implementación del presente Decreto se realice con los recursos aprobados a dicha dependencia, mediante movimientos compensados para el ejercicio fiscal que corresponda, por lo que no requerirán recursos adicionales para tales efectos y no incrementarán su presupuesto regularizable.
+
+Ciudad de México, a 29 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Mónica Bautista Rodríguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### FE de erratas al Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Diario Oficial de la Federación y Gacetas Gubernamentales, publicado en la edición matutina del 31 de mayo de 2019.
+
+*Publicada en el Diario Oficial de la Federación el 10 de junio de 2019*
+
+En la Primera Sección, página 3, segundo párrafo del ARTÍCULO 7o. Bis, dice:
+
+Difundir la edición electrónica del Diario Oficial de la Federación, el mismo día de su edición, salvo que ello resulte imposible por causas de fuerza mayor;
+
+Debe decir:
+
+I.- Difundir la edición electrónica del Diario Oficial de la Federación, el mismo día de su edición, salvo que ello resulte imposible por causas de fuerza mayor;
