@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2018-07-12
+last_reform_dof: 2019-07-03
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_120718.doc
-archived: https://web.archive.org/web/20181105070240/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_120718.doc
-source_sha256: 68585287b6dcc2cceac956c05cb1ffd42d48b0f30d422a0e8915f201ce1d9cf4
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_030719.doc
+archived: https://web.archive.org/web/20190728013817/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_030719.doc
+source_sha256: 675251a9de1388530f84c1e49e8c7e88bb3001d624d45d0671b4b251926d142d
+retrieved: 2019-07-28
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada 12-07-2018
+Última reforma publicada 03-07-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1145,7 +1145,9 @@ XIII. Que las Estaciones Migratorias cuenten con áreas de estancia separadas pa
 
 XIV. Que las Estaciones Migratorias cuenten con áreas separadas para niñas, niños y adolescentes migrantes no acompañados para su alojamiento en tanto son canalizados a instituciones en donde se les brinde una atención adecuada, y
 
-XV. Las demás que se establezcan en disposiciones de carácter general que expida la Secretaría.
+XV. Las demás que se establezcan en esta Ley, en otras disposiciones jurídicas aplicables y en las disposiciones de carácter general que expida la Secretaría.
+
+*Fracción reformada DOF 03-07-2019*
 
 #### Artículo 110.
 
@@ -1455,7 +1457,9 @@ VI. Por violación a los derechos humanos de los migrantes, acreditada ante la a
 
 VII. Las demás que establezcan otras disposiciones jurídicas aplicables.
 
-Se considerará infracción grave y se sancionará con la destitución, la actualización de las conductas previstas en las fracciones IV y VI del presente artículo, sin perjuicio de lo previsto en otras disposiciones jurídicas aplicables.
+Se considerará infracción grave y se sancionará con la destitución e inhabilitación, la actualización de las conductas previstas en las fracciones IV y VI del presente artículo, de conformidad con lo previsto en la Ley General de Responsabilidades Administrativas y sin perjuicio de lo previsto en otras disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 03-07-2019*
 
 #### Artículo 141.
 
@@ -1802,3 +1806,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 109 y 140 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 3 de julio de 2019*
+
+**Artículo Único.-** Se reforman la fracción XV del artículo 109 y el segundo párrafo del artículo 140 de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 3 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de julio de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
