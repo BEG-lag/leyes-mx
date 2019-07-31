@@ -3,12 +3,12 @@ title: Ley General de Turismo
 abbreviation: LGT
 slug: lgt
 published_dof: 2009-06-17
-last_reform_dof: 2018-04-13
+last_reform_dof: 2019-07-31
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_130418.doc
-archived: https://web.archive.org/web/20181105070131/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_130418.doc
-source_sha256: 7d000437767bceb0daa754229ae404007efb74cf2b2d93e6d01b90a95e566c84
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGT_310719.doc
+archived: https://web.archive.org/web/20191113060544/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGT_310719.doc
+source_sha256: 5ca069673677fd53c0e0d747a95b6c39208edd92e69b7a4a3a3b1626f00ec02e
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgt.htm
 history_since: 2009-06-17
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 17 de junio de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-04-2018
-
-> Nota: Los efectos de la declaratoria de invalidez del artículo 39, publicada mediante Sentencia de la SCJN a la Controversia Constitucional 71/2009 en el DOF 28-05-2013, estarán sujetos al considerando octavo de dicha Sentencia.
+Última reforma publicada DOF 31-07-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -103,7 +101,9 @@ III. Comisión: La Comisión Ejecutiva de Turismo;
 
 IV. Consejo: El Consejo Consultivo de Turismo;
 
-V. Consejo de Promoción: El Consejo de Promoción Turística de México;
+V. Se deroga.
+
+*Fracción derogada DOF 31-07-2019*
 
 VI. Consejo Local: Los Consejos Consultivos Locales de Turismo;
 
@@ -153,7 +153,9 @@ Son atribuciones del Poder Ejecutivo Federal, que se ejercerán a través de la 
 
 I. Formular y conducir la política turística nacional;
 
-II. Promover, a través del Consejo de Promoción, la actividad turística, nacional e internacional;
+II. Promover y coordinar la actividad turística de México a nivel nacional e internacional;
+
+*Fracción reformada DOF 31-07-2019*
 
 III. Coordinar las acciones que lleven a cabo el Ejecutivo Federal, los Estados, Municipios y la Ciudad de México, en su caso; en el ámbito de sus respectivas competencias, para el desarrollo turístico del país, mismas que estarán sujetas a la disponibilidad de los recursos aprobados en el Presupuesto de Egresos de la Federación;
 
@@ -619,29 +621,27 @@ Los Estados, los Municipios y la Ciudad de México deberán coordinarse con la S
 
 #### Artículo 38.
 
-La Secretaría en el ejercicio de sus atribuciones en materia de promoción turística, nacional e internacional, determinará las políticas que aplicará a través de la empresa de participación estatal mayoritaria denominada Consejo de Promoción Turística de México.
+Se deroga.
+
+*Artículo derogado DOF 31-07-2019*
 
 #### Artículo 39.
 
-[El Consejo de Promoción se integrará por representantes de los sectores público y privado, teniendo por objeto diseñar y realizar, las estrategias de promoción turística a nivel nacional e internacional, en coordinación con la Secretaría.
+Se deroga.
 
-El Consejo de Promoción tendrá una Junta de Gobierno que se integra por veintinueve miembros; quince designados por el gobierno federal, uno de la Secretaría, uno de la Secretaría de Hacienda y Crédito Público, uno del Fondo, ocho rotatorios por cada tres años de las entidades federativas y cuatro rotatorios por tres años de los municipios turísticos. Los catorce restantes provendrán de los representantes de las organizaciones de prestadores de servicios turísticos.]
-
-*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013*
+*Artículo declarado inválido por sentencia de la SCJN a Controversia Constitucional DOF 28-05-2013. Derogado DOF 31-07-2019*
 
 #### Artículo 40.
 
-El Consejo de Promoción, previo acuerdo con la Secretaría, podrá tener representantes en el extranjero para el cumplimiento de su objeto.
+Se deroga.
+
+*Artículo derogado DOF 31-07-2019*
 
 #### Artículo 41.
 
-El Consejo de Promoción tendrá el patrimonio, atribuciones, estructura orgánica, órganos de dirección e integrantes de los mismos que se establezcan en su Estatuto Orgánico y se regirá por esta Ley, así como por la Ley Federal de Entidades Paraestatales.
+Se deroga.
 
-Al patrimonio del Consejo de Promoción se integrará el porcentaje referido al derecho por la autorización de la condición de estancia a visitantes sin permiso para realizar actividades remuneradas que ingresen al país con fines turísticos, establecido en la Ley Federal de Derechos. Este porcentaje se destinará para la promoción turística del país.
-
-*Párrafo adicionado DOF 08-04-2013*
-
-El Consejo estará sectorizado, en el ámbito de la Secretaría. El titular del Consejo de Promoción será nombrado por el Presidente de la República.
+*Artículo reformado DOF 08-04-2013. Derogado DOF 31-07-2019*
 
 ### CAPÍTULO II · Del Fomento a la Actividad Turística
 
@@ -1288,3 +1288,39 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 20 de febrero de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Marco Antonio Aguilar Yunes, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley General de Turismo, se desincorpora el Consejo de Promoción Turística de México, S.A. de C.V. como empresa de participación estatal mayoritaria y se ordena su disolución y liquidación.
+
+*Publicado en el Diario Oficial de la Federación el 31 de julio de 2019*
+
+**Artículo Único.** Se reforma el artículo 4, fracción II; y se derogan los artículos 3, fracción V; 38, 39, 40 y 41 de la Ley General de Turismo, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se ordena la desincorporación de la empresa de participación estatal mayoritaria denominada Consejo de Promoción Turística de México, S.A. de C.V. de la Administración Pública Federal, así mismo, la Asamblea General de Accionistas del Consejo de Promoción Turística de México, S.A. de C.V. deberá sesionar dentro de los treinta días siguientes a la entrada en vigor del presente Decreto, a efecto de aprobar su disolución y nombrar a su liquidador, quien tendrá las más amplias facultades para actos de administración, dominio y pleitos y cobranzas, y para suscribir u otorgar títulos de crédito, incluyendo aquellas que, en cualquier materia, requieran poder o cláusula especial en términos de las disposiciones aplicables, así como para realizar cualquier acción que coadyuve a un expedito y eficiente proceso de liquidación, en términos de las disposiciones administrativas y presupuestables aplicables.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado a la Secretaría de Turismo para el presente ejercicio fiscal 2019 y los subsecuentes, por lo que no se incrementará el presupuesto regularizable del ramo 21. Turismo, y en su caso de llegarse a realizar alguna modificación a la estructura orgánica del citado ramo, como resultado de la desincorporación del Consejo de Promoción Turística de México S.A. de C.V., ésta deberá llevarse a cabo mediante movimientos compensados, conforme a las disposiciones jurídicas aplicables, que serán cubiertos por el mismo ramo a costo compensado, toda vez que, no se autorizarán ampliaciones al presupuesto de dicha dependencia.
+
+**Cuarto.** El Consejo de Promoción Turística de México, S.A. de C.V. conservará su personalidad jurídica exclusivamente para efectos del proceso de disolución y liquidación, conforme a la Ley Federal de las Entidades Paraestatales, su Reglamento, la Ley General de Sociedades Mercantiles y los demás instrumentos aplicables a su forma societaria.
+
+**Quinto.** La Secretaría de Turismo, en su carácter de dependencia coordinadora sectorial publicará, dentro de los treinta días siguientes al reconocimiento de la disolución y nombramiento del liquidador del Consejo de Promoción Turística de México, S.A. de C.V. por su Asamblea General de Accionistas, las bases para el proceso de liquidación de dicha empresa de participación estatal mayoritaria, atendiendo lo dispuesto en sus estatutos orgánico y sociales, y la normativa aplicable.
+
+**Sexto.** Los asuntos del Consejo de Promoción Turística de México, S.A. de C.V. que se encuentren en trámite a la entrada en vigor del presente Decreto, continuarán con su sustanciación de conformidad con la normativa jurídica aplicable al inicio de los mismos, hasta su conclusión por el liquidador.
+
+Los derechos y obligaciones que en materia de promoción turística haya contraído el Consejo de Promoción Turística de México, S.A. de C.V. y se encuentren vigentes a la entrada en vigor del presente Decreto, serán ejercidos y, en su caso, asumidos por la coordinadora de sector, en términos de la normativa aplicable y de las bases para la liquidación que se emitan para tal efecto.
+
+Los remanentes del proceso de liquidación del Consejo de Promoción Turística de México, S.A. de C.V., consistentes en activos, muebles e inmuebles y derechos de carácter patrimonial, podrán ser transferidos por el liquidador, para los efectos legales a los que haya lugar, al Servicio de Administración y Enajenación de Bienes o, en su caso, a la Tesorería de la Federación, previo a la conclusión de dicho proceso y en términos de las bases de liquidación y de la normativa aplicable.
+
+**Séptimo.** La Secretaría de Hacienda y Crédito Público y la de Turismo realizarán, en el ámbito de sus respectivas competencias, las gestiones que resulten necesarias para desincorporar al Consejo de Promoción Turística de México, S.A. de C.V., e intervenir en el proceso de liquidación, en términos de la normativa aplicable.
+
+**Octavo.** Los derechos de los trabajadores del Consejo de Promoción Turística de México, S.A. de C.V. serán respetados conforme a la legislación y normativa aplicables.
+
+**Noveno.** Se derogan todas aquellas disposiciones legales, administrativas y reglamentarias que sean contrarias a lo establecido en el presente Decreto.
+
+Ciudad de México, a 19 de junio de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de julio de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
