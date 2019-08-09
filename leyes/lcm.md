@@ -3,12 +3,12 @@ title: Ley de Concursos Mercantiles
 abbreviation: LCM
 slug: lcm
 published_dof: 2000-05-12
-last_reform_dof: 2014-01-10
+last_reform_dof: 2019-08-09
 articles: 355
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/29.doc
-archived: https://web.archive.org/web/20181105064552/http://www.diputados.gob.mx:80/LeyesBiblio/doc/29.doc
-source_sha256: ec6e86a71891cc041d3f434387da47d064b32d1d61bca24b2a65eca1820490ec
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/29_090819.doc
+archived: https://web.archive.org/web/20191113045524/http://www.diputados.gob.mx:80/LeyesBiblio/doc/29_090819.doc
+source_sha256: 5e832f4c9b3933391311319cc29a87e8e28f423cb5fd835dcfa1bbb9acf7de92
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcm.htm
 history_since: 2000-05-12
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 12 de mayo de 2000
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 09-08-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -65,6 +65,14 @@ I. Acreedores Reconocidos, a aquéllos que adquieran tal carácter por virtud de
 
 II. Comerciante, a la persona física o moral que tenga ese carácter conforme al Código de Comercio. Este concepto comprende al patrimonio fideicomitido cuando se afecte a la realización de actividades empresariales. Igualmente, comprende a las sociedades mercantiles controladoras o controladas a que se refiere el artículo 15 de esta Ley;
 
+El término podrá comprender igualmente a las empresas de participación estatal mayoritaria, cuando inicien procesos de desincorporación o extinción y sean administradas por el Instituto de Administración de Bienes y Activos.
+
+*Párrafo adicionado DOF 09-08-2019*
+
+En ningún caso el Instituto de Administración de Bienes y Activos destinará recursos públicos al procedimiento concursal, salvo en los casos necesarios para conservación de los Bienes en términos de las disposiciones aplicables, y siempre y cuando cuente con los recursos para tal fin, además de la autorización previa del juez concursal que garantice que estos serán reconocidos como créditos contra la masa y se obtendrá su recuperación con la prelación que les corresponde, cumpliendo con el procedimiento que se establezca en la presente Ley;
+
+*Párrafo adicionado DOF 09-08-2019*
+
 III. Domicilio, el domicilio social y en caso de irrealidad de éste, el lugar donde tenga la administración principal la empresa. En caso de sucursales de empresas extranjeras será el lugar donde se encuentre su establecimiento principal en la República Mexicana. Tratándose de Comerciante persona física, el establecimiento principal de su empresa y, en su defecto, en donde tenga su domicilio;
 
 III Bis. Firma Electrónica, al medio de ingreso al sistema electrónico del Poder Judicial de la Federación que producirá los mismos efectos jurídicos que la firma autógrafa, como opción para enviar y recibir promociones, documentos, comunicaciones y notificaciones oficiales, así como consultar acuerdos, resoluciones y sentencias relacionadas con los asuntos de competencia de los órganos jurisdiccionales bajo esta Ley;
@@ -86,6 +94,10 @@ VI. UDIs, a las Unidades de Inversión a las que se refiere el decreto publicado
 Los pequeños comerciantes sólo podrán ser declarados en concurso mercantil, cuando acepten someterse voluntariamente y por escrito a la aplicación de la presente Ley. Para efectos de esta Ley se entenderá como pequeño comerciante al Comerciante cuyas obligaciones vigentes y vencidas, en conjunto, no excedan el equivalente de 400 mil UDIs al momento de la solicitud o demanda.
 
 Las empresas de participación estatal constituidas como sociedades mercantiles podrán ser declaradas en concurso mercantil.
+
+Las empresas de participación estatal mayoritaria podrán ser declaradas en concurso mercantil.
+
+*Párrafo adicionado DOF 09-08-2019*
 
 ##### Artículo 6o.
 
@@ -121,9 +133,17 @@ Será declarado en concurso mercantil, el Comerciante que incumpla generalizadam
 
 Se entenderá que un Comerciante incumplió generalizadamente en el pago de sus obligaciones cuando:
 
-I. El Comerciante solicite su declaración en concurso mercantil y se ubique en alguno de los supuestos consignados en las fracciones I o II del artículo siguiente, o
+I. El Comerciante solicite su declaración en concurso mercantil y se ubique en alguno de los supuestos consignados en las fracciones I o II del artículo siguiente;
 
-II. Cualquier acreedor o el Ministerio Público hubiesen demandado la declaración de concurso mercantil del Comerciante y éste se ubique en los dos supuestos consignados en las fracciones I y II del artículo siguiente.
+*Fracción reformada DOF 09-08-2019*
+
+II. Cualquier acreedor o el Ministerio Público hubiesen demandado la declaración de concurso mercantil del Comerciante y éste se ubique en los dos supuestos consignados en las fracciones I y II del artículo siguiente, o
+
+*Fracción reformada DOF 09-08-2019*
+
+III. Cuando así lo determine el acuerdo de desincorporación o extinción de cualquier entidad paraestatal considerada en la Ley Federal de las Entidades Paraestatales.
+
+*Fracción adicionada DOF 09-08-2019*
 
 ##### Artículo 10.
 
@@ -313,7 +333,9 @@ Se entenderá que el Comerciante caerá de manera inminente en los supuestos de 
 
 ##### Artículo 21.
 
-Podrán demandar la declaración de concurso mercantil cualquier acreedor del Comerciante o el Ministerio Público.
+Podrán demandar la declaración de concurso mercantil cualquier acreedor del Comerciante, el Instituto de Administración de Bienes y Activos o el Ministerio Público.
+
+*Párrafo reformado DOF 09-08-2019*
 
 Si un juez, durante la tramitación de un juicio mercantil, advierte que un Comerciante se ubica en cualquiera de los supuestos de los artículos 10 u 11, procederá de oficio a hacerlo del conocimiento de las autoridades fiscales competentes y del Ministerio Público para que, en su caso, este último demande la declaración de concurso mercantil. Las autoridades fiscales sólo procederán a demandar el concurso mercantil de un Comerciante en su carácter de acreedores.
 
@@ -395,9 +417,9 @@ El acreedor que demande la declaración de concurso mercantil de un Comerciante,
 
 ##### Artículo 26.
 
-Admitida la demanda de concurso mercantil, el juez mandará citar al Comerciante, corriéndole traslado con la demanda y sus anexos, concediéndole un término de nueve días para contestar, debiendo acompañar a su escrito de contestación la relación de acreedores que al efecto alude la fracción III del artículo 20 de la Ley. El Comerciante deberá ofrecer, en el escrito de contestación, las pruebas que esta Ley le autoriza.
+Admitida la demanda de concurso mercantil, el juez mandará citar al Comerciante, o al Instituto de Administración de Bienes y Activos, en el caso del párrafo segundo, fracción II, del artículo 4o., corriéndole traslado con la demanda y sus anexos, concediéndole un término de nueve días para contestar, debiendo acompañar a su escrito de contestación la relación de acreedores que al efecto alude la fracción III, del artículo 20 de la Ley. El Comerciante deberá ofrecer, en el escrito de contestación, las pruebas que esta Ley le autoriza.
 
-*Párrafo reformado DOF 10-01-2014*
+*Párrafo reformado DOF 10-01-2014, 09-08-2019*
 
 El juez, a solicitud del Comerciante, o de oficio, dictará las providencias precautorias que considere necesarias a fin de evitar que se ponga en riesgo la viabilidad de la empresa con motivo de la demanda o de otras que se presenten durante la visita, o que se agrave dicho riesgo, para lograr salvaguardar el interés público previsto en el artículo primero de la presente Ley.
 
@@ -680,6 +702,10 @@ La sentencia de revocación del concurso mercantil se notificará y publicará e
 ##### Artículo 54.
 
 El visitador, el conciliador y el síndico tendrán las obligaciones y facultades que expresamente les confiere esta Ley.
+
+En el caso al que se refiere el párrafo segundo, fracción II, del artículo 4o., las funciones de visitador, conciliador y síndico serán asumidas por el Instituto de Administración de Bienes y Activos.
+
+*Párrafo adicionado DOF 09-08-2019*
 
 ##### Artículo 55.
 
@@ -3444,3 +3470,45 @@ X. La Junta de Gobierno del Instituto para la Protección al Ahorro Bancario exp
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se expide la Ley Nacional de Extinción de Dominio, y se reforman y adicionan diversas disposiciones del Código Nacional de Procedimientos Penales, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley de Concursos Mercantiles y de la Ley Orgánica de la Administración Pública Federal.
+
+*Publicado en el Diario Oficial de la Federación el 9 de agosto de 2019*
+
+**Artículo Cuarto.** Se reforman el párrafo primero, del artículo 21; el párrafo primero, del artículo 26; se adicionan los párrafos segundo y tercero, a la fracción II, del artículo 4o., el tercer párrafo, al artículo 5o.; la fracción III, al párrafo segundo, del artículo 9o.; el párrafo segundo, del artículo 54, de la Ley de Concursos Mercantiles para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** A partir de la entrada en vigor del presente Decreto, se abroga la Ley Federal de Extinción de Dominio, Reglamentaria del artículo 22 de la Constitución Política de los Estados Unidos Mexicanos, así como las leyes de extinción de dominio de las Entidades Federativas, y se derogan todas las disposiciones legales, reglamentarias y administrativas, que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** En un plazo que no excederá de ciento ochenta días contados a partir de la entrada en vigor del presente Decreto, las Legislaturas de las Entidades Federativas deberán armonizar su legislación respectiva con el presente Decreto.
+
+**Cuarto.** Los procesos en materia de extinción de dominio iniciados con fundamento en la Ley Federal de Extinción de Dominio, Reglamentaria del artículo 22 de la Constitución Política de los Estados Unidos Mexicanos y en la legislación de las Entidades Federativas, deberán concluirse y ejecutarse conforme a la legislación vigente al momento de su inicio; las sentencias dictadas con base en los ordenamientos que dejarán de tener vigencia a la entrada del presente Decreto surtirán todos sus efectos jurídicos. Las investigaciones en preparación de la acción de extinción de dominio deberán continuarse con la presente Ley.
+
+**Quinto.** Los recursos que actualmente administra el Servicio de Administración y Enajenación de Bienes en materia de extinción de dominio y aquellos que eventualmente reciba con motivo del inicio de la acción en términos de la Ley Federal de Extinción de Dominio, Reglamentaria del artículo 22 de la Constitución Política de los Estados Unidos Mexicanos que se abroga, continuarán bajo su administración y serán destinados a la cuenta especial a que se refiere el artículo 239 de la Ley Nacional de Extinción de Dominio, previa constitución del diez por ciento de estos recursos para el Fondo de Reserva a que se refiere el diverso 237, de dicho ordenamiento nacional.
+
+El producto de la venta de los Bienes en proceso de extinción o que hayan sido declarados extintos conforme a los procedimientos de la legislación vigente aplicable.
+
+Los recursos destinados o pendientes de destinarse al Fondo a que se refiere el artículo Segundo Transitorio del Decreto por el que se expide la Ley Federal de Extinción de Dominio, Reglamentaria del artículo 22 de la Constitución Política de los Estados Unidos Mexicanos; y se reforma y adiciona la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos, publicado en el Diario Oficial de la Federación el veintinueve de mayo de dos mil nueve, serán transferidos a la cuenta especial.
+
+**Sexto.** El presente Decreto será aplicable para los procedimientos de preparación de la acción de extinción de dominio que se inicien a partir de su entrada en vigor, con independencia de que los supuestos para su procedencia hayan sucedido con anterioridad, siempre y cuando no se haya ejercido la acción de extinción de dominio.
+
+**Séptimo.** Todas las referencias que hagan mención al Servicio de Administración y Enajenación de Bienes en la normatividad vigente, se entenderán realizadas al Instituto de Administración de Bienes y Activos, por lo que las obligaciones a cargo de dicho organismo que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado para el ejercicio fiscal en curso, por lo que no se requerirán recursos adicionales para tales efectos y no se incrementará el presupuesto del organismo descentralizado, y en caso de que se realice alguna modificación a su estructura orgánica, ésta deberá realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, los cuales serán cubiertos por el Instituto de Administración de Bienes y Activos a costo compensado, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+
+**Octavo.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
+
+**Noveno.** El Consejo de la Judicatura Federal contará con un plazo que no podrá exceder de seis meses contados a partir de la publicación del presente Decreto, para crear los juzgados competentes en materia de extinción de dominio a que se refiere la Ley Nacional de Extinción de Dominio, mientras tanto, serán competentes los jueces de distrito en materia civil y que no tengan jurisdicción especial, de conformidad con los acuerdos que para tal efecto determine el Consejo de la Judicatura Federal, aplicando similares términos para el fuero común; debiendo utilizarse para el desahogo de las audiencias a que se refiere la Ley Nacional de Extinción de Dominio las salas existentes en los Centros de Justicia Federales y en los centros de justicia respectivos de las Entidades Federativas, en las que actualmente se desahogan las audiencias con la característica de oralidad.
+
+**Décimo.** El titular del Ejecutivo Federal, dentro de un plazo que no excederá los ciento ochenta días contados a partir de la entrada en vigor del presente Decreto, deberá expedir las adecuaciones correspondientes a las disposiciones reglamentarias respectivas.
+
+**Décimo Primero.** El Gabinete Social de la Presidencia de la República, por conducto de su Secretaría Técnica expedirá en los noventa días naturales posteriores a la entrada en vigor del presente Decreto, su reglamento interior.
+
+**Décimo Segundo.** Dentro del año siguiente a la entrada en vigor de la Ley Nacional de Extinción de Dominio, la persona titular de la Fiscalía General de la República, realizará una convocatoria pública para la revisión del marco constitucional y jurídico en materia de extinción de dominio. Dicha convocatoria tendrá como objetivo la identificación, discusión y formulación de las reformas constitucionales y de la Ley Nacional de Extinción de Dominio para su óptimo funcionamiento. Los resultados obtenidos serán públicos y se comunicarán al Congreso de la Unión con el fin de que éste realice las adecuaciones al marco jurídico que considere sean necesarias y pertinentes.
+
+Ciudad de México, a 25 de julio de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. María de los Dolores Padierna Luna, Vicepresidenta en funciones de Presidente.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de agosto de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
