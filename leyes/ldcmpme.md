@@ -3,12 +3,12 @@ title: Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Media
 abbreviation: LDCMPME
 slug: ldcmpme
 published_dof: 2002-12-30
-last_reform_dof: 2017-05-19
+last_reform_dof: 2019-08-13
 articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_190517.doc
-archived: https://web.archive.org/web/20190711031607/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_190517.doc
-source_sha256: 9ee2ca44f723041fde8bb024f292e9ea9afcf5b279da3614ae076cac010bdb0c
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/247_130819.doc
+archived: https://web.archive.org/web/20191113044031/http://www.diputados.gob.mx:80/LeyesBiblio/doc/247_130819.doc
+source_sha256: 8a46edc5d19b1e369aa79b9bd81f75ffaf4e97e2d16a2e98c2768a7e0462a5fa
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldcmpme.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-05-2017
+Última reforma publicada DOF 13-08-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -115,9 +115,9 @@ XVII. Reglamento: El Reglamento de esta Ley, y
 
 *Fracción reformada DOF 01-12-2016*
 
-XVIII. INADEM: Instituto Nacional del Emprendedor.
+XVIII. Derogada.
 
-*Fracción adicionada DOF 01-12-2016*
+*Fracción adicionada DOF 01-12-2016. Derogada DOF 13-08-2019*
 
 ### Artículo 4.
 
@@ -361,7 +361,9 @@ El Consejo es la instancia que promueve, analiza y da seguimiento a los esquemas
 
 ### Artículo 18.
 
-El Consejo estará conformado por 31 integrantes:
+El Consejo estará conformado por los integrantes siguientes:
+
+*Párrafo reformado DOF 13-08-2019*
 
 I. El Secretario de Economía, quien lo presidirá;
 
@@ -371,7 +373,9 @@ III. El Secretario de Educación Pública;
 
 IV. El Secretario del Trabajo y Previsión Social;
 
-V. El Secretario de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación;
+V. El Secretario de Agricultura y Desarrollo Rural;
+
+*Fracción reformada DOF 13-08-2019*
 
 VI. El Secretario de Medio Ambiente y Recursos Naturales;
 
@@ -381,9 +385,9 @@ VIII. El Secretario de Comunicaciones y Transportes;
 
 IX. El Secretario de Turismo;
 
-X. El Presidente del INADEM;
+X. Derogada.
 
-*Fracción reformada DOF 01-12-2016*
+*Fracción reformada DOF 01-12-2016. Derogada DOF 13-08-2019*
 
 XI. El Director General de Nacional Financiera, S.N.C.;
 
@@ -391,7 +395,9 @@ XII. El Director General del Banco Nacional de Comercio Exterior, S.N.C.;
 
 XIII. El Director General del Consejo Nacional de Ciencia y Tecnología;
 
-XIV. Seis representantes de los Secretarios de Desarrollo Económico o su equivalente en el Distrito Federal y en las Entidades Federativas;
+XIV. Seis representantes de los Secretarios de Desarrollo Económico o su equivalente en la Ciudad de México y en las Entidades Federativas;
+
+*Fracción reformada DOF 13-08-2019*
 
 XV. El Presidente de la Confederación Nacional de Cámaras Industriales de los Estados Unidos Mexicanos;
 
@@ -413,15 +419,15 @@ El Consejo podrá invitar a participar en las sesiones, con voz pero sin voto, a
 
 Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el caso de las dependencias y entidades de la Administración Pública Federal, deberá tener al menos el nivel de director general o su equivalente.
 
-En las ausencias del presidente del Consejo, el Presidente del INADEM asumirá dichas funciones.
+En las ausencias del presidente del Consejo, asumirá sus funciones el Subsecretario que designe la persona titular de la Secretaría.
 
-*Párrafo reformado DOF 01-12-2016*
+*Párrafo reformado DOF 01-12-2016, 13-08-2019*
 
 ### Artículo 19.
 
-El Consejo contará con un secretario técnico, a cargo del Presidente del INADEM, quien dará seguimiento a los acuerdos que emanen de dicha instancia; informará semestralmente al Congreso de la Unión sobre la evolución de los Programas y los resultados alcanzados; y se coordinará con los Consejos Estatales en lo conducente.
+El Consejo contará con un secretario técnico, que será designado por la persona titular de la Secretaría quien deberá tener nivel mínimo de titular de Unidad. El secretario técnico será quien dará seguimiento a los acuerdos que emanen de dicha instancia; informará semestralmente al Congreso de la Unión sobre la evolución de los Programas y los resultados alcanzados, y se coordinará con los Consejos Estatales en lo conducente.
 
-*Artículo reformado DOF 01-12-2016*
+*Artículo reformado DOF 01-12-2016, 13-08-2019*
 
 ### Artículo 20.
 
@@ -483,9 +489,9 @@ El Consejo Estatal será presidido por el secretario de desarrollo económico o 
 
 Para que sesione válidamente, el Consejo Estatal deberá contar con la asistencia de por lo menos la mitad más uno de sus miembros y siempre que se cuente con la asistencia del secretario técnico del Consejo Estatal, o su suplente. Dicho Consejo se reunirá trimestralmente de manera ordinaria, de acuerdo con el calendario que se apruebe en la primera sesión ordinaria del ejercicio, pudiendo celebrar las reuniones extraordinarias que se requieran.
 
-El Consejo Estatal contará con un secretario técnico, que será el delegado de la Secretaría en la Entidad Federativa de que se trate, quien tendrá la función de dar seguimiento a los acuerdos que de él emanen, así como apoyar al secretario técnico del Consejo para coordinar acciones con el Consejo Estatal.
+El Consejo Estatal contará con un secretario técnico, que será designado por la persona titular de la Secretaría en la Entidad Federativa de que se trate, quien tendrá la función de dar seguimiento a los acuerdos que de él emanen, así como apoyar al secretario técnico del Consejo para coordinar acciones con el Consejo Estatal.
 
-*Párrafo reformado DOF 19-05-2017*
+*Párrafo reformado DOF 19-05-2017, 13-08-2019*
 
 Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el caso del Gobierno de las Entidades Federativas, deberá tener al menos un nivel jerárquico inferior inmediato al del propietario.
 
@@ -493,7 +499,9 @@ Por cada uno de los miembros propietarios se deberá nombrar un suplente, en el 
 
 ### Artículo 25.
 
-El Consejo Estatal deberá integrarse por un número no mayor al establecido para el Consejo, debiendo estar representados cada uno de los Sectores y delegados en la Entidad Federativa de las dependencias y entidades de la Administración Pública Federal que tengan Programas para las MIPYMES.
+El Consejo Estatal deberá integrarse por un número no mayor al establecido para el Consejo, debiendo estar representados cada uno de los Sectores, representantes de la Secretaría y de las dependencias y entidades de la Administración Pública Federal que tengan Programas para las MIPYMES.
+
+*Párrafo reformado DOF 13-08-2019*
 
 El Consejo Estatal podrá invitar a participar en las sesiones, con voz pero sin voto, a las distintas dependencias, entidades, Municipios y a las demarcaciones territoriales de la Ciudad de México, así como también a especialistas en los temas a discusión.
 
@@ -636,3 +644,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 6 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a diecisiete de mayo de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+*Publicado en el Diario Oficial de la Federación el 13 de agosto de 2019*
+
+**Artículo Único.-** Se reforman los artículos 18, primer párrafo, fracciones V y XIV, y párrafo cuarto; 19; 24, tercer párrafo y 25, primer párrafo y se deroga la fracción XVIII del artículo 3, y la fracción X del artículo 18 de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Dentro del término de 180 días posterior a la entrada en vigor del presente Decreto, el Ejecutivo Federal deberá realizar las reformas que se requieran al Reglamento de la Ley para el Desarrollo de la Competitividad de la Micro, Pequeña y Mediana Empresa.
+
+En tanto no se realicen las modificaciones a las que se refiere el párrafo anterior, respecto a las facultades y obligaciones del Instituto Nacional del Emprendedor, continuarán aplicándose las mismas en lo que no contravengan al presente Decreto.
+
+Ciudad de México, a 20 de junio de 2019.- Dip. Porfirio Muñoz Ledo, Presidente, Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas.
