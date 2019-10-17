@@ -3,12 +3,12 @@ title: Ley General de los Derechos de Niñas, Niños y Adolescentes
 abbreviation: LGDNNA
 slug: lgdnna
 published_dof: 2014-12-04
-last_reform_dof: 2019-06-04
+last_reform_dof: 2019-10-17
 articles: 174
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_040619.doc
-archived: https://web.archive.org/web/20190710185553/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_040619.doc
-source_sha256: 43101e55319d492a335d4353fb34b2ba54813293a1db7c7c76c19968cf989e18
-retrieved: 2019-07-10
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDNNA_171019.doc
+archived: https://web.archive.org/web/20191113060214/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDNNA_171019.doc
+source_sha256: 3bf13975b6ee76acf829d9a36f1a3526f0e6f6924c15a30a4a46880384ec9faf
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdnna.htm
 history_since: 2014-12-04
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 4 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2019
+Última reforma publicada DOF 17-10-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -145,11 +145,21 @@ XXV. Sistema Local de Protección: El Sistema de Protección de Niñas, Niños y
 
 XXVI. Sistemas Municipales: Los Sistemas Municipales para el Desarrollo Integral de la Familia;
 
-XXVII. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+XXVII. Sistema Municipal de Protección: El Sistema de Protección de niñas, niños y adolescentes de cada municipio;
 
-XXVIII. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+*Fracción adicionada DOF 17-10-2019*
 
-XXIX. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+XXVIII. Sistema Nacional DIF: El Sistema Nacional para el Desarrollo Integral de la Familia;
+
+*Fracción recorrida DOF 17-10-2019*
+
+XXIX. Sistema Nacional de Protección Integral: El Sistema Nacional de Protección Integral de Niñas, Niños y Adolescentes, y
+
+*Fracción recorrida DOF 17-10-2019*
+
+XXX. Tratados Internacionales: Los tratados internacionales vigentes en materia de derechos de niñas, niños y adolescentes de los que el Estado mexicano sea parte.
+
+*Fracción recorrida DOF 17-10-2019*
 
 ##### Artículo 5.
 
@@ -1411,7 +1421,9 @@ Cualquier decisión sobre la devolución de una niña, niño o adolescente al pa
 
 ##### Artículo 98.
 
-En caso de que los Sistemas DIF identifiquen, mediante una evaluación inicial, a niñas, niños o adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo, lo comunicarán al Instituto Nacional de Migración a fin de adoptar medidas de protección especial.
+En caso de que los Sistemas DIF identifiquen, mediante una evaluación inicial, a niñas, niños o adolescentes extranjeros que sean susceptibles de reconocimiento de condición de refugiado o de asilo, lo comunicarán al Instituto Nacional de Migración, quien en colaboración con la Coordinación General de la Comisión Mexicana de Ayuda a Refugiados, adoptarán medidas de protección especial.
+
+*Párrafo reformado DOF 17-10-2019*
 
 El Sistema Nacional DIF y los sistemas de las entidades federativas, en coordinación con las instituciones competentes, deberán identificar a las niñas, niños y adolescentes extranjeros que requieren de protección internacional, ya sea como refugiado o de algún otro tipo, a través de una evaluación inicial con garantías de seguridad y privacidad, con el fin de proporcionarles el tratamiento adecuado e individualizado que sea necesario mediante la adopción de medidas de protección especial.
 
@@ -1421,7 +1433,9 @@ El Sistema Nacional DIF deberá diseñar y administrar las bases de datos de ni�
 
 Los Sistemas de las Entidades enviarán al Sistema Nacional DIF la información en el momento en que se genere a fin de que se incorpore en las bases de datos a que se refiere el párrafo anterior.
 
-El Instituto Nacional de Migración deberá proporcionar la información y colaborar con el Sistema Nacional DIF para los efectos de este artículo.
+El Instituto Nacional de Migración y en su caso la Coordinación General de la Comisión Mexicana de Ayuda a Refugiados, deberán proporcionar la información y colaborar con el Sistema Nacional DIF para los efectos de este artículo.
+
+*Párrafo reformado DOF 17-10-2019*
 
 ##### Artículo 100.
 
@@ -2514,3 +2528,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación 17 de octubre de 2019*
+
+**Artículo Único.-** Se reforman los artículos 98, primer párrafo y 99, tercer párrafo, y se adiciona una fracción XXVII al artículo 4, recorriéndose las subsecuentes, de la Ley General de los Derechos de Niñas, Niños y Adolescentes, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 5 de septiembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. M. Citlalli Hernández Mora, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de octubre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
