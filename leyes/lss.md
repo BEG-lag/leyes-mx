@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2019-07-02
-articles: 374
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_020719.doc
-archived: https://web.archive.org/web/20190728013342/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92_020719.doc
-source_sha256: 61f529d338048a04c7f469d01d122590848497f3bf133a7ea92351512d360639
-retrieved: 2019-07-28
+last_reform_dof: 2019-11-07
+articles: 375
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_071119.doc
+archived: https://web.archive.org/web/20191113135627/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92_071119.doc
+source_sha256: c0ca0ab09a70bcc5ceb89d2c5d09aada390d228ae8bf0ab93f239745a65fe5c3
+retrieved: 2019-11-13
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 02-07-2019
+Última reforma publicada DOF 07-11-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1591,6 +1591,12 @@ Con la última mensualidad se otorgará al huérfano un pago finiquito equivalen
 Si no existieran viuda, viudo, huérfanos ni concubina o concubinario con derecho a pensión, ésta se otorgará a cada uno de los ascendientes que dependían económicamente del asegurado o pensionado por invalidez fallecido, por una cantidad igual al veinte por ciento de la pensión que el asegurado estuviese gozando al fallecer, o de la que le hubiera correspondido suponiendo realizado el estado de invalidez.
 
 *Artículo reformado DOF 20-12-2001*
+
+##### Artículo 137 Bis.
+
+Si un pensionado desaparece de su domicilio por más de un mes sin que se tengan noticias de su paradero, sus beneficiarios con derecho a la pensión, disfrutarán de la misma en los términos de la sección del ramo de vida del seguro de invalidez y vida con carácter provisional, y previa la solicitud respectiva, bastando para ello que se compruebe el parentesco y la desaparición del pensionado, exhibiendo la denuncia presentada ante el Ministerio Público correspondiente. Si posteriormente y en cualquier tiempo, el pensionado se presentase, tendrá derecho a disfrutar él mismo su pensión y a recibir las diferencias entre el importe original de la misma y aquél que hubiese sido entregado a sus beneficiarios, sin que en ningún caso pueda entenderse una obligación del Instituto respecto de aquellos importes que hubieran sido pagados a los beneficiarios. Cuando se compruebe el fallecimiento del pensionado, la transmisión será definitiva.
+
+*Artículo adicionado DOF 07-11-2019*
 
 #### SECCION CUARTA · DE LAS ASIGNACIONES FAMILIARES Y AYUDA ASISTENCIAL
 
@@ -4768,3 +4774,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 14 de mayo de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 1 de julio de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un artículo 137 Bis a la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 7 de noviembre de 2019*
+
+**Artículo Único.-** Se adiciona un artículo 137 Bis a la Ley del Seguro Social, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 02 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
