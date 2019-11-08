@@ -3,12 +3,12 @@ title: Ley Federal contra la Delincuencia Organizada
 abbreviation: LFCDO
 slug: lfcdo
 published_dof: 1996-11-07
-last_reform_dof: 2017-04-07
+last_reform_dof: 2019-11-08
 articles: 57
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_070417.doc
-archived: https://web.archive.org/web/20181105061913/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101_070417.doc
-source_sha256: b6f2951341ddb8cb060480d542f9e4eff872b4c49859a5d203016557f0e10983
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/101_081119.doc
+archived: https://web.archive.org/web/20191221201420/http://www.diputados.gob.mx:80/LeyesBiblio/doc/101_081119.doc
+source_sha256: 54dfabaf0dbd5d400425bbd41db82ca74436c076dbdcf9203cac3b469d5ae54c
+retrieved: 2019-12-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfcdo.htm
 history_since: 2004-12-21
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de noviembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-04-2017
+Última reforma publicada DOF 08-11-2019
+
+> Nota de vigencia: La reforma a la fracción VIII del artículo 2o. y la adición de las fracciones VIII Bis y VIII Ter al artículo 2o., publicadas en el DOF 08-11-2019, entrarán en vigor el 1 de enero de 2020.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -75,9 +77,17 @@ VII. Las conductas previstas en los artículos 9, 10, 11, 17 y 18 de la Ley Gene
 
 *Fracción adicionada DOF 30-11-2010*
 
-VIII. Contrabando y su equiparable, previstos en los artículos 102 y 105, cuando les correspondan las sanciones previstas en las fracciones II o III del artículo 104 del Código Fiscal de la Federación;
+VIII. Contrabando y su equiparable, previstos en los artículos 102 y 105 del Código Fiscal de la Federación;
 
-*Fracción adicionada DOF 16-06-2016*
+*Fracción adicionada DOF 16-06-2016. Reformada DOF 08-11-2019*
+
+VIII Bis. Defraudación fiscal, previsto en el artículo 108, y los supuestos de defraudación fiscal equiparada, previstos en los artículos 109, fracciones I y IV, ambos del Código Fiscal de la Federación, exclusivamente cuando el monto de lo defraudado supere 3 veces lo dispuesto en la fracción III del artículo 108 del Código Fiscal de la Federación;
+
+*Fracción adicionada DOF 08-11-2019*
+
+VIII Ter. Las conductas previstas en el artículo 113 Bis del Código Fiscal de la Federación, exclusivamente cuando las cifras, cantidad o valor de los comprobantes fiscales que amparan operaciones inexistentes, falsas o actos jurídicos simulados, superen 3 veces lo establecido en la fracción III del artículo 108 del Código Fiscal de la Federación;
+
+*Fracción adicionada DOF 08-11-2019*
 
 IX. Los previstos en las fracciones I y II del artículo 8; así como las fracciones I, II y III del artículo 9, estas últimas en relación con el inciso d), y el último párrafo de dicho artículo, todas de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos.
 
@@ -974,3 +984,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 21 de febrero de 2017.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Isaura Ivanova Pool Pech, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de abril de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación el 8 de noviembre de 2019*
+
+**Artículo Primero.** Se reforma la fracción VIII del artículo 2o. y se adicionan las fracciones VIII Bis y VIII Ter al artículo 2o. de la Ley Federal contra la Delincuencia Organizada, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día 1o. de enero de 2020.
+
+**Segundo.** Al momento de la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones contrarias al mismo, no obstante lo anterior, las conductas cometidas antes de la entrada en vigor del presente Decreto que actualicen cualquiera de los delitos previstos en los artículos 113, fracción III y 113 Bis del Código Fiscal de la Federación, así como el artículo 400 Bis del Código Penal Federal, continuarán siendo investigadas, juzgadas y sentenciadas, mediante la aplicación de dichos preceptos.
+
+Ciudad de México, a 15 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
