@@ -3,12 +3,12 @@ title: Ley de Seguridad Nacional
 abbreviation: LSN
 slug: lsn
 published_dof: 2005-01-31
-last_reform_dof: 2005-12-26
+last_reform_dof: 2019-11-08
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac.doc
-archived: https://web.archive.org/web/20181105070443/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSegNac.doc
-source_sha256: 1aeb1485710b8fb536898d17a0668d6f7001ee74af538e9ff914bc08f2dbc9ac
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_081119.doc
+archived: https://web.archive.org/web/20191221201503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSegNac_081119.doc
+source_sha256: a0d4c91c3b56b113efa98a2fdefc7bd2ee813b1accd440267d5edfc7fcc4a579
+retrieved: 2019-12-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm
 history_since: 2005-12-26
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 26-12-2005
+Última reforma publicada DOF 08-11-2019
+
+> Nota de vigencia: La adición de una fracción XIII al artículo 5, publicada en el DOF 08-11-2019, entrará en vigor el 1 de enero de 2020.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -95,9 +97,17 @@ IX. Actos ilícitos en contra de la navegación marítima;
 
 X. Todo acto de financiamiento de acciones y organizaciones terroristas;
 
-XI. Actos tendentes a obstaculizar o bloquear actividades de inteligencia o contrainteligencia, y
+XI. Actos tendentes a obstaculizar o bloquear actividades de inteligencia o contrainteligencia;
 
-XII. Actos tendentes a destruir o inhabilitar la infraestructura de carácter estratégico o indispensable para la provisión de bienes o servicios públicos.
+*Fracción reformada DOF 08-11-2019*
+
+XII. Actos tendentes a destruir o inhabilitar la infraestructura de carácter estratégico o indispensable para la provisión de bienes o servicios públicos, y
+
+*Fracción reformada DOF 08-11-2019*
+
+XIII. Actos ilícitos en contra del fisco federal a los que hace referencia el artículo 167 del Código Nacional de Procedimientos Penales.
+
+*Fracción adicionada DOF 08-11-2019*
 
 ##### Artículo 6.
 
@@ -646,3 +656,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 22 de noviembre de 2005.- Dip. Heliodoro Díaz Escárraga, Presidente.- Sen. Enrique Jackson Ramírez, Presidente.- Dip. Marcos Morales Torres, Secretario.- Sen. Sara I. Castellanos Cortés, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a los diecinueve días del mes de diciembre de dos mil cinco.- Vicente Fox Quesada.- Rúbrica.- El Secretario de Gobernación, Carlos María Abascal Carranza.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Federal contra la Delincuencia Organizada, de la Ley de Seguridad Nacional, del Código Nacional de Procedimientos Penales, del Código Fiscal de la Federación y del Código Penal Federal.
+
+*Publicado en el Diario Oficial de la Federación el 8 de noviembre de 2019*
+
+**Artículo Segundo.** Se adiciona una fracción XIII al artículo 5 de la Ley de Seguridad Nacional, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día 1o. de enero de 2020.
+
+**Segundo.** Al momento de la entrada en vigor del presente Decreto, quedan sin efectos todas las disposiciones contrarias al mismo, no obstante lo anterior, las conductas cometidas antes de la entrada en vigor del presente Decreto que actualicen cualquiera de los delitos previstos en los artículos 113, fracción III y 113 Bis del Código Fiscal de la Federación, así como el artículo 400 Bis del Código Penal Federal, continuarán siendo investigadas, juzgadas y sentenciadas, mediante la aplicación de dichos preceptos.
+
+Ciudad de México, a 15 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
