@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2018-12-24
-articles: 669
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_241218.doc
-archived: https://web.archive.org/web/20190711030825/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_241218.doc
-source_sha256: 4ef472e276ca7f7d8ca9bf83b8d6cfd01d336aeb4610f88345481a32aeafa535
-retrieved: 2019-07-11
+last_reform_dof: 2019-11-29
+articles: 681
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_291119.doc
+archived: https://web.archive.org/web/20191221221840/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_291119.doc
+source_sha256: d3b4092808731ffb067dad6b327131a19d7319e51c1939d89048b03905ba5c5f
+retrieved: 2019-12-21
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-07-2018
-
-Modificación del listado de Sustancias de la Ley por acuerdo DOF 24-12-2018
+Última reforma publicada DOF 29-11-2019
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -63,11 +61,23 @@ III. La protección y el acrecentamiento de los valores que coadyuven a la creac
 
 IV. La extensión de actitudes solidarias y responsables de la población en la preservación, conservación, mejoramiento y restauración de la salud;
 
-V. El disfrute de servicios de salud y de asistencia social que satisfagan eficaz y oportunamente las necesidades de la población;
+V. El disfrute de servicios de salud y de asistencia social que satisfagan eficaz y oportunamente las necesidades de la población.
 
-VI. El conocimiento para el adecuado aprovechamiento y utilización de los servicios de salud, y
+Tratándose de personas que carezcan de seguridad social, la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados;
 
-VII. El desarrollo de la enseñanza y la investigación científica y tecnológica para la salud.
+*Fracción reformada DOF 29-11-2019*
+
+VI. El conocimiento para el adecuado aprovechamiento y utilización de los servicios de salud;
+
+*Fracción reformada DOF 08-11-2019*
+
+VII. El desarrollo de la enseñanza y la investigación científica y tecnológica para la salud, y
+
+*Fracción reformada DOF 08-11-2019*
+
+VIII. La promoción de la salud y la prevención de las enfermedades.
+
+*Fracción adicionada DOF 08-11-2019*
 
 #### Artículo 3o.
 
@@ -75,11 +85,15 @@ En los términos de esta Ley, es materia de salubridad general:
 
 I. La organización, control y vigilancia de la prestación de servicios y de establecimientos de salud a los que se refiere el artículo 34, fracciones I, III y IV, de esta Ley;
 
-II. La atención médica, preferentemente en beneficio de grupos vulnerables;
+II. La atención médica;
 
-II bis. La Protección Social en Salud;
+*Fracción reformada DOF 29-11-2019*
 
-*Fracción adicionada DOF 15-05-2003*
+II bis. La prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados para personas sin seguridad social.
+
+Para efectos del párrafo anterior, y en el caso de las entidades federativas que celebren acuerdos de coordinación en los términos del artículo 77 bis 16 A de esta Ley, los recursos que del artículo 25, fracción II de la Ley de Coordinación Fiscal correspondan a dichas entidades, se entenderán administrados y ejercidos por éstas una vez que los enteren al fideicomiso a que se refiere el citado artículo 77 bis 16 A, en los términos de los referidos acuerdos;
+
+*Fracción adicionada DOF 15-05-2003. Reformada DOF 29-11-2019*
 
 III. La coordinación, evaluación y seguimiento de los servicios de salud a los que se refiere el artículo 34, fracción II;
 
@@ -309,6 +323,10 @@ I. Establecer y conducir la política nacional en materia de salud, en los térm
 
 II. Coordinar los programas de servicios de salud de las dependencias y entidades de la Administración Pública Federal, así como los agrupamientos por funciones y programas afines que, en su caso, se determinen;
 
+Para efectos de lo previsto en el párrafo anterior, tratándose de la prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados que requieran las personas sin seguridad social, a que se refiere el Título Tercero Bis de esta Ley, la Secretaría de Salud se auxiliará del Instituto de Salud para el Bienestar;
+
+*Párrafo adicionado DOF 29-11-2019*
+
 II Bis. Promover e impulsar que las instituciones del Sistema Nacional de Salud implementen programas cuyo objeto consista en brindar atención médica integrada de carácter preventivo, acorde con la edad, sexo y factores de riesgo de las personas;
 
 *Fracción adicionada DOF 13-01-2014*
@@ -419,11 +437,13 @@ I. Dictar las normas oficiales mexicanas a que quedará sujeta la prestación, e
 
 *Fracción reformada DOF 07-05-1997*
 
-II. En las materias enumeradas en las fracciones I, III, XV Bis, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con dependencias y entidades del sector salud;
+II. En las materias enumeradas en las fracciones I, III, XV Bis, XXI, XXII, XXIII, XXIV, XXV, XXVI y XXVII del artículo 3o. de esta Ley, así como respecto de aquéllas que se acuerden con los gobiernos de las entidades federativas, organizar y operar los servicios respectivos y vigilar su funcionamiento por sí o en coordinación con las entidades de su sector;
 
-*Fracción reformada DOF 24-02-2005, 15-12-2008, 10-06-2011*
+*Fracción reformada DOF 24-02-2005, 15-12-2008, 10-06-2011, 29-11-2019*
 
-III. Organizar y operar los servicios de salud a su cargo y, en todas las materias de salubridad general, desarrollar temporalmente acciones en las entidades federativas, cuando éstas se lo soliciten, de conformidad con los acuerdos de coordinación que se celebren al efecto;
+III. Organizar y operar, por sí o en coordinación con las entidades de su sector coordinado, los servicios de salud a su cargo y, en todas las materias de salubridad general, desarrollar temporalmente acciones en las entidades federativas, cuando éstas se lo soliciten, de conformidad con los acuerdos de coordinación que se celebren al efecto;
+
+*Fracción reformada DOF 29-11-2019*
 
 IV. Promover, orientar, fomentar y apoyar las acciones en materia de salubridad general a cargo de los gobiernos de las entidades federativas, con sujeción a las políticas nacionales en la materia;
 
@@ -433,9 +453,9 @@ VI. Promover y programar el alcance y las modalidades del Sistema Nacional de Sa
 
 VII. Coordinar el Sistema Nacional de Salud;
 
-VII bis. Regular, desarrollar, coordinar, evaluar y supervisar las acciones de protección social en salud;
+VII bis. Se deroga.
 
-*Fracción adicionada DOF 15-05-2003*
+*Fracción adicionada DOF 15-05-2003. Derogada DOF 29-11-2019*
 
 VIII. Realizar la evaluación general de la prestación de servicios de salud en materia de salubridad general en todo el territorio nacional;
 
@@ -450,6 +470,10 @@ B. Corresponde a los gobiernos de las entidades federativas, en materia de salub
 I. Organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refieren las fracciones II, II Bis, IV, IV Bis, IV Bis 1, IV Bis 2, IV Bis 3, V, VI, VII, VIII, IX, X, XI, XII, XIII, XIV, XV, XVI, XVII, XVIII, XIX, XX, XXVI Bis y XXVII Bis, del artículo 3o. de esta Ley, de conformidad con las disposiciones aplicables;
 
 *Fracción reformada DOF 15-05-2003, 24-02-2005, 14-07-2008, 05-01-2009, 10-06-2011, 28-11-2016*
+
+I Bis. Acordar con la Secretaría de Salud que ésta, por sí o en coordinación con las entidades de su sector coordinado, se haga cargo de organizar, operar, supervisar y evaluar la prestación de los servicios de salubridad general a que se refiere la fracción anterior, en los términos que se estipulen en los acuerdos de coordinación y demás instrumentos jurídicos que al efecto se celebren;
+
+*Fracción adicionada DOF 29-11-2019*
 
 II. Coadyuvar a la consolidación y funcionamiento del Sistema Nacional de Salud, y planear, organizar y desarrollar sistemas estatales de salud, procurando su participación programática en el primero;
 
@@ -495,7 +519,9 @@ III. Opinar sobre programas y proyectos de investigación científica y de forma
 
 IV. Opinar sobre el establecimiento de nuevos estudios profesionales, técnicos, auxiliares y especialidades que requiera el desarrollo nacional en materia de salud;
 
-V. Elaborar el Cuadro Básico de Insumos del Sector Salud;
+V. Elaborar el Compendio Nacional de Insumos para la Salud;
+
+*Fracción reformada DOF 29-11-2019*
 
 VI. Participar, en el ámbito de su competencia, en la consolidación y funcionamiento del Sistema Nacional de Salud;
 
@@ -667,11 +693,15 @@ III. De asistencia social.
 
 #### Artículo 25.
 
-Conforme a las prioridades del Sistema Nacional de Salud, se garantizará la extensión cuantitativa y cualitativa de los servicios de salud, preferentemente a los grupos vulnerables.
+Conforme a las prioridades del Sistema Nacional de Salud, se garantizará la extensión progresiva, cuantitativa y cualitativa de los servicios de salud, particularmente para la atención integral de la población que se encuentra en el país que no cuenta con seguridad social.
+
+*Artículo reformado DOF 29-11-2019*
 
 #### Artículo 26.
 
-Para la organización y administración de los servicios de salud, se definirán criterios de distribución de universos de usuarios, de regionalización y de escalonamiento de los servicios, así como de universalización de cobertura.
+Para la organización y administración de los servicios de salud, se definirán criterios de regionalización y de escalonamiento de los servicios para lograr progresivamente la universalización del acceso a servicios de salud integrales.
+
+*Artículo reformado DOF 29-11-2019*
 
 #### Artículo 27.
 
@@ -683,13 +713,21 @@ II. La prevención y el control de las enfermedades transmisibles de atención p
 
 III. La atención médica integral, que comprende la atención médica integrada de carácter preventivo, acciones curativas, paliativas y de rehabilitación, incluyendo la atención de urgencias.
 
-Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos y psíquicos de las personas, realizadas preferentemente en una sola consulta;
+Para efectos del párrafo anterior, la atención médica integrada de carácter preventivo consiste en realizar todas las acciones de prevención y promoción para la protección de la salud, de acuerdo con la edad, sexo y los determinantes físicos, psíquicos y sociales de las personas, realizadas preferentemente en una sola consulta.
+
+*Párrafo reformado DOF 29-11-2019*
+
+En el caso de las personas sin seguridad social, deberá garantizarse la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados;
+
+*Párrafo adicionado DOF 29-11-2019*
 
 *Fracción reformada DOF 05-01-2009, 13-01-2014*
 
 IV. La atención materno-infantil;
 
-V. La planificación familiar;
+V. La salud sexual y reproductiva;
+
+*Fracción reformada DOF 29-11-2019*
 
 VI. La salud mental;
 
@@ -705,15 +743,15 @@ X. La asistencia social a los grupos más vulnerables y, de éstos, de manera es
 
 *Fracción reformada DOF 19-09-2006, 30-01-2012*
 
-XI. La atención médica a los adultos mayores en áreas de salud geriátrica.
+XI. La atención médica a las personas adultas mayores en áreas de salud geriátrica.
 
-*Fracción adicionada DOF 30-01-2012*
+*Fracción adicionada DOF 30-01-2012. Reformada DOF 29-11-2019*
 
 #### Artículo 28.
 
-Para los efectos del artículo anterior, habrá un Cuadro Básico de Insumos para el primer nivel de atención médica y un Catálogo de Insumos para el segundo y tercer nivel, elaborados por el Consejo de Salubridad General a los cuales se ajustarán las instituciones públicas del Sistema Nacional de Salud, y en los que se agruparán, caracterizarán y codificarán los insumos para la salud. Para esos efectos, participarán en su elaboración: La Secretaría de Salud, las instituciones públicas de seguridad social y las demás que señale el Ejecutivo Federal.
+Para los efectos del artículo anterior, habrá un Compendio Nacional de Insumos para la Salud, elaborado por el Consejo de Salubridad General, al cual se ajustarán las instituciones públicas del Sistema Nacional de Salud, y en el que se agruparán, caracterizarán y codificarán los insumos para la salud. Para esos efectos, participarán en su elaboración la Secretaría de Salud, las instituciones públicas de seguridad social y las demás que señale el Ejecutivo Federal.
 
-*Artículo reformado DOF 27-05-1987, 07-05-1997, 15-05-2003*
+*Artículo reformado DOF 27-05-1987, 07-05-1997, 15-05-2003, 29-11-2019*
 
 #### Artículo 28 Bis.
 
@@ -721,13 +759,17 @@ Los profesionales que podrán prescribir medicamentos son:
 
 1\. Médicos;
 
-2\. Homeópatas;
+2\. Médicos Homeópatas;
+
+*Numeral reformado DOF 29-11-2019*
 
 3\. Cirujanos Dentistas;
 
 4\. Médicos Veterinarios en el área de su competencia, y
 
-5\. Licenciados en Enfermería, quienes únicamente podrán prescribir cuando no se cuente con los servicios de un médico, aquellos medicamentos del cuadro básico que determine la Secretaría de Salud.
+5\. Licenciados en Enfermería, quienes podrán prescribir aquellos medicamentos del Compendio Nacional de Insumos para la Salud que determine la Secretaría de Salud.
+
+*Numeral reformado DOF 29-11-2019*
 
 Los profesionales a que se refiere el presente artículo deberán contar con cédula profesional expedida por las autoridades educativas competentes. Los pasantes en servicio social, de cualquiera de las carreras antes mencionadas y los enfermeros podrán prescribir ajustándose a las especificaciones que determine la Secretaría.
 
@@ -735,9 +777,9 @@ Los profesionales a que se refiere el presente artículo deberán contar con cé
 
 #### Artículo 29.
 
-Del Cuadro Básico de Insumos del Sector Salud, la Secretaría de Salud determinará la lista de medicamentos y otros insumos esenciales para la salud, y garantizará su existencia permanente y disponibilidad a la población que los requiera, en coordinación con las autoridades competentes.
+Del Compendio Nacional de Insumos para la Salud, la Secretaría de Salud determinará la lista de medicamentos y otros insumos esenciales para la salud y garantizará su existencia permanente y disponibilidad a la población que los requiera, en coordinación con las autoridades competentes.
 
-*Artículo reformado DOF 27-05-1987*
+*Artículo reformado DOF 27-05-1987, 29-11-2019*
 
 #### Artículo 30.
 
@@ -797,9 +839,9 @@ IV. Otros que se presten de conformidad con lo que establezca la autoridad sanit
 
 #### Artículo 35.
 
-Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a los residentes del país que así lo requieran, preferentemente a favor de personas pertenecientes a grupos sociales en situación de vulnerabilidad, regidos por criterios de universalidad y de gratuidad en el momento de usar los servicios, fundados en las condiciones socioeconómicas de los usuarios.
+Son servicios públicos a la población en general los que se presten en establecimientos públicos de salud a las personas que se encuentren en el país que así lo requieran, regidos por criterios de universalidad, igualdad e inclusión y de gratuidad al momento de requerir los servicios de salud, medicamentos y demás insumos asociados.
 
-*Párrafo reformado DOF 27-01-2017*
+*Párrafo reformado DOF 27-01-2017, 29-11-2019*
 
 Los derechohabientes de las instituciones de seguridad social podrán acceder a los servicios a que se refiere el párrafo anterior en los términos de los convenios que al efecto se suscriban con dichas instituciones, de conformidad con las disposiciones aplicables.
 
@@ -825,7 +867,9 @@ Se eximirá del cobro de las cuotas de recuperación por concepto de atención m
 
 Son servicios a derechohabientes de instituciones públicas de seguridad social los prestados por éstas a las personas que cotizan o a las que hubieren cotizado en las mismas conforme a sus leyes y a sus beneficiarios, los que con sus propios recursos o por encargo del Ejecutivo Federal presten tales instituciones a otros grupos de usuarios.
 
-Estos servicios se regirán por lo establecido en las disposiciones legales que regulan la organización y funcionamiento de las instituciones prestadoras y por las contenidas en esta Ley, en lo que no se oponga a aquéllas.
+Estos servicios se regirán por lo establecido en las disposiciones legales que regulan la organización y funcionamiento de las instituciones prestadoras y por las contenidas en esta Ley, en sus respectivos ámbitos de aplicación. Tratándose de las instituciones de seguridad social de la Administración Pública Federal, éstas deberán, por cuanto hace a la prestación de servicios de salud, mantener una coordinación permanente con la Secretaría de Salud, a efecto de implementar de manera efectiva la política nacional a que hace referencia la fracción I del artículo 7o. de esta Ley.
+
+*Párrafo reformado DOF 29-11-2019*
 
 Dichos servicios, en los términos de esta Ley y sin perjuicio de lo que prevengan las leyes a las que se refiere el párrafo anterior, comprenderán la atención médica, la atención materno-infantil, la planificación familiar, la salud mental, la promoción de la formación de recursos humanos, la salud ocupacional y la prevención y control de enfermedades no transmisibles y accidentes.
 
@@ -1131,9 +1175,9 @@ IV. Acciones relacionadas con educación básica, alfabetización de adultos, ac
 
 #### Artículo 66.
 
-En materia de higiene escolar, corresponde a las autoridades sanitarias establecer las normas oficiales mexicanas para proteger la salud del educando y de la comunidad escolar. Las autoridades educativas y sanitarias se coordinarán para la aplicación de las mismas.
+En materia de higiene escolar, corresponde a las autoridades sanitarias establecer las normas oficiales mexicanas para proteger la salud del educando y de la comunidad escolar, así como establecer acciones que promuevan una alimentación nutritiva y la realización de actividad física. Las autoridades educativas y sanitarias se coordinarán para la aplicación de las mismas.
 
-*Párrafo reformado DOF 07-05-1997*
+*Párrafo reformado DOF 07-05-1997, 08-11-2019*
 
 La prestación de servicios de salud a los escolares se efectuará de conformidad con las bases de coordinación que se establezcan entre las autoridades sanitarias y educativas competentes.
 
@@ -1331,9 +1375,9 @@ En caso de que el diagnóstico confirme la existencia de un trastorno mental y d
 
 *Artículo reformado DOF 05-08-2011*
 
-## TÍTULO TERCERO BIS · De la Protección Social en Salud
+## TÍTULO TERCERO BIS · De la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
-*Título adicionado DOF 15-05-2003*
+*Título adicionado DOF 15-05-2003. Denominación reformada DOF 29-11-2019*
 
 ### Capítulo I · Disposiciones Generales
 
@@ -1341,225 +1385,263 @@ En caso de que el diagnóstico confirme la existencia de un trastorno mental y d
 
 #### Artículo 77 bis 1.
 
-Todos los mexicanos tienen derecho a ser incorporados al Sistema de Protección Social en Salud de conformidad con el artículo cuarto de la Constitución Política de los Estados Unidos Mexicanos, sin importar su condición social.
+Todas las personas que se encuentren en el país que no cuenten con seguridad social tienen derecho a recibir de forma gratuita la prestación de servicios públicos de salud, medicamentos y demás insumos asociados, al momento de requerir la atención, de conformidad con el artículo 4o. de la Constitución Política de los Estados Unidos Mexicanos, sin importar su condición social.
 
-La protección social en salud es un mecanismo por el cual el Estado garantizará el acceso efectivo, oportuno, de calidad, sin desembolso al momento de utilización y sin discriminación a los servicios médico-quirúrgicos, farmacéuticos y hospitalarios que satisfagan de manera integral las necesidades de salud, mediante la combinación de intervenciones de promoción de la salud, prevención, diagnóstico, tratamiento y de rehabilitación, seleccionadas en forma prioritaria según criterios de seguridad, eficacia, costo, efectividad, adherencia a normas éticas profesionales y aceptabilidad social. Como mínimo se deberán contemplar los servicios de consulta externa en el primer nivel de atención, así como de consulta externa y hospitalización para las especialidades básicas de: medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, en el segundo nivel de atención.
+La protección a la salud, será garantizada por el Estado, bajo criterios de universalidad e igualdad, deberá generar las condiciones que permitan brindar el acceso gratuito, progresivo, efectivo, oportuno, de calidad y sin discriminación a los servicios médicos, incluidas intervenciones quirúrgicas, farmacéuticos y hospitalarios que satisfagan de manera integral las necesidades de salud, mediante la combinación de intervenciones de promoción de la salud, prevención, diagnóstico, tratamiento y de rehabilitación, seleccionadas en forma prioritaria según criterios de seguridad, eficacia, efectividad, adherencia a normas éticas profesionales y aceptabilidad social. Invariablemente, se deberán contemplar los servicios de consulta externa en el primer nivel de atención, así como de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, en el segundo nivel de atención, así como a los medicamentos y demás insumos del Compendio Nacional de Insumos para la Salud.
 
-Las disposiciones reglamentarias establecerán los criterios necesarios para la secuencia y alcances de cada intervención que se provea en los términos de este Título.
+Las disposiciones reglamentarias establecerán los criterios necesarios para la organización, secuencia, alcances y progresividad de la prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados a que se refiere este Título.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
 
 #### Artículo 77 bis 2.
 
-Para los efectos de este Título, se entenderá por Sistema de Protección Social en Salud a las acciones que en esta materia provean la Secretaría de Salud y los Regímenes Estatales de Protección Social en Salud entendiéndose por éstos, a las estructuras administrativas que provean dichas acciones, que dependan o sean coordinadas por la encargada de conducir la política en materia de salud en las entidades federativas.
+Para los efectos de este Título, se entenderá por prestación gratuita de servicios de salud, medicamentos y demás insumos asociados a las personas sin seguridad social, al conjunto de acciones que en esta materia provean la Secretaría de Salud, por sí o en coordinación con las entidades agrupadas en su sector coordinado, así como los gobiernos de las entidades federativas a través de sus servicios estatales de salud.
 
-La Secretaría de Salud coordinará las acciones de protección social en salud, que lleven a cabo los Regímenes Estatales de Protección Social en Salud en sus respectivas jurisdicciones, los cuales contarán con la participación subsidiaria y coordinada de la Federación, de conformidad con lo dispuesto en este Título y demás disposiciones aplicables.
+La Secretaría de Salud, con el auxilio del Instituto de Salud para el Bienestar, organizará las acciones para la prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados que requieran las personas sin seguridad social, cuando así lo haya pactado con las entidades federativas mediante la celebración de los acuerdos de coordinación a que se refiere este Título.
 
-Los Regímenes Estatales de Protección Social en Salud garantizarán las acciones a que se refiere el párrafo anterior, mediante el financiamiento y la coordinación eficiente, oportuna y sistemática de la prestación de los servicios de salud a la persona del Sistema de Protección Social en Salud, los cuales deberán realizar su actividad de manera independiente de la prestación de servicios de salud.
+La Secretaría de Salud, por sí o en coordinación con las entidades de su sector coordinado, así como los gobiernos de las entidades federativas a través de sus servicios estatales de salud, garantizarán las acciones a que se refiere el presente Título mediante la coordinación eficiente, oportuna y sistemática de la prestación de los servicios de salud.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 3.
 
-Las familias y personas que no sean derechohabientes de las instituciones de seguridad social o no cuenten con algún otro mecanismo de previsión social en salud, se incorporarán al Sistema de Protección Social en Salud que les corresponda en razón de su domicilio, con lo cual gozarán de las acciones de protección en salud a que se refiere este Título.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 4.
 
-La unidad de protección será el núcleo familiar, la cual para efectos de esta Ley se puede integrar de cualquiera de las siguientes maneras:
+Se deroga.
 
-I. Por los cónyuges;
-
-II. Por la concubina y el concubinario;
-
-III. Por el padre y/o la madre no unidos en vínculo matrimonial o concubinato, y
-
-IV. Por otros supuestos de titulares y sus beneficiarios que el Consejo de Salubridad General determine con base en el grado de dependencia y convivencia que justifiquen su asimilación transitoria o permanente a un núcleo familiar.
-
-Se considerarán integrantes del núcleo familiar a los hijos y adoptados menores de dieciocho años; a los menores de dicha edad que formen parte del hogar y tengan parentesco de consanguinidad con las personas señaladas en las fracciones I a III que anteceden; y a los ascendientes directos en línea recta de éstos, mayores de sesenta y cuatro años, que habiten en la misma vivienda y dependan económicamente de ellos, además de los hijos que tengan hasta veinticinco años, solteros, que prueben ser estudiantes, o bien, discapacitados dependientes.
-
-A las personas de dieciocho años o más se les aplicarán los mismos criterios y políticas que al núcleo familiar.
-
-El núcleo familiar será representado para los efectos de este Título por cualquiera de las personas enunciadas en las fracciones I a III de este artículo.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 5.
 
-La competencia entre la Federación y las entidades federativas en la ejecución de las acciones de protección social en salud quedará distribuida conforme a lo siguiente:
+La competencia entre la Federación y las entidades federativas en la ejecución de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, para las personas sin seguridad social quedará distribuida conforme a lo siguiente:
+
+*Párrafo reformado DOF 29-11-2019*
 
 A) Corresponde al Ejecutivo Federal, por conducto de la Secretaría de Salud:
 
-I. Desarrollar, coordinar, supervisar y establecer las bases para la regulación de los Regímenes Estatales de Protección Social en Salud, para lo cual formulará el plan estratégico de desarrollo del Sistema y aplicará, en su caso, las medidas correctivas que sean necesarias, tomando en consideración la opinión de las entidades federativas a través del Consejo Nacional de Salud;
+I. Desarrollar, coordinar, supervisar y establecer las bases conforme a las cuales las entidades federativas y, en su caso, la Federación llevarán a cabo la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, para las personas sin seguridad social, para lo cual formulará por sí o por conducto del Instituto de Salud para el Bienestar un programa estratégico en el que se defina la progresividad, cobertura de servicios y el modelo de atención, de conformidad con las disposiciones reglamentarias;
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
 
-II. Proveer servicios de salud de alta especialidad a través de los establecimientos públicos de carácter federal creados para el efecto;
+II. Coordinar la prestación de servicios de salud de alta especialidad que se brinden por las entidades agrupadas en su sector coordinado e impulsar la creación de este tipo de servicios tanto a nivel federal como por parte de las entidades federativas;
 
-III. En su función rectora constituir, administrar y verificar el suministro puntual de la previsión presupuestal que permita atender las diferencias imprevistas en la demanda esperada de servicios a que se refiere el artículo 77 Bis 18 y el Fondo de Protección contra Gastos Catastróficos establecido en el artículo 77 Bis 29;
+*Fracción reformada DOF 29-11-2019*
 
-IV. Transferir con oportunidad a las entidades federativas, los recursos que les correspondan para operar, por conducto de los Regímenes Estatales de Protección Social en Salud, las acciones del Sistema de Protección Social en Salud, en los términos del artículo 77 bis 15 y demás disposiciones aplicables del Capítulo III de este Título;
+III. Se deroga.
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción derogada DOF 29-11-2019*
 
-V. Elaborar el modelo y promover la formalización de los acuerdos de coordinación a que se refiere el artículo 77 Bis 6 de esta Ley;
+IV. Se deroga.
 
-VI. Establecer el esquema de cuotas familiares que deberán cubrir los beneficiarios del Sistema de Protección Social en Salud, las cuales tendrán un incremento máximo anualizado de acuerdo a la variación del Índice Nacional de Precios al Consumidor;
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
 
-VII. Diseñar y elaborar los materiales de sensibilización, difusión, promoción y metodología de la capacitación que se utilizarán en la operación del Sistema;
+V. Elaborar el modelo y promover la formalización de los acuerdos de coordinación a que se refiere esta Ley;
 
-VIII. Definir el marco organizacional del Sistema de Protección Social de Salud en los ámbitos federal y local;
+*Fracción reformada DOF 29-11-2019*
 
-*Fracción reformada DOF 04-06-2014*
+VI. Se deroga.
 
-IX. Diseñar, desarrollar y suministrar el instrumento para evaluar la capacidad de pago de los beneficiarios para efectos del esquema de cuotas familiares a que se refiere el artículo 77 bis 21, en las entidades federativas;
+*Fracción derogada DOF 29-11-2019*
 
-*Fracción reformada DOF 04-06-2014*
+VII. Diseñar y elaborar los materiales de sensibilización, difusión, promoción y metodología de la capacitación que se utilizarán en la operación de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados;
 
-X. Establecer los lineamientos para la integración y administración del padrón de beneficiarios del Sistema de Protección Social en Salud y validar su correcta integración;
+*Fracción reformada DOF 29-11-2019*
 
-XI. Solicitar al Consejo de Salubridad General el cotejo del padrón de beneficiarios del Sistema de Protección Social en Salud, contra los registros de afiliación de los institutos de seguridad social y otros esquemas públicos y sociales de atención médica;
+VIII. Se deroga.
+
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
+
+IX. Se deroga.
+
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
+
+X. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
+
+XI. Solicitar al Consejo de Salubridad General el cotejo de beneficiarios de la prestación gratuita de servicios de salud, medicamentos y demás insumos, contra los registros de afiliación de los institutos de seguridad social y otros esquemas públicos y sociales de atención médica, de conformidad con lo establecido en su reglamento interior;
+
+*Fracción reformada DOF 29-11-2019*
 
 XII. Establecer la forma y términos de los convenios que suscriban las entidades federativas, entre sí y con las instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios;
 
 *Fracción reformada DOF 04-06-2014*
 
-XIII. A los efectos de intercambiar información y comprobar la situación de aseguramiento, suscribir los convenios oportunos con las entidades públicas de seguridad social;
+XIII. Se deroga.
 
-XIV. Tutelar los derechos de los beneficiarios del Sistema de Protección Social en Salud;
+*Fracción derogada DOF 29-11-2019*
 
-XV. Definir los requerimientos mínimos para la acreditación de los establecimientos de salud prestadores de los servicios inscritos en el Sistema de Protección Social en Salud;
+XIV. Definir los requerimientos mínimos para la acreditación de la calidad de los establecimientos de salud a que se refiere el artículo 77 bis 9 de esta Ley;
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 29-11-2019*
 
-XVI. Definir las bases para la compensación económica entre entidades federativas, instituciones y establecimientos del Sistema Nacional de Salud por concepto de prestación de servicios de salud, previa opinión de la Secretaría de Hacienda y Crédito Público.
+XV. Se deroga.
 
-Asimismo, para el caso en que proceda una compensación económica por incumplimiento a las obligaciones de pago entre entidades federativas, destinar al Régimen Estatal de Protección Social en Salud acreedor, el monto del pago que resulte por la prestación de servicios de salud que correspondan, con cargo a los recursos que en términos del presente Título deben transferirse directamente a las entidades federativas, o entregarse a la entidad federativa cuyo Régimen Estatal de Protección Social en Salud, sea considerado deudor, y
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
 
-*Fracción reformada DOF 04-06-2014*
+XVI. Se deroga.
 
-XVII. Evaluar el desempeño de los Regímenes Estatales de Protección Social en Salud y coadyuvar con los órganos competentes federales y locales en el control y la fiscalización de los recursos que se les transfieran o entreguen, para llevar a cabo las acciones del Sistema de Protección Social en Salud en su respectiva jurisdicción, incluyendo aquéllos destinados al mantenimiento y desarrollo de infraestructura y equipamiento.
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
 
-*Fracción reformada DOF 04-06-2014*
+XVII. Evaluar el desempeño de la prestación gratuita de servicio de salud, medicamentos y demás insumos asociados en los aspectos de accesibilidad, aceptabilidad, calidad, oportunidad e integralidad de los servicios prestados y coadyuvar con los órganos competentes federales y locales en el control y fiscalización de los recursos que para tal fin se transfieran a los gobiernos de las entidades federativas, incluyendo aquéllos destinados al mantenimiento y desarrollo de infraestructura y equipamiento.
+
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
 
 B) Corresponde a los gobiernos de las entidades federativas, dentro de sus respectivas circunscripciones territoriales:
 
 *Párrafo reformado DOF 04-06-2014*
 
-I. Proveer los servicios de salud en los términos de este Título y demás disposiciones de esta Ley, así como de los reglamentos aplicables, disponiendo de la capacidad de insumos y del suministro de medicamentos necesarios para su oferta oportuna y de calidad;
+I. Proveer los servicios de salud a que se refiere este Título en los términos previstos en la presente Ley, los reglamentos aplicables y las disposiciones que al efecto emita la Secretaría de Salud, garantizando la infraestructura, personal, insumos y medicamentos necesarios para su oferta oportuna y de calidad;
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
 
-II. Identificar e incorporar por conducto del Régimen Estatal de Protección Social en Salud, beneficiarios al Sistema de Protección Social en Salud, para lo cual ejercerán actividades de difusión y promoción, así como las correspondientes al proceso de incorporación, incluyendo la integración, administración y actualización del padrón de beneficiarios en su entidad, conforme a los lineamientos establecidos para tal efecto por la Secretaría de Salud;
+II. Se deroga.
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 04-06-2014. Derogada DOF 29-11-2019*
 
-III. Aplicar, de manera transparente y oportuna, los recursos que sean transferidos por la Federación y las aportaciones propias, para la ejecución de las acciones del Sistema de Protección Social en Salud, en los términos de este Título, las demás disposiciones aplicables y los acuerdos de coordinación que para el efecto se celebren.
+III. Aplicar, de manera racional, transparente y oportuna, los recursos que sean transferidos por la Federación y los recursos que aporten, para la ejecución de las acciones de prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, en los términos de este Título, las demás disposiciones aplicables y los acuerdos de coordinación que para el efecto se celebren.
 
-Para tal efecto, las entidades federativas estarán a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás disposiciones jurídicas aplicables, así como a lo siguiente:
+*Párrafo reformado DOF 29-11-2019*
 
-a) Una vez transferidos por la federación los recursos que corresponda entregar directamente a la entidad federativa de que se trate en los términos del artículo 77 bis 15, fracción I de esta Ley, los mismos deberán ser ministrados íntegramente, junto con los rendimientos financieros que se generen al Régimen Estatal de Protección Social en Salud, dentro de los cinco días hábiles siguientes, y
+Para tal efecto, las entidades federativas estarán a lo dispuesto en la Ley General de Contabilidad Gubernamental y demás disposiciones jurídicas aplicables.
 
-b) El Régimen Estatal de Protección Social en Salud, deberá informar a la Secretaría de Salud, dentro de los tres días hábiles siguientes el monto, la fecha y el importe de los rendimientos generados que le hayan sido entregados por la tesorería de la entidad federativa.
+*Párrafo reformado DOF 29-11-2019*
+
+a) Una vez transferidos por la Federación los recursos que corresponda entregar directamente a la entidad federativa de que se trate en los términos del artículo 77 bis 15, fracción I de esta Ley, los mismos deberán ser ministrados íntegramente, junto con los rendimientos financieros que se generen a los servicios estatales de salud, dentro de los cinco días hábiles siguientes, debiendo estos últimos informar a la Secretaría de Salud dentro de los tres días hábiles siguientes, el monto, la fecha y el importe de los rendimientos generados que le hayan sido entregados por la tesorería de la entidad federativa;
+
+*Inciso reformado DOF 29-11-2019*
+
+b) Se deroga.
+
+*Inciso derogado DOF 29-11-2019*
 
 *Fracción reformada DOF 04-06-2014*
 
 IV. Programar, de los recursos a que se refiere el Capítulo III de este Título, aquellos que sean necesarios para el mantenimiento, desarrollo de infraestructura y equipamiento conforme a las prioridades que se determinen en cada entidad federativa, en congruencia con el plan maestro que se elabore a nivel nacional por la Secretaría de Salud;
 
-V. Recibir, administrar y ejercer las cuotas familiares de los beneficiarios del Régimen Estatal de Protección Social en Salud, así como los demás ingresos que en razón de frecuencia en uso de los servicios o especialidad o para el surtimiento de medicamentos asociados, se impongan de manera adicional en los términos de este Título, de conformidad con el artículo 77 Bis 23 de esta Ley;
+V. Se deroga.
 
-VI. Realizar el seguimiento operativo de las acciones del Régimen Estatal de Protección Social en Salud en su entidad y la evaluación de su impacto, proveyendo a la Federación la información que para el efecto le solicite;
+*Fracción derogada DOF 29-11-2019*
 
-VII. Adoptar esquemas de operación que mejoren la atención, modernicen la administración de servicios y registros clínicos, alienten la certificación de su personal y promuevan la certificación de establecimientos de atención médica; para tal efecto podrán celebrar convenios entre sí y con instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios, en términos de las disposiciones y lineamientos aplicables;
+VI. Se deroga.
 
-VIII. Recabar, custodiar y conservar por conducto del Régimen Estatal de Protección Social en Salud, la documentación justificante y comprobatoria original de las erogaciones de los recursos en numerario que le sean transferidos, en términos del presente Título, la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, y proporcionar a la Secretaría de Salud y a los órganos de fiscalización competentes, la información que les sea solicitada, incluyendo los montos y conceptos de gasto, y
+*Fracción derogada DOF 29-11-2019*
 
-*Fracción reformada DOF 04-06-2014*
+VII. Adoptar esquemas de operación que mejoren la atención, modernicen la administración de servicios y registros clínicos, alienten la certificación de su personal y promuevan la certificación y acreditación de establecimientos de atención médica; para tal efecto podrán celebrar convenios entre sí y con instituciones públicas del Sistema Nacional de Salud con la finalidad de optimizar la utilización de sus instalaciones y compartir la prestación de servicios, en términos de las disposiciones y lineamientos aplicables;
 
-IX. Promover la participación de los municipios en los Regímenes Estatales de Protección Social en Salud y sus aportaciones económicas mediante la suscripción de convenios, de conformidad con la legislación estatal aplicable.
+*Fracción reformada DOF 29-11-2019*
+
+VIII. Recabar, custodiar y conservar por conducto de sus servicios estatales de salud, la documentación justificante y comprobatoria original de las erogaciones de los recursos en numerario que le sean transferidos, en términos del presente Título, la Ley General de Contabilidad Gubernamental y demás disposiciones aplicables, y proporcionar a la Secretaría de Salud y a los órganos de fiscalización competentes, la información que les sea solicitada, incluyendo los montos y conceptos de gasto, y
+
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
+
+IX. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
+
+X. Transferir a la Federación los recursos a los que se refieren los artículos 77 bis 13 y 77 bis 15 en los términos que se establezcan en los acuerdos de coordinación a que se refiere el artículo 77 bis 16 A.
+
+*Fracción adicionada DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 6.
 
-El Ejecutivo federal, por conducto de la Secretaría de Salud, y las entidades federativas celebrarán acuerdos de coordinación para la ejecución del Sistema de Protección Social en Salud. Para esos efectos, la Secretaría de Salud establecerá el modelo nacional a que se sujetarán dichos acuerdos, tomando en consideración la opinión de las entidades federativas.
+El Instituto de Salud para el Bienestar y las entidades federativas celebrarán acuerdos de coordinación para la ejecución, por parte de estas, de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social. Para estos efectos, la Secretaría de Salud establecerá el modelo nacional a que se sujetarán dichos acuerdos, tomando en consideración la opinión de las entidades federativas.
+
+*Párrafo reformado DOF 29-11-2019*
 
 En dichos acuerdos se estipulará como mínimo lo siguiente:
 
-I. Las modalidades orgánicas y funcionales de los Regímenes Estatales de Protección Social en Salud;
+I. Las modalidades orgánicas y funcionales de la prestación gratuita de los servicios de salud, medicamentos y demás insumos asociados;
+
+*Fracción reformada DOF 29-11-2019*
 
 II. Los conceptos de gasto;
 
-III. El destino de los recursos;
+III. El destino de los recursos, y
 
-IV. Los indicadores de seguimiento a la operación y los términos de la evaluación integral del Sistema, y
+*Fracción reformada DOF 29-11-2019*
 
-V. El perfil que los titulares de los Regímenes Estatales de Protección Social en Salud deben cubrir.
+IV. Los indicadores de seguimiento a la operación y los términos de la evaluación integral de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados.
+
+*Fracción reformada DOF 29-11-2019*
+
+V. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
-### Capítulo II · De los Beneficios de la Protección Social en Salud
+### Capítulo II · De la cobertura y alcance de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
-*Capítulo adicionado DOF 15-05-2003*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 29-11-2019*
 
 #### Artículo 77 bis 7.
 
-Gozarán de los beneficios del Sistema de Protección Social en Salud las familias cuyos miembros en lo individual satisfagan los siguientes requisitos:
+Para ser beneficiario de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados a que se refiere el presente Título, se deberán reunir los requisitos siguientes:
 
-I. Ser residentes en el territorio nacional;
+*Párrafo reformado DOF 29-11-2019*
 
-II. No ser derechohabientes de la seguridad social;
+I. Ser personas que se encuentren en el territorio nacional;
 
-III. Contar con Clave Única de Registro de Población;
+*Fracción reformada DOF 29-11-2019*
 
-IV. Cubrir las cuotas familiares correspondientes, en los términos establecidos por el artículo 77 Bis 21 de esta Ley, y
+II. No ser derechohabientes de la seguridad social, y
 
-V. Cumplir con las obligaciones establecidas en este Título.
+*Fracción reformada DOF 29-11-2019*
+
+III. Contar con Clave Única de Registro de Población.
+
+En caso de no contar con dicha clave, podrá presentarse acta de nacimiento, certificado de nacimiento o los documentos que se establezcan en las disposiciones reglamentarias.
+
+*Fracción reformada DOF 29-11-2019*
+
+IV. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
+
+V. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 8.
 
-Se considerarán como beneficiarios del Sistema de Protección Social en Salud a las personas a que se refieren los artículos 77 Bis 3 y 77 Bis 4 de esta Ley que satisfagan los requisitos del artículo anterior, previa solicitud de incorporación.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 9.
 
-Para incrementar la calidad de los servicios, la Secretaría de Salud establecerá los requerimientos mínimos que servirán de base para la atención de los beneficiarios del Sistema de Protección Social en Salud. Dichos requerimientos garantizarán que los prestadores de servicios cumplan con las obligaciones impuestas en este Título.
+Para incrementar la calidad de los servicios, la Secretaría de Salud establecerá los requerimientos mínimos que servirán de base para la atención de los beneficiarios de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados. Dichos requerimientos garantizarán que los prestadores de servicios cumplan con las obligaciones impuestas en este Título.
 
-La Secretaría de Salud y las entidades federativas, promoverán las acciones necesarias para que las unidades médicas de las dependencias y entidades de la administración pública, tanto federal como local, que se incorporen al Sistema de Protección Social en Salud provean como mínimo los servicios de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, de acuerdo al nivel de atención, y acrediten previamente su calidad.
+La Secretaría de Salud y las entidades federativas, promoverán las acciones necesarias para que las unidades médicas de las dependencias y entidades de la administración pública, tanto federal como de los gobiernos de las entidades federativas provean de forma integral, obligatoria y con calidad, los servicios de consulta externa y hospitalización para las especialidades básicas de medicina interna, cirugía general, ginecoobstetricia, pediatría y geriatría, de acuerdo con el nivel de atención, mismos que deberán operar como sistema de redes integradas de atención de acuerdo con las necesidades en salud de las personas beneficiarias. El acceso de los beneficiarios a los servicios de salud se ampliará en forma progresiva en función de las necesidades de aquéllos, de conformidad con las disposiciones reglamentarias a que hace referencia el párrafo tercero del artículo 77 bis 1 de la presente Ley.
 
-*Párrafo reformado DOF 04-06-2014*
+Para efectos de lo dispuesto en el párrafo primero del presente artículo, la acreditación de la calidad de los servicios que presten las unidades médicas a las personas sin seguridad social, será realizada por la Secretaría de Salud en los términos que prevean las disposiciones reglamentarias y las que emita dicha Secretaría.
 
-La acreditación de la calidad de los servicios prestados deberá considerar, al menos, los aspectos siguientes:
+La acreditación de la calidad a que se hace referencia en el párrafo primero de este artículo, tendrá una vigencia de cinco años, que podrá ser renovable por periodos iguales, sin perjuicio de que la Secretaría de Salud determine la suspensión de sus efectos en los casos en que se dejen de cumplir los requisitos que sustentaron su otorgamiento.
 
-I. Prestaciones orientadas a la prevención y el fomento del autocuidado de la salud;
-
-II. Aplicación de exámenes preventivos;
-
-III. Programación de citas para consultas;
-
-IV. Atención personalizada;
-
-V. Integración de expedientes clínicos;
-
-VI. Continuidad de cuidados mediante mecanismos de referencia y contrarreferencia;
-
-VII. Prescripción y surtimiento de medicamentos, y
-
-VIII. Información al usuario sobre diagnóstico y pronóstico, así como del otorgamiento de orientación terapéutica.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014. Reformado con fracciones I a VIII suprimidas DOF 29-11-2019*
 
 #### Artículo 77 bis 10.
 
-Los Regímenes Estatales de Protección Social en Salud se ajustarán a las bases siguientes:
+Los gobiernos de las entidades federativas se ajustarán, según se establezca en los correspondientes acuerdos de coordinación, a las bases siguientes:
 
-I. Tendrán a su cargo la administración y gestión de los recursos que en términos de los Capítulos III y IV de este Título, se aporten para el financiamiento del Sistema de Protección Social en Salud; en el caso de los recursos transferidos por la federación a que se refiere el artículo 77 Bis 15, fracción I de esta ley, deberán abrir cuentas bancarias productivas específicas para su manejo;
+*Párrafo reformado DOF 29-11-2019*
 
-II. Verificarán que se provean de manera integral los servicios de salud, los medicamentos y demás insumos para la salud asociados, siempre que los beneficiarios cumplan con sus obligaciones;
+I. Tendrán a su cargo la administración y gestión de los recursos que la Federación aporte para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados. En el caso de los recursos financieros que se les transfieran de conformidad con el artículo 77 bis 15, fracción I de esta Ley, deberán abrir cuentas bancarias productivas específicas para su manejo;
+
+*Fracción reformada DOF 29-11-2019*
+
+II. Garantizarán y verificarán que se provean de manera integral los servicios de salud, medicamentos y demás insumos para la salud asociados;
+
+*Fracción reformada DOF 29-11-2019*
 
 III. Fortalecerán el mantenimiento y desarrollo de infraestructura en salud, a partir de los recursos que reciban en los términos de este Título, destinando los recursos necesarios para la inversión en infraestructura médica, de conformidad con el plan maestro que para el efecto elabore la Secretaría de Salud;
 
@@ -1569,79 +1651,61 @@ V. Las demás que se incluyan en los acuerdos de coordinación que se celebren.
 
 *Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
-### Capítulo III · De las Aportaciones para el Sistema de Protección Social en Salud
+### Capítulo III · Del financiamiento de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados
 
-*Capítulo adicionado DOF 15-05-2003*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 29-11-2019*
 
 #### Artículo 77 bis 11.
 
-El Sistema de Protección Social en Salud será financiado de manera solidaria por la federación, las entidades federativas y los beneficiarios en los términos de este Capítulo y el Capítulo V.
+La prestación gratuita de servicios públicos de salud, medicamentos y demás insumos asociados será financiada de manera solidaria por la federación y por las entidades federativas en términos de la presente Ley y sus disposiciones reglamentarias.
 
-Los recursos que se transfieran por la Federación para el financiamiento del Sistema de Protección Social en Salud, en cualquiera de sus modalidades, deberán computarse como parte de la cuota social o de la aportación solidaria federal a que se refieren los artículos 77 Bis 12 y 77 bis 13 de esta Ley, respectivamente.
-
-En los casos de incumplimiento a las obligaciones de pago por la prestación de servicios de salud a la persona, establecidas en los convenios de colaboración celebrados entre las entidades federativas, la Federación, por conducto de la Secretaría de Salud, de los recursos a los que se refiere el presente Título, correspondientes a la entidad federativa deudora, podrá destinar a la entidad federativa acreedora, el monto que representa el pago de los casos validados y no rechazados por concepto de compensación económica.
-
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 12.
 
-El Gobierno Federal cubrirá anualmente una cuota social por cada persona afiliada al Sistema de Protección Social en Salud, la cual será equivalente al 3.92 por ciento de un salario mínimo general vigente diario para el Distrito Federal. La cantidad resultante se actualizará anualmente de conformidad con la variación anual observada en el índice Nacional de Precios al Consumidor.
+El Gobierno Federal, conforme a lo que se establezca en el Presupuesto de Egresos de la Federación, destinará anualmente recursos para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados cuyo monto no deberá ser inferior al del ejercicio fiscal inmediato anterior, en términos de lo que se establezca en las disposiciones reglamentarias y sujeto a la disponibilidad presupuestaria.
 
-Para los efectos de este artículo, la fecha de inicio para el cálculo de la actualización conforme al Índice Nacional de Precios al Consumidor será el primero de enero de 2009 y el salario mínimo general vigente diario para el Distrito Federal que se tomará en cuenta como punto de partida será el de ese mismo año.
+Los recursos a que se refiere el párrafo anterior se entregarán a las entidades federativas, cuando cumplan con lo previsto en el artículo siguiente.
 
-La aportación a que se refiere este artículo se entregará a las entidades federativas, cuando cumplan con lo previsto en el artículo siguiente.
-
-*Párrafo reformado DOF 04-06-2014*
-
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 30-12-2009*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 30-12-2009, 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 13.
 
-Para sustentar el Sistema de Protección Social en Salud, el Gobierno Federal y los gobiernos de las entidades federativas efectuarán aportaciones solidarias por persona beneficiaria conforme a los siguientes criterios:
+Para sustentar la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, los gobiernos de las entidades federativas aportarán recursos sobre la base de lo que se establezca en los acuerdos de coordinación a que se refiere el presente Título, de conformidad con las disposiciones reglamentarias, los cuales deberán prever las sanciones que aplicarán en caso de incumplimiento a lo previsto en este artículo.
 
-*Párrafo reformado DOF 30-12-2009, 04-06-2014*
+Los recursos referidos en el párrafo anterior deberán incrementarse en la misma proporción en que lo hagan los referidos en el artículo 77 bis 12 de esta Ley.
 
-I. La aportación mínima de las entidades federativas por persona será equivalente a la mitad de la cuota social que se determine con base en el artículo anterior, y
-
-*Fracción reformada DOF 30-12-2009, 04-06-2014*
-
-II. La aportación solidaria por parte del Gobierno Federal se realizará mediante la distribución del Fondo de Aportaciones para los Servicios de Salud a la Persona de conformidad con la fórmula establecida en las disposiciones reglamentarias de esta Ley. Dicha aportación deberá representar al menos una y media veces el monto de la cuota social que se fija en el artículo anterior.
-
-La fórmula a que hace referencia la fracción II de este artículo incorporará criterios compensatorios con base en el perfil de las necesidades de salud, la aportación económica estatal y el desempeño de los servicios estatales de salud.
-
-La Secretaría de Salud definirá las variables que serán utilizadas para establecer cada uno de los criterios compensatorios y determinará el peso que tendrá cada uno de ellos en la asignación por fórmula. Asimismo, proporcionará la información de las variables utilizadas para el cálculo.
-
-Los términos bajo los cuales se hará efectiva la concurrencia del Gobierno Federal y estatal para cubrir la aportación solidaria se establecerán en los acuerdos de coordinación a que hace referencia el artículo 77 Bis 6 de la Ley.
-
-La composición y forma de entrega de los recursos correspondientes a las aportaciones a que hace referencia este artículo se determinarán en las disposiciones reglamentarias y serán incluidos en los acuerdos respectivos.
-
-*Párrafo adicionado DOF 04-06-2014*
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 30-12-2009, 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 14.
 
-Cualquier aportación adicional a la establecida en el artículo anterior de los gobiernos de las entidades federativas para las acciones de protección social en salud, tendrán que canalizarse directamente a través de las estructuras de los servicios estatales de salud.
+Cualquier aportación adicional a la establecida en el artículo anterior de los gobiernos de las entidades federativas para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, tendrán que canalizarse de conformidad con lo previsto en los acuerdos de coordinación a que se refieren los artículos 77 bis 6 o 77 bis 16 A.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 15.
 
-El Gobierno Federal transferirá a los gobiernos de las entidades federativas, los recursos que por concepto de cuota social y de aportación solidaria le correspondan, con base en las personas afiliadas, que no gocen de los beneficios de las instituciones de seguridad social, validados por la Secretaría de Salud.
+El Gobierno Federal transferirá a los gobiernos de las entidades federativas los recursos para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas que no gocen de los beneficios de las instituciones de seguridad social, de acuerdo con las disposiciones reglamentarias que se emitan y los acuerdos de coordinación que se celebren.
 
-La transferencia de recursos a que se refiere el párrafo anterior, podrá realizarse en numerario directamente a las entidades federativas, en numerario mediante depósitos en las cuentas que constituyan los Regímenes Estatales de Protección en Salud en la Tesorería de la Federación, o en especie, conforme los lineamientos que para tal efecto emitan la Secretaría de Salud y la Secretaría de Hacienda y Crédito Público, en el ámbito de sus respectivas competencias, y adicionalmente, se sujetará a lo siguiente:
+*Párrafo reformado DOF 29-11-2019*
+
+La transferencia de recursos a que se refiere el párrafo anterior, podrá realizarse en numerario directamente a las entidades federativas, en numerario mediante depósitos en las cuentas que para tal fin constituyan los gobiernos de las entidades federativas, en la Tesorería de la Federación o en especie, conforme a los lineamientos que para tal efecto emitan la Secretaría de Salud y la Secretaría de Hacienda y Crédito Público, en el ámbito de sus respectivas competencias, y se sujetará a lo siguiente:
 
 I. La transferencia de los recursos en numerario que se realice directamente a las entidades federativas, se hará por conducto de sus respectivas tesorerías, en los términos que determinen las disposiciones reglamentarias de esta Ley y demás disposiciones aplicables;
 
-II. La Tesorería de la Federación, con cargo a los depósitos a la vista o a plazos a que se refiere este artículo, podrá realizar pagos a terceros, por cuenta y orden del Régimen Estatal de Protección Social en Salud, quedando éste obligado a dar aviso de las disposiciones que realice con cargo a estos depósitos a la tesorería de su entidad para los efectos contables y presupuestarios correspondientes, y
+II. La Tesorería de la Federación, con cargo a los depósitos a la vista o a plazos a que se refiere este artículo, podrá realizar pagos a terceros por cuenta y orden de los gobiernos de las entidades federativas, quedando éstas obligadas a dar aviso de las disposiciones que realicen con cargo a estos depósitos a la tesorería de su entidad para los efectos contables y presupuestarios correspondientes, y
 
-III. Los recursos en especie se entregarán a los servicios estatales de salud, quedando obligados a dar aviso de dicha entrega a la tesorería de su entidad para los efectos contables y presupuestarios correspondientes.
+III. Los recursos en especie serán pactados anualmente con los gobiernos de las entidades federativas y entregados a las mismas, por conducto de sus servicios estatales de salud, quedando estos últimos obligados a dar aviso de dicha entrega a la tesorería de su entidad para los efectos contables y presupuestarios correspondientes.
 
-Los recursos que se transfieran en especie se acordarán en el Anexo correspondiente.
+*Párrafo con fracciones reformado DOF 29-11-2019*
 
 La Secretaría de Salud establecerá precios de referencia a los que se deberán sujetar las entidades federativas que reciban los recursos en numerario para la adquisición de medicamentos.
 
-Cuando una persona elegible beneficiaria del Sistema de Protección Social en Salud sea atendida en cualquier establecimiento de salud del sector público de carácter federal, la Secretaría de Salud canalizará directamente a dicho establecimiento, el monto correspondiente a las intervenciones prestadas, con cargo a los recursos a transferirse al respectivo Régimen Estatal de Protección Social en Salud, de acuerdo a los lineamientos que para tal efecto emita la propia Secretaría.
+Cuando un beneficiario de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, sea atendido en cualquier establecimiento de salud del sector público de carácter federal, la Secretaría de Salud canalizará directamente a dicho establecimiento el monto correspondiente a las intervenciones prestadas, sujetándose para ello a los lineamientos que para tal efecto emita la propia Secretaría.
+
+*Párrafo reformado DOF 29-11-2019*
+
+*Reforma DOF 29-11-2019: Derogó del artículo el entonces párrafo tercero*
 
 *Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
@@ -1659,29 +1723,47 @@ Las entidades federativas llevarán la contabilidad y presentarán la informaci�
 
 *Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
 
+#### Artículo 77 bis 16 A.
+
+En el caso de las entidades federativas que acuerden con el Instituto de Salud para el Bienestar, que éste se haga cargo de organizar, operar y supervisar la prestación de los servicios a que se refiere este Título, los recursos que les correspondan de los mencionados en el artículo 77 bis 15 de esta Ley, serán ejercidos por el citado Instituto en términos de los acuerdos de coordinación a que se refiere el presente artículo.
+
+En el caso a que se refiere el presente artículo, las entidades federativas deberán aportar al Instituto de Salud para el Bienestar los recursos a que se refieren los artículos 77 bis 13 y 77 bis 14 de esta Ley, en términos de las disposiciones reglamentarias y en los respectivos acuerdos de coordinación.
+
+Por lo que se refiere a los recursos que correspondan a las entidades federativas en términos del artículo 25, fracción II, de la Ley de Coordinación Fiscal, estas deberán enterarlos, en un plazo no mayor a cinco días naturales a su recepción, incluyendo los intereses generados, al fideicomiso público que constituya el Instituto de Salud para el Bienestar en términos de las disposiciones reglamentarias.
+
+Los acuerdos de coordinación mediante los cuales se formalice lo relativo al presente artículo serán celebrados previa opinión de viabilidad presupuestal de la Secretaría de Hacienda y Crédito Público en el ámbito de sus atribuciones, con base en el análisis técnico que presente el Instituto de Salud para el Bienestar por conducto de la Secretaría de Salud; y en los términos de las disposiciones reglamentarias deberán contemplar cuando menos:
+
+I. Criterios relativos a los recursos humanos, materiales y financieros objeto de los acuerdos de coordinación;
+
+II. Régimen laboral, incluyendo, entre otros, lo relativo a las remuneraciones que observará el personal objeto de los acuerdos de coordinación;
+
+III. Régimen inmobiliario;
+
+IV. La obligación de las entidades federativas de participar subsidiariamente en términos de esta Ley;
+
+V. Obligaciones de transparencia, y
+
+VI. El porcentaje o monto de recursos que la entidad federativa deberá aportar.
+
+Para efecto de la formalización de los acuerdos de coordinación a que se refiere este artículo, las entidades federativas deberán proporcionar previamente al Instituto de Salud para el Bienestar la información que les requiera.
+
+Las entidades federativas serán responsables de llevar a cabo todos los actos necesarios a fin de que los recursos humanos, financieros y materiales objeto de los acuerdos de coordinación, se encuentren libres de cargas, gravámenes u obligaciones pendientes de cualquier naturaleza. En ningún caso el Instituto de Salud para el Bienestar podrá asumir el cumplimiento de obligaciones adquiridas por las entidades federativas previo a la celebración de dichos convenios.
+
+En caso de incumplimiento respecto de la aportación a que se refiere la fracción VI del presente artículo, las participaciones de la respectiva entidad federativa se podrán afectar como fuente para cubrir dicha aportación. Lo anterior se deberá establecer en los acuerdos de coordinación a que se refiere el presente artículo.
+
+*Artículo adicionado DOF 29-11-2019*
+
 #### Artículo 77 bis 17.
 
-De la cuota social y de las aportaciones solidarias a que se refieren los artículos 77 Bis 12 y 77 Bis 13, la Secretaría de Salud canalizará anualmente el 8% de dichos recursos al Fondo de Protección contra Gastos Catastróficos establecido en el Capítulo VI de este Título.
+El Instituto de Salud para el Bienestar, con cargo a los recursos a que se refiere el artículo 77 bis 12 de esta Ley, canalizará anualmente al Fondo a que hace referencia el Capítulo VI de este Título, el equivalente al 11% de la suma de los recursos señalados en los artículos 77 bis 12 y 77 bis 13 de esta Ley, el Instituto de Salud para el Bienestar asignará de estos recursos el 8% a la fracción I del artículo 77 bis 29, el 2% a la fracción II del artículo 77 bis 29, y el 1% a la fracción III del artículo 77 bis 29.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
 
 #### Artículo 77 bis 18.
 
-De la cuota social y de las aportaciones solidarias a que se refieren los artículos 77 bis 12 y 77 bis 13, la Secretaría de Salud canalizará anualmente el 3% de dichos recursos para la constitución de una previsión presupuestal, aplicando, a través de un fondo sin límite de anualidad, dos terceras partes para las necesidades de infraestructura para atención primaria y especialidades básicas preferentemente en las entidades federativas con mayor marginación social, y una tercera parte, sujeta a anualidad, para atender las diferencias imprevistas en la demanda de servicios durante cada ejercicio fiscal.
+Se deroga.
 
-*Párrafo reformado DOF 04-06-2014*
-
-Con cargo a esta previsión presupuestal, que será administrada por la Secretaría de Salud, se realizarán transferencias a las entidades federativas conforme a las reglas que fije el Ejecutivo Federal mediante disposiciones reglamentarias.
-
-*Párrafo reformado DOF 04-06-2014*
-
-En caso de que al concluir el ejercicio fiscal correspondiente, existan remanentes en la previsión presupuestal destinada a la atención de las diferencias imprevistas en la demanda de servicios, la Secretaría de Salud canalizará dichos remanentes al Fondo de Protección contra Gastos Catastróficos establecido en el Capítulo VI de este Título.
-
-*Párrafo reformado DOF 04-06-2014*
-
-Al término de cada ejercicio la Secretaría de Salud rendirá al Congreso de la Unión un informe pormenorizado sobre la utilización y aplicación de los recursos del fondo al que se refiere el presente artículo.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 19.
 
@@ -1709,123 +1791,137 @@ La Secretaría de Salud definirá las variables que serán utilizadas en la fór
 
 ### Capítulo V · De las Cuotas Familiares
 
-*Capítulo adicionado DOF 15-05-2003*
+Se deroga.
+
+*Capítulo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 21.
 
-Los beneficiarios del Sistema de Protección Social en Salud participarán en su financiamiento con cuotas familiares que serán anticipadas, anuales y progresivas, que se determinarán con base en las condiciones socioeconómicas de cada familia, las cuales deberán cubrirse en la forma y fechas que determine la Secretaría de Salud, salvo cuando exista la incapacidad de la familia a cubrir la cuota, lo cual no le impedirá incorporarse y ser sujeto de los beneficios que se deriven del Sistema de Protección Social en Salud.
+Se deroga.
 
-Las disposiciones reglamentarias establecerán los lineamientos para los casos en que por las características socioeconómicas de los beneficiarios éstos no aportarán cuotas familiares.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 22.
 
-Las cuotas familiares se recibirán, administrarán y aplicarán conforme a las disposiciones de esta Ley y serán destinadas específicamente a los conceptos de gasto que determinen las disposiciones reglamentarias de la misma y que sean necesarios para el Sistema de Protección Social en Salud.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 23.
 
-Las cuotas familiares y reguladoras, que en su caso se establezcan, serán recibidas, administradas y ejercidas por los servicios estatales de salud, a través de los Regímenes Estatales de Protección Social en Salud, conforme a lo dispuesto en las disposiciones reglamentarias de esta Ley.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 24.
 
-Los Regímenes Estatales de Protección Social en Salud deberán presentar a la Secretaría de Salud, conforme a los lineamientos que la misma establezca, los informes que sean necesarios respecto del destino, manejo y comprobación del ejercicio de los recursos correspondientes a las cuotas familiares.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 25.
 
-Para la determinación de las cuotas familiares se tomarán en cuenta las condiciones socioeconómicas de los beneficiarios, mediante la aplicación de un instrumento estandarizado fijado a nivel nacional por la Secretaría de Salud, el cual permitirá ubicarlos en el estrato adecuado.
+Se deroga.
 
-Los niveles de las cuotas familiares podrán ser revisados anualmente tomando como base la variación del Índice Nacional de Precios al Consumidor.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 26.
 
-El nivel de ingreso o la carencia de éste, no podrán ser limitantes para el acceso al Sistema de Protección Social en Salud.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 27.
 
-Bajo el principio de solidaridad social, las cuotas familiares no serán objeto de devolución bajo ninguna circunstancia, ni podrán aplicarse a años subsecuentes en el caso de suspensión temporal de los beneficios de la protección social en salud.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 28.
 
-Con el objeto de favorecer el uso responsable de los servicios de salud, el Consejo de Salubridad General podrá establecer, mediante reglas de carácter general, un esquema de cuotas reguladoras para algunos servicios en razón de la frecuencia en su uso o especialidad o para el surtimiento de medicamentos asociados. En dichas reglas deberá considerarse la posibilidad de que aquellos beneficiarios cuya condición socioeconómica así lo justifique, no cubran las cuotas a que se refiere este artículo.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
-### Capítulo VI · Del Fondo de Protección contra Gastos Catastróficos
+### Capítulo VI · Del Fondo de Salud para el Bienestar
 
-*Capítulo adicionado DOF 15-05-2003*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 29-11-2019*
 
 #### Artículo 77 bis 29.
 
-Para efectos de este Título, se considerarán gastos catastróficos a los que se derivan de aquellos tratamientos y medicamentos asociados, definidos por el Consejo de Salubridad General, que satisfagan las necesidades de salud mediante la combinación de intervenciones de tipo preventivo, diagnóstico, terapéutico, paliativo y de rehabilitación, con criterios explícitos de carácter clínico y epidemiológico, seleccionadas con base en su seguridad, eficacia, costo, efectividad, adherencia a normas éticas profesionales y aceptabilidad social, que impliquen un alto costo en virtud de su grado de complejidad o especialidad y el nivel o frecuencia con la que ocurren.
+El Fondo de Salud para el Bienestar, es un fideicomiso público sin estructura orgánica, constituido en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria en una institución de banca de desarrollo, en el que el Instituto de Salud para el Bienestar funge como fideicomitente, y que tiene como fin destinar los recursos que integran su patrimonio a:
 
-Con el objetivo de apoyar el financiamiento de la atención principalmente de beneficiarios del Sistema de Protección Social en Salud que sufran enfermedades de alto costo de las que provocan gastos catastróficos, se constituirá y administrará por la Federación un fondo de reserva, sin límites de anualidad presupuestal, con reglas de operación definidas por la Secretaría de Salud.
+I. La atención de enfermedades que provocan gastos catastróficos;
 
-*Artículo adicionado DOF 15-05-2003*
+II. La atención de necesidades de infraestructura preferentemente en las entidades federativas con mayor marginación social, y
+
+III. Complementar los recursos destinados al abasto y distribución de medicamentos y demás insumos, así como del acceso a exámenes clínicos, asociados a personas sin seguridad social.
+
+Los recursos que integran el patrimonio del Fideicomiso deberán permanecer afectos al mismo hasta el cumplimiento de sus fines.
+
+Para efectos de lo anterior y mayor transparencia de los recursos, el Fideicomiso contará con una subcuenta para cada uno de los fines señalados.
+
+Para efectos de este Título, se considerarán gastos catastróficos a los que se derivan de aquellos tratamientos y medicamentos asociados, definidos por el Consejo de Salubridad General, que satisfagan las necesidades de salud mediante la combinación de intervenciones de tipo preventivo, diagnóstico, terapéutico, paliativo y de rehabilitación, con criterios explícitos de carácter clínico y epidemiológico, seleccionadas con base en su seguridad, eficacia, pago, efectividad, adherencia a normas éticas profesionales y aceptabilidad social, que impliquen un alto costo en virtud de su grado de complejidad o especialidad y el nivel o frecuencia con la que ocurren.
+
+Las reglas de operación del Fondo serán emitidas previa opinión de la Secretaría de Hacienda y Crédito Público, y establecerán la forma en que se ejercerán los recursos del mismo.
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
 
 #### Artículo 77 bis 30.
 
-Con el objetivo de fortalecer la infraestructura médica de alta especialidad y su acceso o disponibilidad regional, la Secretaría de Salud, mediante un estudio técnico, determinará aquellas unidades médicas de las dependencias y entidades de la administración pública, tanto federal como local, que por sus características y ubicación puedan ser reconocidos como centros regionales de alta especialidad o la construcción con recursos públicos de nueva infraestructura con el mismo propósito, que provean sus servicios en las zonas que determine la propia dependencia.
+Los recursos para financiar las necesidades de infraestructura médica se sujetarán a lo previsto en las disposiciones reglamentarias y en las reglas de operación del fondo a que se refiere el presente Título. Tratándose de alta especialidad, la Secretaría de Salud, mediante un estudio técnico, determinará aquellas unidades médicas de las dependencias y entidades de la administración pública, tanto federal como local, que por sus características y ubicación puedan ser reconocidas como centros regionales de alta especialidad o la construcción, con recursos públicos, de nueva infraestructura con el mismo propósito, que provean sus servicios en las zonas que determine la propia dependencia.
 
-*Párrafo reformado DOF 04-06-2014*
+*Párrafo reformado DOF 04-06-2014, 29-11-2019*
 
-Para la determinación a que se refiere el párrafo anterior, la Secretaría de Salud tomará en cuenta los patrones observados de referencia y contrarreferencia, así como la información que sobre las necesidades de atención de alta especialidad le reporten de manera anual los Regímenes Estatales de Protección Social en Salud o a través de los sistemas de información básica que otorguen los servicios estatales de salud.
+Para la determinación a que se refiere el párrafo anterior, la Secretaría de Salud tomará en cuenta los patrones observados de referencia y contrarreferencia que deriven de las redes integradas de servicios de salud, así como la información que, sobre las necesidades de atención de alta especialidad, le reporten de manera anual los sistemas de información básica que otorguen los servicios estatales de salud o, en su caso, las dependencias o entidades de la Administración Pública Federal que asuman la responsabilidad de la prestación de los servicios a que se refiere el presente Título.
+
+*Párrafo reformado DOF 29-11-2019*
 
 Los centros regionales y demás prestadores públicos de servicios de salud de alta especialidad podrán recibir recursos del fondo a que se refiere este Capítulo para el fortalecimiento de su infraestructura, de conformidad con los lineamientos que establezca la Secretaría de Salud, en los que se incluirán pautas para operar un sistema de compensación y los elementos necesarios que permitan precisar la forma de sufragar las intervenciones que provean los centros regionales.
 
 *Párrafo reformado DOF 04-06-2014*
 
-Con la finalidad de racionalizar la inversión en infraestructura de instalaciones médicas de alta especialidad y garantizar la disponibilidad de recursos para la operación sustentable de los servicios, la Secretaría de Salud emitirá un plan maestro al cual se sujetarán los servicios estatales de salud y los Regímenes Estatales de Protección Social en Salud.
+Con la finalidad de racionalizar la inversión en infraestructura de instalaciones médicas, y garantizar la disponibilidad de recursos para la operación sustentable de los servicios, la Secretaría de Salud con la participación del Instituto de Salud para el Bienestar emitirá un plan maestro nacional al cual se sujetarán los servicios estatales de salud.
 
-No se considerarán elegibles para la participación en los recursos del fondo que se establezca en los términos del presente Capítulo las instalaciones médicas de alta especialidad que no cuenten con el Certificado de Necesidad que para el efecto expida la Secretaría de Salud, en congruencia con el plan maestro a que se refiere el párrafo anterior.
+*Párrafo reformado DOF 29-11-2019*
 
-*Párrafo reformado DOF 04-06-2014*
+No se considerarán elegibles para la participación en los recursos del fondo que se establezca en los términos del presente Capítulo las instalaciones que no cuenten con el Certificado de Necesidad que para el efecto expida la Secretaría de Salud, en congruencia con el plan maestro nacional a que se refiere el párrafo anterior.
+
+*Párrafo reformado DOF 04-06-2014, 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
-### Capítulo VII · De la transparencia, supervisión, control y fiscalización del manejo de los recursos del Sistema de Protección Social en Salud
+### Capítulo VII · De la transparencia, supervisión, control y fiscalización del manejo de los recursos destinados a la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
-*Capítulo adicionado DOF 15-05-2003. Denominación del Capítulo reformada DOF 04-06-2014*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 31.
 
-Los recursos del Sistema de Protección Social en Salud estarán sujetos a lo siguiente:
+Los recursos destinados a la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados en los términos del presente Título estarán sujetos a lo siguiente:
 
-A) Considerando el financiamiento solidario del Sistema de Protección Social en Salud, la Federación y las entidades federativas, en el ámbito de sus respectivas competencias, dispondrán lo necesario para transparentar su gestión de conformidad con las normas aplicables en materia de acceso y transparencia a la información pública gubernamental.
+A) Las entidades federativas y, en su caso, la Secretaría de Salud y el Instituto de Salud para el Bienestar, cuando este último asuma la responsabilidad de la prestación de los servicios, en el ámbito de sus respectivas competencias, dispondrán lo necesario para transparentar su gestión de conformidad con las normas aplicables en materia de acceso y transparencia a la información pública.
 
-Para estos efectos, tanto la federación como los Regímenes Estatales de Protección Social en Salud, a través de los servicios estatales de salud, difundirán toda la información que tengan disponible respecto de universos, coberturas, servicios ofrecidos, así como del manejo financiero del Sistema de Protección Social en Salud, entre otros aspectos, con la finalidad de favorecer la rendición de cuentas a los ciudadanos, de manera que puedan valorar el desempeño del Sistema.
+Para estos efectos, tanto la Federación, a través de la Secretaría de Salud y del Instituto de Salud para el Bienestar, como los gobiernos de las entidades federativas, a través de los servicios estatales de salud, difundirán toda la información que tengan disponible respecto de universos, coberturas, servicios ofrecidos, así como del manejo financiero de los recursos destinados para el acceso gratuito a los servicios de salud, medicamentos y demás insumos asociados, entre otros aspectos, con la finalidad de favorecer la rendición de cuentas a los ciudadanos.
 
-Asimismo, los Regímenes Estatales de Protección Social en Salud dispondrán lo necesario para recibir y evaluar las propuestas que le formulen los beneficiarios respecto de los recursos que éstos aporten y tendrán la obligación de difundir, con toda oportunidad, la información que sea necesaria respecto del manejo de los recursos correspondientes.
+Asimismo, los gobiernos de las entidades federativas dispondrán lo necesario para recibir y evaluar las propuestas que le formulen los beneficiarios y tendrán la obligación de difundir, con toda oportunidad, la información que sea necesaria respecto del manejo de los recursos correspondientes.
 
-B) Para efectos del presente Título, la supervisión tendrá por objeto verificar el cumplimiento de las acciones que se provean en materia de protección social en salud, así como solicitar en su caso, la aclaración o corrección de la acción en el momento en que se verifican, para lo cual se podrá solicitar la información que corresponda. Estas actividades quedan bajo la responsabilidad en el ámbito federal, de la Secretaría de Salud, y en el local, de las entidades federativas, sin que ello pueda implicar limitaciones, ni restricciones, de cualquier índole, en la administración y ejercicio de dichos recursos.
+B) Para efectos del presente Título, la supervisión tendrá por objeto verificar el cumplimiento de las acciones que se provean para el cumplimiento de la presente Ley, así como solicitar en su caso, la aclaración o corrección de la acción en el momento en que se verifican, para lo cual se podrá solicitar la información que corresponda. Estas actividades quedan bajo la responsabilidad en el ámbito federal, de la Secretaría de Salud y, en su caso, del Instituto de Salud para el Bienestar, y en el local, de los gobiernos de las entidades federativas, sin que ello pueda implicar limitaciones, ni restricciones, de cualquier índole, en la administración y ejercicio de dichos recursos.
 
-C) Además de lo dispuesto en esta ley y en otros ordenamientos, las entidades federativas deberán presentar la información a que se refiere el artículo 74 de la Ley General de Contabilidad Gubernamental.
+C) Además de lo dispuesto en esta Ley y en otros ordenamientos, las entidades federativas y, en su caso, la Secretaría de Salud y el Instituto de Salud para el Bienestar, en el ámbito de sus respectivas competencias, deberán presentar la información a que se refiere el artículo 74 de la Ley General de Contabilidad Gubernamental.
 
-La Secretaría de Salud dará a conocer al Congreso de la Unión, semestralmente de manera pormenorizada la información y las acciones que se desarrollen con base en este artículo.
+La Secretaría de Salud dará a conocer al Congreso de la Unión semestralmente, de manera pormenorizada, la información y las acciones que se desarrollen con base en este artículo.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 32.
 
-El control y la fiscalización del manejo de los recursos federales que sean transferidos a las entidades federativas en los términos de este Título quedará a cargo de las autoridades siguientes, en las etapas que se indican:
+El control y la fiscalización del manejo de los recursos federales que sean transferidos para la realización de las acciones a que se refiere este Título quedarán a cargo de las autoridades siguientes, en las etapas que se indican:
 
-*Párrafo reformado DOF 04-06-2014*
+*Párrafo reformado DOF 04-06-2014, 29-11-2019*
 
-I. Desde el inicio del proceso de presupuestación, en términos de la legislación presupuestaria federal y hasta la entrega de los recursos correspondientes a las entidades federativas, corresponderá a la Secretaría de la Función Pública;
+I. Desde el inicio del proceso de presupuestación, en términos de la legislación presupuestaria federal y hasta la entrega de los recursos correspondientes a las entidades federativas y, en su caso, a la Secretaría de Salud o a la entidad de su sector coordinado respectiva, corresponderá a la Secretaría de la Función Pública;
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
 
 II. Recibidos los recursos federales por las entidades federativas, hasta su erogación total, corresponderá a las autoridades competentes de control, supervisión y fiscalización, sean de carácter federal o local.
 
@@ -1833,13 +1929,17 @@ II. Recibidos los recursos federales por las entidades federativas, hasta su ero
 
 La supervisión y vigilancia no podrán implicar limitaciones, ni restricciones, de cualquier índole, en la administración y ejercicio de dichos recursos.
 
+En el caso de que la prestación de los servicios a que se refiere el presente Título sea realizada por la Secretaría de Salud o alguna entidad de su sector coordinado, corresponderá a la Secretaría de la Función Pública;
+
+*Párrafo adicionado DOF 29-11-2019*
+
 III. La fiscalización de las cuentas públicas de las entidades federativas, será efectuada por el Congreso Local que corresponda, por conducto de su órgano de fiscalización conforme a sus propias leyes, a fin de verificar que las dependencias y entidades del Ejecutivo Local aplicaron dichos recursos para los fines previstos en esta Ley, y
 
 *Fracción reformada DOF 04-06-2014*
 
-IV. La Auditoría Superior de la Federación, al fiscalizar la Cuenta Pública Federal, verificará que las dependencias del Ejecutivo Federal cumplieron con las disposiciones legales y administrativas federales, y por lo que hace a la ejecución de los recursos a que se refiere este Título, la misma se realizará en términos de la Ley de Fiscalización y Rendición de Cuentas de la Federación.
+IV. La Auditoría Superior de la Federación, al fiscalizar la Cuenta Pública Federal, verificará que las dependencias del Ejecutivo Federal y, en su caso, las entidades de su sector coordinado, cumplieron con las disposiciones legales y administrativas federales y, por lo que hace a la ejecución de los recursos a que se refiere este Título, la misma se realizará en términos de la Ley de Fiscalización y Rendición de Cuentas de la Federación.
 
-*Fracción reformada DOF 04-06-2014*
+*Fracción reformada DOF 04-06-2014, 29-11-2019*
 
 Cuando las autoridades federales o locales que en el ejercicio de sus atribuciones de control y supervisión, conozcan que los recursos federales señalados no han sido aplicados a los fines que señala la Ley, deberán hacerlo del conocimiento de la Auditoría Superior de la Federación y de la Secretaría de la Función Pública en forma inmediata y, en su caso, del Ministerio Público de la Federación.
 
@@ -1849,13 +1949,15 @@ Por su parte, cuando el órgano de fiscalización de un Congreso Local detecte q
 
 *Párrafo reformado DOF 04-06-2014*
 
-Las responsabilidades administrativas, civiles y penales que deriven de afectaciones a la Hacienda Pública Federal, a las aportaciones estatales y del núcleo familiar en que, en su caso, incurran las autoridades locales exclusivamente por motivo de la desviación de los recursos para fines distintos a los previstos en esta Ley, serán sancionadas en los términos de la legislación federal, por las autoridades federales, en tanto que en los demás casos dichas responsabilidades serán sancionadas y aplicadas por las autoridades locales con base en sus propias leyes.
+Las responsabilidades administrativas, civiles y penales que deriven de afectaciones a la Hacienda Pública Federal o a la de las entidades federativas en que, en su caso, incurran las autoridades locales exclusivamente por motivo de la desviación de los recursos para fines distintos a los previstos en esta Ley, serán sancionadas en los términos de la legislación federal, por las autoridades federales, en tanto que en los demás casos dichas responsabilidades serán sancionadas y aplicadas por las autoridades locales con base en sus propias leyes.
+
+*Párrafo reformado DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
-### Capítulo VIII · De la Comisión Nacional de Protección Social en Salud
+### Capítulo VIII · Del Instituto de Salud para el Bienestar
 
-*Capítulo adicionado DOF 15-05-2003. Denominación del Capítulo reformada DOF 04-06-2014*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 04-06-2014, 29-11-2019*
 
 #### Artículo 77 bis 33.
 
@@ -1871,9 +1973,175 @@ Se deroga.
 
 #### Artículo 77 bis 35.
 
-El Sistema de Protección Social en Salud contará con una Comisión Nacional, como órgano desconcentrado de la Secretaría de Salud, con la estructura y funciones que le asigne su reglamento interno. El titular de la Comisión Nacional será designado por el Presidente de la República a propuesta del Secretario de Salud, que dispondrá para la operación de la Comisión de los recursos previstos para la misma en el presupuesto de la Secretaría de Salud.
+El Instituto de Salud para el Bienestar es un organismo descentralizado de la Administración Pública Federal, con personalidad jurídica y patrimonio propios, sectorizado en la Secretaría de Salud.
 
-*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014*
+El Instituto de Salud para el Bienestar tendrá por objeto proveer y garantizar la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados a las personas sin seguridad social, así como impulsar, en coordinación con la Secretaría de Salud en su calidad de órgano rector, acciones orientadas a lograr una adecuada integración y articulación de las instituciones públicas del Sistema Nacional de Salud.
+
+Para el cumplimiento de su objeto, el Instituto de Salud para el Bienestar tendrá las funciones siguientes:
+
+I. Prestar de manera gratuita servicios de salud y asegurar el suministro de medicamentos e insumos asociados y demás elementos necesarios para la atención a las personas sin seguridad social, de conformidad con los instrumentos jurídicos que al efecto suscriba con las instituciones integrantes del Sistema Nacional de Salud;
+
+II. Celebrar y proponer convenios y demás instrumentos jurídicos de coordinación y colaboración con las instituciones de salud públicas, entidades federativas y municipios, para asegurar el cumplimiento de su objeto;
+
+III. Coordinar las acciones para ejecutar, dar seguimiento y evaluar el cumplimiento de los instrumentos jurídicos a que se refiere la fracción anterior, de conformidad con las disposiciones generales que para tal efecto emita la Secretaría de Salud;
+
+IV. Proponer, a la Secretaría de Salud, adecuaciones a la normatividad reglamentaria que resulten necesarias en materia de prestación gratuita de servicios de salud, medicamentos y demás insumos asociados;
+
+V. Impulsar, en coordinación con la Secretaría de Salud, la implementación de redes integradas de servicios de salud en las que participen todas las instituciones públicas de salud, federales o locales, que confluyan en una zona, a fin de garantizar la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados, así como la continuidad de la misma;
+
+VI. Contribuir con la Secretaría de Salud y con la participación que, en su caso, corresponda a las entidades federativas, en la planeación estratégica de esquemas que permitan privilegiar el uso racional de los recursos humanos debidamente capacitados, del equipo médico y de la infraestructura médica. Dicha planeación se hará tomando en cuenta las redes integradas de servicios de salud;
+
+VII. Supervisar que en las unidades médicas a su cargo, se cuente de manera permanente con el personal profesional, auxiliar y técnico para la salud necesario para la prestación de los servicios, con especial énfasis en las comunidades marginadas.
+
+Dicho personal deberá ser acorde al nivel resolutivo de la unidad médica de que se trate;
+
+VIII. Impulsar, en términos de las disposiciones aplicables, el establecimiento de estímulos como parte de la remuneración correspondiente, para el personal profesional, técnico y auxiliar para la salud, que preste sus servicios en comunidades marginadas o de difícil acceso;
+
+IX. Colaborar con la Secretaría de Salud en la promoción de actividades tendientes a la formación, capacitación y actualización de los recursos humanos que se requieran para la satisfacción de las necesidades del país en materia de salud;
+
+X. Proponer, con sujeción a los recursos disponibles, programas de regularización del personal profesional, técnico y auxiliar para la salud que participe en la prestación de los servicios a que se refiere el presente Título, en el que se consideren, entre otros aspectos, la antigüedad y el desempeño;
+
+XI. Formular y mantener actualizada la plantilla ocupada de los trabajadores que participan en la prestación de los servicios a que se refiere el presente Título, y operar, conforme a lo que se establezca en las disposiciones reglamentarias, un sistema de administración de nómina, en el cual se deberá identificar al menos el tipo, nivel, clave de la plaza y del centro de trabajo correspondiente, conforme a los lineamientos que al efecto emita la Secretaría de Hacienda y Crédito Público. El sistema de administración de nómina deberá observar los criterios de control presupuestario de servicios personales, así como los principios de transparencia, publicidad y de rendición de cuentas;
+
+XII. Participar, en los procedimientos de contratación consolidada que instrumente la Secretaría de Hacienda y Crédito Público, en los términos previstos en la Ley de Adquisiciones, Arrendamientos y Servicios del Sector Público y demás disposiciones aplicables, en los que intervengan las dependencias y entidades de la Administración Pública Federal que presten servicios de salud, así como las correspondientes a las entidades federativas que ejerzan recursos federales para dicho fin, que tengan por objeto la adquisición y distribución de los medicamentos y demás insumos asociados para la salud que se requieran para la prestación de los referidos servicios, con la finalidad de garantizar el abasto de los mismos;
+
+XIII. Transferir a las entidades federativas con oportunidad y cuando así sea procedente, los recursos que les correspondan para la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social, en los términos del artículo 77 bis 15 y demás disposiciones aplicables del Capítulo III de este Título;
+
+XIV. Establecer el mecanismo conforme al cual las unidades médicas que presten los servicios a que se refiere este Título efectúen el registro de las personas atendidas por las mismas;
+
+XV. Operar, de conformidad con las disposiciones jurídicas aplicables, centros de mezcla que provean a las unidades médicas a su cargo, las mezclas parenterales, nutricionales y medicamentosas que se requieran para la atención de los beneficiarios de los servicios a que se refiere el presente Título, así como impulsar que las unidades médicas de las entidades federativas que prestan los referidos servicios constituyan y operen dichos centros;
+
+XVI. Definir las bases para la compensación económica entre entidades federativas, instituciones y establecimientos del Sistema Nacional de Salud por concepto de la prestación de los servicios a que se refiere el presente Título, previa opinión de la Secretaría de Hacienda y Crédito Público.
+
+Asimismo, para el caso en que proceda una compensación económica por incumplimiento a las obligaciones de pago entre entidades federativas, destinar a la que tenga el carácter de acreedora, el monto del pago que resulte por la prestación de servicios de salud que correspondan, con cargo a los recursos que en términos del presente Título deben transferirse directamente a las entidades federativas, y
+
+XVII. Las demás que le otorguen esta Ley, sus reglamentos y demás disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 04-06-2014, 29-11-2019*
+
+#### Artículo 77 bis 35 A.
+
+El patrimonio del Instituto de Salud para el Bienestar se integrará con:
+
+I. Los recursos que le sean asignados anualmente en el Presupuesto de Egresos de la Federación correspondiente;
+
+II. Los bienes muebles e inmuebles que el Gobierno Federal aporte, y
+
+III. Los demás bienes, ingresos, derechos o recursos que reciba, adquiera o se le transfieran, asignen, donen o adjudiquen por cualquier otro título.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 B.
+
+La dirección y administración del Instituto de Salud para el Bienestar, corresponderá a:
+
+I. Una Junta de Gobierno, y
+
+II. Un Director General.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 C.
+
+La Junta de Gobierno estará integrada por las y los miembros siguientes:
+
+I. La persona titular de la Secretaría de Salud, quien la presidirá, y tendrá voto de calidad;
+
+II. La persona titular de la Secretaría del Consejo de Salubridad General;
+
+III. La persona titular de la Subsecretaría de Prevención y Promoción de la Salud de la Secretaría de Salud;
+
+IV. La persona titular de la Subsecretaría de Integración y Desarrollo del Sector Salud de la Secretaría de Salud;
+
+V. La persona titular de la Subsecretaría de Egresos de la Secretaría de Hacienda y Crédito Público;
+
+VI. La persona titular de la Subsecretaría de Desarrollo Social y Humano de la Secretaría de Bienestar;
+
+VII. La persona titular del Instituto Mexicano del Seguro Social;
+
+VIII. La persona titular del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado;
+
+IX. La persona titular del Instituto de Seguridad Social para las Fuerzas Armadas Mexicanas, y
+
+X. Representante del Sindicato titular de los trabajadores de la Secretaría de Salud.
+
+Las y los integrantes de la Junta de Gobierno contarán con voz y voto y podrán ser suplidos en sus ausencias por el servidor público que al efecto designen, con nivel inmediato inferior.
+
+Las ausencias de la Presidencia de la Junta de Gobierno serán suplidas por la persona titular de la Subsecretaría de Prevención y Promoción de la Salud de la Secretaría de Salud.
+
+Las y los miembros de la Junta de Gobierno ejercerán sus cargos a título honorífico, por lo que no recibirán retribución, emolumento, ni compensación por su participación.
+
+La Junta de Gobierno podrá invitar a sus sesiones, con voz pero sin voto, a personas cuyas actividades estén relacionadas con el objeto del Instituto de Salud para el Bienestar.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 D.
+
+La Junta de Gobierno nombrará a un Secretario y a un Prosecretario, a propuesta de su Presidente y del Director General, respectivamente, en apego a lo previsto en la fracción XII del artículo 58 de la Ley Federal de las Entidades Paraestatales. El Secretario o el Prosecretario serán los encargados de convocar a las sesiones, levantar las minutas y llevar el seguimiento de los acuerdos correspondientes.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 E.
+
+La Junta de Gobierno sesionará trimestralmente en forma ordinaria, de conformidad con el calendario que apruebe, y de forma extraordinaria cuando sea necesario, en ambos casos por convocatoria del Secretario o Prosecretario, a indicación de su Presidente.
+
+La Junta de Gobierno sesionará válidamente en la Ciudad de México o en el lugar que determine su Presidente, con la asistencia de la mayoría de sus miembros, debiendo estar siempre presente su Presidente o su suplente, y los acuerdos se tomarán por mayoría de votos de los miembros asistentes de la Junta, teniendo su Presidente voto de calidad en caso de empate.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 F.
+
+Además de las previstas en el artículo 58 de la Ley Federal de las Entidades Paraestatales, la Junta de Gobierno tendrá las facultades indelegables siguientes:
+
+I. Establecer las políticas públicas generales y específicas a las que deberá sujetarse el Instituto de Salud para el Bienestar, las cuales deberán ser congruentes con el Plan Nacional de Desarrollo y los programas que deriven del mismo;
+
+II. Nombrar y remover, a propuesta del Director General, a los coordinadores que estarán a cargo de las regiones a que se refiere la siguiente fracción;
+
+III. Determinar a propuestas del Director General, las regiones del país conforme a las cuales operarán las redes integradas para la prestación de servicios de salud;
+
+IV. Aprobar, en términos de las disposiciones aplicables, las Condiciones Generales de Trabajo del Instituto de Salud para el Bienestar;
+
+V. Aprobar el Estatuto Orgánico, así como los manuales de organización específicos, de procedimientos y de servicios al público del Instituto de Salud para el Bienestar, y
+
+VI. Las demás previstas en otras leyes o reglamentos.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 G.
+
+El Director General del Instituto de Salud para el Bienestar será designado por el Presidente de la República, debiendo recaer tal nombramiento en la persona que reúna los requisitos previstos en el artículo 21 de la Ley Federal de las Entidades Paraestatales.
+
+El Director General representará legalmente al Instituto de Salud para el Bienestar en el cumplimiento de su objeto y administrará sus bienes, pudiendo delegar sus atribuciones en servidores públicos subalternos, de conformidad con su Estatuto Orgánico.
+
+Para el ejercicio de sus funciones, el Director General se auxiliará de las coordinaciones y de los Servidores Públicos que determine su Estatuto Orgánico, quienes serán designados por la Junta de Gobierno o el Director General, según corresponda.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 H.
+
+El Director General, además de las facultades que le confieren los artículos 22 y 59 de la Ley Federal de las Entidades Paraestatales, tendrá las siguientes:
+
+I. Ejercer el presupuesto autorizado del Instituto de Salud para el Bienestar, con sujeción a las disposiciones legales y administrativas aplicables;
+
+II. Proponer a la Junta de Gobierno el nombramiento y remoción de los coordinadores que estarán a cargo de las regiones a que se refiere el artículo 77 bis 35 F, fracción III de la presente Ley;
+
+III. Presentar a la Junta de Gobierno, para su aprobación, el Estatuto Orgánico, los manuales de organización específicos, de procedimientos y de servicios al público, así como otros instrumentos que conforme a las disposiciones aplicables deba expedir dicho Órgano de Gobierno, y
+
+IV. Las demás que le otorgue la Junta de Gobierno y las disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 I.
+
+Las relaciones de trabajo entre el Instituto de Salud para el Bienestar y sus trabajadores, se regirán por el Apartado B del artículo 123 de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Artículo adicionado DOF 29-11-2019*
+
+#### Artículo 77 bis 35 J.
+
+El Instituto de Salud para el Bienestar contará con el órgano de vigilancia y de control interno a que se refieren la Ley Orgánica de la Administración Pública Federal y la Ley Federal de las Entidades Paraestatales, que ejercerá las facultades que se establecen en los mismos ordenamientos y demás disposiciones aplicables. El titular del órgano de vigilancia y de control interno será designado en los términos de las referidas leyes.
+
+*Artículo adicionado DOF 29-11-2019*
 
 ### Capítulo IX · Derechos y Obligaciones de los Beneficiarios
 
@@ -1881,25 +2149,35 @@ El Sistema de Protección Social en Salud contará con una Comisión Nacional, c
 
 #### Artículo 77 bis 36.
 
-Los beneficiarios del Sistema de Protección Social en Salud tienen derecho a recibir bajo ningún tipo de discriminación los servicios de salud, los medicamentos y los insumos esenciales requeridos para el diagnóstico y tratamiento de los padecimientos, en las unidades médicas de la administración pública, tanto federal como local, acreditados de su elección de los Regímenes Estatales de Protección Social en Salud.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 #### Artículo 77 bis 37.
 
-Los beneficiarios del Sistema de Protección Social en Salud tendrán además de los derechos establecidos en el artículo anterior, los siguientes:
+Los beneficiarios tendrán los siguientes derechos:
 
-I. Recibir servicios integrales de salud;
+*Párrafo reformado DOF 29-11-2019*
 
-II. Acceso igualitario a la atención;
+I. Recibir en igualdad y sin discriminación los servicios de salud a que se refiere el presente Título. El nivel de ingreso o la carencia de éste, no podrán ser limitantes para el acceso a la prestación de los servicios de salud, medicamentos y demás insumos asociados;
+
+*Fracción reformada DOF 29-11-2019*
+
+II. Recibir servicios integrales de salud;
+
+*Fracción reformada DOF 29-11-2019*
 
 III. Trato digno, respetuoso y atención de calidad;
 
-IV. Recibir los medicamentos que sean necesarios y que correspondan a los servicios de salud;
+IV. Recibir gratuitamente los medicamentos y demás insumos asociados, que sean necesarios y que correspondan a los servicios de salud;
+
+*Fracción reformada DOF 29-11-2019*
 
 V. Recibir información suficiente, clara, oportuna y veraz, así como la orientación que sea necesaria respecto de la atención de su salud y sobre los riesgos y alternativas de los procedimientos diagnósticos, terapéuticos y quirúrgicos que se le indiquen o apliquen;
 
-VI. Conocer el informe anual de gestión del Sistema de Protección Social en Salud;
+VI. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 VII. Contar con su expediente clínico;
 
@@ -1915,21 +2193,33 @@ XII. Recibir atención médica en urgencias;
 
 XIII. Recibir información sobre los procedimientos que rigen el funcionamiento de los establecimientos para el acceso y obtención de servicios de atención médica;
 
-XIV. No cubrir cuotas de recuperación específicas por cada servicio que reciban;
+XIV. No cubrir ningún tipo de cuotas de recuperación o cualquier otro costo por los servicios de salud, medicamentos y demás insumos asociados que reciban conforme al presente Título, y
 
-XV. Presentar quejas ante los Regímenes Estatales de Protección Social en Salud o ante los servicios estatales de salud, por la falta o inadecuada prestación de servicios establecidos en este Título, así como recibir información acerca de los procedimientos, plazos y formas en que se atenderán las quejas y consultas, y
+*Fracción reformada DOF 29-11-2019*
 
-XVI. Ser atendido cuando se inconforme por la atención médica recibida.
+XV. Presentar quejas ante los servicios estatales de salud y, en su caso, ante el Instituto de Salud para el Bienestar, por la falta o inadecuada prestación de servicios establecidos en este Título, así como recibir información acerca de los procedimientos, plazos y formas en que se atenderán las quejas y consultas.
+
+*Fracción reformada DOF 29-11-2019*
+
+XVI. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 38.
 
-Los beneficiarios del Sistema de Protección Social en Salud tendrán las siguientes obligaciones:
+Los beneficiarios de la prestación gratuita de servicios de salud, medicamentos y demás insumos asociados tendrán las siguientes obligaciones:
 
-I. Adoptar conductas de promoción de la salud y prevención de enfermedades;
+*Párrafo reformado DOF 29-11-2019*
 
-II. Hacer uso de la credencial que los acredite como beneficiarios como documento de naturaleza personal e intransferible y presentarla siempre que se requieran servicios de salud;
+I. Participar en acciones de educación para la salud, promoción de la salud y prevención de enfermedades;
+
+*Fracción reformada DOF 29-11-2019*
+
+II. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 III. Informarse sobre los procedimientos que rigen el funcionamiento de los establecimientos para el acceso y servicios de atención médica;
 
@@ -1939,7 +2229,9 @@ V. Cumplir las recomendaciones, prescripciones, tratamiento o procedimiento gene
 
 VI. Informarse acerca de los riesgos y alternativas de los procedimientos terapéuticos y quirúrgicos que se le indiquen o apliquen, así como de los procedimientos de consultas y quejas;
 
-VII. Cubrir oportunamente las cuotas familiares y reguladoras que, en su caso, se le fijen;
+VII. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
 
 VIII. Dar un trato respetuoso al personal médico, auxiliar y administrativo de los servicios de salud, así como a los otros usuarios y sus acompañantes;
 
@@ -1947,45 +2239,51 @@ IX. Cuidar las instalaciones de los establecimientos de salud y colaborar en su 
 
 X. Hacer uso responsable de los servicios de salud, y
 
-XI. Proporcionar de manera fidedigna la información necesaria para documentar su incorporación al Sistema de Protección Social en Salud y para la definición del monto a pagar por concepto de cuota familiar.
+XI. Proporcionar de manera fidedigna la información necesaria para documentar su incorporación a los servicios gratuitos de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
+
+*Fracción reformada DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
-### Capítulo X · Causas de Suspensión y Cancelación al Sistema de Protección Social en Salud
+### Capítulo X · Suspensión de los servicios gratuitos de salud, medicamentos y demás insumos asociados para las personas sin seguridad social.
 
-*Capítulo adicionado DOF 15-05-2003*
+*Capítulo adicionado DOF 15-05-2003. Denominación reformada DOF 29-11-2019*
 
 #### Artículo 77 bis 39.
 
-La cobertura de protección social en salud será suspendida de manera temporal a cualquier familia beneficiaria en los siguientes casos:
+El acceso gratuito a los servicios de salud, medicamentos y demás insumos asociados para las personas sin seguridad social, será suspendido de manera temporal a cualquier beneficiario cuando por sí mismo o indirectamente se incorpore a alguna institución de seguridad social, federal o local.
 
-I. Cuando no cubra las cuotas familiar o reguladora en la forma y fechas que determine la instancia competente, en su caso, y
-
-II. Cuando el principal sostén de la familia beneficiaria se incorpore a alguna institución de seguridad social federal o estatal.
-
-La cuota familiar amparará a los beneficiarios en el caso de que suceda la suspensión y la reincorporación a los beneficios del Sistema de Protección Social en Salud en un mismo ejercicio presupuestal.
-
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
 
 #### Artículo 77 bis 40.
 
-Se cancelarán los beneficios de la protección social en salud y la posibilidad de reincorporación, cuando cualquier miembro de la familia beneficiaria:
+Se cancelará el acceso a los servicios gratuitos de salud, medicamentos y demás insumos asociados para las personas que no gocen de seguridad social, a quien:
 
-I. Realice acciones en perjuicio de los propósitos que persiguen el Sistema de Protección Social en Salud o afecte los intereses de terceros;
+*Párrafo reformado DOF 29-11-2019*
 
-II. Haga mal uso de la identificación que se le haya expedido como beneficiario, y
+I. Realice acciones en perjuicio del acceso a los servicios gratuitos de salud, medicamentos y demás insumos asociados para las personas sin seguridad social, o afecte los intereses de terceros;
 
-III. Proporcione información falsa sobre su nivel de ingreso en el estudio socioeconómico para determinar su cuota familiar y sobre su condición laboral o derechohabiencia de la seguridad social.
+*Fracción reformada DOF 29-11-2019*
+
+II. Se deroga.
+
+*Fracción derogada DOF 29-11-2019*
+
+III. Proporcione información falsa para determinar su condición laboral o de beneficiario de la seguridad social.
+
+*Fracción reformada DOF 29-11-2019*
 
 En la aplicación de este artículo la Secretaría de Salud tomará como base la Ley Federal de Procedimiento Administrativo y demás disposiciones aplicables.
+
+*Párrafo publicado íntegro DOF 29-11-2019*
 
 *Artículo adicionado DOF 15-05-2003*
 
 #### Artículo 77 bis 41.
 
-En los casos en que se materialicen los supuestos a que se refiere este Capítulo, los interesados conservarán los beneficios del Sistema de Protección Social en Salud hasta por un plazo de sesenta días naturales a partir de la fecha de la suspensión o cancelación. Habiendo transcurrido este plazo, podrán acceder a los servicios de salud disponibles en los términos y condiciones que establece esta Ley.
+Se deroga.
 
-*Artículo adicionado DOF 15-05-2003*
+*Artículo adicionado DOF 15-05-2003. Derogado DOF 29-11-2019*
 
 ## TITULO CUARTO · Recursos Humanos para los Servicios de Salud
 
@@ -2379,9 +2677,9 @@ La promoción de la salud comprende:
 
 I. Educación para la salud;
 
-II. Nutrición, orientación alimentaria y activación física;
+II. Alimentación nutritiva, actividad física y nutrición;
 
-*Fracción reformada DOF 14-10-2015*
+*Fracción reformada DOF 14-10-2015, 08-11-2019*
 
 III. Control de los efectos nocivos del ambiente en la salud, adoptando medidas y promoviendo estrategias de mitigación y de adaptación a los efectos del cambio climático;
 
@@ -2431,6 +2729,10 @@ La Secretaría de Salud, las entidades del sector salud y los gobiernos de las e
 
 *Párrafo reformado DOF 19-06-2003*
 
+Los programas de nutrición promoverán la alimentación nutritiva y deberán considerar las necesidades nutricionales de la población. Por lo que, propondrán acciones para reducir la malnutrición y promover el consumo de alimentos adecuados a las necesidades nutricionales de la población; y evitar otros elementos que representen un riesgo potencial para la salud.
+
+*Párrafo adicionado DOF 08-11-2019*
+
 *Artículo reformado DOF 27-05-1987*
 
 #### Artículo 115.
@@ -2457,9 +2759,9 @@ V. Promover investigaciones químicas, biológicas, sociales y económicas, enca
 
 VI. Recomendar las dietas y los procedimientos que conduzcan al consumo efectivo de los mínimos de nutrimentos por la población en general, y proveer en la esfera de su competencia a dicho consumo;
 
-VII. Establecer las necesidades nutritivas que deban satisfacer los cuadros básicos de alimentos. Tratándose de las harinas industrializadas de trigo y de maíz, se exigirá la fortificación obligatoria de éstas, indicándose los nutrientes y las cantidades que deberán incluirse.
+VII. Establecer las necesidades nutrimentales que deban satisfacer los cuadros básicos de alimentos evitando los altos contenidos en azúcares, grasas saturadas, grasas trans y sodio. Tratándose de las harinas industrializadas de trigo y de maíz, se exigirá la fortificación obligatoria de éstas, indicándose los nutrimentos y las cantidades que deberán incluirse;
 
-*Fracción reformada DOF 04-06-2002*
+*Fracción reformada DOF 04-06-2002, 08-11-2019*
 
 VIII. Proporcionar a la Secretaría de Economía los elementos técnicos en materia nutricional, para los efectos de la expedición de las normas oficiales mexicanas.
 
@@ -3005,9 +3307,9 @@ III. La prevención específica en cada caso y la vigilancia de su cumplimiento;
 
 IV. La realización de estudios epidemiológicos, y
 
-V. La difusión permanente de las dietas, hábitos alimenticios y procedimientos que conduzcan al consumo efectivo de los mínimos de nutrimentos por la población general, recomendados por la propia Secretaría, y
+V. La difusión permanente de las dietas, hábitos alimenticios y procedimientos que conduzcan al consumo efectivo de los mínimos de nutrimentos por la población general y no exceder los máximos de azúcares, grasas saturadas, grasas trans y sodio, con base en lo recomendado por la propia Secretaría, y
 
-*Fracción adicionada DOF 26-12-2005*
+*Fracción adicionada DOF 26-12-2005. Reformada DOF 08-11-2019*
 
 VI. Las demás que sean necesarias para la prevención, tratamiento y control de los padecimientos que se presenten en la población.
 
@@ -4051,6 +4353,10 @@ Para expresar las unidades de medida y peso de los productos a que se refiere es
 
 Los productos que deben expenderse empacados o envasados llevarán etiquetas que deberán cumplir con las normas oficiales mexicanas o disposiciones aplicables, y en el caso de alimentos y bebidas no alcohólicas, éstas se emitirán a propuesta de la Secretaría de Salud, sin menoscabo de las atribuciones de otras dependencias competentes.
 
+La Secretaría de Salud considerará los tratados y convenciones internacionales en los que el Estado Mexicano sea parte e incluyan materia de etiquetado y que se hubieren celebrado con arreglo a las disposiciones de la Constitución Política de los Estados Unidos Mexicanos.
+
+*Párrafo adicionado DOF 08-11-2019*
+
 *Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997, 19-06-2003, 14-02-2006*
 
 #### Artículo 211.
@@ -4061,11 +4367,21 @@ Los productos que deben expenderse empacados o envasados llevarán etiquetas que
 
 #### Artículo 212.
 
-La naturaleza del producto, la fórmula, la composición, calidad, denominación distintiva o marca, denominación genérica y específica, etiquetas y contra etiquetas, deberán corresponder a las especificaciones establecidas por la Secretaría de Salud, de conformidad con las disposiciones aplicables, y responderán exactamente a la naturaleza del producto que se consume, sin modificarse; para tal efecto se observará lo señalado en la fracción VI del artículo 115.
+La naturaleza del producto, la fórmula, la composición, calidad, denominación distintiva o marca, denominación genérica y específica, información de las etiquetas y contra etiquetas, deberán corresponder a las especificaciones establecidas por la Secretaría de Salud, de conformidad con las disposiciones aplicables, y responderán exactamente a la naturaleza del producto que se consume, sin modificarse; para tal efecto se observará lo señalado en la fracción VI del artículo 115.
 
-Las etiquetas o contra etiquetas para los alimentos y bebidas no alcohólicas, deberán incluir datos de valor nutricional, que consideren el contenido energético total que aporta el producto, así como el contenido de grasas saturadas, otras grasas, azúcares totales y sodio. Dicha información será presentada en los términos que determine la Secretaría de Salud conforme a lo previsto en las disposiciones reglamentarias y demás disposiciones jurídicas aplicables, la cual deberá contener elementos comparativos con los recomendados por las autoridades sanitarias, a manera de que contribuyan a la educación nutricional de la población.
+*Párrafo reformado DOF 08-11-2019*
 
-*Párrafo reformado DOF 14-10-2015*
+Las etiquetas o contra etiquetas para los alimentos y bebidas no alcohólicas, deberán incluir información nutrimental de fácil comprensión, veraz, directa, sencilla y visible.
+
+*Párrafo reformado DOF 14-10-2015, 08-11-2019*
+
+Además de lo dispuesto en el párrafo anterior, el etiquetado frontal de advertencia deberá hacerse en forma separada e independiente a la declaración de ingredientes e información nutrimental, para indicar los productos que excedan los límites máximos de contenido energético, azúcares añadidos, grasas saturadas, sodio y los demás nutrimentos críticos e ingredientes que establezcan las disposiciones normativas competentes.
+
+*Párrafo adicionado DOF 08-11-2019*
+
+La Secretaría de Salud podrá ordenar la inclusión de leyendas o pictogramas cuando lo considere necesario.
+
+*Párrafo adicionado DOF 08-11-2019*
 
 En la marca o denominación de los productos, no podrán incluirse clara o veladamente indicaciones con relación a enfermedades, síndromes, signos o síntomas, ni aquellos que refieran datos anatómicos o fisiológicos.
 
@@ -4104,6 +4420,14 @@ IV. Aditivo: Cualquier substancia permitida que, sin tener propiedades nutritiva
 V. Suplementos alimenticios: Productos a base de hierbas, extractos vegetales, alimentos tradicionales, deshidratados o concentrados de frutas, adicionados o no, de vitaminas o minerales, que se puedan presentar en forma farmacéutica y cuya finalidad de uso sea incrementar la ingesta dietética total, complementarla o suplir alguno de sus componentes.
 
 *Fracción adicionada DOF 07-05-1997*
+
+VI. Etiquetado frontal de advertencia de alimentos y bebidas no alcohólicas: Sistema de información simplificada en el área frontal de exhibición del envase, el cual debe advertir de manera veraz, clara, rápida y simple sobre el contenido que exceda los niveles máximos de contenido energético, azúcares añadidos, grasas saturadas, grasas, sodio y los nutrimentos críticos, ingredientes y las demás que determine la Secretaría.
+
+*Fracción adicionada DOF 08-11-2019*
+
+VII. Nutrimentos críticos: Aquellos componentes de la alimentación que pueden ser un factor de riesgo de las enfermedades crónicas no transmisibles, serán determinados por la Secretaría de Salud.
+
+*Fracción adicionada DOF 08-11-2019*
 
 #### Artículo 216.
 
@@ -4185,7 +4509,9 @@ El solicitante de registro sanitario de medicamentos biocomparables que sustente
 
 En caso de que no se hubieren emitido las disposiciones sobre los estudios necesarios y sus características a que hace referencia este artículo, éstos se definirán caso por caso, tomando en cuenta la opinión del Comité de Moléculas Nuevas, el que para efectos de lo dispuesto en este artículo contará con un Subcomité de Evaluación de Productos Biotecnológicos que estará integrado por especialistas y científicos en materia de biotecnología farmacéutica.
 
-Los medicamentos biotecnológicos deberán incluir en sus etiquetas el fabricante del biofármaco y su origen, el lugar del envasado y en su caso el importador, debiendo asignarse la misma Denominación Común Internacional que al medicamento de referencia correspondiente sin que esto implique una separación en las claves del Cuadro Básico y de los catálogos de medicamentos de las instituciones de salud asignadas para estos.
+Los medicamentos biotecnológicos deberán incluir en sus etiquetas el fabricante del biofármaco y su origen, el lugar del envasado y en su caso el importador, deberá asignarse la misma Denominación Común Internacional que al medicamento de referencia correspondiente sin que esto implique una separación en las claves del Compendio Nacional de Insumos para la Salud.
+
+*Párrafo reformado DOF 29-11-2019*
 
 *Artículo adicionado DOF 11-06-2009*
 
@@ -4237,6 +4563,10 @@ En la denominación distintiva no podrá incluirse clara o veladamente la compos
 
 Las disposiciones reglamentarias determinarán la forma en la que las denominaciones señaladas deberán usarse en la prescripción, publicidad, etiquetado y en cualquier otra referencia.
 
+En el empaque de los medicamentos se deberá usar una presentación distinta entre los destinados al sector público y los destinados al sector privado con el fin de diferenciarlos.
+
+*Párrafo adicionado DOF 29-11-2019*
+
 *Artículo reformado DOF 27-05-1987, 14-06-1991, 07-05-1997*
 
 #### Artículo 226.
@@ -4268,6 +4598,16 @@ VI. Medicamentos que para adquirirse no requieren receta médica y que pueden ex
 No podrán venderse medicamentos u otros insumos para la salud en puestos semifijos, módulos móviles o ambulantes.
 
 *Párrafo adicionado DOF 07-05-1997*
+
+#### Artículo 226 Bis.
+
+Tratándose de atención intrahospitalaria, se podrán prescribir dosis unitarias de conformidad con los Lineamientos que para tal efecto expida la Secretaría de Salud.
+
+En el caso de medicamentos que deban suministrarse en las instituciones públicas del Sistema Nacional de Salud a sus usuarios, estos podrán ser prescritos en dosis unitarias a fin de que puedan ser dispensados en dosis exactas, de conformidad con los Lineamientos que para tal efecto expida la Secretaría de Salud.
+
+En lo referente a lo señalado en este artículo, estos se sujetarán a lo establecido en el artículo 195 de la presente Ley.
+
+*Artículo adicionado DOF 29-11-2019*
 
 #### Artículo 227.
 
@@ -10664,3 +11004,79 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 **ÚNICO.** El presente Acuerdo entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 13 de noviembre de 2018.- El Secretario de Salud y Presidente del Consejo de Salubridad General, José Ramón Narro Robles.- Rúbrica.- El Secretario del Consejo de Salubridad General, Jesús Ancer Rodríguez.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, en materia de sobrepeso, obesidad y de etiquetado de alimentos y bebidas no alcohólicas.
+
+*Publicado en el Diario Oficial de la Federación el 8 de noviembre de 2019*
+
+**Artículo Único.-** Se reforman los artículos 66, primer párrafo; 111, fracción II; 115, fracción VII; 159, fracción V; 212, primer y segundo párrafos; y se adicionan los artículos 2o., con una fracción VIII; 114, con un tercer párrafo; 210, con un segundo párrafo; 212, con tercer y cuarto párrafos, recorriéndose el actual tercer párrafo para pasar a ser quinto párrafo y 215, con las fracciones VI y VII de la Ley General de Salud, para quedar como sigue:
+
+………..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal realizará las adecuaciones reglamentarias correspondientes, dentro de los 180 días posteriores a la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de octubre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Maribel Martínez Ruiz, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley General de Salud y de la Ley de los Institutos Nacionales de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 29 de noviembre de 2019*
+
+**Artículo Primero.** Se reforman los artículos 3o., fracciones II y II bis; 7o., fracción II; 13, Apartado A, fracción II y III; 17, fracción V; 25; 26; 27, fracciones III, párrafo segundo, V y XI; 28; 28 Bis, numerales 2 y 5; 29; 35, párrafo primero; 37, párrafo segundo; 77 bis 1; 77 bis 2; 77 bis 5, párrafo primero, y Apartados A), fracciones I, II, V, VII, XI, XIV, y XVII, y B), fracciones I, III, VII y VIII; 77 bis 6, párrafo primero y fracciones I y IV; 77 bis 7, párrafo primero; 77 bis 9; 77 bis 10, párrafo primero y fracciones I y II; 77 bis 11; 77 bis 12; 77 bis 13; 77 bis 14; 77 bis 15, párrafos primero, segundo y actual quinto, y fracciones II y III; 77 bis 17; 77 bis 29; 77 bis 30, párrafos primero, segundo, cuarto y quinto; 77 bis 31; 77 bis 32, párrafos primero y cuarto, y fracciones I y IV; 77 bis 35; 77 bis 37, párrafo primero y fracciones I, II, IV, XIV y XV; 77 bis 38, párrafo primero y fracciones I y XI; 77 bis 39; 77 bis 40, párrafo primero y fracciones I y III; y 222 bis, párrafo quinto; la denominación del Título Tercero Bis y de los Capítulos II, III, VI, VII, VIII, y X; se adicionan un segundo párrafo a la fracción V del artículo 2o.; un segundo párrafo a la fracción II del artículo 7o.; la fracción I bis al Apartado B del artículo 13; un tercer párrafo a la fracción III del artículo 27; la fracción X al Apartado B) del artículo 77 bis 5; un segundo párrafo a la fracción III del artículo 77 bis 7; el artículo 77 bis 16 A; un tercer párrafo a la fracción II del artículo 77 bis 32; los artículos 77 bis 35 A; 77 bis 35 B; 77 bis 35 C; 77 bis 35 D; 77 bis 35 E; 77 bis 35 F; 77 bis 35 G; 77 bis 35 H; 77 bis 35 I; 77 bis 35 J; un párrafo cuarto al artículo 225; un artículo 226 bis; y se derogan los artículos 13, Apartado A, fracción VII bis; 77 bis 3; 77 bis 4; 77 bis 5, Apartados A), fracciones III, IV, VI, VIII, IX, X, XIII, XV y XVI, y B), fracciones II, V, VI y IX; 77 bis 6, fracción V; 77 bis 7, fracciones IV y V; 77 bis 8; 77 bis 9, fracciones I, II, III, IV, V, VI, VII y VIII; 77 bis 13, fracciones I y II y los actuales párrafos segundo, tercero, cuarto y quinto; 77 bis 15, párrafo tercero; 77 bis 18; el Capítulo V del Título Tercero Bis; 77 bis 21; 77 bis 22; 77 bis 23; 77 bis 24; 77 bis 25; 77 bis 26; 77 bis 27; 77 bis 28; 77 bis 36; 77 bis 37, fracciones VI y XVI; 77 bis 38, fracciones II y VII; 77 bis 40, fracción II; 77 bis 41, de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1o. de enero de 2020, excepto por lo que se establece en los artículos Sexto, Octavo, Noveno y Décimo transitorios.
+
+**Segundo.** El Ejecutivo Federal deberá emitir las disposiciones reglamentarias que permitan proveer en la esfera administrativa lo previsto en el presente Decreto, dentro de los 180 días siguientes a la entrada en vigor del presente Decreto.
+
+En el mismo plazo, el Reglamento Interior de la Secretaría de Salud deberá ser modificado a fin adecuarlo a lo previsto en el presente Decreto.
+
+Una vez cumplido lo anterior, las disposiciones que se opongan al mismo estarán derogadas.
+
+**Tercero.** Los recursos humanos, financieros y materiales con que cuente la Comisión Nacional de Protección Social en Salud serán transferidos al Instituto de Salud para el Bienestar, en términos de las disposiciones aplicables.
+
+El titular de la Unidad de Administración y Finanzas de la Secretaría de Salud será responsable del proceso de transferencia de los recursos a que se refiere este transitorio, por lo que proveerá y acordará lo necesario para tal efecto, sin perjuicio de las atribuciones que corresponden a otras dependencias de la Administración Pública Federal.
+
+Las secretarías de Hacienda y Crédito Público y de la Función Pública emitirán, en sus respectivos ámbitos de competencia, los lineamientos y disposiciones de carácter general que sean necesarios para la transferencia de los recursos humanos, financieros y materiales y la debida ejecución de lo dispuesto en este artículo.
+
+**Cuarto.** Los derechos laborales del personal que en virtud de lo dispuesto en el presente Decreto cambie de adscripción, se respetarán conforme a la ley de la materia.
+
+**Quinto.** Los asuntos que se encuentren en trámite a la entrada en vigor del presente Decreto serán concluidos por las unidades administrativas responsables de los mismos, conforme a las disposiciones jurídicas aplicables y de conformidad con lo previsto en el presente Decreto.
+
+**Sexto.** Las modificaciones al Capítulo VIII del Título Tercero Bis entrarán en vigor al día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación. La Junta de Gobierno del Instituto de Salud para el Bienestar se instalará en un periodo no mayor a los 30 días naturales siguientes.
+
+La Junta de Gobierno del Instituto de Salud para el Bienestar emitirá el Estatuto Orgánico de la entidad, en un plazo no mayor a 60 días naturales contados a partir de su instalación.
+
+**Séptimo.** Las entidades federativas tendrán un plazo de hasta 180 días naturales, contados a partir de la fecha de entrada en vigor del presente Decreto para armonizar sus leyes respectivas y demás disposiciones normativas vigentes en la materia.
+
+**Octavo.** Durante el ejercicio fiscal 2019, los gobiernos de las entidades federativas continuarán prestando los servicios de atención médica a que se refiere el Título Tercero Bis de la Ley General de Salud con los recursos asignados al Sistema de Protección Social en Salud para dicho ejercicio.
+
+Para tales efectos, dichos gobiernos locales podrán ejercer los recursos correspondientes al ejercicio fiscal 2019 a través de la totalidad de las unidades médicas de sus redes de servicios de salud.
+
+**Noveno.** Para efectos de lo previsto en el artículo 77 bis 9 de este Decreto, los dictámenes de acreditación de la calidad expedidos antes de su entrada en vigor, permanecerán vigentes hasta la fecha establecida en los mismos.
+
+**Décimo.** A partir del día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación, el Instituto de Salud para el Bienestar deberá llevar a cabo los actos necesarios para dar cumplimiento a lo previsto en el artículo 77 bis 29 de la Ley, para lo cual, con la participación que, en su caso, corresponda a las secretarías de Hacienda y Crédito Público y de Salud, procederá a modificar el contrato del Fideicomiso del Sistema de Protección Social en Salud. A partir de la celebración del convenio correspondiente, todas las referencias al Fideicomiso del Sistema de Protección Social en Salud se entenderán hechas al Fondo de Salud para el Bienestar.
+
+Sin perjuicio de lo anterior, se instruye a la institución fiduciaria del Fideicomiso del Sistema de Protección Social en Salud para que transfiera al Instituto de Salud para el Bienestar hasta cuarenta mil millones de pesos del patrimonio de dicho Fideicomiso, conforme al calendario que para tal efecto le notifique dicha entidad paraestatal. Los recursos señalados deberán destinarse a los fines que en materia de salud determine el Instituto de Salud para el Bienestar, en términos de las disposiciones aplicables. Dicha entidad paraestatal deberá informar al Congreso de la Unión sobre el uso y destino de los referidos recursos; dicha información será pública en términos de las disposiciones aplicables.
+
+Las obligaciones asumidas previamente a la publicación del presente Decreto y las pendientes que se tengan con terceros con cargo al Fideicomiso del Sistema de Protección Social en Salud, se continuarán atendiendo en términos de las disposiciones que lo regían.
+
+**Décimo Primero.** Las personas que, a la entrada en vigor del presente Decreto cuenten con afiliación vigente al Sistema de Protección Social en Salud, continuarán en pleno goce de los derechos que les correspondan.
+
+**Décimo Segundo.** Hasta en tanto se dé cumplimiento en su totalidad a las obligaciones establecidas en los acuerdos de coordinación a que se refiere el artículo 77 bis 16 A de la Ley General de Salud, las entidades federativas deberán establecer y operar un sistema en los mismos términos de la fracción XI del artículo 77 bis 35 de la misma Ley.
+
+El Instituto de Salud para el Bienestar deberá actualizar, como parte del análisis técnico a que se refiere el cuarto párrafo del artículo 77 bis 16 A de la Ley General de Salud, la plantilla ocupada de los trabajadores que participan en la prestación de los servicios, a que se refiere la fracción XI del artículo 77 bis 35 de la misma Ley.
+
+**Décimo Tercero.** En un periodo de tres años contados a partir de la entrada en vigor del presente Decreto el Instituto de Salud para el Bienestar deberá presentar al Congreso de la Unión un informe del cumplimiento de cobertura de la prestación gratuita de servicios de salud, medicamentos y demás insumos, especificando la cobertura de atención a los grupos vulnerables y marginación social.
+
+Ciudad de México, a 14 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Maribel Martínez Ruiz, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
