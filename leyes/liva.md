@@ -3,12 +3,12 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2016-11-30
-articles: 63
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/77_301116.doc
-archived: https://web.archive.org/web/20181105065046/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77_301116.doc
-source_sha256: 5bee291ee0d46d5b08bc6726c65b5a378dc6cae03242efc584511e6dfba06b5b
-retrieved: 2018-11-05
+last_reform_dof: 2019-12-09
+articles: 76
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/77_091219.doc
+archived: https://web.archive.org/web/20200131180711/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77_091219.doc
+source_sha256: 85cf8fe1ada65006bdb03931133e3068507c90d95bdf3271e835e9aa230aa587
+retrieved: 2020-01-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-11-2016
+Última reforma publicada DOF 09-12-2019
+
+> Nota de vigencia: Las adiciones del artículo 1o.-A BIS, de un cuarto párrafo al artículo 16 y del Capítulo III BIS denominado “De la prestación de servicios digitales por residentes en el extranjero sin establecimiento en México”, con una Sección I “Disposiciones generales” que comprende los artículos 18-B, 18-C, 18-D, 18-E, 18-F, 18-G, 18-H y 18-I, y una Sección II “De los servicios digitales de intermediación entre terceros” que comprende los artículos 18-J, 18-K, 18-L y 18-M, publicados en el DOF 09-12-2019, entrarán en vigor el 1 de junio de 2020.
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -35,7 +37,7 @@ LEY DEL IMPUESTO AL VALOR AGREGADO
 
 ## CAPITULO I · Disposiciones generales
 
-### Artículo 1o.
+#### Artículo 1o.
 
 Están obligadas al pago del impuesto al valor agregado establecido en esta Ley, las personas físicas y las morales que, en territorio nacional, realicen los actos o actividades siguientes:
 
@@ -53,9 +55,9 @@ El impuesto se calculará aplicando a los valores que señala esta Ley, la tasa 
 
 *Párrafo reformado DOF 31-12-1982, 21-11-1991, 27-03-1995, 07-12-2009*
 
-El contribuyente trasladará dicho impuesto, en forma expresa y por separado, a las personas que adquieran los bienes, los usen o gocen temporalmente, o reciban los servicios. Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe hacer a dichas personas de un monto equivalente al impuesto establecido en esta Ley, inclusive cuando se retenga en los términos de los artículos 1o.-A o 3o., tercer párrafo de la misma.
+El contribuyente trasladará dicho impuesto, en forma expresa y por separado, a las personas que adquieran los bienes, los usen o gocen temporalmente, o reciban los servicios. Se entenderá por traslado del impuesto el cobro o cargo que el contribuyente debe hacer a dichas personas de un monto equivalente al impuesto establecido en esta Ley, inclusive cuando se retenga en los términos de los artículos 1o.-A, 3o., tercer párrafo o 18-J, fracción II, inciso a) de la misma.
 
-*Párrafo reformado DOF 31-12-1998*
+*Párrafo reformado DOF 31-12-1998, 09-12-2019*
 
 El contribuyente pagará en las oficinas autorizadas la diferencia entre el impuesto a su cargo y el que le hubieran trasladado o el que él hubiese pagado en la importación de bienes o servicios, siempre que sean acreditables en los términos de esta Ley. En su caso, el contribuyente disminuirá del impuesto a su cargo, el impuesto que se le hubiere retenido.
 
@@ -63,7 +65,7 @@ El contribuyente pagará en las oficinas autorizadas la diferencia entre el impu
 
 El traslado del impuesto a que se refiere este artículo no se considerará violatorio de precios o tarifas, incluyendo los oficiales.
 
-### Artículo 1o.-A.
+#### Artículo 1o.-A.
 
 Están obligados a efectuar la retención del impuesto que se les traslade, los contribuyentes que se ubiquen en alguno de los siguientes supuestos:
 
@@ -87,9 +89,9 @@ III. Sean personas físicas o morales que adquieran bienes tangibles, o los usen
 
 *Fracción reformada DOF 30-12-2002*
 
-IV. (Se deroga).
+IV. Sean personas morales o personas físicas con actividades empresariales, que reciban servicios a través de los cuales se pongan a disposición del contratante o de una parte relacionada de éste, personal que desempeñe sus funciones en las instalaciones del contratante o de una parte relacionada de éste, o incluso fuera de éstas, estén o no bajo la dirección, supervisión, coordinación o dependencia del contratante, independientemente de la denominación que se le dé a la obligación contractual. En este caso la retención se hará por el 6% del valor de la contraprestación efectivamente pagada.
 
-*Fracción adicionada DOF 30-12-2002. Reformada DOF 01-12-2004, 07-06-2005. Derogada DOF 11-12-2013*
+*Fracción adicionada DOF 30-12-2002. Reformada DOF 01-12-2004, 07-06-2005. Derogada DOF 11-12-2013. Adicionada DOF 09-12-2019*
 
 No efectuarán la retención a que se refiere este artículo las personas físicas o morales que estén obligadas al pago del impuesto exclusivamente por la importación de bienes.
 
@@ -103,7 +105,15 @@ El Ejecutivo Federal, en el reglamento de esta ley, podrá autorizar una retenci
 
 *Artículo adicionado DOF 31-12-1998*
 
-### Artículo 1o.-B.
+#### Artículo 1o.-A BIS.
+
+Los contribuyentes residentes en México que proporcionen los servicios digitales a que se refiere la fracción II del artículo 18-B de la presente Ley a receptores ubicados en territorio nacional, que operen como intermediarios en actividades realizadas por terceros afectas al pago del impuesto al valor agregado, además de las obligaciones establecidas en la misma, estarán obligados a cumplir con las obligaciones a que se refiere el artículo 18-J de este ordenamiento.
+
+Las personas físicas y las morales que realicen actividades afectas al pago del impuesto al valor agregado por conducto de los contribuyentes a que se refiere este artículo deberán estar a lo dispuesto en los artículos 18-K, 18-L y 18-M de esta Ley, según corresponda.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 1o.-B.
 
 Para los efectos de esta Ley se consideran efectivamente cobradas las contraprestaciones cuando se reciban en efectivo, en bienes o en servicios, aun cuando aquéllas correspondan a anticipos, depósitos o a cualquier otro concepto sin importar el nombre con el que se les designe, o bien, cuando el interés del acreedor queda satisfecho mediante cualquier forma de extinción de las obligaciones que den lugar a las contraprestaciones.
 
@@ -115,7 +125,7 @@ Cuando con motivo de la enajenación de bienes, la prestación de servicios o el
 
 *Artículo adicionado DOF 30-12-2002*
 
-### Artículo 1o.-C.
+#### Artículo 1o.-C.
 
 Los contribuyentes que transmitan documentos pendientes de cobro mediante una operación de factoraje financiero, considerarán que reciben la contraprestación pactada, así como el impuesto al valor agregado correspondiente a la actividad que dio lugar a la emisión de dichos documentos, en el momento en el que transmitan los documentos pendientes de cobro.
 
@@ -157,13 +167,13 @@ Cuando los contribuyentes ejerzan la opción a que se refiere el segundo párraf
 
 *Artículo adicionado DOF 30-12-2002*
 
-### Artículo 2o.
+#### Artículo 2o.
 
 (Se deroga).
 
 *Artículo derogado DOF 21-11-1991. Adicionado DOF 27-03-1995. Reformado DOF 30-12-2002, 07-12-2009. Derogado DOF 11-12-2013*
 
-### Artículo 2o.-A.
+#### Artículo 2o.-A.
 
 El impuesto se calculará aplicando la tasa del 0% a los valores a que se refiere esta Ley, cuando se realicen los actos o actividades siguientes:
 
@@ -273,13 +283,13 @@ Los actos o actividades a los que se les aplica la tasa del 0%, producirán los 
 
 *Artículo adicionado DOF 30-12-1980*
 
-### Artículo 2o.-B.
+#### Artículo 2o.-B.
 
 (Se deroga).
 
 *Artículo adicionado DOF 31-12-1982. Reformado DOF 26-12-1990, 21-11-1991, 20-07-1992, 27-03-1995. Derogado DOF 15-12-1995*
 
-### Artículo 2o.-C.
+#### Artículo 2o.-C.
 
 (Se deroga).
 
@@ -287,13 +297,13 @@ Los actos o actividades a los que se les aplica la tasa del 0%, producirán los 
 
 20-01-2003. Reformado DOF 31-12-2003, 01-12-2004, 23-12-2005. Derogado DOF 11-12-2013
 
-### Artículo 2o.-D.
+#### Artículo 2o.-D.
 
 (Se deroga).
 
 *Artículo adicionado DOF 26-12-1990. Derogado DOF 21-11-1991*
 
-### Artículo 3o.
+#### Artículo 3o.
 
 La Federación, el Distrito Federal, los Estados, los Municipios, los organismos descentralizados, las instituciones y asociaciones de beneficencia privada, las sociedades cooperativas o cualquiera otra persona, aunque conforme a otras leyes o decretos no causen impuestos federales o estén exentos de ellos, deberán aceptar la traslación a que se refiere el artículo primero y, en su caso, pagar el impuesto al valor agregado y trasladarlo, de acuerdo con los preceptos de esta Ley.
 
@@ -309,7 +319,7 @@ Para los efectos de este impuesto, se consideran residentes en territorio nacion
 
 *Párrafo adicionado DOF 30-12-1980*
 
-### Artículo 4o.
+#### Artículo 4o.
 
 El acreditamiento consiste en restar el impuesto acreditable, de la cantidad que resulte de aplicar a los valores señalados en esta Ley la tasa que corresponda según sea el caso.
 
@@ -319,25 +329,25 @@ El derecho al acreditamiento es personal para los contribuyentes del impuesto al
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980, 31-12-1982, 31-12-1999, 31-12-2000, 30-12-2002, 01-12-2004, 07-06-2005*
 
-### Artículo 4o.-A.
+#### Artículo 4o.-A.
 
 (Se deroga).
 
 *Artículo adicionado DOF 26-12-1990. Reformado DOF 28-12-1994, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 01-12-2004. Derogado DOF 07-06-2005*
 
-### Artículo 4o.-B.
+#### Artículo 4o.-B.
 
 (Se deroga).
 
 *Artículo adicionado DOF 29-12-1997. Reformado DOF 31-12-2000. Derogado DOF 30-12-2002. Adicionado DOF 01-12-2004. Derogado DOF 07-06-2005*
 
-### Artículo 4o.-C.
+#### Artículo 4o.-C.
 
 (Se deroga).
 
 *Artículo adicionado DOF 01-12-2004. Derogado DOF 07-06-2005*
 
-### Artículo 5o.
+#### Artículo 5o.
 
 Para que sea acreditable el impuesto al valor agregado deberán reunirse los siguientes requisitos:
 
@@ -347,15 +357,15 @@ I. Que el impuesto al valor agregado corresponda a bienes, servicios o al uso o 
 
 *Reforma DOF 30-11-2016: Derogó de la fracción el entonces párrafo segundo*
 
-II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley. Adicionalmente, cuando se trate de actividades de subcontratación laboral en términos de la Ley Federal del Trabajo, el contratante deberá obtener del contratista copia simple de la declaración correspondiente y del acuse de recibo del pago del impuesto, así como de la información reportada al Servicio de Administración Tributaria sobre el pago de dicho impuesto. A su vez, el contratista estará obligado a proporcionar al contratante copia de la documentación mencionada, misma que deberá ser entregada en el mes en el que el contratista haya efectuado el pago. El contratante, para efectos del acreditamiento en el mes a que se refiere el segundo párrafo del artículo 4o. de esta Ley, en el caso de que no recabe la documentación a que se refiere esta fracción deberá presentar declaración complementaria para disminuir el acreditamiento mencionado;
+II. Que el impuesto al valor agregado haya sido trasladado expresamente al contribuyente y que conste por separado en los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley;
 
-*Fracción reformada DOF 11-12-2013, 30-11-2016*
+*Fracción reformada DOF 11-12-2013, 30-11-2016, 09-12-2019*
 
 III. Que el impuesto al valor agregado trasladado al contribuyente haya sido efectivamente pagado en el mes de que se trate;
 
-IV. Que tratándose del impuesto al valor agregado trasladado que se hubiese retenido conforme al artículo 1o.-A de esta Ley, dicha retención se entere en los términos y plazos establecidos en la misma. El impuesto retenido y enterado, podrá ser acreditado en la declaración de pago mensual siguiente a la declaración en la que se haya efectuado el entero de la retención, y
+IV. Que tratándose del impuesto al valor agregado trasladado que se hubiese retenido conforme a los artículos 1o.-A y 18-J, fracción II, inciso a) de esta Ley, dicha retención se entere en los términos y plazos establecidos en la misma. El impuesto retenido y enterado, podrá ser acreditado en la declaración de pago mensual siguiente a la declaración en la que se haya efectuado el entero de la retención;
 
-*Fracción reformada DOF 11-12-2013*
+*Fracción reformada DOF 11-12-2013, 09-12-2019*
 
 V. Cuando se esté obligado al pago del impuesto al valor agregado o cuando sea aplicable la tasa de 0%, sólo por una parte de las actividades que realice el contribuyente, se estará a lo siguiente:
 
@@ -421,7 +431,7 @@ Las actualizaciones a que se refiere esta fracción, deberán calcularse aplican
 
 *Artículo reformado DOF 30-04-1986, 28-12-1989, 26-12-1990, 21-11-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 31-12-2000, 30-12-2002, 07-06-2005*
 
-### Artículo 5o.-A.
+#### Artículo 5o.-A.
 
 Cuando el contribuyente haya efectuado el acreditamiento en los términos del artículo 5o., fracción V, inciso d), numeral 3 de esta Ley, y en los meses posteriores a aquél en el que se efectuó el acreditamiento de que se trate, se modifique en más de un 3% la proporción mencionada en dicha disposición, se deberá ajustar el acreditamiento en la forma siguiente:
 
@@ -455,7 +465,7 @@ La actualización a que se refiere el presente artículo deberá calcularse apli
 
 *Artículo adicionado DOF 07-06-2005*
 
-### Artículo 5o.-B.
+#### Artículo 5o.-B.
 
 Los contribuyentes, en lugar de aplicar lo previsto en el artículo 5o., fracción V, incisos c) y d), numeral 3 y en el artículo 5o.-A de esta Ley, podrán acreditar el impuesto al valor agregado que les haya sido trasladado al realizar erogaciones por la adquisición de bienes, adquisición de servicios o por el uso o goce temporal de bienes o el pagado en su importación, en la cantidad que resulte de aplicar al impuesto mencionado la proporción que el valor de las actividades por las que se deba pagar el impuesto o a las que se les aplique la tasa de 0%, correspondientes al año de calendario inmediato anterior al mes por el que se calcula el impuesto acreditable, represente en el valor total de las actividades, realizadas por el contribuyente en dicho año de calendario.
 
@@ -481,7 +491,7 @@ A las inversiones cuyo acreditamiento se haya realizado conforme a lo dispuesto 
 
 *Artículo adicionado DOF 07-06-2005*
 
-### Artículo 5o.-C.
+#### Artículo 5o.-C.
 
 Para calcular la proporción a que se refieren los artículos 5o., fracción V, incisos c) y d), numeral 3; 5o.-A, fracción I, incisos c) y d), fracción II, incisos c) y d), y 5o.-B de esta Ley, no se deberán incluir en los valores a que se refieren dichos preceptos, los conceptos siguientes:
 
@@ -515,7 +525,7 @@ Las instituciones de crédito, de seguros y de fianzas, almacenes generales de d
 
 *Artículo adicionado DOF 07-06-2005*
 
-### Artículo 5o.-D.
+#### Artículo 5o.-D.
 
 El impuesto se calculará por cada mes de calendario, salvo los casos señalados en los artículos 5o.-E, 5o.-F y 33 de esta Ley.
 
@@ -529,7 +539,7 @@ Tratándose de importación de bienes tangibles el pago se hará como lo estable
 
 *Artículo adicionado DOF 07-06-2005*
 
-### Artículo 5o.-E.
+#### Artículo 5o.-E.
 
 Los contribuyentes que ejerzan la opción a que se refiere el artículo 111 de la Ley del Impuesto sobre la Renta, durante el periodo que permanezcan en el régimen previsto en dicho artículo, en lugar de presentar mensualmente la declaración a que se refiere el artículo 5o.-D de esta Ley, deberán calcular el impuesto al valor agregado de forma bimestral por los periodos comprendidos de enero y febrero; marzo y abril; mayo y junio; julio y agosto; septiembre y octubre, y noviembre y diciembre de cada año y efectuar el pago del impuesto a más tardar el día 17 del mes siguiente al bimestre que corresponda, mediante declaración que presentarán a través de los sistemas que disponga el Servicio de Administración Tributaria en su página de Internet, excepto en el caso de importaciones de bienes en el que se estará a lo dispuesto en los artículos 28 y 33 de esta Ley, según se trate. Los pagos bimestrales tendrán el carácter de definitivos.
 
@@ -545,7 +555,7 @@ Asimismo, los contribuyentes a que se refiere el presente artículo, no estarán
 
 *Artículo adicionado DOF 11-12-2013*
 
-### Artículo 5o.-F.
+#### Artículo 5o.-F.
 
 Los contribuyentes personas físicas que únicamente obtengan ingresos por el otorgamiento del uso o goce temporal de inmuebles, cuyo monto mensual no exceda de diez salarios mínimos generales del área geográfica del Distrito Federal, elevados al mes, que ejerzan la opción a que se refiere el artículo 116 de la Ley del Impuesto sobre la Renta de efectuar los pagos provisionales de forma trimestral para efectos de dicho impuesto, en lugar de presentar mensualmente la declaración a que se refiere el artículo 5o.-D de esta Ley, deberán calcular el impuesto al valor agregado de forma trimestral por los periodos comprendidos de enero, febrero y marzo; abril, mayo y junio; julio, agosto y septiembre, y octubre, noviembre y diciembre, de cada año, y efectuar el pago del impuesto mediante declaración que presentarán ante las oficinas autorizadas a más tardar el día 17 del mes siguiente al trimestre al que corresponda el pago. Los pagos trimestrales tendrán el carácter de definitivos.
 
@@ -555,15 +565,15 @@ Tratándose de contribuyentes que inicien actividades, en la declaración corres
 
 *Artículo adicionado DOF 11-12-2013*
 
-### Artículo 6o.
+#### Artículo 6o.
 
-Cuando en la declaración de pago resulte saldo a favor, el contribuyente podrá acreditarlo contra el impuesto a su cargo que le corresponda en los meses siguientes hasta agotarlo, solicitar su devolución o llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación. Cuando se solicite la devolución deberá ser sobre el total del saldo a favor. En el caso de que se realice la compensación y resulte un remanente del saldo a favor, el contribuyente podrá solicitar su devolución, siempre que sea sobre el total de dicho remanente.
+Cuando en la declaración de pago resulte saldo a favor, el contribuyente únicamente podrá acreditarlo contra el impuesto a su cargo que le corresponda en los meses siguientes hasta agotarlo o solicitar su devolución. Cuando se solicite la devolución deberá ser sobre el total del saldo a favor.
 
-*Párrafo reformado DOF 31-12-1986, 31-12-1988, 28-12-1989, 26-12-1990, 31-12-1999, 30-12-2002, 01-12-2004*
+*Párrafo reformado DOF 31-12-1986, 31-12-1988, 28-12-1989, 26-12-1990, 31-12-1999, 30-12-2002, 01-12-2004, 09-12-2019*
 
-Los saldos cuya devolución se solicite o sean objeto de compensación, no podrán acreditarse en declaraciones posteriores.
+Los saldos cuya devolución se solicite no podrán acreditarse en declaraciones posteriores.
 
-*Párrafo reformado DOF 01-12-2004*
+*Párrafo reformado DOF 01-12-2004, 09-12-2019*
 
 Tratándose de los contribuyentes que proporcionen los servicios a que se refiere el inciso h) de la fracción II del artículo 2o.-A de esta Ley, cuando en su declaración mensual resulte saldo a favor, dicho saldo se pagará al contribuyente, el cual deberá destinarlo para invertirse en infraestructura hidráulica o al pago de los derechos establecidos en los artículos 222 y 276 de la Ley Federal de Derechos. El contribuyente, mediante aviso, demostrará ante el Servicio de Administración Tributaria la inversión realizada, o en su caso, el pago de los derechos realizado.
 
@@ -573,7 +583,7 @@ Tratándose de los contribuyentes que proporcionen los servicios a que se refier
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980*
 
-### Artículo 7o.
+#### Artículo 7o.
 
 El contribuyente que reciba la devolución de bienes enajenados, otorgue descuentos o bonificaciones o devuelva los anticipos o los depósitos recibidos, con motivo de la realización de actividades gravadas por esta Ley, deducirá en la siguiente o siguientes declaraciones de pago del mes de calendario que corresponda, el monto de dichos conceptos del valor de los actos o actividades por los que deba pagar el impuesto, siempre que expresamente se haga constar que el impuesto al valor agregado que se hubiere trasladado se restituyó.
 
@@ -587,15 +597,15 @@ El contribuyente que devuelva los bienes que le hubieran sido enajenados, reciba
 
 *Párrafo reformado DOF 31-12-1999, 30-12-2002, 01-12-2004*
 
-Lo dispuesto en este artículo no será aplicable cuando por los actos que sean objeto de la devolución, descuento o bonificación, se hubiere efectuado la retención y entero en los términos de los artículos 1o.-A o 3o., tercer párrafo de esta Ley. En este supuesto los contribuyentes deberán presentar declaración complementaria para cancelar los efectos de la operación respectiva, sin que las declaraciones complementarias presentadas exclusivamente por este concepto se computen dentro del límite establecido en el artículo 32 del Código Fiscal de la Federación.
+Lo dispuesto en este artículo no será aplicable cuando por los actos que sean objeto de la devolución, descuento o bonificación, se hubiere efectuado la retención y entero en los términos de los artículos 1o.-A, 3o., tercer párrafo o 18-J, fracción II, inciso a) de esta Ley. En este supuesto los contribuyentes deberán presentar declaración complementaria para cancelar los efectos de la operación respectiva, sin que las declaraciones complementarias presentadas exclusivamente por este concepto se computen dentro del límite establecido en el artículo 32 del Código Fiscal de la Federación.
 
-*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013*
+*Párrafo adicionado DOF 31-12-1998. Reformado DOF 11-12-2013, 09-12-2019*
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980, 26-12-1990*
 
 ## CAPITULO II · De la enajenación
 
-### Artículo 8o.
+#### Artículo 8o.
 
 Para los efectos de esta Ley, se entiende por enajenación, además de lo señalado en el Código Fiscal de la Federación, el faltante de bienes en los inventarios de las empresas. En este último caso la presunción admite prueba en contrario.
 
@@ -603,13 +613,13 @@ No se considerará enajenación, la transmisión de propiedad que se realice por
 
 *Párrafo reformado DOF 26-12-1990, 21-11-1991*
 
-Cuando la transferencia de propiedad no llegue a efectuarse, se tendrá derecho a la devolución del impuesto al valor agregado correspondiente, siempre que se reúnan los requisitos establecidos en los párrafos primero y segundo del artículo 7o. de esta Ley. Cuando se hubiera retenido el impuesto en los términos de los artículos 1o.-A y 3o., tercer párrafo de esta Ley, no se tendrá derecho a la devolución del impuesto y se estará a lo dispuesto en el tercer párrafo del citado artículo 7o. de esta Ley.
+Cuando la transferencia de propiedad no llegue a efectuarse, se tendrá derecho a la devolución del impuesto al valor agregado correspondiente, siempre que se reúnan los requisitos establecidos en los párrafos primero y segundo del artículo 7o. de esta Ley. Cuando se hubiera retenido el impuesto en los términos de los artículos 1o.-A, 3o., tercer párrafo y 18-J, fracción II, inciso a) de esta Ley, no se tendrá derecho a la devolución del impuesto y se estará a lo dispuesto en el cuarto párrafo del citado artículo 7o. de esta Ley.
 
-*Párrafo reformado DOF 31-12-1998*
+*Párrafo reformado DOF 31-12-1998, 09-12-2019*
 
 *Artículo reformado DOF 31-12-1981*
 
-### Artículo 9o.
+#### Artículo 9o.
 
 No se pagará el impuesto en la enajenación de los siguientes bienes:
 
@@ -641,11 +651,15 @@ IX. La de bienes efectuada entre residentes en el extranjero, siempre que los bi
 
 *Fracción adicionada DOF 30-12-2002. Reformada DOF 11-12-2013*
 
+X. La de bienes que realicen las personas morales autorizadas para recibir donativos deducibles para los efectos del impuesto sobre la renta.
+
+*Fracción adicionada DOF 09-12-2019*
+
 *Reforma DOF 11-12-2013: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 30-12-2002)*
 
 *Artículo reformado DOF 30-12-1980*
 
-### Artículo 10.
+#### Artículo 10.
 
 Para los efectos de esta Ley, se entiende que la enajenación se efectúa en territorio nacional, si en él se encuentra el bien al efectuarse el envío al adquirente y cuando, no habiendo envío, en el país se realiza la entrega material del bien por el enajenante. La enajenación de bienes sujetos a matrícula o registros mexicanos, se considerará realizada en territorio nacional aún cuando al llevarse a cabo se encuentren materialmente fuera de dicho territorio y siempre que el enajenante sea residente en México o establecimiento en el país de residentes en el extranjero.
 
@@ -653,7 +667,7 @@ Para los efectos de esta Ley, se entiende que la enajenación se efectúa en ter
 
 Tratándose de bienes intangibles, se considera que la enajenación se realiza en territorio nacional cuando el adquirente y el enajenante residan en el mismo.
 
-### Artículo 11.
+#### Artículo 11.
 
 Se considera que se efectúa la enajenación de los bienes en el momento en el que efectivamente se cobren las contraprestaciones y sobre el monto de cada una de ellas.
 
@@ -665,13 +679,13 @@ En el caso de faltante de bienes en los inventarios de las empresas, se consider
 
 *Artículo reformado DOF 30-12-2002*
 
-### Artículo 12.
+#### Artículo 12.
 
 Para calcular el impuesto tratándose de enajenaciones se considerará como valor el precio o la contraprestación pactados, así como las cantidades que además se carguen o cobren al adquirente por otros impuestos, derechos, intereses normales o moratorios, penas convencionales o cualquier otro concepto.
 
 *Artículo reformado DOF 31-12-1979, 30-12-2002*
 
-### Artículo 13.
+#### Artículo 13.
 
 (Se deroga).
 
@@ -679,7 +693,7 @@ Para calcular el impuesto tratándose de enajenaciones se considerará como valo
 
 ## CAPITULO III · De la prestación de servicios
 
-### Artículo 14.
+#### Artículo 14.
 
 Para los efectos de esta Ley se considera prestación de servicios independientes:
 
@@ -703,7 +717,7 @@ Se entenderá que la prestación de servicios independientes tiene la caracterí
 
 *Párrafo adicionado DOF 30-12-1983*
 
-### Artículo 15.
+#### Artículo 15.
 
 No se pagará el impuesto por la prestación de los siguientes servicios:
 
@@ -723,17 +737,17 @@ IV.- Los de enseñanza que preste la Federación, el Distrito Federal, los Estad
 
 *Fracción reformada DOF 28-12-1994*
 
-V. El transporte público terrestre de personas que se preste exclusivamente en áreas urbanas, suburbanas o en zonas metropolitanas.
+V. El transporte público terrestre de personas que se preste exclusivamente en áreas urbanas, suburbanas o en zonas metropolitanas. No se considera transporte público aquél que se contrata mediante plataformas de servicios digitales de intermediación entre terceros que sean oferentes de servicios de transporte y los demandantes de los mismos, cuando los vehículos con los que se proporcione el servicio sean de uso particular.
 
-*Fracción reformada DOF 30-12-1980, 26-12-1990, 11-12-2013*
+*Fracción reformada DOF 30-12-1980, 26-12-1990, 11-12-2013, 09-12-2019*
 
 VI.- El transporte marítimo internacional de bienes prestado por personas residentes en el extranjero sin establecimiento permanente en el país. En ningún caso será aplicable lo dispuesto en esta fracción tratándose de los servicios de cabotaje en territorio nacional.
 
 *Fracción reformada DOF 30-12-1980, 28-12-1994*
 
-VII.- (Se deroga).
+VII. Los prestados por las personas morales autorizadas para recibir donativos deducibles para los efectos del impuesto sobre la renta.
 
-*Fracción derogada DOF 30-12-1980*
+*Fracción derogada DOF 30-12-1980. Adicionada DOF 09-12-2019*
 
 VIII.- (Se deroga).
 
@@ -839,7 +853,7 @@ c) Lo dispuesto en los incisos anteriores no aplicará:
 
 *Fracción reformada DOF 28-12-1989, 26-12-1990, 03-12-1993, 30-12-2002*
 
-### Artículo 16.
+#### Artículo 16.
 
 Para los efectos de esta Ley, se entiende que se presta el servicio en territorio nacional cuando en el mismo se lleva a cabo, total o parcialmente, por un residente en el país.
 
@@ -849,21 +863,25 @@ Tratándose de transportación aérea internacional, se considera que únicament
 
 *Párrafo reformado DOF 30-12-1996*
 
+Tratándose de los servicios digitales a que se refiere el artículo 18-B de esta Ley, prestados por residentes en el extranjero sin establecimiento en México, se considera que el servicio se presta en territorio nacional cuando el receptor del servicio se encuentre en dicho territorio y se estará a lo dispuesto en el Capítulo III BIS del presente ordenamiento.
+
+*Párrafo adicionado DOF 09-12-2019*
+
 En el caso de intereses y demás contraprestaciones que paguen residentes en México a los residentes en el extranjero que otorguen crédito a través de tarjetas, se entiende que se presta el servicio en territorio nacional cuando en el mismo se utilice la tarjeta.
 
 *Párrafo adicionado DOF 26-12-1990*
 
-### Artículo 17.
+#### Artículo 17.
 
 En la prestación de servicios se tendrá obligación de pagar el impuesto en el momento en el que se cobren efectivamente las contraprestaciones y sobre el monto de cada una de ellas, salvo tratándose de los intereses a que se refiere el artículo 18-A de esta Ley, en cuyo caso se deberá pagar el impuesto conforme éstos se devenguen.
 
-Tratándose de la prestación de servicios en forma gratuita por los que se deba pagar el impuesto, se considera que se efectúa dicha prestación en el momento en que se proporcione el servicio.
+Tratándose de la prestación de servicios en forma gratuita por los que se deba pagar el impuesto, éste se causará en el momento en que se proporcione el servicio.
 
-*Párrafo adicionado DOF 11-12-2013*
+*Párrafo adicionado DOF 11-12-2013. Reformado DOF 09-12-2019*
 
 *Artículo reformado DOF 31-12-1979, 31-12-1981, 31-12-1998, 30-12-2002*
 
-### Artículo 18.
+#### Artículo 18.
 
 Para calcular el impuesto tratándose de prestación de servicios se considerará como valor el total de la contraprestación pactada, así como las cantidades que además se carguen o cobren a quien reciba el servicio por otros impuestos, derechos, viáticos, gastos de toda clase, reembolsos intereses normales o moratorios, penas convencionales y cualquier otro concepto.
 
@@ -873,7 +891,7 @@ En el caso de mutuo y otras operaciones de financiamiento, se considerará como 
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980*
 
-### Artículo 18-A.
+#### Artículo 18-A.
 
 Se considerará como valor para los efectos del cálculo del impuesto, el valor real de los intereses devengados cuando éstos deriven de créditos otorgados por las instituciones del sistema financiero a que se refiere el artículo 7o. de la Ley del Impuesto sobre la Renta; en créditos otorgados a través de contratos de apertura de crédito o cuenta corriente en los que el acreditado o cuentacorrentista pueda disponer del crédito mediante el uso de tarjetas expedidas por el acreedor; y de operaciones de arrendamiento financiero.
 
@@ -911,9 +929,183 @@ Tratándose de operaciones de crédito o de arrendamiento financiero, pactadas e
 
 *Artículo adicionado DOF 15-12-1995*
 
+## CAPÍTULO III BIS · De la prestación de servicios digitales por residentes en el extranjero sin establecimiento en México
+
+*Capítulo adicionado DOF 09-12-2019*
+
+### Sección I · Disposiciones generales
+
+*Sección adicionada DOF 09-12-2019*
+
+#### Artículo 18-B.
+
+Para los efectos de lo dispuesto en el cuarto párrafo del artículo 16 de la presente Ley, se consideran únicamente los servicios digitales que a continuación se mencionan, cuando éstos se proporcionen mediante aplicaciones o contenidos en formato digital a través de Internet u otra red, fundamentalmente automatizados, pudiendo o no requerir una intervención humana mínima, siempre que por los servicios mencionados se cobre una contraprestación:
+
+I. La descarga o acceso a imágenes, películas, texto, información, video, audio, música, juegos, incluyendo los juegos de azar, así como otros contenidos multimedia, ambientes multijugador, la obtención de tonos de móviles, la visualización de noticias en línea, información sobre el tráfico, pronósticos meteorológicos y estadísticas.
+
+No se aplicará lo dispuesto en esta fracción a la descarga o acceso a libros, periódicos y revistas electrónicos.
+
+II. Los de intermediación entre terceros que sean oferentes de bienes o servicios y los demandantes de los mismos.
+
+No se aplicará lo dispuesto en esta fracción, cuando se trate de servicios de intermediación que tengan por objeto la enajenación de bienes muebles usados.
+
+III. Clubes en línea y páginas de citas.
+
+IV. La enseñanza a distancia o de test o ejercicios.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-C.
+
+Se considera que el receptor del servicio se encuentra en el territorio nacional cuando se dé cualquiera de los supuestos siguientes:
+
+I. Que el receptor haya manifestado al prestador del servicio un domicilio ubicado en territorio nacional.
+
+II. Que el receptor del servicio realice el pago al prestador del servicio mediante un intermediario ubicado en territorio nacional.
+
+III. Que la dirección IP que utilicen los dispositivos electrónicos del receptor del servicio corresponda al rango de direcciones asignadas a México.
+
+IV. Que el receptor haya manifestado al prestador del servicio un número de teléfono, cuyo código de país corresponda a México.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-D.
+
+Los residentes en el extranjero sin establecimiento en México que proporcionen servicios digitales a receptores ubicados en territorio nacional, para los efectos de esta Ley, únicamente deberán cumplir con las obligaciones siguientes:
+
+I. Inscribirse en el Registro Federal de Contribuyentes ante el Servicio de Administración Tributaria. La inscripción en el registro se realizará dentro de los 30 días naturales siguientes contados a partir de la fecha en que se proporcionen por primera vez los servicios digitales a un receptor ubicado en territorio nacional. El Servicio de Administración Tributaria dará a conocer en su página de Internet y en el Diario Oficial de la Federación la lista de los residentes en el extranjero que se encuentren registrados en el mismo.
+
+II. Ofertar y cobrar, conjuntamente con el precio de sus servicios digitales, el impuesto al valor agregado correspondiente en forma expresa y por separado.
+
+III. Proporcionar al Servicio de Administración Tributaria la información sobre el número de servicios u operaciones realizadas en cada mes de calendario con los receptores ubicados en territorio nacional que reciban sus servicios, clasificadas por tipo de servicios u operaciones y su precio, así como el número de los receptores mencionados, y mantener los registros base de la información presentada. Dicha información se deberá presentar en forma trimestral por los periodos comprendidos de enero, febrero y marzo; abril, mayo y junio; julio, agosto y septiembre, y octubre, noviembre y diciembre, de cada año, mediante declaración electrónica a más tardar el día 17 del mes siguiente al que corresponda el trimestre.
+
+IV. Calcular en cada mes de calendario el impuesto al valor agregado correspondiente, aplicando la tasa del 16% a las contraprestaciones efectivamente cobradas en dicho mes y efectuar su pago mediante declaración electrónica que presentarán a más tardar el día 17 del mes siguiente de que se trate.
+
+V. Emitir y enviar vía electrónica a los receptores de los servicios digitales en territorio nacional los comprobantes correspondientes al pago de las contraprestaciones con el impuesto trasladado en forma expresa y por separado, cuando lo solicite el receptor de los servicios, mismos que deberán reunir los requisitos que permitan identificar a los prestadores de los servicios y a los receptores de los mismos.
+
+VI. Designar ante el Servicio de Administración Tributaria cuando se lleve a cabo el registro a que se refiere la fracción I de este artículo un representante legal y proporcionar un domicilio en territorio nacional para efectos de notificación y vigilancia del cumplimiento de las obligaciones fiscales por las actividades a que se refiere el presente Capítulo.
+
+VII. Tramitar su firma electrónica avanzada, conforme a lo dispuesto por el artículo 19-A del Código Fiscal de la Federación.
+
+Las obligaciones establecidas en las fracciones I, III, IV, V, VI y VII de este artículo, deberán cumplirse de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-E.
+
+El cumplimiento de las obligaciones a que se refiere el artículo 18-D de esta Ley, no dará lugar a que se considere que el residente en el extranjero constituye un establecimiento permanente en México.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-F.
+
+Los receptores de los servicios a que se refiere el presente Capítulo podrán acreditar el impuesto que les sea trasladado en forma expresa y por separado, siempre que cumplan con los requisitos que para tal efecto se establecen en esta Ley, con excepción de los aplicables a los comprobantes fiscales digitales por Internet. En sustitución de éstos, los comprobantes deberán reunir, al menos, los requisitos que se establezcan conforme a lo dispuesto en el artículo 18-D, fracción V de esta Ley.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-G.
+
+La omisión en el pago del impuesto, en el entero de las retenciones que, en su caso, deban efectuar y en la presentación de las declaraciones de pago e informativas, a que se refieren los artículos 18-D, fracciones III y IV, y 18-J, fracciones II, inciso b) y III de esta Ley, se sancionará de conformidad con lo dispuesto en la presente Ley y en el Código Fiscal de la Federación.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-H.
+
+Cuando los servicios digitales a que se refiere el artículo 18-B de esta Ley se ofrezcan de manera conjunta con otros servicios digitales no contemplados en dicho artículo, el impuesto al valor agregado se calculará aplicando la tasa del 16% únicamente a los servicios previstos en el artículo citado, siempre que en el comprobante respectivo se haga la separación de dichos servicios y que las contraprestaciones correspondientes a cada servicio correspondan a los precios que se hubieran cobrado de no haberse proporcionado los servicios en forma conjunta. Cuando no se haga la separación mencionada, la contraprestación cobrada se entenderá que corresponde en un 70% al monto de los servicios a que se refiere el artículo 18-B citado.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-I.
+
+Cuando los residentes en el extranjero sin establecimiento en México no se encuentren en la lista a que se refiere el artículo 18-D, fracción I de esta Ley, los receptores de los servicios ubicados en territorio nacional considerarán dichos servicios como importación en los términos del artículo 24, fracciones II, III o V de esta Ley, según corresponda, en cuyo caso deberán pagar el impuesto en los términos previstos en este ordenamiento.
+
+*Artículo adicionado DOF 09-12-2019*
+
+### Sección II · De los servicios digitales de intermediación entre terceros
+
+*Sección adicionada DOF 09-12-2019*
+
+#### Artículo 18-J.
+
+Los residentes en el extranjero sin establecimiento en México que proporcionen los servicios a que se refiere la fracción II del artículo 18-B de la presente Ley, que operen como intermediarios en actividades realizadas por terceros, afectas al pago del impuesto establecido en esta Ley, además de las obligaciones establecidas en la Sección I del presente Capítulo, estarán obligados a lo siguiente:
+
+I. Publicar en su página de Internet, aplicación, plataforma o cualquier otro medio similar, en forma expresa y por separado, el impuesto al valor agregado correspondiente al precio en que se ofertan los bienes o servicios por los enajenantes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, en los que operan como intermediarios.
+
+II. Cuando cobren el precio y el impuesto al valor agregado correspondiente a las operaciones de intermediación por cuenta del enajenante de bienes, prestador del servicio u otorgante del uso o goce temporal de bienes, deberán:
+
+a) Retener a las personas físicas que enajenen bienes, presten servicios o concedan el uso o goce temporal de bienes, el 50% del impuesto al valor agregado cobrado. Tratándose de las personas a que se refiere este inciso, que no proporcionen a las personas mencionadas en el primer párrafo de este artículo la clave en el registro federal de contribuyentes, prevista en la fracción III, inciso b) del mismo, la retención se deberá efectuar al 100%. El retenedor sustituirá al enajenante, prestador del servicio u otorgante del uso o goce temporal de bienes en la obligación de pago del impuesto, en el monto correspondiente a la retención.
+
+b) Enterar la retención mediante declaración electrónica a más tardar el día 17 del mes siguiente a aquél en el que se hubiese efectuado.
+
+c) Expedir a cada persona física a la que le hubiera efectuado la retención un comprobante fiscal digital por Internet de Retenciones e información de pagos, a más tardar dentro de los cinco días siguientes al mes en el que se efectuó la retención.
+
+d) Inscribirse en el Registro Federal de Contribuyentes ante el Servicio de Administración Tributaria como personas retenedoras.
+
+Las obligaciones a que se refieren los incisos b), c) y d) de la presente fracción deberán cumplirse de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
+
+III. Proporcionar al Servicio de Administración Tributaria la información que se lista a continuación de sus clientes enajenantes de bienes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, en cuyas operaciones hayan actuado como intermediarios, aun cuando no hayan efectuado el cobro de la contraprestación y el impuesto al valor agregado correspondiente:
+
+a) Nombre completo o razón social.
+
+b) Clave en el registro federal de contribuyentes.
+
+c) Clave única de registro de población.
+
+d) Domicilio fiscal.
+
+e) Institución financiera y clave interbancaria estandarizada en la cual se reciben los depósitos de los pagos.
+
+f) Monto de las operaciones celebradas con su intermediación durante el período de que se trate, por cada enajenante de bienes, prestador de servicios u otorgante del uso o goce temporal de bienes.
+
+g) Tratándose de servicios de hospedaje, la dirección del inmueble.
+
+Dicha información deberá presentarse mensualmente a más tardar el día 10 del mes siguiente de que se trate, de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
+
+Para los efectos de lo dispuesto en los incisos a), b), c), d), e) y g) de esta fracción, las personas enajenantes de bienes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, deberán proporcionar a los residentes en el extranjero sin establecimiento en México que les presten los servicios digitales de intermediación, la información a que se refieren los citados incisos.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-K.
+
+Las personas físicas y morales que realicen actividades sujetas al pago del impuesto al valor agregado por conducto de las personas a que se refiere el artículo 18-J de esta Ley, deberán estar a lo dispuesto por esta Ley y, adicionalmente, deberán ofertar el precio de sus bienes y servicios manifestando en forma expresa y por separado el monto del impuesto al valor agregado que corresponda.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-L.
+
+Para los efectos de lo dispuesto en el artículo 18-K de esta Ley, los contribuyentes personas físicas que hubieren obtenido ingresos hasta por un monto de \$300,000.00 en el ejercicio inmediato anterior por las actividades realizadas con la intermediación de las personas a que se refiere el artículo 18-J de la misma, podrán ejercer la opción a que se refiere el artículo 18-M del presente ordenamiento, siempre que no reciban ingresos por otros conceptos, con excepción de los ingresos a que se refieren los Capítulos I y VI del Título IV de la Ley del Impuesto sobre la Renta, en cuyo caso sí podrán ejercer la opción mencionada.
+
+Los contribuyentes que inicien actividades podrán aplicar lo dispuesto en el párrafo anterior cuando estimen que sus ingresos del ejercicio no excederán al monto establecido en dicho párrafo. Cuando en el ejercicio inicial realicen operaciones por un período menor a doce meses, para determinar el monto citado, dividirán los ingresos obtenidos entre el número de días que comprenda el período y el resultado se multiplicará por 365 días. Si la cantidad obtenida excede del monto referido, en el ejercicio siguiente no se podrá tomar el beneficio del párrafo anterior.
+
+*Artículo adicionado DOF 09-12-2019*
+
+#### Artículo 18-M.
+
+Los contribuyentes a que se refiere el artículo 18-L de esta Ley podrán optar por considerar la retención que se les haya efectuado en términos de la fracción II, inciso a) del artículo 18-J de la misma como definitiva, cuando las personas a que se refiere el citado artículo les haya efectuado la retención por la totalidad de las actividades realizadas con su intermediación.
+
+Los contribuyentes mencionados también podrán ejercer la opción cuando por las actividades celebradas con la intermediación de las personas a que se refiere el artículo 18-J de esta Ley, el cobro de algunas actividades se haya realizado por dichas personas y otras directamente por el contribuyente, siempre que en este último caso el contribuyente presente una declaración mensual por los cobros de las contraprestaciones realizados directamente, aplicando una tasa del 8%.
+
+Quienes ejerzan la opción mencionada estarán a lo siguiente:
+
+I. Deberán inscribirse en el Registro Federal de Contribuyentes ante el Servicio de Administración Tributaria.
+
+II. No tendrán derecho a efectuar acreditamiento o disminución alguna por sus gastos e inversiones respecto del impuesto calculado con la tasa del 8%.
+
+III. Conservarán el comprobante fiscal digital por Internet de retenciones e información de pagos que les proporcionen las personas que les efectuaron la retención del impuesto al valor agregado.
+
+IV. Expedirán el comprobante fiscal digital por Internet a los adquirentes de bienes o servicios.
+
+V. Presentarán un aviso de opción ante el Servicio de Administración Tributaria, conforme a las reglas de carácter general que para tal efecto emita dicho órgano, dentro de los treinta días siguientes a aquél en el que el contribuyente perciba el primer cobro por las actividades celebradas por conducto de las personas a que se refiere el artículo 18-J de esta Ley.
+
+VI. Quedarán relevados de presentar declaraciones informativas.
+
+Una vez ejercida la opción a que se refiere este artículo, ésta no podrá variarse durante el período de cinco años contados a partir de la fecha en que el contribuyente haya presentado el aviso a que se refiere la fracción IV del párrafo anterior. Cuando el contribuyente deje de estar en los supuestos a que se refiere el artículo 18-L de esta Ley, cesará el ejercicio de la opción prevista en el presente artículo y no podrá volver a ejercerla.
+
+*Artículo adicionado DOF 09-12-2019*
+
 ## CAPITULO IV · Del uso o goce temporal de bienes
 
-### Artículo 19.
+#### Artículo 19.
 
 Para los efectos de esta Ley se entiende por uso o goce temporal de bienes, el arrendamiento, el usufructo y cualquier otro acto, independientemente de la forma jurídica que al efecto se utilice, por el que una persona permita a otra usar o gozar temporalmente bienes tangibles, a cambio de una contraprestación.
 
@@ -925,13 +1117,13 @@ Se considera prestación del servicio de tiempo compartido, independientemente d
 
 *Párrafo adicionado DOF 29-12-1997*
 
-### Artículo 20.
+#### Artículo 20.
 
 No se pagará el impuesto por el uso o goce temporal de los siguientes bienes:
 
-I.- (Se deroga).
+I. Los otorgados por las personas morales autorizadas para recibir donativos deducibles para los efectos del impuesto sobre la renta.
 
-*Fracción derogada DOF 31-12-1981*
+*Fracción derogada DOF 31-12-1981. Adicionada DOF 09-12-2019*
 
 II.- Inmuebles destinados o utilizados exclusivamente para casa- habitación. Si un inmueble tuviere varios destinos o usos, no se pagará el impuesto por la parte destinada o utilizada para casa- habitación. Lo dispuesto en esta fracción no es aplicable a los inmuebles o parte de ellos que se proporcionen amueblados o se destinen o utilicen como hoteles o casas de hospedaje.
 
@@ -943,17 +1135,17 @@ IV. Derogada.
 
 V.- Libros, periódicos y revistas.
 
-### Artículo 21.
+#### Artículo 21.
 
 Para los efectos de esta Ley, se entiende que se concede el uso o goce temporal de un bien tangible en territorio nacional, cuando en éste se encuentre el bien en el momento de su entrega material a quien va a realizar su uso o goce.
 
-### Artículo 22.
+#### Artículo 22.
 
 Cuando se otorgue el uso o goce temporal de un bien tangible, se tendrá obligación de pagar el impuesto en el momento en el que quien efectúa dicho otorgamiento cobre las contraprestaciones derivadas del mismo y sobre el monto de cada una de ellas.
 
 *Artículo reformado DOF 31-12-1998, 30-12-2002*
 
-### Artículo 23.
+#### Artículo 23.
 
 Para calcular el impuesto en el caso de uso o goce temporal de bienes, se considerará el valor de la contraprestación pactada a favor de quien los otorga, así como las cantidades que además se carguen o cobren a quien se otorgue el uso o goce por otros impuestos, derechos, gastos de mantenimiento, construcciones, reembolsos, intereses normales o moratorios, penas convencionales o cualquier otro concepto.
 
@@ -961,7 +1153,7 @@ Para calcular el impuesto en el caso de uso o goce temporal de bienes, se consid
 
 ## CAPITULO V · De la importación de bienes y servicios
 
-### Artículo 24.
+#### Artículo 24.
 
 Para los efectos de esta Ley, se considera importación de bienes o de servicios:
 
@@ -991,7 +1183,7 @@ Cuando un bien exportado temporalmente retorne al país habiéndosele agregado v
 
 *Párrafo adicionado DOF 31-12-1981*
 
-### Artículo 25.
+#### Artículo 25.
 
 No se pagará el impuesto al valor agregado en las importaciones siguientes:
 
@@ -1035,7 +1227,7 @@ IX. Las importaciones definitivas de los bienes por los que se haya pagado el im
 
 *Fracción adicionada DOF 11-12-2013*
 
-### Artículo 26.
+#### Artículo 26.
 
 Se considera que se efectúa la importación de bienes o servicios:
 
@@ -1051,11 +1243,11 @@ Cuando se pacten contraprestaciones periódicas, se atenderá al momento en que 
 
 *Fracción reformada DOF 30-12-2002*
 
-IV. En el caso de aprovechamiento en territorio nacional de servicios prestados en el extranjero, en el momento en el que se pague efectivamente la contraprestación.
+IV. En el caso de aprovechamiento en territorio nacional de servicios prestados por no residentes en el país, en el momento en el que se pague efectivamente la contraprestación.
 
-*Fracción reformada DOF 30-11-2016*
+*Fracción reformada DOF 30-11-2016, 09-12-2019*
 
-### Artículo 27.
+#### Artículo 27.
 
 Para calcular el impuesto al valor agregado tratándose de importación de bienes tangibles, se considerará el valor que se utilice para los fines del impuesto general de importación, adicionado con el monto de este último gravamen y del monto de las demás contribuciones y aprovechamientos que se tengan que pagar con motivo de la importación.
 
@@ -1073,7 +1265,7 @@ Tratándose de bienes exportados temporalmente y retornados al país con increme
 
 *Párrafo adicionado DOF 31-12-1981*
 
-### Artículo 28.
+#### Artículo 28.
 
 Tratándose de importación de bienes tangibles, el pago tendrá el carácter de provisional y se hará conjuntamente con el del impuesto general de importación, inclusive cuando el pago del segundo se difiera en virtud de encontrarse los bienes en depósito fiscal en los almacenes generales de depósito, sin que contra dicho pago se acepte el acreditamiento.
 
@@ -1093,7 +1285,7 @@ No podrán retirarse mercancías de la aduana o recinto fiscal o fiscalizado, si
 
 *Artículo reformado DOF 31-12-1979, 30-12-1980*
 
-### Artículo 28-A.
+#### Artículo 28-A.
 
 Las personas que introduzcan bienes a los regímenes aduaneros de importación temporal para elaboración, transformación o reparación en programas de maquila o de exportación; de depósito fiscal para someterse al proceso de ensamble y fabricación de vehículos; de elaboración, transformación o reparación en recinto fiscalizado, y de recinto fiscalizado estratégico, podrán aplicar un crédito fiscal consistente en una cantidad equivalente al 100% del impuesto al valor agregado que deba pagarse por la importación, el cual será acreditable contra el impuesto al valor agregado que deba pagarse por las citadas actividades, siempre que obtengan una certificación por parte del Servicio de Administración Tributaria. Para obtener dicha certificación, las empresas deberán acreditar que cumplen con los requisitos que permitan un adecuado control de las operaciones realizadas al amparo de los regímenes mencionados, de conformidad con las reglas de carácter general que al efecto emita dicho órgano.
 
@@ -1109,7 +1301,7 @@ Las personas a que se refiere este artículo que no ejerzan la opción de certif
 
 ## CAPITULO VI · De la exportación de bienes o servicios
 
-### Artículo 29.
+#### Artículo 29.
 
 Las empresas residentes en el país calcularán el impuesto aplicando la tasa del 0% al valor de la enajenación de bienes o prestación de servicios, cuando unos u otros se exporten.
 
@@ -1199,9 +1391,9 @@ V.- La transportación internacional de bienes prestada por residentes en el pa�
 
 *Fracción adicionada DOF 31-12-1979. Reformada DOF 29-12-1993*
 
-VI. La transportación aérea de personas y de bienes, prestada por residentes en el país, por la parte del servicio que en los términos del penúltimo párrafo del artículo 16 no se considera prestada en territorio nacional.
+VI. La transportación aérea de personas y de bienes, prestada por residentes en el país, por la parte del servicio que en los términos del tercer párrafo del artículo 16 de esta Ley no se considera prestada en territorio nacional.
 
-*Fracción adicionada DOF 31-12-1979. Reformada DOF 31-12-1998, 11-12-2013*
+*Fracción adicionada DOF 31-12-1979. Reformada DOF 31-12-1998, 11-12-2013, 09-12-2019*
 
 VII. (Se deroga).
 
@@ -1215,7 +1407,7 @@ Lo previsto en el primer párrafo de este artículo se aplicará a los residente
 
 *Párrafo adicionado DOF 29-12-1993. Reformado DOF 30-12-2002*
 
-### Artículo 30.
+#### Artículo 30.
 
 Tratándose de los supuestos previstos en los artículos 9o. y 15 de esta Ley, el exportador de bienes o servicios calculará el impuesto aplicando la tasa del 0% al valor de la enajenación o prestación de servicios. También procederá el acreditamiento cuando las empresas residentes en el país exporten bienes tangibles para enajenarlos o para conceder su uso o goce en el extranjero.
 
@@ -1229,7 +1421,7 @@ La devolución en el caso de exportación de bienes tangibles procederá hasta q
 
 *Párrafo reformado DOF 31-12-1979, 30-12-2002*
 
-### Artículo 31.
+#### Artículo 31.
 
 Los extranjeros con calidad de turistas de conformidad con la Ley General de Población que retornen al extranjero por vía aérea o marítima, podrán obtener la devolución del impuesto al valor agregado que les haya sido trasladado en la adquisición de mercancías, siempre que se reúnan los siguientes requisitos:
 
@@ -1247,7 +1439,7 @@ En todo caso, la devolución que se haga a los extranjeros con calidad de turist
 
 ## CAPITULO VII · De las obligaciones de los contribuyentes
 
-### Artículo 32.
+#### Artículo 32.
 
 Los obligados al pago de este impuesto y las personas que realicen los actos o actividades a que se refiere el artículo 2o.-A tienen, además de las obligaciones señaladas en otros artículos de esta Ley, las siguientes:
 
@@ -1275,6 +1467,10 @@ V. Expedir comprobantes fiscales por las retenciones del impuesto que se efectú
 
 La Federación y sus organismos descentralizados, en su caso, también estarán obligados a cumplir con lo establecido en esta fracción.
 
+Las personas morales obligadas a efectuar la retención del impuesto en los términos del artículo 1o.-A, fracción II, inciso a) de esta Ley, podrán optar por no proporcionar el comprobante fiscal a que se refiere el primer párrafo de esta fracción, siempre que la persona física que preste los servicios profesionales o haya otorgado el uso o goce temporal de bienes, les expida un comprobante fiscal que cumpla con los requisitos a que se refieren los artículos 29 y 29-A del Código Fiscal de la Federación y en el comprobante se señale expresamente el monto del impuesto retenido. En este caso, las personas físicas que expidan el comprobante fiscal podrán considerarlo como constancia de retención del impuesto y efectuar el acreditamiento del mismo en los términos de las disposiciones fiscales. Lo previsto en este párrafo en ningún caso libera a las personas morales de efectuar, en tiempo y forma, la retención y entero del impuesto y la presentación de las declaraciones informativas correspondientes, en los términos de las disposiciones fiscales respecto de las personas a las que les hubieran efectuado dichas retenciones.
+
+*Párrafo adicionado DOF 09-12-2019*
+
 *Fracción adicionada DOF 31-12-1998*
 
 VI. Las personas que efectúen de manera regular las retenciones a que se refieren los artículos 1o.-A y 3o., tercer párrafo de esta Ley, presentarán aviso de ello ante las autoridades fiscales dentro de los 30 días siguientes a la primera retención efectuada.
@@ -1285,9 +1481,9 @@ VII. Proporcionar la información que del impuesto al valor agregado se les soli
 
 *Fracción adicionada DOF 30-12-2002*
 
-VIII. Proporcionar mensualmente a las autoridades fiscales, a través de los medios y formatos electrónicos que señale el Servicio de Administración Tributaria, la información correspondiente sobre el pago, retención, acreditamiento y traslado del impuesto al valor agregado en las operaciones con sus proveedores, desglosando el valor de los actos o actividades por tasa a la cual trasladó o le fue trasladado el impuesto al valor agregado, incluyendo actividades por las que el contribuyente no está obligado al pago, dicha información se presentará, a más tardar el día 17 del mes inmediato posterior al que corresponda dicha información. Tratándose de operaciones de subcontratación laboral, el contratista deberá informar al citado órgano administrativo desconcentrado la cantidad del impuesto al valor agregado que le trasladó en forma específica a cada uno de sus clientes, así como el que pagó en la declaración mensual respectiva.
+VIII. Proporcionar mensualmente a las autoridades fiscales, a través de los medios y formatos electrónicos que señale el Servicio de Administración Tributaria, la información correspondiente sobre el pago, retención, acreditamiento y traslado del impuesto al valor agregado en las operaciones con sus proveedores, desglosando el valor de los actos o actividades por tasa a la cual trasladó o le fue trasladado el impuesto al valor agregado, incluyendo actividades por las que el contribuyente no está obligado al pago, dicha información se presentará, a más tardar el día 17 del mes inmediato posterior al que corresponda dicha información.
 
-*Fracción adicionada DOF 28-06-2006. Reformada DOF 30-11-2016*
+*Fracción adicionada DOF 28-06-2006. Reformada DOF 30-11-2016, 09-12-2019*
 
 (Se deroga el párrafo que dice: Los contribuyentes dedicados a .......... ).
 
@@ -1309,15 +1505,21 @@ Tratándose de servicios personales independientes prestados a través de una as
 
 *Reforma DOF 31-12-2000: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 29-12-1997)*
 
-### Artículo 33.
+#### Artículo 33.
 
-Cuando se enajene un bien o se preste un servicio en forma accidental, por los que se deba pagar impuesto en los términos de esta Ley, el contribuyente lo pagará mediante declaración que presentará en las oficinas autorizadas, dentro de los 15 días siguientes a aquél en el que obtenga la contraprestación, sin que contra dicho pago se acepte acreditamiento. En las importaciones ocasionales el pago se hará como lo establece el artículo 28 de esta Ley. En estos casos no formulará declaración mensual ni llevará contabilidad; pero deberá expedir los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley y conservarlos durante el plazo a que se refiere el artículo 30, tercer párrafo del Código Fiscal de la Federación.
+Cuando se enajene un bien o se preste un servicio en forma accidental, por los que se deba pagar impuesto en los términos de esta Ley, el contribuyente lo pagará mediante declaración que presentará en las oficinas autorizadas, dentro de los 15 días siguientes a aquél en el que obtenga la contraprestación, sin que contra dicho pago se acepte acreditamiento. En las importaciones a que se refieren las fracciones II, III y V del artículo 24 de esta Ley, que se realicen en forma ocasional, el pago se hará en los términos antes mencionados. En las importaciones ocasionales de bienes tangibles el pago se hará como lo establece el artículo 28 de esta Ley. En estos casos no formulará declaración mensual ni llevará contabilidad; pero deberá expedir los comprobantes fiscales a que se refiere la fracción III del artículo 32 de esta Ley y conservarlos durante el plazo a que se refiere el artículo 30, tercer párrafo del Código Fiscal de la Federación.
+
+*Párrafo reformado DOF 09-12-2019*
 
 Tratándose de enajenación de inmuebles por la que se deba pagar el impuesto en los términos de esta Ley, consignada en escritura pública, los notarios, corredores, jueces y demás fedatarios que por disposición legal tengan funciones notariales, calcularán el impuesto bajo su responsabilidad y lo enterarán dentro de los quince días siguientes a la fecha en que se firme la escritura, en la oficina autorizada que corresponda a su domicilio; asimismo, expedirán un comprobante fiscal en el que conste el monto de la operación y el impuesto retenido. Lo dispuesto en este párrafo no es aplicable en el caso a que se refiere el artículo 1o.-A, fracción I de esta Ley.
 
+Tratándose de juicios de arrendamiento inmobiliario en los que se condene al arrendatario al pago de las rentas vencidas, la autoridad judicial requerirá al acreedor que compruebe haber emitido los comprobantes fiscales correspondientes. En caso de que el acreedor no acredite haber emitido dichos comprobantes, la autoridad judicial deberá informar al Servicio de Administración Tributaria la omisión mencionada en un plazo máximo de 5 días contados a partir del vencimiento del plazo que la autoridad judicial haya otorgado al acreedor para cumplir el requerimiento. La información mencionada deberá enviarse al órgano desconcentrado mencionado de conformidad con las reglas de carácter general que al efecto emita dicho órgano.
+
+*Párrafo adicionado DOF 09-12-2019*
+
 *Artículo reformado DOF 31-12-1979, 30-12-1980, 30-12-1983, 26-12-1990, 30-12-1996, 31-12-1998, 30-12-2002, 11-12-2013*
 
-### Artículo 34.
+#### Artículo 34.
 
 Cuando la contraprestación que cobre el contribuyente por la enajenación de bienes, la prestación de servicios o el otorgamiento del uso o goce temporal de bienes, no sea en efectivo ni en cheques, sino total o parcialmente en otros bienes o servicios, se considerará como valor de éstos el de mercado o en su defecto el de avalúo. Los mismos valores se tomarán en cuenta tratándose de actividades por las que se deba pagar el impuesto establecido en esta Ley, cuando no exista contraprestación.
 
@@ -1325,31 +1527,31 @@ Cuando la contraprestación que cobre el contribuyente por la enajenación de bi
 
 En las permutas y pagos en especie, el impuesto al valor agregado se deberá pagar por cada bien cuya propiedad se trasmita, o cuyo uso o goce temporal se proporcione, o por cada servicio que se preste
 
-### Artículo 35.
+#### Artículo 35.
 
 (Se deroga).
 
 *Artículo reformado DOF 30-12-1980, 31-12-1981, 31-12-1982, 30-12-1983, 31-12-1985, 28-12-1989. Derogado DOF 29-12-1997*
 
-### Artículo 35-A.
+#### Artículo 35-A.
 
 (Se deroga).
 
 *Artículo adicionado DOF 31-12-1982. Reformado DOF 30-12-1983, 31-12-1985. Derogado DOF 29-12-1997*
 
-### Artículo 35-B.
+#### Artículo 35-B.
 
 (Se deroga).
 
 *Artículo adicionado DOF 31-12-1987. Derogado DOF 29-12-1997*
 
-### Artículo 36.
+#### Artículo 36.
 
 (Se deroga).
 
 *Artículo reformado DOF 31-12-1981, 30-12-1983, 31-12-1985. Derogado DOF 29-12-1997*
 
-### Artículo 37.
+#### Artículo 37.
 
 (Se deroga).
 
@@ -1357,19 +1559,19 @@ En las permutas y pagos en especie, el impuesto al valor agregado se deberá pag
 
 ## CAPITULO VIII · De las facultades de las autoridades
 
-### Artículo 38.
+#### Artículo 38.
 
 (Se deroga).
 
 *Artículo derogado DOF 31-12-1981*
 
-### Artículo 39.
+#### Artículo 39.
 
 Al importe de la determinación presuntiva del valor de los actos o actividades por los que se deba pagar el impuesto en los términos de esta Ley, se aplicará la tasa del impuesto que corresponda conforme a la misma, y el resultado se reducirá con las cantidades acreditables que se comprueben.
 
 *Artículo reformado DOF 30-12-1980, 31-12-1981,*
 
-### Artículo 40.
+#### Artículo 40.
 
 (Se deroga).
 
@@ -1377,7 +1579,7 @@ Al importe de la determinación presuntiva del valor de los actos o actividades 
 
 ## CAPITULO IX · De las participaciones a las entidades federativas
 
-### Artículo 41.
+#### Artículo 41.
 
 La Secretaría de Hacienda y Crédito Público celebrará convenio con los Estados que soliciten adherirse al Sistema Nacional de Coordinación Fiscal para recibir participaciones en los términos de la Ley de Coordinación Fiscal, conviniendo en no mantener impuestos locales o municipales sobre:
 
@@ -1423,7 +1625,7 @@ El Distrito Federal no establecerá ni mantendrá en vigor los gravámenes a que
 
 *Reforma DOF 30-12-1996: Derogó del artículo el entonces último párrafo (antes adicionado por DOF 15-12-1995)*
 
-### Artículo 42.
+#### Artículo 42.
 
 Se exceptúan de lo dispuesto en el artículo anterior los impuesto que los Estados o el Distrito Federal tengan establecidos o establezcan sobre enajenación de construcciones por las que deba pagarse el impuesto al valor agregado.
 
@@ -1461,7 +1663,7 @@ Se exceptúa de lo dispuesto en las fracciones anteriores, el impuesto a la prop
 
 *Párrafo adicionado DOF 31-12-1979. Reformado DOF 28-12-1989*
 
-### Artículo 43.
+#### Artículo 43.
 
 Las Entidades Federativas podrán establecer impuestos cedulares sobre los ingresos que obtengan las personas físicas que perciban ingresos por la prestación de servicios profesionales, por otorgar el uso o goce temporal de bienes inmuebles, por enajenación de bienes inmuebles, o por actividades empresariales, sin que se considere un incumplimiento de los convenios celebrados con la Secretaría de Hacienda y Crédito Público ni del artículo 41 de esta Ley, cuando dichos impuestos reúnan las siguientes características:
 
@@ -2946,3 +3148,37 @@ II. Para los efectos de lo dispuesto en el artículo 5o.-B, párrafos segundo, t
 Ciudad de México, a 26 de octubre de 2016.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Pablo Escudero Morales, Presidente.- Dip. Raúl Domínguez Rex, Secretario.- Sen. Itzel S. Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiocho de noviembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios y del Código Fiscal de la Federación.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2019*
+
+LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**Artículo Tercero.-** Se reforman los artículos 1o., tercer párrafo; 5o., fracciones II y IV; 6o., primer y segundo párrafos; 7o., último párrafo; 8o., último párrafo; 15, fracción V; 17, segundo párrafo; 26, fracción IV; 29, fracción VI; 32, fracción VIII, y 33, primer párrafo, y se adicionan los artículos 1o.-A, con una fracción IV; 1o.-A BIS; 9o., con una fracción X; 15, con una fracción VII; 16, con un cuarto párrafo, pasando el actual cuarto párrafo a ser quinto párrafo; un Capítulo III BIS denominado “De la prestación de servicios digitales por residentes en el extranjero sin establecimiento en México”, con una Sección I “Disposiciones generales” que comprende los artículos 18-B, 18-C, 18-D, 18-E, 18-F, 18-G, 18-H y 18-I, y una Sección II “De los servicios digitales de intermediación entre terceros” que comprende los artículos 18-J, 18-K, 18-L y 18-M; 20, con una fracción I; 32, fracción V, con un tercer párrafo y 33, con un tercer párrafo, de la Ley del Impuesto al Valor Agregado, para quedar como sigue:
+
+………
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**Artículo Cuarto.-** En relación con las modificaciones a que se refiere el Artículo Tercero de este Decreto, se estará a lo siguiente:
+
+I. Las adiciones del artículo 1o.-A BIS, un cuarto párrafo al artículo 16 y el Capítulo III BIS a la Ley del Impuesto al Valor Agregado entrarán en vigor el 1 de junio de 2020.
+
+II. El Servicio de Administración Tributaria emitirá las reglas de carácter general a que se refiere el Capítulo III BIS de la Ley del Impuesto al Valor Agregado a más tardar el 31 de enero de 2020.
+
+III. Para los efectos de lo dispuesto en el artículo 18-D de la Ley del Impuesto al Valor Agregado, los residentes en el extranjero sin establecimiento en México que a la fecha de la entrada en vigor de las disposiciones a que se refiere la fracción I de este artículo, ya estén prestando servicios digitales a receptores ubicados en territorio nacional deberán cumplir con las obligaciones a que se refieren las fracciones I y VI del artículo 18-D, a más tardar el 30 de junio de 2020.
+
+IV. Para los efectos de lo dispuesto en el artículo 18-M, fracción V de la Ley del Impuesto al Valor Agregado, los contribuyentes que a la fecha de la entrada en vigor de las disposiciones a que se refiere la fracción I de este artículo ya estén recibiendo cobros por las actividades celebradas mediante las personas a que se refiere el artículo 18-J de dicho ordenamiento, deberán presentar el aviso a más tardar el 30 de junio de 2020.
+
+V. Para los efectos de lo dispuesto en el artículo 18-J, fracción II, inciso c) de la Ley del Impuesto al Valor Agregado, durante 2020 los residentes en el extranjero sin establecimiento en México que proporcionen los servicios a que se refiere el artículo 18-B, fracción II de dicha Ley, en sustitución del comprobante fiscal digital por Internet de Retenciones e información de pagos, podrán expedir un comprobante de la retención efectuada que reúna los requisitos que establezca el Servicio de Administración Tributaria mediante reglas de carácter general que permitan identificar, entre otros aspectos, el monto, concepto, el tipo de operación y el registro federal de contribuyentes de la persona a quien se le retiene el impuesto.
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2020.
+
+Ciudad de México, a 30 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Citlalli Hernández Mora, Secretaria.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de diciembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
