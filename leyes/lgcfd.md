@@ -3,12 +3,12 @@ title: Ley General de Cultura Física y Deporte
 abbreviation: LGCFD
 slug: lgcfd
 published_dof: 2013-06-07
-last_reform_dof: 2018-01-19
+last_reform_dof: 2019-12-11
 articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_190118.doc
-archived: https://web.archive.org/web/20181105065911/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCFD_190118.doc
-source_sha256: e831e187ae5194f58f5e2c4259909190132b90cf8ee1116891bf641c0b30d128
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCFD_111219.doc
+archived: https://web.archive.org/web/20200131180736/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCFD_111219.doc
+source_sha256: 62320e3397a364fa0e2662d93691f0e52dd98da707ccff47e7fe9cc3703e7a6c
+retrieved: 2020-01-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcfd.htm
 history_since: 2013-06-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de junio de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 11-12-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -57,7 +57,9 @@ II. Elevar, por medio de la activación física, la cultura física y el deporte
 
 III. Fomentar la creación, conservación, mejoramiento, protección, difusión, promoción, investigación y aprovechamiento de los recursos humanos, materiales y financieros destinados a la activación física, cultura física y el deporte;
 
-IV. Fomentar el desarrollo de la activación física, la cultura física y el deporte, como medio importante en la preservación de la salud y prevención de enfermedades;
+IV. Fomentar el desarrollo de la activación física, la cultura física y el deporte, como medio importante en la preservación de la salud, prevención de enfermedades, así como la prevención de las adicciones y el consumo de sustancias psicoactivas;
+
+*Fracción reformada DOF 11-12-2019*
 
 V. Fomentar el desarrollo de la activación física, la cultura física y el deporte, como medio importante en la prevención del delito;
 
@@ -2000,3 +2002,19 @@ Asimismo, las disposiciones establecidas en este Decreto para las alcaldías ser
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma la fracción IV del artículo 2 de la Ley General de Cultura Física y Deporte.
+
+*Publicado en el Diario Oficial de la Federación el 11 de diciembre de 2019*
+
+**Artículo Único.-** Se reforma la fracción IV del artículo 2 de la Ley General de Cultura Física y Deporte, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de octubre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de diciembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
