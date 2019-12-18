@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2018-05-08
+last_reform_dof: 2019-12-18
 articles: 291
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_080518.doc
-archived: https://web.archive.org/web/20181105071831/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_080518.doc
-source_sha256: 064d310044643710cd90fe9ec761897fe412f2c38b55de2e1f0ad8e23e16aebb
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181219.doc
+archived: https://web.archive.org/web/20200131180759/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181219.doc
+source_sha256: 6e5ff888812014eaafb479175aaf0ef0acf783bc94a526317bd1c5ea61820941
+retrieved: 2020-01-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 08-05-2018
+Última reforma publicada DOF 18-12-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -3693,6 +3693,10 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 
 *Numeral adicionado DOF 13-03-2018*
 
+5\. La Cámara otorgará anualmente la Medalla “Francisco Toledo”, para reconocer y premiar a la o el artista comprometido socialmente, que haya contribuido con su obra o acciones en la formación, defensa conservación, rescate y difusión del patrimonio natural, cultural y artístico de México.
+
+*Numeral adicionado DOF 18-12-2019*
+
 ##### Artículo 262.
 
 1\. La Cámara podrá realizar inscripciones dentro del Recinto, en los espacios adecuados para tal fin, conforme a los Criterios para las Inscripciones de Honor en el Recinto de la Cámara de Diputados que emita la Comisión de Régimen, Reglamentos y Prácticas Parlamentarias. Para ello, deberá presentarse iniciativa en los términos de este Reglamento.
@@ -4564,3 +4568,19 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Rúbrica.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un numeral 5 al artículo 261 del Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2019*
+
+**Artículo Único.-** Se adiciona un numeral 5 al artículo 261 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** La Cámara de Diputados contará con un plazo de noventa días contados a partir de la entrada de vigor del presente Decreto para expedir el Reglamento que regula la entrega de esta condecoración.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 10 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Rúbrica.- Dip. Maribel Martínez Ruiz, Secretaria.- Rúbrica.
