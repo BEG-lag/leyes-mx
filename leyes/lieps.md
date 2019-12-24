@@ -3,12 +3,12 @@ title: Ley del Impuesto Especial sobre Producción y Servicios
 abbreviation: LIEPS
 slug: lieps
 published_dof: 1980-12-30
-last_reform_dof: 2018-12-28
+last_reform_dof: 2019-12-24
 articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_281218.doc
-archived: https://web.archive.org/web/20191113053735/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_281218.doc
-source_sha256: 475a2787f908aea59b94d86f311bedfa5a632a512aca1860de47834d5286dba5
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/78_241219.doc
+archived: https://web.archive.org/web/20200327144955/http://www.diputados.gob.mx:80/LeyesBiblio/doc/78_241219.doc
+source_sha256: f16c81be238b5483ecdfa3ee29446e973679ea93ef4248b5425071f5fbe42f60
+retrieved: 2020-03-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lieps.htm
 history_since: 2005-12-23
 ---
@@ -19,9 +19,9 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-11-2016
+Última reforma publicada DOF 09-12-2019
 
-Cuotas actualizadas por Acuerdo DOF 28-12-2018
+Cuotas actualizadas por Acuerdo DOF 24-12-2019
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -103,31 +103,51 @@ C) Tabacos labrados:
 
 *Numeral adicionado DOF 27-12-2006*
 
-Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.35 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
+Adicionalmente a las tasas establecidas en este numeral, se pagará una cuota de \$0.4944 por cigarro enajenado o importado. Para los efectos de esta Ley se considera que el peso de un cigarro equivale a 0.75 gramos de tabaco, incluyendo el peso de otras sustancias con que esté mezclado el tabaco.
 
-*Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010*
+*Párrafo adicionado DOF 27-11-2009. Reformado DOF 19-11-2010. Cuota actualizada por acuerdo DOF 24-12-2019*
 
 Tratándose de los tabacos labrados no considerados en el párrafo anterior, con excepción de puros y otros tabacos labrados hechos enteramente a mano, se aplicará la cuota mencionada en dicho párrafo al resultado de dividir el peso total de los tabacos labrados enajenados o importados, entre 0.75. Para tal efecto se deberá incluir el peso de otras sustancias con que esté mezclado el tabaco. No se deberá considerar el filtro ni el papel o cualquier otra sustancia que no contenga tabaco, con el que estén envueltos los referidos tabacos labrados.
 
 *Párrafo adicionado DOF 27-11-2009. Reformado DOF 11-12-2013*
 
+La cuota a que se refieren los párrafos anteriores, se actualizará anualmente y entrará en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+*Párrafo adicionado DOF 09-12-2019*
+
 D) Combustibles automotrices:
 
 1\. Combustibles fósiles Cuota Unidad de medida
 
-a. Gasolina menor a 92 octanos 4.81 pesos por litro.
+a. Gasolina menor a 91 octanos 4.95 pesos por litro.
 
-b. Gasolina mayor o igual a 92 octanos 4.06 pesos por litro.
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018. Reformado DOF 09-12-2019.
 
-c. Diésel 5.28 pesos por litro.
+Cuota actualizada por acuerdo DOF 24-12-2019
 
-2\. Combustibles no fósiles 4.06 pesos por litro.
+b. Gasolina mayor o igual a 91 octanos 4.18 pesos por litro.
 
-Cuotas del inciso D) actualizadas por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018. Reformado DOF 09-12-2019.
+
+Cuota actualizada por acuerdo DOF 24-12-2019
+
+c. Diésel 5.44 pesos por litro.
+
+Cuota del inciso actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019
+
+2\. Combustibles no fósiles 4.18 pesos por litro.
+
+Cuota del numeral actualizada por acuerdo DOF 27-12-2016, 29-12-2017, 28-12-2018
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
-Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
+Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+*Párrafo reformado DOF 09-12-2019*
+
+Cuando los bienes a que se refiere este inciso estén mezclados, la cuota se calculará conforme a la cantidad que en la mezcla tenga cada combustible. Tratándose de la importación o enajenación de dichas mezclas, los contribuyentes deberán consignar la cantidad de cada uno de los combustibles que se contengan en la mezcla en el pedimento de importación o en el comprobante fiscal, según corresponda.
+
+*Párrafo adicionado DOF 09-12-2019*
 
 *Inciso reformado DOF 18-11-2015*
 
@@ -141,13 +161,15 @@ F) Bebidas energetizantes, así como concentrados, polvos y jarabes para prepara
 
 G) Bebidas saborizadas; concentrados, polvos, jarabes, esencias o extractos de sabores, que al diluirse permitan obtener bebidas saborizadas; y jarabes o concentrados para preparar bebidas saborizadas que se expendan en envases abiertos utilizando aparatos automáticos, eléctricos o mecánicos, siempre que los bienes a que se refiere este inciso contengan cualquier tipo de azúcares añadidos.
 
-La cuota aplicable será de \$1.17 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
+La cuota aplicable será de \$1.2616 por litro. Tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas que, de conformidad con las especificaciones del fabricante, se puedan obtener.
 
-Cuota del inciso G) actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017
+Cuota del párrafo actualizada por Resolución Miscelánea Fiscal DOF 29-12-2017. Cuota actualizada por acuerdo DOF 24-12-2019
 
 Lo dispuesto en este inciso también será aplicable a los bienes mencionados en el inciso F) de esta fracción, cuando contengan azúcares añadidos, en adición al impuesto establecido en dicho inciso F).
 
-La cuota a que se refiere este inciso se actualizará conforme a lo dispuesto por el sexto y séptimo párrafos del artículo 17-A del Código Fiscal de la Federación.
+La cuota a que se refiere este inciso se actualizará anualmente y entrará en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+*Párrafo reformado DOF 09-12-2019*
 
 *Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
 
@@ -155,24 +177,28 @@ H) Combustibles Fósiles Cuota Unidad de medida
 
 |   |   |   |
 |---|---|---|
-| 1\. Propano | 7.26 | centavos por litro. |
-| 2\. Butano | 9.40 | centavos por litro. |
-| 3\. Gasolinas y gasavión | 12.74 | centavos por litro. |
-| 4\. Turbosina y otros kerosenos | 15.22 | centavos por litro. |
-| 5\. Diesel | 15.46 | centavos por litro. |
-| 6\. Combustóleo | 16.50 | centavos por litro. |
-| 7\. Coque de petróleo | 19.15 | pesos por tonelada. |
-| 8\. Coque de carbón | 44.90 | pesos por tonelada. |
-| 9\. Carbón mineral | 33.81 | pesos por tonelada. |
-| 10\. Otros combustibles fósiles | 48.87 | pesos por tonelada de carbono que contenga el combustible. |
+| 1\. Propano | 7.48 | centavos por litro. |
+| 2\. Butano | 9.68 | centavos por litro. |
+| 3\. Gasolinas y gasavión | 13.12 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos | 15.67 | centavos por litro. |
+| 5\. Diesel | 15.92 | centavos por litro. |
+| 6\. Combustóleo | 16.99 | centavos por litro. |
+| 7\. Coque de petróleo | 19.72 | pesos por tonelada. |
+| 8\. Coque de carbón | 46.23 | pesos por tonelada. |
+| 9\. Carbón mineral | 34.81 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles | 50.32 | pesos por tonelada de carbono que contenga el combustible. |
 
-Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018
+Cuotas del inciso H) actualizadas por acuerdo DOF 22-12-2014, 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción que corresponda a dichas fracciones respecto de la unidad de medida de que se trate.
 
-Cuando los bienes a que se refiere este inciso estén mezclados, la cuota se calculará conforme a la cantidad que en la mezcla tenga cada combustible.
+Cuando los bienes a que se refiere este inciso estén mezclados, la cuota se calculará conforme a la cantidad que en la mezcla tenga cada combustible. Tratándose de la importación o enajenación de dichas mezclas, los contribuyentes deberán consignar la cantidad de cada uno de los combustibles que se contengan en la mezcla en el pedimento de importación o en el comprobante fiscal, según corresponda.
 
-Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
+*Párrafo reformado DOF 09-12-2019*
+
+Las cantidades señaladas en el presente inciso, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+*Párrafo reformado DOF 09-12-2019*
 
 *Inciso reformado DOF 30-12-2002, 31-12-2003. Derogado DOF 27-12-2006. Adicionado DOF 11-12-2013*
 
@@ -255,17 +281,27 @@ Las exportaciones a las que se les aplica la tasa del 0%, producirán los mismos
 
 Sin perjuicio de lo dispuesto en el artículo 2o., fracción I, incisos D), y H), en la enajenación de gasolinas y diésel en el territorio nacional, se aplicarán las cuotas siguientes:
 
-I. Gasolina menor a 92 octanos 42.43 centavos por litro.
+I. Gasolina menor a 91 octanos 43.69 centavos por litro.
 
-II. Gasolina mayor o igual a 92 octanos 51.77 centavos por litro.
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018. Reformada DOF 09-12-2019.
 
-III. Diésel 35.21 centavos por litro.
+Cuota actualizada por acuerdo DOF 24-12-2019
 
-Cuotas de las fracciones I, II y III actualizadas por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018
+II. Gasolina mayor o igual a 91 octanos 53.31 centavos por litro.
+
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018. Reformada DOF 09-12-2019.
+
+Cuota actualizada por acuerdo DOF 24-12-2019
+
+III. Diésel 36.26 centavos por litro.
+
+Cuota de la fracción actualizada por acuerdo DOF 24-12-2015, 27-12-2016, 29-12-2017, 28-12-2018, 24-12-2019
 
 Tratándose de fracciones de las unidades de medida, la cuota se aplicará en la proporción en que corresponda a dichas fracciones respecto de la unidad de medida.
 
-Las cuotas establecidas en el presente artículo, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año.
+Las cuotas establecidas en el presente artículo, se actualizarán anualmente y entrarán en vigor a partir del 1 de enero de cada año, con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre del penúltimo año hasta el mes de diciembre inmediato anterior a aquél por el cual se efectúa la actualización, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de cada año, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+*Párrafo reformado DOF 09-12-2019*
 
 Los contribuyentes trasladarán en el precio, a quien adquiera gasolinas o diésel, un monto equivalente al impuesto establecido en este artículo, pero en ningún caso lo harán en forma expresa y por separado.
 
@@ -287,15 +323,9 @@ La Secretaría de Hacienda y Crédito Público hará la distribución que corres
 
 #### Artículo 2o.-C.
 
-Para los efectos del artículo 2o., fracción I, inciso A) de esta Ley, los fabricantes, productores o envasadores de cerveza, que la enajenen y quienes la importen, pagarán el impuesto que resulte mayor entre aplicar la tasa prevista en dicho inciso al valor de la enajenación o importación de cerveza, según se trate, y aplicar una cuota de \$3.00 por litro enajenado o importado de cerveza, disminuida, en los casos que proceda, con el monto a que se refiere el siguiente párrafo. En estos casos, el impuesto no podrá ser menor al que resulte de aplicar la tasa prevista en el citado inciso a la enajenación o importación de cerveza.
+(Se deroga).
 
-Los fabricantes, productores, envasadores o importadores de cerveza, podrán disminuir de la cuota de \$3.00 por litro a que se refiere el párrafo anterior, \$1.26 por litro de cerveza enajenado o importado en envases reutilizados en los términos de esta Ley. El monto de \$1.26 por litro en ningún caso podrá disminuirse del impuesto que resulte de aplicar a las actividades gravadas, la tasa prevista en dicho inciso. Los citados fabricantes, productores o envasadores, deberán trasladar el importe mayor que resulte conforme a lo dispuesto en este artículo.
-
-Para los efectos del párrafo anterior, cuando se enajene o importe cerveza en envases reutilizados, la capacidad total de los envases deberá considerarse en litros.
-
-Si los litros correspondientes a exportaciones de los envases reutilizados en el mes son mayores que el total de los litros de cerveza importados en el mismo mes, la diferencia se considerará en los siguientes meses, hasta agotarse, como importaciones realizadas en envases reutilizados.
-
-*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 23-12-2005*
+*Artículo adicionado DOF 30-12-1996. Reformado DOF 31-12-1998, 31-12-1999. Derogado DOF 30-12-2002. Adicionado DOF 23-12-2005. Derogado DOF 09-12-2019*
 
 #### Artículo 2o.-D.
 
@@ -442,27 +472,25 @@ b) Puros, los tabacos labrados confeccionados y enrollados al 100% con hojas de 
 
 c) Otros tabacos labrados, los que no están comprendidos en los incisos anteriores. Se consideran tabacos labrados, entre otros, a los tabacos cernidos, picados, de hebra, de mascar, así como al rapé.
 
-IX. Combustibles automotrices, aquellos combustibles compuestos por gasolinas, diésel, combustibles no fósiles o la mezcla de éstos y que cumplen con especificaciones para ser usados en motores de combustión interna mediante ignición por una chispa eléctrica. Para los efectos de lo dispuesto por el artículo 2o., fracción I, inciso D), se clasifican en:
+IX. Para los efectos de lo dispuesto en los artículos 2o., fracción I, incisos D) y H), y 2o.-A de esta Ley se entenderá por:
 
-a) Combustibles fósiles:
+a) Combustibles automotrices: gasolinas, diésel, combustibles no fósiles o la mezcla de cualquiera de los combustibles mencionados.
 
-1\. Gasolina, combustible líquido e incoloro sin plomo, que se puede obtener del proceso de refinación del petróleo crudo al fraccionarse típicamente a temperaturas entre los 30° y los 225° Celsius (en destilación fraccionada) o mediante procesos alternativos que pueden utilizar como insumo materias primas que tuvieron su origen en el petróleo y que cumple con especificaciones para ser usado, directamente o mediante mezclas, en motores de combustión interna.
+b) Gasolina, combustible líquido que se puede obtener del proceso de refinación del petróleo crudo o mediante procesos alternativos que pueden utilizar como insumo materias primas que tuvieron su origen en el petróleo formado por la mezcla de hidrocarburos líquidos volátiles, principalmente parafinas ramificadas, aromáticos, naftenos y olefinas, pudiendo contener otros compuestos provenientes de otras fuentes, que se clasifica en función del número de octano.
 
-2\. Diésel, combustible líquido e incoloro, que puede obtenerse del proceso de refinación del petróleo crudo o mediante procesos alternativos que pueden utilizar como insumo materias primas que tuvieron su origen en el petróleo y que cumple con especificaciones para ser usado, directamente o mediante mezclas, principalmente como combustible en calefacción y en motores de combustión interna y cuya eficiencia se mide en número de cetano.
+c) Diésel, combustible líquido que puede obtenerse del proceso de refinación del petróleo crudo o mediante procesos alternativos que pueden utilizar como insumo materias primas que tuvieron su origen en el petróleo, formado por la mezcla compleja de hidrocarburos, principalmente parafinas no ramificadas, pudiendo contener otros compuestos provenientes de otras fuentes, con independencia del uso al que se destine.
 
-b) Combustibles no fósiles, combustibles o componentes de combustibles que no se obtienen o derivan de un proceso de destilación de petróleo crudo o del procesamiento de gas natural y que cumplen con especificaciones para ser usados, directamente o mediante mezclas, en motores de combustión interna.
+d) Combustibles no fósiles, combustibles o componentes de combustibles que no se obtienen o derivan de un proceso de destilación de petróleo crudo o del procesamiento de gas natural.
 
-*Fracción reformada DOF 11-12-2013, 18-11-2015*
+*Fracción reformada DOF 11-12-2013, 18-11-2015, 09-12-2019*
 
-X. Etanol para uso automotriz, alcohol con contenido de agua menor o igual a 0.5% y que cumpla con las especificaciones para ser usado en motores de combustión interna.
+X. Etanol para uso automotriz, alcohol tipo etanol anhidro con contenido de agua menor o igual a 1 por ciento y que cumpla con las especificaciones de calidad y características como biocombustible puro, que emita la autoridad competente.
 
-*Fracción reformada DOF 11-12-2013, 18-11-2015*
+*Fracción reformada DOF 11-12-2013, 18-11-2015, 09-12-2019*
 
-XI. Envases reutilizados, aquellos que ya fueron usados para envasar y comercializar cerveza, recolectados y sometidos a un proceso que permite recuperar sus características sanitarias originales para que sean utilizados nuevamente para envasar y comercializar el mismo tipo de producto, sin que este proceso en ningún caso implique que el envase está sujeto a procesos industriales de transformación.
+XI. (Se deroga).
 
-Tratándose de los importadores, se considerarán como envases reutilizados los que hayan recolectado y exporten al extranjero amparados con el documento aduanal correspondiente, siempre que se trate de envases que cumplan con las características a que se refiere el párrafo anterior.
-
-*Fracción derogada DOF 30-12-2002. Adicionada DOF 23-12-2005*
+*Fracción derogada DOF 30-12-2002. Adicionada DOF 23-12-2005. Derogada DOF 09-12-2019*
 
 XII. Contraprestación, el precio pactado, adicionado con las cantidades que además se carguen o cobren al adquirente del bien o al prestatario del servicio por intereses normales o moratorios, penas convencionales o cualquier otro concepto distinto de impuestos. A falta de precio pactado o cuando éste se determine en cantidad "cero" se estará al valor que los bienes o servicios tengan en el mercado, o en su defecto al de avalúo.
 
@@ -494,7 +522,9 @@ XVI. Equipo terminal de telecomunicaciones, comprende todo el equipo de telecomu
 
 *Fracción reformada DOF 30-12-2002. Derogada DOF 27-12-2006. Adicionada DOF 27-11-2009*
 
-XVII. Bebidas energetizantes, las bebidas no alcohólicas adicionadas con la mezcla de cafeína en cantidades superiores a 20 miligramos por cada cien mililitros de producto y taurina o glucoronolactona o tiamina y/o cualquier otra sustancia que produzca efectos estimulantes similares.
+XVII. Bebidas energetizantes, las bebidas no alcohólicas adicionadas con la mezcla de cafeína y taurina o glucoronolactona o tiamina y/o cualquier otra sustancia que produzca efectos estimulantes similares.
+
+*Párrafo reformado DOF 09-12-2019*
 
 Se consideran concentrados, polvos y jarabes para preparar bebidas energetizantes, aquéllos que por dilución permiten obtener bebidas energetizantes con las características señaladas en el párrafo anterior.
 
@@ -524,17 +554,17 @@ b) Propano, gas incoloro e inodoro, perteneciente a los hidrocarburos alifático
 
 c) Butano, también conocido como n-butano, hidrocarburo saturado, parafínico o alifático, inflamable que se presenta comúnmente en estado gaseoso, incoloro e inodoro, compuesto por cuatro átomos de carbono y por diez de hidrógeno.
 
-d) Gasolina, el producto definido conforme a lo dispuesto en la fracción IX, inciso a), numeral 1 de este artículo.
+d) Gasolina, el producto definido conforme a lo dispuesto en la fracción IX, inciso b) de este artículo.
 
-*Inciso reformado DOF 18-11-2015*
+*Inciso reformado DOF 18-11-2015, 09-12-2019*
 
 e) Gasavión, alquilado o gasolina de alto octanaje, de alta volatilidad y estabilidad y de un bajo punto de congelación, con contenido de tetraetilo de plomo utilizado en aeronaves equipadas con motores de combustión interna.
 
 f) Turbosina y kerosenos, combustibles líquidos e incoloros insolubles en agua, que se obtienen del proceso de refinación del petróleo crudo al fraccionarse típicamente a temperaturas entre los 157° y los 233° Celsius, utilizados principalmente como combustibles para aviones de retropropulsión, en los motores a reacción y de turbina de gas.
 
-g) Diésel, el producto definido conforme a lo dispuesto en la fracción IX, inciso a), numeral 2 de este artículo.
+g) Diésel, el producto definido conforme a lo dispuesto en la fracción IX, inciso c) de este artículo.
 
-*Inciso reformado DOF 18-11-2015*
+*Inciso reformado DOF 18-11-2015, 09-12-2019*
 
 h) Combustóleo, también llamado fuel oil, combustible más pesado de los que se puede destilar a presión atmosférica, es una fracción del petróleo que se obtiene como residuo de la destilación fraccionada a temperaturas típicamente por encima de los 426° Celsius, está compuesto por moléculas con más de 20 átomos de carbono, y su color es negro, se usa como combustible para plantas de energía eléctrica, calderas y hornos.
 
@@ -676,25 +706,25 @@ El pago mensual será la diferencia que resulte de restar a la cantidad que se o
 
 *Párrafo reformado DOF 27-11-2009, 11-12-2013, 18-11-2015*
 
-Tratándose de fabricantes, productores o envasadores de cerveza, en lugar de considerar la cantidad que se obtenga de aplicar la tasa que corresponda en los términos del artículo 2o. de esta Ley a las contraprestaciones efectivamente percibidas en el mes de que se trate, por la enajenación de cerveza, se considerarán las cantidades que resulten de aplicar el artículo 2o.-C de esta Ley.
+Cuando en la declaración de pago mensual resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el mismo impuesto a su cargo que le corresponda en los pagos mensuales siguientes hasta agotarlo. Para estos efectos, se consideran impuestos distintos cada uno de los gravámenes aplicables a las categorías de bienes y servicios a que se refieren los incisos de las fracciones I y II, del artículo 2o., así como el impuesto establecido en el artículo 2o.-A de esta Ley.
 
-*Párrafo adicionado DOF 23-12-2005*
+*Párrafo reformado DOF 09-12-2019*
 
-Cuando en la declaración de pago mensual resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el impuesto a su cargo que le corresponda en los pagos mensuales siguientes hasta agotarlo.
+Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el mes de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o solicitar su devolución en los términos del artículo 22 del Código Fiscal de la Federación.
 
-Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el mes de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o por llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación.
+*Párrafo adicionado DOF 18-11-2015. Reformado DOF 09-12-2019*
 
-*Párrafo adicionado DOF 18-11-2015*
+Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el mes de que se trate o en los dos siguientes, pudiendo haberlo hecho, perderá el derecho a hacerlo en los meses siguientes hasta por la cantidad en que pudo haberlo compensado.
 
-Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el mes de que se trate o en los dos siguientes o contra otros impuestos de conformidad con el párrafo anterior, pudiendo haberlo hecho, perderá el derecho a hacerlo en los meses siguientes hasta por la cantidad en que pudo haberlo compensado.
-
-*Párrafo reformado DOF 18-11-2015*
+*Párrafo reformado DOF 18-11-2015, 09-12-2019*
 
 Las disposiciones que establece el Código Fiscal de la Federación en materia de devolución de saldos a favor y de compensación, se aplicarán en lo que no se oponga a lo previsto en el presente artículo.
 
 Tratándose del impuesto a que se refiere el inciso H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes podrán optar por pagar el impuesto mediante la entrega de los bonos de carbono a que se refiere la fracción XXIV del artículo 3o. del mismo ordenamiento, cuando sean procedentes de proyectos desarrollados en México y avalados por la Organización de las Naciones Unidas dentro de la Convención Marco de las Naciones Unidas sobre el Cambio Climático. El valor de dichos bonos será el que corresponda a su valor de mercado en el momento en que se pague el impuesto. La entrega de dichos bonos y la determinación de su valor se realizará de conformidad con las reglas de carácter general que al efecto expida la Secretaría de Hacienda y Crédito Público.
 
 *Párrafo adicionado DOF 11-12-2013*
+
+*Reforma DOF 09-12-2019: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 23-12-2005)*
 
 *Artículo reformado DOF 31-12-1981, 31-12-1982, 31-12-1985, 30-04-1986, 26-12-1990, 20-12-1991, 20-07-1992, 28-12-1994, 31-12-1998, 31-12-1999, 01-01-2002*
 
@@ -732,15 +762,17 @@ Los contribuyentes a que se refiere el presente artículo que, en su caso, efect
 
 Tratándose de contribuyentes que inicien actividades, en la declaración correspondiente al primer bimestre que presenten, deberán considerar únicamente los meses que hayan realizado actividades.
 
-Cuando en la declaración de pago bimestral resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el impuesto a su cargo que le corresponda en los pagos bimestrales siguientes hasta agotarlo.
+Cuando en la declaración de pago bimestral resulte saldo a favor, el contribuyente únicamente podrá compensarlo contra el mismo impuesto a su cargo que le corresponda en los pagos bimestrales siguientes hasta agotarlo. Para estos efectos, se consideran impuestos distintos cada uno de los gravámenes aplicables a las categorías de bienes y servicios a que se refieren los incisos de las fracciones I y II, del artículo 2o., así como el impuesto establecido en el artículo 2o.-A de esta Ley.
 
-Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el bimestre de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o por llevar a cabo su compensación contra otros impuestos en los términos del artículo 23 del Código Fiscal de la Federación.
+*Párrafo reformado DOF 09-12-2019*
 
-*Párrafo adicionado DOF 18-11-2015*
+Tratándose de los contribuyentes que realicen exportaciones de conformidad con el artículo 2o., fracción III de esta Ley y dichas exportaciones representen, al menos, el 90% en el valor total de las actividades que el contribuyente realice en el bimestre de que se trate, podrán optar por compensar el saldo a favor en los términos del párrafo anterior o solicitar su devolución en los términos del artículo 22 del Código Fiscal de la Federación.
 
-Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el bimestre de que se trate, o en los dos siguientes o contra otros impuestos de conformidad con el párrafo anterior, pudiendo haberlo hecho, perderá el derecho a hacerlo en los bimestres siguientes hasta por la cantidad en que pudo haberlo compensado.
+*Párrafo adicionado DOF 18-11-2015. Reformado DOF 09-12-2019*
 
-*Párrafo reformado DOF 18-11-2015*
+Cuando el contribuyente no compense el saldo a favor contra el impuesto que le corresponda pagar en el bimestre de que se trate, o en los dos siguientes, pudiendo haberlo hecho, perderá el derecho a hacerlo en los bimestres siguientes hasta por la cantidad en que pudo haberlo compensado.
+
+*Párrafo reformado DOF 18-11-2015, 09-12-2019*
 
 Los contribuyentes a que se refiere este artículo, deberán cumplir la obligación prevista en la fracción III del artículo 112 de la Ley del Impuesto sobre la Renta, en lugar de llevar la contabilidad a que se refiere la fracción I del artículo 19 de esta Ley. Asimismo, podrán conservar y expedir comprobantes fiscales de conformidad con lo establecido en las fracciones II y IV del citado artículo 112.
 
@@ -896,9 +928,9 @@ Para los efectos de esta Ley, se entiende que la enajenación se efectúa en ter
 
 #### Artículo 10.
 
-En la enajenación de los bienes a que se refiere esta Ley, el impuesto se causa en el momento en el que se cobren las contraprestaciones y sobre el monto de lo cobrado. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. Por las enajenaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, el impuesto se calculará por los litros que hayan sido pagados con el monto de las contraprestaciones efectivamente percibidas. Tratándose de la cuota por enajenación de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros efectivamente cobrados y, en el caso de otros tabacos labrados, la cantidad de gramos efectivamente cobrados. Por las enajenaciones de los bienes a que se refieren los incisos D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley, el impuesto se causa en el momento en que se cobren las contraprestaciones.
+En la enajenación de los bienes a que se refiere esta Ley, el impuesto se causa en el momento en el que se cobren las contraprestaciones y sobre el monto de lo cobrado. Cuando las contraprestaciones se cobren parcialmente, el impuesto se calculará aplicando a la parte de la contraprestación efectivamente percibida, la tasa que corresponda en términos del artículo 2o. de esta Ley. Tratándose de la cuota por enajenación de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros efectivamente cobrados y, en el caso de otros tabacos labrados, la cantidad de gramos efectivamente cobrados. Por las enajenaciones de los bienes a que se refieren los incisos D), G) y H) de la fracción I del artículo 2o. y el artículo 2o.-A de esta Ley, el impuesto se causa en el momento en que se cobren las contraprestaciones.
 
-*Párrafo reformado DOF 18-11-2015*
+*Párrafo reformado DOF 18-11-2015, 09-12-2019*
 
 En el caso de faltante de bienes en los inventarios, consumo o autoconsumo, se considera que se efectúa la enajenación en el momento en el que el contribuyente o las autoridades fiscales conozcan que se realizaron los hechos mencionados, lo que ocurra primero.
 
@@ -914,7 +946,9 @@ Los productores o importadores de cigarros, para calcular el impuesto por la ena
 
 El impuesto a que se refiere el párrafo anterior, no se pagará por las enajenaciones subsecuentes, no procediendo en ningún caso el acreditamiento o la devolución del impuesto por dichas enajenaciones.
 
-Por las enajenaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados. Tratándose de la cuota por enajenaciones de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros enajenados y, en el caso de otros tabacos labrados, la cantidad de gramos enajenados. Por las enajenaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados de bebidas saborizadas con azúcares añadidos; tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas con azúcares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener, del total de productos enajenados. Por las enajenaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades, según corresponda. Por las enajenaciones de los bienes a que se refiere el artículo 2o.-A de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida, según corresponda.
+Tratándose de la cuota por enajenaciones de cigarros u otros tabacos labrados a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros enajenados y, en el caso de otros tabacos labrados, la cantidad de gramos enajenados. Por las enajenaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros enajenados de bebidas saborizadas con azúcares añadidos; tratándose de concentrados, polvos, jarabes, esencias o extractos de sabores, el impuesto se calculará tomando en cuenta el número de litros de bebidas saborizadas con azúcares añadidos que, de conformidad con las especificaciones del fabricante, se puedan obtener, del total de productos enajenados. Por las enajenaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades, según corresponda. Por las enajenaciones de los bienes a que se refiere el artículo 2o.-A de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida, según corresponda.
+
+*Párrafo reformado DOF 09-12-2019*
 
 *Artículo reformado DOF 30-12-1983, 31-12-1987, 20-12-1991, 20-07-1992, 03-12-1993, 28-12-1994, 15-12-1995, 10-05-1996, 30-12-1996, 29-12-1997, 31-12-1998, 31-12-1999, 01-01-2002, 30-12-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
 
@@ -988,9 +1022,9 @@ Tratándose de bienes que se destinen a los regímenes aduaneros de importación
 
 *Párrafo adicionado DOF 11-12-2013*
 
-Por las importaciones de cerveza en las que el impuesto se pague aplicando la cuota a que se refiere el artículo 2o.-C de esta Ley, los contribuyentes calcularán el impuesto sobre el total de litros importados afectos a la citada cuota. En las importaciones de cigarros u otros tabacos labrados en las que el impuesto se pague aplicando la cuota a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros importados y, en el caso de otros tabacos labrados, la cantidad de gramos importados. Tratándose de las importaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto por el total de litros importados de bebidas saborizadas o por el total de litros que se puedan obtener, de conformidad con las especificaciones del fabricante, por el total de concentrados, polvos, jarabes, esencias o extractos de sabores. Tratándose de las importaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades importadas, según corresponda.
+En las importaciones de cigarros u otros tabacos labrados en las que el impuesto se pague aplicando la cuota a que se refieren los párrafos segundo y tercero del inciso C) de la fracción I del artículo 2o. de esta Ley, se considerará la cantidad de cigarros importados y, en el caso de otros tabacos labrados, la cantidad de gramos importados. Tratándose de las importaciones de los bienes a que se refiere el inciso G) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto por el total de litros importados de bebidas saborizadas o por el total de litros que se puedan obtener, de conformidad con las especificaciones del fabricante, por el total de concentrados, polvos, jarabes, esencias o extractos de sabores. Tratándose de las importaciones de los bienes a que se refieren los incisos D) y H) de la fracción I del artículo 2o. de esta Ley, los contribuyentes calcularán el impuesto sobre el total de las unidades de medida y, en su caso, fracciones de dichas unidades importadas, según corresponda.
 
-*Párrafo reformado DOF 26-12-1990, 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
+*Párrafo reformado DOF 26-12-1990, 31-12-1999, 01-01-2002, 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015, 09-12-2019*
 
 *Reforma DOF 31-12-1999: Derogó del artículo el entonces párrafo tercero (antes adicionado DOF 31-12-1998)*
 
@@ -1066,9 +1100,9 @@ Para los efectos de esta ley, se considera que se prestan los servicios en terri
 
 Los contribuyentes a que se refiere esta Ley tienen, además de las obligaciones señaladas en otros artículos de la misma y en las demás disposiciones fiscales, las siguientes:
 
-I. Llevar contabilidad de conformidad con el Código Fiscal de la Federación, su Reglamento y el Reglamento de esta Ley, y efectuar conforme a este último la separación de las operaciones, desglosadas por tasas. Asimismo, se deberán identificar las operaciones en las que se pague el impuesto mediante la aplicación de las cuotas previstas en los artículos 2o., fracción I, incisos C), segundo y tercer párrafos, D), G) y H); 2o.-A y 2o.-C de esta Ley.
+I. Llevar contabilidad de conformidad con el Código Fiscal de la Federación, su Reglamento y el Reglamento de esta Ley, y efectuar conforme a este último la separación de las operaciones, desglosadas por tasas. Asimismo, se deberán identificar las operaciones en las que se pague el impuesto mediante la aplicación de las cuotas previstas en los artículos 2o., fracción I, incisos C), segundo y tercer párrafos, D), G) y H) y 2o.-A de esta Ley.
 
-*Fracción reformada DOF 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015*
+*Fracción reformada DOF 23-12-2005, 27-11-2009, 11-12-2013, 18-11-2015, 09-12-2019*
 
 II. Expedir comprobantes fiscales, sin el traslado en forma expresa y por separado del impuesto establecido en esta Ley, salvo tratándose de la enajenación de los bienes a que se refieren los incisos A), D), F), G), I) y J) de la fracción I del artículo 2o. de esta Ley, siempre que el adquirente sea a su vez contribuyente de este impuesto por dichos bienes y así lo solicite.
 
@@ -1180,25 +1214,17 @@ XVII. Proporcionar la información que del impuesto especial sobre producción y
 
 XVIII. Los contribuyentes a que hace referencia esta Ley, que enajenen al público en general bebidas alcohólicas para su consumo en el mismo lugar o establecimiento en el que se enajenen, deberán destruir los envases que las contenían, inmediatamente después de que se haya agotado su contenido.
 
-XIX. Los importadores de los bienes a que se refiere el inciso B) de la fracción I del artículo 2o. de esta Ley, que no elaboren bebidas alcohólicas, deberán estar inscritos en el Padrón de Importadores de Alcohol, Alcohol Desnaturalizado y Mieles Incristalizables que no Elaboran Bebidas Alcohólicas, a cargo de la Secretaría de Hacienda y Crédito Público.
+XIX. Los importadores de los bienes a que se refiere el inciso B) de la fracción I del artículo 2o. de esta Ley, que no elaboren bebidas alcohólicas, deberán estar inscritos en el Padrón de Importadores a que se refiere el artículo 59, fracción IV de la Ley Aduanera.
 
-*Fracción reformada DOF 31-12-2003*
+*Fracción reformada DOF 31-12-2003, 09-12-2019*
 
-XX. Los fabricantes, productores o envasadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán presentar a las autoridades fiscales, a través de los medios, formatos electrónicos y plazos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general, un informe en el que manifiesten el total de litros de cerveza enajenados y la capacidad en litros del total de los envases reutilizados de cerveza enajenados, en cada uno de los meses del ejercicio inmediato anterior.
+XX. (Se deroga).
 
-Los importadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán presentar a las autoridades fiscales, a través de los medios, formatos electrónicos y plazos que señale el Servicio de Administración Tributaria, mediante reglas de carácter general, un informe en el que manifiesten el total de litros de cerveza importados en cada uno de los meses del ejercicio inmediato anterior, así como la capacidad en litros del total de los envases de cerveza exportados en cada uno de los meses del citado ejercicio inmediato anterior.
+*Fracción adicionada DOF 23-12-2005. Derogada DOF 09-12-2019*
 
-*Fracción adicionada DOF 23-12-2005*
+XXI. (Se deroga).
 
-XXI. Los fabricantes, productores o envasadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, estarán obligados a llevar un registro del total de litros de cerveza enajenados y de la capacidad en litros del total de los envases reutilizados de cerveza enajenados, en cada mes. Los importadores de cerveza que apliquen la disminución antes mencionada estarán obligados a llevar un registro del total de litros de cerveza importados en cada mes y de la capacidad en litros del total de envases de cerveza exportados en cada mes.
-
-Los registros a que se refiere el párrafo anterior deberán contener clasificaciones por presentación, capacidad medida en litros y separar los litros de cerveza por los que deba pagarse el impuesto conforme a la tasa prevista en el artículo 2o., fracción I, inciso A) de esta Ley, de aquellos por los que deba pagarse la cuota a que se refiere el artículo 2o.-C de la misma, así como la demás información que para el efecto establezca el Servicio de Administración Tributaria mediante reglas de carácter general.
-
-Los importadores de cerveza que apliquen la disminución del monto a que se refiere el artículo 2o.-C, segundo párrafo de esta Ley, deberán llevar una cuenta de control que adicionarán con las exportaciones de envases de cerveza recolectados y se disminuirá con las importaciones de cerveza por las que se haya aplicado el citado monto. La referida cuenta de control deberá estar clasificada por las distintas presentaciones de los envases, señalando su capacidad medida en litros.
-
-Cuando los contribuyentes no cumplan con los registros establecidos en esta fracción, dichos registros sean falsos o no se cuente con la documentación soporte de los mismos, no se tendrá derecho a la disminución prevista en el artículo 2o.-C de esta Ley.
-
-*Fracción adicionada DOF 23-12-2005*
+*Fracción adicionada DOF 23-12-2005. Derogada DOF 09-12-2019*
 
 XXII. Los productores, fabricantes e importadores de cigarros y otros tabacos labrados, con excepción de puros y otros tabacos labrados hechos enteramente a mano, deberán imprimir un código de seguridad en cada una de las cajetillas de cigarros para su venta en México, así como registrar, almacenar y proporcionar al Servicio de Administración Tributaria la información que se genere derivada de los mecanismos o sistemas de impresión del referido código.
 
@@ -3829,3 +3855,93 @@ Diésel 35.21 centavos por litro.
 **ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2019
 
 Ciudad de México, a 21 de diciembre de 2018.- Con fundamento en el artículo 105 del Reglamento Interior de la Secretaría de Hacienda y Crédito Público, en ausencia del C. Secretario de Hacienda y Crédito Público, el Subsecretario de Hacienda y Crédito Público, Arturo Herrera Gutiérrez.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado, de la Ley del Impuesto Especial sobre Producción y Servicios y del Código Fiscal de la Federación.
+
+*Publicado en el Diario Oficial de la Federación el 9 de diciembre de 2019*
+
+LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**Artículo Quinto.-** Se reforman los artículos 2o., fracción I, incisos D), numeral 1, subincisos a y b, y tercer párrafo, G), cuarto párrafo y H), tercer y cuarto párrafos; 2o.-A, fracciones I y II y tercer párrafo; 3o., fracciones IX, X, XVII, primer párrafo y XXII, incisos d) y g); 5o., actuales cuarto, quinto y sexto párrafos; 5o.-D, quinto, sexto y séptimo párrafos; 10, primer párrafo; 11, cuarto párrafo; 14, tercer párrafo y 19, fracciones I y XIX; se adicionan el artículo 2o., fracción I, incisos C), con un cuarto párrafo y D), con un cuarto párrafo, y se derogan los artículos 2o.-C; 3o., fracción XI; 5o., tercer párrafo, pasando los actuales cuarto a octavo párrafos a ser tercero a séptimo párrafos, respectivamente, y 19, fracciones XX y XXI, de la Ley del Impuesto Especial sobre Producción y Servicios, para quedar como sigue:
+
+………..
+
+DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO ESPECIAL SOBRE PRODUCCIÓN Y SERVICIOS
+
+**Artículo Sexto.-** En relación con las modificaciones a las que se refiere el Artículo Quinto de este Decreto, se estará a lo siguiente:
+
+I. Para los efectos del artículo 2o., fracción I, inciso C), segundo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, la cuota aplicable a tabacos labrados para el ejercicio fiscal de 2020, se actualizará con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre de 2010, hasta el mes de diciembre de 2019, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público, publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de 2019, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+La presente disposición entrará en vigor al día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+II. Para los efectos del artículo 2o., fracción I, inciso G), segundo párrafo, de la Ley del Impuesto Especial sobre Producción y Servicios, la cuota aplicable a bebidas saborizadas para el ejercicio fiscal de 2020, se actualizará con el factor de actualización correspondiente al periodo comprendido desde el mes de diciembre de 2017, hasta el mes de diciembre de 2019, mismo que se obtendrá de conformidad con el artículo 17-A del Código Fiscal de la Federación. La Secretaría de Hacienda y Crédito Público, publicará el factor de actualización en el Diario Oficial de la Federación durante el mes de diciembre de 2019, así como la cuota actualizada, misma que se expresará hasta el diezmilésimo.
+
+La presente disposición entrará en vigor al día siguiente de la publicación del presente Decreto en el Diario Oficial de la Federación.
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2020.
+
+Ciudad de México, a 30 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Citlalli Hernández Mora, Secretaria.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas.”
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de diciembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### ACUERDO por el que se actualizan las cuotas que se especifican en materia del impuesto especial sobre producción y servicios.
+
+*Publicado en el Diario Oficial de la Federación el 24 de diciembre de 2019*
+
+**ARTÍCULO PRIMERO.-** El factor de actualización aplicable para el año de 2020 a las cuotas a las que se refieren los artículos 2o., fracción I, incisos D) y H), y 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0297, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2019, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2019 que fue de 105.346 puntos, y el Índice Nacional de Precios al Consumidor correspondiente al mes de noviembre de 2018, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2018 que fue de 102.303 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+**ARTÍCULO SEGUNDO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles automotrices a que se refiere el artículo 2o., fracción I, inciso D) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2020, son las siguientes:
+
+1\. Combustibles fósiles Cuota Unidad de medida
+
+a. Gasolina menor a 91 octanos………. 4.95 pesos por litro.
+
+b. Gasolina mayor o igual a 91 octanos 4.18 pesos por litro.
+
+c. Diésel …………………………………. 5.44 pesos por litro.
+
+2\. Combustibles no fósiles …………………... 4.18 pesos por litro.
+
+**ARTÍCULO TERCERO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a los combustibles fósiles a que se refiere el artículo 2o., fracción I, inciso H) de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2020, son las siguientes:
+
+|   |   |   |
+|---|---|---|
+| Combustibles Fósiles | Cuota | Unidad de medida |
+| 1\. Propano ……………………………………. | 7.48 | centavos por litro. |
+| 2\. Butano ……………………………………… | 9.68 | centavos por litro. |
+| 3\. Gasolinas y gasavión …………………….. | 13.12 | centavos por litro. |
+| 4\. Turbosina y otros kerosenos …………….. | 15.67 | centavos por litro. |
+| 5\. Diésel ………………………………………. | 15.92 | centavos por litro. |
+| 6\. Combustóleo ……………………………… | 16.99 | centavos por litro. |
+| 7\. Coque de petróleo ……………………….. | 19.72 | pesos por tonelada. |
+| 8\. Coque de carbón ………………………… | 46.23 | pesos por tonelada. |
+| 9\. Carbón mineral …………………………… | 34.81 | pesos por tonelada. |
+| 10\. Otros combustibles fósiles …………….. | 50.32 | pesos por tonelada de carbono que contenga el combustible. |
+
+**ARTÍCULO CUARTO.-** Conforme al factor de actualización mencionado en el artículo Primero de este Acuerdo, las cuotas aplicables a las gasolinas y al diésel previstas en el artículo 2o.-A, fracciones I, II y III de la Ley del Impuesto Especial sobre Producción y Servicios, que estarán vigentes a partir del 1 de enero de 2020, son las siguientes:
+
+Combustibles Cuota Unidad de medida
+
+Gasolina menor a 91 octanos 43.69 centavos por litro.
+
+Gasolina mayor o igual a 91 octanos 53.31 centavos por litro.
+
+Diésel 36.26 centavos por litro.
+
+**ARTÍCULO QUINTO.-** El factor de actualización aplicable para el año de 2020 a la cuota a la que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.4128, resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2019, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2019 que fue de 105.346 puntos, y el mencionado índice correspondiente al mes de noviembre de 2010, publicado en el Diario Oficial de la Federación el 21 de septiembre de 2018 que fue de 74.561581248892 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+Conforme al procedimiento anterior, la cuota por cigarro aplicable a tabacos labrados a que se refiere el artículo 2o., fracción I, inciso C), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2020, es de \$0.4944 por cigarro.
+
+**ARTÍCULO SEXTO.-** El factor de actualización aplicable para el año de 2020 a la cuota a la que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, es de 1.0783 resultado de dividir el Índice Nacional de Precios al Consumidor del mes de noviembre de 2019, publicado en el Diario Oficial de la Federación el 10 de diciembre de 2019 que fue de 105.346 puntos, y el mencionado índice correspondiente al mes de noviembre de 2017, publicado en el Diario Oficial de la Federación el 21 de septiembre de 2018 que fue de 97.695173988822 puntos, procedimiento establecido conforme a lo dispuesto por el artículo 17-A del Código Fiscal de la Federación.
+
+Conforme al procedimiento anterior, la cuota por litro aplicable a bebidas saborizadas a que se refiere el artículo 2o., fracción I, inciso G), segundo párrafo de la Ley del Impuesto Especial sobre Producción y Servicios, que estará vigente a partir del 1 de enero de 2020, es de \$1.2616 por litro.
+
+**TRANSITORIO**
+
+**ÚNICO.-** El presente Acuerdo entrará en vigor el 1 de enero de 2020.
+
+Ciudad de México, a 17 de diciembre de 2019.- En ausencia del Secretario de Hacienda y Crédito Público y con fundamento en el artículo 105 del Reglamento Interior de esta Secretaría, el Subsecretario de Hacienda y Crédito Público, Gabriel Yorio González.- Rúbrica.
