@@ -3,12 +3,12 @@ title: Ley de Premios, Estímulos y Recompensas Civiles
 abbreviation: LPERC
 slug: lperc
 published_dof: 1975-12-31
-last_reform_dof: 2015-12-17
+last_reform_dof: 2020-01-06
 articles: 145
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/60_171215.doc
-archived: https://web.archive.org/web/20181105064742/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60_171215.doc
-source_sha256: d2db31825e6d93dda3d41bc5884150d0d026b9af593b39a9a80c88db23a02147
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/60_060120.doc
+archived: https://web.archive.org/web/20200131180706/http://www.diputados.gob.mx:80/LeyesBiblio/doc/60_060120.doc
+source_sha256: cfbd43f23b7ea738028b6015125943712cde94b4a1cb4739e758cd1250ab9416
+retrieved: 2020-01-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lperc.htm
 history_since: 2006-06-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 17-12-2015
+Última reforma publicada DOF 06-01-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -593,55 +593,53 @@ b) En el deporte profesional;
 
 c) En el deporte paralímpico;
 
-d) Al entrenador; y
+d) Al entrenador;
 
-e) Al juez-árbitro.
+*Fracción reformada DOF 06-01-2020*
 
-Las modalidades previstas en los incisos a), c), d) y e) podrán hacerse acompañar de numerario cuyo monto será determinado por la Comisión Nacional de Cultura Física y Deporte. Para la modalidad prevista en el inciso b) no se acompañará numerario alguno.
+e) Al juez-arbitro;
+
+*Fracción reformada DOF 06-01-2020*
+
+f) Por trayectoria destacada en el deporte mexicano, y
+
+*Fracción adicionada DOF 06-01-2020*
+
+g) Por el fomento, la protección o el impulso de la práctica de los deportes.
+
+*Fracción adicionada DOF 06-01-2020*
+
+Las modalidades previstas en los incisos a), c), d), e) y f) podrán hacerse acompañar de numerario cuyo monto será determinado por la Comisión Nacional de Cultura Física y Deporte. Para las modalidades previstas en los incisos b) y g) no se acompañará numerario alguno.
+
+*Párrafo reformado DOF 06-01-2020*
 
 El otorgamiento del Premio Nacional de Deportes obtenido en grupo no será impedimento para ser premiado de manera individual, pero cuando se otorgue por segunda o más ocasiones a la misma persona, no se acompañará de numerario.
 
+El Premio Nacional de Deportes a que se refiere el inciso g), se otorgará a un solo aspirante de entre las asociaciones y sociedades deportivas, así como entes de promoción deportiva a que se refiere la Ley General de Cultura Física y Deporte.
+
+*Párrafo adicionado DOF 06-01-2020*
+
 *Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 52), 11-10-2004, 14-12-2011*
-
-## CAPÍTULO IX BIS · Premio Nacional de Mérito Deportivo
-
-*Capítulo adicionado DOF 14-12-2011*
 
 ### Artículo 57.
 
-El Premio Nacional de Mérito Deportivo se concederá en las siguientes categorías:
+Se deroga.
 
-I. Por actuación y trayectoria destacada en el deporte mexicano, y
-
-II. Por el fomento, la protección o el impulso de la práctica de los deportes.
-
-La categoría prevista en la fracción I podrá hacerse acompañar de numerario cuyo monto será determinado por la Comisión Nacional de Cultura Física y Deporte. Para la categoría prevista en la fracción II no se acompañará numerario alguno.
-
-Cuando el premio se otorgue por segunda o más ocasiones a la misma persona, no se acompañará de numerario.
-
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 53), 11-10-2004, 14-12-2011*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 53), 11-10-2004, 14-12-2011. Derogado DOF 06-01-2020*
 
 ### Artículo 58.
 
-El Premio Nacional de Mérito Deportivo, a que se refiere la fracción II del artículo anterior, se otorgará a un solo aspirante de entre las asociaciones y sociedades deportivas, así como entes de promoción deportiva a que se refiere la Ley General de Cultura Física y Deporte.
+Se deroga.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 54), 11-10-2004, 14-12-2011*
-
-## CAPÍTULO IX TER · Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo
-
-*Capítulo adicionado DOF 14-12-2011*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 54), 11-10-2004, 14-12-2011. Derogado DOF 06-01-2020*
 
 ### Artículo 59.
 
-El mismo Consejo de Premiación designado para el Premio Nacional de Deportes funcionará para el Premio Nacional de Mérito Deportivo.
-
-Este se integrará por el Secretario de Educación Pública, quien lo presidirá, y por los titulares de las Comisiones de Deporte de la Cámara de Diputados y de Juventud y Deporte de la Cámara de Senadores, de la Comisión Nacional de Cultura Física y Deporte, del Comité Olímpico Mexicano, A.C., y del Comité Paralímpico Mexicano, A.C.
-
-*Párrafo reformado DOF 26-12-2013*
+El Consejo de Premiación se integrará por. el Secretario de Educación Pública, quien lo presidirá, y por los titulares de las Comisiones de Deporte de la Cámara de Diputados y de Juventud y Deporte de la Cámara de Senadores, de la Comisión Nacional de Cultura Física y Deporte, del Comité Olímpico Mexicano, A.C., y del Comité Paralímpico Mexicano, A.C.
 
 Cualquier controversia será resuelta por el Consejo.
 
-*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 55), 14-12-2011*
+*Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 55), 14-12-2011, 26-12-2013, 06-01-2020*
 
 ### Artículo 60.
 
@@ -661,15 +659,17 @@ Por cada año habrá una asignación de premios determinados atendiendo a lo est
 
 Estos premios se concederán exclusivamente a candidatos propuestos por asociaciones deportivas nacionales y asociaciones deportivas registradas y reconocidas por la Comisión Nacional de Cultura Física y Deporte o por los responsables de la información deportiva difundida por prensa escrita, radio o televisión, quienes lo podrán proponer a través de las asociaciones deportivas nacionales o asociaciones deportivas registradas.
 
-Las candidaturas se propondrán al Consejo de Premiación dentro del periodo comprendido del 15 de septiembre al 20 de octubre de cada año. El Consejo integrará los expedientes que procedan dentro de los diez días naturales siguientes y a continuación los pondrá a consideración del Jurado, el cual entregará su dictamen debidamente fundado, motivado y por escrito al Consejo, a más tardar el 10 de noviembre.
+Las candidaturas se propondrán al Consejo de Premiación dentro del periodo comprendido del 1 de septiembre y a más tardar el 15 de octubre de cada año. El Consejo integrará los expedientes que procedan dentro de los diez días siguientes y a continuación los pondrá a consideración del Jurado, el cuál entregará su dictamen debidamente fundado, motivado y por escrito al Consejo, a más tardar el 10 de noviembre.
+
+*Párrafo reformado DOF 06-01-2020*
 
 *Artículo reformado DOF 07-03-2003 (renumerado, antes Artículo 58), 14-12-2011, 26-12-2013*
 
 ### Artículo 63.
 
-Habrá un solo jurado para los dos premios, que se integrará por: un representante de la Comisión Nacional de Cultura Física y Deporte, uno del Comité Olímpico Mexicano, A.C., y uno del Comité Paralímpico Mexicano, A.C., quienes serán designados por los titulares de dichos organismos, respectivamente. Asimismo, por un ex galardonado del Premio Nacional de Deportes, un ex galardonado del Premio Nacional de Mérito Deportivo, un medallista olímpico, un medallista paralímpico, un representante de la prensa escrita, un representante de la televisión y un representante de la radio.
+El Jurado se integrará por: un representante de la Comisión Nacional de Cultura Física y Deporte, uno del Comité Olímpico Mexicano, A.C., y uno del Comité Paralímpico Mexicano, A.C., quienes serán designados por los titulares de dichos organismos, respectivamente. Asimismo, por un ex galardonado del Premio Nacional de Deportes, un ex galardonado del Premio Nacional de Mérito Deportivo, un medallista olímpico, un medallista paralímpico, un representante de la prensa escrita, un representante de la televisión y un representante de la radio.
 
-*Párrafo reformado DOF 26-12-2013*
+*Párrafo reformado DOF 26-12-2013, 06-01-2020*
 
 Los miembros del jurado deberán conducirse con imparcialidad, legalidad y equidad, y su actuación en los asuntos que conozcan en el ejercicio de sus funciones estará sujeta a la secrecía, a la ética y a la confidencialidad. Su incumplimiento será motivo de expulsión a consideración del consejo quien, en su caso, ordenará la reposición de las actuaciones afectadas por la falta de los miembros.
 
@@ -679,11 +679,25 @@ Además de las disposiciones previstas en esta ley, el jurado podrá proponer la
 
 ### Artículo 63 Bis.
 
-Los premios se entregarán en el mes de diciembre de cada año.
+Los premios se entregarán el 20 de noviembre de cada año, en el marco de los festejos conmemorativos del aniversario de la Revolución Mexicana.
 
-*Artículo adicionado DOF 14-12-2011. Reformado DOF 26-12-2013*
+*Artículo adicionado DOF 14-12-2011. Reformado DOF 26-12-2013, 06-01-2020*
 
-> Nota: Los artículos 60 al 68 del Capítulo IX “Premio Nacional de Periodismo y de Información”, formaban parte de la versión original de esta Ley, publicada el 31 de diciembre de 1975, y fueron derogados por decreto publicado en el Diario Oficial de la Federación el 23 de mayo de 2002.
+> Nota: Los Capítulos IX Bis “Premio Nacional de Mérito Deportivo” y IX Ter “Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo”, fueron derogados por Decreto DOF 06-01-2020 y los artículos que los integraban, 57 a 58 y 59 a 63 Bis respectivamente, pasaron a formar parte del Capítulo IX “Premio Nacional de Deportes”.
+
+## CAPÍTULO IX BIS · Premio Nacional de Mérito Deportivo
+
+(Se deroga)
+
+*Capítulo adicionado DOF 14-12-2011. Derogado y reubicado DOF 06-01-2020*
+
+## CAPÍTULO IX TER · Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo
+
+(Se deroga)
+
+*Capítulo adicionado DOF 14-12-2011. Derogado y reubicado DOF 06-01-2020*
+
+> Nota: Los artículos 60 al 68 del Capítulo IX “Premio Nacional de Periodismo y de Información”, formaban parte de la versión original de esta Ley, publicada el 31 de diciembre de 1975, y fueron derogados por Decreto publicado en el Diario Oficial de la Federación el 23 de mayo de 2002.
 
 ## CAPITULO IX · Premio Nacional de Periodismo y de Información
 
@@ -1712,3 +1726,19 @@ Asimismo, todas las disposiciones, lineamientos, criterios y demás normativa em
 México, D.F., a 15 de diciembre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Verónica Delgadillo García, Secretaria.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a dieciséis de diciembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley de Premios, Estímulos y Recompensas Civiles.
+
+*Publicado en el Diario Oficial de la Federación el 6 de enero de 2020*
+
+**Artículo Único.-** Se reforman los artículos 56, segundo párrafo; 59; 62, segundo párrafo; 63, primer párrafo y 63 Bis; se adicionan los incisos f) y g) y un párrafo cuarto al artículo 56; y se derogan los Capítulos IX BIS "Premio Nacional del Mérito Deportivo" y IX TER "Disposiciones Comunes para los Premios Nacionales de Deportes y de Mérito Deportivo"; así como los artículos 57 y 58; pasando los artículos 59; 60; 61; 62; 63 y 63 Bis a formar parte del Capítulo IX "Premio Nacional de Deportes" de la Ley de Premios, Estímulos y Recompensas Civiles, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 14 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
