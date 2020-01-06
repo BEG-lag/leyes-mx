@@ -3,12 +3,12 @@ title: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrol
 abbreviation: LGAHOTDU
 slug: lgahotdu
 published_dof: 2016-11-28
-last_reform_dof: 2019-05-14
+last_reform_dof: 2020-01-06
 articles: 119
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_140519.doc
-archived: https://web.archive.org/web/20190711024211/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_140519.doc
-source_sha256: 94f185b412c7ce3261b5a9dd84860e417c1197b119483f55e70caf2fb61b5eaa
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_060120.doc
+archived: https://web.archive.org/web/20200131180732/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_060120.doc
+source_sha256: 97824b787ba6aea1d6ce9c99aa2cec65b5ddcb5f5a764ac687b06f4e02133cef
+retrieved: 2020-01-31
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm
 history_since: 2016-11-28
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 14-05-2019
+Última reforma publicada DOF 06-01-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -126,6 +126,10 @@ XXVII. Patrimonio Natural y Cultural: sitios, lugares o edificaciones con valor 
 XXVIII. Provisiones: las áreas que serán utilizadas para la Fundación de un centro de población;
 
 XXIX. Reducción de Riesgos de desastres: los esfuerzos sistemáticos dirigidos al análisis y a la gestión de los factores causales de los desastres, lo que incluye la reducción del grado de exposición a las amenazas, la disminución de la vulnerabilidad de la población y la propiedad, y una gestión sensata de los suelos y del medio ambiente;
+
+XXIX Bis. Riesgo: Daños o perdidas probables sobre un agente afectable, resultado de la interacción entre su vulnerabilidad y la presencia de un agente perturbador;
+
+*Fracción adicionada DOF 06-01-2020*
 
 XXX. Reservas: las áreas de un centro de población que serán utilizadas para su Crecimiento;
 
@@ -1684,3 +1688,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a catorce de mayo de dos mil diecinueve.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona una fracción XXIX Bis al artículo 3 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.
+
+*Publicado en el Diario Oficial de la Federación el 6 de enero de 2020*
+
+**Artículo Único.-** Se adiciona una fracción XXIX Bis al artículo 3 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
