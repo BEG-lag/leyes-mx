@@ -3,12 +3,12 @@ title: Ley Federal para la Administración y Enajenación de Bienes del Sector P
 abbreviation: LFAEBSP
 slug: lfaebsp
 published_dof: 2002-12-19
-last_reform_dof: 2019-08-09
+last_reform_dof: 2020-01-22
 articles: 100
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/251_090819.doc
-archived: https://web.archive.org/web/20191113044050/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251_090819.doc
-source_sha256: 067b3b294347d7e5a2b75e5b531a2b132c3ed1de65247685c3e9c6fec4273706
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/251_220120.doc
+archived: https://web.archive.org/web/20200327143828/http://www.diputados.gob.mx:80/LeyesBiblio/doc/251_220120.doc
+source_sha256: da6b2f6f655d66fe635fd12a5c8f176e711d624d4c118f9f090bb51495c8cc23
+retrieved: 2020-03-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfaebsp.htm
 history_since: 2005-02-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-08-2019
+Última reforma publicada DOF 22-01-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -41,9 +41,9 @@ LEY FEDERAL PARA LA ADMINISTRACIÓN Y ENAJENACIÓN DE BIENES DEL SECTOR PÚBLICO
 
 ##### Artículo 1o.
 
-La presente Ley es de orden e interés público, de observancia general en toda la República y tiene por objeto regular la administración y destino, por parte del Instituto de Administración de Bienes y Activos, de los Bienes, activos y empresas siguientes:
+La presente Ley es de orden e interés público, de observancia general en toda la República y tiene por objeto regular la administración y destino, por parte del Instituto para Devolver al Pueblo lo Robado, de los Bienes, activos y empresas siguientes:
 
-*Párrafo reformado DOF 09-08-2019*
+*Párrafo reformado DOF 09-08-2019, 22-01-2020*
 
 I.- Los asegurados y decomisados en los procedimientos penales federales;
 
@@ -73,9 +73,9 @@ X.- Los Bienes, activos o empresas sobre los cuales se haya declarado la extinci
 
 *Fracción adicionada DOF 09-08-2019*
 
-XI.- Las empresas que hayan sido transferidas al Instituto de Administración de Bienes y Activos, y éste haya aceptado el cargo de liquidador o responsable del proceso de desincorporación, liquidación o extinción y reciba recursos para la consecución de su encargo;
+XI.- Las empresas que hayan sido transferidas al Instituto para Devolver al Pueblo lo Robado, y éste haya aceptado el cargo de liquidador o responsable del proceso de desincorporación, liquidación o extinción y reciba recursos para la consecución de su encargo;
 
-*Fracción adicionada DOF 09-08-2019*
+*Fracción adicionada DOF 09-08-2019. Reformada DOF 22-01-2020*
 
 XII.- Cualquier bien que reciban las personas servidoras públicas de manera gratuita, de un particular, con motivo del ejercicio de sus funciones, y
 
@@ -85,31 +85,31 @@ XIII.- Los demás que determinen la Secretaría de Hacienda y Crédito Público 
 
 *Fracción reformada y recorrida DOF 09-08-2019*
 
-Los Bienes, activos o empresas a que se refiere este artículo, deberán ser transferidos al Instituto de Administración de Bienes y Activos, cuando así lo determinen las leyes o cuando así lo ordenen las autoridades judiciales. En los demás casos, las Entidades Transferentes determinarán, de conformidad con las disposiciones aplicables para tal efecto, la conveniencia de transferir los Bienes al Instituto de Administración de Bienes y Activos, o bien, de llevar a cabo por sí mismas la administración, destrucción o enajenación correspondientes, en cuyo caso aplicarán la normativa que corresponda de acuerdo a los Bienes de que se trate.
+Los Bienes, activos o empresas a que se refiere este artículo, deberán ser transferidos al Instituto para Devolver al Pueblo lo Robado, cuando así lo determinen las leyes o cuando así lo ordenen las autoridades judiciales. En los demás casos, las Entidades Transferentes determinarán, de conformidad con las disposiciones aplicables para tal efecto, la conveniencia de transferir los Bienes al Instituto para Devolver al Pueblo lo Robado, o bien, de llevar a cabo por sí mismas la administración, destrucción o enajenación correspondientes, en cuyo caso aplicarán la normativa que corresponda de acuerdo a los Bienes de que se trate.
 
-*Párrafo reformado DOF 09-08-2019*
+*Párrafo reformado DOF 09-08-2019, 22-01-2020*
 
-El Instituto de Administración de Bienes y Activos, podrá administrar, enajenar, usar, usufructuar, monetizar, dar destino o destruir directamente los Bienes, activos o empresas que le sean transferidos o nombrar depositarios, liquidadores, interventores o administradores de los mismos, así como encomendar a terceros la enajenación y destrucción de éstos.
+El Instituto para Devolver al Pueblo lo Robado, podrá administrar, enajenar, usar, usufructuar, monetizar, dar destino o destruir directamente los Bienes, activos o empresas que le sean transferidos o nombrar depositarios, liquidadores, interventores o administradores de los mismos, así como encomendar a terceros la enajenación y destrucción de éstos.
 
-*Párrafo reformado DOF 09-08-2019*
+*Párrafo reformado DOF 09-08-2019, 22-01-2020*
 
 Los depositarios, liquidadores, interventores o administradores, así como los terceros a que hace referencia el párrafo anterior, serán preferentemente las dependencias o entidades de la Administración Pública Federal, o las autoridades estatales y municipales, previa solicitud o acuerdo correspondiente, sin perjuicio de que puedan ser designadas otras personas profesionalmente idóneas.
 
-Hasta que se realice la Transferencia de los Bienes al Instituto de Administración de Bienes y Activos, éstos se regirán por las disposiciones aplicables de acuerdo a su naturaleza.
+Hasta que se realice la Transferencia de los Bienes al Instituto para Devolver al Pueblo lo Robado, éstos se regirán por las disposiciones aplicables de acuerdo a su naturaleza.
 
-*Párrafo reformado DOF 09-08-2019*
+*Párrafo reformado DOF 09-08-2019, 22-01-2020*
 
-Los Bienes provenientes de las entidades en desincorporación, liquidación o extinción a cargo del Instituto de Administración de Bienes y Activos, se entenderán transferidos a partir de la designación del cargo correspondiente.
+Los Bienes provenientes de las entidades en desincorporación, liquidación o extinción a cargo del Instituto para Devolver al Pueblo lo Robado, se entenderán transferidos a partir de la designación del cargo correspondiente.
 
-*Párrafo adicionado DOF 09-08-2019*
+*Párrafo adicionado DOF 09-08-2019. Reformado DOF 22-01-2020*
 
-La presente Ley será aplicable a los Bienes, activos o empresas desde que éstos sean formal y materialmente transferidos al Instituto de Administración de Bienes y Activos y hasta que éste determine su destino, realice la destrucción, enajenación, Monetización o termine su administración, inclusive tratándose de Bienes de Entidades Transferentes cuyo marco legal aplicable establezca requisitos o procedimientos de administración, enajenación y control especiales o particulares, en las materias que regula esta Ley. Habiéndose presentado cualquiera de estos supuestos, se estará a las disposiciones aplicables para el entero, destino y determinación de la naturaleza de los ingresos correspondientes.
+La presente Ley será aplicable a los Bienes, activos o empresas desde que éstos sean formal y materialmente transferidos al Instituto para Devolver al Pueblo lo Robado y hasta que éste determine su destino, realice la destrucción, enajenación, Monetización o termine su administración, inclusive tratándose de Bienes de Entidades Transferentes cuyo marco legal aplicable establezca requisitos o procedimientos de administración, enajenación y control especiales o particulares, en las materias que regula esta Ley. Habiéndose presentado cualquiera de estos supuestos, se estará a las disposiciones aplicables para el entero, destino y determinación de la naturaleza de los ingresos correspondientes.
 
-*Párrafo reformado DOF 23-02-2005, 09-08-2019*
+*Párrafo reformado DOF 23-02-2005, 09-08-2019, 22-01-2020*
 
-Los bienes inmuebles del Gobierno Federal que se transfieran al Instituto de Administración de Bienes y Activos, continuarán sujetos al régimen jurídico que establece la Ley General de Bienes Nacionales; con excepción de los que correspondan a empresas en proceso de desincorporación, los cuales se entenderán desincorporados desde el momento en que se publique el acuerdo por el que se autorice la desincorporación del ente correspondiente, los que se regirán por lo dispuesto en el propio acuerdo, las disposiciones de esta Ley y demás normativa aplicable.
+Los bienes inmuebles del Gobierno Federal que se transfieran al Instituto para Devolver al Pueblo lo Robado, continuarán sujetos al régimen jurídico que establece la Ley General de Bienes Nacionales; con excepción de los que correspondan a empresas en proceso de desincorporación, los cuales se entenderán desincorporados desde el momento en que se publique el acuerdo por el que se autorice la desincorporación del ente correspondiente, los que se regirán por lo dispuesto en el propio acuerdo, las disposiciones de esta Ley y demás normativa aplicable.
 
-*Párrafo reformado DOF 09-08-2019*
+*Párrafo reformado DOF 09-08-2019, 22-01-2020*
 
 La interpretación de los preceptos de esta Ley, para efectos administrativos, corresponderá a la Secretaría de Hacienda y Crédito Público y a la Secretaría de la Función Pública, en el ámbito de sus respectivas competencias.
 
@@ -133,23 +133,25 @@ IV.- Empresa: A las entidades paraestatales, las sociedades mercantiles, socieda
 
 *Fracción reformada DOF 09-04-2012, 09-08-2019*
 
-V.- Entidades Transferentes: Las Autoridades Aduaneras; la Tesorería de la Federación; la Fiscalía General de la República, o bien las fiscalías generales de las entidades federativas; las dependencias y entidades de las administraciones públicas Federal, del Gobierno de la Ciudad de México, Estatales y Municipales; las unidades administrativas de la Presidencia de la República; los órganos reguladores coordinados en materia energética; las empresas productivas del Estado y sus empresas productivas subsidiarias y empresas filiales; la Cámara de Diputados y la Cámara de Senadores del Poder Legislativo; los órganos del Poder Judicial de la Federación, de la Ciudad de México y de los Estados; las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de los Estados; los fideicomisos en los que alguna de las anteriores instituciones sea fideicomitente o fideicomisaria; y cualquier otra institución que llegase a tener el carácter de pública en términos de disposición constitucional o legal; que en términos de las disposiciones aplicables transfieran para su administración, enajenación o destrucción los Bienes a que se refiere el artículo 1o. de esta Ley al Instituto de Administración de Bienes y Activos.
+V.- Entidades Transferentes: Las Autoridades Aduaneras; la Tesorería de la Federación; la Fiscalía General de la República, o bien las fiscalías generales de las entidades federativas; las dependencias y entidades de las administraciones públicas Federal, del Gobierno de la Ciudad de México, Estatales y Municipales; las unidades administrativas de la Presidencia de la República; los órganos reguladores coordinados en materia energética; las empresas productivas del Estado y sus empresas productivas subsidiarias y empresas filiales; la Cámara de Diputados y la Cámara de Senadores del Poder Legislativo; los órganos del Poder Judicial de la Federación, de la Ciudad de México y de los Estados; las instituciones de carácter federal o local con autonomía otorgada por la Constitución Política de los Estados Unidos Mexicanos o por las Constituciones de los Estados; los fideicomisos en los que alguna de las anteriores instituciones sea fideicomitente o fideicomisaria; y cualquier otra institución que llegase a tener el carácter de pública en términos de disposición constitucional o legal; que en términos de las disposiciones aplicables transfieran para su administración, enajenación o destrucción los Bienes a que se refiere el artículo 1o. de esta Ley al Instituto para Devolver al Pueblo lo Robado.
+
+*Párrafo reformado DOF 22-01-2020*
 
 Tratándose de inmuebles cuya administración competa a la Secretaría de la Función Pública, se entenderá como Entidad Transferente, exclusivamente a esa dependencia;
 
 *Fracción reformada DOF 23-02-2005, 09-08-2019*
 
-VI.- Instituto: Al organismo descentralizado de la Administración Pública Federal, denominado Instituto de Administración de Bienes y Activos, previsto en el Título Sexto de la presente Ley;
+VI.- Instituto: Al organismo descentralizado de la Administración Pública Federal, denominado Instituto para Devolver al Pueblo lo Robado, previsto en el Título Sexto de la presente Ley;
 
-*Fracción reformada DOF 09-08-2019*
+*Fracción reformada DOF 09-08-2019, 22-01-2020*
 
 VII.- Interesado: La persona que acredite ser titular de un derecho subjetivo o de un interés legítimo sobre los Bienes, activos o empresas a que se refiere el artículo 1o. de esta Ley;
 
 *Fracción reformada DOF 09-08-2019*
 
-VIII.- Junta de Gobierno: La Junta de Gobierno del Instituto de Administración de Bienes y Activos;
+VIII.- Junta de Gobierno: La Junta de Gobierno del Instituto para Devolver al Pueblo lo Robado;
 
-*Fracción reformada DOF 09-08-2019*
+*Fracción reformada DOF 09-08-2019, 22-01-2020*
 
 IX.- Ministerio Público: El Ministerio Público de la Federación o de la entidad federativa de que se trate, conforme a su competencia y que comprende a los órganos que ejercen la función fiscal;
 
@@ -1615,7 +1617,9 @@ Los recursos destinados o pendientes de destinarse al Fondo a que se refiere el 
 
 **Sexto.** El presente Decreto será aplicable para los procedimientos de preparación de la acción de extinción de dominio que se inicien a partir de su entrada en vigor, con independencia de que los supuestos para su procedencia hayan sucedido con anterioridad, siempre y cuando no se haya ejercido la acción de extinción de dominio.
 
-**Séptimo.** Todas las referencias que hagan mención al Servicio de Administración y Enajenación de Bienes en la normatividad vigente, se entenderán realizadas al Instituto de Administración de Bienes y Activos, por lo que las obligaciones a cargo de dicho organismo que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado para el ejercicio fiscal en curso, por lo que no se requerirán recursos adicionales para tales efectos y no se incrementará el presupuesto del organismo descentralizado, y en caso de que se realice alguna modificación a su estructura orgánica, ésta deberá realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, los cuales serán cubiertos por el Instituto de Administración de Bienes y Activos a costo compensado, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+**Séptimo.** Todas las referencias que hagan mención al Servicio de Administración y Enajenación de Bienes en la normatividad vigente, se entenderán realizadas al Instituto para Devolver al Pueblo lo Robado, por lo que las obligaciones a cargo de dicho organismo que se generen con la entrada en vigor del presente Decreto, se cubrirán con cargo al presupuesto aprobado para el ejercicio fiscal en curso, por lo que no se requerirán recursos adicionales para tales efectos y no se incrementará el presupuesto del organismo descentralizado, y en caso de que se realice alguna modificación a su estructura orgánica, ésta deberá realizarse mediante movimientos compensados conforme a las disposiciones jurídicas aplicables, los cuales serán cubiertos por el Instituto para Devolver al Pueblo lo Robado a costo compensado, por lo que no se autorizarán ampliaciones a su presupuesto para el presente ejercicio fiscal ni subsecuentes como resultado de la entrada en vigor del presente Decreto.
+
+*Artículo reformado DOF 22-01-2020*
 
 **Octavo.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo a los presupuestos aprobados a los ejecutores de gasto responsables para el presente ejercicio fiscal y los subsecuentes, por lo que no se autorizarán recursos adicionales para tales efectos.
 
@@ -1630,3 +1634,25 @@ Los recursos destinados o pendientes de destinarse al Fondo a que se refiere el 
 Ciudad de México, a 25 de julio de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. María de los Dolores Padierna Luna, Vicepresidenta en funciones de Presidente.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de agosto de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman la Ley Orgánica de la Administración Pública Federal, la Ley Federal para la Administración y Enajenación de Bienes del Sector Público y, el Artículo Séptimo Transitorio del Decreto por el que se expide la Ley Nacional de Extinción de Dominio, y se reforman y adicionan diversas disposiciones del Código Nacional de Procedimientos Penales, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley de Concursos Mercantiles y de la Ley Orgánica de la Administración Pública Federal, publicado el 9 de agosto de 2019.
+
+*Publicado en el Diario Oficial de la Federación el 22 de enero de 2020*
+
+**Artículo Segundo.** Se reforman los párrafos primero y su fracción XI, segundo, tercero, quinto, sexto, séptimo y octavo del artículo 1o., y las fracciones V, VI y VIII del artículo 2o., de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, para quedar como sigue:
+
+………
+
+**Artículo Tercero.** Se reforma el artículo Séptimo transitorio del "Decreto por el que se expide la Ley Nacional de Extinción de Dominio, y se reforman y adicionan diversas disposiciones del Código Nacional de Procedimientos Penales, de la Ley Federal para la Administración y Enajenación de Bienes del Sector Público, de la Ley de Concursos Mercantiles y de la Ley Orgánica de la Administración Pública Federal", publicado en el Diario Oficial de la Federación el 9 de agosto de 2019, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Todas las referencias que hagan mención al Instituto de Administración de Bienes y Activos en las leyes y demás normatividad vigente, se entenderán realizadas al Instituto para Devolver al Pueblo lo Robado.
+
+Ciudad de México, a 10 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Jesús Carlos Vidal Peniche, Secretario.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
