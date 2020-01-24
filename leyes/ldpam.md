@@ -3,12 +3,12 @@ title: Ley de los Derechos de las Personas Adultas Mayores
 abbreviation: LDPAM
 slug: ldpam
 published_dof: 2002-06-25
-last_reform_dof: 2018-07-12
+last_reform_dof: 2020-01-24
 articles: 52
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/245_120718.doc
-archived: https://web.archive.org/web/20181105064333/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245_120718.doc
-source_sha256: 75803f0b33eaf6104d75448455519ae13dc9155d70646ae2ff4e910773bf3bd2
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/245_240120.doc
+archived: https://web.archive.org/web/20200327143657/http://www.diputados.gob.mx:80/LeyesBiblio/doc/245_240120.doc
+source_sha256: c5d0707e663b6c934c144f62475c9d4e16ab0885a33fb523ccf964e95a66f267
+retrieved: 2020-03-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldpam.htm
 history_since: 2006-01-26
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de junio de 200
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 12-07-2018
+Última reforma publicada DOF 24-01-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -239,7 +239,9 @@ c. A contar con asientos preferentes en los establecimientos que prestan servici
 
 #### Artículo 6o.
 
-El Estado garantizará las condiciones óptimas de salud, educación, nutrición, vivienda, desarrollo integral y seguridad social a las personas adultas mayores. Asimismo, deberá establecer programas para asegurar a todos los trabajadores una preparación adecuada para su retiro. Igualmente proporcionará:
+El Estado garantizará las condiciones óptimas de salud, educación, nutrición, vivienda, desarrollo integral y seguridad social a las personas adultas mayores con el fin de lograr plena calidad de vida para su vejez. Asimismo, deberá establecer programas para asegurar a todos los trabajadores una preparación adecuada para su retiro. Igualmente proporcionará:
+
+*Párrafo reformado DOF 24-01-2020*
 
 I. Atención preferencial: Toda institución pública o privada que brinde servicios a las personas adultas mayores deberá contar con la infraestructura, mobiliario y equipo adecuado, así como con los recursos humanos necesarios para que se realicen procedimientos alternativos en los trámites administrativos, cuando tengan alguna discapacidad. El Estado promoverá la existencia de condiciones adecuadas para las personas adultas mayores tanto en el transporte público como en los espacios arquitectónicos;
 
@@ -263,13 +265,23 @@ Ninguna persona adulta mayor podrá ser socialmente marginada o discriminada en 
 
 #### Artículo 9o.
 
-La familia de la persona adulta mayor deberá cumplir su función social; por tanto, de manera constante y permanente deberá velar por cada una de las personas adultas mayores que formen parte de ella, siendo responsable de proporcionar los satisfactores necesarios para su atención y desarrollo integral y tendrá las siguientes obligaciones para con ellos:
+La familia de la persona adulta mayor deberá cumplir su función social; por tanto, de manera constante y permanente deberá velar por cada una de las personas adultas mayores que formen parte de ella, siendo responsable de mantener y preservar su calidad de vida, así como proporcionar los satisfactores necesarios para su cuidado, atención y desarrollo integral y tendrá las siguientes obligaciones para con ellos:
+
+*Párrafo reformado DOF 24-01-2020*
 
 I. Otorgar alimentos de conformidad con lo establecido en el Código Civil;
 
-II. Fomentar la convivencia familiar cotidiana, donde la persona adulta mayor participe activamente, y promover al mismo tiempo los valores que incidan en sus necesidades afectivas, de protección y de apoyo, y
+II. Fomentar la convivencia familiar cotidiana, donde la persona adulta mayor participe activamente, y promover al mismo tiempo los valores que incidan en sus necesidades afectivas, de protección y de apoyo;
 
-III. Evitar que alguno de sus integrantes cometa cualquier acto de discriminación, abuso, explotación, aislamiento, violencia y actos jurídicos que pongan en riesgo su persona, bienes y derechos.
+*Fracción reformada DOF 24-01-2020*
+
+III. Evitar que alguno de sus integrantes cometa cualquier acto de discriminación, abuso, explotación, aislamiento, violencia y actos jurídicos que pongan en riesgo su persona, bienes y derechos, y
+
+*Fracción reformada DOF 24-01-2020*
+
+IV. Atender sus necesidades psicoemocionales cuando el adulto mayor se encuentre en alguna institución pública o privada, casa hogar, albergue, residencia de día o cualquier otro centro de atención a las personas adultas mayores a efecto de mantener los lazos familiares.
+
+*Fracción adicionada DOF 24-01-2020*
 
 ## TÍTULO CUARTO · DE LA POLÍTICA PÚBLICA NACIONAL DE LAS PERSONAS ADULTAS MAYORES
 
@@ -281,7 +293,9 @@ Son objetivos de la Política Nacional sobre personas adultas mayores los siguie
 
 *Párrafo reformado DOF 26-01-2005*
 
-I. Propiciar las condiciones para un mayor bienestar físico y mental a fin de que puedan ejercer plenamente sus capacidades en el seno de la familia y de la sociedad, incrementando su autoestima y preservando su dignidad como ser humano;
+I. Propiciar las condiciones para alcanzar y mantener los altos niveles de calidad de vida física y mental a fin de que puedan ejercer plenamente sus capacidades en el seno de la familia y de la sociedad, incrementando su autoestima y preservando su dignidad como ser humano;
+
+*Fracción reformada DOF 24-01-2020*
 
 II. Garantizar a las personas adultas mayores el pleno ejercicio de sus derechos, sean residentes o estén de paso en el territorio nacional;
 
@@ -321,13 +335,17 @@ XIX. Llevar a cabo programas compensatorios orientados a beneficiar a las person
 
 *Fracción reformada DOF 14-11-2016*
 
-XX. Fomentar la creación de espacios de expresión para las personas adultas mayores, y
+XX. Fomentar la creación de espacios de expresión para las personas adultas mayores;
 
-*Fracción reformada DOF 26-01-2005, 14-11-2016*
+*Fracción reformada DOF 26-01-2005, 14-11-2016, 24-01-2020*
 
-XXI. Fomentar e impulsar la creación de centros de atención geriátrica y gerontológica.
+XXI. Fomentar e impulsar la creación de centros de atención geriátrica y gerontológica, y
 
-*Fracción adicionada DOF 14-11-2016*
+*Fracción adicionada DOF 14-11-2016. Reformada DOF 24-01-2020*
+
+XXII. Promover programas especiales para ampliar la cobertura de espacios de asistencia integral para las personas adultas mayores.
+
+*Fracción adicionada DOF 24-01-2020*
 
 ### CAPÍTULO II · DE LA CONCURRENCIA ENTRE LA FEDERACIÓN, LAS ENTIDADES FEDERATIVAS Y LOS MUNICIPIOS
 
@@ -1092,3 +1110,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a seis de julio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de los Derechos de las Personas Adultas Mayores.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2020*
+
+**Artículo Único.-** Se reforman el primer párrafo del artículo 6o.; el primer párrafo y las fracciones II y III del artículo 9o.; las fracciones I, XX y XXI del artículo 10; y se adicionan una fracción IV al artículo 9o. y una fracción XXII al artículo 10, todos de la Ley de los Derechos de las Personas Adultas Mayores, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 21 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
