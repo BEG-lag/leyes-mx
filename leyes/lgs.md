@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2019-11-29
-articles: 681
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_291119.doc
-archived: https://web.archive.org/web/20191221221840/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_291119.doc
-source_sha256: d3b4092808731ffb067dad6b327131a19d7319e51c1939d89048b03905ba5c5f
-retrieved: 2019-12-21
+last_reform_dof: 2020-01-24
+articles: 684
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_240120.doc
+archived: https://web.archive.org/web/20200327142044/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_240120.doc
+source_sha256: 847609dbcd69a40ad435b2e253210ef1224e8494ead2c0d17b0ac623f19d3723
+retrieved: 2020-03-27
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-11-2019
+Últimas reformas publicadas DOF 24-01-2020
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2303,9 +2303,9 @@ IV. Las leyes que expidan los estados, con fundamento en los artículos 5o. y 12
 
 #### Artículo 79.
 
-Para el ejercicio de actividades profesionales en el campo de la medicina, odontología, veterinaria, biología, bacteriología, enfermería, terapia física, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
+Para el ejercicio de actividades profesionales en el campo de la medicina, farmacia, odontología, veterinaria, biología, bacteriología, enfermería, terapia física, trabajo social, química, psicología, optometría, ingeniería sanitaria, nutrición, dietología, patología y sus ramas, y las demás que establezcan otras disposiciones legales aplicables, se requiere que los títulos profesionales o certificados de especialización hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
-*Párrafo reformado DOF 08-12-2017*
+*Párrafo reformado DOF 08-12-2017, 24-01-2020*
 
 Para el ejercicio de actividades técnicas y auxiliares que requieran conocimientos específicos en el campo de la atención médica prehospitalaria, medicina, odontología, veterinaria, enfermería, laboratorio clínico, radiología, optometría, terapia física, terapia ocupacional, terapia del lenguaje, prótesis y órtesis, trabajo social, nutrición, citotecnología, patología, bioestadística, codificación clínica, bioterios, farmacia, saneamiento, histopatología y embalsamiento y sus ramas, se requiere que los diplomas correspondientes hayan sido legalmente expedidos y registrados por las autoridades educativas competentes.
 
@@ -6275,7 +6275,9 @@ III. Componentes, a los órganos, los tejidos, las células y sustancias que for
 
 IV. Componentes sanguíneos, a los elementos de la sangre y demás sustancias que la conforman;
 
-V. Destino final, a la conservación permanente, inhumación, incineración, desintegración e inactivación de órganos, tejidos, células y derivados, productos y cadáveres de seres humanos, incluyendo los de embriones y fetos, en condiciones sanitarias permitidas por esta Ley y demás disposiciones aplicables;
+V. Destino final, a la conservación permanente, inhumación, incineración, cremación, desintegración e inactivación de órganos, tejidos, células y derivados, productos y cadáveres de seres humanos, incluyendo los de embriones y fetos, mediante prácticas reconocidas y en condiciones sanitarias reguladas y autorizadas por la autoridad sanitaria;
+
+*Fracción reformada DOF 24-01-2020*
 
 VI. Donador o disponente, al que tácita o expresamente consiente la disposición en vida o para después de su muerte, de su cuerpo, o de sus órganos, tejidos y células, conforme a lo dispuesto por esta Ley y demás disposiciones jurídicas aplicables;
 
@@ -7031,15 +7033,33 @@ Los cadáveres no reclamados dentro de las setenta y dos horas posteriores a la 
 
 #### Artículo 348.
 
-La inhumación o incineración de cadáveres sólo podrá realizarse con la autorización del oficial del Registro Civil que corresponda, quien exigirá la presentación del certificado de defunción.
+La inhumación, cremación o desintegración de cadáveres sólo podrá realizarse con la autorización del oficial del Registro Civil que corresponda, quien exigirá la presentación del certificado de defunción.
 
-Los cadáveres deberán inhumarse, incinerarse o embalsamarse dentro de las cuarenta y ocho horas siguientes a la muerte, salvo autorización específica de la autoridad sanitaria competente o por disposición del Ministerio Público, o de la autoridad judicial. Para el caso de cadáveres de personas no identificadas se estará a lo dispuesto en la Ley General en materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
+Los cadáveres deberán inhumarse, cremarse, desintegrarse, embalsamarse y/o conservarse dentro de las cuarenta y ocho horas siguientes a la muerte, salvo autorización específica de la autoridad sanitaria competente o por disposición del Ministerio Público, o de la autoridad judicial. Para el caso de cadáveres de personas no identificadas se estará a lo dispuesto en la Ley General en materia de Desaparición Forzada de Personas, Desaparición cometida por Particulares y del Sistema Nacional de Búsqueda de Personas.
 
-*Párrafo reformado DOF 17-11-2017*
+La inhumación, cremación, embalsamamiento o la aplicación de cualquier otro proceso, sea químico o biológico, para la conservación o disposición final de cadáveres sólo podrá realizarse en lugares permitidos por las autoridades sanitarias competentes.
 
-La inhumación e incineración de cadáveres sólo podrá realizarse en lugares permitidos por las autoridades sanitarias competentes.
+*Artículo reformado DOF 26-05-2000, 17-11-2017, 24-01-2020*
 
-*Artículo reformado DOF 26-05-2000*
+#### Artículo 348 Bis.
+
+Los prestadores de servicios funerarios deberán disponer de recipientes o contendedores de material biodegradable adecuados, que impidan el derrame de líquidos o el esparcimiento de olores, que se colocarán dentro de los ataúdes, en los casos previstos por las autoridades sanitarias.
+
+*Artículo adicionado DOF 24-01-2020*
+
+#### Artículo 348 Bis 1.
+
+Corresponde a la Secretaría de Salud emitir disposiciones que prevengan los riesgos sanitarios por la reutilización y destino final de los ataúdes y féretros.
+
+Toda reutilización o donación de ataúdes o féretros provenientes de servicios de cremación o desintegración de cadáveres, se hará previo procedimiento de desinfección y aviso a la autoridad sanitaria competente. El establecimiento será responsable de la utilización de productos biodegradables para llevar a cabo dicho procedimiento.
+
+*Artículo adicionado DOF 24-01-2020*
+
+#### Artículo 348 Bis 2.
+
+Las autoridades sanitarias locales estarán facultadas para llevar a cabo verificaciones a los establecimientos para constatar el cumplimiento de lo previsto en el artículo anterior. Asimismo, deberán prever programas y mecanismos destinados a la destrucción o reutilización de ataúdes y féretros en condiciones ambientales responsables.
+
+*Artículo adicionado DOF 24-01-2020*
 
 #### Artículo 349.
 
@@ -7899,9 +7919,9 @@ V. El beneficio obtenido por el infractor como resultado de la infracción.
 
 #### Artículo 419.
 
-Se sancionará con multa hasta dos mil veces el salario mínimo general diario vigente en la zona económica de que se trate, la violación de las disposiciones contenidas en los artículos 55, 56, 83, 103, 107, 137, 138, 139, 161, 200 bis, 202, 263, 268 bis 1, 282 bis 1, 346, 350 bis 6, 391 y 392 de esta Ley.
+Se sancionará con multa de hasta dos mil veces la Unidad de Medida y Actualización, la violación de las disposiciones contenidas en los artículos 55, 56, 83, 103, 107, 137, 138, 139, 161, 200 Bis, 202, 263, 268 Bis 1, 282 Bis 1, 346, 348, 348 Bis, 348 Bis 1, 350 Bis 6, 391 y 392 de esta Ley.
 
-*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 24-04-2006, 18-01-2007*
+*Artículo reformado DOF 14-06-1991, 07-05-1997, 26-05-2000, 24-04-2006, 18-01-2007, 24-01-2020*
 
 #### Artículo 420.
 
@@ -11080,3 +11100,39 @@ El Instituto de Salud para el Bienestar deberá actualizar, como parte del anál
 Ciudad de México, a 14 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Maribel Martínez Ruiz, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el primer párrafo del artículo 79 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2020*
+
+**Artículo Único.-** Se reforma el primer párrafo del artículo 79 de la Ley General de Salud, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 11 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 314, 348 y 419; y se adicionan los artículos 348 Bis, 348 Bis 1 y 348 Bis 2 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 24 de enero de 2020*
+
+**Artículo Único.-** Se reforman los artículos 314, fracción V; 348 y 419; y se adicionan los artículos 348 Bis; 348 Bis 1 y 348 Bis 2, a la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Los prestadores de servicios funerarios contarán con ciento ochenta días contados a partir de la entrada en vigor del presente Decreto para dar cumplimiento a lo establecido en el artículo 348 Bis de la Ley General de Salud.
+
+**Tercero.** En un plazo que no excederá de ciento ochenta días hábiles contados a partir de la entrada en vigor del presente Decreto, la Secretaría de Salud y las autoridades sanitarias locales, en el ámbito de su respectiva competencia, emitirán las disposiciones reglamentarias para dar cumplimiento a lo establecido en los artículos 348 Bis, 348 Bis 1 y 348 Bis 2 de la Ley General de Salud.
+
+Ciudad de México, a 11 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
