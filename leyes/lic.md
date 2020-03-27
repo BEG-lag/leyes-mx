@@ -3,12 +3,12 @@ title: Ley de Instituciones de Crédito
 abbreviation: LIC
 slug: lic
 published_dof: 1990-07-18
-last_reform_dof: 2019-06-04
+last_reform_dof: 2020-03-27
 articles: 491
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_040619.doc
-archived: https://web.archive.org/web/20200113113713/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_040619.doc
-source_sha256: c912c5a175c3274feca5a6dc27b04540e09b98fd853b633e7aa3aa9a7ecd5813
-retrieved: 2020-01-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/43_270320.doc
+archived: https://web.archive.org/web/20200720020404/http://www.diputados.gob.mx:80/LeyesBiblio/doc/43_270320.doc
+source_sha256: ba6f04567c826124d4b7393027dd2ff100c8ceb2b98fac8da0a6975ba5acbe36
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lic.htm
 history_since: 2006-07-18
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 18 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2019
+Última reforma publicada DOF 27-03-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -2545,9 +2545,25 @@ Cuando se cumplan los requisitos para la remisión del estado autorizado de las 
 
 Los depósitos de ahorro son depósitos bancarios de dinero con interés capitalizable. Se comprobarán con las anotaciones en la libreta especial que las instituciones depositarias deberán proporcionar gratuitamente a los depositantes. Las libretas contendrán los datos que señalen las condiciones respectivas y serán título ejecutivo en contra de la institución depositaria, sin necesidad de reconocimiento de firma ni otro requisito previo alguno.
 
-Las cuentas de ahorro podrán ser abiertas a favor de menores de edad, sin perjuicio de que, con base en la legislación común, los menores de edad puedan celebrar otros depósitos bancarios de dinero. En todos los casos, las disposiciones de fondos solo podrán ser hechas por los representantes del titular.
+Las cuentas de depósito bancario de dinero a que se refiere la fracción I del artículo 46 de esta Ley, podrán ser abiertas a favor de personas menores a dieciocho años de edad a través de sus representantes legales, en cuyo caso las disposiciones de fondos solo podrán ser hechas por los representantes del titular.
 
-*Párrafo reformado DOF 01-02-2008*
+*Párrafo reformado DOF 01-02-2008, 27-03-2020*
+
+Como excepción a lo establecido en el párrafo anterior, los adolescentes, a partir de los quince años cumplidos, podrán celebrar los contratos de depósito bancario de dinero antes referidos, así como disponer de los fondos depositados en dichas cuentas, sin la intervención de sus representantes.
+
+*Párrafo adicionado DOF 27-03-2020*
+
+El Banco de México determinará mediante disposiciones de carácter general las características, nivel de transaccionalidad, limitaciones, requisitos, términos y condiciones de las cuentas indicadas en el párrafo anterior, las cuales estarán limitadas a la recepción de recursos por medios electrónicos exclusivamente, provenientes de programas gubernamentales y cuando se trate de sueldos y salarios depositados por su patrón. Queda prohibida la recepción de depósitos en efectivo o transferencias electrónicas por parte de personas físicas o morales distintas a las señaladas en este párrafo.
+
+*Párrafo adicionado DOF 27-03-2020*
+
+Asimismo, las personas menores a dieciocho años previamente referidas, no podrán contratar préstamos o créditos con cargo a los fondos depositados en las cuentas a que se refiere párrafo precedente.
+
+*Párrafo adicionado DOF 27-03-2020*
+
+El incumplimiento a lo que establezcan la Secretaría de Hacienda y Crédito Público y el Banco de México en disposiciones de carácter general para regular los contratos de depósito señalados en el párrafo tercero de este artículo, será sancionado de conformidad con lo dispuesto por el párrafo décimo cuarto del artículo 115 de esta Ley y la Ley del Banco de México, en sus respectivos ámbitos de competencia.
+
+*Párrafo adicionado DOF 27-03-2020*
 
 ##### Artículo 60.
 
@@ -8963,3 +8979,29 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 30 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Lizeth Sánchez García, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley de Instituciones de Crédito y del Código Civil Federal.
+
+*Publicado en el Diario Oficial de la Federación el 27 de marzo de 2020*
+
+**Artículo Primero.** Se reforma el artículo 59, segundo párrafo, y se adicionan los párrafos tercero, cuarto, quinto y sexto al artículo 59 de la Ley de Instituciones de Crédito, para quedar como sigue:
+
+……….
+
+**TRANSITORIOS**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Banco de México y, en caso de ser necesario, la Secretaría de Hacienda y Crédito Público, contarán con el plazo de 90 días naturales contados a partir del día siguiente al de publicación del presente Decreto en el Diario Oficial de la Federación, para emitir o modificar las disposiciones de carácter general necesarias para la debida implementación del presente Decreto.
+
+**Tercero.** El Congreso de la Unión contará con 180 días a partir de la entrada en vigor del presente Decreto para realizar las adecuaciones normativas a la Ley General de Títulos y Operaciones de Crédito, a la Ley para Regular las Sociedades de Información Crediticia, al Código Penal Federal y a la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes e incluir una regulación integral en la prevención e investigación del uso de recursos de procedencia ilícita.
+
+**Cuarto.** Para efectos de las cuentas a que se refiere el tercer párrafo del artículo 59 de la Ley de Instituciones de Crédito, la Secretaría de Hacienda y Crédito Público y la Comisión Nacional Bancaria y de Valores, podrán incorporar las medidas y procedimientos establecidos en el cuarto párrafo del artículo 115 de la citada ley.
+
+**Quinto.** En todo caso, las instituciones de crédito que aperturen las cuentas a que se refiere el tercer párrafo del artículo 59 de la Ley de Instituciones de Crédito que se reforma, se asegurarán que en los contratos que al efecto se celebren se establezca la obligación a cargo de la institución de dar conocimiento a los padres o tutores sobre la apertura de la cuenta y que puedan solicitar y consultar estados de cuenta y movimientos de las cuentas de depósito. La Secretaría de Hacienda y Crédito Público establecerá en las disposiciones de carácter general lo señalado en este artículo.
+
+**Sexto.** Las instituciones públicas que tengan a su cargo la ejecución de programas gubernamentales, cuyos recursos sean susceptibles de ser entregados en cuentas de depósito bancario de dinero, y entre sus beneficiarios se encuentren adolescentes a partir de los quince años cumplidos, deberán enviar a la Comisión Nacional Bancaria y de Valores en forma trimestral a partir de la entrada en vigor de este Decreto, un informe que contenga el listado de los beneficiarios en dicho rango de edad.
+
+Ciudad de México, a 10 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 26 de marzo de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
