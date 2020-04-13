@@ -3,12 +3,12 @@ title: Ley General en Materia de Delitos Electorales
 abbreviation: LGMDE
 slug: lgmde
 published_dof: 2014-05-23
-last_reform_dof: 2018-01-19
-articles: 26
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_190118.doc
-archived: https://web.archive.org/web/20181105070003/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGMDE_190118.doc
-source_sha256: c5549f9d525c4902c250719fa06221a5eafdd5f3dbfc3f30673b066811cdf132
-retrieved: 2018-11-05
+last_reform_dof: 2020-04-13
+articles: 27
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGMDE_130420.doc
+archived: https://web.archive.org/web/20200720020446/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGMDE_130420.doc
+source_sha256: 0fed9aa99302f6357c47d37adeb40f1e5238a5109c3568be61340929b2365d99
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgmde.htm
 history_since: 2014-06-27
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -83,7 +83,15 @@ XII. Paquete electoral: Es el conjunto de los siguientes documentos: el acta de 
 
 XIII. Precandidato: Es el ciudadano que pretende ser postulado como candidato a algún cargo de elección popular, y que ha cumplido con los requisitos que exige la legislación electoral;
 
-XIV. Organizadores de actos de campaña: Las personas que dirijan, coordinen, instrumenten o participen en la organización de las reuniones públicas, asambleas, marchas y en general los actos en que los candidatos o voceros de los partidos políticos se dirigen al electorado para promover sus candidaturas.
+XIV. Organizadores de actos de campaña: Las personas que dirijan, coordinen, instrumenten o participen en la organización de las reuniones públicas, asambleas, marchas y en general los actos en que las personas candidatas o voceras de los partidos políticos se dirigen al electorado para promover sus candidaturas;
+
+*Fracción reformada DOF 13-04-2020*
+
+XV. Violencia política contra las mujeres en razón de género: En términos de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
+
+Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por ser mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
+
+*Fracción adicionada DOF 13-04-2020*
 
 ## TÍTULO SEGUNDO · DE LOS DELITOS EN MATERIA ELECTORAL
 
@@ -315,6 +323,52 @@ I. Coaccione, induzca o amenace a sus subordinados para que voten o se abstengan
 
 II. Condicione la prestación de un servicio público, el cumplimiento de programas gubernamentales, el otorgamiento de concesiones, permisos, licencias, autorizaciones, franquicias, exenciones o la realización de obras públicas, en el ámbito de su competencia, a la emisión del sufragio a favor de una opción dentro de la consulta popular.
 
+#### Artículo 20 Bis.
+
+Comete el delito de violencia política contra las mujeres en razón de género quien por sí o interpósita persona:
+
+I. Ejerza cualquier tipo de violencia, en términos de ley, contra una mujer, que afecte el ejercicio de sus derechos políticos y electorales, o el desempeño de un cargo público;
+
+II. Restrinja o anule el derecho al voto libre y secreto de una mujer;
+
+III. Amenace o intimide a una mujer, directa o indirectamente, con el objeto de inducirla u obligarla a presentar su renuncia a una precandidatura o candidatura de elección popular;
+
+IV. Amenace o intimide a una mujer, directa o indirectamente, con el objeto de inducirla u obligarla a presentar su renuncia al cargo para el que haya sido electa o designada;
+
+V. Impida, por cualquier medio, que las mujeres electas o designadas a cualquier cargo público; rindan protesta; ejerzan libremente su cargo, así como las funciones inherentes al mismo;
+
+VI. Ejerza cualquier tipo de violencia, con la finalidad de obligar a una o varias mujeres a suscribir documentos o avalar decisiones contrarias a su voluntad, en el ejercicio de sus derechos políticos y electorales;
+
+VII. Limite o niegue a una mujer el otorgamiento, ejercicio de recursos o prerrogativas, en términos de ley, para el desempeño de sus funciones, empleo, cargo, comisión, o con la finalidad de limitar el ejercicio de sus derechos políticos y electorales;
+
+VIII. Publique o divulgue imágenes, mensajes o información privada de una mujer, que no tenga relación con su vida pública, utilizando estereotipos de género que limiten o menoscaben el ejercicio de sus derechos políticos y electorales;
+
+IX. Limite o niegue que una mujer reciba la remuneración por el desempeño de sus funciones, empleo, cargo o comisión;
+
+X. Proporcione información incompleta o datos falsos a las autoridades administrativas o jurisdiccionales en materia electoral, con la finalidad de impedir el ejercicio de los derechos políticos y electorales de las mujeres;
+
+XI. Impida, por cualquier medio, que una mujer asista a las sesiones ordinarias o extraordinarias, así como a cualquier otra actividad que implique la toma de decisiones y el ejercicio del cargo;
+
+XII. Impida a una mujer su derecho a voz y voto, en el ejercicio del cargo;
+
+XIII. Discrimine a una mujer embarazada, con la finalidad de evitar el ejercicio de sus derechos políticos y electorales, impedir o restringir su reincorporación al cargo tras hacer uso de la licencia de maternidad, o de cualquier otra contemplada en la normatividad, y
+
+XIV. Realice o distribuya propaganda político electoral que degrade o denigre a una mujer, basándose en estereotipos de género, con el objetivo de menoscabar su imagen pública o limitar sus derechos políticos y electorales.
+
+Las conductas señaladas en las fracciones de la I a la VI, serán sancionadas con pena de cuatro a seis años de prisión y de 200 a 300 días multa.
+
+Las conductas señaladas en las fracciones de la VII a la IX, serán sancionadas con pena de dos a cuatro años de prisión y de 100 a 200 días multa.
+
+Las conductas señaladas en las fracciones de la X a la XIV, serán sancionadas con pena de uno a dos años de prisión y de 50 a 100 días multa.
+
+Cuando las conductas señaladas en las fracciones anteriores fueren realizadas por servidora o servidor público, persona funcionaria electoral, funcionaria partidista, aspirante a candidata independiente, precandidata o candidata, o con su aquiescencia, la pena se aumentará en un tercio.
+
+Cuando las conductas señaladas en las fracciones anteriores, fueren cometidas contra una mujer perteneciente a un pueblo o comunidad indígena, la pena se incrementará en una mitad.
+
+Para la determinación de la responsabilidad y la imposición de las penas señaladas en este artículo, se seguirán las reglas de autoría y participación en términos de la legislación penal aplicable.
+
+*Artículo adicionado DOF 13-04-2020*
+
 ## TÍTULO TERCERO · COMPETENCIAS, FACULTADES Y COORDINACIÓN ENTRE LA FEDERACIÓN Y LAS ENTIDADES FEDERATIVAS
 
 ### CAPÍTULO I · Competencias y Facultades
@@ -430,3 +484,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Quinto.-** Se reforma la fracción XIV del artículo 3 y se adicionan una fracción XV al artículo 3 y un artículo 20 Bis a la Ley General en Materia de Delitos Electorales, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como a la disponibilidad presupuestaria de cada una de ellas para el ejercicio fiscal que corresponda, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
