@@ -3,12 +3,12 @@ title: Ley General del Sistema de Medios de Impugnación en Materia Electoral
 abbreviation: LGSMIME
 slug: lgsmime
 published_dof: 1996-11-22
-last_reform_dof: 2018-01-19
+last_reform_dof: 2020-04-13
 articles: 115
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/149_190118.doc
-archived: https://web.archive.org/web/20181105063024/http://www.diputados.gob.mx:80/LeyesBiblio/doc/149_190118.doc
-source_sha256: f95d23eae1a84eb4762bbe904e2d5323e76f72be1bd051c1e6c58e67946ed5e1
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/149_130420.doc
+archived: https://web.archive.org/web/20200720020344/http://www.diputados.gob.mx:80/LeyesBiblio/doc/149_130420.doc
+source_sha256: 29fee025cd7d8a528479541fe932fdcddd94436587dc0d1555840b0eb68472ee
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgsmime.htm
 history_since: 1996-11-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1295,7 +1295,9 @@ A fin de salvaguardar las libertades de expresión, información y a fin de fort
 
 ##### Artículo 80.
 
-1\. El juicio podrá ser promovido por el ciudadano cuando:
+1\. El juicio podrá ser promovido por la ciudadana o el ciudadano cuando:
+
+*Párrafo reformado DOF 13-04-2020*
 
 a) Habiendo cumplido con los requisitos y trámites correspondientes, no hubiere obtenido oportunamente el documento que exija la ley electoral respectiva para ejercer el voto;
 
@@ -1311,13 +1313,17 @@ e) Habiéndose asociado con otros ciudadanos para tomar parte en forma pacífica
 
 *Inciso reformado DOF 01-07-2008*
 
-f) Considere que un acto o resolución de la autoridad es violatorio de cualquier otro de los derechos político-electorales a que se refiere el artículo anterior, y
+f) Considere que un acto o resolución de la autoridad es violatorio de cualquier otro de los derechos político-electorales a que se refiere el artículo anterior;
 
-*Inciso reformado DOF 01-07-2008*
+*Inciso reformado DOF 01-07-2008, 13-04-2020*
 
-g) Considere que los actos o resoluciones del partido político al que está afiliado violan alguno de sus derechos político-electorales. Lo anterior es aplicable a los precandidatos y candidatos a cargos de elección popular aún cuando no estén afiliados al partido señalado como responsable.
+g) Considere que los actos o resoluciones del partido político al que está afiliado violan alguno de sus derechos político-electorales. Lo anterior es aplicable a las personas precandidatas y candidatas a cargos de elección popular aun cuando no estén afiliadas al partido señalado como responsable, y
 
-*Inciso adicionado DOF 01-07-2008*
+*Inciso adicionado DOF 01-07-2008. Reformado DOF 13-04-2020*
+
+h) Considere que se actualiza algún supuesto de violencia política contra las mujeres en razón de género, en los términos establecidos en la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia y en la Ley General de Instituciones y Procedimientos Electorales.
+
+*Inciso adicionado DOF 13-04-2020*
 
 2\. El juicio sólo será procedente cuando el actor haya agotado todas las instancias previas y realizado las gestiones necesarias para estar en condiciones de ejercer el derecho político–electoral presuntamente violado, en la forma y en los plazos que las leyes respectivas establezcan para tal efecto.
 
@@ -1800,3 +1806,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Tercero.-** Se reforma el numeral 1, en su párrafo y el inciso g), y se adiciona un inciso h) al numeral 1 del artículo 80 de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como a la disponibilidad presupuestaria de cada una de ellas para el ejercicio fiscal que corresponda, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
