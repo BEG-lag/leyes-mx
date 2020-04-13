@@ -3,12 +3,12 @@ title: Ley General de Acceso de las Mujeres a una Vida Libre de Violencias
 abbreviation: LGAMVLV
 slug: lgamvlv
 published_dof: 2007-02-01
-last_reform_dof: 2018-04-13
-articles: 62
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130418.doc
-archived: https://web.archive.org/web/20181105065644/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_130418.doc
-source_sha256: dcd0a966a5b85d026de9458c00bef36011835c592911d047d3fc427464b6b2cd
-retrieved: 2018-11-05
+last_reform_dof: 2020-04-13
+articles: 65
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAMVLV_130420.doc
+archived: https://web.archive.org/web/20200720020431/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAMVLV_130420.doc
+source_sha256: c53f0816eef0d04a2057612b20432da9f35cf39490dc6c82c927c6e0306fd559
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgamvlv.htm
 history_since: 2007-02-01
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 1 de febrero de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 13-04-2018
+Última reforma publicada DOF 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -241,6 +241,72 @@ Los tres órdenes de gobierno, a través de los cuales se manifiesta el ejercici
 
 Para cumplir con su obligación de garantizar el derecho de las mujeres a una vida libre de violencia, los tres órdenes de gobierno deben prevenir, atender, investigar, sancionar y reparar el daño que les inflige.
 
+### CAPÍTULO IV BIS · DE LA VIOLENCIA POLÍTICA
+
+*Capítulo adicionado DOF 13-04-2020*
+
+##### ARTÍCULO 20 Bis.
+
+La violencia política contra las mujeres en razón de género: es toda acción u omisión, incluida la tolerancia, basada en elementos de género y ejercida dentro de la esfera pública o privada, que tenga por objeto o resultado limitar, anular o menoscabar el ejercicio efectivo de los derechos políticos y electorales de una o varias mujeres, el acceso al pleno ejercicio de las atribuciones inherentes a su cargo, labor o actividad, el libre desarrollo de la función pública, la toma de decisiones, la libertad de organización, así como el acceso y ejercicio a las prerrogativas, tratándose de precandidaturas, candidaturas, funciones o cargos públicos del mismo tipo.
+
+Se entenderá que las acciones u omisiones se basan en elementos de género, cuando se dirijan a una mujer por su condición de mujer; le afecten desproporcionadamente o tengan un impacto diferenciado en ella.
+
+Puede manifestarse en cualquiera de los tipos de violencia reconocidos en esta Ley y puede ser perpetrada indistintamente por agentes estatales, por superiores jerárquicos, colegas de trabajo, personas dirigentes de partidos políticos, militantes, simpatizantes, precandidatas, precandidatos, candidatas o candidatos postulados por los partidos políticos o representantes de los mismos; medios de comunicación y sus integrantes, por un particular o por un grupo de personas particulares.
+
+*Artículo adicionado DOF 13-04-2020*
+
+##### ARTÍCULO 20 Ter.
+
+La violencia política contra las mujeres puede expresarse, entre otras, a través de las siguientes conductas:
+
+I. Incumplir las disposiciones jurídicas nacionales e internacionales que reconocen el ejercicio pleno de los derechos políticos de las mujeres;
+
+II. Restringir o anular el derecho al voto libre y secreto de las mujeres, u obstaculizar sus derechos de asociación y afiliación a todo tipo de organizaciones políticas y civiles, en razón de género;
+
+III. Ocultar información u omitir la convocatoria para el registro de candidaturas o para cualquier otra actividad que implique la toma de decisiones en el desarrollo de sus funciones y actividades;
+
+IV. Proporcionar a las mujeres que aspiran u ocupan un cargo de elección popular información falsa o incompleta, que impida su registro como candidata o induzca al incorrecto ejercicio de sus atribuciones;
+
+V. Proporcionar información incompleta o datos falsos a las autoridades administrativas, electorales o jurisdiccionales, con la finalidad de menoscabar los derechos políticos de las mujeres y la garantía del debido proceso;
+
+VI. Proporcionar a las mujeres que ocupan un cargo de elección popular, información falsa, incompleta o imprecisa, para impedir que induzca al incorrecto ejercicio de sus atribuciones;
+
+VII. Obstaculizar la campaña de modo que se impida que la competencia electoral se desarrolle en condiciones de igualdad;
+
+VIII. Realizar o distribuir propaganda política o electoral que calumnie, degrade o descalifique a una candidata basándose en estereotipos de género que reproduzcan relaciones de dominación, desigualdad o discriminación contra las mujeres, con el objetivo de menoscabar su imagen pública o limitar sus derechos políticos y electorales;
+
+IX. Difamar, calumniar, injuriar o realizar cualquier expresión que denigre o descalifique a las mujeres en ejercicio de sus funciones políticas, con base en estereotipos de género, con el objetivo o el resultado de menoscabar su imagen pública o limitar o anular sus derechos;
+
+X. Divulgar imágenes, mensajes o información privada de una mujer candidata o en funciones, por cualquier medio físico o virtual, con el propósito de desacreditarla, difamarla, denigrarla y poner en entredicho su capacidad o habilidades para la política, con base en estereotipos de género;
+
+XI. Amenazar o intimidar a una o varias mujeres o a su familia o colaboradores con el objeto de inducir su renuncia a la candidatura o al cargo para el que fue electa o designada;
+
+XII. Impedir, por cualquier medio, que las mujeres electas o designadas a cualquier puesto o encargo público tomen protesta de su encargo, asistan a las sesiones ordinarias o extraordinarias o a cualquier otra actividad que implique la toma de decisiones y el ejercicio del cargo, impidiendo o suprimiendo su derecho a voz y voto;
+
+XIII. Restringir los derechos políticos de las mujeres con base a la aplicación de tradiciones, costumbres o sistemas normativos internos o propios, que sean violatorios de los derechos humanos;
+
+XIV. Imponer, con base en estereotipos de género, la realización de actividades distintas a las atribuciones propias de la representación política, cargo o función;
+
+XV. Discriminar a la mujer en el ejercicio de sus derechos políticos por encontrarse en estado de embarazo, parto, puerperio, o impedir o restringir su reincorporación al cargo tras hacer uso de la licencia de maternidad o de cualquier otra licencia contemplada en la normatividad;
+
+XVI. Ejercer violencia física, sexual, simbólica, psicológica, económica o patrimonial contra una mujer en ejercicio de sus derechos políticos;
+
+XVII. Limitar o negar arbitrariamente el uso de cualquier recurso o atribución inherente al cargo que ocupe la mujer, incluido el pago de salarios, dietas u otras prestaciones asociadas al ejercicio del cargo, en condiciones de igualdad;
+
+XVIII. Obligar a una mujer, mediante fuerza, presión o intimidación, a suscribir documentos o avalar decisiones contrarias a su voluntad o a la ley;
+
+XIX. Obstaculizar o impedir el acceso a la justicia de las mujeres para proteger sus derechos políticos;
+
+XX. Limitar o negar arbitrariamente el uso de cualquier recurso o atribución inherente al cargo político que ocupa la mujer, impidiendo el ejercicio del cargo en condiciones de igualdad;
+
+XXI. Imponer sanciones injustificadas o abusivas, impidiendo o restringiendo el ejercicio de sus derechos políticos en condiciones de igualdad, o
+
+XXII. Cualesquiera otras formas análogas que lesionen o sean susceptibles de dañar la dignidad, integridad o libertad de las mujeres en el ejercicio de un cargo político, público, de poder o de decisión, que afecte sus derechos políticos electorales.
+
+La violencia política contra las mujeres en razón de género se sancionará en los términos establecidos en la legislación electoral, penal y de responsabilidades administrativas.
+
+*Artículo adicionado DOF 13-04-2020*
+
 ### CAPÍTULO V · DE LA VIOLENCIA FEMINICIDA Y DE LA ALERTA DE VIOLENCIA DE GÉNERO CONTRA LAS MUJERES
 
 ##### ARTÍCULO 21.
@@ -306,6 +372,10 @@ d) La verificación de los hechos y la publicidad de la verdad.
 ##### ARTÍCULO 27.
 
 Las órdenes de protección: Son actos de protección y de urgente aplicación en función del interés superior de la Víctima y son fundamentalmente precautorias y cautelares. Deberán otorgarse por la autoridad competente, inmediatamente que conozcan de hechos probablemente constitutivos de infracciones o delitos que impliquen violencia contra las mujeres.
+
+En materia de violencia política contra las mujeres en razón de género, el Tribunal Electoral del Poder Judicial de la Federación, el Instituto Nacional Electoral, los Organismos Públicos Locales Electorales y los órganos jurisdiccionales electorales locales podrán solicitar a las autoridades competentes el otorgamiento de las medidas a que se refiere el presente Capítulo.
+
+*Párrafo adicionado DOF 13-04-2020*
 
 ##### ARTÍCULO 28.
 
@@ -405,9 +475,9 @@ Todas las medidas que lleve a cabo el Estado deberán ser realizadas sin discrim
 
 ##### ARTÍCULO 36.
 
-El Sistema se conformará por los titulares de:
+El Sistema se conformará por las personas titulares o representantes legales de:
 
-*Párrafo reformado DOF 17-12-2015*
+*Párrafo reformado DOF 17-12-2015, 13-04-2020*
 
 I. La Secretaría de Gobernación, quien lo presidirá;
 
@@ -445,13 +515,17 @@ XI. El Sistema Nacional para el Desarrollo Integral de la Familia;
 
 *Fracción recorrida DOF 18-05-2012, 04-06-2015. Reformada DOF 22-06-2017*
 
-XII. La Comisión Nacional para el Desarrollo de los Pueblos Indígenas, y
+XII. La Comisión Nacional para el Desarrollo de los Pueblos Indígenas;
 
-*Fracción adicionada DOF 22-06-2017*
+*Fracción adicionada DOF 22-06-2017. Reformada DOF 13-04-2020*
 
-XIII. Los mecanismos para el adelanto de las mujeres en las entidades federativas.
+XIII. Los mecanismos para el adelanto de las mujeres en las entidades federativas, y
 
-*Fracción recorrida DOF 18-05-2012, 04-06-2015, 22-06-2017*
+*Fracción recorrida DOF 18-05-2012, 04-06-2015, 22-06-2017. Reformada DOF 13-04-2020*
+
+XIV. El Instituto Nacional Electoral.
+
+*Fracción adicionada DOF 13-04-2020*
 
 ##### ARTÍCULO 37.
 
@@ -864,6 +938,22 @@ IX. Celebrar convenios de cooperación, coordinación y concertación en la mate
 X. Las demás previstas para el cumplimiento de la ley.
 
 *Artículo reformado DOF 20-01-2009. Publicado íntegro DOF 04-06-2015*
+
+#### Sección Décima Bis · Del Instituto Nacional Electoral y los Organismos Públicos Locales Electorales
+
+*Sección adicionada DOF 13-04-2020*
+
+##### ARTÍCULO 48 Bis.
+
+Corresponde al Instituto Nacional Electoral y a los Organismos Públicos Locales Electorales, en el ámbito de sus competencias:
+
+I. Promover la cultura de la no violencia en el marco del ejercicio de los derechos políticos y electorales de las mujeres;
+
+II. Incorporar la perspectiva de género al monitoreo de las transmisiones sobre las precampañas y campañas electorales en los programas en radio y televisión que difundan noticias, durante los procesos electorales, y
+
+III. Sancionar, de acuerdo con la normatividad aplicable, las conductas que constituyan violencia política contra las mujeres en razón de género.
+
+*Artículo adicionado DOF 13-04-2020*
 
 #### Sección Décima Primera · De las Entidades Federativas
 
@@ -1322,3 +1412,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 8 de marzo de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Sofía del Sagrario De León Maza, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de abril de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Primero.-** Se reforma el artículo 36, primer párrafo, y se adicionan un Capítulo IV Bis, denominado "De la Violencia Política" al Título II, compuesto por los artículos 20 Bis y 20 Ter; un segundo párrafo al artículo 27; una fracción XIV al artículo 36; una Sección Décima Bis, denominada "Del Instituto Nacional Electoral y los Organismos Públicos Locales Electorales" al Capítulo III del Título III, compuesta por el artículo 48 Bis, de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como a la disponibilidad presupuestaria de cada una de ellas para el ejercicio fiscal que corresponda, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
