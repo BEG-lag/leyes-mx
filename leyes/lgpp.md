@@ -3,25 +3,23 @@ title: Ley General de Partidos Políticos
 abbreviation: LGPP
 slug: lgpp
 published_dof: 2014-05-23
-last_reform_dof: null
+last_reform_dof: 2020-04-13
 articles: 97
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP_130815.doc
-archived: https://web.archive.org/web/20181105070039/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPP_130815.doc
-source_sha256: bc232f618c3d31a9d4bdc607016de969fe5460789a4b09707847eb1c9ae89e53
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPP_130420.doc
+archived: https://web.archive.org/web/20200720020451/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPP_130420.doc
+source_sha256: 67faa8c7c58dbfefba01ed2e5a3a191c4955382328af553bc36a03ed7b38aefc
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpp.htm
 history_since: 2014-05-23
 ---
 
 # LEY GENERAL DE PARTIDOS POLÍTICOS
 
-TEXTO VIGENTE
-
 Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 2014
 
-Declaratoria de invalidez de artículos por Sentencia de la SCJN,
+TEXTO VIGENTE
 
-notificada para efectos legales 10-09-2014 y publicada en el DOF 13-08-2015
+Última reforma publicada 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -69,7 +67,9 @@ j) El régimen jurídico aplicable a las agrupaciones políticas nacionales.
 
 #### Artículo 2.
 
-1\. Son derechos político-electorales de los ciudadanos mexicanos, con relación a los partidos políticos, los siguientes:
+1\. Son derechos político-electorales de las ciudadanas y los ciudadanos mexicanos, con relación a los partidos políticos, los siguientes:
+
+*Párrafo reformado DOF 13-04-2020*
 
 a) Asociarse o reunirse pacíficamente para tomar parte en los asuntos políticos del país;
 
@@ -89,9 +89,15 @@ b) Organizaciones con objeto social diferente a la creación de partidos, y
 
 c) Cualquier forma de afiliación corporativa.
 
-3\. Los partidos políticos promoverán los valores cívicos y la cultura democrática entre niñas, niños y adolescentes, y buscarán la participación efectiva de ambos géneros en la integración de sus órganos, así como en la postulación de candidatos.
+3\. Los partidos políticos promoverán los valores cívicos y la cultura democrática, la igualdad sustantiva entre niñas, niños y adolescentes, y garantizarán la participación paritaria en la integración de sus órganos, así como en la postulación de candidaturas.
 
-4\. Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legisladores federales y locales. Éstos deberán ser objetivos y asegurar condiciones de igualdad entre géneros.
+*Numeral reformado DOF 13-04-2020*
+
+4\. Cada partido político determinará y hará públicos los criterios para garantizar la paridad de género en las candidaturas a legislaturas federales y locales, así como en la integración de los Ayuntamientos y de las Alcaldías, en el caso de la Ciudad de México. Éstos deberán ser objetivos y asegurar condiciones de igualdad sustantiva entre mujeres y hombres.
+
+En caso de incumplimiento a esta disposición serán acreedores a las sanciones que establezcan las leyes en la materia.
+
+*Numeral reformado DOF 13-04-2020*
 
 5\. En ningún caso se admitirán criterios que tengan como resultado que alguno de los géneros le sean asignados exclusivamente aquellos distritos en los que el partido haya obtenido los porcentajes de votación más bajos en el proceso electoral anterior.
 
@@ -111,15 +117,29 @@ e) Instituto: El Instituto Nacional Electoral;
 
 f) Ley: La Ley General de Partidos Políticos;
 
-g) Ley General: La Ley General de Instituciones y Procedimientos Electorales;
+g) Ley General de Acceso: La Ley General de Acceso de las Mujeres a una Vida Libre de Violencia;
 
-h) Organismos Públicos Locales: Los organismos públicos electorales de las entidades federativas;
+*Inciso adicionado DOF 13-04-2020*
 
-i) Unidad Técnica: La Unidad Técnica de Fiscalización del Instituto Nacional Electoral;
+h) Ley General: La Ley General de Instituciones y Procedimientos Electorales;
 
-j) Partidos Políticos: Los partidos políticos nacionales y locales, y
+*Inciso recorrido DOF 13-04-2020*
 
-k) Tribunal: El Tribunal Electoral del Poder Judicial de la Federación.
+i) Organismos Públicos Locales: Los organismos públicos electorales de las entidades federativas;
+
+*Inciso recorrido DOF 13-04-2020*
+
+j) Unidad Técnica: La Unidad Técnica de Fiscalización del Instituto Nacional Electoral;
+
+*Inciso recorrido DOF 13-04-2020*
+
+k) Partidos Políticos: Los partidos políticos nacionales y locales, y
+
+*Inciso recorrido DOF 13-04-2020*
+
+l) Tribunal: El Tribunal Electoral del Poder Judicial de la Federación.
+
+*Inciso recorrido DOF 13-04-2020*
 
 #### Artículo 5.
 
@@ -397,7 +417,9 @@ d) Acceder a las prerrogativas y recibir el financiamiento público en los térm
 
 En las entidades federativas donde exista financiamiento local para los partidos políticos nacionales que participen en las elecciones locales de la entidad, las leyes locales no podrán establecer limitaciones a dicho financiamiento, ni reducirlo por el financiamiento que reciban de sus dirigencias nacionales;
 
-e) Organizar procesos internos para seleccionar y postular candidatos en las elecciones, en los términos de esta Ley y las leyes federales o locales aplicables;
+e) Organizar procesos internos para seleccionar y postular candidaturas en las elecciones garantizando la participación de mujeres y hombres en igualdad de condiciones, en los términos de esta Ley y las leyes federales o locales aplicables;
+
+*Inciso reformado DOF 13-04-2020*
 
 f) Formar coaliciones, frentes y fusiones, las que en todo caso deberán ser aprobadas por el órgano de dirección nacional que establezca el Estatuto de cada uno de los partidos, en los términos de esta Ley y las leyes federales o locales aplicables;
 
@@ -439,7 +461,9 @@ c) Mantener el mínimo de militantes requeridos en las leyes respectivas para su
 
 d) Ostentar la denominación, emblema y color o colores que tengan registrados, los cuales no podrán ser iguales o semejantes a los utilizados por partidos políticos ya existentes;
 
-e) Cumplir sus normas de afiliación y observar los procedimientos que señalen sus estatutos para la postulación de candidatos;
+e) Cumplir sus normas de afiliación y observar los procedimientos que señalen sus estatutos para la postulación de candidaturas;
+
+*Inciso reformado DOF 13-04-2020*
 
 f) Mantener en funcionamiento efectivo a sus órganos estatutarios;
 
@@ -467,11 +491,33 @@ q) Abstenerse de realizar afiliaciones colectivas de ciudadanos;
 
 r) Garantizar la paridad entre los géneros en candidaturas a legisladores federales y locales;
 
-s) Elaborar y entregar los informes de origen y uso de recursos a que se refiere la presente Ley;
+s) Garantizar en igualdad de condiciones la participación de mujeres y hombres en sus órganos internos de dirección y espacios de toma de decisiones;
 
-t) Cumplir con las obligaciones que la legislación en materia de transparencia y acceso a su información les impone, y
+*Inciso adicionado DOF 13-04-2020*
 
-u) Las demás que establezcan las leyes federales o locales aplicables.
+t) Garantizar a las mujeres el ejercicio de sus derechos políticos y electorales libres de violencia política, en los términos de la Ley General de Acceso;
+
+*Inciso adicionado DOF 13-04-2020*
+
+u) Sancionar por medio de los mecanismos y procedimientos internos con los que se cuente todo acto relacionado con la violencia política contra las mujeres en razón de género;
+
+*Inciso adicionado DOF 13-04-2020*
+
+v) Elaborar y entregar los informes de origen y uso de recursos a que se refiere la presente Ley, dentro de los cuales deberán informar trimestralmente de manera pormenorizada y justificada sobre la aplicación de los recursos destinados para la capacitación, promoción y el desarrollo del liderazgo político de las mujeres;
+
+*Inciso reformado y recorrido DOF 13-04-2020*
+
+w) Garantizar la no discriminación por razón de género en la programación y distribución de tiempos del Estado;
+
+*Inciso adicionado DOF 13-04-2020*
+
+x) Cumplir con las obligaciones que la legislación en materia de transparencia y acceso a su información les impone, y
+
+*Inciso recorrido DOF 13-04-2020*
+
+y) Las demás que establezcan las leyes federales o locales aplicables.
+
+*Inciso recorrido DOF 13-04-2020*
 
 #### Artículo 26.
 
@@ -619,9 +665,21 @@ b) Los principios ideológicos de carácter político, económico y social que p
 
 c) La declaración de no aceptar pacto o acuerdo que lo sujete o subordine al solicitante a cualquier organización internacional o lo haga depender de entidades o partidos políticos extranjeros; así como no solicitar o, en su caso, rechazar toda clase de apoyo económico, político o propagandístico proveniente de extranjeros o de ministros de los cultos de cualquier religión, así como de las asociaciones y organizaciones religiosas e iglesias y de cualquiera de las personas a las que esta Ley prohíbe financiar a los partidos políticos;
 
-d) La obligación de conducir sus actividades por medios pacíficos y por la vía democrática, y
+d) La obligación de conducir sus actividades por medios pacíficos y por la vía democrática;
 
-e) La obligación de promover la participación política en igualdad de oportunidades y equidad entre mujeres y hombres.
+*Inciso reformado DOF 13-04-2020*
+
+e) La obligación de promover la participación política en igualdad de oportunidades y equidad entre mujeres y hombres;
+
+*Inciso reformado DOF 13-04-2020*
+
+f) La obligación de promover, proteger y respetar los derechos políticos y electorales de las mujeres, establecidos en la Constitución Federal y en los tratados internacionales firmados y ratificados por México, y
+
+*Inciso adicionado DOF 13-04-2020*
+
+g) Establecer mecanismos de sanción aplicables a quien o quienes ejerzan violencia política contra las mujeres en razón de género, acorde a lo estipulado en la Ley General de Instituciones y Procedimientos Electorales, en la Ley General de Acceso y las demás leyes aplicables.
+
+*Inciso adicionado DOF 13-04-2020*
 
 #### Artículo 38.
 
@@ -631,9 +689,21 @@ a) Alcanzar los objetivos de los partidos políticos;
 
 b) Proponer políticas públicas;
 
-c) Formar ideológica y políticamente a sus militantes, y
+c) Formar ideológica y políticamente a las y los militantes;
 
-d) Preparar la participación activa de sus militantes en los procesos electorales.
+*Inciso reformado DOF 13-04-2020*
+
+d) Promover la participación política de las (sic DOF 13-04-2020) militantes;
+
+*Inciso adicionado DOF 13-04-2020*
+
+e) Establecer mecanismos de promoción y acceso de las mujeres a la actividad política del partido, así como la formación de liderazgos políticos, y
+
+*Inciso adicionado DOF 13-04-2020*
+
+f) Preparar la participación activa de las y los militantes en los procesos electorales.
+
+*Inciso reformado y recorrido DOF 13-04-2020*
 
 #### Artículo 39.
 
@@ -649,17 +719,37 @@ d) La estructura orgánica bajo la cual se organizará el partido político;
 
 e) Las normas y procedimientos democráticos para la integración y renovación de los órganos internos, así como las funciones, facultades y obligaciones de los mismos;
 
-f) Las normas y procedimientos democráticos para la postulación de sus candidatos;
+f) Los mecanismos y procedimientos que permitirán garantizar la integración de liderazgos políticos de mujeres al interior del partido;
 
-g) La obligación de presentar una plataforma electoral, para cada elección en que participe, sustentada en su declaración de principios y programa de acción;
+*Inciso adicionado DOF 13-04-2020*
 
-h) La obligación de sus candidatos de sostener y difundir la plataforma electoral durante la campaña electoral en que participen;
+g) Los mecanismos que garanticen la prevención, atención y sanción de la violencia política contra las mujeres en razón de género;
 
-i) Los tipos y las reglas de financiamiento privado a los que recurrirán los partidos políticos;
+*Inciso adicionado DOF 13-04-2020*
 
-j) Las normas, plazos y procedimientos de justicia intrapartidaria y los mecanismos alternativos de solución de controversias internas, con los cuales se garanticen los derechos de los militantes, así como la oportunidad y legalidad de las resoluciones, y
+h) Las normas y procedimientos democráticos para la postulación de candidaturas;
 
-k) Las sanciones aplicables a los miembros que infrinjan sus disposiciones internas, mediante un procedimiento disciplinario intrapartidario, con las garantías procesales mínimas que incluyan los derechos de audiencia y defensa, la descripción de las posibles infracciones a la normatividad interna o causales de expulsión y la obligación de motivar y fundar la resolución respectiva.
+*Inciso reformado y recorrido DOF 13-04-2020*
+
+i) La obligación de presentar una plataforma electoral, para cada elección en que participe, sustentada en su declaración de principios y programa de acción;
+
+*Inciso recorrido DOF 13-04-2020*
+
+j) La obligación de sus candidatas o candidatos de sostener y difundir la plataforma electoral durante la campaña electoral en que participen;
+
+*Inciso reformado y recorrido DOF 13-04-2020*
+
+k) Los tipos y las reglas de financiamiento privado a los que recurrirán los partidos políticos;
+
+*Inciso recorrido DOF 13-04-2020*
+
+l) Las normas, plazos y procedimientos de justicia intrapartidaria y los mecanismos alternativos de solución de controversias internas, con los cuales se garanticen los derechos de las y los militantes, así como la oportunidad y legalidad de las resoluciones, y
+
+*Inciso reformado y recorrido DOF 13-04-2020*
+
+m) Las sanciones aplicables a los miembros que infrinjan sus disposiciones internas, mediante un procedimiento disciplinario intrapartidario, con las garantías procesales mínimas que incluyan los derechos de audiencia y defensa, la descripción de las posibles infracciones a la normatividad interna o causales de expulsión y la obligación de motivar y fundar la resolución respectiva.
+
+*Inciso recorrido DOF 13-04-2020*
 
 ### CAPÍTULO III · De los Derechos y Obligaciones de los Militantes
 
@@ -727,13 +817,19 @@ c) Un órgano responsable de la administración de su patrimonio y recursos fina
 
 d) Un órgano de decisión colegiada, democráticamente integrado, responsable de la organización de los procesos para la integración de los órganos internos del partido político y para la selección de candidatos a cargos de elección popular;
 
-e) Un órgano de decisión colegiada, responsable de la impartición de justicia intrapartidaria, el cual deberá ser independiente, imparcial y objetivo;
+e) Un órgano de decisión colegiada, responsable de la impartición de justicia intrapartidaria, el cual deberá ser independiente, imparcial, objetivo y aplicará la perspectiva de género en todas las resoluciones que emita.
+
+*Inciso reformado DOF 13-04-2020*
 
 f) Un órgano encargado de cumplir con las obligaciones de transparencia y acceso a la información que la Constitución y las leyes de la materia imponen a los partidos políticos, y
 
 g) Un órgano encargado de la educación y capacitación cívica de los militantes y dirigentes.
 
 2\. Los partidos políticos nacionales deberán contar, además de los señalados en el párrafo anterior, con comités o equivalentes en las entidades federativas con facultades ejecutivas.
+
+3\. En dichos órganos internos se garantizará el principio de paridad de género.
+
+*Numeral adicionado DOF 13-04-2020*
 
 ### CAPÍTULO V · De los Procesos de Integración de Órganos Internos y de Selección de Candidatos
 
@@ -765,7 +861,9 @@ b) El órgano colegiado a que se refiere el inciso d) del párrafo 1 del artícu
 
 I. Registrará a los precandidatos o candidatos y dictaminará sobre su elegibilidad, y
 
-II. Garantizará la imparcialidad, equidad, transparencia y legalidad de las etapas del proceso.
+II. Garantizará la imparcialidad, igualdad, equidad, transparencia, paridad y legalidad de las etapas del proceso.
+
+*Fracción reformada DOF 13-04-2020*
 
 #### Artículo 45.
 
@@ -797,7 +895,9 @@ h) El Instituto únicamente podrá rechazar la solicitud si existe imposibilidad
 
 1\. Los partidos políticos establecerán procedimientos de justicia intrapartidaria que incluyan mecanismos alternativos de solución de controversias.
 
-2\. El órgano de decisión colegiado previsto en el artículo 43, inciso e) de esta Ley, deberá estar integrado de manera previa a la sustanciación del procedimiento, por un número impar de miembros; será el órgano responsable de impartir justicia interna y deberá conducirse con independencia, imparcialidad y legalidad, así como con respeto a los plazos que establezcan los estatutos de los partidos políticos.
+2\. El órgano de decisión colegiado previsto en el artículo 43, inciso e) de esta Ley, deberá estar integrado de manera previa a la sustanciación del procedimiento, por un número impar de integrantes; será el órgano responsable de impartir justicia interna y deberá conducirse con independencia, imparcialidad y legalidad, así mismo deberá sustanciar cualquier procedimiento con perspectiva de género, y el respeto a los plazos que establezcan los estatutos de los partidos políticos.
+
+*Numeral reformado DOF 13-04-2020*
 
 3\. Los estatutos de los partidos políticos establecerán medios alternativos de solución de controversias sobre asuntos internos, para lo cual deberán prever los supuestos en los que serán procedentes, la sujeción voluntaria, los plazos y las formalidades del procedimiento.
 
@@ -813,7 +913,9 @@ h) El Instituto únicamente podrá rechazar la solicitud si existe imposibilidad
 
 1\. El sistema de justicia interna de los partidos políticos deberá tener las siguientes características:
 
-a) Tener una sola instancia de resolución de conflictos internos a efecto de que las resoluciones se emitan de manera pronta y expedita;
+a) Tener una sola instancia de resolución de conflictos internos a efecto de que las resoluciones se emitan de manera pronta y expedita, aplicando la perspectiva de género y garantizando el acceso a la justicia;
+
+*Inciso reformado DOF 13-04-2020*
 
 b) Establecer plazos ciertos para la interposición, sustanciación y resolución de los medios de justicia interna;
 
@@ -1209,9 +1311,17 @@ b) La elaboración, publicación y distribución de libros, revistas, folletos o
 
 c) La organización de mesas de trabajo, conferencias, talleres, eventos y proyecciones que permitan difundir temas relacionados con el desarrollo de la mujer en su incorporación a la vida política;
 
-d) La realización de propaganda y publicidad relacionada con la ejecución y desarrollo de las acciones en la materia, y
+d) La creación o fortalecimiento de mecanismos para prevenir, atender, sancionar y erradicar la violencia política contra las mujeres en razón de género;
 
-e) Todo gasto necesario para la organización y difusión de las acciones referidas.
+*Inciso adicionado DOF 13-04-2020*
+
+e) La realización de propaganda y publicidad relacionada con la ejecución y desarrollo de las acciones en la materia, y
+
+*Inciso recorrido DOF 13-04-2020*
+
+f) Todo gasto necesario para la organización y difusión de las acciones referidas.
+
+*Inciso recorrido DOF 13-04-2020*
 
 #### Artículo 74.
 
@@ -1685,7 +1795,7 @@ México, D.F., a 15 de mayo de 2014.- Sen. Raúl Cervantes Andrade, Presidente.-
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintidós de mayo de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
 
-PUNTOS RESOLUTIVOS DE SENTENCIA DE LA SCJN
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
 
 SENTENCIA de nueve de septiembre de dos mil catorce, dictada en la Acción de Inconstitucionalidad 22/2014 y sus acumuladas 26/2014, 28/2014 y 30/2014, promovidas por los partidos políticos Movimiento Ciudadano, del Trabajo y de la Revolución Democrática, en contra del Congreso de la Unión y del Presidente de la República.
 
@@ -1880,3 +1990,21 @@ Firman los señores Ministro Presidente y Ministra Ponente, con el Secretario Ge
 El Ministro Presidente: Juan N. Silva Meza.- Rúbrica.- La Ministra Ponente: Ministra Margarita Beatriz Luna Ramos.- Rúbrica.- El Secretario General de Acuerdos: Rafael Coello Cetina.- Rúbrica.
 
 EL LICENCIADO RAFAEL COELLO CETINA, SECRETARIO GENERAL DE ACUERDOS DE LA SUPREMA CORTE DE JUSTICIA DE LA NACIÓN, CERTIFICA: Que esta fotocopia constante de ciento ochenta y cuatro fojas útiles, concuerda fiel y exactamente con la sentencia de nueve de septiembre dos mil catorce, dictada por el Tribunal Pleno en la acción de inconstitucionalidad 22/2014 y sus acumuladas, 26/2014, 28/2014 y 30/2014. Se certifica con la finalidad de que se publique en el Diario Oficial de la Federación.- México, Distrito Federal, a veinticinco de junio de dos mil quince.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Acceso de las Mujeres a una Vida Libre de Violencia, de la Ley General de Instituciones y Procedimientos Electorales, de la Ley General del Sistema de Medios de Impugnación en Materia Electoral, de la Ley General de Partidos Políticos, de la Ley General en Materia de Delitos Electorales, de la Ley Orgánica de la Fiscalía General de la República, de la Ley Orgánica del Poder Judicial de la Federación y de la Ley General de Responsabilidades Administrativas.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Cuarto.-** Se reforman el numeral 1 del artículo 2; los numerales 3 y 4 del artículo 3; el inciso e) del numeral 1 del artículo 23; los incisos e) y actual s) del numeral 1 del artículo 25; los incisos c) y actual d) del numeral 1 del artículo 38; los actuales incisos f), h) y j) del numeral 1 del artículo 39; el inciso e) del numeral 1 del artículo 43; la fracción II del inciso b) del numeral 1 del artículo 44; el numeral 2 del artículo 46 y el inciso a) del numeral 1 del artículo 48 y se adicionan un segundo párrafo al numeral 4 del artículo 3; un inciso g), recorriéndose en su orden los actuales incisos g), h), i), j) y k) para quedar como incisos h), i), j), k) y l) respectivamente, al numeral 1 del artículo 4; los incisos s), t) y u) recorriéndose en su orden el actual inciso s) para quedar como inciso v), un inciso w), recorriéndose en su orden los actuales incisos t) y u) para quedar como incisos x) e y), al numeral 1 del artículo 25; los incisos f) y g) al numeral 1 del artículo 37; los incisos d) y e), recorriéndose en su orden el actual inciso d) para quedar como inciso f), al numeral 1 del artículo 38; los incisos f) y g), recorriéndose en su orden los actuales incisos f), g), h), i), j) y k) para quedar como incisos h), i), j), k), l) y m) respectivamente, al numeral 1 del artículo 39; un numeral 3 al artículo 43 y un inciso d), recorriéndose en su orden los actuales incisos d) y e) para quedar como incisos e) y f) respectivamente, al numeral 1 del artículo 73 de la Ley General de Partidos Políticos, para quedar como sigue:
+
+……….
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las obligaciones que en su caso se generen con motivo de la entrada en vigor del presente Decreto se sujetarán al marco normativo aplicable a las dependencias y entidades competentes, así como a la disponibilidad presupuestaria de cada una de ellas para el ejercicio fiscal que corresponda, por lo que bajo ningún supuesto se autorizarán recursos adicionales para tales efectos.
+
+Ciudad de México, a 18 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 10 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
