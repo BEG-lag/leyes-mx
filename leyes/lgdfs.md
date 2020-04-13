@@ -3,21 +3,23 @@ title: Ley General de Desarrollo Forestal Sustentable
 abbreviation: LGDFS
 slug: lgdfs
 published_dof: 2018-06-05
-last_reform_dof: null
+last_reform_dof: 2020-04-13
 articles: 163
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_050618.doc
-archived: https://web.archive.org/web/20191113023425/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGDFS_050618.doc
-source_sha256: de29fd235933017a72e85115d12a825a3b54948507a4ba37675c7399b863c7a5
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc
+archived: https://web.archive.org/web/20210422194532/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc
+source_sha256: 58592f2d1035c51f20446c2bf7a9ed42474a7accb0f8d534e00d400f6b47356d
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdfs.htm
 history_since: 2018-06-05
 ---
 
 # LEY GENERAL DE DESARROLLO FORESTAL SUSTENTABLE
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 5 de junio de 2018
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 5 de junio de 2018
+Última reforma publicada 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -191,7 +193,13 @@ IV. Áreas de Protección Forestal: Comprende los espacios forestales o boscosos
 
 V. Auditoría Técnica Preventiva: La evaluación que realiza el personal autorizado para promover e inducir el cumplimiento de lo establecido en los programas de manejo, estudios técnicos en ejecución y demás actos previstos en la Ley y otras disposiciones legales aplicables, respecto al aprovechamiento forestal;
 
-VI. Cambio de uso del suelo en terreno forestal: La remoción total o parcial de la vegetación de los terrenos forestales para destinarlos a actividades no forestales;
+V Bis. Bosque: Ecosistema forestal principalmente ubicado en zonas de clima templado en el que predominan especies leñosas perennes que se desarrollan de forma espontánea y que cuentan con las características para ser considerados terrenos forestales arbolados de acuerdo con esta Ley;
+
+*Fracción adicionada DOF 13-04-2020*
+
+VI. Cambio de uso del suelo en terreno forestal: La remoción total o parcial de la vegetación forestal de los terrenos forestales arbolados o de otros terrenos forestales para destinarlos o inducirlos a actividades no forestales;
+
+*Fracción reformada DOF 13-04-2020*
 
 VII. Capacidad de carga: Estimación de la tolerancia de un ecosistema al uso de sus componentes, tal que no rebase su capacidad de recuperarse en el corto plazo sin la aplicación de medidas de restauración o recuperación para restablecer el equilibrio ecológico;
 
@@ -215,15 +223,27 @@ XVI. Cuenca Hidrográfica: Superficie geográfica delimitada por la parte más a
 
 XVII. Cultura forestal: Son los conocimientos científicos y tradicionales, técnicas, hábitos y valores sobre el cuidado, manejo y aprovechamiento sustentable de los recursos forestales;
 
-XVIII. Deforestación: Pérdida de la vegetación forestal en forma permanente, por causas inducidas o naturales;
+XVIII. Deforestación de terrenos forestales arbolados: La conversión de terrenos forestales arbolados a otro tipo de uso de la tierra, por causas inducidas o naturales, o bien, la reducción permanente de la cobertura de copa por debajo del umbral del diez por ciento;
 
-XIX. Degradación: Proceso de disminución de la capacidad de los suelos y ecosistemas forestales para brindar servicios ambientales, así como de su capacidad productiva;
+*Fracción reformada DOF 13-04-2020*
+
+XIX. Degradación forestal: Proceso de disminución de la capacidad de los terrenos forestales en uno o varios de sus componentes para brindar servicios ambientales, así como la pérdida o reducción de su capacidad productiva;
+
+*Fracción reformada DOF 13-04-2020*
+
+XIX Bis. Degradación de terrenos forestales arbolados: Reducción de la biomasa arriba del suelo en terrenos forestales arbolados sin que cause una reducción de la cobertura de copa por debajo del umbral mínimo del diez por ciento;
+
+*Fracción adicionada DOF 13-04-2020*
 
 XX. Depósito por Compensación Ambiental: Es el monto económico que deposita el promovente de cambio de uso de suelo en terrenos forestales, para obtener la autorización;
 
 XXI. Desarrollo Forestal Sustentable: Proceso evaluable y medible mediante criterios e indicadores de carácter ambiental, silvícola, económico y social que tienda a alcanzar una productividad óptima y sostenida de los recursos forestales sin comprometer el rendimiento, equilibrio e integridad de los ecosistemas forestales, que mejore el ingreso y la calidad de vida de las personas que participan en la actividad forestal y promueva la generación de valor agregado en las regiones forestales, diversificando las alternativas productivas y creando fuentes de empleo en el sector;
 
 XXII. Desertificación: La pérdida de la capacidad productiva de las tierras, en cualquier ecosistema;
+
+XXII Bis. Pérdida de vegetación forestal: La conversión de terrenos forestales por causas inducidas o naturales a otro tipo de uso de la tierra, o la reducción de la cobertura de vegetación forestal;
+
+*Fracción adicionada DOF 13-04-2020*
 
 XXIII. Ecosistema Forestal: La unidad funcional básica de interacción de los recursos forestales entre sí y de éstos con el ambiente, en un espacio y tiempo determinados;
 
@@ -256,6 +276,10 @@ XXXVI. Manejo forestal sustentable: Es el proceso que comprende el conjunto de a
 XXXVII. Materias primas forestales: Los productos del aprovechamiento de los recursos forestales que no han sufrido procesos de transformación;
 
 XXXVIII. Ordenación forestal: La organización económica de un área forestal tomando en cuenta sus características silvícolas, que implica la división espacial y temporal de las actividades del manejo forestal;
+
+XXXVIII Bis. Otros terrenos forestales: Terrenos cubiertos de vegetación forestal que no reúnen las características para ser considerados terrenos forestales arbolados;
+
+*Fracción adicionada DOF 13-04-2020*
 
 XXXIX. Plaga Forestal: Forma de vida vegetal o animal o agente patogénico, dañino o potencialmente dañino para los recursos forestales;
 
@@ -301,6 +325,10 @@ LIX. Sanidad forestal: Normas, lineamientos, medidas y procedimientos para la ev
 
 LX. Secretaría: La Secretaría de Medio Ambiente y Recursos Naturales;
 
+LX Bis. Selva: Ecosistema forestal de clima tropical en el que predominan especies leñosas perennes que se desarrollan en forma espontánea, excluyendo los acahuales y guamiles y que cuentan con las características para ser considerados terrenos forestales arbolados de acuerdo con esta Ley. En esta categoría se incluyen a todos los tipos de selva, manglar y palmar, de la clasificación del Instituto Nacional de Estadística y Geografía;
+
+*Fracción adicionada DOF 13-04-2020*
+
 LXI. Servicios ambientales: Beneficios que brindan los ecosistemas forestales de manera natural o por medio del manejo forestal sustentable, que pueden ser servicios de provisión, de regulación, de soporte o culturales, y que son necesarios para la supervivencia del sistema natural y biológico en su conjunto, y que proporcionan beneficios al ser humano;
 
 LXII. Servicios forestales: Las actividades realizadas para ordenar, cultivar, proteger, conservar, restaurar y aprovechar los recursos y servicios ambientales de un ecosistema forestal, así como la asesoría y capacitación a los propietarios o poseedores de recursos forestales para su gestión; la asesoría y acompañamiento en el desarrollo de empresas y redes de agregación de valor, organización, administración y todas aquellas materias necesarias para el desarrollo integral del manejo forestal y el desarrollo sustentable de los territorios forestales;
@@ -319,13 +347,23 @@ LXVIII. Sistema Nacional de Mejoramiento Genético Forestal: Es el instrumento d
 
 LXIX. Suelo Forestal: Cuerpo natural que ocurre sobre la superficie de la corteza terrestre, compuesto de material mineral y orgánico, líquidos y gases, que presenta horizontes o capas y que es capaz de soportar vida; que han evolucionado bajo una cubierta forestal y que presentan características que les confirió la vegetación forestal que en él se ha desarrollado;
 
-LXX. Terreno diverso forestal: Es el que no reúne las características y atributos biológicos de las definiciones de ecosistema forestal y vegetación forestal previstas en las fracciones XXIII y LXXX del presente artículo, respectivamente;
+LXX. Terreno diverso al forestal: Es el que no reúne las características y atributos biológicos definidos para los terrenos forestales;
 
-LXXI. Terreno forestal: Es el que está cubierto por vegetación forestal y produce bienes y servicios forestales. No se considerará terreno forestal, para efectos de esta Ley, el que se localice dentro de los límites de los centros de población, en términos de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, con excepción de las áreas naturales protegidas;
+*Fracción reformada DOF 13-04-2020*
+
+LXXI. Terreno forestal: Es el que está cubierto por vegetación forestal o vegetación secundaria nativa, y produce bienes y servicios forestales;
+
+*Fracción reformada DOF 13-04-2020*
+
+LXXI Bis. Terreno forestal arbolado: Terreno forestal que se extiende por más de 1,500 metros cuadrados dotado de árboles de una altura superior a 5 metros y una cobertura de copa superior al diez por ciento, o de árboles capaces de alcanzar esta altura in situ. Incluye todos los tipos de bosques y selvas de la clasificación del Instituto Nacional de Estadística y Geografía que cumplan estas características;
+
+*Fracción adicionada DOF 13-04-2020*
 
 LXXII. Terreno preferentemente forestal: Aquel que habiendo estado cubierto por vegetación forestal y que en la actualidad no está cubierto por dicha vegetación, pero por sus condiciones de clima, suelo y topografía, cuya pendiente es mayor al 5 por ciento en una extensión superior a 38 metros de longitud y puede incorporarse al uso forestal, siempre y cuando no se encuentre bajo un uso aparente;
 
-LXXIII. Terreno temporalmente forestal: Las superficies agropecuarias que se dediquen temporalmente al cultivo forestal mediante plantaciones forestales comerciales, así como aquellos en los que se hayan realizado actividades de reforestación, pudiendo volver a su condición de terreno agropecuario al desaparecer esta actividad;
+LXXIII. Terreno temporalmente forestal: Las superficies agropecuarias que se dediquen temporalmente al cultivo forestal mediante plantaciones forestales comerciales, así como aquellos en los que se hayan realizado actividades de reforestación, pudiendo volver a su condición de terreno agropecuario al desaparecer esta actividad, así como aquéllas en las que encontrándose en periodos de descanso de la actividad agropecuaria haya surgido vegetación secundaria nativa (también llamados acahuales o guamiles);
+
+*Fracción reformada DOF 13-04-2020*
 
 LXXIV. Territorio forestal: Espacio donde existen terrenos forestales y se llevan a cabo diversas actividades económicas, sociales y culturales que interaccionan con la gestión forestal;
 
@@ -341,7 +379,9 @@ LXXIX. Uso doméstico: Es el aprovechamiento, sin propósitos comerciales, de lo
 
 LXXX. Vegetación forestal: Es el conjunto de plantas y hongos que crecen y se desarrollan en forma natural, formando bosques, selvas, zonas áridas y semiáridas, y otros ecosistemas, dando lugar al desarrollo y convivencia equilibrada de otros recursos y procesos naturales;
 
-LXXXI. Vegetación secundaria nativa: Aquella que surge de manera espontánea en selvas altas, medianas o bajas que han estado bajo uso agrícola o pecuario en zonas tropicales; en algunas zonas se les denomina acahuales;
+LXXXI. Vegetación secundaria nativa: Aquella vegetación forestal que surge de manera espontánea como proceso de sucesión o recuperación en zonas donde ha habido algún impacto natural o antropogénico;
+
+*Fracción reformada DOF 13-04-2020*
 
 LXXXII. Visita de Inspección: La supervisión que realiza el personal autorizado para verificar que el aprovechamiento, manejo, transporte, almacenamiento y transformación de recursos forestales, se ajuste a la ley y demás disposiciones jurídicas aplicables;
 
@@ -2330,3 +2370,21 @@ Asimismo, las Entidades Federativas darán cumplimiento a las obligaciones estab
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Verónica Bermúdez Torres, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a cinco de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas fracciones del artículo 7 de la Ley General de Desarrollo Forestal Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Único.-** Se reforman las fracciones VI, XVIII, XIX, LXX, LXXI, LXXIII y LXXXI, y se adicionan las fracciones V Bis, XIX Bis, XXII Bis, XXXVIII Bis, LX Bis y LXXI Bis del artículo 7 de la Ley General de Desarrollo Forestal Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de febrero de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
