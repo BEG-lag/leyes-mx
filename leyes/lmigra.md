@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2019-07-03
+last_reform_dof: 2020-04-13
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_030719.doc
-archived: https://web.archive.org/web/20190728013817/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_030719.doc
-source_sha256: 675251a9de1388530f84c1e49e8c7e88bb3001d624d45d0671b4b251926d142d
-retrieved: 2019-07-28
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_130420.doc
+archived: https://web.archive.org/web/20200720020836/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_130420.doc
+source_sha256: 098410923f9d1441ec3d85182632362a92b09ca5ac16eca28fa23274f8615337
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada 03-07-2019
+Última reforma publicada 13-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1001,7 +1001,11 @@ La orden por la que se disponga la verificación migratoria deberá ser expedida
 
 #### Artículo 93.
 
-El Instituto recibirá y atenderá las denuncias formuladas en contra de extranjeros por la presunta comisión de delitos, las cuales deberá turnar en forma inmediata a la autoridad competente.
+El Instituto solicitará información al Ministerio Público sobre las denuncias formuladas en contra de los extranjeros por la presunta comisión de los delitos, solo para efectos de control, verificación o revisión migratoria.
+
+Cuando los particulares presenten denuncias ante él, deberá informar a los particulares que no es la autoridad competente para conocer y enviará de forma inmediata al particular ante la autoridad competente para que presente la denuncia correspondiente.
+
+*Artículo reformado DOF 13-04-2020*
 
 #### Artículo 94.
 
@@ -1822,3 +1826,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 3 de abril de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de julio de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 93 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 13 de abril de 2020*
+
+**Artículo Único.-** Se reforma el artículo 93 de la Ley de Migración, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 27 de febrero de 2020.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
