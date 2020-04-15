@@ -3,12 +3,12 @@ title: Ley de Ascensos y Recompensas del Ejército, Fuerza Aérea y Guardia Naci
 abbreviation: LAREFAM
 slug: larefam
 published_dof: 2003-10-30
-last_reform_dof: 2017-01-27
+last_reform_dof: 2020-04-15
 articles: 78
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/22_270117.doc
-archived: https://web.archive.org/web/20181105064245/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_270117.doc
-source_sha256: df7aa24add82bc7a723f21c36c5c6d2d1f91c917983475a8984ccadbb546ef1c
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/22_150420.doc
+archived: https://web.archive.org/web/20200720020356/http://www.diputados.gob.mx:80/LeyesBiblio/doc/22_150420.doc
+source_sha256: ccbc3105c4599f1d9285993826425e040c21d6037ffd39f12a7985a672ab995d
+retrieved: 2020-07-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/larefam.htm
 history_since: 2003-10-30
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 30 de octubre de 2
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 27-01-2017
+Última reforma publicada DOF 15-04-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -263,55 +263,71 @@ c. Los que hayan obtenido su grado conforme a la fracción III del artículo 9 d
 
 B. Los Tenientes:
 
-a. De Arma, tres años como mínimo en cualquiera de las situaciones siguientes:
+a. De arma, en cualquiera de las situaciones siguientes:
 
 1\. Encuadrados en las unidades del Ejército y en las unidades de vuelo de la Fuerza Aérea;
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior; homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
 
-4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento.
+4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
-El resto del tiempo, en su caso, en otras actividades militares propias de su especialidad.
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
 
-b. De Servicio, tres años como mínimo en cualquiera de las situaciones siguientes:
+6\. En otras actividades militares propias de su especialidad.
+
+*Inciso con numerales reformado DOF 15-04-2020*
+
+b. De Servicio, en cualquiera de las situaciones· siguientes:
 
 1\. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior; homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
 
-4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento.
+4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
-El resto del tiempo, en su caso, en otras actividades militares propias de su especialidad.
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+6\. En otras actividades militares propias de su especialidad.
+
+*Inciso con numerales reformado DOF 15-04-2020*
 
 C. Los Capitanes:
 
-a. De Arma, dos años como mínimo en cualquiera de las situaciones siguientes:
+a. De Arma, en cualquiera de las situaciones siguientes:
 
 1\. Encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea;
 
 2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior, homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
 
-4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento.
+4\. Como Oficiales en instrucción en cursos de aplicación, superiores o de perfeccionamiento;
 
-El resto del tiempo, en su caso, en otras actividades militares propias de su especialidad.
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
 
-b. De Servicio, dos años como mínimo en cualquiera de las situaciones siguientes:
+6\. En otras actividades militares propias de su especialidad.
 
-1\. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
+*Inciso con numerales reformado DOF 15-04-2020*
 
-2\. En unidades orgánicas de los establecimientos de educación militar;
+b. De servicio, en cualquiera de las situaciones siguientes:
 
-3\. Como profesores o instructores encuadrados en los establecimientos de que trata la fracción anterior, homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+1\. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
 
-4\. Como Oficiales en instrucción en los cursos de aplicación, superiores o de perfeccionamiento.
+2\. En unidades orgánicas de los establecimientos de Educación Militar;
 
-El resto del tiempo, en su caso, en otras actividades militares propias de su especialidad.
+3\. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
+
+4\. Como Oficiales en instrucción en los cursos de aplicación, superiores o de perfeccionamiento;
+
+5\. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+6\. En otras actividades militares propias de su especialidad.
+
+*Inciso con numerales reformado DOF 15-04-2020*
 
 IV. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
 
@@ -357,29 +373,37 @@ II. Tener como mínimo cuatro años de antigüedad en el grado;
 
 III. Haber prestado sus servicios en ese grado en la forma siguiente:
 
-A. De Arma, dos años como mínimo en cualquiera de las situaciones siguientes:
+A. De Arma, en cualquiera de las situaciones siguientes:
 
 a. Encuadrados en las unidades del Ejército o en las unidades de vuelo de la Fuerza Aérea;
 
 b. En las unidades Orgánicas de los Establecimientos de Educación Militar;
 
-c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior, homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
 
-d. Como Jefe en instrucción en los cursos superiores o de perfeccionamiento.
+d. Como Jefe en instrucción en los cursos superiores o de perfeccionamiento;
 
-El resto del tiempo, en su caso, en actividades militares propias de su especialidad.
+e. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
 
-B. De Servicio, dos años como mínimo en cualquiera de las situaciones siguientes:
+f. En otras actividades militares propias de su especialidad.
+
+*Apartado con incisos reformado DOF 15-04-2020*
+
+B. De servicio, en cualquiera de las situaciones siguientes:
 
 a. En los servicios orgánicos de las unidades del Ejército, de las unidades de vuelo de la Fuerza Aérea o en unidades de sus servicios no encuadradas. En los servicios en los que no existan unidades organizadas, desempeñando actividades militares propias de su especialidad;
 
-b. En unidades orgánicas de los establecimientos de educación Militar;
+b. En las unidades orgánicas de los establecimientos de educación Militar;
 
-c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior, homologándoseles el tiempo de servicios en esta situación como tiempo en unidades del Ejército y unidades de vuelo de la Fuerza Aérea en una sola ocasión, ya sea en un mismo grado o entre dos grados consecutivos, y
+c. Como profesores o instructores, encuadrados en los establecimientos de que trata la fracción anterior;
 
-d. Como Jefes en instrucción en los cursos superiores o de perfeccionamiento.
+d. Como Jefes en instrucción en los cursos superiores o de perfeccionamiento;
 
-El resto del tiempo, en su caso, en actividades militares propias de su especialidad.
+e. En actividades contenidas en el Capítulo VII de la Carta de la Organización de las Naciones Unidas, y
+
+f. En actividades militares propias de su especialidad.
+
+*Apartado con incisos reformado DOF 15-04-2020*
 
 IV. Tener buena salud y estar capacitado físicamente para el desempeño de las funciones propias del grado inmediato superior;
 
@@ -395,7 +419,9 @@ En los servicios en que no existan Escuelas de Formación de Oficiales y Clases,
 
 #### ARTÍCULO 22.
 
-Los Tenientes, Capitanes y Mayores de las Armas que sean designados ayudantes del Presidente de la República, del Secretario y demás funcionarios de la Secretaría; así como los encuadrados en los Estados Mayores y en los Cuarteles Generales de las Grandes Unidades, tendrán derecho a participar en concursos de selección para el ascenso, computándoseles el tiempo que duren en esa situación, para los mismos efectos que establecen los artículos 18, fracción III, apartado B y C, y 20 fracción III, apartado A de esta Ley, en una sola ocasión ya sea en un mismo grado o entre dos grados consecutivos, siempre que reúnan los demás requisitos señalados en dichos preceptos.
+Los Tenientes, Capitanes y Mayores de las Armas o Servicios que sean designados ayudantes del Presidente de la República, del Secretario y demás funcionarios de la Secretaría; así como los encuadrados en los Estados Mayores, Cuarteles Generales, escalones sanitarios de diferente tipo, así como en los diversos organismos del Ejército y Fuerza Aérea Mexicanos, tendrán derecho a participar en concursos de selección para el ascenso, computándoseles el tiempo que duren en esa situación, para los mismos efectos que establecen los artículos 18, fracción II, y 20, fracción II de esta Ley, siempre que reúnan los demás requisitos señalados en dichos preceptos.
+
+*Artículo reformado DOF 15-04-2020*
 
 #### ARTÍCULO 23.
 
@@ -952,3 +978,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Raúl Domínguez Rex, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinticuatro de enero de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 15 de abril de 2020*
+
+**Artículo Único.-** Se reforman los artículos 18, fracción III, apartados B, incisos a y b, y C, incisos a y b; 20, fracción III, apartados A y B, y 22 de la Ley de Ascensos y Recompensas del Ejército y Fuerza Aérea Mexicanos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas las disposiciones que se opongan a lo previsto en el presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto, se realizarán con cargo al presupuesto autorizado para la Secretaría de la Defensa Nacional, con movimientos compensados, por lo que no incrementará su presupuesto regularizable y no se autorizarán recursos adicionales para el ejercicio fiscal de que se trate.
+
+Ciudad de México, a 12 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
