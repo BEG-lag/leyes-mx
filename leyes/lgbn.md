@@ -3,12 +3,12 @@ title: Ley General de Bienes Nacionales
 abbreviation: LGBN
 slug: lgbn
 published_dof: 2004-05-20
-last_reform_dof: 2018-01-19
-articles: 157
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_190118.doc
-archived: https://web.archive.org/web/20181105064516/http://www.diputados.gob.mx:80/LeyesBiblio/doc/267_190118.doc
-source_sha256: 9b00f00156ebf079a18be2ab33e574b51e9d634758b9ae7263621d2ba9556bb2
-retrieved: 2018-11-05
+last_reform_dof: 2020-10-21
+articles: 158
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/267_211020.doc
+archived: https://web.archive.org/web/20210422201227/http://www.diputados.gob.mx/LeyesBiblio/doc/267_211020.doc
+source_sha256: 701e9d9bef532828e7c7070e0b69dac7f778c97367d2855bec92bce04be2613e
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgbn.htm
 history_since: 2004-05-20
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 20 de mayo de 2004
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 21-10-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -200,6 +200,10 @@ XIV.- Los demás bienes considerados de uso común por otras leyes que regulen b
 Todos los habitantes de la República pueden usar los bienes de uso común, sin más restricciones que las establecidas por las leyes y reglamentos administrativos.
 
 Para aprovechamientos especiales sobre los bienes de uso común, se requiere concesión, autorización o permiso otorgados con las condiciones y requisitos que establezcan las leyes.
+
+El acceso a las playas marítimas y la zona federal marítimo terrestre contigua a ellas no podrá ser inhibido, restringido, obstaculizado ni condicionado salvo en los casos que establezca el reglamento.
+
+*Párrafo adicionado DOF 21-10-2020*
 
 ##### ARTÍCULO 9.
 
@@ -1693,6 +1697,10 @@ La zona federal marítimo terrestre y los terrenos ganados al mar no podrán ser
 
 Los concesionarios y permisionarios que aprovechen y exploten la zona federal marítimo terrestre, pagarán los derechos correspondientes, conforme a lo dispuesto en la legislación fiscal aplicable.
 
+En el caso de que no existan vías públicas o accesos desde la vía pública, los propietarios de terrenos colindantes con la zona federal marítimo terrestre deberán permitir el libre acceso a la misma, así como a las playas marítimas, a través de los accesos que para el efecto convenga la Secretaría de Medio Ambiente y Recursos Naturales con los propietarios, mediando compensación en los términos que fije el reglamento. Dichos accesos serán considerados servidumbre, en términos de la fracción VIII del artículo 143 de esta Ley.
+
+*Párrafo adicionado DOF 21-10-2020*
+
 ## TÍTULO QUINTO · DE LOS BIENES MUEBLES DE LA ADMINISTRACIÓN PÚBLICA FEDERAL
 
 ### CAPÍTULO ÚNICO
@@ -1967,6 +1975,14 @@ Quienes realicen el uso o aprovechamiento de la zona federal marítimo terrestre
 
 *Artículo adicionado DOF 07-06-2013*
 
+##### ARTÍCULO 154.
+
+Se sancionará con multa de entre tres mil y hasta doce mil veces la Unidad de Medida y Actualización vigente a los propietarios de terrenos colindantes con la zona federal marítimo terrestre o los titulares de concesiones, permisos, autorizaciones y acuerdos de destino respecto del aprovechamiento de la zona federal marítimo terrestre que por cualquier medio o acto impidan, inhiban, restrinjan, obstaculicen o condicionen el acceso a la zona federal marítimo terrestre y a las playas marítimas.
+
+Para el caso de titulares de concesiones, permisos, autorizaciones y acuerdos de destino respecto del aprovechamiento de la zona federal marítimo terrestre, en caso de reincidencia, además de la sanción señalada en el párrafo anterior, se revocará la concesión, autorización o permiso, observando en lo conducente, lo dispuesto en el artículo 18 de esta Ley.
+
+*Artículo adicionado DOF 21-10-2020*
+
 ## TRANSITORIOS
 
 **PRIMERO.-** La presente Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
@@ -2176,3 +2192,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley General de Bienes Nacionales, para garantizar el libre acceso y tránsito en las playas.
+
+*Publicado en el Diario Oficial de la Federación el 21 de octubre de 2020*
+
+**Artículo Único.** Se adiciona un párrafo tercero al artículo 8; un párrafo segundo al artículo 127, y un artículo 154 a la Ley General de Bienes Nacionales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 29 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de octubre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
