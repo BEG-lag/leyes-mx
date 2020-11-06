@@ -3,12 +3,12 @@ title: Ley General de Víctimas
 abbreviation: LGV
 slug: lgv
 published_dof: 2013-01-09
-last_reform_dof: 2017-01-03
+last_reform_dof: 2020-11-06
 articles: 203
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV_030117.doc
-archived: https://web.archive.org/web/20181105070135/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGV_030117.doc
-source_sha256: bdc805dbd5042a69f9df560887ee9f30a15cab4f3c6666c0dbd00a4b19320c6f
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGV_061120.doc
+archived: https://web.archive.org/web/20210422174734/http://www.diputados.gob.mx/LeyesBiblio/doc/LGV_061120.doc
+source_sha256: 511ce3f3a0e77d253a162a676e9578578877a5326f005962806a308411cd2023
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgv.htm
 history_since: 2013-01-09
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 9 de enero de 2013
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 03-01-2017
+Última reforma publicada DOF 06-11-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Congreso de la Unión.
 
@@ -227,7 +227,9 @@ VII. Delito: Acto u omisión que sancionan las leyes penales;
 
 *Fracción reformada DOF 03-05-2013*
 
-VIII. Fondo: Fondo de Ayuda, Asistencia y Reparación Integral;
+VIII. Se deroga.
+
+*Fracción derogada DOF 06-11-2020*
 
 IX. Fondo estatal: El fondo de ayuda, asistencia y reparación integral en cada entidad federativa;
 
@@ -253,9 +255,9 @@ XIV. Procedimiento: Procedimientos seguidos ante autoridades judiciales o admini
 
 *Fracción reformada DOF 03-05-2013, 03-01-2017*
 
-XV. Recursos de Ayuda: Gastos de ayuda inmediata, ayuda, asistencia, atención y rehabilitación previstos en los títulos segundo, tercero y cuarto de la Ley, con cargo al Fondo o a los Fondos estatales, según corresponda;
+XV. Recursos de Ayuda: Gastos de ayuda inmediata, ayuda, asistencia, atención y rehabilitación previstos en los títulos segundo, tercero y cuarto de la Ley, que corresponda cubrir a la Federación o a las entidades federativas, en el ámbito de sus respectivas competencias;
 
-*Fracción reformada DOF 03-05-2013, 03-01-2017*
+*Fracción reformada DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 XVI. Registro: Registro Nacional de Víctimas, que incluye el registro federal y los registros de las entidades federativas;
 
@@ -377,9 +379,9 @@ XXXV. La protección de las víctimas del delito de secuestro, desaparición for
 
 *Fracción adicionada DOF 03-01-2017*
 
-XXXVI. Tener acceso ágil, eficaz y transparente a los fondos de ayuda federal y estatales en términos de esta Ley, y
+XXXVI. Tener acceso ágil, eficaz y transparente a los Recursos de Ayuda y Fondos Estatales en términos de esta Ley, y
 
-*Fracción adicionada DOF 03-01-2017*
+*Fracción adicionada DOF 03-01-2017. Reformada DOF 06-11-2020*
 
 XXXVII. Los demás señalados por la Constitución, los Tratados Internacionales, esta Ley y cualquier otra disposición en la materia o legislación especial.
 
@@ -413,17 +415,17 @@ La Comisión Ejecutiva, así como las Comisiones de víctimas de las entidades f
 
 *Párrafo adicionado DOF 03-01-2017*
 
-En casos urgentes, de extrema necesidad o aquellos en que las instituciones de carácter público no cuenten con la capacidad de brindar la atención que requiere, la Comisión Ejecutiva o Comisiones de víctimas podrán autorizar que la víctima acuda a una institución de carácter privado con cargo al Fondo o al Fondo Estatal, según corresponda.
+En casos urgentes, de extrema necesidad o aquellos en que las instituciones de carácter público no cuenten con la capacidad de brindar la atención que requiere, la Comisión Ejecutiva o Comisiones de víctimas podrán autorizar que la víctima acuda a una institución de carácter privado con cargo a los Recursos de Ayuda o al Fondo Estatal, según corresponda.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
-La Comisión Ejecutiva, así como las Comisiones de víctimas, en el ámbito de sus competencias, deberán otorgar, con cargo al Fondo o del Fondo Estatal que corresponda, los Recursos de Ayuda que requiera la víctima para garantizar que supere las condiciones de necesidad que tengan relación con el hecho victimizante. La Comisión Ejecutiva o las Comisiones de víctimas requerirán a la víctima en un plazo de treinta días, los comprobantes del gasto que se hayan generado con motivo del otorgamiento de dichas medidas, de conformidad con los criterios de comprobación a los que hace referencia el párrafo segundo del artículo 136 de la Ley.
+La Comisión Ejecutiva, así como las Comisiones de víctimas, en el ámbito de sus competencias, deberán otorgar, con cargo al presupuesto autorizado de la Comisión Ejecutiva o del Fondo Estatal que corresponda, los Recursos de Ayuda que requiera la víctima para garantizar que supere las condiciones de necesidad que tengan relación con el hecho víctimizante. La Comisión Ejecutiva o las Comisiones de víctimas requerirán a la víctima en un plazo de treinta días, los comprobantes del gasto que se hayan generado con motivo del otorgamiento de dichas medidas, de conformidad con los criterios de comprobación a los que hace referencia el párrafo segundo del artículo 136 de la Ley.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
-La Comisión Ejecutiva deberá cubrir, con cargo al Fondo, medidas de ayuda inmediata cuando la Comisión Estatal lo solicite por escrito en caso de no contar con disponibilidad de recursos, y se comprometa a resarcirlos en términos de lo previsto en la fracción XVII del artículo 81 de la Ley.
+La Comisión Ejecutiva deberá cubrir medidas de ayuda inmediata de acuerdo con su disponibilidad presupuestaria cuando la Comisión Estatal lo solicite por escrito en caso de no contar con disponibilidad de recursos, y se comprometa a resarcirlos en términos de lo previsto en la fracción XVII del artículo 81 de la Ley.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -491,9 +493,9 @@ XII. A que se les notifique toda resolución que pueda afectar sus derechos y a 
 
 XIII. En los casos que impliquen graves violaciones a los derechos humanos, a solicitar la intervención de expertos independientes, a fin de que colaboren con las autoridades competentes en la investigación de los hechos y la realización de peritajes. Las organizaciones de la sociedad civil o grupos de víctimas podrán solicitar que grupos de esos expertos revisen, informen y emitan recomendaciones para lograr el acceso a la justicia y a la verdad para las víctimas.
 
-La Comisión Ejecutiva, así como las Comisiones de víctimas de las entidades federativas, podrán cubrir los gastos que se originen con motivo de la contratación de expertos independientes o peritos a que se refiere el párrafo anterior, con cargo al Fondo o al Fondo Estatal, según corresponda.
+La Comisión Ejecutiva con cargo a los recursos autorizados para tal fin, así como las Comisiones de víctimas de las entidades federativas con cargo a su Fondo Estatal, según corresponda, podrán cubrir los gastos que se originen con motivo de la contratación de expertos independientes o peritos a que se refiere el párrafo anterior.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 Sólo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia.
 
@@ -519,9 +521,9 @@ Las víctimas tienen derecho a intervenir en el proceso penal y deberán ser rec
 
 Las víctimas tienen derecho a que se les explique el alcance y trascendencia de los exámenes periciales a los que podrán someterse dependiendo de la naturaleza del caso, y en caso de aceptar su realización a ser acompañadas en todo momento por su Asesor Jurídico o la persona que consideren.
 
-La Comisión Ejecutiva, así como las Comisiones de víctimas de las entidades federativas, podrán cubrir los costos de los exámenes a que se refiere el párrafo anterior, con cargo al Fondo o al Fondo Estatal, según corresponda.
+La Comisión Ejecutiva con cargo a los recursos autorizados para tal fin, así como las Comisiones de víctimas de las entidades federativas con cargo a su Fondo Estatal, según corresponda, podrán cubrir los costos de los exámenes a que se refiere el párrafo anterior.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 Sólo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia.
 
@@ -579,9 +581,9 @@ Esta obligación, incluye la realización de las exhumaciones de cementerios, fo
 
 Los familiares de las víctimas tienen el derecho a estar presentes en las exhumaciones, por sí y/o a través de sus asesores jurídicos; a ser informadas sobre los protocolos y procedimientos que serán aplicados; y a designar peritos independientes, acreditados ante organismo nacional o internacional de protección a los derechos humanos, que contribuyan al mejor desarrollo de las mismas.
 
-La Comisión Ejecutiva, así como las Comisiones de víctimas de las entidades federativas, podrán cubrir los costos de los exámenes a que se refiere el párrafo anterior, con cargo al Fondo o al Fondo Estatal, según corresponda. Sólo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia.
+La Comisión Ejecutiva con cargo a los recursos autorizados para tal fin, así como las Comisiones de víctimas de las entidades federativas con cargo a su Fondo Estatal, según corresponda, podrán cubrir los costos de los exámenes a que se refiere el párrafo anterior. Sólo se podrán contratar servicios de expertos independientes o peritos internacionales, cuando no se cuente con personal nacional capacitado en la materia.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 Una vez plenamente identificados y realizadas las pruebas técnicas y científicas a las que está obligado el Estado y que han sido referidas en esta Ley, en el Código Nacional de Procedimientos Penales y la legislación aplicable, la entrega de los cuerpos u osamentas de las víctimas a sus familiares, deberá hacerse respetando plenamente su dignidad y sus tradiciones religiosas y culturales. Las autoridades competentes, a solicitud de los familiares, generarán los mecanismos necesarios para repatriar los restos de las víctimas ya identificados, de conformidad con lo que establezca el Reglamento de esta Ley.
 
@@ -673,9 +675,9 @@ VI. Para los efectos de la presente Ley, la reparación colectiva se entenderá 
 
 Las medidas colectivas que deberán implementarse tenderán al reconocimiento y dignificación de los sujetos colectivos victimizados; la reconstrucción del proyecto de vida colectivo, y el tejido social y cultural; la recuperación psicosocial de las poblaciones y grupos afectados y la promoción de la reconciliación y la cultura de la protección y promoción de los derechos humanos en las comunidades y colectivos afectados.
 
-Las medidas de reparación integral previstas en el presente artículo podrán cubrirse con cargo al Fondo o a los Fondos Estatales, según corresponda.
+Las medidas de reparación integral previstas en el presente artículo podrán cubrirse con cargo a los recursos autorizados para tal fin o a los Fondos Estatales, según corresponda.
 
-*Párrafo adicionado DOF 03-01-2017*
+*Párrafo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -837,7 +839,9 @@ III. Solicitar a alguna institución nacional medidas de seguridad o protección
 
 IV. Recibir atención especializada o de tratamiento por alguna institución nacional, pública o privada cuando así sea autorizado en términos del quinto párrafo del artículo 8 de esta Ley, para el apoyo médico, psicológico o social que requiera.
 
-En caso de que las Comisiones de víctimas no hayan cubierto los gastos, la Comisión Ejecutiva de conformidad con los lineamientos que para tal efecto emita, deberá brindar la ayuda a que se refiere el presente artículo, con cargo al Fondo.
+En caso de que las Comisiones de víctimas no hayan cubierto los gastos, la Comisión Ejecutiva de conformidad con los lineamientos que para tal efecto emita deberá brindar la ayuda a que se refiere el presente artículo sujeto a su disponibilidad presupuestaria.
+
+*Párrafo reformado DOF 06-11-2020*
 
 Las Comisiones de víctimas deberán reintegrar los gastos en términos de lo previsto en la fracción XVII del artículo 81 de la Ley.
 
@@ -1155,9 +1159,9 @@ Sólo en caso de que no se actualicen los supuestos anteriores, se estará a lo 
 
 #### Artículo 67.
 
-La Comisión Ejecutiva o las Comisiones de víctimas, según corresponda, determinarán el monto del pago de una compensación en forma subsidiaria a cargo del fondo respectivo en términos de la presente Ley y la legislación local aplicable, así como de las normas reglamentarias correspondientes, tomando en cuenta:
+La Comisión Ejecutiva con cargo a los recursos autorizados para tal fin, así como las Comisiones de víctimas de las entidades federativas con cargo a su Fondo Estatal, según corresponda, determinarán el monto del pago de una compensación en forma subsidiaria, en términos de la presente Ley y la legislación local aplicable, así como de las normas reglamentarias correspondientes, tomando en cuenta:
 
-*Párrafo reformado DOF 03-01-2017*
+*Párrafo reformado DOF 03-01-2017, 06-11-2020*
 
 a) La determinación del Ministerio Público cuando el responsable se haya sustraído de la justicia, haya muerto o desaparecido o se haga valer un criterio de oportunidad;
 
@@ -1175,7 +1179,9 @@ El monto de la compensación subsidiaria a la que se podrá obligar al Estado, e
 
 La Federación y las entidades federativas compensarán a través de las Comisiones en el ámbito de su competencia, de forma subsidiaria el daño causado a la víctima de los delitos que ameriten prisión preventiva oficiosa o en aquellos casos en que la víctima haya sufrido daño o menoscabo a su libertad, daño o menoscabo al libre desarrollo de su personalidad o si la víctima directa hubiera fallecido o sufrido un deterioro incapacitante en su integridad física o mental como consecuencia del delito, cuando así lo determine la autoridad judicial.
 
-La Comisión Ejecutiva podrá cubrir la compensación subsidiaria para asegurar su cumplimiento, con cargo al Fondo, cuando la Comisión de víctimas de la entidad federativa lo solicite por escrito en términos de lo previsto en la fracción XVII del artículo 81 de la Ley.
+La Comisión Ejecutiva podrá cubrir la compensación subsidiaria para asegurar su cumplimiento, con cargo a los recursos autorizados para tal fin, cuando la Comisión de víctimas de la entidad federativa lo solicite por escrito en términos de lo previsto en la fracción XVII del artículo 81 de la Ley.
+
+*Párrafo reformado DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013, 03-01-2017*
 
@@ -1193,15 +1199,15 @@ III. La resolución emitida por autoridad competente u organismo público de pro
 
 #### Artículo 70.
 
-La compensación subsidiaria a favor de las víctimas de delitos se cubrirá con cargo al Fondo o los Fondos Estatales, según corresponda, en términos de esta Ley y su Reglamento.
+La compensación subsidiaria a favor de las víctimas de delitos se cubrirá por la Comisión Ejecutiva con cargo a los recursos autorizados para tal fin o con cargo a los Fondos Estatales, según corresponda, en términos de esta Ley y su Reglamento.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 71.
 
-La Federación a través de la Comisión Ejecutiva o las entidades federativas, según corresponda, tendrán la obligación de exigir que el sentenciado restituya al Fondo o a los Fondos Estatales los recursos erogados por concepto de la compensación subsidiaria otorgada a la víctima por el delito que aquél cometió.
+La Federación a través de la Comisión Ejecutiva o las entidades federativas, según corresponda, tendrán la obligación de exigir que el sentenciado restituya a la Comisión Ejecutiva o a los Fondos Estatales los recursos erogados por concepto de la compensación subsidiaria otorgada a la víctima por el delito que aquél cometió.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 72.
 
@@ -1381,7 +1387,9 @@ XVI. Promover la uniformidad de criterios jurídicos;
 
 *Fracción reformada DOF 03-01-2017*
 
-XVII. Promover la celebración de convenios de coordinación entre la Comisión Ejecutiva y las Comisiones de víctimas para establecer las reglas de reintegración de los recursos erogados por la Comisión Ejecutiva a través del Fondo, ya sea por conceptos de Recursos de Ayuda o de compensación subsidiaria. Dichos convenios garantizarán los criterios de transparencia, oportunidad, eficiencia y rendición de cuentas y deberán contener como mínimo:
+XVII. Promover la celebración de convenios de coordinación entre la Comisión Ejecutiva y las Comisiones de víctimas para establecer las reglas de reintegración de los recursos erogados por la Comisión Ejecutiva, ya sea por conceptos de Recursos de Ayuda o de compensación subsidiaria. Dichos convenios garantizarán los criterios de transparencia, oportunidad, eficiencia y rendición de cuentas y deberán contener como mínimo:
+
+*Párrafo reformado DOF 06-11-2020*
 
 a) La obligación de las Comisiones de víctimas de entregar por escrito a la Comisión Ejecutiva la solicitud fundada y motivada de apoyo para la atención de la víctima;
 
@@ -1485,9 +1493,13 @@ El domicilio de la Comisión Ejecutiva es en la Ciudad de México, y podrá esta
 
 En la ejecución de las funciones, acciones, planes y programas previstos en esta Ley, la Comisión Ejecutiva garantizará la representación y participación directa de las víctimas y organizaciones de la sociedad civil, propiciando su intervención en la construcción de políticas públicas, así como el ejercicio de labores de vigilancia, supervisión y evaluación de las instituciones integrantes del Sistema con el objetivo de garantizar un ejercicio transparente de sus atribuciones.
 
-De la Comisión Ejecutiva depende el Fondo, la Asesoría Jurídica Federal y el Registro Nacional de Víctimas.
+De la Comisión Ejecutiva depende la Asesoría Jurídica Federal, el Registro Nacional de Víctimas y el área responsable de efectuar los pagos que, en su caso, corresponda efectuar a las víctimas por concepto de Recursos de Ayuda, asistencia, reparación integral y compensación, en términos de esta Ley, el Reglamento y demás disposiciones aplicables.
 
-A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno Federal contará con un Fondo, una asesoría jurídica y un registro de víctimas, los cuales operarán a través de las instancias correspondientes, para la atención a víctimas en los términos dispuestos por esta Ley.
+*Párrafo reformado DOF 06-11-2020*
+
+A fin de garantizar el acceso efectivo de las víctimas a los derechos, garantías, mecanismos, procedimientos y servicios que establece esta Ley, el Gobierno Federal contará con un área responsable de efectuar los pagos que, en su caso, corresponda efectuar a las víctimas por concepto de Recursos de Ayuda, asistencia y reparación integral, una asesoría jurídica y un registro de víctimas, los cuales operarán a través de las instancias correspondientes, para la atención a víctimas en los términos dispuestos por esta Ley.
+
+*Párrafo reformado DOF 06-11-2020*
 
 Las entidades federativas contarán con una asesoría jurídica, un registro de víctimas y un Fondo estatal en los términos de esta Ley y de lo que disponga la legislación aplicable.
 
@@ -1625,9 +1637,9 @@ El Comisionado Ejecutivo se desempeñará en su cargo por cinco años sin posibi
 
 #### Artículo 87.
 
-El Comisionado Ejecutivo para el desarrollo de las actividades de la Comisión Ejecutiva designará a las personas responsables del Fondo, la Asesoría Jurídica y el Registro Nacional de Víctimas.
+El Comisionado Ejecutivo para el desarrollo de las actividades de la Comisión Ejecutiva designará a las personas responsables de la Asesoría Jurídica, el Registro Nacional de Víctimas y el área responsable de efectuar los pagos que, en su caso, corresponda efectuar a las víctimas por concepto de Recursos de Ayuda, asistencia, reparación integral y compensación.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 88.
 
@@ -1659,9 +1671,9 @@ XII. Establecer las directrices para alimentar de información el Registro Nacio
 
 XIII. Rendir un informe anual ante el Sistema, sobre los avances del Programa y demás obligaciones previstas en esta Ley;
 
-XIV. Vigilar el adecuado ejercicio del Fondo y emitir las recomendaciones pertinentes a fin de garantizar su óptimo y eficaz funcionamiento, con base en los principios de publicidad, transparencia y rendición de cuentas;
+XIV. Vigilar el adecuado ejercicio de su presupuesto a fin de garantizar su óptimo y eficaz funcionamiento, con base en los principios de publicidad, transparencia y rendición de cuentas;
 
-*Fracción reformada DOF 03-01-2017*
+*Fracción reformada DOF 03-01-2017, 06-11-2020*
 
 XV. Solicitar al órgano competente se apliquen las medidas disciplinarias y sanciones correspondientes;
 
@@ -1669,7 +1681,9 @@ XVI. Elaborar anualmente las tabulaciones de montos compensatorios en los térmi
 
 XVII. Hacer recomendaciones al Sistema, mismo que deberá dar respuesta oportuna a aquéllas;
 
-XVIII. Nombrar a los titulares del Fondo, Asesoría Jurídica Federal y del Registro;
+XVIII. Nombrar a los titulares de la Asesoría Jurídica Federal, del Registro y del área responsable de efectuar los pagos que, en su caso, corresponda efectuar a las víctimas por concepto de Recursos de Ayuda, asistencia, reparación integral y compensación;
+
+*Fracción reformada DOF 06-11-2020*
 
 XIX. Emitir opinión sobre el proyecto de Reglamento de la presente Ley y sus reformas y adiciones;
 
@@ -1711,9 +1725,9 @@ XXXIII. Brindar apoyo a las organizaciones de la sociedad civil que se dedican a
 
 XXXIV. Implementar los mecanismos de control, con la participación de la sociedad civil, que permitan supervisar y evaluar las acciones, programas, planes y políticas públicas en materia de víctimas. La supervisión deberá ser permanente y los comités u órganos específicos que se instauren al respecto, deberán emitir recomendaciones que deberán ser respondidas por las instituciones correspondientes;
 
-XXXV. Hacer públicos los informes anuales sobre el funcionamiento del Fondo, de la Asesoría Jurídica Federal, así como sobre el Programa y las recomendaciones pertinentes a fin de garantizar un óptimo y eficaz funcionamiento, siguiendo los principios de publicidad y transparencia;
+XXXV. Hacer públicos los informes anuales sobre el funcionamiento de la Asesoría Jurídica Federal y del área responsable de efectuar los pagos que, en su caso, corresponda efectuar a las víctimas por concepto de Recursos de Ayuda, asistencia, reparación integral y compensación, así como sobre el Programa y las recomendaciones pertinentes a fin de garantizar un óptimo y eficaz funcionamiento, siguiendo los principios de publicidad y transparencia;
 
-*Fracción reformada DOF 03-01-2017*
+*Fracción reformada DOF 03-01-2017, 06-11-2020*
 
 XXXVI. Conocer y aprobar los casos a que se refiere el artículo 88 Bis de la Ley, y
 
@@ -1749,7 +1763,9 @@ c) A solicitud de la Secretaría de Gobernación, cuando el hecho constitutivo v
 
 La Comisión Ejecutiva podrá valorar estos casos, de oficio, o a petición de la Comisión Nacional de los Derechos Humanos, los organismos públicos de derechos humanos locales, las Comisiones de víctimas locales, la autoridad ministerial o jurisdiccional correspondiente, o bien de las víctimas o sus representantes. La determinación que al respecto realice la Comisión Ejecutiva deberá atender a la obligación de garantizar de manera oportuna y efectiva los derechos de las víctimas.
 
-Los recursos erogados bajo este supuesto deberán ser reintegrados al Fondo Federal, por la Comisión de víctimas local con cargo al Fondo Local correspondiente, en cuanto éste cuente con los recursos para tal efecto, o por la entidad federativa, con cargo a su presupuesto, en caso de que aún no exista la Comisión de víctimas local o se haya constituido el Fondo Local.
+Los recursos erogados bajo este supuesto deberán ser reintegrados a la tesorería de la Comisión Ejecutiva, por la Comisión de víctimas local con cargo al Fondo Local correspondiente, en cuanto éste cuente con los recursos para tal efecto, o por la entidad federativa, con cargo a su presupuesto, en caso de que aún no exista la Comisión de víctimas local o se haya constituido el Fondo Estatal.
+
+*Párrafo reformado DOF 06-11-2020*
 
 *Artículo adicionado DOF 03-01-2017*
 
@@ -1791,11 +1807,15 @@ Derogado.
 
 La Comisión Ejecutiva cuenta con un comité interdisciplinario evaluador con las siguientes facultades:
 
-I. Elaborar los proyectos de dictamen de acceso a los recursos del Fondo para el otorgamiento de los Recursos de Ayuda;
+I. Elaborar los proyectos de dictamen de acceso a los recursos para el otorgamiento de los Recursos de Ayuda;
+
+*Fracción reformada DOF 06-11-2020*
 
 II. Elaborar los proyectos de dictamen de reparación integral y, en su caso, la compensación, previstas en la Ley y el Reglamento;
 
 III. Elaborar los proyectos de dictamen para la creación de fondos de emergencia, y
+
+> Nota: El Decreto de reforma DOF 06-11-2020, en su Artículo Décimo Octavo estableció que se deroga el artículo “93, fracción III” de esta Ley. Sin embargo, en el articulado del mismo decreto no se incluyó de forma expresa la derogación de la fracción III del artículo 93.
 
 IV. Las demás establecidas en la Ley y el Reglamento.
 
@@ -1827,7 +1847,9 @@ IV. Notificar a los integrantes del Sistema los acuerdos asumidos y dar seguimie
 
 V. Coordinar las funciones del Registro Nacional de Víctimas, incluido el registro federal, mediante la creación de lineamientos, mecanismos, instrumentos e indicadores para implementar y vigilar el debido funcionamiento de dicho registro;
 
-VI. Rendir cuentas a la Cámara de Diputados cuando sea requerido, sobre las funciones encomendadas a la Comisión Ejecutiva, al Registro Nacional de Víctimas y al Fondo;
+VI. Rendir cuentas a la Cámara de Diputados cuando sea requerido, sobre las funciones encomendadas a la Comisión Ejecutiva y a las áreas que la integran;
+
+*Fracción reformada DOF 06-11-2020*
 
 VII. Coordinar las acciones para el cumplimiento de las funciones de la Comisión Ejecutiva;
 
@@ -2133,7 +2155,9 @@ VIII. El Ministerio Público.
 
 *Fracción adicionada DOF 03-01-2017*
 
-El reconocimiento de la calidad de víctima tendrá como efecto que la víctima pueda acceder a los recursos del Fondo y a la reparación integral de conformidad con lo previsto en la presente Ley y en el Reglamento.
+El reconocimiento de la calidad de víctima tendrá como efecto que la víctima pueda acceder a los Recursos de Ayuda, a la reparación integral y a la compensación, de conformidad con lo previsto en la presente Ley y en el Reglamento.
+
+*Párrafo reformado DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -2145,7 +2169,9 @@ I. El acceso a los derechos, garantías, acciones, mecanismos y procedimientos, 
 
 II. En el caso de lesiones graves, delitos contra la libertad psicosexual, violencia familiar, trata de personas, secuestro, tortura, tratos crueles, inhumanos o degradantes, desaparición, privación de la libertad y todos aquellos que impidan a la víctima por la naturaleza del daño atender adecuadamente la defensa de sus derechos; que el juez de la causa o la autoridad responsable del procedimiento, de inmediato, suspendan todos los juicios y procedimientos administrativos y detengan los plazos de prescripción y caducidad, así como todos los efectos que de éstos se deriven, en tanto su condición no sea superada, siempre que se justifique la imposibilidad de la víctima de ejercer adecuadamente sus derechos en dichos juicios y procedimientos.
 
-Al reconocerse su calidad de víctima, ésta podrá acceder a los recursos del Fondo y a la reparación integral, de conformidad con lo previsto en la presente Ley y en el Reglamento. El procedimiento y los elementos a acreditar, se determinarán en el Reglamento correspondiente.
+Al reconocerse su calidad de víctima, ésta podrá acceder a los Recursos de Ayuda y a la reparación integral, de conformidad con lo previsto en la presente Ley y en el Reglamento. El procedimiento y los elementos a acreditar, se determinarán en el Reglamento correspondiente.
+
+*Párrafo reformado DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -2633,9 +2659,9 @@ Todo empleador de una víctima, sea público o privado, deberá permitir y respe
 
 *Artículo reformado DOF 03-05-2013*
 
-## TÍTULO OCTAVO · FONDO DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL
+## TÍTULO OCTAVO · DE LOS RECURSOS DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL
 
-*Título reubicado y denominación reformada DOF 03-05-2013*
+*Título reubicado y denominación reformada DOF 03-05-2013. Denominación reformada DOF 06-11-2020*
 
 ### CAPÍTULO I · OBJETO E INTEGRACIÓN
 
@@ -2643,67 +2669,51 @@ Todo empleador de una víctima, sea público o privado, deberá permitir y respe
 
 #### Artículo 130.
 
-El Fondo tiene por objeto brindar los Recursos de Ayuda y la reparación integral de las víctimas del delito y las víctimas de violaciones a los derechos humanos, siguiendo criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
+En el otorgamiento de los Recursos de Ayuda y la reparación integral de las víctimas del delito y las víctimas de violaciones a los derechos humanos deberán observarse los criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
 
-*Párrafo reformado DOF 03-01-2017*
+La víctima podrá acceder de manera subsidiaria a las ayudas, asistencia y reparación integral que otorgue la Comisión Ejecutiva con cargo a los recursos autorizados para tal fin, en los términos previstos en esta Ley y en el Reglamento, sin perjuicio de las responsabilidades y sanciones administrativas, penales y civiles que resulten.
 
-La víctima podrá acceder de manera subsidiaria al Fondo en los términos de esta Ley, sin perjuicio de las responsabilidades y sanciones administrativas, penales y civiles que resulten.
-
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 131.
 
-Para ser beneficiarios del apoyo del Fondo, además de los requisitos que al efecto establezca esta Ley y su Reglamento, las víctimas deberán estar inscritas en el Registro a efecto de que la Comisión Ejecutiva realice una evaluación integral de su entorno familiar y social con el objeto de contar con los elementos suficientes para determinar las medidas de ayuda, asistencia, protección, reparación integral y, en su caso, la compensación.
+Para ser beneficiarios del apoyo de las ayudas, asistencia y reparación integral, además de los requisitos que al efecto establezca esta Ley y su Reglamento, las víctimas deberán estar inscritas en el Registro a efecto de que la Comisión Ejecutiva realice una evaluación integral de su entorno familiar y social con el objeto de contar con los elementos suficientes para determinar las medidas de ayuda, asistencia, protección, reparación integral y, en su caso, la compensación.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 06-11-2020*
 
 #### Artículo 132.
 
-El Fondo se conformará con:
+En términos de las disposiciones aplicables la Comisión Ejecutiva recibirá:
 
-I. Recursos previstos expresamente para dicho fin en el Presupuesto de Egresos de la Federación en el rubro correspondiente, sin que pueda disponerse de dichos recursos para un fin diverso, y sin que pueda ser disminuido.
+I. El producto de la enajenación de los bienes que sean decomisados en los procedimientos penales, en la proporción que corresponda, una vez que se haya cubierto la compensación, en los términos establecidos en el Código Nacional de Procedimientos Penales o en la legislación respectiva, y
 
-La aportación al Fondo se realizará siempre y cuando el patrimonio total del mismo sea inferior al 0.014% del gasto programable del Presupuesto de Egresos de la Federación del año inmediato anterior;
+II. Los recursos provenientes de las fianzas o garantías que se hagan efectivas cuando los procesados incumplan con las obligaciones impuestas por la autoridad.
 
-*Fracción reformada DOF 03-01-2017*
+Lo anterior a efecto de que dichos recursos sean destinados para el pago de las ayudas, asistencia y reparación integral a víctimas, en términos de esta Ley y el Reglamento.
 
-II. El producto de la enajenación de los bienes que sean decomisados en los procedimientos penales, en la proporción que corresponda, una vez que se haya cubierto la compensación, en los términos establecidos en el Código Federal de Procedimientos Penales o en la legislación respectiva;
+La aplicación de recursos establecidos en otros mecanismos a favor de la víctima y los previstos en esta Ley se hará de manera complementaria, a fin de evitar su duplicidad. El acceso a los recursos a favor de cada víctima no podrá ser superior a los límites establecidos en esta Ley y las disposiciones correspondientes.
 
-III. Recursos provenientes de las fianzas o garantías que se hagan efectivas cuando los procesados incumplan con las obligaciones impuestas por la autoridad;
+Las compensaciones subsidiarias se cubrirán con cargo al presupuesto autorizado de la Comisión Ejecutiva para el ejercicio fiscal en el que se presente la solicitud o con cargo a los recursos del Fondo estatal que corresponda. La Comisión Ejecutiva velará por la maximización del uso de los recursos, priorizando en todo momento aquellos casos de mayor gravedad.
 
-IV. El monto de las reparaciones del daño no reclamadas;
-
-V. Las aportaciones que a este fin hagan en efectivo o en especie las personas físicas o morales de carácter público, privado o social nacionales o extranjeros de manera altruista;
-
-VI. Los rendimientos que generen los recursos que obren en el Fondo;
-
-VII. Los montos que se recuperen en virtud del derecho de repetición en los términos de esta Ley, y
-
-VIII. Los demás recursos que se determinen en las disposiciones aplicables.
-
-La constitución del Fondo será con independencia de la existencia de otros ya establecidos para la atención a víctimas. La aplicación de recursos establecidos en otros mecanismos a favor de la víctima y los de esta Ley se hará de manera complementaria, a fin de evitar su duplicidad. El acceso a los recursos a favor de cada víctima no podrá ser superior a los límites establecidos en esta Ley y las disposiciones correspondientes.
-
-Las compensaciones subsidiarias se cubrirán con los recursos del Fondo correspondiente al ejercicio fiscal vigente al momento de la solicitud. La Comisión Ejecutiva velará por la maximización del uso de los recursos del Fondo, priorizando en todo momento aquellos casos de mayor gravedad.
-
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 133.
 
-El Fondo estará exento de toda imposición de carácter fiscal y parafiscal, así como de los diversos gravámenes a que puedan estar sujetas las operaciones que se realicen por el Fondo.
+Se deroga.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013. Derogado DOF 06-11-2020*
 
 #### Artículo 134.
 
-La Comisión Ejecutiva deberá emitir las reglas de operación para el funcionamiento del Fondo, las cuales se regirán por lo establecido en esta Ley.
+Se deroga.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017. Derogado DOF 06-11-2020*
 
 #### Artículo 135.
 
-Cuando la situación lo amerite, en términos de lo establecido en el Reglamento, el Comisionado Ejecutivo, previo dictamen a que se refiere el artículo 93, fracción III podrá crear un fondo de emergencia para el otorgamiento de los Recursos de Ayuda, el cual tendrá adjudicado parte de los recursos del Fondo por un tiempo determinado. El ejercicio de los recursos del fondo de emergencia no estará supeditado al dictamen a que se refiere el artículo 93, fracción I de la Ley.
+Se deroga.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017. Derogado DOF 06-11-2020*
 
 ### CAPÍTULO II · DE LA ADMINISTRACIÓN
 
@@ -2711,55 +2721,41 @@ Cuando la situación lo amerite, en términos de lo establecido en el Reglamento
 
 #### Artículo 136.
 
-El Fondo será administrado por una institución de banca de desarrollo que funja como fiduciaria, de acuerdo a las instrucciones de la Comisión Ejecutiva en su calidad de fideicomitente, siguiendo criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
+La Comisión Ejecutiva administrará directamente los recursos autorizados en su presupuesto para dar cumplimiento a lo previsto en la presente Ley y el Reglamento, observando en todo momento los criterios de transparencia, oportunidad, eficiencia y rendición de cuentas.
 
-La Comisión Ejecutiva proveerá a las víctimas que corresponda los recursos para cubrir las medidas a que se refieren los Títulos Segundo, Tercero y Cuarto de la Ley, con cargo al Fondo. La víctima deberá comprobar el ejercicio del monto a más tardar a los treinta días posteriores de haber recibido el recurso. El Reglamento establecerá los criterios de comprobación, dentro de los cuales deberá señalar aquellos en los que los organismos públicos de protección de derechos humanos podrán auxiliar en la certificación del gasto.
+La Comisión Ejecutiva proveerá a las víctimas que corresponda los recursos para cubrir las medidas a que se refieren los Títulos Segundo, Tercero y Cuarto de la Ley. La víctima deberá comprobar el ejercicio del monto a más tardar a los treinta días posteriores de haber recibido el recurso. El Reglamento establecerá los criterios de comprobación, dentro de los cuales deberá señalar aquellos en los que los organismos públicos de protección de derechos humanos podrán auxiliar en la certificación del gasto.
 
-*Artículo reformado DOF 03-05-2013, 03-01-2017*
+*Artículo reformado DOF 03-05-2013, 03-01-2017, 06-11-2020*
 
 #### Artículo 137.
 
-Los recursos del Fondo serán administrados y operados por medio de un fideicomiso público.
+Se deroga.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013. Derogado DOF 06-11-2020*
 
 #### Artículo 138.
 
-El titular de la Comisión Ejecutiva, con el apoyo del servidor público designado por éste para realizar los actos que le corresponden a aquélla en calidad de fideicomitente del Fondo, deberá:
+Se deroga.
 
-*Párrafo reformado DOF 03-01-2017*
-
-I. Vigilar que los recursos que conforman el Fondo se administren y ejerzan adecuadamente a fin de permitir el cumplimiento efectivo del objeto de esta Ley;
-
-*Fracción reformada DOF 03-01-2017*
-
-II. Gestionar lo pertinente para que los recursos asignados al Fondo ingresen oportunamente al mismo;
-
-III. Presentar periódicamente informes y rendición de cuentas a la Junta de Gobierno, y
-
-*Fracción reformada DOF 03-01-2017*
-
-IV. Realizar las previsiones necesarias a fin de procurar la solvencia del Fondo.
-
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 03-01-2017. Derogado DOF 06-11-2020*
 
 #### Artículo 139.
 
-Los recursos del Fondo se aplicarán también para otorgar a la víctima los apoyos a que se refieren los Títulos Tercero y Cuarto, y, en los casos de víctimas de delitos o de violación a derechos humanos, a la medida de compensación, en los términos de esta Ley y conforme al Reglamento respectivo.
+La Comisión Ejecutiva determinará el apoyo o asistencia que corresponda otorgar a la víctima incluida la medida de compensación, previa opinión que al respecto emita el Comité interdisciplinario evaluador, en términos de la presente Ley y el Reglamento.
 
-La Comisión Ejecutiva determinará el apoyo o asistencia que corresponda otorgar a la víctima de los recursos del Fondo incluida la compensación, previa opinión que al respecto emita el Comité interdisciplinario evaluador.
-
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 06-11-2020*
 
 #### Artículo 140.
 
-El Fondo será fiscalizado anualmente por la Auditoría Superior de la Federación.
+Los Recursos de Ayuda, asistencia y reparación integral que se otorguen al amparo de esta Ley y del Reglamento, serán fiscalizados anualmente por la Auditoría Superior de la Federación.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 06-11-2020*
 
 #### Artículo 141.
 
-La Federación se subrogará en los derechos de las víctimas para cobrar el importe que por concepto de compensación haya erogado en su favor con cargo al Fondo.
+La Federación se subrogará en los derechos de las víctimas para cobrar el importe que por concepto de compensación haya erogado en su favor con cargo al presupuesto de la Comisión Ejecutiva para dar cumplimiento a lo previsto en la presente Ley y el Reglamento. Dichos recursos deberán enterarse a la tesorería de la Comisión Ejecutiva, mismos que serán utilizados para continuar otorgando la compensación prevista en el Título Quinto del presente ordenamiento.
+
+*Párrafo reformado DOF 06-11-2020*
 
 Para tal efecto, se aportarán a la Federación los elementos de prueba necesarios para el ejercicio de los derechos derivados de la subrogación.
 
@@ -2777,9 +2773,9 @@ La Federación ejercerá el procedimiento económico coactivo para hacer efectiv
 
 #### Artículo 143.
 
-El Reglamento precisará el funcionamiento, alcance y criterios específicos de asignación de recursos del Fondo.
+El Reglamento precisará el funcionamiento, alcance y criterios específicos de asignación de los Recursos de Ayuda, asistencia y reparación integral.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 06-11-2020*
 
 ### CAPÍTULO III · DEL PROCEDIMIENTO
 
@@ -2787,7 +2783,9 @@ El Reglamento precisará el funcionamiento, alcance y criterios específicos de 
 
 #### Artículo 144.
 
-Para acceder a los recursos del Fondo, la víctima deberá presentar su solicitud ante la Comisión Ejecutiva de conformidad con lo señalado por esta Ley y su Reglamento.
+Para acceder a los Recursos de Ayuda, asistencia y reparación integral, la víctima deberá presentar su solicitud ante la Comisión Ejecutiva de conformidad con lo señalado por esta Ley y su Reglamento.
+
+*Párrafo reformado DOF 06-11-2020*
 
 Quien reciba la solicitud la remitirá a la Comisión Ejecutiva o comisiones de víctimas en un plazo que no podrá exceder los dos días hábiles.
 
@@ -2843,7 +2841,9 @@ La Comisión Ejecutiva deberá integrar el expediente completo en un plazo no ma
 
 #### Artículo 149.
 
-Las solicitudes para acceder a los recursos del Fondo en materia de reparación serán procedentes siempre que la víctima:
+Las solicitudes para acceder a los recursos en materia de reparación serán procedentes siempre que la víctima:
+
+*Párrafo reformado DOF 06-11-2020*
 
 I. Cuente con sentencia ejecutoria en la que se indique que sufrió el daño por dichos ilícitos, así como el monto a pagar y/o otras formas de reparación;
 
@@ -2867,7 +2867,9 @@ III. La imposibilidad de trabajar como consecuencia del daño;
 
 IV. El número y la edad de los dependientes económicos, y
 
-V. Los recursos disponibles en el Fondo.
+V. La disponibilidad presupuestaria.
+
+*Fracción reformada DOF 06-11-2020*
 
 *Artículo reformado DOF 03-05-2013*
 
@@ -2913,9 +2915,9 @@ La Comisión Ejecutiva tendrá facultades para cubrir las necesidades en términ
 
 #### Artículo 157.
 
-Cuando proceda el pago de la reparación, el fondo registrará el fallo judicial que lo motivó y el monto de la indemnización, que será de consulta pública.
+Cuando proceda el pago de la reparación, se registrará el fallo judicial que lo motivó y el monto de la indemnización, mismos que estarán disponibles para su consulta pública.
 
-*Artículo reformado DOF 03-05-2013*
+*Artículo reformado DOF 03-05-2013, 06-11-2020*
 
 ### CAPÍTULO V · DE LOS FONDOS DE AYUDA, ASISTENCIA Y REPARACIÓN INTEGRAL EN CADA ENTIDAD FEDERATIVA
 
@@ -2929,7 +2931,9 @@ El Fondo estatal se conformará con los recursos que destinen las entidades fede
 
 #### Artículo 157 Ter.
 
-La suma de las asignaciones anuales que cada entidad federativa aporte a su respectivo Fondo estatal, será igual al 50% de la asignación que se destine al Fondo en el Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate.
+La suma de las asignaciones anuales que cada entidad federativa aporte a su respectivo Fondo estatal, será igual al 50% de los recursos que se autoricen a la Comisión Ejecutiva en el Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate, para el pago de ayudas, asistencia y reparación integral en términos de esta Ley y el Reglamento.
+
+*Párrafo reformado DOF 06-11-2020*
 
 La aportación anual que deberá realizar cada entidad federativa al Fondo estatal respectivo, para alcanzar el monto total que corresponde a la suma de las asignaciones anuales referidas en el párrafo anterior, se calculará con base en un factor poblacional. Dicho factor será equivalente a la proporción de la población de dicha entidad federativa con respecto del total nacional, de acuerdo con el último censo o conteo de población que publique el Instituto Nacional de Estadística y Geografía.
 
@@ -2939,9 +2943,9 @@ La aportación anual de cada entidad federativa se deberá efectuar, siempre y c
 
 #### Artículo 157 Quáter.
 
-De los recursos que constituyan el patrimonio de cada uno de los Fondos estatales, se deberá mantener una reserva del 20% para cubrir los reintegros que, en su caso, deban realizarse al Fondo, de acuerdo con lo establecido en los artículos 8, 39 Bis, 68 y 88 Bis de esta Ley.
+De los recursos que constituyan el patrimonio de cada uno de los Fondos estatales, se deberá mantener una reserva del 20% para cubrir los reintegros que, en su caso, deban realizarse a la tesorería de la Comisión Ejecutiva, de acuerdo con lo establecido en los artículos 8, 39 Bis, 68 y 88 Bis de esta Ley.
 
-*Artículo adicionado DOF 03-01-2017*
+*Artículo adicionado DOF 03-01-2017. Reformado DOF 06-11-2020*
 
 #### Artículo 157 Quinquies.
 
@@ -3378,3 +3382,93 @@ De igual forma deberán hacer las previsiones presupuestales necesarias para la 
 Ciudad de México, a 14 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Lorena Cuellar Cisneros, Secretaria.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintitrés de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y derogan diversas disposiciones de la Ley para la Protección de Personas Defensoras de Derechos Humanos y Periodistas; de la Ley de Cooperación Internacional para el Desarrollo; de la Ley de Hidrocarburos; de la Ley de la Industria Eléctrica; de la Ley Federal de Presupuesto y Responsabilidad Hacendaria; de la Ley General de Protección Civil; de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero; de la Ley de Ciencia y Tecnología; de la Ley Aduanera; de la Ley Reglamentaria del Servicio Ferroviario; de la Ley General de Cultura Física y Deporte; de la Ley Federal de Cinematografía; de la Ley Federal de Derechos; de la Ley del Fondo Mexicano del Petróleo para la Estabilización y el Desarrollo; de la Ley de Bioseguridad de Organismos Genéticamente Modificados; de la Ley General de Cambio Climático; de la Ley General de Víctimas y se abroga la Ley que crea el Fideicomiso que administrará el Fondo de Apoyo Social para Ex Trabajadores Migratorios Mexicanos.
+
+*Publicado en el Diario Oficial de la Federación el 6 de noviembre de 2020*
+
+**ARTÍCULO DÉCIMO OCTAVO.** Se reforman los artículos 6, fracción XV; 7, fracción XXXVI; 8, párrafos séptimo, octavo y noveno; 12, párrafo segundo; 15, párrafo segundo; 21, párrafo quinto; 27, párrafo tercero; 39 bis, párrafo segundo; 67, párrafo primero; 68, párrafo segundo; 70, 71, 81, fracción XVII; 84, párrafos sexto y séptimo; 87; 88, fracciones XIV, XVIII y XXXV; 88 Bis, tercer párrafo; 93, fracción I; 95, fracción VI; 110, segundo párrafo; 111, segundo párrafo; 130; 131; 132; 136, párrafos primero y segundo; 139; 140; 141, párrafo primero; 143; 144, párrafo primero; 149, párrafo primero; 150, fracción V; 157; 157 Ter, párrafo primero, y 157 Quáter, así como la denominación del Título Octavo; y se derogan los artículos 6, fracción VIII; 93, fracción III; 133; 134; 135; 137 y 138 de la Ley General de Víctimas, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+**Tercero.** Se abroga la Ley que crea el Fideicomiso que Administrará el Fondo para el Fortalecimiento de Sociedades y Cooperativas de Ahorro y Préstamo y de Apoyo a sus Ahorradores.
+
+**Cuarto.** Las dependencias y entidades, por conducto de sus unidades responsables, deberán coordinar las acciones que correspondan para que a más tardar dentro de los 30 días naturales contados a partir de la entrada en vigor del presente Decreto concentren, en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal que corresponda, en la Tesorería de la Federación la totalidad de los recursos públicos federales que formen parte de los fideicomisos, mandatos y análogos públicos previstos en las disposiciones que se abrogan, reforman o derogan por virtud de este Decreto, salvo que la Secretaría de Hacienda y Crédito Público determine una fecha distinta para la concentración de los recursos.
+
+A la extinción de los fideicomisos, y terminación de mandatos y análogos públicos las entidades concentrarán en sus respectivas tesorerías los recursos distintos a los fiscales, en el plazo señalado en el primer párrafo del presente Transitorio.
+
+Los ingresos excedentes que se concentren en la Tesorería de la Federación al amparo del presente Transitorio se destinarán en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal correspondiente, con prioridad para el fortalecimiento de los programas y acciones en materia de salud, especialmente para los requerimientos derivados de la atención a la Pandemia generada por la enfermedad Covid-19, que ocasiona el Coronavirus SARS-CoV2, incluyendo, en su caso, la obtención de la vacuna en el número de dosis necesarias, así como para procurar la estabilización del balance fiscal federal y el pago de las obligaciones previamente contraídas por los vehículos financieros a que se refiere el presente Decreto con anterioridad a la entrada en vigor del mismo.
+
+**Quinto.** Los ejecutores de gasto, por conducto de sus unidades responsables, deberán coordinarse con las instituciones que fungen como fiduciarias para llevar a cabo los actos y procesos necesarios para extinguir los fideicomisos y dar por terminados los mandatos y análogos públicos a que se refieren las disposiciones que se reforman o derogan por virtud de este Decreto, con la finalidad de que durante el primer semestre del ejercicio 2021 se suscriban los convenios de extinción o terminación respectivamente, en términos de las disposiciones aplicables.
+
+Los derechos y obligaciones derivados de los instrumentos jurídicos que por virtud del presente Decreto se extinguen o terminan, serán asumidos por los ejecutores de gasto correspondientes con cargo a su presupuesto autorizado, de conformidad con las disposiciones aplicables.
+
+**Sexto.** Las dependencias y entidades que coordinen la operación de los fideicomisos, mandatos o análogos públicos serán las responsables de realizar todos los actos necesarios que permitan llevar a cabo la extinción o terminación de éstos, entre otros, por lo que se refiere a los activos y pasivos con los que cuente, en términos de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y su Reglamento.
+
+**Séptimo.** El Consejo Nacional de Ciencia y Tecnología, así como los Centros Públicos de Investigación llevarán a cabo las acciones necesarias para que los fideicomisos constituidos al amparo de la Ley de Ciencia y Tecnología, se ajusten a lo dispuesto en la Ley Federal de Presupuesto y Responsabilidad Hacendaria y su Reglamento, y en consecuencia concentren en la Tesorería de la Federación, en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal que corresponda, la totalidad de los recursos públicos federales que formen parte del patrimonio de dichos fideicomisos, en términos de las disposiciones aplicables, en la fecha que determine la Secretaría de Hacienda y Crédito Público en conjunto con el Consejo Nacional de Ciencia y Tecnología, sin que la misma rebase el 30 de junio de 2021. Por lo que a partir de la entrada en vigor del presente Decreto no podrán adquirir compromisos adicionales con cargo al patrimonio de dichos instrumentos.
+
+Asimismo, deberán concentrar en sus tesorerías los recursos distintos a los señalados en el primer párrafo del presente Transitorio en el plazo previsto en el mismo.
+
+El Consejo Nacional de Ciencia y Tecnología y los Centros Públicos de Investigación deberán coordinarse con las instituciones que fungen como fiduciarias para llevar a cabo los actos y procesos necesarios para extinguir los fideicomisos públicos constituidos al amparo de la Ley de Ciencia y Tecnología, con la finalidad de que durante el ejercicio fiscal de 2021 se suscriban los convenios de extinción en términos de las disposiciones aplicables.
+
+Los fideicomisos públicos constituidos por Centros Públicos de Investigación para el cumplimiento exclusivo de obligaciones de carácter laboral o en materia de seguridad social continuarán operando con la finalidad de salvaguardar los derechos laborales de los trabajadores.
+
+En caso de que los Centros Públicos de Investigación cuenten con fideicomisos que integren el cumplimiento de obligaciones de carácter laboral o en materia de seguridad social y otras obligaciones de distinta naturaleza en un solo instrumento, deberán llevar a cabo la modificación a los mismos dentro de un plazo de 30 días naturales contados a partir de la entrada en vigor del presente Decreto, a efecto de que dichos fideicomisos públicos conserven únicamente aquellas obligaciones de carácter laboral o en materia de seguridad social, y concentren los recursos no relacionados con dichos fines en términos del primer párrafo del presente Transitorio.
+
+Los ingresos excedentes que se concentren en la Tesorería de la Federación al amparo del presente Transitorio se destinarán en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal correspondiente, de conformidad con lo dispuesto por el último párrafo del transitorio Cuarto de este Decreto.
+
+A la entrada en vigor del presente Decreto, los fondos Sectorial CONACYT-Secretaría de Energía-Hidrocarburos; Sectorial CONACYT-Secretaría de Energía-Sustentabilidad Energética, y de Investigación Científica y Desarrollo Tecnológico del Instituto Mexicano del Petróleo, no podrán contraer obligaciones adicionales con cargo a sus respectivos patrimonios.
+
+Los recursos a que se refiere el artículo 88 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria, que se reforma por virtud del presente Decreto, se podrán destinar a cubrir los pagos derivados de los compromisos adquiridos por los fondos a que se refiere el párrafo anterior, previo a la entrada en vigor de este Decreto.
+
+**Octavo.** El Consejo Nacional de Ciencia y Tecnología, deberá llevar a cabo las acciones que correspondan para que a partir de la entrada en vigor del presente Decreto no se adquieran compromisos adicionales con cargo al patrimonio del fideicomiso público denominado Fondo para el Fomento y Apoyo a la Investigación Científica y Tecnológica en Bioseguridad y Biotecnología, y se concentren en la Tesorería de la Federación, en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal que corresponda, la totalidad de los recursos públicos federales que formen parte del patrimonio del mismo en la fecha que determine la Secretaría de Hacienda y Crédito Público en conjunto con el Consejo Nacional de Ciencia y Tecnología, sin que la misma rebase el 30 de junio de 2021. Cumplido lo anterior, el fideicomiso deberá extinguirse durante el ejercicio fiscal de 2021.
+
+Los ingresos excedentes que se concentren en la Tesorería de la Federación al amparo del presente Transitorio se destinarán en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal correspondiente, de conformidad con lo dispuesto por el último párrafo del Artículo Cuarto Transitorio de este Decreto.
+
+**Noveno.** Se deroga el transitorio Tercero del Decreto por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Aduanera, publicado en el Diario Oficial de la Federación el 1o. de enero de 2002.
+
+**Décimo.** La Comisión Nacional de Cultura Física y Deporte realizará las acciones conducentes para el otorgamiento de un reconocimiento económico vitalicio a los deportistas que en representación oficial obtengan o hayan obtenido una o más medallas en Juegos Olímpicos o Paralímpicos, con cargo a su presupuesto autorizado, para lo cual el Reglamento de la Ley General de Cultura Física y Deporte establecerá los criterios y bases para el otorgamiento de dicho reconocimiento.
+
+**Décimo Primero.** Dentro de un plazo de ciento ochenta días naturales, el Ejecutivo Federal deberá reformar los Reglamentos de las leyes que se reforman por virtud de la entrada en vigor del presente Decreto, en lo que resulte conducente.
+
+**Décimo Segundo.** La Secretaría de Gobernación, con cargo a su presupuesto autorizado, asumirá las obligaciones pendientes de cumplimiento relacionadas con el Fondo de Apoyo Social para ex Trabajadores Migratorios Mexicanos, hasta su total cumplimiento.
+
+**Décimo Tercero.** Los recursos que integran el patrimonio de los fideicomisos públicos denominados Fondo Metropolitano y Fondo Regional se concentrarán en la Tesorería de la Federación sujetándose a lo dispuesto en el transitorio Cuarto del presente Decreto. Los recursos aportados deberán ser destinados, en primer término, al Programa de Mejoramiento Urbano a cargo de la Secretaría de Desarrollo Agrario, Territorial y Urbano.
+
+**Décimo Cuarto.** Los recursos que integran el patrimonio del fideicomiso público denominado Fondo para el Desarrollo de Zonas de Producción Minera se concentrarán en la Tesorería de la Federación sujetándose a lo dispuesto en el transitorio Cuarto del presente Decreto por lo que se refiere a los recursos obtenidos previo al ejercicio fiscal 2019. Por lo que se refiere a los recursos obtenidos durante el ejercicio fiscal 2019 se estará a lo dispuesto por la autoridad jurisdiccional competente y, en caso de resultar procedente se sujetarán a dicho Transitorio.
+
+Una vez realizado lo anterior, la Secretaría de Economía por conducto de la unidad responsable de dicho fideicomiso público en conjunto con la institución fiduciaria procederán en términos de lo señalado en el transitorio Quinto.
+
+**Décimo Quinto.** A la entrada en vigor del presente Decreto, el Fideicomiso para promover el acceso al financiamiento de MIPYMES y Emprendedores no podrá contraer obligaciones adicionales con cargo a su patrimonio, sin embargo, continuará cumpliendo con los compromisos derivados de los instrumentos de garantía contratados, conforme a las disposiciones aplicables, para el cumplimiento de sus fines.
+
+Una vez cumplidas la totalidad de las obligaciones y se ejerzan los derechos derivados de los instrumentos a que se refiere el párrafo anterior, el Fideicomiso para promover el acceso al financiamiento de MIPYMES y Emprendedores se extinguirá en términos de las disposiciones aplicables.
+
+A la extinción de dicho vehículo, la Secretaría de Economía por conducto de la unidad responsable, realizará las acciones necesarias para concentrar los recursos federales remanentes en la Tesorería de la Federación.
+
+Los ingresos excedentes que se concentren en la Tesorería de la Federación al amparo del presente Transitorio se destinarán en términos de la Ley de Ingresos de la Federación para el ejercicio fiscal correspondiente.
+
+**Décimo Sexto.** La Secretaría de Hacienda y Crédito Público, en su carácter de mandante en el contrato de Mandato para la Administración de los Recursos del Programa de Cooperación Energética para Países de Centroamérica y el Caribe, deberá coordinarse con la institución que funja con el carácter de mandataria para llevar a cabo las acciones necesarias para formalizar la terminación de dicho instrumento en términos del transitorio Quinto del presente Decreto. De igual forma, por conducto de la unidad responsable del mandato, deberá coordinar las acciones que correspondan para que concentre los recursos públicos federales en la Tesorería de la Federación, de conformidad con lo dispuesto en el transitorio Cuarto del presente Decreto.
+
+Asimismo, la unidad responsable del Mandato deberá llevar a cabo las acciones conducentes para efectuar la recuperación de los créditos que, en su caso, se hubiesen otorgado con cargo a los recursos del Mandato a que se refiere el presente transitorio, a efecto de que dichos recursos sean concentrados en Tesorería de la Federación, en los términos previstos en el transitorio Cuarto del presente Decreto.
+
+**Décimo Séptimo.** A partir de la entrada en vigor del presente Decreto, los ejecutores de gasto no podrán comprometer recursos públicos con cargo a los fideicomisos sin estructura orgánica, mandatos o análogos públicos, a que se refieren las disposiciones que se reforman o derogan por virtud de este Decreto y de sus disposiciones transitorias.
+
+**Décimo Octavo.** Los recursos que integran el patrimonio del Fondo a que se refiere el segundo párrafo del artículo 22 de la Ley Orgánica de la Financiera Nacional de Desarrollo Agropecuario, Rural, Forestal y Pesquero que se deroga deberán ser reintegrados a la Financiera mismo que formará parte de su patrimonio, salvo el monto que, en su caso, la Secretaría de Hacienda y Crédito Público determine se reintegre a la Tesorería de la Federación. Asimismo, la Financiera, en conjunto con la institución crediticia del citado Fondo, procederá en términos de lo señalado en los transitorios Cuarto y Quinto del presente Decreto.
+
+**Décimo Noveno.** Se deroga el transitorio Noveno del Decreto por el que se expide la Ley General de Protección Civil publicado en el Diario Oficial de la Federación el 6 de junio de 2012.
+
+A partir del 1o. de enero de 2021, el Fideicomiso Fondo de Desastres Naturales no asumirá compromisos adicionales a los adquiridos previamente, salvo los relativos a los gastos de operación, y únicamente podrán llevarse a cabo los actos tendientes a su extinción. Con los recursos a que se refiere el artículo 37 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria se podrán cubrir las obligaciones que se tengan pendientes y que no se paguen con cargo al patrimonio del Fideicomiso.
+
+Los remanentes de recursos de este Fideicomiso se deberán concentrar a más tardar el 30 de junio de 2021, por concepto de aprovechamientos, a la Tesorería de la Federación y se destinarán por la Secretaría de Hacienda y Crédito Público para la atención de desastres naturales, así como para cubrir las obligaciones pendientes y que no se paguen con cargo al patrimonio del Fideicomiso.
+
+**Vigésimo.** Se faculta a la SHCP, para que en coordinación con la Fiduciaria establecida por la Ley del FIPAGO, en su caso, realice los convenios, acuerdos, y todos los actos jurídicos que sean necesarios, para dar cumplimiento a las obligaciones contraídas y convenios en proceso de formalización al 20 de septiembre de 2020. Asimismo, se faculta a la SHCP para realizar los convenios, acuerdos, y todos los actos jurídicos que se requieran, en coordinación con las Entidades Federativas en las que se localizan las citadas cajas de ahorro, para dar cumplimiento a las obligaciones contraídas y convenios en proceso de formalización que hayan sido reportados por la SHCP.
+
+Ciudad de México, a 20 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
