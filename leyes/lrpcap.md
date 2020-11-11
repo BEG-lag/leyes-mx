@@ -3,12 +3,12 @@ title: Ley sobre Refugiados, Protección Complementaria y Asilo Político
 abbreviation: LRPCAP
 slug: lrpcap
 published_dof: 2011-01-27
-last_reform_dof: 2014-10-30
+last_reform_dof: 2020-11-11
 articles: 79
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_301014.doc
-archived: https://web.archive.org/web/20181105070422/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LRPCAP_301014.doc
-source_sha256: 00ac7d40cc35ec4ac5e607da9bcb83cce003cb2f4ea52ab69a1f51166d6404a0
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc
+archived: https://web.archive.org/web/20210422143317/http://www.diputados.gob.mx/LeyesBiblio/doc/LRPCAP_111120.doc
+source_sha256: 49412aab1371b337faee2698d17e1d3c360e0ab814008de1f1c13e709ba0b4e7
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lrpcap.htm
 history_since: 2014-10-30
 ---
@@ -21,7 +21,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 27 de enero de 201
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 30-10-2014
+Última reforma publicada DOF 11-11-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -115,6 +115,10 @@ Ningún solicitante o refugiado podrá en modo alguno ser rechazado en frontera 
 
 El extranjero al que se le otorgue protección complementaria no podrá ser devuelto al territorio de otro país donde su vida peligre o en donde existan razones fundadas para considerar que estaría en peligro de ser sometido a tortura u otros tratos o penas crueles, inhumanos o degradantes.
 
+En el caso de niñas, niños y adolescentes solicitantes, refugiados o con protección complementaria, además del principio de la no devolución se garantizará el derecho a la unidad familiar.
+
+*Párrafo adicionado DOF 11-11-2020*
+
 #### Artículo 7.
 
 No se impondrá sanción alguna por motivo de su ingreso irregular al país, al refugiado o al extranjero que se le otorgue protección complementaria.
@@ -127,7 +131,9 @@ La Secretaría, sin perjuicio de las obligaciones que les correspondan a otras a
 
 #### Artículo 9.
 
-En el reconocimiento de la condición de refugiado deberá protegerse la organización y el desarrollo de la familia, así como el interés superior del niño.
+En el reconocimiento de la condición de refugiado deberá protegerse la organización y el desarrollo de la familia, así como el interés superior del niño, conforme a lo establecido en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 10.
 
@@ -279,7 +285,9 @@ El solicitante tendrá derecho a recibir información clara, oportuna y gratuita
 
 Durante el procedimiento, la Secretaría tomará las medidas necesarias para garantizar el otorgamiento de asistencia institucional a los solicitantes que requieran atención especial, así como mujeres embarazadas, niñas, niños y adolescentes, personas adultas mayores, con discapacidad, enfermos crónicos, víctimas de tortura u otros tratos o penas crueles, inhumanos o degradantes, de abuso sexual y violencia de género, de trata de personas o a cualquier otra persona que pudiese encontrarse en situación de vulnerabilidad de conformidad con las disposiciones jurídicas que resulten aplicables en cada materia.
 
-Cuando un solicitante en situación de vulnerabilidad haya sido admitido provisionalmente o se encuentre en alguna estación migratoria, la Secretaría valorará las medidas que mejor favorezcan al solicitante, de conformidad con las circunstancias del caso. En el caso de niñas, niños y adolescentes deberá determinarse su interés superior.
+Cuando un solicitante en situación de vulnerabilidad haya sido admitido provisionalmente o se encuentre en alguna estación migratoria, la Secretaría valorará las medidas que mejor favorezcan al solicitante, de conformidad con las circunstancias del caso. En ningún momento las niñas, niños o adolescentes solicitantes, independientemente de que viajen o no en compañía de una persona adulta, serán privados de la libertad en estaciones migratorias o lugares habilitados. En el caso de niñas, niños y adolescentes deberá determinarse su interés superior conforme a lo establecido en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo reformado DOF 11-11-2020*
 
 #### Artículo 21.
 
@@ -303,7 +311,9 @@ La Secretaría expedirá a cada solicitante y a sus dependientes una constancia 
 
 El solicitante deberá aportar sus datos de identificación completos y verídicos, los motivos en los cuales basa su solicitud, así como todos los elementos de los que disponga para sustentarla. Desde la presentación de la solicitud hasta antes de que la Secretaría emita resolución, el solicitante podrá aportar todas las pruebas que a su derecho convengan.
 
-La Secretaría, tomando en consideración el contexto social y cultural de donde provenga el solicitante, así como su edad, género y otras circunstancias particulares, realizará de manera personal las entrevistas que resulten necesarias, a fin de allegarse de elementos para el análisis de su solicitud.
+La Secretaría, tomando en consideración el contexto social y cultural de donde provenga el solicitante, así como su edad, género y otras circunstancias particulares, realizará de manera personal las entrevistas que resulten necesarias, a fin de allegarse de elementos para el análisis de su solicitud. En el caso de niñas, niños y adolescentes migrantes no acompañados, se estará a lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo reformado DOF 11-11-2020*
 
 En la substanciación del procedimiento, especialmente durante el desarrollo de las entrevistas, en caso de ser necesario se contará con el apoyo de un traductor o intérprete y de los especialistas que se requieran para facilitar la comunicación con el solicitante, mismos que en todo momento deberán de preservar la confidencialidad de la información.
 
@@ -475,7 +485,9 @@ III. Contar, en caso de ser necesario, de forma gratuita con el apoyo de un trad
 
 La Secretaría tomará las medidas necesarias para garantizar los derechos de los refugiados sujetos a un procedimiento de cesación, revocación o cancelación, que requieran atención especial por su situación de vulnerabilidad.
 
-Durante el procedimiento, el refugiado podrá promover por sí o a través de su representante legal. En todo momento las entrevistas se deberán desahogar de manera personal con el refugiado, pudiendo estar acompañado por su representante legal.
+Durante el procedimiento, el refugiado podrá promover por sí o a través de su representante legal. En todo momento las entrevistas se deberán desahogar de manera personal con el refugiado, pudiendo estar acompañado por su representante legal. En el caso de niñas, niños y adolescentes migrantes no acompañados, se estará a lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo reformado DOF 11-11-2020*
 
 #### Artículo 42.
 
@@ -794,3 +806,23 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 25 de septiembre de 2014.- Sen. Miguel Barbosa Huerta, Presidente.- Dip. Silvano Aureoles Conejo, Presidente.- Sen. María Elena Barrera Tapia, Secretaria.- Dip. Javier Orozco Gómez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veintisiete de octubre de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley de Migración y de la Ley sobre Refugiados, Protección Complementaria y Asilo Político, en materia de Infancia Migrante.
+
+*Publicado en el Diario Oficial de la Federación el 11 de noviembre de 2020*
+
+**Artículo Segundo.-** Se adiciona un tercer párrafo al artículo 6; se reforman el artículo 9; el segundo párrafo del artículo 20; el segundo párrafo del artículo 23, y el segundo párrafo del artículo 41, de la Ley sobre Refugiados, Protección Complementaria y Asilo Político, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los 60 días de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, a más tardar dentro de seis meses a partir de la publicación de este Decreto, expedirá las reformas reglamentarias correspondientes.
+
+**Tercero.** El Congreso de la Unión deberá destinar los recursos necesarios para la operación de los Centros de Asistencia Social, así como para el funcionamiento de las Procuradurías de Protección, de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes y su Reglamento. Las partidas presupuéstales deberán señalarse en el presupuesto inmediato siguiente a la entrada en vigor del presente Decreto y en los presupuestos sucesivos.
+
+Ciudad de México, a 29 de septiembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
