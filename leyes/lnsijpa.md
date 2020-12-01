@@ -3,21 +3,23 @@ title: Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes
 abbreviation: LNSIJPA
 slug: lnsijpa
 published_dof: 2016-06-16
-last_reform_dof: null
+last_reform_dof: 2020-12-01
 articles: 266
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA.doc
-archived: https://web.archive.org/web/20181105070255/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LNSIJPA.doc
-source_sha256: 5ed6f423f3eaf8ac989b7d952a0600b9f53613635de459d1958ed2ebf3bc2f8c
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc
+archived: https://web.archive.org/web/20210422141627/http://www.diputados.gob.mx/LeyesBiblio/doc/LNSIJPA_011220.doc
+source_sha256: 64a55ab851455fb1e95bb108fd7fc6da4182f3683f229e48cfed017a0d00a602
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lnsijpa.htm
 history_since: 2016-06-16
 ---
 
 # LEY NACIONAL DEL SISTEMA INTEGRAL DE JUSTICIA PENAL PARA ADOLESCENTES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 16 de junio de 2016
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 16 de junio de 2016
+Última reforma publicada DOF 01-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1291,7 +1293,9 @@ III. Tener un trabajo o empleo, o adquirir, en el plazo que el Juez determine, u
 
 IV. En caso de hechos tipificados como delitos sexuales, la obligación de integrarse a programas de educación sexual que incorporen la perspectiva de género,
 
-V. Abstenerse de consumir drogas o estupefacientes o de abusar de las bebidas alcohólicas;
+V. Abstenerse de consumir drogas, estupefacientes y bebidas alcohólicas;
+
+*Fracción reformada DOF 01-12-2020*
 
 VI. Participar en programas especiales para la prevención y el tratamiento de adicciones, y
 
@@ -3334,3 +3338,21 @@ Las autoridades de la federación, de las entidades federativas, de los municipi
 Ciudad de México, a 14 de junio de 2016.- Sen. Roberto Gil Zuarth, Presidente.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Hilda Esthela Flores Escalera, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma la fracción V del artículo 102 de la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2020*
+
+**Artículo Único.-** Se reforma la fracción V del artículo 102 de la Ley Nacional del Sistema Integral de Justicia Penal para Adolescentes, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 22 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Óscar Eduardo Ramírez Aguilar, Presidente.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
