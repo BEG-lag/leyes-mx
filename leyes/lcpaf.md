@@ -3,12 +3,12 @@ title: Ley de Caminos, Puentes y Autotransporte Federal
 abbreviation: LCPAF
 slug: lcpaf
 published_dof: 1993-12-22
-last_reform_dof: 2018-06-25
+last_reform_dof: 2020-12-01
 articles: 92
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_250618.doc
-archived: https://web.archive.org/web/20181105064541/http://www.diputados.gob.mx:80/LeyesBiblio/doc/27_250618.doc
-source_sha256: 3bc9d4818a9f8a6a56de70d4b1a7002627010e2a28f4f04e137ea7b698f3eb70
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/27_011220.doc
+archived: https://web.archive.org/web/20210422183829/http://www.diputados.gob.mx/LeyesBiblio/doc/27_011220.doc
+source_sha256: c152be0f4356ae336acf6af1dbfd9b199dc00360b9cb94bc3e2ab86007fb2fda
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lcpaf.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 22 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 25-06-2018
+Última reforma publicada DOF 01-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -505,9 +505,9 @@ Los permisionarios están obligados a vigilar y constatar que los conductores de
 
 La Secretaría llevará un registro de las licencias que otorgue.
 
-Los conductores de vehículos que transitan en los caminos y puentes, deberán portar la licencia vigente que exijan las disposiciones jurídicas aplicables. Asimismo se abstendrán de conducir en estado de ebriedad o bajo los efectos de drogas de abuso o rebasar los máximos de velocidad, establecidos por la Secretaría.
+Los conductores de vehículos que transitan en los caminos y puentes, deberán portar la licencia vigente que exijan las disposiciones jurídicas aplicables. Asimismo, se abstendrán de conducir en estado de ebriedad o bajo los efectos de drogas de abuso, hablar por teléfono celular o cualquier otro dispositivo electrónico o de comunicación, salvo que lo haga con tecnología de manos libres, leer y/o enviar mensajes de texto por medio de cualquier tipo de dispositivo electrónico, o rebasar los máximos de velocidad, establecidos por la Secretaría.
 
-*Párrafo adicionado DOF 25-10-2005*
+*Párrafo adicionado DOF 25-10-2005. Reformado DOF 01-12-2020*
 
 El reglamento respectivo establecerá las causas de suspensión o cancelación de las licencias federales, así como las disposiciones relativas al tránsito.
 
@@ -1288,3 +1288,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Dip. Edgar Romo García, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Sofía Del Sagrario De León Maza, Secretaria.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veinte de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma el párrafo quinto del artículo 36 de la Ley de Caminos, Puentes y Autotransporte Federal.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2020*
+
+**Artículo Único.-** Se reforma el párrafo quinto del artículo 36 de la Ley de Caminos, Puentes y Autotransporte Federal, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Óscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
