@@ -3,12 +3,12 @@ title: Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrol
 abbreviation: LGAHOTDU
 slug: lgahotdu
 published_dof: 2016-11-28
-last_reform_dof: 2020-01-06
+last_reform_dof: 2020-12-01
 articles: 119
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_060120.doc
-archived: https://web.archive.org/web/20200131180732/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGAHOTDU_060120.doc
-source_sha256: 97824b787ba6aea1d6ce9c99aa2cec65b5ddcb5f5a764ac687b06f4e02133cef
-retrieved: 2020-01-31
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_011220.doc
+archived: https://web.archive.org/web/20210422215751/http://www.diputados.gob.mx/LeyesBiblio/doc/LGAHOTDU_011220.doc
+source_sha256: 161f5130d9f7a2fa5eb219663235e01ed7c121b4195255f4f3921af7cc95459a
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgahotdu.htm
 history_since: 2016-11-28
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 28 de noviembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 06-01-2020
+Última reforma publicada DOF 01-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1163,6 +1163,10 @@ La Federación, las entidades federativas, los municipios y las Demarcaciones Te
 
 La creación, recuperación, mantenimiento y defensa del Espacio Público para todo tipo de usos y para la Movilidad, es principio de esta Ley y una alta prioridad para los diferentes órdenes de gobierno, por lo que en los procesos de planeación urbana, programación de inversiones públicas, aprovechamiento y utilización de áreas, polígonos y predios baldíos, públicos o privados, dentro de los Centros de Población, se deberá privilegiar el diseño, adecuación, mantenimiento y protección de espacios públicos, teniendo en cuenta siempre la evolución de la ciudad.
 
+Las autoridades de los tres órdenes de gobierno, procurarán la instrumentación de mobiliario para el estacionamiento de bicicletas y otros vehículos impulsados por tracción humana en los edificios que ocupan.
+
+*Párrafo adicionado DOF 01-12-2020*
+
 Los planes o programas municipales de Desarrollo Urbano, de conurbaciones y de zonas metropolitanas definirán la dotación de Espacio Público en cantidades no menores a lo establecido por las normas oficiales mexicanas aplicables. Privilegiarán la dotación y preservación del espacio para el tránsito de los peatones y para las bicicletas, y criterios de conectividad entre vialidades que propicien la Movilidad; igualmente, los espacios abiertos para el deporte, los parques y las plazas de manera que cada colonia, Barrio y localidad cuente con la dotación igual o mayor a la establecida en las normas mencionadas.
 
 Los planes o programas municipales de Desarrollo Urbano incluirán los aspectos relacionados con el uso, aprovechamiento y custodia del Espacio Público, contemplando la participación social efectiva a través de la consulta, la opinión y la deliberación con las personas y sus organizaciones e instituciones, para determinar las prioridades y los proyectos sobre Espacio Público y para dar seguimiento a la ejecución de obras, la evaluación de los programas y la operación y funcionamiento de dichos espacios y entre otras acciones, las siguientes:
@@ -1704,3 +1708,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 21 de noviembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 3 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un segundo párrafo al artículo 74 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano.
+
+*Publicado en el Diario Oficial de la Federación el 1 de diciembre de 2020*
+
+**Artículo Único.-** Se adiciona un segundo párrafo al artículo 74 de la Ley General de Asentamientos Humanos, Ordenamiento Territorial y Desarrollo Urbano, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Las acciones que realicen las dependencias y entidades de la Administración Pública para dar cumplimiento al presente Decreto se sujetarán a los programas presupuestarios en la materia y se cubrirán con los recursos que apruebe la Cámara de Diputados en el Presupuesto de Egresos de la Federación del ejercicio fiscal de que se trate.
+
+Ciudad de México, a 23 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Óscar Eduardo Ramírez Aguilar, Presidente.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
