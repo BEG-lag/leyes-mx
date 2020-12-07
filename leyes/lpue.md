@@ -3,12 +3,11 @@ title: Ley de Puertos
 abbreviation: LPUE
 slug: lpue
 published_dof: 1993-07-19
-last_reform_dof: 2016-12-19
+last_reform_dof: 2020-12-07
 articles: 73
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/65_191216.doc
-archived: https://web.archive.org/web/20181105064803/http://www.diputados.gob.mx:80/LeyesBiblio/doc/65_191216.doc
-source_sha256: 686538fbcaa5acc13fef54d97b1353baa3ddaa0266a302c2af122789fe1b5caa
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/65_071220.doc
+source_sha256: 6660d6abbe0d5734675b9334b8cd1b564ab493cb06ca88aee26b248be7ffa635
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lpue.htm
 history_since: 1993-07-19
 ---
@@ -19,7 +18,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de julio de 199
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-12-2016
+Última reforma publicada DOF 07-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -47,15 +46,19 @@ Los puertos, terminales e instalaciones portuarias de carácter militar, destina
 
 Para los efectos de esta ley, se entenderá por:
 
-I. Secretaría: La Secretaría de Comunicaciones y Transportes.
+I. Secretaría: La Secretaría de Marina;
 
-I Bis. SEMAR: La Secretaría de Marina.
+*Fracción reformada DOF 07-12-2020*
 
-*Fracción adicionada DOF 19-12-2016*
+I Bis. Se deroga.
+
+*Fracción adicionada DOF 19-12-2016. Derogada DOF 07-12-2020*
 
 II. Puerto: El lugar de la costa o ribera habilitado como tal por el Ejecutivo Federal para la recepción, abrigo y atención de embarcaciones, compuesto por el recinto portuario y, en su caso, por la zona de desarrollo, así como por accesos y áreas de uso común para la navegación interna y afectas a su funcionamiento; con servicios, terminales e instalaciones, públicos y particulares, para la transferencia de bienes y transbordo de personas entre los modos de transporte que enlaza.
 
-III. Recinto portuario: La zona federal delimitada y determinada por la Secretaría y por la de Desarrollo Social en los puertos, terminales y marinas, que comprende las áreas de agua y terrenos de dominio público destinados al establecimiento de instalaciones y a la prestación de servicios portuarios.
+III. Recinto portuario: La zona federal delimitada y determinada por la Secretaría y por la Secretaría de Bienestar en los puertos, terminales y marinas, que comprende las áreas de agua y terrenos de dominio público destinados al establecimiento de instalaciones y a la prestación de servicios portuarios.
+
+*Fracción reformada DOF 07-12-2020*
 
 IV. Terminal: La unidad establecida en un puerto o fuera de él, formada por obras, instalaciones y superficies, incluida su zona de agua, que permite la realización integra de la operación portuaria a la que se destina.
 
@@ -75,9 +78,9 @@ X. CUMAR: El Centro Unificado para la Protección Marítima y Portuaria.
 
 *Fracción adicionada DOF 26-12-2013*
 
-XI. Protección Marítima y Portuaria: Las medidas, mecanismos, acciones o instrumentos que permitan un nivel de riesgo aceptable en los puertos y en la administración, operación y servicios portuarios, así como en las actividades marítimas, en los términos que establezcan los tratados o convenios internacionales en los que México sea parte en materia de Protección Marítima y Portuaria.
+XI. Protección Marítima y Portuaria: El conjunto de medidas y acciones destinadas a salvaguardar de toda amenaza que pueda afectar al puerto, recinto portuario, terminales, marinas e instalaciones portuarias, así como a las embarcaciones, artefactos navales, personas, carga, unidades de transporte y provisiones, abordo de las mismas.
 
-*Fracción adicionada DOF 26-12-2013*
+*Fracción adicionada DOF 26-12-2013. Reformada DOF 07-12-2020*
 
 ### ARTICULO 3o.
 
@@ -109,11 +112,15 @@ La Secretaría autorizará para navegación de altura a las terminales de uso pa
 
 ### ARTICULO 7o.
 
-Las secretarías de Desarrollo Social y de Comunicaciones y Transportes, a propuesta de esta última, delimitarán y determinarán, mediante acuerdo conjunto, aquellos bienes del dominio público de la federación que constituirán los recintos portuarios de los puertos, terminales y marinas. Dicho acuerdo deberá publicarse en el Diario Oficial de la Federación, dentro de los treinta días siguientes a la propuesta de la Secretaría debidamente requisitada en los términos del reglamento aplicable.
+La Secretaría de Bienestar y la Secretaría, a propuesta de esta última, delimitarán y determinarán, mediante acuerdo conjunto, aquellos bienes del dominio público de la federación que constituirán los recintos portuarios de los puertos, terminales y marinas. Dicho acuerdo deberá publicarse en el Diario Oficial de la Federación, dentro de los treinta días siguientes a la propuesta de la Secretaría debidamente requisitada en los términos del reglamento aplicable.
+
+*Artículo reformado DOF 07-12-2020*
 
 ### ARTICULO 8o.
 
-La Secretaría, conjuntamente con la Secretaría de Desarrollo Social, se coordinará con los gobiernos de las entidades federativas y de los municipios, a efecto de delimitar la zona de desarrollo portuario y que la zonificación que establezcan las autoridades competentes al respecto sea acorde con la actividad portuaria.
+La Secretaría, conjuntamente con la Secretaría de Bienestar, se coordinará con los gobiernos de las entidades federativas y de los municipios, a efecto de delimitar la zona de desarrollo portuario y que la zonificación que establezcan las autoridades competentes al respecto sea acorde con la actividad portuaria.
+
+*Artículo reformado DOF 07-12-2020*
 
 ### ARTICULO 9o.
 
@@ -157,9 +164,9 @@ Los puertos mexicanos, en tiempo de paz, estarán abiertos a la navegación y tr
 
 ### ARTICULO 13.
 
-La SEMAR, por caso fortuito o fuerza mayor, o bien cuando existan razones de seguridad nacional o interés público, podrá declarar, en cualquier tiempo, provisional o permanentemente, parcial o totalmente cerrados a la navegación determinados puertos, a fin de preservar la integridad de las personas y la seguridad de las embarcaciones, así como de los bienes en general.
+La Secretaría, por caso fortuito o fuerza mayor, o bien cuando existan razones de seguridad nacional o interés público, podrá declarar, en cualquier tiempo, provisional o permanentemente, parcial o totalmente cerrados a la navegación determinados puertos, a fin de preservar la integridad de las personas y la seguridad de las embarcaciones, así como de los bienes en general.
 
-*Artículo reformado DOF 19-12-2016*
+*Artículo reformado DOF 19-12-2016, 07-12-2020*
 
 ### ARTICULO 14.
 
@@ -173,13 +180,13 @@ II. Las obras e instalaciones adquiridas o construidas por el gobierno federal c
 
 Son de utilidad pública la construcción y explotación de puertos y terminales de uso público. El Ejecutivo Federal podrá expropiar los terrenos y obras que se requieran para tales fines.
 
-## CAPITULO III · La SEMAR y la Secretaría
+## CAPITULO III · La Secretaría
 
-*Denominación del Capítulo reformada DOF 19-12-2016*
+*Denominación del Capítulo reformada DOF 19-12-2016, 07-12-2020*
 
 ### ARTICULO 16.
 
-La autoridad en materia de puertos radica en el Ejecutivo Federal, quien la ejercerá por conducto de la Secretaría, a la que, sin perjuicio de las atribuciones de otras dependencias de la Administración Publica Federal, corresponderá:
+La autoridad en materia de puertos radica en el Ejecutivo Federal, quien la ejercerá por conducto de la Secretaría, a la que, sin perjuicio de las atribuciones de otras dependencias de la Administración Pública Federal, corresponderá:
 
 I. Formular y conducir las políticas y programas para el desarrollo del sistema portuario nacional;
 
@@ -239,35 +246,17 @@ La Armada de México, así como las corporaciones federales, estatales y municip
 
 Las capitanías de puerto, así como las autoridades aduanales, sanitarias, migratorias o cualquier otra que ejerza sus funciones dentro de los puertos, se coordinarán en los términos que establezca el reglamento que para tal efecto se expida.
 
-### ARTICULO 19 BIS.
+### ARTICULO 19 Bis.
 
-El CUMAR es un grupo de coordinación interinstitucional entre la SEMAR y la Secretaría, para la aplicación de las medidas de Protección Marítima y Portuaria y la atención eficaz de incidentes marítimos y portuarios, que determinen dichas dependencias en el ámbito de sus competencias.
+La Secretaría es la autoridad en materia de protección marítima y portuaria y fungirá como la autoridad designada para efectos del Código Internacional para la Protección de los Buques y de las Instalaciones Portuarias, así como para otorgar certificados de competencia en materia de protección marítima y portuaria, vigilar su cumplimiento y revocarlos o suspenderlos, en su caso.
 
-*Párrafo reformado DOF 19-12-2016*
+*Artículo adicionado DOF 26-12-2013. Reformado DOF 19-12-2016, 07-12-2020*
 
-La organización y funcionamiento del CUMAR se regulará en el reglamento que al efecto se expida.
+### ARTICULO 19 Ter.
 
-*Artículo adicionado DOF 26-12-2013*
+El Cumar tendrá las funciones y organización establecidas en el reglamento que al efecto se expida.
 
-### ARTICULO 19 TER.
-
-EL CUMAR tendrá las funciones siguientes:
-
-I. Coadyuvar en el cumplimiento de los tratados o convenios internacionales en los que México sea parte en materia de Protección Marítima y Portuaria;
-
-II. Aplicar las disposiciones y medidas de reacción que se dispongan dentro del marco del capítulo XI-2 del Convenio Internacional para la Seguridad de la Vida Humana en el Mar, 1974 y el Código de Protección a Buques e Instalaciones Portuarias para que se cumplan los niveles de protección marítima y portuaria conforme a lo siguiente:
-
-a) Nivel de protección 1: Establecer en todo momento medidas mínimas de Protección Marítima y Portuaria;
-
-b) Nivel de protección 2: Establecer medidas adicionales de Protección Marítima y Portuaria a las establecidas en el inciso anterior por aumentar el riesgo de que ocurra un suceso que afecte la Protección Marítima y Portuaria, durante un determinado periodo, y
-
-c) Nivel de protección 3: Establecer medidas específicas adicionales de Protección Marítima y Portuaria a las establecidas en los incisos anteriores por un tiempo limitado, cuando sea probable o inminente un suceso que afecte la Protección Marítima y Portuaria, aún en el caso de que no pudiera localizarse el objetivo específico que dicho suceso afecte;
-
-III. Fungir como instancia coordinadora de las acciones que realicen las autoridades de los tres órdenes de gobierno en materia de Protección Marítima y Portuaria, y
-
-IV. Las demás que le confieran otras disposiciones jurídicas.
-
-*Artículo adicionado DOF 26-12-2013*
+*Artículo adicionado DOF 26-12-2013. Reformado DOF 07-12-2020*
 
 ## CAPITULO IV · Concesiones y permisos
 
@@ -591,9 +580,9 @@ El programa maestro de desarrollo portuario y las modificaciones substanciales a
 
 *Párrafo reformado DOF 11-06-2012, 19-12-2016*
 
-La Secretaría deberá expedir la resolución correspondiente en un plazo máximo de sesenta días hábiles. En dicho plazo la Secretaría deberá solicitar las opiniones de la SEMAR en lo que afecta a la seguridad nacional; de la Secretaría de Medio Ambiente y Recursos Naturales en lo que se refiere a la ecología y de impacto ambiental y de la Secretaría de Desarrollo Agrario, Territorial y Urbano en cuanto a los aspectos de desarrollo urbano.
+La Secretaría deberá expedir la resolución correspondiente en un plazo máximo de sesenta días hábiles. En dicho plazo la Secretaría deberá solicitar las opiniones de la Secretaría de Medio Ambiente y Recursos Naturales en lo que se refiere a la ecología y de impacto ambiental y de la Secretaría de Desarrollo Agrario, Territorial y Urbano en cuanto a los aspectos de desarrollo urbano.
 
-*Párrafo reformado DOF 19-12-2016*
+*Párrafo reformado DOF 19-12-2016, 07-12-2020*
 
 Estas opiniones deberán emitirse en un lapso no mayor de quince días hábiles a partir de que la Secretaría las solicite. Si transcurrido dicho plazo no se ha emitido la opinión respectiva, se entenderá como favorable.
 
@@ -1008,3 +997,39 @@ Los oficiales mayores de las secretarías de Comunicaciones y Transportes y de M
 Ciudad de México, a 14 de diciembre de 2016.- Sen. Pablo Escudero Morales, Presidente.- Dip. Edmundo Javier Bolaños Aguilar, Presidente.- Sen. Lorena Cuellar Cisneros, Secretaria.- Dip. Raúl Domínguez Rex, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de diciembre de dos mil dieciséis.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley Orgánica de la Administración Pública Federal, de la Ley de Navegación y Comercio Marítimos y de la Ley de Puertos.
+
+*Publicado en el Diario Oficial de la Federación el 7 de diciembre de 2020*
+
+**Artículo Tercero.** Se reforman los artículos 2o., fracciones I, III y XI, 7, 8, 13, la denominación del Capítulo III para quedar como “La Secretaría”, 19 Bis, 19 Ter, 41 párrafo tercero, y se deroga el artículo 2o. fracción I Bis, de la Ley de Puertos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los ciento ochenta días naturales siguientes al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal y la Secretaría de Marina, en el ámbito de sus respectivas competencias, expedirán las modificaciones del Reglamento de la Ley de Navegación y Comercio Marítimos, del Reglamento de la Ley de Puertos, del Reglamento del Centro Unificado para la Protección Marítima y Portuaria y de las disposiciones administrativas correspondientes, que resulten necesarias para dar cumplimiento al presente Decreto, en un plazo que no excederá de 180 días naturales, contados a partir de la entrada en vigor del presente Decreto.
+
+En tanto el Ejecutivo Federal o la Secretaría de Marina expidan las modificaciones a las disposiciones reglamentarias y administrativas que sean necesarias para ejecutar el presente Decreto, se seguirán aplicando, en lo que no se opongan, las disposiciones emitidas con anterioridad a la entrada en vigor del presente Decreto.
+
+**Tercero.** Las erogaciones que se generen con motivo de la entrada en vigor del presente Decreto se cubrirán con cargo al presupuesto autorizado a la Secretaría de Marina y a la Secretaría de Comunicaciones y Transportes, según corresponda.
+
+**Cuarto.** Los recursos humanos, financieros y materiales con que cuenta la Secretaría de Comunicaciones y Transportes, respecto a la Coordinación General de Puertos y Marina Mercante, incluidas las Administraciones Portuarias Integrales y en general, todos aquellos recursos necesarios para la ejecución de las atribuciones que por virtud de este Decreto serán trasladadas a la Secretaría de Marina, tales como dragado, puertos, y educación náutica, se transferirán a esta última dependencia a más tardar en la fecha de entrada en vigor del mismo.
+
+La transferencia señalada en el párrafo anterior incluirá la administración y los recursos humanos, materiales y financieros pertenecientes al Fideicomiso de Formación y Capacitación para el Personal de la Marina Mercante, así como lo concerniente al Fideicomiso del Fondo para el Fortalecimiento a la Infraestructura Portuaria y en general todos aquellos Fideicomisos y Entidades del Sector relacionados con la transferencia de atribuciones señaladas en el presente Decreto.
+
+Las Secretarías de Comunicaciones y Transportes y de Marina serán responsables del proceso de transferencia de los recursos a que se refiere este transitorio, por lo que proveerán y acordarán lo necesario para tal efecto, sin perjuicio de las atribuciones que corresponden a otras dependencias de la administración pública federal.
+
+Las Secretarías de Hacienda y Crédito Público y de la Función Pública establecerán los lineamientos y disposiciones de carácter general que sean necesarios para la transferencia de los recursos humanos, financieros y materiales y la debida ejecución de lo dispuesto en este artículo.
+
+**Quinto.** Los derechos laborales del personal que, en virtud de lo dispuesto en el presente Decreto, pasen de una dependencia a otra, se respetarán conforme a la legislación aplicable.
+
+**Sexto.** Los asuntos que a la entrada en vigor del presente Decreto se encuentren en trámite en la Secretaría de Comunicaciones y Transportes, y se relacionen con las atribuciones que se confieren a la Secretaría de Marina por virtud de dicho ordenamiento, serán atendidos y resueltos por esta última, conforme a las disposiciones jurídicas aplicables.
+
+**Séptimo.** A la entrada en vigor del presente Decreto, las menciones contenidas en otras leyes, reglamentos, decretos, acuerdos y demás disposiciones administrativas respecto de la Secretaría de Comunicaciones y Transportes cuyas atribuciones se transfieren por virtud del presente ordenamiento a la Secretaría de Marina, se entenderán referidas a esta última dependencia.
+
+Ciudad de México, a 28 de octubre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
