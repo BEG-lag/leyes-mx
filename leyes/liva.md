@@ -3,12 +3,12 @@ title: Ley del Impuesto al Valor Agregado
 abbreviation: LIVA
 slug: liva
 published_dof: 1978-12-29
-last_reform_dof: 2019-12-09
-articles: 76
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/77_091219.doc
-archived: https://web.archive.org/web/20200131180711/http://www.diputados.gob.mx:80/LeyesBiblio/doc/77_091219.doc
-source_sha256: 85cf8fe1ada65006bdb03931133e3068507c90d95bdf3271e835e9aa230aa587
-retrieved: 2020-01-31
+last_reform_dof: 2020-12-08
+articles: 80
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/77_081220.doc
+archived: https://web.archive.org/web/20210422165401/http://www.diputados.gob.mx/LeyesBiblio/doc/77_081220.doc
+source_sha256: 1e6b59ff0bf75d3a6b7027eb685eb5d304d2bf0c2a2fed7e6783d321defdb044
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/liva.htm
 history_since: 2006-07-18
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 29 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 09-12-2019
-
-> Nota de vigencia: Las adiciones del artículo 1o.-A BIS, de un cuarto párrafo al artículo 16 y del Capítulo III BIS denominado “De la prestación de servicios digitales por residentes en el extranjero sin establecimiento en México”, con una Sección I “Disposiciones generales” que comprende los artículos 18-B, 18-C, 18-D, 18-E, 18-F, 18-G, 18-H y 18-I, y una Sección II “De los servicios digitales de intermediación entre terceros” que comprende los artículos 18-J, 18-K, 18-L y 18-M, publicados en el DOF 09-12-2019, entrarán en vigor el 1 de junio de 2020.
+Última reforma publicada DOF 08-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República,
 
@@ -831,9 +829,9 @@ No se consideran espectáculos públicos los prestados en restaurantes, bares, c
 
 *Fracción reformada DOF 21-11-1991*
 
-XIV.- Los servicios profesionales de medicina, cuando su prestación requiera título de médico conforme a las leyes, siempre que sean prestados por personas físicas, ya sea individualmente o por conducto de sociedades civiles.
+XIV. Los servicios profesionales de medicina, cuando su prestación requiera título de médico conforme a las leyes, siempre que sean prestados por personas físicas, ya sea individualmente o por conducto de sociedades civiles o instituciones de asistencia o beneficencia privada autorizadas por las leyes de la materia.
 
-*Fracción reformada DOF 31-12-1982*
+*Fracción reformada DOF 31-12-1982, 08-12-2020*
 
 XV.- Los servicios profesionales de medicina, hospitalarios, de radiología, de laboratorios y estudios clínicos, que presten los organismos descentralizados de la Administración Pública Federal o del Distrito Federal, o de los gobiernos estatales o municipales.
 
@@ -947,7 +945,7 @@ No se aplicará lo dispuesto en esta fracción a la descarga o acceso a libros, 
 
 II. Los de intermediación entre terceros que sean oferentes de bienes o servicios y los demandantes de los mismos.
 
-No se aplicará lo dispuesto en esta fracción, cuando se trate de servicios de intermediación que tengan por objeto la enajenación de bienes muebles usados.
+*Reforma DOF 08-12-2020: Derogó de la fracción el entonces párrafo segundo*
 
 III. Clubes en línea y páginas de citas.
 
@@ -989,6 +987,10 @@ VII. Tramitar su firma electrónica avanzada, conforme a lo dispuesto por el art
 
 Las obligaciones establecidas en las fracciones I, III, IV, V, VI y VII de este artículo, deberán cumplirse de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
 
+No estarán obligados a cumplir las obligaciones previstas en este artículo, los residentes en el extranjero sin establecimiento en México que presten los servicios digitales previstos en el artículo 18-B, fracciones I, III y IV, a través de las personas a que se refiere la fracción II de dicho artículo, siempre que estas últimas les efectúen la retención del impuesto al valor agregado en los términos del artículo 18-J, fracción II, inciso a), segundo párrafo, de esta Ley.
+
+*Párrafo adicionado DOF 08-12-2020*
+
 *Artículo adicionado DOF 09-12-2019*
 
 #### Artículo 18-E.
@@ -1015,6 +1017,54 @@ Cuando los servicios digitales a que se refiere el artículo 18-B de esta Ley se
 
 *Artículo adicionado DOF 09-12-2019*
 
+#### Artículo 18-H BIS.
+
+El incumplimiento de las obligaciones a que se refieren las fracciones I, VI y VII del artículo 18-D de esta Ley por los residentes en el extranjero sin establecimiento en México que proporcionen los servicios digitales previstos en el artículo 18-B del presente ordenamiento a receptores ubicados en territorio nacional, dará lugar a que se bloquee temporalmente el acceso al servicio digital del prestador de los servicios digitales que incumplió con las obligaciones mencionadas, bloqueo que se realizará por conducto de los concesionarios de una red pública de telecomunicaciones en México, hasta el momento en que dicho residente cumpla con las obligaciones omitidas.
+
+La sanción a que se refiere el párrafo anterior, también se aplicará cuando el residente en el extranjero omita realizar el pago del impuesto o el entero de las retenciones que, en su caso, deba realizar, así como la presentación de las declaraciones de pago e informativas a que se refieren los artículos 18-D, fracción IV, y 18-J, fracciones II, inciso b) y III de esta Ley durante tres meses consecutivos o durante dos periodos trimestrales consecutivos, tratándose de la declaración informativa a que se refiere la fracción III del artículo 18-D citado.
+
+Adicionalmente, cuando se presenten los supuestos a que se refiere el párrafo anterior, se cancelará la inscripción en el Registro Federal de Contribuyentes a que se refiere el artículo 18-D, fracción I, de esta Ley y se dará de baja de la lista referida en dicha disposición, tanto en la página de Internet del Servicio de Administración Tributaria como en el Diario Oficial de la Federación.
+
+Las sanciones a que se refiere el presente artículo son independientes de las correspondientes a la omisión en el pago del impuesto, en el entero de las retenciones y en la presentación de las declaraciones de pago e informativas, conforme a lo establecido en el artículo 18-G de esta Ley.
+
+*Artículo adicionado DOF 08-12-2020*
+
+#### Artículo 18-H TER.
+
+Para los efectos de lo dispuesto en el artículo 18-H BIS de esta Ley, en forma previa al bloqueo mencionado en el artículo citado, el Servicio de Administración Tributaria dará a conocer al contribuyente la resolución en que determine el incumplimiento de las obligaciones de que se trate.
+
+Tratándose del incumplimiento de las obligaciones a que se refieren las fracciones I, VI y VII del artículo 18-D, la resolución se dará a conocer mediante publicación en el Diario Oficial de la Federación y, tratándose de las establecidas en los artículos 18-D, fracciones III y IV, y 18-J, fracciones II, inciso b) y III de esta Ley, la resolución se notificará al representante legal del residente en el extranjero sin establecimiento en México, con el objeto de que los contribuyentes puedan manifestar ante la autoridad fiscal lo que a su derecho convenga y aportar la documentación e información que consideren pertinente para desvirtuar los hechos que dieron lugar a la determinación mencionada, en un plazo de quince días contados a partir del día siguiente a la publicación o notificación correspondiente, según se trate.
+
+Los contribuyentes podrán solicitar, a través de los medios que para tal efecto autorice el Servicio de Administración Tributaria mediante reglas de carácter general, por única ocasión, una prórroga de cinco días al plazo previsto en el párrafo anterior, para aportar la documentación e información respectiva, siempre y cuando la solicitud de prórroga se efectúe dentro de dicho plazo. La prórroga solicitada en estos términos se entenderá concedida sin necesidad de que exista pronunciamiento por parte de la autoridad y se comenzará a computar a partir del día siguiente al del vencimiento del plazo previsto en el párrafo anterior.
+
+En la manifestación a que se refiere el segundo párrafo de este artículo, el contribuyente deberá señalar un domicilio para recibir notificaciones dentro del territorio nacional o un correo electrónico para el mismo fin.
+
+Transcurrido el plazo a que se refiere el segundo párrafo del presente artículo y, en su caso, el plazo previsto en el tercer párrafo del mismo, la autoridad, en un plazo que no excederá de quince días, valorará la documentación, información o manifestaciones que se hayan hecho valer y notificará su resolución a los contribuyentes en el domicilio o correo electrónico que hayan señalado al presentar su escrito de aclaraciones. En su defecto, la notificación se realizará mediante publicación en el Diario Oficial de la Federación.
+
+Dentro de los primeros cinco días del plazo a que se refiere el párrafo anterior, la autoridad podrá requerir documentación e información adicional al contribuyente, misma que deberá proporcionarse dentro del plazo de cinco días posteriores al en que surta efectos la notificación del requerimiento. En este caso, el referido plazo de quince días se suspenderá a partir de que surta efectos la notificación del requerimiento y se reanudará el día siguiente al en que venza el referido plazo de cinco días.
+
+Una vez trascurrido el plazo a que se refiere el párrafo anterior, sin que el contribuyente haya acreditado el cumplimiento de las obligaciones fiscales previstas en los artículos 18-D, fracciones I, III, IV, VI y VII, y 18-J, fracciones II, inciso b) y III, de esta Ley, según se trate, se ordenará el bloqueo temporal del acceso al servicio digital, el cual se levantará una vez que se cumpla con las obligaciones omitidas.
+
+*Artículo adicionado DOF 08-12-2020*
+
+#### Artículo 18-H QUÁTER.
+
+Para los efectos de lo dispuesto en los artículos 18-H BIS y 18-H TER de esta Ley, el bloqueo temporal deberá ser ordenado a los concesionarios de una red pública de telecomunicaciones en México, mediante resolución debidamente fundada y motivada, emitida por funcionario público con cargo de administrador general de conformidad con lo previsto en el Reglamento Interior del Servicio de Administración Tributaria. Con independencia de lo anterior, dicho órgano desconcentrado podrá solicitar el auxilio de cualquier autoridad competente para llevar a cabo el bloqueo temporal a que se refiere el presente artículo.
+
+El concesionario de la red pública de telecomunicaciones en México de que se trate, contará con un plazo de cinco días a partir del día siguiente a aquél en que haya surtido efectos la notificación de la resolución en la que se ordene el bloqueo temporal del acceso al servicio digital, para realizar el bloqueo temporal correspondiente.
+
+El concesionario de la red pública de telecomunicaciones en México de que se trate, deberá informar del cumplimiento de dicho bloqueo temporal a la autoridad fiscal a más tardar al quinto día siguiente a aquél en que lo haya realizado.
+
+*Artículo adicionado DOF 08-12-2020*
+
+#### Artículo 18-H QUINTUS.
+
+Para los efectos de lo dispuesto en los artículos 18-H BIS, 18-H TER y 18-H QUÁTER, el Servicio de Administración Tributaria dará a conocer en su página de Internet y en el Diario Oficial de la Federación el nombre del proveedor y la fecha a partir de la cual se deberá realizar el bloqueo temporal del acceso al servicio digital, a efecto de que los receptores de los servicios en territorio nacional se abstengan de contratar servicios futuros.
+
+Cuando el contribuyente cumpla con las obligaciones que dieron lugar al bloqueo temporal del acceso al servicio digital, el Servicio de Administración Tributaria, mediante resolución, emitirá la orden de desbloqueo al concesionario de una red pública de telecomunicaciones en México que corresponda, para que en un plazo máximo de cinco días se cumplimente. Dicha orden deberá ser emitida por el administrador general que haya ordenado el bloqueo temporal. Asimismo, dicho órgano desconcentrado deberá reincorporar al contribuyente en el Registro Federal de Contribuyentes e incluirlo en la lista a que se refiere el artículo 18-D, fracción I, de esta Ley.
+
+*Artículo adicionado DOF 08-12-2020*
+
 #### Artículo 18-I.
 
 Cuando los residentes en el extranjero sin establecimiento en México no se encuentren en la lista a que se refiere el artículo 18-D, fracción I de esta Ley, los receptores de los servicios ubicados en territorio nacional considerarán dichos servicios como importación en los términos del artículo 24, fracciones II, III o V de esta Ley, según corresponda, en cuyo caso deberán pagar el impuesto en los términos previstos en este ordenamiento.
@@ -1031,9 +1081,17 @@ Los residentes en el extranjero sin establecimiento en México que proporcionen 
 
 I. Publicar en su página de Internet, aplicación, plataforma o cualquier otro medio similar, en forma expresa y por separado, el impuesto al valor agregado correspondiente al precio en que se ofertan los bienes o servicios por los enajenantes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, en los que operan como intermediarios.
 
+Las personas a las que se refiere este artículo podrán optar por publicar en su página de Internet, aplicación, plataforma o cualquier otro medio similar, el precio en que se oferten los bienes o servicios por los enajenantes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, en los que operan como intermediarios, sin manifestar el impuesto al valor agregado en forma expresa y por separado, siempre y cuando dichos precios incluyan el impuesto al valor agregado y los publiquen con la leyenda “IVA incluido”.
+
+*Párrafo adicionado DOF 08-12-2020*
+
 II. Cuando cobren el precio y el impuesto al valor agregado correspondiente a las operaciones de intermediación por cuenta del enajenante de bienes, prestador del servicio u otorgante del uso o goce temporal de bienes, deberán:
 
 a) Retener a las personas físicas que enajenen bienes, presten servicios o concedan el uso o goce temporal de bienes, el 50% del impuesto al valor agregado cobrado. Tratándose de las personas a que se refiere este inciso, que no proporcionen a las personas mencionadas en el primer párrafo de este artículo la clave en el registro federal de contribuyentes, prevista en la fracción III, inciso b) del mismo, la retención se deberá efectuar al 100%. El retenedor sustituirá al enajenante, prestador del servicio u otorgante del uso o goce temporal de bienes en la obligación de pago del impuesto, en el monto correspondiente a la retención.
+
+Tratándose de residentes en el extranjero sin establecimiento en México, ya sea personas físicas o morales, que presten los servicios digitales previstos en el artículo 18-B, fracciones I, III y IV de esta Ley, deberán retener el 100% del impuesto al valor agregado cobrado. En este caso, además, cuando el receptor lo solicite, deberán emitir y enviar vía electrónica a los receptores de los mencionados servicios digitales en territorio nacional los comprobantes a que se refiere la fracción V del artículo 18-D de esta Ley, ya sea a nombre de la persona a quien le hagan la retención o a nombre propio.
+
+*Párrafo adicionado DOF 08-12-2020*
 
 b) Enterar la retención mediante declaración electrónica a más tardar el día 17 del mes siguiente a aquél en el que se hubiese efectuado.
 
@@ -1062,6 +1120,10 @@ g) Tratándose de servicios de hospedaje, la dirección del inmueble.
 Dicha información deberá presentarse mensualmente a más tardar el día 10 del mes siguiente de que se trate, de conformidad con las reglas de carácter general que para tal efecto emita el Servicio de Administración Tributaria.
 
 Para los efectos de lo dispuesto en los incisos a), b), c), d), e) y g) de esta fracción, las personas enajenantes de bienes, prestadores de servicios u otorgantes del uso o goce temporal de bienes, deberán proporcionar a los residentes en el extranjero sin establecimiento en México que les presten los servicios digitales de intermediación, la información a que se refieren los citados incisos.
+
+No se tendrá obligación de proporcionar la información a que se refiere esta fracción, tratándose de residentes en el extranjero sin establecimiento en México que presten los servicios digitales previstos en el artículo 18-B, fracciones I, III y IV de esta Ley, a las que se les efectúe la retención en los términos de la fracción II, inciso a), segundo párrafo, de este artículo.
+
+*Párrafo adicionado DOF 08-12-2020*
 
 *Artículo adicionado DOF 09-12-2019*
 
@@ -3182,3 +3244,21 @@ V. Para los efectos de lo dispuesto en el artículo 18-J, fracción II, inciso c
 Ciudad de México, a 30 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Citlalli Hernández Mora, Secretaria.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de diciembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Impuesto sobre la Renta, de la Ley del Impuesto al Valor Agregado y del Código Fiscal de la Federación.
+
+*Publicado en el Diario Oficial de la Federación el 8 de diciembre de 2020*
+
+LEY DEL IMPUESTO AL VALOR AGREGADO
+
+**Artículo Tercero.** Se reforma el artículo 15, fracción XIV; se adicionan los artículos 18-D, con un tercer párrafo; 18-H BIS; 18-H TER; 18-H QUÁTER; 18-H QUINTUS, y 18-J, fracciones I, con un segundo párrafo, II, inciso a), con un segundo párrafo, y III, con un cuarto párrafo, y se deroga el artículo 18-B, fracción II, segundo párrafo, de la Ley del Impuesto al Valor Agregado, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el 1 de enero de 2021.
+
+Ciudad de México, a 5 de noviembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 2 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
