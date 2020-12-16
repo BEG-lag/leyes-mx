@@ -3,12 +3,12 @@ title: Ley del Seguro Social
 abbreviation: LSS
 slug: lss
 published_dof: 1995-12-21
-last_reform_dof: 2019-11-07
+last_reform_dof: 2020-12-16
 articles: 375
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_071119.doc
-archived: https://web.archive.org/web/20191113135627/http://www.diputados.gob.mx:80/LeyesBiblio/doc/92_071119.doc
-source_sha256: c0ca0ab09a70bcc5ceb89d2c5d09aada390d228ae8bf0ab93f239745a65fe5c3
-retrieved: 2019-11-13
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/92_161220.doc
+archived: https://web.archive.org/web/20210422141035/http://www.diputados.gob.mx/LeyesBiblio/doc/92_161220.doc
+source_sha256: ca0e3cc0774497cdbcfe807c099ba527040810c9670ff5d78a6e0bd84761fa62
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lss.htm
 history_since: 2006-08-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 21 de diciembre de
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 07-11-2019
+Última reforma publicada DOF 16-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1626,9 +1626,9 @@ El Instituto concederá en los términos de este artículo, las asignaciones fam
 
 Para calcular el aguinaldo anual o las pensiones de viudez, de orfandad o a ascendientes no serán tomadas en cuenta las asignaciones familiares y las ayudas asistenciales que se otorguen.
 
-Los pensionados por retiro, cesantía en edad avanzada y vejez recibirán, incluidas en la pensión que adquieran, las asignaciones familiares y las ayudas asistenciales que se establecen en esta sección, las cuales se financiarán con la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales y del Estado a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales.
+Los pensionados por retiro, cesantía en edad avanzada y vejez recibirán, incluidas en la pensión que adquieran, las asignaciones familiares y las ayudas asistenciales que se establecen en esta sección, las cuales se financiarán con la cuota social que, en su caso, aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley y con las aportaciones patronales a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez.
 
-*Párrafo reformado DOF 26-05-2009*
+*Párrafo reformado DOF 26-05-2009, 16-12-2020*
 
 ##### Artículo 140.
 
@@ -1666,9 +1666,13 @@ La cuantía de la pensión por invalidez será igual a una cuantía básica del 
 
 *Párrafo reformado DOF 20-12-2001*
 
-En el caso de que la cuantía de la pensión sea inferior a la pensión garantizada, el Estado aportará la diferencia a fin de que el trabajador pueda adquirir una pensión vitalicia.
+En el caso de que la cuantía de la pensión sea inferior al promedio de las pensiones garantizadas, que corresponda a un salario mínimo y sesenta años de edad, de acuerdo con la tabla establecida en el artículo 170 de esta Ley, el Estado aportará la diferencia a fin de que el trabajador pueda adquirir una pensión vitalicia.
 
-En ningún caso la pensión de invalidez, incluyendo las asignaciones familiares y ayudas asistenciales, podrá ser inferior a la pensión garantizada establecida en el artículo 170 de esta Ley.
+*Párrafo reformado DOF 16-12-2020*
+
+En ningún caso la pensión de invalidez, incluyendo las asignaciones familiares y ayudas asistenciales, podrá ser inferior al promedio de las pensiones garantizadas, que corresponda a un salario mínimo y sesenta años de edad, de acuerdo con la tabla establecida en el artículo 170 de esta Ley.
+
+*Párrafo reformado DOF 16-12-2020*
 
 ##### Artículo 142.
 
@@ -1758,7 +1762,9 @@ Para los efectos de esta Ley existe cesantía en edad avanzada cuando el asegura
 
 *Párrafo reformado DOF 20-12-2001*
 
-Para gozar de las prestaciones de este ramo se requiere que el asegurado tenga reconocidas ante el Instituto un mínimo de mil doscientas cincuenta cotizaciones semanales.
+Para gozar de las prestaciones de este ramo se requiere que el asegurado tenga reconocidas ante el Instituto un mínimo de mil cotizaciones semanales.
+
+*Párrafo reformado DOF 16-12-2020*
 
 El trabajador cesante que tenga sesenta años o más y no reúna las semanas de cotización señaladas en el párrafo precedente, podrá retirar el saldo de su cuenta individual en una sola exhibición o seguir cotizando hasta cubrir las semanas necesarias para que opere su pensión.
 
@@ -1782,29 +1788,39 @@ El derecho al goce de la pensión de cesantía en edad avanzada comenzará desde
 
 ##### Artículo 157.
 
-Los asegurados que reúnan los requisitos establecidos en esta sección podrán disponer de su cuenta individual con el objeto de disfrutar de una pensión de cesantía en edad avanzada. Para tal propósito podrá optar por alguna de las alternativas siguientes:
+Los asegurados que reúnan los requisitos establecidos en esta sección podrán disponer de su cuenta individual con el objeto de disfrutar de una pensión de cesantía en edad avanzada. Para tal propósito, podrán elegir alguna de las opciones siguientes o ambas:
+
+*Párrafo reformado DOF 16-12-2020*
 
 I. Contratar con la institución de seguros de su elección una renta vitalicia, que se actualizará anualmente en el mes de febrero conforme al Indice Nacional de Precios al Consumidor, y
 
 II. Mantener el saldo de su cuenta individual en una Administradora de Fondos para el Retiro y efectuar con cargo a éste, retiros programados.
 
-Ambos supuestos se sujetarán a lo establecido en esta Ley y de conformidad con las reglas de carácter general que expida la Comisión Nacional del Sistema de Ahorro para el Retiro.
+Los supuestos referidos, se sujetarán a lo establecido en esta Ley y a las reglas de carácter general que expida la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
-El asegurado que opte por la alternativa prevista en la fracción II podrá, en cualquier momento, contratar una renta vitalicia de acuerdo a lo dispuesto en la fracción I. El asegurado no podrá optar por la alternativa señalada si la renta mensual vitalicia a convenirse fuera inferior a la pensión garantizada.
+*Párrafo reformado DOF 16-12-2020*
+
+El asegurado que elija la opción prevista en la fracción II o ambas podrá, en cualquier momento, contratar una renta vitalicia de acuerdo a lo dispuesto en la fracción I, excepto cuando la renta mensual vitalicia a convenirse fuera inferior al promedio de las pensiones garantizadas, que corresponda a un salario mínimo y sesenta años de edad, de acuerdo con la tabla establecida en el artículo 170 de esta Ley.
+
+*Párrafo reformado DOF 16-12-2020*
 
 ##### Artículo 158.
 
-El asegurado podrá pensionarse antes de cumplir las edades establecidas, siempre y cuando la pensión que se le calcule en el sistema de renta vitalicia sea superior en más del treinta por ciento de la pensión garantizada, una vez cubierta la prima del seguro de sobrevivencia para sus beneficiarios.
+El asegurado podrá pensionarse antes de cumplir las edades establecidas, siempre y cuando la pensión que se le calcule en el sistema de renta vitalicia sea superior en más del treinta por ciento de la pensión garantizada que le corresponda conforme a las semanas de cotización, al salario base de cotización y a la edad de sesenta años, de la tabla establecida en el artículo 170 de esta Ley, una vez cubierta la prima del seguro de sobrevivencia para sus beneficiarios.
 
-El pensionado tendrá derecho a recibir el excedente de los recursos acumulados en su cuenta individual en una o varias exhibiciones, solamente si la pensión que se le otorgue es superior en más del treinta por ciento de la pensión garantizada, una vez cubierta la prima del seguro de sobrevivencia para sus beneficiarios. La disposición de la cuenta así como de sus rendimientos estará exenta del pago de contribuciones.
+El pensionado tendrá derecho a recibir el excedente de los recursos acumulados en su cuenta individual en una o varias exhibiciones, solamente si la pensión que se le otorgue es superior en más del treinta por ciento de la pensión garantizada que le corresponda conforme a las semanas de cotización, al salario base de cotización y a la edad de sesenta años, de la tabla establecida en el artículo 170 de esta Ley, una vez cubierta la prima del seguro de sobrevivencia para sus beneficiarios. La disposición de la cuenta, así como de sus rendimientos estará exenta del pago de contribuciones.
 
 Lo dispuesto en este artículo es aplicable al ramo de vejez.
+
+*Artículo reformado DOF 16-12-2020*
 
 ##### Artículo 159.
 
 Para efectos de esta Ley, se entenderá por:
 
-I. Cuenta individual, aquella que se abrirá para cada asegurado en las Administradoras de Fondos para el Retiro, para que se depositen en la misma las cuotas obrero-patronales y estatal por concepto del seguro de retiro, cesantía en edad avanzada y vejez, así como los rendimientos. La cuenta individual se integrará por las subcuentas: de retiro, cesantía en edad avanzada y vejez; de vivienda y de aportaciones voluntarias.
+I. Cuenta individual, aquella que se abrirá para cada asegurado en las Administradoras de Fondos para el Retiro, para que se depositen en la misma las cuotas obrero-patronales y, en su caso, la estatal por concepto del seguro de retiro, cesantía en edad avanzada y vejez, así como los rendimientos. La cuenta individual se integrará por las subcuentas: de retiro, cesantía en edad avanzada y vejez; de vivienda y de aportaciones voluntarias.
+
+*Párrafo reformado DOF 16-12-2020*
 
 Respecto de la subcuenta de vivienda las Administradoras de Fondos para el Retiro deberán hacer entrega de los recursos al Instituto del Fondo Nacional de la Vivienda para los Trabajadores en los términos de su propia Ley.
 
@@ -1812,9 +1828,13 @@ II. Individualizar, el proceso mediante el cual se identifica la parte que se ab
 
 III. Pensión, la renta vitalicia o el retiro programado.
 
-IV. Renta vitalicia, el contrato por el cual la aseguradora a cambio de recibir los recursos acumulados en la cuenta individual se obliga a pagar periódicamente una pensión durante la vida del pensionado.
+IV. Renta vitalicia, el contrato por el cual la aseguradora a cambio de recibir todos o parte de los recursos acumulados en la cuenta individual se obliga a pagar periódicamente una pensión durante la vida del pensionado.
 
-V. Retiros programados, la modalidad de obtener una pensión fraccionando el monto total de los recursos de la cuenta individual, para lo cual se tomará en cuenta la esperanza de vida de los pensionados, así como los rendimientos previsibles de los saldos.
+*Fracción reformada DOF 16-12-2020*
+
+V. Retiros programados, la modalidad de obtener una pensión fraccionando el monto total o parte de los recursos de la cuenta individual, para lo cual se tomará en cuenta la esperanza de vida de los pensionados, así como los rendimientos previsibles de los saldos.
+
+*Fracción reformada DOF 16-12-2020*
 
 VI. Seguro de sobreviviencia, aquél que se contrata por los pensionados, por riesgos de trabajo, por invalidez, por cesantía en edad avanzada o por vejez, con cargo a los recursos de la suma asegurada, adicionada a los recursos de la cuenta individual a favor de sus beneficiarios para otorgarles la pensión, ayudas asistenciales y demás prestaciones en dinero previstas en los respectivos seguros, mediante la renta que se les asignará después del fallecimiento del pensionado, hasta la extinción legal de las pensiones.
 
@@ -1825,6 +1845,10 @@ VIII. Suma asegurada es la cantidad que resulta de restar al monto constitutivo 
 La renta vitalicia y el seguro de sobrevivencia, que otorguen de acuerdo a lo previsto en los seguros de riesgos de trabajo, invalidez y vida y retiro, cesantía en edad avanzada y vejez, las instituciones de seguros se sujetarán a las reglas de carácter general que expida la Comisión Nacional de Seguros y Fianzas, oyendo previamente la opinión de la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
 Aclaración al párrafo DOF 16-01-1996
+
+La renta vitalicia se sujetará a las modalidades de contratación que elija el asegurado de entre las opciones que estén registradas ante la Comisión Nacional de Seguros y Fianzas, previo acuerdo del Comité al que se refiere el artículo 81 de la Ley de los Sistemas de Ahorro para el Retiro.
+
+*Párrafo adicionado DOF 16-12-2020*
 
 ##### Artículo 160.
 
@@ -1846,7 +1870,9 @@ IV. Ayuda asistencial.
 
 ##### Artículo 162.
 
-Para tener derecho al goce de las prestaciones del seguro de vejez, se requiere que el asegurado haya cumplido sesenta y cinco años de edad y tenga reconocidas por el Instituto un mínimo de mil doscientas cincuenta cotizaciones semanales.
+Para tener derecho al goce de las prestaciones del seguro de vejez, se requiere que el asegurado haya cumplido sesenta y cinco años de edad y tenga reconocidas por el Instituto un mínimo de mil cotizaciones semanales.
+
+*Párrafo reformado DOF 16-12-2020*
 
 En caso que el asegurado tenga sesenta y cinco años o más y no reúna las semanas de cotización señaladas en el párrafo precedente, podrá retirar el saldo de su cuenta individual en una sola exhibición o seguir cotizando hasta cubrir las semanas necesarias para que opere su pensión. Si el asegurado tiene cotizadas un mínimo de setecientas cincuenta semanas tendrá derecho a las prestaciones en especie del seguro de enfermedades y maternidad, en los términos del capítulo IV de este Título.
 
@@ -1856,25 +1882,29 @@ El otorgamiento de la pensión de vejez sólo se podrá efectuar previa solicitu
 
 ##### Artículo 164.
 
-Los asegurados que reúnan los requisitos establecidos en esta sección podrán disponer de su cuenta individual con el objeto de disfrutar de una pensión de vejez. Para tal propósito podrá optar por alguna de las alternativas siguientes:
+Los asegurados que reúnan los requisitos establecidos en esta sección podrán disponer de su cuenta individual con el objeto de disfrutar de una pensión de vejez. Para tal propósito podrán optar por alguna de las opciones siguientes o ambas:
+
+*Párrafo reformado DOF 16-12-2020*
 
 I. Contratar con una compañía de seguros pública, social o privada de su elección una renta vitalicia, que se actualizará anualmente en el mes de febrero conforme al Indice Nacional de Precios al Consumidor, y
 
 II. Mantener el saldo de su cuenta individual en una Administradora de Fondos para el Retiro y efectuar con cargo a éste, retiros programados.
 
-Ambos supuestos se sujetarán a lo establecido en esta Ley y de conformidad con las disposiciones administrativas que expida la Comisión Nacional del Sistema de Ahorro para el Retiro.
+Los supuestos referidos se sujetarán a lo establecido en esta Ley y de conformidad con las reglas de carácter general que expida la Comisión Nacional del Sistema de Ahorro para el Retiro.
 
-Aclaración al párrafo DOF 16-01-1996
+Aclaración al párrafo DOF 16-01-1996. Reformado DOF 16-12-2020
 
-El asegurado que opte por la alternativa prevista en la fracción II podrá, en cualquier momento, contratar una renta vitalicia de acuerdo a lo dispuesto en la fracción I. El asegurado no podrá optar por la alternativa señalada si la renta mensual vitalicia a convenirse fuera inferior a la pensión garantizada.
+El asegurado que elija la opción prevista en la fracción II o ambas podrá, en cualquier momento, contratar una renta vitalicia de acuerdo a lo dispuesto en la fracción I, excepto cuando la renta mensual vitalicia a convenirse fuera inferior a la pensión garantizada que le corresponda conforme a las semanas de cotización, al salario base de cotización y a la edad de sesenta y cinco años, de la tabla establecida en el artículo 170 de esta Ley.
+
+*Párrafo reformado DOF 16-12-2020*
 
 #### SECCION CUARTA · DE LA AYUDA PARA GASTOS DE MATRIMONIO
 
 ##### Artículo 165.
 
-El asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio, una cantidad equivalente a treinta días de salario mínimo general que rija en el Distrito Federal, proveniente de la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales y del Estado a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales, conforme a los siguientes requisitos:
+El asegurado tiene derecho a retirar, como ayuda para gastos de matrimonio, una cantidad equivalente a treinta Unidades de Medida y Actualización, proveniente de la cuota social que aporte el Estado en los términos de la fracción IV del artículo 168 de esta Ley para los trabajadores que reciban ésta, y con las aportaciones patronales a la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez para los trabajadores que no reciban cuota social en sus cuentas individuales, conforme a los siguientes requisitos:
 
-*Párrafo reformado DOF 26-05-2009*
+*Párrafo reformado DOF 26-05-2009, 16-12-2020*
 
 I. Que tenga acreditado un mínimo de ciento cincuenta semanas de cotización en el seguro de retiro, cesantía en edad avanzada y vejez, en la fecha de celebración del matrimonio;
 
@@ -1906,20 +1936,54 @@ Las cuotas y aportaciones a que se refiere el artículo anterior serán:
 
 I. En el ramo de retiro, a los patrones les corresponde cubrir el importe equivalente al dos por ciento del salario base de cotización del trabajador.
 
-II. En los ramos de cesantía en edad avanzada y vejez, a los patrones y a los trabajadores les corresponde cubrir las cuotas del tres punto ciento cincuenta por ciento y uno punto ciento veinticinco por ciento sobre el salario base de cotización, respectivamente.
+II. En los ramos de cesantía en edad avanzada y vejez:
 
-III. En los ramos de cesantía en edad avanzada y vejez la contribución del Estado será igual al siete punto ciento cuarenta y tres por ciento del total de las cuotas patronales de estos ramos, y
-
-IV. Una cantidad por cada día de salario cotizado, que aporte mensualmente el Gobierno Federal por concepto de cuota social para los trabajadores que ganen hasta quince veces el salario mínimo general vigente en el Distrito Federal, que se depositará en la cuenta individual de cada trabajador asegurado conforme a la tabla siguiente:
+a) Los patrones cubrirán la cuota que corresponda sobre el salario base de cotización, calculada conforme a la siguiente tabla:
 
 |   |   |
 |---|---|
-| Salario base de<br>cotización del trabajador | Cuota social |
-| 1 Salario Mínimo | \$3.87077 |
-| 1.01 a 4 Salarios Mínimos | \$3.70949 |
-| 4.01 a 7 Salarios Mínimos | \$3.54820 |
-| 7.01 a 10 Salarios Mínimos | \$3.38692 |
-| 10.01 a 15.0 Salarios Mínimos | \$3.22564 |
+| Salario base de cotización del trabajador | Cuota Patronal |
+| 1.00 SM\* | 3.150% |
+| 1.01 SM a 1.50 UMA\*\* | 4.202% |
+| 1.51 a 2.00 UMA | 6.552% |
+| 2.01 a 2.50 UMA | 7.962% |
+| 2.51 a 3.00 UMA | 8.902% |
+| 3.01 a 3.50 UMA | 9.573% |
+| 3.51 a 4.00 UMA | 10.077% |
+| 4.01 UMA en adelante | 11.875% |
+| \*Salario Mínimo<br>\*\* Unidad de Medida y Actualización |  |
+
+b) Los trabajadores cubrirán una cuota del uno punto ciento veinticinco por ciento sobre el salario base de cotización.
+
+*Fracción con incisos reformada DOF 16-12-2020*
+
+III. Se deroga.
+
+*Fracción derogada DOF 16-12-2020*
+
+IV. El Gobierno Federal, por cada día de salario cotizado, aportará mensualmente una cantidad por concepto de la cuota social, para los trabajadores que ganen hasta cuatro veces la unidad de medida y actualización, que se depositará en la cuenta individual de cada trabajador asegurado conforme a la tabla siguiente:
+
+<!-- imagen:120943cc0f3e3fee -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario base de cotización del trabajador | Cuota Social |
+|---|---:|
+| 1.00 SM\* | \$ 10.75 |
+| 1.01 SM a 1.50 UMA\*\* | \$ 10.00 |
+| 1.51 a 2.00 UMA | \$ 9.25 |
+| 2.01 a 2.50 UMA | \$ 8.50 |
+| 2.51 a 3.00 UMA | \$ 7.75 |
+| 3.01 a 3.50 UMA | \$ 7.00 |
+| 3.51 a 4.00 UMA | \$ 6.25 |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+*Párrafo con tabla reformado DOF 16-12-2020*
 
 Los valores mencionados del importe de la cuota social, se actualizarán trimestralmente de conformidad con el Índice Nacional de Precios al Consumidor, en los meses de marzo, junio, septiembre y diciembre de cada año.
 
@@ -1939,7 +2003,57 @@ Estos recursos son inembargables y no podrán otorgarse como garantía. Lo anter
 
 ##### Artículo 170.
 
-Pensión garantizada es aquélla que el Estado asegura a quienes reúnan los requisitos señalados en los artículos 154 y 162 de esta Ley y su monto mensual será el equivalente a un salario mínimo general para el Distrito Federal, en el momento en que entre en vigor esta Ley, cantidad que se actualizará anualmente, en el mes de febrero, conforme al Indice Nacional de Precios al Consumidor, para garantizar el poder adquisitivo de dicha pensión.
+Pensión garantizada es aquélla que el Estado asegura a quienes tengan sesenta años o más de edad, hayan cotizado mil o más semanas y que se calculará conforme a la tabla prevista en este artículo, considerando el promedio de su salario base de cotización durante su afiliación al Instituto. Para estos efectos, el salario señalado se actualizará conforme al Índice Nacional de Precios al Consumidor a la fecha en que se pensione el trabajador.
+
+<!-- imagen:c6e266287fe18994 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario Base de Cotización | Edad | Semanas de Cotización: 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 | 1,200 | 1,225 | 1,250 o más |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+|  |  | Pensión garantizada mensual en pesos |  |  |  |  |  |  |  |  |  |  |
+| 1 SM\* a 1.99 UMA\*\* | 60 | 2,622 | 2,716 | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 |
+| 1 SM\* a 1.99 UMA\*\* | 61 | 2,660 | 2,753 | 2,847 | 2,941 | 3,034 | 3,128 | 3,221 | 3,315 | 3,409 | 3,502 | 3,596 |
+| 1 SM\* a 1.99 UMA\*\* | 62 | 2,697 | 2,791 | 2,884 | 2,978 | 3,072 | 3,165 | 3,259 | 3,353 | 3,446 | 3,540 | 3,634 |
+| 1 SM\* a 1.99 UMA\*\* | 63 | 2,734 | 2,828 | 2,922 | 3,015 | 3,109 | 3,203 | 3,296 | 3,390 | 3,484 | 3,577 | 3,671 |
+| 1 SM\* a 1.99 UMA\*\* | 64 | 2,772 | 2,866 | 2,959 | 3,053 | 3,147 | 3,240 | 3,334 | 3,427 | 3,521 | 3,615 | 3,708 |
+| 1 SM\* a 1.99 UMA\*\* | 65 o más | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 | 3,652 | 3,746 |
+| 2.0 a 2.99 UMA | 60 | 3,409 | 3,530 | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 |
+| 2.0 a 2.99 UMA | 61 | 3,457 | 3,579 | 3,701 | 3,823 | 3,944 | 4,066 | 4,188 | 4,310 | 4,431 | 4,553 | 4,675 |
+| 2.0 a 2.99 UMA | 62 | 3,506 | 3,628 | 3,750 | 3,871 | 3,993 | 4,115 | 4,237 | 4,358 | 4,480 | 4,602 | 4,724 |
+| 2.0 a 2.99 UMA | 63 | 3,555 | 3,677 | 3,798 | 3,920 | 4,042 | 4,164 | 4,285 | 4,407 | 4,529 | 4,651 | 4,772 |
+| 2.0 a 2.99 UMA | 64 | 3,604 | 3,725 | 3,847 | 3,969 | 4,091 | 4,212 | 4,334 | 4,456 | 4,577 | 4,699 | 4,821 |
+| 2.0 a 2.99 UMA | 65 o más | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 | 4,748 | 4,870 |
+| 3.0 a 3.99 UMA | 60 | 4,195 | 4,345 | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 |
+| 3.0 a 3.99 UMA | 61 | 4,255 | 4,405 | 4,555 | 4,705 | 4,855 | 5,005 | 5,154 | 5,304 | 5,454 | 5,604 | 5,754 |
+| 3.0 a 3.99 UMA | 62 | 4,315 | 4,465 | 4,615 | 4,765 | 4,915 | 5,064 | 5,214 | 5,364 | 5,514 | 5,664 | 5,814 |
+| 3.0 a 3.99 UMA | 63 | 4,375 | 4,525 | 4,675 | 4,825 | 4,975 | 5,124 | 5,274 | 5,424 | 5,574 | 5,724 | 5,874 |
+| 3.0 a 3.99 UMA | 64 | 4,435 | 4,585 | 4,735 | 4,885 | 5,034 | 5,184 | 5,334 | 5,484 | 5,634 | 5,784 | 5,933 |
+| 3.0 a 3.99 UMA | 65 o más | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 | 5,844 | 5,993 |
+| 4.0 a 4.99 UMA | 60 | 4,982 | 5,160 | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 |
+| 4.0 a 4.99 UMA | 61 | 5,053 | 5,231 | 5,409 | 5,587 | 5,765 | 5,943 | 6,121 | 6,299 | 6,477 | 6,655 | 6,832 |
+| 4.0 a 4.99 UMA | 62 | 5,124 | 5,302 | 5,480 | 5,658 | 5,836 | 6,014 | 6,192 | 6,370 | 6,548 | 6,726 | 6,904 |
+| 4.0 a 4.99 UMA | 63 | 5,196 | 5,373 | 5,551 | 5,729 | 5,907 | 6,085 | 6,263 | 6,441 | 6,619 | 6,797 | 6,975 |
+| 4.0 a 4.99 UMA | 64 | 5,267 | 5,445 | 5,623 | 5,801 | 5,978 | 6,156 | 6,334 | 6,512 | 6,690 | 6,868 | 7,046 |
+| 4.0 a 4.99 UMA | 65 o más | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 | 6,939 | 7,117 |
+| 5.0 UMA en adelante | 60 | 5,769 | 5,975 | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 |
+| 5.0 UMA en adelante | 61 | 5,851 | 6,057 | 6,263 | 6,469 | 6,675 | 6,881 | 7,087 | 7,293 | 7,499 | 7,705 | 7,911 |
+| 5.0 UMA en adelante | 62 | 5,933 | 6,140 | 6,346 | 6,552 | 6,758 | 6,964 | 7,170 | 7,376 | 7,582 | 7,788 | 7,994 |
+| 5.0 UMA en adelante | 63 | 6,016 | 6,222 | 6,428 | 6,634 | 6,840 | 7,046 | 7,252 | 7,458 | 7,664 | 7,870 | 8,076 |
+| 5.0 UMA en adelante | 64 | 6,098 | 6,304 | 6,510 | 6,716 | 6,922 | 7,128 | 7,334 | 7,540 | 7,746 | 7,953 | 8,159 |
+| 5.0 UMA en adelante | 65 o más | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 | 8,035 | 8,241 |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+El monto de la pensión se actualizará anualmente en el mes de febrero, conforme al Índice Nacional de Precios al Consumidor, para garantizar su poder adquisitivo.
+
+En el cómputo de las semanas de cotización y el promedio del salario base de cotización se considerarán los que los trabajadores tengan registrados en el Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en los términos del convenio de portabilidad que éste tenga suscrito con el Instituto.
+
+*Artículo reformado DOF 16-12-2020*
 
 ##### Artículo 171.
 
@@ -1963,9 +2077,17 @@ El Gobierno Federal con recursos propios complementarios a los de la cuenta indi
 
 El trabajador asegurado deberá solicitarla al Instituto y acreditar tener derecho a ella. Por su parte la Administradora de Fondos para el Retiro está obligada a proporcionar la información que el propio Instituto le requiera para este efecto.
 
-Agotados los recursos de la cuenta individual, la Administradora de Fondos para el Retiro, notificará este hecho al Instituto con la finalidad de que éste continúe otorgando la pensión mínima garantizada.
+Agotados los recursos de la cuenta individual, la Administradora de Fondos para el Retiro, notificará este hecho al Instituto con la finalidad de que éste continúe otorgando la pensión garantizada.
 
-Una vez agotados los recursos la pensión será cubierta directamente por el Instituto, con los recursos que para tal efecto le debe proporcionar el Gobierno Federal.
+*Párrafo reformado DOF 16-12-2020*
+
+Una vez agotados los recursos, la pensión será cubierta con cargo al Gobierno Federal por conducto de la Tesorería de la Federación, a partir de la información que para tal efecto le proporcione el Instituto.
+
+*Párrafo reformado DOF 16-12-2020*
+
+La Secretaría de Hacienda y Crédito Público podrá verificar la información que el Instituto proporcione para los efectos arriba señalados, con datos propios o de terceros e informar los resultados de la verificación al propio Instituto y, en su caso, solicitarle la modificación de los procedimientos necesarios para su conciliación.
+
+*Párrafo adicionado DOF 16-12-2020*
 
 ##### Artículo 172 A.
 
@@ -1975,7 +2097,11 @@ A efecto de lo anterior, el Instituto deberá informar del fallecimiento a la ad
 
 I. La administradora de fondos para el retiro deberá entregar al Instituto los recursos que hubiere en la cuenta individual del pensionado fallecido, los cuales se destinarán al pago del monto constitutivo de la renta vitalicia de los beneficiarios, y
 
-II. El Gobierno Federal, por conducto del Instituto, deberá aportar los recursos faltantes para el pago del monto constitutivo de la mencionada renta vitalicia.
+II. El Gobierno Federal por conducto de la Tesorería de la Federación, deberá aportar los recursos faltantes para el pago del monto constitutivo de la mencionada renta vitalicia, a partir de la información que al efecto le proporcione el Instituto.
+
+La Secretaría de Hacienda y Crédito Público podrá verificar la información que el Instituto proporcione para los efectos del párrafo anterior, con datos propios o de terceros e informar los resultados de la verificación al propio Instituto y, en su caso, solicitarle la modificación de los procedimientos necesarios para su conciliación.
+
+*Fracción reformada DOF 16-12-2020*
 
 *Artículo adicionado DOF 20-12-2001*
 
@@ -2077,7 +2203,9 @@ Con cargo a los recursos acumulados de la cuenta individual del trabajador, la A
 
 ##### Artículo 190.
 
-El trabajador o sus beneficiarios que adquieran el derecho a disfrutar de una pensión proveniente de algún plan establecido por su patrón o derivado de contratación colectiva, que haya sido autorizado y registrado por la Comisión Nacional del Sistema de Ahorro para el Retiro, debiendo cumplir los requisitos establecidos por ésta, tendrá derecho a que la Administradora de Fondos para el Retiro, que opere su cuenta individual, le entregue los recursos que lo integran, situándolos en la entidad financiera que el trabajador designe, a fin de adquirir una pensión en los términos del artículo 157 o bien entregándoselos en una sola exhibición, cuando la pensión de que disfrute sea mayor en un treinta por ciento a la garantizada.
+El trabajador o sus beneficiarios que adquieran el derecho a disfrutar de una pensión proveniente de algún plan establecido por su patrón o derivado de contratación colectiva, que haya sido autorizado y registrado por la Comisión Nacional del Sistema de Ahorro para el Retiro, debiendo cumplir los requisitos establecidos por ésta, tendrá derecho a que la Administradora de Fondos para el Retiro, que opere su cuenta individual, le entregue los recursos que lo integran, situándolos en la entidad financiera que el trabajador designe, a fin de adquirir una pensión en los términos del artículo 157 o bien entregándoselos en una sola exhibición, cuando la pensión de que disfrute sea mayor en un treinta por ciento de la pensión garantizada, que corresponda conforme a las semanas de cotización, al salario base de cotización y a la edad de sesenta años, de la tabla establecida en el artículo 170 de esta Ley.
+
+*Artículo reformado DOF 16-12-2020*
 
 ##### Artículo 191.
 
@@ -2107,19 +2235,23 @@ Aclaración al párrafo DOF 16-01-1996
 
 Asimismo, los patrones podrán hacer aportaciones adicionales a la subcuenta de aportaciones voluntarias, mismas que se entenderán adicionales a los beneficios establecidos en los contratos colectivos de trabajo.
 
-El trabajador podrá hacer retiros de la subcuenta de aportaciones voluntarias por lo menos una vez cada seis meses, en los términos que establezca la Ley para la Coordinación de los Sistemas de Ahorro para el Retiro.
+El trabajador podrá hacer retiros de la subcuenta de aportaciones voluntarias en cualquier momento, conforme al procedimiento que establezca la Comisión Nacional del Sistema de Ahorro para el Retiro.
+
+*Párrafo reformado DOF 16-12-2020*
 
 ##### Artículo 193.
 
 Los beneficiarios del trabajador titular de una cuenta individual del seguro de retiro, cesantía en edad avanzada y vejez serán los que establecen las fracciones III al IX del artículo 84, en relación con los artículos 129 al 137 de esta Ley.
 
-En caso de fallecimiento del trabajador, si los beneficiarios legales ya no tienen derecho a pensión por el seguro de invalidez y vida, la Administradora de Fondos para el Retiro respectiva les entregará el saldo de la cuenta individual en partes iguales, previa autorización del Instituto.
+En caso de fallecimiento del trabajador o pensionado, tendrán derecho a recibir los recursos de la cuenta individual que en términos de las disposiciones legales puedan entregarse en una sola exhibición por no tener otro fin específico, a los beneficiarios designados expresamente en los contratos de administración de fondos para el retiro que las Administradoras de Fondos para el Retiro celebren con los trabajadores, en la proporción estipulada para cada uno de ellos.
 
-El trabajador asegurado, deberá designar beneficiarios sustitutos de los indicados en el párrafo anterior, única y exclusivamente para el caso de que faltaren los beneficiarios legales. El trabajador podrá en cualquier tiempo cambiar esta última designación. Dicha designación deberá realizarla en la Administradora de Fondos para el Retiro que le opere su cuenta individual.
+Para tales efectos, el trabajador podrá en cualquier tiempo sustituir a los beneficiarios que hubiera designado, así como modificar, en su caso, la proporción correspondiente a cada uno de ellos.
 
-A falta de beneficiarios, dicha entrega se hará en el orden de prelación previsto en el artículo 501 de la Ley Federal del Trabajo. Cualquier conflicto deberá ser resuelto ante los Tribunales federales en materia laboral.
+La Administradora de Fondos para el Retiro en la que se encontraba registrado el trabajador o pensionado fallecido, deberá entregar el importe de las subcuentas, incluidas las de Vivienda, que en términos de las disposiciones legales aplicables puedan entregarse en una sola exhibición.
 
-*Párrafo reformado DOF 01-05-2019*
+A falta de beneficiarios designados, dicha entrega se hará en el orden de prelación previsto en el artículo 501 de la Ley Federal del Trabajo. Cualquier conflicto deberá ser resuelto ante los tribunales competentes de conformidad con lo establecido en la Ley Orgánica del Poder Judicial de la Federación.
+
+*Artículo reformado DOF 01-05-2019, 16-12-2020*
 
 ##### Artículo 193 Bis.
 
@@ -2129,7 +2261,9 @@ Cuando el trabajador tenga la calidad de persona desaparecida y cuente con Decla
 
 ##### Artículo 194.
 
-Para efectos del retiro programado, se calculará cada año una anualidad que será igual al resultado de dividir el saldo de su cuenta individual entre el capital necesario para financiar una unidad de renta vitalicia para el asegurado y sus beneficiarios, y, por lo menos, igual al valor correspondiente a la pensión garantizada. La pensión mensual corresponderá a la doceava parte de dicha anualidad.
+Para efectos del retiro programado, se calculará cada año una anualidad que será igual al resultado de dividir el saldo de la cuenta individual del asegurado entre el capital necesario para financiar una unidad de renta vitalicia para el asegurado y sus beneficiarios y, por lo menos, igual al valor correspondiente a la pensión garantizada, que le corresponda conforme a la tabla establecida en el artículo 170 de esta Ley. La pensión mensual corresponderá a la doceava parte de dicha anualidad.
+
+*Párrafo reformado DOF 16-12-2020*
 
 Las tablas utilizadas para calcular la unidad de renta vitalicia a que se refiere este artículo se elaborarán anualmente por la Comisión Nacional de Seguros y Fianzas.
 
@@ -2171,7 +2305,9 @@ Para los efectos de esta sección, la Ley para la Coordinación de los Sistemas 
 
 ##### Artículo 201.
 
-El ramo de guarderías cubre el riesgo de no poder proporcionar cuidados durante la jornada de trabajo a sus hijos en la primera infancia, de la mujer trabajadora, del trabajador viudo o divorciado o de aquél al que judicialmente se le hubiera confiado la custodia de sus hijos, mediante el otorgamiento de las prestaciones establecidas en este capítulo.
+El ramo de guarderías cubre los cuidados, durante la jornada de trabajo, de las hijas e hijos en la primera infancia, de las personas trabajadoras, mediante el otorgamiento de las prestaciones establecidas en este capítulo.
+
+*Párrafo reformado DOF 21-10-2020*
 
 Este beneficio se podrá extender a los asegurados que por resolución judicial ejerzan la patria potestad y la custodia de un menor, siempre y cuando estén vigentes en sus derechos ante el Instituto y no puedan proporcionar la atención y cuidados al menor.
 
@@ -2193,7 +2329,9 @@ Para otorgar la prestación de los servicios de guardería, el Instituto estable
 
 ##### Artículo 205.
 
-Las madres aseguradas, los viudos, divorciados o los que judicialmente conserven la custodia de sus hijos, mientras no contraigan nuevamente matrimonio o se unan en concubinato, tendrán derecho a los servicios de guardería, durante las horas de su jornada de trabajo, en la forma y términos establecidos en esta Ley y en el reglamento relativo.
+Las personas trabajadoras aseguradas tendrán derecho a los servicios de guardería para sus hijas e hijos, durante las horas de su jornada de trabajo, en la forma y términos establecidos en esta Ley y en el reglamento relativo.
+
+*Párrafo reformado DOF 21-10-2020*
 
 El servicio de guarderías se proporcionará en el turno matutino y vespertino, pudiendo tener acceso a alguno de estos turnos, el hijo del trabajador cuya jornada de labores sea nocturna.
 
@@ -2339,7 +2477,9 @@ El asegurado con un mínimo de cincuenta y dos cotizaciones semanales acreditada
 
 *Párrafo reformado DOF 20-12-2001*
 
-a) Respecto del seguro de retiro, cesantía en edad avanzada y vejez, el asegurado cubrirá por cuanto hace al ramo primero, la totalidad de la cuota y por los otros dos ramos cubrirá el importe de las cuotas obrero patronales, debiendo el Estado aportar la parte que conforme a esta Ley le corresponde, incluyendo la cuota social, y
+a) Respecto del seguro de retiro, cesantía en edad avanzada y vejez, el asegurado cubrirá por cuanto hace al ramo primero, la totalidad de la cuota y por los otros dos ramos cubrirá el importe de las cuotas obrero patronales, debiendo el Estado aportar la parte de cuota social que conforme a esta Ley le corresponda, y
+
+*Inciso reformado DOF 16-12-2020*
 
 b) En el seguro de invalidez y vida el asegurado cubrirá las cuotas obrero patronales y el Estado la parte que le corresponda de acuerdo a los porcentajes señalados en esta Ley.
 
@@ -3677,7 +3817,13 @@ Es inextinguible el derecho al otorgamiento de una pensión, ayuda asistencial o
 
 ##### Artículo 302.
 
-El derecho del trabajador o pensionado y, en su caso, sus beneficiarios a recibir los recursos de la subcuenta de retiro, cesantía en edad avanzada y vejez prescribe en favor del Instituto a los diez años de que sean exigibles. Cualquier mensualidad de una pensión, asignación familiar o ayuda asistencial prescribirá en favor del Instituto en un año calendario.
+El derecho del trabajador o pensionado y, en su caso, de sus beneficiarios a recibir los recursos de la Subcuenta de Retiro, Cesantía en Edad Avanzada y Vejez es imprescriptible.
+
+Sin perjuicio de lo anterior, el Instituto podrá disponer de dichos recursos a los diez años de que sean exigibles sin necesidad de resolución judicial, siempre que constituya una reserva suficiente para atender las solicitudes de devolución de los trabajadores, pensionados o beneficiarios. Cualquier mensualidad de una pensión, asignación familiar o ayuda asistencial recibirá el mismo tratamiento, en el año calendario en el que sea exigible.
+
+La Secretaría de Hacienda y Crédito Público aprobará la metodología para determinar el monto de la reserva que el Instituto constituirá para atender las solicitudes de devolución señaladas en el párrafo anterior y el procedimiento que deberá seguir para ello.
+
+*Artículo reformado DOF 16-12-2020*
 
 ## TÍTULO SEXTO · DE LAS RESPONSABILIDADES, INFRACCIONES, SANCIONES Y DELITOS
 
@@ -4037,7 +4183,9 @@ Las Administradoras de Fondos para el Retiro, de conformidad con las disposicion
 
 **VIGESIMO NOVENO.** Los pensionados que para el disfrute de cualquiera de las pensiones previstas en la Ley que se deroga, opten por acogerse al beneficio de dicha Ley en términos del Artículo Tercero Transitorio, sin perjuicio de lo dispuesto en la misma con respecto al otorgamiento de préstamos a cuenta de su pensión, podrán optar por solicitar préstamos con cualquiera de las Entidades Financieras a que se refiere la Ley para la Transparencia y Ordenamiento de los Servicios Financieros, que tengan celebrado, para los efectos de este artículo, un convenio con el Instituto, debiendo el pensionado otorgar su consentimiento expreso para que dicho Instituto le descuente de su pensión los importes relativos al pago del préstamo y los entregue a la Entidad Financiera que lo otorgó.
 
-El Instituto únicamente podrá celebrar los convenios a que se refiere el párrafo anterior, cuando en los mismos se estipule que el descuento mensual derivado de una o más transacciones, considerando otros descuentos que en términos de las disposiciones jurídicas resulten procedentes, en ningún caso excederá del treinta por ciento del monto de la pensión mensual, ni implique que la cuantía de la pensión se reduzca a una cantidad inferior a la pensión garantizada establecida en esta Ley, y que el plazo para el pago del préstamo no exceda de sesenta meses. En la aplicación de los referidos descuentos se aplicará la prelación que corresponda en términos de las disposiciones jurídicas aplicables.
+El Instituto únicamente podrá celebrar los convenios a que se refiere el párrafo anterior, cuando en los mismos se estipule que el descuento mensual derivado de una o más transacciones, considerando otros descuentos que en términos de las disposiciones jurídicas resulten procedentes, en ningún caso excederá del treinta por ciento del monto de la pensión mensual, ni implique que la cuantía de la pensión se reduzca a una cantidad inferior al promedio de las pensiones garantizadas, que corresponda a un salario mínimo y sesenta años de edad, de acuerdo a la tabla establecida en el artículo 170 de esta Ley y que el plazo para el pago del préstamo no exceda de sesenta meses. En la aplicación de los referidos descuentos se aplicará la prelación que corresponda en términos de las disposiciones jurídicas aplicables.
+
+*Párrafo reformado DOF 16-12-2020*
 
 Las Entidades Financieras deberán comunicar al Instituto las condiciones generales del préstamo, incluyendo el Costo Anual Total aplicable a los mismos, con objeto de que éste los haga del conocimiento de los pensionados, para fines de comparación en la elección de la Entidad Financiera a la que solicitarán el préstamo.
 
@@ -4790,3 +4938,168 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 02 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Verónica Delgadillo García, Secretaria.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas.”
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 201, primer párrafo y 205, primer párrafo de la Ley del Seguro Social.
+
+*Publicado en el Diario Oficial de la Federación el 21 de octubre de 2020*
+
+**Artículo Único.-** Se reforman los artículos 201, primer párrafo y 205, primer párrafo de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto ejercerá las atribuciones y obligaciones derivadas del presente Decreto de manera que, con sujeción a las disponibilidades presupuestales, se realice una incorporación gradual de los derechohabientes a los servicios que se establecen en el mismo, elaborando previamente un programa piloto para medir los impactos de éste en los servicios y operación del Instituto.
+
+Ciudad de México, a 29 de septiembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de octubre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social y de la Ley de los Sistemas de Ahorro para el Retiro.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2020*
+
+**Artículo Primero.** Se reforman los artículos 139, párrafo segundo; 141, párrafos segundo y tercero; 154, párrafo segundo; 157, párrafos primero, segundo y tercero; 158; 159, fracciones I, párrafo primero, IV y V; 162, párrafo primero; 164, párrafos primero, segundo y tercero; 165, párrafo primero; 168, fracciones II y IV, párrafo primero; 170; 172, párrafos tercero y cuarto; 172 A, fracción II; 190; 192, párrafo tercero; 193; 194, párrafo primero; 218, inciso a); 302, y el párrafo segundo del artículo Vigésimo Noveno Transitorio; se adiciona un párrafo tercero al artículo 159, y un párrafo quinto al artículo 172, y se deroga la fracción III del artículo 168, de la Ley del Seguro Social, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1 de enero de 2021, salvo lo dispuesto en los transitorios siguientes.
+
+**Segundo.** La cuota patronal prevista en el artículo 168, fracción II, inciso a), de la Ley del Seguro Social será aplicable de manera gradual, a partir del 1 de enero de 2023, de conformidad con la siguiente tabla:
+
+<!-- imagen:fdaf0862b223f20a-0-4-0-0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario base de cotización | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1.0 SM\* | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% |
+| 1.01 SM a 1.50 UMA\*\* | 3.281% | 3.413% | 3.544% | 3.676% | 3.807% | 3.939% | 4.070% | 4.202% |
+| 1.51 a 2.00 UMA | 3.575% | 4.000% | 4.426% | 4.851% | 5.276% | 5.701% | 6.126% | 6.552% |
+| 2.01 a 2.50 UMA | 3.751% | 4.353% | 4.954% | 5.556% | 6.157% | 6.759% | 7.360% | 7.962% |
+| 2.51 a 3.00 UMA | 3.869% | 4.588% | 5.307% | 6.026% | 6.745% | 7.464% | 8.183% | 8.902% |
+| 3.01 a 3.50 UMA | 3.953% | 4.756% | 5.559% | 6.361% | 7.164% | 7.967% | 8.770% | 9.573% |
+| 3.51 a 4.00 UMA | 4.016% | 4.882% | 5.747% | 6.613% | 7.479% | 8.345% | 9.211% | 10.077% |
+| 4.01 UMA en adelante | 4.241% | 5.331% | 6.422% | 7.513% | 8.603% | 9.694% | 10.784% | 11.875% |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+Del 1 de enero de 2021 al 31 de diciembre de 2022:
+
+I. Los patrones seguirán cubriendo, para los ramos de cesantía en edad avanzada y vejez, una cuota del tres punto ciento cincuenta por ciento sobre el salario base de cotización del trabajador.
+
+II. El Gobierno Federal seguirá cubriendo en los ramos de cesantía en edad avanzada y vejez, la cuota social de conformidad con el artículo 168, fracción IV, de la Ley del Seguro Social vigente antes de la entrada en vigor del presente Decreto.
+
+III. En los ramos de cesantía en edad avanzada y vejez, el Estado seguirá realizando una contribución igual al siete punto ciento cuarenta y tres por ciento del total de las cuotas patronales.
+
+**Tercero.** La cuota a cargo del Gobierno Federal prevista en el artículo 168, fracción IV, de la Ley del Seguro Social será aplicable a partir del 1 de enero de 2023.
+
+Del 1 de enero al 31 de diciembre de 2023, el Gobierno Federal cubrirá mensualmente en los ramos de cesantía en edad avanzada y vejez, una cantidad por cada día de salario cotizado, por concepto de cuota social para los trabajadores que ganen de cuatro punto cero uno hasta siete punto cero nueve veces la Unidad de Medida y Actualización, que se depositará en la cuenta individual de cada trabajador asegurado conforme a la tabla siguiente:
+
+<!-- imagen:59caec9a60671767 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario base de cotización del Trabajador | Cuota social |
+|---|---:|
+| 4.01 a 5 UMA\* | \$2.45 |
+| 5.01 a 6 UMA | \$1.80 |
+| 6.01 a 7.09 UMA | \$1.00 |
+
+\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+Los valores mencionados del importe de la cuota social, se actualizarán trimestralmente de conformidad con el Índice Nacional de Precios al Consumidor, en los meses de marzo, junio, septiembre y diciembre de 2023.
+
+**Cuarto.** En la fecha en que entre en vigor el presente Decreto las semanas de cotización que se requieren para obtener los beneficios señalados en los artículos 154 y 162 de la Ley, así como para el cálculo de la pensión garantizada prevista en el artículo 170 serán setecientas cincuenta, y se incrementarán anualmente veinticinco semanas hasta alcanzar en el año 2031, las establecidas en dichos preceptos.
+
+La pensión garantizada a que se refiere el artículo 170 de la Ley, se pagará considerando la edad, semanas de cotización y rango salarial previstos en la siguiente tabla. Para estos efectos, el salario señalado se actualizará conforme al Índice Nacional de Precios al Consumidor a la fecha en que se pensione el trabajador.
+
+<!-- imagen:4213dde7c0e7f815-1-0-0-0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Año |  | Semanas de Cotización |  |  |  |  |  |  |  |  |  |  |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2021 |  | 750 | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 o más |
+| 2022 |  | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 o más |
+| 2023 |  | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 o más |
+| 2024 |  | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 o más |
+| 2025 |  | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 o más |
+| 2026 |  | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 o más |
+| 2027 |  | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 o más |
+| 2028 |  | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 o más |
+| 2029 |  | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 | 1,200 o más |
+| 2030 |  | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 | 1,200 | 1,225 o más |
+| Salario Base de Cotización | Edad | Pensión garantizada mensual en pesos |  |  |  |  |  |  |  |  |  |  |
+| 1 SM\* a 1.99 UMA\*\* | 60 | 2,622 | 2,716 | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 |
+| 1 SM\* a 1.99 UMA\*\* | 61 | 2,660 | 2,753 | 2,847 | 2,941 | 3,034 | 3,128 | 3,221 | 3,315 | 3,409 | 3,502 | 3,596 |
+| 1 SM\* a 1.99 UMA\*\* | 62 | 2,697 | 2,791 | 2,884 | 2,978 | 3,072 | 3,165 | 3,259 | 3,353 | 3,446 | 3,540 | 3,634 |
+| 1 SM\* a 1.99 UMA\*\* | 63 | 2,734 | 2,828 | 2,922 | 3,015 | 3,109 | 3,203 | 3,296 | 3,390 | 3,484 | 3,577 | 3,671 |
+| 1 SM\* a 1.99 UMA\*\* | 64 | 2,772 | 2,866 | 2,959 | 3,053 | 3,147 | 3,240 | 3,334 | 3,427 | 3,521 | 3,615 | 3,708 |
+| 1 SM\* a 1.99 UMA\*\* | 65 o más | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 | 3,652 | 3,746 |
+| 2.0 a 2.99 UMA | 60 | 3,409 | 3,530 | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 |
+| 2.0 a 2.99 UMA | 61 | 3,457 | 3,579 | 3,701 | 3,823 | 3,944 | 4,066 | 4,188 | 4,310 | 4,431 | 4,553 | 4,675 |
+| 2.0 a 2.99 UMA | 62 | 3,506 | 3,628 | 3,750 | 3,871 | 3,993 | 4,115 | 4,237 | 4,358 | 4,480 | 4,602 | 4,724 |
+| 2.0 a 2.99 UMA | 63 | 3,555 | 3,677 | 3,798 | 3,920 | 4,042 | 4,164 | 4,285 | 4,407 | 4,529 | 4,651 | 4,772 |
+| 2.0 a 2.99 UMA | 64 | 3,604 | 3,725 | 3,847 | 3,969 | 4,091 | 4,212 | 4,334 | 4,456 | 4,577 | 4,699 | 4,821 |
+| 2.0 a 2.99 UMA | 65 o más | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 | 4,748 | 4,870 |
+| 3.0 a 3.99 UMA | 60 | 4,195 | 4,345 | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 |
+| 3.0 a 3.99 UMA | 61 | 4,255 | 4,405 | 4,555 | 4,705 | 4,855 | 5,005 | 5,154 | 5,304 | 5,454 | 5,604 | 5,754 |
+| 3.0 a 3.99 UMA | 62 | 4,315 | 4,465 | 4,615 | 4,765 | 4,915 | 5,064 | 5,214 | 5,364 | 5,514 | 5,664 | 5,814 |
+| 3.0 a 3.99 UMA | 63 | 4,375 | 4,525 | 4,675 | 4,825 | 4,975 | 5,124 | 5,274 | 5,424 | 5,574 | 5,724 | 5,874 |
+| 3.0 a 3.99 UMA | 64 | 4,435 | 4,585 | 4,735 | 4,885 | 5,034 | 5,184 | 5,334 | 5,484 | 5,634 | 5,784 | 5,933 |
+| 3.0 a 3.99 UMA | 65 o más | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 | 5,844 | 5,993 |
+| 4.0 a 4.99 UMA | 60 | 4,982 | 5,160 | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 |
+| 4.0 a 4.99 UMA | 61 | 5,053 | 5,231 | 5,409 | 5,587 | 5,765 | 5,943 | 6,121 | 6,299 | 6,477 | 6,655 | 6,832 |
+| 4.0 a 4.99 UMA | 62 | 5,124 | 5,302 | 5,480 | 5,658 | 5,836 | 6,014 | 6,192 | 6,370 | 6,548 | 6,726 | 6,904 |
+| 4.0 a 4.99 UMA | 63 | 5,196 | 5,373 | 5,551 | 5,729 | 5,907 | 6,085 | 6,263 | 6,441 | 6,619 | 6,797 | 6,975 |
+| 4.0 a 4.99 UMA | 64 | 5,267 | 5,445 | 5,623 | 5,801 | 5,978 | 6,156 | 6,334 | 6,512 | 6,690 | 6,868 | 7,046 |
+| 4.0 a 4.99 UMA | 65 o más | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 | 6,939 | 7,117 |
+| 5.0 UMA en adelante | 60 | 5,769 | 5,975 | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 |
+| 5.0 UMA en adelante | 61 | 5,851 | 6,057 | 6,263 | 6,469 | 6,675 | 6,881 | 7,087 | 7,293 | 7,499 | 7,705 | 7,911 |
+| 5.0 UMA en adelante | 62 | 5,933 | 6,140 | 6,346 | 6,552 | 6,758 | 6,964 | 7,170 | 7,376 | 7,582 | 7,788 | 7,994 |
+| 5.0 UMA en adelante | 63 | 6,016 | 6,222 | 6,428 | 6,634 | 6,840 | 7,046 | 7,252 | 7,458 | 7,664 | 7,870 | 8,076 |
+| 5.0 UMA en adelante | 64 | 6,098 | 6,304 | 6,510 | 6,716 | 6,922 | 7,128 | 7,334 | 7,540 | 7,746 | 7,953 | 8,159 |
+| 5.0 UMA en adelante | 65 o más | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 | 8,035 | 8,241 |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+**Quinto.** El Instituto Mexicano del Seguro Social, dentro de los seis meses siguientes a la fecha de entrada en vigor del presente Decreto, deberá enviar a la Secretaría de Hacienda y Crédito Público para su aprobación, la metodología para determinar el monto de la reserva que dicho Instituto constituirá para atender las solicitudes de devolución a que se refiere el artículo 302 de la Ley del Seguro Social.
+
+Las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, en los términos y en el plazo que al efecto establezca la Secretaría de Hacienda y Crédito Público, deberán efectuar los traspasos de los recursos a que se refiere el citado artículo 302 al Instituto Mexicano del Seguro Social.
+
+**Sexto.** La Secretaría de Hacienda y Crédito Público podrá revisar los procedimientos que el Instituto Mexicano del Seguro Social lleve a cabo para otorgar las prestaciones del "Régimen de Jubilaciones y Pensiones", establecido con base en el contrato colectivo de trabajo suscrito entre el propio Instituto y sus trabajadores y ordenar las modificaciones que estime convenientes con el fin de transparentar el otorgamiento de los beneficios que se otorgan conforme a dicho régimen y la Ley del Seguro Social publicada en el Diario Oficial de la Federación el doce de marzo de 1973.
+
+**Séptimo.** La Comisión Nacional del Sistema de Ahorro para el Retiro, a los diez años siguientes de la fecha de entrada en vigor del presente Decreto, deberá enviar a la Secretaría de Hacienda y Crédito Público el análisis de los resultados obtenidos de la aplicación del mismo, a fin de que esta última informe lo que corresponda al Congreso de la Unión.
+
+**Octavo.** El Instituto Mexicano del Seguro Social, la Comisión Nacional del Sistema de Ahorro para el Retiro, la Comisión Nacional de Seguros y Fianzas y el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, deberán ajustar los sistemas y procedimientos que resulten necesarios para instrumentar las reformas previstas en este Decreto.
+
+**Noveno.** Dentro de los seis meses siguientes a la fecha de entrada en vigor del presente Decreto, la Comisión Nacional del Sistema de Ahorro para el Retiro, deberá emitir las modificaciones a las disposiciones de carácter general, que sean necesarias para que las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, instrumenten lo relativo a la designación de beneficiarios a que se refiere el artículo 193 de la Ley del Seguro Social.
+
+La designación de beneficiarios que se realice por los trabajadores a partir de la entrada en vigor del presente Decreto, en términos de lo dispuesto por el artículo 193 de la Ley del Seguro Social, surtirá efectos a partir de la fecha en que las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, instrumenten los ajustes correspondientes de conformidad con las disposiciones de carácter general que emita la Comisión Nacional del Sistema de Ahorro para el Retiro.
+
+La designación de beneficiarios sustitutos efectuada en términos del artículo 193 de la Ley del Seguro Social, con anterioridad a la entrada en vigor del presente Decreto, mantendrá su vigencia para el caso en que no haya beneficiarios del trabajador titular de la cuenta individual en términos de la legislación común.
+
+Los procedimientos de designación de beneficiarios que, a la fecha de entrada en vigor del presente Decreto, se encuentren en trámite ante las juntas o tribunales de conciliación y arbitraje, en términos del artículo 501 de la Ley Federal del Trabajo, continuarán substanciándose de conformidad con lo dispuesto por dicha ley.
+
+**Décimo.** Para efectos de lo dispuesto en el artículo 37, párrafo octavo, de la Ley de los Sistemas de Ahorro para el Retiro, la Junta de Gobierno de la Comisión Nacional del Sistema de Ahorro para el Retiro contará con un plazo de 30 días hábiles a partir de la entrada en vigor del presente Decreto, para realizar las modificaciones necesarias a las disposiciones de carácter general correspondientes a efecto de dar cumplimiento a lo dispuesto en el mismo.
+
+**Décimo Primero.** Se derogan todas aquellas disposiciones que se opongan a lo previsto el presente Decreto.
+
+Ciudad de México, a 9 de diciembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
