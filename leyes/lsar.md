@@ -3,12 +3,12 @@ title: Ley de los Sistemas de Ahorro para el Retiro
 abbreviation: LSAR
 slug: lsar
 published_dof: 1996-05-23
-last_reform_dof: 2014-01-10
+last_reform_dof: 2020-12-16
 articles: 147
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/52.doc
-archived: https://web.archive.org/web/20181105064718/http://www.diputados.gob.mx:80/LeyesBiblio/doc/52.doc
-source_sha256: ce09b4ec734600b69300f992aca053743d1d3ca6a727fe206e2280691b83399a
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/52_161220.doc
+archived: https://web.archive.org/web/20210422140553/http://www.diputados.gob.mx/LeyesBiblio/doc/52_161220.doc
+source_sha256: 4379b1e1795446f6ed89d42cd9d39a388ec1cb87001af5cf7f2e7baeea6e8581
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsar.htm
 history_since: 2005-01-11
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 23 de mayo de 1996
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 10-01-2014
+Última reforma publicada DOF 16-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -754,6 +754,10 @@ Las administradoras deberán presentar a la Junta de Gobierno de la Comisión su
 La Junta de Gobierno, una vez analizada la solicitud, podrá exigir información adicional así como aclaraciones, adecuaciones o en su caso denegar la autorización respectiva si las comisiones sometidas a su autorización son excesivas para los intereses de los trabajadores, considerando el monto de los activos en administración, la estructura de costos de las administradoras, el nivel de las demás comisiones presentes en el mercado y los demás elementos que dicho órgano de gobierno considere pertinentes. La Junta de Gobierno deberá resolver expresamente, fundando y motivando, sobre la autorización solicitada dentro del plazo previsto en el artículo 119 de esta ley, excepto tratándose de las solicitudes de autorización anuales, en cuyo caso deberá resolver a más tardar el último día hábil del mes de diciembre. No se podrán autorizar aumentos de comisiones por encima del promedio del resto de las comisiones autorizadas.
 
 La propia Junta de Gobierno de la Comisión atendiendo a las consideraciones referidas en el párrafo anterior, dictará políticas y criterios en materia de comisiones, particularmente sobre la dispersión máxima permitida en el sistema entre la comisión más baja y la más alta, mediante la definición de parámetros claros, y podrá emitir exhortos o recomendaciones a las administradoras sobre el nivel de sus comisiones.
+
+Las comisiones que cobren las administradoras de fondos para el retiro estarán sujetas a un máximo, el cual resultará del promedio aritmético de los cobros en materia de comisiones en los sistemas de contribución definida de los Estados Unidos de América, Colombia y Chile, de conformidad con las políticas y criterios que al efecto emita la Junta de Gobierno de la Comisión de conformidad con el párrafo anterior. En la medida en que las comisiones en estos países tengan ajustes a la baja serán aplicables las mismas reducciones y, en caso contrario, se mantendrá el promedio que al momento se esté aplicando.
+
+*Párrafo adicionado DOF 16-12-2020*
 
 En caso de que una administradora omita presentar sus comisiones anuales para autorización en la fecha establecida, estará obligada a cobrar la comisión más baja autorizada por la Junta de Gobierno a otras administradoras para el año calendario de que se trate, hasta que presente su solicitud y sus comisiones sean autorizadas.
 
@@ -2764,3 +2768,150 @@ IV. La obligación de contar con la certificación a que se refiere el artículo
 México, D.F., a 26 de noviembre de 2013.- Dip. Ricardo Anaya Cortes, Presidente.- Sen. Raúl Cervantes Andrade, Presidente.- Dip. Javier Orozco Gomez, Secretario.- Sen. María Elena Barrera Tapia, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a nueve de enero de dos mil catorce.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman, adicionan y derogan diversas disposiciones de la Ley del Seguro Social y de la Ley de los Sistemas de Ahorro para el Retiro.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2020*
+
+**Artículo Segundo.** Se adiciona un párrafo octavo, pasando los actuales párrafos octavo a décimo octavo a ser los párrafos noveno a décimo noveno, del artículo 37 de la Ley de los Sistemas de Ahorro para el Retiro, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el 1 de enero de 2021, salvo lo dispuesto en los transitorios siguientes.
+
+**Segundo.** La cuota patronal prevista en el artículo 168, fracción II, inciso a), de la Ley del Seguro Social será aplicable de manera gradual, a partir del 1 de enero de 2023, de conformidad con la siguiente tabla:
+
+<!-- imagen:fdaf0862b223f20a-0-4-0-0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario base de cotización | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 1.0 SM\* | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% | 3.150% |
+| 1.01 SM a 1.50 UMA\*\* | 3.281% | 3.413% | 3.544% | 3.676% | 3.807% | 3.939% | 4.070% | 4.202% |
+| 1.51 a 2.00 UMA | 3.575% | 4.000% | 4.426% | 4.851% | 5.276% | 5.701% | 6.126% | 6.552% |
+| 2.01 a 2.50 UMA | 3.751% | 4.353% | 4.954% | 5.556% | 6.157% | 6.759% | 7.360% | 7.962% |
+| 2.51 a 3.00 UMA | 3.869% | 4.588% | 5.307% | 6.026% | 6.745% | 7.464% | 8.183% | 8.902% |
+| 3.01 a 3.50 UMA | 3.953% | 4.756% | 5.559% | 6.361% | 7.164% | 7.967% | 8.770% | 9.573% |
+| 3.51 a 4.00 UMA | 4.016% | 4.882% | 5.747% | 6.613% | 7.479% | 8.345% | 9.211% | 10.077% |
+| 4.01 UMA en adelante | 4.241% | 5.331% | 6.422% | 7.513% | 8.603% | 9.694% | 10.784% | 11.875% |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+Del 1 de enero de 2021 al 31 de diciembre de 2022:
+
+I. Los patrones seguirán cubriendo, para los ramos de cesantía en edad avanzada y vejez, una cuota del tres punto ciento cincuenta por ciento sobre el salario base de cotización del trabajador.
+
+II. El Gobierno Federal seguirá cubriendo en los ramos de cesantía en edad avanzada y vejez, la cuota social de conformidad con el artículo 168, fracción IV, de la Ley del Seguro Social vigente antes de la entrada en vigor del presente Decreto.
+
+III. En los ramos de cesantía en edad avanzada y vejez, el Estado seguirá realizando una contribución igual al siete punto ciento cuarenta y tres por ciento del total de las cuotas patronales.
+
+**Tercero.** La cuota a cargo del Gobierno Federal prevista en el artículo 168, fracción IV, de la Ley del Seguro Social será aplicable a partir del 1 de enero de 2023.
+
+Del 1 de enero al 31 de diciembre de 2023, el Gobierno Federal cubrirá mensualmente en los ramos de cesantía en edad avanzada y vejez, una cantidad por cada día de salario cotizado, por concepto de cuota social para los trabajadores que ganen de cuatro punto cero uno hasta siete punto cero nueve veces la Unidad de Medida y Actualización, que se depositará en la cuenta individual de cada trabajador asegurado conforme a la tabla siguiente:
+
+<!-- imagen:59caec9a60671767 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Salario base de cotización del Trabajador | Cuota social |
+|---|---:|
+| 4.01 a 5 UMA\* | \$2.45 |
+| 5.01 a 6 UMA | \$1.80 |
+| 6.01 a 7.09 UMA | \$1.00 |
+
+\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+Los valores mencionados del importe de la cuota social, se actualizarán trimestralmente de conformidad con el Índice Nacional de Precios al Consumidor, en los meses de marzo, junio, septiembre y diciembre de 2023.
+
+**Cuarto.** En la fecha en que entre en vigor el presente Decreto las semanas de cotización que se requieren para obtener los beneficios señalados en los artículos 154 y 162 de la Ley, así como para el cálculo de la pensión garantizada prevista en el artículo 170 serán setecientas cincuenta, y se incrementarán anualmente veinticinco semanas hasta alcanzar en el año 2031, las establecidas en dichos preceptos.
+
+La pensión garantizada a que se refiere el artículo 170 de la Ley, se pagará considerando la edad, semanas de cotización y rango salarial previstos en la siguiente tabla. Para estos efectos, el salario señalado se actualizará conforme al Índice Nacional de Precios al Consumidor a la fecha en que se pensione el trabajador.
+
+<!-- imagen:4213dde7c0e7f815-1-0-0-0 -->
+
+*Transcripción de la imagen que el documento original trae en este lugar.*
+
+| Año |  | Semanas de Cotización |  |  |  |  |  |  |  |  |  |  |
+|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2021 |  | 750 | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 o más |
+| 2022 |  | 775 | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 o más |
+| 2023 |  | 800 | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 o más |
+| 2024 |  | 825 | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 o más |
+| 2025 |  | 850 | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 o más |
+| 2026 |  | 875 | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 o más |
+| 2027 |  | 900 | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 o más |
+| 2028 |  | 925 | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 o más |
+| 2029 |  | 950 | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 | 1,200 o más |
+| 2030 |  | 975 | 1,000 | 1,025 | 1,050 | 1,075 | 1,100 | 1,125 | 1,150 | 1,175 | 1,200 | 1,225 o más |
+| Salario Base de Cotización | Edad | Pensión garantizada mensual en pesos |  |  |  |  |  |  |  |  |  |  |
+| 1 SM\* a 1.99 UMA\*\* | 60 | 2,622 | 2,716 | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 |
+| 1 SM\* a 1.99 UMA\*\* | 61 | 2,660 | 2,753 | 2,847 | 2,941 | 3,034 | 3,128 | 3,221 | 3,315 | 3,409 | 3,502 | 3,596 |
+| 1 SM\* a 1.99 UMA\*\* | 62 | 2,697 | 2,791 | 2,884 | 2,978 | 3,072 | 3,165 | 3,259 | 3,353 | 3,446 | 3,540 | 3,634 |
+| 1 SM\* a 1.99 UMA\*\* | 63 | 2,734 | 2,828 | 2,922 | 3,015 | 3,109 | 3,203 | 3,296 | 3,390 | 3,484 | 3,577 | 3,671 |
+| 1 SM\* a 1.99 UMA\*\* | 64 | 2,772 | 2,866 | 2,959 | 3,053 | 3,147 | 3,240 | 3,334 | 3,427 | 3,521 | 3,615 | 3,708 |
+| 1 SM\* a 1.99 UMA\*\* | 65 o más | 2,809 | 2,903 | 2,997 | 3,090 | 3,184 | 3,278 | 3,371 | 3,465 | 3,559 | 3,652 | 3,746 |
+| 2.0 a 2.99 UMA | 60 | 3,409 | 3,530 | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 |
+| 2.0 a 2.99 UMA | 61 | 3,457 | 3,579 | 3,701 | 3,823 | 3,944 | 4,066 | 4,188 | 4,310 | 4,431 | 4,553 | 4,675 |
+| 2.0 a 2.99 UMA | 62 | 3,506 | 3,628 | 3,750 | 3,871 | 3,993 | 4,115 | 4,237 | 4,358 | 4,480 | 4,602 | 4,724 |
+| 2.0 a 2.99 UMA | 63 | 3,555 | 3,677 | 3,798 | 3,920 | 4,042 | 4,164 | 4,285 | 4,407 | 4,529 | 4,651 | 4,772 |
+| 2.0 a 2.99 UMA | 64 | 3,604 | 3,725 | 3,847 | 3,969 | 4,091 | 4,212 | 4,334 | 4,456 | 4,577 | 4,699 | 4,821 |
+| 2.0 a 2.99 UMA | 65 o más | 3,652 | 3,774 | 3,896 | 4,017 | 4,139 | 4,261 | 4,383 | 4,504 | 4,626 | 4,748 | 4,870 |
+| 3.0 a 3.99 UMA | 60 | 4,195 | 4,345 | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 |
+| 3.0 a 3.99 UMA | 61 | 4,255 | 4,405 | 4,555 | 4,705 | 4,855 | 5,005 | 5,154 | 5,304 | 5,454 | 5,604 | 5,754 |
+| 3.0 a 3.99 UMA | 62 | 4,315 | 4,465 | 4,615 | 4,765 | 4,915 | 5,064 | 5,214 | 5,364 | 5,514 | 5,664 | 5,814 |
+| 3.0 a 3.99 UMA | 63 | 4,375 | 4,525 | 4,675 | 4,825 | 4,975 | 5,124 | 5,274 | 5,424 | 5,574 | 5,724 | 5,874 |
+| 3.0 a 3.99 UMA | 64 | 4,435 | 4,585 | 4,735 | 4,885 | 5,034 | 5,184 | 5,334 | 5,484 | 5,634 | 5,784 | 5,933 |
+| 3.0 a 3.99 UMA | 65 o más | 4,495 | 4,645 | 4,795 | 4,945 | 5,094 | 5,244 | 5,394 | 5,544 | 5,694 | 5,844 | 5,993 |
+| 4.0 a 4.99 UMA | 60 | 4,982 | 5,160 | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 |
+| 4.0 a 4.99 UMA | 61 | 5,053 | 5,231 | 5,409 | 5,587 | 5,765 | 5,943 | 6,121 | 6,299 | 6,477 | 6,655 | 6,832 |
+| 4.0 a 4.99 UMA | 62 | 5,124 | 5,302 | 5,480 | 5,658 | 5,836 | 6,014 | 6,192 | 6,370 | 6,548 | 6,726 | 6,904 |
+| 4.0 a 4.99 UMA | 63 | 5,196 | 5,373 | 5,551 | 5,729 | 5,907 | 6,085 | 6,263 | 6,441 | 6,619 | 6,797 | 6,975 |
+| 4.0 a 4.99 UMA | 64 | 5,267 | 5,445 | 5,623 | 5,801 | 5,978 | 6,156 | 6,334 | 6,512 | 6,690 | 6,868 | 7,046 |
+| 4.0 a 4.99 UMA | 65 o más | 5,338 | 5,516 | 5,694 | 5,872 | 6,050 | 6,228 | 6,405 | 6,583 | 6,761 | 6,939 | 7,117 |
+| 5.0 UMA en adelante | 60 | 5,769 | 5,975 | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 |
+| 5.0 UMA en adelante | 61 | 5,851 | 6,057 | 6,263 | 6,469 | 6,675 | 6,881 | 7,087 | 7,293 | 7,499 | 7,705 | 7,911 |
+| 5.0 UMA en adelante | 62 | 5,933 | 6,140 | 6,346 | 6,552 | 6,758 | 6,964 | 7,170 | 7,376 | 7,582 | 7,788 | 7,994 |
+| 5.0 UMA en adelante | 63 | 6,016 | 6,222 | 6,428 | 6,634 | 6,840 | 7,046 | 7,252 | 7,458 | 7,664 | 7,870 | 8,076 |
+| 5.0 UMA en adelante | 64 | 6,098 | 6,304 | 6,510 | 6,716 | 6,922 | 7,128 | 7,334 | 7,540 | 7,746 | 7,953 | 8,159 |
+| 5.0 UMA en adelante | 65 o más | 6,181 | 6,387 | 6,593 | 6,799 | 7,005 | 7,211 | 7,417 | 7,623 | 7,829 | 8,035 | 8,241 |
+
+\*Salario Mínimo
+
+\*\*Unidad de Medida y Actualización
+
+<!-- /imagen -->
+
+**Quinto.** El Instituto Mexicano del Seguro Social, dentro de los seis meses siguientes a la fecha de entrada en vigor del presente Decreto, deberá enviar a la Secretaría de Hacienda y Crédito Público para su aprobación, la metodología para determinar el monto de la reserva que dicho Instituto constituirá para atender las solicitudes de devolución a que se refiere el artículo 302 de la Ley del Seguro Social.
+
+Las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, en los términos y en el plazo que al efecto establezca la Secretaría de Hacienda y Crédito Público, deberán efectuar los traspasos de los recursos a que se refiere el citado artículo 302 al Instituto Mexicano del Seguro Social.
+
+**Sexto.** La Secretaría de Hacienda y Crédito Público podrá revisar los procedimientos que el Instituto Mexicano del Seguro Social lleve a cabo para otorgar las prestaciones del "Régimen de Jubilaciones y Pensiones", establecido con base en el contrato colectivo de trabajo suscrito entre el propio Instituto y sus trabajadores y ordenar las modificaciones que estime convenientes con el fin de transparentar el otorgamiento de los beneficios que se otorgan conforme a dicho régimen y la Ley del Seguro Social publicada en el Diario Oficial de la Federación el doce de marzo de 1973.
+
+**Séptimo.** La Comisión Nacional del Sistema de Ahorro para el Retiro, a los diez años siguientes de la fecha de entrada en vigor del presente Decreto, deberá enviar a la Secretaría de Hacienda y Crédito Público el análisis de los resultados obtenidos de la aplicación del mismo, a fin de que esta última informe lo que corresponda al Congreso de la Unión.
+
+**Octavo.** El Instituto Mexicano del Seguro Social, la Comisión Nacional del Sistema de Ahorro para el Retiro, la Comisión Nacional de Seguros y Fianzas y el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, deberán ajustar los sistemas y procedimientos que resulten necesarios para instrumentar las reformas previstas en este Decreto.
+
+**Noveno.** Dentro de los seis meses siguientes a la fecha de entrada en vigor del presente Decreto, la Comisión Nacional del Sistema de Ahorro para el Retiro, deberá emitir las modificaciones a las disposiciones de carácter general, que sean necesarias para que las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, instrumenten lo relativo a la designación de beneficiarios a que se refiere el artículo 193 de la Ley del Seguro Social.
+
+La designación de beneficiarios que se realice por los trabajadores a partir de la entrada en vigor del presente Decreto, en términos de lo dispuesto por el artículo 193 de la Ley del Seguro Social, surtirá efectos a partir de la fecha en que las Administradoras de Fondos para el Retiro y las instituciones que realicen funciones similares de naturaleza pública, instrumenten los ajustes correspondientes de conformidad con las disposiciones de carácter general que emita la Comisión Nacional del Sistema de Ahorro para el Retiro.
+
+La designación de beneficiarios sustitutos efectuada en términos del artículo 193 de la Ley del Seguro Social, con anterioridad a la entrada en vigor del presente Decreto, mantendrá su vigencia para el caso en que no haya beneficiarios del trabajador titular de la cuenta individual en términos de la legislación común.
+
+Los procedimientos de designación de beneficiarios que, a la fecha de entrada en vigor del presente Decreto, se encuentren en trámite ante las juntas o tribunales de conciliación y arbitraje, en términos del artículo 501 de la Ley Federal del Trabajo, continuarán substanciándose de conformidad con lo dispuesto por dicha ley.
+
+**Décimo.** Para efectos de lo dispuesto en el artículo 37, párrafo octavo, de la Ley de los Sistemas de Ahorro para el Retiro, la Junta de Gobierno de la Comisión Nacional del Sistema de Ahorro para el Retiro contará con un plazo de 30 días hábiles a partir de la entrada en vigor del presente Decreto, para realizar las modificaciones necesarias a las disposiciones de carácter general correspondientes a efecto de dar cumplimiento a lo dispuesto en el mismo.
+
+**Décimo Primero.** Se derogan todas aquellas disposiciones que se opongan a lo previsto el presente Decreto.
+
+Ciudad de México, a 9 de diciembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
