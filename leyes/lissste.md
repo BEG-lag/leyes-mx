@@ -3,12 +3,12 @@ title: Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores d
 abbreviation: LISSSTE
 slug: lissste
 published_dof: 2007-03-31
-last_reform_dof: 2019-06-04
+last_reform_dof: 2020-12-16
 articles: 258
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_040619.doc
-archived: https://web.archive.org/web/20190710185609/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LISSSTE_040619.doc
-source_sha256: c8317a2605a77f8ecf8de864a6a3864bca699d450ed704aaf46a27f27d8d34e8
-retrieved: 2019-07-10
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_161220.doc
+archived: https://web.archive.org/web/20210422142549/http://www.diputados.gob.mx/LeyesBiblio/doc/LISSSTE_161220.doc
+source_sha256: 39afca20d34b7225357cbcf7cda905e7e35901083438f4b356562325aaf6bf40
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lissste.htm
 history_since: 2007-03-31
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de marzo de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 04-06-2019
+Última reforma publicada DOF 16-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -1699,9 +1699,9 @@ El Instituto administrará el Fondo de la Vivienda que se integre con las Aporta
 
 El Instituto contará con una Comisión Ejecutiva, que coadyuvará en la administración del Fondo de la Vivienda de acuerdo con el reglamento que emita la Junta Directiva.
 
-El Fondo de la Vivienda tiene por objeto establecer y operar un sistema de financiamiento que permita a los Trabajadores obtener crédito barato y suficiente, mediante préstamos con garantía hipotecaria en los casos que expresamente determine la Comisión Ejecutiva del Fondo de la Vivienda. Estos préstamos se harán hasta por dos ocasiones, una vez que el primer crédito se encuentre totalmente liquidado.
+El Fondo de la Vivienda tiene por objeto establecer y operar un sistema de financiamiento que permita a los Trabajadores obtener crédito barato y suficiente, mediante préstamos con garantía hipotecaria en los casos que expresamente determine la Comisión Ejecutiva del Fondo de la Vivienda, así como recibir directamente y sin intermediarios el crédito mencionado. Estos préstamos se harán hasta por dos ocasiones, una vez que el primer crédito se encuentre totalmente liquidado.
 
-*Párrafo reformado DOF 24-03-2016*
+*Párrafo reformado DOF 24-03-2016, 16-12-2020*
 
 El Instituto podrá celebrar convenios de coordinación y colaboración con las autoridades federales, Entidades Federativas y municipios, según corresponda, para el mejor cumplimiento del objeto del Fondo de la Vivienda. Asimismo, para el ejercicio de las funciones del Fondo de la Vivienda se podrá contratar cualquier tipo de servicios.
 
@@ -1726,6 +1726,10 @@ a) A la adquisición o construcción de vivienda;
 b) A la reparación, ampliación o mejoramiento de sus habitaciones, y
 
 c) A los pasivos contraídos por cualquiera de los conceptos anteriores;
+
+d) A la adquisición de suelo destinado a la construcción de su vivienda.
+
+*Inciso adicionado DOF 16-12-2020*
 
 Asimismo, el Instituto podrá descontar con las entidades financieras que cuenten con la respectiva autorización emitida para tal efecto por la Secretaría de Hacienda y Crédito Público, los créditos que hayan otorgado para aplicarse a los conceptos señalados en los incisos anteriores;
 
@@ -1809,7 +1813,9 @@ Al momento en que el Trabajador reciba crédito para vivienda, el saldo de la Su
 
 Durante la vigencia del crédito concedido al Trabajador, las Aportaciones a que se refiere esta Sección a su favor se aplicarán a reducir el saldo insoluto a cargo del propio Trabajador.
 
-El Trabajador que obtenga un crédito de alguna entidad financiera para aplicarlo al pago de la construcción o adquisición de su habitación, podrá utilizar como pago inicial para la construcción o adquisición, el saldo de su Subcuenta del Fondo de la Vivienda. Asimismo, las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto.
+El Trabajador que obtenga un crédito de alguna entidad financiera para aplicarlo al pago de la construcción o adquisición de su habitación o de suelo destinado para vivienda, podrá utilizar como pago inicial para la construcción o adquisición, el saldo de su Subcuenta del Fondo de la Vivienda. Asimismo, las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto.
+
+*Párrafo reformado DOF 16-12-2020*
 
 El Fondo de la Vivienda podrá otorgar créditos a los Trabajadores en cofinanciamiento con entidades financieras o con el Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en cuyo caso, el Trabajador también podrá utilizar los recursos de la Subcuenta del Fondo de la Vivienda como pago inicial. Las Aportaciones que se efectúen a la Subcuenta citada con posterioridad al otorgamiento del crédito se aplicarán a cubrir el saldo insoluto del crédito que haya otorgado el Fondo de la Vivienda.
 
@@ -1837,9 +1843,15 @@ La Comisión Ejecutiva deberá observar en todo momento una política financiera
 
 El Trabajador tendrá el derecho de elegir la vivienda nueva o usada, a la que se aplique el importe del crédito que reciba con cargo al Fondo de la Vivienda.
 
+En el caso de que el trabajador aplique su crédito para la adquisición de suelo destinado para la construcción de su vivienda, estará sujeto a las condiciones que determine la Comisión Ejecutiva, en apego a las disposiciones establecidas en la presente Ley y su Reglamento.
+
+*Párrafo adicionado DOF 16-12-2020*
+
 ##### Artículo 179.
 
-Los créditos a que se refiere esta Sección se otorgarán y adjudicarán tomando en cuenta, entre otros factores, la oferta y demanda regional de vivienda, el número de miembros de la familia de los Trabajadores, los saldos de la Subcuenta del Fondo de la Vivienda del Trabajador de que se trate y el tiempo durante el cual se han efectuado Aportaciones a la misma, si el Trabajador es propietario o no de su vivienda, así como su sueldo o el ingreso conyugal si hay acuerdo de los interesados.
+Los créditos a que se refiere esta Sección se otorgarán y adjudicarán tomando en cuenta, entre otros factores, la oferta y demanda regional de vivienda, así como las relativas a las características físicas de los suelos destinados para vivienda, el número de miembros de la familia de los Trabajadores, los saldos de la Subcuenta del Fondo de la Vivienda del Trabajador de que se trate y el tiempo durante el cual se han efectuado Aportaciones a la misma, si el Trabajador es propietario o no de su vivienda, así como su sueldo o el ingreso conyugal si hay acuerdo de los interesados.
+
+*Párrafo reformado DOF 16-12-2020*
 
 La Junta Directiva expedirá las reglas operativas conforme a las cuales se otorgarán los créditos a que se refiere el párrafo anterior.
 
@@ -1857,7 +1869,9 @@ II. Los métodos para la asignación aleatoria en grupos de Trabajadores que re�
 
 ##### Artículo 181.
 
-Los créditos que se otorguen con cargo al Fondo de la Vivienda deberán darse por vencidos anticipadamente si los deudores, sin el consentimiento del Instituto, enajenan las viviendas, gravan los inmuebles que garanticen el pago de los créditos concedidos o incurren en las causas de rescisión consignadas en los contratos respectivos.
+Los créditos que se otorguen con cargo al Fondo de la Vivienda deberán darse por vencidos anticipadamente si los deudores, sin el consentimiento del Instituto, enajenan las viviendas o suelos, en los que no se edifiquen viviendas habitacionales en los suelos adquiridos, gravan los inmuebles que garanticen el pago de los créditos concedidos o incurren en las causas de rescisión consignadas en los contratos respectivos.
+
+*Artículo reformado DOF 16-12-2020*
 
 ##### Artículo 182.
 
@@ -3334,3 +3348,25 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 29 de abril de 2019.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Martí Batres Guadarrama, Presidente.- Dip. Karla Yuritzi Almazán Burgos, Secretaria.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 30 de mayo de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores y de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+*Publicado en el Diario Oficial de la Federación el 16 de diciembre de 2020*
+
+**Artículo Segundo.** Se reforman los artículos 167, párrafo tercero; 176, párrafo tercero; 179, párrafo primero y 181; y se adicionan a los artículos 169, fracción I, un inciso d); y 178, un párrafo segundo, de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Consejo de Administración del Instituto del Fondo Nacional de la Vivienda para los Trabajadores, en un plazo de 120 días siguientes a la entrada en vigor del presente Decreto, deberá expedir las reglas conforme a las cuales se otorgarán los créditos a que se refiere el artículo 42, fracción II, de la Ley del Instituto del Fondo Nacional de la Vivienda para los Trabajadores.
+
+**Tercero.** La Comisión Ejecutiva del Fondo de la Vivienda, del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado, en un plazo de 120 días siguientes a la entrada en vigor del presente Decreto, deberá expedir las condiciones conforme a las cuales se otorgarán los créditos a que se refiere el artículo 169, fracción I, inciso d), de la Ley del Instituto de Seguridad y Servicios Sociales de los Trabajadores del Estado.
+
+**Cuarto.** Dentro de los 120 días siguientes a la entrada en vigor del presente Decreto, la Secretaría de Hacienda y Crédito Público, a través de la Comisión Nacional Bancaria y de Valores, deberá emitir las modificaciones a las disposiciones de carácter general que sean necesarias para instrumentar las reformas previstas en el mismo.
+
+Ciudad de México, a 9 de diciembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Mónica Bautista Rodríguez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 15 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
