@@ -3,12 +3,12 @@ title: Ley de Seguridad Nacional
 abbreviation: LSN
 slug: lsn
 published_dof: 2005-01-31
-last_reform_dof: 2019-11-08
-articles: 67
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_081119.doc
-archived: https://web.archive.org/web/20191221201503/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LSegNac_081119.doc
-source_sha256: a0d4c91c3b56b113efa98a2fdefc7bd2ee813b1accd440267d5edfc7fcc4a579
-retrieved: 2019-12-21
+last_reform_dof: 2020-12-18
+articles: 76
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_181220.doc
+archived: https://web.archive.org/web/20210422185725/http://www.diputados.gob.mx/LeyesBiblio/doc/LSegNac_181220.doc
+source_sha256: fc18be573f0520f28482561a277a78310f6300758cd9fc634055c54af2238d01
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsn.htm
 history_since: 2005-12-26
 ---
@@ -19,9 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 31 de enero de 200
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 08-11-2019
-
-> Nota de vigencia: La adición de una fracción XIII al artículo 5, publicada en el DOF 08-11-2019, entrará en vigor el 1 de enero de 2020.
+Última reforma publicada DOF 18-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -119,9 +117,17 @@ II. Instancias: Instituciones y autoridades que en función de sus atribuciones 
 
 III. Red: Red Nacional de Investigación.
 
-IV. Centro: Centro de Investigación y Seguridad Nacional, y
+IV. Centro: Centro de Investigación y Seguridad Nacional;
 
-V. Información gubernamental confidencial: los datos personales otorgados a una instancia por servidores públicos, así como los datos personales proporcionados al Estado Mexicano para determinar o prevenir una amenaza a la Seguridad Nacional.
+*Fracción reformada DOF 18-12-2020*
+
+V. Información gubernamental confidencial: Los datos personales otorgados a una instancia por servidores públicos, así como los datos personales proporcionados al Estado Mexicano para determinar o prevenir una amenaza a la Seguridad Nacional, y
+
+*Fracción reformada DOF 18-12-2020*
+
+VI. Agentes Extranjeros: Funcionarios extranjeros que en sus países de origen ejercen funciones policiales, de inspección o de supervisión de las leyes y otras disposiciones de carácter reglamentario o aquéllas de carácter técnico especializado.
+
+*Fracción adicionada DOF 18-12-2020*
 
 ##### Artículo 7.
 
@@ -611,6 +617,98 @@ Los gobiernos de las entidades federativas, en el ejercicio de las atribuciones 
 
 En la regulación y el ejercicio de las atribuciones que conforme al presente Título les correspondan a las entidades federativas, se observará puntualmente lo previsto por los artículos 117, 118 y 119 de la Constitución Política de los Estados Unidos Mexicanos.
 
+## TÍTULO SÉPTIMO · DE LA COOPERACIÓN CON LOS GOBIERNOS EXTRANJEROS EN MATERIA DE SEGURIDAD QUE CONTRIBUYAN A PRESERVAR LA SEGURIDAD NACIONAL
+
+*Título adicionado DOF 18-12-2020*
+
+### CAPÍTULO I · DE LA COOPERACIÓN INTERNACIONAL
+
+*Capítulo adicionado DOF 18-12-2020*
+
+##### Artículo 68.
+
+En el marco de la cooperación internacional, las embajadas y misiones extranjeras acreditadas en el país deberán informar a las autoridades correspondientes conforme a los respectivos convenios de cooperación bilateral suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional sobre los hechos de que tengan conocimiento en el desempeño de las funciones derivadas de dichos convenios y programas. En las disposiciones que rigen el presente Título se observará el principio de reciprocidad entre Estados Soberanos.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 69.
+
+Los Agentes Extranjeros podrán ser autorizados para internarse temporalmente en territorio nacional para fines de intercambio de información, en el marco de los convenios y programas de cooperación bilateral suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional.
+
+La Secretaría de Relaciones Exteriores, previo acuerdo con las secretarías de Seguridad y Protección Ciudadana, de la Defensa Nacional y de Marina, resolverá sobre la acreditación y la circunscripción territorial del agente extranjero de que se trate. Para tal efecto deberá considerar el principio de reciprocidad bilateral.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 70.
+
+Los servidores públicos de los tres Poderes de la Unión, de los organismos dotados de autonomía constitucional, de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, en su relación con Agentes Extranjeros, deberán apegarse a las normas, parámetros y obligaciones previstas en la presente Ley y en los lineamientos que para el efecto emita el Consejo. Su inobservancia será causa de responsabilidad administrativa o penal, de conformidad con las leyes respectivas.
+
+Los servidores públicos de las entidades federativas, de los municipios y de las demarcaciones territoriales de la Ciudad de México, deberán entregar a las secretarías de Relaciones Exteriores y de Seguridad y Protección Ciudadana, dentro de los tres días siguientes de la celebración de cualquier reunión, intercambio de información, llamadas telefónicas o comunicaciones que sostengan con los Agentes Extranjeros, un informe por escrito de las mismas. Las reuniones que sostengan con los Agentes Extranjeros deberán ser autorizadas con anterioridad por el Grupo de Alto Nivel de Seguridad. En dichas reuniones deberá estar presente un representante de la Secretaría de Relaciones Exteriores.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 71.
+
+Los Agentes Extranjeros deberán observar las siguientes disposiciones:
+
+I. Sólo podrán desarrollar las actividades de enlace para el intercambio de información con autoridades mexicanas en términos de lo dispuesto en la acreditación que se hubiese expedido a su favor;
+
+II. No podrán ejercer las facultades reservadas a las autoridades mexicanas ni podrán aplicar o ejecutar las leyes extranjeras en territorio nacional;
+
+III. Deberán abstenerse de realizar gestiones directas ante autoridades distintas de la Secretaría de Relaciones Exteriores o de las dependencias que corresponda en términos de los respectivos convenios de cooperación internacional suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional;
+
+IV. Deberán poner en conocimiento de las autoridades mexicanas que corresponda, en términos de los respectivos convenios de cooperación internacional suscrito por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional, la información de que se alleguen en el ejercicio de sus funciones;
+
+V. Deberán presentar ante las secretarías de Relaciones Exteriores y de Seguridad y Protección Ciudadana un informe de carácter mensual en las materias relativas a los convenios de cooperación bilateral suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional. En dicho informe se deberán incluir las actividades y gestiones que desarrollen ante las diversas autoridades federales, de las entidades federativas y de los municipios. En todo caso, deberán mantener la confidencialidad de la información que obtengan derivado de la aplicación de los convenios de cooperación bilateral, de conformidad con los términos establecidos en los mismos;
+
+VI. Tendrán prohibido realizar o inducir a terceras personas a realizar detenciones, a realizar acciones tendientes a la privación de la libertad, a allanar la propiedad privada o cualquiera otra conducta que resulte violatoria de la Constitución Política de los Estados Unidos Mexicanos y las leyes nacionales aplicables;
+
+VII. Deberán abstenerse de realizar actividades que pongan en peligro su integridad física. En consecuencia, deberán sujetarse a los criterios que determine la Secretaría de Seguridad y Protección Ciudadana, y
+
+VIII. Sólo podrán portar las armas de fuego que, en su caso, les autorice la Secretaría de la Defensa Nacional.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 72.
+
+Los Agentes Extranjeros no tendrán ninguna inmunidad en caso de incurrir en la comisión de delitos o infracciones o por infringir las disposiciones normativas que prohíben a los extranjeros el ejercicio de funciones reservadas a las autoridades mexicanas.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 73.
+
+El Gobierno de México supervisará, en todo momento, el cumplimiento por parte de los Agentes Extranjeros de las obligaciones legales y de aquellas que deriven de los convenios bilaterales suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional.
+
+Cuando a juicio de las autoridades mexicanas un agente extranjero incumpla con las disposiciones generales y específicas que le resulten aplicables, el Gobierno de México solicitará su retiro al gobierno del Estado acreditante y quedará sujeto a las sanciones que resulten aplicables en términos de las leyes mexicanas.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 74.
+
+Cuando se compruebe que un gobierno extranjero, por conducto de sus agentes, incite o promueva la comisión de los ilícitos consistentes en el cohecho, la privación ilegal de la libertad de las personas, así como la sustracción de los habitantes del territorio nacional para ser llevados a juicio ante otro Estado, el Estado mexicano suspenderá la ejecución de los convenios de cooperación bilateral de que se trate y prohibirá la realización de actividades por parte de los Agentes Extranjeros en territorio nacional. En su caso, los individuos que hubieren incurrido en las conductas antes descritas serán responsables en los términos de las disposiciones jurídicas aplicables.
+
+Las autoridades responsables de la supervisión y vigilancia de los agentes y técnicos especializados serán corresponsables del incumplimiento de las disposiciones generales y específicas que resulten aplicables. En su caso, serán sancionados en los términos que disponga la Ley.
+
+*Artículo adicionado DOF 18-12-2020*
+
+### CAPÍTULO II · DE LOS ÓRGANOS AUXILIARES
+
+*Capítulo adicionado DOF 18-12-2020*
+
+##### Artículo 75.
+
+El Grupo de Alto Nivel de Seguridad es el órgano auxiliar del Consejo para la atención y gestión de los convenios, programas y temas estratégicos de cooperación suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional. Será integrado por los representantes de las dependencias y autoridades que determine el Consejo y presidido por la Secretaría de Relaciones Exteriores. El Consejo emitirá las disposiciones generales que regulen su organización y funcionamiento.
+
+*Artículo adicionado DOF 18-12-2020*
+
+##### Artículo 76.
+
+El Grupo de Coordinación Operativa es el órgano auxiliar del Consejo encargado de coordinar y supervisar la ejecución de los convenios, programas, acciones o acuerdos de cooperación suscritos por el Estado mexicano en materia de seguridad y que contribuyan a preservar la Seguridad Nacional con las agencias de seguridad de países extranjeros que determine el Grupo de Alto Nivel de Seguridad.
+
+Será dirigido por un representante de la Secretaría de Seguridad y Protección Ciudadana con nivel de Jefe o Titular de Unidad y se integrará por representantes de las dependencias u organismos que determine el Consejo. El Consejo, emitirá las disposiciones generales que regulen su organización y funcionamiento.
+
+*Artículo adicionado DOF 18-12-2020*
+
 ## ARTÍCULOS TRANSITORIOS
 
 **ARTÍCULO PRIMERO.-** La presente Ley entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
@@ -674,3 +772,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 15 de octubre de 2019.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 5 de noviembre de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adicionan diversas disposiciones a la Ley de Seguridad Nacional.
+
+*Publicado en el Diario Oficial de la Federación el 18 de diciembre de 2019*
+
+**Artículo Único.-** Se adicionan una fracción VI al artículo 6, y un Título Séptimo denominado "De la Cooperación con los Gobiernos Extranjeros en materia de seguridad que contribuyan a preservar la Seguridad Nacional", conformado por dos Capítulos y los artículos 68; 69; 70; 71; 72; 73; 74; 75 y 76 a la Ley de Seguridad Nacional, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Se derogan todas las disposiciones que se opongan a lo dispuesto en el presente Decreto.
+
+Ciudad de México, a 15 de diciembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 18 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
