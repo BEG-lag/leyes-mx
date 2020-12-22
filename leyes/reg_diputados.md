@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2019-12-18
+last_reform_dof: 2020-12-22
 articles: 291
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_181219.doc
-archived: https://web.archive.org/web/20200131180759/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Diputados_181219.doc
-source_sha256: 6e5ff888812014eaafb479175aaf0ef0acf783bc94a526317bd1c5ea61820941
-retrieved: 2020-01-31
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc
+archived: https://web.archive.org/web/20210422200843/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc
+source_sha256: d47cad24f83f36620beeaa62de7b49f809f785bbc265a1ff1037aa99a22f9c40
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 18-12-2019
+Última reforma publicada DOF 22-12-2020
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -3679,23 +3679,19 @@ IV. Dictar las medidas que estime pertinentes con base a la Ley y el presente Re
 
 ##### Artículo 261.
 
-1\. La Cámara otorgará la Medalla Eduardo Neri – Legisladores de 1913, de conformidad con lo que establece el decreto de su creación, así como el Reglamento que regula su entrega.
+1\. La Cámara otorgará la Medalla “Eduardo Neri-Legisladores de 1913”, al ciudadano o ciudadana cuyos actos cívicos o políticos se distingan por servir a la colectividad nacional y a la República.
 
-2\. La Cámara otorgará anualmente la Medalla de Honor Gilberto Rincón Gallardo de la H. Cámara de Diputados, de conformidad con lo que estable (sic DOF 18-12-2015) el Decreto de su institución, así como su Reglamento.
+2\. La Cámara otorgará la Medalla de Honor “Gilberto Rincón Gallardo”, de la H. Cámara de Diputados, al ciudadano o ciudadanos mexicanos u organización de la sociedad civil, que por su actuación y trayectoria destaque por el fomento, la protección e impulso por la inclusión y defensa de los derechos humanos de las personas con discapacidad.
 
-*Numeral adicionado DOF 18-12-2015*
+3\. La Cámara otorgará la Medalla de Reconocimiento al Mérito Deportivo a ciudadanos nacionales, destacados por su actuación y trayectoria en el deporte mexicano, o a aquellos destacados por el fomento, la protección o el impulso del deporte social.
 
-3\. La Cámara otorgará anualmente la medalla de reconocimiento al mérito deportivo a ciudadanos nacionales, destacados por su actuación y trayectoria en el deporte mexicano, o a aquellos destacados por el fomento, la protección o el impulso del deporte social, de conformidad con lo que establece el decreto de su creación, así como el Reglamento que regula su entrega.
+4\. La Cámara otorgará la Medalla "Sor Juana Inés de la Cruz", para reconocer y premiar a las mujeres que hayan incidido y destacado en la lucha social, cultural, política, científica y económica a favor de los derechos humanos de las mujeres y de la igualdad de género.
 
-*Numeral adicionado DOF 13-05-2016*
+5\. La Cámara otorgará la Medalla “Francisco Toledo”, para reconocer y premiar a la o el artista comprometido socialmente, que haya contribuido con su obra o acciones en la formación, defensa, conservación, rescate y difusión del patrimonio natural, cultural y artístico de México.
 
-4\. La Cámara otorgará anualmente la medalla "Sor Juana Inés de la Cruz", para reconocer y premiar a las mujeres que hayan incidido y destacado en la lucha social, cultural, política, científica y económica a favor de los derechos humanos de las mujeres y de la igualdad de género, de conformidad con lo que establece el Decreto de su creación, así como el Reglamento que regule su entrega.
+6\. Dichas distinciones se entregarán de conformidad con el Decreto de creación respectivo y el Reglamento que regula la entrega de medallas.
 
-*Numeral adicionado DOF 13-03-2018*
-
-5\. La Cámara otorgará anualmente la Medalla “Francisco Toledo”, para reconocer y premiar a la o el artista comprometido socialmente, que haya contribuido con su obra o acciones en la formación, defensa conservación, rescate y difusión del patrimonio natural, cultural y artístico de México.
-
-*Numeral adicionado DOF 18-12-2019*
+*Artículo reformado DOF 18-12-2015, 13-05-2016, 13-03-2018, 18-12-2019, 22-12-2020*
 
 ##### Artículo 262.
 
@@ -4584,3 +4580,17 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Segundo.** La Cámara de Diputados contará con un plazo de noventa días contados a partir de la entrada de vigor del presente Decreto para expedir el Reglamento que regula la entrega de esta condecoración.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 10 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Rúbrica.- Dip. Maribel Martínez Ruiz, Secretaria.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 261 del Reglamento de la Cámara de Diputados, en materia de distinciones de la Cámara.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2020*
+
+**Artículo Único.-** Se reforma el artículo 261 del Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 14 de diciembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Rúbrica.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbrica.
