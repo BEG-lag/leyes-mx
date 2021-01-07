@@ -3,12 +3,12 @@ title: Ley de Desarrollo Rural Sustentable
 abbreviation: LDRS
 slug: ldrs
 published_dof: 2001-12-07
-last_reform_dof: 2019-04-12
+last_reform_dof: 2021-01-07
 articles: 193
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_120419.doc
-archived: https://web.archive.org/web/20190711031547/http://www.diputados.gob.mx:80/LeyesBiblio/doc/235_120419.doc
-source_sha256: 182cb92960904d2b39bb10f0b38e8335495281f0e16e1b358f81aad812836273
-retrieved: 2019-07-11
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/235_070121.doc
+archived: https://web.archive.org/web/20210422215355/http://www.diputados.gob.mx/LeyesBiblio/doc/235_070121.doc
+source_sha256: 11986b0f4372d7264eddd5e0dcf2ab149ae9b1552259c4319c2af5510dde922a
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/ldrs.htm
 history_since: 2001-12-07
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de diciembre de 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-04-2019
+Última reforma publicada DOF 07-01-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -51,7 +51,9 @@ Son sujetos de esta Ley los ejidos, comunidades y las organizaciones o asociacio
 
 Para los efectos de esta Ley se entenderá por:
 
-I. Actividades Agropecuarias. Los procesos productivos primarios basados en recursos naturales renovables: agricultura, ganadería (incluye caza), silvicultura y acuacultura (incluye pesca);
+I. Actividades Agropecuarias. Los procesos productivos primarios basados en recursos naturales renovables: agricultura (incluye cultivos inocuos en tierra y sustratos inertes sin tierra), ganadería (incluye caza), silvicultura y acuacultura (incluye pesca);
+
+*Fracción reformada DOF 07-01-2021*
 
 II. Actividades Económicas de la Sociedad Rural. Las actividades agropecuarias y otras actividades productivas, industriales, comerciales y de servicios;
 
@@ -2216,3 +2218,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 5 de marzo de 2019.- Sen. Marti Batres Guadarrama, Presidente.- Dip. Porfirio Muñoz Ledo, Presidente.- Sen. Antares G. Vazquez Alatorre, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 9 de abril de 2019.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma el artículo 3o. de la Ley de Desarrollo Rural Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2021*
+
+**Artículo Único.-** Se reforma la fracción I del artículo 3o. de la Ley de Desarrollo Rural Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 19 de noviembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
