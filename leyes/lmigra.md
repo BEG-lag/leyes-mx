@@ -3,12 +3,12 @@ title: Ley de Migración
 abbreviation: LMigra
 slug: lmigra
 published_dof: 2011-05-25
-last_reform_dof: 2020-04-13
+last_reform_dof: 2021-01-07
 articles: 162
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_130420.doc
-archived: https://web.archive.org/web/20200720020836/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LMigra_130420.doc
-source_sha256: 098410923f9d1441ec3d85182632362a92b09ca5ac16eca28fa23274f8615337
-retrieved: 2020-07-20
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_070121.doc
+archived: https://web.archive.org/web/20210422200245/http://www.diputados.gob.mx/LeyesBiblio/doc/LMigra_070121.doc
+source_sha256: c0131f5900c3a624d776b8d432c9296d9e40f5947b6a5d38e570ed1a77c5c305
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lmigra.htm
 history_since: 2011-05-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 25 de mayo de 2011
 
 TEXTO VIGENTE
 
-Última reforma publicada 13-04-2020
+Última reforma publicada 07-01-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -91,69 +91,135 @@ III. Asilado: a todo extranjero que sea reconocido como tal en los términos de 
 
 IV. Apátrida: toda persona que no sea considerada como nacional por, ningún Estado, conforme a su legislación. La ley concederá igual trato a las personas que tienen una nacionalidad pero que no es efectiva.
 
-V. Centro de Evaluación: al Centro de Evaluación y Control de Confianza del Instituto Nacional de Migración;
+V. Centro de Asistencia Social: El establecimiento, lugar o espacio de cuidado alternativo o acogimiento residencial para niñas, niños y adolescentes sin cuidado parental o familiar que brindan instituciones públicas, privadas y asociaciones;
 
-VI. Condición de estancia: a la situación regular en la que se ubica a un extranjero en atención a su intención de residencia y, en algunos casos, en atención a la actividad que desarrollarán en el país, o bien, en atención a criterios humanitarios o de solidaridad internacional.
+*Fracción adicionada DOF 11-11-2020*
 
-VII. Constitución: a la Constitución Política de los Estados Unidos Mexicanos;
+VI. Centro de Evaluación: al Centro de Evaluación y Control de Confianza del Instituto Nacional de Migración;
 
-VIII. Cuota: al número máximo de extranjeros para ingresar a trabajar al país ya sea en general por actividad económica o por zona de residencia.
+*Fracción recorrida DOF 11-11-2020*
 
-IX. Defensor de derechos humanos: a toda persona u organización de la sociedad civil que individual o colectivamente promueva o procure la protección o realización de los derechos humanos, libertades fundamentales y garantías individuales en los planos nacional o internacional.
+VII. Condición de estancia: a la situación regular en la que se ubica a un extranjero en atención a su intención de residencia y, en algunos casos, en atención a la actividad que desarrollarán en el país, o bien, en atención a criterios humanitarios o de solidaridad internacional.
 
-X. Estación Migratoria: a la instalación física que establece el Instituto para alojar temporalmente a los extranjeros que no acrediten su situación migratoria regular, en tanto se resuelve su situación migratoria;
+*Fracción recorrida DOF 11-11-2020*
 
-XI. Extranjero: a la persona que no pasea la calidad de mexicano, conforme a lo previsto en el artículo 30 de la Constitución;
+VIII. Constitución: a la Constitución Política de los Estados Unidos Mexicanos;
 
-XII. Filtro de revisión migratoria: al espacio ubicado en el lugar destinado al tránsito internacional de personas, donde el Instituto autoriza o rechaza la internación regular de personas al territorio de los Estados Unidos Mexicanos;
+*Fracción recorrida DOF 11-11-2020*
 
-XIII. Instituto: al Instituto Nacional de Migración;
+IX. Cuota: al número máximo de extranjeros para ingresar a trabajar al país ya sea en general por actividad económica o por zona de residencia.
 
-XIV. Ley: a la presente Ley;
+*Fracción recorrida DOF 11-11-2020*
 
-XV. Lugar destinado al tránsito internacional de personas: al espacio físico fijado por la Secretaría para el paso de personas de un país a otro;
+X. Defensor de derechos humanos: a toda persona u organización de la sociedad civil que individual o colectivamente promueva o procure la protección o realización de los derechos humanos, libertades fundamentales y garantías individuales en los planos nacional o internacional.
 
-XVI. Mexicano: a la persona que posea las calidades determinadas en el artículo 30 de la Constitución;
+*Fracción recorrida DOF 11-11-2020*
 
-XVII. Migrante: al individuo que sale, transita o llega al territorio de un Estado distinto al de su residencia por cualquier tipo de motivación.
+XI. Estación Migratoria: a la instalación física que establece el Instituto para alojar temporalmente a los extranjeros que no acrediten su situación migratoria regular, en tanto se resuelve su situación migratoria;
 
-XVIII. Niña, niño o adolescente migrante no acompañado: a todo migrante nacional o extranjero niño, niña o adolescente menor de 18 años de edad, que se encuentre en territorio nacional y que no esté acompañado de un familiar consanguíneo o persona que tenga su representación legal;
+*Fracción recorrida DOF 11-11-2020*
 
-XIX. Oficina consular: a las representaciones del Estado mexicano ante el gobierno de otro país en las que se realizan de carácter permanente las siguientes funciones: proteger a los mexicanos que se localizan en su circunscripción, fomentar las relaciones comerciales, económicas, culturales y científicas entre ambos países y expedir la documentación a mexicanos y extranjeros en términos de la Ley del Servicio Exterior Mexicano y su Reglamento;
+XII. Extranjero: a la persona que no pasea la calidad de mexicano, conforme a lo previsto en el artículo 30 de la Constitución;
 
-XX. Presentación: a la medida dictada por el Instituto mediante la cual se acuerda el alojamiento temporal de un extranjero que no acredita su situación migratoria para la regularización de su estancia o la asistencia para el retorno.
+*Fracción recorrida DOF 11-11-2020*
 
-XXI. Protección complementaria: a la protección que la Secretaría otorga al extranjero que no ha sido reconocido como refugiado, consistente en no devolverlo al territorio de otro país en donde su vida se vería amenazada o se encontraría en peligro de ser sometido a tortura u otros tratos o penas crueles, inhumanos o degradantes;
+XIII. Filtro de revisión migratoria: al espacio ubicado en el lugar destinado al tránsito internacional de personas, donde el Instituto autoriza o rechaza la internación regular de personas al territorio de los Estados Unidos Mexicanos;
 
-XXII. Refugiado: a todo extranjero que se encuentre en territorio nacional y que sea reconocido como refugiado por parte de las autoridades competentes, conforme a los tratados y convenios internacionales de que es parte el Estado Mexicano y a la legislación vigente;
+*Fracción recorrida DOF 11-11-2020*
 
-XXIII. Reglamento: al Reglamento de la presente Ley;
+XIV. Instituto: al Instituto Nacional de Migración;
 
-XXIV. Retorno asistido es el procedimiento por el que el Instituto Nacional de Migración hace abandonar el territorio nacional a un extranjero, remitiéndolo a su país de origen o de residencia habitual;
+*Fracción recorrida DOF 11-11-2020*
 
-XXV. Remuneración: a las percepciones que reciban las personas en el territorio de los Estados Unidos Mexicanos por la prestación de un servicio personal subordinado o por la prestación de un servicio profesional independiente;
+XV. Ley: a la presente Ley;
 
-XXVI. Secretaría: a la Secretaría de Gobernación;
+*Fracción recorrida DOF 11-11-2020*
 
-XXVII. Servicio Profesional de Carrera Migratoria: al mecanismo que garantiza la igualdad de oportunidades para el ingreso, permanencia y desarrollo de los servidores públicos con cargos de confianza del Instituto.
+XVI. Lugar destinado al tránsito internacional de personas: al espacio físico fijado por la Secretaría para el paso de personas de un país a otro;
 
-*Fracción adicionada DOF 07-06-2013*
+*Fracción recorrida DOF 11-11-2020*
 
-XXVIII. Situación migratoria: a la hipótesis jurídica en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
+XVII. Mexicano: a la persona que posea las calidades determinadas en el artículo 30 de la Constitución;
 
-*Fracción recorrida DOF 07-06-2013. Reformada DOF 12-07-2018*
+*Fracción recorrida DOF 11-11-2020*
 
-XXIX. Tarjeta de residencia: al documento que expide el Instituto con el que los extranjeros acreditan su situación migratoria regular de residencia temporal o permanente;
+XVIII. Migrante: al individuo que sale, transita o llega al territorio de un Estado distinto al de su residencia por cualquier tipo de motivación.
 
-*Fracción recorrida DOF 07-06-2013*
+*Fracción recorrida DOF 11-11-2020*
 
-XXX. Trámite migratorio: Cualquier solicitud o entrega de información que formulen las personas físicas y morales ante la autoridad migratoria, para cumplir una obligación, obtener un beneficio o servicio de carácter migratorio a fin de que se emita una resolución, así como cualquier otro documento que dichas personas estén obligadas a conservar, no comprendiéndose aquélla documentación o información que solo tenga que presentarse en caso de un requerimiento del Instituto, y
+XIX. Niña, niño o adolescente migrante: cualquier persona migrante, nacional o extranjera, menor de dieciocho años de edad. Son niñas y niños los menores de doce años, y adolescentes las personas entre doce años cumplidos y menos de dieciocho años de edad.
 
-*Fracción recorrida DOF 07-06-2013*
+Cuando exista la duda de si se trata de una persona mayor de dieciocho años de edad, se presumirá que es adolescente. Cuando exista la duda de si se trata de una persona mayor o menor a doce años, se presumirá que es niña o niño;
 
-XXXI. Visa: a la autorización que se otorga en una oficina consular que evidencia la acreditación de los requisitos para obtener una condición de estancia en el país y que se expresa mediante un documento que se imprime, adhiere o adjunta a un pasaporte u otro documento. La visa también se puede otorgar a través de medios y registros electrónicos pudiéndose denominar visa electrónica o virtual. La visa autoriza al extranjero para presentarse a un lugar destinado al tránsito internacional de personas y solicitar, según el tipo de visado su estancia, siempre que se reúnan los demás requisitos para el ingreso.
+*Fracción reformada y recorrida DOF 11-11-2020*
 
-*Fracción recorrida DOF 07-06-2013*
+XX. Niña, niño o adolescente migrante no acompañado: cualquier persona migrante menor de dieciocho años de edad que no se encuentra acompañada por la persona adulta que ejerce la patria potestad, que la tenga bajo su guarda y custodia, por su tutor o persona adulta bajo cuyos cuidados se encuentre habitualmente por costumbre;
+
+*Fracción adicionada DOF 11-11-2020*
+
+XXI. Niña, niño o adolescente migrante acompañado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada por la persona adulta que ejerce la patria potestad, la tenga bajo su guarda y custodia o por su tutor;
+
+*Fracción adicionada DOF 11-11-2020*
+
+XXII. Niña, niño o adolescente migrante separado: cualquier persona migrante menor de dieciocho años de edad que se encuentra acompañada de una persona adulta bajo cuyos cuidados se encuentra habitualmente por costumbre y no en virtud de ley;
+
+*Fracción adicionada DOF 11-11-2020*
+
+XXIII. Oficina consular: a las representaciones del Estado mexicano ante el gobierno de otro país en las que se realizan de carácter permanente las siguientes funciones: proteger a los mexicanos que se localizan en su circunscripción, fomentar las relaciones comerciales, económicas, culturales y científicas entre ambos países y expedir la documentación a mexicanos y extranjeros en términos de la Ley del Servicio Exterior Mexicano y su Reglamento;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXIV. Presentación: a la medida dictada por el Instituto mediante la cual se acuerda el alojamiento temporal de un extranjero que no acredita su situación migratoria para la regularización de su estancia o la asistencia para el retorno.
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXV. Procuradurías de Protección: la Procuraduría Federal de Protección de Niñas, Niños y Adolescentes y las procuradurías de protección de niñas, niños y adolescentes de cada entidad federativa;
+
+*Fracción adicionada DOF 11-11-2020*
+
+XXVI. Protección complementaria: a la protección que la Secretaría otorga al extranjero que no ha sido reconocido como refugiado, consistente en no devolverlo al territorio de otro país en donde su vida se vería amenazada o se encontraría en peligro de ser sometido a tortura u otros tratos o penas crueles, inhumanos o degradantes;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXVII. Refugiado: a todo extranjero que se encuentre en territorio nacional y que sea reconocido como refugiado por parte de las autoridades competentes, conforme a los tratados y convenios internacionales de que es parte el Estado Mexicano y a la legislación vigente;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXVIII. Reglamento: al Reglamento de la presente Ley;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXIX. Retorno asistido es el procedimiento por el que el Instituto Nacional de Migración hace abandonar el territorio nacional a un extranjero, remitiéndolo a su país de origen o de residencia habitual;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXX. Remuneración: a las percepciones que reciban las personas en el territorio de los Estados Unidos Mexicanos por la prestación de un servicio personal subordinado o por la prestación de un servicio profesional independiente;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXXI. Secretaría: a la Secretaría de Gobernación;
+
+*Fracción recorrida DOF 11-11-2020*
+
+XXXII. Servicio Profesional de Carrera Migratoria: al mecanismo que garantiza la igualdad de oportunidades para el ingreso, permanencia y desarrollo de los servidores públicos con cargos de confianza del Instituto.
+
+*Fracción adicionada DOF 07-06-2013. Recorrida DOF 11-11-2020*
+
+XXXIII. Situación migratoria: a la hipótesis jurídica en la que se ubica un extranjero en función del cumplimiento o incumplimiento de las disposiciones migratorias para su internación y estancia en el país. Se considera que el extranjero tiene situación migratoria regular cuando ha cumplido dichas disposiciones y que tiene situación migratoria irregular cuando haya incumplido con las mismas;
+
+*Fracción recorrida DOF 07-06-2013. Reformada DOF 12-07-2018. Recorrida DOF 11-11-2020*
+
+XXXIV. Tarjeta de residencia: al documento que expide el Instituto con el que los extranjeros acreditan su situación migratoria regular de residencia temporal o permanente;
+
+*Fracción recorrida DOF 07-06-2013, 11-11-2020*
+
+XXXV. Trámite migratorio: Cualquier solicitud o entrega de información que formulen las personas físicas y morales ante la autoridad migratoria, para cumplir una obligación, obtener un beneficio o servicio de carácter migratorio a fin de que se emita una resolución, así como cualquier otro documento que dichas personas estén obligadas a conservar, no comprendiéndose aquélla documentación o información que solo tenga que presentarse en caso de un requerimiento del Instituto, y
+
+*Fracción recorrida DOF 07-06-2013, 11-11-2020*
+
+XXXVI. Visa: a la autorización que se otorga en una oficina consular que evidencia la acreditación de los requisitos para obtener una condición de estancia en el país y que se expresa mediante un documento que se imprime, adhiere o adjunta a un pasaporte u otro documento. La visa también se puede otorgar a través de medios y registros electrónicos pudiéndose denominar visa electrónica o virtual. La visa autoriza al extranjero para presentarse a un lugar destinado al tránsito internacional de personas y solicitar, según el tipo de visado su estancia, siempre que se reúnan los demás requisitos para el ingreso.
+
+*Fracción recorrida DOF 07-06-2013, 11-11-2020*
 
 #### Artículo 4.
 
@@ -171,7 +237,11 @@ Los extranjeros que concluyan su encargo oficial en los Estados Unidos Mexicanos
 
 #### Artículo 6.
 
-El Estado mexicano garantizará el ejercicio de los derechos y libertades de los extranjeros reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano y en las disposiciones jurídicas aplicables, con independencia de su situación migratoria.
+El Estado mexicano garantizará a toda persona extranjera el ejercicio de los derechos y libertades reconocidos en la Constitución, en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano y en las disposiciones jurídicas aplicables, con independencia de su situación migratoria.
+
+En el caso de niñas, niños y adolescentes migrantes se garantizarán, de manera adicional a lo establecido en el párrafo anterior, los derechos y principios establecidos en la Ley General de los Derechos de Niñas, Niños y Adolescentes y su Reglamento, incluyendo el de la no privación de la libertad por motivos migratorios.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 7.
 
@@ -201,7 +271,9 @@ El Estado mexicano garantizará a los migrantes que pretendan ingresar de forma 
 
 En cualquier caso, independientemente de su situación migratoria, los migrantes tendrán derecho a la procuración e impartición de justicia, respetando en todo momento el derecho al debido proceso, así como a presentar quejas en materia de derechos humanos, de conformidad con las disposiciones contenidas en la Constitución y demás leyes aplicables.
 
-En los procedimientos aplicables a niñas, niños y adolescentes migrantes, se tendrá en cuenta su edad y se privilegiará el interés superior de los mismos.
+Los procedimientos aplicables a niñas, niños y adolescentes migrantes, se regirán por los derechos y principios establecidos en la Constitución, los tratados internacionales, la Ley General de los Derechos de Niñas, Niños y Adolescentes y demás disposiciones normativas aplicables en la materia. Previo al inicio de dichos procedimientos, se dará aviso inmediato a la Procuraduría de Protección. En todo momento se observará el principio de la no privación de la libertad de niñas, niños y adolescentes por motivos migratorios.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 12.
 
@@ -285,19 +357,35 @@ II. Vigilar la entrada y salida de personas al territorio de los Estados Unidos 
 
 III. En los casos señalados en esta Ley, tramitar y resolver sobre la internación, estancia y salida del país de los extranjeros;
 
-IV. Conocer, resolver y ejecutar la deportación o el retorno asistido de extranjeros, en los términos y condiciones establecidos en la presente Ley y en su Reglamento;
+IV. Conocer, resolver y ejecutar la deportación o el retorno asistido de personas extranjeras, en los términos y condiciones establecidos en la presente Ley y en su Reglamento; salvo que, en el caso de deportación o retorno asistido de niñas, niños y adolescentes migrantes, el plan de restitución de derechos que emita la Procuraduría de Protección determine lo contrario;
+
+*Fracción reformada DOF 11-11-2020*
 
 V. Imponer las sanciones previstas por esta Ley y su Reglamento;
 
 VI. Llevar y mantener actualizado el Registro Nacional de Extranjeros;
 
-VII. Presentar en las estaciones migratorias o en los lugares habilitados para tal fin, a los extranjeros que lo ameriten conforme a las disposiciones de esta Ley, respetando en todo momento sus derechos humanos;
+VII. Presentar en las estaciones migratorias o en los lugares habilitados para tal fin, a las personas extranjeras que lo ameriten conforme a las disposiciones de esta Ley, respetando en todo momento sus derechos humanos;
+
+*Fracción reformada DOF 11-11-2020*
 
 VIII. Coordinar la operación de los grupos de atención a migrantes que se encuentren en territorio nacional;
 
-IX. Proporcionar información contenida en las bases de datos de los distintos sistemas informáticos que administra, a las diversas instituciones de seguridad nacional que así lo soliciten, de conformidad con las disposiciones jurídicas aplicables, y
+IX. Proporcionar información contenida en las bases de datos de los distintos sistemas informáticos que administra, a las diversas instituciones de seguridad nacional que así lo soliciten, de conformidad con las disposiciones jurídicas aplicables;
 
-X. Las demás que le señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
+*Fracción reformada DOF 11-11-2020*
+
+X. Gestionar ante la autoridad correspondiente la asignación de la clave única del registro de población para niñas, niños y adolescentes a quienes se les otorgue autorización de estancia como Visitante por Razones Humanitarias o como Residente;
+
+*Fracción adicionada DOF 11-11-2020*
+
+XI. Recibir a niñas, niños y adolescentes mexicanos repatriados y de manera inmediata notificar a la Procuraduría de Protección y canalizar a la niña, niño o adolescente al Sistema DIF correspondiente, y
+
+*Fracción adicionada DOF 11-11-2020*
+
+XII. Las demás que le señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
+
+*Fracción recorrida DOF 11-11-2020*
 
 #### Artículo 21.
 
@@ -401,15 +489,21 @@ VI. Las demás que señale esta Ley, su Reglamento y demás disposiciones juríd
 
 Corresponde al Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y al de la Ciudad de México:
 
-*Párrafo reformado DOF 09-11-2017*
+I. Proporcionar asistencia social para la atención de niñas, niños y adolescentes migrantes que requieran servicios para su protección;
 
-I. Proporcionar asistencia social para la atención de niñas, niños y adolescentes migrantes no acompañados que requieran servicios para su protección;
+II. Otorgar facilidades de estancia y garantizar la protección y los derechos de niñas, niños y adolescentes migrantes, independientemente de su nacionalidad y situación migratoria, garantizando el principio de unidad familiar y el cumplimiento de las medidas de protección para la restitución integral de derechos vulnerados de niñas, niños y adolescentes de conformidad con los artículos 122 y 123 de la Ley General de los Derechos de Niñas, Niños y Adolescentes;
 
-II. Otorgar facilidades de estancia y garantizar la protección de niñas, niños y adolescentes migrantes no acompañados en tanto el Instituto resuelva su situación migratoria, conforme a lo previsto en el artículo 112 de esta Ley;
+III. El Sistema Nacional DIF y los sistemas de las entidades federativas, en coordinación con las instituciones competentes, deberán identificar a las niñas, niños y adolescentes extranjeros que requieren de protección internacional, ya sea como refugiado o de algún otro tipo, a través de una evaluación inicial con garantías de seguridad y privacidad, con el fin de proporcionarles el tratamiento adecuado e individualizado que sea necesario mediante la adopción de medidas de protección especial;
 
-III. Coadyuvar con el Instituto en la implementación de acciones que permitan brindar una atención adecuada a los migrantes que por diferentes factores o la combinación de ellos, enfrentan situaciones de mayor vulnerabilidad como son los niños, niñas y adolescentes migrantes, y
+IV. Coadyuvar con el Instituto en la implementación de acciones que permitan brindar una atención adecuada a los migrantes que por diferentes factores o la combinación de ellos, enfrentan situaciones de mayor vulnerabilidad;
 
-IV. Las demás que señale esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
+V. Coadyuvar con defensores de derechos humanos y la Comisión Nacional de los Derechos Humanos para garantizar la protección integral de los derechos de niñas, niños y adolescentes;
+
+VI. Establecer convenios de coordinación con dependencias y entidades de la Administración Pública Federal, de las entidades federativas, municipios y demarcaciones territoriales y con las organizaciones de la sociedad civil especializadas para garantizar la protección integral de los derechos de niñas, niños y adolescentes, y
+
+VII. Las demás que señale esta Ley, su Reglamento, la Ley General de los Derechos de Niñas, Niños y Adolescentes y su Reglamento y otras disposiciones jurídicas aplicables.
+
+*Artículo reformado DOF 09-11-2017, 11-11-2020*
 
 #### Artículo 30.
 
@@ -563,11 +657,15 @@ La Secretaría podrá autorizar el ingreso de extranjeros que soliciten el recon
 
 Sin perjuicio de lo dispuesto en el artículo 42 de este ordenamiento, las autoridades migratorias podrán negar la expedición de la visa, la internación regular a territorio nacional o su permanencia a los extranjeros que se ubiquen en alguno de los siguientes supuestos:
 
-I. Estar sujeto a proceso penal o haber sido condenado por delito grave conforme a las leyes nacionales en materia penal o las disposiciones contenidas en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano, o que por sus antecedentes en México o en el extranjero pudieran comprometer la seguridad nacional o la seguridad pública;
+I. Cuando derivado de sus antecedentes en México o en el extranjero se comprometa la seguridad nacional o la seguridad pública;
+
+*Fracción reformada DOF 07-01-2021*
 
 II. Cuando no cumplan con los requisitos establecidos en esta Ley, su Reglamento y otras disposiciones jurídicas aplicables;
 
-III. Cuando se dude de la autenticidad de los documentos o de la veracidad de los elementos aportados;
+III. Cuando se verifique que los documentos o los elementos aportados no son auténticos;
+
+*Fracción reformada DOF 07-01-2021*
 
 IV. Estar sujeto a prohibiciones expresas de autoridad competente, o
 
@@ -577,7 +675,9 @@ Las autoridades migratorias, en el ámbito de sus atribuciones, contarán con lo
 
 El hecho de que el extranjero haya incumplido con lo dispuesto en la fracción II de este artículo, no impedirá a la autoridad migratoria analizar de nueva cuenta su solicitud de visa, siempre que cumpla con lo dispuesto en esta Ley, su Reglamento y demás disposiciones jurídicas aplicables.
 
-En los casos en que el extranjero haya sido condenado por delito grave conforme a las leyes nacionales, el Instituto valorará su condición migratoria atendiendo los principios de la readaptación social, así como los relativos a la reunificación familiar.
+En los casos en que la autoridad judicial imponga a la persona extranjera sentencia firme condenatoria, el Instituto valorará su condición migratoria atendiendo los principios de la reinserción social, así como los relativos a la reunificación familiar.
+
+*Párrafo reformado DOF 07-01-2021*
 
 #### Artículo 44.
 
@@ -675,7 +775,19 @@ Para efectos de esta Ley, sin perjuicio de lo establecido en otras disposiciones
 
 Al ofendido, víctima o testigo de un delito a quien se autorice la condición de estancia de Visitante por Razones Humanitarias, se le autorizará para permanecer en el país hasta que concluya el proceso, al término del cual deberán salir del país o solicitar una nueva condición de estancia, con derecho a entrar y salir del país cuantas veces lo desee y con permiso para trabajar a cambio de una remuneración en el país. Posteriormente, podrá solicitar la condición de estancia de residente permanente;
 
-b) Ser niña, niño o adolescente migrante no acompañado, en términos del artículo 74 de esta Ley.
+b) Ser niña, niño o adolescente migrante, en términos del artículo 74 de esta Ley.
+
+La autorización de la condición de estancia por razones humanitarias deberá ser inmediata y no podrá negarse o condicionarse a la presentación de documental alguna ni al pago de derechos.
+
+Esta condición de estancia se otorgará como medida de carácter temporal en tanto la Procuraduría de Protección determina el plan de restitución de derechos en los términos establecidos en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+La expedición del documento migratorio con dicha autorización deberá contener la CURP que la autoridad competente hubiera asignado y señalar expresamente la razón humanitaria de que se trata.
+
+En el caso de niñas, niños y adolescentes acompañados y separados, la autorización de esta condición de estancia beneficiará de manera solidaria a la persona adulta a cargo de su cuidado.
+
+El Instituto podrá negar el otorgamiento de la autorización a aquellas personas adultas de quien la Procuraduría de Protección hubiera determinado ser contrarios al interés superior de la niña, niño o adolescente de quien se trate.
+
+*Inciso reformado DOF 11-11-2020*
 
 c) Ser solicitante de asilo político, de reconocimiento de la condición de refugiado o de protección complementaria del Estado Mexicano, hasta en tanto no se resuelva su situación migratoria. Si la solicitud es positiva se les otorgará la condición de estancia de residente permanente, en términos del artículo 54 de esta Ley.
 
@@ -825,7 +937,9 @@ IV. Perder el extranjero su condición de estancia por las demás causas estable
 
 V. Perder el extranjero el reconocimiento de su condición de refugiado o protección complementaria, de conformidad con las disposiciones jurídicas que resulten aplicables, y
 
-VI. Estar sujeto a proceso penal o haber sido condenado por delito grave conforme a las leyes nacionales en materia penal o las disposiciones contenidas en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano o que por sus antecedentes en el país o en el extranjero pudieran comprometer la seguridad nacional o la seguridad pública.
+VI. Cuando derivado de sus antecedentes en México o en el extranjero se comprometa la seguridad nacional o la seguridad pública.
+
+*Fracción reformada DOF 07-01-2021*
 
 #### Artículo 65.
 
@@ -851,7 +965,9 @@ Todos los migrantes en situación migratoria irregular tienen derecho a ser trat
 
 La presentación de los migrantes en situación migratoria irregular sólo puede realizarse por el Instituto en los casos previstos en esta Ley; deberá constar en actas y no podrá exceder del término de 36 horas contadas a partir de su puesta a disposición.
 
-Durante el procedimiento administrativo migratorio que incluye la presentación, el alojamiento en las estaciones migratorias, el retorno asistido y la deportación, los servidores públicos del Instituto deberán de respetar los derechos reconocidos a los migrantes en situación migratoria irregular establecidos en el Título Sexto de la presente Ley.
+Durante el procedimiento administrativo migratorio que incluye la presentación, el alojamiento en las estaciones migratorias o en los Centros de Asistencia Social para el caso de niñas, niños y adolescentes migrantes, el retorno asistido y la deportación, los servidores públicos del Instituto deberán de respetar los derechos reconocidos a los migrantes en situación migratoria irregular establecidos en el Título Sexto de la presente Ley.
+
+*Párrafo reformado DOF 11-11-2020*
 
 #### Artículo 69.
 
@@ -877,9 +993,13 @@ Durante el procedimiento administrativo migratorio los migrantes tendrán derech
 
 #### Artículo 71.
 
-La Secretaría creará grupos de protección a migrantes que se encuentren en territorio nacional, los que tendrán por objeto la protección y defensa de sus derechos, con independencia de su nacionalidad o situación migratoria.
+La Secretaría creará grupos de protección a migrantes que se encuentren en territorio nacional, los que tendrán por objeto la promoción, protección y defensa de sus derechos, con independencia de su nacionalidad o situación migratoria.
 
 La Secretaría celebrará convenios de colaboración y concertación con las dependencias y entidades de la Administración Pública Federal, de las entidades federativas o municipios, con las organizaciones de la sociedad civil o con los particulares, con el objeto de que participen en la instalación y funcionamiento de los grupos de protección a migrantes.
+
+En el caso de niñas, niños y adolescentes migrantes los convenios deberán regirse por lo establecido en la presente Ley, la Ley General de los Derechos de Niñas, Niños y Adolescentes y demás disposiciones aplicables.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 72.
 
@@ -887,15 +1007,23 @@ La Secretaría celebrará convenios con las dependencias y entidades del Gobiern
 
 #### Artículo 73.
 
-La Secretaría deberá implementar acciones que permitan brindar una atención adecuada a los migrantes que por diferentes factores o la combinación de ellos, enfrentan situaciones de vulnerabilidad como son las niñas, niños y adolescentes migrantes no acompañados, las mujeres, las víctimas de delitos, las personas con discapacidad y las adultas mayores.
+La Secretaría deberá implementar acciones que permitan brindar una atención adecuada a los migrantes que por diferentes factores o la combinación de ellos, enfrentan situaciones de vulnerabilidad como son las niñas, niños y adolescentes, las mujeres, las víctimas de delitos, las personas con discapacidad y las adultas mayores.
 
-Para tal efecto, la Secretaría podrá establecer convenios de coordinación con dependencias y entidades de la Administración Pública Federal, de las entidades federativas o municipios y con las organizaciones de la sociedad civil especializadas en la atención de personas en situación de vulnerabilidad.
+Para tal efecto, la Secretaría podrá establecer convenios de coordinación con dependencias y entidades de la Administración Pública Federal, de las entidades federativas, municipios o demarcaciones territoriales y con las organizaciones de la sociedad civil especializadas en la atención de personas en situación de vulnerabilidad.
+
+En el caso de las niñas, niños y adolescentes migrantes, la atención diferenciada se prestará con independencia de su situación migratoria, y no podrá condicionarse o restringirse al inicio, suspensión o continuidad de trámite administrativo o judicial alguno. Dicha atención deberá prestarse de conformidad con lo dispuesto en la Ley General de los Derechos de Niñas, Niños y Adolescentes, su Reglamento y demás disposiciones aplicables.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 74.
 
-Cuando así convenga al interés superior de la niña, niño o adolescente migrante extranjero no acompañado, dicho niño, niña o adolescente será documentado provisionalmente como Visitante por Razones Humanitarias en términos del artículo 52, fracción V, de esta Ley, mientras la Secretaría ofrece alternativas jurídicas o humanitarias temporales o permanentes al retorno asistido.
+En tanto la Procuraduría de Protección determina el interés superior de la niña, niño o adolescente y presenta al Instituto el Plan de Restitución de Derechos, toda niña, niño o adolescente será documentada como Visitante por Razones Humanitarias, en términos del artículo 52, fracción V, de esta Ley y recibirá protección conforme a lo establecido por la Ley General de los Derechos de Niñas, Niños y Adolescentes, su reglamento y demás disposiciones aplicables.
 
-En el Reglamento se establecerá el procedimiento que deberá seguirse para la determinación del interés superior de la niña, niño o adolescente migrante no acompañado.
+La vigencia de esta autorización se extenderá hasta que se concrete el acto administrativo migratorio que dicten las medidas de protección especial.
+
+En ningún caso la autoridad migratoria podrá devolver, expulsar, deportar, retornar, rechazar en frontera o no admitir a una niña, niño o adolescente sin que antes la autoridad competente valore si su vida, libertad o seguridad se encuentra en peligro. Para ello, la autoridad migratoria en contacto con la niña, niño o adolescente deberá notificarle a la Procuraduría de Protección de manera inmediata.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 75.
 
@@ -922,6 +1050,10 @@ Lo anterior sin perjuicio de lo previsto en la Ley Federal de Transparencia y Ac
 #### Artículo 79.
 
 El Instituto podrá allegarse de los medios de prueba que considere necesarios para mejor proveer, sin más limitaciones que las establecidas en esta Ley.
+
+En el caso de procedimientos en los que esté involucrada directa o indirectamente una niña, niño o adolescente, el Instituto deberá implementar las medidas migratorias que correspondan para coadyuvar en el cumplimiento e implementación del plan de restitución de derechos que emita la Procuraduría de Protección.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 80.
 
@@ -1017,6 +1149,18 @@ Si con motivo de la visita de verificación se detecta que algún extranjero no 
 
 Fuera de los casos a que se refiere el párrafo anterior, el acta que al efecto se levante deberá contener los datos necesarios para que se proceda a citar al extranjero para continuar el procedimiento de que se trate.
 
+En caso de detectar niñas, niños o adolescentes migrantes, la autoridad migratoria deberá, en coadyuvancia, notificar inmediatamente a la Procuraduría de Protección y hacer la canalización al Sistema DIF correspondiente. En ningún caso se llevará a cabo la presentación de una niña, niño o adolescente ni se iniciará el Procedimiento Administrativo Migratorio previo a dicha notificación. El Instituto emitirá un acta de canalización en la que conste la notificación a la Procuraduría de Protección y la canalización de la niña, niño o adolescente al Sistema DIF.
+
+*Párrafo adicionado DOF 11-11-2020*
+
+La presentación de la persona extranjera a cuyo cuidado se encuentren niñas, niños o adolescentes presentes durante la verificación, se pospondrá hasta el momento en que se apersone la Procuraduría de Protección y se levante el correspondiente oficio de canalización del caso de las niñas, niños o adolescentes de que se trate a la Procuraduría.
+
+*Párrafo adicionado DOF 11-11-2020*
+
+Si de la visita de verificación se determina la presentación de una persona extranjera y ésta manifiesta la existencia de niñas, niños o adolescentes a su cargo, quienes derivado de la presentación de la persona ante el Instituto, pudieran quedar en desamparo, las autoridades migratorias deberán tomar toda la información conducente y notificar inmediatamente a la Procuraduría de Protección para que proceda de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Párrafo adicionado DOF 11-11-2020*
+
 #### Artículo 96.
 
 Las autoridades colaborarán con el Instituto para el ejercicio de sus funciones, cuando éste así lo solicite, sin que ello implique que puedan realizar de forma independiente funciones de control, verificación y revisión migratoria.
@@ -1033,13 +1177,27 @@ La orden por la que se disponga la revisión migratoria deberá estar fundada y 
 
 Si con motivo de la revisión migratoria se detecta que algún extranjero no cuenta con documentos que acrediten su situación migratoria regular en el país, se procederá en los términos del artículo 100 de esta Ley.
 
+En caso de detectar niñas, niños o adolescentes migrantes, la autoridad migratoria deberá, en coadyuvancia, notificar inmediatamente a la Procuraduría de Protección y hacer la canalización al Sistema DIF correspondiente. En ningún caso se llevará a cabo la presentación de una niña, niño o adolescente ni se iniciará el Procedimiento Administrativo Migratorio previo a dicha notificación. El Instituto emitirá un acta de canalización en la que conste la notificación a la Procuraduría de Protección y la canalización de la niña, niño o adolescente al Sistema DIF.
+
+La presentación de la persona extranjera a cuyo cuidado se encuentren niñas, niños o adolescentes presentes durante la revisión migratoria, se pospondrá hasta el momento en que se apersone la Procuraduría de Protección y se levante el correspondiente oficio de canalización del caso de las niñas, niños o adolescentes de que se trate a la Procuraduría.
+
+Si de la revisión migratoria se determina la presentación de una persona extranjera y ésta manifiesta la existencia de niñas, niños o adolescentes a su cargo, quienes derivado de la presentación de la persona ante el Instituto, pudieran quedar en desamparo, las autoridades migratorias deberán tomar toda la información conducente y notificar inmediatamente a la Procuraduría de Protección para que proceda de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes.
+
+*Artículo reformado DOF 11-11-2020*
+
 ### CAPÍTULO V · DE LA PRESENTACIÓN DE EXTRANJEROS
 
 #### Artículo 99.
 
-Es de orden público la presentación de los extranjeros en estaciones migratorias o en lugares habilitados para ello, en tanto se determina su situación migratoria en territorio nacional.
+Es de orden público la presentación de los extranjeros adultos en estaciones migratorias o en lugares habilitados para ello, en tanto se determina su situación migratoria en territorio nacional.
 
-La presentación de extranjeros es la medida dictada por el Instituto mediante la cual se acuerda el alojamiento temporal de un extranjero que no acredita su situación migratoria para la regularización de su estancia o la asistencia para el retorno.
+La presentación de extranjeros es la medida dictada por el Instituto mediante la cual se acuerda el alojamiento temporal de un extranjero adulto que no acredita su situación migratoria para la regularización de su estancia o la asistencia para el retorno.
+
+En ningún caso, el Instituto presentará ni alojará a niñas, niños o adolescentes migrantes en estaciones migratorias ni en lugares habilitados para ello.
+
+La presentación de las personas adultas bajo cuyo cuidado estén niñas, niños o adolescentes migrantes deberá evitarse atendiendo al principio de unidad familiar y del interés superior de niñas, niños y adolescentes.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 100.
 
@@ -1091,11 +1249,15 @@ Las estaciones migratorias, deberán cumplir al menos los siguientes requisitos:
 
 I. Prestar servicios de asistencia médica, psicológica y jurídica;
 
-II. Atender los requerimientos alimentarios del extranjero presentado, ofreciéndole tres alimentos al día. El Instituto deberá supervisar que la calidad de los alimentos sea adecuada. Las personas con necesidades especiales de nutrición como niñas, niños y adolescentes, personas de la tercera edad y mujeres embarazadas o lactando, recibirán una dieta adecuada, con el fin de que su salud no se vea afectada en tanto se define su situación migratoria.
+II. Atender los requerimientos alimentarios del extranjero presentado, ofreciéndole tres alimentos al día. El Instituto deberá supervisar que la calidad de los alimentos sea adecuada. Las personas con necesidades especiales de nutrición, como personas de la tercera edad y mujeres embarazadas, recibirán una dieta adecuada, con el fin de que su salud no se vea afectada en tanto se define su situación migratoria.
+
+*Párrafo reformado DOF 11-11-2020*
 
 Asimismo, cuando así lo requiera el tratamiento médico que se haya; prescrito al alojado, se autorizarán dietas especiales de alimentación. De igual manera se procederá con las personas que por cuestiones religiosas así lo soliciten;
 
-III. Mantener en lugares separados y con medidas que aseguran la integridad física del extranjero, a hombres y mujeres, manteniendo a los niños preferentemente junto con su madre, padre o acompañante, excepto en los casos en que así convenga al interés superior del niño, niña o adolescente;
+III. Mantener en lugares separados y con medidas que aseguran la integridad física de las personas extranjeras, a hombres y mujeres;
+
+*Fracción reformada DOF 11-11-2020*
 
 IV. Promover el derecho a la preservación de la unidad familiar;
 
@@ -1145,13 +1307,15 @@ XI. No ser discriminado por las autoridades a causa de su origen étnico o nacio
 
 XII. Recibir un trato digno y humano durante toda su estancia en la Estación Migratoria;
 
-XIII. Que las Estaciones Migratorias cuenten con áreas de estancia separadas para mujeres y hombres, garantizando en todo momento el derecho a la preservación de la unidad familiar, excepto en los casos en los que la separación sea considerada en razón del interés superior de la niña, niño o adolescente;
+XIII. Que las Estaciones Migratorias cuenten con áreas de estancia separadas para mujeres y hombres, garantizando en todo momento el derecho a la preservación de la unidad familiar, y
 
-XIV. Que las Estaciones Migratorias cuenten con áreas separadas para niñas, niños y adolescentes migrantes no acompañados para su alojamiento en tanto son canalizados a instituciones en donde se les brinde una atención adecuada, y
+*Fracción reformada DOF 11-11-2020*
 
-XV. Las demás que se establezcan en esta Ley, en otras disposiciones jurídicas aplicables y en las disposiciones de carácter general que expida la Secretaría.
+XIV. Las demás que se establezcan en disposiciones de carácter general que expida la Secretaría.
 
-*Fracción reformada DOF 03-07-2019*
+*Fracción reformada DOF 03-07-2019. Reformada y recorrida DOF 11-11-2020*
+
+*Reforma DOF 11-11-2020: Suprimió del artículo la entonces fracción XIV*
 
 #### Artículo 110.
 
@@ -1183,35 +1347,41 @@ Transcurrido dicho plazo, el Instituto les otorgará la condición de estancia d
 
 #### Artículo 112.
 
-Cuando alguna niña, niño o adolescente migrante no acompañado, sea puesto a disposición del Instituto quedará bajo la responsabilidad y se deberá garantizar el respeto a sus derechos humanos, sujetándose particularmente a lo siguiente:
+Cuando alguna niña, niño o adolescente sea puesta a disposición del Instituto, quedará bajo su total responsabilidad en tanto procede la notificación inmediata a la Procuraduría de Protección y la canalización al Sistema DIF correspondiente, y se deberá garantizar el respeto a sus derechos humanos, sujetándose particularmente a lo siguiente:
 
-*Párrafo reformado DOF 04-06-2013*
+I. Por lo que respecta a la seguridad y cuidado de niñas, niños y adolescentes, el Instituto deberá ponerles de inmediato a disposición del Sistema Nacional DIF o su equivalente en las diferentes entidades federativas, municipios o demarcaciones territoriales y notificar del caso a la Procuraduría de Protección, para proceder a su gestión conforme a lo establecido en la Ley General de los Derechos de Niñas, Niños y Adolescentes.
 
-I. El Instituto procederá a canalizar de manera inmediata a la niña, niño o adolescente migrante no acompañado al Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y de la Ciudad de México, con objeto de privilegiar su estancia en lugares donde se les proporcione la atención adecuada, mientras se resuelve su situación migratoria y dará aviso al consulado de su país.
+De manera cautelar, el Instituto reconocerá a toda niña, niño y adolescente migrante la condición de Visitante por Razones Humanitarias, en los términos establecidos en la presente Ley y su Reglamento.
 
-Cuando por alguna circunstancia excepcional las niñas, niños y adolescentes migrantes extranjeros no acompañados lleguen a ser alojados en una estación migratoria, en tanto se les traslada a las instalaciones del Sistema Nacional para el Desarrollo Integral de la Familia, a los Sistemas Estatales DIF y de la Ciudad de México, deberá asignárseles en dicha estación un espacio específico para su estadía distinto al del alojamiento de los adultos. La autoridad deberá respetar en todo momento los derechos de los niños, niñas y adolescentes migrantes no acompañados previstos en el presente ordenamiento y la legislación aplicables, dándose aviso inmediato a la Comisión Nacional de los Derechos Humanos y a las comisiones estatales de derechos humanos, así como al Comité Estatal del Sistema Nacional de Seguimiento y Vigilancia de la Aplicación de los Derechos del Niño en la entidad que corresponda, a efecto de que coadyuven en la garantía y protección de sus derechos.
+El Instituto emitirá un acta de canalización de la niña, niño o adolescente en la que conste la notificación a la Procuraduría de Protección y la canalización de la niña, niño o adolescente al Sistema DIF correspondiente;
 
-*Fracción reformada DOF 04-06-2013, 09-11-2017*
+II. Por lo que respecta a la determinación y resolución de la situación administrativa migratoria de niñas, niños y adolescentes, el Instituto deberá iniciar el procedimiento administrativo migratorio previa notificación a la Procuraduría de Protección para su oportuna intervención;
 
-II. Se le informará a la niña, niño y adolescente del motivo de su presentación, de sus derechos dentro del procedimiento migratorio, de los servicios a que tiene acceso y se le pondrá en contacto con el consulado de su país, salvo que a juicio del Instituto o a solicitud del niño, niña o adolescente pudiera acceder al asilo político o al reconocimiento de la condición de refugiado, en cuyo caso no se entablará contacto con la representación consular;
+III. Será el Instituto quien determine y resuelva el procedimiento administrativo correspondiente, atendiendo las determinaciones que en ese sentido provea el plan de restitución de derechos emitido por la Procuraduría de Protección.
 
-III. Se notificará al consulado del país de nacionalidad o residencia del niño, niña o adolescente, la ubicación de las instalaciones del Sistema Nacional o Sistemas Estatales para el Desarrollo Integral de la Familia o estación migratoria a la cual se le canalizó y las condiciones en las que se encuentre, salvo que a juicio del Instituto o a solicitud del niño, niña o adolescente pudiera acceder al asilo político o al reconocimiento de la condición de refugiado, en cuyo caso no se entablará contacto con la representación consular;
+En el caso de que el plan de restitución de derechos que emita la Procuraduría de Protección recomiende la permanencia de la niña, niño o adolescente, el Instituto lo podrá regularizar bajo los supuestos establecidos en los artículos 132, 133 y 134 de esta Ley, y tendrá derecho a la preservación de la unidad familiar.
 
-IV. Personal del Instituto, especializado en la protección de la infancia, capacitado en los derechos de niñas, niños y adolescentes, entrevistará al niño, niña o adolescente con el objeto de conocer su identidad, su país de nacionalidad o residencia, su situación migratoria, el paradero de sus familiares y sus necesidades particulares de protección, de atención médica y psicológica.
-
-Un representante de la Comisión Nacional de los Derechos Humanos podrá estar presente en estas entrevistas, sin perjuicio de las facultades que le corresponden al representante legal o persona de confianza del niño, niña o adolescente;
-
-V. En coordinación con el consulado del país de nacionalidad o residencia del niño, niña o adolescente o de la institución de asistencia del niño, niña o adolescente del país de que se trate se procederá a la búsqueda de sus familiares adultos, salvo a juicio del Instituto o a solicitud del niño, niña o adolescente pudiera acceder al asilo político o al reconocimiento de la condición de refugiado, en cuyo caso no se entablará contacto con la representación consular.
-
-En el caso de que el niño, niña o adolescente se ubique en los supuestos establecidos en los artículos 132, 133 y 134 de esta Ley, tendrá derecho a la regularización de su situación migratoria, y
-
-VI. Una vez resuelta la situación migratoria del niño, niña o adolescente y en caso de resolverse la conveniencia de su retorno asistido se notificará de esta situación al consulado correspondiente, con tiempo suficiente para la recepción del niño, niña o adolescente en su país de nacionalidad o residencia.
+En el caso de que el plan de restitución de derechos que emita la Procuraduría de Protección estipule la posibilidad de que la niña, niño o adolescente salga del país, el Instituto procederá al retorno asistido y se notificará de esta situación al Consulado correspondiente, con tiempo suficiente para la recepción del niño, niña o adolescente en su país de nacionalidad o residencia.
 
 El retorno asistido de la niña, niño o adolescente migrante a su país de nacionalidad o residencia se realizará atendiendo al interés superior de la niña, niño y adolescente y su situación de vulnerabilidad, con pleno respeto a sus derechos humanos y con la intervención de la autoridad competente del país de nacionalidad o residencia.
 
-Tratándose de niña, niño o adolescente migrante nacional no acompañado, corresponderá al Sistema Nacional para el Desarrollo Integral de la Familia, garantizar el eficaz retorno asistido del menor con sus familiares adultos, atendiéndose en todo momento el interés superior de la niña, niño y adolescente y su situación de vulnerabilidad, en coordinación y coadyuvancia con los Sistemas Estatales DIF y de la Ciudad de México que corresponda, considerando las causas de su migración: reunificación familiar, en busca de empleo, violencia intrafamiliar, violencia e inseguridad social, entre otras.
+Todo traslado y retorno asistido deberá de hacerse en acompañamiento de personal especializado en el tema de infancia.
 
-*Párrafo adicionado DOF 04-06-2013. Reformado DOF 09-11-2017*
+Tratándose de niña, niño o adolescente nacional no acompañado, corresponderá al Sistema Nacional para el Desarrollo Integral de la Familia, en coordinación y coadyuvancia con los Sistemas Estatales DIF y de la Ciudad de México que correspondan, garantizar el eficaz retorno asistido de la niña, niño o adolescente con sus familiares adultos o personas adultas bajo cuyos cuidados se encuentre habitualmente ya sea en virtud de ley o por costumbre, atendiéndose en todo momento el interés superior de la niña, niño y adolescente y su situación de vulnerabilidad, considerando las causas de su migración: reunificación familiar, en busca de empleo, violencia intrafamiliar, violencia e inseguridad social, entre otras;
+
+IV. Se informará en lenguaje claro y conforme a su edad y madurez a la niña, niño o adolescente de las implicaciones de la canalización al Sistema DIF, la notificación de su caso a la Procuraduría de Protección, del proceso administrativo migratorio, de sus derechos y del proceso de retorno a su país o comunidad de origen, en el caso de las niñas, niños y adolescentes nacionales repatriados;
+
+V. Se le pondrá en contacto con el consulado de su país, salvo que a juicio del Instituto o a solicitud de la niña, niño o adolescente pudiera acceder al asilo político, al reconocimiento de la condición de refugiado, o se identifiquen indicios de necesidad de protección internacional, en cuyo caso no se entablará contacto con la representación consular.
+
+En estos casos, además de a la Procuraduría de Protección, el Instituto deberá notificar a la Comisión Mexicana de Ayuda a Refugiados de manera inmediata.
+
+En los casos en que corresponda, se notificará al consulado del país de nacionalidad o residencia del niño, niña o adolescente, sobre la canalización al Sistema DIF y la notificación a la Procuraduría de Protección, incluyendo los datos de contacto para ambos casos;
+
+VI. Personal del Instituto, especializado en la protección de la infancia, capacitado en los derechos de niñas, niños y adolescentes, podrá entrevistarles con el único objeto de conocer su identidad, su país de nacionalidad o residencia, su situación migratoria, el paradero de sus familiares y sus necesidades particulares de protección, de atención médica y psicológica. Dicha información se compartirá con los Sistemas DIF y la Procuraduría Federal en los términos que establecen la Ley General de los Derechos de Niñas, Niños y Adolescentes y su Reglamento.
+
+Un representante de la Comisión Nacional de los Derechos Humanos podrá estar presente en estas entrevistas, sin perjuicio de las facultades que le corresponden al representante legal o persona de confianza del niño, niña o adolescente.
+
+*Artículo reformado DOF 04-06-2013, 09-11-2017, 11-11-2020*
 
 #### Artículo 113.
 
@@ -1273,13 +1443,15 @@ VIII. Que en el caso de que el extranjero sea rechazado por el país de destino,
 
 En el procedimiento de retorno asistido se privilegiarán los principios de preservación de la unidad familiar y de especial atención a personas en situación de vulnerabilidad, procurando que los integrantes de la misma familia viajen juntos.
 
-En el caso de niñas, niños y adolescentes no acompañados, mujeres embarazadas, víctimas o testigos de delitos cometidos en territorio nacional, personas con discapacidad y adultos mayores, se aplicará el procedimiento de retorno asistido con la intervención de los funcionarios consulares o migratorios del país receptor. Asimismo, se deberán tomar en consideración:
+En el caso de niñas, niños y adolescentes, mujeres embarazadas, víctimas o testigos de delitos cometidos en territorio nacional, personas con discapacidad y adultos mayores, se aplicará el procedimiento de retorno asistido con la intervención de los funcionarios consulares o migratorios del país receptor. Asimismo, se deberán tomar en consideración:
 
-I. El interés superior de estas personas para garantizar su mayor protección, y
+I. El interés superior de niñas, niños y adolescentes para garantizar su mayor protección, y
 
 II. Su situación de vulnerabilidad para establecer la forma y términos en que serán trasladados a su país de origen.
 
-En el caso de niñas, niños y adolescentes migrantes no acompañados y el de víctimas o testigos de delitos cometidos en territorio nacional, no serán deportados y atendiendo a su voluntad o al interés superior para garantizar su mayor protección, podrán sujetarse al procedimiento de retorno asistido o de regularización de su situación migratoria.
+En el caso de niñas, niños y adolescentes y el de víctimas o testigos de delitos cometidos en territorio nacional, no serán deportados y atendiendo a su voluntad o al interés superior para garantizar su mayor protección, podrán sujetarse al procedimiento de retorno asistido o de regularización de su situación migratoria.
+
+*Artículo reformado DOF 11-11-2020*
 
 #### Artículo 121.
 
@@ -1493,7 +1665,9 @@ II. Habiendo sido deportado, se interne nuevamente al territorio nacional sin ha
 
 III. Se ostente como mexicano ante el Instituto sin serlo;
 
-IV. Estar sujeto a proceso penal o haber sido condenado por delito grave conforme a las leyes nacionales en materia penal o las disposiciones contenidas en los tratados y convenios internacionales de los cuales sea parte el Estado mexicano, o que por sus antecedentes en México o en el extranjero pudiera comprometer la seguridad nacional o la seguridad pública;
+IV. Cuando derivado de sus antecedentes en México o en el extranjero se comprometa la seguridad nacional o la seguridad pública;
+
+*Fracción reformada DOF 07-01-2021*
 
 V. Proporcione información falsa o exhiba ante el Instituto documentación apócrifa, alterada o legítima, pero que haya sido obtenida de manera fraudulenta, y
 
@@ -1842,3 +2016,41 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de febrero de 2020.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Lizbeth Mata Lozano, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversos artículos de la Ley de Migración y de la Ley sobre Refugiados, Protección Complementaria y Asilo Político, en materia de Infancia Migrante.
+
+*Publicado en el Diario Oficial de la Federación el 11 de noviembre de 2020*
+
+**Artículo Primero.-** Se adicionan las fracciones V, XX, XXI, XXII y XXV, recorriendo en su numeración a las subsecuentes del artículo 3; un segundo párrafo al artículo 6; las fracciones X y XI, recorriendo en su numeración a las subsecuentes del artículo 20; un párrafo tercero al artículo 71; un párrafo segundo al artículo 79; los párrafos tercero, cuarto y quinto al artículo 95; los párrafos segundo, tercero y cuarto al artículo 98; se reforman la fracción XIX recorrida del artículo 3; el primer párrafo del artículo 6; el segundo párrafo del artículo 11; las fracciones IV, VII y IX del artículo 20; el artículo 29; el inciso b) de la fracción V del artículo 52; el párrafo segundo del artículo 68; el primer párrafo del artículo 71; los artículos 73 y 74; el artículo 99; las fracciones II y III del artículo 107; la fracción XIII del artículo 109; el artículo 112; el párrafo segundo y sus fracciones I y II y el párrafo tercero del artículo 120; se suprime la fracción XIV, recorriendo en su numeración las subsecuentes del artículo 109; de la Ley de Migración, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor a los 60 días de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal, a más tardar dentro de seis meses a partir de la publicación de este Decreto, expedirá las reformas reglamentarias correspondientes.
+
+**Tercero.** El Congreso de la Unión deberá destinar los recursos necesarios para la operación de los Centros de Asistencia Social, así como para el funcionamiento de las Procuradurías de Protección, de conformidad con la Ley General de los Derechos de Niñas, Niños y Adolescentes y su Reglamento. Las partidas presupuéstales deberán señalarse en el presupuesto inmediato siguiente a la entrada en vigor del presente Decreto y en los presupuestos sucesivos.
+
+Ciudad de México, a 29 de septiembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 6 de noviembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman los artículos 43, 64 y 144 de la Ley de Migración.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2021*
+
+**Artículo Único.-** Se reforman los artículos 43, fracciones I y III y el párrafo cuarto; 64, fracción VI, y 144, fracción IV de la Ley de Migración, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Se derogan todas las disposiciones legales y reglamentarias contrarias a las disposiciones del presente Decreto.
+
+Ciudad de México, a 26 de noviembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
