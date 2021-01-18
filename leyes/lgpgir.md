@@ -3,12 +3,12 @@ title: Ley General para la Prevención y Gestión Integral de los Residuos
 abbreviation: LGPGIR
 slug: lgpgir
 published_dof: 2003-10-08
-last_reform_dof: 2018-01-19
-articles: 125
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_190118.doc
-archived: https://web.archive.org/web/20181105064457/http://www.diputados.gob.mx:80/LeyesBiblio/doc/263_190118.doc
-source_sha256: a6e683957ab97f3b8318bf65c3029a8f1a65d23a75c8f05dc053202eb3416edb
-retrieved: 2018-11-05
+last_reform_dof: 2021-01-18
+articles: 126
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/263_180121.doc
+archived: https://web.archive.org/web/20210422174845/http://www.diputados.gob.mx/LeyesBiblio/doc/263_180121.doc
+source_sha256: 6b326ae12d9bd1ef981e083052294c7dd0701d22171622d9a11746beb80ad309
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpgir.htm
 history_since: 2006-05-22
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 8 de octubre de 20
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 19-01-2018
+Última reforma publicada DOF 18-01-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -209,11 +209,21 @@ XLI. Tratamiento: Procedimientos físicos, químicos, biológicos o térmicos, m
 
 XLII. Termólisis: Proceso térmico a que se sujetan los residuos en ausencia de, o en presencia de cantidades mínimas de oxígeno, que incluye la pirólisis en la que se produce una fracción orgánica combustible formada por hidrocarburos gaseosos y líquidos, así como carbón y una fase inorgánica formada por sólidos reducidos metálicos y no metálicos, y la gasificación que demanda mayores temperaturas y produce gases susceptibles de combustión;
 
-XLIII. Tratamientos por Esterilización: Procedimientos que permiten, mediante radiación térmica, la muerte o inactivación de los agentes infecciosos contenidos en los residuos peligrosos;
+XLIII. Termovalorización: Aprovechamiento de residuos orgánicos para la generación de energía eléctrica;
 
-XLIV. Valorización: Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica, y
+*Fracción adicionada DOF 18-01-2021*
 
-XLV. Vulnerabilidad: Conjunto de condiciones que limitan la capacidad de defensa o de amortiguamiento ante una situación de amenaza y confieren a las poblaciones humanas, ecosistemas y bienes, un alto grado de susceptibilidad a los efectos adversos que puede ocasionar el manejo de los materiales o residuos, que por sus volúmenes y características intrínsecas, sean capaces de provocar daños al ambiente.
+XLIV. Tratamientos por Esterilización: Procedimientos que permiten, mediante radiación térmica, la muerte o inactivación de los agentes infecciosos contenidos en los residuos peligrosos;
+
+*Fracción recorrida DOF 18-01-2021*
+
+XLV. Valorización: Principio y conjunto de acciones asociadas cuyo objetivo es recuperar el valor remanente o el poder calorífico de los materiales que componen los residuos, mediante su reincorporación en procesos productivos, bajo criterios de responsabilidad compartida, manejo integral y eficiencia ambiental, tecnológica y económica, y
+
+*Fracción recorrida DOF 18-01-2021*
+
+XLVI. Vulnerabilidad: Conjunto de condiciones que limitan la capacidad de defensa o de amortiguamiento ante una situación de amenaza y confieren a las poblaciones humanas, ecosistemas y bienes, un alto grado de susceptibilidad a los efectos adversos que puede ocasionar el manejo de los materiales o residuos, que por sus volúmenes y características intrínsecas, sean capaces de provocar daños al ambiente.
+
+*Fracción recorrida DOF 18-01-2021*
 
 ## TÍTULO SEGUNDO · DISTRIBUCIÓN DE COMPETENCIAS Y COORDINACIÓN
 
@@ -235,7 +245,9 @@ II. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurí
 
 III. Expedir reglamentos, normas oficiales mexicanas y demás disposiciones jurídicas para regular el manejo integral de los residuos de la industria minero-metalúrgica que corresponden a su competencia de conformidad con esta Ley y la Ley Minera;
 
-IV. Expedir las normas oficiales mexicanas relativas al desempeño ambiental que deberá prevalecer en el manejo integral de residuos sólidos urbanos y de manejo especial;
+IV. Expedir las normas oficiales mexicanas relativas al desempeño ambiental que deberá prevalecer en el manejo integral de residuos sólidos urbanos y de manejo especial, así como para establecer las especificaciones que deban cumplir los sitios de disposición final de residuos sólidos urbanos para el aprovechamiento de la materia orgánica en procesos de generación de energía;
+
+*Fracción reformada DOF 07-01-2021*
 
 V. Expedir las normas oficiales mexicanas que establezcan los criterios para determinar qué residuos estarán sujetos a planes de manejo, que incluyan los listados de éstos, y que especifiquen los procedimientos a seguir en el establecimiento de dichos planes;
 
@@ -393,9 +405,17 @@ XVIII. Someter a consideración de la Secretaría, los programas para el estable
 
 XIX. Coadyuvar en la promoción de la prevención de la contaminación de sitios con materiales y residuos peligrosos y su remediación;
 
-XX. Determinar los indicadores que permitan evaluar la aplicación del presente ordenamiento, e integrar los resultados al Sistema de Información Ambiental y de Recursos Naturales, y
+XX. Determinar los indicadores que permitan evaluar la aplicación del presente ordenamiento, e integrar los resultados al Sistema de Información Ambiental y de Recursos Naturales;
 
-XXI. Las demás que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
+*Fracción reformada DOF 07-01-2021*
+
+XXI. Fomentar el aprovechamiento de la materia orgánica de los residuos sólidos urbanos en procesos de generación de energía, en coordinación con los municipios, y
+
+*Fracción adicionada DOF 07-01-2021*
+
+XXII. Las demás que se establezcan en esta Ley, las normas oficiales mexicanas y otros ordenamientos jurídicos que resulten aplicables.
+
+*Fracción recorrida DOF 07-01-2021*
 
 Las Legislaturas de las entidades federativas, con arreglo a sus respectivas constituciones, expedirán las disposiciones legales que sean necesarias para regular las materias de su competencia previstas en esta Ley.
 
@@ -411,7 +431,9 @@ I. Formular, por sí o en coordinación con las entidades federativas, y con la 
 
 II. Emitir los reglamentos y demás disposiciones jurídico-administrativas de observancia general dentro de sus jurisdicciones respectivas, a fin de dar cumplimiento a lo establecido en la presente Ley y en las disposiciones legales que emitan las entidades federativas correspondientes;
 
-III. Controlar los residuos sólidos urbanos;
+III. Controlar los residuos sólidos urbanos y, en coordinación con las entidades federativas, aprovechar la materia orgánica en procesos de generación de energía;
+
+*Fracción reformada DOF 07-01-2021*
 
 IV. Prestar, por sí o a través de gestores, el servicio público de manejo integral de residuos sólidos urbanos, observando lo dispuesto por esta Ley y la legislación estatal en la materia;
 
@@ -929,13 +951,25 @@ Tratándose de procesos de tratamiento por incineración y tratamiento térmico 
 
 #### Artículo 62.
 
-La incineración de residuos, deberá restringirse a las condiciones que se establezcan en el Reglamento y en las normas oficiales mexicanas correspondientes, en las cuales se estipularán los grados de eficiencia y eficacia que deberán alcanzar los procesos, y los parámetros ambientales que deberán determinarse a fin de verificar la prevención o reducción de la liberación al ambiente de sustancias contaminantes, particularmente de aquellas que son tóxicas. En los citados ordenamientos se incluirán especificaciones respecto a la caracterización analítica de los residuos susceptibles de incineración, así como de las cenizas resultantes de la misma, y al monitoreo periódico de todas las emisiones sujetas a normas oficiales mexicanas, cuyos costos asumirán los responsables de las plantas de incineración.
+El co-procesamiento y la incineración de residuos, se restringirán a las condiciones que se establezcan en el Reglamento y en las normas oficiales mexicanas correspondientes, en las cuales se estipularán los grados de eficiencia y eficacia que deberán alcanzar los procesos, y los parámetros ambientales que deberán cumplirse a fin de verificar la prevención o reducción de la liberación al ambiente de sustancias contaminantes, particularmente de aquellas que son tóxicas. En los citados ordenamientos se incluirán especificaciones respecto a la caracterización analítica de los residuos susceptibles de co-procesamiento, así como de incineración y de las cenizas resultantes de la misma, y al monitoreo periódico de todas las emisiones sujetas a normas oficiales mexicanas, cuyos costos asumirán los responsables de las plantas de co-procesamiento o de incineración.
+
+*Párrafo reformado DOF 18-01-2021*
 
 La Secretaría, al establecer la normatividad correspondiente, tomará en consideración los criterios de salud que al respecto establezca la Secretaría de Salud.
 
+#### Artículo 62 Bis.
+
+Para el co-procesamiento de los residuos deberá seguirse la jerarquía de manejo de los residuos que determine la Secretaría, y considerar las mejores técnicas disponibles por razones de viabilidad técnica, económica o de protección ambiental.
+
+En el caso de que los residuos no sean susceptibles de ser reutilizados o reciclados, pero sean aptos para el co-procesamiento en procesos de producción industrial según lo dispuesto en el Reglamento de la presente Ley y las normas oficiales mexicanas aplicables, dicho co-procesamiento podrá ser considerado parte del propio proceso industrial de producción, sin perjuicio de las disposiciones aplicables de la Ley de Infraestructura de la Calidad.
+
+*Artículo adicionado DOF 18-01-2021*
+
 #### Artículo 63.
 
-La Secretaría, al reglamentar y normar la operación de los procesos de incineración y co-procesamiento de residuos permitidos para tal efecto, distinguirá aquellos en los cuales los residuos estén sujetos a un co-procesamiento con el objeto de valorizarlos mediante su empleo como combustible alterno para la generación de energía, que puede ser aprovechada en la producción de bienes y servicios.
+La Secretaría, al reglamentar y normar la operación de los procesos de incineración y termovalorización de residuos permitidos, diferenciará estos procesos en su regulación del co-procesamiento.
+
+*Párrafo reformado DOF 18-01-2021*
 
 Deberán distinguirse los residuos que por sus características, volúmenes de generación y acumulación, problemas ambientales e impactos económicos y sociales que ocasiona su manejo inadecuado, pudieran ser objeto de co-procesamiento. A su vez, deberán establecerse restricciones a la incineración, o al co-procesamiento mediante combustión de residuos susceptibles de ser valorizados mediante otros procesos, cuando éstos estén disponibles, sean ambientalmente eficaces, tecnológica y económicamente factibles. En tales casos, deberán promoverse acciones que tiendan a fortalecer la infraestructura de valorización o de tratamiento de estos residuos, por otros medios.
 
@@ -1774,3 +1808,49 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 23 de noviembre de 2017.- Dip. Jorge Carlos Ramírez Marín, Presidente.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Andrés Fernández del Valle Laisequilla, Secretario.- Sen. Juan G. Flores Ramírez, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a ocho de enero de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención y Gestión Integral de los Residuos, en materia de transformación de basura en energía.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2021*
+
+**Artículo Único.-** Se reforman la fracción IV del artículo 7; la fracción III del artículo 10; y se adiciona una fracción XXI, recorriéndose la subsecuente en su orden, al artículo 9 de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** En un plazo máximo de 365 días naturales, contados a partir de la entrada en vigor del presente Decreto, el Poder Ejecutivo Federal deberá publicar las normas oficiales mexicanas que establezcan las especificaciones que deban cumplir los sitios de disposición final de residuos sólidos urbanos para el aprovechamiento de la materia orgánica en procesos de generación de energía.
+
+**Tercero.** En un plazo máximo de 365 días naturales, contados a partir de la entrada en vigor del presente Decreto, los Congresos de las Entidades Federativas armonizarán las legislaciones de su competencia en materia de residuos con su contenido.
+
+Ciudad de México, a 26 de noviembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Karen Michel González Márquez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones a la Ley General para la Prevención y Gestión Integral de los Residuos, en materia de co-procesamiento de residuos.
+
+*Publicado en el Diario Oficial de la Federación el 18 de enero de 2021*
+
+**Artículo Único.-** Se reforman los artículos 62, primer párrafo y 63, primer párrafo; y se adicionan la fracción LXIII al artículo 5, recorriéndose las subsecuentes fracciones, y el artículo 62 Bis de la Ley General para la Prevención y Gestión Integral de los Residuos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** La presente Ley entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** Las Legislaturas de los Estados y de la Ciudad de México adecuarán las leyes correspondientes a efecto de que se ajusten a lo dispuesto por el presente Decreto, en un plazo no mayor a 180 días contados a partir de su entrada en vigor.
+
+**Tercero.-** La Secretaría de Medio Ambiente y Recursos Naturales expedirá en un plazo no mayor a 365 días naturales, contados a partir de la publicación del presente Decreto, las disposiciones reglamentarias y normativas correspondientes.
+
+**Cuarto.-** Se derogan todas las disposiciones que se opongan al presente Decreto.
+
+**Quinto.-** La Secretaría considerará las obligaciones de las empresas que realicen actividades de co-procesamiento, así como de incineración en las materias de registro de emisiones y transferencia de contaminantes y de registro de compuestos y gases de efecto invernadero, establecidas en la Ley General del Equilibrio Ecológico y la Protección al Ambiente y sus reglamentos, y en la Ley General de Cambio Climático y su Reglamento en Materia de Registro Nacional de Emisiones, para publicar en los primeros diez días de los meses de diciembre, en su página web y demás medios de comunicación que considere pertinentes para conocimiento de la sociedad en general, las emisiones normadas que producen las empresas que realicen de forma autorizada, conforme a lo dispuesto en esta Ley y el presente Decreto, el co-procesamiento, así como la incineración de residuos peligrosos.
+
+En el cumplimiento de lo dispuesto en el párrafo anterior, la Secretaría de Medio Ambiente y Recursos Naturales se sujetará a los principios pro-persona, de máxima publicidad y demás postulados garantes de los derechos humanos, de conformidad con la Constitución Política de los Estados Unidos Mexicanos y tratados internacionales de los que el Estado Mexicano sea Parte, observando lo dispuesto en la regulación en materia de transparencia y acceso a la información pública.
+
+Ciudad de México, a 15 de diciembre de 2020.- Sen. Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 13 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
