@@ -3,12 +3,12 @@ title: Ley Federal de Armas de Fuego y Explosivos
 abbreviation: LFAFE
 slug: lfafe
 published_dof: 1972-01-11
-last_reform_dof: 2015-11-12
-articles: 99
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/102_12nov15.doc
-archived: https://web.archive.org/web/20181105061917/http://www.diputados.gob.mx:80/LeyesBiblio/doc/102_12nov15.doc
-source_sha256: 60f12c8be1dbfb18979076fca275eef45dbef24a203f1988e01cc7ca41f15070
-retrieved: 2018-11-05
+last_reform_dof: 2021-02-19
+articles: 100
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc
+archived: https://web.archive.org/web/20210422192753/http://www.diputados.gob.mx/LeyesBiblio/doc/102_190221.doc
+source_sha256: d7623f8ad4e3e29ddc532b8df4d104d475264376fc4e8fbd3aef62d9b1bfd249
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lfafe.htm
 history_since: 2004-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de enero de 197
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 12-11-2015
+Última reforma publicada DOF 19-02-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.-Presidencia de la República.
 
@@ -803,7 +803,9 @@ Se cancelará la propia licencia cuando su tenedor infrinja alguno de los debere
 
 #### Artículo 81.
 
-Se sancionará con penas de dos a siete años de prisión y de cincuenta a doscientos días multa, a quien porte un arma de las comprendidas en los artículos 9 y 10 de esta Ley sin tener expedida la licencia correspondiente.
+Se sancionará con penas de tres a ocho años de prisión y de cien a cuatrocientos días multa, a quien porte un arma de las comprendidas en los artículos 9 y 10 de esta Ley sin tener expedida la licencia correspondiente.
+
+*Párrafo reformado DOF 19-02-2021*
 
 En caso de que se porten dos o más armas, la pena correspondiente se aumentará hasta en dos terceras partes.
 
@@ -861,9 +863,9 @@ Al que sin el permiso correspondiente posea un arma de uso exclusivo del Ejérci
 
 I. Con prisión de tres meses a un año y de uno a diez días multa, cuando se trate de las armas comprendidas en el inciso i) del artículo 11 de esta Ley;
 
-II.- Con prisión de uno a siete años y de veinte a cien días multa, cuando se trate de las armas comprendidas en los incisos a) y b) del artículo 11 de esta Ley, y
+II.- Con prisión de cuatro a siete años y de cien a trescientos días multa, cuando se trate de las armas comprendidas en los incisos a) y b) del artículo 11 de esta Ley, y
 
-*Fracción reformada DOF 05-11-2003, 23-01-2004*
+*Fracción reformada DOF 05-11-2003, 23-01-2004, 19-02-2021*
 
 III. Con prisión de dos a doce años y de cincuenta a doscientos días multa, cuando se trate de cualquiera de las otras armas comprendidas en el artículo 11 de esta Ley.
 
@@ -875,7 +877,9 @@ Artículo 83 Quat.- Al que posea cartuchos en cantidades mayores a las permitida
 
 I. Con prisión de uno a cuatro años y de diez a cincuenta días multa, si son para las armas que están comprendidas en los artículos 9, 10 y 11, incisos a) y b), de esta Ley, y
 
-II. Con prisión de dos a seis años y de veinticinco a cien días multa, si son para las armas que están comprendidas en los restantes incisos del artículo 11 de esta Ley.
+II.- Con prisión de cuatro a siete años y de cien a trescientos días multa, si son para las armas que están comprendidas en los restantes incisos del artículo 11 de esta Ley.
+
+*Fracción reformada DOF 19-02-2021*
 
 *Artículo adicionado DOF 24-12-1998*
 
@@ -885,7 +889,9 @@ Al que de manera ilícita posea cargadores de cartuchos para armas de fuego de u
 
 I.- Con prisión de uno a dos años y de cincuenta a cien días multa, cuando se trate de dos y hasta cinco cargadores.
 
-II.- Con prisión de dos a cinco años y de cien a doscientos días multa, cuando se trate de más de cinco cargadores.
+II.- Con prisión de cuatro a ocho años y de doscientos a cuatrocientos días multa, cuando se trate de más de cinco cargadores.
+
+*Fracción reformada DOF 19-02-2021*
 
 *Artículo adicionado DOF 12-11-2015*
 
@@ -984,6 +990,12 @@ Las demás infracciones a la presente Ley o su Reglamento, no expresamente previ
 Para la aplicación de la sanción pecuniaria en días multa, se estará a lo dispuesto en el artículo 29 del Código Penal para el Distrito Federal en Materia de Fuero Común y para toda la República en Materia de Fuero Federal.
 
 *Artículo adicionado DOF 08-02-1985*
+
+#### Artículo 92.
+
+Los delitos previstos en los artículos 83, fracciones II y III; 83 Bis; 83 Ter, fracciones II y III; 83 Quat, fracción II; 84, y 85 Bis, fracción III de esta Ley, tratándose de armas de fuego y explosivos de uso exclusivo del Ejército, la Armada o la Fuerza Aérea, ameritan prisión preventiva oficiosa.
+
+*Artículo adicionado DOF 19-02-2021*
 
 ## TRANSITORIOS
 
@@ -1194,3 +1206,29 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 México, D.F., a 15 de octubre de 2015.- Dip. José de Jesús Zambrano Grijalva, Presidente.- Sen. Roberto Gil Zuarth, Presidente.- Dip. Alejandra Noemí Reynoso Sánchez, Secretaria.- Sen. Rosa Adriana Díaz Lizama, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a diez de noviembre de dos mil quince.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 167 del Código Nacional de Procedimientos Penales; se reforman, adicionan y derogan diversas disposiciones de la Ley General en Materia de Delitos Electorales, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, de la Ley Federal de Armas de Fuego y Explosivos, del Código Penal Federal, de la Ley General de Salud, de la Ley Federal contra la Delincuencia Organizada y de la Ley de Vías Generales de Comunicación.
+
+*Publicado en el Diario Oficial de la Federación el 19 de febrero de 2021*
+
+**Artículo Quinto.-** Se reforman los artículos 81, primer párrafo; 83 Ter, fracción II; 83 Quat, fracción II y 83 Quintus, fracción II, y se adiciona un artículo 92, de la Ley Federal de Armas de Fuego y Explosivos, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Quedan derogadas todas las disposiciones que se opongan al contenido del presente Decreto.
+
+**Tercero.** Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+
+A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+
+**Cuarto.** Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+
+**Quinto.** La aplicación de las normas en los supuestos delictivos a que se refiere el presente Decreto, se hará conforme a lo dispuesto en el artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
