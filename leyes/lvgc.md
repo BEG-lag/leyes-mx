@@ -3,12 +3,12 @@ title: Ley de Vías Generales de Comunicación
 abbreviation: LVGC
 slug: lvgc
 published_dof: 1940-02-19
-last_reform_dof: 2018-06-15
+last_reform_dof: 2021-02-19
 articles: 593
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/73_150618.doc
-archived: https://web.archive.org/web/20181105065030/http://www.diputados.gob.mx:80/LeyesBiblio/doc/73_150618.doc
-source_sha256: b584076aac979759cb366987a772882ba1ab49a7aa685290d89482c6e793916c
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/73_190221.doc
+archived: https://web.archive.org/web/20210422185704/http://www.diputados.gob.mx/LeyesBiblio/doc/73_190221.doc
+source_sha256: ae33fc8eed873eab4e7449709bf60c8971938fa902441cd28af2aa875daccbb5
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lvgc.htm
 history_since: 2005-10-25
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 19 de febrero de 1
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 15-06-2018
+Última reforma publicada DOF 19-02-2021
 
 > Nota de vigencia:
 > De conformidad con lo que establece el Artículo Segundo Transitorio del “Decreto por el que se expiden la Ley Federal de Telecomunicaciones y Radiodifusión, y la Ley del Sistema Público de Radiodifusión del Estado Mexicano; y se reforman, adicionan y derogan diversas disposiciones en materia de telecomunicaciones y radiodifusión”, publicado en el DOF 14-07-2014:
@@ -3956,9 +3956,9 @@ El empleado que sin autorización de la empresa expidiere algún pase, será cas
 
 ###### Artículo 533.
 
-Los que dañen, perjudiquen o destruyan las vías generales de comunicación, o los medios de transporte, o interrumpan la construcción de dichas vías, o total o parcialmente interrumpan o deterioren los servicios que operen en las vías generales de comunicación o los medios de transporte, serán castigados con tres meses a siete años de prisión y multa de 100 a 500 veces el salario mínimo general vigente en el área geográfica del Distrito Federal.
+A quien dañe, perjudique o destruya las vías generales de comunicación, o los medios de transporte, o interrumpa la construcción de dichas vías, o total o parcialmente interrumpa o deteriore los servicios que operen en las vías generales de comunicación o los medios de transporte, se le sancionará con pena de dos a nueve años y multa de doscientas a mil veces el valor diario de la Unidad de Medida y Actualización al momento de cometerse el delito.
 
-*Párrafo reformado DOF 15-06-1992*
+*Párrafo reformado DOF 15-06-1992, 19-02-2021*
 
 Si el delito fuere cometido por imprudencia con motivo del tránsito de vehículos por carretera, aquél sólo se perseguirá por querella, la cual únicamente podrá formularse cuando no se repare el daño en un plazo de treinta días naturales. En este caso, el delito se sancionará con multa hasta por el valor del daño causado más la reparación de éste.
 
@@ -3968,7 +3968,9 @@ Si el delito fuere cometido por imprudencia con motivo del tránsito de vehícul
 
 ###### Artículo 534.
 
-El que indebidamente y sin el propósito de interrumpir o perjudicar las vías generales de comunicación arroje en ellas cualquier obstáculo, impida sus desagües, descargue aguas, tale, pode o maltrate los árboles del derecho de vía, incurrirá en multa de veinticinco a doscientos pesos.
+Al que indebidamente y sin el propósito de interrumpir o perjudicar las vías generales de comunicación arroje en ellas cualquier obstáculo, impida sus desagües, descargue aguas, tale, pode o maltrate los árboles del derecho de vía, se le impondrá multa de doscientas a quinientas veces el valor diario de la Unidad de Medida y Actualización al momento de incurrir en la falta.
+
+*Artículo reformado DOF 19-02-2021*
 
 ###### Artículo 535.
 
@@ -5578,3 +5580,29 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presidente.- Dip. Edgar Romo García, Presidente.- Sen. Juan Gerardo Flores Ramírez, Secretario.- Dip. Mariana Arámbula Meléndez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a trece de junio de dos mil dieciocho.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Dr. Jesús Alfonso Navarrete Prida.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 167 del Código Nacional de Procedimientos Penales; se reforman, adicionan y derogan diversas disposiciones de la Ley General en Materia de Delitos Electorales, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, de la Ley Federal de Armas de Fuego y Explosivos, del Código Penal Federal, de la Ley General de Salud, de la Ley Federal contra la Delincuencia Organizada y de la Ley de Vías Generales de Comunicación.
+
+*Publicado en el Diario Oficial de la Federación el 19 de febrero de 2021*
+
+**Artículo Noveno.-** Se reforman los artículos 533, primer párrafo y 534 de la Ley de Vías Generales de Comunicación, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Quedan derogadas todas las disposiciones que se opongan al contenido del presente Decreto.
+
+**Tercero.** Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+
+A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+
+**Cuarto.** Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+
+**Quinto.** La aplicación de las normas en los supuestos delictivos a que se refiere el presente Decreto, se hará conforme a lo dispuesto en el artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
