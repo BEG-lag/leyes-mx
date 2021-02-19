@@ -3,12 +3,12 @@ title: Ley General de Salud
 abbreviation: LGS
 slug: lgs
 published_dof: 1984-02-07
-last_reform_dof: 2020-01-24
-articles: 684
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_240120.doc
-archived: https://web.archive.org/web/20200327142044/http://www.diputados.gob.mx:80/LeyesBiblio/doc/142_240120.doc
-source_sha256: 847609dbcd69a40ad435b2e253210ef1224e8494ead2c0d17b0ac623f19d3723
-retrieved: 2020-03-27
+last_reform_dof: 2021-02-19
+articles: 687
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/142_190221.doc
+archived: https://web.archive.org/web/20210422201911/http://www.diputados.gob.mx/LeyesBiblio/doc/142_190221.doc
+source_sha256: d040495b59e30ede01b3fea5f5c171abe829e59f37eb119e6d83f39a79d04ad8
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgs.htm
 history_since: 2006-06-06
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 7 de febrero de 19
 
 TEXTO VIGENTE
 
-Últimas reformas publicadas DOF 24-01-2020
+Última reforma publicada DOF 19-02-2021
 
 Al margen un sello con el Escudo Nacional que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -361,9 +361,9 @@ XII. Coadyuvar a que la formación y distribución de los recursos humanos para 
 
 XIII. Promover e impulsar la participación de la comunidad en el cuidado de su salud;
 
-XIII Bis. Promover e impulsar programas y campañas de información sobre los buenos hábitos alimenticios, una buena nutrición y la activación física;
+XIII Bis. Promover e impulsar programas y campañas de información sobre los buenos hábitos alimenticios, una buena nutrición y la activación física para contrarrestar el sobrepeso, la obesidad y los trastornos de la conducta alimentaria;
 
-*Fracción adicionada DOF 14-10-2015*
+*Fracción adicionada DOF 14-10-2015. Reformada DOF 22-12-2020*
 
 XIV. Impulsar la permanente actualización de las disposiciones legales en materia de salud, y
 
@@ -1757,6 +1757,10 @@ En caso de incumplimiento respecto de la aportación a que se refiere la fracci�
 
 El Instituto de Salud para el Bienestar, con cargo a los recursos a que se refiere el artículo 77 bis 12 de esta Ley, canalizará anualmente al Fondo a que hace referencia el Capítulo VI de este Título, el equivalente al 11% de la suma de los recursos señalados en los artículos 77 bis 12 y 77 bis 13 de esta Ley, el Instituto de Salud para el Bienestar asignará de estos recursos el 8% a la fracción I del artículo 77 bis 29, el 2% a la fracción II del artículo 77 bis 29, y el 1% a la fracción III del artículo 77 bis 29.
 
+Cuando el Fondo acumule recursos en un monto superior a dos veces la suma aprobada en el Presupuesto de Egresos de la Federación para el ejercicio fiscal 2020 como aportaciones al Fideicomiso del Fondo de Salud para el Bienestar, el remanente podrá destinarse a fortalecer acciones en materia de salud a través del reintegro de recursos correspondiente a la Tesorería de la Federación o mediante el Fondo de Salud para el Bienestar. Los recursos acumulados en el Fondo seguirán garantizando la atención de enfermedades que provocan gastos catastróficos, la atención de necesidades de infraestructura, el abasto y distribución de medicamentos y otros insumos y el acceso a exámenes clínicos, conforme lo establece el artículo 77 bis 29 de esta Ley.
+
+*Párrafo adicionado DOF 04-12-2020*
+
 *Artículo adicionado DOF 15-05-2003. Reformado DOF 29-11-2019*
 
 #### Artículo 77 bis 18.
@@ -1857,7 +1861,9 @@ II. La atención de necesidades de infraestructura preferentemente en las entida
 
 III. Complementar los recursos destinados al abasto y distribución de medicamentos y demás insumos, así como del acceso a exámenes clínicos, asociados a personas sin seguridad social.
 
-Los recursos que integran el patrimonio del Fideicomiso deberán permanecer afectos al mismo hasta el cumplimiento de sus fines.
+Sin perjuicio de lo establecido en el segundo párrafo del artículo 77 bis 17, los recursos que integran el patrimonio del Fideicomiso deberán permanecer afectos al mismo hasta el cumplimiento de sus fines.
+
+*Párrafo reformado DOF 04-12-2020*
 
 Para efectos de lo anterior y mayor transparencia de los recursos, el Fideicomiso contará con una subcuenta para cada uno de los fines señalados.
 
@@ -3346,6 +3352,10 @@ III. Información respecto al tratamiento que se ha aplicado al paciente y el se
 IV. La fuente de información utilizada para cada modalidad de diagnóstico y de tratamiento.
 
 V. Toda aquella información adicional que determine la Secretaría.
+
+VI. El Registro contará adicionalmente, con un rubro específico para la información a que se refiere el Capítulo II del Título Tercero de la Ley General para la Detención Oportuna del Cáncer en la Infancia y la Adolescencia.
+
+*Fracción adicionada DOF 07-01-2021*
 
 La Secretaría integrará la información demográfica del Registro Nacional de Cáncer de todo el territorio nacional dividido en regiones norte, centro y sur.
 
@@ -5770,6 +5780,26 @@ La oferta de los servicios que se haga a través de medios informativos, ya sean
 Las sociedades, asociaciones, colegios o federaciones de profesionistas pondrán a disposición de la Secretaría de Salud, un directorio electrónico, con acceso al público que contenga los nombres, datos de los profesionistas que lleven a cabo procedimientos médico-quirúrgicos y certificado de especialización vigente, además de proporcionar el nombre y datos de la Institución y/o Instituciones educativas, que avalen su ejercicio profesional.
 
 *Artículo adicionado DOF 01-09-2011*
+
+#### Artículo 272 Bis 4.
+
+Las instituciones públicas que forman parte del Sistema Nacional de Salud podrán integrar la cirugía bariátrica como tratamiento de la obesidad mórbida y sus comorbilidades, de conformidad con las disposiciones jurídicas aplicables.
+
+Los candidatos a cirugía bariátrica deberán cumplir con los criterios de selección, de acuerdo a las normas y protocolos de salud en la materia.
+
+*Artículo adicionado DOF 22-12-2020*
+
+#### Artículo 272 Bis 5.
+
+Las instituciones de salud pública y privada, así como los establecimientos autorizados que practiquen la cirugía bariátrica, procurarán contar con la infraestructura multidisciplinaria adecuada para dichos procedimientos de alta complejidad, de conformidad con las disposiciones jurídicas aplicables.
+
+*Artículo adicionado DOF 22-12-2020*
+
+#### Artículo 272 Bis 6.
+
+Los establecimientos que presten servicios que ofrezcan cirugía bariátrica, sin apego a lo dispuesto en la presente Ley y en las disposiciones jurídicas aplicables, serán sancionados en términos del artículo 420 de la presente Ley.
+
+*Artículo adicionado DOF 22-12-2020*
 
 ### CAPITULO X · Productos de Aseo
 
@@ -8531,6 +8561,10 @@ Para los efectos de este capítulo se entiende que el narcótico está destinado
 
 Los procedimientos penales y, en su caso, la ejecución de las sanciones por delitos a que se refiere este capítulo, se regirán por las disposiciones locales respectivas, salvo en los casos del destino y destrucción de narcóticos y la clasificación de los delitos como graves para fines del otorgamiento de la libertad provisional bajo caución, en los cuales se observarán las disposiciones del Código Federal de Procedimientos Penales.
 
+El juez o la jueza ordenará la prisión preventiva de manera oficiosa a las y los imputados por los delitos previstos en los párrafos segundo y tercero, fracciones I, II y III del artículo 475 de esta Ley.
+
+*Párrafo adicionado DOF 19-02-2021*
+
 *Artículo adicionado DOF 20-08-2009*
 
 #### Artículo 481.
@@ -11136,3 +11170,83 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 11 de diciembre de 2019.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Ma. Sara Rocha Medina, Secretaria.- Sen. Primo Dothé Mata, Secretario.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de enero de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se adiciona un párrafo segundo al artículo 77 bis 17 y se reforma el párrafo segundo del artículo 77 bis 29 de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 4 de diciembre de 2020*
+
+**Artículo Único.-** Se adiciona un párrafo segundo al artículo 77 bis 17 y se reforma el párrafo segundo del artículo 77 bis 29 de la Ley General de Salud, para quedar como sigue:
+
+………
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Instituto de Salud para el Bienestar instruirá a la institución fiduciaria del Fondo de Salud para el Bienestar para que, a más tardar el 1 de abril de 2021, concentre en la Tesorería de la Federación la cantidad de hasta treinta y tres mil millones de pesos del patrimonio de ese Fideicomiso, de conformidad con las disposiciones jurídicas aplicables.
+
+Ciudad de México, a 5 de noviembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General de Salud, para prevenir el sobrepeso, la obesidad y los trastornos de la conducta alimentaria.
+
+*Publicado en el Diario Oficial de la Federación el 22 de diciembre de 2020*
+
+**Artículo Único.-** Se reforma la fracción XIII Bis del artículo 7o.; y se adicionan los artículos 272 Bis 4, 272 Bis 5 y 272 Bis 6 a la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.-** La Secretaría de Salud contará con un plazo no mayor a 180 días para emitir las disposiciones jurídicas que se deriven del presente Decreto.
+
+**Tercero.-** Las acciones que, en su caso, deban realizar las dependencias y entidades de la Administración Pública Federal, para dar cumplimiento a lo dispuesto por el presente Decreto, se cubrirán con cargo al presupuesto autorizado para el presente ejercicio fiscal y los subsecuentes.
+
+Ciudad de México, a 4 de noviembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. María Guadalupe Díaz Avilez, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 21 de diciembre de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se expide la Ley General para la Detección Oportuna del Cáncer en la Infancia y la Adolescencia y se adiciona una fracción VI al artículo 161 Bis de la Ley General de Salud.
+
+*Publicado en el Diario Oficial de la Federación el 7 de enero de 2021*
+
+**Artículo Segundo.-** Se adiciona una fracción VI al artículo 161 Bis de la Ley General de Salud, para quedar como sigue:
+
+…….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 18 de noviembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 4 de enero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforma y adiciona el artículo 167 del Código Nacional de Procedimientos Penales; se reforman, adicionan y derogan diversas disposiciones de la Ley General en Materia de Delitos Electorales, de la Ley General en Materia de Desaparición Forzada de Personas, Desaparición Cometida por Particulares y del Sistema Nacional de Búsqueda de Personas, de la Ley Federal para Prevenir y Sancionar los Delitos Cometidos en Materia de Hidrocarburos, de la Ley Federal de Armas de Fuego y Explosivos, del Código Penal Federal, de la Ley General de Salud, de la Ley Federal contra la Delincuencia Organizada y de la Ley de Vías Generales de Comunicación.
+
+*Publicado en el Diario Oficial de la Federación el 19 de febrero de 2021*
+
+**Artículo Séptimo.-** Se adiciona un segundo párrafo al artículo 480 de la Ley General de Salud, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** Quedan derogadas todas las disposiciones que se opongan al contenido del presente Decreto.
+
+**Tercero.** Los procedimientos penales que se estén substanciando a la entrada en vigor del presente Decreto se seguirán conforme a las disposiciones vigentes al momento de la comisión de los hechos.
+
+A las personas que hayan cometido un delito de los contemplados en el presente Decreto con anterioridad a su entrada en vigor, les serán aplicables las disposiciones vigentes en el momento en que se haya cometido.
+
+**Cuarto.** Las personas sentenciadas continuarán cumpliendo la pena de conformidad con lo establecido en la legislación vigente en el momento en que la misma haya quedado firme.
+
+**Quinto.** La aplicación de las normas en los supuestos delictivos a que se refiere el presente Decreto, se hará conforme a lo dispuesto en el artículo 14 de la Constitución Política de los Estados Unidos Mexicanos.
+
+Ciudad de México, a 18 de febrero de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Julieta Macías Rábago, Secretaria.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 19 de febrero de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
