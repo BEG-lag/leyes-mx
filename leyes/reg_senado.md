@@ -3,12 +3,12 @@ title: Reglamento del Senado de la República
 abbreviation: REG SENADO
 slug: reg_senado
 published_dof: 2010-06-04
-last_reform_dof: 2019-03-29
-articles: 314
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_290319.doc
-archived: https://web.archive.org/web/20190711024531/http://www.diputados.gob.mx:80/LeyesBiblio/doc/Reg_Senado_290319.doc
-source_sha256: b3985f7f5a35294effbd57b4b6349272153feeb9d6a161bd43b33e004b4e3c55
-retrieved: 2019-07-11
+last_reform_dof: 2021-03-30
+articles: 316
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc
+archived: https://web.archive.org/web/20210422193021/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Senado_300321.doc
+source_sha256: 3a17ce7e997a1dc1f23400571277df6fc0875f1a0a3c5fafe7ac52b234298397
+retrieved: 2021-04-22
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_senado.htm
 history_since: 2014-12-22
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 4 de junio 
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 29-03-2019
+Última reforma publicada DOF 30-03-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Senadores.- México D.F.
 
@@ -645,6 +645,14 @@ V. Otorgar el Reconocimiento “Elvia Carrillo Puerto”.
 
 *Fracción adicionada DOF 05-03-2013*
 
+VI. Otorgar el Reconocimiento “Dr. Jesús Kumate Rodríguez”.
+
+*Fracción adicionada DOF 20-03-2020*
+
+VII. Otorgar el Premio al Mérito Literario "Rosario Castellanos".
+
+*Fracción adicionada DOF 30-03-2021*
+
 2\. El formato y realización de las sesiones solemnes se ajusta a lo que disponen este Reglamento y las disposiciones en materia de ceremonial y protocolo.
 
 ##### Artículo 56 Bis.
@@ -654,6 +662,22 @@ La ciudadana acreedora al reconocimiento “Elvia Carrillo Puerto” será elegi
 La Comisión para la Igualdad de Género, de la Cámara de Senadores, previa auscultación de los sectores académicos, sociales y culturales, propondrá la terna de candidatas al reconocimiento al Pleno de la Cámara de Senadores, conforme al reglamento del reconocimiento.
 
 *Artículo adicionado DOF 05-03-2013*
+
+##### Artículo 56 Ter.
+
+La persona acreedora al Reconocimiento “Dr. Jesús Kumate Rodríguez”, será elegida por el voto de las dos terceras partes de las senadoras y los senadores presentes.
+
+La Comisión de Salud, previa auscultación de los sectores académicos, culturales y de organismos de ciudadanos beneficiarios de los servicios de salud, propondrá la terna con las personas consideradas como merecedoras del reconocimiento al Pleno, conforme al Decreto por el que se crea el Reconocimiento “Dr. Jesús Kumate Rodríguez”.
+
+*Artículo adicionado DOF 20-03-2020*
+
+##### Artículo 56 Quater.
+
+La persona acreedora al Premio al Mérito Literario "Rosario Castellanos", será elegida por el voto de las dos terceras partes de las senadoras y los senadores presentes.
+
+La Comisión de Cultura, previa auscultación de las instituciones públicas, los sectores académicos y culturales, propondrá la terna con las personas consideradas como merecedoras del premio al Pleno, conforme al Decreto por el que se crea el Premio al Mérito Literario “Rosario Castellanos".
+
+*Artículo adicionado DOF 30-03-2021*
 
 ##### Artículo 57.
 
@@ -3654,3 +3678,31 @@ Ciudad de México, a 26 de abril de 2018.- Sen. Ernesto Cordero Arroyo, Presiden
 **Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
 
 Ciudad de México, a 14 de marzo de 2019.- Sen. Martí Batres Guadarrama, Presidente.- Rúbrica.- Sen. Antares G. Vázquez Alatorre, Secretaria.- Rúbrica.
+
+### DECRETO por el que se crea el Reconocimiento "Dr. Jesús Kumate Rodríguez" y se adiciona una fracción sexta al numeral 1 del artículo 56 y un artículo 56 Ter, ambos del Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 20 de marzo de 2020*
+
+**Artículo Segundo.-** Se adiciona una fracción VI, al numeral 1, del artículo 56, y el artículo 56 Ter al Reglamento del Senado de la República, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 12 de marzo de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Rúbrica.- Sen. Primo Dothé Mata, Secretario.- Rúbrica.
+
+### DECRETO por el que se crea el Premio al Mérito Literario Rosario Castellanos y se adiciona una fracción VII al numeral 1 del artículo 56 y un artículo 56 Quater al Reglamento del Senado de la República.
+
+*Publicado en el Diario Oficial de la Federación el 30 de marzo de 2021*
+
+**Artículo Segundo.-** Se adiciona una fracción VII, al numeral 1, del artículo 56, y el artículo 56 Quater al Reglamento del Senado de la República, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.-** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA HONORABLE CÁMARA DE SENADORES.- Ciudad de México, a 23 de marzo de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Rúbrica.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbrica.
