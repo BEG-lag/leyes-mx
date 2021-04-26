@@ -3,12 +3,12 @@ title: Ley General de Desarrollo Forestal Sustentable
 abbreviation: LGDFS
 slug: lgdfs
 published_dof: 2018-06-05
-last_reform_dof: 2020-04-13
+last_reform_dof: 2021-04-26
 articles: 163
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc
-archived: https://web.archive.org/web/20210422194532/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_130420.doc
-source_sha256: 58592f2d1035c51f20446c2bf7a9ed42474a7accb0f8d534e00d400f6b47356d
-retrieved: 2021-04-22
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_260421.doc
+archived: https://web.archive.org/web/20220404202115/http://www.diputados.gob.mx/LeyesBiblio/doc/LGDFS_260421.doc
+source_sha256: 498791ba52c07a9aa0bed41a1854e23b307ae15015930d96e4862af9cac64838
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgdfs.htm
 history_since: 2018-06-05
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 5 de junio de 2018
 
 TEXTO VIGENTE
 
-Última reforma publicada 13-04-2020
+Última reforma publicada 26-04-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -733,7 +733,9 @@ e) Los demás bienes, derechos y aprovechamientos que le fijen las leyes y regla
 
 ##### Artículo 18.
 
-La Comisión tendrá como Órgano de Gobierno a una Junta de Gobierno, que será la máxima autoridad del organismo y estará integrada por los titulares de las secretarías de la Defensa Nacional; Hacienda y Crédito Público; Desarrollo Social; Medio Ambiente y Recursos Naturales; Economía; Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación; Desarrollo Agrario, Territorial y Urbano; y Turismo; de la Comisión Nacional del Agua, así como de la Comisión Nacional para el Desarrollo de los Pueblos Indígenas.
+La Comisión tendrá como Órgano de Gobierno a una Junta de Gobierno, que será la máxima autoridad del organismo y estará integrada por los titulares de las secretarías de la Defensa Nacional; Hacienda y Crédito Público; Bienestar; Medio Ambiente y Recursos Naturales; Economía; Agricultura y Desarrollo Rural; Desarrollo Agrario, Territorial y Urbano; y Turismo; de la Comisión Nacional del Agua, así como del Instituto Nacional de los Pueblos Indígenas.
+
+*Párrafo reformado DOF 26-04-2021*
 
 Los titulares a los que se refiere el párrafo anterior deberán nombrar un suplente quien deberá tener por lo menos el cargo de Director General o su equivalente. La Junta será presidida por el Titular de la Secretaría o el Suplente.
 
@@ -829,7 +831,9 @@ XXXVI. Promover el Servicio Civil de Carrera;
 
 XXXVII. Impulsar el uso de tecnologías de la información y comunicación en los trámites a su cargo;
 
-XXXVIII. Participar en la delimitación territorial, el ordenamiento y la elaboración de planes territoriales que lleven a cabo la Secretaría de Desarrollo Agrario, Territorial y Urbano, la Secretaría de Turismo, la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación u otras dependencias;
+XXXVIII. Participar en la delimitación territorial, el ordenamiento y la elaboración de planes territoriales que lleven a cabo la Secretaría de Desarrollo Agrario, Territorial y Urbano, la Secretaría de Turismo, la Secretaría de Agricultura y Desarrollo Rural u otras dependencias;
+
+*Fracción reformada DOF 26-04-2021*
 
 XXXIX. Fomentar la generación de oportunidades de empleo e ingreso para la población que habita en los territorios forestales, sin menoscabo de los derechos de los dueños y legítimos poseedores de los terrenos forestales;
 
@@ -871,7 +875,9 @@ Se preverá que en el seguimiento y evaluación de los resultados que se obtenga
 
 ##### Artículo 24.
 
-De acuerdo con lo previsto en la Ley Orgánica de la Administración Pública Federal, la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, se coordinará con la Secretaría y con la participación de la Comisión, en su caso, para el cumplimiento de los objetivos de la Ley y, particularmente, en los siguientes aspectos:
+De acuerdo con lo previsto en la Ley Orgánica de la Administración Pública Federal, la Secretaría de Agricultura y Desarrollo Rural, se coordinará con la Secretaría y con la participación de la Comisión, en su caso, para el cumplimiento de los objetivos de la Ley y, particularmente, en los siguientes aspectos:
+
+*Párrafo reformado DOF 26-04-2021*
 
 I. Fomentar la investigación forestal y el desarrollo de sistemas agrosilvopastoriles en la conservación y restauración de los bosques, el manejo forestal sustentable, así como la captación e infiltración de agua pluvial en terrenos forestales;
 
@@ -891,9 +897,17 @@ VIII. Promover el manejo integral de las cuencas hidrográficas, e
 
 IX. Impulsar el manejo integrado de plagas y enfermedades que afecten tanto a los recursos forestales, como, en su caso, a los cultivos agrícolas.
 
-La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación no otorgará apoyos o incentivos económicos para actividades agropecuarias en zonas deforestadas o para aquellas que propicien el cambio de uso de suelo de terrenos forestales o incrementen la frontera agropecuaria, para tal fin, se entenderán por actividades agropecuarias las definidas como tales en el artículo 3, fracción I de la Ley de Desarrollo Rural Sustentable.
+La Secretaría de Agricultura y Desarrollo Rural no otorgará apoyos o incentivos económicos para actividades agropecuarias en zonas deforestadas o para aquellas que propicien el cambio de uso de suelo de terrenos forestales o incrementen la frontera agropecuaria, para tal fin, se entenderán por actividades agropecuarias las definidas como tales en el artículo 3, fracción I de la Ley de Desarrollo Rural Sustentable.
 
-Para los efectos del párrafo anterior, la Secretaría y la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación establecerán el instrumento de información que permita identificar los terrenos forestales o predios agropecuarios.
+*Párrafo reformado DOF 26-04-2021*
+
+Para los efectos del párrafo anterior, la Secretaría y la Secretaría de Agricultura y Desarrollo Rural establecerán el instrumento de información que permita identificar los terrenos forestales o predios agropecuarios.
+
+*Párrafo reformado DOF 26-04-2021*
+
+La Secretaría y la Comisión celebrarán convenios con otras instancias del gobierno federal que destinen apoyos para el desarrollo del sector rural a fin de cumplir los objetivos de esta Ley y evitar la deforestación y degradación.
+
+*Párrafo adicionado DOF 26-04-2021*
 
 ##### Artículo 25.
 
@@ -1633,11 +1647,17 @@ El Reglamento establecerá las disposiciones para la regulación de los equipos 
 
 ##### Artículo 93.
 
-La Secretaría autorizará el cambio de uso de suelo en terrenos forestales por excepción, previa opinión técnica de los miembros del Consejo Estatal Forestal de que se trate y con base en los estudios técnicos justificativos cuyo contenido se establecerá en el Reglamento, los cuales demuestren que la biodiversidad de los ecosistemas que se verán afectados se mantenga, y que la erosión de los suelos, el deterioro de la calidad del agua o la disminución en su captación se mitiguen en las áreas afectadas por la remoción de la vegetación forestal.
+La Secretaría solo podrá autorizar el cambio de uso de suelo en terrenos forestales por excepción, previa opinión técnica de los miembros del Consejo Estatal Forestal de que se trate y con base en los estudios técnicos justificativos cuyo contenido se establecerá en el Reglamento, los cuales demuestren que la biodiversidad de los ecosistemas que se verán afectados se mantenga, y que la erosión de los suelos, la capacidad de almacenamiento de carbono, el deterioro de la calidad del agua o la disminución en su captación se mitiguen en las áreas afectadas por la remoción de la vegetación forestal.
+
+*Párrafo reformado DOF 26-04-2021*
 
 En las autorizaciones de cambio de uso de suelo en terrenos forestales, la Secretaría deberá dar respuesta debidamente fundada y motivada a las opiniones técnicas emitidas por los miembros del Consejo Estatal Forestal de que se trate.
 
 Las autorizaciones que se emitan deberán integrar un programa de rescate y reubicación de especies de la flora y fauna afectadas y su adaptación al nuevo hábitat conforme se establezca en el Reglamento. Dichas autorizaciones deberán sujetarse a lo que, en su caso, dispongan los programas de ordenamientos ecológicos correspondientes, las Normas Oficiales Mexicanas y demás disposiciones legales y reglamentarias aplicables.
+
+Tratándose de terrenos ubicados en territorios indígenas, la autorización de cambio de uso de suelo además deberá acompañarse de medidas de consulta previa, libre, informada, culturalmente adecuada y de buena fe, en los términos de la legislación aplicable. Para ello, la Secretaría se coordinará con el Instituto Nacional de los Pueblos Indígenas.
+
+*Párrafo adicionado DOF 26-04-2021*
 
 ##### Artículo 94.
 
@@ -1653,7 +1673,9 @@ Los titulares de autorizaciones de cambio de uso de suelo en terrenos forestales
 
 ##### Artículo 97.
 
-No se podrá otorgar autorización de cambio de uso del suelo en terreno incendiado sin que hayan pasado 20 años y que se acredite a la Secretaría que la vegetación forestal afectada se ha regenerado, mediante los mecanismos que, para tal efecto, se establezcan en el Reglamento de esta Ley.
+No se podrá otorgar autorización de cambio de uso del suelo en terrenos forestales donde la pérdida de cubierta forestal fue ocasionada por incendio, tala o desmonte sin que hayan pasado 20 años y que se acredite a la Secretaría que la vegetación forestal afectada se ha regenerado, mediante los mecanismos que, para tal efecto, se establezcan en el Reglamento de esta Ley.
+
+*Artículo reformado DOF 26-04-2021*
 
 ##### Artículo 98.
 
@@ -1661,9 +1683,11 @@ Los interesados en el cambio de uso de suelo en terrenos forestales, deberán co
 
 ##### Artículo 99.
 
-La Secretaría, con la participación de la Comisión, coordinará con la Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación, la política de uso del suelo para estabilizar su uso agropecuario, incluyendo el sistema de roza, tumba y quema, desarrollando prácticas permanentes y evitando que la producción agropecuaria crezca a costa de los terrenos forestales.
+La Secretaría, con la participación de la Comisión, coordinará con la Secretaría de Agricultura y Desarrollo Rural la política de uso del suelo para estabilizar su uso agropecuario, desarrollando prácticas sustentables, evitando que la producción agropecuaria crezca a costa de los terrenos forestales.
 
-La Secretaría de Agricultura, Ganadería, Desarrollo Rural, Pesca y Alimentación no otorgará apoyos o incentivos económicos para actividades agropecuarias en terrenos cuyo cambio de uso de suelo no haya sido autorizado por la Secretaría para tales actividades.
+Las diversas instancias del gobierno federal, de las entidades federativas y de los municipios no otorgarán apoyos o incentivos económicos para actividades en terrenos forestales cuyo cambio de uso de suelo no haya sido autorizado por la Secretaría.
+
+*Artículo reformado DOF 26-04-2021*
 
 ##### Artículo 100.
 
@@ -2388,3 +2412,19 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 27 de febrero de 2020.- Sen. Mónica Fernández Balboa, Presidenta.- Dip. Laura Angélica Rojas Hernández, Presidenta.- Sen. Primo Dothé Mata, Secretario.- Dip. Lizbeth Mata Lozano, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 7 de abril de 2020.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
+
+### DECRETO por el que se reforman diversas disposiciones de la Ley General de Desarrollo Forestal Sustentable.
+
+*Publicado en el Diario Oficial de la Federación el 26 de abril de 2021*
+
+**Artículo Único.** Se reforman los artículos 18, primer párrafo; 20, fracción XXXVIII; 24, párrafos primero, segundo y tercero; 93, primer párrafo, 97 y 99; y se adicionan un párrafo cuarto al artículo 24 y un párrafo cuarto al artículo 93 de la Ley General de Desarrollo Forestal Sustentable, para quedar como sigue:
+
+……..
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 23 de marzo de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Edgar Guzmán Valdez, Secretario.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 20 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
