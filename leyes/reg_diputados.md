@@ -3,12 +3,12 @@ title: Reglamento de la Cámara de Diputados
 abbreviation: REG DIPUTADOS
 slug: reg_diputados
 published_dof: 2010-12-24
-last_reform_dof: 2020-12-22
-articles: 291
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc
-archived: https://web.archive.org/web/20210422200843/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_221220.doc
-source_sha256: d47cad24f83f36620beeaa62de7b49f809f785bbc265a1ff1037aa99a22f9c40
-retrieved: 2021-04-22
+last_reform_dof: 2021-04-27
+articles: 294
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_270421.doc
+archived: https://web.archive.org/web/20210820004205/http://www.diputados.gob.mx/LeyesBiblio/doc/Reg_Diputados_270421.doc
+source_sha256: 72d5e1d627593824c28c00adcd717b742ca03956fa9e5fa62468a831d86d3647
+retrieved: 2021-08-20
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/reg_diputados.htm
 history_since: 2014-09-08
 ---
@@ -19,7 +19,7 @@ Nuevo Reglamento publicado en el Diario Oficial de la Federación el 24 de dicie
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-12-2020
+Última reforma publicada DOF 27-04-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Cámara de Diputados.
 
@@ -4033,6 +4033,48 @@ VI. Los lineamientos y directrices que se seguirán para mejorar el desempeño d
 
 4\. Este Reglamento no podrá modificarse a través de acuerdos parlamentarios.
 
+## TÍTULO DÉCIMO · De los asuntos que pasan de una legislatura a otra
+
+*Título adicionado DOF 27-04-2021*
+
+### Capítulo I · De las iniciativas y minutas
+
+*Capítulo adicionado DOF 27-04-2021*
+
+##### Artículo 286.
+
+1\. Las iniciativas cuyo plazo para ser dictaminadas y/o resueltas haya vencido y que no fueron procesadas durante la legislatura saliente, de conformidad con los artículos 89 y 184, quedarán bajo resguardo de la Secretaría de Servicios Parlamentarios hasta el término del Primer Periodo Ordinario del Segundo Año de Ejercicio de la legislatura entrante.
+
+2\. La Secretaria de Servicios Parlamentarios al finalizar la legislatura saliente publicará el listado respectivo en la Gaceta; así como, en un micrositio de la Cámara de Diputados.
+
+3\. La diputada o diputado electo para un periodo consecutivo que haya sido iniciante en la legislatura anterior; los Grupos Parlamentarios a través de su coordinador o coordinadora; o la Junta Directiva de las comisiones ordinarias en ejercicio, podrán solicitar a la Presidencia de la Mesa Directiva que se turne una o varias de las iniciativas que se encuentren en el listado antes referido. Estas iniciativas serán turnadas a las comisiones correspondientes y serán procesadas en los términos reglamentarios.
+
+4\. Las iniciativas que no fuesen solicitadas para ser turnadas a la o las comisiones correspondientes durante el Primer Periodo Ordinario del Segundo Año de Ejercicio de la legislatura entrante, se tendrán por desechadas y se archivarán como asuntos total y definitivamente concluidos.
+
+5\. Las minutas cuyo plazo para ser dictaminadas y/o resueltas haya vencido que no fueron procesadas durante la legislatura de conformidad con los artículos 95 y 184 que tengan una antigüedad mayor a dos legislaturas, se integrarán en un listado elaborado por la Mesa Directiva que será hecho del conocimiento del Pleno de la Cámara y comunicado a la colegisladora para recabar su acuerdo respecto a su desahogo en términos de lo dispuesto por el artículo 72 Constitucional.
+
+*Artículo adicionado DOF 27-04-2021*
+
+##### Artículo 287.
+
+1\. La Secretaría de Servicios Parlamentarios al finalizar la legislatura, elaborará un listado con las iniciativas y minutas que no hayan sido dictaminadas y/o resueltas y cuyo plazo continúe vigente, el cual será remitido a la Mesa Directiva de la legislatura entrante para su publicación en la Gaceta.
+
+2\. Las iniciativas y minutas que no hayan sido dictaminadas y/o resueltas y cuyo plazo continúe vigente que sean recibidas por la legislatura entrante, serán turnadas a las comisiones correspondientes una vez que hayan sido instaladas para efecto de que sean procesadas en los términos reglamentarios.
+
+*Artículo adicionado DOF 27-04-2021*
+
+### Capítulo II · De los dictámenes en poder de la Mesa Directiva
+
+*Capítulo adicionado DOF 27-04-2021*
+
+##### Artículo 288.
+
+1\. Los dictámenes de iniciativas, minutas y puntos de acuerdo que se encuentren en poder de la Mesa Directiva serán devueltos a las comisiones correspondientes en calidad de proyectos. Las comisiones deberán elaborar un acuerdo dentro del primer mes de sus trabajos a partir de su instalación donde señalen qué proyectos serán desechados y cuáles serán procesados para su nueva discusión.
+
+En caso de que un proyecto de dictamen corresponda a comisiones unidas, la comisión que encabeza el turno será la encargada de realizar el acuerdo señalado en el numeral anterior.
+
+*Artículo adicionado DOF 27-04-2021*
+
 ## TRANSITORIOS
 
 **Primero.** El presente Reglamento entrará en vigor a partir del primero de enero de 2011.
@@ -4594,3 +4636,17 @@ SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓ
 **Único.-** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
 
 SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 14 de diciembre de 2020.- Dip. Dulce María Sauri Riancho, Presidenta.- Rúbrica.- Dip. Martha Hortencia Garay Cadena, Secretaria.- Rúbrica.
+
+### DECRETO por el que se adiciona un Título Décimo al Reglamento de la Cámara de Diputados.
+
+*Publicado en el Diario Oficial de la Federación el 27 de abril de 2021*
+
+**Artículo Único.** Se adicionan un Título Décimo, denominado “De los asuntos que pasan de una legislatura a otra”, que comprende los Capítulos I “De las iniciativas y minutas”, con los artículos 286 y 287 y Capítulo II “De los dictámenes en poder de la Mesa Directiva”, con el artículo 288, al Reglamento de la Cámara de Diputados, para quedar como sigue:
+
+……….
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+SALÓN DE SESIONES DE LA CÁMARA DE DIPUTADOS DEL HONORABLE CONGRESO DE LA UNIÓN.- Ciudad de México, a 20 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Rúbrica.- Dip. Mónica Bautista Rodríguez, Secretaria.- Rúbrica.
