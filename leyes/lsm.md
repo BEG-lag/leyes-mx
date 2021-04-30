@@ -3,12 +3,12 @@ title: Ley del Servicio Militar
 abbreviation: LSM
 slug: lsm
 published_dof: 1940-09-11
-last_reform_dof: 2017-06-22
+last_reform_dof: 2021-04-30
 articles: 65
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/97_220617.doc
-archived: https://web.archive.org/web/20181105065131/http://www.diputados.gob.mx:80/LeyesBiblio/doc/97_220617.doc
-source_sha256: 003223a4db031b6d150793c8d36d380b341ae22f9dce8edce60a587959c5e4a7
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/97_300421.doc
+archived: https://web.archive.org/web/20210819234130/http://www.diputados.gob.mx/LeyesBiblio/doc/97_300421.doc
+source_sha256: 2c497896cda213eebef9f27833a69d20deceb0f571d264f9c57c83cb8ed137da
+retrieved: 2021-08-19
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lsm.htm
 history_since: 1998-01-23
 ---
@@ -19,7 +19,7 @@ Nueva Ley publicada en el Diario Oficial de la Federación el 11 de septiembre d
 
 TEXTO VIGENTE
 
-Última reforma publicada DOF 22-06-2017
+Última reforma publicada DOF 30-04-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -351,7 +351,9 @@ Las empresas de transportes terrestres, marítimas y aéreas que expidan boletos
 
 ## ARTICULO 60.
 
-Las autoridades de Migración están obligadas a exigir a todos los mexicanos que pretendan salir del país presenten la autorización respectiva. La infracción a este precepto sujeta al infractor a la pena de dos a seis meses de suspensión de empleo.
+Se deroga.
+
+*Artículo derogado DOF 30-04-2021*
 
 ## ARTICULO 61.
 
@@ -486,3 +488,21 @@ En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Consti
 Ciudad de México, a 25 de abril de 2017.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Eugenia Ocampo Bedolla, Secretaria.- Sen. Itzel Sarahí Ríos de la Mora, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a veintiuno de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+### DECRETO por el que se deroga el artículo 60 de la Ley del Servicio Militar.
+
+*Publicado en el Diario Oficial de la Federación el 30 de abril de 2021*
+
+**Artículo Único.** Se deroga el artículo 60 de la Ley del Servicio Militar, para quedar como sigue:
+
+……..
+
+**Transitorios**
+
+**Primero.** El presente Decreto entrará en vigor el día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+**Segundo.** El Ejecutivo Federal tendrá 90 días naturales posteriores a la entrada en vigor del presente Decreto, para realizar las modificaciones necesarias al Reglamento de la Ley del Servicio Militar.
+
+Ciudad de México, a 8 de abril de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Mónica Bautista Rodríguez, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 27 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
