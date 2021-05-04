@@ -3,21 +3,23 @@ title: Ley General de Cultura y Derechos Culturales
 abbreviation: LGCDC
 slug: lgcdc
 published_dof: 2017-06-19
-last_reform_dof: null
+last_reform_dof: 2021-05-04
 articles: 42
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_190617.doc
-archived: https://web.archive.org/web/20181105065908/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGCDC_190617.doc
-source_sha256: 425b281336f1047c712f6ffea6e9c989fe829c0669856eebd05ea7c7f3ef8466
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc
+archived: https://web.archive.org/web/20220404202121/http://www.diputados.gob.mx/LeyesBiblio/doc/LGCDC_040521.doc
+source_sha256: 900aef916f08fdb3611d7b026a7be78027f7126e45f532edeb8b79f792390c29
+retrieved: 2022-04-04
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgcdc.htm
 history_since: 2017-06-19
 ---
 
 # LEY GENERAL DE CULTURA Y DERECHOS CULTURALES
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 19 de junio de 2017
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 19 de junio de 2017
+Última reforma publicada DOF 04-05-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -339,7 +341,9 @@ Las sesiones de la Reunión Nacional de Cultura serán presididas por el titular
 
 #### Artículo 35.
 
-En la Reunión Nacional de Cultura podrán participar representantes de agrupaciones dedicadas a la creación, difusión o investigación de expresiones y manifestaciones de la cultura y de las organizaciones de la sociedad civil de conformidad con la agenda de trabajo y a invitación expresa.
+En la Reunión Nacional de Cultura podrán participar representantes de agrupaciones dedicadas a la creación, difusión o investigación de expresiones y manifestaciones de la cultura, de las organizaciones de la sociedad civil y los integrantes de la Comisión de Cultura y Cinematografía de la Cámara de Diputados, de conformidad con la agenda de trabajo y a invitación expresa.
+
+*Artículo reformado DOF 04-05-2021*
 
 #### Artículo 36.
 
@@ -394,3 +398,21 @@ Para la promoción y presentación de festivales, ferias y eventos culturales en
 Ciudad de México, a 28 de abril de 2017.- Sen. Pablo Escudero Morales, Presidente.- Dip. María Guadalupe Murguía Gutiérrez, Presidenta.- Sen. Lorena Cuéllar Cisneros, Secretaria.- Dip. Ana Guadalupe Perea Santos, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a dieciséis de junio de dos mil diecisiete.- Enrique Peña Nieto.- Rúbrica.- El Secretario de Gobernación, Miguel Ángel Osorio Chong.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforma el artículo 35 de la Ley General de Cultura y Derechos Culturales.
+
+*Publicado en el Diario Oficial de la Federación el 4 de mayo de 2021*
+
+**Artículo Único.-** Se reforma el artículo 35 de la Ley General de Cultura y Derechos Culturales, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente al de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 6 de abril de 2021.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Lilia Villafuerte Zavala, Secretaria.- Sen. Nancy de la Sierra Arámburo, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
