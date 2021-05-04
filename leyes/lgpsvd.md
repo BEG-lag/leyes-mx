@@ -3,21 +3,22 @@ title: Ley General para la Prevención Social de la Violencia y la Delincuencia
 abbreviation: LGPSVD
 slug: lgpsvd
 published_dof: 2012-01-24
-last_reform_dof: null
+last_reform_dof: 2021-05-04
 articles: 30
-source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD.doc
-archived: https://web.archive.org/web/20181105070059/http://www.diputados.gob.mx:80/LeyesBiblio/doc/LGPSVD.doc
-source_sha256: c754fb9c843e2e892a43c5b5b3a32a8f0123dbed2de0c8f4af91f1f6ec6b0628
-retrieved: 2018-11-05
+source: https://www.diputados.gob.mx/LeyesBiblio/doc/LGPSVD_040521.doc
+source_sha256: 4336079c5862248d41f83f2f29767ab9990be143b092ebe05e42275ef2274987
+retrieved: 2026-12-18
 reforms: https://www.diputados.gob.mx/LeyesBiblio/ref/lgpsvd.htm
 history_since: 2012-01-24
 ---
 
 # LEY GENERAL PARA LA PREVENCIÓN SOCIAL DE LA VIOLENCIA Y LA DELINCUENCIA
 
+Nueva Ley publicada en el Diario Oficial de la Federación el 24 de enero de 2012
+
 TEXTO VIGENTE
 
-Nueva Ley publicada en el Diario Oficial de la Federación el 24 de enero de 2012
+Última reforma publicada DOF 04-05-2021
 
 Al margen un sello con el Escudo Nacional, que dice: Estados Unidos Mexicanos.- Presidencia de la República.
 
@@ -119,11 +120,21 @@ I. Programas integrales de desarrollo social, cultural y económico que no produ
 
 II. La promoción de actividades que eliminen la marginación y la exclusión;
 
-III. El fomento de la solución pacífica de conflictos;
+III. El fomento de la solución pacífica de conflictos privilegiando la comunicación a través del diálogo, la tolerancia y el principio de no discriminación;
 
-IV. Estrategias de educación y sensibilización de la población para promover la cultura de legalidad y tolerancia respetando al mismo tiempo las diversas identidades culturales. Incluye tanto programas generales como aquéllos enfocados a grupos sociales y comunidades en altas condiciones de vulnerabilidad, y
+*Fracción reformada DOF 04-05-2021*
 
-V. Se establecerán programas que modifiquen las condiciones sociales de la comunidad y generen oportunidades de desarrollo especialmente para los grupos en situación de riesgo, vulnerabilidad, o afectación.
+IV. Estrategias de educación y sensibilización de la población para promover la cultura de legalidad y tolerancia respetando al mismo tiempo las diversas identidades culturales. Incluye tanto programas generales como aquéllos enfocados a grupos sociales y comunidades en altas condiciones de vulnerabilidad;
+
+*Fracción reformada DOF 04-05-2021*
+
+V. Se establecerán programas que modifiquen las condiciones sociales de la comunidad y generen oportunidades de desarrollo especialmente para los grupos en situación de riesgo, vulnerabilidad, marginación, o afectación, y
+
+*Fracción reformada DOF 04-05-2021*
+
+VI. Estrategias y acciones de protección a las familias para evitar su desintegración y cualquier modalidad de violencia que la propicie, a través de la educación y el empoderamiento de todos sus miembros sin ningún tipo de discriminación.
+
+*Fracción adicionada DOF 04-05-2021*
 
 #### Artículo 8.
 
@@ -149,9 +160,17 @@ II. El uso de nuevas tecnologías;
 
 III. La vigilancia respetando los derechos a la intimidad y a la privacidad;
 
-IV. Medidas administrativas encaminadas a disminuir la disponibilidad de medios comisivos o facilitadores de violencia, y
+IV. Medidas administrativas encaminadas a disminuir la disponibilidad de medios comisivos o facilitadores de violencia;
 
-V. La aplicación de estrategias para garantizar la no repetición de casos de victimización.
+*Fracción reformada DOF 04-05-2021*
+
+V. La aplicación de estrategias para garantizar la no repetición de casos de victimización, y
+
+*Fracción reformada DOF 04-05-2021*
+
+VI. La recuperación de espacios públicos, con la participación de la comunidad incluyendo todos los grupos que la conforman.
+
+*Fracción adicionada DOF 04-05-2021*
 
 #### Artículo 10.
 
@@ -159,9 +178,17 @@ La prevención en el ámbito psicosocial tiene como objetivo incidir en las moti
 
 I. Impulsar el diseño y aplicación de programas formativos en habilidades para la vida, dirigidos principalmente a la población en situación de riesgo y vulnerabilidad;
 
-II. La inclusión de la prevención de la violencia, la delincuencia y de las adicciones, en las políticas públicas en materia de educación, y
+II. La inclusión de la prevención de la violencia, la delincuencia y de las adicciones, principalmente de alcohol, tabaco y estupefacientes, en las políticas públicas en materia de educación, a través de la difusión de contenidos tendientes a disminuirlas;
 
-III. El fortalecimiento de las capacidades institucionales que asegure la sostenibilidad de los programas preventivos.
+*Fracción reformada DOF 04-05-2021*
+
+III. El fortalecimiento de las capacidades institucionales que asegure la sostenibilidad de los programas preventivos, y
+
+*Fracción reformada DOF 04-05-2021*
+
+IV. El fortalecimiento de las medidas de detección, prevención y atención del acoso entre niñas, niños, adolescentes y mujeres, en las escuelas y comunidades, que privilegien la retroalimentación de sus experiencias en la comunidad.
+
+*Fracción adicionada DOF 04-05-2021*
 
 #### Artículo 11.
 
@@ -426,3 +453,21 @@ El incumplimiento en el ejercicio de las obligaciones que se derivan de la prese
 México, D.F., a 8 de diciembre de 2011.- Sen. Jose Gonzalez Morfin, Presidente.- Dip. Emilio Chuayffet Chemor, Presidente.- Sen. Ludivina Menchaca Castellanos, Secretaria.- Dip. Guadalupe Pérez Domínguez, Secretaria.- Rúbricas."
 
 En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, Distrito Federal, a veinte de enero de dos mil doce.- Felipe de Jesús Calderón Hinojosa.- Rúbrica.- El Secretario de Gobernación, Alejandro Alfonso Poiré Romero.- Rúbrica.
+
+## ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA
+
+### DECRETO por el que se reforman y adicionan diversas disposiciones de la Ley General para la Prevención Social de la Violencia y la Delincuencia.
+
+*Publicado en el Diario Oficial de la Federación el 4 de mayo de 2021*
+
+**Artículo Único.-** Se reforman las fracciones III y V del artículo 7; las fracciones IV y V del artículo 9, y la fracción II del artículo 10; y se adicionan la fracción VI al artículo 7; la fracción VI al artículo 9, y la fracción IV al artículo 10 de la Ley General para la Prevención Social de la Violencia y la Delincuencia, para quedar como sigue:
+
+………
+
+**Transitorio**
+
+**Único.** El presente Decreto entrará en vigor al día siguiente de su publicación en el Diario Oficial de la Federación.
+
+Ciudad de México, a 17 de marzo de 2021.- Sen. Oscar Eduardo Ramírez Aguilar, Presidente.- Dip. Dulce María Sauri Riancho, Presidenta.- Sen. Lilia Margarita Valdez Martínez, Secretaria.- Dip. Julieta Macías Rábago, Secretaria.- Rúbricas."
+
+En cumplimiento de lo dispuesto por la fracción I del Artículo 89 de la Constitución Política de los Estados Unidos Mexicanos, y para su debida publicación y observancia, expido el presente Decreto en la Residencia del Poder Ejecutivo Federal, en la Ciudad de México, a 28 de abril de 2021.- Andrés Manuel López Obrador.- Rúbrica.- La Secretaria de Gobernación, Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.
